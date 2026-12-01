@@ -41,6 +41,10 @@ CATEGORIES = {
     "statistics": ("Statistics", "Sourced numbers on AI, automation and customer service."),
     "templates": ("Templates", "Copy-ready texts, emails and scripts for local businesses."),
     "local-business": ("Local business growth", "Practical playbooks for clinics, home services and other local businesses."),
+    "best-tools": ("Best tools", "Shortlists of the best tools for each job, with prices and screenshots."),
+    "alternatives": ("Alternatives", "Other tools to look at, and who each one fits."),
+    "comparisons": ("Comparisons", "Two tools side by side, and which one to pick."),
+    "reviews": ("Reviews & pricing", "What each tool does well, who it fits and what it costs."),
 }
 # Teammates a post can point to (frontmatter "team: [midas, cleo]"), linked to their pages.
 TEAM = {

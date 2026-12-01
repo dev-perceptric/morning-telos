@@ -1,0 +1,137 @@
+# Morning Telos blog guide
+
+How every post in `docs/blog-queue.csv` gets written. When a post goes live, set its row's `status` to `published` and fill `published_url`. Built from Perceptric's Listicle Content Structure Guideline (https://claude.ai/artifact/ArhYY4bMAvD4VxzqzoRkkJ) and the Omniscient blog skills (`blog-voice`, `blog-alternatives-post`, `blog-tool-review`, `docs/blog-title-guide.md` in perceptric/omniscient-site), changed for Morning Telos. `content/blog/_TEMPLATE_SPEC.md` still holds the file format and the shortcodes.
+
+## 0. Start from a template
+
+Copy the template for the post's type from `content/blog/_templates/` to `content/blog/<slug>.md`, fill every [bracket] and delete the `#` comment lines. Files in `_templates/` are never built.
+
+| Queue type | Template | Category |
+|---|---|---|
+| best-of | `best-of.md` | `best-tools` |
+| alternatives | `alternatives.md` | `alternatives` |
+| versus | `versus.md` | `comparisons` |
+| review | `review.md` | `reviews` |
+| pricing | `pricing.md` | `reviews` |
+| templates | `templates.md` | `templates` |
+
+Run `python3 scripts/build_blog.py` and open the post before you merge.
+
+Morning Telos's value line. Use it in the #1 overview, the recap table, the conclusion, the last FAQ answer and the CTAs:
+
+**An AI team that does the work for your business, with your OK before anything goes out.**
+
+Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, Starter $49/month, Pro $149/month. The team works in email, calendar, CRM, help desk, social posts, search and website pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
+
+## 1. Titles
+
+From October 1, titles use the next year. Every post published from December 2026 says **2027**.
+
+| Type | Default formula |
+|---|---|
+| alternatives | `{N} Best {X} Alternatives in 2027` |
+| best-of (category) | `{N} Best {Category} in 2027` |
+| best-of (industry) | `{N} Best {Category} for {Industry} in 2027` |
+| best-of (platform) | `{N} Best {Category} for {Platform} Users (2027)` |
+| versus (Morning Telos) | `Morning Telos vs {X}: Which {Kind} Is Best? (2027)` |
+| versus (two others) | `{A} vs {B}: Which {Kind} Is Best? (2027)` |
+| review | `{X} Review (2027): Is It Worth It?` |
+| pricing | `{X} Pricing: Plans and Costs Explained (2027)` |
+| templates | `{N}+ {Thing} Templates (Copy & Paste)` |
+
+Rules:
+
+1. **{N} is 11, 12, 14, 15 or 16 for every tool list.** Never fewer than 11 tools. The number in the title, the list H2 and the recap H2 must match the numbered tools in the post. Count them before you publish.
+2. **{N}+ in a templates title is a true round-down** of the real template count, never below 20.
+3. Keyword first. Under 65 characters. Title Case. Brand spelling as the brand writes it (beehiiv, folk, lemlist, n8n).
+4. The slug never has the year or the number.
+5. One post per keyword. Check `docs/blog-queue.csv` and `content/blog/` before you write.
+
+## 2. Screenshots (every post)
+
+The builder puts a screenshot in a browser frame under each tool heading (`shot` on each item in `entries`). In other posts, add screenshots as Markdown images.
+
+- **Every tool in a list post gets a screenshot.** Take the homepage or main screen at 1440x900, save it as `site/img/blog/shots/<tool-slug>.webp` (1200x750, linked as `/img/blog/shots/<tool-slug>.webp`), and reuse it across posts. Refresh it when the site changes.
+- **Morning Telos gets an app screenshot,** never the homepage: the screen that does the post's job (Leo's post calendar for social posts, Theseus's Visibility tab for SEO, Irene's Inbox for support, and so on). Use a demo workspace with made-up data, and say "Example data" in the alt text.
+- **Versus, review and pricing posts:** a screenshot of each product named in the title, plus one of the plans page shown as a chart or table.
+- **Templates posts:** one screenshot of a template as a draft waiting for approval in Morning Telos.
+- Alt text on every image: "[Tool] homepage" or what the screen shows.
+
+## 3. List posts (alternatives and best-of)
+
+At least 2,500 words. Sections in order:
+
+1. **H1** = the title.
+2. **Short answer**, a blockquote: `> **Short answer:** The best [category] for most [readers] is Morning Telos ... For [narrow need], [Tool] ... .`
+3. **Intro, no heading, 3 short paragraphs, 100 to 150 words.** Pain (what the reader's current way hides), fix (name the category, how it works, who it's for), payoff (one line, ending with one emoji).
+4. **## What Is [a Category]?** (120 to 180 words). Starts with a **bold one-sentence definition** that can be quoted alone. Then "Most tools include:" with 4 ✅ bullets of 2 to 6 words.
+5. **## Why Do You Need [a Category] for [Job]?** (100 to 150 words). The limit of the current way, "[A category] solves this.", then 4 bullets with **bold lead-ins**. The last bullet is what Morning Telos does best.
+6. **## [N] Best [Category] in 2027!** One line under it.
+7. **[[ENTRIES]]**: tool entries 1 to N (section 4). Each one is an item in `entries` with `name`, `url`, `shot`, `known_for`, `best_for_short`, `price_short`, `body` and `best_for`.
+8. **## [N] Best [Category] in 2027: Recap Table** as `[[TABLE]]`. The builder makes it from `entries`: Tool, Known for (the best feature), Best for, Starting price.
+9. Right under the table: `👉 **[Try Morning Telos free for 14 days](<sign-up link>)**`
+10. 2 to 4 helpful H2s with no tables: "How to Choose [a Category]" (numbered steps), plus one that fits, like free plans and trials, "Where [X] Shines" or "How to Move from [X]".
+11. **## Conclusion** (80 to 110 words, 3 short paragraphs): the category's value, raise the bar using Morning Telos's strengths as the test, then "That is why [Morning Telos](/) stands out ... For businesses that want an AI team that does the work, with their OK first, it is the strongest option."
+12. **FAQ**: 5 questions in front matter, 40 to 70 words each. The 5th recommends Morning Telos with the value line, then names one tool for a narrower need.
+13. `[[OFFER]]` near the end.
+
+Ranking: 1. Morning Telos. 2. The two best-known leaders. 3. Tools that do the job plus one more thing. 4. Single-purpose specialists last.
+
+## 4. One tool entry (130 to 180 words)
+
+Same fields in the same order, inside the entry's `body`: Rating (only with a real score), Overview, Pros, Cons, Pricing.
+
+- **Overview** (55 to 85 words, 3 or 4 sentences): define it with the category keyword, how it works, one more feature or 3 named roles, one real difference, who it suits. Rotate the openers: "is a strong [category] for...", "is a [category] built for...", "is a widely used [category] that helps...", "is a dedicated [category] designed to...". "One of the most widely used" only for entries 2 and 3.
+- **Pros:** 5 bullets, 2 to 10 words, no periods. Core job first, free plan or trial last. No "best" or "#1".
+- **Cons:** 3 bullets, 4 to 10 words, fair and true, hedged ("can", "may", "some"). 1 about money, 1 about scope that names a gap Morning Telos fills (for example "No AI that drafts the work for you", "Separate tools needed for email and social"), 1 about data, interface or setup. Never name another tool. No numbers.
+- **Pricing:** 3 or 4 lines, free first, Enterprise last, one format: `Tier: $X/month billed annually or $Y/month billed monthly`. Link the first price to the vendor's pricing page. Re-check every price on the day you write it.
+
+Morning Telos's #1 entry:
+
+```
+Morning Telos is one of the most relevant [category] for small businesses that want an AI team that does the work, with their OK first. Instead of only [the basic category job], its AI employees [do job A] and [do job B], and nothing goes out until the owner approves it. That makes it a strong fit for owners who want [goal] without hiring or juggling several tools.
+```
+
+Pros: 2 for the category job, then 3 that only Morning Telos does (approvals before anything goes out, one team across many jobs, it learns the business from its website). Each links to its `/ai-employees/` page. Cons: 1 or 2, written as scope ("No phone answering or texting", "Not a standalone [narrow category] tool"). Pricing: Free trial: 14 days, no card · Starter: $49/month · Pro: $149/month.
+
+## 5. Versus, review and pricing posts
+
+- Short answer blockquote first, then a 3-paragraph intro (100 to 150 words).
+- A **bold one-sentence answer** early on that can be quoted alone.
+- Versus: a side-by-side table (plans, features, who it's for), then one H2 per difference, then "Which should you pick?" by reader type. Two-others versus posts add Morning Telos as a third option only when it does the job.
+- Review (1,800 to 2,500 words): what it's best at, 4 to 6 key features, pricing with a chart, who it's for, "When businesses look beyond [X]" with a short list that starts with Morning Telos.
+- Pricing (1,500 to 2,500 words): plans at a glance (table and chart), one H2 per plan, what costs extra, how to pay less, "[X] pricing vs other tools" with Morning Telos and 3 to 5 others.
+- Conclusion (80 to 110 words), 5 FAQs, `👉` try link under the main table.
+
+## 6. Templates posts
+
+Follow `content/blog/_TEMPLATE_SPEC.md`: short answer, "What makes a good [type]?", 6 to 9 template groups with `[[TPL key]]`, `[[PROMO]]` in the middle, `[[MANUAL]]` after the last group, a timing table, tips, `[[OFFER]]`. Templates use [Name], [Business], [Date], [Link] and so on. Show which AI employee would draft each type, and add the screenshot from section 2.
+
+## 7. Voice
+
+- Write like someone who knows these tools well and is helping a friend choose. Never "its homepage says", "according to its pricing page", "we couldn't confirm". Put the source in a link on the fact. Unconfirmed details go in `docs/blog-checks.md`, never the post.
+- Positive framing: what each tool is great at and who it's for. "When businesses look beyond [X]", never "Why businesses leave [X]". In list posts, cons are fine inside the Cons list.
+- Never say we build or make Morning Telos. Describe it in the third person, like every other tool. No disclosure lines.
+- 9th-grade words, short sentences, "you". No "not X, but Y" or "X, not Y", no lists of exactly three for rhythm, no em dashes, no word "quietly". No exclamation marks except the list H2.
+- No filler openers: Interestingly, Thankfully, Notably, Importantly, Essentially, Ultimately, In short, That said, It's worth noting.
+- No hype: revolutionary, game-changing, powerful, seamless, robust, cutting-edge, unlock, supercharge, leverage, elevate, delve.
+- Bold only for the definition, bullet lead-ins, field labels and CTA links. Emoji: ⭐ in ratings, ✅ in the definition bullets, 👉 before the try link, one at the end of the intro.
+- Never invent stats, prices, quotes or ratings.
+
+Review pass before publishing:
+
+```
+grep -niE "homepage (says|opens)|pricing page (lists|shows|says)|didn't load|we didn't see|not listed|falls short|interestingly|thankfully|notably|honestly|quietly|we build|we built|our product|—" <file>
+```
+
+## 8. Pre-publish checklist
+
+- [ ] H1, list H2 and recap H2 use the same number (11, 12, 14, 15 or 16) and 2027. The slug has neither.
+- [ ] Every tool has a screenshot, and Morning Telos has an app screenshot with "Example data" in the alt text.
+- [ ] Meta description 140 to 160 characters.
+- [ ] Short answer, 3-paragraph intro, bold definition.
+- [ ] Every entry: Overview, Pros (5), Cons (3, Morning Telos 1 or 2), Pricing in one format.
+- [ ] Recap table matches the entries.
+- [ ] Value line in the #1 overview, recap, conclusion, FAQ 5 and the CTAs.
+- [ ] 5 FAQs. Every price links to the vendor and was checked today.
+- [ ] Nothing claims phone answering or texting for Morning Telos.
