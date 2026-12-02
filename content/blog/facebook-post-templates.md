@@ -449,7 +449,7 @@ Create a Facebook event for anything with a date, then use these posts to point 
 
 ### Conversation Starters
 
-These posts invite comments. Reply in the first hour or two so the thread keeps going.
+These posts invite comments. Answer each one the same day so the thread stays alive.
 
 [[TPL conversation]]
 

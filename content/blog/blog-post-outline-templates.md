@@ -614,7 +614,7 @@ Publish these four to six weeks before the season so they have time to show up i
 
 ### By Industry
 
-Filled-in starting points for common kinds of small business.
+Ready-made outlines for a few common trades, clinics and shops.
 
 [[TPL industry]]
 

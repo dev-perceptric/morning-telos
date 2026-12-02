@@ -34,7 +34,7 @@ Thryv is small business software for getting found online and running the day-to
 
 This review covers what Thryv does best, its main features, how its pricing and contracts work, who it suits and where some owners look next.
 
-If a Thryv sales rep has called you, this is what to know before the demo. 🔍
+If you have a Thryv demo coming up, this is what to know first. 🔍
 
 **Thryv is small business marketing and management software that combines listings, reviews, social posts, a CRM, booking, invoicing and payments, with optional done-for-you marketing from Thryv staff.**
 
@@ -62,23 +62,23 @@ Both levels include call tracking, with trackable phone numbers for any ad chann
 
 The Growth Platform launch in August 2026 added AI websites, AI social posts, a Digital Marketing Score and expert-managed services called Boosts. It also added a Jobber integration.
 
-AI Lead Insights, part of ThryvAI Lead Flow, scores leads by how ready they are to buy. It sums up each conversation and suggests next steps for the hottest leads. The AI Website Builder drafts a site from your business details.
+ThryvAI Lead Flow and AI Lead Insights score leads by how ready they are to buy. They sum up each conversation and suggest next steps for the hottest leads. The AI Website Builder drafts a site from your business details.
 
 ### CRM, Inbox and Online Booking
 
 Business Center's CRM manages leads and customers with tags, history and unlimited file storage. Messages land in one inbox with user permissions, and Gmail and Outlook connect too. Five users are included, and you can add more.
 
-Online booking handles appointments and events, with calendars for several staff, reminders, waitlists, Google and Outlook calendar sync, and Reserve with Google. Customers get a client portal to see their history. Business Center also includes email marketing with a template library, automated campaigns and 15,000 email marketing messages.
+Online booking handles appointments and events, with calendars for several staff, reminders, waitlists, Google and Outlook calendar sync, and Reserve with Google. Customers also get a client portal. Business Center also includes email marketing with a template library, automated campaigns and 15,000 email marketing messages.
 
 ### Estimates, Invoices and ThryvPay
 
-This is where Thryv goes deeper than most marketing tools. You can send estimates for e-signature, ask for deposits, send invoices and payment links, and let Thryv send due and overdue reminders on its own. Thryv Signatures includes 5 free signatures a month.
+This is where Thryv goes beyond marketing. You can send estimates for e-signature, ask for deposits, send invoices and payment links, and let Thryv send due and overdue reminders on its own. Thryv Signatures includes 5 free signatures a month.
 
 ThryvPay takes cards, bank transfers, Apple Pay and Google Pay, online and in person, with tap-to-pay, tipping and optional surcharges. Customers can apply for financing through WiseTack. On the Basic tier, card fees are 2.6% + $0.30 in person and 2.9% + $0.30 online, and a mobile card reader costs $59 plus tax and shipping. You can also take payments through Square, Stripe or PayPal, and sync to QuickBooks Online, Xero, FreshBooks or MYOB.
 
 ### Workforce Center Payroll
 
-Workforce Center runs unlimited payroll with 2-day or 4-day direct deposit. It handles W-2s and 1099s, files federal, state and local taxes, pays contractors by ACH and onboards new hires digitally. Few marketing tools include payroll at all.
+Workforce Center runs unlimited payroll with 2-day or 4-day direct deposit. It handles W-2s and 1099s, files federal, state and local taxes, pays contractors by ACH and onboards new hires digitally.
 
 ### Done-for-You Marketing Services
 
@@ -107,18 +107,18 @@ A few terms shape the real cost:
 
 - **6-month minimum:** Products have a 6-month mandatory term that renews on its own.
 - **Onboarding fee:** Thryv charges one at signup. The amount isn't published.
-- **ThryvPay discounts:** Card rates drop on the VIP Gold tier at $40,000 or more a month in payments, and again on VIP Platinum at $100,000 or more.
+- **ThryvPay discounts:** Card rates drop on the VIP Gold tier at $40k or more a month in payments, and again on VIP Platinum at $100k or more.
 - **Trial:** Thryv announced a free 30-day trial when it launched the Growth Platform in August 2026.
 
 For a sense of scale, Thryv's Q3 2026 results reported average software billings of $373 per client per month. That's an average across all its clients, so your own quote could be higher or lower. The [Thryv pricing guide](/blog/thryv-pricing/) lists every confirmed fee and the questions to ask on the demo call.
 
 ### Contracts and Canceling
 
-You can upgrade any time from your account, and upgrades during a paid-in-full term are prorated. To cancel, you call Thryv Support at 844-998-4798. After you cancel, your account and your Thryv website come down. Within 60 business days, Thryv can switch the account back on with your content and data in place. Ask about refunds before you sign, since the terms aren't spelled out in the help center.
+You can upgrade any time from your account, and upgrades during a paid-in-full term are prorated. To cancel, you call Thryv Support at 844-998-4798. After you cancel, your account and your Thryv website come down. Within 60 business days, Thryv can switch the account back on with your content and data in place. Ask about refunds before you sign, and get the answer in writing.
 
 ## Support
 
-Thryv offers 24/7 support by live chat, phone and email. Paid plans get a dedicated Client Success Manager for onboarding. There's also a help center, a support forum and Thryv Academy, which has guided courses for the CRM and automation tools.
+Thryv offers 24/7 support by live chat, phone and email. Paid plans get a dedicated Client Success Manager for onboarding. There's also a help center, a support forum and Thryv Academy courses.
 
 Thryv sells only in the US, Canada, Australia and New Zealand, and some business types can't sign up. Check that yours qualifies before the demo.
 

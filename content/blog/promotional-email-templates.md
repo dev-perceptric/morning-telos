@@ -488,7 +488,7 @@ Inside you'll find 30 promotional email templates in 8 groups. They cover sales,
 
 ## 30 Promotional Email Templates
 
-Swap anything in square brackets for your own details. [Offer] or [Discount] can be a percent off, a set price, a free add-on or anything else that fits. [Price] is where your real price goes.
+Swap anything in square brackets for your own details. [Offer] and [Discount] stand for whatever deal you're running, such as money off or a free extra. [Price] is where your real price goes.
 
 ### Sale Announcements
 
@@ -536,7 +536,7 @@ Short notice works for small, simple offers. Keep the email just as short.
 
 ### By Industry
 
-Filled-in starting points for common kinds of local business.
+Promo emails for a few common kinds of local business, ready to fill in.
 
 [[TPL industry]]
 
@@ -571,7 +571,7 @@ Keep the rest of the month for emails that aren't selling. These [newsletter tem
 - **Misleading subject lines.** The subject should match what's inside. Tricks get you marked as spam.
 - **Too many promos in a row.** If every email is a sale, people stop opening or wait for the next one.
 - **Fake deadlines.** Saying "last chance" three times in a week trains people to ignore you.
-- **No test email.** Check names, links, dates and prices on your own phone before it goes out.
+- **Skipping the test.** Send it to yourself first and tap every link. Check each date and price too.
 - **Emailing people who never signed up.** Bought lists hurt your sender reputation and can break email rules.
 
 [[OFFER]]
