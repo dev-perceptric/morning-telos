@@ -17,7 +17,7 @@ entries:
     best_for_short: "Roofers chasing estimates"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for roofing companies that want an AI team that does the work, with their OK first. Instead of only storing names and stages, its AI employees reply to inspection requests from your Gmail or Outlook, book the visit and follow up every estimate, and nothing goes out until the owner approves it. Midas keeps a Leads list, or keeps HubSpot, Pipedrive or Salesforce current. That makes it a strong fit for owners who want more signed roofs without hiring or juggling several tools.
+      Morning Telos is one of the most relevant CRMs for roofing companies that want an AI team that does the work, with their OK first. Instead of only storing names and stages, its AI employees reply to inspection requests from your Gmail or Outlook, book the visit and follow up every estimate, and nothing goes out until the owner approves it. Midas keeps a Leads list, or keeps HubSpot, Pipedrive or Salesforce current. That makes it a strong fit for roofers who want more signed jobs without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-roofers)**
 
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Pro: [Custom pricing, contact sales](https://acculynx.com/pricing-request/), with the core CRM and estimates
+      - Pro: [Custom pricing, contact sales](https://acculynx.com/pricing-request/), covers leads, estimates and ordering
       - Elite: Custom pricing, adds multiple locations and custom workflows
       - Contract: Monthly subscription with no contract
       - Add-ons: AccuPay, Customer Portal, Texting and more
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Retail-focused roofers"
     price_short: "$109/month"
     body: |
-      [Roofr](https://roofr.com/) is a roofing CRM for contractors who want a measurement attached to every lead. Job boards with automated actions track each homeowner, and a roof report for $13 to $19 drops right into a proposal. The Instant Estimator add-on gives website visitors a price from their address and sends them in as leads. Xactimate users can buy an ESX file with each report. It suits small and mid-size roofers who quote a lot of retail work.
+      [Roofr](https://roofr.com/) is a roofing CRM that pins a roof measurement to every lead. Job boards with automated actions track each homeowner, and a roof report for $13 to $19 drops right into a proposal. The Instant Estimator add-on gives website visitors a price from their address and sends them in as leads. Xactimate users can buy an ESX file with each report. It suits small and mid-size roofers who quote a lot of retail work.
 
       **Pros**
 
@@ -178,12 +178,12 @@ entries:
       - Call booking tied to the customer record
       - Custom memberships for repeat roof checkups
       - Email and direct mail campaigns
-      - Financing inside the estimate
       - 70+ pre-built integrations
+      - Financing inside the estimate
 
       **Cons**
 
-      - Custom pricing makes early budgeting hard
+      - Hard to budget before a sales call
       - May not write replies to web leads for you
       - A full rollout can take a lot of staff time
 
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Small roofing crews"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is a field service app built for home service pros who want a simple client list tied to quotes and invoices. Each client keeps their quotes, jobs and payments in one place, and automatic follow-ups chase quotes and invoices from the Connect plan up. The Pipeline add-on gives you a sales view of open deals. It serves 50+ industries, so it has no roofing-only tools. It suits small roofing crews that want an easy start.
+      [Jobber](https://www.getjobber.com/) is a home service app for crews that want a plain client list linked to every quote and invoice. Each client keeps their quotes, jobs and payments in one place, and automatic follow-ups chase quotes and invoices from the Connect plan up. The Pipeline add-on gives you a sales view of open deals. It serves 50+ industries, so it has no roofing-only tools. It suits small roofing crews that want an easy start.
 
       **Pros**
 
@@ -236,8 +236,8 @@ entries:
 
       **Pros**
 
-      - Good-better-best proposals from Essentials
       - Consumer financing on every plan
+      - Repair or replace options in one proposal
       - Sales Pipeline on Max
       - Review requests after each job
       - 14-day free trial of Max, no card
@@ -262,7 +262,7 @@ entries:
     best_for_short: "Phone-first roofers"
     price_short: "Custom"
     body: |
-      [Workiz](https://www.workiz.com/) is field service software with a built-in phone system, made for home service businesses. Calls are tracked and recorded, and two-way texts log to the client, so the customer record fills in as you talk. Leads from Yelp, Thumbtack and Angi flow in, and Genius add-ons use AI for answering, scheduling and marketing. Every plan includes unlimited jobs, estimates and clients. It suits roofers who get most of their leads by phone and from lead sites.
+      [Workiz](https://www.workiz.com/) is field service software with a built-in phone system, made for home service businesses. Calls are tracked and recorded, and two-way texts log to the client, so the customer record fills in as you talk. Leads from Yelp, Thumbtack and Angi flow in, and Genius add-ons use AI for answering, scheduling and marketing. There are no caps on jobs, estimates or clients on any plan. It suits roofers who get most of their leads by phone and from lead sites.
 
       **Pros**
 
@@ -292,7 +292,7 @@ entries:
     best_for_short: "Commercial roofing work"
     price_short: "Custom"
     body: |
-      [Simpro](https://www.simprogroup.com/) is field service and project software for trade businesses with about 5 to 200 staff. It handles quotes, tenders for larger projects, scheduling, inventory and invoicing in one system. Simpro Lightning answers questions about your business in plain English, and its Delight agent finds repeat work and sends follow-ups. Takeoffs and maintenance planning come as add-ons. It suits roofers who also bid commercial projects and keep materials in stock.
+      [Simpro](https://www.simprogroup.com/) is a job and project system for trade companies, sized for roughly 5 to 200 staff. Quotes, tenders for larger projects, scheduling, stock and invoicing all live together. Ask Simpro Lightning a question about your numbers in everyday words, and let the Delight agent spot past customers due for more work. Takeoffs and maintenance planning come as add-ons. It suits roofers who also bid commercial projects and keep materials in stock.
 
       **Pros**
 
@@ -310,9 +310,9 @@ entries:
 
       **Pricing**
 
-      - Base Plan: [Custom pricing, contact sales](https://www.simprogroup.com/pricing), by office and field team size
-      - Billing: Monthly or annual
-      - Setup: One-time fee for onboarding, training and data migration
+      - Base Plan: [Custom pricing, contact sales](https://www.simprogroup.com/pricing), based on team size plus add-ons
+      - Billing: Pay monthly or yearly
+      - Setup fee: Charged once to get you started
     best_for: "Roofers with commercial project work who need tenders, inventory and reporting in one system."
 
   - name: "ServiceM8"
@@ -322,7 +322,7 @@ entries:
     best_for_short: "Solo and two-crew roofers"
     price_short: "$29/month"
     body: |
-      [ServiceM8](https://www.servicem8.com/) is job management software for small trade businesses that charges by how many jobs you run each month, with unlimited users on paid plans. Each client card keeps notes, photos and the full job history. CRM automation sends booking confirmations, follows up quotes and chases payments, and AI drafts emails, quotes and invoices. It suits one- or two-crew roofers with a modest number of jobs each month.
+      [ServiceM8](https://www.servicem8.com/) is a phone-first job app for small trade crews, and its plans are sized by how many jobs you run each month. Paid plans let as many people log in as you like. A client card holds notes, photos and past jobs, while built-in automation confirms bookings, nudges open quotes and reminds people to pay. AI helps write emails, quotes and invoices. It suits one- or two-crew roofers with a modest number of jobs each month.
 
       **Pros**
 
@@ -353,7 +353,7 @@ entries:
     best_for_short: "Roofers wanting built-in AI"
     price_short: "Custom"
     body: |
-      [FieldPulse](https://www.fieldpulse.com/) is field service software for growing trade businesses that want custom workflows. Maverick, an AI office assistant on every plan, answers questions from your own jobs and customers, drafts estimates and builds reports. ClearPath walks techs through each job stage, and the Engage phone add-on logs calls, texts and voicemails to the customer record. It suits roofers who want an AI assistant living inside their CRM.
+      [FieldPulse](https://www.fieldpulse.com/) is a trade business app for teams that want to build their own job steps. On any plan, you can ask Maverick about a customer or last month's sales, and it can write a draft estimate or build a report for you. ClearPath walks techs through each job stage, and the Engage phone add-on logs calls, texts and voicemails to the customer record. It suits roofers who want an AI assistant living inside their CRM.
 
       **Pros**
 
@@ -402,9 +402,9 @@ entries:
       **Pricing**
 
       - Free: [$0](https://www.hubspot.com/pricing/crm), up to 2 users
-      - Starter: $20/month per seat at the regular price
-      - Marketing Hub Professional: From $800/month paid annually, 3 seats
-      - Marketing Hub Enterprise: From $3,600/month, 5 seats
+      - Starter: $20/month per seat (regular price)
+      - Marketing Hub Professional: From $800/month paid annually, with 3 core seats
+      - Marketing Hub Enterprise: From $3,600/month, with 5 core seats
     best_for: "Roofing companies with a sales team that want a free general CRM with marketing tools to grow into."
 
   - name: "Pipedrive"
@@ -426,7 +426,7 @@ entries:
 
       **Cons**
 
-      - Every seat costs money, even unassigned ones
+      - You pay for a seat even when nobody uses it
       - No help with posts, SEO or web pages
       - Email sync and automations skip the Lite plan
 
@@ -475,14 +475,14 @@ entries:
     best_for_short: "One-truck roofers"
     price_short: "$15/month per user"
     body: |
-      [Less Annoying CRM](https://lessannoyingcrm.com/) is a simple CRM for small businesses and solo owners, with one plan at one price. Each contact keeps timestamped notes and synced emails, and a daily email lists who you need to follow up with. Pipelines and custom fields have no limits, and it syncs with Google and Outlook calendars. Free phone and email support comes with every account. It suits a one-truck roofer who wants a tidy list and nothing more.
+      [Less Annoying CRM](https://lessannoyingcrm.com/) is a simple CRM for small businesses and solo owners, with one plan at one price. Each contact keeps timestamped notes and synced emails, and a daily email lists who you need to follow up with. Pipelines and custom fields have no limits, and it syncs with Google and Outlook calendars. You can call or email support for free, even while on the trial. It suits a one-truck roofer who wants a tidy list and nothing more.
 
       **Pros**
 
       - Daily email of who to follow up
       - Unlimited pipelines and custom fields
       - Google and Outlook calendar sync
-      - Free phone and email support
+      - Support by phone at no charge
       - 30-day free trial, no card
 
       **Cons**
@@ -494,8 +494,8 @@ entries:
       **Pricing**
 
       - Free trial: 30 days, no card
-      - Everything included: [$15/month per user](https://lessannoyingcrm.com/pricing), plus tax
-      - Contracts: None, cancel anytime
+      - One plan: [$15/month per user](https://lessannoyingcrm.com/pricing) with every feature
+      - Terms: No contract, stop any time
     best_for: "Solo and one-truck roofers who want a plain list of homeowners and reminders, at one low price."
 faqs:
   - q: "What is a CRM for roofers?"
@@ -571,8 +571,8 @@ Every CRM on this list can hold a contact. The right one fits the way your jobs 
 2. **Pick roofing-only or general.** Roofing CRMs cost more but save time on measurements and material orders. General CRMs like HubSpot, Zoho CRM and Less Annoying CRM cost less and need some setup to fit roofing stages.
 3. **List your lead sources.** Door knocking, yard signs, referrals, Google and lead sites all bring work. Make sure the CRM can tag each one. Workiz pulls in leads from Yelp, Thumbtack and Angi on its own.
 4. **See how the price grows.** JobNimbus prices by user count, ServiceM8 by jobs per month and Less Annoying CRM at $15 per user. Zoho CRM is free for up to 3 users and HubSpot for up to 2. Roofr charges a flat monthly price per plan.
-5. **Ask who writes the follow-up.** Many tools send a reminder to you. Fewer write the email to the homeowner. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts each estimate check-in from your Gmail or Outlook, and you approve it.
-6. **Load real leads during the trial.** Trials run 30 days on Less Annoying CRM, 15 on Zoho CRM, 14 on JobNimbus, Jobber, Housecall Pro and Pipedrive, and 7 on Workiz. Add every open estimate on day one and see which tool gets them answered.
+5. **Ask who writes the follow-up.** Many tools send a reminder to you. Fewer write the email to the homeowner. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) writes each estimate check-in in your Gmail or Outlook and waits for your yes.
+6. **Load real leads during the trial.** Trials run 30 days on Less Annoying CRM, 15 on Zoho CRM, 14 on JobNimbus, Jobber, Housecall Pro and Pipedrive, and 7 on Workiz. Put every open estimate in during the first week and watch which tool moves the most of them forward.
 
 ## Pipeline Stages for Retail and Insurance Roofing Jobs
 
@@ -582,7 +582,7 @@ A retail job and a claim job move through very different steps. Most roofers do 
 
 1. **New lead:** Log the source, the address and what the homeowner wants.
 2. **Inspection booked:** Set the visit and send a reminder the day before.
-3. **Estimate sent:** Record the amount and the date. Set check-ins for a few days later and again at a week.
+3. **Estimate sent:** Record the amount and the date. Plan a check-in after two or three days, then one more the next week.
 4. **Signed:** Attach the contract and order materials.
 5. **Built and paid:** Close the invoice, then ask for a review.
 

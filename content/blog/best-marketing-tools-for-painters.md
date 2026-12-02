@@ -79,7 +79,7 @@ entries:
     best_for_short: "Reaching past homeowners"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) is one of the most widely used email marketing tools for small businesses, and a painter's past-client list is a perfect fit for it. A homeowner whose exterior you painted years ago is a warm lead for trim touch-ups or a new color. Ready-made templates speed up each campaign, a popup on your site grows the list, and automated flows can send a thank-you note after each job. On Standard, segments let you email exterior clients apart from interior ones.
+      [Mailchimp](https://mailchimp.com/) is one of the most widely used email tools for small companies, and a painter's past-client list is a perfect fit for it. A homeowner whose exterior you painted years ago is a warm lead for trim touch-ups or a new color. Ready-made templates speed up each campaign, a popup on your site grows the list, and automated flows can send a thank-you note after each job. On Standard, segments let you email exterior clients apart from interior ones.
 
       **Pros**
 
@@ -106,7 +106,7 @@ entries:
   - name: "Google Business Profile"
     url: "https://business.google.com/us/business-profile/"
     shot: /img/blog/shots/google-business-profile.webp
-    known_for: "Free listing on Search and Maps"
+    known_for: "Your free spot on Google Maps"
     best_for_short: "Every painting company"
     price_short: "Free"
     body: |
@@ -262,13 +262,13 @@ entries:
     best_for_short: "Painters who run on Jobber"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is a field service app built for home and commercial service pros in 50+ industries, and painters can use it to run quotes, scheduling, invoices and payments. On Connect, Jobber sends client reminders and chases open quotes on its own, so a bid for a full exterior doesn't sit unanswered for weeks. For promotion, there's a website builder in every plan plus a paid Marketing Tools add-on, and Jobber AI can draft a quote and fill in line items.
+      [Jobber](https://www.getjobber.com/) is a field service app built for home and commercial service pros in 50+ industries, and painters can use it to run quotes, scheduling, invoices and payments. On Connect, Jobber sends client reminders and chases open quotes on its own, so a bid for a full exterior doesn't sit unanswered for weeks. For promotion, Jobber includes its own website builder and sells a Marketing Tools add-on, and Jobber AI can draft a quote and fill in line items.
 
       **Pros**
 
       - Quotes, invoices and payments in one app
       - Quote follow-ups on Connect and up
-      - Built-in website builder
+      - Comes with its own website builder
       - Jobber AI drafts quotes and line items
       - 14-day free trial, no card
 
@@ -320,8 +320,8 @@ entries:
   - name: "Google Local Services Ads"
     url: "https://business.google.com/us/ad-solutions/local-service-ads/"
     shot: /img/blog/shots/google-lsa.webp
-    known_for: "Pay per lead at the top of Google"
-    best_for_short: "Painters buying leads"
+    known_for: "Leads from the top of Search"
+    best_for_short: "Paying only for leads"
     price_short: "Pay per lead"
     body: |
       [Google Local Services Ads](https://business.google.com/us/ad-solutions/local-service-ads/) is Google's pay-per-lead ad program for local service companies in eligible categories. The ad appears above the regular results on Search and Maps, and a homeowner can call, message or book right from it. Clicks are free, and Google charges for each valid lead. Businesses that pass Google's screening can show a Google Verified badge in select categories. These ads are moving into Google Ads, so check whether painting qualifies where you work.
@@ -350,7 +350,7 @@ entries:
   - name: "CompanyCam"
     url: "https://companycam.com/"
     shot: /img/blog/shots/companycam.webp
-    known_for: "Job photos filed by project"
+    known_for: "Every job photo, sorted"
     best_for_short: "Proof of every paint job"
     price_short: "$63/month"
     body: |
