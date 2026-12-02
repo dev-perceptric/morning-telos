@@ -4,7 +4,7 @@ description: "Compare the 15 best Intercom alternatives in 2027, from Morning Te
 category: alternatives
 date: 2027-02-10
 image: /img/blog/intercom-alternatives.webp
-image_alt: "Statue of Irene from the Morning Telos AI team"
+image_alt: "Statue of Irene beside screenshots of Zendesk, Freshdesk and Help Scout"
 team: [irene, midas]
 list_heading: "15 Best Intercom Alternatives in 2027!"
 entry_label: "Tool"

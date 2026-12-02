@@ -4,7 +4,7 @@ description: "Compare the 12 best email marketing tools for pest control compani
 category: best-tools
 date: 2027-03-21
 image: /img/blog/best-email-marketing-for-pest-control.webp
-image_alt: "Statue of Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Constant Contact and Brevo"
 team: [cyrus, midas]
 list_heading: "12 Best Email Marketing Tools for Pest Control Companies in 2027!"
 entry_label: "Tool"

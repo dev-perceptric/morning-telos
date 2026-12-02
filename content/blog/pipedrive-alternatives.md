@@ -4,7 +4,7 @@ description: "Looking past Pipedrive? See the 16 best Pipedrive alternatives for
 category: alternatives
 date: 2027-02-08
 image: /img/blog/pipedrive-alternatives.webp
-image_alt: "Statue of Midas holding a coin and scales"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Zoho CRM and Close"
 team: [midas, alexander]
 list_heading: "16 Best Pipedrive Alternatives in 2027!"
 entry_label: "Tool"

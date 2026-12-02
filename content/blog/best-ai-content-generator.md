@@ -4,7 +4,7 @@ description: "Compare the 16 best AI content generators in 2027 for posts, image
 category: best-tools
 date: 2027-03-26
 image: /img/blog/best-ai-content-generator.webp
-image_alt: "Statues of Leo and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Jasper, Copy.ai and Canva"
 team: [leo, theseus]
 list_heading: "16 Best AI Content Generators in 2027!"
 entry_label: "Tool"

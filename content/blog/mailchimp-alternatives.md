@@ -4,7 +4,7 @@ description: "Compare the 15 best Mailchimp alternatives in 2027, from Morning T
 category: alternatives
 date: 2027-01-12
 image: /img/blog/mailchimp-alternatives.webp
-image_alt: "Marble statue of Hermes with a winged hat"
+image_alt: "Statue of Cyrus beside screenshots of Klaviyo, Constant Contact and Brevo"
 team: [cyrus, midas]
 list_heading: "15 Best Mailchimp Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "GoHighLevel vs Thryv in 2027: CRM, texting, booking, payments, AI 
 category: comparisons
 date: 2027-01-09
 image: /img/blog/gohighlevel-vs-thryv.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Midas beside screenshots of GoHighLevel and Thryv"
 team: [midas, leo]
 faqs:
   - q: "Is GoHighLevel better than Thryv?"

@@ -4,7 +4,7 @@ description: "Compare the 12 best Cal.com alternatives in 2027, from Morning Tel
 category: alternatives
 date: 2027-03-10
 image: /img/blog/cal-com-alternatives.webp
-image_alt: "Statue of Cleo holding a calendar and a pocket watch"
+image_alt: "Statue of Cleo beside screenshots of Calendly, SavvyCal and TidyCal"
 team: [cleo, midas]
 list_heading: "12 Best Cal.com Alternatives in 2027!"
 entry_label: "Tool"

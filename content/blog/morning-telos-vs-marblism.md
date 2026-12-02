@@ -4,7 +4,7 @@ description: "Morning Telos vs Marblism in 2027: compare the AI teams, phone ans
 category: comparisons
 date: 2027-01-06
 image: /img/blog/morning-telos-vs-marblism.webp
-image_alt: "Marble bust in sunglasses holding a coffee mug"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Marblism"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Marblism?"

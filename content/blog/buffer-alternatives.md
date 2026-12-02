@@ -4,7 +4,7 @@ description: "Compare the 14 best Buffer alternatives in 2027, from Morning Telo
 category: alternatives
 date: 2027-01-25
 image: /img/blog/buffer-alternatives.webp
-image_alt: "Statue of Leo juggling social media icons"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Later and Sprout Social"
 team: [leo, theseus]
 list_heading: "14 Best Buffer Alternatives in 2027!"
 entry_label: "Tool"

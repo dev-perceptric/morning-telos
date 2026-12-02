@@ -4,7 +4,7 @@ description: "The 11 best AI agents for small business in 2027, from Morning Tel
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-agents-for-small-business.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Alexander beside screenshots of Lindy, Zapier Agents and ChatGPT"
 team: [alexander, midas]
 list_heading: "11 Best AI Agents for Small Business in 2027!"
 entry_label: "Tool"

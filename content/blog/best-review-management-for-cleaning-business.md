@@ -4,7 +4,7 @@ description: "The 14 best review tools for cleaning businesses in 2027, compared
 category: best-tools
 date: 2027-03-05
 image: /img/blog/best-review-management-for-cleaning-business.webp
-image_alt: "Statues of Midas and Irene from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of Birdeye, Podium and NiceJob"
 team: [midas, irene]
 list_heading: "14 Best Review Tools for Cleaning Businesses in 2027!"
 entry_label: "Tool"

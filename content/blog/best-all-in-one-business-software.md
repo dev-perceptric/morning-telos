@@ -4,7 +4,7 @@ description: "Compare the 11 best all-in-one business software in 2027, from Mor
 category: best-tools
 date: 2027-02-16
 image: /img/blog/best-all-in-one-business-software.webp
-image_alt: "Marble statue working on a laptop"
+image_alt: "Statue of Alexander beside screenshots of GoHighLevel, Thryv and HubSpot"
 team: [alexander, midas]
 list_heading: "11 Best All-in-One Business Software in 2027!"
 entry_label: "Tool"

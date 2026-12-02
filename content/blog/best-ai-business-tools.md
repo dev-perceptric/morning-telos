@@ -4,7 +4,7 @@ description: "Compare the 12 best AI business tools in 2027 for sales, marketing
 category: best-tools
 date: 2026-12-05
 image: /img/blog/best-ai-business-tools.webp
-image_alt: "Marble statue holding an abacus"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Microsoft 365 Copilot and Google Gemini"
 team: [alexander, midas]
 list_heading: "12 Best AI Business Tools in 2027!"
 entry_label: "Tool"

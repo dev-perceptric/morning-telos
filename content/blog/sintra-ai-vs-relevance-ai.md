@@ -4,7 +4,7 @@ description: "Sintra AI vs Relevance AI in 2027: ready-made marketing helpers or
 category: comparisons
 date: 2027-03-09
 image: /img/blog/sintra-ai-vs-relevance-ai.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI and Relevance AI"
 team: [alexander, midas]
 faqs:
   - q: "Is Sintra AI better than Relevance AI?"

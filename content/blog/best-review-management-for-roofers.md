@@ -4,7 +4,7 @@ description: "Compare the 14 best review tools for roofers in 2027, from Morning
 category: best-tools
 date: 2026-12-26
 image: /img/blog/best-review-management-for-roofers.webp
-image_alt: "Statues of Irene and Leo from the Morning Telos AI team"
+image_alt: "Statue of Irene beside screenshots of NiceJob, Podium and Birdeye"
 team: [irene, midas]
 list_heading: "14 Best Review Tools for Roofers in 2027!"
 entry_label: "Tool"

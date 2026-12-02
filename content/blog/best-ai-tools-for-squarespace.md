@@ -4,7 +4,7 @@ description: "The 11 best AI tools for Squarespace users in 2027, from Morning T
 category: best-tools
 date: 2026-12-03
 image: /img/blog/best-ai-tools-for-squarespace.webp
-image_alt: "Statues of Archon and Leo from the Morning Telos AI team"
+image_alt: "Statue of Theseus beside screenshots of Squarespace, Acuity Scheduling and Canva"
 team: [theseus, cyrus]
 list_heading: "11 Best AI Tools for Squarespace Users in 2027!"
 entry_label: "Tool"

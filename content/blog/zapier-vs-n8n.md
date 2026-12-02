@@ -4,7 +4,7 @@ description: "Zapier vs n8n in 2027: easy hosted Zaps or a self-hostable builder
 category: comparisons
 date: 2027-03-18
 image: /img/blog/zapier-vs-n8n.webp
-image_alt: "Marble statue holding a tablet"
+image_alt: "Statue of Alexander beside screenshots of Zapier and n8n"
 team: [alexander, midas]
 faqs:
   - q: "Is Zapier better than n8n?"

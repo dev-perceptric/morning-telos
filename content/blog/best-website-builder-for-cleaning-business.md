@@ -4,7 +4,7 @@ description: "Compare the 12 best website builders for cleaning businesses in 20
 category: best-tools
 date: 2027-02-20
 image: /img/blog/best-website-builder-for-cleaning-business.webp
-image_alt: "Statue of Archon from the Morning Telos AI team"
+image_alt: "Statue of Archon beside screenshots of Wix, Squarespace and 10Web"
 team: [archon, theseus]
 list_heading: "12 Best Website Builders for Cleaning Businesses in 2027!"
 entry_label: "Tool"

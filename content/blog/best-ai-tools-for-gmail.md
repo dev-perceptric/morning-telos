@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for Gmail users in 2027, from Morning
 category: best-tools
 date: 2026-12-27
 image: /img/blog/best-ai-tools-for-gmail.webp
-image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
+image_alt: "Statue of Cyrus beside screenshots of Gemini in Gmail, Superhuman and Shortwave"
 team: [cyrus, irene]
 list_heading: "12 Best AI Tools for Gmail Users in 2027!"
 entry_label: "Tool"

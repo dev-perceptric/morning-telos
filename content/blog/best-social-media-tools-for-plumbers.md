@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for plumbers in 2027, from 
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-social-media-tools-for-plumbers.webp
-image_alt: "Statue of Leo from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Canva"
 team: [leo, theseus]
 list_heading: "11 Best Social Media Tools for Plumbers in 2027!"
 entry_label: "Tool"

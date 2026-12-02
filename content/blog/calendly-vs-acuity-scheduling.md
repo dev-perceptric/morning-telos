@@ -4,7 +4,7 @@ description: "Calendly vs Acuity Scheduling in 2027: compare prices, payments, r
 category: comparisons
 date: 2027-02-04
 image: /img/blog/calendly-vs-acuity-scheduling.webp
-image_alt: "Statue of Cleo holding a calendar and a pocket watch"
+image_alt: "Statue of Cleo beside screenshots of Calendly and Acuity Scheduling"
 team: [cleo, midas]
 faqs:
   - q: "Is Calendly better than Acuity Scheduling?"

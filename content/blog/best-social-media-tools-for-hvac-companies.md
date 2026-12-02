@@ -4,7 +4,7 @@ description: "See the 11 best social media tools for HVAC companies in 2027, fro
 category: best-tools
 date: 2026-12-10
 image: /img/blog/best-social-media-tools-for-hvac-companies.webp
-image_alt: "Statue of Leo juggling social media icons"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Buffer and Sprout Social"
 team: [leo, theseus]
 list_heading: "11 Best Social Media Tools for HVAC Companies in 2027!"
 entry_label: "Tool"

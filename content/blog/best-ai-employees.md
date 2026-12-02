@@ -4,7 +4,7 @@ description: "Compare the 11 best AI employees in 2027, from Morning Telos and S
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-employees.webp
-image_alt: "Statues of Midas, Irene and Archon from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Artisan and 11x"
 team: [alexander, leo]
 list_heading: "11 Best AI Employees in 2027!"
 entry_label: "Tool"

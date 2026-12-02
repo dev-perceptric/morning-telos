@@ -4,7 +4,7 @@ description: "Morning Telos vs Artisan in 2027: compare outbound sales reps with
 category: comparisons
 date: 2027-01-23
 image: /img/blog/morning-telos-vs-artisan.webp
-image_alt: "Statues of Cleo and Alexander from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Artisan"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Artisan?"

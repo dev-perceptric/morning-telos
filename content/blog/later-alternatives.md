@@ -4,7 +4,7 @@ description: "Compare the 12 best Later alternatives in 2027, from Morning Telos
 category: alternatives
 date: 2027-02-19
 image: /img/blog/later-alternatives.webp
-image_alt: "Statue of Leo juggling social media icons"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Sprout Social"
 team: [leo, theseus]
 list_heading: "12 Best Later Alternatives in 2027!"
 entry_label: "Tool"

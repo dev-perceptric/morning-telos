@@ -4,7 +4,7 @@ description: "Copy-and-paste homepage copy templates for small business websites
 category: templates
 date: 2027-02-07
 image: /img/blog/homepage-copy-templates.webp
-image_alt: "Statue of Archon holding a hammer and a web page"
+image_alt: "Statue of Archon beside sample templates from this post"
 team: [archon, theseus]
 manual:
   title: "Rewriting your homepage by hand?"

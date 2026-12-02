@@ -4,7 +4,7 @@ description: "Compare the 14 best marketing tools for HVAC companies in 2027, fr
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-marketing-tools-for-hvac-companies.webp
-image_alt: "Marble statue playing a golden trumpet"
+image_alt: "Statue of Leo beside screenshots of ServiceTitan, Housecall Pro and Google Business Profile"
 team: [leo, cyrus]
 list_heading: "14 Best Marketing Tools for HVAC Companies in 2027!"
 entry_label: "Tool"

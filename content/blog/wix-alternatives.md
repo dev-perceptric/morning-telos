@@ -4,7 +4,7 @@ description: "Compare the 14 best Wix alternatives in 2027, from Morning Telos a
 category: alternatives
 date: 2027-01-08
 image: /img/blog/wix-alternatives.webp
-image_alt: "Statue of Archon holding a hammer and a web page"
+image_alt: "Statue of Archon beside screenshots of Squarespace, Webflow and Framer"
 team: [archon, theseus]
 list_heading: "14 Best Wix Alternatives in 2027!"
 entry_label: "Tool"

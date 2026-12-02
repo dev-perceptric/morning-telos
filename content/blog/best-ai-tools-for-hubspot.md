@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for HubSpot users in 2027, from Morni
 category: best-tools
 date: 2027-03-24
 image: /img/blog/best-ai-tools-for-hubspot.webp
-image_alt: "Statue of Midas from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, ChatGPT and Claude"
 team: [midas, alexander]
 list_heading: "14 Best AI Tools for HubSpot Users in 2027!"
 entry_label: "Tool"

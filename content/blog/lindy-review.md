@@ -4,7 +4,7 @@ description: "This Lindy review for 2027 covers inbox help, meeting notes, phone
 category: reviews
 date: 2027-01-15
 image: /img/blog/lindy-review.webp
-image_alt: "Statues of Leo, Cyrus and Irene from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Lindy"
 team: [alexander, midas]
 faqs:
   - q: "Is Lindy worth it?"

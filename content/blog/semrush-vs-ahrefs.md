@@ -4,7 +4,7 @@ description: "Semrush vs Ahrefs in 2027: data, AI search tracking, plans and pri
 category: comparisons
 date: 2027-01-18
 image: /img/blog/semrush-vs-ahrefs.webp
-image_alt: "Marble statue drawing a bow"
+image_alt: "Statue of Theseus beside screenshots of Semrush and Ahrefs"
 team: [theseus, archon]
 faqs:
   - q: "Is Semrush better than Ahrefs?"

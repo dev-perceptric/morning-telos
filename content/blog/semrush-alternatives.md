@@ -4,7 +4,7 @@ description: "Compare the 14 best Semrush alternatives in 2027, from Morning Tel
 category: alternatives
 date: 2027-01-07
 image: /img/blog/semrush-alternatives.webp
-image_alt: "Statue of Theseus beside an open book"
+image_alt: "Statue of Theseus beside screenshots of Ahrefs, SE Ranking and Moz"
 team: [theseus, archon]
 list_heading: "14 Best Semrush Alternatives in 2027!"
 entry_label: "Tool"

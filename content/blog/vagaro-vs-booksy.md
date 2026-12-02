@@ -4,7 +4,7 @@ description: "Vagaro vs Booksy in 2027: compare prices, card fees, marketplaces,
 category: comparisons
 date: 2027-02-05
 image: /img/blog/vagaro-vs-booksy.webp
-image_alt: "Marble statue of Hermes with a winged hat"
+image_alt: "Statue of Cleo beside screenshots of Vagaro and Booksy"
 team: [cleo, irene]
 faqs:
   - q: "Is Vagaro better than Booksy?"

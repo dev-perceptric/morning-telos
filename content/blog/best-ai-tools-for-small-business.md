@@ -4,7 +4,7 @@ description: "Compare the 15 best AI tools for small business in 2027, from Morn
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-small-business.webp
-image_alt: "Statues of Alexander, Irene and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude and Google Gemini"
 team: [alexander, leo]
 list_heading: "15 Best AI Tools for Small Business in 2027!"
 entry_label: "Tool"

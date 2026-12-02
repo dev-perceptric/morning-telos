@@ -4,7 +4,7 @@ description: "32 booking confirmation email templates for appointments, visits, 
 category: templates
 date: 2027-01-15
 image: /img/blog/booking-confirmation-email-templates.webp
-image_alt: "Statue of Cleo from the Morning Telos AI team"
+image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas]
 manual:
   title: "Typing every confirmation by hand?"

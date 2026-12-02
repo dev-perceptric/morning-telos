@@ -4,7 +4,7 @@ description: "Compare the 11 best Marblism alternatives in 2027, from Morning Te
 category: alternatives
 date: 2027-01-23
 image: /img/blog/marblism-alternatives.webp
-image_alt: "Marble statue carrying a globe on his shoulder"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Lindy and Motion"
 team: [alexander, midas]
 list_heading: "11 Best Marblism Alternatives in 2027!"
 entry_label: "Tool"

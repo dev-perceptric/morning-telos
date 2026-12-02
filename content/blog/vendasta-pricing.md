@@ -4,7 +4,7 @@ description: "Vendasta pricing for 2027: plan prices aren't in its docs, so here
 category: reviews
 date: 2027-03-14
 image: /img/blog/vendasta-pricing.webp
-image_alt: "Statue of Alexander from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of Vendasta"
 team: [midas, alexander]
 faqs:
   - q: "How much does Vendasta cost?"

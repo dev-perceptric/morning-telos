@@ -4,7 +4,7 @@ description: "Compare the 15 best AI tools for Slack users in 2027, from Morning
 category: best-tools
 date: 2027-03-14
 image: /img/blog/best-ai-tools-for-slack.webp
-image_alt: "Statues of Alexander and Irene from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Slack AI, Claude and ChatGPT"
 team: [alexander, irene]
 list_heading: "15 Best AI Tools for Slack Users in 2027!"
 entry_label: "Tool"

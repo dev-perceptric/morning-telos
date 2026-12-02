@@ -4,7 +4,7 @@ description: "54 sales follow-up email templates for every stage: new leads, aft
 category: templates
 date: 2027-01-28
 image: /img/blog/sales-follow-up-email-templates.webp
-image_alt: "Statue of Midas from the Morning Telos AI team"
+image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
   title: "Keeping track of every lead by hand?"

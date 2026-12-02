@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for HVAC companies in 2027, from Morn
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-hvac-companies.webp
-image_alt: "Marble statue holding a wrench"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro and FieldEdge"
 team: [midas, leo]
 list_heading: "16 Best AI Tools for HVAC Companies in 2027!"
 entry_label: "Tool"

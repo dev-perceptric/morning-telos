@@ -4,7 +4,7 @@ description: "Genspark review for 2027: what Super Agent, AI Slides and Call For
 category: reviews
 date: 2027-02-06
 image: /img/blog/genspark-review.webp
-image_alt: "Marble statue holding a small owl"
+image_alt: "Statue of Alexander beside screenshots of Genspark"
 team: [alexander, midas]
 faqs:
   - q: "Is Genspark worth it?"

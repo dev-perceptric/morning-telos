@@ -4,7 +4,7 @@ description: "Copy-and-paste review replies for HVAC companies: 5-star thanks, n
 category: templates
 date: 2027-03-22
 image: /img/blog/review-response-templates-for-hvac-companies.webp
-image_alt: "Statues of Irene and Midas from the Morning Telos AI team"
+image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Replying to every review by hand?"

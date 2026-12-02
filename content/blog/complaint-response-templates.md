@@ -4,7 +4,7 @@ description: "Copy-and-paste complaint response templates for small businesses: 
 category: templates
 date: 2027-03-05
 image: /img/blog/complaint-response-templates.webp
-image_alt: "Statue of Irene from the Morning Telos AI team"
+image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Answering complaints by hand?"

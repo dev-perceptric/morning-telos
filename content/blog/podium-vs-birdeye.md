@@ -4,7 +4,7 @@ description: "Podium vs Birdeye in 2027: reviews, messaging, AI, listings and pr
 category: comparisons
 date: 2027-02-21
 image: /img/blog/podium-vs-birdeye.webp
-image_alt: "Marble statue drawing a bow"
+image_alt: "Statue of Midas beside screenshots of Podium and Birdeye"
 team: [midas, irene]
 faqs:
   - q: "Is Podium better than Birdeye?"

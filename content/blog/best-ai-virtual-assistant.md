@@ -4,7 +4,7 @@ description: "Compare the 11 best AI virtual assistants in 2027, including Morni
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-virtual-assistant.webp
-image_alt: "Marble statue holding a small owl"
+image_alt: "Statue of Alexander beside screenshots of Lindy, ChatGPT and Google Gemini"
 team: [alexander, cleo]
 list_heading: "11 Best AI Virtual Assistants in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "The 12 best AI tools for Framer users in 2027, from Morning Telos 
 category: best-tools
 date: 2026-12-19
 image: /img/blog/best-ai-tools-for-framer.webp
-image_alt: "Statue of Archon from the Morning Telos AI team"
+image_alt: "Statue of Archon beside screenshots of Framer, Relume and Figma"
 team: [archon, theseus]
 list_heading: "12 Best AI Tools for Framer Users in 2027!"
 entry_label: "Tool"

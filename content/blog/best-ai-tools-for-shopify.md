@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for Shopify users in 2027, from Morni
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-shopify.webp
-image_alt: "Marble statue carrying parcels on his shoulder"
+image_alt: "Statue of Archon beside screenshots of Shopify Sidekick, Klaviyo and Gorgias"
 team: [archon, leo]
 list_heading: "12 Best AI Tools for Shopify Users in 2027!"
 entry_label: "Tool"

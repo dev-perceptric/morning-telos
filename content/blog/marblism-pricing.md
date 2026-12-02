@@ -4,7 +4,7 @@ description: "Marblism pricing for 2027: the 50-hour plan starts at $24/month bi
 category: reviews
 date: 2027-01-10
 image: /img/blog/marblism-pricing.webp
-image_alt: "Marble statue carrying a globe on his shoulder"
+image_alt: "Statue of Alexander beside screenshots of Marblism"
 team: [alexander, midas]
 faqs:
   - q: "How much does Marblism cost?"

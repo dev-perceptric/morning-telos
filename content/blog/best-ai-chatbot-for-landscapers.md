@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for landscapers in 2027, from Morn
 category: best-tools
 date: 2027-02-23
 image: /img/blog/best-ai-chatbot-for-landscapers.webp
-image_alt: "Statues of Irene and Cleo from the Morning Telos AI team"
+image_alt: "Statue of Irene beside screenshots of Tidio, Chatbase and Botpress"
 team: [irene, cleo]
 list_heading: "15 Best AI Chatbots for Landscapers in 2027!"
 entry_label: "Tool"

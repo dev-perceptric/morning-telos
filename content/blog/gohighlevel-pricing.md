@@ -4,7 +4,7 @@ description: "GoHighLevel pricing for 2027: Starter $97/month, Unlimited $297 an
 category: reviews
 date: 2027-02-13
 image: /img/blog/gohighlevel-pricing.webp
-image_alt: "Statues of Midas and Alexander from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of GoHighLevel"
 team: [midas, alexander]
 faqs:
   - q: "How much does GoHighLevel cost?"

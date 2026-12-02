@@ -4,7 +4,7 @@ description: "29 cold email templates for small businesses pitching other busine
 category: templates
 date: 2027-01-05
 image: /img/blog/cold-email-templates.webp
-image_alt: "Statue of Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
   title: "Writing every note by hand?"

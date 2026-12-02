@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for founders in 2027, from Morning Te
 category: best-tools
 date: 2026-12-15
 image: /img/blog/best-ai-tools-for-founders.webp
-image_alt: "Marble bust in sunglasses holding a coffee mug"
+image_alt: "Statue of Alexander beside screenshots of Claude, ChatGPT and Perplexity"
 team: [alexander, midas]
 list_heading: "14 Best AI Tools for Founders in 2027!"
 entry_label: "Tool"

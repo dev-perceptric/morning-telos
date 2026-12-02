@@ -4,7 +4,7 @@ description: "Morning Telos vs Agentforce in 2027: a ready-made AI team for smal
 category: comparisons
 date: 2027-03-07
 image: /img/blog/morning-telos-vs-agentforce.webp
-image_alt: "Statues of Alexander and Midas from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Agentforce"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Agentforce?"

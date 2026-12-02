@@ -4,7 +4,7 @@ description: "Morning Telos vs HubSpot Breeze in 2027: AI agents inside the HubS
 category: comparisons
 date: 2027-03-17
 image: /img/blog/morning-telos-vs-hubspot-breeze.webp
-image_alt: "Statues of Alexander and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and HubSpot Breeze"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than HubSpot Breeze?"

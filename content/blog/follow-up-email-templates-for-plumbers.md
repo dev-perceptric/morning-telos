@@ -4,7 +4,7 @@ description: "Copy-and-paste follow-up emails for plumbers: after emergency call
 category: templates
 date: 2027-02-15
 image: /img/blog/follow-up-email-templates-for-plumbers.webp
-image_alt: "Statue of Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing follow-ups after a long day in crawl spaces?"

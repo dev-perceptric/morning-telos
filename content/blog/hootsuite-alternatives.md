@@ -4,7 +4,7 @@ description: "Compare the 16 best Hootsuite alternatives in 2027, from Morning T
 category: alternatives
 date: 2027-01-02
 image: /img/blog/hootsuite-alternatives.webp
-image_alt: "Statue of Leo juggling social media icons"
+image_alt: "Statue of Leo beside screenshots of Buffer, Sprout Social and Later"
 team: [leo, theseus]
 list_heading: "16 Best Hootsuite Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best AI tools for freelancers in 2027, from Morning
 category: best-tools
 date: 2026-12-17
 image: /img/blog/best-ai-tools-for-freelancers.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude and Canva"
 team: [alexander, cleo]
 list_heading: "11 Best AI Tools for Freelancers in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Zendesk vs Intercom in 2027: ticketing, AI agents, live chat, help
 category: comparisons
 date: 2027-02-27
 image: /img/blog/zendesk-vs-intercom.webp
-image_alt: "Statue of Irene wearing a headset"
+image_alt: "Statue of Irene beside screenshots of Zendesk and Intercom"
 team: [irene, midas]
 faqs:
   - q: "Is Zendesk better than Intercom?"

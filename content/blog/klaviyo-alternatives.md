@@ -4,7 +4,7 @@ description: "Compare the 12 best Klaviyo alternatives in 2027, from Morning Tel
 category: alternatives
 date: 2027-02-03
 image: /img/blog/klaviyo-alternatives.webp
-image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Omnisend and Brevo"
 team: [cyrus, midas]
 list_heading: "12 Best Klaviyo Alternatives in 2027!"
 entry_label: "Tool"

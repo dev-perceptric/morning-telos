@@ -4,7 +4,7 @@ description: "Compare the 11 best AI tools for WordPress users in 2027, from Mor
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-wordpress.webp
-image_alt: "Marble statue working on a laptop"
+image_alt: "Statue of Archon beside screenshots of Jetpack AI Assistant, Elementor and Divi AI"
 team: [archon, theseus]
 list_heading: "11 Best AI Tools for WordPress Users in 2027!"
 entry_label: "Tool"

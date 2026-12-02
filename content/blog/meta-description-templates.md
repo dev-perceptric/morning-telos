@@ -4,7 +4,7 @@ description: "Copy-and-paste meta description templates for small business websi
 category: templates
 date: 2027-01-20
 image: /img/blog/meta-description-templates.webp
-image_alt: "Statues of Theseus and Archon from the Morning Telos AI team"
+image_alt: "Statue of Theseus beside sample templates from this post"
 team: [theseus, archon]
 manual:
   title: "Writing meta descriptions one page at a time?"

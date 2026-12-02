@@ -4,7 +4,7 @@ description: "Copy-and-paste appointment cancellation emails for when you cancel
 category: templates
 date: 2027-02-06
 image: /img/blog/appointment-cancellation-email-templates.webp
-image_alt: "Statues of Cleo and Irene from the Morning Telos AI team"
+image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
   title: "Cancelling a full day by hand?"

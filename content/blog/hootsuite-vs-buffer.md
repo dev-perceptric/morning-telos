@@ -4,7 +4,7 @@ description: "Hootsuite vs Buffer in 2027: compare prices, features, AI help and
 category: comparisons
 date: 2027-01-14
 image: /img/blog/hootsuite-vs-buffer.webp
-image_alt: "Statues of Leo and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Hootsuite and Buffer"
 team: [leo, theseus]
 faqs:
   - q: "Is Hootsuite better than Buffer?"

@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for roofers in 2027, from Morning Tel
 category: best-tools
 date: 2027-03-09
 image: /img/blog/best-ai-tools-for-roofers.webp
-image_alt: "Marble statue carrying a globe on his shoulder"
+image_alt: "Statue of Alexander beside screenshots of Roofr, Hover and CompanyCam"
 team: [alexander, midas]
 list_heading: "16 Best AI Tools for Roofers in 2027!"
 entry_label: "Tool"

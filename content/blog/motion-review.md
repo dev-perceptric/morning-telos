@@ -4,7 +4,7 @@ description: "Motion review for 2027: how its AI plans your tasks, projects and 
 category: reviews
 date: 2027-01-27
 image: /img/blog/motion-review.webp
-image_alt: "Statues of Alexander and Midas from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Motion"
 team: [alexander, midas]
 faqs:
   - q: "Is Motion worth it?"

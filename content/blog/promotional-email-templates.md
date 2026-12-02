@@ -4,7 +4,7 @@ description: "Copy-and-paste promotional email templates for small businesses: s
 category: templates
 date: 2027-02-21
 image: /img/blog/promotional-email-templates.webp
-image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
+image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing every promo by hand?"

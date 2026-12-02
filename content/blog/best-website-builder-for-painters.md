@@ -4,7 +4,7 @@ description: "Compare the 12 best website builders for painters in 2027, from Mo
 category: best-tools
 date: 2027-03-25
 image: /img/blog/best-website-builder-for-painters.webp
-image_alt: "Statue of Archon from the Morning Telos AI team"
+image_alt: "Statue of Archon beside screenshots of Wix, Squarespace and Hostinger Website Builder"
 team: [archon, theseus]
 list_heading: "12 Best Website Builders for Painters in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 12 best AI agent platforms in 2027, from Morning Telos
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-agent-platforms.webp
-image_alt: "Marble statue moving a globe with a lever"
+image_alt: "Statue of Alexander beside screenshots of Relevance AI, Lindy and Microsoft Copilot Studio"
 team: [alexander, midas]
 list_heading: "12 Best AI Agent Platforms in 2027!"
 entry_label: "Tool"

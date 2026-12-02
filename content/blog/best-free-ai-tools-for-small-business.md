@@ -4,7 +4,7 @@ description: "The 16 best free AI tools for small business in 2027, from Morning
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-free-ai-tools-for-small-business.webp
-image_alt: "Marble statue carrying a globe on his shoulder"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude and Google Gemini"
 team: [alexander, leo]
 list_heading: "16 Best Free AI Tools for Small Business in 2027!"
 entry_label: "Tool"

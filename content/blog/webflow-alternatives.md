@@ -4,7 +4,7 @@ description: "Compare the 11 best Webflow alternatives in 2027, from Morning Tel
 category: alternatives
 date: 2027-02-28
 image: /img/blog/webflow-alternatives.webp
-image_alt: "Statues of Archon and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Archon beside screenshots of Wix, Squarespace and Framer"
 team: [archon, theseus]
 list_heading: "11 Best Webflow Alternatives in 2027!"
 entry_label: "Tool"

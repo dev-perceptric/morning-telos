@@ -4,7 +4,7 @@ description: "Fin vs Chatbase in 2027: per-outcome pricing vs message credits, h
 category: comparisons
 date: 2027-03-02
 image: /img/blog/fin-vs-chatbase.webp
-image_alt: "Statue of Irene wearing a headset"
+image_alt: "Statue of Irene beside screenshots of Fin and Chatbase"
 team: [irene, midas]
 faqs:
   - q: "Is Fin better than Chatbase?"

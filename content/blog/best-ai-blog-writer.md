@@ -4,7 +4,7 @@ description: "Compare the 11 best AI blog writers in 2027, from Morning Telos to
 category: best-tools
 date: 2027-03-20
 image: /img/blog/best-ai-blog-writer.webp
-image_alt: "Statue of Theseus beside an open book"
+image_alt: "Statue of Theseus beside screenshots of Jasper, Writesonic and Surfer"
 team: [theseus, archon]
 list_heading: "11 Best AI Blog Writers in 2027!"
 entry_label: "Tool"

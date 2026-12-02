@@ -4,7 +4,7 @@ description: "Morning Telos vs Sintra AI in 2027: compare AI roles, approvals, a
 category: comparisons
 date: 2027-01-01
 image: /img/blog/morning-telos-vs-sintra-ai.webp
-image_alt: "Statues of Alexander and Midas from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Sintra AI"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Sintra AI?"

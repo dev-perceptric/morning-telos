@@ -4,7 +4,7 @@ description: "Compare the 15 best AI social media managers in 2027, from Morning
 category: best-tools
 date: 2027-03-28
 image: /img/blog/best-ai-social-media-manager.webp
-image_alt: "Statues of Leo and Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Sintra AI, Predis.ai and Hootsuite"
 team: [leo, cyrus]
 list_heading: "15 Best AI Social Media Managers in 2027!"
 entry_label: "Tool"

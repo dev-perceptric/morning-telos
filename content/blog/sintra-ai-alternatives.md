@@ -4,7 +4,7 @@ description: "Compare the 16 best Sintra AI alternatives in 2027, from Morning T
 category: alternatives
 date: 2027-01-01
 image: /img/blog/sintra-ai-alternatives.webp
-image_alt: "Statues of Leo, Cyrus and Irene from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Marblism, Lindy and Motion"
 team: [alexander, midas]
 list_heading: "16 Best Sintra AI Alternatives in 2027!"
 entry_label: "Tool"

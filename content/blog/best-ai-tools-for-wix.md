@@ -4,7 +4,7 @@ description: "The 15 best AI tools for Wix users in 2027, from Morning Telos to 
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-wix.webp
-image_alt: "Marble statue working on a laptop"
+image_alt: "Statue of Leo beside screenshots of Wix, Canva and ChatGPT"
 team: [leo, cyrus]
 list_heading: "15 Best AI Tools for Wix Users in 2027!"
 entry_label: "Tool"

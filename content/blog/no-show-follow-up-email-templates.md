@@ -4,7 +4,7 @@ description: "Copy-and-paste no-show follow-up emails for same day, a week later
 category: templates
 date: 2027-03-12
 image: /img/blog/no-show-follow-up-email-templates.webp
-image_alt: "Statue of Cleo from the Morning Telos AI team"
+image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
   title: "Chasing no-shows by hand?"

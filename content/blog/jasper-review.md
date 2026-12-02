@@ -4,7 +4,7 @@ description: "Jasper review for 2027: what Brand Voice, 100+ agents and GEO Hub 
 category: reviews
 date: 2027-03-23
 image: /img/blog/jasper-review.webp
-image_alt: "Marble statue holding an abacus"
+image_alt: "Statue of Cyrus beside screenshots of Jasper"
 team: [cyrus, leo]
 faqs:
   - q: "Is Jasper worth it?"

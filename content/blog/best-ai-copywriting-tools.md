@@ -4,7 +4,7 @@ description: "Compare the 12 best AI copywriting tools in 2027 for ads, landing 
 category: best-tools
 date: 2027-03-16
 image: /img/blog/best-ai-copywriting-tools.webp
-image_alt: "Marble statue of Hermes with a winged hat"
+image_alt: "Statue of Cyrus beside screenshots of Jasper, Copy.ai and Writesonic"
 team: [cyrus, leo]
 list_heading: "12 Best AI Copywriting Tools in 2027!"
 entry_label: "Tool"

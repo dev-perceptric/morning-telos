@@ -4,7 +4,7 @@ description: "Compare the 11 best Sprout Social alternatives in 2027, from Morni
 category: alternatives
 date: 2027-03-30
 image: /img/blog/sprout-social-alternatives.webp
-image_alt: "Statues of Leo and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Buffer and Later"
 team: [leo, theseus]
 list_heading: "11 Best Sprout Social Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "HubSpot CRM vs Pipedrive in 2027: pipelines, email tools, AI, free
 category: comparisons
 date: 2027-02-18
 image: /img/blog/hubspot-crm-vs-pipedrive.webp
-image_alt: "Statue of Midas from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of HubSpot CRM and Pipedrive"
 team: [midas, alexander]
 faqs:
   - q: "Is HubSpot CRM better than Pipedrive?"

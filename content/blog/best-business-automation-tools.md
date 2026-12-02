@@ -4,7 +4,7 @@ description: "Compare the 16 best business automation tools in 2027, from Mornin
 category: best-tools
 date: 2026-12-25
 image: /img/blog/best-business-automation-tools.webp
-image_alt: "Statues of Theseus, Cleo and Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Zapier, Make and n8n"
 team: [alexander, midas]
 list_heading: "16 Best Business Automation Tools in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 16 best marketing tools for roofers in 2027, from Morn
 category: best-tools
 date: 2026-12-21
 image: /img/blog/best-marketing-tools-for-roofers.webp
-image_alt: "Marble statue playing a golden trumpet"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Google Local Services Ads and Canva"
 team: [leo, cyrus]
 list_heading: "16 Best Marketing Tools for Roofers in 2027!"
 entry_label: "Tool"

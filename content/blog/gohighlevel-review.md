@@ -4,7 +4,7 @@ description: "GoHighLevel review for 2027: what the agency CRM does, how sub-acc
 category: reviews
 date: 2027-02-13
 image: /img/blog/gohighlevel-review.webp
-image_alt: "Marble bust in sunglasses holding a coffee mug"
+image_alt: "Statue of Midas beside screenshots of GoHighLevel"
 team: [midas, leo]
 faqs:
   - q: "Is GoHighLevel worth it?"

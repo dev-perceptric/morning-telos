@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for local businesses in 2027, includi
 category: best-tools
 date: 2026-12-22
 image: /img/blog/best-ai-tools-for-local-business.webp
-image_alt: "Marble statue carrying parcels on his shoulder"
+image_alt: "Statue of Leo beside screenshots of ChatGPT, Google Gemini and Canva"
 team: [leo, irene]
 list_heading: "12 Best AI Tools for Local Businesses in 2027!"
 entry_label: "Tool"

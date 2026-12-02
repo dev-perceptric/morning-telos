@@ -4,7 +4,7 @@ description: "Compare the 16 best SEO tools for electricians in 2027, from Morni
 category: best-tools
 date: 2026-12-24
 image: /img/blog/best-seo-tools-for-electricians.webp
-image_alt: "Statue of Theseus beside an open book"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal, Semrush and Ahrefs"
 team: [theseus, archon]
 list_heading: "16 Best SEO Tools for Electricians in 2027!"
 entry_label: "Tool"

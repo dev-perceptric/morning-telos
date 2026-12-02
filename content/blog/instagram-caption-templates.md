@@ -4,7 +4,7 @@ description: "Copy-and-paste Instagram caption templates for small businesses: s
 category: templates
 date: 2027-01-09
 image: /img/blog/instagram-caption-templates.webp
-image_alt: "Statue of Leo from the Morning Telos AI team"
+image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Writing captions by hand?"

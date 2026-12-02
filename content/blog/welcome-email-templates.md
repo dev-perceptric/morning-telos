@@ -4,7 +4,7 @@ description: "42 welcome email templates for new customers, subscribers, patient
 category: templates
 date: 2027-01-04
 image: /img/blog/welcome-email-templates.webp
-image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
+image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing these by hand?"

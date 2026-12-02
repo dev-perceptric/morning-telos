@@ -4,7 +4,7 @@ description: "Compare the 12 best Moz alternatives in 2027, from Morning Telos t
 category: alternatives
 date: 2027-02-26
 image: /img/blog/moz-alternatives.webp
-image_alt: "Statue of Theseus beside an open book"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs and SE Ranking"
 team: [theseus, archon]
 list_heading: "12 Best Moz Alternatives in 2027!"
 entry_label: "Tool"
