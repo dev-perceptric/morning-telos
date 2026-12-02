@@ -94,7 +94,7 @@ Yext offers review tools as part of its platform, and its agents can respond to 
 
 ## Reporting
 
-BrightLocal's reports center on your rankings, citations, profile audits and AI visibility for each location. Agencies use them to show clients what changed.
+BrightLocal's reports center on your rankings, citations, profile audits and AI visibility for each location. Agencies can use them to show clients what changed.
 
 Yext tracks impressions, clicks, calls and directions, broken down by publisher and by location. That helps a large brand see which listings bring real customers. Calls are often the result you care about most. If your phone rings after hours and nobody picks up, the [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help you keep those callers.
 
@@ -116,19 +116,19 @@ Prices go up as you add locations. Every plan starts with a 14-day free trial, a
 
 ![BrightLocal plans page](/img/blog/shots/brightlocal-pricing.webp)
 
-**Yext** has no public plans. You book a demo and get a custom quote from its sales team, so plan on a sales call before you know the cost. Be careful with third-party sites that claim to sell Yext plans at a set price. Get your quote from Yext itself.
+**Yext** has no public plans. You book a demo and get a custom quote from its sales team, so plan on a sales call before you know the cost. Ask for a quote that covers every location and every tool you plan to use.
 
 **Who wins:** BrightLocal. You can see the price, try it for two weeks and grow one location at a time.
 
 ## Where Morning Telos Fits
 
-BrightLocal and Yext keep your listings right and track where you rank. Neither one writes the service pages on your website that give Google and AI tools something to quote.
+BrightLocal and Yext keep your listings right and track where you rank. BrightLocal doesn't write the service pages on your website that give Google and AI tools something to quote, and Yext's page and content tools are built for large brands with a team to run them.
 
 [Morning Telos](/) can fill that gap for a small business. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. [Archon](/ai-employees/ai-website-builder/) writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Be clear on what it doesn't do. Morning Telos doesn't manage listings or citations, doesn't post to Google Business Profile and doesn't reply on Google, Yelp or other review sites. It can write review request emails and reply drafts for you to post yourself. Many local businesses pair it with BrightLocal: one tool for listings and map ranks, and an AI team for pages and follow-up. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Be clear on what it doesn't do. Morning Telos doesn't manage listings or citations, doesn't post to Google Business Profile and doesn't reply on Google, Yelp or other review sites. It can write review request emails and reply drafts for you to post yourself. A local business can pair it with BrightLocal: one tool for listings and map ranks, and an AI team for pages and follow-up. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
 
 Want more options? The [14 best Ahrefs alternatives](/blog/ahrefs-alternatives/) include local tools like Localo next to full SEO suites.
 
