@@ -55,7 +55,7 @@ entries:
       - Customers book online on every plan
       - Scheduling and dispatch for the whole team
       - Route optimization on the Max plan
-      - CSR AI covers calls and chats around the clock
+      - CSR AI answers calls and chats at any hour
       - 14-day free trial of Max, no card needed
 
       **Cons**
@@ -132,7 +132,7 @@ entries:
       - Demand AI: Custom pricing, adds online scheduling and smart dispatching
       - Field AI: Custom pricing, adds AI estimates and AI job prep
       - MAX: Custom pricing, adds AI payment collections and owner analytics
-    best_for: "Plumbing companies with four or more trucks that need call booking, dispatch and AI scheduling in one system."
+    best_for: "Larger plumbing shops, four trucks and up, that want call booking and AI scheduling under one roof."
 
   - name: "Workiz"
     url: "https://www.workiz.com/"
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Growing plumbing shops"
     price_short: "Custom"
     body: |
-      [FieldPulse](https://www.fieldpulse.com/) is a field service platform for growing trade businesses that want scheduling built around their own process. The office schedules and dispatches work orders, and a booking portal lets customers ask for a time online. Operator AI, a premium product, works as a 24/7 AI dispatcher that answers after-hours calls and books jobs. Maverick, the AI office assistant on every plan, answers questions about your jobs and numbers.
+      [FieldPulse](https://www.fieldpulse.com/) is a field service platform for growing trade businesses, and its schedule covers work orders, dispatch and an online booking portal for customers. Operator AI, a premium product, works as a 24/7 AI dispatcher that answers after-hours calls and books jobs. Maverick, the AI assistant included on every plan, answers office questions using your own job data.
 
       **Pros**
 
@@ -383,7 +383,7 @@ Get it right and you spend less time on the phone shuffling jobs. 📅
 
 **Plumbing scheduling software is an app that books plumbing jobs and reminds customers about them, so every call lands in an open slot with the right tech.** It replaces the wall calendar and the group text with one schedule that the office and the vans can both see.
 
-There are a few kinds. Field service apps tie the schedule to a dispatch board and invoices, and they suit shops with several techs. Booking apps like Calendly and Setmore give customers a simple link to pick a time. A newer kind uses AI to handle the back-and-forth before the booking, replying to the lead and offering open times from your calendar. Most run in a web browser, with a phone app for the field.
+There are a few kinds. Field service apps tie the schedule to a dispatch board and invoices, and they suit shops with several techs. Booking apps like Calendly and Setmore give customers a simple link to pick a time. A newer kind uses AI to handle the back-and-forth before the booking, replying to the lead and offering open times from your calendar. Techs usually get a phone app, and the office works in a browser.
 
 Most tools include:
 
@@ -443,7 +443,7 @@ Calendly, Setmore and Square Appointments are booking apps. Housecall Pro, Jobbe
 
 - **A booking app fits when:** You work alone or run two vans, and most jobs are booked days ahead. Setmore's free plan covers up to 4 users, and Calendly's free plan gives you one event type.
 - **A field service app fits when:** You dispatch several techs and want the schedule tied to quotes and invoices. Expect to pay more and to spend time on setup.
-- **An AI scheduler fits when:** Your real problem is the back-and-forth before a booking. Morning Telos's Cleo finds open times in Google Calendar or Calendly and books the visit. She then sends the invite and reminders from your Gmail or Outlook after you approve. Midas replies to the new lead first, so the homeowner hears back fast.
+- **An AI scheduler fits when:** Your real problem is the back-and-forth before a booking. Morning Telos's Cleo checks Google Calendar or Calendly for a free slot and books the visit. She then sends the invite and reminders from your Gmail or Outlook after you approve. Midas replies to the new lead first, so the homeowner hears back fast.
 
 Many plumbers end up with a field service app for the crew and an AI team for leads and follow-ups. The [best CRMs for plumbers](/blog/best-crm-for-plumbers/) covers the follow-up side in more depth, and Morning Telos's [home services page](/solutions/home-services/) shows how its team fits a trade shop. HVAC owners face a different rush, and the [scheduling software for HVAC companies](/blog/best-scheduling-software-for-hvac-companies/) list covers it.
 
@@ -453,6 +453,6 @@ Many plumbers end up with a field service app for the crew and an AI team for le
 
 Scheduling software keeps a plumber's day from falling apart when the phone rings. It puts every job and reminder in one place.
 
-The bar is higher than a calendar. The best tool replies to the new lead and books the visit without double-booking anyone. It also checks with you before anything goes out.
+The bar is higher than a calendar. The best tool replies to the new lead and books the visit without double-booking anyone. It also waits for your yes before any invite or reply goes out.
 
 That is why [Morning Telos](/) stands out. Its AI team answers new leads and books estimate visits in your own calendar. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

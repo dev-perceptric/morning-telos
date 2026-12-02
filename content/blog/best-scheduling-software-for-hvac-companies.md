@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-hvac-companies)
       - Pro: $149/month
-    best_for: "HVAC owners who want tune-ups and estimate visits booked in their own calendar, with their OK first."
+    best_for: "HVAC owners who want plan members and replacement leads booked fast, with their OK before any invite goes out."
 
   - name: "ServiceTitan"
     url: "https://www.servicetitan.com/"
@@ -132,7 +132,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user, and prices can vary by trade
       - Essentials: $229/month for 1 user, or $299/month with 5 users
       - Max: $349/month for 1 user, or $649/month with 8 users
-    best_for: "Small and mid-size HVAC teams that want online booking, dispatch and route planning in one app."
+    best_for: "HVAC teams that want homeowners to book tune-ups online and techs routed well on busy days."
 
   - name: "Jobber"
     url: "https://www.getjobber.com/"
