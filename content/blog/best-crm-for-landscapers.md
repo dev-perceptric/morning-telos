@@ -141,7 +141,7 @@ entries:
     best_for_short: "Owner-operators and small crews"
     price_short: "$29/month"
     body: |
-      [ServiceM8](https://www.servicem8.com/) is a job management app designed for small trade businesses, with a built-in CRM that keeps each client's notes, photos and job history. Its CRM automation sends booking confirmations, follows up quotes and chases payments for you. AI drafts client emails and quote line items. Plans are priced by jobs per month, and paid plans allow unlimited users, so crew leads can log in at no extra cost. It suits owner-operators and small landscaping crews.
+      [ServiceM8](https://www.servicem8.com/) is a job management app designed for small trade businesses, with a built-in CRM that keeps each client's notes, photos and job history. Built-in automation confirms bookings, nudges clients about open quotes and reminds them about unpaid bills. AI drafts client emails and quote line items. Plans are priced by jobs per month, and paid plans allow unlimited users, so crew leads can log in at no extra cost. It suits owner-operators and small landscaping crews.
 
       **Pros**
 
@@ -172,7 +172,7 @@ entries:
     best_for_short: "Landscapers with service contracts"
     price_short: "Custom"
     body: |
-      [FieldPulse](https://www.fieldpulse.com/) is a field service platform for growing trade businesses that want to shape their own workflows. Maverick, an AI office assistant on every plan, answers questions from your own jobs, customers and numbers, then drafts estimates and builds reports. Maintenance agreements handle recurring contracts, and the Engage phone system logs every call, text and voicemail to the customer record. It suits landscapers with an office manager and a lot of service contracts.
+      [FieldPulse](https://www.fieldpulse.com/) is a field service platform for growing trade businesses that want to shape their own workflows. Every plan includes Maverick, an AI helper for the office that looks through your own customers and jobs to answer questions, then writes estimate drafts and reports. Maintenance agreements handle recurring contracts, and its Engage phone add-on files each call, text and voicemail under the right customer. It suits landscapers with an office manager and a lot of service contracts.
 
       **Pros**
 
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Commercial bid teams"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a widely used CRM that helps businesses track contacts, deals and marketing in one place. The free tools cover up to 2 users with pipelines, email templates, forms and meeting links. That suits a landscaper chasing commercial work, where a bid for an office park or HOA can take months and several contacts. Paid plans add AI agents that run on HubSpot Credits. It suits companies with a growing commercial side and someone to set it up.
+      [HubSpot](https://www.hubspot.com/) is a widely used CRM that helps businesses track contacts, deals and marketing in one place. The free tools cover up to 2 users with pipelines, email templates, forms and meeting links. That suits a landscaper chasing commercial work, where a bid for an office park or HOA can take months and several contacts. On paid plans, AI agents handle tasks using credits that come with the plan. It suits companies with a growing commercial side and someone to set it up.
 
       **Pros**
 
@@ -234,7 +234,7 @@ entries:
     best_for_short: "Small offices on a budget"
     price_short: "$14/user/month"
     body: |
-      [Zoho CRM](https://www.zoho.com/crm/) is a strong CRM for small businesses that track leads and deals, with a free edition for up to 3 users. You can run more than one pipeline, so residential maintenance, design-build projects and snow contracts can each have their own stages. Workflow rules set follow-up reminders, and it works with Gmail and Outlook. From Professional, Zia AI agents give predictions and rewrite emails. It suits small offices that want a real CRM at a low price.
+      [Zoho CRM](https://www.zoho.com/crm/) is a strong CRM for small businesses that track leads and deals, and up to 3 people can use it free. Residential maintenance, design-build projects and snow contracts can each get a pipeline with their own stages. Workflow rules set follow-up reminders, and it works with Gmail and Outlook. From Professional, Zia AI agents give predictions and rewrite emails. It suits small offices that want a real CRM at a low price.
 
       **Pros**
 
@@ -265,7 +265,7 @@ entries:
     best_for_short: "Design-build sales"
     price_short: "See pricing"
     body: |
-      [Pipedrive](https://www.pipedrive.com/) is a sales CRM built for small businesses that want to see every open deal on one board. Each design or install job sits in a column, and you drag it forward as the client moves from walk-through to signed. Nova, included on all plans, records and transcribes calls, writes recaps and drafts CRM updates you approve in one click. Email sync, sequences and automations start on Growth. It suits design-build firms with a real sales process.
+      [Pipedrive](https://www.pipedrive.com/) is a sales CRM made for small companies that like to see their open jobs laid out as cards on a board. Each design or install job sits in a column, and you drag it forward as the client moves from walk-through to signed. Nova, included on all plans, records and transcribes calls, writes recaps and drafts CRM updates you approve in one click. Email sync, sequences and automations start on Growth. It suits design-build firms with a real sales process.
 
       **Pros**
 
@@ -277,7 +277,7 @@ entries:
 
       **Cons**
 
-      - Every seat is billed, even unassigned ones
+      - You pay for empty seats too
       - May not write social posts or campaigns
       - Email sync and automations skip the Lite plan
 
@@ -308,7 +308,7 @@ entries:
 
       **Cons**
 
-      - Each added user raises the monthly bill
+      - The bill grows with each login you add
       - No AI that drafts replies or follow-ups
       - Property fields take some setup
 
@@ -326,7 +326,7 @@ entries:
     best_for_short: "Small landscaping teams"
     price_short: "$60/month"
     body: |
-      [Kickserv](https://www.kickserv.com/) is field service software for small service teams, and landscaping is one of the trades it names. A customer pipeline tracks estimates from first contact to a signed approval, and the Planner schedules the work once they say yes. Customers can track progress and pay through the Customer Center. Plans include several users from the start, and the Kickback program takes 5% off your fees when you process enough online payments. It suits small landscaping teams.
+      [Kickserv](https://www.kickserv.com/) is field service software for small service teams, and landscaping is one of the trades it names. A customer pipeline tracks estimates from first contact to a signed approval, and the Planner schedules the work once they say yes. Customers can track progress and pay through the Customer Center. Plans include several users from the start, and Kickback trims 5% off the monthly fee once your online card payments pass a set amount. It suits small landscaping teams.
 
       **Pros**
 
@@ -404,7 +404,7 @@ Many landscapers lose more jobs to forgotten follow-ups than to high bids. A quo
 
 ## 11 Best CRMs for Landscapers in 2027!
 
-Here is how each CRM keeps a landscaping company's clients in order, with current prices.
+See how each CRM keeps a landscaping company's clients straight, along with today's prices.
 
 [[ENTRIES]]
 
@@ -459,6 +459,6 @@ With clean records in place, AI has good facts to work from. The list of [AI too
 
 A CRM keeps a landscaping company's clients, properties and contracts in one place. The right one means fewer lost quotes and fewer contracts that lapse without a word.
 
-Storing records is the easy part. The best CRM also answers each new request, books the walk-through, follows up every open quote and learns your services from your website, while holding every message for your OK.
+Storing records is the easy part. The best CRM also answers each new request, books the walk-through, keeps after every open quote and knows your services from your website, and it shows you each message before a client sees it.
 
 That is why [Morning Telos](/) stands out. Midas keeps leads and quotes moving and Cleo fills the calendar with walk-throughs, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

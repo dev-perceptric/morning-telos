@@ -170,7 +170,7 @@ entries:
     best_for_short: "A steady mix of posts"
     price_short: "$29/month"
     body: |
-      [SocialBee](https://socialbee.com/) is a social media scheduler that plans by theme. You build themed lists, such as yard makeovers, how-to tips and seasonal deals, and give each one a weekly slot so the feed never turns into ten patio photos in a row. Posts that stay true all year, like a watering tip, can go back into rotation by themselves. AI Copilot sketches a strategy and drafts posts for you to edit, and Google Business Profile is one of its networks. It suits owners who want variety with little weekly effort.
+      [SocialBee](https://socialbee.com/) is a social media scheduler that plans by theme. You build themed lists, such as yard makeovers, how-to tips and seasonal deals, and give each one a weekly slot so the feed never turns into ten patio photos in a row. Posts that stay true all year, like a watering tip, can go back into rotation by themselves. AI Copilot sketches a strategy and drafts posts for you to edit. It suits owners who want variety with little weekly effort.
 
       **Pros**
 

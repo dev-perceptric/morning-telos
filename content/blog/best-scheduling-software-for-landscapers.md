@@ -79,19 +79,19 @@ entries:
     best_for_short: "Multi-crew companies"
     price_short: "$79/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used home service apps, with scheduling and dispatch on every plan. Customers can book online, and the office drags jobs onto the right crew's day. The Max plan adds route optimization, which matters once you run several trucks across town. CSR AI, an add-on, answers calls and chats day or night and can catch booking requests after hours. Live phone and chat support comes with every plan. It suits landscaping companies with more than one crew.
+      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used home service apps, and every plan can schedule and dispatch work. Homeowners request a time online, then the office places each job on a crew's day. The Max plan adds route optimization, which matters once you run several trucks across town. A paid add-on called CSR AI takes calls and chats at any hour, so evening booking requests still get handled. Live phone and chat support comes with every plan. It suits landscaping companies with more than one crew.
 
       **Pros**
 
       - Scheduling and dispatch on every plan
       - Route optimization on Max
       - Online booking for customers
-      - CSR AI add-on answers calls and chats
+      - After-hours calls covered by CSR AI
       - 14-day free trial of Max, no card
 
       **Cons**
 
-      - Route optimization needs the top plan
+      - Smart routes only on the priciest plan
       - No AI help with SEO or web pages
       - Add-ons can make the bill hard to predict
 
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Office-run dispatch"
     price_short: "Custom"
     body: |
-      [Workiz](https://www.workiz.com/) is a field service platform with drag-and-drop scheduling and dispatch for home service teams. It connects to Reserve with Google, Thumbtack and Yelp and has its own online booking page, so the office can assign new work from one board. Genius Scheduling, on the Pro plan and up, helps fit jobs into the week, and Google Calendar sync keeps personal calendars in step. It suits landscaping companies where someone in the office runs the board each morning.
+      [Workiz](https://www.workiz.com/) is a field service platform for home service teams, built around a dispatch board you can drag jobs across. It connects to Reserve with Google, Thumbtack and Yelp and has its own online booking page, so the office can assign new work from one board. Genius Scheduling, on the Pro plan and up, helps fit jobs into the week, and Google Calendar sync keeps personal calendars in step. It suits landscaping companies where someone in the office runs the board each morning.
 
       **Pros**
 
@@ -147,15 +147,15 @@ entries:
 
       - Clients pick a time and see a price
       - Automatic notices to staff about jobs
-      - Booking confirmations sent for you
-      - Unlimited users on paid plans
+      - Confirmations go out without you
+      - Every crew member can log in on paid plans
       - Free plan for 30 jobs a month
 
       **Cons**
 
       - Weekly route visits count toward job limits
-      - May not write marketing emails or posts
-      - Custom forms need the Growing plan or higher
+      - No AI for posts or seasonal emails
+      - Building custom forms takes a higher plan
 
       **Pricing**
 
@@ -172,7 +172,7 @@ entries:
     best_for_short: "Growing service companies"
     price_short: "Custom"
     body: |
-      [FieldPulse](https://www.fieldpulse.com/) is a field service platform designed for growing trade businesses that want custom workflows. Scheduling, dispatching and work orders sit at the core, and ClearPath walks crews through each job stage. Operator AI, a premium add-on, works as a 24/7 AI dispatcher that answers after-hours or overflow calls and books jobs. A booking portal lets customers request work themselves, and fleet tracking shows where trucks are. It suits landscaping companies with an office and several crews.
+      [FieldPulse](https://www.fieldpulse.com/) is a field service platform designed for growing trade businesses that want custom workflows. Scheduling, dispatching and work orders sit at the core, and ClearPath walks crews through each job stage. Operator AI, a premium add-on, acts as an AI dispatcher that picks up calls the office misses, day or night, and books the job. A booking portal lets customers request work themselves, and fleet tracking shows where trucks are. It suits landscaping companies with an office and several crews.
 
       **Pros**
 
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Budget multi-user teams"
     price_short: "$60/month"
     body: |
-      [Kickserv](https://www.kickserv.com/) is field service software for small service teams, with landscaping among the trades it serves. The Planner schedules jobs, and automatic email and text reminders go to customers before each visit. The Run plan adds dispatch mapping and GPS check-ins, so you can see when a crew reaches each property. The mobile app tracks time and takes card payments on site. Several users come with every plan, which keeps the cost down for a small team.
+      [Kickserv](https://www.kickserv.com/) is field service software for small service teams, with landscaping among the trades it serves. The Planner schedules jobs, and automatic email and text reminders go to customers before each visit. Step up to Run and you get a dispatch map plus GPS check-ins that show when a crew arrives at each yard. The mobile app tracks time and takes card payments on site. Several users come with every plan, which keeps the cost down for a small team.
 
       **Pros**
 
@@ -216,7 +216,7 @@ entries:
       **Cons**
 
       - Map-based dispatch needs the Run plan
-      - No AI that books or follows up for you
+      - No AI to answer or book requests
       - Custom templates wait for the Scale plan
 
       **Pricing**
@@ -278,7 +278,7 @@ entries:
 
       - AI helpers cost extra on paid plans
       - May not follow up quotes after the visit
-      - Free plan connects only one calendar
+      - One linked calendar on the free plan
 
       **Pricing**
 
@@ -295,7 +295,7 @@ entries:
     best_for_short: "Design consultations"
     price_short: "$16/month"
     body: |
-      [Acuity Scheduling](https://acuityscheduling.com/) is online booking software for service businesses that want clients to book and pay up front. Custom intake forms can ask for the yard size and project type before a design consult, so you show up ready. Deposits go through Stripe, Square, PayPal or Venmo. Email reminders come with every plan, and text reminders start on Standard. It suits design-build landscapers who charge for consultations.
+      [Acuity Scheduling](https://acuityscheduling.com/) is online booking software that lets a client grab a time slot and pay before the visit. Custom intake forms can ask for the yard size and project type before a design consult, so you show up ready. Deposits go through Stripe, Square, PayPal or Venmo. Email reminders come with every plan, and text reminders start on Standard. It suits design-build landscapers who charge for consultations.
 
       **Pros**
 
@@ -307,7 +307,7 @@ entries:
 
       **Cons**
 
-      - No free plan after the trial
+      - Paid plans only once the trial ends
       - May not chase quotes after the consult
       - AI booking chat needs the Premium plan
 
@@ -326,7 +326,7 @@ entries:
     best_for_short: "Tight budgets"
     price_short: "$5/month per user"
     body: |
-      [Setmore](https://www.setmore.com/) is an appointment scheduling app for small service businesses, home repair included. A booking page shows your services and open times, and Book Now buttons can sit on Facebook, Instagram, your website and Reserve with Google. The free plan covers up to 4 users with unlimited appointments and email reminders. Pro adds text reminders, recurring appointments, deposits and Google review requests. It suits small landscaping crews that want a free or very cheap booking page.
+      [Setmore](https://www.setmore.com/) is an appointment app for small service businesses, and home repair is one of the trades it lists. Clients see your services and free times on a booking page, and you can add Book Now buttons to Facebook, Instagram, your site and Reserve with Google. Four people can use it free, with no cap on appointments and email reminders included. Pro adds text reminders, recurring appointments, deposits and Google review requests. It suits small landscaping crews that want a free or very cheap booking page.
 
       **Pros**
 
@@ -347,7 +347,7 @@ entries:
       - Free: [$0/month](https://www.setmore.com/pricing), up to 4 users
       - Pro: $5/month per user billed annually
       - Enterprise: Custom pricing, contact sales
-    best_for: "Small landscaping crews that want a free or low-cost booking page with Book Now buttons on Google and Facebook."
+    best_for: "Small crews that want clients to book estimate visits from Facebook, Instagram or Google at little or no cost."
 
   - name: "Square Appointments"
     url: "https://squareup.com/us/en/appointments"
@@ -418,7 +418,7 @@ entries:
     best_for_short: "Exterior and fencing crews"
     price_short: "Custom"
     body: |
-      [Zuper](https://www.zuper.co/) is an AI-driven field service platform for roofing, exterior and service contractors, including fencing and gutter crews. Its Dispatch Assistant suggests the best-fit crew for each job by skill and drive time, and a Weather Agent sits among its AI agents. The CSR Agent answers calls and books jobs, even before office hours. Intelligent Quoting builds priced options on site. It suits landscapers who also do fencing, gutters or other exterior work with several crews.
+      [Zuper](https://www.zuper.co/) is an AI-driven field service platform for roofing, exterior and service contractors, including fencing and gutter crews. A Dispatch Assistant recommends which crew should take each job based on skills and travel time, and one of its AI agents watches the weather. Another, the CSR Agent, takes calls and creates jobs before the office opens. Intelligent Quoting builds priced options on site. It suits landscapers who also do fencing, gutters or other exterior work with several crews.
 
       **Pros**
 
@@ -497,7 +497,7 @@ offer:
 
 A landscaping schedule has more moving parts than most. Weekly mowing routes repeat all season. Installs take a crew for three days. Estimate walk-throughs have to fit between them. Then a storm rolls in on Wednesday and half the week has to move.
 
-Scheduling software for landscapers keeps routes, crew days and client visits on calendars the office and the field can trust. Some tools plan routes and dispatch crews. Others give clients a link to book a walk-through. A few use AI to answer the request and book the visit for you. They fit solo mowers and multi-crew companies.
+Scheduling software for landscapers keeps routes, crew days and client visits on calendars the office and the field can trust. Some tools plan routes and dispatch crews. Others give clients a link to book a walk-through. A few use AI to reply to the homeowner and set the visit once you approve. Both one-truck mowers and companies with five crews use them.
 
 Get the calendar right, and a stormy Wednesday costs you minutes of clicking. 🌦️
 
@@ -527,7 +527,7 @@ A paper calendar or a whiteboard works until you add a second crew. Then visits 
 
 ## 15 Best Scheduling Software for Landscapers in 2027!
 
-Here is what each tool schedules for a landscaping company, with current prices.
+Below is what each tool puts on a landscaping company's calendar, plus today's prices.
 
 [[ENTRIES]]
 
@@ -556,7 +556,7 @@ Most landscaping companies do best with two calendars that each do one job well.
 
 **The owner's calendar** holds estimate walk-throughs, design consults and commercial bid meetings. Booking tools like Calendly, Acuity Scheduling, Setmore, Square Appointments, SimplyBook.me and TidyCal give clients a link to pick a time on it. They work well when clients are happy to click a link.
 
-Many homeowners don't click links. They email a question and expect a reply. That's where an AI scheduler fits. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) answers the estimate request from your Gmail or Outlook, and [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time in Google Calendar or Calendly, sends the invite and a reminder, and follows up on form replies that land in your inbox. She never books over another meeting, and nothing goes out until you approve it. Morning Telos never touches the crew calendar, so most landscapers pair it with one of the field service apps above. The [home services page](/solutions/home-services/) shows how the team works for landscapers and other trades.
+Many homeowners don't click links. They email a question and expect a reply. That's where an AI scheduler fits. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) writes back to the homeowner from your own Gmail or Outlook. Then [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for a free slot, sends the invite and reminder, and picks up form replies that arrive in your inbox. She never books over another meeting, and nothing goes out until you approve it. Morning Telos never touches the crew calendar, so most landscapers pair it with one of the field service apps above. The [home services page](/solutions/home-services/) shows how the team works for landscapers and other trades.
 
 If you run roofing crews too, the list of [scheduling software for roofers](/blog/best-scheduling-software-for-roofers/) compares tools built around inspections and weather delays.
 
@@ -578,6 +578,6 @@ Recurring routes are the backbone of a lawn care business. A little planning in 
 
 Scheduling software keeps a landscaping company's routes, crews and client visits on track. The right setup cuts drive time and makes a washed-out day easy to recover from.
 
-A calendar alone still leaves someone answering every request. The best scheduling tool answers the estimate request, books the walk-through in your own calendar, learns your service area from your website and holds every invite for your OK.
+A calendar alone still leaves someone answering every request. The best scheduling tool replies to the homeowner, puts the walk-through on your own calendar, knows your service area from your website and lets you see each invite before it goes.
 
-That is why [Morning Telos](/) stands out. Midas answers each request and Cleo books the visit, all in one place, next to whatever app runs your crews. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Midas handles the reply and Cleo sets the visit, all in one place, next to whatever app runs your crews. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

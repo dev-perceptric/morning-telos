@@ -24,10 +24,10 @@ entries:
       **Pros**
 
       - [Midas](/ai-employees/ai-sales-rep/) replies to estimate requests and follows up quotes
-      - [Alexander](/ai-employees/ai-chief-of-staff/) answers business questions with real numbers
+      - [Alexander](/ai-employees/ai-chief-of-staff/) tells you how the season is going, in numbers
       - Nothing goes out until you approve it
       - One team of 8, including [social posts](/ai-employees/ai-social-media-manager/) and [email campaigns](/ai-employees/ai-email-marketing/)
-      - Learns your services and service area from your website
+      - Reads your website to learn your services
 
       **Cons**
 
@@ -48,7 +48,7 @@ entries:
     best_for_short: "Route-based lawn crews"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is one of the most widely used field service apps for lawn care and other home service pros. Quotes, scheduling, routing, invoices and payments all live in one place, with GPS tracking and crew scheduling for the trucks. Jobber AI helps price jobs, drafts quotes, adds line items and flags upsell chances, such as aeration on a fall visit. A Receptionist add-on answers calls and books jobs. It suits landscapers who want AI inside the app that already runs their routes.
+      [Jobber](https://www.getjobber.com/) is one of the most widely used field service apps for lawn care and other home service pros. Quotes, scheduling, routing, invoices and payments all live in one place, with GPS tracking and crew scheduling for the trucks. Its built-in AI suggests prices, writes quote drafts with the line items filled in and spots extra work to offer, such as aeration on a fall visit. A Receptionist add-on answers calls and books jobs. It suits landscapers who want AI inside the app that already runs their routes.
 
       **Pros**
 
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Growing home service crews"
     price_short: "$79/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used home service apps for booking, estimates, invoices and payments, for teams of 1 to 100+. AI team members come with every plan, along with live phone and chat support and a Spanish-language app. CSR AI, an add-on, answers calls and chats day or night. Max adds route optimization and AI Pricing Insights with real-time price benchmarks. Consumer financing on every plan helps when a client weighs a big hardscape job.
+      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used home service apps for booking, estimates, invoices and payments, for teams of 1 to 100+. Every plan ships with AI team members, and people at Housecall Pro pick up when you need help by phone or chat. A paid add-on called CSR AI takes calls and chats at any hour. Max adds route optimization and AI Pricing Insights with real-time price benchmarks. Consumer financing on every plan helps when a client weighs a big hardscape job.
 
       **Pros**
 
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Phone-heavy service teams"
     price_short: "Custom"
     body: |
-      [Workiz](https://www.workiz.com/) is a field service app with phone tools built in, made for home service businesses from growing teams to franchises. Its phone system tracks, records and masks calls and handles two-way texting. Genius Answering, an add-on, picks up calls and inbox messages around the clock in English, Spanish and French. Genius Marketing adds an AI writer and designer. It connects to CompanyCam, NiceJob and Reserve with Google, so it suits landscapers who win most work by phone.
+      [Workiz](https://www.workiz.com/) is a field service app with phone tools built in, made for home service businesses from growing teams to franchises. Its phone system tracks, records and masks calls and handles two-way texting. For an extra fee, Genius Answering handles calls and messages at any hour, and it speaks English, Spanish and French. Genius Marketing adds an AI writer and designer. It connects to CompanyCam, NiceJob and Reserve with Google, so it suits landscapers who win most work by phone.
 
       **Pros**
 
@@ -153,7 +153,7 @@ entries:
 
       **Cons**
 
-      - Busy months can push you into a higher plan
+      - A big season may force a plan upgrade
       - May not plan your posts or SEO
       - Building your own forms needs a higher plan
 
@@ -184,7 +184,7 @@ entries:
 
       **Cons**
 
-      - The best AI tools need a paid plan
+      - Pro is where most AI design tools live
       - No help with leads or estimate follow-ups
       - A huge template library can slow you down
 
@@ -265,7 +265,7 @@ entries:
     best_for_short: "Landscapers who run ads"
     price_short: "$50/month"
     body: |
-      [CallRail](https://www.callrail.com/) is a call tracking tool that shows which ads and listings bring in calls, texts and form leads. Each campaign gets its own tracking number, so you can tell whether the yard sign, the Google ad or the mailer brought in the patio job. On Lead Conversion plans, AI writes call summaries, reads sentiment and tags conversions. Voice Assist answers calls and books visits for an added fee. It suits landscapers who spend real money on spring ads.
+      [CallRail](https://www.callrail.com/) is a call tracking tool that shows which ads and listings bring in calls, texts and form leads. Give the yard sign, the Google ad and the mailer their own phone numbers, and CallRail shows which one brought in the patio job. On Lead Conversion plans, AI writes call summaries, reads sentiment and tags conversions. Voice Assist answers calls and books visits for an added fee. It suits landscapers who spend real money on spring ads.
 
       **Pros**
 
@@ -296,11 +296,11 @@ entries:
     best_for_short: "Larger local service firms"
     price_short: "$399/month"
     body: |
-      [Podium](https://www.podium.com/) is a lead and messaging platform for local businesses, home services among them. Its AI Employee answers leads around the clock, qualifies them and books appointments. Texts, calls, email, web chat and social messages land in one inbox, and review requests go out by text with AI-written replies. Clients can pay by text through Podium Payments. Every plan includes unlimited contacts and team members, so it suits larger landscaping companies that want phones, reviews and payments together.
+      [Podium](https://www.podium.com/) is a lead and messaging platform built for local businesses, with home service companies among its users. An AI Employee replies to new leads day and night, sorts the serious ones and puts them on the calendar. Texts, calls, web chat and social messages share one inbox, and AI helps answer the reviews that text requests bring in. Every plan includes unlimited contacts and team members, so it suits larger landscaping companies that want phones, reviews and payments together.
 
       **Pros**
 
-      - AI Employee answers and books leads
+      - AI Employee replies and books visits
       - One inbox for texts, calls and chat
       - Review requests with AI replies
       - Clients can pay by text
@@ -331,7 +331,7 @@ entries:
       **Pros**
 
       - AI coworkers for marketing and front desk
-      - Review requests and replies in one place
+      - Asks for reviews and helps answer them
       - Listings and AI search tools
       - Website chatbot on every plan
       - Social publishing on Dominate
@@ -364,11 +364,11 @@ entries:
       - Live receptionists take the hard calls
       - Books appointments during the call
       - Sends call details to your CRM
-      - Free AI plan for 25 calls a month
+      - No-cost AI plan for light call volume
 
       **Cons**
 
-      - Per-call pricing adds up in busy months
+      - Call-based plans get pricey in peak season
       - Phone only, with no posts or campaigns
       - Spam calls can count toward your quota
 
@@ -387,13 +387,13 @@ entries:
     best_for_short: "High call volume firms"
     price_short: "Custom"
     body: |
-      [Avoca](https://www.avoca.ai/) is an AI receptionist and call center made only for home service and auto businesses. Its voice and chat agents answer every call, text and web chat at any hour and book jobs during the conversation. Urgent calls go to your on-call person right away, and outbound drip campaigns reach past customers to fill slow weeks. Coach scores every call so managers can spot missed chances. It suits larger outdoor service companies that already run ServiceTitan.
+      [Avoca](https://www.avoca.ai/) is an AI answering service made only for home service and auto businesses. Its voice and chat agents answer every call, text and web chat at any hour and book jobs during the conversation. Urgent calls go to your on-call person right away, and outbound drip campaigns reach past customers to fill slow weeks. Coach scores every call so managers can spot missed chances. It suits larger outdoor service companies that already run ServiceTitan.
 
       **Pros**
 
-      - Answers calls, texts and chats 24/7
+      - Picks up every call, text and chat
       - Books jobs straight onto ServiceTitan
-      - Drip campaigns to past customers
+      - Reaches past customers in slow weeks
       - Scores calls for coaching
       - Simple Scheduler works with Reserve with Google
 
@@ -489,7 +489,7 @@ entries:
 
       **Cons**
 
-      - AI features start on the Crew plan
+      - Its AI waits until the Crew plan
       - May not reply to leads or chase estimates
       - Some capture features need newer iPhones or iPads
 
@@ -556,7 +556,7 @@ Landscaping work comes in waves. Spring cleanups, summer installs, fall leaf rem
 
 ## 16 Best AI Tools for Landscapers in 2027!
 
-Here is what each tool's AI does for a landscaping company, with current prices.
+Each pick below shows what its AI handles for a landscaping company, plus today's prices.
 
 [[ENTRIES]]
 
@@ -609,7 +609,7 @@ AI does best with work that repeats and follows a pattern. It does worst with wo
 
 If you keep clients, properties and contracts in one place, AI has much better facts to work from. The guide to the [best CRMs for landscapers](/blog/best-crm-for-landscapers/) shows the options. For renewal and seasonal campaigns, the list of [email marketing tools for landscapers](/blog/best-email-marketing-for-landscapers/) goes deeper.
 
-In Morning Telos, the handoff jobs above map to named teammates. [Midas](/ai-employees/ai-sales-rep/) follows up each estimate from your Gmail or Outlook. [Cyrus](/ai-employees/ai-email-marketing/) writes the renewal emails. Leo plans the posts. [Alexander](/ai-employees/ai-chief-of-staff/) answers questions like "which estimates from April are still open?" with real numbers from your connected apps, plans the week with you and hands each task to the right teammate. The [home services page](/solutions/home-services/) shows how the team works for landscapers and other trades. Upset clients and refunds go to you, the way they should.
+In Morning Telos, the handoff jobs above map to named teammates. [Midas](/ai-employees/ai-sales-rep/) follows up each estimate from your Gmail or Outlook. [Cyrus](/ai-employees/ai-email-marketing/) writes the renewal emails. Leo plans the posts. [Alexander](/ai-employees/ai-chief-of-staff/) can tell you which April estimates are still open, pulling the count from your connected apps. He also sits down with you to set the week and passes each job to whoever should do it. You can see the whole team at work for trades like yours on the [home services page](/solutions/home-services/). Upset clients and refunds go to you, the way they should.
 
 [[OFFER]]
 
@@ -617,6 +617,6 @@ In Morning Telos, the handoff jobs above map to named teammates. [Midas](/ai-emp
 
 AI tools give landscapers back the evening hours that quotes, follow-ups and marketing eat up. The right mix answers clients faster and keeps every season's work coming in.
 
-Drafting text is only the start. The best AI tool follows up every estimate on its own schedule, learns your services and area from your website, works across many office jobs as one team and holds every message for your OK.
+Drafting text is only the start. The best AI tool keeps after every open estimate, knows your services and towns from your website, covers many office jobs as one team and never sends a word you haven't seen.
 
-That is why [Morning Telos](/) stands out. Midas chases estimates and Alexander keeps you on top of the numbers, while the rest of the team writes your emails and posts, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Midas works your quotes, Alexander reports on the season and the rest of the team writes your emails and posts, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
