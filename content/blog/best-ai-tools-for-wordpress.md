@@ -48,7 +48,7 @@ entries:
     best_for_short: "Bloggers in the block editor"
     price_short: "$29/month"
     body: |
-      [Jetpack AI Assistant](https://jetpack.com/ai/) is one of the most widely used AI writing tools for WordPress, built right into the block editor. Its AI Assistant block drafts, rewrites and translates posts, and it writes titles, excerpts, alt text and captions. It can also make featured images and build forms from a prompt. A free connection lets ChatGPT or Claude edit posts and check stats on your site, with limits you set and a log of every action.
+      [Jetpack AI Assistant](https://jetpack.com/ai/) is one of the most widely used AI writing tools for WordPress, built right into the block editor. Its AI Assistant block drafts and translates posts, and it writes titles, excerpts, alt text and captions. It can also make featured images and build forms from a prompt. A free connection lets ChatGPT or Claude edit posts and check stats on your site, with limits you set and a log of every action.
 
       **Pros**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Owners designing their own site"
     price_short: "$5/month"
     body: |
-      [Elementor](https://elementor.com/) is one of the most widely used WordPress website builders for owners and freelancers who want to design pages by dragging and dropping. Elementor AI drafts full pages and sections that match your site's design, and it writes copy, code and images. The AI Site Planner turns a brief into a sitemap and wireframe. The core editor is a free plugin, and Elementor MCP lets tools like Claude Code build editable pages from a prompt.
+      [Elementor](https://elementor.com/) is one of the most widely used WordPress website builders for owners and freelancers who want to design pages by dragging and dropping. Elementor AI drafts full pages and sections that match your site's design, and it can write copy and make images. The AI Site Planner turns a brief into a sitemap and wireframe. The core editor is a free plugin, and Elementor MCP lets tools like Claude Code build editable pages from a prompt.
 
       **Pros**
 
@@ -109,12 +109,12 @@ entries:
     best_for_short: "Divi theme users"
     price_short: "$86/year"
     body: |
-      [Divi AI](https://www.elegantthemes.com/ai/) is an AI website add-on built for people who use the Divi theme and builder. It designs full sites, pages and sections with layouts, text and images, and it writes or fixes custom code and CSS. The Divi AI Agent builds pages and updates menus and templates from plain-language requests. One flat fee covers unlimited AI use on unlimited sites for your whole team, under a fair use policy.
+      [Divi AI](https://www.elegantthemes.com/ai/) is an AI website add-on built for people who use the Divi theme and builder. It designs full pages with text and images, and it writes or fixes custom code and CSS. The Divi AI Agent builds pages and updates menus and templates from plain-language requests. One flat fee covers unlimited AI use on unlimited sites for your whole team, under a fair use policy.
 
       **Pros**
 
       - Builds pages and whole sites inside Divi
-      - Writes copy, code and CSS for you
+      - Writes copy and custom CSS for you
       - Divi AI Agent edits menus and templates by chat
       - Unlimited sites and team members
       - Limited free use for Divi customers
@@ -216,7 +216,7 @@ entries:
 
       - First-year prices renew at the full rate
       - No help with email campaigns or social posts
-      - Rank tracking is only on the top plan
+      - Rank tracking is only on the Elite plan
 
       **Pricing**
 
@@ -233,7 +233,7 @@ entries:
     best_for_short: "Owners who need a new site"
     price_short: "$10/month"
     body: |
-      [10Web](https://10web.io/) is an AI website builder built for small businesses and agencies that want a site fast. It builds a site, store or simple app from a prompt, your old website or your Google Business Profile, then hosts it on a real WordPress backend. Hosting and daily backups come included. You can add online bookings with reminders or a store with checkout, and plans include monthly AI credits.
+      [10Web](https://10web.io/) is an AI website builder built for small businesses and agencies that want a site fast. It builds a site or store from a prompt or your old website, then hosts it on a real WordPress backend. Hosting and daily backups come included. You can add online bookings with reminders or a store with checkout, and plans include monthly AI credits.
 
       **Pros**
 
@@ -326,13 +326,13 @@ entries:
     best_for_short: "Contact and payment forms"
     price_short: "$99/year"
     body: |
-      [WPForms](https://wpforms.com/) is a widely used WordPress form builder that helps owners make contact, order, survey and payment forms without code. Pick from 2,100+ templates, or describe a form in plain English and WPForms AI builds it in about a minute. Conditional logic and spam protection come built in. On Pro, forms take payments through Stripe or PayPal and can send entries to 9,000+ apps through Zapier.
+      [WPForms](https://wpforms.com/) is a widely used WordPress form builder that helps owners make contact, order, survey and payment forms without code. Pick from 2,100+ templates, or describe a form in plain English and WPForms AI builds it in about a minute. Conditional logic and spam protection come built in. Forms can take payments through Stripe, Square or PayPal, and Pro adds Zapier links to 9,000+ apps.
 
       **Pros**
 
       - WPForms AI builds a form from a description
       - 2,100+ ready-made templates
-      - Takes payments on Pro
+      - Takes Stripe and PayPal payments
       - Unlimited forms and entries on paid plans
       - Free Lite version, no card
 
@@ -434,7 +434,7 @@ No single plugin does everything. A healthy small business site usually has a fe
 - **One SEO plugin:** Rank Math, Yoast SEO or All in One SEO, set up once and left to check every page.
 - **Forms that capture leads:** WPForms for contact, booking and payment forms, with WPForms AI to build them from a description.
 - **A writer or chatbot:** Jetpack AI Assistant for help inside the editor, or AI Engine if you want a chatbot on your site.
-- **An AI team that adds pages and follows up:** In Morning Telos, [Archon](/ai-employees/ai-website-builder/) plans and writes the pages people search for, with clear calls to book. On WordPress, his new pages and posts start as drafts. On WordPress.com, he leaves drafts for you to publish. Theseus picks the keywords and checks how you show up in AI answers every day, and Midas replies to the leads your forms bring in.
+- **An AI team that adds pages and follows up:** In Morning Telos, [Archon](/ai-employees/ai-website-builder/) plans and writes the pages people search for, with clear calls to book. On WordPress, his new pages and posts start as drafts. On WordPress.com, he leaves drafts for you to publish. Theseus picks the keywords and checks how you show up in AI answers every day, and Cleo follows up on form replies that land in your inbox.
 
 If you also run a store on Shopify, the [12 best AI tools for Shopify users](/blog/best-ai-tools-for-shopify/) covers that side. For tools that take on whole roles beyond your website, see the [11 best AI employees for small business](/blog/best-ai-employees-for-small-business/).
 
@@ -442,7 +442,7 @@ If you also run a store on Shopify, the [12 best AI tools for Shopify users](/bl
 
 If you are adding AI to an existing site, this order gets you the most out of it in the first month.
 
-1. **Install one SEO plugin and run its setup.** Rank Math's setup wizard handles the basic settings for you. Yoast and All in One SEO start checking pages as soon as they are active.
+1. **Install one SEO plugin and run its setup.** Rank Math's setup wizard handles the basic settings for you. Yoast gives feedback as you write, and All in One SEO scores each page with TruSEO.
 2. **Fix your contact form.** A clear form on every service page turns visitors into leads. WPForms AI can build one from a short description.
 3. **Add a page for each service you sell.** Many small business sites have one "Services" page that tries to cover everything. Separate pages for each service and area give search engines more to show. This is the job Archon and Theseus handle in Morning Telos.
 4. **Clean up old posts.** Jetpack AI Assistant can write alt text, titles and excerpts for posts that are missing them.

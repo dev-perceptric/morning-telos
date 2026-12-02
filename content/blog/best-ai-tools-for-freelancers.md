@@ -116,7 +116,7 @@ entries:
 
       - Templates for posts, decks, video and print
       - Brand Kits keep your colors and logos
-      - Magic Resize fits one design to every size
+      - Magic Resize adapts one design for each channel
       - Social Content Planner schedules your posts
       - Free plan for every individual
 
@@ -141,11 +141,11 @@ entries:
     best_for_short: "Freelance writers"
     price_short: "$12/member/month"
     body: |
-      [Grammarly](https://www.grammarly.com/) is a dedicated AI writing assistant designed to check grammar and tone wherever you type. It works in your browser, Google Docs, Microsoft Office and on Windows, Mac and mobile, so you never paste text into a separate editor. Pro adds full-sentence rewrites, a plagiarism check and AI-text detection, which helps before you hand copy to a client. Teams can share a style guide and brand tones. It suits freelance writers and anyone whose emails need to read well.
+      [Grammarly](https://www.grammarly.com/) is a dedicated AI writing assistant designed to check grammar and tone wherever you type. It works in your browser, Google Docs, Microsoft Office and on Windows, Mac and mobile, so you never paste text into a separate editor. Pro adds full-sentence rewrites, a plagiarism check and AI-text detection, which helps before you hand copy to a client. Teams get a shared style guide and brand tones. It suits freelance writers and anyone whose emails need to read well.
 
       **Pros**
 
-      - Fixes spelling and grammar as you type
+      - Catches spelling and grammar slips live
       - Works in browsers, Google Docs and Office
       - Plagiarism and AI-text checks on Pro
       - 2,000 AI prompts a month on Pro
@@ -171,13 +171,13 @@ entries:
     best_for_short: "Freelancers who use Notion"
     price_short: "$20/seat/month"
     body: |
-      [Notion AI](https://www.notion.com/product/ai) is an AI workspace assistant built for people who already run their work in Notion. Notion Agent writes, edits and handles multi-step tasks using your pages, connected apps and the web. AI Meeting Notes capture calls and action items without a bot joining, and Custom Agents run repeat work on a trigger or schedule. Full Notion AI comes with the Business plan. It suits freelancers who keep client notes and projects in one place.
+      [Notion AI](https://www.notion.com/product/ai) is an AI workspace assistant built for people who already run their work in Notion. Notion Agent writes, edits and handles multi-step tasks using your pages, connected apps and the web. AI Meeting Notes capture calls and action items without a bot joining, and Custom Agents run repeat work on a trigger or schedule. You get the full set of AI tools on the Business plan. It suits freelancers who keep client notes and projects in one place.
 
       **Pros**
 
       - Notion Agent works inside your own pages
       - AI Meeting Notes with no meeting bot
-      - Custom Agents run repeat work on a schedule
+      - Custom Agents handle recurring jobs for you
       - Database autofill and AI translation
       - Free plan with a trial of Notion AI
 
@@ -426,22 +426,19 @@ There are more AI tools than any freelancer could ever test. These steps keep yo
 5. **Add up the yearly cost.** Many tools charge less per month if you pay for a full year. Total the tools you plan to keep, then compare that number to one or two billable days. If a tool doesn't save that much time, drop it.
 6. **Test it on real work.** Use the free plan or trial on an actual project. Last month's proposal or last week's client call tells you far more than a demo prompt.
 
-## What a Freelancer Really Needs and What Can Wait
+## A Starter AI Kit for Each Kind of Freelancer
 
-You don't need every tool on this list in your first month. Here is a simple way to sort them.
+You don't need all eleven tools. Pick the kit that matches what clients pay you for, then add help with the business side.
 
-**Start with these:**
+- **Writers and editors:** Claude or ChatGPT for research and outlines, plus Grammarly to polish copy and run a plagiarism check before you deliver.
+- **Designers:** Canva for templates and Brand Kits, plus Gamma when a client wants a pitch deck or a one-page site.
+- **Video editors and podcasters:** Descript for text-based edits and Studio Sound, plus Canva for the graphics that go with each clip.
+- **Consultants and coaches:** Gamma for proposals, Fathom for call notes and Motion to keep many client projects on schedule.
+- **Developers:** Claude, whose paid plans include Claude Code, or ChatGPT, whose Codex takes on longer coding jobs.
 
-- **A writing and research helper.** ChatGPT and Claude both have free plans. Use one for drafts and quick research before you pay for anything.
-- **One tool for your craft.** Designers lean on Canva, writers on Grammarly, video editors on Descript and consultants on Gamma for decks. Pick the one that matches what clients pay you for.
-- **Help with the pipeline.** Work dries up when follow-ups slip during a busy project. Morning Telos has [Midas](/ai-employees/ai-sales-rep/) reply to leads and follow up quotes, while Cleo books the calls. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate.
+**Every kit needs a pipeline.** Work dries up when follow-ups slip during a busy project. Morning Telos has [Midas](/ai-employees/ai-sales-rep/) reply to leads and follow up quotes, while Cleo books the calls. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate.
 
-**These can wait:**
-
-- **Automation.** Add Zapier once you notice yourself doing the same copy and paste every week. Before that, there is nothing to automate.
-- **Top-tier AI plans.** ChatGPT Pro and Claude Max make sense when you hit usage limits often. Most freelancers can start on a lower plan.
-- **Team plans.** Team seats and admin controls matter when you hire help. Until then, an individual plan is enough.
-- **A full workspace.** Notion AI is a great fit if you already run your work in Notion. If you don't, it is one more system to set up.
+**Add the rest later.** Zapier earns its place once you catch yourself doing the same copy and paste every week. Top plans like ChatGPT Pro or Claude Max make sense only when you hit usage limits often. Notion AI is a great fit if you already run your work in Notion, and one more system to learn if you don't.
 
 If you are curious how a ready-made AI team compares to other options, the [11 best AI employees in 2027](/blog/best-ai-employees/) covers the wider field.
 

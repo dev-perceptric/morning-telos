@@ -56,7 +56,7 @@ entries:
       - Makes images for flyers and social posts
       - Reads files and analyzes spreadsheets
       - Business plan for small teams
-      - Unlimited text chats on the free plan
+      - The free plan includes unlimited text chats
 
       **Cons**
 
@@ -86,7 +86,7 @@ entries:
       - Chat, Deep Research and Gemini Live voice
       - Works inside Gmail, Docs and Sheets on paid plans
       - Makes images and video for posts
-      - Workspace plan adds booking pages and eSignature
+      - Booking pages and eSignature on the Workspace plan
       - Free plan with any Google Account
 
       **Cons**
@@ -201,20 +201,20 @@ entries:
     best_for_short: "A chat box on your site"
     price_short: "$24/month"
     body: |
-      [Tidio](https://www.tidio.com/) is a live chat and AI customer service tool built for small businesses that get the same questions every day. Its AI agent, Lyro, answers from your FAQs and website, then hands the chat to you when a person is needed. Live chat, email, WhatsApp, Instagram and Messenger land in one inbox. Plans are priced by conversations, and Starter and Growth include up to 10 seats. It suits local businesses that want a chat box on their website.
+      [Tidio](https://www.tidio.com/) is a live chat and AI customer service tool built for small businesses that get the same questions every day. Its AI agent, Lyro, answers from your FAQs and website, then hands the chat to you when a person is needed. Website chat, email and messages from WhatsApp, Instagram and Messenger all reach one shared inbox. Plans are priced by conversations, and Starter and Growth include up to 10 seats. It suits local businesses that want a chat box on their website.
 
       **Pros**
 
       - Lyro answers common questions from your site
       - One inbox for chat, email and social messages
       - Hands off to a person when needed
-      - Priced by conversations, with up to 10 seats
+      - Up to 10 seats, with prices set by chat volume
       - Free plan and a 7-day free trial
 
       **Cons**
 
       - Plans with Lyro AI cost more than human-only ones
-      - No help with social posts or email campaigns
+      - Little help with posts or newsletters
       - Answers depend on how complete your FAQs are
 
       **Pricing**
@@ -299,14 +299,14 @@ entries:
       **Pros**
 
       - Templates, scheduling and popup forms
-      - Up to 200 automation flows on Standard
+      - Standard allows up to 200 automation flows
       - AI writing help included on Standard
       - 300+ integrations, including Square and QuickBooks
       - Free plan for under 250 contacts
 
       **Cons**
 
-      - Prices rise as your contact list grows
+      - Each jump in list size raises the price
       - No help answering customer replies or leads
       - Some AI features are still in beta
 
@@ -339,7 +339,7 @@ entries:
 
       - Higher plans cost a lot more each month
       - No help with marketing or customer replies
-      - Free plan has no mobile app or integrations
+      - The free plan skips the mobile app and integrations
 
       **Pricing**
 
@@ -455,9 +455,9 @@ A bakery, a dental office and a lawn care company all count as local businesses,
 5. **Check what goes out in your name.** Posts, review replies and emails reach your neighbors. Pick a tool that shows you a draft first, at least until you trust it.
 6. **Ask what you keep if you leave.** Before you sign, ask whether your customer list and website stay yours if you cancel.
 
-## What to Set Up First as a Local Business
+## A Local Visibility Checklist
 
-You don't need every tool at once. This order works for most shops and service companies, and each step makes the next one easier.
+Getting found and remembered in your town comes down to a handful of habits. Work through them in this order, since each one makes the next easier.
 
 1. **Get your website facts right.** Your hours, services, prices and service area should be correct and easy to find. Many AI tools learn from your site. Morning Telos reads it at sign-up and keeps what it learns in Knowledge, which you can edit.
 2. **Turn on review requests.** Reviews help you rank and help strangers trust you. NiceJob sends a request after every job, and Podium does it by text. Morning Telos can write review request emails and reply drafts for you to post.

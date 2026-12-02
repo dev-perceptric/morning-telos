@@ -551,7 +551,7 @@ Every tool on this list can move data between apps. The difference is how much o
 
 "AI workflow" can mean very different things. Knowing which kind you need saves you from paying for a builder when you wanted a helper, or the other way around.
 
-- **Rules:** "When a form comes in, add a row to a sheet." Rules are cheap and reliable when every input looks the same. Every tool here does this, and IFTTT and Pabbly Connect do it for very little money.
+- **Rules:** "When a form comes in, add a row to a sheet." Rules are cheap and reliable when every input looks the same. Most connectors here do this, and IFTTT and Pabbly Connect do it for very little money.
 - **AI steps:** You design the flow, and AI does one job inside it, like sorting an email or summing up a call. Zapier, Make, Pabbly Connect and IFTTT all add AI this way.
 - **AI agents:** You give the AI a goal and a set of tools, and it picks the steps. n8n, Activepieces, Gumloop and Relevance AI build these. Agents handle messy work well, but they need clear limits and approval steps.
 - **AI employees:** Ready-made roles that already know a job, like sales follow-up or support replies. You hand over a task in chat instead of drawing a flow. Lindy works close to this, and Morning Telos gives you a full team of 8.

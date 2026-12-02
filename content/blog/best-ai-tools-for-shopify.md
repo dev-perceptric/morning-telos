@@ -148,8 +148,8 @@ entries:
       - Lyro answers from your store data
       - Recommends products in the chat
       - Native Shopify actions on Growth
-      - Up to 10 seats on Starter and Growth
-      - Free plan and a 7-day trial, no card
+      - Starter and Growth cover up to 10 agents
+      - Free plan, plus a 7-day trial with no card
 
       **Cons**
 
@@ -455,7 +455,7 @@ The Shopify App Store makes it easy to install ten apps in an afternoon. It is h
 5. **Add up how each app charges.** Klaviyo grows with active profiles, Gorgias with tickets, Rep AI with site sessions and Yotpo with monthly orders. A busy season can raise several bills at once.
 6. **Test before your big sale.** Install new tools in a slower month. Black Friday week is the wrong time to learn a new helpdesk.
 
-## A Simple Shopify AI Stack for Each Stage
+## Which Apps to Add as Your Store Grows
 
 You don't need all twelve tools. Here is a sensible mix for where your store is today.
 
@@ -482,7 +482,7 @@ You don't need all twelve tools. Here is a sensible mix for where your store is 
 
 If you want AI help beyond the store, like lead replies and booked calls, the [11 best AI agents for small business](/blog/best-ai-agents-for-small-business/) covers broader tools.
 
-## How These Shopify Tools Work Together
+## How Shopify Apps Share Data
 
 Most stores end up with four or five apps. The trick is making them share data so nobody types the same thing twice.
 

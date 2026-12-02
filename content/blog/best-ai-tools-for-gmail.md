@@ -117,7 +117,7 @@ entries:
       - AI filters written in plain English
       - Drafts replies in your voice
       - One seat covers your accounts on one device
-      - Free plan and a 14-day free trial
+      - Free plan, plus a 14-day trial of paid features
 
       **Cons**
 
@@ -332,7 +332,7 @@ entries:
       - Summarizes long emails and threads
       - AI agents follow up when nobody replies
       - Works in 20+ languages
-      - Free plan and a 14-day Pro trial
+      - Free plan, plus 14 days of Pro to try
 
       **Cons**
 
