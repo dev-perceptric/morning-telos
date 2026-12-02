@@ -2,7 +2,7 @@
 title: "12 Best AI Tools for Gmail Users (2027)"
 description: "Compare the 12 best AI tools for Gmail users in 2027, from Morning Telos to Gemini in Gmail, Superhuman and Fyxer AI, with pros, cons and current prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-27
 image: /img/blog/best-ai-tools-for-gmail.webp
 image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, irene]

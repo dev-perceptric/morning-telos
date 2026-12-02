@@ -2,7 +2,7 @@
 title: "12 Best AI Tools for Local Businesses in 2027"
 description: "Compare the 12 best AI tools for local businesses in 2027, including Morning Telos, Podium, BrightLocal and NiceJob, with pros, cons and current prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-22
 image: /img/blog/best-ai-tools-for-local-business.webp
 image_alt: "Marble statue carrying parcels on his shoulder"
 team: [leo, irene]

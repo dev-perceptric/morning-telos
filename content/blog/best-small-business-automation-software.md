@@ -2,7 +2,7 @@
 title: "11 Best Small Business Automation Software in 2027"
 description: "Compare the 11 best small business automation software in 2027, from Morning Telos to Zapier, Calendly and QuickBooks, with pros, cons and prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-30
 image: /img/blog/best-small-business-automation-software.webp
 image_alt: "Statues of Cyrus, Cleo and Midas from the Morning Telos AI team"
 team: [alexander, midas]

@@ -2,7 +2,7 @@
 title: "16 Best SEO Tools for Electricians in 2027"
 description: "Compare the 16 best SEO tools for electricians in 2027, from Morning Telos to BrightLocal and Rank Math, with features, pros, cons and current prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-24
 image: /img/blog/best-seo-tools-for-electricians.webp
 image_alt: "Statue of Theseus beside an open book"
 team: [theseus, archon]

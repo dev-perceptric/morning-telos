@@ -2,7 +2,7 @@
 title: "12 Best AI Tools for Framer Users (2027)"
 description: "The 12 best AI tools for Framer users in 2027, from Morning Telos to Spline and Figma, for designing, building and growing a Framer site, with current prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-19
 image: /img/blog/best-ai-tools-for-framer.webp
 image_alt: "Statue of Archon from the Morning Telos AI team"
 team: [archon, theseus]

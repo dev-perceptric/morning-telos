@@ -2,7 +2,7 @@
 title: "16 Best Marketing Tools for Roofers in 2027"
 description: "Compare the 16 best marketing tools for roofers in 2027, from Morning Telos to Roofr, CompanyCam and Google Local Services Ads, with pros, cons and prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-21
 image: /img/blog/best-marketing-tools-for-roofers.webp
 image_alt: "Marble statue playing a golden trumpet"
 team: [leo, cyrus]

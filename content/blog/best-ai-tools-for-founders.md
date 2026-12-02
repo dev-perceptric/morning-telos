@@ -2,7 +2,7 @@
 title: "14 Best AI Tools for Founders in 2027"
 description: "Compare the 14 best AI tools for founders in 2027, from Morning Telos to Claude, Granola and Superhuman, with help for investors, hiring, sales and your inbox."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-15
 image: /img/blog/best-ai-tools-for-founders.webp
 image_alt: "Marble bust in sunglasses holding a coffee mug"
 team: [alexander, midas]

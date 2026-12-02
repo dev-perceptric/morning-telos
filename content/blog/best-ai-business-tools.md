@@ -2,7 +2,7 @@
 title: "12 Best AI Business Tools in 2027"
 description: "Compare the 12 best AI business tools in 2027 for sales, marketing, ops and finance, from Morning Telos and ChatGPT to HubSpot and QuickBooks."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-05
 image: /img/blog/best-ai-business-tools.webp
 image_alt: "Marble statue holding an abacus"
 team: [alexander, midas]
