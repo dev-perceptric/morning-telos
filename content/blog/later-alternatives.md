@@ -23,7 +23,7 @@ entries:
 
       **Pros**
 
-      - [Leo](/ai-employees/ai-social-media-manager/) plans, writes and schedules your posts
+      - [Leo](/ai-employees/ai-social-media-manager/) drafts a week of posts and books them in
       - Posts to Instagram, TikTok, Pinterest, X and four more
       - Nothing goes out until you approve it
       - One team of 8, with [Theseus](/ai-employees/ai-seo-specialist/) on search
@@ -32,7 +32,7 @@ entries:
       **Cons**
 
       - Not a standalone link-in-bio or influencer tool
-      - Doesn't post to Google Business Profile
+      - No posting to Google Business Profile
 
       **Pricing**
 
@@ -53,8 +53,8 @@ entries:
       **Pros**
 
       - Priced per channel you connect
-      - Posts to Google Business Profile and Bluesky
-      - AI Assistant with unlimited credits
+      - Reaches Google Business Profile, Bluesky and X
+      - No cap on AI Assistant use
       - Community inbox with AI reply ideas
       - Free plan for up to 3 channels
 
@@ -82,7 +82,7 @@ entries:
 
       **Pros**
 
-      - Social listening with sentiment analysis
+      - Tracks brand mentions and the mood around them
       - Wisdom AI drafts posts and images
       - Trend forecasting on Professional
       - 100+ app integrations
@@ -144,8 +144,8 @@ entries:
 
       **Pros**
 
-      - Content categories with their own schedules
-      - Recycles evergreen posts on a set rhythm
+      - Each post category runs on its own timetable
+      - Brings timeless posts back on a timer
       - AI Copilot drafts a strategy and posts
       - Canva, Unsplash and GIPHY built in
       - 14-day free trial with full Pro access
@@ -175,7 +175,7 @@ entries:
 
       **Pros**
 
-      - Unlimited analytics history on paid plans
+      - Paid plans never delete old stats
       - Automatic PDF and PPT reports
       - Ads for Facebook, Google and TikTok in one place
       - Smartlinks link-in-bio pages
@@ -183,9 +183,9 @@ entries:
 
       **Cons**
 
-      - X and advanced analytics cost extra
+      - X and deeper reports are paid extras
       - Numbers help, but the posts are still yours to write
-      - The free plan leaves out LinkedIn and X
+      - No LinkedIn or X on the free plan
 
       **Pricing**
 
@@ -209,14 +209,14 @@ entries:
       - Posts to a dozen networks, including WordPress
       - Pay per account, with every tenth free
       - Linkie link-in-bio page updates itself
-      - Bulk scheduling and post recycling
+      - Bulk uploads and reusable posts
       - Free plan for 3 social accounts
 
       **Cons**
 
-      - Analytics and best times need the Business plan
+      - Reports and posting times sit on Business
       - No AI teammate to plan your week
-      - Paid plans have daily posting limits
+      - Daily posting caps apply on paid plans
 
       **Pricing**
 
@@ -240,7 +240,7 @@ entries:
       - Visual Instagram grid planner
       - Bio-link store that takes no sales cut
       - AI plans a month from your photos
-      - Keyword DM automations for Instagram
+      - Auto-sends a link when fans comment a keyword
       - Free mobile plan and 14-day trial
 
       **Cons**
@@ -270,7 +270,7 @@ entries:
 
       - Review watching across Google, Yelp and Facebook
       - AI agents run tasks on a schedule
-      - DM automations on the lowest paid plan
+      - Automatic DMs from the first paid tier
       - Vista Page link in bio
       - 14-day free trial, no card
 
@@ -299,7 +299,7 @@ entries:
 
       **Pros**
 
-      - Bulk schedule 500+ posts from a CSV
+      - Upload 500+ posts at once from a spreadsheet
       - Client approvals and white label reports
       - Review management built in
       - Extra social accounts are cheap to add
@@ -331,8 +331,8 @@ entries:
       **Pros**
 
       - Flat $10 per extra social set
-      - Clients approve from a link, no login
-      - Google reviews in the social inbox
+      - Clients sign off through a shared link
+      - Google reviews land beside comments and DMs
       - Schedule posts from ChatGPT or Claude
       - Free plan for one social set
 
@@ -340,7 +340,7 @@ entries:
 
       - Costs rise as you add clients
       - AI writes captions, but you plan the calendar
-      - The free plan allows image posts only
+      - Free posts are limited to images
 
       **Pricing**
 
@@ -361,8 +361,8 @@ entries:
 
       **Pros**
 
-      - 12 social accounts and 3 users on Starter
-      - Approval workflows and user roles
+      - Starter covers 12 accounts and 3 people
+      - Built-in sign-off steps and user roles
       - AI captions and Reply with AI
       - Works with Slack and Microsoft Teams
       - 7-day free trial, no card

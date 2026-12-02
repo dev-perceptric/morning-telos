@@ -141,7 +141,7 @@ entries:
     best_for_short: "Client-facing small teams"
     price_short: "$37/person/month"
     body: |
-      [Fyxer AI](https://www.fyxer.com/) is an AI email and meeting assistant built for solo operators and client-facing teams. It connects to Gmail and Google Calendar, labels your inbox and saves reply drafts in your tone for you to send. It records meetings and keeps a running list of promises made in calls and emails. Shared Spaces let a team see the client email and meetings you choose to share, and you can chat with it in Slack or email. It suits agencies and firms that juggle many clients.
+      [Fyxer AI](https://www.fyxer.com/) is a strong pick for solo operators and small client teams who run their day from Gmail and Google Calendar. It labels new mail and leaves replies, written in your tone, in your drafts folder. It sits in on your meetings too, so client promises from calls join the ones from email on a single list. Shared Spaces let teammates see the client threads you open up to them. It suits agencies and firms with many accounts to keep happy.
 
       **Pros**
 
@@ -172,12 +172,12 @@ entries:
     best_for_short: "Leaders who live in email"
     price_short: "$25/member/month"
     body: |
-      [Superhuman](https://superhuman.com/) is an AI email app designed for people who spend all day in email and want to move fast. Superhuman Mail opens your Google Workspace mail in its own app, with keyboard shortcuts, Split Inbox and a built-in calendar with booking links. On Business, Auto Drafts write replies using context from your inbox, calendar and the web. Teams can share threads and comment on them, and it ties into Google Meet. It suits founders and sales leads who answer email for hours.
+      [Superhuman](https://superhuman.com/) is an AI email app designed for people who want to clear their inbox at top speed. Superhuman Mail shows your Google Workspace mail in its own app, driven by keyboard shortcuts, with Split Inbox and a calendar that has booking links. On the Business plan, Auto Drafts prepares replies by reading your inbox, calendar and the web. Teams can comment on shared threads, and it ties into Google Meet. It suits founders and sales leads who answer email for hours.
 
       **Pros**
 
       - Fast app built around shortcuts
-      - Calendar and booking links built in
+      - Calendar with booking links included
       - Auto Drafts and Ask AI on Business
       - Shared threads and team comments
       - Connects to HubSpot and Salesforce
@@ -185,7 +185,7 @@ entries:
       **Cons**
 
       - No free plan for the email app
-      - Answers email, but plans no campaigns or posts
+      - No campaign or social post help
       - Your team has to learn a new inbox
 
       **Pricing**
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Teams with deep email history"
     price_short: "$18/seat/month"
     body: |
-      [Shortwave](https://www.shortwave.com/) is an AI email app built for people and teams who want an inbox they can question. Its AI reads years of mail and attachments to answer things like when a client last approved a price. An AI agent organizes, schedules and writes email from a short prompt, and AI filters follow rules you type in plain English. Teams get shared threads, comments and assignees. One seat covers all your own accounts on one device. It suits teams with long client histories.
+      [Shortwave](https://www.shortwave.com/) is an AI-first inbox for people and teams who want to ask their email questions. Its AI digs through years of mail and attachments to tell you things like when a client last approved a price. Type a request and its agent sorts, schedules or writes email for you, and filters follow rules you write in everyday words. Teams get shared threads, comments and assignees, and one seat covers all your own accounts on one device. It suits teams with long client histories.
 
       **Pros**
 
@@ -234,13 +234,13 @@ entries:
     best_for_short: "Sales teams in Workspace"
     price_short: "$49/user/month"
     body: |
-      [Streak](https://www.streak.com/) is a CRM built for teams that work in Gmail and want to stay there. Pipelines for sales, hiring or any other process sit right inside your inbox. It also links to Google Calendar, Drive, Sheets and Chat, so deal files and meetings stay in the apps you use. AI Co-Pilot fills in deal data, writes deal summaries and answers questions about a deal's history. Email tracking and mail merge are free forever. It suits small sales teams that live in Workspace.
+      [Streak](https://www.streak.com/) is a CRM built for teams that work in Gmail and want to stay there. Pipelines for sales, hiring or any other process sit right inside your inbox. It also links to Google Calendar, Drive, Sheets and Chat, so deal files and meetings stay in the apps you use. AI Co-Pilot fills in deal records, writes summaries and answers questions about past deal activity. Tracking, snippets and mail merge cost nothing. It suits small sales teams that live in Workspace.
 
       **Pros**
 
-      - Pipelines right inside Gmail
+      - Deal pipelines inside your inbox
       - Links to Calendar, Drive, Sheets and Chat
-      - AI fills in deal data and summaries
+      - AI keeps deal records filled in
       - Team-wide email sharing on every deal
       - Free email tracking and mail merge
 
@@ -265,13 +265,13 @@ entries:
     best_for_short: "People who forget follow-ups"
     price_short: "$14.98/month"
     body: |
-      [Boomerang](https://www.boomeranggmail.com/) is an email productivity add-on built for Gmail and Google Workspace users. Send Later times your emails, and it reminds you when nobody replies. Its meeting tools tie into your calendar, with bookable schedules, suggested times, meeting polls and free or busy sharing. Inbox Pause holds new mail until you're ready. Respondable uses machine learning to guess how likely an email is to get a reply. It suits anyone who wants timing and follow-ups handled inside Gmail.
+      [Boomerang](https://www.boomeranggmail.com/) is a Gmail add-on for Workspace users who want control over when mail goes out and comes back. Send Later holds an email for the right moment, and it nudges you when a reply never comes. Its meeting tools tie into your calendar, with bookable schedules, suggested times, meeting polls and free or busy sharing. Inbox Pause keeps new mail away until you're ready. Respondable scores each draft for its odds of getting an answer. It suits anyone who wants timing and follow-ups handled in Gmail.
 
       **Pros**
 
       - Send Later and reply reminders
       - Meeting polls and bookable schedules
-      - Inbox Pause holds new mail
+      - Pause new mail while you focus
       - Respondable scores each email as you write
       - Free plan and 30-day Pro trial
 
@@ -296,20 +296,20 @@ entries:
     best_for_short: "Anyone who writes a lot"
     price_short: "$12/member/month"
     body: |
-      [Grammarly](https://www.grammarly.com/) is a dedicated AI writing assistant designed to work where you already write, including Google Docs and Gmail in your browser. It fixes spelling, grammar and punctuation as you type and suggests tone changes. Pro rewrites whole sentences, checks for plagiarism and spots AI-written text. Teams can set a style guide, brand tones and snippets so every proposal sounds alike. Grammarly is now part of Superhuman. It suits teams that send a lot of proposals, reports and client email.
+      [Grammarly](https://www.grammarly.com/) is a writing helper that checks your words inside Google Docs and in Gmail on the web. As you type, it catches spelling, grammar and punctuation slips and flags a tone that may land wrong. Pro rewrites whole sentences, checks for plagiarism and spots AI-written text. Teams can share a style guide, brand tones and snippets so proposals sound alike. It now belongs to the Superhuman family. It suits teams that send many proposals, reports and client emails.
 
       **Pros**
 
       - Works in Google Docs and Gmail
       - Tone fixes before you send
-      - Full-sentence rewrites on Pro
+      - Pro rewrites whole sentences
       - Style guide and brand tones for teams
       - Free plan with 100 AI prompts a month
 
       **Cons**
 
       - Monthly billing costs much more than yearly
-      - Polishes your words, but writes no plan or campaign
+      - Won't plan campaigns or follow-ups
       - Pro trial length isn't clear up front
 
       **Pricing**
@@ -326,11 +326,11 @@ entries:
     best_for_short: "Overflowing inboxes"
     price_short: "$5.42/month"
     body: |
-      [SaneBox](https://www.sanebox.com/) is an email filter for people who get far more mail than they can read. It works with Gmail and every other email service, with nothing to install, which helps when part of a team still uses another provider. It moves unimportant mail out of your inbox and sends a Daily Digest so you can skim it later. SaneBlackHole removes unwanted senders for good. The Dinner plan adds an AI Bundle that drafts replies and sums up folders. It suits busy owners buried in email.
+      [SaneBox](https://www.sanebox.com/) is a dedicated email filter for owners whose inbox fills faster than they can read it. It connects to Gmail and to every other mail service, with nothing to install, which helps when part of a team still uses another provider. Mail it judges unimportant goes to a separate folder, and a Daily Digest lists it for a quick skim. SaneBlackHole bans a sender for good. The Dinner plan adds an AI Bundle that drafts replies and sums up folders. It suits busy owners buried in email.
 
       **Pros**
 
-      - Moves low-priority mail out of the way
+      - Shifts low-priority mail to its own folder
       - Daily Digest of what it moved
       - Works with any email service
       - Follow-up reminders and Snooze
@@ -369,7 +369,7 @@ entries:
       **Cons**
 
       - Free plan caps each call at 30 minutes
-      - Takes notes, but won't send the follow-up email
+      - Follow-up emails are left to you
       - Workspace size is capped on lower plans
 
       **Pricing**
@@ -449,9 +449,9 @@ faqs:
   - q: "Why use AI tools in Google Workspace?"
     a: "They take the busywork out of the apps you open every day. AI can draft replies, sum up meetings, keep a CRM up to date and book calls. That leaves you more time for customers and the work that pays. The best tools show you a draft first, so nothing goes out in your name by surprise."
   - q: "What features should AI tools for Google Workspace include?"
-    a: "Look for links to the apps you use most, reply drafts in your voice, meeting notes with action items and clear approvals before anything sends. Check whether it charges per user or per account. Morning Telos is strong here, since its AI team works from your Gmail and Google Calendar and waits for your OK."
+    a: "Look for links to the apps you use most, reply drafts in your voice, meeting notes with action items and clear approvals before anything sends. Check whether it charges per user or per account. Morning Telos stands out on this, as its AI team works from your Gmail and Google Calendar and asks before anything sends."
   - q: "Which tool is best for Workspace users who need more than Gemini?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and bookings to email campaigns and social posts. If you mainly need notes from Google Meet calls, Otter.ai is a good choice."
+    a: "Most small businesses will get the most from Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and bookings to email campaigns and social posts. If you mainly need notes from Google Meet calls, Otter.ai is a good choice."
 offer:
   kicker: "Morning Telos"
   title: "Your AI team for Gmail and Calendar"

@@ -110,11 +110,11 @@ entries:
     best_for_short: "Seasonal senders"
     price_short: "$8.08/month"
     body: |
-      [Brevo](https://www.brevo.com/) covers email, texts, WhatsApp and a free sales CRM, and its bill follows your monthly email volume rather than the size of your list. That suits a landscaper with a long list of past clients who mostly emails in spring and fall. Free accounts can send 300 emails daily, and Standard brings automation, A/B testing and AI send time. Aura AI agents help write campaign copy and build segments.
+      [Brevo](https://www.brevo.com/) covers email, texts, WhatsApp and a free sales CRM, and its bill follows how many emails you send each month. That suits a landscaper with a long list of past clients who mostly emails in spring and fall. Free accounts can send 300 emails daily, and Standard brings automation, A/B testing and AI send time. Aura AI agents help write campaign copy and build segments.
 
       **Pros**
 
-      - Priced by emails sent, not contacts
+      - Priced by monthly email volume
       - Free sales CRM with pipelines
       - Email, texts and WhatsApp in one place
       - Automation and A/B testing on Standard
@@ -340,7 +340,7 @@ entries:
       **Cons**
 
       - Paid plans cost more than basic email tools
-      - Built for newsletters, not estimate follow-ups
+      - Made for newsletters more than follow-ups
       - Automations need a paid plan
 
       **Pricing**

@@ -85,7 +85,7 @@ entries:
 
       - Shared inbox that turns emails into tickets
       - 500 Freddy AI Agent sessions included
-      - Customer portal and knowledge base
+      - Self-service portal and help articles
       - No cancellation fees
       - 14-day free trial with Enterprise features
 
@@ -118,7 +118,7 @@ entries:
       - AI Drafts from past replies and docs
       - Envoy AI agent with a monthly spending cap
       - Connects to Salesforce, HubSpot and Jira
-      - Free plan for up to 5 users
+      - Free for a team of five
 
       **Cons**
 
@@ -180,7 +180,7 @@ entries:
       - Help center with forum and answer bot
       - Zia AI drafts replies and flags issues
       - Free data migration help
-      - Free plan for 3 users
+      - Free for teams of three
 
       **Cons**
 
@@ -209,9 +209,9 @@ entries:
 
       - Support, sales and marketing on one CRM
       - Customer Agent answers across channels
-      - Help desk ticketing in Service Hub
-      - 2,000+ integrations
-      - Free tools for up to 2 users
+      - Ticketing through Service Hub
+      - Connects to more than 2,000 apps
+      - Free tools for two people
 
       **Cons**
 
@@ -238,9 +238,9 @@ entries:
       **Pros**
 
       - Team comments and shared drafts on each email
-      - Assign AI agents like teammates
-      - Workflow rules and message templates
-      - Knowledge base for self-service
+      - Hand a chat to an AI agent like a coworker
+      - Rules and saved templates for routine work
+      - Help center for self-service
       - 14-day free trial, no card
 
       **Cons**
@@ -272,7 +272,7 @@ entries:
       - Lyro learns from your FAQs and store
       - Choose human-only or AI plans
       - Up to 10 seats on Starter and Growth
-      - Free plan with 50 conversations a month
+      - Free for 50 chats a month
 
       **Cons**
 
@@ -300,7 +300,7 @@ entries:
       **Pros**
 
       - One workspace price covers several seats
-      - Website chat widget and mobile apps
+      - Site chat plus phone apps for agents
       - AI agent trained on your site and docs
       - Knowledge base and support CRM
       - Free forever plan with 2 seats
@@ -331,7 +331,7 @@ entries:
       **Pros**
 
       - See live visitors and cart contents
-      - AI Agent answers and recommends products
+      - AI Agent sells as well as supports
       - Proactive chats to greet visitors
       - Reports compare AI and human sales
       - 14-day free trial, no card

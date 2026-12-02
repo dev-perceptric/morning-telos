@@ -85,15 +85,15 @@ entries:
 
       - Cart and post-purchase automations ready to go
       - Email, SMS and web push from one place
-      - Free migration in up to 5 days
+      - Moves your account over free within 5 days
       - 24/7 support on every plan
-      - Free plan for 250 contacts
+      - Free for your first 250 contacts
 
       **Cons**
 
       - SMS needs the Pro plan and is charged per message
       - Built for stores, so leads and quotes wait on you
-      - Works best once a store is connected
+      - Shines only after you link a store
 
       **Pricing**
 
@@ -115,9 +115,9 @@ entries:
 
       - Priced by emails sent each month
       - Email, SMS, WhatsApp and chat in one account
-      - Free sales CRM with pipelines
-      - Transactional email on every plan
-      - Free forever plan, no card needed
+      - Sales pipelines in a free CRM
+      - Order and receipt emails on all plans
+      - Free plan that never expires
 
       **Cons**
 
@@ -144,15 +144,15 @@ entries:
 
       **Pros**
 
-      - Deep multi-step automation builder
+      - Visual builder for long, branching flows
       - Active Intelligence flags broken journeys
-      - 250+ email templates
+      - More than 250 ready email designs
       - Free migration, training and chat support
       - 14-day free trial, no card
 
       **Cons**
 
-      - No free plan once the trial ends
+      - Paid only once the trial is over
       - One-to-one lead replies are still your job
       - The builder can feel heavy for simple newsletters
 
@@ -176,7 +176,7 @@ entries:
       **Pros**
 
       - Clean drag-and-drop editor
-      - Full feature set on every paid plan
+      - Every feature on every paid tier
       - Landing pages, forms and websites included
       - Sell digital products through Stripe
       - Free plan for 250 subscribers
@@ -209,7 +209,7 @@ entries:
       - Unlimited email sends on paid plans
       - Abandoned cart recovery on Marketer
       - Webinars and courses on Creator
-      - AI writes emails and landing pages
+      - AI drafts both emails and page copy
       - Free version after a 14-day trial
 
       **Cons**
@@ -241,7 +241,7 @@ entries:
       - Connects to Shopify, WooCommerce and PrestaShop
       - SMS campaigns on Standard
       - Transactional email by SMTP and API
-      - Free Forever plan for 2,500 subscribers
+      - Free for lists of up to 2,500 people
 
       **Cons**
 
@@ -268,8 +268,8 @@ entries:
 
       **Pros**
 
-      - Unlimited sends on paid plans
-      - Automation recipes ready to use
+      - No send cap once you pay
+      - Ready-made workflow recipes
       - AI product picks inside emails
       - Credits that never expire for rare senders
       - 30-day free trial, no card
@@ -302,7 +302,7 @@ entries:
       - Email and SMS from one account
       - Automation Path Builder for welcome messages
       - AI Content Generator for email and SMS
-      - Automated emails don't use your send allowance
+      - Automatic emails don't eat into your send limit
       - No cap on how many contacts you keep
 
       **Cons**
@@ -333,7 +333,7 @@ entries:
       - Ready-made automations you can tweak
       - AI builds landing pages and signup forms
       - Sell products in 100+ currencies
-      - 24/7 phone, chat and email support
+      - Phone, chat and email help any hour
       - Free plan for 500 subscribers
 
       **Cons**
@@ -364,8 +364,8 @@ entries:
       - Email marketing tied to a free CRM
       - Forms, live chat and simple automation
       - Customer Agent and Prospecting Agent on paid plans
-      - 2,000+ integrations
-      - Free tools for up to 2 users
+      - Links to more than 2,000 apps
+      - Free tools for a two-person team
 
       **Cons**
 

@@ -349,7 +349,7 @@ entries:
       - Starter: $29/month, up to 50 jobs, any number of users
       - Growing: $79/month, up to 150 jobs
       - Premium: $149/month, up to 500 jobs
-    best_for: "Small electrical teams that want customers to book set-price jobs online, with pricing by jobs instead of users."
+    best_for: "Small electrical teams that want customers to book set-price jobs online, with pricing based on jobs per month."
 
   - name: "Zuper"
     url: "https://www.zuper.co/"
