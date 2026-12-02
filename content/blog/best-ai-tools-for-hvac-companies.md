@@ -101,6 +101,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for one user
       - Essentials: $229/month for one user, or $299/month for a team of 5
       - Max: $349/month for one user, or $649/month for a team of 8
+      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
     best_for: "Growing HVAC teams that want AI call help and pricing insights inside their job app."
 
   - name: "FieldEdge"

@@ -442,6 +442,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $299/month with 5 users included
       - Max: $649/month with 8 users included
+      - Prices shown are for a plumbing business; other trades may see different prices
     best_for: "Electrical shops that want proposals and financing in the same app that runs the jobs."
 
   - name: "ServiceTitan"

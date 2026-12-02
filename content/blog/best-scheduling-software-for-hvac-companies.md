@@ -48,7 +48,7 @@ entries:
     best_for_short: "HVAC fleets with 4+ trucks"
     price_short: "Custom"
     body: |
-      [ServiceTitan](https://www.servicetitan.com/) is one of the most widely used field service platforms for HVAC and other trade contractors that run four trucks or more. CSRs book a no-cool call into an open slot, and custom memberships keep maintenance visits on the calendar all year. When call volume spikes, the Demand AI package brings in voice and SMS booking agents, online scheduling and smart dispatching. It suits shops with a full office team that want one system for everything.
+      [ServiceTitan](https://www.servicetitan.com/) is one of the most widely used field service platforms for heating and cooling contractors who have outgrown a basic app and run four or more trucks. CSRs book a no-cool call into an open slot, and custom memberships keep maintenance visits on the calendar all year. When call volume spikes, the Demand AI package brings in voice and SMS booking agents, online scheduling and smart dispatching. It suits shops with a full office team that want one system for everything.
 
       **Pros**
 
@@ -70,7 +70,7 @@ entries:
       - Demand AI: Custom pricing, adds online scheduling, smart dispatching and booking agents
       - Field AI: Custom pricing, adds AI estimates and AI job prep
       - MAX: Custom pricing, adds AI payment collections and owner analytics
-    best_for: "HVAC companies with four or more trucks that want call booking, memberships and smart dispatch in one system."
+    best_for: "Heating and cooling fleets that want CSRs, dispatch and maintenance memberships on one platform."
 
   - name: "FieldEdge"
     url: "https://fieldedge.com/"

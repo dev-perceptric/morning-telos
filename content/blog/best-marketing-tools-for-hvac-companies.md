@@ -101,6 +101,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $299/month with 5 users
       - Max: $649/month with 8 users
+      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
     best_for: "Residential HVAC shops that want booking, reviews and follow-ups in the same app as their jobs."
 
   - name: "Google Business Profile"

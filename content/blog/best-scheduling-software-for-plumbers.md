@@ -27,7 +27,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) replies to new leads and books the call
       - Nothing goes out until you approve it
       - One team that also handles [follow-up emails](/ai-employees/ai-email-marketing/) and [social posts](/ai-employees/ai-social-media-manager/)
-      - Learns your services and service area from your website
+      - Learns your prices and service area from your website
 
       **Cons**
 

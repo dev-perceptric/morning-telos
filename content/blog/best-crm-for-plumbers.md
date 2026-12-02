@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owner-run plumbing shops"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRM options for plumbers that want an AI team that does the work, with their OK first. Instead of only holding names and job notes, its AI employees answer new leads from your inbox and chase every open water heater or repipe quote, and nothing goes out until the owner approves it. That makes it a strong fit for plumbing owners who want more booked jobs from the leads they already get, without hiring office help or juggling several tools.
+      Morning Telos is one of the most relevant CRM options for plumbers that want an AI team that does the work, with their OK first. Instead of only holding names and job notes, its AI employees answer new leads from your inbox and chase every open water heater or repipe quote, and nothing goes out until the owner approves it. That makes it a strong fit for plumbing owners who want their open quotes worked while they are out on jobs, without hiring office help or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-plumbers)**
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-plumbers)
       - Pro: $149/month
-    best_for: "Plumbing owners who want every new lead answered and every open quote chased, with their OK before anything goes out."
+    best_for: "Plumbers who want an AI sales rep working their leads and open quotes while they are on jobs, with their OK first."
 
   - name: "ServiceTitan"
     url: "https://www.servicetitan.com/"
@@ -48,7 +48,7 @@ entries:
     best_for_short: "Plumbing shops with 4+ trucks"
     price_short: "Custom"
     body: |
-      [ServiceTitan](https://www.servicetitan.com/) is one of the most widely used field service platforms for trade contractors, built for shops with four trucks up to companies with thousands. Each customer record ties to booked calls, mobile estimates, invoices and memberships, so the office sees a homeowner's full history before a plumber rolls out. Marketing Pro adds email and direct mail campaigns. Its AI packages add voice and SMS booking agents and AI estimates for shops that plan to keep growing.
+      [ServiceTitan](https://www.servicetitan.com/) is one of the most widely used field service platforms in the trades, made for contractors who run four trucks or more. Each customer record ties to booked calls, mobile estimates, invoices and memberships, so the office sees a homeowner's full history before a plumber rolls out. Marketing Pro adds email and direct mail campaigns. Shops that want more can add AI packages with voice and SMS booking agents and AI estimates.
 
       **Pros**
 
@@ -62,7 +62,7 @@ entries:
 
       - No public prices, so plan on a sales call first
       - May not write social posts or website pages
-      - A system this size can take time to roll out
+      - Rollout can take a lot of setup and training
 
       **Pricing**
 
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Small plumbing teams"
     price_short: "$79/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used field service apps for home service pros, and it suits plumbing teams from one tech to 100+. Customers can book online, and the office schedules, dispatches, quotes and invoices from the same app. Essentials adds a price book with flat-rate pricing and good-better-best proposals, which helps when a homeowner weighs a tank against a tankless water heater. Every plan includes live phone and chat support and a Spanish-language app.
+      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used field service apps for home service pros, and it suits plumbing teams from one tech to 100+. Customers can book online, and the office schedules, dispatches, quotes and invoices from the same app. Essentials adds a price book with flat-rate pricing and good-better-best proposals, which helps when a homeowner weighs a tank against a tankless water heater. Live phone and chat help comes with every plan, as does a Spanish-language app.
 
       **Pros**
 
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Solo plumbers"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is a field service app built for home and commercial service pros in 50+ industries, plumbing among them. You send a quote from your phone, turn it into a job, then invoice and take a card or ACH payment once the work is done. On the Connect plan, Jobber follows up quotes and invoices on its own. Jobber AI drafts quotes and adds line items, and the low entry price makes it an easy first step for a solo plumber.
+      [Jobber](https://www.getjobber.com/) is a field service app with a low entry price that covers 50+ home and commercial service industries, plumbing among them. You send a quote from your phone, turn it into a job, then invoice and take a card or ACH payment once the work is done. On the Connect plan, Jobber follows up quotes and invoices on its own. Jobber AI drafts quotes and adds line items, and the low entry price makes it an easy first step for a solo plumber.
 
       **Pros**
 
@@ -185,7 +185,7 @@ entries:
       **Cons**
 
       - No public prices, and extras like Proposal Pro cost more
-      - May lack AI that drafts lead replies for you
+      - May not write replies to new leads for you
       - No free trial, so setup runs through its onboarding team
 
       **Pricing**
@@ -234,7 +234,7 @@ entries:
     best_for_short: "Growing trade teams"
     price_short: "Custom"
     body: |
-      [FieldPulse](https://www.fieldpulse.com/) is a field service platform for growing trade businesses, plumbing among them, that want the software shaped to their own process. Maverick, an AI office assistant on every plan, answers questions from your jobs and customers, then drafts estimates and builds reports. The Engage phone system logs every call and voicemail to the right customer record. For after-hours emergencies, the premium Operator AI picks up overflow calls and books the job.
+      [FieldPulse](https://www.fieldpulse.com/) is a field service platform for growing trade businesses, plumbing among them, where the office can build job steps that match how the shop already works. Every plan includes Maverick, an AI assistant you can ask about any customer or job, and it can draft estimates too. Calls and voicemails from the Engage phone system land on the matching customer record. For after-hours emergencies, the premium Operator AI picks up overflow calls and books the job.
 
       **Pros**
 
@@ -358,7 +358,7 @@ entries:
     best_for_short: "Budget-minded offices"
     price_short: "$14/user/month"
     body: |
-      [Zoho CRM](https://www.zoho.com/crm/) is a strong CRM for small sales teams that want lots of control at a low price. You can set up separate pipelines for service calls and for big jobs like repipes, then add workflow rules that remind you when a quote needs a nudge. Zia, its AI, rewrites emails and spots unusual changes in your numbers. The free edition covers up to 3 users, which fits a small plumbing office that wants a real CRM on a budget.
+      [Zoho CRM](https://www.zoho.com/crm/) is a strong CRM for small sales teams that want lots of control at a low price. You can set up separate pipelines for service calls and for big jobs like repipes, then add workflow rules that remind you when a quote needs a nudge. Zia, its AI, rewrites emails and spots unusual changes in your numbers. A free edition for up to 3 users lets a two- or three-person plumbing office start without paying anything.
 
       **Pros**
 
@@ -444,7 +444,7 @@ entries:
     best_for: "Trade companies that want AI agents built into calls, job notes and dispatch."
 faqs:
   - q: "What is a plumbing CRM?"
-    a: "A plumbing CRM is software that keeps every customer and quote for a plumbing business in one place and tells you who to contact next. Some also run dispatch and invoicing for your vans. Others focus on sales, and the newest add AI that drafts the follow-ups for you to approve before they go out."
+    a: "A plumbing CRM is software that keeps every customer and quote for a plumbing business in one place and tells you who to contact next. Field service versions also run your dispatch board and invoices. Sales-focused ones track deals, and AI-first tools write the follow-ups and wait for your approval."
   - q: "How does a CRM help plumbers win repeat work?"
     a: "Most plumbing customers call once, in an emergency, and then forget who fixed it. A CRM keeps their address and past jobs, so you can remind them about a water heater check or drain cleaning later. It also keeps landlords and property managers in one list, since they can send steady work across many units."
   - q: "Can a solo plumber get by without a CRM?"
@@ -468,7 +468,7 @@ offer:
 
 Most people find their plumber on a bad day. A pipe bursts or the water heater quits, and they call whoever picks up. You fix it, send the bill and move on. A year later they search again and find someone else, because nobody kept in touch.
 
-A plumbing CRM keeps every caller and quote in one place, so a one-time fix can turn into a long-term customer. Some run your whole day, from dispatch to payment. Others focus on sales, and the newest add AI that writes the follow-ups for you to approve. They fit solo plumbers and multi-van shops alike.
+A plumbing CRM keeps every caller and quote in one place, so a one-time fix can turn into a long-term customer. Some run your whole day, from dispatch to payment. Others only track sales. A few now use AI to write each follow-up and hold it until you say yes. They fit solo plumbers and multi-van shops alike.
 
 Pick the right one and an emergency call becomes the start of years of work. 🔧
 
@@ -476,7 +476,7 @@ Pick the right one and an emergency call becomes the start of years of work. �
 
 **A plumbing CRM is software that keeps every customer and quote for a plumbing business in one place and tells you who to contact next.** It remembers the address and the old water heater in the garage. When a quote sits too long, it reminds you, or drafts the follow-up for you.
 
-Plumbing CRMs come in a few shapes. Field service apps hold customer records inside a bigger system that also runs dispatch and billing. Sales CRMs focus on leads and deals, and they suit shops with an office person who sells. A newer group adds AI that writes replies and keeps your records up to date. Most run in a web browser, with a phone app for the plumber in the van.
+Plumbing CRMs come in a few shapes. Field service apps hold customer records inside a bigger system that also runs dispatch and billing. Sales CRMs focus on leads and deals, and they suit shops with an office person who sells. AI-first tools are the newest group. They write replies and update your records, then wait for your OK. Most run in a web browser, with a phone app for the plumber in the van.
 
 Most tools include:
 
@@ -549,7 +549,7 @@ Two tools with the same starting price can cost very different amounts once you 
 - **Per user or seat:** Zoho CRM starts at $14 per user a month billed yearly, and HubSpot Starter is $20 a month per seat. Pipedrive bills every seat, and FieldPulse prices by office and field seats. Each new hire raises the bill.
 - **Users included:** Kickserv's Start plan is $60 a month billed annually for 5 users. Housecall Pro's Essentials team plan is $299 a month with 5 users, then $100 a month for each extra user. Service Fusion includes unlimited users on every plan.
 - **By the job:** ServiceM8 charges by jobs per month. Its free plan covers 30 jobs for one user, and Starter is $29 a month for 50 jobs with unlimited users.
-- **Custom quotes:** ServiceTitan, FieldEdge, Workiz, Service Fusion, FieldPulse and Zuper share prices only after a demo. Ask for the total with every add-on you need, and ask how long the contract runs.
+- **Custom quotes:** ServiceTitan, FieldEdge, Workiz, Service Fusion, FieldPulse and Zuper share prices only after a demo. Get a written total that includes every add-on, plus the contract length.
 - **Flat plans:** Morning Telos costs $49 a month for Starter or $149 a month for Pro, after a 14-day free trial with no card. Pro adds a larger monthly AI allowance.
 
 AI is showing up in every part of a plumbing business, from quotes to marketing. The list of [AI tools for plumbers](/blog/best-ai-tools-for-plumbers/) covers more options beyond the CRM.
@@ -562,4 +562,4 @@ A good CRM turns one emergency call into a customer for years. It keeps every ad
 
 Storing names is the easy part. The real test is what happens after you leave the driveway. The right tool answers new leads while you are under a sink and chases each open quote. It also checks with you before anything goes out.
 
-That is why [Morning Telos](/) stands out. Its AI team replies to leads and follows up quotes from your own inbox. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its AI sales rep works every new lead and open quote from your own Gmail or Outlook. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

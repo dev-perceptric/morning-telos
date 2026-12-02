@@ -1,6 +1,6 @@
 # Morning Telos blog guide
 
-How every post in `docs/blog-queue.csv` gets written. When a post goes live, set its row's `status` to `published` and fill `published_url`. Built from Perceptric's Listicle Content Structure Guideline (https://claude.ai/artifact/ArhYY4bMAvD4VxzqzoRkkJ) and the Omniscient blog skills (`blog-voice`, `blog-alternatives-post`, `blog-tool-review`, `docs/blog-title-guide.md` in perceptric/omniscient-site), changed for Morning Telos. `content/blog/_TEMPLATE_SPEC.md` still holds the file format and the shortcodes.
+How every post in `docs/blog-queue.csv` gets written. When a post is written and checked, set its row's `status` to `written`. When it goes live, set it to `published` and fill `published_url`. Built from Perceptric's Listicle Content Structure Guideline (https://claude.ai/artifact/ArhYY4bMAvD4VxzqzoRkkJ) and the Omniscient blog skills (`blog-voice`, `blog-alternatives-post`, `blog-tool-review`, `docs/blog-title-guide.md` in perceptric/omniscient-site), changed for Morning Telos. `content/blog/_TEMPLATE_SPEC.md` still holds the file format and the shortcodes.
 
 ## 0. Start from a template
 
@@ -52,7 +52,7 @@ Rules:
 The builder puts a screenshot in a browser frame under each tool heading (`shot` on each item in `entries`). In other posts, add screenshots as Markdown images.
 
 - **Every tool in a list post gets a screenshot.** Take the homepage or main screen at 1440x900, save it as `site/img/blog/shots/<tool-slug>.webp` (1200x750, linked as `/img/blog/shots/<tool-slug>.webp`), and reuse it across posts. Refresh it when the site changes.
-- **Morning Telos gets an app screenshot,** never the homepage: the screen that does the post's job (Leo's post calendar for social posts, Theseus's Visibility tab for SEO, Irene's Inbox for support, and so on). Use a demo workspace with made-up data, and say "Example data" in the alt text.
+- **Morning Telos gets an app screenshot,** with its own alt text in `shot_alt` (the builder's default alt says "website homepage"), never the homepage: the screen that does the post's job (Leo's post calendar for social posts, Theseus's Visibility tab for SEO, Irene's Inbox for support, and so on). Use a demo workspace with made-up data, and say "Example data" in the alt text.
 - **Versus, review and pricing posts:** a screenshot of each product named in the title, plus one of the plans page shown as a chart or table.
 - **Templates posts:** one screenshot of a template as a draft waiting for approval in Morning Telos.
 - Alt text on every image: "[Tool] homepage" or what the screen shows.

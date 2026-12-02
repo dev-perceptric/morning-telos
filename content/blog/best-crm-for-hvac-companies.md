@@ -163,6 +163,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $229/month for 1 user, or $299/month with 5 users included
       - Max: $349/month for 1 user, or $649/month with 8 users included
+      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
     best_for: "Small and mid-size HVAC teams that want booking, estimates, financing and support in one app."
 
   - name: "Jobber"
@@ -263,7 +264,7 @@ entries:
     shot: /img/blog/shots/hubspot.webp
     known_for: "Free CRM with marketing tools"
     best_for_short: "HVAC offices with sales staff"
-    price_short: "$7/seat/month"
+    price_short: "$20/seat/month"
     body: |
       [HubSpot](https://www.hubspot.com/) is a widely used CRM platform that helps businesses keep every lead and customer in one place, with marketing and sales tools on top. Its free tools cover up to 2 users, so a small HVAC office can start without paying. Its tools cover email marketing, pipelines, meeting links and help desk tickets, plus AI agents like Customer Agent that run on HubSpot Credits included with paid plans. It suits HVAC companies with an office or sales team that want a classic CRM.
 
@@ -277,14 +278,14 @@ entries:
 
       **Cons**
 
-      - The low Starter price is a limited-time offer
+      - Costs rise as you add seats and hubs
       - Your team may still update deals by hand
       - Free tools carry HubSpot branding
 
       **Pricing**
 
       - Free: [$0](https://www.hubspot.com/pricing/crm) for up to 2 users, no card needed
-      - Starter: $7/month per seat paid annually or $10/month per seat paid monthly (new-customer sale price; regular $20/month per seat)
+      - Starter: $20/month per seat
       - Marketing Hub Professional: From $800/month paid annually, with 3 core seats
       - Marketing Hub Enterprise: From $3,600/month, with 5 core seats
     best_for: "HVAC companies with an office or sales team that want a classic CRM and email marketing together."
