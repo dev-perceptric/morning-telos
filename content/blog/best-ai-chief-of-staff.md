@@ -556,7 +556,7 @@ Tools don't keep a team on track by themselves. A simple weekly rhythm does, and
 2. **Every morning: a short brief.** A daily brief lists what changed overnight and what needs you today. Lindy and Fyxer AI both send one.
 3. **After each meeting: capture the promises.** A notetaker such as Read AI or Fireflies.ai lists the action items. Give each one an owner before the day ends.
 4. **Midweek: check the slips.** Look for projects running late and leads that went quiet. Motion warns you when a project is slipping. In Morning Telos, ask Alexander which quotes are still waiting on a reply.
-5. **Friday: review and report.** Look at what got done and what didn't. Morning Telos Routines can deliver a Monday report on a schedule, so the next plan starts from real numbers.
+5. **Friday: review and report.** Look at what got done and what didn't. With Morning Telos Routines, a report can be waiting for you every Monday, so the next plan starts from real numbers.
 
 Keep the rhythm for a month before you judge any tool. Most of the value shows up once the plan, the brief and the review happen every week without you pushing.
 

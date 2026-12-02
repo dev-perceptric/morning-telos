@@ -598,8 +598,8 @@ A simple starter setup for a small business is one assistant that drafts and sch
 
 Here is what a normal workday can look like once the tools are set up.
 
-1. **Morning brief.** Before you open email, a daily brief lists what came in overnight, what is due today and who is waiting on you. Lindy, Fyxer AI, Howie and Akiflow all offer a daily brief.
-2. **Inbox in one short pass.** Important threads sit at the top, and replies wait in your drafts. You read, tweak a line or two and send.
+1. **Morning brief.** Before you open email, a daily brief lists what came in overnight and who is waiting on you. Lindy, Fyxer AI and Howie send one, and Akiflow's Aki can run one as a routine.
+2. **Inbox in one short pass.** Important threads sit at the top, and replies wait in your drafts. You read each one and send it, or tweak a line first.
 3. **Meetings booked without the back-and-forth.** A client asks for time. Your assistant offers slots that fit your real calendar and sends the invite once you approve.
 4. **Walk in prepared.** A pre-meeting brief pulls in past emails and notes on the person you are about to meet. Read AI and Granola both prepare briefs before a call.
 5. **Walk out with the follow-up drafted.** The notetaker lists who promised what. A follow-up email with the next steps waits for your OK.
