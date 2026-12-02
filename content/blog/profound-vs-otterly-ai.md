@@ -97,7 +97,7 @@ Otterly.AI counts prompts with credits. One credit is one prompt checked once on
 
 That math takes a few minutes to learn. Once you have it, you control the trade between depth and reach. A local business could watch a handful of key questions on Lite. An agency could spread Premium credits across many client workspaces, with unlimited brands, competitors, countries, languages and team members.
 
-Profound sets its limits inside each custom contract, so you agree on scope with the sales team.
+Profound's plans are custom, so ask its sales team how many prompts and engines your contract covers.
 
 **Edge:** Otterly.AI, for teams that want to tune their own setup. Profound, for teams that would rather agree on a scope once and let the platform handle it.
 
@@ -125,7 +125,7 @@ Otterly.AI writes recommendations to help you get cited more: 3 a week on Lite a
 
 Otterly.AI is built to share. Every plan includes unlimited team members and brands. It has a Google Looker Studio connector, a public API, CSV export, a ChatGPT plugin and an MCP server, so an AI assistant can answer questions about your AI search visibility. Agencies can join its Agency Partner program for pitch workspaces, branded Looker Studio reports and one invoice.
 
-Profound offers exports, an API and SSO. It connects to Google Analytics and WordPress, plus hosting and network services such as Cloudflare, AWS, Akamai, Fastly, Google Cloud Platform, Netlify and Vercel. Those links feed Agent Analytics with data on AI visitors.
+Profound offers exports, an API and SSO. It connects to Google Analytics and WordPress, plus hosting and network services such as Cloudflare, AWS, Akamai, Fastly, Google Cloud Platform, Netlify and Vercel.
 
 **Edge:** Otterly.AI, for agencies that send client reports. Profound, for large companies that need SSO and links into their hosting setup.
 
@@ -160,6 +160,6 @@ Thinking about an AI writer that also checks AI search? The [Jasper vs Writesoni
 
 Profound is a full platform for larger brands, with demand data, AI traffic and an AI Marketer behind a custom quote. Otterly.AI is a flexible, credit-based tracker with public prices, 11 engines and unlimited seats.
 
-For a small business, the bar sits higher than a good report. The right tool should find the gaps, write the pages that fill them and put each one on your site after you say yes.
+For a small business, the bar sits higher than a good report. The right tool should spot where you're missing, then write and build the pages that fix it after you say yes.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
