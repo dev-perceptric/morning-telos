@@ -214,4 +214,4 @@ Writesonic's plans run from $79/month billed yearly for Starter to $399/month fo
 
 The costs to watch are seats, the 2026 limit cuts and the up-front yearly payment. Use the 7-day trial and the 7-day refund window before you commit, and remember that order form contracts can't be refunded.
 
-For owners who want an AI team that does the work for your business, with your OK before anything goes out, Morning Telos covers SEO, pages and leads for less than Writesonic's entry plan.
+If you want an AI team that does the work for your business, with your OK before anything goes out, Morning Telos covers SEO, pages and leads, and its Starter plan costs less than Writesonic's.

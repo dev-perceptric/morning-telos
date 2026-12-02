@@ -200,7 +200,7 @@ entries:
     best_for_short: "Owners who track results"
     price_short: "$20/month"
     body: |
-      [Metricool](https://metricool.com/) is a social media planner and analytics tool that charges by the number of brands you manage. One brand is free, with 20 scheduled posts a month, an AI writing helper and posting to Google Business Profile. Paying unlocks unlimited history, PDF and PPT reports that build themselves, and an ads screen for Facebook, Google and TikTok campaigns. It suits landscapers who want proof of which posts work before they put money behind a spring promo.
+      [Metricool](https://metricool.com/) is a social media planner and analytics tool that charges by the number of brands you manage. One brand is free, with 20 scheduled posts a month, an AI writing helper and posting to Google Business Profile. A paid plan adds unlimited history, PDF and PPT reports that build themselves, and an ads screen for Facebook, Google and TikTok campaigns. It suits landscapers who want proof of which posts work before they put money behind a spring promo.
 
       **Pros**
 
