@@ -148,7 +148,7 @@ Before you load a single list into either tool, run through this:
 
 Instantly and Smartlead are built to reach new businesses at volume. Plenty of small businesses don't need that. Their leads already arrive through the website, the inbox or a referral, and the problem is slow replies and quotes nobody chases.
 
-Morning Telos is a team of 8 AI employees for small businesses, and two of them handle email. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, answers each new lead, sets up the call and chases every open quote. He uses the tools you already have: Gmail or Outlook for email, Google Calendar or Calendly for booking, and HubSpot, Pipedrive or Salesforce, which he keeps up to date. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns, welcome emails and win-back emails in your voice for people who already know your business. Cyrus never emails a bought list.
+Morning Telos is a team of 8 AI employees for small businesses, and two of them handle email. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, answers each new lead, sets up the call and chases every open quote. He uses the tools you already have: Gmail or Outlook for email, Google Calendar or Calendly for booking, and HubSpot, Pipedrive or Salesforce, which he keeps up to date. [Cyrus](/ai-employees/ai-email-marketing/) handles email marketing. He drafts welcome emails, win-back emails and campaigns in your voice for people who already know your business. Cyrus never emails a bought list.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 

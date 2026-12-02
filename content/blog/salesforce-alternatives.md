@@ -23,7 +23,7 @@ entries:
 
       **Pros**
 
-      - [Midas](/ai-employees/ai-sales-rep/) answers leads and follows up quotes
+      - [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes
       - Updates Salesforce, HubSpot or Pipedrive as he works
       - Nothing goes out until you approve it
       - Reads your website to learn what you sell
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Budget teams that want depth"
     price_short: "$14/user/month"
     body: |
-      [Zoho CRM](https://www.zoho.com/crm/) is a strong Salesforce alternative for teams that want many of the same building blocks at a lower price per seat. You get multiple pipelines, workflow automation, built-in calling and forecasting, and teams of up to 3 can use the free edition. Zia, its AI, rewrites emails, flags odd changes and predicts which deals may close, and Zia Agents come with Professional. It plugs into Gmail, Outlook, Slack and Teams, plus 1,000+ apps in Zoho Marketplace. It suits cost-minded teams that still want depth.
+      [Zoho CRM](https://www.zoho.com/crm/) is a strong Salesforce alternative for teams that want many of the same building blocks at a lower price per seat. You get multiple pipelines, workflow automation, built-in calling and forecasting, and teams of up to 3 can use the free edition. Zia, its AI, rewrites emails, flags odd changes and predicts which deals may close, and Zia Agents come with Professional. It plugs into Gmail, Outlook, Slack and Teams, plus 1,000+ apps in Zoho Marketplace. It suits cost-minded teams.
 
       **Pros**
 
@@ -215,7 +215,7 @@ entries:
 
       **Cons**
 
-      - A 3-seat minimum can cost solo users more
+      - A seat minimum can cost solo users more
       - AI finds leads, but replies still need a person
       - Lots of freedom can mean a slow first setup
 
@@ -309,7 +309,7 @@ entries:
 
       - Workflows and AI need the Growth plan
       - Shows the history, but follow-ups stay manual
-      - The free plan allows only 1 pipeline
+      - The free plan allows a single pipeline
 
       **Pricing**
 
@@ -363,15 +363,15 @@ entries:
 
       - Unlimited contacts on every plan
       - Call and meeting summaries by AI
-      - Webchat and an AI chatbot included
+      - Website chat and an AI chatbot built in
       - Free help moving your data
       - Two weeks free, no card
 
       **Cons**
 
       - Email campaigns and texting cost extra
-      - AI outcomes are capped each month
-      - Foundation limits you to 100 open leads
+      - Each plan has a monthly limit on AI outcomes
+      - The entry plan caps your open leads
 
       **Pricing**
 
@@ -450,7 +450,7 @@ entries:
     best_for_short: "Solo owners and tiny teams"
     price_short: "$15/month per user"
     body: |
-      [Less Annoying CRM](https://lessannoyingcrm.com/) keeps things plain for solo users and small businesses that want the opposite of a big platform. There is one plan with every feature, from contact history and synced emails to unlimited pipelines and custom fields. Each morning it emails you the follow-ups that are due, and it syncs with Google or Outlook calendars. Anyone can call or email support for free, trial users included. It fits owners who found Salesforce far bigger than their business.
+      [Less Annoying CRM](https://lessannoyingcrm.com/) keeps things plain for solo users and small businesses that want the opposite of a big platform. There is one plan with every feature, from contact history and synced emails to unlimited pipelines and custom fields. Each morning it emails you the follow-ups that are due, and it keeps your Google or Outlook calendar in sync. Support by phone and email costs nothing, even mid-trial. It fits owners who found Salesforce far bigger than their business.
 
       **Pros**
 

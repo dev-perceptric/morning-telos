@@ -32,7 +32,7 @@ entries:
       **Cons**
 
       - Not a video subtitle tool
-      - No free plan after the 14-day trial
+      - No free plan once the trial ends
 
       **Pricing**
 
@@ -141,7 +141,7 @@ entries:
     best_for_short: "Owners who add on-image text"
     price_short: "Free plan"
     body: |
-      [Canva](https://www.canva.com/) is an online design tool for the words that sit on top of your picture, like a headline, a short quote or a sale banner. Canva AI drafts the design from a prompt, and your Brand Kit sets the fonts and colors for that text. Translate turns the words on a finished design into 100+ languages, and Magic Resize fits it to each network. It pairs well with any caption writer on this list. It suits owners who put text on their graphics.
+      [Canva](https://www.canva.com/) is a design app for the words that sit on top of your picture, like a headline, a short quote or a sale banner. Canva AI drafts the design from a prompt, and your Brand Kit sets the fonts and colors for that text. Translate turns the words on a finished design into 100+ languages, and Magic Resize fits it to each network. It pairs well with any caption writer on this list. It suits owners who put text on their graphics.
 
       **Pros**
 
@@ -155,7 +155,7 @@ entries:
 
       - The bigger AI allowance sits on paid plans
       - Captions under the post are left to you
-      - So many tools can take a while to learn
+      - The long list of AI tools feels busy at first
 
       **Pricing**
 
@@ -172,7 +172,7 @@ entries:
     best_for_short: "Teams writing in batches"
     price_short: "$29/month for 5 seats"
     body: |
-      [Copy.ai](https://www.copy.ai/) is an AI writing platform that suits teams who write captions in batches. In chat you can switch between OpenAI, Anthropic and Gemini models and see which one gets your tone right. Brand Voice holds your style, and Infobase holds facts like product names and offers, so captions stay accurate. Translation tools rewrite a caption for another language. It suits marketing teams of up to five people who want unlimited caption drafts for one price.
+      [Copy.ai](https://www.copy.ai/) is an AI writing platform that suits teams who write captions in batches. Its chat lets you try OpenAI, Anthropic and Gemini models in turn to see which one gets your tone right. Brand Voice holds your style, and Infobase holds facts like product names and offers, so captions stay accurate. Translation tools rewrite a caption for another language. It suits marketing teams of up to five people who want unlimited caption drafts for one price.
 
       **Pros**
 
@@ -294,7 +294,7 @@ entries:
     best_for_short: "Owners who teach by example"
     price_short: "$17/month"
     body: |
-      [Claude](https://claude.ai/) is Anthropic's AI assistant, and it can write captions in the style of examples you paste in. Share five captions you liked and ask for ten more in the same voice, split between Instagram and LinkedIn. Memory carries your preferences from one chat to the next. Paid plans can schedule a task, like a fresh batch of caption ideas every Monday morning. It suits owners who want a writing partner they can teach with real examples.
+      [Claude](https://claude.ai/) is Anthropic's AI assistant, and it can write captions in the style of examples you paste in. Share five captions you liked and ask for ten more in the same voice, split between Instagram and LinkedIn. Memory carries your preferences between chats, and paid plans can schedule a task, like a fresh batch of caption ideas every Monday morning. It suits owners who want a writing partner they can teach with real examples.
 
       **Pros**
 
@@ -325,7 +325,7 @@ entries:
     best_for_short: "Google Workspace users"
     price_short: "$4.99/month"
     body: |
-      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant, handy for captions when your photos and notes already live in Google. It drafts captions in chat, and on paid plans it works inside Gmail, Docs and Sheets, so you can write a month of captions right in a shared Doc. Image and video generation can make a matching visual. Gemini Live lets you talk a caption idea through out loud on a walk. It suits businesses that run on Google Workspace.
+      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant, handy for captions when your photos and notes already live in Google. It drafts captions in chat, and paid plans bring it into Gmail, Docs and Sheets, where a month of captions can take shape in one shared Doc. Image and video generation can make a matching visual. Gemini Live lets you talk a caption idea through out loud on a walk. It suits businesses that run on Google Workspace.
 
       **Pros**
 
@@ -356,7 +356,7 @@ entries:
     best_for_short: "Social teams"
     price_short: "$99/user/month"
     body: |
-      [Hootsuite](https://www.hootsuite.com/) is a social media management suite where Wisdom, its AI teammate on every plan, drafts captions and post ideas. Wisdom can also surface trends, which gives you something timely to write about. Social listening with sentiment shows how people talk about your brand, so your captions can use their words. Each caption then goes on a calendar that marks the best times to post. It suits brands with a social team that writes for many accounts.
+      [Hootsuite](https://www.hootsuite.com/) is a social media management suite where Wisdom, its AI teammate on every plan, drafts captions and post ideas. Wisdom can also surface trends, which gives you something timely to write about. Social listening with sentiment shows how people talk about your brand, so your captions can use their words. Finished captions land on a calendar with suggested posting times. It suits brands with a social team that writes for many accounts.
 
       **Pros**
 
@@ -387,7 +387,7 @@ entries:
     best_for_short: "Budget-minded owners"
     price_short: "$5/channel/month"
     body: |
-      [Buffer](https://buffer.com/) is a social media scheduler with an AI Assistant that is built for the one caption, many platforms problem. Write a caption once and it tailors a version for each network you post to. AI credits are unlimited, so you can ask for rewrites until it sounds right. AI replies also suggest answers to comments in your voice, which keeps your tone the same below the post. It suits small businesses that want unlimited caption help at a low price.
+      [Buffer](https://buffer.com/) is a low-cost scheduler whose AI Assistant solves the one caption, many platforms problem. Write a caption once and it tailors a version for each network you post to. AI credits are unlimited, so you can ask for rewrites until it sounds right. AI replies also suggest answers to comments in your voice, which keeps your tone the same below the post. It suits small businesses that want unlimited caption help at a low price.
 
       **Pros**
 
@@ -417,7 +417,7 @@ entries:
     best_for_short: "Visual brands"
     price_short: "$18.75/month"
     body: |
-      [Later](https://later.com/) is a social media scheduler whose Caption Writer turns a photo idea into a caption using AI credits. One credit buys one caption or three post ideas, and plans include 5, 50 or 100 credits a month, with more sold in packs. The calendar shows the best time to post on Instagram, Facebook and TikTok. Your captions can point to a Link in Bio page, which comes with each plan. It suits visual brands that write a handful of captions each week.
+      [Later](https://later.com/) is a social media scheduler whose Caption Writer turns a photo idea into a caption using AI credits. One credit buys one caption or three post ideas. Starter comes with 5 credits a month, Growth with 50 and Scale with 100, and you can buy more. For Instagram, Facebook and TikTok, the calendar flags good hours to post. Your captions can point to a Link in Bio page, which comes with each plan. It suits visual brands that write a handful of captions each week.
 
       **Pros**
 
@@ -460,7 +460,7 @@ entries:
 
       **Cons**
 
-      - Extra users cost more each month
+      - Adding a teammate raises the bill
       - Social only, with no email writing
       - Categories take setup before captions flow
 
@@ -506,7 +506,7 @@ faqs:
   - q: "What is an AI caption generator?"
     a: "An AI caption generator is a tool that writes the text that goes with a social post, in the tone and length that fits each platform. You give it a photo, an idea or a few notes, and it returns caption drafts, often with hashtags. Some tools also turn the speech in a video into on-screen subtitles."
   - q: "Can AI write captions in my brand's tone?"
-    a: "Yes, if you teach it. Jasper and Copy.ai have Brand Voice settings, Flick uses a Brand Hub and Rytr lets you pick from 22 tones. With ChatGPT or Claude, paste a few captions you like and ask for more in the same style. Morning Telos reads your website at sign-up and keeps what it learns in Knowledge, which you can edit."
+    a: "Yes, if you teach it. Jasper and Copy.ai have Brand Voice settings, Flick uses a Brand Hub and Rytr lets you pick from 22 tones. With ChatGPT or Claude, paste a few captions you like and ask for more in the same style. Morning Telos learns from your website when you sign up and stores the details in Knowledge, where you can change them."
   - q: "Is there a free AI caption generator?"
     a: "Yes. ChatGPT, Claude and Google Gemini all have free plans that write captions. Rytr's free plan gives 10,000 characters a month, and Buffer's free plan includes its AI Assistant for 3 channels. For on-screen video captions, CapCut has a free plan. Morning Telos has no free plan, but its 14-day trial needs no card."
   - q: "What features should an AI caption generator include?"
@@ -528,7 +528,7 @@ offer:
 
 You have the photo. It's a good one. Then the caption box sits there, and the best you can do is "Another great job done." The same line gets pasted to Instagram, Facebook and LinkedIn, where it sounds a little off in each place.
 
-An AI caption generator writes the words under your post for you. You give it the photo or a few notes, pick the platform and the tone, and it hands back drafts you can use or tweak. It suits owners and small teams who post often but don't think of themselves as writers.
+An AI caption generator writes the words under your post for you. You give it the photo or a few notes, pick the platform and the tone, and it hands back drafts you can use or tweak. It fits owners and staff who post a lot but don't think of themselves as writers.
 
 Captions that fit each app, in a voice that sounds like you, in about a minute. ✍️
 
@@ -616,6 +616,6 @@ AI writes generic captions when it knows nothing about you. A few minutes of set
 
 An AI caption generator turns a good photo into a post you are happy to share. The right one writes in your tone and shapes each caption for the app it goes to.
 
-The bar is higher than a clever first line. The best tool reads your website to learn how you talk, writes a version for every network you use, schedules the post and waits for your OK before anything goes out.
+The bar is higher than a clever first line. The best tool learns how you talk from your website, writes a version for each network, schedules the post and waits for your OK first.
 
 That is why [Morning Telos](/) stands out. Leo writes and schedules your captions, and Theseus finds the words people search for. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

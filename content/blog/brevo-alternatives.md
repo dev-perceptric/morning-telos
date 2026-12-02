@@ -24,7 +24,7 @@ entries:
       **Pros**
 
       - [Cyrus](/ai-employees/ai-email-marketing/) plans and writes each campaign for you
-      - Mails from your Gmail or Outlook after a test you check
+      - Mails from your Gmail or Outlook after your test
       - Nothing goes out until you approve it
       - [Midas](/ai-employees/ai-sales-rep/) answers leads and keeps your CRM current
       - Reads your website to learn your services and tone
@@ -186,7 +186,7 @@ entries:
 
       - Lite and Plus take a small cut of your sales
       - Planning and writing campaigns stay on your desk
-      - Lite limits you to 3 automations and 1 list
+      - Lite caps your lists and automations
 
       **Pricing**
 
@@ -217,7 +217,7 @@ entries:
 
       - A paid plan is needed after the trial
       - No help answering leads or quotes
-      - A smaller app library, with 80+ integrations
+      - A smaller app library than big suites
 
       **Pricing**
 
@@ -265,7 +265,7 @@ entries:
     best_for_short: "Publishers and media brands"
     price_short: "$49/month"
     body: |
-      [beehiiv](https://www.beehiiv.com/) is a newsletter platform designed for writers and media brands that earn from what they publish. Even the free tier has no send cap, and each plan comes with a site builder, podcast hosting and a space for your community. Readers can pay you for subscriptions or digital goods, and beehiiv keeps 0% of those sales. Referral tools reward readers who bring friends, and an ad network pays you for sponsor slots. It suits owners who want to grow an audience more than run sales campaigns.
+      [beehiiv](https://www.beehiiv.com/) is a newsletter platform designed for writers and media brands that earn from what they publish. Even the free tier has no send cap, and each plan comes with a site builder, podcast hosting and a space for your community. Readers can pay you for subscriptions or digital goods, and beehiiv keeps 0% of those sales. Referral tools reward readers who bring friends, and an ad network pays you for sponsor slots. It suits audience builders more than sales teams.
 
       **Pros**
 
@@ -279,7 +279,7 @@ entries:
 
       - Paid tiers cost more than most email tools
       - Built for publishing more than customer follow-up
-      - Free plan keeps only 30 days of analytics
+      - The free plan keeps a short analytics history
 
       **Pricing**
 
