@@ -558,7 +558,7 @@ Timing decides whether a customer writes a review or ignores the request. HVAC w
 - **When a plan renews:** A customer who signs up for another year is telling you they are happy. That is a good time to ask them to say so in public.
 - **Never while a callback is open:** If a tech has to go back, wait until the problem is fixed. Asking too soon invites the review you were hoping to avoid.
 
-In Morning Telos, Cyrus writes the review request emails in your voice and sends them from your own Gmail or Outlook, a few at a time, after you send a test and approve. You can set this up as a weekly Routine, so recent customers get asked every Friday without you starting it. He only emails people who already know your business. He never uses a bought list. Morning Telos doesn't post on Google or reply on review sites itself. The team writes reply drafts that you paste in. See how the team works for trades on the [home services page](/solutions/home-services/).
+In Morning Telos, Cyrus writes the review request emails in your voice and sends them from your own Gmail or Outlook, a few at a time, after you send a test and approve. You can set this up as a weekly Routine, so a fresh batch of requests for recent customers is ready for your OK every Friday. He only emails people who already know your business. He never uses a bought list. Morning Telos doesn't post on Google or reply on review sites itself. The team writes reply drafts that you paste in. See how the team works for trades on the [home services page](/solutions/home-services/).
 
 ## How to Answer HVAC Reviews
 

@@ -306,7 +306,7 @@ entries:
 
       **Cons**
 
-      - No free plan once the trial ends
+      - A paid plan is needed after the trial
       - May not write or publish pages for you
       - Made for SEO teams, so it can feel technical
 

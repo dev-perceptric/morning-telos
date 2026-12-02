@@ -502,7 +502,7 @@ Electrical work has a long runway. A homeowner asks about a panel upgrade in Mar
 
 Email marketing tools keep your name in front of those people until they are ready. You follow up open quotes on a schedule and send helpful notes about EV chargers and older wiring. Some newer tools also use AI to draft each email, and you approve it before it sends.
 
-Stay in touch the right way, and the big jobs come back to you when the customer is ready. ⚡
+Stay in touch the right way, and the big jobs come back to you when the time is right. ⚡
 
 ## What Is Email Marketing Software for Electricians?
 

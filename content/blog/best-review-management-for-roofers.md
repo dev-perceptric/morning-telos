@@ -526,7 +526,7 @@ Roofing jobs have clear finish lines. Ask at one of these moments, while the hom
 - **After a repair or inspection:** Small jobs count too. A quick leak repair or an inspection can earn a review today and a replacement years from now.
 - **Never while a payment or warranty question is open:** Settle the problem first. A request sent too early can turn a small issue into a public one.
 
-Morning Telos handles the asking by email. Cyrus writes each review request in your voice and sends it from your Gmail or Outlook in small batches, after you send yourself a test and approve. A weekly Routine can ask the past week's customers, so nobody has to remember on a Friday afternoon. Morning Telos does not post on Google or reply on Yelp or other review sites. Paste a new review into chat, and the team writes a reply draft for you to post yourself. Roofers and other trades can see how the team works on the [home services page](/solutions/home-services/).
+Morning Telos handles the asking by email. Cyrus writes each review request in your voice and sends it from your Gmail or Outlook in small batches, after you send yourself a test and approve. A weekly Routine can line up requests for the past week's customers, ready for your OK, so nobody has to remember on a Friday afternoon. Morning Telos does not post on Google or reply on Yelp or other review sites. Paste a new review into chat, and the team writes a reply draft for you to post yourself. Roofers and other trades can see how the team works on the [home services page](/solutions/home-services/).
 
 ## Handling Reviews After a Storm Season
 
