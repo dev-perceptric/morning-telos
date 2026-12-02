@@ -159,7 +159,7 @@ entries:
 
       **Pricing**
 
-      - Free trial: One month on business plans, card required
+      - Free trial: One month on business plans, with a card
       - For individuals: [From $9.99/month](https://www.microsoft.com/en-us/copilot/solutions/business)
       - Microsoft 365 Business Standard with Copilot: $23.50/user/month paid yearly
       - For enterprise: From $30/user/month paid yearly
@@ -273,7 +273,7 @@ entries:
       - Flags your tone before you hit send
       - Works in Google Docs and Microsoft Office
       - Plagiarism checks on Pro
-      - Free plan with 100 AI prompts a month
+      - 100 free AI prompts every month
 
       **Cons**
 
@@ -334,7 +334,7 @@ entries:
       - Connects 10,000+ apps
       - Zapier MCP lets AI act in your apps
       - 14-day Professional trial, no card
-      - Free plan with 100 tasks a month
+      - 100 free tasks every month
 
       **Cons**
 
@@ -396,7 +396,7 @@ entries:
       - Summaries and action items after calls
       - AI Chat answers questions about meetings
       - Joins Zoom and Google Meet calls
-      - Free plan with 300 minutes a month
+      - 300 free minutes every month
 
       **Cons**
 
@@ -514,7 +514,7 @@ faqs:
   - q: "What features should free AI tools for small business include?"
     a: "Look for a free plan or trial that lets you test the real job, links to the email you already use and a way to export your data later. A trial with no card is a plus. Morning Telos offers that with its 14-day trial, and its AI employees learn your business from your website before you approve anything."
   - q: "Which tool is best for businesses that need more than a free chatbot?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, and you can try it free for 14 days with no card. If you mainly need free meeting notes with unlimited recordings, look at Fathom."
+    a: "Morning Telos is the top pick for most small businesses that have outgrown free chat tools. It gives you an AI team that does the work for your business, with your OK before anything goes out, and you can try it free for 14 days with no card. If you mainly need free meeting notes with unlimited recordings, look at Fathom."
 offer:
   kicker: "Morning Telos"
   title: "Try a whole AI team free for 14 days"

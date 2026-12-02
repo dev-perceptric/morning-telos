@@ -24,14 +24,14 @@ entries:
       **Pros**
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and follow-up emails in your voice
-      - [Irene](/ai-employees/ai-customer-support/) answers customers from your own knowledge
+      - [Irene](/ai-employees/ai-customer-support/) drafts customer replies from your own knowledge
       - Nothing goes out until you approve it
       - 8 teammates, with [Alexander](/ai-employees/ai-chief-of-staff/) planning your week
       - Learns your business from your website
 
       **Cons**
 
-      - No free plan after the 14-day trial
+      - No free plan once the 14-day trial ends
       - No phone answering or texting
 
       **Pricing**
@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Free usage limits can run out quickly
-      - May not reply to customers or leads for you
+      - May not answer your customers or leads
       - Several plans and usage tiers can be confusing
 
       **Pricing**
@@ -114,7 +114,7 @@ entries:
 
       **Pros**
 
-      - Templates for posts, slides, videos and print
+      - Templates for posts, decks, videos and flyers
       - Brand Kit keeps every design on brand
       - Plans and schedules social posts
       - Background Remover for photos and videos
@@ -124,11 +124,11 @@ entries:
 
       - More AI use and premium content need a paid plan
       - Leaves email and customer replies to you
-      - Finding the right template can take a while
+      - Sorting through templates can eat time
 
       **Pricing**
 
-      - Free: Canva Free, always free for every individual
+      - Free: Canva Free stays free for every individual
       - Pro: Free trial, then [see pricing](https://www.canva.com/pricing/)
       - Business: See pricing for Canva Grow and team features
       - Enterprise: Custom pricing, contact sales
@@ -149,7 +149,7 @@ entries:
       - Custom Agents handle repeat tasks
       - Bot-free meeting notes
       - Pick the AI model you prefer
-      - Free plan with a Notion AI trial
+      - Try Notion AI on the free plan
 
       **Cons**
 
@@ -180,7 +180,7 @@ entries:
       - Builds Zaps from a chat prompt
       - AI steps sort and write data
       - Zapier Tables store simple records
-      - Free plan with 100 tasks a month
+      - Free plan includes 100 tasks a month
 
       **Cons**
 
@@ -424,7 +424,7 @@ A team can spread new tools across several people. You can't. These steps help y
 3. **Insist on approvals.** On a team, a coworker might catch a bad email. When you work alone, nobody does. Pick tools that show you the draft before it reaches a customer. Fyxer AI saves replies to your drafts folder, and Morning Telos holds work on its Approvals page until you say yes.
 4. **Plan for your days off.** Ask what happens when you're sick or on vacation. Scheduled jobs keep work moving while you're away, like Zapier's Zaps or Morning Telos Routines, which have a teammate do the same job every week.
 5. **Price it at your real usage.** Credits and media hours run out at different speeds. Use the free plan for a normal week and note what you used. Then pick a paid plan.
-6. **Pick tools that know your business.** A tool that remembers your services and prices saves you from explaining them in every chat. Claude has memory across chats. Morning Telos reads your website at sign-up and keeps what it learns in Knowledge, which you can edit.
+6. **Pick tools that know your business.** A tool that remembers your services and prices saves you from explaining them in every chat. Claude has memory across chats. Morning Telos learns your business from your website at sign-up and stores it in Knowledge, where you can fix anything wrong.
 
 ## A Sample Week for a Solopreneur With AI
 
@@ -440,7 +440,7 @@ Once this rhythm feels normal, add one more job to hand off. If you think you'll
 
 ## What a Solo AI Stack Costs Each Month
 
-You don't need every tool on this list. Here are four ways to build a stack, from free to fully covered, using regular prices for one person.
+Few solo owners need every tool here. Here are four ways to build a stack, from free to fully covered, using regular prices for one person.
 
 - **Free to start:** ChatGPT, Canva, Notion and Zapier all have free plans. Gamma and OpusClip have free plans too, with tighter limits. This is enough to learn what AI does well for you.
 - **Content first:** Descript Hobbyist at $16/month billed annually plus OpusClip Starter at $15/month comes to $31 a month. That turns one recording into many posts.

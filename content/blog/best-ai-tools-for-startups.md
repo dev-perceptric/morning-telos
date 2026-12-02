@@ -52,7 +52,7 @@ entries:
 
       **Pros**
 
-      - Mix Standard and Premium seats on Business
+      - Standard and Premium seats in one plan
       - Codex helps with coding tasks
       - Custom GPTs for repeat team jobs
       - Connects to Slack and Google Drive
@@ -85,7 +85,7 @@ entries:
 
       - Team plan for 2 to 150 people
       - Claude Code for engineering work
-      - No training on Team content by default
+      - Team content isn't used for training by default
       - Pooled API credits on the Team plan
       - Free plan to try it
 
@@ -180,7 +180,7 @@ entries:
       - Custom Agents for team chores
       - Meeting notes without a bot
       - No training on your data
-      - Free plan with a Notion AI trial
+      - Free plan with a trial of Notion AI
 
       **Cons**
 
@@ -295,7 +295,7 @@ entries:
     best_for_short: "CRM and marketing"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a widely used CRM and marketing platform that helps startups keep every contact and deal in one place. Free tools cover up to 2 users, with no credit card. Paid plans add AI agents, like Customer Agent for questions and Prospecting Agent for outreach, plus 2,000+ integrations. The HubSpot AEO add-on shows how your brand appears in AI answers. It suits startups that want a CRM they can grow into for years.
+      [HubSpot](https://www.hubspot.com/) is a widely used CRM and marketing platform that helps startups keep every contact and deal in one place. Free tools cover up to 2 users, with no credit card. Paid plans add AI agents, like Customer Agent for questions and Prospecting Agent for outreach, plus 2,000+ integrations. An add-on called HubSpot AEO tracks where your brand shows up in AI answers. It suits startups that want a CRM they can grow into for years.
 
       **Pros**
 
@@ -303,7 +303,7 @@ entries:
       - AI agents for support and prospecting
       - 2,000+ integrations
       - AEO add-on tracks AI answers
-      - Free tools for up to 2 users
+      - Free CRM tools for up to 2 users
 
       **Cons**
 
@@ -401,7 +401,7 @@ entries:
       **Cons**
 
       - Business plan is a big jump in price
-      - You build every agent and workflow yourself
+      - Every workflow is yours to design and maintain
       - Self-hosting can take real technical skill
 
       **Pricing**

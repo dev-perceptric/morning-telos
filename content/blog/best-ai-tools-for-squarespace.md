@@ -422,14 +422,14 @@ Squarespace owners tend to care about two things: a site that looks right and a 
 2. **Decide if you need to be found or booked.** If few people visit, start with SEO and content. If people visit but don't book, start with booking, chat or reviews on the page.
 3. **Look for Squarespace on the platform list.** Weglot, Mailchimp and Elfsight all name Squarespace as a supported platform. For any other tool, check before you pay.
 4. **Protect your design.** Your template is a big part of why clients trust you. Choose tools that let you read and edit every word before it lands on a page.
-5. **Price it over a full year.** Squarespace saves up to 36% on annual billing, and Acuity saves 20%. Weglot charges in euros and adds VAT. Monthly plans cost more but are easier to cancel.
+5. **Price it over a full year.** Squarespace saves up to 36% on annual billing, and Acuity saves 20%. Weglot charges in euros, and its prices exclude VAT. Monthly plans cost more but tie you in for less time.
 6. **Use every free trial on real work.** Squarespace and Morning Telos both give you 14 days with no card. Acuity and Semrush give you 7. Plan what you'll test before the clock starts.
 
 ## How to Get a Squarespace Site Found in Google and AI Answers
 
 A beautiful site with no visitors is like a gallery with the lights off. Here is a simple order of work that suits most small Squarespace businesses.
 
-1. **Fix the basics with Squarespace's own tools.** Run the built-in AI site audit and fix what it flags, like missing page titles or slow images. It costs nothing extra.
+1. **Fix the basics with Squarespace's own tools.** Start with the built-in SEO tools and AI site audit, and fix what they flag before you buy anything else.
 2. **Find the questions your clients ask.** A bride looking for a photographer searches differently than a company booking headshots. Keyword research in Semrush, or a content plan from [Theseus](/ai-employees/ai-seo-specialist/) in Morning Telos, shows you the words people use.
 3. **Give each service its own page.** One clear page per service, with prices and a booking button, beats one long page that tries to cover everything. [Archon](/ai-employees/ai-website-builder/), the website builder in Morning Telos, writes these pages for you. On Squarespace, you paste his copy into the editor and keep your template's look.
 4. **Track how AI answers talk about you.** More people now ask ChatGPT, Perplexity, Gemini, Claude or Google AI Overviews for a recommendation. Squarespace's AI Visibility runs prompts, and Semrush tracks custom prompts. Theseus checks your chosen questions every day.

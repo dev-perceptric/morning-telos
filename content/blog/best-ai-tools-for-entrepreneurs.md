@@ -23,8 +23,8 @@ entries:
 
       **Pros**
 
-      - [Alexander](/ai-employees/ai-chief-of-staff/) answers business questions with real numbers
-      - [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your social posts
+      - [Alexander](/ai-employees/ai-chief-of-staff/) plans the week and hands out tasks
+      - [Leo](/ai-employees/ai-social-media-manager/) keeps your social posts on schedule
       - Nothing goes out until you approve it
       - One team of 8, from [sales](/ai-employees/ai-sales-rep/) to [SEO](/ai-employees/ai-seo-specialist/)
       - Learns your business from your website
@@ -60,7 +60,7 @@ entries:
 
       **Cons**
 
-      - Usage limits can push you to a pricier plan
+      - Heavy use can mean moving up a plan
       - May leave sending and follow-up to you
       - Many plans and modes can feel confusing
 
@@ -147,7 +147,7 @@ entries:
 
       - Huge template and stock library
       - Brand Kits keep your look consistent
-      - Magic Resize for every channel and print size
+      - Magic Resize fits each channel's sizes
       - Social Content Planner schedules posts
       - Free plan for every individual
 
@@ -155,11 +155,11 @@ entries:
 
       - Premium templates and more AI use need Pro
       - Leaves lead replies and follow-ups to you
-      - So many features can take time to learn
+      - The big feature set can take time to learn
 
       **Pricing**
 
-      - Free: Canva Free, always free for every individual
+      - Free: Canva Free, free forever for individuals
       - Pro and Business: Free trial on Pro, then [see pricing](https://www.canva.com/pricing/)
       - Enterprise: Custom pricing, contact sales
     best_for: "New businesses that want a clean brand and steady social graphics without hiring a designer."
@@ -238,14 +238,14 @@ entries:
       **Pros**
 
       - AI works inside your docs and projects
-      - Custom Agents run repeat work on a schedule
+      - Scheduled Custom Agents for routine work
       - Meeting notes without a bot
       - Search across your connected apps
-      - Free plan with a Notion AI trial
+      - Free plan includes a Notion AI trial
 
       **Cons**
 
-      - Full Notion AI needs the Business plan
+      - The full AI set needs the Business plan
       - May not reply to leads or post for you
       - A blank workspace can take time to set up
 
@@ -307,7 +307,7 @@ entries:
 
       **Cons**
 
-      - Media hours and AI credits can run out
+      - Media hours and credits can run low in busy months
       - May leave posting and scheduling to you
       - Many AI tools can feel busy at first
 
@@ -388,11 +388,11 @@ entries:
     best_for_short: "Polished emails and pitches"
     price_short: "$12/member/month"
     body: |
-      [Grammarly](https://www.grammarly.com/) is a widely used AI writing assistant that checks grammar and tone right where you write. It works in browsers, Google Docs, Microsoft Office and on mobile, so emails, proposals, posts and pitches get a second look before you send them. Pro adds full-sentence rewrites plus plagiarism and AI-text checks. Grammarly is now part of Superhuman. It suits founders who write to customers and investors all day and want fewer typos.
+      [Grammarly](https://www.grammarly.com/) is a widely used AI writing assistant that checks grammar and tone right where you write. It works in browsers, Google Docs, Microsoft Office and on mobile, so emails, proposals, posts and pitches get a second look before you send them. Pro adds full-sentence rewrites and checks for plagiarism and AI-written text. Grammarly is now part of Superhuman. It suits founders who write to customers and investors all day and want fewer typos.
 
       **Pros**
 
-      - Fixes spelling and grammar as you type
+      - Catches typos and grammar slips as you type
       - Tone suggestions before you hit send
       - Works in the apps you already use
       - Plagiarism and AI-text checks on Pro
@@ -400,7 +400,7 @@ entries:
 
       **Cons**
 
-      - Monthly billing costs much more than yearly
+      - Paying month to month costs far more
       - Leaves sending and follow-up to you
       - Suggestions can feel like a lot at first
 
@@ -548,6 +548,6 @@ Keep the chain short. Every extra tool is one more bill and one more place where
 
 AI tools let one founder do the work of a small team. The right mix helps you launch faster and keep marketing going in busy weeks.
 
-The bar is higher than a good draft. You want an AI team that does the work for your business, with your OK before anything goes out. It should work in your real apps and learn your business from your website.
+A good draft is no longer enough. The best tool gives you an AI team that does the work for your business, with your OK before anything goes out. It should work in your real apps and learn your business from your website.
 
 That is why [Morning Telos](/) stands out. Its AI employees reply to leads, write your emails and plan your week in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

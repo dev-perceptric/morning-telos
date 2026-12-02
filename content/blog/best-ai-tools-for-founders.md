@@ -171,7 +171,7 @@ entries:
     best_for_short: "Founders who live in email"
     price_short: "$25/member/month"
     body: |
-      [Superhuman](https://superhuman.com/) is a fast AI email app built for founders and leaders who live in their inbox. Split Inbox puts mail from VIPs and your team in their own lanes, and Auto Drafts write replies in your voice using context from your inbox and calendar. The email app is now called Superhuman Mail and sits in a suite with Grammarly and Docs. It suits founders who want a clean inbox without hiring an assistant.
+      [Superhuman](https://superhuman.com/) is a fast AI email app built for founders and leaders who live in their inbox. Split Inbox puts mail from VIPs and your team in their own lanes, and Auto Drafts write replies in your voice using context from your inbox and calendar. The app is now sold as Superhuman Mail, next to Grammarly and Docs in one suite. It suits founders who want a clean inbox without hiring an assistant.
 
       **Pros**
 
@@ -183,7 +183,7 @@ entries:
 
       **Cons**
 
-      - No free plan for the email app
+      - Superhuman Mail has no free plan
       - Covers email only, so marketing needs other tools
       - Keyboard shortcuts can take time to learn
 
@@ -215,7 +215,7 @@ entries:
       **Cons**
 
       - No free plan after the trial
-      - May not reply to leads or customers for you
+      - Leads and customers still wait on your replies
       - Letting AI move your day can feel odd at first
 
       **Pricing**
@@ -241,7 +241,7 @@ entries:
       - Custom Agents on a schedule
       - Finds answers across connected apps
       - Captures meeting action items
-      - Free plan with a Notion AI trial
+      - Notion AI trial on the free plan
 
       **Cons**
 

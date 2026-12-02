@@ -551,7 +551,7 @@ Most Wix owners don't need fifteen new tools. They need two or three that cover 
 
 Wix is a hosted builder. That keeps things simple, but it also means outside tools reach your site in a few set ways. Knowing which way each tool uses saves you surprises after you sign up.
 
-- **Built into Wix:** Wix Harmony edits your site from prompts, and Aria helps with SEO, booking emails and blog drafts. There is nothing to install, and it is already part of your plan.
+- **Built into Wix:** Wix Harmony edits your site from prompts, and Aria helps with SEO, booking emails and blog drafts. There is nothing to install, since it sits right inside the editor.
 - **Pasted onto your pages:** Elfsight widgets go in with one line of code, and Elfsight lists Wix among the platforms it works on. This is the fastest way to add Google reviews or an Instagram feed.
 - **Connected through an integration:** Mailchimp lists Wix among its 300+ integrations. Check each tool's own list of platforms before you pay, since support can differ from one builder to the next.
 - **Working beside your site:** ChatGPT, Gemini, Grammarly, Canva and Photoroom make text and images that you then add to Wix by hand. Morning Telos works here too. Leo posts to your social accounts and Cyrus emails your customers from your own Gmail or Outlook, so neither needs to touch Wix. [Archon](/ai-employees/ai-website-builder/), its website builder, publishes straight to Framer, Webflow, WordPress, WordPress.com and Shopify. On Wix, he writes the page copy and you paste it into the editor.
@@ -562,7 +562,7 @@ If you sell products as well as services and are weighing a move to a store buil
 
 Most Wix sites belong to a small team, and often to one busy owner. You don't need every tool on this list. Here is a plain way to split it.
 
-- **Use what you already pay for:** Try Wix's own AI first. Aria's blog drafts and booking emails may cover more than you expect.
+- **Start with what is built in:** Try Wix's own AI first. Aria's blog drafts and booking emails may cover more than you expect.
 - **Keep your marketing moving:** This is the job most owners drop first. Morning Telos covers social posts and email campaigns from one team, so you approve the work instead of writing it. The [AI employees for small business](/blog/best-ai-employees-for-small-business/) guide compares it with other AI teams.
 - **Make your own graphics:** Canva Free handles most banners and post images. Upgrade only if you keep reaching for paid templates or AI tools.
 - **Add chat when questions repeat:** Tidio or Elfsight's AI Chatbot makes sense once visitors ask the same few questions every week.

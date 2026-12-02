@@ -26,7 +26,7 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times and books meetings
       - [Alexander](/ai-employees/ai-chief-of-staff/) plans your week and hands off tasks
       - Routines repeat jobs, like a Monday report
-      - Nothing goes out until you approve it
+      - Every job waits for your OK first
       - Learns your business from your website
 
       **Cons**
@@ -110,7 +110,7 @@ entries:
     best_for_short: "People who live in Notion"
     price_short: "$20/seat/month"
     body: |
-      [Notion AI](https://www.notion.com/product/ai) is a strong AI productivity tool for people who keep their notes and plans in Notion. Notion Agent writes and edits your pages and can do multi-step tasks for you. AI Meeting Notes capture calls with no bot joining, and database autofill fills in fields so you type less. Custom Agents handle repeat work on a schedule. Full Notion AI comes with the Business plan. It suits people who want their notes to turn into action.
+      [Notion AI](https://www.notion.com/product/ai) is a strong AI productivity tool for people who keep their notes and plans in Notion. Notion Agent writes and edits your pages and can do multi-step tasks for you. AI Meeting Notes capture calls with no bot joining, and database autofill fills in fields so you type less. Custom Agents handle repeat work on a schedule. The full set of AI features starts on the Business plan. It suits people who want their notes to turn into action.
 
       **Pros**
 
@@ -304,7 +304,7 @@ entries:
       - Action items ready when the call ends
       - Ask AI Chat what was decided
       - Records without a bot from the desktop app
-      - Free plan with 300 minutes a month
+      - Free Basic plan to start
 
       **Cons**
 
@@ -314,7 +314,7 @@ entries:
 
       **Pricing**
 
-      - Basic: [Free](https://otter.ai/pricing) with 300 transcription minutes a month
+      - Basic: [Free](https://otter.ai/pricing), 300 transcription minutes a month
       - Pro: $8.33/month per user billed annually or $16.99/month billed monthly
       - Business: $19.99/month per user billed annually or $30/month billed monthly
       - Enterprise: Custom pricing, contact sales
@@ -396,7 +396,7 @@ entries:
       - Snippets for text your team reuses
       - Works in Windows and Mac apps
       - 2,000 AI prompts a month on Pro
-      - Free plan with 100 AI prompts a month
+      - Free plan for basic checks
 
       **Cons**
 
@@ -516,7 +516,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Take whole jobs off your to-do list"
-  text: "Eight AI employees book meetings and answer emails, and Routines repeat your weekly jobs. They learn your business from your website, and nothing goes out without your OK."
+  text: "Eight AI employees book meetings and answer emails, and Routines repeat your weekly jobs. Each one learns your business from your website and waits for your OK."
   points:
     - "Routines run jobs on a schedule"
     - "Cleo books meetings for you"

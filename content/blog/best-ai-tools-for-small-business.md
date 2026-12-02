@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - AI inside Gmail and Docs needs a paid plan
-      - No ready-made roles for sales or support
+      - No built-in roles for sales or support work
       - Usage caps refresh on a timer, up to a weekly limit
 
       **Pricing**
@@ -483,7 +483,7 @@ faqs:
   - q: "What features should AI tools for small business include?"
     a: "Look for links to the email and calendar you already use, plus a memory of your business you can edit. Check the pricing, and check whether the tool only drafts or also does the work. Morning Telos stands out here because its AI employees learn your business from your website and nothing goes out until you approve it."
   - q: "Which AI tool is best for businesses that need more than a chatbot?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, customer emails, campaigns, social posts, SEO and website pages. If you mainly need AI help with bookkeeping and invoices, look at QuickBooks."
+    a: "For most small businesses, Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, customer emails, campaigns, social posts, SEO and website pages. If you mainly need AI help with bookkeeping and invoices, look at QuickBooks."
 offer:
   kicker: "Morning Telos"
   title: "One AI tool that covers your whole front office"
@@ -556,7 +556,7 @@ Owners who try to roll out five tools at once usually give up by week two. A slo
 
 1. **Week 1: Set up one assistant.** Sign up for the free plan of a general assistant like ChatGPT or Claude. Use it every day for a week on small things, like rewording an email or summing up a long document. You will learn what AI is good at fast.
 2. **Week 2: Hand off the job that slips.** Pick the task that falls behind most often and give it to a tool that does the work. In Morning Telos, you connect your inbox and calendar in one click, then tag a teammate with @ to hand over the job. Keep approvals on so you see every draft.
-3. **Week 3: Fix what the AI gets wrong.** AI writes better when it knows your services, area, prices and tone. Morning Telos reads your website at sign-up and keeps what it learns in Knowledge, which you can edit. Spend half an hour fixing anything wrong.
+3. **Week 3: Fix what the AI gets wrong.** AI writes better when it knows your services, area, prices and tone. At sign-up, Morning Telos reads your website and stores what it learns in Knowledge, where you can correct it. Spend half an hour fixing anything wrong.
 4. **Week 4: Add one specialist.** Now look at what still eats your time. If it is design, try Canva. If it is the books, try QuickBooks. If it is meeting notes, try Otter.ai. If it is customer chat on your site, try Tidio.
 5. **After 30 days: Put repeat work on a schedule.** Once a job runs well, set it to happen on its own. In Morning Telos, Routines let a teammate do the same job every week, like a Monday report. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), can plan the week with you and hand each task to the right teammate.
 
@@ -586,6 +586,6 @@ Still testing whether AI fits your business at all? The guide to the [best free 
 
 AI tools give a small business more hours in the week. The right mix writes faster drafts and keeps the books tidy while you focus on customers.
 
-The bar is higher than a good draft. The best tool should work in your own apps, learn your business from your website, cover several jobs and wait for your OK before anything goes out.
+A good draft is only the start. The best tool should work in your own apps, learn your business from your website, cover several jobs and wait for your OK before anything goes out.
 
 That is why [Morning Telos](/) stands out. Its 8 AI employees reply to leads, answer customers, write campaigns and plan posts in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -79,7 +79,7 @@ entries:
     best_for_short: "Microsoft 365 companies"
     price_short: "$21/user/month"
     body: |
-      [Microsoft 365 Copilot](https://www.microsoft.com/en-us/copilot) is one of the most widely used AI business tools for companies that run on Word, Excel, Outlook and Teams. It answers questions from your work files and email, with Microsoft's security controls around your data. Pre-built agents handle research and data analysis, and Cowork takes on multi-step work across your apps. Business plans cover up to 300 users. It suits companies that want AI inside the Microsoft tools every department already opens each morning.
+      [Microsoft 365 Copilot](https://www.microsoft.com/en-us/copilot) is one of the most widely used AI business tools for companies that run on Word, Excel, Outlook and Teams. It answers questions from your work files and email, with Microsoft's security controls around your data. Pre-built agents handle research and data analysis, and Cowork takes on multi-step work across your apps. It covers companies of up to 300 users on business plans. It suits companies that want AI inside the Microsoft tools every department already opens each morning.
 
       **Pros**
 
@@ -97,7 +97,7 @@ entries:
 
       **Pricing**
 
-      - Free trial: One month on business plans, card required
+      - Free trial: One month on business plans (card required)
       - Microsoft 365 Copilot Business: [$21/user/month paid yearly](https://www.microsoft.com/en-us/copilot/solutions/business)
       - Microsoft 365 Business Premium with Copilot: $32/user/month paid yearly
       - For enterprise: From $30/user/month paid yearly
@@ -177,7 +177,7 @@ entries:
 
       - Enterprise Search across your connected apps
       - Custom Agents run team-wide routines
-      - Meeting notes with no bot on the call
+      - AI Meeting Notes without a bot
       - Pick the AI model and set what it sees
       - Free plan includes an AI trial
 
@@ -251,7 +251,7 @@ entries:
 
       **Pricing**
 
-      - Free: Canva Free, always free for individuals
+      - Free: Canva Free stays free for every individual
       - Pro: Premium content and 10x the Free AI allowance ([see pricing](https://www.canva.com/pricing/))
       - Business: Brand controls plus 20x the Free AI allowance
       - Enterprise: Brand controls and IT security at scale, contact sales
@@ -272,7 +272,7 @@ entries:
       - Starter bundles five hubs in one seat price
       - AI agents for support and prospecting
       - AEO add-on tracks your brand in AI answers
-      - Free tools for up to 2 users
+      - Free CRM tools for 2 users to start
 
       **Cons**
 
@@ -307,7 +307,7 @@ entries:
 
       **Cons**
 
-      - No free plan once the trial ends
+      - No free plan to fall back on after the trial
       - Built for marketing, so sales needs other tools
       - API and integrations need the Business plan
 
