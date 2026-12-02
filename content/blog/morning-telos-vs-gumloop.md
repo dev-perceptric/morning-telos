@@ -4,7 +4,7 @@ description: "Morning Telos vs Gumloop in 2027: a ready-made AI team for small b
 category: comparisons
 date: 2027-02-25
 image: /img/blog/morning-telos-vs-gumloop.webp
-image_alt: "Marble statue holding a small owl"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Gumloop"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Gumloop?"

@@ -4,7 +4,7 @@ description: "Keap pricing for 2027: one plan from $320/month for 2 users and 1,
 category: reviews
 date: 2027-03-04
 image: /img/blog/keap-pricing.webp
-image_alt: "Statue of Midas from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of Keap"
 team: [midas, alexander]
 faqs:
   - q: "How much does Keap cost?"

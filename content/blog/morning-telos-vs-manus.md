@@ -4,7 +4,7 @@ description: "Morning Telos vs Manus in 2027: an approval-first AI team for dail
 category: comparisons
 date: 2027-02-03
 image: /img/blog/morning-telos-vs-manus.webp
-image_alt: "Statues of Alexander and Cleo from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Manus"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than Manus?"

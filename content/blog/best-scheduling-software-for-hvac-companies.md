@@ -4,7 +4,7 @@ description: "Compare the 15 best scheduling software for HVAC companies in 2027
 category: best-tools
 date: 2026-12-08
 image: /img/blog/best-scheduling-software-for-hvac-companies.webp
-image_alt: "Statue of Cleo holding a calendar and a pocket watch"
+image_alt: "Statue of Cleo beside screenshots of ServiceTitan, FieldEdge and Housecall Pro"
 team: [cleo, midas]
 list_heading: "15 Best Scheduling Software for HVAC Companies in 2027!"
 entry_label: "Tool"

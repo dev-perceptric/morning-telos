@@ -4,7 +4,7 @@ description: "Marblism review for 2027: what its seven AI employees do, how the 
 category: reviews
 date: 2027-01-10
 image: /img/blog/marblism-review.webp
-image_alt: "Statues of Cleo and Alexander from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Marblism"
 team: [alexander, midas]
 faqs:
   - q: "Is Marblism worth it?"

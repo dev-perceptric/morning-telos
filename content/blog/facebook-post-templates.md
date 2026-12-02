@@ -4,7 +4,7 @@ description: "Copy-and-paste Facebook post templates for small businesses: news,
 category: templates
 date: 2027-02-01
 image: /img/blog/facebook-post-templates.webp
-image_alt: "Statue of Leo from the Morning Telos AI team"
+image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Posting to Facebook by hand?"

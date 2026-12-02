@@ -4,7 +4,7 @@ description: "Instantly vs lemlist in 2027: compare prices, warmup, lead data an
 category: comparisons
 date: 2027-01-31
 image: /img/blog/instantly-vs-lemlist.webp
-image_alt: "Statue of Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of Instantly and lemlist"
 team: [midas, cyrus]
 faqs:
   - q: "Is Instantly better than lemlist?"

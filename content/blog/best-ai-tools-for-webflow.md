@@ -4,7 +4,7 @@ description: "The 16 best AI tools for Webflow users in 2027, from Morning Telos
 category: best-tools
 date: 2026-12-11
 image: /img/blog/best-ai-tools-for-webflow.webp
-image_alt: "Statue of Archon holding a hammer and a web page"
+image_alt: "Statue of Archon beside screenshots of Webflow, Relume and Figma"
 team: [archon, theseus]
 list_heading: "16 Best AI Tools for Webflow Users in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 14 best Constant Contact alternatives in 2027, from Mo
 category: alternatives
 date: 2027-03-07
 image: /img/blog/constant-contact-alternatives.webp
-image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Brevo and MailerLite"
 team: [cyrus, midas]
 list_heading: "14 Best Constant Contact Alternatives in 2027!"
 entry_label: "Tool"

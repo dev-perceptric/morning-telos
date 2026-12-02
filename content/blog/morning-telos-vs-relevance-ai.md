@@ -4,7 +4,7 @@ description: "Morning Telos vs Relevance AI in 2027: a ready-made AI team for sm
 category: comparisons
 date: 2027-01-17
 image: /img/blog/morning-telos-vs-relevance-ai.webp
-image_alt: "Marble statue holding a small owl"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Relevance AI"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Relevance AI?"

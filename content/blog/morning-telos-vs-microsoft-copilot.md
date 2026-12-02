@@ -4,7 +4,7 @@ description: "Morning Telos vs Microsoft Copilot in 2027: an AI helper inside Wo
 category: comparisons
 date: 2027-03-27
 image: /img/blog/morning-telos-vs-microsoft-copilot.webp
-image_alt: "Statues of Alexander and Cleo from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Microsoft Copilot"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than Microsoft Copilot?"

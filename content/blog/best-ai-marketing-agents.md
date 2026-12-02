@@ -4,7 +4,7 @@ description: "Compare the 14 best AI marketing agents in 2027, from Morning Telo
 category: best-tools
 date: 2027-03-01
 image: /img/blog/best-ai-marketing-agents.webp
-image_alt: "Statues of Leo, Cyrus and Midas from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Sintra AI, Relevance AI and Jasper"
 team: [leo, midas]
 list_heading: "14 Best AI Marketing Agents in 2027!"
 entry_label: "Tool"

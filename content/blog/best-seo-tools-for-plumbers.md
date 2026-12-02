@@ -4,7 +4,7 @@ description: "Compare the 15 best SEO tools for plumbers in 2027, from Morning T
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-seo-tools-for-plumbers.webp
-image_alt: "Marble statue drawing a bow"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs and BrightLocal"
 team: [theseus, archon]
 list_heading: "15 Best SEO Tools for Plumbers in 2027!"
 entry_label: "Tool"

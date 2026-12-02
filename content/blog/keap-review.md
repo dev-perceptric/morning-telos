@@ -4,7 +4,7 @@ description: "Keap review for 2027: what the CRM and automation tool does, how i
 category: reviews
 date: 2027-03-03
 image: /img/blog/keap-review.webp
-image_alt: "Marble statue carrying a globe on his shoulder"
+image_alt: "Statue of Midas beside screenshots of Keap"
 team: [midas, cyrus]
 faqs:
   - q: "Is Keap worth it?"

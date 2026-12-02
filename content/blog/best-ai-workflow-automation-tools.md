@@ -4,7 +4,7 @@ description: "Compare the 15 best AI workflow automation tools in 2027, from Mor
 category: best-tools
 date: 2026-12-23
 image: /img/blog/best-ai-workflow-automation-tools.webp
-image_alt: "Marble statue moving a globe with a lever"
+image_alt: "Statue of Alexander beside screenshots of Zapier, Make and n8n"
 team: [alexander, midas]
 list_heading: "15 Best AI Workflow Automation Tools in 2027!"
 entry_label: "Tool"

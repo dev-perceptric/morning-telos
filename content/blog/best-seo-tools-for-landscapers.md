@@ -4,7 +4,7 @@ description: "The 16 best SEO tools for landscapers in 2027, compared: Morning T
 category: best-tools
 date: 2027-03-01
 image: /img/blog/best-seo-tools-for-landscapers.webp
-image_alt: "Statue of Theseus beside an open book"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs and SE Ranking"
 team: [theseus, archon]
 list_heading: "16 Best SEO Tools for Landscapers in 2027!"
 entry_label: "Tool"

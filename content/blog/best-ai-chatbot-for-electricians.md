@@ -4,7 +4,7 @@ description: "Compare the 11 best AI chatbots for electricians in 2027, from Mor
 category: best-tools
 date: 2026-12-18
 image: /img/blog/best-ai-chatbot-for-electricians.webp
-image_alt: "Statue of Irene wearing a headset"
+image_alt: "Statue of Irene beside screenshots of Tidio, Podium and Intercom"
 team: [irene, midas]
 list_heading: "11 Best AI Chatbots for Electricians in 2027!"
 entry_label: "Tool"

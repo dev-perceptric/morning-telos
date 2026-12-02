@@ -4,7 +4,7 @@ description: "Morning Telos vs Genspark in 2027: an AI team that works in your b
 category: comparisons
 date: 2027-02-08
 image: /img/blog/morning-telos-vs-genspark.webp
-image_alt: "Statues of Alexander, Theseus and Archon from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Genspark"
 team: [alexander, theseus]
 faqs:
   - q: "Is Morning Telos better than Genspark?"

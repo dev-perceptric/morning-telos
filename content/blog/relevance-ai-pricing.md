@@ -4,7 +4,7 @@ description: "Relevance AI pricing for 2027: Pro starts at $19/month billed annu
 category: reviews
 date: 2027-01-22
 image: /img/blog/relevance-ai-pricing.webp
-image_alt: "Marble bust in sunglasses holding a coffee mug"
+image_alt: "Statue of Alexander beside screenshots of Relevance AI"
 team: [alexander, midas]
 faqs:
   - q: "How much does Relevance AI cost?"

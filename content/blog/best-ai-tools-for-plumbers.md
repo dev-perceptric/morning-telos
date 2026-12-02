@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for plumbers in 2027, from Morning Te
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-plumbers.webp
-image_alt: "Marble statue holding a wrench"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro and Jobber"
 team: [midas, irene]
 list_heading: "16 Best AI Tools for Plumbers in 2027!"
 entry_label: "Tool"

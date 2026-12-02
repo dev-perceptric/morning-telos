@@ -4,7 +4,7 @@ description: "Compare the 16 best marketing automation tools for small business 
 category: best-tools
 date: 2027-03-08
 image: /img/blog/best-marketing-automation-for-small-business.webp
-image_alt: "Statues of Cyrus and Alexander from the Morning Telos AI team"
+image_alt: "Statue of Cyrus beside screenshots of ActiveCampaign, HubSpot and Mailchimp"
 team: [cyrus, alexander]
 list_heading: "16 Best Marketing Automation Tools for Small Business in 2027!"
 entry_label: "Tool"

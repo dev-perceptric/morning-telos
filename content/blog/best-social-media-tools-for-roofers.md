@@ -4,7 +4,7 @@ description: "Compare the 16 best social media tools for roofers in 2027, from M
 category: best-tools
 date: 2027-03-19
 image: /img/blog/best-social-media-tools-for-roofers.webp
-image_alt: "Statue of Leo juggling social media icons"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
 team: [leo, theseus]
 list_heading: "16 Best Social Media Tools for Roofers in 2027!"
 entry_label: "Tool"

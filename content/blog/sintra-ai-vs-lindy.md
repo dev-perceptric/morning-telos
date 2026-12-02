@@ -4,7 +4,7 @@ description: "Sintra AI vs Lindy in 2027: content helpers or an inbox and meetin
 category: comparisons
 date: 2027-01-02
 image: /img/blog/sintra-ai-vs-lindy.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI and Lindy"
 team: [alexander, midas]
 faqs:
   - q: "Is Sintra AI better than Lindy?"

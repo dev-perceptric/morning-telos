@@ -4,7 +4,7 @@ description: "Compare the 16 best AI executive assistants in 2027 for inbox, cal
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-executive-assistant.webp
-image_alt: "Statue of Alexander from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Lindy, Fyxer AI and Superhuman"
 team: [alexander, cleo]
 list_heading: "16 Best AI Executive Assistants in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 15 best review tools for HVAC companies in 2027, from 
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-review-management-for-hvac-companies.webp
-image_alt: "Statues of Irene and Midas from the Morning Telos AI team"
+image_alt: "Statue of Irene beside screenshots of Podium, Birdeye and NiceJob"
 team: [irene, midas]
 list_heading: "15 Best Review Tools for HVAC Companies in 2027!"
 entry_label: "Tool"

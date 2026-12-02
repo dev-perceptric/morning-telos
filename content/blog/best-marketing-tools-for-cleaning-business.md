@@ -4,7 +4,7 @@ description: "The 14 best marketing tools for cleaning businesses in 2027, from 
 category: best-tools
 date: 2027-02-27
 image: /img/blog/best-marketing-tools-for-cleaning-business.webp
-image_alt: "Statues of Leo and Midas from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Canva, Mailchimp and Constant Contact"
 team: [leo, midas]
 list_heading: "14 Best Marketing Tools for Cleaning Businesses in 2027!"
 entry_label: "Tool"

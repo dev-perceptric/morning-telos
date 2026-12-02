@@ -4,7 +4,7 @@ description: "The 12 best no-code AI agent builders in 2027, from Morning Telos 
 category: best-tools
 date: 2026-12-31
 image: /img/blog/best-no-code-ai-agent-builder.webp
-image_alt: "Statues of Archon and Alexander from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Lindy, Gumloop and Relevance AI"
 team: [alexander, archon]
 list_heading: "12 Best No-Code AI Agent Builders in 2027!"
 entry_label: "Tool"

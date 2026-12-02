@@ -4,7 +4,7 @@ description: "Housecall Pro vs Jobber in 2027: compare prices, quotes, dispatch,
 category: comparisons
 date: 2027-02-09
 image: /img/blog/housecall-pro-vs-jobber.webp
-image_alt: "Marble statue carrying a globe on his shoulder"
+image_alt: "Statue of Cleo beside screenshots of Housecall Pro and Jobber"
 team: [cleo, midas]
 faqs:
   - q: "Is Housecall Pro better than Jobber?"

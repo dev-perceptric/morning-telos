@@ -4,7 +4,7 @@ description: "Compare the 16 best AI marketing tools in 2027 by job, from conten
 category: best-tools
 date: 2027-02-20
 image: /img/blog/best-ai-marketing-tools.webp
-image_alt: "Statues of Leo, Cyrus and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Jasper, Copy.ai and Canva"
 team: [leo, cyrus]
 list_heading: "16 Best AI Marketing Tools in 2027!"
 entry_label: "Tool"

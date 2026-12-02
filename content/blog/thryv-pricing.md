@@ -4,7 +4,7 @@ description: "Thryv pricing for 2027: plan prices come from a demo, so here's wh
 category: reviews
 date: 2027-02-22
 image: /img/blog/thryv-pricing.webp
-image_alt: "Statue of Midas from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of Thryv"
 team: [midas, alexander]
 faqs:
   - q: "How much does Thryv cost?"

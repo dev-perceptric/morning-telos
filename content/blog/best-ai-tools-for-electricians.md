@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for electricians in 2027, from Mornin
 category: best-tools
 date: 2026-12-29
 image: /img/blog/best-ai-tools-for-electricians.webp
-image_alt: "Marble statue holding a wrench"
+image_alt: "Statue of Midas beside screenshots of Jobber, Housecall Pro and ServiceTitan"
 team: [midas, cleo]
 list_heading: "12 Best AI Tools for Electricians in 2027!"
 entry_label: "Tool"

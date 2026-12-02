@@ -4,7 +4,7 @@ description: "Compare the 14 best Ahrefs alternatives in 2027, from Morning Telo
 category: alternatives
 date: 2027-01-29
 image: /img/blog/ahrefs-alternatives.webp
-image_alt: "Marble statue drawing a bow"
+image_alt: "Statue of Theseus beside screenshots of Semrush, SE Ranking and Moz"
 team: [theseus, archon]
 list_heading: "14 Best Ahrefs Alternatives in 2027!"
 entry_label: "Tool"

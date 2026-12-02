@@ -4,7 +4,7 @@ description: "Copy-and-paste customer service email templates for small business
 category: templates
 date: 2027-01-11
 image: /img/blog/customer-service-email-templates.webp
-image_alt: "Statue of Irene wearing a headset"
+image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Answering every email by hand?"

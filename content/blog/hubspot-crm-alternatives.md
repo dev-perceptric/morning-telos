@@ -4,7 +4,7 @@ description: "Compare the 15 best HubSpot CRM alternatives in 2027, from Morning
 category: alternatives
 date: 2027-01-18
 image: /img/blog/hubspot-crm-alternatives.webp
-image_alt: "Statue of Midas holding a coin and scales"
+image_alt: "Statue of Midas beside screenshots of Pipedrive, Zoho CRM and Streak"
 team: [midas, alexander]
 list_heading: "15 Best HubSpot CRM Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best Freshdesk alternatives in 2027, from Morning T
 category: alternatives
 date: 2027-03-20
 image: /img/blog/freshdesk-alternatives.webp
-image_alt: "Statue of Irene from the Morning Telos AI team"
+image_alt: "Statue of Irene beside screenshots of Zendesk, Help Scout and Intercom"
 team: [irene, midas]
 list_heading: "11 Best Freshdesk Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for Microsoft 365 users in 2027, from
 category: best-tools
 date: 2027-03-04
 image: /img/blog/best-ai-tools-for-microsoft-365.webp
-image_alt: "Marble statue working on a laptop"
+image_alt: "Statue of Alexander beside screenshots of Microsoft 365 Copilot, Microsoft Copilot Studio and Microsoft Power Automate"
 team: [alexander, cleo]
 list_heading: "14 Best AI Tools for Microsoft 365 Users in 2027!"
 entry_label: "Tool"

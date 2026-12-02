@@ -4,7 +4,7 @@ description: "Compare the 15 best email marketing tools for electricians in 2027
 category: best-tools
 date: 2026-12-12
 image: /img/blog/best-email-marketing-for-electricians.webp
-image_alt: "Marble statue of Hermes with a winged hat"
+image_alt: "Statue of Cyrus beside screenshots of Constant Contact, Mailchimp and Brevo"
 team: [cyrus, midas]
 list_heading: "15 Best Email Marketing Tools for Electricians in 2027!"
 entry_label: "Tool"

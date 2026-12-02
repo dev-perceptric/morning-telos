@@ -4,7 +4,7 @@ description: "Compare the 16 best CRMs for electricians in 2027, from Morning Te
 category: best-tools
 date: 2027-02-09
 image: /img/blog/best-crm-for-electricians.webp
-image_alt: "Statues of Midas and Cleo from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Jobber and Housecall Pro"
 team: [midas, cleo]
 list_heading: "16 Best CRMs for Electricians in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 12 best Calendly alternatives in 2027, from Morning Te
 category: alternatives
 date: 2027-01-14
 image: /img/blog/calendly-alternatives.webp
-image_alt: "Statue of Cleo holding a calendar and a pocket watch"
+image_alt: "Statue of Cleo beside screenshots of Acuity Scheduling, Cal.com and SavvyCal"
 team: [cleo, midas]
 list_heading: "12 Best Calendly Alternatives in 2027!"
 entry_label: "Tool"

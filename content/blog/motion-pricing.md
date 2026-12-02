@@ -4,7 +4,7 @@ description: "Motion pricing for 2027: Pro AI starts at $19/month per seat bille
 category: reviews
 date: 2027-01-27
 image: /img/blog/motion-pricing.webp
-image_alt: "Statues of Leo, Cyrus and Irene from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Motion"
 team: [alexander, midas]
 faqs:
   - q: "How much does Motion cost?"

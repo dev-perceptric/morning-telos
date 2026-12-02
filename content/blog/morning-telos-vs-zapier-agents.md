@@ -4,7 +4,7 @@ description: "Morning Telos vs Zapier Agents in 2027: a ready-made AI team or ag
 category: comparisons
 date: 2027-02-16
 image: /img/blog/morning-telos-vs-zapier-agents.webp
-image_alt: "Statues of Alexander and Irene from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Zapier Agents"
 team: [alexander, irene]
 faqs:
   - q: "Is Morning Telos better than Zapier Agents?"

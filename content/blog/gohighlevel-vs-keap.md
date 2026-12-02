@@ -4,7 +4,7 @@ description: "GoHighLevel vs Keap in 2027: pricing, texting, automation, AI, set
 category: comparisons
 date: 2027-03-22
 image: /img/blog/gohighlevel-vs-keap.webp
-image_alt: "Marble statue drawing a bow"
+image_alt: "Statue of Midas beside screenshots of GoHighLevel and Keap"
 team: [midas, cyrus]
 faqs:
   - q: "Is GoHighLevel better than Keap?"

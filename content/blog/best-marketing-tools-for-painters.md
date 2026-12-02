@@ -4,7 +4,7 @@ description: "Compare the 12 best marketing tools for painters in 2027, from Mor
 category: best-tools
 date: 2027-03-31
 image: /img/blog/best-marketing-tools-for-painters.webp
-image_alt: "Statues of Archon and Leo from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Canva, Mailchimp and Google Business Profile"
 team: [leo, midas]
 list_heading: "12 Best Marketing Tools for Painters in 2027!"
 entry_label: "Tool"

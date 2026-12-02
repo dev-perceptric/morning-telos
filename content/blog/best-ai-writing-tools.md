@@ -4,7 +4,7 @@ description: "Compare the 12 best AI writing tools in 2027 for emails, customer 
 category: best-tools
 date: 2027-03-10
 image: /img/blog/best-ai-writing-tools.webp
-image_alt: "Marble statue moving a globe with a lever"
+image_alt: "Statue of Cyrus beside screenshots of ChatGPT, Claude and Jasper"
 team: [cyrus, theseus]
 list_heading: "12 Best AI Writing Tools in 2027!"
 entry_label: "Tool"

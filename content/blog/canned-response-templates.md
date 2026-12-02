@@ -4,7 +4,7 @@ description: "Copy-and-paste canned responses for support inboxes, help desks, c
 category: templates
 date: 2027-02-02
 image: /img/blog/canned-response-templates.webp
-image_alt: "Statue of Irene wearing a headset"
+image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Pasting the same reply all day?"

@@ -4,7 +4,7 @@ description: "Compare the 16 best marketing software for small business in 2027,
 category: best-tools
 date: 2027-03-06
 image: /img/blog/best-marketing-software-for-small-business.webp
-image_alt: "Marble statue playing a golden trumpet"
+image_alt: "Statue of Leo beside screenshots of HubSpot, Mailchimp and Canva"
 team: [leo, cyrus]
 list_heading: "16 Best Marketing Software for Small Business in 2027!"
 entry_label: "Tool"

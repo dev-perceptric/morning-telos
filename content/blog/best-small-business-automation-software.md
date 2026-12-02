@@ -4,7 +4,7 @@ description: "Compare the 11 best small business automation software in 2027, fr
 category: best-tools
 date: 2026-12-30
 image: /img/blog/best-small-business-automation-software.webp
-image_alt: "Statues of Cyrus, Cleo and Midas from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Zapier, Make and HubSpot"
 team: [alexander, midas]
 list_heading: "11 Best Small Business Automation Software in 2027!"
 entry_label: "Tool"

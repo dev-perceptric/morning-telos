@@ -4,7 +4,7 @@ description: "Compare the 11 best AI chatbots for pest control companies in 2027
 category: best-tools
 date: 2027-03-29
 image: /img/blog/best-ai-chatbot-for-pest-control.webp
-image_alt: "Statues of Irene and Cleo from the Morning Telos AI team"
+image_alt: "Statue of Irene beside screenshots of Tidio, Chatbase and Botpress"
 team: [irene, cleo]
 list_heading: "11 Best AI Chatbots for Pest Control Companies in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Jasper vs Writesonic in 2027: a marketing content platform vs an A
 category: comparisons
 date: 2027-03-28
 image: /img/blog/jasper-vs-writesonic.webp
-image_alt: "Marble statue of Hermes with a winged hat"
+image_alt: "Statue of Cyrus beside screenshots of Jasper and Writesonic"
 team: [cyrus, theseus]
 faqs:
   - q: "Is Jasper better than Writesonic?"

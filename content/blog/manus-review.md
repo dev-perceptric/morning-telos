@@ -4,7 +4,7 @@ description: "Manus review for 2027: what this general AI agent builds, how its 
 category: reviews
 date: 2027-02-01
 image: /img/blog/manus-review.webp
-image_alt: "Marble statue moving a globe with a lever"
+image_alt: "Statue of Alexander beside screenshots of Manus"
 team: [alexander, midas]
 faqs:
   - q: "Is Manus worth it?"

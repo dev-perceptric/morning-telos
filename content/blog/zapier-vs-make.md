@@ -4,7 +4,7 @@ description: "Zapier vs Make in 2027: compare apps, pricing, AI features and eas
 category: comparisons
 date: 2027-01-07
 image: /img/blog/zapier-vs-make.webp
-image_alt: "Marble statue holding a tablet"
+image_alt: "Statue of Alexander beside screenshots of Zapier and Make"
 team: [alexander, midas]
 faqs:
   - q: "Is Zapier better than Make?"

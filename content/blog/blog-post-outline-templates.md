@@ -4,7 +4,7 @@ description: "Copy-and-paste blog post outline templates for small businesses: h
 category: templates
 date: 2027-02-12
 image: /img/blog/blog-post-outline-templates.webp
-image_alt: "Statue of Theseus from the Morning Telos AI team"
+image_alt: "Statue of Theseus beside sample templates from this post"
 team: [theseus, archon]
 manual:
   title: "Planning every post yourself?"

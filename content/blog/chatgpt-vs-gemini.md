@@ -4,7 +4,7 @@ description: "ChatGPT vs Gemini in 2027: compare free plans, paid tiers, busines
 category: comparisons
 date: 2027-03-12
 image: /img/blog/chatgpt-vs-gemini.webp
-image_alt: "Marble statue holding a small owl"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT and Gemini"
 team: [alexander, cleo]
 faqs:
   - q: "Is ChatGPT better than Gemini?"

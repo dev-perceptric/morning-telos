@@ -4,7 +4,7 @@ description: "Morning Telos vs Lindy in 2027: compare features, prices and appro
 category: comparisons
 date: 2027-01-12
 image: /img/blog/morning-telos-vs-lindy.webp
-image_alt: "Statues of Alexander and Midas from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Lindy"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Lindy?"

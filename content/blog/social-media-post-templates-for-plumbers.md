@@ -4,7 +4,7 @@ description: "Copy-and-paste social media posts for plumbers: emergency calls, d
 category: templates
 date: 2027-01-22
 image: /img/blog/social-media-post-templates-for-plumbers.webp
-image_alt: "Marble statue playing a golden trumpet"
+image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Posting between jobs?"

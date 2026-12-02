@@ -4,7 +4,7 @@ description: "Relevance AI review for 2027: how its AI agents and Invent builder
 category: reviews
 date: 2027-01-21
 image: /img/blog/relevance-ai-review.webp
-image_alt: "Statue of Alexander from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Relevance AI"
 team: [alexander, midas]
 faqs:
   - q: "Is Relevance AI worth it?"

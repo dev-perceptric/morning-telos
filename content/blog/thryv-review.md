@@ -4,7 +4,7 @@ description: "Thryv review for 2027: what its Marketing, Business and Workforce 
 category: reviews
 date: 2027-02-22
 image: /img/blog/thryv-review.webp
-image_alt: "Marble statue holding an abacus"
+image_alt: "Statue of Midas beside screenshots of Thryv"
 team: [midas, leo]
 faqs:
   - q: "Is Thryv worth it?"

@@ -4,7 +4,7 @@ description: "ChatGPT vs Claude in 2027: compare free plans, paid prices, team p
 category: comparisons
 date: 2027-01-03
 image: /img/blog/chatgpt-vs-claude.webp
-image_alt: "Marble statue moving a globe with a lever"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT and Claude"
 team: [alexander, cleo]
 faqs:
   - q: "Is ChatGPT better than Claude?"

@@ -4,7 +4,7 @@ description: "Compare the 15 best AI marketing assistants in 2027, plus how to b
 category: best-tools
 date: 2027-02-26
 image: /img/blog/best-ai-marketing-assistant.webp
-image_alt: "Statues of Leo and Theseus from the Morning Telos AI team"
+image_alt: "Statue of Leo beside screenshots of Jasper, Copy.ai and Sintra AI"
 team: [leo, theseus]
 list_heading: "15 Best AI Marketing Assistants in 2027!"
 entry_label: "Tool"

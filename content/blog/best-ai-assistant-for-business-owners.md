@@ -4,7 +4,7 @@ description: "Compare the 12 best AI assistants for business owners in 2027, fro
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-assistant-for-business-owners.webp
-image_alt: "Marble statue holding a small owl"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude and Google Gemini"
 team: [alexander, cleo]
 list_heading: "12 Best AI Assistants for Business Owners in 2027!"
 entry_label: "Tool"

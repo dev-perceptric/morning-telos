@@ -4,7 +4,7 @@ description: "Sintra AI review for 2027: what its 12 AI helpers do, how credits 
 category: reviews
 date: 2027-01-04
 image: /img/blog/sintra-ai-review.webp
-image_alt: "Marble statue holding a small owl"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI"
 team: [alexander, midas]
 faqs:
   - q: "Is Sintra AI worth it?"

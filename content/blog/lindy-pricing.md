@@ -4,7 +4,7 @@ description: "Lindy pricing for 2027: a free week with $50 in credits, then Team
 category: reviews
 date: 2027-01-16
 image: /img/blog/lindy-pricing.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Alexander beside screenshots of Lindy"
 team: [alexander, midas]
 faqs:
   - q: "How much does Lindy cost?"

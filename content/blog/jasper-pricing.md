@@ -4,7 +4,7 @@ description: "Jasper pricing for 2027: Pro is $59/month per seat billed yearly o
 category: reviews
 date: 2027-03-23
 image: /img/blog/jasper-pricing.webp
-image_alt: "Statues of Midas and Alexander from the Morning Telos AI team"
+image_alt: "Statue of Cyrus beside screenshots of Jasper"
 team: [cyrus, midas]
 faqs:
   - q: "How much does Jasper cost?"

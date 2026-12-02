@@ -4,7 +4,7 @@ description: "Compare the 16 best AI content writing tools in 2027 for blog post
 category: best-tools
 date: 2027-03-18
 image: /img/blog/best-ai-content-writing-tools.webp
-image_alt: "Statue of Theseus from the Morning Telos AI team"
+image_alt: "Statue of Theseus beside screenshots of Jasper, Copy.ai and Writesonic"
 team: [theseus, cyrus]
 list_heading: "16 Best AI Content Writing Tools in 2027!"
 entry_label: "Tool"

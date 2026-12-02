@@ -4,7 +4,7 @@ description: "The 15 best social media tools for electricians in 2027, from Morn
 category: best-tools
 date: 2027-02-15
 image: /img/blog/best-social-media-tools-for-electricians.webp
-image_alt: "Statue of Leo juggling social media icons"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
 team: [leo, theseus]
 list_heading: "15 Best Social Media Tools for Electricians in 2027!"
 entry_label: "Tool"

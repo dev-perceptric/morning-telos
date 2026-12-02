@@ -4,7 +4,7 @@ description: "Compare the 15 best AI social media tools in 2027 for captions, im
 category: best-tools
 date: 2027-03-30
 image: /img/blog/best-ai-social-media-tools.webp
-image_alt: "Statue of Leo juggling social media icons"
+image_alt: "Statue of Leo beside screenshots of Predis.ai, Canva and OpusClip"
 team: [leo, cyrus]
 list_heading: "15 Best AI Social Media Tools in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "The 11 best scheduling software for plumbers in 2027, from Morning
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-scheduling-software-for-plumbers.webp
-image_alt: "Statue of Cleo from the Morning Telos AI team"
+image_alt: "Statue of Cleo beside screenshots of Housecall Pro, Jobber and ServiceTitan"
 team: [cleo, midas]
 list_heading: "11 Best Scheduling Software for Plumbers in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best scheduling software for roofers in 2027, from 
 category: best-tools
 date: 2027-03-15
 image: /img/blog/best-scheduling-software-for-roofers.webp
-image_alt: "Statue of Cleo from the Morning Telos AI team"
+image_alt: "Statue of Cleo beside screenshots of AccuLynx, JobNimbus and Roofr"
 team: [cleo, midas]
 list_heading: "11 Best Scheduling Software for Roofers in 2027!"
 entry_label: "Tool"

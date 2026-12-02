@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for Google Workspace users in 2027, f
 category: best-tools
 date: 2027-02-14
 image: /img/blog/best-ai-tools-for-google-workspace.webp
-image_alt: "Statues of Alexander and Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Gemini in Gmail, ChatGPT and Claude"
 team: [alexander, cyrus]
 list_heading: "14 Best AI Tools for Google Workspace Users in 2027!"
 entry_label: "Tool"

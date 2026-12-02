@@ -4,7 +4,7 @@ description: "Copy-and-paste About Us page templates for small businesses: headl
 category: templates
 date: 2027-01-17
 image: /img/blog/about-us-page-templates.webp
-image_alt: "Statue of Archon from the Morning Telos AI team"
+image_alt: "Statue of Archon beside sample templates from this post"
 team: [archon, theseus]
 manual:
   title: "Writing your About page from scratch?"

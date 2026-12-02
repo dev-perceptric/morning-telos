@@ -4,7 +4,7 @@ description: "Profound vs Peec AI in 2027: AI answer tracking, content tools, pr
 category: comparisons
 date: 2027-01-20
 image: /img/blog/profound-vs-peec-ai.webp
-image_alt: "Statue of Theseus from the Morning Telos AI team"
+image_alt: "Statue of Theseus beside screenshots of Profound and Peec AI"
 team: [theseus, archon]
 faqs:
   - q: "Is Profound better than Peec AI?"

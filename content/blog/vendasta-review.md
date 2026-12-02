@@ -4,7 +4,7 @@ description: "Vendasta review for 2027: the white-label platform agencies use to
 category: reviews
 date: 2027-03-13
 image: /img/blog/vendasta-review.webp
-image_alt: "Marble bust in sunglasses holding a coffee mug"
+image_alt: "Statue of Midas beside screenshots of Vendasta"
 team: [midas, leo]
 faqs:
   - q: "Is Vendasta worth it?"

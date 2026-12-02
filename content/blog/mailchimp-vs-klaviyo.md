@@ -4,7 +4,7 @@ description: "Mailchimp vs Klaviyo in 2027: compare prices, free plans, AI and S
 category: comparisons
 date: 2027-01-30
 image: /img/blog/mailchimp-vs-klaviyo.webp
-image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp and Klaviyo"
 team: [cyrus, midas]
 faqs:
   - q: "Is Mailchimp better than Klaviyo?"

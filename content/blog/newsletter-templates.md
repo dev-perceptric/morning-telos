@@ -4,7 +4,7 @@ description: "54 email newsletter templates for small businesses: monthly update
 category: templates
 date: 2027-01-26
 image: /img/blog/newsletter-templates.webp
-image_alt: "Statues of Cyrus and Midas from the Morning Telos AI team"
+image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing a newsletter every month?"

@@ -4,7 +4,7 @@ description: "The 14 best CRMs for plumbers in 2027, from Morning Telos to Servi
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-crm-for-plumbers.webp
-image_alt: "Statues of Midas and Cleo from the Morning Telos AI team"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro and Jobber"
 team: [midas, alexander]
 list_heading: "14 Best CRMs for Plumbers in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Copy-and-paste LinkedIn post templates for small business owners: 
 category: templates
 date: 2027-03-02
 image: /img/blog/linkedin-post-templates.webp
-image_alt: "Statue of Leo from the Morning Telos AI team"
+image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Writing LinkedIn posts by hand?"

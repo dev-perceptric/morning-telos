@@ -4,7 +4,7 @@ description: "Compare the 11 best AI tools for solopreneurs in 2027, from Mornin
 category: best-tools
 date: 2026-12-09
 image: /img/blog/best-ai-tools-for-solopreneurs.webp
-image_alt: "Marble statue working on a laptop"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude and Canva"
 team: [alexander, cyrus]
 list_heading: "11 Best AI Tools for Solopreneurs in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 12 best Lindy alternatives in 2027, from Morning Telos
 category: alternatives
 date: 2027-02-17
 image: /img/blog/lindy-alternatives.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Marblism and Relevance AI"
 team: [alexander, midas]
 list_heading: "12 Best Lindy Alternatives in 2027!"
 entry_label: "Tool"

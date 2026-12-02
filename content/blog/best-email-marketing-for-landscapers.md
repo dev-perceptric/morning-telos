@@ -4,7 +4,7 @@ description: "Compare the 15 best email marketing tools for landscapers in 2027,
 category: best-tools
 date: 2027-02-18
 image: /img/blog/best-email-marketing-for-landscapers.webp
-image_alt: "Statues of Cyrus and Leo from the Morning Telos AI team"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Constant Contact and Brevo"
 team: [cyrus, leo]
 list_heading: "15 Best Email Marketing Tools for Landscapers in 2027!"
 entry_label: "Tool"

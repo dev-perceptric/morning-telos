@@ -4,7 +4,7 @@ description: "Genspark pricing for 2027: a Free plan, Plus from $19.99/month bil
 category: reviews
 date: 2027-02-07
 image: /img/blog/genspark-pricing.webp
-image_alt: "Statue of Alexander from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Genspark"
 team: [alexander, midas]
 faqs:
   - q: "How much does Genspark cost?"

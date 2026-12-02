@@ -4,7 +4,7 @@ description: "Compare the 16 best AI productivity tools in 2027, from Morning Te
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-productivity-tools.webp
-image_alt: "Marble statue holding a tablet"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude and Notion AI"
 team: [alexander, cleo]
 list_heading: "16 Best AI Productivity Tools in 2027!"
 entry_label: "Tool"

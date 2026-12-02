@@ -4,7 +4,7 @@ description: "Typeform vs Jotform in 2027: compare free plans, response limits, 
 category: comparisons
 date: 2027-02-12
 image: /img/blog/typeform-vs-jotform.webp
-image_alt: "Statue of Cleo holding a calendar and a pocket watch"
+image_alt: "Statue of Cleo beside screenshots of Typeform and Jotform"
 team: [cleo, archon]
 faqs:
   - q: "Is Typeform better than Jotform?"

@@ -4,7 +4,7 @@ description: "Compare the 12 best email marketing tools for plumbers in 2027, fr
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-email-marketing-for-plumbers.webp
-image_alt: "Statue of Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Constant Contact and Brevo"
 team: [cyrus, midas]
 list_heading: "12 Best Email Marketing Tools for Plumbers in 2027!"
 entry_label: "Tool"

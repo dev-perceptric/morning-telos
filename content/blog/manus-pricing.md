@@ -4,7 +4,7 @@ description: "Manus pricing for 2027: a Free plan with 300 daily credits, Pro fr
 category: reviews
 date: 2027-02-02
 image: /img/blog/manus-pricing.webp
-image_alt: "Statue of Midas from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Manus"
 team: [alexander, midas]
 faqs:
   - q: "How much does Manus cost?"

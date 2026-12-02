@@ -4,7 +4,7 @@ description: "Jasper vs Copy.ai in 2027: compare prices, brand voice, AI agents 
 category: comparisons
 date: 2027-01-13
 image: /img/blog/jasper-vs-copy-ai.webp
-image_alt: "Marble statue holding an abacus"
+image_alt: "Statue of Cyrus beside screenshots of Jasper and Copy.ai"
 team: [cyrus, leo]
 faqs:
   - q: "Is Jasper better than Copy.ai?"

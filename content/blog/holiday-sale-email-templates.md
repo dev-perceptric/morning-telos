@@ -4,7 +4,7 @@ description: "Copy-and-paste holiday sale email templates for small businesses: 
 category: templates
 date: 2027-03-25
 image: /img/blog/holiday-sale-email-templates.webp
-image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
+image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing holiday emails by hand?"

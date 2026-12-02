@@ -4,7 +4,7 @@ description: "The 12 best Squarespace alternatives in 2027, from Morning Telos a
 category: alternatives
 date: 2027-01-30
 image: /img/blog/squarespace-alternatives.webp
-image_alt: "Statues of Archon and Leo from the Morning Telos AI team"
+image_alt: "Statue of Archon beside screenshots of Wix, Webflow and Framer"
 team: [archon, theseus]
 list_heading: "12 Best Squarespace Alternatives in 2027!"
 entry_label: "Tool"

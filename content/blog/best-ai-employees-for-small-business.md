@@ -4,7 +4,7 @@ description: "Compare the 11 best AI employees for small business in 2027, from 
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-employees-for-small-business.webp
-image_alt: "Statues of Alexander, Leo and Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Marblism and Lindy"
 team: [alexander, leo]
 list_heading: "11 Best AI Employees for Small Business in 2027!"
 entry_label: "Tool"

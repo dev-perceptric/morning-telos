@@ -4,7 +4,7 @@ description: "Compare the 16 best scheduling software for electricians in 2027, 
 category: best-tools
 date: 2027-02-11
 image: /img/blog/best-scheduling-software-for-electricians.webp
-image_alt: "Statue of Cleo from the Morning Telos AI team"
+image_alt: "Statue of Cleo beside screenshots of ServiceTitan, Jobber and Housecall Pro"
 team: [cleo, midas]
 list_heading: "16 Best Scheduling Software for Electricians in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "BrightLocal vs Yext in 2027: listings, local rankings, reviews, AI
 category: comparisons
 date: 2027-01-24
 image: /img/blog/brightlocal-vs-yext.webp
-image_alt: "Statue of Theseus beside an open book"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal and Yext"
 team: [theseus, archon]
 faqs:
   - q: "Is BrightLocal better than Yext?"

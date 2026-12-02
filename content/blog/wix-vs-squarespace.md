@@ -4,7 +4,7 @@ description: "Wix vs Squarespace in 2027: templates, AI tools, stores, booking a
 category: comparisons
 date: 2027-01-25
 image: /img/blog/wix-vs-squarespace.webp
-image_alt: "Marble statue working on a laptop"
+image_alt: "Statue of Archon beside screenshots of Wix and Squarespace"
 team: [archon, theseus]
 faqs:
   - q: "Is Wix better than Squarespace?"

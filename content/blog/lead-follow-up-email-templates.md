@@ -4,7 +4,7 @@ description: "Copy-and-paste lead follow-up emails for small businesses: the fir
 category: templates
 date: 2027-02-24
 image: /img/blog/lead-follow-up-email-templates.webp
-image_alt: "Statues of Midas and Cyrus from the Morning Telos AI team"
+image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
   title: "Chasing every lead by hand?"

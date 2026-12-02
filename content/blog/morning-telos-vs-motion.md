@@ -4,7 +4,7 @@ description: "Morning Telos vs Motion in 2027: Motion plans your tasks and calen
 category: comparisons
 date: 2027-01-28
 image: /img/blog/morning-telos-vs-motion.webp
-image_alt: "Marble statue holding up a glowing orb"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Motion"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Motion?"
