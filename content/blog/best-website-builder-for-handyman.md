@@ -92,8 +92,8 @@ entries:
       **Cons**
 
       - Store sales on Basic carry a 2% fee
-      - Few AI credits on the entry plan
-      - Fewer layout choices than some rivals
+      - Won't plan pages around local searches
+      - Only 10 one-time AI credits on Basic
 
       **Pricing**
 
@@ -214,8 +214,8 @@ entries:
       **Cons**
 
       - The best rate needs a 12-month term
-      - Small page limits on lower plans
-      - Few tools for writing pages for search
+      - No research into what locals search for
+      - Start caps you at 10 pages
 
       **Pricing**
 
@@ -391,8 +391,8 @@ entries:
 
       - Made for agencies that build sites for you
       - Client permissions to edit your own content
-      - SEO and AI search tools built in
-      - AWS hosting with unlimited bandwidth
+      - Search and AI answer tools included
+      - Hosted on AWS with no traffic caps
       - 14-day free trial, no card
 
       **Cons**
@@ -416,7 +416,7 @@ entries:
     best_for_short: "Custom-looking sites"
     price_short: "$10/month"
     body: |
-      [Framer](https://www.framer.com/) is a website builder with an AI design agent for people who want a polished, custom-looking site. The agent builds layouts and sections from a description, and everything stays editable on a design canvas. Hosting, a CMS, analytics and SEO are built in, so you can publish right away. Morning Telos's Archon builds and updates pages on Framer directly, which makes the two a natural pair.
+      [Framer](https://www.framer.com/) is a design-first site builder that pairs a canvas with an AI agent. Tell the agent what you want and it lays out sections you can then nudge by hand, down to fonts and spacing. You don't need outside hosting or plugins, since the blog tools, stats and search settings come with it. Morning Telos's Archon builds and updates pages on Framer directly, which makes the two a natural pair.
 
       **Pros**
 
@@ -429,7 +429,7 @@ entries:
       **Cons**
 
       - Extra editors cost more each month
-      - No booking or invoices built in
+      - Built for design more than bookings
       - The design canvas takes time to learn
 
       **Pricing**

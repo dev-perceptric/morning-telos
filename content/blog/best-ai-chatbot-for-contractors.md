@@ -185,7 +185,7 @@ entries:
       **Cons**
 
       - Per-user pricing adds up for a bigger office
-      - No help booking site visits on your calendar
+      - Built for stores more than service bookings
       - The entry plan includes few AI resolutions
 
       **Pricing**

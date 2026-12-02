@@ -110,7 +110,7 @@ entries:
     best_for_short: "Big lists, few sends"
     price_short: "$8.08/month"
     body: |
-      [Brevo](https://www.brevo.com/) is a strong email and text marketing platform for small businesses that want one account for campaigns, texts and a basic sales CRM. The bill follows your monthly email volume, which suits a contractor with a long list of past clients and only a few mailings a year. The free CRM includes pipelines, so you can line up bids by stage. Its Aura AI agents can help with campaign copy and segments.
+      [Brevo](https://www.brevo.com/) is a strong email and text marketing platform for small businesses that want one account for campaigns, texts and a basic sales CRM. The bill follows your monthly email volume, which suits a contractor with a long list of past clients and only a few mailings a year. The free CRM includes pipelines, so you can line up bids by stage. Its Aura AI agents can help write campaign copy, and Professional adds AI segments.
 
       **Pros**
 
@@ -234,7 +234,7 @@ entries:
     best_for_short: "Owners with no time to set up"
     price_short: "$12.50/month"
     body: |
-      [AWeber](https://www.aweber.com/) is a dedicated email marketing tool designed for small businesses and creators who want help from real people. On the Done For You plan, an AWeber team sets up your emails, a landing page and your workflows within a week. AI tools build signup forms and pages and suggest subject lines. You can reach a person by phone, chat or email at any hour, which helps if you only get to the office work late at night after a job.
+      [AWeber](https://www.aweber.com/) is a dedicated email marketing tool for owners who would rather have real people help them get set up. On the Done For You plan, an AWeber team sets up your emails, a landing page and your workflows within a week. AI tools build signup forms and pages and suggest subject lines. You can reach a person by phone, chat or email at any hour, which helps if you only get to the office work late at night after a job.
 
       **Pros**
 
@@ -278,7 +278,7 @@ entries:
       **Cons**
 
       - Free plan emails show Sender branding
-      - No AI that drafts the emails for you
+      - No built-in AI writer for your emails
       - Sending stops when you hit the monthly cap
 
       **Pricing**
@@ -340,8 +340,8 @@ entries:
       **Cons**
 
       - Marketing Tools is a paid add-on
-      - Follow-up wording stays generic until you edit it
-      - Campaign tools sit apart from the main job flow
+      - Built to run jobs more than to write campaigns
+      - Learning the full app takes time for a new crew
 
       **Pricing**
 
@@ -371,7 +371,7 @@ entries:
       **Cons**
 
       - Marketing campaigns cost extra as an add-on
-      - Follow-ups are templates, with no AI writer
+      - Built to run jobs more than to market them
       - Prices only show after a short quiz
 
       **Pricing**
@@ -433,7 +433,7 @@ entries:
       **Cons**
 
       - A one-time setup package is required
-      - Built for marketing, with no help on support replies
+      - Little help answering customer support emails
       - The trial limits you to 25 email sends
 
       **Pricing**

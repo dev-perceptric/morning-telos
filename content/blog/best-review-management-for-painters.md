@@ -412,7 +412,7 @@ entries:
     best_for_short: "Residential painting crews"
     price_short: "$79/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is job management software for home service pros, with review management and automated follow-ups built in. Because the job lives in the same app, a request can go out once the work is done. Good-better-best proposals on Essentials and up let you offer a basic, standard and premium paint package. Consumer financing comes with every plan, which can help on a large exterior repaint.
+      [Housecall Pro](https://www.housecallpro.com/) is job management software for home service pros, with review management and automated follow-ups built in. Because the job lives in the same app, asking for a review can be part of closing out the work. Good-better-best proposals on Essentials and up let you offer a basic, standard and premium paint package. Consumer financing comes with every plan, which can help on a large exterior repaint.
 
       **Pros**
 
@@ -425,7 +425,7 @@ entries:
       **Cons**
 
       - Higher plans cost a lot more per month
-      - Follow-up wording uses set templates
+      - Reviews are one small part of a big app
       - Prices only show after a short quiz
 
       **Pricing**
@@ -471,7 +471,7 @@ entries:
     shot: /img/blog/shots/whitespark.webp
     known_for: "Local SEO tools sold one by one"
     best_for_short: "Owners who buy only what they need"
-    price_short: "$1/location/month"
+    price_short: "$79/location/month"
     body: |
       [Whitespark](https://whitespark.ca/) is a set of local SEO tools and services for businesses that want to rank higher in Google's local results. Each tool is sold on its own. Reputation Builder sends review requests by email or SMS and watches more than 100 review sites. A free Google Review Link Generator makes a direct link to your review form, which is handy to print on a leave-behind card at the end of a job.
 
@@ -487,7 +487,7 @@ entries:
 
       - Reputation Builder costs more than its other tools
       - No AI to draft requests or replies
-      - Separate tools can mean separate logins
+      - Each tool is bought and set up on its own
 
       **Pricing**
 
@@ -570,7 +570,7 @@ Prices on this list run from nothing at all to hundreds a month. Think about how
 2. **Pick email, text or both.** Six tools here can text a request: Podium, NiceJob, Cloutly, GatherUp, BrightLocal and Whitespark. Morning Telos asks by email only, from the Gmail or Outlook address homeowners already know. Plenty of painters text at the walkthrough and send an email reminder later.
 3. **Decide who writes the replies.** GatherUp, Cloutly, ReviewTrackers, Reputation and NiceJob Pro help draft replies with AI. Morning Telos writes a reply draft for each review that you post yourself. Grade.us and Whitespark leave the writing to you.
 4. **Count your locations.** Birdeye, Reputation, ReviewTrackers, Cloutly and Whitespark's Reputation Builder price per location. A one-office painter often gets more from a flat price.
-5. **Check the fine print.** Broadly and paid Trustpilot plans both lock you in for a year, and Broadly adds a setup fee. NiceJob is contract-free and GatherUp can bill month to month. Grade.us keeps your payment even if you cancel early.
+5. **Check the fine print.** Broadly and paid Trustpilot plans both lock you in for a year, and Broadly adds a setup fee. NiceJob is contract-free and GatherUp can bill month to month. Grade.us has a no-refund policy.
 6. **Test it on last month's jobs.** During the trial, send requests to every homeowner from the last few weeks. Count the reviews that come back and read how the requests sound. That tells you more than any demo.
 
 Cleaning companies weigh a similar list with recurring visits in mind, and the [review tools for cleaning businesses](/blog/best-review-management-for-cleaning-business/) guide shows how that changes the choice.
