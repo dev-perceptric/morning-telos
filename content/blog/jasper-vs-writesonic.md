@@ -69,7 +69,7 @@ So ask yourself one question. Is your problem "we need more good content" or "AI
 
 ## Writing: Everyday Marketing vs SEO Articles
 
-Jasper covers the wide range of daily marketing writing. You get 100+ ready-made marketing agents, a Canvas workspace and a marketing editor with one-click rephrase, tone and length changes. It can remix one piece into others, like turning a blog post into social posts. A Chrome and Edge extension brings Jasper into Gmail, Google Docs, WordPress, HubSpot and LinkedIn tabs. Jasper puts no article cap on the Pro plan, though a fair use policy applies.
+Jasper covers the wide range of daily marketing writing. You get 100+ ready-made marketing agents, a Canvas workspace and a marketing editor with one-click rephrase, tone and length changes. It can remix one piece into others, like turning a blog post into social posts. A Chrome and Edge extension brings Jasper into Gmail, Google Docs, WordPress, HubSpot and LinkedIn tabs. A fair use policy applies if you use it very heavily.
 
 Writesonic's writing centers on long SEO articles. Its AI Article Writer runs a 100+ step process for each one, with search results research, citations and E-E-A-T checks. Its agents can also rewrite existing articles for Google and AI search and draft outreach to earn citations. Articles are counted: 15 a month on Starter, 25 on Basic and 50 on Growth. Growth users can add 20 more for $100/month.
 
@@ -111,9 +111,9 @@ Writesonic centers on text and search visibility, so plan on a separate tool for
 
 ## Publishing and Integrations
 
-Writesonic publishes to WordPress, Sanity and Contentful, and it connects to ChatGPT, Claude and Codex through MCP. It also lists Vercel, Cloudflare, LinkedIn, YouTube, a public API and a Chrome extension. There's no Slack or HubSpot integration on its list.
+Writesonic publishes to WordPress, Sanity and Contentful, and it connects to ChatGPT, Claude and Codex through MCP. It also connects to Vercel, Cloudflare, LinkedIn and YouTube, and offers a public API and a Chrome extension.
 
-Jasper works with Google Docs, Microsoft Word, SharePoint, Slack, Webflow, Asana, Monday.com and more on Pro. API access, Zapier, Make and BigQuery links, custom agents in Jasper Studio and bulk runs in Jasper Grid are Business features.
+Jasper works with Google Docs, Microsoft Word, SharePoint, Slack, Webflow, Asana and Monday.com. Pro includes its integrations marketplace and the browser extension. API access, API-powered links to Zapier, Make and BigQuery, custom agents in Jasper Studio and bulk runs in Jasper Grid are Business features.
 
 **Who wins:** Writesonic, for pushing articles straight into WordPress or a headless CMS. Jasper, for teams that write in Google Docs or Word.
 
@@ -137,7 +137,7 @@ Pro is a single-user plan. More users means moving to Business. Nonprofits can g
 - **Growth:** $399/month billed yearly or $499/month billed monthly, for 3 users, 2 projects, 200 prompts, 50 articles and sentiment analysis.
 - **Enterprise:** Custom pricing, contact sales, with all 10 AI platforms, the full Action Center, an Outreach Agent and SSO.
 
-Extra users cost $50/user/month, up to 5 users in all. Paying yearly saves 20%.
+On Basic and Growth, extra users cost $50/user/month, up to 5 users in all. Paying yearly saves 20%.
 
 Both trials last 7 days and need a card. Both offer a 7-day refund window after you're charged.
 
