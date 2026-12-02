@@ -2,7 +2,7 @@
 title: "12 Best Squarespace Alternatives in 2027"
 description: "The 12 best Squarespace alternatives in 2027, from Morning Telos and Wix to Webflow, Framer and Durable, compared on features, pros, cons and real prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-30
 image: /img/blog/squarespace-alternatives.webp
 image_alt: "Statues of Archon and Leo from the Morning Telos AI team"
 team: [archon, theseus]

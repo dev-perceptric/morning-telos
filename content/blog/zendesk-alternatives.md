@@ -2,7 +2,7 @@
 title: "11 Best Zendesk Alternatives in 2027"
 description: "Compare the 11 best Zendesk alternatives in 2027, from Morning Telos to Intercom, Freshdesk and Help Scout, with pros, cons, AI costs and current prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-19
 image: /img/blog/zendesk-alternatives.webp
 image_alt: "Statue of Irene from the Morning Telos AI team"
 team: [irene, midas]
@@ -449,7 +449,7 @@ A per-resolution price looks small, but a busy month can add up. Guess how many 
 5. **Make sure it fits your other tools.** Stores should check the Shopify link. Teams on a CRM should look at HubSpot or tools that connect to it.
 6. **Test with real questions.** Use the trial to answer last week's actual customer emails. If you still rewrite most replies, keep looking.
 
-Fewer questions is the best support of all. A clear FAQ and a friendly [About Us page](/blog/about-us-page-templates/) answer a lot before anyone writes in.
+Fewer questions is the best support of all. A clear FAQ and a friendly About Us page answer a lot before anyone writes in.
 
 ## How to Move from Zendesk
 
@@ -459,7 +459,7 @@ Fewer questions is the best support of all. A clear FAQ and a friendly [About Us
 4. **Point your support email and chat to the new tool.** Test with a few real messages before you switch fully.
 5. **Close Zendesk once nothing runs there.** Keep an export of your old tickets for your records.
 
-If customers also call, think about after-hours calls too. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) help callers know when they'll hear back. If you move to Morning Telos, Irene reads your website first, then drafts answers in Gmail, Outlook, Zendesk or Help Scout for you to approve.
+If customers also call, think about after-hours calls too. These after-hours voicemail scripts help callers know when they'll hear back. If you move to Morning Telos, Irene reads your website first, then drafts answers in Gmail, Outlook, Zendesk or Help Scout for you to approve.
 
 [[OFFER]]
 

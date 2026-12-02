@@ -2,7 +2,7 @@
 title: "Motion Review (2027): Is It Worth It?"
 description: "Motion review for 2027: how its AI plans your tasks, projects and meetings, who it suits, and what it costs, from $19/month per seat billed annually."
 category: reviews
-date: 2027-01-01
+date: 2027-01-27
 image: /img/blog/motion-review.webp
 image_alt: "Statues of Alexander and Midas from the Morning Telos AI team"
 team: [alexander, midas]

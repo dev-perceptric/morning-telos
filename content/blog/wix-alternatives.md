@@ -2,7 +2,7 @@
 title: "14 Best Wix Alternatives in 2027"
 description: "Compare the 14 best Wix alternatives in 2027, from Morning Telos and Squarespace to Webflow and Framer, with features, pros, cons and current prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-08
 image: /img/blog/wix-alternatives.webp
 image_alt: "Statue of Archon holding a hammer and a web page"
 team: [archon, theseus]

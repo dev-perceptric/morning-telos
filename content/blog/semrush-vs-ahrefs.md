@@ -2,7 +2,7 @@
 title: "Semrush vs Ahrefs: Which SEO Tool Is Best? (2027)"
 description: "Semrush vs Ahrefs in 2027: data, AI search tracking, plans and prices compared, so you can see which SEO tool fits your business, plus a third option."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-18
 image: /img/blog/semrush-vs-ahrefs.webp
 image_alt: "Marble statue drawing a bow"
 team: [theseus, archon]

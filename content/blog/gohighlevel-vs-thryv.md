@@ -2,7 +2,7 @@
 title: "GoHighLevel vs Thryv: Which Platform Is Best? (2027)"
 description: "GoHighLevel vs Thryv in 2027: CRM, texting, booking, payments, AI and pricing compared, so you can see which all-in-one platform fits your business."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-09
 image: /img/blog/gohighlevel-vs-thryv.webp
 image_alt: "Marble statue holding up a glowing orb"
 team: [midas, leo]
@@ -134,7 +134,7 @@ Both platforms give you tools. You still have to set up the automations, write t
 
 Be clear on the limits. Morning Telos doesn't text, answer calls or send missed call text-backs. It doesn't take payments, send invoices or manage listings, and it doesn't post to Google Business Profile. If those are the core of your day, GoHighLevel or Thryv covers them better. If you want the follow-up and marketing done for you, with your OK first, Morning Telos fits. Plans start at $49/month after a 14-day free trial with no card.
 
-Calls you miss still need a plan. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) help you set up a message that keeps leads warm until you call back.
+Calls you miss still need a plan. These after-hours voicemail scripts help you set up a message that keeps leads warm until you call back.
 
 ## Which Should You Pick?
 

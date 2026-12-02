@@ -2,7 +2,7 @@
 title: "25+ Booking Confirmation Email Templates (Copy & Paste)"
 description: "32 booking confirmation email templates for appointments, visits, classes and calls, plus reschedule and cancel emails for salons, clinics and home services."
 category: templates
-date: 2027-01-01
+date: 2027-01-15
 image: /img/blog/booking-confirmation-email-templates.webp
 image_alt: "Statue of Cleo from the Morning Telos AI team"
 team: [cleo, midas]
@@ -534,7 +534,7 @@ Keep health details out of email. Use a secure link for forms.
 
 ### Calls and consultations
 
-For a new client, a link to your team or About page helps them feel ready. These [about us page templates](/blog/about-us-page-templates/) can help if yours needs work.
+For a new client, a link to your team or About page helps them feel ready. These about us page templates can help if yours needs work.
 
 [[TPL consult]]
 
@@ -548,7 +548,7 @@ For a new client, a link to your team or About page helps them feel ready. These
 
 ### Reschedules, cancellations and waitlists
 
-Some customers will call to change a booking after you close. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can point them to your reschedule link.
+Some customers will call to change a booking after you close. These after-hours voicemail scripts can point them to your reschedule link.
 
 [[TPL changes]]
 

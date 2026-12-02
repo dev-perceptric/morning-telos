@@ -2,7 +2,7 @@
 title: "Wix vs Squarespace: Which Website Builder Is Best? (2027)"
 description: "Wix vs Squarespace in 2027: templates, AI tools, stores, booking and real prices compared, so you can see which website builder fits your small business."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-25
 image: /img/blog/wix-vs-squarespace.webp
 image_alt: "Marble statue working on a laptop"
 team: [archon, theseus]

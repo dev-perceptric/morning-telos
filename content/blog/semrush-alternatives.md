@@ -2,7 +2,7 @@
 title: "14 Best Semrush Alternatives in 2027"
 description: "Compare the 14 best Semrush alternatives in 2027, from Morning Telos to Ahrefs, SE Ranking and Moz, with features, pros, cons and current prices for each."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-07
 image: /img/blog/semrush-alternatives.webp
 image_alt: "Statue of Theseus beside an open book"
 team: [theseus, archon]
@@ -533,7 +533,7 @@ Switching SEO tools is easier than it sounds, because most of your history lives
 1. **Export your data from Semrush.** Download your tracked keyword list, your top competitor domains and your latest Site Audit issues as spreadsheets.
 2. **Connect Google Search Console to the new tool.** Most SEO tools pull your real search data from it, so you keep your history even after Semrush ends. SE Ranking also offers free assisted migration with annual plans.
 3. **Import your keyword list.** Add the same keywords and competitors, then let the new tool run for two weeks while Semrush is still active. Compare the ranks side by side.
-4. **Test it with one real job.** Pick one page that needs work and use the new tool to plan and fix it. If you use Morning Telos, ask Theseus for a content plan and have Archon draft the page, then read it before you approve. Need an easy first page? The [About Us page templates](/blog/about-us-page-templates/) are a good starting point.
+4. **Test it with one real job.** Pick one page that needs work and use the new tool to plan and fix it. If you use Morning Telos, ask Theseus for a content plan and have Archon draft the page, then read it before you approve. Need an easy first page? The About Us page templates are a good starting point.
 5. **Switch over.** Semrush lets you cancel, upgrade or downgrade at any time unless you are on custom terms. Cancel before your next billing date.
 
 [[OFFER]]

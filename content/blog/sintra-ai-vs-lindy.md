@@ -2,7 +2,7 @@
 title: "Sintra AI vs Lindy: Which AI Tool Is Best? (2027)"
 description: "Sintra AI vs Lindy in 2027: content helpers or an inbox and meeting assistant. Compare features, prices and trials to see which AI tool fits your business."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-02
 image: /img/blog/sintra-ai-vs-lindy.webp
 image_alt: "Marble statue holding up a glowing orb"
 team: [alexander, midas]

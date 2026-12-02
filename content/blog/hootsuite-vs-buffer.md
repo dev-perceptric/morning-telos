@@ -2,7 +2,7 @@
 title: "Hootsuite vs Buffer: Which Social Tool Is Best? (2027)"
 description: "Hootsuite vs Buffer in 2027: compare prices, features, AI help and free plans to see which social tool fits your business, plus an option that writes posts."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-14
 image: /img/blog/hootsuite-vs-buffer.webp
 image_alt: "Statues of Leo and Theseus from the Morning Telos AI team"
 team: [leo, theseus]

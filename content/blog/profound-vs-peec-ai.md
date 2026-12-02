@@ -2,7 +2,7 @@
 title: "Profound vs Peec AI: Which AI Visibility Tool Is Best? (2027)"
 description: "Profound vs Peec AI in 2027: AI answer tracking, content tools, pricing and plans compared, so you can see which AI visibility tool fits your team best."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-20
 image: /img/blog/profound-vs-peec-ai.webp
 image_alt: "Statue of Theseus from the Morning Telos AI team"
 team: [theseus, archon]
@@ -120,7 +120,7 @@ Profound offers exports, an API and SSO for larger teams. It connects to Google 
 
 Profound and Peec AI are built for marketing teams that track many prompts across one or more brands. Many small businesses want something simpler. They want to know what AI says about them, and they want someone to fix it.
 
-[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. [Archon](/ai-employees/ai-website-builder/) then writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it. Clear pages about who you are help, too, and the [About Us page templates](/blog/about-us-page-templates/) are an easy place to start.
+[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. [Archon](/ai-employees/ai-website-builder/) then writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it. Clear pages about who you are help, too, and the About Us page templates are an easy place to start.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

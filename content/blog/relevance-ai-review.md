@@ -2,7 +2,7 @@
 title: "Relevance AI Review (2027): Is It Worth It?"
 description: "Relevance AI review for 2027: how its AI agents and Invent builder work, who it suits, and what Pro, Team, Actions and Vendor Credits cost a business."
 category: reviews
-date: 2027-01-01
+date: 2027-01-21
 image: /img/blog/relevance-ai-review.webp
 image_alt: "Statue of Alexander from the Morning Telos AI team"
 team: [alexander, midas]

@@ -2,7 +2,7 @@
 title: "45+ About Us Page Templates (Copy & Paste)"
 description: "Copy-and-paste About Us page templates for small businesses: headlines, founder stories, values, team bios, trust sections and full pages by industry."
 category: templates
-date: 2027-01-01
+date: 2027-01-17
 image: /img/blog/about-us-page-templates.webp
 image_alt: "Statue of Archon from the Morning Telos AI team"
 team: [archon, theseus]
@@ -467,7 +467,7 @@ Here's a simple order that works for most small businesses. You don't need every
 | 6 | Where you work | Local Community and Service Area |
 | 7 | One button to book, call or buy | Calls to Action |
 
-If you want to see which words people use to search for businesses like yours, a keyword tool helps. This list of [Ahrefs alternatives](/blog/ahrefs-alternatives/) compares keyword tools you can use.
+If you want to see which words people use to search for businesses like yours, a keyword tool helps. This list of Ahrefs alternatives compares keyword tools you can use.
 
 ## Mistakes to Avoid
 
@@ -475,7 +475,7 @@ If you want to see which words people use to search for businesses like yours, a
 - **Stock photos of strangers.** Customers can tell. A phone photo of your real team works better.
 - **Claims you can't back up.** "Best in town" means little. A review quote or a guarantee means more.
 - **A wall of text.** Use short paragraphs and headings so people can skim.
-- **No way to reach you.** Put your phone number, hours and a booking button on the page. If calls come in after you close, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) help you catch them.
+- **No way to reach you.** Put your phone number, hours and a booking button on the page. If calls come in after you close, these after-hours voicemail scripts help you catch them.
 - **Never updating it.** Refresh team bios, review counts and photos at least once a year.
 
 [[OFFER]]

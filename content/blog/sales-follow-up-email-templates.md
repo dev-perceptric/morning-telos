@@ -2,7 +2,7 @@
 title: "50+ Sales Follow-Up Email Templates (Copy & Paste)"
 description: "54 sales follow-up email templates for every stage: new leads, after the call, after the proposal, objections and after the sale, for small businesses."
 category: templates
-date: 2027-01-01
+date: 2027-01-28
 image: /img/blog/sales-follow-up-email-templates.webp
 image_alt: "Statue of Midas from the Morning Telos AI team"
 team: [midas, cyrus]
@@ -690,7 +690,7 @@ Swap the brackets for your own details. [Price] is your real price or price rang
 
 ### Following up on a new lead or inquiry
 
-Speed matters with new leads. Reply the same day if you can. If leads often call after you close, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) help you catch them.
+Speed matters with new leads. Reply the same day if you can. If leads often call after you close, these after-hours voicemail scripts help you catch them.
 
 [[TPL inquiry]]
 

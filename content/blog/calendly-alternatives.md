@@ -2,7 +2,7 @@
 title: "12 Best Calendly Alternatives in 2027"
 description: "Compare the 12 best Calendly alternatives in 2027, from Morning Telos to Acuity, Cal.com and SavvyCal, with features, pros, cons and current prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-14
 image: /img/blog/calendly-alternatives.webp
 image_alt: "Statue of Cleo holding a calendar and a pocket watch"
 team: [cleo, midas]
@@ -471,7 +471,7 @@ A move takes an afternoon if you plan it.
 
 1. **List your event types.** Write down each meeting type, its length, its buffer times and any intake questions. Note any payments you collect.
 2. **Set up the new tool.** Recreate your event types and connect your calendars. TidyCal has a built-in importer from Calendly that can save time.
-3. **Update every place your link lives.** Swap the link on your website, email signature, social profiles and any automated emails. Your voicemail greeting may mention it too. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) show how to point callers to a booking link.
+3. **Update every place your link lives.** Swap the link on your website, email signature, social profiles and any automated emails. Your voicemail greeting may mention it too. These after-hours voicemail scripts show how to point callers to a booking link.
 4. **Test with one real booking.** Book yourself, check the invite and reminders, then cancel and reschedule to see what the client sees.
 5. **Run both for a week.** Keep Calendly open for meetings already booked, then close it once the new tool works.
 

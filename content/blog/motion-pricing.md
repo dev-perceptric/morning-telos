@@ -2,7 +2,7 @@
 title: "Motion Pricing: Plans and Costs Explained (2027)"
 description: "Motion pricing for 2027: Pro AI starts at $19/month per seat billed annually, one person pays $29/month, and extra AI credits cost more. See every plan."
 category: reviews
-date: 2027-01-01
+date: 2027-01-27
 image: /img/blog/motion-pricing.webp
 image_alt: "Statues of Leo, Cyrus and Irene from the Morning Telos AI team"
 team: [alexander, midas]

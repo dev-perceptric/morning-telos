@@ -2,7 +2,7 @@
 title: "Jasper vs Copy.ai: Which AI Writer Is Best? (2027)"
 description: "Jasper vs Copy.ai in 2027: compare prices, brand voice, AI agents and workflows to see which AI writer fits your team, plus an option that sends the work."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-13
 image: /img/blog/jasper-vs-copy-ai.webp
 image_alt: "Marble statue holding an abacus"
 team: [cyrus, leo]
@@ -134,7 +134,7 @@ You don't need to know which teammate to ask. Tell [Alexander, the AI chief of s
 
 Be clear on the limits. Morning Telos is a team with set jobs, so it isn't a blank AI editor for any kind of writing, and it has no image tools like Jasper's. Cyrus sends from your own inbox a few at a time, so it suits small lists better than very large ones. Plans cost $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card.
 
-If a page on your own site needs new words, these [about us page templates](/blog/about-us-page-templates/) show what good copy looks like. And if search traffic is the goal, compare the [Ahrefs alternatives](/blog/ahrefs-alternatives/) before you write a word.
+If a page on your own site needs new words, these about us page templates show what good copy looks like. And if search traffic is the goal, compare the Ahrefs alternatives before you write a word.
 
 ## Which Should You Pick?
 

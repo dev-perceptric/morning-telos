@@ -2,7 +2,7 @@
 title: "25+ Meta Description Templates (Copy & Paste)"
 description: "Copy-and-paste meta description templates for small business websites: home, service, location, blog, product, about and offer pages, plus industry examples."
 category: templates
-date: 2027-01-01
+date: 2027-01-20
 image: /img/blog/meta-description-templates.webp
 image_alt: "Statues of Theseus and Archon from the Morning Telos AI team"
 team: [theseus, archon]
@@ -248,7 +248,7 @@ To see which pages already get the most search traffic, use Google Search Consol
 - **Stuffing keywords.** "Plumber [City] plumbing [City] plumbers" reads like spam and gets fewer clicks.
 - **Promising what the page doesn't have.** If you mention prices, show prices on the page.
 - **Forgetting to update it.** Old offers, old hours and old phone numbers cost you calls.
-- **Writing for robots.** Write for a person scrolling on a phone who wants to know if you can help. Make sure your phone number on the page reaches someone, and see these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) for calls that come in when you're closed.
+- **Writing for robots.** Write for a person scrolling on a phone who wants to know if you can help. Make sure your phone number on the page reaches someone, and see these after-hours voicemail scripts for calls that come in when you're closed.
 
 [[OFFER]]
 

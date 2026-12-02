@@ -2,7 +2,7 @@
 title: "Morning Telos vs Motion: Which AI Team Is Best? (2027)"
 description: "Morning Telos vs Motion in 2027: Motion plans your tasks and calendar, while Morning Telos drafts the work for your OK. Compare features, prices and fit."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-28
 image: /img/blog/morning-telos-vs-motion.webp
 image_alt: "Marble statue holding up a glowing orb"
 team: [alexander, midas]

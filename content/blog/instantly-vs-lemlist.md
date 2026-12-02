@@ -2,7 +2,7 @@
 title: "Instantly vs lemlist: Which Cold Email Tool Is Best? (2027)"
 description: "Instantly vs lemlist in 2027: compare prices, warmup, lead data and channels to see which cold email tool fits your team, and how to send cold email well."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-31
 image: /img/blog/instantly-vs-lemlist.webp
 image_alt: "Statue of Cyrus from the Morning Telos AI team"
 team: [midas, cyrus]
@@ -66,7 +66,7 @@ A few rules keep your outreach welcome:
 - **Send slowly at first:** Both tools warm up new inboxes before you send at volume. Use that, and keep daily sends modest.
 - **Be ready when they reply:** Someone who writes back wants an answer fast. Have your calendar link and prices close at hand.
 
-Businesses you email will often look you up before they reply. A clear About page helps, and these [About Us page templates](/blog/about-us-page-templates/) make it quick to write one.
+Businesses you email will often look you up before they reply. A clear About page helps, and these About Us page templates make it quick to write one.
 
 ## Pricing Model
 
@@ -149,7 +149,7 @@ Morning Telos gives a small business a team of 8 AI employees. [Midas](/ai-emplo
 
 It has clear limits. Morning Telos is not a cold email tool. It has no lead database and no inbox warmup, and it sends from your own inbox a few at a time. It doesn't make calls or send texts either. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card.
 
-If your outreach brings in calls, make sure no one hits a dead end after hours. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) help you greet them well.
+If your outreach brings in calls, make sure no one hits a dead end after hours. These after-hours voicemail scripts help you greet them well.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=instantly-vs-lemlist)**
 

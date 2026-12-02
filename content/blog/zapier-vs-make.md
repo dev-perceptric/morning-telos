@@ -2,7 +2,7 @@
 title: "Zapier vs Make: Which Automation Tool Is Best? (2027)"
 description: "Zapier vs Make in 2027: compare apps, pricing, AI features and ease of use to pick the right automation tool, plus an option with ready-made AI teammates."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-07
 image: /img/blog/zapier-vs-make.webp
 image_alt: "Marble statue holding a tablet"
 team: [alexander, midas]
@@ -143,9 +143,9 @@ Not sure where to start? These jobs give most owners the fastest payoff, whichev
 2. **Quote follow-ups.** A reminder a few days after you send a quote wins back jobs that would go quiet.
 3. **Weekly reports.** Pull last week's sales, leads and bookings into one place every Monday.
 4. **Social posts.** Plan a week of posts in one sitting and let them go out on schedule.
-5. **Rank tracking.** If you check your Google rankings by hand, an SEO tool can do it for you. The [Ahrefs alternatives](/blog/ahrefs-alternatives/) list has options at lower prices.
+5. **Rank tracking.** If you check your Google rankings by hand, an SEO tool can do it for you. The Ahrefs alternatives list has options at lower prices.
 
-Some jobs need no automation at all. A clear message for missed calls after hours does a lot of work by itself, and these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) give you wording to start with.
+Some jobs need no automation at all. A clear message for missed calls after hours does a lot of work by itself, and these after-hours voicemail scripts give you wording to start with.
 
 ## Which Should You Pick?
 

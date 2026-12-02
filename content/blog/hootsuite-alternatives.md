@@ -2,7 +2,7 @@
 title: "16 Best Hootsuite Alternatives in 2027"
 description: "Compare the 16 best Hootsuite alternatives in 2027, from Morning Telos to Buffer and Sprout Social, with lower prices, simpler tools, pros and cons."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-02
 image: /img/blog/hootsuite-alternatives.webp
 image_alt: "Statue of Leo juggling social media icons"
 team: [leo, theseus]
@@ -605,7 +605,7 @@ Free plans work well for testing. Once you post every day, the limits tend to bi
 2. **List your connected accounts.** Note every profile, page and login so nothing gets left behind.
 3. **Connect your accounts to the new tool.** Most tools sign in to each network in a few clicks. Start with the account you post on most.
 4. **Rebuild next week's calendar.** Schedule one week of posts in the new tool. If it has AI, let it draft the week from your website and past posts, then edit.
-5. **Update your bio links.** If you used a link-in-bio page, swap it for the new one. It's also a good moment to refresh your website's About page, and these [about us page templates](/blog/about-us-page-templates/) can help.
+5. **Update your bio links.** If you used a link-in-bio page, swap it for the new one. It's also a good moment to refresh your website's About page, and these about us page templates can help.
 6. **Run both for a week, then cancel.** Keep Hootsuite until the new tool has posted a full week on time. Then turn off renewals before your next billing date.
 
 [[OFFER]]

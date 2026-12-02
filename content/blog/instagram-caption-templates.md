@@ -2,7 +2,7 @@
 title: "50+ Instagram Caption Templates (Copy & Paste)"
 description: "Copy-and-paste Instagram caption templates for small businesses: services, before and after shots, reviews, tips, offers, holidays and a set for each industry."
 category: templates
-date: 2027-01-01
+date: 2027-01-09
 image: /img/blog/instagram-caption-templates.webp
 image_alt: "Statue of Leo from the Morning Telos AI team"
 team: [leo, theseus]
@@ -456,7 +456,7 @@ You don't need to post every day. A steady plan you can stick to works better. H
 
 Swap in a holiday post when one comes up. If you only have time for one post a week, make it a before and after or a review. Those show real work from real customers.
 
-Your Instagram bio should tell the same story as your website. If yours needs a refresh, these [about us page templates](/blog/about-us-page-templates/) can help you get the wording right in both places.
+Your Instagram bio should tell the same story as your website. If yours needs a refresh, these about us page templates can help you get the wording right in both places.
 
 ## Mistakes to Avoid
 
@@ -465,7 +465,7 @@ Your Instagram bio should tell the same story as your website. If yours needs a 
 - **Only selling.** Mix in tips, people and stories. Offers work best when they're the odd post out.
 - **No next step.** Every caption should tell people what to do, even if it's only "save this for later."
 - **Posting faces or homes without asking.** Get a clear OK from the customer first, in writing if you can.
-- **Ignoring DMs and comments.** Instagram is a two-way channel. Check messages daily, and set up an auto reply for nights and weekends. For calls that come in after you close, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) work well alongside it.
+- **Ignoring DMs and comments.** Instagram is a two-way channel. Check messages daily, and set up an auto reply for nights and weekends. For calls that come in after you close, these after-hours voicemail scripts work well alongside it.
 
 [[OFFER]]
 

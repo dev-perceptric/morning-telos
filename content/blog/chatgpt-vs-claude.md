@@ -2,7 +2,7 @@
 title: "ChatGPT vs Claude: Which AI Assistant Is Best? (2027)"
 description: "ChatGPT vs Claude in 2027: compare free plans, paid prices, team plans and features to see which AI assistant fits your work and your small business."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-03
 image: /img/blog/chatgpt-vs-claude.webp
 image_alt: "Marble statue moving a globe with a lever"
 team: [alexander, cleo]
@@ -109,7 +109,7 @@ ChatGPT offers deep research, file uploads and data analysis. It makes images an
 
 Claude offers web search, file creation and code running in chat. It creates documents, slides, spreadsheets and other files, and Artifacts let you see and edit what it builds right next to the chat. Claude Design, Slides and Docs give those files their own space. Claude also keeps a memory across conversations and uses connectors to reach your apps and tools.
 
-For small business writing, either one can draft an email, a blog post or a page. If you are writing your website copy, for example, start from proven [About Us page templates](/blog/about-us-page-templates/) and ask either assistant to fit them to your business. The same goes for scripts, like an [after-hours voicemail greeting](/blog/after-hours-voicemail-scripts/).
+For small business writing, either one can draft an email, a blog post or a page. If you are writing your website copy, for example, start from proven About Us page templates and ask either assistant to fit them to your business. The same goes for scripts, like an after-hours voicemail greeting.
 
 **Who wins:** ChatGPT, if images and voice matter to you. Claude, if you mostly turn ideas into finished documents, slides and spreadsheets.
 
@@ -129,7 +129,7 @@ ChatGPT and Claude are great at answering questions and drafting. A common patte
 
 That is the gap Morning Telos fills. It gives a small business a team of 8 AI employees who work inside the business's own apps. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote from your Gmail or Outlook. [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in Google Calendar or Calendly, books meetings and sends reminders. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from every connected app and hands each task to the right teammate. Nothing goes out until you approve it.
 
-Morning Telos also helps you show up inside these assistants. [Theseus](/ai-employees/ai-seo-specialist/) checks every day what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews say when people ask about your kind of business. If you want to compare classic SEO tools as well, see these [Ahrefs alternatives](/blog/ahrefs-alternatives/).
+Morning Telos also helps you show up inside these assistants. [Theseus](/ai-employees/ai-seo-specialist/) checks every day what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews say when people ask about your kind of business. If you want to compare classic SEO tools as well, see these Ahrefs alternatives.
 
 Morning Telos is built for business work, so it won't replace a general assistant for every question. It has no phone answering or texting, and its 8 teammates come ready-made, with no builder for custom agents. It costs $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
 

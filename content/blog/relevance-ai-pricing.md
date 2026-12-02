@@ -2,7 +2,7 @@
 title: "Relevance AI Pricing: Plans and Costs Explained (2027)"
 description: "Relevance AI pricing for 2027: Pro starts at $19/month billed annually, Team costs $234/month, and extra Actions are $80 per 1,000. See every plan and fee."
 category: reviews
-date: 2027-01-01
+date: 2027-01-22
 image: /img/blog/relevance-ai-pricing.webp
 image_alt: "Marble bust in sunglasses holding a coffee mug"
 team: [alexander, midas]

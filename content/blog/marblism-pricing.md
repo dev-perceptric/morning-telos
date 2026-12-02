@@ -2,7 +2,7 @@
 title: "Marblism Pricing: Plans and Costs Explained (2027)"
 description: "Marblism pricing for 2027: the 50-hour plan starts at $24/month billed yearly. See every hours plan, what each task costs in hours and how to pay less."
 category: reviews
-date: 2027-01-01
+date: 2027-01-10
 image: /img/blog/marblism-pricing.webp
 image_alt: "Marble statue carrying a globe on his shoulder"
 team: [alexander, midas]

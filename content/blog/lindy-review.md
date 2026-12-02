@@ -2,7 +2,7 @@
 title: "Lindy Review (2027): Is It Worth It?"
 description: "This Lindy review for 2027 covers inbox help, meeting notes, phone calls and credits, who Lindy suits, and what the $49.99 per user Team plan gets you."
 category: reviews
-date: 2027-01-01
+date: 2027-01-15
 image: /img/blog/lindy-review.webp
 image_alt: "Statues of Leo, Cyrus and Irene from the Morning Telos AI team"
 team: [alexander, midas]

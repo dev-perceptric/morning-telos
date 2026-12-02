@@ -2,7 +2,7 @@
 title: "50+ Newsletter Templates (Copy & Paste)"
 description: "54 email newsletter templates for small businesses: monthly updates, tips, offers, seasonal news and win-backs, with versions for shops, salons and clinics."
 category: templates
-date: 2027-01-01
+date: 2027-01-26
 image: /img/blog/newsletter-templates.webp
 image_alt: "Statues of Cyrus and Midas from the Morning Telos AI team"
 team: [cyrus, midas]
@@ -799,7 +799,7 @@ Tips are the easiest way to give readers something useful, even when you have no
 
 ### Seasonal and holiday newsletters
 
-If you close for the holidays, update your phone greeting too. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) include holiday versions.
+If you close for the holidays, update your phone greeting too. These after-hours voicemail scripts include holiday versions.
 
 [[TPL seasonal]]
 
@@ -817,7 +817,7 @@ Keep offers to one or two issues a quarter. If every email has a deal, people st
 
 ### Stories and behind the scenes
 
-People like to know who they're buying from. The same story you tell on your website works here too. These [about us page templates](/blog/about-us-page-templates/) can help you find it.
+People like to know who they're buying from. The same story you tell on your website works here too. These about us page templates can help you find it.
 
 [[TPL stories]]
 

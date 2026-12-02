@@ -2,7 +2,7 @@
 title: "50+ Customer Service Email Templates (Copy & Paste)"
 description: "Copy-and-paste customer service email templates for small businesses: first replies, delays, apologies, refunds, upset customers, follow-ups and feedback."
 category: templates
-date: 2027-01-01
+date: 2027-01-11
 image: /img/blog/customer-service-email-templates.webp
 image_alt: "Statue of Irene wearing a headset"
 team: [irene, midas]

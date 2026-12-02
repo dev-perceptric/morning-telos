@@ -2,7 +2,7 @@
 title: "Marblism Review (2027): Is It Worth It?"
 description: "Marblism review for 2027: what its seven AI employees do, how the hours plans work, what it costs from $24/month and who should pick something else."
 category: reviews
-date: 2027-01-01
+date: 2027-01-10
 image: /img/blog/marblism-review.webp
 image_alt: "Statues of Cleo and Alexander from the Morning Telos AI team"
 team: [alexander, midas]

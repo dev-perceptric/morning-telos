@@ -2,7 +2,7 @@
 title: "Sintra AI Review (2027): Is It Worth It?"
 description: "Sintra AI review for 2027: what its 12 AI helpers do, how credits work, what it costs from $52/month and which small business owners it suits best."
 category: reviews
-date: 2027-01-01
+date: 2027-01-04
 image: /img/blog/sintra-ai-review.webp
 image_alt: "Marble statue holding a small owl"
 team: [alexander, midas]

@@ -2,7 +2,7 @@
 title: "Morning Telos vs Relevance AI: Which AI Team Is Best? (2027)"
 description: "Morning Telos vs Relevance AI in 2027: a ready-made AI team for small businesses or a platform to build sales agents. Compare features, setup and prices."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-17
 image: /img/blog/morning-telos-vs-relevance-ai.webp
 image_alt: "Marble statue holding a small owl"
 team: [alexander, midas]

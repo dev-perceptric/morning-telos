@@ -2,7 +2,7 @@
 title: "21+ Cold Email Templates (Copy & Paste)"
 description: "29 cold email templates for small businesses pitching other businesses, with follow-ups, a clear opt-out line and versions for agencies, clinics and shops."
 category: templates
-date: 2027-01-01
+date: 2027-01-05
 image: /img/blog/cold-email-templates.webp
 image_alt: "Statue of Cyrus from the Morning Telos AI team"
 team: [midas, cyrus]
@@ -515,7 +515,7 @@ Offices, property managers, HOAs and restaurants all buy home services. These te
 
 ### Agencies and freelancers pitching local businesses
 
-Lead with something you noticed. If you sell SEO, a site audit tool helps you research before you write. The [Ahrefs alternatives](/blog/ahrefs-alternatives/) guide covers several options.
+Lead with something you noticed. If you sell SEO, a site audit tool helps you research before you write. The Ahrefs alternatives guide covers several options.
 
 [[TPL agency]]
 
@@ -581,7 +581,7 @@ In the US, commercial email falls under the CAN-SPAM Act. These are the basics:
 - **Sending the same email to everyone.** One line that shows you looked them up makes a big difference.
 - **Asking for an hour-long meeting.** Ask for 15 minutes, a quote or a sample.
 - **Following up forever.** Four or five emails in total is the limit. Then stop.
-- **Skipping your online presence.** Prospects will check you out. A clear About page helps, and these [about us page templates](/blog/about-us-page-templates/) can get you started.
+- **Skipping your online presence.** Prospects will check you out. A clear About page helps, and these about us page templates can get you started.
 
 [[OFFER]]
 

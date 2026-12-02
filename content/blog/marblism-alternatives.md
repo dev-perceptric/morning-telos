@@ -2,7 +2,7 @@
 title: "11 Best Marblism Alternatives in 2027"
 description: "Compare the 11 best Marblism alternatives in 2027, from Morning Telos to Sintra AI, Lindy and Smith.ai, with features, pros, cons and current prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-23
 image: /img/blog/marblism-alternatives.webp
 image_alt: "Marble statue carrying a globe on his shoulder"
 team: [alexander, midas]

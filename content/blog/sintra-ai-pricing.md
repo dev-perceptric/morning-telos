@@ -2,7 +2,7 @@
 title: "Sintra AI Pricing: Plans and Costs Explained (2027)"
 description: "Sintra AI pricing in 2027: $52/month on the 12-month plan, $59 on 3 months or $97 month to month, plus what credits, workspaces and VAT add to your bill."
 category: reviews
-date: 2027-01-01
+date: 2027-01-05
 image: /img/blog/sintra-ai-pricing.webp
 image_alt: "Statue of Alexander from the Morning Telos AI team"
 team: [alexander, midas]

@@ -2,7 +2,7 @@
 title: "15 Best Mailchimp Alternatives in 2027"
 description: "Compare the 15 best Mailchimp alternatives in 2027, from Morning Telos to Klaviyo, Brevo and MailerLite, with pros, cons, free plans and current prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-12
 image: /img/blog/mailchimp-alternatives.webp
 image_alt: "Marble statue of Hermes with a winged hat"
 team: [cyrus, midas]
@@ -564,7 +564,7 @@ If your list is small and these features cover what you send, staying may be the
 
 1. **Export your contacts from Mailchimp.** Keep each person's tags and whether they opted in. Leave out anyone who unsubscribed or bounced, so you don't email them again.
 2. **Import them into the new tool.** MailerLite has a Mailchimp importer. ActiveCampaign and AWeber offer free migration, and Omnisend moves you for free in up to 5 days. GetResponse may even buy out the rest of a contract for businesses that qualify.
-3. **Rebuild your signup forms and automations.** Start with your welcome email, then any win-back or abandoned cart emails. A welcome email can point new subscribers to a short story about you, and these [About Us page templates](/blog/about-us-page-templates/) help if that page needs work.
+3. **Rebuild your signup forms and automations.** Start with your welcome email, then any win-back or abandoned cart emails. A welcome email can point new subscribers to a short story about you, and these About Us page templates help if that page needs work.
 4. **Test with one real email.** Send a campaign to a small group, then check that links, images and the unsubscribe link all work.
 5. **Switch over and cancel.** Point your website forms to the new tool, send your next campaign from it, then close your Mailchimp plan once nothing still runs there.
 

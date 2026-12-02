@@ -2,7 +2,7 @@
 title: "Mailchimp vs Klaviyo: Which Email Tool Is Best? (2027)"
 description: "Mailchimp vs Klaviyo in 2027: compare prices, free plans, AI and SMS to see which email tool fits a small business and which suits an online store."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-30
 image: /img/blog/mailchimp-vs-klaviyo.webp
 image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, midas]

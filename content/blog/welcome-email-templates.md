@@ -2,7 +2,7 @@
 title: "40+ Welcome Email Templates (Copy & Paste)"
 description: "42 welcome email templates for new customers, subscribers, patients and clients, with versions for salons, clinics, shops, agencies and home services."
 category: templates
-date: 2027-01-01
+date: 2027-01-04
 image: /img/blog/welcome-email-templates.webp
 image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, midas]
@@ -672,7 +672,7 @@ Keep private health details out of email. Point to a secure forms link instead.
 
 ### Home service companies
 
-These work for HVAC, plumbing, electrical, cleaning and lawn care. If you're writing your website's story too, these [about us page templates](/blog/about-us-page-templates/) pair well with the "From the owner" email above.
+These work for HVAC, plumbing, electrical, cleaning and lawn care. If you're writing your website's story too, these about us page templates pair well with the "From the owner" email above.
 
 [[TPL home_services]]
 

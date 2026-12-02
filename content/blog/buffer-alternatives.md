@@ -2,7 +2,7 @@
 title: "14 Best Buffer Alternatives in 2027"
 description: "Compare the 14 best Buffer alternatives in 2027, from Morning Telos to Hootsuite and Later, for teams that want more features, more channels or AI help."
 category: alternatives
-date: 2027-01-01
+date: 2027-01-25
 image: /img/blog/buffer-alternatives.webp
 image_alt: "Statue of Leo juggling social media icons"
 team: [leo, theseus]
@@ -543,7 +543,7 @@ Before you switch for one network, count how often you would post there. A chann
 2. **Copy your best posts and ideas.** Save captions, hashtags and ideas you plan to reuse.
 3. **Connect your channels to the new tool.** Start with the account you post on most, then add the rest.
 4. **Rebuild one week of posts.** Schedule a week in the new tool. If it has AI, let it draft the week from your website, then edit.
-5. **Refresh your profile links.** Update your link-in-bio page and check that your website pages are current. These [about us page templates](/blog/about-us-page-templates/) help if yours needs work.
+5. **Refresh your profile links.** Update your link-in-bio page and check that your website pages are current. These about us page templates help if yours needs work.
 6. **Pause Buffer, then cancel.** Keep Buffer until the new tool has posted a full week on time, then stop your plan before it renews.
 
 [[OFFER]]

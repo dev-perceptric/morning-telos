@@ -2,7 +2,7 @@
 title: "30+ Social Media Post Templates for Plumbers (Copy & Paste)"
 description: "Copy-and-paste social media posts for plumbers: emergency calls, drains, water heaters, winter pipe care, before-and-after jobs, reviews, tips and offers."
 category: templates
-date: 2027-01-01
+date: 2027-01-22
 image: /img/blog/social-media-post-templates-for-plumbers.webp
 image_alt: "Marble statue playing a golden trumpet"
 team: [leo, theseus]
