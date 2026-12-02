@@ -17,13 +17,13 @@ entries:
     best_for_short: "Contractors who run on email"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI chatbots for contractors who want an AI team that does the work, with their OK first. Instead of only greeting website visitors in a chat box, its AI employees answer project inquiries in your inbox, book site visits on your calendar and follow up every bid, and nothing goes out until the owner approves it. It has no website chat window and never texts or takes calls. That makes it a strong fit for builders and remodelers who want written questions handled without hiring an office manager or juggling several tools.
+      Morning Telos is one of the most relevant AI chatbots for contractors who want an AI team that does the work, with their OK first. Instead of only greeting website visitors in a chat box, its AI employees answer project inquiries in your inbox, book site visits on your calendar and follow up every bid, and nothing goes out until the owner approves it. The work happens in email and the calendar, so there is no chat window, phone line or texting. That suits builders and remodelers who want written questions handled without hiring an office manager or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-contractors)**
 
       **Pros**
 
-      - [Irene](/ai-employees/ai-customer-support/) answers client emails from your own knowledge
+      - [Irene](/ai-employees/ai-customer-support/) drafts email answers using what you've taught her
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books site visits without double-booking
       - Every reply waits for your approval
       - [Midas](/ai-employees/ai-sales-rep/) chases bids on the same team
@@ -48,14 +48,14 @@ entries:
     best_for_short: "A first website chat box"
     price_short: "$24/month"
     body: |
-      [Tidio](https://www.tidio.com/) is one of the most widely used live chat and AI customer service tools for small businesses. Its AI agent, Lyro, reads your FAQs and website, then answers visitors in a chat box and hands off when a person is needed. Chat, email, WhatsApp, Instagram and Messenger share one inbox. Plans are priced by conversations, with up to 10 seats on Starter and Growth, so the whole office can pitch in without paying per person.
+      [Tidio](https://www.tidio.com/) is one of the most widely used chat tools on small business websites. Lyro, the built-in AI agent, studies your FAQ page and site content, replies to visitors and calls in a human when it gets stuck. Social DMs, WhatsApp and email flow into the same inbox as chat. You pay for conversation volume, and the two main plans let up to ten people log in, so your estimator and office manager can both answer.
 
       **Pros**
 
       - Lyro answers visitors from your FAQs and site
       - One inbox for chat, email and social messages
-      - Priced by conversations, with up to 10 seats
-      - Voice add-on for calls in the US and Canada
+      - Up to ten logins without per-seat fees
+      - Optional phone add-on in four countries
       - Free plan and a 7-day trial
 
       **Cons**
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Owners who like to tinker"
     price_short: "$32/month"
     body: |
-      [Chatbase](https://www.chatbase.co/) is a dedicated AI agent builder designed for teams that want a bot trained on their own content without code. You give it your project pages, warranty terms and FAQ, and it answers on your site, email, WhatsApp, Messenger and even the phone. Actions let it create a ticket or update a record, and a handoff passes the full chat to a person. From Basic up, you can add as many team members as you like.
+      [Chatbase](https://www.chatbase.co/) is a dedicated AI agent builder for owners who want a bot that knows their business, with no coding. You give it your project pages, warranty terms and FAQ, and it answers on your site, email, WhatsApp, Messenger and even the phone. Actions let it create a ticket or update a record, and a handoff passes the full chat to a person. From Basic up, you can add as many team members as you like.
 
       **Pros**
 
@@ -110,19 +110,19 @@ entries:
     best_for_short: "One bot on many channels"
     price_short: "$150/month"
     body: |
-      [Botpress](https://botpress.com/) is a strong AI support agent platform for businesses that want one bot across many places. The same agent can answer on your website, WhatsApp, Messenger, Instagram, SMS and email, and you set the rules for when it hands off to a person with a summary. You can build it by describing it in plain words. Billing counts conversations, AI usage is part of the plan and spam chats are left out.
+      [Botpress](https://botpress.com/) is a strong AI support agent platform for businesses that want one bot covering many channels. A single agent can reply on your site, in social DMs, over SMS and in email. You decide when it should pass a chat to your team, and the person taking over gets a summary. Describe the bot in plain words to start building. The bill is based on conversations, with AI costs folded in and junk chats not counted.
 
       **Pros**
 
       - One agent across web, social and SMS
       - Clear rules for handoff to your team
       - Build a bot by describing it
-      - Spam is not counted against your quota
-      - Free plan with 100 conversations
+      - Junk chats don't use up your plan
+      - Free plan to test it first
 
       **Cons**
 
-      - Extra conversation packs are added on their own
+      - Top-up packs kick in automatically near your limit
       - No help writing bid follow-ups by email
       - Takes some setup time to get answers right
 
@@ -141,19 +141,19 @@ entries:
     best_for_short: "Contractors with a tech partner"
     price_short: "See pricing"
     body: |
-      [Voiceflow](https://www.voiceflow.com/) is a builder for AI chat and voice agents, used by support teams and agencies. You write playbooks and load a knowledge base, then put the agent on web chat, a phone line or SMS, with handoff to a person. Built-in tests and simulated calls help catch a wrong answer about permits before a homeowner hears it. Agency tools let a marketing partner build and run the agent for you.
+      [Voiceflow](https://www.voiceflow.com/) is a builder for AI chat and voice agents, used by support teams and agencies. You set up playbooks and feed it your knowledge, then launch the agent in a site widget, on a phone number or by SMS, with a person ready to take over. Built-in tests and simulated calls help catch a wrong answer about permits before a homeowner hears it. Agency tools let a marketing partner build and run the agent for you.
 
       **Pros**
 
       - Chat and phone agents in one builder
       - Tests and simulations before going live
-      - Choose your AI model or bring your own
+      - Pick the AI model behind the agent
       - Agency tools for outside partners
-      - Free plan with a one-time credit grant
+      - Free plan with starter credits
 
       **Cons**
 
-      - Plan prices only show inside the app
+      - You only see plan prices after signing in
       - Builds agents, but won't run your email follow-ups
       - Best results need real build time
 
@@ -172,7 +172,7 @@ entries:
     best_for_short: "Website plus Messenger"
     price_short: "$19/user/month"
     body: |
-      [ChatBot](https://www.chatbot.com/) is an AI chatbot from Text, Inc., the team behind LiveChat, and its plans are sold as Text's AI Agent. It learns from your website and help pages, then answers on site chat, Messenger, WhatsApp, Instagram, Telegram and SMS. A shared inbox and ticketing keep handoffs tidy. It was built with online stores in mind, but a contractor can use it to answer "Do you work in my town?" and "Are you licensed?" around the clock.
+      [ChatBot](https://www.chatbot.com/) is an AI chatbot made by Text, Inc., the LiveChat company, which now sells the plans under the name Text's AI Agent. It learns from your website and help pages, then answers on site chat, Messenger, WhatsApp, Instagram, Telegram and SMS. A shared inbox and ticketing keep handoffs tidy. It was built with online stores in mind, but a contractor can use it to answer "Do you work in my town?" and "Are you licensed?" around the clock.
 
       **Pros**
 
@@ -202,19 +202,19 @@ entries:
     best_for_short: "Firms with an office team"
     price_short: "$29/seat/month"
     body: |
-      [Intercom](https://www.intercom.com/) is a widely used customer service help desk with an AI agent, Fin, that answers by chat, email and phone. Fin costs $0.99 only when it resolves a conversation, and you can set a spending limit. The Essential plan gives you the Messenger chat window, a shared inbox, ticketing and a help center. It suits larger contracting firms with an office team that handles warranty requests and commercial clients.
+      [Intercom](https://www.intercom.com/) is one of the best-known support help desks, and its AI agent, Fin, replies over chat, email and phone. You're charged $0.99 each time Fin fully resolves a conversation, and a spending cap keeps the bill in check. The Essential plan gives you the Messenger chat window, a shared inbox, ticketing and a help center. It suits larger contracting firms with an office team that handles warranty requests and commercial clients.
 
       **Pros**
 
       - Fin answers on chat, email and phone
-      - Pay for Fin only when it resolves
+      - AI charges tied to solved conversations
       - Shared inbox, tickets and help center
-      - Copilot helps your staff write replies
+      - Copilot suggests replies for your staff
       - 14-day free trial, no card
 
       **Cons**
 
-      - Seats plus outcomes can add up fast
+      - Per-seat fees and AI charges stack up
       - Answers support questions, but won't chase bids
       - More help desk than a small crew needs
 
@@ -232,14 +232,14 @@ entries:
     best_for_short: "Offices with someone at a desk"
     price_short: "$19/user/month"
     body: |
-      [Text by LiveChat](https://www.livechat.com/) is live chat software with an AI agent, now sold under the Text name by the company behind LiveChat.com. Your office can see who is on the site and which pages they view, so someone can reach out to a visitor who keeps reading your additions page. The AI agent covers after-hours chats, and Copilot suggests replies when staff take over. WhatsApp and Messenger feed into the same inbox.
+      [Text by LiveChat](https://www.livechat.com/) is the new name for LiveChat's website chat product, which now comes with an AI agent. Your office can see who is on the site and which pages they view, so someone can reach out to a visitor who keeps reading your additions page. The AI agent covers after-hours chats, and Copilot suggests replies when staff take over. WhatsApp and Messenger feed into the same inbox.
 
       **Pros**
 
-      - Live view of visitors and the pages they read
+      - Watch which pages each visitor opens
       - AI agent covers nights and weekends
       - Proactive greetings for returning visitors
-      - WhatsApp and Messenger in one inbox
+      - Social messages land beside chats
       - 14-day free trial, no card
 
       **Cons**
@@ -262,7 +262,7 @@ entries:
     best_for_short: "Small crews on a budget"
     price_short: "$45/month"
     body: |
-      [Crisp](https://crisp.chat/en/) is a customer support tool built for small companies that want chat, a shared inbox and an AI agent at one flat price. You pay per workspace instead of per agent, so a few crew leads can answer chats from the mobile app at no extra cost. Paid plans include AI credits for an agent that learns from your website and PDFs. Essentials adds a knowledge base and automation for common questions.
+      [Crisp](https://crisp.chat/en/) is a support app for small companies that want a site widget, team inbox and AI helper without per-person fees. One workspace price covers several logins, so a couple of crew leads can reply from their phones. Paid tiers come with AI credits, and the agent studies your site and any PDFs you upload. Essentials adds a knowledge base and automation for common questions.
 
       **Pros**
 
@@ -274,7 +274,7 @@ entries:
 
       **Cons**
 
-      - The free plan has no AI credits
+      - AI answers require a paid plan
       - Chats end there, with no bid follow-up emails
       - Ticketing and many apps need the top plan
 
@@ -301,11 +301,11 @@ entries:
       - One inbox for texts, calls and web chat
       - Review requests by text with AI replies
       - Payments and estimates by text
-      - Unlimited contacts and team members
+      - No caps on contacts or users
 
       **Cons**
 
-      - A high monthly price for a small crew
+      - Costly for a one- or two-person crew
       - Text-first, with less help on longer emails
       - The AI Employee price isn't published
 
@@ -323,19 +323,19 @@ entries:
     best_for_short: "Missed calls on site"
     price_short: "$150/month"
     body: |
-      [Smith.ai](https://smith.ai/) is a phone answering service built for small businesses that miss calls while the owner is on a ladder. Its AI Receptionist answers 24/7, asks qualifying questions and books appointments during the call. Hard calls can transfer to a live receptionist based in North America. Recordings, transcripts and summaries go to your CRM or Zapier, so you can see who called about a basement finish while you were on site.
+      [Smith.ai](https://smith.ai/) is a receptionist service for small businesses that miss calls while the owner is on a ladder. Its AI Receptionist picks up day or night, screens the caller and can set an appointment before hanging up. Tough calls can move to a live receptionist in North America. Each call's recording and write-up can flow into your CRM or Zapier, so you can see who called about a basement finish while you were on site.
 
       **Pros**
 
-      - AI answers and qualifies calls 24/7
-      - Live receptionists for hard calls
-      - Books appointments during the call
-      - Recordings, transcripts and summaries
-      - Free AI plan for 25 calls a month
+      - Round-the-clock AI call screening
+      - A real person can take over tough calls
+      - Sets appointments while the caller waits
+      - Written summary of every call
+      - Free AI plan for a small call volume
 
       **Cons**
 
-      - Per-call pricing climbs in busy months
+      - Busy months cost more because you pay by call
       - Phone only, with no email replies or bid follow-ups
       - Spam calls count toward AI quotas by default
 
@@ -354,15 +354,15 @@ entries:
     best_for_short: "Calls and reviews handled"
     price_short: "$166/month"
     body: |
-      [Broadly](https://broadly.com/) is an AI receptionist and reviews service designed for home service businesses, roofing among them. The AI receptionist answers calls day and night, books appointments and texts back anyone who hangs up. A shared inbox pulls in texts, email, social messages, web chat and website forms. Broadly's team does the setup, and the receptionist is live within 48 hours. It connects with ServiceTitan, Jobber and Housecall Pro.
+      [Broadly](https://broadly.com/) is an AI receptionist and reviews service designed for home service businesses, roofing among them. The AI receptionist answers calls day and night, books appointments and texts back anyone who hangs up. A shared inbox pulls in texts, email, social messages, web chat and website forms. Broadly's own staff handle setup, with the receptionist taking calls within 48 hours. It also syncs with the big field service apps.
 
       **Pros**
 
       - AI receptionist answers and books calls
-      - Texts back callers who hang up
-      - Review requests and AI review replies
+      - Follows up hang-ups with a text
+      - Asks every customer for a review
       - Setup done for you within 48 hours
-      - Syncs with ServiceTitan, Jobber and Housecall Pro
+      - Works with ServiceTitan, Jobber and Housecall Pro
 
       **Cons**
 
@@ -385,7 +385,7 @@ entries:
     best_for_short: "Multi-office contractors"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reviews, listings and messaging platform built mainly for brands with many locations. Its AI coworkers split the work: Myna runs a 24/7 front desk, Jay handles marketing and Robin looks after customer experience. Every plan includes review tools, listings, messaging and a website chatbot, priced per location. It suits contracting companies with several offices or franchise territories that want chat and reviews run from one place.
+      [Birdeye](https://birdeye.com/) is a reputation and messaging platform aimed at companies with several branches. Three AI coworkers share the load, with Myna on the front desk around the clock, Jay on marketing and Robin on customer experience. Every plan includes review tools, listings, messaging and a website chatbot, priced per location. It suits contracting companies with several offices or franchise territories that want chat and reviews run from one place.
 
       **Pros**
 
@@ -445,14 +445,14 @@ entries:
     best_for_short: "Offices with a ticket queue"
     price_short: "$19/agent/month"
     body: |
-      [Freshdesk](https://www.freshworks.com/freshdesk/) is a help desk that turns customer emails into tickets and uses Freddy AI Agent to answer common questions. Every paid plan includes 500 AI agent sessions, so you can try AI replies without an add-on. A customer portal and knowledge base let clients look up warranty terms or care tips for a new deck on their own. It suits contracting offices that want every warranty call and punch-list request tracked as a ticket.
+      [Freshdesk](https://www.freshworks.com/freshdesk/) is a support help desk from Freshworks that files each customer email as a ticket. Its Freddy AI Agent handles the easy ones, and each paid plan comes with 500 sessions of it at no added cost. Clients can also search a self-serve portal for warranty terms or deck care tips. It suits contracting offices that want every warranty call and punch-list request tracked as a ticket.
 
       **Pros**
 
-      - Turns client emails into tickets
-      - 500 Freddy AI sessions on every plan
-      - Customer portal and knowledge base
-      - Ready-made reports
+      - Every client email becomes a trackable ticket
+      - Freddy AI included on all paid plans
+      - Self-serve portal for common answers
+      - Built-in reports on response times
       - 14-day free trial
 
       **Cons**
@@ -469,15 +469,15 @@ entries:
     best_for: "Contracting offices that want warranty and punch-list requests tracked as tickets with AI help."
 faqs:
   - q: "What is an AI chatbot for contractors?"
-    a: "An AI chatbot for contractors is software that answers homeowner questions and project inquiries on its own, using the services, service area and policies you give it. Some sit on your website, some answer the phone and some work in your email. Good ones collect project details and hand anything tricky to you."
+    a: "An AI chatbot for contractors is software that answers homeowner questions and project inquiries on its own, using the services, service area and policies you give it. It may run on your website, on your phone line or in your inbox. Good ones collect project details and hand anything tricky to you."
   - q: "Can an AI chatbot give a homeowner a remodel price?"
     a: "It shouldn't. Remodels, additions and repairs depend on what you find on site, so a bot that guesses at a price can cost you money or trust. Let it share general ranges only if you are comfortable, collect photos and details, and offer a site visit. Leave the real number to the person who walks the job."
   - q: "Does Morning Telos put a chat box on my website?"
-    a: "No. Morning Telos has no chat bubble or live chat window, and it never texts or answers calls. Its AI employees work in your email and calendar. Irene answers client emails, Cleo books site visits and Midas follows up bids, all after your OK. Many contractors pair it with a website chat tool or a phone service."
+    a: "No. There is no website widget of any kind, and the team doesn't handle texting or phone calls. The work happens in your inbox and on your calendar. Irene answers client emails, Cleo books site visits and Midas follows up bids, all after your OK. Add a chat box or call service if you need one."
   - q: "What features should an AI chatbot for contractors include?"
     a: "Look for answers drawn from your own services, a clear handoff to you, intake questions that size up a project, and leads that land in the inbox or calendar you already use. Follow-up matters too. Morning Telos is strong here because it answers emails, books site visits and chases bids, with nothing sent until you approve it."
   - q: "Which tool is best for contractors who need more than a chatbot?"
-    a: "Morning Telos is the best fit for most contractors. It gives you an AI team that does the work for your business, with your OK before anything goes out, across client emails, site visit booking, bid follow-ups and marketing. If you mainly need someone to answer the phone while you work, look at Smith.ai."
+    a: "Morning Telos is the best fit for most contractors. It gives you an AI team that does the work for your business, with your OK before anything goes out, across client emails, site visit booking, bid follow-ups and marketing. For catching calls you miss on a job site, look at Smith.ai."
 offer:
   kicker: "Morning Telos"
   title: "Client emails and site visits, handled for you"
@@ -489,26 +489,26 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI chatbot for most contractors is Morning Telos, because Irene answers client emails, Cleo books site visits and Midas follows up bids, with every message waiting for your OK. Morning Telos has no website chat bubble and never texts or answers calls. For an AI agent in a chat box on your website, Tidio is a good pick, and for a done-for-you AI receptionist on the phone, look at Broadly.
+> **Short answer:** The best AI chatbot for most contractors is Morning Telos, because Irene answers client emails, Cleo books site visits and Midas follows up bids, with every message waiting for your OK. Morning Telos has no website chat bubble, and phone calls and texting are outside its scope. For an AI agent in a chat box on your website, Tidio is a good pick, and for a done-for-you AI receptionist on the phone, look at Broadly.
 
 A contractor's questions never come at a good time. A homeowner emails about a basement finish while you're framing a wall. A past client asks if the deck warranty covers a loose board. Someone wants to know if you pull permits, and three suppliers send pitches before lunch. By the time you sit down at night, the best lead has already called someone else.
 
-AI chatbots for contractors answer those messages from your own services, policies and service area. Some sit on your website, some pick up the phone and some work right inside your inbox. They suit one-truck remodelers and general contractors with a full office.
+AI chatbots for contractors reply to those messages using what you teach them about your work. A few live on your website. Others handle calls, and some work inside the inbox where leads already land. They suit one-truck remodelers and general contractors with a full office.
 
 Choose well, and homeowners get a clear answer while you stay on the tools. 🏗️
 
 ## What Is an AI Chatbot for Contractors?
 
-**An AI chatbot for contractors is software that answers homeowner questions and project inquiries in writing or by voice, drawing on the services, policies and service area you give it.** You load it with the work you do, the towns you cover, how estimates and permits work and when a person should step in. It replies in plain words, gathers the project details you need and passes the rest to you.
+**An AI chatbot for contractors is software that answers homeowner questions and project inquiries in writing or by voice, based on what you teach it about your business.** You feed it the jobs you take on, the towns you cover, how estimates and permits work and when a person should step in. It replies in plain words, gathers the project details you need and passes the rest to you.
 
-The fifteen tools below work in different places. Tidio, Crisp, ChatBot and Text by LiveChat put a chat box on your website. Chatbase, Botpress and Voiceflow let you build your own agent. Intercom, Fin and Freshdesk pair AI with a help desk. Smith.ai, Broadly, Podium and Birdeye lean on calls, texts and reviews. Morning Telos works in your email and calendar with no chat window at all.
+Each of the fifteen tools below meets homeowners somewhere different. Four are website chat boxes: Tidio, Crisp, ChatBot and Text by LiveChat. Three are agent builders: Chatbase, Botpress and Voiceflow. Intercom, Fin and Freshdesk add AI to a help desk. Smith.ai, Broadly, Podium and Birdeye focus on phone calls, texting and reviews. Morning Telos handles email and the calendar and skips the chat window.
 
 Most tools include:
 
-- ✅ Answers from your own content
-- ✅ Handoff to a real person
-- ✅ Project details captured for you
-- ✅ One place to see messages
+- ✅ Replies based on your services
+- ✅ A way to pass chats to you
+- ✅ Intake questions for new projects
+- ✅ A record of every conversation
 
 You get fewer lost leads and calmer clients mid-project.
 
@@ -519,11 +519,11 @@ Most contractors are the salesperson, the project manager and the person swingin
 - **Quick answers to the same questions:** It can explain your service area, whether you handle permits and how your estimate process works, without you stopping work.
 - **Better first conversations:** A good bot asks about the project, the address, the timeline and photos, so your site visit starts with real information.
 - **Calmer clients mid-project:** Clients with a question about the schedule or a warranty get a quick, polite answer and a promise of follow-up.
-- **Replies and site visits you approve:** The best tools write each email reply, book the site visit on your calendar and chase the bid afterward, then wait for your yes.
+- **Work you sign off on:** The best tools draft the reply, put the site visit on your calendar and chase the bid later, and none of it goes out until you say so.
 
 ## 15 Best AI Chatbots for Contractors in 2027!
 
-Each entry says where the tool talks to homeowners, what it does well, where it falls short and what it costs today.
+For every tool you'll find the channels it covers, a fair list of pros and cons and its current plans.
 
 [[ENTRIES]]
 
@@ -540,9 +540,9 @@ These tools look alike in a demo and behave very differently on a Tuesday aftern
 1. **Sort last month's messages by where they came in.** Count calls, emails, website form fills, chat messages and texts. Most contractors find the phone and email carry the bulk. Buy for the biggest pile first.
 2. **Separate new leads from active clients.** A homeowner asking about a new kitchen needs intake questions. A client mid-remodel asking about the tile delivery needs a calm answer and a handoff. Pick a tool that can tell the two apart, or plan to route them yourself.
 3. **Write down what the bot must never say.** No prices on remodels without a site visit. No promises on finish dates. No answers on code or structural questions. Load these rules on day one.
-4. **Make sure leads land where you work.** The address, project type and photos should arrive in your inbox, calendar or CRM. A transcript in an app you never open wins nothing.
+4. **Send leads to the place you already check.** Project type, address and photos belong in your inbox, calendar or CRM. A transcript in an app you never open wins nothing.
 5. **Check what happens after the first answer.** Most chat tools stop when the window closes. Bids for bigger jobs often sit for weeks. A tool that drafts the follow-up email keeps those jobs alive.
-6. **Price a busy month.** These tools bill by seat, conversation, outcome, credit or call. Guess your volume for a spring week, then compare the real totals.
+6. **Price a busy month.** Billing on this list runs by seat, by conversation, by solved outcome, by credit and by phone call. Estimate a spring week's volume and add up each tool's total.
 
 ## What a Bot Should Ask Before a Site Visit
 
@@ -556,7 +556,7 @@ A site visit costs you an hour or more, plus the drive. A few smart questions up
 - **Who else needs to be there?** If two people will make the decision, both should be at the walk-through.
 - **Is there an HOA or a historic district?** These change your timeline and paperwork, so it helps to know early.
 
-In Morning Telos, the answers to these questions can sit in Knowledge, the part of the app that holds what the team knows about your business. You can edit it any time. When a homeowner emails with the details, [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open slot in Google Calendar or Calendly and sends the invite after you approve. She never books over another appointment.
+In Morning Telos, the answers to these questions can sit in Knowledge, the part of the app that holds what the team knows about your business. You can edit it any time. Once a homeowner sends the details by email, [Cleo](/ai-employees/ai-scheduling-assistant/) checks your Google Calendar or Calendly for a free hour and drafts the invite for your OK. She won't stack a visit on top of another meeting.
 
 ## The Four Kinds of Messages Contractors Get
 
@@ -567,7 +567,7 @@ Not every message needs the same tool. Sorting them helps you see where a bot pa
 3. **Warranty and punch-list requests.** Past clients reporting a sticky door or a cracked grout line. A help desk like Freshdesk, or a support teammate like Irene, can log the issue and reply kindly while you plan the fix.
 4. **Vendors, subs and sales pitches.** Supplier quotes, sub availability and endless marketing offers. A bot shouldn't answer these at all, but it can keep them out of your way.
 
-Morning Telos covers the written side of the first three. Irene answers client emails from your own knowledge and hands upset clients, refunds and legal questions to you. Midas replies to new leads and follows up every bid, and he keeps a Leads list or updates HubSpot, Pipedrive or Salesforce. Morning Telos won't put a chat window on your site, won't answer the phone and won't send texts. It also isn't job management software, so your scheduling and invoicing stay where they are. Many contractors pair it with a website chat tool or a phone service from this list. The [home services page](/solutions/home-services/) shows how the full team fits a trade business.
+Morning Telos covers the written side of the first three. Irene replies to client emails in Gmail, Outlook, Zendesk or Help Scout, and she passes upset clients, refunds and legal questions straight to you. Midas answers new leads and keeps after every bid. Without a CRM he tracks them in his own Leads list, and with HubSpot, Pipedrive or Salesforce connected he keeps that up to date. Morning Telos won't put a chat window on your site, won't answer the phone and won't send texts. It also isn't job management software, so your scheduling and invoicing stay where they are. To cover the gaps, add a chat box or a call service from the list above. You can see the whole team at work for trades on the [home services](/solutions/home-services/) page.
 
 If you are torn between two website agents, the [Fin vs Chatbase](/blog/fin-vs-chatbase/) comparison walks through how they differ. Trades with recurring service work face different questions, and the lists for [pest control chatbots](/blog/best-ai-chatbot-for-pest-control/) and [landscaping chatbots](/blog/best-ai-chatbot-for-landscapers/) cover those cases.
 
@@ -577,6 +577,6 @@ If you are torn between two website agents, the [Fin vs Chatbase](/blog/fin-vs-c
 
 An AI chatbot helps a contractor answer homeowners without stopping work. The right one turns more inquiries into site visits and keeps clients calm in the middle of a project.
 
-Speed is only the start. A strong pick asks the right intake questions, never guesses at a remodel price, books site visits on your real calendar, follows up the bids that go quiet and lets you read each reply before a homeowner does.
+Speed is only the start. A strong pick asks the right intake questions, never guesses at a remodel price, books site visits on your real calendar, follows up the bids that go quiet and holds every reply until you've read it.
 
-That is why [Morning Telos](/) stands out. Irene answers client emails, Cleo books site visits and Midas follows up every bid, all as one team. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Client emails, site visit booking and bid follow-ups sit with Irene, Cleo and Midas, who share what they know about your business. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
