@@ -48,7 +48,7 @@ By the end, you'll know which one fits the way you work. ⚖️
 | Data | 29B keywords and 43T backlinks | Its own web crawler and index |
 | Rank tracking | 500 keywords daily on the SEO plan | 750 keywords on Lite |
 | AI search tracking | Included on the SEO plan, 50 prompts daily on Starter (SEO + AI Search) | 150 AI prompt checks on Lite, Brand Radar AI from $199/month |
-| AI that does the work | No, it reports and suggests | No, it reports and suggests |
+| AI that does the work | AI dashboards and report summaries, no page building | AI Content Helper as an add-on, no page building |
 
 ![Semrush homepage](/img/blog/shots/semrush.webp)
 
@@ -72,7 +72,7 @@ Semrush's Position Tracking checks your rankings every day. The SEO plan covers 
 
 Ahrefs includes Site Audit and Rank Tracker on its paid plans. Lite tracks 750 keywords with 6 months of history. Standard tracks 2,000 keywords with 2 years of history and adds Content Explorer and Portfolios. Advanced tracks 5,000 keywords with 5 years of history.
 
-**Who wins:** Semrush tells you plainly that ranks update daily, and covers 5 websites on its entry plan. Ahrefs gives you more tracked keywords and longer history for the money at each step. If you watch long-term trends, Ahrefs looks better. If you manage several small sites, Semrush may fit better.
+**Who wins:** Semrush checks ranks daily and covers 5 websites on its entry plan. Ahrefs gives you more tracked keywords and longer history for the money at each step. If you watch long-term trends, Ahrefs looks better. If you manage several small sites, Semrush may fit better.
 
 ## AI Search Tracking
 
@@ -129,7 +129,7 @@ Semrush charges from $45/month for each extra user. The Base Report add-on costs
 
 Ahrefs plans include 1 user. Extra users cost $40/month on Lite, $60/month on Standard and $80/month on Advanced. Traffic Explorer and Report Builder cost $99/month each, and Content Kit starts at $99/month. That kit includes the AI Content Helper and AI Content Grader. API and MCP access come on Lite and up.
 
-**Who wins:** For a solo owner, the gap is small. For a team of three or more, add up the seats and add-ons you need before you pick. Neither tool includes many seats on its lower plans.
+**Who wins:** For a solo owner, the gap is small. For a team of three or more, add up the seats and add-ons you need before you pick. Check the seat count on each plan before you buy.
 
 ## Integrations and Extras
 
@@ -141,13 +141,13 @@ Ahrefs connects to Google Search Console and Data Studio. It also has two beta f
 
 ## Where Morning Telos Fits
 
-Semrush and Ahrefs both show you what to do. Neither one writes the page or puts it on your site. For many small businesses, that last step is where SEO stalls.
+Semrush and Ahrefs both show you what to do. Neither one builds the finished page on your website for you. For many small businesses, that last step is where SEO stalls.
 
 [Morning Telos](/) works as a third option for owners who want the work done. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions your customers ask. [Archon](/ai-employees/ai-website-builder/) then writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos has honest limits next to these two. It isn't a backlink research suite, and it tracks 15 AI questions on Starter or 40 on Pro. It doesn't post to Google Business Profile, and Archon can't publish straight to Wix or Squarespace, though he can write the copy for you to paste in. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Morning Telos has honest limits next to these two. It isn't a backlink research suite, and it tracks 15 AI questions on Starter or 40 on Pro. It doesn't post to Google Business Profile, and Archon can't publish straight to Wix or Squarespace, though Archon can still write the copy for you to paste in. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-vs-ahrefs)**
 
