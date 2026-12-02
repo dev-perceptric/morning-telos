@@ -600,7 +600,7 @@ Owners often start with the fun part, like a new logo or an Instagram account, a
 1. **Claim your Google Business Profile.** It is free and often the first thing a nearby customer sees. Add photos, hours and your service area.
 2. **Fix your website's main pages.** Make sure every service has a clear page with a way to book or call. A thin website wastes every other tool you pay for.
 3. **Start an email list from past customers.** Only add people who know your business. A short monthly email to past customers often brings in repeat work within weeks.
-4. **Pick one or two social networks.** Go where your customers already spend time. Post on a steady plan instead of everywhere at once.
+4. **Pick one or two social networks.** Go where your customers already spend time. Post on a steady plan you can keep up.
 5. **Add search tracking once the basics run.** Rank checks matter most after your pages and listing are in good shape.
 6. **Tie it together with one weekly look.** Check what brought in leads each Monday. In Morning Telos, [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), pulls real numbers from your connected apps to answer questions like where last month's leads came from, then passes each job to the right teammate. The Reports page lists new leads next to the work that brought them in.
 

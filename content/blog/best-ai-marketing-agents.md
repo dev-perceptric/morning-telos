@@ -460,7 +460,7 @@ offer:
 
 Most AI still works one prompt at a time. You ask for a caption, paste it into Instagram, ask for an email, paste that into your inbox, and then remember the landing page. The AI saved you some typing. The campaign still depended on you.
 
-AI marketing agents take a goal instead of a prompt. They break it into steps, use the apps you connect and bring back finished work. Some are ready-made teams. Others are builders where you design each agent. Read on if you want to hand off whole jobs and still keep the final say.
+AI marketing agents start from a goal. They break it into steps, use the apps you connect and bring back finished work. Some are ready-made teams. Others are builders where you design each agent. Read on if you want to hand off whole jobs and still keep the final say.
 
 Give the goal once and let the agents carry it through. 🧭
 

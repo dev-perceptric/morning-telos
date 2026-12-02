@@ -356,12 +356,12 @@ entries:
     best_for_short: "Polished files and long pieces"
     price_short: "$17/month"
     body: |
-      [Claude](https://claude.ai/) is a general AI assistant that turns a request into finished files, from long articles to slide decks and spreadsheets. Claude Slides and Claude Docs build a presentation or document you can edit, and Claude Design helps with visual layouts. Memory keeps your preferences across chats, and paid plans can hand off and schedule tasks, like a monthly content calendar. It also works inside Google Workspace and Microsoft 365 on paid plans. It suits owners who want polished files more than quick captions.
+      [Claude](https://claude.ai/) is a general AI assistant that turns a request into finished files, from long articles to slide decks and spreadsheets. Claude Slides and Claude Docs build a presentation or document you can edit, and Claude Design is there for visual work. Memory keeps your preferences across chats, and paid plans can hand off and schedule tasks, like a monthly content calendar. It also works inside Google Workspace and Microsoft 365 on paid plans. It suits owners who want polished files more than quick captions.
 
       **Pros**
 
       - Builds slides, docs and spreadsheets
-      - Claude Design for visual layouts
+      - Claude Design for visual work
       - Memory keeps your preferences
       - Schedules repeat tasks on paid plans
       - Free plan to start
