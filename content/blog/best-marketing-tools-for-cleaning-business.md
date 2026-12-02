@@ -110,7 +110,7 @@ entries:
     best_for_short: "Email plus text promos"
     price_short: "See pricing"
     body: |
-      [Constant Contact](https://www.constantcontact.com/) is one of the most widely used email marketing services, with email and text campaigns in the same account. Its Automation Path Builder sends a welcome email or text when someone joins your list, such as a new client after their first clean. The AI Content Generator helps write the message. Automated emails don't count toward your monthly send allowance, and there's no cap on contacts. It suits cleaning businesses that want email and text promos run from one place.
+      [Constant Contact](https://www.constantcontact.com/) is one of the most widely used email marketing services, and it lets you run text promos from the same account as your emails. Its Automation Path Builder sends a welcome email or text when someone joins your list, such as a new client after their first clean. Stuck on wording? The AI Content Generator suggests text for both emails and texts. Welcome and other automated emails are free of your monthly send limit, and you can add as many contacts as you like. It suits cleaning businesses that want email and text promos run from one place.
 
       **Pros**
 
@@ -307,7 +307,7 @@ entries:
 
       - Costs rise with each channel you add
       - Posting only, so emails and quotes need other tools
-      - The free plan keeps 30 days of analytics
+      - The free plan keeps only a short analytics history
 
       **Pricing**
 
@@ -366,7 +366,7 @@ entries:
 
       **Cons**
 
-      - Marketing Tools is a $99/month add-on
+      - Marketing Tools is a paid add-on
       - May not plan or write your social posts
       - Follow-ups need Connect or higher
 
@@ -512,7 +512,7 @@ You don't need fourteen tools. Most cleaning businesses do well with a handful t
 2. **Set up Google first.** A complete Google Business Profile costs nothing and shows up when people search for house cleaning nearby. Add photos of your team, your service area and every service you offer. If your category qualifies, Local Services Ads can add paid leads on top.
 3. **Check what your booking app already does.** Jobber has quote follow-ups and a Marketing Tools add-on. Housecall Pro has review management and a Campaigns add-on. Don't pay twice for the same job.
 4. **Make review requests automatic.** Asking by hand works until you get busy. NiceJob, Birdeye and Podium send requests for you. If you'd rather send your own, the [review request templates](/blog/review-request-templates/) give you wording that works.
-5. **Pick one way to reach past clients.** Email is cheap and personal. Mailchimp and Constant Contact are list tools you run yourself. Morning Telos's Cyrus writes the emails and sends them from your own Gmail or Outlook after you send a test and approve.
+5. **Pick one way to reach past clients.** Email is cheap and personal. Mailchimp and Constant Contact are list tools you run yourself. With Morning Telos, Cyrus drafts the emails, you send yourself a test and approve it, and he sends a few at a time from your own Gmail or Outlook.
 6. **Judge each tool by the clients it keeps.** A tool that keeps two weekly regulars from leaving each year pays for itself many times over. Compare costs per year, and include slow months.
 
 ## How to Keep the Clients You Already Have
@@ -526,7 +526,7 @@ Finding a new client costs time and money. Keeping one mostly takes a few well-t
 - **When a regular skips or cancels:** Reach out within a week, kindly. Ask if their needs changed. A quick, warm note wins back more clients than a discount months later.
 - **For referrals:** Thank clients who send friends your way. A small credit on their next clean is easy to offer and easy to track.
 
-Morning Telos can run much of this on a schedule. Its Routines let a teammate do the same job every week or month, like Cyrus writing a win-back email to clients who haven't booked in a while, and you approve each one before it goes out. It sends email only to people who already know your business, never to a bought list.
+Morning Telos can run much of this through Routines, which are jobs a teammate repeats on a schedule. Cyrus could write a monthly win-back email to clients who haven't booked in a while, and each one still waits for your approval. It sends email only to people who already know your business, never to a bought list.
 
 ## How to Market for Commercial Cleaning Contracts
 
@@ -546,6 +546,6 @@ Morning Telos doesn't answer phones, send texts or post to Google Business Profi
 
 Good marketing keeps a cleaning business full of regulars and brings in the referrals that fill the gaps. The right tools put you on Google, gather reviews and remind past clients you're there.
 
-The bar is higher than one more app to log into. The best tool writes your posts and emails, follows up every quote, learns your business from your website and waits for your OK before anything goes out.
+Another login won't fix a thin schedule. The tool worth paying for drafts the posts and emails, chases every open quote, already knows your services and still asks before it sends a thing.
 
-That is why [Morning Telos](/) stands out. Its AI employees plan your social posts, bring past clients back and chase every bid in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Leo keeps your social pages active, Cyrus brings past clients back and Midas chases every bid, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

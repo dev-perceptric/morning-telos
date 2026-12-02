@@ -48,7 +48,7 @@ entries:
     best_for_short: "Owners who like to tinker"
     price_short: "$17/month"
     body: |
-      [Wix](https://www.wix.com/) is one of the most widely used website builders, and it gives a cleaning business most of what it needs in one hosted place. Wix Harmony drafts a site from a short prompt, and then you fine-tune it with drag and drop. From the Core plan up, clients can schedule a clean and pay online. Aria, the Wix AI agent, can help with booking emails, pay links and blog drafts. It suits owners who enjoy building and tweaking the site themselves.
+      [Wix](https://www.wix.com/) is one of the most widely used website builders, and it gives a cleaning business most of what it needs in one hosted place. Describe your business to Wix Harmony and it drafts a site that you can adjust by dragging parts around. From the Core plan up, clients can schedule a clean and pay online. Aria, the Wix AI agent, can help with booking emails, pay links and blog drafts. It suits owners who enjoy building and tweaking the site themselves.
 
       **Pros**
 
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Cleaners who want a tidy look"
     price_short: "$19/month"
     body: |
-      [Squarespace](https://www.squarespace.com/) is one of the most widely used website builders for businesses that want a calm, polished look with little effort. Every plan includes appointment booking and invoicing, so a client can pick a slot for a deep clean and you can bill them from the same account. Blueprint AI sets up your site after a few questions. AI Visibility runs prompts to see how AI platforms describe your business. It suits cleaning companies that want a clean, trustworthy site up fast.
+      [Squarespace](https://www.squarespace.com/) is one of the most widely used website builders, and its calm, polished templates suit a cleaning company well. Every plan includes appointment booking and invoicing, so a client can pick a slot for a deep clean and you can bill them from the same account. Blueprint AI sets up your site after a few questions. AI Visibility runs prompts to see how AI platforms describe your business. It suits cleaning companies that want a clean, trustworthy site up fast.
 
       **Pros**
 
@@ -145,8 +145,8 @@ entries:
 
       **Pros**
 
-      - Domain and mailboxes free for the first year
-      - AI drafts your first site from a description
+      - First year of domain and email included
+      - AI writes a first version from a few lines
       - 900+ templates in a drag-and-drop editor
       - AI logo maker for brand-new companies
       - 30-day money-back guarantee
@@ -190,7 +190,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://durable.com/pricing), preview on a durable.site subdomain and a CRM for up to 10 customers
+      - Free: [$0](https://durable.com/pricing), with a site preview, 300 AI credits in total and a CRM capped at 10 customers
       - Launch: $22/month billed yearly or $25/month billed monthly, unlimited bookings
       - Grow: $41/month billed yearly or $49/month billed monthly, unlimited team members
     best_for: "Solo cleaners and small crews who want a fast AI site with booking, reviews and a simple CRM in one plan."
@@ -245,15 +245,15 @@ entries:
 
       **Cons**
 
-      - Processing fees apply on every plan
-      - No AI that writes pages or follows up leads
-      - Your own domain needs a paid plan
+      - Each card payment carries a processing fee
+      - Won't write service pages or chase new inquiries
+      - Connecting your own domain starts on Plus
 
       **Pricing**
 
-      - Square Free: [$0/month](https://squareup.com/us/en/online-store/plans) per location, plus processing fees
-      - Square Plus: $49/month per location, adds custom domain connection
-      - Square Premium: $149/month per location, adds 24/7 phone support
+      - Square Free: [$0/month](https://squareup.com/us/en/online-store/plans) per location, with fees on each sale
+      - Square Plus: $49/month per location, with your own domain and customer accounts
+      - Square Premium: $149/month per location, with real-time shipping rates and advanced reporting
       - Square Pro: Custom pricing, contact sales
     best_for: "Cleaning businesses that already take payments with Square and want their site on the same system."
 
@@ -282,7 +282,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.jimdo.com/pricing/), 5 pages on a Jimdo subdomain with ads
+      - Free: [$0](https://www.jimdo.com/pricing/), up to 5 pages, with ads
       - Start: $11/month on a 12-month term or $12/month billed monthly, own domain
       - Grow: $17/month on a 12-month term or $18/month billed monthly, 50 pages
       - Unlimited: $49.50/month on a 12-month term or $72/month billed monthly
@@ -295,7 +295,7 @@ entries:
     best_for_short: "Commercial cleaning bids"
     price_short: "$20/month"
     body: |
-      [B12](https://www.b12.io/) is an AI website builder that turns a short description into a draft site you can edit by chat or in a visual editor. The Website + Client Engagement plan adds client intake forms, contracts and eSignatures, which help when an office manager is ready to sign a yearly cleaning contract. It connects to Calendly, so a prospect can book a walk-through from your site. If you'd rather not build at all, B12 experts can design and launch the site for you. It suits companies chasing commercial work.
+      [B12](https://www.b12.io/) is an AI website builder where you describe your company, get a draft site, then edit it by chat or in a visual editor. The Website + Client Engagement plan adds client intake forms, contracts and eSignatures, which help when an office manager is ready to sign a yearly cleaning contract. It connects to Calendly, so a prospect can book a walk-through from your site. If you'd rather not build at all, B12 experts can design and launch the site for you. It suits companies chasing commercial work.
 
       **Pros**
 
@@ -333,14 +333,14 @@ entries:
       - Lays out the design from your content
       - Appointment booking and a custom form builder
       - Multilingual sites for clients in two languages
-      - Free 24/7 live chat support
-      - Free plan with no time limit
+      - Live chat support around the clock
+      - Free plan you can keep as long as you like
 
       **Cons**
 
-      - Each website needs its own Premium package
+      - A second site means a second Premium package
       - No AI that replies to booking requests
-      - You can't download your site to move it
+      - The site stays hosted on SITE123 and can't be downloaded
 
       **Pricing**
 
@@ -356,7 +356,7 @@ entries:
     best_for_short: "Brand-new cleaning businesses"
     price_short: "$8/month"
     body: |
-      [Strikingly](https://www.strikingly.com/) is a simple website builder for getting a small site live in an afternoon. The AI Site Builder writes a full site from a short description of your business, and the click-to-edit editor keeps changes easy. Live chat and contact forms let a client ask a quick question before booking, and built-in analytics show which pages they read. The free plan lets you make as many sites as you like on a Strikingly.com address. It suits brand-new cleaning businesses testing the waters.
+      [Strikingly](https://www.strikingly.com/) is a simple website builder for getting a small site live in an afternoon. Tell the AI Site Builder what your cleaning business does and it writes the whole site, which you then change by clicking on any part. Live chat and contact forms let a client ask a quick question before booking, and built-in analytics show which pages they read. The free plan lets you make as many sites as you like on a Strikingly.com address. It suits brand-new cleaning businesses testing the waters.
 
       **Pros**
 
@@ -385,7 +385,7 @@ faqs:
   - q: "What should a cleaning business website include?"
     a: "Give each service its own page: standard house cleaning, deep cleaning, move-in and move-out cleaning, and office or commercial cleaning. Show price ranges by home size, a checklist of what each clean covers and proof that your staff are insured. Then add a short quote form and a clear way to book a recurring visit on every page."
   - q: "How much does a cleaning business website cost?"
-    a: "On this list, paid plans start at $9 a year for a one-page Carrd site. Most full builders start between $8 and $22 a month on a yearly plan. Watch for renewal prices, up-front terms, payment fees and AI credit limits. An AI team that writes and builds pages for you, like Morning Telos, starts at $49 a month on top."
+    a: "On this list, paid plans start at $9 a year for a one-page Carrd site. Most full site builders here cost $8 to $22 a month when you pay for the year. Check what the plan renews at, whether you pay up front and what each card payment costs. An AI team that writes and builds pages for you, like Morning Telos, starts at $49 a month on top."
   - q: "What features should a cleaning business website builder include?"
     a: "Look for online booking that handles repeat visits, a quote form you can shape around home size, fast pages on a phone and simple SEO settings. Commercial work also calls for intake forms or contracts. The best setup writes your service and area pages too. Morning Telos covers that: Archon drafts the page, builds it on your site and waits for your approval."
   - q: "Which tool is best for cleaning businesses that need more than a template?"
@@ -411,7 +411,7 @@ Set it up well, and your site books cleans while you're out cleaning. 🧽
 
 ## What Is a Website Builder for Cleaning Businesses?
 
-**A website builder for cleaning businesses is software that lets a cleaning company make, host and update its own website without hiring a developer.** You start from a template or a short AI prompt. Then you add your services, the towns you cover, your prices and a way for clients to reach you. The builder keeps the site online, secure and readable on phones.
+**A website builder for cleaning businesses is software that lets a cleaning company make, host and update its own website without hiring a developer.** Pick a template or describe your business to an AI. Then fill in your services, the towns you cover, your prices and a way for clients to reach you. The builder keeps the site online, secure and readable on phones.
 
 Cleaning is a trust purchase. A new client is about to hand you a key or a door code, so your site has to answer their worries before they ask. The best builders for cleaners make booking easy, hold a quote form that asks the right questions and give you room for a page per service. A newer group uses AI to write those pages for you.
 
@@ -454,7 +454,7 @@ Every builder on this list can put a nice page online. The right one depends on 
 3. **Think about commercial accounts.** Office and building contracts need a walk-through, a written bid and a signature. B12's Client Engagement plan adds intake forms, contracts and eSignatures. If you'd rather keep your current site, Morning Telos's Midas can follow up every bid from your own inbox.
 4. **Match how you get paid.** If you already charge cards with Square, Square Websites keeps sales in one system. Jimdo and Squarespace send invoices, and Wix can make pay links.
 5. **Decide who writes the pages.** A template won't write your move-out cleaning page. AI builders like Durable, Wix and Hostinger draft a first version. Morning Telos goes further, since Archon plans pages around real searches and builds them on Framer, Webflow, WordPress or Shopify. On Wix or Squarespace, he writes the copy for you to paste in.
-6. **Price it over two years.** Several builders bill a year or more up front, and some renew at a different rate. Add processing fees and AI credit limits before you compare.
+6. **Price it over two years.** Hostinger, SITE123 and Jimdo all have up-front terms, and Hostinger renews at a different rate than the sign-up price. Square charges a fee on every card payment, and AI builders cap monthly credits. Count all of that before you compare.
 
 If you're stuck between the two biggest names, the guide to [Wix vs Squarespace](/blog/wix-vs-squarespace/) walks through how they differ.
 

@@ -91,7 +91,7 @@ entries:
 
       **Cons**
 
-      - The Basic plan adds a 2% store fee
+      - The Basic plan adds a fee on store sales
       - No AI that plans and writes new pages
       - Custom layouts may feel tighter than on a canvas
 
@@ -122,7 +122,7 @@ entries:
 
       **Cons**
 
-      - Each extra editor costs $20/month
+      - Each extra editor adds a monthly fee
       - No AI that researches what pages to write
       - Takes some design sense to get right
 
@@ -202,7 +202,7 @@ entries:
     best_for_short: "Agencies with many clients"
     price_short: "$19/month"
     body: |
-      [Duda](https://www.duda.co/) is a website builder platform made for agencies, freelancers and SaaS companies that build sites for clients. Client accounts come with role-based permissions, and the White Label plan puts your brand on the editor, dashboard and emails. Duda Vibe builds sites and apps from AI prompts, and SEO and AEO tools are built in. A REST API lets you automate site building. It suits agencies that manage many client sites and want simple handoffs to each client.
+      [Duda](https://www.duda.co/) is a website builder platform made for agencies, freelancers and SaaS companies that build sites for clients. Each client gets an account with permissions you set by role, and on the White Label plan your clients see your brand in the editor, dashboard and emails. Duda Vibe builds sites and apps from AI prompts, and SEO and AEO tools are built in. A REST API lets you automate site building. It suits agencies that manage many client sites and want simple handoffs to each client.
 
       **Pros**
 
@@ -399,7 +399,7 @@ Webflow is a great fit for designers, agencies and marketing teams who want near
 - **Less to learn:** Hosted builders and AI tools let you change a page without knowing how a design canvas works.
 - **A simpler bill:** Many tools sell one plan per site, without a separate workspace plan or paid add-ons for testing and analytics.
 - **Room to grow your way:** WordPress tools let you add plugins and extend the site, and AI app builders let a site grow into a web app.
-- **Pages planned and written for you:** An AI team can find the searches worth a page, write it and wait for your OK before it goes live.
+- **Pages planned and written for you:** An AI team can spot what your customers search, draft a page for it and hold it until you say yes.
 
 ## 11 Best Webflow Alternatives in 2027!
 
@@ -458,7 +458,7 @@ A move goes best in a set order, with the old site live until the new one is rea
 3. **Rebuild your key pages first.** Start with the home page, your top service pages and your best posts. Thin pages are worth a rewrite, and the [homepage copy templates](/blog/homepage-copy-templates/) give you a quick first draft for the page that matters most. If you move to Framer, WordPress or Shopify, Archon can write and build fresh pages for your approval.
 4. **Set up redirects.** Point each old address to its new page so you keep the search traffic you've earned.
 5. **Move your domain last.** Once the new site works, point your domain to it and test every form and checkout.
-6. **Watch your traffic for a month.** Check that your top pages still get visits, and fix broken links as you find them.
+6. **Keep an eye on Search Console.** For the first few weeks, compare clicks on your best pages with the month before, and repair any old links that now lead nowhere.
 
 [[OFFER]]
 
@@ -468,4 +468,4 @@ A good Webflow alternative keeps what you liked about your site and fixes what s
 
 The bar is higher than a new place to host pages. The best choice also helps the site grow, with new pages planned around real searches and your OK on each one before it goes live.
 
-That is why [Morning Telos](/) stands out. It finds the searches worth a page and writes and builds those pages on the platform you choose, in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Theseus picks the topics people search for, and Archon writes and builds the pages on Webflow, Framer, WordPress or Shopify, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

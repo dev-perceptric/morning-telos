@@ -14,7 +14,7 @@ faqs:
   - q: "Can I switch from Booksy to Vagaro?"
     a: "Yes. Vagaro offers free data transfer from other software, so ask its team to move your client list and services. Then set up your staff calendars, connect payments and update your booking links on Instagram, Facebook and Google. Use the 30-day trial to test it, and keep Booksy until your booked appointments have passed."
   - q: "Does Vagaro or Booksy have a free plan?"
-    a: "Neither has a free plan. Vagaro offers a 30-day free trial with no credit card, though email marketing, text marketing and the branded app aren't part of it. Booksy offers a 14-day free trial with no credit card or commitment. Both list you on their client marketplace with no booking fees."
+    a: "Neither has a free plan. Vagaro offers a 30-day free trial with no credit card, though email marketing, text marketing and the branded app aren't part of it. Booksy offers a 14-day free trial with no credit card or commitment. Both list you on their client marketplace with no booking fees (in the US, for Vagaro)."
   - q: "Which is best for salons that also need help with email and social posts?"
     a: "Keep Vagaro or Booksy for the chair calendar, and add Morning Telos for the work around it. It gives you an AI team that does the work for your business, with your OK before anything goes out, from client emails to Instagram posts. If you only want an AI receptionist on the phone, Booksy's AI Receptionist beta is the narrower fit."
 offer:
@@ -59,7 +59,7 @@ By the end, you'll know which one fits your chair count, your budget and how you
 
 The two apps charge in opposite ways, and that decides the answer for most shops.
 
-Vagaro charges by bookable calendar at one location. One calendar is $30/month. Each extra calendar adds $10/month, and the price stops rising once you reach seven, at $90/month. Staff you add after seven cost nothing more. Prices are billed monthly, and you can cancel anytime with no cancellation fee. New accounts may see a lower price for the first six months, such as $23.99/month for one calendar, but that is a limited-time offer. Plan on the regular price.
+Vagaro charges by bookable calendar at one location. One calendar is $30/month. Each extra calendar adds $10/month, and the price stops rising once you reach seven, at $90/month. Staff you add after seven cost nothing more. Prices are monthly, and you can cancel anytime with no cancellation fee. New accounts may see a lower price for the first six months, such as $23.99/month for one calendar, but that is a limited-time offer. Plan on the regular price.
 
 Booksy has one plan with every feature for $29.99/month plus tax, which includes one user. Each extra team member is $20/month, with no cap. It's billed monthly with no commitment.
 
@@ -67,7 +67,7 @@ Booksy has one plan with every feature for $29.99/month plus tax, which includes
 
 ![Booksy plans page](/img/blog/shots/booksy-pricing.webp)
 
-Here is how that plays out:
+Three quick examples:
 
 - **A solo pro:** Vagaro is $30/month and Booksy is $29.99/month plus tax. That's a tie on the base price.
 - **A shop with three chairs:** Vagaro is $50/month. Booksy is $29.99 plus $20 for each of the two extra users.
@@ -103,7 +103,7 @@ Both apps list you in a public marketplace where clients search for a barber or 
 
 Vagaro's Marketplace listing is free, and Vagaro takes $0 from your online bookings in the US. Clients can also book you from Instagram, Facebook and Apple Maps. If you want more traffic, Vera Fill My Books uses AI to create deals and promote open slots on the marketplace, by email and push. It has no monthly fee and charges 5% on bookings from existing customers and 20% on bookings from new customers.
 
-Booksy's Marketplace listing and the Booksy for Customers app are free, with unlimited bookings and no booking fees for you or your clients. Clients can book from your profile, Instagram, Facebook, Reserve with Google, a QR code or a website widget. Optional Boost charges a one-time 30% fee on a new Boost client's first visit, capped at $100, and 0% on later visits. US clients can also see Booksy providers' open times in ChatGPT and Google AI Mode.
+Booksy's Marketplace listing and the Booksy for Customers app are free, with unlimited bookings and no booking fees for you or your clients. Clients can book from your profile, Instagram, Facebook, Reserve with Google, a QR code or a website widget. Boost is optional. When it brings you a new client, Booksy keeps 30% of that first visit, up to $100, and nothing on later visits. US clients can also see Booksy providers' open times in ChatGPT and Google AI Mode.
 
 **Who wins:** Booksy, if you want more ways to be found, including Reserve with Google and AI search. Vagaro, if you like a free listing plus Apple Maps, and want a deal tool that charges less on repeat clients.
 
@@ -117,7 +117,7 @@ Booksy has no monthly fee on processing. The Booksy Card Reader is 2.49% + $0.10
 
 Cancellation fees work best when clients know the rules ahead of time. These [appointment cancellation email templates](/blog/appointment-cancellation-email-templates/) help you explain your policy kindly.
 
-Hardware differs too. Booksy's Stripe Reader M2 is $53.10 and the S710 is $299, plus shipping. Vagaro sells the PayPro for $380, the PayPro Mini for $420 and the PayPro Duo for $800. It also offers a free card reader if you process with Vagaro Merchant Services for 12 months, with a $150 early cancellation fee otherwise.
+Hardware differs too. Booksy's Stripe Reader M2 is $53.10 and the S710 is $299, plus shipping. Vagaro's PayPro card reader costs $380, and the larger PayPro Duo is $800. It also offers a free card reader if you process with Vagaro Merchant Services for 12 months, with a $150 early cancellation fee otherwise.
 
 **Who wins:** Booksy has the lower in-person rate on its card reader and cheaper hardware. Vagaro's high-volume rate helps busy salons, and Affirm lets clients split big services like color corrections into payments.
 
@@ -133,17 +133,17 @@ Booksy focuses on what a chair-based pro needs every day: booking, payments, mar
 
 ## AI Help
 
-Both apps added AI receptionists in 2026, and they work in different places.
+Both apps now offer an AI receptionist, and they work in different places.
 
 Vagaro's Vera Receptionist launched on August 24, 2026 and costs $10/month in the US. It's an AI chatbot that answers client messages from your listing page and text number, checks availability, sends booking links and hands off to staff when needed. Vagaro also offers AI tools for form import, service descriptions and marketing content.
 
-Booksy's AI Receptionist is still in beta. It picks up phone calls, books appointments onto your calendar in English or Spanish, recognizes returning clients, filters spam calls and sends you a summary when a person needs to step in. It's free for at least 12 months for the first 500 providers who sign up. Booksy hasn't said what it will cost after the beta.
+Booksy's AI Receptionist is still in beta. It picks up phone calls, books appointments onto your calendar in English or Spanish, recognizes returning clients, filters spam calls and sends you a summary when a person needs to step in. It's free for at least 12 months for the first 500 providers who sign up.
 
 **Who wins:** Booksy, if most of your clients call. Vagaro, if they message you, and you want a set price today.
 
 ## Support and Switching
 
-Vagaro offers 24/7 support by live phone, email and chat, and it moves your data from other software for free. A one-on-one training session costs $100 if you want help setting up.
+Vagaro's support team answers 24/7 by live phone, email and chat, and it will move your data over from your old software at no charge. A one-on-one training session costs $100 if you want help setting up.
 
 Booksy's 14-day trial needs no card or commitment, and you can bring your calendar over from Google or Apple. If you're looking past salon apps altogether, the list of [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/) covers booking tools for coaches, clinics and studios too.
 
@@ -153,7 +153,7 @@ Booksy's 14-day trial needs no card or commitment, and you can bring your calend
 
 Morning Telos is not a salon booking app. It has no chair calendar, client marketplace, card reader or payments, and it doesn't send texts or answer the phone. For booking and checkout, pick Vagaro or Booksy.
 
-It can help with the email and marketing work that piles up around the chair. Morning Telos gives a small business a team of 8 AI employees, and nothing goes out until the owner approves it. [Irene, the AI customer support agent](/ai-employees/ai-customer-support/), answers client emails in Gmail or Outlook from your own salon info, like prices, parking and aftercare. She hands refunds and upset clients to you. [Cyrus](/ai-employees/ai-email-marketing/) writes win-back emails to past clients from your own inbox, and [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Instagram, Facebook and TikTok. For consults and vendor meetings, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books time in Google Calendar or Calendly.
+It can help with the email and marketing work that piles up around the chair. Its 8 AI employees each take a job, and the owner approves their work before anything is sent. [Irene, the AI customer support agent](/ai-employees/ai-customer-support/), answers client emails in Gmail or Outlook from your own salon info, like prices, parking and aftercare. She hands refunds and upset clients to you. [Cyrus](/ai-employees/ai-email-marketing/) writes win-back emails to past clients from your own inbox, and [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Instagram, Facebook and TikTok. For consults and vendor meetings, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books time in Google Calendar or Calendly.
 
 ## Which Should You Pick?
 
@@ -167,6 +167,6 @@ It can help with the email and marketing work that piles up around the chair. Mo
 
 Vagaro is the better pick for growing salons, spas and studios, since its price stops at seven calendars and its business tools go deep. Booksy is the better pick for solo pros who want one simple price with marketing and forms included.
 
-A booking app fills the chair, but the work around it still lands on you. The best setup also answers client emails, wins back regulars who drift away and keeps your posts going, and it checks with you before anything goes out.
+A booking app fills the chair, but the work around it still lands on you. The best setup also replies to client emails, brings back regulars who drift away and keeps your posts coming, with your sign-off on each one.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to run next to either app.
