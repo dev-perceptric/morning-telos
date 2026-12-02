@@ -14,7 +14,7 @@ faqs:
   - q: "Can I switch from Zapier to n8n?"
     a: "Yes, but you rebuild each workflow by hand. List your Zaps, start with the ones that run most, and rebuild them in n8n's visual builder. Check that each app you use has a built-in n8n node, or plan to reach it through its API over HTTP. Run both side by side for a week before you turn the old Zaps off."
   - q: "Does Zapier or n8n have a free plan?"
-    a: "Both have a free option. Zapier's Free plan costs $0 and includes 100 tasks a month, two-step Zaps and Zapier MCP. n8n's Community Edition is free to download and host yourself on your own server. Zapier also offers a 14-day Professional trial, and n8n offers a free trial of its paid cloud plans, both with no credit card."
+    a: "Both have a free option. Zapier's Free plan costs $0 and includes 100 tasks a month, two-step Zaps and Zapier MCP. n8n's Community Edition is free to download and host yourself on your own server. Zapier also offers a 14-day Professional trial, and n8n offers a free trial of its paid plans, both with no credit card."
   - q: "Which is best for small businesses that need more than automation?"
     a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to weekly reports, with nothing to build. If you need to move data between two niche apps, Zapier is the better choice for that narrower job."
 offer:
@@ -58,7 +58,7 @@ Read this before you rebuild a single workflow. 🛠️
 
 This is the first fork in the road, and it decides how much work the tool will be.
 
-Zapier is a hosted service only. You sign up, connect your apps and build. There's nothing to install, update or back up. When a Zap breaks, Workflow Manager shows each run step by step and prepares a fix for you to review.
+Zapier is a hosted service. You sign up, connect your apps and build. There's nothing to install, update or back up. When a Zap breaks, Workflow Manager shows each run step by step and prepares fixes.
 
 n8n gives you a choice. Its cloud plans, Starter and Pro, are hosted by n8n, so they feel much like Zapier. Its Community Edition is free to download and run on your own server. That means your data stays where you put it, and you pay nothing for the software. It also means someone has to set up the server, keep it updated and fix it when it goes down. The Business plan is self-hosted only, and Enterprise can be either.
 
@@ -151,7 +151,7 @@ Morning Telos gives a small business 8 AI employees with set jobs, so there's no
 
 Routines cover a lot of what owners build in Zapier or n8n. A teammate does the same job on a schedule, like a weekly post plan or a Monday report. Skills hold the playbook for each job, and you can copy and change them. You connect apps in one click with no keys to paste, and nothing goes out until you approve it.
 
-Morning Telos has real limits here. It isn't a workflow builder or a custom agent builder, and it works with a set list of apps: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Framer, Webflow, WordPress, Shopify and the main social networks. It can't be self-hosted. If you need to sync data between two niche apps, Zapier or n8n is the right tool. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card. For more tools in this space, the list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/) compares a wider field.
+Morning Telos has real limits here. It isn't a workflow builder or a custom agent builder, and it works with a set list of apps: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Framer, Webflow, WordPress, Shopify and the main social networks. If you need to sync data between two niche apps, Zapier or n8n is the right tool. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card. For more tools in this space, the list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/) compares a wider field.
 
 ## Which Should You Pick?
 

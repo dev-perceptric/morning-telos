@@ -48,7 +48,7 @@ entries:
     best_for_short: "Roofers who want one app"
     price_short: "$109/month"
     body: |
-      [Roofr](https://roofr.com/) is a roofing platform built for contractors who want measurements, proposals and payments in the same place. You order a roof report for $13 to $19 and can have it in as little as 2 hours, then turn it into a proposal the homeowner signs online. For AI, Roofr offers an AI Receptionist in beta that answers calls, books visits and gives quotes. It suits roofers who want one app from the first measurement to the paid invoice.
+      [Roofr](https://roofr.com/) is a roofing platform made for contractors who like to measure, quote and collect payment without switching apps. You order a roof report for $13 to $19 and can have it in as little as 2 hours, then turn it into a proposal the homeowner signs online. For AI, Roofr offers an AI Receptionist in beta that answers calls, books visits and gives quotes. It suits roofers who want one app from the first measurement to the paid invoice.
 
       **Pros**
 
@@ -110,12 +110,12 @@ entries:
     best_for_short: "Crews that shoot every job"
     price_short: "$63/month"
     body: |
-      [CompanyCam](https://companycam.com/) is one of the most widely used job site photo apps for contractors and their crews. Every photo and video is timestamped and filed by project, with unlimited cloud storage. On Crew plans and up, its AI turns voice notes and photos into checklists, reports, captions and project recaps, and it translates team messages. It also works offline on a roof with no signal. It suits roofing companies that need proof for adjusters and updates for homeowners.
+      [CompanyCam](https://companycam.com/) is one of the most widely used job site photo apps for contractors and their crews. Each picture and clip gets a timestamp and lands in the right project, and cloud storage has no cap. From the Crew plan up, AI builds checklists, reports, captions and project recaps out of what the crew says and shoots, and it translates team messages. It also works offline on a roof with no signal. It suits roofing companies that need proof for adjusters and updates for homeowners.
 
       **Pros**
 
-      - Timestamped photos sorted by job
       - AI reports and recaps from voice and photos
+      - Timestamped photos sorted by job
       - Live job updates for homeowners
       - Connects with AccuLynx, JobNimbus and Jobber
       - Free trial, cancel anytime
@@ -145,15 +145,15 @@ entries:
 
       **Pros**
 
-      - AI lead scoring on both plans
-      - Estimates with live material pricing
+      - Every new lead gets an AI score
       - Orders from ABC Supply, QXO and SRS
+      - Live material prices inside estimates
       - Job costing and profit forecasting
       - U.S.-based support and training included
 
       **Cons**
 
-      - No public prices, so a demo comes first
+      - Pricing comes only after a demo request
       - Scores leads, but won't write the follow-up
       - A large app can mean a longer setup
 
@@ -171,7 +171,7 @@ entries:
     best_for_short: "Roofers who like to customize"
     price_short: "Custom"
     body: |
-      [JobNimbus](https://www.jobnimbus.com/) is a CRM and project management app built for roofing and exterior contractors. Leads, estimates, eSign documents, invoices and payments all sit on boards you shape to fit how you work. Sales automations move a job forward and trigger the next step on their own. Plans are sized by users, up to 3, 10 or 19, with an Enterprise plan for bigger teams. It suits roofers who would rather set up rules once than lean on AI drafts.
+      [JobNimbus](https://www.jobnimbus.com/) is a roofing CRM for contractors who want to shape the software around their own process. Leads, estimates, eSign documents, invoices and payments all sit on boards you shape to fit how you work. Sales automations move a job forward and trigger the next step on their own. Plans are sized by users, up to 3, 10 or 19, with an Enterprise plan for bigger teams. It suits roofers who would rather set up rules once than lean on AI drafts.
 
       **Pros**
 
@@ -214,7 +214,7 @@ entries:
 
       **Cons**
 
-      - No public prices, so you book a demo
+      - Quotes only come through a demo
       - May not write your social posts or emails
       - Many agents can take time to set up
 
@@ -232,7 +232,7 @@ entries:
     best_for_short: "Large multi-crew contractors"
     price_short: "Custom"
     body: |
-      [ServiceTitan](https://www.servicetitan.com/) is a widely used field service platform for trade contractors that runs booking, dispatch, invoicing and marketing in one system. Its packages stack AI on top of Core. Demand AI adds voice and SMS agents and smart dispatching, Field AI adds AI estimates and sales coaching, and Max adds AI payment collection. Financing is built into estimates. It suits larger contractors, from four trucks in one shop up to many locations.
+      [ServiceTitan](https://www.servicetitan.com/) is a widely used field service platform for trade contractors that runs booking, dispatch, invoicing and marketing in one system. Its packages stack AI on top of Core. Demand AI brings voice and SMS booking agents plus smart dispatching. Field AI brings AI estimates and coaching for sales calls, and Max takes on payment collection. Financing is built into estimates. It suits larger contractors, from four trucks in one shop up to many locations.
 
       **Pros**
 
@@ -251,8 +251,8 @@ entries:
       **Pricing**
 
       - Core: [Custom pricing, contact sales](https://www.servicetitan.com/pricing)
-      - Demand AI: Custom pricing, adds voice and SMS agents
-      - Field AI: Custom pricing, adds AI estimates and job prep
+      - Demand AI: Custom pricing, with AI voice and SMS booking
+      - Field AI: Custom pricing, with AI estimates and job prep
       - MAX: Custom pricing, adds AI payment collections
     best_for: "Large trade contractors with several crews who want AI built into booking, field work and payments."
 
@@ -294,7 +294,7 @@ entries:
     best_for_short: "DIY marketing graphics"
     price_short: "Free"
     body: |
-      [Canva](https://www.canva.com/) is a design tool for making social posts, flyers, door hangers and yard sign art without a designer. Canva AI creates and edits images from a prompt, and Pro adds 40+ AI tools such as Magic Eraser, Background Remover and Magic Expand. Brand Kits keep your logo and colors the same on every design, and Magic Resize turns one design into many sizes. It suits roofers who make their own marketing between jobs.
+      [Canva](https://www.canva.com/) is a design tool for making social posts, flyers, door hangers and yard sign art without a designer. Canva AI creates and edits images from a prompt, and the Pro plan opens up 40+ AI tools, Magic Expand and Background Remover among them. A Brand Kit stores your logo, fonts and colors for every flyer, and Magic Resize turns one design into many sizes. It suits roofers who make their own marketing between jobs.
 
       **Pros**
 
@@ -325,14 +325,14 @@ entries:
     best_for_short: "One-off writing and research"
     price_short: "$20/month"
     body: |
-      [ChatGPT](https://chatgpt.com/) is a general AI assistant that writes, researches, reads files and makes images for anyone who asks. A roofer can paste in rough notes and get a clean scope of work, ask for a plain-words explanation of ice and water shield for a homeowner, or have it sum up a long document. Plus adds projects and scheduled tasks. It suits owners who want a flexible helper for one-off writing and research.
+      [ChatGPT](https://chatgpt.com/) is a general AI assistant that writes, researches, reads files and makes images for anyone who asks. A roofer might turn messy job notes into a clean scope of work, ask for a plain-words explanation of ice and water shield for a homeowner, or get a long document summed up. The Plus plan brings projects, custom GPTs and scheduled tasks. It fits owners who want a general helper they open whenever a writing job comes up.
 
       **Pros**
 
       - Writes and edits any text you need
       - Reads uploaded files and data
       - Makes images and holds voice chats
-      - Extensions for Word, Excel and Google Sheets
+      - Works inside Word, Excel and Google Sheets
       - Free plan with unlimited text chats
 
       **Cons**
@@ -387,13 +387,13 @@ entries:
     best_for_short: "Roofers who live on text"
     price_short: "$399/month"
     body: |
-      [Podium](https://www.podium.com/) is a lead and messaging platform for local businesses, with home services among its main markets. Its AI Employee answers leads 24/7, qualifies them and books appointments. Reviews are requested by text, and AI writes the review replies. Calls, texts, email, web chat and social messages land in one inbox, and customers can pay by text. It suits roofing companies that want phones, texting and reviews in one app with AI help.
+      [Podium](https://www.podium.com/) is a lead and messaging platform for local businesses, with home services among its main markets. Its AI Employee answers leads 24/7, qualifies them and books appointments. Reviews are requested by text, and AI writes the review replies. One shared inbox holds every call, text, email, web chat and social message, and customers can pay you by text. It suits roofing companies that want phones, texting and reviews in one app with AI help.
 
       **Pros**
 
       - AI Employee books appointments around the clock
-      - Review requests by text with AI replies
-      - One inbox for every channel
+      - A single inbox for calls, texts and chats
+      - Text review requests and AI-written replies
       - Payments by text
       - Unlimited contacts and team members
 
@@ -417,13 +417,13 @@ entries:
     best_for_short: "Multi-office roofing brands"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform built mainly for brands with many locations. It handles review requests, business listings, messaging and a website chatbot. Three AI coworkers do much of the work: Jay runs marketing, Myna acts as a 24/7 front desk that books appointments, and Robin looks after customer experience. Social publishing comes on the top plan. It suits roofing companies with several offices that want reviews and listings managed in one place.
+      [Birdeye](https://birdeye.com/) is a reputation platform built mainly for brands with many locations. It handles review requests, business listings, messaging and a website chatbot. Three AI coworkers do much of the work: Jay runs marketing, Myna acts as a 24/7 front desk that books appointments, and Robin looks after customer experience. Social publishing comes on the top plan. It fits roofing brands with more than one office that want one team watching every location's reviews.
 
       **Pros**
 
       - Review requests and replies in one place
       - Listings and AI search optimization
-      - AI coworkers for marketing and the front desk
+      - Named AI coworkers for marketing and booking
       - Website chatbot included
       - Social posting across locations
 
@@ -502,7 +502,7 @@ entries:
     best_for: "Larger roofing companies on ServiceTitan that want AI to answer and book every call, text and chat."
 faqs:
   - q: "What is an AI tool for roofers?"
-    a: "An AI tool for roofers is software that uses AI to take on the office and sales work around a roofing job, like measuring, estimating, photo reports, lead replies and follow-ups. You give it an address, a photo or a new lead, and it hands back a draft or a result for you to check before anything goes to a homeowner."
+    a: "An AI tool for roofers is software that uses AI to take on the office and sales work around a roofing job, like measuring, estimating, photo reports, lead replies and follow-ups. It works from the addresses, photos and inquiries you already have, and a homeowner sees nothing until you check it."
   - q: "Can AI measure a roof?"
     a: "Yes. Hover builds a 3D model with measurements from a phone scan, and Roofr sells roof measurement reports for $13 to $19 that can arrive in as little as 2 hours. AccuLynx and Zuper let you order aerial reports inside a job. Check the numbers on site before you order materials, as you would with any report."
   - q: "Should a roofer let AI answer the phone?"
@@ -510,7 +510,7 @@ faqs:
   - q: "What features should AI tools for roofers include?"
     a: "Look for help with the slow parts of your week, like measurements, photo reports, lead replies and estimate follow-ups. The tool should connect to the inbox, calendar and CRM you use now. Most of all, it should show you every draft first. Morning Telos is strong here, since nothing goes out until you approve it."
   - q: "Which AI tool is best for roofers who need more than measurements?"
-    a: "Morning Telos is the best fit for most roofing companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, from inspection replies and estimate follow-ups to posts and web pages. If you mainly need roof measurements from a phone scan, look at Hover."
+    a: "For most roofing companies, Morning Telos is the strongest pick. It's an AI team that does the work for your business, with your OK before anything goes out, covering inspection replies and estimate follow-ups to posts and web pages. If you mainly need roof measurements from a phone scan, look at Hover."
 offer:
   kicker: "Morning Telos"
   title: "Hand your roofing office work to an AI team"
@@ -532,7 +532,7 @@ Pick the right two or three, and the paperwork stops eating your evenings. 🔨
 
 ## What Is an AI Tool for Roofers?
 
-**An AI tool for roofers is software that uses AI to take on the office and sales work around a roofing job, like measuring, estimating, photo reports, lead replies and follow-ups.** You hand it an address, a photo, a voice note or a new lead. It gives back a draft for you to check, such as a measurement, a report, an estimate line or an email.
+**An AI tool for roofers is software that uses AI to take on the office and sales work around a roofing job, like measuring, estimating, photo reports, lead replies and follow-ups.** You feed it what you already have, like an address, a voice note, job photos or a fresh inquiry. Back comes a measurement, a report, an estimate line or an email that you check first.
 
 These tools fall into a few groups. Roofing platforms like Roofr, AccuLynx and JobNimbus run leads and jobs, with AI added on top. Measurement and photo apps like Hover and CompanyCam work from the pictures you already take. Phone helpers like Smith.ai and Avoca pick up calls. A newer kind, the AI team, handles email, calendar and marketing work and waits for your OK.
 
@@ -575,13 +575,13 @@ No roofer needs all sixteen. Most do well with a roofing platform, a photo app a
 3. **Split phone work from inbox work.** Smith.ai, Avoca, Podium, Zuper's CSR Agent and CallRail's Voice Assist handle calls. Email and web form leads are a separate job, and that is where Morning Telos works. Many roofers need one of each.
 4. **Keep your OK on anything about claims or price.** A wrong number or a promise about what insurance will pay can cost you a job or worse. Choose tools that show you each draft before a homeowner sees it.
 5. **Price it for a slow month and a storm month.** Hover charges per project, Roofr per report and Smith.ai by calls per month. Work out both months before you compare.
-6. **Test with real work.** Use the free trial on live leads and real roofs. Keep the tools that saved you time by the end of the week.
+6. **Test with real work.** Use the free trial on live leads and real roofs. By Friday you'll know which ones earned a place in your week.
 
 ## How Roofing Tools Charge for AI
 
 Two tools can look alike and cost very different amounts once the AI is switched on. Here is how the tools on this list handle it.
 
-- **Monthly add-ons:** Roofr's AI Receptionist and Jobber's Receptionist are each $99 a month on top of the plan. Podium sells its AI Employee as an add-on to any plan.
+- **Monthly add-ons:** Roofr's AI Receptionist and Jobber's Receptionist each add $99 a month to your bill. Podium sells its AI Employee as an add-on to any plan.
 - **Higher tiers:** CompanyCam's AI features start on Crew, at $119 a month billed yearly. ServiceTitan puts AI in its Demand AI, Field AI and MAX packages.
 - **Pay as you go:** Hover charges per project, from $59 for a simple exterior on Starter. Smith.ai plans come with a set number of calls, and CallRail's Voice Assist adds $1 per call after 50 calls longer than 15 seconds.
 - **Included in the plan:** AccuLynx includes AI lead scoring on both plans. ChatGPT and Canva both have free plans with smaller AI allowances.
@@ -603,6 +603,6 @@ Whatever the size, someone has to keep track of the big picture. In Morning Telo
 
 AI tools give roofers back the hours that measuring, paperwork and follow-up take. The right mix gets numbers to homeowners faster and keeps every job on record.
 
-Speed alone doesn't sign a roof. The best AI tool answers each new lead, follows up every estimate, learns your services from your website and waits for your OK before anything goes out in your name.
+Speed alone doesn't sign a roof. The best AI tool answers each new lead and keeps after every open estimate. It learns your services from your website, and it holds every message for your OK.
 
 That is why [Morning Telos](/) stands out. Midas answers inspection requests and chases estimates, and Alexander keeps you on top of the numbers, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
