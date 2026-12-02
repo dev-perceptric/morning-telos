@@ -8,18 +8,18 @@ image_alt: "Statue of Archon holding a hammer and a web page"
 team: [archon, theseus]
 manual:
   title: "Writing every service page by hand?"
-  text: "A business with eight services needs eight pages, and most owners give up after the second one. Your AI team can draft each service page from what your business does and build it on your site once you approve it."
+  text: "A business with eight services needs eight pages, and most owners give up after the second one. An AI teammate can write the whole set from what it already knows about your services, then put each page on your site after you sign off."
   link_text: "See how Archon works"
   link: "/ai-employees/ai-website-builder/"
 offer:
   kicker: "Morning Telos"
   title: "Service pages, written and built"
-  text: "Archon writes a page for each service you offer, with a clear call to book, and builds it on your own website. Nothing goes live until you approve it."
+  text: "Archon turns each service you sell into its own page, with prices, steps and a button to book, and adds it to your website once you approve it."
   points:
-    - "One page for every service"
-    - "Written from your own details"
-    - "Built on Framer, WordPress and more"
-    - "Nothing goes live without your OK"
+    - "A page for each service you sell"
+    - "Uses your real services and area"
+    - "Works with Framer, Webflow and WordPress"
+    - "You approve each page first"
   cta: "Start your free trial"
 promo: "Only have one page that lists everything you do? At Morning Telos, [Archon](/ai-employees/ai-website-builder/) drafts a full page for each service and waits for your OK before any of it goes live."
 templates:
@@ -134,9 +134,9 @@ templates:
   pricing:
     - title: "What it costs"
       text: |
-        How much does [Service] cost?
+        What does [Service] cost?
 
-        Most [Service] jobs at [Business] cost between [Price] and [Price]. You'll get a written price before any work starts, and it won't change unless you ask for more.
+        At [Business], a typical [Service] runs [Price] to [Price]. We put your price in writing before we begin, and it only changes if you add to the job.
     - title: "What affects the price"
       text: |
         What changes the price
@@ -305,13 +305,13 @@ faqs:
   - q: "Should I put prices on my service pages?"
     a: "If you can, yes. A price range or a starting price helps people decide to call. If every job is different, list what changes the price and offer a free estimate."
   - q: "Can AI write service pages for my business?"
-    a: "Yes. AI can draft service pages from your notes and your current website. Check every price, promise and local detail before the page goes live, and fix any line that doesn't sound like you."
+    a: "Yes. AI can draft service pages from your notes and your current website. Treat the draft as a starting point: confirm prices and warranty terms, add a real local detail and read it out loud once before you publish."
 ---
 > **Short answer:** A good service page covers one service in one place: what it is, what's included, what it costs and how to book. For example: "H1: [Service] in [City]. Intro: We do [Service] for [type of customer] and give you a written price before we start. Button: Book [Service]."
 
 When someone searches for "drain cleaning near me," they want to land on a page about drain cleaning. If your site has one Services page with a long list, they have to dig, and many won't. A page for each service gives them the answer right away.
 
-This guide is for small business owners who want a page for every service they sell. You can copy a full page, or build one section at a time.
+This guide is for owners who want a proper page for every service they sell. Grab a complete page from the last group, or mix and match sections from the others.
 
 Inside you'll find 38 service page templates in 9 groups. They cover headlines and intros, what's included, signs someone needs the service, what to expect, pricing, service FAQs, service area sections, calls to action and full pages by trade.
 
@@ -326,7 +326,7 @@ Inside you'll find 38 service page templates in 9 groups. They cover headlines a
 
 ## 38 Service Page Templates
 
-Swap anything in square brackets for your own details. Each group is one section of a service page, in the order most pages use.
+Fill in the parts in square brackets. The groups run in the order most service pages use, from the headline down to the button.
 
 ### Headlines and Intros
 
@@ -380,15 +380,17 @@ Put one near the top and one at the bottom. Match the button to how people book 
 
 ### Full Service Pages by Trade
 
-Complete pages you can fill in, one for each of six common services.
+Six finished examples, from drain cleaning to tax prep. Use one as a model for your own top service.
 
 [[TPL full_pages]]
 
 ## How Archon Builds Service Pages in Morning Telos
 
-In Morning Telos, website pages belong to [Archon](/ai-employees/ai-website-builder/), the AI website builder. Ask him for a page per service and he plans which pages people search for, writes each one with a clear call to book, and starts from what Morning Telos learned about your services, area and prices when it read your site at sign-up. He builds and updates pages on Framer, adds content to Webflow, saves new pages as drafts on WordPress and WordPress.com, and keeps Shopify pages hidden until you say yes. Nothing goes live until you approve it.
+Morning Telos hands website work to [Archon](/ai-employees/ai-website-builder/), its AI website builder. When Morning Telos reads your site at sign-up, it picks up your services, area and prices. Archon uses that to plan which service pages people search for, then writes each one with a clear way to book.
 
-Is your site on Wix, Squarespace or GoDaddy? Archon can't publish there directly, but he can write the service page copy for you to paste in. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, does keyword research and builds a content plan, so you know which service and city pages to build first.
+Where the page ends up depends on your site. On Framer, Archon builds the page and keeps it updated. On Webflow, he adds site content. On WordPress and WordPress.com, each new page starts as a draft, and on Shopify it stays hidden. In every case, nothing is public until you approve it. If you use Wix, Squarespace or GoDaddy, he writes the copy and you paste it into your builder.
+
+[Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, adds keyword research and a content plan, so you know which service and city pages to build first.
 
 ![Archon, the AI website builder in Morning Telos, with the pages he built this week (sample data)](/img/blog/shots/morning-telos-agent-web.webp)
 
@@ -430,4 +432,4 @@ Your homepage points people to these pages, so it helps to fix both at once. The
 
 ## Give Every Service Its Own Page
 
-Each service page is another way for a new customer to find you and book. If writing them keeps falling to the bottom of the list, let an AI teammate draft the first set. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=service-page-templates) and ask Archon for a page for your top service. Trade businesses can see how it works for [home services](/solutions/home-services/).
+Each service page is another way for a new customer to find you and book. If you've had "write service pages" on your list since last year, hand the first set to an AI teammate. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=service-page-templates) and ask Archon for a page for your best-selling service. Plumbers, roofers and other trades can also read how the team helps [home services](/solutions/home-services/) companies.

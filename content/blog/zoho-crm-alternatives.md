@@ -162,7 +162,6 @@ entries:
       - Free trial: 14 days, no card
       - Solo: [$9/month billed yearly](https://close.com/pricing) or $19/month billed monthly, for 1 user
       - Essentials: $35/month per user billed yearly or $49/month billed monthly
-      - Growth: $99/month per user billed yearly or $109/month billed monthly
       - Scale: $139/month per user billed yearly or $149/month billed monthly
     best_for: "Phone-first sales teams that want dialers, texting and email in the same place as their deals."
 
@@ -193,7 +192,6 @@ entries:
 
       - Free trial: 14 days, no card
       - Basic: [$12/seat/month billed yearly](https://mondaycrm.ai/pricing) or $18/seat/month billed monthly, minimum 3 seats
-      - Standard: $17/seat/month billed yearly or $25/seat/month billed monthly
       - Pro: $28/seat/month billed yearly or $41/seat/month billed monthly
       - Ultimate: Custom pricing, contact sales
     best_for: "Teams that want to design their own sales boards and send quotes and invoices from the same tool."

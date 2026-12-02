@@ -14,7 +14,7 @@ faqs:
   - q: "What is Jasper best for?"
     a: "Jasper is best for on-brand marketing content at volume. Brand Voice, knowledge assets and audiences shape every draft, and 100+ ready-made agents cover common marketing jobs. It also makes and edits images. On Business, it tracks how your brand shows up in ChatGPT, Gemini, Claude and Perplexity answers and runs bulk content in Jasper Grid."
   - q: "What are the best Jasper alternatives?"
-    a: "It depends on what you want next. Morning Telos suits owners who want the email sent and the post scheduled after they approve it. Copy.ai gives five people a shared AI chat for one price, and ChatGPT has a free plan for general drafts. Our [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) comparison goes deeper on that pair."
+    a: "It depends on what you want next. Morning Telos suits owners who want the email sent and the post scheduled after they approve it. Copy.ai gives five people a shared AI chat for one price, and ChatGPT has a free plan for general drafts. The [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) comparison goes deeper on that pair."
   - q: "What is the best option for small businesses that need more than AI writing?"
     a: "Morning Telos is the best option for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes and sends your email campaigns, and Leo plans and schedules your posts. If you only need cleaner writing in the apps you already use, Grammarly is a good fit."
 offer:
@@ -93,7 +93,7 @@ Jasper shipped a steady run of updates through 2026:
 - **October 28, 2026:** Jasper expanded its forward-deployed experts model, where Jasper staff build AI workflows with enterprise customers.
 - **November 23, 2026:** Alex Rindels was named CEO. He succeeds Timothy Young, who leaves on November 27, 2026 after three years as CEO.
 
-The GEO Hub updates from October and November are covered in the features section above. Taken together, the list shows where Jasper is putting its effort: larger teams, AI search and hands-on help for enterprise customers.
+The GEO Hub updates from October and November are covered in the features section above. Most of these updates serve larger teams on the Business plan.
 
 ## Jasper Pricing
 
@@ -109,7 +109,7 @@ Jasper sells two plans:
 
 ![Jasper plans page](/img/blog/shots/jasper-pricing.webp)
 
-There's no free plan. Every plan starts with a 7-day free trial, and a credit card is needed to begin. On Business, standard chat and Canvas work doesn't use credits, while GEO Hub, research and translation agents, Grid rows and API calls do. For a full breakdown of the credits rate card, refunds and ways to save, read our [Jasper pricing guide](/blog/jasper-pricing/).
+There's no free plan. Every plan starts with a 7-day free trial, and a credit card is needed to begin. On Business, standard chat and Canvas work doesn't use credits, while GEO Hub, research and translation agents, Grid rows and API calls do. For a full breakdown of the credits rate card, refunds and ways to save, see the [Jasper pricing guide](/blog/jasper-pricing/).
 
 ## Security and Support
 
@@ -119,7 +119,7 @@ Pro customers get email support at hey@jasper.ai, where the team responds in 4 t
 
 ## Who Jasper Is For
 
-- **Marketing teams at mid-size and large companies:** Many writers, several brands and strict rules are where Brand Voice, the Style Guide and admin controls pay off.
+- **Marketing teams at larger companies:** Many writers, several brands and strict rules are where Brand Voice, the Style Guide and admin controls pay off.
 - **One marketer working alone:** Pro gives a single person the agents, image tools and browser extension without a sales call.
 - **Agencies:** You can set up projects for each client and keep their voices apart.
 - **Teams watching AI search:** GEO Hub on Business tracks your brand across four AI assistants and suggests fixes.

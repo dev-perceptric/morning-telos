@@ -8,18 +8,18 @@ image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, midas]
 manual:
   title: "Writing holiday emails by hand?"
-  text: "A holiday sale needs a preview, a launch, two reminders and a thank-you, all during your busiest weeks of the year. Your AI team can draft the whole series in your voice and wait for your OK."
+  text: "A holiday sale needs a preview, a launch, two reminders and a thank-you, all during your busiest weeks of the year. An AI teammate can write the full set from one note about your offer and hold each email for your OK."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Holiday sale emails, drafted for you"
-  text: "Cyrus writes your holiday sale series in your voice, sends you a test and sends it from your own Gmail or Outlook once you approve. Nothing goes out without your OK."
+  text: "Cyrus plans and writes every email in your holiday sale, from the first preview to the thank-you. You get a test copy first, and he only sends after you approve it."
   points:
-    - "Preview, launch and last call"
-    - "A test email before anything sends"
-    - "Sent from your own inbox"
-    - "Only to people who know you"
+    - "The whole series from one note"
+    - "Real dates and deadlines in every email"
+    - "Goes out from your Gmail or Outlook"
+    - "Your customers only, never bought lists"
   cta: "Start your free trial"
 promo: "Already behind on your holiday emails? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the whole holiday sale series in your voice and holds every email until you approve the test."
 templates:
@@ -46,13 +46,13 @@ templates:
 
         Hi [Name],
 
-        Because you're on our list, you can shop our holiday sale [number] days before everyone else.
+        As a subscriber, you get a head start: our holiday sale opens to you [number] days before anyone else.
 
         From [Date], you'll get [Offer] on [Service or product]. Your early access link is below.
 
         [Button: Shop early] [Link]
 
-        Thanks for being with us this year,
+        See you at the sale,
         [Business]
     - title: "Book holiday dates early"
       text: |
@@ -327,14 +327,14 @@ templates:
         [Business]
     - title: "Season's greetings with a thank-you"
       text: |
-        Subject: Thank you for this year, [Name]
+        Subject: [Name], thanks for a great year
         Preview: A small gift from us inside.
 
         Hi [Name],
 
         Before the year ends, we wanted to say thank you. Customers like you keep [Business] going.
 
-        As a small thank-you, here's [Offer] on your next [Service or product]. Use code [Code] any time before [Date].
+        Your gift from us: [Offer] on your next [Service or product]. Use code [Code] any time before [Date].
 
         Happy holidays from all of us,
         [Your name] and the [Business] team
@@ -369,14 +369,14 @@ templates:
         [Business]
     - title: "New Year sale"
       text: |
-        Subject: Start [Year] with [benefit]
-        Preview: Our New Year sale runs through [Date].
+        Subject: Our New Year sale is here
+        Preview: [Offer] on [Service or product] through [Date].
 
         Hi [Name],
 
-        A new year is a good time for a fresh start. If [goal, like a tidier home or a new routine] is on your list, we can help.
+        Making plans for [Year]? Our New Year sale makes [goal, like a tidier home or a new routine] a little easier to start.
 
-        Until [Date], [Offer] on [Service or product].
+        Until [Date], you'll get [Offer] on [Service or product].
 
         [Button: Start the year right] [Link]
 
@@ -503,7 +503,7 @@ templates:
 
         This Thanksgiving, we're thankful for customers like you.
 
-        As a thank-you, here's [Offer] on your next [Service or product], good through [Date]. Our holiday sale starts soon after, and you'll hear about it first.
+        To show it, we've saved [Offer] for you on your next [Service or product], good through [Date]. Our holiday sale starts soon after, and you'll hear about it first.
 
         Happy Thanksgiving,
         [Your name]
@@ -511,7 +511,7 @@ templates:
     - title: "48 hours left"
       text: |
         Subject: 48 hours left in our holiday sale
-        Preview: [Offer] ends [Day] at [Time].
+        Preview: Two days to use [Offer].
 
         Hi [Name],
 
@@ -670,15 +670,15 @@ faqs:
   - q: "What's a good subject line for a holiday sale email?"
     a: "Say what the deal is and when it ends, in plain words. For example: \"Our holiday sale ends tonight\" or \"Order by [Date] for delivery before [Holiday].\""
   - q: "Do holiday sale emails need an unsubscribe link?"
-    a: "Yes. Every marketing email should have a clear way to unsubscribe and your business mailing address. Send only to customers and people who signed up to hear from you."
+    a: "Yes. Every marketing email should have an easy way to opt out and your business's postal address. Holiday emails should go only to customers and people who asked to get your emails."
   - q: "Can AI write holiday sale emails?"
-    a: "Yes. AI can draft a full holiday series from a few notes about your offer and dates. Check every date, price and deadline, and send yourself a test before anything goes out."
+    a: "Yes. Give an AI tool your offer, start date and end date, and it can write the whole series. Before sending, compare each email against your calendar so the deadlines and shipping dates all match."
 ---
 > **Short answer:** A good holiday sale email names the holiday, the deal and the end date in the subject line, then gives one button. For example: "Subject: Our holiday sale starts today. Hi [Name], until [Date], you'll get [Offer] on [Service or product]. [Link]"
 
 The weeks from Thanksgiving to New Year's are busy for almost every small business. Your customers' inboxes are busy too, full of big-brand sales. A short, friendly note from a business they already know can still stand out.
 
-This guide is for small business owners who want to run a holiday sale without spending every night writing emails. You can send a whole series or pick one email when you need it.
+This guide is for owners who want to run a holiday sale without spending every night in December writing emails. You can send a whole series or pick one email when you need it.
 
 Inside you'll find 44 holiday sale email templates in 8 groups. They cover previews and early access, Black Friday and Cyber Monday, gift guides and gift cards, December sales, after-Christmas and New Year sales, holidays through the rest of the year, last calls and a set for service businesses.
 
@@ -689,11 +689,11 @@ Inside you'll find 44 holiday sale email templates in 8 groups. They cover previ
 - **Give real dates:** shipping cutoffs, last booking days and when the sale ends. Holiday shoppers plan around them.
 - **One button per email:** shop, book or buy a gift card. Pick one and make it easy to tap on a phone.
 - **Sound like you:** a few warm lines from the owner feel different from a store's ad. Keep your normal voice.
-- **Follow the rules:** email only people who know you, and include an unsubscribe link and your mailing address.
+- **Stay on the right side of the rules:** send to customers and subscribers only, and put an opt-out link and your postal address at the bottom.
 
 ## 44 Holiday Sale Email Templates
 
-Swap anything in square brackets for your own details. [Offer] is your deal, like money off or a free extra. [Price] is where your real price goes, and [Holiday] is the holiday you're planning for.
+Fill in the parts in square brackets. [Offer] stands for your deal, whether that's a percent off, a bonus gift card or a free add-on. Put your own prices where you see [Price], and the holiday you're planning for where you see [Holiday].
 
 ### Previews and Early Access
 
@@ -747,9 +747,9 @@ You don't need a product to run a holiday sale. These fit trades, clinics, salon
 
 ## How Cyrus Drafts Holiday Sale Emails in Morning Telos
 
-In Morning Telos, holiday emails belong to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. Give him your offer and dates, and he writes the preview, launch, reminders and thank-you in your voice. Once you approve, he sends you a test, then sends from your own Gmail or Outlook a few emails at a time. That suits a list of past customers better than a very large list. He emails only people who know your business, never a bought list.
+Morning Telos gives email campaigns to [Cyrus](/ai-employees/ai-email-marketing/), its AI email marketer. Tell him your offer, start date and end date in chat, and he drafts the preview, the launch, the reminders and the thank-you to sound like you. Each one lands in your test inbox first. After you approve, he sends from your own Gmail or Outlook in small batches, which fits a small list of past customers better than a huge one. He only writes to people who already know your business.
 
-When someone replies to a holiday email asking for a quote or a time, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer, book the call and follow up, again with your OK before anything goes out.
+Holiday emails often bring replies like "Can you fit me in before the 20th?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the time and follow up on any quote, and he also waits for your OK first.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -786,11 +786,11 @@ Keep some emails that don't sell. Holiday hours, a thank-you note or a tip for t
 - **Vague deadlines.** "Ends soon" gives people nothing to plan around. Give the day and time.
 - **Fake last chances.** If you extend the sale after a "last call," people stop trusting your deadlines.
 - **Missing shipping dates.** A gift that shows up after the holiday leads to refunds and bad reviews. Put cutoffs in your emails.
-- **Skipping the test.** Send each email to yourself first. Check every link, price and date.
-- **Emailing people who never signed up.** Bought lists hurt your sender reputation and can break email rules.
+- **Sending without a test.** A broken link on Black Friday morning costs real sales. Open the test on your phone and tap everything.
+- **Adding strangers to your list.** Holiday sales tempt people to buy lists. Those emails often end up in spam and can break email laws.
 
 [[OFFER]]
 
 ## Make This Your Easiest Holiday Season Yet
 
-A holiday sale works best as a short, planned series that starts before the rush. If writing it keeps falling behind everything else on your list, let an AI teammate draft it for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=holiday-sale-email-templates) and ask Cyrus for your holiday series. Trade businesses can see how it works for [home services](/solutions/home-services/).
+A holiday sale works best as a short, planned series that starts before the rush. If the emails keep losing out to the work in front of you, give the first drafts to an AI teammate. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=holiday-sale-email-templates) and ask Cyrus to plan your holiday series around your dates. Trades like HVAC and cleaning can also read how the team helps [home services](/solutions/home-services/) companies.
