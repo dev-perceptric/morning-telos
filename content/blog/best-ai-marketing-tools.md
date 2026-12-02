@@ -17,7 +17,7 @@ entries:
     best_for_short: "Marketing across every channel"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only writing drafts for you to paste somewhere else, its AI employees schedule social posts, send email campaigns from your own inbox, track your rankings and build website pages. Nothing goes out until the owner approves it. That makes it a strong fit for owners who want marketing done across channels without hiring an agency or paying for a tool per job.
+      Morning Telos is one of the most relevant AI marketing tools for owners and small marketing teams that want an AI team that does the work, with their OK first. Instead of only writing drafts for you to paste somewhere else, its AI employees schedule social posts, send email campaigns from your own inbox, track your rankings and build website pages. Nothing goes out until the owner approves it. That makes it a strong fit for owners who want marketing done across channels without hiring an agency or paying for a tool per job.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-tools)**
 

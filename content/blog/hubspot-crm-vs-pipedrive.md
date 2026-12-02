@@ -48,7 +48,7 @@ Here is how they compare, one difference at a time. ⚖️
 | Pipeline | Sales pipelines with email templates, meeting links and calling | Kanban-style pipelines you can customize |
 | Email and marketing | Email marketing, forms, live chat and simple automation | Email sync and sequences from Growth, Campaigns is a paid add-on |
 | AI | Customer Agent, Prospecting Agent, Data Agent and Agent Builder on credits | Nova call notes and recaps on all plans |
-| Help desk | Ticketing in Service Hub | No help desk |
+| Shared inboxes | Ticketing in Service Hub | Team inbox on Premium and Ultimate |
 
 ![HubSpot homepage](/img/blog/shots/hubspot.webp)
 
@@ -58,13 +58,13 @@ Here is how they compare, one difference at a time. ⚖️
 
 HubSpot serves small to large businesses. Its free tools and Starter plan suit small teams, and the higher hubs serve companies with full marketing and service departments. The idea is simple: every team works from the same contact records, so marketing knows what sales said and support knows what the customer bought.
 
-Pipedrive is made for small businesses and their sales teams. It does one job and keeps it front and center: tracking deals from first contact to a closed sale. You won't find a help desk or a blog tool inside it. Most of what you see each day is your pipeline.
+Pipedrive is made for small businesses and their sales teams. It does one job and keeps it front and center: tracking deals from first contact to a closed sale. Most of what you see each day is your pipeline.
 
 **Who wins:** HubSpot if you want one system for more than sales. Pipedrive if sales is the whole point and you'd like fewer things to learn.
 
 ## Pipeline and Deal Tracking
 
-Pipedrive's pipeline is the reason most people try it. Deals sit as cards in columns, and you drag them from stage to stage. You can shape the stages to match how you sell. Every plan has sales reports, forecasting and goal setting, and you get limits that rise with each plan: 2,500 leads and deals per seat on Lite, 5,000 on Growth, 15,000 on Premium and 20,000 on Ultimate.
+Pipedrive's pipeline is the reason most people try it. Deals sit as cards in columns, and you drag them from stage to stage. You can shape the stages to match how you sell. Sales reports and goal setting come with it, forecasting starts on Growth, and you get limits that rise with each plan: 2,500 leads and deals per seat on Lite, 5,000 on Growth, 15,000 on Premium and 20,000 on Ultimate.
 
 HubSpot has sales pipelines too, along with email templates, meeting scheduling links and calling in its sales tools. The pipeline is one part of a larger app, so there are more menus around it. In return, each deal sits next to the marketing emails that person opened and any support tickets they raised.
 
@@ -78,7 +78,7 @@ On Pipedrive, email sync, templates, tracking, scheduling, sequences and automat
 
 HubSpot includes email marketing, forms, live chat and simple marketing automation in its tools, and Starter comes with 1,000 marketing contacts. If you plan to send newsletters or nurture emails, you get that in the same place as your deals.
 
-Neither tool writes and sends your one-to-one follow-ups for you by default. You still decide what to say to the lead who asked for a quote on Tuesday. If you write those yourself, these [sales follow-up email templates](/blog/sales-follow-up-email-templates/) give you a head start.
+Both tools help you send follow-ups. You still decide what to say to the lead who asked for a quote on Tuesday, and you still have to remember to say it. If you write those yourself, these [sales follow-up email templates](/blog/sales-follow-up-email-templates/) give you a head start.
 
 **Who wins:** HubSpot for marketing email without an add-on. Pipedrive Growth or higher if you just want synced email and sequences for sales.
 
@@ -86,13 +86,13 @@ Neither tool writes and sends your one-to-one follow-ups for you by default. You
 
 Pipedrive's AI is called Nova, and it comes on every plan at no extra cost. Nova builds pre-call briefs from deal history, records and transcribes calls, writes recaps and drafts CRM updates you approve in one click. AI report creation is on all plans too.
 
-HubSpot's AI comes as agents. Customer Agent answers customer questions across chat, email, forms and calls and hands off to your team. Prospecting Agent and Data Agent help with finding buyers and cleaning records, and Agent Builder lets you make your own. These run on HubSpot Credits that come with paid plans; Starter includes 500. HubSpot AEO, an add-on, shows how your brand appears in ChatGPT, Gemini and Perplexity for $50/month, or $45/month paid annually, with a 28-day trial.
+HubSpot's AI comes as agents. Customer Agent answers customer questions across chat, email, forms and calls and hands off to your team. Prospecting Agent and Data Agent help with prospecting and with your data, and Agent Builder lets you make your own. These run on HubSpot Credits that come with paid plans; Starter includes 500. HubSpot AEO, an add-on, shows how your brand appears in ChatGPT, Gemini and Perplexity for $50/month, or $45/month paid annually, with a 28-day trial.
 
 **Who wins:** Pipedrive for useful meeting notes on the cheapest plan. HubSpot for a wider set of agents, if you're happy to work with credits.
 
 ## Pricing
 
-HubSpot publishes clear prices. Pipedrive's plan amounts change by region and billing, so check its page for today's numbers.
+HubSpot shows its prices plan by plan. For Pipedrive, open its pricing for today's amounts and use the plan details below to compare.
 
 **HubSpot:**
 
@@ -120,27 +120,28 @@ On HubSpot, the jump from Starter to Professional is the big one, with onboardin
 
 Pipedrive's LeadBooster bundles a chatbot, live chat, web forms and the Prospector lead database. It's included on Premium and Ultimate, with 10 Prospector credits a month, and you buy more credits as you need them. The Pipedrive Marketplace lists 500+ integrations, including Facebook, Zapier, Xero, Trello, Zoom and Google and Microsoft contact and calendar sync.
 
-HubSpot's forms and live chat sit in its free and Starter tools. It connects to 2,000+ apps, including Claude and ChatGPT.
+HubSpot includes forms and live chat in its marketing tools. It connects to 2,000+ apps, including Claude and ChatGPT.
 
-**Who wins:** HubSpot for the bigger app list and lead capture on the lower tiers. Pipedrive Premium if you want a lead database built in.
+**Who wins:** HubSpot for the bigger app list. Pipedrive Premium if you want a lead database built in.
 
 ## Support and Security
 
 Pipedrive includes single sign-on and two-factor sign-in on every plan. Live chat support starts on Growth, and phone support starts on Premium.
 
-HubSpot also sells Service Hub, which adds help desk tickets for your own customers on the same records. That's a different kind of support: it helps you look after your customers, while Pipedrive has no help desk of its own.
+HubSpot also sells Service Hub, which adds help desk tickets for your own customers on the same records. That's a different kind of support: it helps you look after your customers. Pipedrive's closest tool is the team inbox on Premium and Ultimate.
 
 **Who wins:** HubSpot if you want customer tickets next to your deals. Pipedrive if you only need help using the CRM itself.
 
 ## Where Morning Telos Fits
 
-Both CRMs track the work. Neither one replies to the lead, books the call and chases the quote for you. That's the gap [Midas](/ai-employees/ai-sales-rep/), the AI sales rep in Morning Telos, fills.
+Both CRMs track the work and help you send it. Yet most replies still start with you, and a quote that goes quiet waits until you notice. That's the gap [Midas](/ai-employees/ai-sales-rep/), the AI sales rep in Morning Telos, fills.
 
 ![Morning Telos Contacts page with leads and their next steps (sample data)](/img/blog/shots/morning-telos-contacts.webp)
 
 Midas works from your Gmail or Outlook and your Google Calendar or Calendly. He connects to HubSpot or Pipedrive in one click and keeps your records current as he works. Every reply and follow-up waits for your OK before it sends. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions like "how many quotes went out this month?" with real numbers from your connected apps.
 
-Morning Telos isn't a CRM replacement. It has no deal board of its own, and it doesn't answer phones or send texts. It's the teammate who does the follow-up, whichever CRM you choose. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
+Morning Telos isn't a CRM replacement. It works alongside your CRM, keeps a simple Leads list if you don't have one, and doesn't answer phones or send texts.
+ It's the teammate who does the follow-up, whichever CRM you choose. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hubspot-crm-vs-pipedrive)**
 

@@ -59,11 +59,11 @@ By the end, you'll know which tool matches your work, your team and your budget.
 
 This is the difference that decides it for most people.
 
-Calendly starts with the meeting. You share a booking link or embed it on your site, and it checks your connected calendars before anyone picks a time. Routing forms ask a few questions first, then send each lead to the right teammate. That makes it a natural fit for sales calls, discovery calls, demos and interviews.
+Calendly starts with the meeting. You share a booking link or embed it on your site, and it looks at every connected calendar so nobody grabs a time you're busy. Routing forms ask a few questions first, then send each lead to the right teammate. That makes it a natural fit for sales calls, discovery calls, demos and interviews.
 
-Acuity starts with the client appointment. Clients book themselves from your branded page at any hour and fill in your custom intake form along the way. The page reads like a service menu, so a client can choose a 60-minute massage, a lesson or a consult. Calendar sync keeps two clients out of the same slot.
+Acuity starts with the client appointment. Clients book themselves from your branded page at any hour and fill in your custom intake form along the way. The page reads like a service menu, so a client can choose a 60-minute massage, a lesson or a consult. Because it syncs with your calendar, a slot you've filled elsewhere disappears from the page.
 
-Acuity's Premium plan can also sign a BAA for HIPAA compliance. That matters for therapists, dietitians and other health and wellness providers who collect health details at booking. If you handle that kind of data, check what each vendor will sign before you move client records.
+Acuity's Premium plan can also sign a BAA for HIPAA compliance. Counselors, physical therapists and nutrition coaches who ask about health at booking should weigh that heavily. If you handle that kind of data, check what each vendor will sign before you move client records.
 
 **Who wins:** Calendly for meetings and lead calls. Acuity for appointment-based service businesses that need intake forms on every booking.
 
@@ -81,13 +81,13 @@ Acuity takes payments and deposits through Stripe, Square, PayPal or Venmo, so m
 
 A missed appointment costs a service business real money. Both tools help, with different limits.
 
-Calendly sends automated email and text reminders and follow-ups to cut no-shows. You set them once for each event type.
+Calendly sends automated email and text reminders, plus follow-ups after the meeting, to cut no-shows.
 
-Acuity sends email reminders on every plan. Text reminders and a waitlist start on Standard, so the cheapest Starter plan relies on email alone. The waitlist helps fill a slot when someone cancels late.
+Acuity includes email reminders with all plans. Starter stops there, and you move to Standard to get texts and a waitlist. The waitlist helps fill a slot when someone cancels late.
 
 Whichever tool you choose, the confirmation email does a lot of the work. These [booking confirmation email templates](/blog/booking-confirmation-email-templates/) show what to put in it so clients show up on time.
 
-**Who wins:** Calendly if you want texts without moving up a plan. Acuity if you also want a waitlist to refill cancelled slots.
+**Who wins:** It's close. Both send texts, though Acuity keeps them off Starter. Acuity pulls ahead if you want a waitlist to refill cancelled slots.
 
 ## Plans and Pricing Side by Side
 
@@ -133,7 +133,7 @@ Acuity grows by calendars. Standard handles up to 6 and Premium up to 36. Enterp
 
 Both tools now include some AI, and both keep it on higher plans or add-ons.
 
-Calendly offers Callie, an AI assistant still in beta. You copy it on an email thread, and it suggests times and books the meeting. Notetaker records meetings on Zoom, Google Meet and Microsoft Teams, then writes summaries, next steps and draft follow-up emails. Both are paid add-ons on Standard and Teams and work in English only.
+Calendly offers Callie, an AI assistant still in beta. You copy it on an email thread, and it suggests times and books the meeting. Notetaker joins your Zoom, Google Meet or Microsoft Teams calls and writes up summaries, next steps and draft follow-up emails. Both are paid add-ons on Standard and Teams and work in English only.
 
 Acuity's AI Booking Assistant is a chat bot that helps clients book. It comes with the Premium plan.
 
@@ -155,7 +155,7 @@ Calendly and Acuity both wait for the client to click the link. Before that, som
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
-Morning Telos gives a small business a team of 8 AI employees. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), finds open times in Google Calendar or Calendly, books the meeting and sends the invite and reminders from your Gmail or Outlook. She never books over another meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers new leads, books the call and follows up every quote. The Meetings page shows your booking links and upcoming visits in one place. Nothing goes out until you approve it.
+Morning Telos gives a small business a team of 8 AI employees. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), finds open times in Google Calendar or Calendly, puts the meeting on the calendar and emails the invite and reminders from your Gmail or Outlook. She never books over another meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers new leads, books the call and follows up every quote. The Meetings page shows your booking links and upcoming visits in one place. Nothing goes out until you approve it.
 
 Because it connects to Calendly, you don't have to give up your booking link to use it. Its limits are real, though. Morning Telos doesn't take payments or deposits, and it doesn't send text reminders or answer the phone. A business that sells packages or needs a HIPAA BAA still needs a tool like Acuity for the booking page.
 
@@ -173,6 +173,6 @@ Still not sold on either? The list of [Calendly alternatives](/blog/calendly-alt
 
 Calendly is the better meeting scheduler, with a free plan, routing and team booking. Acuity is the better appointment tool for service businesses, with intake forms, packages, memberships and HIPAA support.
 
-A booking page is only half the job, though. The best setup also answers the first email, offers real times and follows up with people who never booked, and it checks with you before anything goes out.
+A booking page is only half the job, though. The best setup also replies to the first message, suggests times that are truly free and nudges anyone who went quiet. It should ask for your OK before it sends a thing.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

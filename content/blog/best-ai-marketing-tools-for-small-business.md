@@ -23,16 +23,16 @@ entries:
 
       **Pros**
 
-      - [Leo](/ai-employees/ai-social-media-manager/) writes and schedules your weekly posts
+      - [Leo](/ai-employees/ai-social-media-manager/) drafts a week of posts and schedules them
       - [Cyrus](/ai-employees/ai-email-marketing/) emails customers from your own Gmail or Outlook
       - You see and approve each piece first
       - 8 teammates, including [Theseus for SEO](/ai-employees/ai-seo-specialist/), for one price
-      - Reads your website to learn your services
+      - Picks up your services from your website
 
       **Cons**
 
       - No free plan after the 14-day trial
-      - Can't publish straight to Wix or Squarespace
+      - No direct publishing to Wix or Squarespace sites
 
       **Pricing**
 
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Owners who write daily"
     price_short: "$59/seat/month"
     body: |
-      [Jasper](https://www.jasper.ai/) is one of the most widely used AI writing platforms for marketers who need copy that always sounds on brand. A small business would start on Pro, which gives one seat, 2 Brand Voices and 3 audiences. You save your tone once, then ask an agent for a blog post, an ad or a product email. It costs more than the general chatbots, so it suits owners who write marketing copy most days.
+      [Jasper](https://www.jasper.ai/) is one of the most widely used AI copywriting tools for marketers who need copy that always sounds on brand. A small business would start on Pro, which gives one seat, 2 Brand Voices and 3 audiences. You save your tone once, then ask an agent for a blog post, an ad or a product email. It costs more than the general chatbots, so it suits owners who write marketing copy most days.
 
       **Pros**
 
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Small teams sharing AI"
     price_short: "$29/month for 5 seats"
     body: |
-      [Copy.ai](https://www.copy.ai/) is one of the most widely used AI writing tools for small teams that want to share one plan. The Chat plan covers five seats for one monthly price, so the owner and a few helpers can all log in. Inside the chat you can switch between OpenAI, Anthropic and Gemini models. Brand Voice and Infobase keep your product names and facts right in every draft. It suits small sales and marketing teams watching every dollar.
+      [Copy.ai](https://www.copy.ai/) is a shared AI writing tool built for small teams that want one plan. The Chat plan covers five seats for one monthly price, so the owner and a few helpers can all log in. Inside the chat you can switch between OpenAI, Anthropic and Gemini models. Brand Voice and Infobase keep your product names and facts right in every draft. It suits small sales and marketing teams watching every dollar.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Owners who track every lead"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a CRM and marketing platform built for small businesses that want contacts, email and forms in one place. Its free tools cover up to 2 users with no card, including email marketing and forms. Starter adds the Marketing, Sales and Service hubs plus 500 HubSpot Credits for AI agents. Professional costs far more, so start small and move up only when you need to. It suits owners who want one home for every lead.
+      [HubSpot](https://www.hubspot.com/) is a CRM and marketing platform built for small businesses that want contacts, email and forms in one place. The free tools serve up to 2 users with no card, including email marketing and forms. Starter adds the Marketing, Sales and Service hubs plus 500 HubSpot Credits for AI agents. Professional costs far more, so start small and move up only when you need to. It suits owners who want one home for every lead.
 
       **Pros**
 
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Building an email list"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) is a widely used email marketing tool that helps small businesses send newsletters and automated emails. The free plan works for lists under 250 contacts, and paid plans grow with your list. Pre-built templates and popup forms help you start fast, and flows send welcome or follow-up emails on their own. On Standard and Premium, Intuit Assist helps write content at no extra cost. It suits shops and service businesses growing a list.
+      [Mailchimp](https://mailchimp.com/) is one of the best-known email tools for small businesses, used for newsletters and emails that go out on their own. The free plan works for lists under 250 contacts, and paid plans grow with your list. Pre-built templates and popup forms help you start fast, and flows send welcome or follow-up emails on their own. On Standard and Premium, the Intuit Assist AI drafts content for free. It suits shops and service businesses growing a list.
 
       **Pros**
 
@@ -213,9 +213,9 @@ entries:
 
       **Cons**
 
-      - The price climbs as your list grows
+      - Bills rise with every contact you add
       - Email only, so social posts need another tool
-      - Some AI features are in beta and English only
+      - Some AI tools are still in beta
 
       **Pricing**
 
@@ -232,7 +232,7 @@ entries:
     best_for_short: "Owners who win from search"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a well-known SEO tool for small businesses that want to know what customers type into Google. The free plan gives one demo project and 10 reports a day, enough to check a few keywords and look over your site. Paid plans add daily rank tracking for 500 keywords and tracking of AI search answers. Adobe now owns Semrush. It suits owners who get most of their customers from search and want hard numbers.
+      [Semrush](https://www.semrush.com/) is a well-known search tool that shows small businesses what customers type into Google. The free plan gives one demo project and 10 reports a day, enough to check a few keywords and look over your site. Paid plans add daily rank tracking for 500 keywords and tracking of AI search answers. Adobe now owns Semrush. It suits owners who get most of their customers from search and want hard numbers.
 
       **Pros**
 
@@ -339,7 +339,7 @@ entries:
 
       - The free plan has one media hour a month
       - Won't plan your posting schedule
-      - Editing by text takes a little getting used to
+      - Text-based editing feels odd at first
 
       **Pricing**
 
@@ -382,11 +382,11 @@ faqs:
   - q: "What is the best free AI marketing tool for a small business?"
     a: "Canva Free and ChatGPT's free plan cover most early needs. Canva handles posts and flyers, and ChatGPT writes captions and email drafts. Add Mailchimp's free plan for a list under 250 contacts and HubSpot's free tools for up to 2 users. You can run a basic setup for $0 while you learn what works."
   - q: "How much should a small business spend on AI marketing tools?"
-    a: "Many small businesses spend between $0 and $150 a month. A free stack costs nothing but takes more of your time. A single team tool like Morning Telos Starter costs $49 a month. Adding a paid SEO tool such as Semrush starts at $117.33 a month billed yearly, so add it only once search matters."
+    a: "Most small businesses can cover the basics for $0 to $49 a month. A free stack costs nothing but takes more of your time. A single team tool like Morning Telos Starter costs $49 a month. Adding a paid SEO tool such as Semrush starts at $117.33 a month billed yearly, so add it only once search matters."
   - q: "Do I need technical skills to use AI marketing tools?"
     a: "No. Most of these tools work in a browser and start with a prompt or a template. Setup is usually signing in, adding your logo and brand tone, and connecting your email or social accounts. SEO tools like Semrush take the longest to learn because their reports use search terms."
   - q: "What should a small business look for in an AI marketing tool?"
-    a: "Look for a clear monthly cost, a free plan or trial, and links to the email and social accounts you already use. Make sure it can learn your tone. Morning Telos fits well here because it reads your website at sign-up and keeps that in Knowledge, which you can edit, and it waits for your OK before anything goes out."
+    a: "Look for a clear monthly cost, a free plan or trial, and links to the email and social accounts you already use. Make sure it can learn your tone. Morning Telos fits well here: it studies your website when you join, lets you correct anything it got wrong, and holds every draft for your OK."
   - q: "Which tool is best for small businesses that need more than AI writing?"
     a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from scheduled posts to email campaigns and an SEO plan, for one flat price. If you only need a free way to design posts and flyers, use Canva."
 offer:
@@ -400,7 +400,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI marketing tool for most small businesses is Morning Telos, because one flat monthly price gets you an AI team that writes and schedules posts, sends email and plans SEO, and nothing goes out until you approve it. If your budget is zero for now, start with Canva Free and the free plan of ChatGPT.
+> **Short answer:** Morning Telos is the top AI marketing tool for most small businesses, because one flat monthly price gets you an AI team that writes and schedules posts, sends email and plans SEO, and nothing goes out until you approve it. If your budget is zero for now, start with Canva Free and the free plan of ChatGPT.
 
 You know marketing matters. You also run the business, answer the phone and do the books, so posts and emails get pushed to 10 p.m. or skipped. Every month you skip, customers forget you a little more.
 
@@ -423,7 +423,7 @@ Most tools include:
 
 The goal is simple: steady marketing in the hours you actually have.
 
-## Why Do You Need AI Marketing Tools for Your Small Business?
+## Why Do You Need AI Marketing Tools for a Small Business?
 
 An agency costs more than most small businesses can spend, and doing it all yourself eats your evenings. Free time is the thing you have least of. AI marketing tools solve this.
 
@@ -466,14 +466,14 @@ Here are four honest setups and what they cost at the prices on this page. Pick 
 - **The writer's setup:** ChatGPT Plus at $20 a month, Grammarly Pro at $12 per member a month billed annually and Mailchimp Essentials from $13 a month. That is about $45 a month, and you still post and send by hand.
 - **The search setup:** Semrush SEO at $117.33 a month billed yearly, plus a writing tool. This makes sense only if Google already brings you most of your customers.
 
-Watch for costs that grow. Mailchimp rises with your contact count, Jasper and Grammarly charge per seat or member, and Predis.ai and Descript limit credits or media hours. If you also want AI help with bookkeeping, meeting notes or support, the wider list of [AI tools for small business](/blog/best-ai-tools-for-small-business/) covers those jobs.
+Watch for costs that grow. Mailchimp rises with your contact count, Jasper bills per seat and Grammarly per member, and Predis.ai and Descript limit credits or media hours. If you also want AI help with bookkeeping, meeting notes or support, the wider list of [AI tools for small business](/blog/best-ai-tools-for-small-business/) covers those jobs.
 
 ## How to Set Up Your First AI Marketing Tool in One Afternoon
 
 You can have a working setup before dinner. Follow these steps in order.
 
 1. **Gather your basics.** Have your logo, your brand colors and three to five sentences about what you sell and who you serve. Most tools ask for these first.
-2. **Teach it your voice.** Paste in two or three emails or posts you liked. In Jasper and Copy.ai this goes into Brand Voice. Morning Telos reads your website at sign-up and stores what it learns in Knowledge, which you can edit.
+2. **Teach it your voice.** Paste in two or three emails or posts you liked. In Jasper and Copy.ai this goes into Brand Voice. Morning Telos reads your website when you sign up and keeps the facts in Knowledge for you to fix or add to.
 3. **Connect one channel.** Link your main social account or your email inbox. Start with the one where customers find you most.
 4. **Make one week of content.** Ask for five posts or one email. Fix anything that sounds wrong, then approve or schedule it.
 5. **Ask for a plan.** In Morning Telos, ask [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), to plan your week. He hands the posts to Leo and the email to Cyrus.
