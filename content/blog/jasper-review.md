@@ -109,7 +109,7 @@ Jasper sells two plans:
 
 ![Jasper plans page](/img/blog/shots/jasper-pricing.webp)
 
-There's no free plan. Every plan starts with a 7-day free trial, and a credit card is needed to begin. On Business, standard chat and Canvas work doesn't use credits, while GEO Hub, research and translation agents, Grid rows and API calls do. For a full breakdown of the credits rate card, refunds and ways to save, see the [Jasper pricing guide](/blog/jasper-pricing/).
+There's no free plan. You can start with a 7-day free trial, and a credit card is needed to begin. On Business, standard chat and Canvas work doesn't use credits, while GEO Hub, research and translation agents, Grid rows and API calls do. For a full breakdown of the credits rate card, refunds and ways to save, see the [Jasper pricing guide](/blog/jasper-pricing/).
 
 ## Security and Support
 
