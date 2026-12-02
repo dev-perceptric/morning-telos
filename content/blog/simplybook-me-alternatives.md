@@ -355,7 +355,7 @@ entries:
     best_for_short: "Offices on Microsoft 365"
     price_short: "$7.00/user/month"
     body: |
-      [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) is an appointment app that comes with Microsoft 365, so many offices already have it. Customers choose an open time from a booking page, and Bookings checks your Microsoft 365 calendar to stop double-booking. Shared pages list your services and staff, and online appointments get a Microsoft Teams link. You can run it in Outlook, in Teams or on the web. It suits accountants, advisors and other offices that already work in Outlook all day.
+      [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) is an appointment app that comes with Microsoft 365, so many offices already have it. Customers choose an open time from a booking page, and Bookings checks your Microsoft 365 calendar to stop double-booking. Shared pages list your services and staff, and online appointments get a Microsoft Teams link. You can run it in Outlook, in Teams or on the web. It suits offices that already work in Outlook all day.
 
       **Pros**
 
@@ -415,7 +415,7 @@ entries:
     best_for_short: "Workshops and group sessions"
     price_short: "$11/month"
     body: |
-      [Doodle](https://doodle.com/en/) is a scheduling tool best known for group polls, where people vote on a time without making an account. Booking pages cover one-on-one sessions, and sign-up sheets let people claim slots for an event or class. It adds Zoom, Google Meet or Teams links to each meeting. The Team plan adds an admin console, co-hosting, booking on behalf of others and custom branding. It suits tutors, trainers and anyone running workshops where a group has to agree on a time.
+      [Doodle](https://doodle.com/en/) is a scheduling tool best known for group polls, where people vote on a time without making an account. Booking pages cover one-on-one sessions, and sign-up sheets let people claim slots for an event or class. It connects to Zoom, Google Meet and Microsoft Teams. The Team plan adds an admin console, co-hosting, booking on behalf of others and custom branding. It suits tutors, trainers and anyone running workshops where a group has to agree on a time.
 
       **Pros**
 
@@ -559,7 +559,7 @@ SimplyBook.me charges one price per account with a booking limit. The alternativ
 - **Pay once:** TidyCal sells Lifetime plans as a single payment through AppSumo, with a small platform fee on payments.
 - **Bundled:** Microsoft Bookings comes with Microsoft 365 business plans, so you may already pay for it.
 - **Plans by crew size:** Housecall Pro prices each plan by how many users it includes, with extra users at a monthly fee.
-- **Flat monthly price:** Morning Telos charges $49/month for Starter or $149/month for Pro, with no booking limit tied to the price.
+- **Flat monthly price:** Morning Telos charges $49/month for Starter or $149/month for Pro, and Pro adds a larger monthly AI allowance.
 
 ## How to Choose a SimplyBook.me Alternative
 
