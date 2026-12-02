@@ -17,16 +17,16 @@ entries:
     best_for_short: "Owners ready to test, then pay"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant social media schedulers for small businesses that want an AI team that does the work, with their OK first. It has no free plan. What you get for nothing is a 14-day free trial with no card, and in that time its AI social media manager writes posts in your voice, sets the times and books them on eight networks once you approve. That makes it a strong fit for owners who would rather see a real week of posts before they pay than fill an empty free queue themselves.
+      Morning Telos is one of the most relevant social media schedulers for small businesses that want an AI team that does the work, with their OK first. It has no free plan. What you get for nothing is a 14-day free trial with no card, and in that time its AI social media manager writes posts in your voice and schedules them across eight networks after you say yes. That makes it a strong fit for owners who would rather see a real week of posts before they pay than fill an empty free queue themselves.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-social-media-scheduler)**
 
       **Pros**
 
       - [Leo](/ai-employees/ai-social-media-manager/) writes your posts during the trial
-      - Schedules to Instagram, Facebook, LinkedIn, TikTok and more
+      - Posts to Instagram, Facebook, LinkedIn, TikTok, X and others
       - Nothing goes out until you approve it
-      - The trial includes the whole team, from [Theseus](/ai-employees/ai-seo-specialist/) for search to [Midas](/ai-employees/ai-sales-rep/) for leads
+      - Covers more than social, from [Theseus](/ai-employees/ai-seo-specialist/) for search to [Midas](/ai-employees/ai-sales-rep/) for leads
       - Learns your business from your website
 
       **Cons**
@@ -78,19 +78,19 @@ entries:
     best_for_short: "Brands ready to pay soon"
     price_short: "$18.75/month"
     body: |
-      [Later](https://later.com/) is one of the most widely used social media schedulers, though it has no free plan. What you get without paying is a 14-day free trial of a paid plan. After that, Starter covers one social set of 8 profiles, one user and 30 posts per profile each month. Every plan includes a Link in Bio page, and the calendar marks good posting times for Instagram, Facebook and TikTok. It suits visual brands that plan to pay once the test run proves itself.
+      [Later](https://later.com/) is one of the most widely used social media schedulers, though it has no free plan. What you get without paying is a 14-day free trial of a paid plan. After that, Starter covers one social set of 8 profiles, one user and 30 posts per profile each month. A Link in Bio page comes with each plan, and the calendar marks good posting times for Instagram, Facebook and TikTok. It suits visual brands that plan to pay once the test run proves itself.
 
       **Pros**
 
       - Good posting times marked on the calendar
       - Schedules to 8 networks, Snapchat included
       - Link in Bio page on every plan
-      - AI Ideas and Caption Writer
+      - AI help with ideas and captions
       - 14-day free trial
 
       **Cons**
 
-      - No free plan once the trial is over
+      - A paid plan is required after the trial
       - No help with email, leads or support
       - Starter comes with only a few AI credits
 
@@ -109,20 +109,20 @@ entries:
     best_for_short: "One brand that tracks results"
     price_short: "$20/month"
     body: |
-      [Metricool](https://metricool.com/) is a strong social media planner with one of the fuller free plans on this list. For one brand, you get 20 scheduled posts a month, 30 days of analytics, 5 competitor profiles and the AI assistant. The free plan leaves out LinkedIn and X, so check where you post before you sign up. You will outgrow it when you need those two networks, a second brand or a longer look back at your numbers.
+      [Metricool](https://metricool.com/) is a strong social media planner with one of the fuller free plans on this list. For one brand, you get 20 scheduled posts a month, 30 days of analytics, 5 competitor profiles and the AI assistant. LinkedIn and X aren't part of the free plan, so check where you post before you sign up. You will outgrow it when you need those two networks, a second brand or a longer look back at your numbers.
 
       **Pros**
 
       - Free plan includes analytics and AI help
       - Track 5 competitors at no cost
       - Covers Twitch and Google Business Profile
-      - Paid plans price by brand, not by seat
+      - Paid plans are priced by brand
       - Free forever for one brand
 
       **Cons**
 
       - X costs extra, even on paid plans
-      - Social only, so email and leads need other tools
+      - Email and lead follow-up need separate tools
       - Lots of reports and menus to learn at first
 
       **Pricing**
@@ -140,7 +140,7 @@ entries:
     best_for_short: "Solo owners on a budget"
     price_short: "$4/month"
     body: |
-      [Publer](https://publer.com/) is a social media scheduler with a free plan for 3 social accounts and 10 scheduled posts on each one. You also get 25 saved drafts, one user and one workspace. X is left out of the free plan, so look elsewhere if X is your main network. When you need more, paid plans are sold one account at a time, which keeps the first step up small. It suits solo owners who want to pay a few dollars only when they must.
+      [Publer](https://publer.com/) is a social media scheduler whose free plan covers 3 social accounts with up to 10 scheduled posts apiece. You also get 25 saved drafts, one user and one workspace. X is left out of the free plan, so look elsewhere if X is your main network. When you need more, paid plans are sold one account at a time, which keeps the first step up small. It suits solo owners who want to pay a few dollars only when they must.
 
       **Pros**
 
@@ -177,8 +177,8 @@ entries:
 
       - Free plan for 1 brand and 6 channels
       - Trial rolls into the free plan
-      - Turns social comments into Zoho CRM leads
-      - Zia AI predicts the best time to post
+      - Comments can become Zoho CRM leads
+      - Zia AI suggests when to post
       - 15-day free trial, no card
 
       **Cons**
@@ -221,7 +221,7 @@ entries:
       **Pricing**
 
       - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posting, the inbox and insights
-      - Ads and boosted posts: paid separately, at the budget you set
+      - Ads and boosts: extra, only if you run them
       - Paid plans: none
     best_for: "Local businesses that post only on Facebook and Instagram and want a free tool from Meta itself."
 
@@ -232,19 +232,19 @@ entries:
     best_for_short: "Teams that will pay for more"
     price_short: "$80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) is a social media management tool with no free plan. You can try it free for 14 days with no card, and after that the Professional plan covers 15 profiles and 2 users. For that money you get AI agents that run jobs on a schedule, alerts on reviews from Google, Yelp and Facebook, and DM automations. It is on this list because the trial is a fair look at a fuller tool. It suits multi-location businesses that already know a free plan won't be enough.
+      [Vista Social](https://vistasocial.com/) is a social media suite with no free plan. You can try it free for 14 days with no card, and after that you pay for Professional, which includes 15 profiles and 2 users. With it you get AI agents that run jobs on a schedule, alerts on reviews from Google, Yelp and Facebook, and DM automations. It is on this list because the trial is a fair look at a fuller tool. It suits multi-location businesses that already know a free plan won't be enough.
 
       **Pros**
 
       - AI agents run inbox summaries on a schedule
-      - Watches reviews on Google, Yelp and Facebook
-      - DM automations on the lowest paid plan
+      - Review alerts for Google, Yelp and Facebook
+      - DM automations from the first paid plan
       - 15 social profiles on the first plan
       - 14-day free trial, no card
 
       **Cons**
 
-      - No free plan, and the first tier costs more
+      - Paid only after the trial, at a higher entry price
       - No help with email campaigns or lead replies
       - More features than a solo owner may use
 
@@ -294,7 +294,7 @@ entries:
     best_for_short: "Founders testing LinkedIn"
     price_short: "$99/year"
     body: |
-      [Typefully](https://typefully.com/) is a writing-first social media scheduler with a free plan of 10 posts a month, for one social set and one user. It handles X, LinkedIn, Threads, Bluesky, Mastodon and Substack, with an exact preview of each post before it goes out. Ten posts is enough to try the editor or post twice a week on one network. Once you post more often, the Creator plan raises the cap to 1,000 posts a month, billed once a year.
+      [Typefully](https://typefully.com/) is a writing-first social media scheduler with a free plan of 10 posts a month, for one social set and one user. It posts to LinkedIn, X, Threads, Bluesky, Substack and Mastodon and previews each post exactly as it will appear. Ten posts is enough to try the editor or post twice a week on one network. Once you post more often, the Creator plan raises the cap to 1,000 posts a month, billed once a year.
 
       **Pros**
 
@@ -302,7 +302,7 @@ entries:
       - Threads, LinkedIn carousels and first comments
       - AI agents can add drafts through MCP
       - Creator raises the cap to 1,000 posts
-      - Free plan with 10 posts a month
+      - Free for 10 posts every month
 
       **Cons**
 
@@ -355,7 +355,7 @@ entries:
     best_for_short: "Owners who make their own graphics"
     price_short: "Free"
     body: |
-      [Canva](https://www.canva.com/) is an online design tool with a free plan, Canva Free, that stays free for every individual. Most owners use it to make the graphics they then schedule in another tool. Canva also has a Social Content Planner that plans, schedules and posts to several social channels, so check which plan includes it before you count on it. Buffer, Publer and Metricool all connect to Canva, which makes it an easy free pair with any of them.
+      [Canva](https://www.canva.com/) is an online design tool with a free plan, Canva Free, that stays free for every individual. Most owners use it to make the graphics they then schedule in another tool. Canva also has a Social Content Planner that can schedule and publish to several social networks, so check which plan includes it before you count on it. Buffer, Publer and Metricool all connect to Canva, which makes it an easy free pair with any of them.
 
       **Pros**
 
@@ -380,15 +380,15 @@ entries:
     best_for: "Owners who design their own posts and want a free design tool to pair with a free scheduler."
 faqs:
   - q: "Is there a truly free social media scheduler?"
-    a: "Yes. Buffer, Metricool, Publer, Zoho Social, Pallyy and Typefully all have free plans that last, and Meta Business Suite is free for Facebook and Instagram. Each free plan caps something, such as channels, posts a month or networks. Later, Vista Social, Tailwind and Morning Telos offer trials or one-time free actions instead."
+    a: "Yes. Buffer, Metricool, Publer, Zoho Social, Pallyy and Typefully all have free plans that last, and Meta's own Business Suite charges nothing for Facebook and Instagram. Each free plan caps something, such as channels, posts a month or networks. Later, Vista Social, Tailwind and Morning Telos offer trials or one-time free actions instead."
   - q: "What are the limits of a free social media scheduler?"
     a: "Free plans usually cap how many accounts you connect, how many posts you can schedule and how many people can log in. Some leave out networks, like X on Publer or LinkedIn and X on Metricool. Many keep only 30 days of analytics, and Pallyy's free plan allows image posts only."
   - q: "When should I upgrade from a free social media scheduler?"
     a: "Upgrade when the free limits start shaping your posting. Common signs are adding a fourth channel, running out of scheduled posts mid-month, needing a second login or wanting a network the free plan skips. Another sign is when writing the posts takes longer than scheduling them, which a paid AI tool can fix."
   - q: "What features should a free social media scheduler include?"
-    a: "Look for every network you post to, enough scheduled posts for a normal month, a simple calendar and basic results for each post. A free AI writing helper is a plus. Once you outgrow free, Morning Telos adds an AI teammate that writes and schedules the week for your OK."
+    a: "Look for every network you post to, enough scheduled posts for a normal month, a simple calendar and basic results for each post. A free AI writing helper is a plus. Once you outgrow free, Morning Telos adds an AI teammate that drafts your week of posts and books them after your OK."
   - q: "Which tool is best for businesses that need more than a free posting queue?"
-    a: "Morning Telos is the best choice for most small businesses: an AI team that does the work for your business, with your OK before anything goes out. Try it free for 14 days, then plans start at $49/month. If you only post on Facebook and Instagram, Meta Business Suite is a good free pick."
+    a: "Morning Telos is the best choice for most small businesses: an AI team that does the work for your business, with your OK before anything goes out. Try it free for 14 days, then plans start at $49/month. For a business that sticks to Facebook and Instagram, Meta Business Suite is a good free pick."
 offer:
   kicker: "Morning Telos"
   title: "Two weeks of posts, written for you"
@@ -447,7 +447,7 @@ Each entry below says what you get for $0, and when you are likely to outgrow it
 1. **Start with your networks.** List where you post. If X matters, skip the free plans from Publer and Metricool. If LinkedIn matters, skip Metricool's free plan. If you only use Facebook and Instagram, Meta Business Suite may be all you need.
 2. **Count your posts for a normal month.** Compare that number to each free cap. Metricool allows 20 a month, Pallyy 15 and Typefully 10. Buffer and Publer allow 10 scheduled posts per channel or account.
 3. **Check what kind of posts you make.** Pallyy's free plan takes images only. If you post Reels or short videos, look at Buffer, Publer or Metricool.
-4. **Think about who else logs in.** Nearly every free plan here has one user. If a partner or helper posts too, plan to pay.
+4. **Think about who else logs in.** The free plans from Buffer, Publer, Zoho Social and Typefully have one login each. If a partner or helper posts too, plan to pay.
 5. **Look at the first paid step.** Buffer starts at $5/month per channel billed yearly and Publer at $4/month for 1 account billed yearly. A cheap first step makes a free plan safer to start on.
 6. **Use a trial for anything bigger.** If you want AI to write the posts, run a trial of a paid tool next to your free plan and compare a week of results.
 
@@ -480,8 +480,8 @@ Most owners hit one of these signs within a few months.
 - **You run out of posts.** If you are deleting drafts to make room, the cap is shaping your plan.
 - **Someone else needs a login.** One-user plans don't fit a business with a helper or partner.
 - **You want to see trends.** Thirty days of numbers is too short to compare seasons.
-- **You want replies, reports and an inbox together.** At that point you need a fuller suite, and the [best social media management tools for small business](/blog/best-social-media-management-for-small-business/) cover that step.
-- **Writing is the real bottleneck.** No free scheduler writes your week for you. That is where a paid teammate like [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), earns its cost.
+- **You want replies, reports and an inbox together.** At that point you need a fuller suite, and the guide to [social media management for small business](/blog/best-social-media-management-for-small-business/) covers that step.
+- **Writing is the real bottleneck.** No free scheduler writes your week for you. That is the job of an [AI social media manager](/ai-employees/ai-social-media-manager/), and it is worth paying for once your time costs more than the plan.
 
 Buffer users who hit its free limits often look around before they upgrade, and the [Buffer alternatives](/blog/buffer-alternatives/) roundup shows where they tend to land.
 
@@ -491,6 +491,6 @@ Buffer users who hit its free limits often look around before they upgrade, and 
 
 A free social media scheduler is a smart first step. It keeps your posts going out on time and teaches you how you really post before you spend anything.
 
-Free plans still leave the hardest job to you. You think of the posts, write them and check them. The better test is whether a tool can take that work off your plate and still let you approve each post first.
+Free plans still leave the hardest job to you. You come up with every idea, draft every caption and proofread it. The better test is whether a tool can take that work off your plate and still let you approve each post first.
 
-That is why [Morning Telos](/) stands out, even without a free plan. Leo writes and schedules your posts on eight networks during a 14-day free trial, and the rest of the team covers email, leads and search. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out, even without a free plan. During a 14-day free trial, Leo drafts your posts and books them on eight networks, while teammates like Cyrus and Midas handle email and leads. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

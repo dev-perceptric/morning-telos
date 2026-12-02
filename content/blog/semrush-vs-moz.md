@@ -15,7 +15,7 @@ faqs:
     a: "Yes. Save your tracked keywords, competitor domains and latest site audit issues from Semrush, then add them to a Moz Pro campaign. Connect Google Search Console so your real search history carries over. Run both for two weeks and compare ranks. Semrush lets you cancel at any time unless you're on custom terms, so time it before your next bill."
   - q: "Does Semrush or Moz have a free plan?"
     a: "Semrush has a free plan with 1 demo project and 10 reports a day, plus a 7-day free trial of paid plans. Moz has no free Moz Pro plan, though it offers a free trial and many free SEO tools, including Domain Analysis, Keyword Explorer, Link Explorer and the MozBar browser extension."
-  - q: "Which is best for small businesses that need more than SEO reports?"
+  - q: "Which is best for small businesses that need more than keyword data?"
     a: "Morning Telos fits best if you want the SEO work finished for you. It is an AI team that does the work for your business, with your OK before anything goes out. Theseus plans content and checks AI answers daily, and Archon builds the pages. If you mainly want Domain Authority and backlink research on a small budget, Moz is the better fit for that job."
 offer:
   kicker: "Morning Telos"
