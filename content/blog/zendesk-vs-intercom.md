@@ -1,0 +1,164 @@
+---
+title: "Zendesk vs Intercom: Which Help Desk Is Best? (2027)"
+description: "Zendesk vs Intercom in 2027: ticketing, AI agents, live chat, help centers and pricing compared, so you can pick the right help desk for your support team."
+category: comparisons
+date: 2027-01-01
+image: /img/blog/zendesk-vs-intercom.webp
+image_alt: "Statue of Irene wearing a headset"
+team: [irene, midas]
+faqs:
+  - q: "Is Zendesk better than Intercom?"
+    a: "Zendesk is better if you want email ticketing at a low starting price and a clear path to chat, phone and IVR as your team grows. Intercom is better if you want an AI agent, Fin, answering customers first across chat, email and phone, with a Messenger chat on your site. Pick by which channel your customers use most."
+  - q: "Which is cheaper, Zendesk or Intercom?"
+    a: "Zendesk starts lower. Support Team costs $19/agent/month paid yearly for email ticketing. Intercom Essential costs $29/seat/month billed annually or $39/seat/month billed monthly at its regular price, plus $0.99 each time Fin resolves a conversation. Zendesk also bills AI agents per automated resolution, so compare your real ticket volume."
+  - q: "Can I switch from Zendesk to Intercom?"
+    a: "Yes. Export your tickets, users and help center articles from Zendesk, then add the articles to Intercom's help center so your answers live in one place.
+ Rebuild your routing rules and saved replies, then point your support email at Intercom. Run both for a week before you cancel, and give Fin a spending limit at first."
+  - q: "Does Zendesk or Intercom have a free plan?"
+    a: "Neither has a free plan. Both offer a 14-day free trial with no credit card. Zendesk's trial gives you Suite Professional, and startups can apply for a 6-month Suite trial for up to 50 agents. Intercom offers a large discount for early-stage startups with under $10M raised and 15 or fewer employees."
+  - q: "Which is best for small businesses that need more than a help desk?"
+    a: "Morning Telos is the strongest pick for small teams. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene drafts replies from your own knowledge in Gmail, Outlook or Zendesk. It has no chat bubble for your website, so if live chat matters most, Intercom is the better fit."
+offer:
+  kicker: "Morning Telos"
+  title: "Customer replies written by your AI team"
+  text: "Irene answers customer emails from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands tricky ones to you. Nothing goes out without your OK."
+  points:
+    - "Works inside Zendesk or your inbox"
+    - "Answers from your own knowledge"
+    - "Turns repeat questions into an FAQ"
+    - "14-day free trial, no card"
+  cta: "Start your free trial"
+---
+> **Short answer:** Pick Zendesk if you want email ticketing at a low starting price and room to add chat, phone and IVR later. Pick Intercom if you want an AI agent answering first on chat, email and phone, paid per resolved conversation. For small businesses that answer customers by email and want each reply drafted for their OK, Morning Telos works inside Zendesk.
+
+Your inbox is full of the same five questions, and a few urgent ones are hiding underneath. You need a help desk, and two names keep coming up. Both have AI now, both have live chat, and both charge per person. So where's the real difference?
+
+Zendesk is a customer service platform built around tickets, with chat, phone and AI agents in its Suite plans. Intercom is a help desk built around Fin, an AI agent that answers customers first. This post is for owners and support leads choosing between them.
+
+Here is how they compare, one difference at a time. ⚖️
+
+**Zendesk is a ticket-first help desk that starts with email support and grows into chat, phone and AI agents, while Intercom is an AI-first help desk where its agent Fin answers customers across chat, email and phone before a person steps in.**
+
+## Zendesk vs Intercom at a Glance
+
+| | Zendesk | Intercom |
+|---|---|---|
+| Best for | Support teams that start with email and grow into a full suite | Teams that want AI to answer first on every channel |
+| Starting price | [$19/agent/month paid yearly](https://www.zendesk.com/pricing/) | [$29/seat/month billed annually](https://www.intercom.com/pricing) or $39 monthly |
+| Free plan or trial | 14-day trial of Suite Professional, no card | 14-day free trial, no card |
+| AI agent | AI agents in every plan, billed per automated resolution | Fin AI Agent at $0.99 per outcome, with spending limits |
+| Live chat | Messaging and live chat on Suite plans | Messenger live chat built in |
+| Phone | Telephony on Suite plans, IVR on Professional | Fin Voice at $1.99 per voice outcome |
+| Help center | AI-powered knowledge base | Public help center on Essential |
+
+![Zendesk homepage](/img/blog/shots/zendesk.webp)
+
+![Intercom homepage](/img/blog/shots/intercom.webp)
+
+## How Each One Thinks About Support
+
+Zendesk starts from the ticket. Every email becomes a ticket that gets routed, tagged and tracked until it's solved. Its entry plan, Support Team, is pure email ticketing with routing, automations, pre-written responses and dashboards. As you grow, the Suite plans add messaging, live chat, phone and an AI knowledge base. It serves support teams from small businesses to large companies.
+
+Intercom starts from the conversation. Its Messenger sits on your website or app, and Fin, its AI agent, tries to answer each question first. When Fin can't, a person picks it up in the shared inbox. Tickets exist too, but the design puts quick chat answers up front. It serves startups, small businesses and larger support teams.
+
+**Who wins:** Zendesk if most of your support arrives by email and you like a clear queue. Intercom if customers reach out from your site or app and expect an instant answer.
+
+## AI Agents and How They Bill
+
+Both tools now lead with AI, but they charge for it in different ways.
+
+Zendesk includes AI agents in every plan and bills them per automated resolution beyond your plan's allowance. Suite Professional adds AI writing tools and Admin Copilot. A separate Copilot add-on that helps human agents costs $50/agent/month paid yearly.
+
+Intercom's Fin AI Agent answers across chat, email, phone, Slack and more, and it can take actions as well as answer. You pay $0.99 only when Fin resolves a conversation, and you set spending limits. Fin Voice handles phone calls at $1.99 per voice outcome. Copilot, which helps your team inside the inbox, costs $29/teammate/month and is free for 10 conversations per agent each month.
+
+Per-resolution pricing looks small, but a busy month adds up. Before you buy, guess how many questions AI would close each month and do the math for both.
+
+**Who wins:** Intercom for a clear per-outcome AI price and spending limits. Zendesk if you want AI inside a broader suite and plan to use its included allowance.
+
+## Channels: Email, Chat and Phone
+
+On Zendesk, the Support Team plan covers email only. Suite Team adds messaging, live chat and telephony, and Suite Professional adds IVR for phone menus. A Contact Center add-on costs $83/agent/month paid yearly for teams that run serious phone support.
+
+On Intercom, Messenger live chat, a shared inbox and ticketing are the core of the product. Fin covers chat, email, phone and Slack. Phone answers by AI run through Fin Voice.
+
+**Who wins:** Intercom for live chat from day one. Zendesk for a traditional phone setup with IVR as your team grows.
+
+## Help Center and Saved Replies
+
+Zendesk's Suite plans include an AI-powered knowledge base. Its ticketing includes pre-written responses, so agents can answer common questions in a click. If you're building your own set, these [canned response templates](/blog/canned-response-templates/) are a good place to start.
+
+Intercom includes a public help center and basic automation on its Essential plan. A well-kept help center gives Fin and your team more to work from.
+
+**Who wins:** A tie. Both give you a help center, and both use it to power their AI.
+
+## Routing, Workflows and Reporting
+
+Zendesk gives every plan routing and automations, plus prebuilt analytics dashboards. Suite Professional adds skills-based routing, so a billing question goes to the person who knows billing. The Enterprise tier adds intelligent triage, approval workflows and a sandbox.
+
+Intercom's Advanced plan adds a workflow builder, multiple inboxes and round robin assignment, and it includes 20 free Lite seats. Expert adds SSO, HIPAA support and SLAs, with 50 free Lite seats. It also has pre-built reports and AI-powered insights.
+
+**Who wins:** Zendesk for deep routing rules in a big team. Intercom for its free Lite seats, which help when many people need to see conversations but few answer them.
+
+## Integrations
+
+Zendesk has a large app marketplace and APIs, so it connects to most tools a support team uses.
+
+Intercom connects to Slack, Shopify, GitHub, Salesforce, HubSpot and Freshdesk. Fin can also work on top of another help desk, such as Salesforce, HubSpot or Freshdesk, at $0.99 per outcome through its sales team.
+
+**Who wins:** Zendesk for the size of its marketplace. Intercom if you want Fin without leaving your current help desk.
+
+## Pricing
+
+**Zendesk** (paid yearly; monthly billing costs more):
+
+- Support Team: [$19/agent/month](https://www.zendesk.com/pricing/), email ticketing, routing, dashboards and automations
+- Suite Team: $55/agent/month, adds AI agents, an AI knowledge base, messaging, live chat and telephony
+- Suite Professional: $115/agent/month, adds Admin Copilot, AI writing tools, skills-based routing and IVR
+- Suite Enterprise + Copilot: Custom pricing, contact sales
+
+![Zendesk plans page](/img/blog/shots/zendesk-pricing.webp)
+
+**Intercom** (regular prices; Fin is extra at $0.99 per outcome):
+
+- Essential: [$29/seat/month billed annually](https://www.intercom.com/pricing) or $39/seat/month billed monthly
+- Advanced: $85/seat/month billed annually or $99/seat/month billed monthly
+- Expert: $132/seat/month billed annually or $139/seat/month billed monthly
+- Fin with another help desk: $0.99 per outcome, contact sales
+
+![Intercom plans page](/img/blog/shots/intercom-pricing.webp)
+
+Both offer startup deals. Zendesk has a 6-month Suite trial for up to 50 agents. Intercom gives a large discount to early-stage startups with under $10M raised and 15 or fewer employees.
+
+**Who wins:** Zendesk for the lowest entry price on email ticketing. Intercom costs more per seat, though live chat comes with it.
+
+## Where Morning Telos Fits
+
+Zendesk and Intercom are built for support teams. Many small businesses have one or two people answering customers between other jobs. For them, the hard part is writing good answers fast.
+
+![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
+
+[Irene](/ai-employees/ai-customer-support/), the customer support teammate in Morning Telos, answers customers from your business's own knowledge in Gmail, Outlook, Zendesk or Help Scout. Each reply waits for your OK before it sends. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. If a support email is really a new lead, [Midas](/ai-employees/ai-sales-rep/) can reply and book the call.
+
+Know the limits. Morning Telos has no chat bubble or live chat widget for your website, and it doesn't answer phone calls. Of the two help desks here, it connects only to Zendesk, so if you already use Zendesk, Irene works inside it. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
+
+👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zendesk-vs-intercom)**
+
+## Which Should You Pick?
+
+- **Pick Zendesk if:** most support comes in by email and you want the lowest starting price.
+- **Pick Zendesk if:** you expect to add phone support with IVR and skills-based routing later.
+- **Pick Intercom if:** customers reach you through chat on your site or app and expect fast answers.
+- **Pick Intercom if:** you want an AI agent that answers first and costs only when it resolves.
+- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, answering customer emails in your inbox or in Zendesk.
+
+Still weighing other help desks? The [Zendesk alternatives](/blog/zendesk-alternatives/) and [Intercom alternatives](/blog/intercom-alternatives/) lists cover more options.
+
+[[OFFER]]
+
+## Conclusion
+
+Zendesk is a ticket-first help desk with a low start and a long road to a full support suite. Intercom is an AI-first help desk where Fin answers on chat, email and phone before your team steps in.
+
+For a small business, the best help desk does more than sort tickets. It writes clear answers from what you know, sends the hard cases to you and waits for your OK before anything reaches a customer.
+
+For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option, and it fits right inside Zendesk.
