@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and win-back emails
       - [Archon](/ai-employees/ai-website-builder/) writes pages with clear calls to book
       - Nothing goes out until you approve it
-      - One team that also writes your [social posts](/ai-employees/ai-social-media-manager/)
+      - Your [social posts](/ai-employees/ai-social-media-manager/) come from the same team
       - Learns your prices and tone from your website
 
       **Cons**

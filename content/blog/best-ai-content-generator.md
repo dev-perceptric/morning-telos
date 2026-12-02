@@ -108,7 +108,7 @@ entries:
     best_for_short: "Graphics without a designer"
     price_short: "Free"
     body: |
-      [Canva](https://www.canva.com/) is a strong AI content generator for owners who make their own graphics, slides and short videos. Canva AI creates images and designs from a prompt, and 40+ AI tools on Pro cover jobs like Magic Expand, Magic Eraser and Highlights, which clips long videos. Brand Kits hold your colors, fonts and logo, and Magic Resize reshapes one design for each channel. Translate turns a design into 100+ languages. It suits anyone who needs visuals every week and has no designer.
+      [Canva](https://www.canva.com/) is a strong AI content generator for owners who design their own social graphics, decks and short videos. Canva AI creates images and designs from a prompt, and 40+ AI tools on Pro cover jobs like Magic Expand, Magic Eraser and Highlights, which clips long videos. Brand Kits hold your colors, fonts and logo, and Magic Resize turns one design into the right size for each channel. Translate turns a design into 100+ languages. It suits anyone who needs visuals every week and has no designer.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Stores testing ad ideas"
     price_short: "$32/month"
     body: |
-      [Predis.ai](https://predis.ai/) is a dedicated AI content generator designed for brands that need fresh ad creatives every week. Give it a product link, a short prompt or one image, and it builds video, carousel, image and UGC-style ads, with captions and hashtags. AI actors and voices front the video ads, and a content calendar posts them on a schedule from the Rise plan up. It makes ads in over 19 languages. It suits online stores and agencies that test a lot of ad ideas.
+      [Predis.ai](https://predis.ai/) is a dedicated AI content generator designed for brands that need fresh ad creatives every week. Give it a product link, a short prompt or one image, and it builds UGC-style, video, carousel and image ads, with captions and hashtags. AI actors and voices front the video ads, and a content calendar posts them on a schedule from the Rise plan up. It makes ads in over 19 languages. It suits online stores and agencies that test a lot of ad ideas.
 
       **Pros**
 
@@ -183,7 +183,7 @@ entries:
       **Cons**
 
       - A card is needed to start the trial
-      - Built for ads, with little email or blog help
+      - Made for ads, with little email or blog help
       - Auto posting needs Rise or higher
 
       **Pricing**
@@ -215,7 +215,7 @@ entries:
 
       - Free clips carry a watermark
       - Video only, so text posts need another tool
-      - Credit use per video can be hard to predict
+      - Credits used per video can vary a lot
 
       **Pricing**
 
@@ -232,7 +232,7 @@ entries:
     best_for_short: "Owners who film or podcast"
     price_short: "$16/person/month"
     body: |
-      [Descript](https://www.descript.com/) is an AI video and podcast editor built for people who record their own content. You edit by changing the transcript, so deleting a sentence deletes that part of the video. Underlord, the AI co-editor, turns a raw recording into an edited cut from a plain request, and it can also write scripts and social posts. Studio Sound cleans up voices, and long videos become captioned clips for YouTube, TikTok and LinkedIn. It suits owners who film tips or run a podcast.
+      [Descript](https://www.descript.com/) is an AI video and podcast editor built for people who record their own content. You edit by changing the transcript, so deleting a sentence deletes that part of the video. Underlord, the AI co-editor, turns a raw recording into an edited cut from a plain request, and it can also write scripts and social posts. Studio Sound lifts voices out of background noise, and long recordings turn into captioned clips for YouTube, TikTok and LinkedIn. It suits owners who film tips or run a podcast.
 
       **Pros**
 
@@ -246,7 +246,7 @@ entries:
 
       - Media hours and AI credits cap each plan
       - Edits recordings, so email and blogs need more tools
-      - Free exports stop at 720p
+      - Free plan exports top out at 720p
 
       **Pricing**
 
@@ -301,7 +301,7 @@ entries:
       - Full decks from a short chat
       - Turns notes or old files into slides
       - Publishes simple sites to your domain
-      - Connects to Slack, Zapier and Make
+      - Links with Slack, Zapier and Make
       - Free plan with 400 starting credits
 
       **Cons**
@@ -356,19 +356,19 @@ entries:
     best_for_short: "Polished files and long pieces"
     price_short: "$17/month"
     body: |
-      [Claude](https://claude.ai/) is a general AI assistant that turns a request into finished files, from long articles to slide decks and spreadsheets. Claude Slides and Claude Docs build a presentation or document you can edit, and Claude Design is there for visual work. Memory keeps your preferences across chats, and paid plans can hand off and schedule tasks, like a monthly content calendar. It also works inside Google Workspace and Microsoft 365 on paid plans. It suits owners who want polished files more than quick captions.
+      [Claude](https://claude.ai/) is a general AI assistant that turns a request into finished files, from long articles to slide decks and spreadsheets. Claude Slides and Claude Docs build a presentation or document you can edit, and Claude Design is there for visual work. Memory keeps your preferences across chats, and paid plans can hand off and schedule tasks, like a monthly content calendar. It runs inside Google Workspace and Microsoft 365 on paid plans too. It suits owners who want polished files more than quick captions.
 
       **Pros**
 
       - Builds slides, docs and spreadsheets
       - Claude Design for visual work
       - Memory keeps your preferences
-      - Schedules repeat tasks on paid plans
+      - Hands off and schedules tasks on paid plans
       - Free plan to start
 
       **Cons**
 
-      - Usage limits apply on every plan
+      - Every plan has usage limits
       - Won't post or send anything for you
       - Detailed briefs get the best results
 
@@ -480,7 +480,7 @@ entries:
     best_for_short: "Retailers with big catalogs"
     price_short: "Custom"
     body: |
-      [Hypotenuse AI](https://www.hypotenuse.ai/) is a dedicated AI content generator designed for ecommerce catalogs. It bulk-writes thousands of product titles and descriptions in your brand voice, plus meta tags, category pages and blog posts. HypoArt makes images from text, and the image editor swaps backgrounds and places products in lifestyle scenes. It also tracks product rankings on Google, Amazon and Walmart. It suits retailers with large catalogs who need product content at scale.
+      [Hypotenuse AI](https://www.hypotenuse.ai/) is a dedicated AI content generator designed for ecommerce catalogs. It bulk-writes thousands of product titles and descriptions in your brand voice, plus meta tags, category pages and blog posts. HypoArt makes images from text, and the image editor replaces backgrounds and drops products into lifestyle scenes. It also tracks product rankings on Google, Amazon and Walmart. It suits retailers with large catalogs who need product content at scale.
 
       **Pros**
 
