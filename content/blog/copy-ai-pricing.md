@@ -8,7 +8,7 @@ image_alt: "Cover image for this post (set by scripts/build_covers.py)"
 team: [cyrus, midas]
 faqs:
   - q: "How much does Copy.ai cost?"
-    a: "Copy.ai's Chat plan costs $29/month billed monthly, or $24/month billed yearly ($288/year). That price covers the whole workspace with 5 seats, not each person. For Enterprise, the price comes from a sales quote. Enterprise is where Workflows, the API and the 20+ tech integrations live, and its credits are set with sales."
+    a: "Copy.ai's Chat plan costs $29/month billed monthly, or $24/month billed yearly ($288/year). That one price covers the whole workspace and its 5 seats. For Enterprise, the price comes from a sales quote. Enterprise is where Workflows, the API and the 20+ tech integrations live, and its credits are set with sales."
   - q: "Is Copy.ai free?"
     a: "No. Copy.ai ended its free plan, and self-serve buyers get no free trial. New accounts do start with 200 bonus Workflow credits that never expire. Copy.ai's help pages don't agree on whether a cancelled account drops to a free level, so treat any free access after you cancel as uncertain."
   - q: "Which Copy.ai plan is best?"
@@ -50,7 +50,7 @@ Copy.ai keeps its lineup small. There is one self-serve plan and one plan you bu
 
 ![Copy.ai plans page](/img/blog/shots/copyai-pricing.webp)
 
-The Chat price is for the whole workspace, not per person. Five seats come with it.
+You pay the Chat price once for the whole workspace, and five seats come with it.
 
 Older reviews and some help articles mention other plan names and prices. Copy.ai sells only Chat and Enterprise today, so plan your budget around those two and ask sales about anything else you see.
 

@@ -384,7 +384,7 @@ entries:
     best_for_short: "Teams building a support bot"
     price_short: "$32/month"
     body: |
-      [Chatbase](https://www.chatbase.co/) is a tool for building AI agents that answer customer questions over chat, email and voice from your own content. You train an agent without code, then put it on your website, WhatsApp, email, Slack, Messenger, Instagram or phone. Actions let it look up orders, update records and open tickets, and it hands off to a person with the full chat. You choose AI models from OpenAI, Anthropic, Google and others. It suits teams that want a custom support agent fast.
+      [Chatbase](https://www.chatbase.co/) is a tool for building AI agents that answer customer questions over chat, email and voice from your own content. Upload your content to train one with no code, then place it on your site, on messaging apps or on the phone. With Actions it can check an order, change a record or log a ticket, and a person takes over with the whole chat in view. You choose AI models from OpenAI, Anthropic, Google and others. It suits teams that want a custom support agent fast.
 
       **Pros**
 
@@ -392,11 +392,11 @@ entries:
       - Website, WhatsApp, email and phone channels
       - Actions look up orders and open tickets
       - Unlimited team members from Basic
-      - 7-day free trial
+      - A week to try it free
 
       **Cons**
 
-      - No free plan, and extra credits cost more
+      - Paid plans only, and more message credits cost extra
       - Sales leads and email campaigns need other tools
       - Removing Chatbase branding is a paid add-on
 
@@ -415,15 +415,15 @@ entries:
     best_for_short: "Teams automating routine tickets"
     price_short: "$150/month"
     body: |
-      [Botpress](https://botpress.com/) is a platform for AI support agents that clear routine tickets and hand off to a person when needed. Agents learn from your knowledge base and from tickets your reps solve, and you can build one by describing it in plain words. A single agent covers webchat, WhatsApp, Messenger, Instagram, Slack, Teams, SMS and email. You set escalation rules, and reps get a summary on each handoff. Spam chats don't count toward your quota. It suits teams that want to automate a steady flow of simple questions.
+      [Botpress](https://botpress.com/) is an AI agent platform for support teams that want routine tickets cleared before a rep sees them. Describe the agent in plain words to build it, and it keeps learning from your help docs and from tickets your reps close. The same agent works on your site, messaging apps, Slack, Teams, SMS and email. Your rules decide when it steps aside, and the rep gets a short summary. Spam never eats into your monthly count. It fits teams with a steady stream of easy questions.
 
       **Pros**
 
       - Learns from help docs and solved tickets
       - One agent across web, WhatsApp, Slack and SMS
       - Hands off to a rep with a summary
-      - Spam chats don't use your quota
-      - Free plan with 100 conversations
+      - Spam is left out of your count
+      - 100 free conversations to start
 
       **Cons**
 
@@ -446,19 +446,19 @@ entries:
     best_for_short: "Builders and agencies"
     price_short: "See pricing"
     body: |
-      [Voiceflow](https://www.voiceflow.com/) is a dedicated platform designed for building, testing and running AI chat and voice agents for support. You shape agents with playbooks, workflows and a knowledge base, then put them on web chat, phone, SMS or an API, with handoff to a person. Tests, simulations and call recordings help you check quality before launch. Atlas can build an agent for you, and you can pick your AI model or bring your own. Agency tools manage many client workspaces. It suits teams with a builder on staff.
+      [Voiceflow](https://www.voiceflow.com/) is a dedicated agent builder designed for support teams that want both chat and phone bots. Playbooks, flows and a knowledge base shape how each agent talks, and it can run on your site, a phone line, SMS or your own app, passing callers to a person when needed. Before launch you can run test chats and replay recorded calls. Its Atlas helper can draft an agent for you, and agencies can run many client accounts. It fits teams with someone who likes to build.
 
       **Pros**
 
-      - Chat and phone agents in one tool
-      - Tests and simulations before launch
-      - Pick your AI model or bring your own
-      - Agency tools for client workspaces
-      - Free plan with a one-time credit grant
+      - One builder for chat bots and phone bots
+      - Test runs and call replays before launch
+      - Use the AI model you prefer
+      - Client workspaces and white-labeling for agencies
+      - Start free with a one-time batch of credits
 
       **Cons**
 
-      - Usage credits come on top of the plan fee
+      - Credits for each message or minute add to the fee
       - Email campaigns and sales leads need other tools
       - Building agents may need someone technical
 
@@ -477,7 +477,7 @@ entries:
     best_for_short: "Shopify sellers"
     price_short: "$19/user/month"
     body: |
-      [ChatBot](https://www.chatbot.com/) is an AI chatbot for websites and messaging apps, made by the team behind LiveChat, that answers questions and helps stores sell. Its AI Agent learns from your website, help center and product docs. It recommends products and helps shoppers check out from your live Shopify catalog. It runs on website chat, Messenger, WhatsApp, Instagram, Telegram and SMS, with a shared inbox and handoff to your team. Sales reports and cart recovery campaigns show what chat earns.
+      [ChatBot](https://www.chatbot.com/) is a sales-minded AI chatbot from the makers of LiveChat, for websites and messaging apps. It studies your site, help center and product docs before it talks to anyone. It recommends products and helps shoppers check out from your live Shopify catalog. It runs on website chat, Messenger, WhatsApp, Instagram, Telegram and SMS, with a shared inbox and handoff to your team. Sales reports and cart recovery campaigns show what chat earns.
 
       **Pros**
 
@@ -485,7 +485,7 @@ entries:
       - Product picks from your live Shopify catalog
       - Cart recovery campaigns
       - Channels from WhatsApp to SMS
-      - 14-day free trial, no card
+      - Free for 14 days, no card
 
       **Cons**
 
@@ -501,15 +501,15 @@ entries:
     best_for: "Shopify sellers who want a chatbot that answers questions and recovers carts."
 faqs:
   - q: "What is the best Help Scout alternative?"
-    a: "For most small businesses, Morning Telos is the top choice. Irene drafts each customer reply from what she knows about your business, sends it only after your OK and can even work inside Help Scout. If you want a shared inbox that still feels like email but adds stronger teamwork tools, Front is a good pick."
+    a: "For most small businesses, Morning Telos is the top choice. Irene writes every answer from the facts she has on your business, holds it for your OK and can work right inside Help Scout. If you want a shared inbox that still feels like email but adds stronger teamwork tools, Front is a good pick."
   - q: "Is there a free Help Scout alternative?"
-    a: "Yes. Zoho Desk is free for 3 users, and Crisp is free for 2 seats. Tidio's free plan covers 50 human conversations a month, Botpress includes 100 conversations, and HubSpot's free tools cover 2 users. Voiceflow gives a one-time credit grant. Help Scout has its own free plan for up to 5 users too."
+    a: "Yes. Zoho Desk has a free edition for 3 users, and Crisp gives 2 seats at no cost. Tidio lets you handle 50 human chats a month for free, Botpress starts you with 100 free conversations, and HubSpot offers free tools for 2 users. Voiceflow starts you with one-time credits. Help Scout itself is free for up to 5 users."
   - q: "Why do businesses look beyond Help Scout?"
     a: "Most want a better fit for how customers reach them. Stores want order actions inside each ticket. Chat-heavy sites want live visitor views. Busy teams want an AI agent for repeat questions. Many owners want the reply written for them, since a tidy inbox still leaves someone to answer every email."
   - q: "What should a good Help Scout alternative include?"
     a: "Look for a shared inbox, saved replies, a help center, clear reports and a price that fits your team. Check how AI is billed, by seat, by outcome or by conversation. Then ask whether the AI drafts for review or answers alone. Morning Telos drafts every reply and waits for your OK."
   - q: "Which Help Scout alternative is best for businesses that need more than a shared inbox?"
-    a: "Morning Telos is the strongest fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene answers support, Midas handles sales leads, and others cover email, social and SEO. If you need order actions for a Shopify store, look at Gorgias."
+    a: "Morning Telos is the strongest fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. On that team, Irene answers support, Midas handles sales leads, and others cover email, social and SEO. If you need order actions for a Shopify store, look at Gorgias."
 offer:
   kicker: "Morning Telos"
   title: "Customer replies drafted for you, sent with your OK"
@@ -548,8 +548,8 @@ Your pick depends on where customers write and how many people reply.
 
 Help Scout suits small and growing teams ready to graduate from a personal inbox to a friendly shared one with help docs. Some teams want a different price model, deeper store or chat tools, or AI that takes more of the work. An alternative solves this.
 
-- **Pricing that matches your team:** Per-workspace, per-conversation and flat plans can cost less than paying for every seat.
-- **Tools for your main channel:** Stores get order actions, and chat-heavy sites get live visitor views.
+- **Pricing that matches your team:** Workspace, conversation and flat plans may beat a bill that grows with each helper.
+- **Tools for your main channel:** Shops can act on orders inside a ticket, and busy sites can watch visitors in real time.
 - **AI for repeat questions:** Several AI agents answer simple questions alone and hand off the rest.
 - **Replies written for your approval:** The top pick drafts each answer from your own business facts and waits for your yes.
 
@@ -607,7 +607,7 @@ The right alternative often depends on how many messages you get and who answers
 5. **Test with one day of real messages.** Answer them in the new tool while Help Scout stays open as a backup.
 6. **Close Help Scout once the queue is empty.** Make sure no open conversations remain before you cancel.
 
-Moving to Morning Telos can skip most of these steps. Connect Help Scout, Gmail or Outlook in one click, and Irene starts from your website and Knowledge. She hands refunds, legal questions and upset customers to you, and turns questions she sees often into an FAQ.
+Moving to Morning Telos can skip most of these steps. Connect Help Scout, Gmail or Outlook in one click, and Irene starts from your website and Knowledge. Anything about refunds, legal matters or an unhappy customer comes to you, and repeat questions become an FAQ.
 
 [[OFFER]]
 

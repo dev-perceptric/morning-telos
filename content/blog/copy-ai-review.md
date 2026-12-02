@@ -68,7 +68,7 @@ Chat is the heart of the self-serve plan. You use it for one-off jobs, like summ
 
 ### Brand Voice and Infobase
 
-Brand Voice reads sample content you paste in and builds a summary of your tone and style. Chat and Workflows can then write in that voice. Infobase holds your facts. You upload style guides, product sheets or whitepapers as Word, PDF or text files, then call one with a #tag in a prompt. The AI pulls from that file, so a draft uses your real pricing terms and product names instead of guesses.
+Brand Voice reads sample content you paste in and builds a summary of your tone and style. Chat and Workflows can then write in that voice. Infobase holds your facts. You upload style guides, product sheets or whitepapers as Word, PDF or text files, then call one with a #tag in a prompt. The AI pulls from that file, so a draft uses your real pricing terms and product names.
 
 ### Workflows and the Actions Library
 
