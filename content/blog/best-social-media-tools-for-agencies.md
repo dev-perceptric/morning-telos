@@ -79,7 +79,7 @@ entries:
     best_for_short: "Agencies adding staff"
     price_short: "$30/month"
     body: |
-      [Sendible](https://www.sendible.com/) is one of the most widely used social media tools for agencies and franchises that would rather not pay per seat. Every plan includes unlimited users, and you pay for workspaces and social profiles instead. Plus gives you 3 workspaces with assignments and approvals, and client dashboards let customers check their own posts. Custom branded reports start on Premium, and white label is an add-on on Elite and Enterprise. It suits agencies that bring in contractors often.
+      [Sendible](https://www.sendible.com/) is one of the most widely used social media tools for agencies and franchises that would rather not pay per seat. Every plan includes unlimited users, and you pay for workspaces and social profiles instead. Plus gives you 3 workspaces with assignments and approvals, and client dashboards give customers a view of their own. Custom branded reports start on Premium, and white label is an add-on on Elite and Enterprise. It suits agencies that bring in contractors often.
 
       **Pros**
 
