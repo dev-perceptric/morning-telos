@@ -201,7 +201,7 @@ entries:
     shot: /img/blog/shots/intercom.webp
     known_for: "Fin AI paid per resolution"
     best_for_short: "Offices with commercial accounts"
-    price_short: "$19/seat/month"
+    price_short: "$29/seat/month"
     body: |
       [Intercom](https://www.intercom.com/) is a widely used customer service help desk with a built-in AI agent called Fin, which answers by chat, email and phone. You pay for Fin per outcome, meaning each solved conversation, and you can cap what it spends. The Messenger chat window, shared inbox and help center sit on the Essential plan. It suits larger landscaping companies with an office team that handles commercial clients and HOA boards.
 
@@ -221,7 +221,7 @@ entries:
 
       **Pricing**
 
-      - Essential: [$19/seat/month billed annually](https://www.intercom.com/pricing) or $29/seat/month billed monthly (new-customer price), plus $0.99 per Fin outcome
+      - Essential: [$29/seat/month billed annually](https://www.intercom.com/pricing) or $39/seat/month billed monthly, plus $0.99 per Fin outcome
       - Advanced: $85/seat/month billed annually or $99/seat/month billed monthly, with 20 free Lite seats
       - Expert: $132/seat/month billed annually or $139/seat/month billed monthly, with 50 free Lite seats
       - Trial: 14 days, no card
