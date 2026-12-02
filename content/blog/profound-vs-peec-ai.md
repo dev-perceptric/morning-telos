@@ -58,7 +58,7 @@ Here is how they compare on the things that matter. ⚖️
 
 Profound is made for marketing teams at larger brands and for agencies. It sells two plans, Enterprise for brands and Agency Enterprise for agencies, both through its sales team. The product covers tracking, research, content and reusable agents, so it fits a team with a budget and a plan to act on what it finds.
 
-Peec AI is made for marketing teams, SEO teams and agencies of many sizes. You can sign up for a trial, pick a plan and start tracking the same day. It sticks to one job, AI search visibility, and does it in depth.
+Peec AI is made for marketing teams, SEO teams and agencies. You can start a free trial and pick a plan without a sales call. It sticks to one job, AI search visibility, and does it in depth.
 
 **Who wins:** Profound for large brand teams that want one platform for tracking and content. Peec AI for teams that want to start fast and pay a known price.
 
@@ -120,11 +120,11 @@ Profound offers exports, an API and SSO for larger teams. It connects to Google 
 
 Profound and Peec AI are built for marketing teams that track many prompts across one or more brands. Many small businesses want something simpler. They want to know what AI says about them, and they want someone to fix it.
 
-[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. He also does keyword research and builds a content plan. [Archon](/ai-employees/ai-website-builder/) then writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it. Clear pages about who you are help, too, and the [About Us page templates](/blog/about-us-page-templates/) are an easy place to start.
+[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. [Archon](/ai-employees/ai-website-builder/) then writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it. Clear pages about who you are help, too, and the [About Us page templates](/blog/about-us-page-templates/) are an easy place to start.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Here are the honest limits. Theseus tracks 15 AI questions on Starter and 40 on Pro, far fewer than the plans above. Morning Telos doesn't have source citation reports or agency dashboards. It suits a small business with one website. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Here are the honest limits. Theseus tracks 15 AI questions on Starter and 40 on Pro, far fewer than the plans above. It suits a small business with one website. Large brand teams that need deep reports across hundreds of prompts will want Profound or Peec AI. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
 
 If you also want classic SEO data, see the [14 best Ahrefs alternatives](/blog/ahrefs-alternatives/) for tools that track Google and AI answers together.
 
