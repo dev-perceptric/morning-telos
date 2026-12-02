@@ -17,7 +17,7 @@ entries:
     best_for_short: "Landscapers who want pages"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant SEO tools for landscaping companies that want an AI team that does the work, with their OK first. Instead of only handing over a ranking report, its AI employees find what homeowners search each season, from spring cleanup to paver patios, and build those pages on the company's own site, and nothing goes live until the owner approves it. That makes it a strong fit for landscapers who want a full route and more project work from Google without hiring an agency or juggling several tools.
+      Morning Telos is one of the most relevant SEO tools for landscaping companies that want an AI team that does the work, with their OK first. Instead of only handing over a ranking report, its AI employees find what homeowners search each season, from spring cleanup to paver patios, and build those pages on the company's own site, and nothing goes live until the owner approves it. That makes it a strong fit for landscapers who want a full route and more project work from Google without paying an agency or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-landscapers)**
 
@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - No posting to your Google Business Profile
+      - Doesn't post to Google Business Profile for you
       - Can't publish straight to Wix or Squarespace
 
       **Pricing**
@@ -76,7 +76,7 @@ entries:
     url: "https://ahrefs.com/"
     shot: /img/blog/shots/ahrefs.webp
     known_for: "Its own web crawler and index"
-    best_for_short: "Owners who study rivals"
+    best_for_short: "Owners sizing up rivals"
     price_short: "$29/month"
     body: |
       [Ahrefs](https://ahrefs.com/) is one of the most widely used SEO research tools, and it runs on its own web crawler and index. Point Site Explorer at the landscaping company that always outranks you, and you'll see its backlinks, traffic and top pages. Keywords Explorer turns up searches you hadn't thought of. Brand Radar tracks mentions in AI chatbots, and GBP Monitor, still in beta, watches your Google profile and local rankings. Ahrefs Free gives site owners a limited look at no cost.
@@ -86,7 +86,7 @@ entries:
       - Site Explorer shows a rival's links and top pages
       - Keywords Explorer finds new searches to target
       - Brand Radar for AI chatbot mentions
-      - GBP Monitor (beta) for local rankings
+      - Watches your Google profile (beta)
       - Ahrefs Free for website owners
 
       **Cons**
@@ -114,7 +114,7 @@ entries:
 
       **Pros**
 
-      - Map rank tracking and listing management
+      - Map grid tracking plus listings
       - Unlimited keyword and backlink research
       - 2,000 keywords tracked daily on Core
       - AI Visibility across several AI engines
@@ -137,23 +137,23 @@ entries:
   - name: "Moz"
     url: "https://moz.com/"
     shot: /img/blog/shots/moz.webp
-    known_for: "Domain Authority and free tools"
+    known_for: "Maker of Domain Authority"
     best_for_short: "Owners learning SEO"
     price_short: "$49/month"
     body: |
-      [Moz](https://moz.com/) is a long-standing SEO suite built for small businesses and agencies, and the company behind Domain Authority. Moz Pro covers keyword research and rank tracking, and its site crawl catches technical problems like broken links. AI Visibility dashboards follow prompts in GPT, Gemini and Google AI Mode. AI content briefs outline a new page, say one on retaining walls, before you start writing. Moz Local is sold separately for listings.
+      [Moz](https://moz.com/) is a long-standing SEO suite for small businesses and agencies, and the company that created Domain Authority. Moz Pro handles rank tracking and keyword research, and a site crawl turns up technical problems like broken links. AI Visibility dashboards follow prompts in GPT, Gemini and Google AI Mode. AI content briefs outline a new page, say one on retaining walls, before you start writing. Listings live in a separate product, Moz Local.
 
       **Pros**
 
-      - Keyword research and rank tracking
+      - Rank tracking and keyword research
       - Site crawl catches technical issues
-      - AI Visibility dashboards for AI answers
+      - Tracks prompts in GPT, Gemini and AI Mode
       - AI content briefs outline new pages
-      - Free tools like MozBar and Keyword Explorer
+      - MozBar and other free tools to start
 
       **Cons**
 
-      - Extra AI prompts and dashboards cost more
+      - More AI prompts or dashboards cost extra
       - Briefs outline the page, but you write it
       - Listings need the separate Moz Local
 
@@ -163,7 +163,7 @@ entries:
       - Standard: $79/month billed yearly or $99/month billed monthly
       - Medium: $143/month billed yearly or $179/month billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Landscapers who want a classic SEO toolkit and like to start with free tools."
+    best_for: "Landscapers learning SEO who want trusted metrics and free tools to start."
 
   - name: "Ubersuggest"
     url: "https://ubersuggest.com/en"
@@ -172,7 +172,7 @@ entries:
     best_for_short: "Solo owners on a budget"
     price_short: "$16/month"
     body: |
-      [Ubersuggest](https://ubersuggest.com/en) is a budget SEO tool from Neil Patel's NP Digital, made for solo owners and small businesses. Keyword research comes with content ideas, so a search for mulch delivery can spark a blog topic. Rank tracking covers local areas and mobile, and the site audit flags slow pages. The AI writer drafts a few SEO articles a month, and AI search visibility tracks mentions in ChatGPT, Gemini and Google AI Overview. Training videos help you learn as you go.
+      [Ubersuggest](https://ubersuggest.com/en) is a budget SEO tool from Neil Patel's NP Digital, made for solo owners and small businesses. Each keyword search also suggests content ideas, so mulch delivery can spark a blog topic. Rank tracking covers local areas and mobile, and the site audit flags slow pages. The AI writer drafts a few SEO articles a month, and AI search visibility tracks mentions in ChatGPT, Gemini and Google AI Overview. Training videos help you learn as you go.
 
       **Pros**
 
@@ -203,21 +203,21 @@ entries:
     best_for_short: "Crews serving many suburbs"
     price_short: "$37.70/month"
     body: |
-      [Mangools](https://mangools.com/) is an easy SEO toolset built for solo owners and small teams, sold as one bundle. KWFinder shows search volume and difficulty for 65,000+ city-level locations, handy when you mow in one suburb and build patios in three others. SERPChecker breaks down who ranks on page one, and SERPWatcher tracks your positions. AI Search Watcher, included on paid plans, follows how AI models mention you. A free plan needs no card.
+      [Mangools](https://mangools.com/) is a simple SEO bundle for solo owners and small teams. KWFinder shows search volume and difficulty for 65,000+ city-level locations, handy when you mow in one suburb and build patios in three others. SERPChecker breaks down who ranks on page one, and SERPWatcher tracks your positions. AI Search Watcher, included on paid plans, follows how AI models mention you. A free plan needs no card.
 
       **Pros**
 
       - KWFinder with 65k+ city locations
       - SERPChecker sizes up page-one rivals
-      - AI Search Watcher on every paid plan
-      - All tools in one bundle
-      - Free plan, no card needed
+      - AI Search Watcher comes with paid plans
+      - Every tool for one price
+      - Free plan without a card
 
       **Cons**
 
       - Rank updates are weekly below the Agency plan
       - Research only, so page writing is up to you
-      - Each tool opens in its own app
+      - Separate tools to switch between
 
       **Pricing**
 
@@ -234,19 +234,19 @@ entries:
     best_for_short: "Owners focused on Maps"
     price_short: "$31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is a dedicated local SEO tool designed for local businesses and agencies. Its rank tracker follows up to 100 keywords on geo-grid maps, so you can see whether you show up for landscaper searches in the far corner of your service area. Google Business Profile audits and post scheduling keep your listing fresh during the spring rush. The Manage plan syncs your details across key sites, Grow adds review requests and the Local AI Visibility Tracker covers ChatGPT and Google's AI.
+      [BrightLocal](https://www.brightlocal.com/) is a dedicated local SEO tool for local businesses and the agencies behind them. Up to 100 keywords show up on geo-grid maps, which reveals whether landscaper searches in the far corner of your area find you. Audits and scheduled posts keep your Google profile in shape through the spring rush. Listing sync on Manage fixes your details across key sites, Grow adds review requests, and a Local AI Visibility Tracker covers ChatGPT and Google's AI.
 
       **Pros**
 
       - Geo-grid maps across your service area
-      - Google profile audits and post scheduling
+      - Google profile audits and scheduled posts
       - Listing sync on the Manage plan
       - Local AI Visibility Tracker
       - 14-day free trial, no credit card
 
       **Cons**
 
-      - Each added location raises the price
+      - Price rises with every location
       - Reports point to fixes, but pages are on you
       - The menu of reports takes a while to learn
 
@@ -265,14 +265,14 @@ entries:
     best_for_short: "Owners new to SEO"
     price_short: "$39/month"
     body: |
-      [Localo](https://localo.com/) is a local SEO tool built for owners who want to climb Google Maps without learning SEO. It maps your rank for local keywords, audits your Google Business Profile and hands you guided tasks each week. AI writes and schedules Google posts, a quick way to share a finished patio or a fall cleanup special. It also blocks unwanted edits to your profile and puts your Google reviews in one view with reply tools.
+      [Localo](https://localo.com/) is a local SEO tool built for owners who want to climb Google Maps without learning SEO. It maps your rank for local keywords, audits your Google Business Profile and hands you guided tasks each week. AI writes and schedules Google posts, a quick way to share a finished patio or a fall cleanup special. It also stops others from making unwanted changes to your profile, and it gathers your Google reviews in one view with reply tools.
 
       **Pros**
 
       - Guided weekly tasks, no SEO know-how needed
       - Position map for local keywords
-      - AI writes and schedules Google posts
-      - Guards your profile from unwanted edits
+      - AI drafts Google posts and schedules them
+      - Protects your profile from outside edits
       - 30-day money-back guarantee
 
       **Cons**
@@ -295,12 +295,12 @@ entries:
     best_for_short: "Wide service areas"
     price_short: "$24.99/month"
     body: |
-      [Local Falcon](https://www.localfalcon.com/) is a strong local rank tracker for businesses that depend on Google Maps. It scans a grid of points, from 3x3 up to 21x21, and shows your rank at each one, which tells a landscaper whether the map stops showing them a few miles out. It also tracks how ChatGPT, Gemini, Grok and Google AI Overviews mention you. Falcon Agent can update your Google Business Profile, reply to reviews and publish posts, and every plan allows unlimited keywords and locations.
+      [Local Falcon](https://www.localfalcon.com/) is a strong local rank tracker for businesses that depend on Google Maps. It drops a grid of points on the map, anywhere from 3x3 to 21x21, and reports your position at every point, which tells a landscaper whether the map stops showing them a few miles out. It also tracks how ChatGPT, Gemini, Grok and Google AI Overviews mention you. Falcon Agent can update your Google Business Profile, reply to reviews and publish posts, and every plan allows unlimited keywords and locations.
 
       **Pros**
 
-      - Map grid scans from 3x3 to 21x21
-      - Tracks AI answers in ChatGPT and Gemini
+      - Ten grid sizes, from 3x3 to 21x21
+      - Checks ChatGPT, Gemini and Grok answers
       - Falcon Agent updates your profile and posts
       - Unlimited keywords and locations
       - 100 free credits, no card
@@ -317,24 +317,24 @@ entries:
       - Basic: $49.99/month billed monthly or $599.88 billed annually
       - Pro: $99.99/month billed monthly or $1,199.88 billed annually
       - Enterprise: $499/month to $4,999/month
-    best_for: "Landscapers with a wide service area who want to see their Maps rank at every point on the map."
+    best_for: "Landscapers with a wide service area who want a street-level view of their Maps rank."
 
   - name: "Whitespark"
     url: "https://whitespark.ca/"
     shot: /img/blog/shots/whitespark.webp
     known_for: "Local tools sold one by one"
-    best_for_short: "Pay-per-tool buyers"
+    best_for_short: "Owners building their own kit"
     price_short: "$1/location/month"
     body: |
-      [Whitespark](https://whitespark.ca/) is a dedicated local SEO company that sells each tool on its own, so you pay only for what you use. The Local Rank Tracker follows Local Pack, Maps and organic rankings in Google and Bing, and Local Ranking Grids cover up to 225 map points. Local Platform manages your Google Business Profile and blocks unwanted edits. Local Citation Finder digs up listing sites, and Reputation Builder sends review requests by email or SMS.
+      [Whitespark](https://whitespark.ca/) is a dedicated local SEO company with no forced bundles, since every tool and service is priced separately. Its Local Rank Tracker follows Local Pack, Maps and organic rankings in Google and Bing, and Local Ranking Grids cover up to 225 map points. Local Platform manages your Google Business Profile and blocks unwanted edits. Local Citation Finder digs up listing sites, and Reputation Builder handles review requests by email or text.
 
       **Pros**
 
       - Tracks Local Pack, Maps and organic results
-      - Ranking grids up to 225 map points
-      - Local Platform guards your Google profile
-      - Buy only the tools you need
-      - Free tools like Local Ranking Checker
+      - Grids of up to 225 map points
+      - Blocks unwanted edits to your Google profile
+      - No forced bundles
+      - Free Review Checker and ranking checker
 
       **Cons**
 
@@ -353,17 +353,17 @@ entries:
   - name: "Google Search Console"
     url: "https://search.google.com/search-console/about"
     shot: /img/blog/shots/google-search-console.webp
-    known_for: "Search data straight from Google"
+    known_for: "Google's own search data"
     best_for_short: "Every landscaping website"
     price_short: "Free"
     body: |
-      [Google Search Console](https://search.google.com/search-console/about) is a free Google tool designed for owners and the people who run their websites. It lists the searches that bring visitors to your site, with clicks and average position, so you can see whether your sod installation page shows up at all. You can submit a sitemap, check which pages are indexed and inspect any single URL. Core Web Vitals reports flag slow pages, which matters on a site full of project photos.
+      [Google Search Console](https://search.google.com/search-console/about) is Google's free tool for site owners and whoever manages their website. For each search that reaches you, it reports clicks and your average spot in the results, so you can see whether your sod installation page shows up at all. You can submit a sitemap, check which pages are indexed and inspect any single URL. Core Web Vitals reports flag slow pages, which matters on a site full of project photos.
 
       **Pros**
 
       - Real search queries with clicks and position
       - Sitemap submission and index checks
-      - URL Inspection for any page
+      - Inspect any single URL
       - Core Web Vitals flags slow pages
       - Free from Google
 
@@ -375,14 +375,14 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://search.google.com/search-console/about), a free service from Google
+      - Free: [$0](https://search.google.com/search-console/about), offered by Google
       - Paid plans: None
     best_for: "Every landscaper with a website, as the free way to see which searches really bring visitors."
 
   - name: "Google Business Profile"
     url: "https://business.google.com/us/business-profile/"
     shot: /img/blog/shots/google-business-profile.webp
-    known_for: "Your listing on Google Maps"
+    known_for: "The free map listing"
     best_for_short: "Every landscaping company"
     price_short: "Free"
     body: |
@@ -415,7 +415,7 @@ entries:
     best_for_short: "Landscapers who write"
     price_short: "$49/month"
     body: |
-      [Surfer](https://surfer.ai/) is a content and AI visibility tool designed for brands, agencies and writers who want pages that rank and get cited by AI. Its Content Editor gives live tips and a Content Score while you write, say, a guide to choosing pavers. Content Audit flags pages that slipped, and Topical Map plans groups of related pages, like everything around lawn care. Higher plans track how ChatGPT, Gemini, Perplexity and Google AI Mode mention you.
+      [Surfer](https://surfer.ai/) is a content tool for brands, agencies and writers, with AI visibility tracking built in. As you write, say, a guide to choosing pavers, the Content Editor scores the draft and suggests changes in real time. Content Audit catches pages that have lost ground, and Topical Map lays out related pages, like everything around lawn care. On higher plans, it follows your brand in ChatGPT, Gemini, Perplexity and Google AI Mode.
 
       **Pros**
 
@@ -446,7 +446,7 @@ entries:
     best_for_short: "WordPress landscaping sites"
     price_short: "$9.90/month"
     body: |
-      [Yoast SEO](https://yoast.com/) is an SEO plugin for WordPress, with an app for Shopify, built to check each page as you write it. Real-time analysis tells you when your hardscaping page needs a clearer title or better wording. Local SEO is now part of Premium, along with AI that writes titles and meta descriptions. Yoast also creates schema and an llms.txt file on its own, so AI tools can read your site. Yoast SEO AI+ tracks brand mentions in ChatGPT, Gemini, Perplexity and Claude.
+      [Yoast SEO](https://yoast.com/) is a WordPress SEO plugin, also sold as a Shopify app, that checks each page as you write it. Real-time analysis tells you when your hardscaping page needs a clearer title or better wording. Local SEO is now part of Premium, along with AI that writes titles and meta descriptions. Yoast also creates schema and an llms.txt file on its own, so AI tools can read your site. Yoast SEO AI+ follows how ChatGPT, Gemini, Perplexity and Claude mention your brand.
 
       **Pros**
 
@@ -477,12 +477,12 @@ entries:
     best_for_short: "Owners who want automation"
     price_short: "$99/month"
     body: |
-      [Search Atlas](https://searchatlas.com/) is an AI SEO platform built for owners and agencies that want software to make the fixes. OTTO SEO applies technical and on-page changes to your site by itself, and Content Genius writes content and publishes it to WordPress, Shopify, Webflow or another CMS. GBP Galactic handles Google Business Profile work. Rank tracking covers 2,000+ keywords, and AI visibility tracking follows ChatGPT, Gemini and Google AI Mode. Plans run on Universal Credits.
+      [Search Atlas](https://searchatlas.com/) is an AI SEO platform built for owners and agencies that want software to make the fixes. OTTO SEO applies technical and on-page changes to your site by itself, and Content Genius drafts articles and pushes them to WordPress, Shopify, Webflow or another CMS. GBP Galactic handles Google Business Profile work. Rank tracking covers 2,000+ keywords, and AI visibility tracking follows ChatGPT, Gemini and Google AI Mode. Plans run on Universal Credits.
 
       **Pros**
 
       - OTTO makes SEO fixes on its own
-      - Content Genius writes and publishes content
+      - Content written and pushed to your CMS
       - GBP Galactic for your Google profile
       - 2,000+ keywords tracked
       - 7-day trial with 1-on-1 onboarding
@@ -502,7 +502,7 @@ entries:
     best_for: "Landscapers who want software to fix their site and publish content with little hands-on work."
 faqs:
   - q: "What is an SEO tool for landscapers?"
-    a: "An SEO tool for landscapers is software that helps a landscaping company show up when nearby homeowners search Google, Google Maps or AI apps for lawn care, hardscaping or yard work. It tracks your rank for each service in each town, checks your website for problems and helps keep your listings accurate."
+    a: "An SEO tool for landscapers is software that helps a landscaping company appear when local homeowners look for lawn care, hardscaping or yard work on Google, Google Maps or AI chat apps. It tracks your rank for each service in each town, checks your website for problems and helps keep your listings accurate."
   - q: "When should landscapers work on SEO?"
     a: "Winter is the best time. New pages can take weeks to show up in search, so write spring pages for lawn care, cleanup, mulch and sod between December and February. Write fall cleanup pages in late summer, and snow removal pages by early fall if you plow. Use the slow months to fix slow, photo-heavy pages too."
   - q: "Do landscapers need local SEO or website SEO?"
@@ -514,9 +514,9 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Landscaping pages, planned by season"
-  text: "Theseus finds what homeowners search each season, and Archon writes and builds those pages on your own site. Nothing goes live without your OK."
+  text: "Theseus finds what homeowners search each season, and Archon writes those pages and builds them where your site lives. You approve each one first."
   points:
-    - "Keyword research by service and town"
+    - "Searches mapped by service and town"
     - "AI answers checked every day"
     - "Pages built on your own site"
     - "14-day free trial, no card"
@@ -532,9 +532,9 @@ Set them up before spring, and the busy season starts with a full route. 🌿
 
 ## What Is an SEO Tool for Landscapers?
 
-**An SEO tool for landscapers is software that helps a landscaping company show up when nearby homeowners search Google, Google Maps or AI apps for lawn care, hardscaping or yard work.** It tracks your rank for searches like sod installation or retaining wall builder in each town, checks your website for problems and keeps your listings accurate.
+**An SEO tool for landscapers is software that helps a landscaping company appear when local homeowners look for lawn care, hardscaping or yard work on Google, Google Maps or AI chat apps.** It tracks your rank for searches like sod installation or retaining wall builder in each town, checks your website for problems and keeps your listings accurate.
 
-Landscaping has two kinds of buyers. One wants weekly mowing at a fair price and often picks from the map. The other wants a new patio or a full backyard design and reads several websites first. Good tools help with both, with map tracking for the first group and keyword research and content help for the second. Newer tools also check how ChatGPT and Google's AI answer when someone asks for a landscaper nearby.
+Landscaping has two kinds of buyers. One wants weekly mowing at a fair price and often picks from the map. The other wants a new patio or a full backyard design and reads several websites first. Good tools help with both, with map tracking for the first group and keyword research and content help for the second. Newer tools also watch what ChatGPT and Google's AI say when a homeowner asks them to recommend a landscaper.
 
 Most tools include:
 
@@ -543,7 +543,7 @@ Most tools include:
 - ✅ Checks for slow or broken pages
 - ✅ Listing and profile updates
 
-With those in place, you can see which towns and jobs search sends you and which it misses.
+Once those are set, you can tell which towns and jobs search sends you and which it misses.
 
 ## Why Do You Need SEO Tools for Your Landscaping Business?
 
@@ -574,7 +574,7 @@ Sixteen tools is more than any landscaper needs. Work through these steps, and y
 2. **Split maintenance and project searches.** Mowing and cleanup are mostly map searches. Patios, walls and design work are mostly website searches. Track each group on its own so a strong mowing rank doesn't hide a weak patio page.
 3. **Measure your service area before you compare prices.** Local Falcon charges one credit per map point, so a 7x7 scan uses 49 credits. BrightLocal prices rise with each location, and Whitespark counts each keyword in each city separately.
 4. **Decide who will write the pages.** Surfer and Yoast SEO coach you while you write. Search Atlas writes and publishes by itself. Morning Telos drafts each page and waits for your OK, and Archon builds it on Framer, Webflow, WordPress, WordPress.com or Shopify. For a Wix or Squarespace site, he gives you the copy to paste in.
-5. **Watch AI answers too.** Some homeowners now ask ChatGPT or Google's AI to name a good landscaper nearby. Semrush, Moz, Mangools, Local Falcon and Morning Telos all track those answers. Theseus checks 15 questions every day on Starter and 40 on Pro.
+5. **Check AI answers as well.** More homeowners now type a question like "who's a good landscaper near me" into ChatGPT or Google's AI. Semrush, Moz, Mangools, Local Falcon and Morning Telos all track those answers. Theseus checks 15 questions every day on Starter and 40 on Pro.
 6. **Run your trial in winter.** January and February are quiet for most crews. That's the time to test a tool, fix what it finds and get spring pages live before the phones get busy.
 
 ## A Seasonal SEO Calendar for Landscapers
@@ -586,7 +586,7 @@ Search demand for landscaping follows the weather. New pages can take weeks to s
 - **June to August:** Push your project pages, like patios, retaining walls, irrigation and outdoor lighting. Add new photos with the town name in the caption. Start your fall cleanup page in August.
 - **September to November:** Fall cleanup, leaf removal and overseeding take center stage. If you plow, get your snow removal page live by October.
 
-Morning Telos can run this on a schedule. Theseus builds a content plan from keyword research and checks AI answers about your business every day, and Archon writes each page on your site. New WordPress pages start as drafts, and nothing goes live until you approve it. Morning Telos doesn't post to your Google Business Profile, so keep that weekly job on your own list or use a local tool for it. The [home services page](/solutions/home-services/) shows how the team works for landscapers and other trades.
+Morning Telos can run this on a schedule. Theseus builds a content plan from keyword research and checks AI answers about your business every day, and Archon writes each page on your site. WordPress pages arrive as drafts, and you approve each one before it's public. Morning Telos doesn't post to your Google Business Profile, so keep that weekly job on your own list or use a local tool for it. Landscapers and other trades can see how the team fits their work on the [home services page](/solutions/home-services/).
 
 ## Maintenance Searches vs Project Searches
 
@@ -603,7 +603,7 @@ The mix is different from an emergency trade, where searches hit all year. The g
 
 ## Conclusion
 
-SEO tools help a landscaping company get found when homeowners start planning their yards. They show where you rank in each town and what's holding you back each season.
+SEO tools help a landscaping company get found when homeowners start planning their yards. They reveal your rank town by town and what's holding you back each season.
 
 A rank report is only half the job. The best SEO tool for a landscaper also spots the seasonal searches early, writes a page for each service and town, builds it on your site and holds it for your OK before it goes live.
 
