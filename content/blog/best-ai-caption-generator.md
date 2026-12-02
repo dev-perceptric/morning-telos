@@ -325,7 +325,7 @@ entries:
     best_for_short: "Google Workspace users"
     price_short: "$4.99/month"
     body: |
-      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant, handy for captions when your photos and notes already live in Google. It drafts captions in chat, and on paid plans it works inside Gmail, Docs and Sheets, so you can write a month of captions right in a shared Doc. Image and video generation can make a matching visual. Gemini Live lets you talk a caption idea through out loud while you drive between jobs. It suits businesses that run on Google Workspace.
+      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant, handy for captions when your photos and notes already live in Google. It drafts captions in chat, and on paid plans it works inside Gmail, Docs and Sheets, so you can write a month of captions right in a shared Doc. Image and video generation can make a matching visual. Gemini Live lets you talk a caption idea through out loud on a walk. It suits businesses that run on Google Workspace.
 
       **Pros**
 
@@ -582,7 +582,7 @@ Here is how each tool handles tone, platform fit and hashtags, plus what it cost
 The word "caption" means two things on social media, and it helps to know which one you're shopping for.
 
 - **The post text:** The words under a photo or video, plus any hashtags. This is what most tools on the list write, from Morning Telos and Rytr to Jasper and Buffer.
-- **On-screen captions:** The words that show up on a video as people speak. CapCut makes these from the audio in your clip. They help the many viewers who scroll with the sound off.
+- **On-screen captions:** The words that show up on a video as people speak. CapCut makes these from the audio in your clip. They help viewers who scroll with the sound off.
 
 Most video posts need both. Write the post text in your caption tool, then add subtitles in your video editor before you upload. If you want one tool to make the picture or the video along with the words, the list of [AI social media post generators](/blog/best-ai-social-media-post-generator/) covers tools that build the whole post.
 

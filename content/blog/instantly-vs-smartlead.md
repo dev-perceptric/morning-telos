@@ -16,7 +16,7 @@ faqs:
   - q: "Does Instantly or Smartlead have a free plan?"
     a: "Neither has a free plan. Both offer a 14-day free trial with no credit card. Instantly's trial covers up to 2 email accounts, 250 leads and 1,000 emails. Smartlead has no long-term contract, but fees you've already paid aren't refunded, so cancel before a renewal you don't want."
   - q: "Which is best for small businesses that need more than cold email?"
-    a: "Morning Telos is the stronger choice for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Midas answers new leads and follows up quotes, and Cyrus emails people who already know you. If cold outreach at volume is your main job, Smartlead or Instantly fits better."
+    a: "Most small businesses will get more from Morning Telos. You get an AI team that does the work for your business, with your OK before anything goes out. Midas answers new leads and follows up quotes, and Cyrus emails people who already know you. If cold outreach at volume is your main job, Smartlead or Instantly fits better."
 offer:
   kicker: "Morning Telos"
   title: "Follow-ups sent, with your OK"
@@ -44,7 +44,7 @@ Here's how they really differ, plan by plan. 📬
 |---|---|---|
 | Best for | Sales teams, founders, agencies and freelancers | Agencies, sales teams and B2B companies running outbound |
 | Starting price | [$37.6/month](https://instantly.ai/pricing) billed yearly, or $47/month billed monthly | [$32/month](https://www.smartlead.ai/pricing) billed yearly, or $39/month billed monthly |
-| Free plan or trial | 14-day free trial, no card | 14-day free trial, no card |
+| Free plan or trial | 14-day free trial, no card | 14-day free trial, no card, no long-term contract |
 | Entry plan limits | 1,000 contacts, 5,000 emails a month | 2,000 contacts, 6,000 sends a month |
 | Mailboxes and warmup | Unlimited accounts and warmup on every plan | Unlimited mailboxes and warmup, pool tier rises with plan |
 | Lead data | Lead Finder, credits sold separately | SmartProspect, 300M+ profiles, verified emails included on Unlimited plans |
@@ -60,21 +60,21 @@ Both tools charge by how many people you store and how many emails you send. Nei
 
 **Instantly** has four plans, priced per account:
 
-- Free trial: 14 days, no card, up to 2 email accounts, 250 leads and 1,000 emails
-- Growth: $37.6/month billed yearly or $47/month billed monthly, for 1,000 uploaded contacts and 5,000 emails a month
-- Hypergrowth: $85.58/month billed yearly or $107/month billed monthly, for 25,000 contacts and 125,000 emails a month
-- Light Speed: $286.3/month billed yearly or $358/month billed monthly, for 100,000 contacts and 500,000 emails a month
-- Enterprise: Custom pricing, contact sales, for 500,000+ emails a month
+- Trial: 2 weeks free with no card, capped at 2 email accounts, 250 leads and 1,000 emails
+- Growth (5,000 emails and 1,000 uploaded contacts a month): $47/month billed monthly, or $37.6/month billed yearly
+- Hypergrowth (125,000 emails and 25,000 contacts a month): $107/month billed monthly, or $85.58/month billed yearly
+- Light Speed (500,000 emails and 100,000 contacts a month): $358/month billed monthly, or $286.3/month billed yearly
+- Enterprise (more than 500,000 emails a month): Custom pricing, contact sales
 
 ![Instantly plans page](/img/blog/shots/instantly-pricing.webp)
 
 **Smartlead** has four plans, also per account, and yearly billing saves 17%:
 
-- Free trial: 14 days, no card
-- Base: $32/month billed yearly or $39/month billed monthly, for 2,000 contacts and 6,000 sends a month
-- Pro: $78/month billed yearly or $94/month billed monthly, for 30,000 contacts and 90,000 sends a month
-- Unlimited Smart: $144/month billed yearly or $174/month billed monthly, for unlimited contacts and 150,000 sends a month
-- Unlimited Prime: $315/month billed yearly or $379/month billed monthly, for unlimited contacts and 500,000 sends a month
+- Trial: 2 weeks free with no card
+- Base (6,000 sends and 2,000 contacts a month): $39/month billed monthly, or $32/month billed yearly
+- Pro (90,000 sends and 30,000 contacts a month): $94/month billed monthly, or $78/month billed yearly
+- Unlimited Smart (150,000 sends a month, no contact cap): $174/month billed monthly, or $144/month billed yearly
+- Unlimited Prime (500,000 sends a month, no contact cap): $379/month billed monthly, or $315/month billed yearly
 
 ![Smartlead plans page](/img/blog/shots/smartlead-pricing.webp)
 
@@ -96,7 +96,7 @@ Smartlead also allows unlimited mailboxes on every plan and rotates sending acro
 
 ## Lead Data
 
-Instantly's Lead Finder is a database of B2B leads. You buy access with Instantly Credits, which are sold as a separate plan from your sending plan.
+Instantly offers B2B leads through Lead Finder. Access runs on Instantly Credits, a plan you buy on top of your sending plan.
 
 Smartlead's SmartProspect searches more than 300M verified business profiles. On Base and Pro, verified prospect emails (2,000 and 30,000 a month) come as a $59/month add-on. On Unlimited Smart and Unlimited Prime, 50,000 and 170,000 verified emails a month are included. Email verification credit packs start at $15/month for 6,000.
 
@@ -106,7 +106,7 @@ Smartlead's SmartProspect searches more than 300M verified business profiles. On
 
 Cold email lives or dies on what happens after someone writes back.
 
-Instantly puts every reply from every sending account in one inbox called Unibox. Hypergrowth and higher plans add a built-in CRM, so you can track each deal in the same place.
+Instantly puts every reply from every sending account in one inbox called Unibox. From Hypergrowth up, a CRM sits inside Instantly too, so each deal stays next to its emails.
 
 Smartlead's Master Inbox gathers replies from all campaigns and sorts them by intent, so you can find the interested ones fast. A CRM board starts on Pro. Smartlead also has a power dialer, SmartDialer, so your team can call warm leads without another tool. Unlimited Smart includes calls, and calling credits start at $9/month. Even "unlimited" dialing has a cap of 30,000 call minutes a month under the fair use policy.
 
@@ -114,7 +114,7 @@ Smartlead's Master Inbox gathers replies from all campaigns and sorts them by in
 
 ## AI Agents
 
-Instantly AI writes and personalizes your outreach. Its AI Reply Agent answers replies for you, and AI sales agents and a Co-pilot help you find leads and run campaigns. It also connects to ChatGPT.
+Instantly AI writes and personalizes your outreach. Its AI Reply Agent can answer the people who write back. On top of that, Instantly's AI sales agents and its Co-pilot help with finding leads and running each campaign. It also connects to ChatGPT.
 
 Smartlead's SmartAgents and SmartAssistant can build prospect lists, write personal sequences, create campaigns, sort replies and watch your warmup. An MCP connector lets Claude, ChatGPT or Cursor run campaigns for you.
 
@@ -141,18 +141,18 @@ Before you load a single list into either tool, run through this:
 1. **Write only to businesses your offer truly fits.** Have a reason for each one, like a service gap you spotted or a type of client you already help. If you can't write that reason in one line, take them off the list.
 2. **Honor every opt-out right away.** When someone says "no thanks," stop. Keep a do-not-contact list, and bring it with you every time you change tools.
 3. **Start slow on new mailboxes.** Let warmup run, then raise daily sends a little at a time.
-4. **Make each email worth reading.** Say who you are, why you picked them and one small next step. The [cold email templates](/blog/cold-email-templates/) give you short starting points with an opt-out line built in.
+4. **Make each email worth reading.** Open with your name and the reason you chose them, then ask for one small next step. The [cold email templates](/blog/cold-email-templates/) give you short starting points with an opt-out line built in.
 5. **Answer replies the same day.** A business that writes back is ready to talk. Waiting a week throws that away.
 
 ## Where Morning Telos Fits
 
 Instantly and Smartlead are built to reach new businesses at volume. Plenty of small businesses don't need that. Their leads already arrive through the website, the inbox or a referral, and the problem is slow replies and quotes nobody chases.
 
-Morning Telos is a team of 8 AI employees for small businesses, and two of them handle email. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up on every quote. He works from your Gmail or Outlook, your Google Calendar or Calendly, and HubSpot, Pipedrive or Salesforce, and he keeps your CRM current. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns, welcome emails and win-back emails in your voice for people who already know your business. Cyrus never emails a bought list.
+Morning Telos is a team of 8 AI employees for small businesses, and two of them handle email. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, answers each new lead, sets up the call and chases every open quote. He uses the tools you already have: Gmail or Outlook for email, Google Calendar or Calendly for booking, and HubSpot, Pipedrive or Salesforce, which he keeps up to date. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns, welcome emails and win-back emails in your voice for people who already know your business. Cyrus never emails a bought list.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Be clear on what it can't do. Morning Telos has no lead database and no inbox warmup. Midas and Cyrus send from the owner's own inbox, a few emails at a time, after the owner approves. That suits a small list of real contacts and won't replace a cold email tool for outreach at scale. It doesn't make calls or send texts either. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card.
+Be clear on what it can't do. Morning Telos won't find leads for you, since it has no lead database, and it won't warm up inboxes. Midas and Cyrus send from the owner's own inbox, a few emails at a time, after the owner approves. That suits a small list of real contacts and won't replace a cold email tool for outreach at scale. Phone calls and texting are outside its scope too. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card.
 
 For the follow-up side, the [lead follow-up email templates](/blog/lead-follow-up-email-templates/) show what a good next note looks like after a first reply.
 
@@ -171,6 +171,6 @@ For the follow-up side, the [lead follow-up email templates](/blog/lead-follow-u
 
 Instantly is the simpler sender, with an AI that answers replies and strong value in its middle plan. Smartlead gives agencies more control, with client workspaces, warmup tiers, bundled lead data and calling.
 
-Volume alone doesn't make outreach work. The right setup writes only to businesses that fit, stops the moment someone opts out and answers every reply fast, with a person checking what goes out.
+Volume alone doesn't make outreach work. The right setup writes only to businesses that fit, stops the moment someone opts out and gets back to every reply quickly, with a human reading each email before it sends.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

@@ -520,7 +520,7 @@ If you want to see how a trade with bigger, slower jobs weighs the same choices,
 
 ## Pages to Build First on a Handyman Website
 
-Homeowners search for the job, not the trade. Someone with a hole in the wall types "drywall patch near me," and someone with a new TV types "TV mounting." A page for each common job gives you a real chance to show up.
+Homeowners type the name of the job they need done. Someone with a hole in the wall types "drywall patch near me," and someone with a new TV types "TV mounting." A page for each common job gives you a real chance to show up.
 
 - **Drywall repair and patching.** One of the most common small jobs. Say what sizes you handle, whether you texture and paint to match, and how long it takes to dry.
 - **TV and shelf mounting.** Explain which wall types you mount on and whether you hide cords in the wall.
