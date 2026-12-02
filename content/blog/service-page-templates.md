@@ -2,7 +2,7 @@
 title: "21+ Service Page Templates (Copy & Paste)"
 description: "Copy-and-paste service page templates for small business websites: headlines, what's included, signs you need it, process, pricing, FAQs and full pages."
 category: templates
-date: 2027-01-01
+date: 2027-03-15
 image: /img/blog/service-page-templates.webp
 image_alt: "Statue of Archon holding a hammer and a web page"
 team: [archon, theseus]

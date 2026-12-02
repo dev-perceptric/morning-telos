@@ -2,7 +2,7 @@
 title: "16 Best Social Media Tools for Roofers (2027)"
 description: "Compare the 16 best social media tools for roofers in 2027, from Morning Telos to Buffer, Canva and CompanyCam, for turning finished roofs into steady posts."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-19
 image: /img/blog/best-social-media-tools-for-roofers.webp
 image_alt: "Statue of Leo juggling social media icons"
 team: [leo, theseus]

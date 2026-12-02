@@ -2,7 +2,7 @@
 title: "15 Best AI Social Media Tools in 2027"
 description: "Compare the 15 best AI social media tools in 2027 for captions, images, video clips, scheduling and reports, from Morning Telos to Canva, OpusClip and Buffer."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-30
 image: /img/blog/best-ai-social-media-tools.webp
 image_alt: "Statue of Leo juggling social media icons"
 team: [leo, cyrus]

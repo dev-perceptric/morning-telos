@@ -2,7 +2,7 @@
 title: "50+ Complaint Response Templates (Copy & Paste)"
 description: "Copy-and-paste complaint response templates for small businesses: late service, poor work, billing, staff, damage, refunds you can't give and public reviews."
 category: templates
-date: 2027-01-01
+date: 2027-03-05
 image: /img/blog/complaint-response-templates.webp
 image_alt: "Statue of Irene from the Morning Telos AI team"
 team: [irene, midas]

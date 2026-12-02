@@ -2,7 +2,7 @@
 title: "ChatGPT vs Gemini: Which AI Assistant Is Best? (2027)"
 description: "ChatGPT vs Gemini in 2027: compare free plans, paid tiers, business plans, storage and Office or Google app add-ons to see which AI assistant fits your work."
 category: comparisons
-date: 2027-01-01
+date: 2027-03-12
 image: /img/blog/chatgpt-vs-gemini.webp
 image_alt: "Marble statue holding a small owl"
 team: [alexander, cleo]

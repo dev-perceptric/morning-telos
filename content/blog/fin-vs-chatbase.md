@@ -2,7 +2,7 @@
 title: "Fin vs Chatbase: Which AI Chatbot Is Best? (2027)"
 description: "Fin vs Chatbase in 2027: per-outcome pricing vs message credits, help desks, channels and setup compared, so you can pick the right AI support agent."
 category: comparisons
-date: 2027-01-01
+date: 2027-03-02
 image: /img/blog/fin-vs-chatbase.webp
 image_alt: "Statue of Irene wearing a headset"
 team: [irene, midas]

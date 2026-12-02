@@ -2,7 +2,7 @@
 title: "15 Best AI Social Media Managers in 2027"
 description: "Compare the 15 best AI social media managers in 2027, from Morning Telos to Sintra AI and Predis.ai, by how much of the weekly posting work each one does."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-28
 image: /img/blog/best-ai-social-media-manager.webp
 image_alt: "Statues of Leo and Cyrus from the Morning Telos AI team"
 team: [leo, cyrus]

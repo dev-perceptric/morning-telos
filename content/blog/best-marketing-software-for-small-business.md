@@ -2,7 +2,7 @@
 title: "16 Best Marketing Software for Small Business in 2027"
 description: "Compare the 16 best marketing software for small business in 2027, from Morning Telos to HubSpot, Mailchimp and Canva, sorted by the job each tool does best."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-06
 image: /img/blog/best-marketing-software-for-small-business.webp
 image_alt: "Marble statue playing a golden trumpet"
 team: [leo, cyrus]

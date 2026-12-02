@@ -2,7 +2,7 @@
 title: "12 Best AI Copywriting Tools in 2027"
 description: "Compare the 12 best AI copywriting tools in 2027 for ads, landing pages, product pages and sales emails, from Morning Telos to Jasper and Copy.ai."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-16
 image: /img/blog/best-ai-copywriting-tools.webp
 image_alt: "Marble statue of Hermes with a winged hat"
 team: [cyrus, leo]

@@ -2,7 +2,7 @@
 title: "45+ LinkedIn Post Templates (Copy & Paste)"
 description: "Copy-and-paste LinkedIn post templates for small business owners: founder stories, tips, client wins, hiring, company news, polls and posts by industry."
 category: templates
-date: 2027-01-01
+date: 2027-03-02
 image: /img/blog/linkedin-post-templates.webp
 image_alt: "Statue of Leo from the Morning Telos AI team"
 team: [leo, theseus]

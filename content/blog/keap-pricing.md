@@ -2,7 +2,7 @@
 title: "Keap Pricing: Plans and Costs Explained (2027)"
 description: "Keap pricing for 2027: one plan from $320/month for 2 users and 1,500 contacts, plus the setup package, extra users and text tiers that change your bill."
 category: reviews
-date: 2027-01-01
+date: 2027-03-04
 image: /img/blog/keap-pricing.webp
 image_alt: "Statue of Midas from the Morning Telos AI team"
 team: [midas, alexander]

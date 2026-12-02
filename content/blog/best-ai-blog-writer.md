@@ -2,7 +2,7 @@
 title: "11 Best AI Blog Writers in 2027"
 description: "Compare the 11 best AI blog writers in 2027, from Morning Telos to Jasper, Surfer and Frase, with how each one plans, drafts and posts, plus real prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-20
 image: /img/blog/best-ai-blog-writer.webp
 image_alt: "Statue of Theseus beside an open book"
 team: [theseus, archon]

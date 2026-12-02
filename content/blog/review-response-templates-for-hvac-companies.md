@@ -2,7 +2,7 @@
 title: "50+ Review Response Templates for HVAC Companies (Copy & Paste)"
 description: "Copy-and-paste review replies for HVAC companies: 5-star thanks, no-heat and no-cool calls, tune-ups, installs, seasonal delays, price complaints and callbacks."
 category: templates
-date: 2027-01-01
+date: 2027-03-22
 image: /img/blog/review-response-templates-for-hvac-companies.webp
 image_alt: "Statues of Irene and Midas from the Morning Telos AI team"
 team: [irene, midas]

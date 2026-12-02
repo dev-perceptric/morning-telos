@@ -2,7 +2,7 @@
 title: "12 Best Email Marketing Tools for Pest Control Companies (2027)"
 description: "Compare the 12 best email marketing tools for pest control companies in 2027, from Morning Telos to Mailchimp and Brevo, for service plans and termite renewals."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-21
 image: /img/blog/best-email-marketing-for-pest-control.webp
 image_alt: "Statue of Cyrus from the Morning Telos AI team"
 team: [cyrus, midas]

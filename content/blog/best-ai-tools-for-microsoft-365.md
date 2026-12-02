@@ -2,7 +2,7 @@
 title: "14 Best AI Tools for Microsoft 365 Users (2027)"
 description: "Compare the 14 best AI tools for Microsoft 365 users in 2027, from Morning Telos and Copilot to Power Automate, with help for Word, Excel, Teams and Outlook."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-04
 image: /img/blog/best-ai-tools-for-microsoft-365.webp
 image_alt: "Marble statue working on a laptop"
 team: [alexander, cleo]

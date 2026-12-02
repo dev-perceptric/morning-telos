@@ -2,7 +2,7 @@
 title: "16 Best Marketing Automation Tools for Small Business in 2027"
 description: "Compare the 16 best marketing automation tools for small business in 2027, from Morning Telos to ActiveCampaign and Klaviyo, with triggers, flows and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-08
 image: /img/blog/best-marketing-automation-for-small-business.webp
 image_alt: "Statues of Cyrus and Alexander from the Morning Telos AI team"
 team: [cyrus, alexander]

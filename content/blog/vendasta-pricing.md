@@ -2,7 +2,7 @@
 title: "Vendasta Pricing: Plans and Costs Explained (2027)"
 description: "Vendasta pricing for 2027: plan prices aren't in its docs, so here's what is confirmed, from wholesale costs and AI Credits to Snapshot and Payments fees."
 category: reviews
-date: 2027-01-01
+date: 2027-03-14
 image: /img/blog/vendasta-pricing.webp
 image_alt: "Statue of Alexander from the Morning Telos AI team"
 team: [midas, alexander]

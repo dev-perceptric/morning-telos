@@ -2,7 +2,7 @@
 title: "Jasper Review (2027): Is It Worth It?"
 description: "Jasper review for 2027: what Brand Voice, 100+ agents and GEO Hub do, who the Pro plan at $59/month per seat fits, and when Business makes sense."
 category: reviews
-date: 2027-01-01
+date: 2027-03-23
 image: /img/blog/jasper-review.webp
 image_alt: "Marble statue holding an abacus"
 team: [cyrus, leo]

@@ -2,7 +2,7 @@
 title: "Morning Telos vs HubSpot Breeze: Which AI Team Is Best? (2027)"
 description: "Morning Telos vs HubSpot Breeze in 2027: AI agents inside the HubSpot CRM or an AI team that works with it. Compare leads, support, content and prices."
 category: comparisons
-date: 2027-01-01
+date: 2027-03-17
 image: /img/blog/morning-telos-vs-hubspot-breeze.webp
 image_alt: "Statues of Alexander and Theseus from the Morning Telos AI team"
 team: [alexander, midas]

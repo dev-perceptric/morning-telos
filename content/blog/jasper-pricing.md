@@ -2,7 +2,7 @@
 title: "Jasper Pricing: Plans and Costs Explained (2027)"
 description: "Jasper pricing for 2027: Pro is $59/month per seat billed yearly or $69 monthly, Business is custom with a 12-month start, and credits pay for some extras."
 category: reviews
-date: 2027-01-01
+date: 2027-03-23
 image: /img/blog/jasper-pricing.webp
 image_alt: "Statues of Midas and Alexander from the Morning Telos AI team"
 team: [cyrus, midas]

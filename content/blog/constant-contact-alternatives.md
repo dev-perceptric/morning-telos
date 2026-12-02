@@ -2,7 +2,7 @@
 title: "14 Best Constant Contact Alternatives in 2027"
 description: "Compare the 14 best Constant Contact alternatives in 2027, from Morning Telos to Mailchimp, Brevo and MailerLite, with free plans, prices and tips to switch."
 category: alternatives
-date: 2027-01-01
+date: 2027-03-07
 image: /img/blog/constant-contact-alternatives.webp
 image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, midas]

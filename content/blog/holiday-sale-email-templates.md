@@ -2,7 +2,7 @@
 title: "35+ Holiday Sale Email Templates (Copy & Paste)"
 description: "Copy-and-paste holiday sale email templates for small businesses: Black Friday, gift guides, Christmas, New Year, last calls and holidays all year."
 category: templates
-date: 2027-01-01
+date: 2027-03-25
 image: /img/blog/holiday-sale-email-templates.webp
 image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, midas]

@@ -2,7 +2,7 @@
 title: "11 Best Sprout Social Alternatives in 2027"
 description: "Compare the 11 best Sprout Social alternatives in 2027, from Morning Telos to Hootsuite and Vista Social, with per-seat costs, pros, cons and current prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-03-30
 image: /img/blog/sprout-social-alternatives.webp
 image_alt: "Statues of Leo and Theseus from the Morning Telos AI team"
 team: [leo, theseus]

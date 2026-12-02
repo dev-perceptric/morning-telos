@@ -2,7 +2,7 @@
 title: "11 Best AI Chatbots for Pest Control Companies in 2027"
 description: "Compare the 11 best AI chatbots for pest control companies in 2027, from Morning Telos to Tidio, Chatbase and Smith.ai, with features, pros, cons and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-29
 image: /img/blog/best-ai-chatbot-for-pest-control.webp
 image_alt: "Statues of Irene and Cleo from the Morning Telos AI team"
 team: [irene, cleo]

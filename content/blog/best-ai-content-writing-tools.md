@@ -2,7 +2,7 @@
 title: "16 Best AI Content Writing Tools in 2027"
 description: "Compare the 16 best AI content writing tools in 2027 for blog posts, guides and SEO, from Morning Telos to Jasper, Surfer and Frase, with current prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-03-18
 image: /img/blog/best-ai-content-writing-tools.webp
 image_alt: "Statue of Theseus from the Morning Telos AI team"
 team: [theseus, cyrus]
