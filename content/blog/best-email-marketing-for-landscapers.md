@@ -141,7 +141,7 @@ entries:
     best_for_short: "Simple seasonal newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a budget-friendly newsletter tool that holds nothing back on its paid tiers: Comfort and Power share the same features. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. You pay more only when your list or sending grows, which keeps the bill easy to plan for a small landscaping company.
+      [MailerLite](https://www.mailerlite.com/) is a budget-friendly newsletter tool, and none of its features are locked behind a pricier tier. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. You pay more only when your list or sending grows, which keeps the bill easy to plan for a small landscaping company.
 
       **Pros**
 
@@ -172,7 +172,7 @@ entries:
     best_for_short: "Multi-step seasonal funnels"
     price_short: "$15/month"
     body: |
-      [ActiveCampaign](https://www.activecampaign.com/) is the pick on this list for detailed automation, where each step can branch based on what a contact did. A landscaper can build a path that sends a spring cleanup offer, waits a week, then offers a mowing contract only to people who booked the cleanup. Active Intelligence builds flows, tests every send and drafts reports for you to approve. Moving to Pro unlocks a CRM, attribution and finer segments.
+      [ActiveCampaign](https://www.activecampaign.com/) is the pick on this list for detailed automation, where each step can branch based on what a contact did. A landscaper can build a path that sends a spring cleanup offer, waits a week, then offers a mowing contract only to people who booked the cleanup. Active Intelligence builds flows, tests every send and drafts reports for you to approve. Moving to Pro adds a CRM, attribution and finer segments.
 
       **Pros**
 
@@ -265,7 +265,7 @@ entries:
     best_for_short: "Owners who want setup done"
     price_short: "$12.50/month"
     body: |
-      [AWeber](https://www.aweber.com/) is a long-running newsletter service for small businesses, coaches and creators. On the Done For You plan, its own staff set up your emails, a landing page and your automations within a week, which helps an owner who would rather be on a mower than in an editor. AI builds signup forms and landing pages, and 24/7 phone, chat and email support comes on every plan.
+      [AWeber](https://www.aweber.com/) is a newsletter service for small businesses, coaches and creators. On the Done For You plan, its own staff set up your emails, a landing page and your automations within a week, which helps an owner who would rather be on a mower than in an editor. AI builds signup forms and landing pages, and 24/7 phone, chat and email support comes on every plan.
 
       **Pros**
 
@@ -358,7 +358,7 @@ entries:
     best_for_short: "Photo-rich design emails"
     price_short: "$38/month"
     body: |
-      [Flodesk](https://flodesk.com/) is a design-first email tool whose price never moves, whether you have 200 clients on your list or 20,000. Designer templates and a drag-and-drop builder make before-and-after garden photos look polished, and Prompt to Create builds a branded email from one sentence. Workflows handle welcome series. The free plan covers forms and landing pages but doesn't send email.
+      [Flodesk](https://flodesk.com/) is a design-first email tool whose price stays the same however big your list grows. Designer templates and a drag-and-drop builder make before-and-after garden photos look polished, and Prompt to Create builds a branded email from one sentence. Workflows handle welcome series. The free plan covers forms and landing pages but doesn't send email.
 
       **Pros**
 

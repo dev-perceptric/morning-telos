@@ -234,7 +234,7 @@ entries:
     best_for_short: "Automation-minded marketers"
     price_short: "$15/month"
     body: |
-      [ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation platform built for small and growing businesses that want detailed follow-up journeys. Its builder runs multi-step flows across email, SMS and WhatsApp. Active Intelligence builds campaigns, tests every send, flags broken journeys and drafts weekly reports for your approval. Plus adds landing pages and generative AI for content and images. It suits marketers who want rich automations without code.
+      [ActiveCampaign](https://www.activecampaign.com/) is an automation-first email platform for growing businesses that want detailed follow-up journeys. Its builder runs multi-step flows across email, SMS and WhatsApp. Its Active Intelligence AI can build a campaign, test each send and catch a broken journey, then hand you a weekly report to approve. The Plus plan adds landing pages and generative AI for content and images. It suits marketers who want rich automations without code.
 
       **Pros**
 
@@ -331,9 +331,9 @@ entries:
 
       **Pros**
 
-      - Flows and segments built on store data
-      - Composer plans campaigns for your approval
-      - SMS, WhatsApp and push messages
+      - Segments drawn from orders and browsing
+      - Composer agent drafts campaigns you approve
+      - Texts, WhatsApp, RCS and push too
       - 400+ integrations, including Shopify
       - Free plan for 250 active profiles
 

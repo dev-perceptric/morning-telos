@@ -234,7 +234,7 @@ entries:
     best_for_short: "Teams replacing work apps"
     price_short: "$9/user/month"
     body: |
-      [ClickUp](https://clickup.com/) is a work hub built for teams that want tasks, docs and chat in one workspace. Projects show as lists, Kanban boards, calendars or Gantt charts, with time tracking, goals and dashboards on top. Its AI, ClickUp Brain², knows your tasks, docs and chats, and it can use models like GPT, Claude and Gemini under one plan. Super Agents take on tasks you hand them. It suits teams that want to swap several work apps for one.
+      [ClickUp](https://clickup.com/) is a work hub built for teams that want tasks, docs and chat in one workspace. You can view the same project as a list, a Kanban board, a calendar or a Gantt chart, and add time tracking, goals and dashboards. Its AI, ClickUp Brain², knows your tasks, docs and chats, and it can use models like GPT, Claude and Gemini under one plan. Super Agents take on tasks you hand them. It suits teams that want to swap several work apps for one.
 
       **Pros**
 
@@ -242,11 +242,11 @@ entries:
       - Time tracking, goals and dashboards
       - Brain² AI that knows your workspace
       - Super Agents and an AI Notetaker
-      - Free Forever plan with unlimited tasks
+      - Free Forever plan with free members
 
       **Cons**
 
-      - Upgrades apply to every member at once
+      - An upgrade covers every member, so costs jump
       - Built for inside work, so customer replies need other apps
       - So many features can feel busy at first
 
