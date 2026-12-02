@@ -45,7 +45,7 @@ Below, you'll see where each one pulls ahead and what it costs. 🔎
 | Best for | Brand and agency marketing teams with a budget | Marketing teams, SEO teams, agencies and enterprises |
 | Starting price | [Custom pricing, contact sales](https://www.tryprofound.com/pricing) | $29/month billed monthly (yearly is 15% off) |
 | Free plan or trial | No free plan; trial not stated | 7-day free trial, no card |
-| AI engines | ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and more | 11, from ChatGPT and Google AI Mode to Grok, DeepSeek, Meta AI and Naver |
+| AI engines | ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews and others | 11, from ChatGPT and Google AI Mode to Grok, DeepSeek, Meta AI and Naver |
 | Finding prompts | Prompt Volumes shows what people ask AI tools | Prompt research from keywords, a brand name or a URL |
 | Site checks | Agent Analytics tracks AI traffic | GEO audit checks if AI crawlers can read your pages |
 | AI that does the work | AI Marketer drafts and rewrites pages for your approval | Writes tips on how to get cited more |
@@ -135,7 +135,7 @@ If you're also weighing Profound against another tracker with public prices, the
 
 Both tools assume someone on staff will read the reports and act on them. Many small businesses have no such person. The owner wants the gap found and the page written, without learning a new dashboard.
 
-[Morning Telos](/) is a set of 8 AI employees for small businesses. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, runs your customers' likely questions through ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews each day and notes who gets named. He also does keyword research, tracks rankings and builds a content plan from what he finds. [Archon](/ai-employees/ai-website-builder/), the website builder, writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.
+[Morning Telos](/) is a set of 8 AI employees for small businesses. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, runs your customers' likely questions through ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews each day and notes who gets named. He also does keyword research, tracks rankings and builds a content plan from what he finds. [Archon](/ai-employees/ai-website-builder/), the website builder, turns that plan into pages on your Framer, Webflow, WordPress, WordPress.com or Shopify site. A page only goes live once you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -150,7 +150,7 @@ Want rank tracking for Google alongside AI answers? The [SE Ranking alternatives
 - **Pick Profound if:** you lead marketing at a large brand or agency, you want demand data and AI traffic side by side, and drafts from an AI Marketer would save your writers time.
 - **Pick Otterly.AI if:** you want a public price, a free trial without a card, 11 engines and the freedom to add brands and seats at no extra cost.
 - **Pick Otterly.AI Lite if:** you want to watch a few key questions for one brand on a small budget and plan to do the fixes yourself.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from spotting gaps in AI answers to building the pages that close them.
+- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so the questions you're missing from turn into new pages on your site.
 
 Thinking about an AI writer that also checks AI search? The [Jasper vs Writesonic](/blog/jasper-vs-writesonic/) comparison looks at two tools that mix writing with visibility.
 
