@@ -27,7 +27,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) sends campaigns from your own inbox
       - Nothing goes out until you approve it
       - One team of 8, from [lead replies](/ai-employees/ai-sales-rep/) to [booking calls](/ai-employees/ai-scheduling-assistant/)
-      - Learns your business from your website
+      - Learns your services and tone from your website
 
       **Cons**
 
@@ -122,7 +122,7 @@ entries:
       **Cons**
 
       - Heavy AI use needs a much pricier plan
-      - No ready-made roles for sales or support
+      - No built-in roles for sales or customer support
       - Free plan adds a Shortwave signature to email
 
       **Pricing**
@@ -209,7 +209,7 @@ entries:
       - Tone suggestions before you hit send
       - Full-sentence rewrites on Pro
       - Generates drafts from a short prompt
-      - Free plan with 100 AI prompts a month
+      - 100 free AI prompts a month
 
       **Cons**
 
@@ -473,7 +473,7 @@ Your inbox holds years of customer details, so it is worth testing a new tool wi
 2. **Check the permissions.** Read what the Google sign-in screen asks for before you click allow. If a tool wants more access than its job needs, ask why.
 3. **Try one kind of email first.** Start with something low risk, like replies to common questions. Move on to quotes and campaigns once the drafts sound like you.
 4. **Keep a list of misses.** Write down each draft you had to fix and why. The list shows you whether the drafts get better as the trial goes on.
-5. **Mark the trial end date.** SaneBox gives 7 days with no card. Shortwave and Google Workspace give 14 days, and Boomerang gives 30 days of Pro with no card. Put the date in your calendar so you decide on purpose.
+5. **Mark the trial end date.** SaneBox gives 7 days with no card. Shortwave and Google Workspace give 14 days, and Boomerang gives 30 days of Pro with no card. Note the date so the trial doesn't roll into a bill you forgot about.
 
 If you want AI help beyond email, like social posts and website pages, the [11 best AI employees for small business](/blog/best-ai-employees-for-small-business/) covers tools that work across more jobs. Store owners can also see the [12 best AI tools for Shopify users](/blog/best-ai-tools-for-shopify/).
 

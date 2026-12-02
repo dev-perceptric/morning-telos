@@ -23,7 +23,7 @@ entries:
 
       **Pros**
 
-      - [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes
+      - [Midas](/ai-employees/ai-sales-rep/) answers new leads and chases open quotes
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books client calls on your calendar
       - Nothing goes out until you approve it
       - One team of 8, from [LinkedIn posts](/ai-employees/ai-social-media-manager/) to [SEO](/ai-employees/ai-seo-specialist/)
@@ -387,7 +387,7 @@ These tools fall into two groups. Craft tools help with the work clients pay for
 
 Most tools include:
 
-- ✅ Chat to hand over tasks
+- ✅ Plain-language requests
 - ✅ Drafts you can edit
 - ✅ Links to email or calendar
 - ✅ A free plan or trial

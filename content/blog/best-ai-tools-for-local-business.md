@@ -23,7 +23,7 @@ entries:
 
       **Pros**
 
-      - [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your social posts
+      - [Leo](/ai-employees/ai-social-media-manager/) writes and schedules posts for your pages
       - [Irene](/ai-employees/ai-customer-support/) answers customer emails from your own knowledge
       - Nothing goes out until you approve it
       - One team of 8, from [email campaigns](/ai-employees/ai-email-marketing/) to [local SEO](/ai-employees/ai-seo-specialist/)
@@ -56,7 +56,7 @@ entries:
       - Makes images for flyers and social posts
       - Reads files and analyzes spreadsheets
       - Business plan for small teams
-      - Free plan with unlimited text chats
+      - Unlimited text chats on the free plan
 
       **Cons**
 
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://chatgpt.com/pricing/), unlimited text chats with limited uploads and images
+      - Free: [$0](https://chatgpt.com/pricing/), unlimited text chats, with limits on uploads and images
       - Plus: $20/month billed monthly
       - Business: $20/user/month billed annually or $25/user/month billed monthly, from 2 users
       - Enterprise: Custom pricing, contact sales
@@ -128,8 +128,8 @@ entries:
 
       **Pricing**
 
-      - Free: Canva Free, always free for individuals
-      - Pro: [See pricing](https://www.canva.com/pricing/), with 10x the free AI allowance
+      - Free: Canva Free stays free for every individual
+      - Pro: [See pricing](https://www.canva.com/pricing/), 10x the AI allowance of Canva Free
       - Business: Adds 20x the free AI allowance, Canva Grow for ads and a team workspace
       - Enterprise: Custom pricing, contact sales
     best_for: "Local shops and studios that design their own flyers, signs and social posts."
@@ -419,7 +419,7 @@ Most tools include:
 - ✅ Help getting found on Google
 - ✅ Review requests and replies
 - ✅ Drafts in your own voice
-- ✅ Links to email and calendar
+- ✅ A link to your Google account or inbox
 
 The result is a business that looks active and answers fast, even when you are busy.
 

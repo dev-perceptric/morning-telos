@@ -24,7 +24,7 @@ entries:
       **Pros**
 
       - [Archon](/ai-employees/ai-website-builder/) builds Shopify pages and blog posts
-      - [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your social posts
+      - [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts for your store
       - Nothing goes out until you approve it
       - One team of 8, from [SEO](/ai-employees/ai-seo-specialist/) to [customer emails](/ai-employees/ai-customer-support/)
       - Learns your store from your website
