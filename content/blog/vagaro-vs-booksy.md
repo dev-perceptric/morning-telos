@@ -2,7 +2,7 @@
 title: "Vagaro vs Booksy: Which Salon App Is Best? (2027)"
 description: "Vagaro vs Booksy in 2027: compare prices, card fees, marketplaces, add-ons and AI to see which salon app fits a solo barber, a booth renter or a full team."
 category: comparisons
-date: 2027-01-01
+date: 2027-02-05
 image: /img/blog/vagaro-vs-booksy.webp
 image_alt: "Marble statue of Hermes with a winged hat"
 team: [cleo, irene]

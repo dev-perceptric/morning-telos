@@ -2,7 +2,7 @@
 title: "Genspark Pricing: Plans and Costs Explained (2027)"
 description: "Genspark pricing for 2027: a Free plan, Plus from $19.99/month billed annually, Pro, Team at $35 per seat, credit packs, strict refund rules and ways to save."
 category: reviews
-date: 2027-01-01
+date: 2027-02-07
 image: /img/blog/genspark-pricing.webp
 image_alt: "Statue of Alexander from the Morning Telos AI team"
 team: [alexander, midas]

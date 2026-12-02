@@ -2,7 +2,7 @@
 title: "Manus Pricing: Plans and Costs Explained (2027)"
 description: "Manus pricing for 2027: a Free plan with 300 daily credits, Pro from $17/month, Max from $167/month, Team per seat, every credit level and what costs extra."
 category: reviews
-date: 2027-01-01
+date: 2027-02-02
 image: /img/blog/manus-pricing.webp
 image_alt: "Statue of Midas from the Morning Telos AI team"
 team: [alexander, midas]

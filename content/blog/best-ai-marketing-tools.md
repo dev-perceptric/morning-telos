@@ -2,7 +2,7 @@
 title: "16 Best AI Marketing Tools in 2027"
 description: "Compare the 16 best AI marketing tools in 2027 by job, from content and SEO to video, design and email, with Morning Telos, Jasper, Canva and real prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-20
 image: /img/blog/best-ai-marketing-tools.webp
 image_alt: "Statues of Leo, Cyrus and Theseus from the Morning Telos AI team"
 team: [leo, cyrus]

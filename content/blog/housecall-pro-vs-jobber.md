@@ -2,7 +2,7 @@
 title: "Housecall Pro vs Jobber: Which Field Service App Is Best? (2027)"
 description: "Housecall Pro vs Jobber in 2027: compare prices, quotes, dispatch, payments and AI phone help to see which field service app fits a solo pro or a growing crew."
 category: comparisons
-date: 2027-01-01
+date: 2027-02-09
 image: /img/blog/housecall-pro-vs-jobber.webp
 image_alt: "Marble statue carrying a globe on his shoulder"
 team: [cleo, midas]

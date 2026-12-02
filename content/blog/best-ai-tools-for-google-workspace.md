@@ -2,7 +2,7 @@
 title: "14 Best AI Tools for Google Workspace Users (2027)"
 description: "Compare the 14 best AI tools for Google Workspace users in 2027, from Morning Telos to Gemini, ChatGPT, Claude and Otter.ai, with pros, cons and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-14
 image: /img/blog/best-ai-tools-for-google-workspace.webp
 image_alt: "Statues of Alexander and Cyrus from the Morning Telos AI team"
 team: [alexander, cyrus]

@@ -2,7 +2,7 @@
 title: "50+ Blog Post Outline Templates (Copy & Paste)"
 description: "Copy-and-paste blog post outline templates for small businesses: how-tos, lists, cost guides, comparisons, local posts, case studies and more by industry."
 category: templates
-date: 2027-01-01
+date: 2027-02-12
 image: /img/blog/blog-post-outline-templates.webp
 image_alt: "Statue of Theseus from the Morning Telos AI team"
 team: [theseus, archon]

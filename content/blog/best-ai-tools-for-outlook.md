@@ -2,7 +2,7 @@
 title: "14 Best AI Tools for Outlook Users (2027)"
 description: "Compare the 14 best AI tools for Outlook users in 2027, from Morning Telos to Microsoft 365 Copilot, MailMaestro and Fyxer AI, with pros, cons and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-23
 image: /img/blog/best-ai-tools-for-outlook.webp
 image_alt: "Statue of Alexander from the Morning Telos AI team"
 team: [alexander, cyrus]

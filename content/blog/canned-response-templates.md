@@ -2,7 +2,7 @@
 title: "35+ Canned Response Templates (Copy & Paste)"
 description: "Copy-and-paste canned responses for support inboxes, help desks, chat and social DMs: greetings, holds, logins, bugs, billing, handoffs and closing lines."
 category: templates
-date: 2027-01-01
+date: 2027-02-02
 image: /img/blog/canned-response-templates.webp
 image_alt: "Statue of Irene wearing a headset"
 team: [irene, midas]

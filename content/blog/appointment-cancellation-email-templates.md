@@ -2,7 +2,7 @@
 title: "50+ Appointment Cancellation Email Templates (Copy & Paste)"
 description: "Copy-and-paste appointment cancellation emails for when you cancel, when a client cancels, late cancel fees, bad weather, rebooking and recurring visits."
 category: templates
-date: 2027-01-01
+date: 2027-02-06
 image: /img/blog/appointment-cancellation-email-templates.webp
 image_alt: "Statues of Cleo and Irene from the Morning Telos AI team"
 team: [cleo, irene]

@@ -2,7 +2,7 @@
 title: "15 Best Social Media Tools for Electricians (2027)"
 description: "The 15 best social media tools for electricians in 2027, from Morning Telos to Buffer and Canva, compared on posting, Google listings, AI help and price."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-15
 image: /img/blog/best-social-media-tools-for-electricians.webp
 image_alt: "Statue of Leo juggling social media icons"
 team: [leo, theseus]

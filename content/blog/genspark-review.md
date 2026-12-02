@@ -2,7 +2,7 @@
 title: "Genspark Review (2027): Is It Worth It?"
 description: "Genspark review for 2027: what Super Agent, AI Slides and Call For Me do, how credits and the weekly Free Quota work, and who should pay from $19.99/month."
 category: reviews
-date: 2027-01-01
+date: 2027-02-06
 image: /img/blog/genspark-review.webp
 image_alt: "Marble statue holding a small owl"
 team: [alexander, midas]

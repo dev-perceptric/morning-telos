@@ -2,7 +2,7 @@
 title: "Manus Review (2027): Is It Worth It?"
 description: "Manus review for 2027: what this general AI agent builds, how its credits work, what it costs from $17/month and which small business owners it fits best."
 category: reviews
-date: 2027-01-01
+date: 2027-02-01
 image: /img/blog/manus-review.webp
 image_alt: "Marble statue moving a globe with a lever"
 team: [alexander, midas]

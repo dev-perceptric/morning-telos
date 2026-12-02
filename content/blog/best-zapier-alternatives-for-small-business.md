@@ -2,7 +2,7 @@
 title: "12 Best Zapier Alternatives for Small Business in 2027"
 description: "The 12 best Zapier alternatives for small business in 2027, from Morning Telos and Make to n8n and Pabbly Connect, with real prices, pros, cons and switch tips."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-11
 image: /img/blog/best-zapier-alternatives-for-small-business.webp
 image_alt: "Marble statue holding a tablet"
 team: [alexander, midas]

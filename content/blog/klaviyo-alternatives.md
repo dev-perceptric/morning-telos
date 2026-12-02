@@ -2,7 +2,7 @@
 title: "12 Best Klaviyo Alternatives in 2027"
 description: "Compare the 12 best Klaviyo alternatives in 2027, from Morning Telos to Omnisend, Brevo and MailerLite, with pros, cons, free plans and regular prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-02-03
 image: /img/blog/klaviyo-alternatives.webp
 image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, midas]

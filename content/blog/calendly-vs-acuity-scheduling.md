@@ -2,7 +2,7 @@
 title: "Calendly vs Acuity Scheduling: Which Booking Tool Is Best? (2027)"
 description: "Calendly vs Acuity Scheduling in 2027: compare prices, payments, reminders, teams and AI to see which booking tool fits your business, plus a third option."
 category: comparisons
-date: 2027-01-01
+date: 2027-02-04
 image: /img/blog/calendly-vs-acuity-scheduling.webp
 image_alt: "Statue of Cleo holding a calendar and a pocket watch"
 team: [cleo, midas]

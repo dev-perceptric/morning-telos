@@ -2,7 +2,7 @@
 title: "GoHighLevel Pricing: Plans and Costs Explained (2027)"
 description: "GoHighLevel pricing for 2027: Starter $97/month, Unlimited $297 and Founder $497, plus the texting, email and AI usage costs that land on top."
 category: reviews
-date: 2027-01-01
+date: 2027-02-13
 image: /img/blog/gohighlevel-pricing.webp
 image_alt: "Statues of Midas and Alexander from the Morning Telos AI team"
 team: [midas, alexander]

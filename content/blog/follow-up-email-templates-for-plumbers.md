@@ -2,7 +2,7 @@
 title: "50+ Follow-Up Email Templates for Plumbers (Copy & Paste)"
 description: "Copy-and-paste follow-up emails for plumbers: after emergency calls, drain jobs and water heaters, plus estimates, maintenance plans, reviews and old customers."
 category: templates
-date: 2027-01-01
+date: 2027-02-15
 image: /img/blog/follow-up-email-templates-for-plumbers.webp
 image_alt: "Statue of Cyrus from the Morning Telos AI team"
 team: [cyrus, midas]

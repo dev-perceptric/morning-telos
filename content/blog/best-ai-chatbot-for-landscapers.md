@@ -2,7 +2,7 @@
 title: "15 Best AI Chatbots for Landscapers in 2027"
 description: "Compare the 15 best AI chatbots for landscapers in 2027, from Morning Telos to Tidio, Crisp and Smith.ai, for quote requests, client emails, chat and calls."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-23
 image: /img/blog/best-ai-chatbot-for-landscapers.webp
 image_alt: "Statues of Irene and Cleo from the Morning Telos AI team"
 team: [irene, cleo]

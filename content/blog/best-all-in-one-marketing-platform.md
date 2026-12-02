@@ -2,7 +2,7 @@
 title: "16 Best All-in-One Marketing Platforms in 2027"
 description: "Compare the 16 best all-in-one marketing platforms in 2027, from Morning Telos to HubSpot and Mailchimp, for email, social posts, reviews, ads and SEO."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-17
 image: /img/blog/best-all-in-one-marketing-platform.webp
 image_alt: "Marble statue playing a golden trumpet"
 team: [midas, leo]
@@ -106,6 +106,7 @@ entries:
   - name: "Thryv"
     url: "https://www.thryv.com/"
     shot: /img/blog/shots/thryv.webp
+    shot_alt: "Thryv investor relations website"
     known_for: "Listings, reviews and local posts"
     best_for_short: "Local businesses getting found"
     price_short: "Custom"

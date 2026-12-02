@@ -2,7 +2,7 @@
 title: "50+ Facebook Post Templates (Copy & Paste)"
 description: "Copy-and-paste Facebook post templates for small businesses: news, events, local community posts, offers, hiring, Facebook groups and posts by industry."
 category: templates
-date: 2027-01-01
+date: 2027-02-01
 image: /img/blog/facebook-post-templates.webp
 image_alt: "Statue of Leo from the Morning Telos AI team"
 team: [leo, theseus]

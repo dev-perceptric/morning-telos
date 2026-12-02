@@ -2,7 +2,7 @@
 title: "12 Best AI Marketing Tools for Small Business in 2027"
 description: "The 12 best AI marketing tools for small business in 2027, with real monthly costs, free plans and simple setup tips, from Morning Telos to Canva and Mailchimp."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-25
 image: /img/blog/best-ai-marketing-tools-for-small-business.webp
 image_alt: "Marble statue of Hermes with a winged hat"
 team: [leo, cyrus]

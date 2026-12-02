@@ -2,7 +2,7 @@
 title: "Thryv Review (2027): Is It Worth It?"
 description: "Thryv review for 2027: what its Marketing, Business and Workforce Centers do, how quotes and contracts work, and which local businesses it fits best."
 category: reviews
-date: 2027-01-01
+date: 2027-02-22
 image: /img/blog/thryv-review.webp
 image_alt: "Marble statue holding an abacus"
 team: [midas, leo]
@@ -38,7 +38,7 @@ If you have a Thryv demo coming up, this is what to know first. 🔍
 
 **Thryv is small business marketing and management software that combines listings, reviews, social posts, a CRM, booking, invoicing and payments, with optional done-for-you marketing from Thryv staff.**
 
-![Thryv help center](/img/blog/shots/thryv.webp)
+![Thryv investor relations website](/img/blog/shots/thryv.webp)
 
 ## What Thryv Is Best At
 

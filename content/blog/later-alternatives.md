@@ -2,7 +2,7 @@
 title: "12 Best Later Alternatives in 2027"
 description: "Compare the 12 best Later alternatives in 2027, from Morning Telos to Buffer, Planoly and Metricool, with pros, cons, free plans and regular prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-02-19
 image: /img/blog/later-alternatives.webp
 image_alt: "Statue of Leo juggling social media icons"
 team: [leo, theseus]

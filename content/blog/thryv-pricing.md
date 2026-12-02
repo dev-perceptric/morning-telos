@@ -2,7 +2,7 @@
 title: "Thryv Pricing: Plans and Costs Explained (2027)"
 description: "Thryv pricing for 2027: plan prices come from a demo, so here's what is confirmed, from the 6-month term to ThryvPay fees, and what to ask on the call."
 category: reviews
-date: 2027-01-01
+date: 2027-02-22
 image: /img/blog/thryv-pricing.webp
 image_alt: "Statue of Midas from the Morning Telos AI team"
 team: [midas, alexander]
@@ -48,7 +48,7 @@ If a Thryv demo is on your calendar, read this first. 💵
 
 These are Thryv's current plans. If you signed up years ago, an older plan may include different things.
 
-![Thryv help center](/img/blog/shots/thryv.webp)
+![Thryv investor relations website](/img/blog/shots/thryv.webp)
 
 ## How Thryv Sets Its Prices
 

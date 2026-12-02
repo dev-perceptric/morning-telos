@@ -2,7 +2,7 @@
 title: "Morning Telos vs Manus: Which AI Team Is Best? (2027)"
 description: "Morning Telos vs Manus in 2027: an approval-first AI team for daily sales and support work against a general AI agent for big projects, with prices."
 category: comparisons
-date: 2027-01-01
+date: 2027-02-03
 image: /img/blog/morning-telos-vs-manus.webp
 image_alt: "Statues of Alexander and Cleo from the Morning Telos AI team"
 team: [alexander, cleo]

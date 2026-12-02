@@ -2,7 +2,7 @@
 title: "16 Best Pipedrive Alternatives in 2027"
 description: "Looking past Pipedrive? See the 16 best Pipedrive alternatives for 2027, including Morning Telos, Zoho CRM and Close, with real prices, pros and cons."
 category: alternatives
-date: 2027-01-01
+date: 2027-02-08
 image: /img/blog/pipedrive-alternatives.webp
 image_alt: "Statue of Midas holding a coin and scales"
 team: [midas, alexander]
@@ -469,36 +469,36 @@ entries:
       - Enterprise: $129/month per user billed yearly or $159/month per user billed monthly
     best_for: "Small teams that want their whole pipeline right next to their Gmail inbox."
 
-  - name: "Salesforce"
-    url: "https://www.salesforce.com/crm/"
-    shot: /img/blog/shots/salesforce-crm.webp
-    known_for: "Grows into a full sales platform"
-    best_for_short: "Businesses planning to scale"
-    price_short: "$25/user/month"
+  - name: "GoHighLevel"
+    url: "https://www.gohighlevel.com/"
+    shot: /img/blog/shots/gohighlevel.webp
+    known_for: "CRM plus funnels and texting"
+    best_for_short: "Agencies and their clients"
+    price_short: "$97/month"
     body: |
-      [Salesforce](https://www.salesforce.com/crm/) is a large CRM platform for sales, service and marketing, with Starter and Pro Suites made for small businesses. You manage leads, accounts, contacts and opportunities, with built-in sales flows and lead routing. Starter Suite adds email marketing and a free Slack workspace tied to the CRM, and Pro Suite adds quoting and forecasting. Agentforce AI agents come with the higher editions. It suits businesses that expect to grow into a big system.
+      [GoHighLevel](https://www.gohighlevel.com/) is a sales and marketing platform with a CRM, pipelines, funnels, booking calendars and an inbox for texts, email and calls. Every plan comes with unlimited contacts and unlimited users, so you never pay per seat the way you do with Pipedrive. It was built for marketing agencies, and one account can run many client sub-accounts. A small business can use it too if it wants its pipeline and its marketing in one place.
 
       **Pros**
 
-      - Lead routing and built-in sales flows
-      - Email marketing in Starter Suite
-      - Quoting and forecasting in Pro Suite
-      - Room to grow into Agentforce editions
-      - Free 30-day trial, no card
+      - Unlimited contacts and users on every plan
+      - Pipelines sit next to funnels, forms and landing pages
+      - Two-way texting, email and calling in one inbox
+      - Booking calendars and review requests built in
+      - 14-day free trial with full access to your plan
 
       **Cons**
 
-      - Pro Suite needs a yearly contract, and fees apply
-      - No ready-made AI teammates for social or SEO
-      - So many options can take a long time to set up
+      - Texting, email and AI are paid from a prepaid wallet on top of the plan
+      - Its AI tools help build and reply, but no AI teammate runs your inbox and follow-ups for you
+      - So many features can take a while to learn and set up
 
       **Pricing**
 
-      - Free Suite: [$0 per user/month](https://www.salesforce.com/sales/pricing/)
-      - Starter Suite: $25/month per user, billed monthly or annually
-      - Pro Suite: $100/month per user, billed annually
-      - Sales Cloud Core: $195/month per user, billed annually
-    best_for: "Businesses that want to start small and grow into a large sales platform later."
+      - Starter: [$97/month](https://www.gohighlevel.com/pricing), 3 sub-accounts
+      - Unlimited: $297/month, unlimited sub-accounts
+      - Founder: $497/month, adds reselling (SaaS mode)
+      - Usage: LC Email $0.675 per 1,000 emails, plus phone and AI fees from the wallet
+    best_for: "Teams that want a pipeline, funnels and texting in one tool and don't want to pay per seat."
 faqs:
   - q: "What is the best Pipedrive alternative?"
     a: "Morning Telos is the best Pipedrive alternative for most small businesses. Its AI sales rep, Midas, replies to new leads, books the call and follows up quotes, and you approve each message first. It can also keep your Pipedrive account up to date if you stay. If your team sells mostly by phone, Close is a strong pick."

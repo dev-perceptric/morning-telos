@@ -2,7 +2,7 @@
 title: "11 Best All-in-One Business Software in 2027"
 description: "Compare the 11 best all-in-one business software in 2027, from Morning Telos to GoHighLevel, HubSpot and Jobber, to run customers, jobs, money and team."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-16
 image: /img/blog/best-all-in-one-business-software.webp
 image_alt: "Marble statue working on a laptop"
 team: [alexander, midas]
@@ -75,6 +75,7 @@ entries:
   - name: "Thryv"
     url: "https://www.thryv.com/"
     shot: /img/blog/shots/thryv.webp
+    shot_alt: "Thryv investor relations website"
     known_for: "Booking, invoices and payroll together"
     best_for_short: "Local service businesses"
     price_short: "Custom"

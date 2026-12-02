@@ -2,7 +2,7 @@
 title: "14 Best Acuity Scheduling Alternatives in 2027"
 description: "Compare the 14 best Acuity Scheduling alternatives in 2027, from Morning Telos to Calendly, Setmore and Booksy, with prices, pros, cons and who each one suits."
 category: alternatives
-date: 2027-01-01
+date: 2027-02-04
 image: /img/blog/acuity-scheduling-alternatives.webp
 image_alt: "Statue of Cleo from the Morning Telos AI team"
 team: [cleo, midas]

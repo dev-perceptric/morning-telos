@@ -2,7 +2,7 @@
 title: "Zendesk vs Intercom: Which Help Desk Is Best? (2027)"
 description: "Zendesk vs Intercom in 2027: ticketing, AI agents, live chat, help centers and pricing compared, so you can pick the right help desk for your support team."
 category: comparisons
-date: 2027-01-01
+date: 2027-02-27
 image: /img/blog/zendesk-vs-intercom.webp
 image_alt: "Statue of Irene wearing a headset"
 team: [irene, midas]

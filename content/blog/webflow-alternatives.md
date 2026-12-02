@@ -2,7 +2,7 @@
 title: "11 Best Webflow Alternatives in 2027"
 description: "Compare the 11 best Webflow alternatives in 2027, from Morning Telos to Framer, Wix and Lovable, with pros, cons, real prices and tips for moving your site."
 category: alternatives
-date: 2027-01-01
+date: 2027-02-28
 image: /img/blog/webflow-alternatives.webp
 image_alt: "Statues of Archon and Theseus from the Morning Telos AI team"
 team: [archon, theseus]

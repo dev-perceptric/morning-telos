@@ -2,7 +2,7 @@
 title: "Typeform vs Jotform: Which Form Builder Is Best? (2027)"
 description: "Typeform vs Jotform in 2027: compare free plans, response limits, payments, e-signatures and AI to see which form builder fits your small business best."
 category: comparisons
-date: 2027-01-01
+date: 2027-02-12
 image: /img/blog/typeform-vs-jotform.webp
 image_alt: "Statue of Cleo holding a calendar and a pocket watch"
 team: [cleo, archon]

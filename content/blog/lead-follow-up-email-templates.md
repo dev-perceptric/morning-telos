@@ -2,7 +2,7 @@
 title: "21+ Lead Follow-Up Email Templates (Copy & Paste)"
 description: "Copy-and-paste lead follow-up emails for small businesses: the first reply, emails by lead source, a 5-step sequence, booking the call and reviving old leads."
 category: templates
-date: 2027-01-01
+date: 2027-02-24
 image: /img/blog/lead-follow-up-email-templates.webp
 image_alt: "Statues of Midas and Cyrus from the Morning Telos AI team"
 team: [midas, cyrus]

@@ -2,7 +2,7 @@
 title: "25+ Homepage Copy Templates (Copy & Paste)"
 description: "Copy-and-paste homepage copy templates for small business websites: hero headlines, services, how it works, proof, FAQs, calls to action and full pages."
 category: templates
-date: 2027-01-01
+date: 2027-02-07
 image: /img/blog/homepage-copy-templates.webp
 image_alt: "Statue of Archon holding a hammer and a web page"
 team: [archon, theseus]

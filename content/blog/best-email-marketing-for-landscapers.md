@@ -2,7 +2,7 @@
 title: "15 Best Email Marketing Tools for Landscapers (2027)"
 description: "Compare the 15 best email marketing tools for landscapers in 2027, from Morning Telos to Mailchimp and Jobber, for renewals, spring offers and snow sign-ups."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-18
 image: /img/blog/best-email-marketing-for-landscapers.webp
 image_alt: "Statues of Cyrus and Leo from the Morning Telos AI team"
 team: [cyrus, leo]

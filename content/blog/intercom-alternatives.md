@@ -2,7 +2,7 @@
 title: "15 Best Intercom Alternatives in 2027"
 description: "Compare the 15 best Intercom alternatives in 2027, from Morning Telos to Zendesk, Help Scout and Tidio, with pros, cons, free plans and regular prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-02-10
 image: /img/blog/intercom-alternatives.webp
 image_alt: "Statue of Irene from the Morning Telos AI team"
 team: [irene, midas]

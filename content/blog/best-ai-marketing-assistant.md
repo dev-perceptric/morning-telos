@@ -2,7 +2,7 @@
 title: "15 Best AI Marketing Assistants in 2027"
 description: "Compare the 15 best AI marketing assistants in 2027, plus how to brief one and check its work. Morning Telos, Jasper, ChatGPT and more, with real prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-26
 image: /img/blog/best-ai-marketing-assistant.webp
 image_alt: "Statues of Leo and Theseus from the Morning Telos AI team"
 team: [leo, theseus]

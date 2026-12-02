@@ -2,7 +2,7 @@
 title: "16 Best Scheduling Software for Electricians (2027)"
 description: "Compare the 16 best scheduling software for electricians in 2027, from Morning Telos to ServiceTitan and Jobber, on booking, dispatch, permits and price."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-11
 image: /img/blog/best-scheduling-software-for-electricians.webp
 image_alt: "Statue of Cleo from the Morning Telos AI team"
 team: [cleo, midas]

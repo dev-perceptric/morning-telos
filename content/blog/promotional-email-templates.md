@@ -2,7 +2,7 @@
 title: "21+ Promotional Email Templates (Copy & Paste)"
 description: "Copy-and-paste promotional email templates for small businesses: sales, launches, holiday deals, last-chance reminders, VIP offers and win-back promos."
 category: templates
-date: 2027-01-01
+date: 2027-02-21
 image: /img/blog/promotional-email-templates.webp
 image_alt: "Statue of Cyrus with a messenger bird carrying a letter"
 team: [cyrus, midas]

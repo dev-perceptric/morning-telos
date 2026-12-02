@@ -2,7 +2,7 @@
 title: "GoHighLevel Review (2027): Is It Worth It?"
 description: "GoHighLevel review for 2027: what the agency CRM does, how sub-accounts and AI add-ons work, what it costs from $97/month and who it fits best."
 category: reviews
-date: 2027-01-01
+date: 2027-02-13
 image: /img/blog/gohighlevel-review.webp
 image_alt: "Marble bust in sunglasses holding a coffee mug"
 team: [midas, leo]

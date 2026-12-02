@@ -2,7 +2,7 @@
 title: "16 Best CRMs for Electricians in 2027"
 description: "Compare the 16 best CRMs for electricians in 2027, from Morning Telos to ServiceTitan, Jobber and Simpro, with trade features, pros, cons and current prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-02-09
 image: /img/blog/best-crm-for-electricians.webp
 image_alt: "Statues of Midas and Cleo from the Morning Telos AI team"
 team: [midas, cleo]
