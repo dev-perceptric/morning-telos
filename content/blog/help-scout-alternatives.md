@@ -583,7 +583,7 @@ If you like the Help Scout inbox, you may not need to leave. Irene works inside 
 
 The right alternative often depends on how many messages you get and who answers them today.
 
-- **A handful of emails a day, answered by the owner:** You need replies written, not more inbox features. Morning Telos drafts each one for your OK. Help Scout's free plan or Zoho Desk's free edition also work if you want to keep typing yourself.
+- **A handful of emails a day, answered by the owner:** What you need is someone to write the replies. Morning Telos drafts each one for your OK. Help Scout's free plan or Zoho Desk's free edition also work if you want to keep typing yourself.
 - **A small team handling a steady queue:** Zoho Desk, Freshdesk and Front give you assignments, saved replies and reports at a fair price per person. If you have looked at Zendesk and found it heavy, the [Zendesk alternatives](/blog/zendesk-alternatives/) guide compares lighter help desks.
 - **An online store with order questions:** Gorgias, Text by LiveChat and ChatBot show orders and carts inside each chat.
 - **Lots of repeat questions:** Fin, Chatbase and Botpress answer simple questions alone, priced by outcome, credits or conversations. The [Intercom alternatives](/blog/intercom-alternatives/) guide goes deeper on chat-first tools with AI agents.

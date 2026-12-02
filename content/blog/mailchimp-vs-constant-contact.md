@@ -8,15 +8,15 @@ image_alt: "Cover image for this post (set by scripts/build_covers.py)"
 team: [cyrus, midas]
 faqs:
   - q: "Is Mailchimp better than Constant Contact?"
-    a: "It depends on how you send. Mailchimp is better for owners who want a free start, low entry prices and a long list of app connections. Constant Contact is better for owners who send texts as well as email, since its Premium plan includes texts and automated emails don't count toward the monthly send allowance."
+    a: "That comes down to how you send. Mailchimp is better for owners who want a free start, low entry prices and a long list of app connections. Constant Contact is better for owners who send texts as well as email, since its Premium plan includes texts and automated emails don't count toward the monthly send allowance."
   - q: "Which is cheaper, Mailchimp or Constant Contact?"
     a: "Mailchimp's Essentials plan starts at $13/month and Standard at $20/month for 500 contacts, billed monthly, and it has a free plan for under 250 contacts. Constant Contact prices each plan by contact tier, with 10% off for 6 months of prepay or 15% off for 12. See its current prices on the Constant Contact site."
   - q: "Can I switch from Mailchimp to Constant Contact, or the other way?"
     a: "Yes. Export your contacts with their tags and opt-in status, and leave out anyone who unsubscribed or bounced. Import them into the new tool, rebuild your sign-up forms and welcome emails, then test with a small group. If you leave Constant Contact, time it near the end of any prepaid term, since prepayments are not refundable."
   - q: "Does Mailchimp or Constant Contact have a free plan?"
-    a: "Mailchimp has a free plan for under 250 contacts with its core features, and a 14-day trial of Essentials or Standard that asks for payment details. For Constant Contact, check its site for current trial options before you sign up, and remember that its bill keeps coming in months with no campaigns."
+    a: "Mailchimp has a free plan for under 250 contacts with its core features, and two weeks of Essentials or Standard to try, which asks for payment details. For Constant Contact, check its site for current trial options before you sign up, and remember that its bill keeps coming in months with no campaigns."
   - q: "Which is best for small businesses that need more than an email editor?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes your campaigns and sends them from your own inbox, and Midas follows up leads. If texting customers matters most, Constant Contact is the better choice."
+    a: "Most small businesses should start with Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out. Cyrus drafts each campaign and mails it from your Gmail or Outlook, while Midas chases the replies. If texting customers matters most, Constant Contact is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "Newsletters written in your voice, sent with your OK"
@@ -28,11 +28,11 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Mailchimp if you want a free start, low entry prices and lots of app connections. Pick Constant Contact if you want email and texts in one account, with automated emails that don't use your send allowance. For small businesses that want the campaigns written for them, Morning Telos is the stronger pick.
+> **Short answer:** Pick Mailchimp if you want a free start, low entry prices and lots of app connections. Pick Constant Contact if you want email and texts in one account, with automated emails that don't use your send allowance. Owners who want the campaigns written for them should look at Morning Telos.
 
 Mailchimp and Constant Contact are the two names most owners hear first when they start an email list. Both send newsletters and automated emails, so the real question is which one fits the way you send and pay.
 
-Mailchimp is an email and text marketing tool for small and growing businesses, priced by contact count. Constant Contact is an email and text marketing service priced by plan and contact tier. This guide is for owners picking a home for their list, or thinking about moving it.
+Mailchimp sells email and text marketing to small and growing businesses and prices it by contact count. Constant Contact is an email and text marketing service priced by plan and contact tier. This guide is for owners picking a home for their list, or thinking about moving it.
 
 By the end you'll know which one suits your business and when a third choice makes more sense. ⚖️
 
@@ -43,10 +43,10 @@ By the end you'll know which one suits your business and when a third choice mak
 | | Mailchimp | Constant Contact |
 |---|---|---|
 | Best for | Small businesses and stores that want many app links | Local businesses that send email and texts together |
-| Starting price | [$13/month](https://mailchimp.com/pricing/marketing/) for 500 contacts, billed monthly | [See pricing](https://www.constantcontact.com/pricing) |
-| Free plan or trial | Free plan under 250 contacts; 14-day trial of paid plans with payment details | Check the site for current trial options; prepay saves 10% or 15% |
+| Starting price | Essentials from [$13/month](https://mailchimp.com/pricing/marketing/), 500 contacts, billed monthly | [See pricing](https://www.constantcontact.com/pricing) |
+| Free plan or trial | Free for under 250 contacts, plus a 14-day paid-plan trial (card details needed) | Check the site for current trial options; prepay saves 10% or 15% |
 | Texting | Paid add-on in select countries | Monthly add-on; Premium includes up to 500 texts a month |
-| Automation | Up to 200 flows on Standard and Premium | Automation Path Builder for email and text welcomes |
+| Automation | Room for 200 flows on Standard and Premium | Automation Path Builder for email and text welcomes |
 | AI writing help | Generative AI included on Standard and Premium | AI Content Generator in the email and SMS editors |
 | AI that does the work | Helps you write; you still plan and send | Helps you write; you still plan and send |
 
@@ -68,19 +68,19 @@ Constant Contact builds your bill from two parts: the email plan you pick and yo
 
 If you text customers, this section may decide it for you.
 
-Mailchimp is mostly about email. SMS and MMS marketing come as a paid add-on, and only in select countries.
+Mailchimp centers on email. Texting is available as an extra you pay for, in select countries only.
 
-Constant Contact treats texting as a core part of the account. SMS is a monthly add-on on the lower plans, and the Premium plan includes up to 500 texts a month. Its Automation Path Builder can greet a new subscriber by text as well as email, and the AI Content Generator works in the SMS editor too.
+Constant Contact treats texting as a core part of the account. SMS is sold as a monthly add-on on lower plans, while Premium bundles as many as 500 texts each month. Its Automation Path Builder can greet a new subscriber by text as well as email, and the AI Content Generator works in the SMS editor too.
 
 **Who wins:** Constant Contact, clearly, for businesses that want texts and email side by side.
 
 ## Automation and Your Send Allowance
 
-Both tools send emails on their own when someone joins your list or does something you care about.
+Both tools send emails by themselves after a signup or another action you care about.
 
-Mailchimp gives you marketing automation flows, with room for up to 200 on Standard and Premium. Standard also unlocks segmentation, dynamic content and custom reports, so different groups can get different versions of the same campaign.
+Mailchimp gives you marketing automation flows, with room for up to 200 on Standard and Premium. Standard also adds segmentation, dynamic content and custom reports, so different groups can get different versions of the same campaign.
 
-Constant Contact keeps automation simpler. The Automation Path Builder sends a welcome email or text when someone signs up, and sign-up forms can trigger messages too. Its big perk is that automated emails, such as welcome and abandoned cart emails, don't count toward your monthly send allowance. If you lean on automation, that can keep you clear of overage charges.
+Constant Contact keeps automation simpler. The Automation Path Builder sends a welcome email or text when someone signs up, and a new form signup can set off a message as well. Its big perk: welcome emails, cart reminders and other automated sends sit outside your monthly allowance. If you lean on automation, that can keep you clear of overage charges.
 
 **Who wins:** Mailchimp for owners who want many flows and detailed segments. Constant Contact for owners who want simple welcome paths that never eat into their sending.
 
@@ -88,7 +88,7 @@ Constant Contact keeps automation simpler. The Automation Path Builder sends a w
 
 Both tools now help with the words, and neither writes the whole campaign for you.
 
-Mailchimp includes generative AI features, called Intuit Assist and still in beta, at no extra cost on Standard and Premium. Intuit Intelligence, also in beta, can point out chances like winning back customers who have gone quiet. Some AI features work only in English.
+On Standard and Premium, Mailchimp adds Intuit Assist, a beta set of generative AI tools, for no extra fee. A second beta, Intuit Intelligence, flags openings such as quiet customers worth a win-back email. A few of these tools are English only.
 
 Constant Contact's AI Content Generator sits inside the email and SMS editors and helps you write message text. It is handy when you are stuck on a subject line or a short text.
 
@@ -96,9 +96,9 @@ Constant Contact's AI Content Generator sits inside the email and SMS editors an
 
 ## Building and Designing Emails
 
-Mailchimp gives you pre-built templates, scheduling and popup forms to grow your list. It also connects to 300+ apps, including Shopify, WooCommerce, QuickBooks Online, Canva, Squarespace, Wix and Calendly, so your list can fill up from the tools you already use.
+Mailchimp gives you pre-built templates, scheduling and popup forms to grow your list. Its 300+ integrations reach store builders like Shopify and Wix, plus QuickBooks Online, Canva and Calendly, so your list can fill up from the tools you already use.
 
-Constant Contact lets you build from templates in a drag-and-drop editor, or write your own HTML if you prefer code. There is no limit on contacts, and its sign-up forms and list growth tools feed straight into your welcome automations. You can pay by credit card, PayPal or Apple Pay.
+Constant Contact starts you from templates you drag and drop into shape, or from your own HTML if you prefer code. There is no limit on contacts, and its sign-up forms and list growth tools feed straight into your welcome automations. You can pay by credit card, PayPal or Apple Pay.
 
 **Who wins:** Mailchimp for owners who want their email tool tied to many other apps. Constant Contact for owners who want to code their own templates now and then.
 
@@ -106,33 +106,33 @@ Constant Contact lets you build from templates in a drag-and-drop editor, or wri
 
 **Mailchimp:**
 
-- Free: [$0](https://mailchimp.com/pricing/marketing/) for under 250 contacts
-- Essentials: From $13/month billed monthly, starting at 500 contacts, 3 seats
-- Standard: From $20/month billed monthly, starting at 500 contacts, 5 seats
-- Premium: From $350/month billed monthly, starting at 10,000 contacts, unlimited users
+- Free: [$0](https://mailchimp.com/pricing/marketing/), lists under 250 contacts
+- Essentials: From $13/month billed monthly (500 contacts, 3 seats)
+- Standard: From $20/month billed monthly (500 contacts, 5 seats)
+- Premium: From $350/month billed monthly (10,000 contacts, unlimited users)
 
-A Pay As You Go option sells email credits to rare senders, and Custom Premium covers more than 250,000 contacts. Paid plans include 24/7 email and chat support.
+A Pay As You Go option sells email credits to rare senders, and Custom Premium covers more than 250,000 contacts. Every paid plan comes with round-the-clock email and chat help.
 
 ![Mailchimp plans page](/img/blog/shots/mailchimp-pricing.webp)
 
 **Constant Contact:**
 
-- Lite: [See pricing](https://www.constantcontact.com/pricing), priced by contact tier
-- Standard: Priced by contact tier, billed monthly or prepaid for 6 or 12 months
-- Premium: Priced by contact tier, includes up to 500 texts a month
-- Prepay savings: 10% off for 6 months or 15% off for 12 months
+- Lite: [See pricing](https://www.constantcontact.com/pricing), set by your contact tier
+- Standard: Set by contact tier, paid monthly or ahead for 6 or 12 months
+- Premium: Set by contact tier, with up to 500 texts each month
+- Prepay savings: 10% for 6 months, 15% for 12 months
 
 **Who wins:** Mailchimp is easier to try, thanks to its free plan and clear starting prices. Constant Contact can make sense if texts are part of the plan and you prepay.
 
 ## A Third Option: Morning Telos
 
-Both tools give you a solid place to build and send email. Both still leave the planning and most of the writing to you. For a busy owner, that blank page is often why the newsletter slips.
+Mailchimp and Constant Contact both hand you the tools. Neither one sits down and writes next month's newsletter. If that job keeps landing at the bottom of your list, the editor isn't the problem.
 
-Morning Telos takes a different approach. It gives a small business a team of 8 AI employees. [Cyrus](/ai-employees/ai-email-marketing/), its AI email marketer, writes campaigns, welcome emails, win-back emails and follow-ups in your voice. He sends them from your own Gmail or Outlook, a few at a time, after you send yourself a test and approve. He only emails people who know your business, never a bought list. Midas, the AI sales rep, replies to the leads those emails bring in and follows up every quote.
+Morning Telos gives a small business 8 AI employees that take on real jobs. Its email marketer, [Cyrus](/ai-employees/ai-email-marketing/), learns your services and tone from your website, then drafts campaigns, welcome emails and win-back emails for you. You get a test copy first. Once you approve, he mails the campaign in small batches from your own Gmail or Outlook, and only to people who already know you. Its sales rep, Midas, picks up the replies, answers new leads and keeps after open quotes.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-It has honest limits. Morning Telos doesn't send texts, so it can't replace Constant Contact's SMS. It sends from your inbox in small batches, so it suits smaller lists of people who know you better than very large lists. There is no free plan after the 14-day trial. Starter costs $49/month and Pro costs $149/month.
+There are trade-offs. Morning Telos can't text, so it won't stand in for Constant Contact's SMS. Small-batch sending from your inbox fits a list of past customers better than a huge list. After the 14-day trial there is no free plan. Starter is $49/month and Pro is $149/month.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailchimp-vs-constant-contact)**
 
@@ -140,7 +140,7 @@ It has honest limits. Morning Telos doesn't send texts, so it can't replace Cons
 
 - **Pick Mailchimp if:** you have a small list, want to start free and need your email tool to connect with apps like QuickBooks Online, Canva or Calendly.
 - **Pick Constant Contact if:** you text customers as often as you email them, rely on welcome automations and are happy to prepay for a discount.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so your newsletters and lead follow-ups get written and sent without a blank page.
+- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and would rather approve a finished newsletter than write one.
 
 Want to see more options from either side? Browse the full lists of [Mailchimp alternatives](/blog/mailchimp-alternatives/) and [Constant Contact alternatives](/blog/constant-contact-alternatives/). If you sell online, the [Mailchimp vs Klaviyo](/blog/mailchimp-vs-klaviyo/) comparison covers the store-focused side.
 
@@ -150,6 +150,6 @@ Want to see more options from either side? Browse the full lists of [Mailchimp a
 
 Mailchimp is the easy, flexible start for most small businesses, with a free plan and hundreds of app links. Constant Contact is the better home for owners who want texts and simple automations in one account.
 
-The bar for email keeps rising. The best tool should write each campaign in your voice, send it from an address your customers already know and reply to the leads it brings in, all while waiting for your OK.
+The bar for email keeps rising. The best tool now drafts the campaign for you, mails it from an inbox your customers trust, answers the leads who write back and asks before anything goes out.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
