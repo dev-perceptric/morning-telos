@@ -768,7 +768,7 @@ faqs:
 
 > **Short answer:** A good newsletter shares one or two useful things, sounds like you and ends with one clear link. For example: "Hi [Name], here's what's new at [Business] this month: [update]. Tip of the month: [tip]. Ready to book? [Link]"
 
-A newsletter keeps your business in front of people who already know you. It brings back past customers, reminds them what you offer and gives them a reason to book again.
+A newsletter keeps your business in front of people who already know you. It brings back past customers and gives them a reason to book again.
 
 The hard part is starting from a blank page every month. This guide gives you 54 newsletter templates you can copy, fill in and send.
 

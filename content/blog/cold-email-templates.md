@@ -484,7 +484,7 @@ faqs:
 
 > **Short answer:** A good cold email goes to a business your offer truly fits, explains why you picked them, makes one small ask and gives a clear way to opt out. For example: "Hi [Name], I'm [Your name] from [Business]. We clean offices in [Area] after hours. Could I stop by for a free quote? If not, reply 'no thanks' and I won't email again."
 
-Cold email still works for small businesses that sell to other businesses. A cleaning company can win an office contract. A bakery can land a cafe. A web studio can find its next client down the street.
+Cold email still works for small businesses that sell to other businesses. A cleaning company can win an office contract. A bakery can land a cafe. A physical therapist can team up with a gym. A web studio can find its next client down the street.
 
 It only works when you write to the right people. Every template here is for business-to-business outreach, sent one at a time to businesses you picked for a reason. Never use bought consumer lists, and always give people an easy way to say no.
 
