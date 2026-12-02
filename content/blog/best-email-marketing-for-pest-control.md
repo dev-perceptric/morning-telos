@@ -339,7 +339,7 @@ entries:
 
       **Cons**
 
-      - Email campaigns need a $99/month add-on
+      - Email campaigns need a paid add-on
       - Marketing emails still need you to write them
       - Monthly-billed prices are hard to find
 
