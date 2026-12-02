@@ -8,20 +8,20 @@ image_alt: "Statue of Leo from the Morning Telos AI team"
 team: [leo, theseus]
 manual:
   title: "Writing LinkedIn posts by hand?"
-  text: "A good LinkedIn post can take an hour to get right, so most owners post once and then go silent for months. Your AI team can draft a week of posts from your notes and wait for your OK."
+  text: "Getting one LinkedIn post right can eat an hour, so most owners post once and vanish for months. An AI teammate can turn your notes into a week of posts, each one held for your OK."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "LinkedIn posts, drafted for you"
-  text: "Leo plans your LinkedIn posts, writes them in your voice and schedules them to your profile or company page. Nothing goes live until you approve it."
+  text: "Leo turns your news and know-how into LinkedIn posts that sound like you, then schedules them to your profile or company page once you approve each one."
   points:
-    - "Posts for your profile and your page"
-    - "Written from what your business does"
-    - "Facebook, Instagram and more too"
-    - "Nothing posts without your OK"
+    - "Profile and company page posts"
+    - "Built from your own wins and lessons"
+    - "Reports on which posts do best"
+    - "You approve every post first"
   cta: "Start your free trial"
-promo: "Haven't posted on LinkedIn since spring? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) drafts your LinkedIn posts for the week and holds each one until you say yes."
+promo: "Haven't posted on LinkedIn since spring? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can turn last month's projects into a week of LinkedIn drafts, and none of them post until you approve."
 templates:
   intro:
     - title: "First post on a new company page"
@@ -168,10 +168,10 @@ templates:
       text: |
         A recent project for a [type of client] in [City]:
 
-        The problem: [what they were dealing with].
-        What we did: [the work, in one or two lines].
-        How long it took: [time].
-        The result: [result, with a real number if you have one].
+        Where they started: [the situation when they called us].
+        What changed: [the work, in one or two lines].
+        Time to finish: [time].
+        Where they are now: [result, with a real number if you have one].
 
         Thanks to [Client] for letting us share this.
     - title: "Thank a client"
@@ -259,23 +259,23 @@ templates:
       text: |
         We're hiring a [Job title] at [Business] in [City].
 
-        What you'll do: [main duties].
-        What we offer: [pay range, schedule, training, benefits].
-        Who we're looking for: someone who [trait you care about most].
+        The role: [main duties].
+        Pay and perks: [pay range, schedule, benefits].
+        You'll fit in if you [trait you care about most].
 
         Apply here: [Link]. Know someone who fits? Tag them below.
     - title: "Welcome a new hire"
       text: |
-        Please welcome [Name] to the [Business] team.
+        New face at [Business]: meet [Name], our new [role].
 
-        [Name] joins us as our new [role] after [past experience]. Clients will start hearing from [him/her/them] about [what they'll handle].
+        [Name] comes to us after [past experience]. If you work with us, you'll soon hear from [him/her/them] about [what they'll handle].
 
-        Glad to have you, [Name].
+        Glad you're here, [Name].
     - title: "Work anniversary"
       text: |
         [Number] years ago, [Name] joined [Business] as our [first role].
 
-        Today [he/she/they] [current role or what they're known for]. Clients ask for [Name] by name, and we understand why.
+        Today [he/she/they] [current role or what they're known for]. More than one client has asked for [Name] by name this year.
 
         Thank you for everything, [Name].
     - title: "Team spotlight"
@@ -340,9 +340,9 @@ templates:
         What it means for [type of customer], in plain words: [one or two lines].
 
         What to do now: [one action]. Questions? Ask below and I'll answer.
-    - title: "Fill in the blank"
+    - title: "Finish the sentence"
       text: |
-        Fill in the blank:
+        Finish this sentence for me:
 
         "The best advice I ever got about [topic] was ______."
 
@@ -382,14 +382,14 @@ templates:
   industry:
     - title: "Accountant or bookkeeper"
       text: |
-        Tax season starts in [number] weeks. Business owners, gather these now:
+        Business owners: [number] things to do before December 31.
 
-        - [Document 1]
-        - [Document 2]
-        - [Document 3]
-        - [Document 4]
+        - [Year-end task 1]
+        - [Year-end task 2]
+        - [Year-end task 3]
+        - [Year-end task 4]
 
-        Your appointment goes faster, and you'll catch missing receipts while there's still time. Book with [Business]: [Link]
+        Do these now and your tax appointment will be shorter and calmer. Questions? Message [Business] or book here: [Link]
     - title: "Marketing agency"
       text: |
         We looked at [number] small business websites this month. The same issue came up again and again: [issue].
@@ -448,19 +448,19 @@ faqs:
   - q: "Should I post from my personal profile or my company page?"
     a: "Use both. Posts from a person's profile often reach more people, so share stories, lessons and opinions there. Use the company page for news, hiring and client wins, then reshare those posts from your profile."
   - q: "How often should a small business post on LinkedIn?"
-    a: "Two or three times a week is plenty for most owners. A steady pace you can keep beats a burst of daily posts followed by months of silence."
+    a: "Two or three times a week is plenty for most owners. Pick a pace you could keep up in your busiest month, since people notice when a profile goes dark."
   - q: "How long should a LinkedIn post be?"
-    a: "Most good posts run from a few lines to a few short paragraphs. Only the first two or three lines show before people tap to see more, so put your main point there."
+    a: "Most good posts run from a few lines to a few short paragraphs. LinkedIn cuts posts off after the opening lines with a see more link, so your hook has to fit up top."
   - q: "Can AI write LinkedIn posts for my business?"
-    a: "Yes. An AI tool can draft posts from your notes, past posts and what it knows about your business. Read each one before it goes out, fix any detail it got wrong and make sure it sounds like you."
+    a: "Yes. AI can turn your notes, client wins and past posts into drafts. Treat each one as a first draft: check names and numbers, add a detail only you know and cut anything you wouldn't say out loud."
 ---
 > **Short answer:** A good LinkedIn post shares one useful idea, story or result in plain words, with the main point in the first two lines. For example: "A quick tip for [type of reader]: [the tip]. Most people skip this because [reason]. It takes [time] and saves you [result]."
 
 LinkedIn is where clients, partners and future hires check who you are before they reply to your email. For a small business, a profile with no posts can look like nobody is home. A few honest posts a week fix that.
 
-This guide is for owners, founders and managers who know they should post on LinkedIn but stall on what to say. Every template is short, written in plain words and quick to fill in.
+This guide is for owners, founders and managers who know they should post on LinkedIn but stall on what to say. Each template is short and uses everyday words, so you can fill one in over coffee.
 
-Inside you'll find 54 LinkedIn post templates in 9 groups. They cover introductions, lessons from running a business, tips, client wins, company news, hiring, polls and questions, networking posts and a set by industry.
+There are 54 templates below, sorted into 9 groups: introductions, lessons from running a business, tips, client wins, company news, hiring, polls and questions, networking posts and a set by industry.
 
 ## What Makes a Good LinkedIn Post?
 
@@ -473,11 +473,11 @@ Inside you'll find 54 LinkedIn post templates in 9 groups. They cover introducti
 
 ## 54 LinkedIn Post Templates
 
-Swap anything in square brackets for your own details. [Link] is your website, booking page or event page.
+Fill in the parts in square brackets. [Link] means your website, booking page or event page.
 
 ### Introduce Yourself and Your Business
 
-Start here if your profile or company page is new or has gone quiet. Pin the best one to the top of your page.
+Start here if your profile or company page is new or has gone quiet. Feature the best one at the top of your profile.
 
 [[TPL intro]]
 
@@ -527,15 +527,15 @@ Thanking someone in public costs nothing and builds goodwill. Tag people only wh
 
 ### By Industry
 
-Starters for common kinds of business that sell to other businesses or to professionals. Mix them in with the groups above.
+Starters for common kinds of business that sell to other businesses or to professionals. Rotate them with posts from the other groups.
 
 [[TPL industry]]
 
 ## How Leo Drafts LinkedIn Posts in Morning Telos
 
-In Morning Telos, LinkedIn posts are a job for [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. You tell him what's going on, like a finished project, a new hire or an event, and he plans the week's posts, writes each one in your voice and schedules it to your LinkedIn profile or company page. He can post to Facebook, Instagram, Pinterest, Threads, TikTok, X and YouTube too, and he reports which posts do best. Every draft waits in a queue until you approve it, edit it or ask for another try.
+Morning Telos gives LinkedIn to [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager. Mention a finished project, a new hire or an upcoming event in chat, and Leo turns it into a plan for the week. He writes the posts to sound like you and schedules them to your personal profile, your company page or both. You see every draft first and can approve it, change a line or send it back.
 
-[Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, does keyword research. That helps when you want posts and your profile to use the words your clients use when they search.
+Leo also covers Facebook, Instagram, Pinterest, Threads, TikTok, X and YouTube, and he tells you which posts got the most response. His teammate [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, researches the words your clients search for, which is useful for your LinkedIn headline and About section.
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-social.webp)
 
@@ -543,7 +543,7 @@ In Morning Telos, LinkedIn posts are a job for [Leo](/ai-employees/ai-social-med
 
 ## When to Post on LinkedIn
 
-You don't need every group every week. Here's a simple mix for an owner who posts two or three times a week.
+Nobody uses all nine groups in a single week. For two or three posts a week, a rough rhythm like this works.
 
 | Template group | How often | Good moments |
 |---|---|---|
@@ -552,7 +552,7 @@ You don't need every group every week. Here's a simple mix for an owner who post
 | Tips and Know-How | Once a week | When a client asks a good question |
 | Client Wins | Two or three times a month | When a project ends and the client agrees to share |
 | Company News and Events | When something happens | New service, new office, events, year end |
-| Hiring and Your Team | Once a month, more when hiring | Job openings, new hires, anniversaries |
+| Hiring and Your Team | Monthly, or weekly while hiring | Job openings, new hires, anniversaries |
 | Polls and Questions | Every other week | Slow weeks, or when you want to learn something |
 | Networking and Thank-You | After events and referrals | Conferences, introductions, partner wins |
 
@@ -581,4 +581,4 @@ If you post the same news on Facebook, start from these [Facebook post templates
 
 ## Show Up on LinkedIn Every Week
 
-A few honest posts a week keep your business in front of the people who send you work. If writing them keeps slipping to next week, let an AI teammate draft them for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=linkedin-post-templates) and see what Leo plans for your first week. Trade businesses can also see how it works for [home services](/solutions/home-services/).
+A few honest posts a week keep your business in front of the people who send you work. If LinkedIn always lands at the bottom of your to-do list, hand the first drafts to an AI teammate. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=linkedin-post-templates) and ask Leo for a week of LinkedIn posts from your recent work. If you run a trade business, you can also read how the team helps [home services](/solutions/home-services/) companies.
