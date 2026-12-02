@@ -1,0 +1,158 @@
+---
+title: "Writesonic Review (2027): Is It Worth It?"
+description: "Writesonic review for 2027: how its AI search tracking, Action Center and article writer work, who the $79/month Starter plan fits, and what changed in 2026."
+category: reviews
+date: 2027-04-11
+image: /img/blog/writesonic-review.webp
+image_alt: "Statue of Theseus beside screenshots of Writesonic"
+team: [theseus, cyrus]
+faqs:
+  - q: "Is Writesonic worth it?"
+    a: "Writesonic is worth it for marketing teams, agencies and online stores that want to see how ChatGPT, Gemini and Google AI Overviews talk about them, then act on it with articles and site fixes. It is a big step up in price from the old AI writer. Owners who mainly want a cheap AI writer may find it more than they need."
+  - q: "Is Writesonic free?"
+    a: "No. Writesonic has no free plan. Starter, Basic and Growth each come with a 7-day free trial, and you need a card to start it. The card isn't charged until the trial ends, though your bank may show a temporary $1 hold. Starter then costs $79/month billed yearly or $99/month billed monthly."
+  - q: "What is Writesonic best for?"
+    a: "Writesonic is best for tracking your brand in AI answers and fixing the gaps it finds. It runs your chosen prompts every day, shows which competitors get named and which pages get cited, and ranks what to fix. Its AI Article Writer, site audits and WordPress publishing help you close those gaps in one place."
+  - q: "What are the best Writesonic alternatives?"
+    a: "It depends on what you need next. Morning Telos suits owners who want pages written and built and emails sent after they approve. Otterly.AI is a lower-cost tracker that watches many AI engines. Semrush covers classic SEO plus AI search, and Frase focuses on audits and content briefs that rank in Google and AI answers."
+  - q: "What is the best option for small businesses that need more than AI search tracking?"
+    a: "For most small businesses, Morning Telos is the better pick. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus checks AI answers every day, Archon builds the pages on your site and Cyrus sends your emails. If daily tracking of a few hundred prompts is the whole job, Writesonic goes deeper."
+offer:
+  kicker: "Morning Telos"
+  title: "Show up in Google and AI answers"
+  text: "Theseus checks what AI chatbots say about your field every day and plans the content to fix it. Archon writes and builds the pages, and nothing goes live until you approve."
+  points:
+    - "AI answers checked every day"
+    - "Keyword research and a content plan"
+    - "Pages built on your own site"
+    - "14-day free trial, no card"
+  cta: "Start your free trial"
+---
+> **Short answer:** Writesonic is worth it for marketing teams, agencies and online brands that want to track how AI chatbots mention them and fix the gaps with articles, audits and page changes in one tool. If you only want a low-cost AI writer, or you'd rather have the pages built and emails sent for you, other tools may fit better.
+
+Writesonic began as an AI writing app. It now calls itself an AI search visibility platform, and it sells to marketing teams, agencies, PR teams and e-commerce brands that want to be named when people ask ChatGPT or Gemini for a recommendation.
+
+This review covers what Writesonic is best at, how it changed in 2026, its main features, its plans, the people it suits, and the tools to try if it isn't a match.
+
+If your last look at Writesonic was as a copywriter, start here. 🔍
+
+**Writesonic is a GEO platform (generative engine optimization) that measures your brand's presence in AI chatbot answers each day and gives you the articles, audits and ranked fixes to grow it.**
+
+![Writesonic homepage](/img/blog/shots/writesonic.webp)
+
+## What Writesonic Is Best At
+
+Writesonic is best at answering one question: when someone asks an AI chatbot about your field, does it name you? You pick the prompts that matter, such as "best payroll app for restaurants." Writesonic runs them on AI platforms every day and shows your visibility, your share of voice, the pages that get cited and the competitors that get named instead of you.
+
+The second strength is what happens after the report. Some trackers stop at a chart. Writesonic adds an Action Center that ranks fixes, an AI Article Writer that drafts the pages you're missing, and site audits that find technical problems. Page changes can be pushed to your CMS in one click. Tracking and fixing live in the same place.
+
+It also covers classic SEO. You can bring in Search Console, GA4 and Keyword Planner numbers, link Ahrefs and Looker Studio, and publishes to WordPress, Sanity and Contentful. Writesonic says more than 10,000 marketing teams use it.
+
+## How Writesonic Changed in 2026
+
+Writesonic is a different product from the one many older reviews describe.
+
+- **The main job moved.** AI search visibility now leads, and article writing is one part of each plan. In its November 2026 release notes, Writesonic's VP of Marketing wrote that some AI engines still call it a content writing tool, adding, "We're past that."
+- **Chatsonic became an agent.** It used to be a ChatGPT-style chatbot. Now it works inside the platform, answers questions about your pages and metrics, plans SEO work and writes in your brand voice, with your approval on every action.
+- **A Starter plan arrived.** Plans now start at $79/month billed yearly.
+- **Limits were cut.** Basic and Growth kept their prices but now include fewer articles, audits, users and projects than they did in March 2026. Older guides and some help articles may show the higher limits, so trust the [current pricing](https://writesonic.com/pricing) over anything you read elsewhere.
+
+New features landed through the year:
+
+- **March 26, 2026:** Brand Explorer, GEO Content Score, an AI Shopping Tracker and Portfolios
+- **May 5, 2026:** Fan-out query tracking in the Chrome extension
+- **June 3, 2026:** Writesonic MCP, so you can query your visibility data from Claude, ChatGPT, Cursor or n8n
+- **June 4, 2026:** Project Hub for teams that run several brands
+- **September 11, 2026:** Prompt targets
+- **September 24, 2026:** Citation Decay
+- **October 14, 2026:** Muse Spark (Meta) tracking
+- **November 4, 2026:** Fact Check, a rebuilt Sentiment view, social citations from YouTube, LinkedIn and Reddit, a rebuilt Shopping view, a new interface and the Outreach Agent
+
+## Writesonic Key Features
+
+### AI Visibility Tracking
+
+Tracking is the core of every plan. Writesonic runs your prompts every day and reports visibility, share of voice, citations and competitors. The self-serve plans watch ChatGPT, Gemini and Google AI Overviews, with a prompt cap that doubles at each step: 50 on Starter, then 100, then 200 on Growth. Enterprise covers 10 platforms, adding Google AI Mode, Perplexity, Claude, Grok, Muse Spark, Bing and Meta AI. Every plan also monitors the ads shown inside ChatGPT and Google AI answers.
+
+### Action Center
+
+The Action Center turns tracking into a to-do list. It ranks each fix by impact, confidence and effort. Fixes include new topics to cover, pages to refresh with 15+ GEO levers, sites worth earning a citation from and technical issues. One click pushes page changes to your CMS. Growth includes a trial with 5 off-page and 5 on-page actions a month. The full Action Center comes with Enterprise.
+
+### AI Article Writer
+
+The article agent runs a 100+ step process for each piece. It researches the audience and the search results, builds an outline, writes the draft, then runs a review by several AI "experts" and a humanizer check. Citations and E-E-A-T checks are built in. Monthly article caps run 15, 25 and 50 across the three self-serve plans, and saved writing styles keep your brand voice steady.
+
+### Site Audit
+
+Site audits crawl your pages for problems that hurt you in Google and AI search, then offer AI fixes. Starter includes 10 audits of up to 100 pages each. Basic includes 20 audits of 1,200 pages, and Growth includes 50 audits of 2,500 pages. That makes Starter a fit for small sites and Growth a fit for large ones.
+
+### Sentiment, Fact Check and Citation Decay
+
+These features show how AI describes you. Sentiment analysis breaks it down by platform and topic, and traces negative claims back to the page and passage that caused them. It comes with Growth and Enterprise. Fact Check finds wrong claims AI makes about your brand and shows where each one came from. Citation Decay marks each cited page as rising or fading, so you know what to refresh. Fact Check and Citation Decay are Enterprise features.
+
+### Outreach Agent and Integrations
+
+The Outreach Agent finds the author of a page that cites your competitors, drafts a personal email, sends it after you approve and flags the replies. It is an Enterprise feature and an add-on you request in the platform. On the integration side, Writesonic connects to WordPress, Sanity, Contentful, Drupal, Vercel and Cloudflare, plus a public API and a Chrome extension. Through MCP, you can pull your Writesonic data into ChatGPT, Claude, Claude Code or Codex.
+
+## Writesonic Pricing
+
+Writesonic sells three self-serve plans and a custom Enterprise plan. Paying yearly saves 20%, and yearly plans are paid 12 months up front.
+
+- **Starter** costs [$79/month on a yearly plan or $99/month paid monthly](https://writesonic.com/pricing). It suits one marketer with one brand.
+- **Basic** costs $199/month yearly or $249/month monthly. It adds a second seat, larger audits and five writing styles.
+- **Growth** costs $399/month yearly or $499/month monthly. It is the first plan with sentiment analysis, a second project and a taste of the Action Center.
+- **Enterprise** is quoted by sales. It adds all 10 tracked AI platforms, Fact Check, Citation Decay, the Outreach Agent and SSO.
+
+| Plan | Billed yearly | Billed monthly | Users | Prompts | Articles a month |
+|---|---|---|---|---|---|
+| Starter | $79/month | $99/month | 1 | 50 | 15 |
+| Basic | $199/month | $249/month | 2 | 100 | 25 |
+| Growth | $399/month | $499/month | 3 | 200 | 50 |
+| Enterprise | Custom | Custom | Custom | Custom | Custom |
+
+![Writesonic plans page](/img/blog/shots/writesonic-pricing.webp)
+
+Extra users cost $50/user/month on Basic and Growth, up to 5 users in all. Agencies have a separate plan, Agency Starter at $150/month, with annual contracts available.
+
+The 7-day free trial needs a card. Self-serve buyers can ask for a full refund within 7 days of their first purchase. Enterprise and agency contracts signed through an order form are non-refundable. For add-ons, renewals and ways to save, see the [Writesonic pricing guide](/blog/writesonic-pricing/).
+
+## Security and Support
+
+Writesonic is SOC 2 Type II, GDPR and HIPAA compliant, and Enterprise adds SSO and SAML. Its terms say it doesn't use your data, including trial data, to train any general-purpose AI model unless you opt in. The platform runs on Microsoft Azure.
+
+Support grows with the plan. Starter and Basic get standard email support. Growth gets priority email. Enterprise gets a dedicated Slack or Teams channel, an account manager and an AI search strategist.
+
+## Who Writesonic Is For
+
+- **In-house marketing teams:** Teams that report on brand visibility get daily numbers, competitor views and a ranked list of fixes.
+- **Agencies:** Pitch projects audit a prospect's AI visibility in 1 to 7 days, and Agency Enterprise adds client workspaces and white-label reports.
+- **E-commerce brands:** Shopping tracking shows how AI assistants recommend products.
+- **PR and brand teams:** Sentiment and Fact Check show what AI says about you and where wrong claims come from.
+- **Sites on WordPress or a headless CMS:** Articles and page fixes can land in your CMS directly.
+
+Writesonic is a weaker fit for a solo owner on a tight budget. Starter covers one user and one project, and the sentiment and Action Center tools start on Growth.
+
+## When Businesses Look Beyond Writesonic
+
+Writesonic shows you the gap and drafts the content to close it. Some small businesses want more of the work done for them, from building the page to sending the follow-up email. Others want a tracker that costs less, or a classic SEO suite. Here are the tools owners often weigh next.
+
+![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
+
+1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, the content plan and rankings, and runs a daily check on the questions people put to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. [Archon](/ai-employees/ai-website-builder/) turns that plan into finished pages on your own site, whether it runs on WordPress, WordPress.com, Webflow, Framer or Shopify, after your OK. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and routes each task. Starter is $49/month and Pro is $149/month after a 14-day free trial with no card. The trade-off is depth: Theseus follows 15 AI questions on Starter (40 on Pro), far fewer than Writesonic's prompt counts, and Archon can't publish to Wix or Squarespace.
+2. **[Otterly.AI](https://otterly.ai/)**: A lean visibility tracker that shows when AI engines bring up your brand and link to your pages. Lite is [$29/month billed monthly](https://otterly.ai/pricing), with a 7-day free trial and no card.
+3. **[Semrush](https://www.semrush.com/)**: A full SEO suite with AI search tracking on its higher plans. The SEO plan is [$117.33/month billed annually](https://www.semrush.com/pricing/seo-ai-search/), and there is a free plan.
+4. **[Frase](https://www.frase.io/)**: A content tool that audits your site, finds topics and drafts articles for Google and AI answers. Starter is [$39/month billed yearly](https://www.frase.io/pricing), with a 7-day free trial and no card.
+
+If you're sizing up dedicated trackers, the [Profound vs Otterly.AI comparison](/blog/profound-vs-otterly-ai/) covers how those two buy and track. Weighing Writesonic against an AI writer instead? See [Jasper vs Writesonic](/blog/jasper-vs-writesonic/).
+
+👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=writesonic-review)**
+
+[[OFFER]]
+
+## Conclusion
+
+Writesonic has grown into a full AI search visibility platform. Daily tracking, the Action Center, the article agent and site audits work together, and the 2026 releases added Fact Check, Citation Decay and the Outreach Agent.
+
+Check the current limits before you buy, since older guides may show more than you'll get today. Use the 7-day trial to see if 50 prompts and 15 articles cover your needs.
+
+If you'd rather have the pages built and the emails sent for you, try Morning Telos. It is an AI team that does the work for your business, with your OK before anything goes out.
