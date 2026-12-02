@@ -93,7 +93,7 @@ entries:
 
       - Per-user pricing can climb as the team grows
       - Covers social only, with no newsletter tools
-      - Trials cap daily posts and skip bulk scheduling
+      - The trial limits how much you can post per day
 
       **Pricing**
 
@@ -149,7 +149,7 @@ entries:
       - Uma AI explains why numbers moved
       - Reels and Stories analytics for Instagram
       - Competitor and industry benchmarks on Scale
-      - Free plan, plus a 14-day trial with no card
+      - Lasting free plan and a no-card trial
 
       **Cons**
 
@@ -234,7 +234,7 @@ entries:
     best_for_short: "Visual brands"
     price_short: "$18.75/month"
     body: |
-      [Later](https://later.com/) is a social media scheduler with analytics, built for brands that post mostly on Instagram, TikTok and Facebook. Best time to post shows right on the calendar for those networks, and the Link in Bio page tracks every click. Scale adds competitive benchmarking, brand mentions and a brand health view. Its AI Ideas and Caption Writer draw from a monthly pool of credits. It suits visual brands that want timing help and simple reports in one place.
+      [Later](https://later.com/) is a social media scheduler with analytics, built for brands that post mostly on Instagram, TikTok and Facebook. Best time to post shows right on the calendar for those networks, and the Link in Bio page tracks every click. Scale adds competitive benchmarking, brand mentions and a brand health view. Monthly AI credits pay for AI Ideas and the Caption Writer. It suits visual brands that want timing help and simple reports in one place.
 
       **Pros**
 
@@ -307,7 +307,7 @@ entries:
 
       **Cons**
 
-      - Adding X means a separate monthly fee
+      - X profiles carry their own monthly charge
       - Stops at social, so email lives elsewhere
       - So many features can feel heavy for one person
 
@@ -326,7 +326,7 @@ entries:
     best_for_short: "Agencies on a budget"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler built for small businesses and agencies that send reports to someone else. Analytics come with PDF reports, and higher plans add white label reports in your own branding. It also handles review management and client approvals in the same place. Extra social accounts and users are cheap to add, so the bill grows slowly. It suits agencies and multi-location brands that want shareable reports at a lower price.
+      [SocialPilot](https://www.socialpilot.co/) is a budget-friendly posting and reporting tool for small businesses and agencies that send reports to someone else. Analytics come with PDF reports, and higher plans add white label reports in your own branding. It also handles review management and client approvals in the same place. Extra social accounts and users are cheap to add, so the bill grows slowly. It suits agencies and multi-location brands that want shareable reports at a lower price.
 
       **Pros**
 
