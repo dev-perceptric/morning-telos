@@ -53,7 +53,7 @@ Here is how they stack up where it counts. ⚖️
 
 ![GoHighLevel homepage](/img/blog/shots/gohighlevel.webp)
 
-![Thryv help center](/img/blog/shots/thryv.webp)
+![Thryv investor relations website](/img/blog/shots/thryv.webp)
 
 ## Who Each Platform Is Built For
 

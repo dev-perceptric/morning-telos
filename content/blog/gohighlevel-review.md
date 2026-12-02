@@ -1,0 +1,163 @@
+---
+title: "GoHighLevel Review (2027): Is It Worth It?"
+description: "GoHighLevel review for 2027: what the agency CRM does, how sub-accounts and AI add-ons work, what it costs from $97/month and who it fits best."
+category: reviews
+date: 2027-02-13
+image: /img/blog/gohighlevel-review.webp
+image_alt: "Marble bust in sunglasses holding a coffee mug"
+team: [midas, leo]
+faqs:
+  - q: "Is GoHighLevel worth it?"
+    a: "GoHighLevel is worth it for marketing agencies and for owners who want a CRM, funnels, two-way texting and automations in one login. Unlimited contacts and users come on every plan. It's a weaker fit if you don't want to build workflows yourself, or if a growing usage bill for texts, calls and AI would strain your budget."
+  - q: "Is GoHighLevel free?"
+    a: "No. GoHighLevel has no free plan. You can try any plan free for 14 days with full access to that tier. Billing starts on its own when the trial ends unless you cancel, and phone or other usage fees can apply during the trial. Back-to-back trials aren't allowed, so plan your test before you start."
+  - q: "What is GoHighLevel best for?"
+    a: "GoHighLevel is best for agencies that run marketing for many clients. Each client gets a sub-account, the app can carry the agency's logo, and the Founder plan lets the agency resell the software as its own. Single businesses use it for fast lead follow-up by text and email, booking and review requests."
+  - q: "What are the best GoHighLevel alternatives?"
+    a: "Morning Telos suits owners who want an AI team to reply to leads and follow up quotes from their own inbox. Thryv suits local service businesses that want invoices, payments and listings in one place. Keap is a CRM with marketing automation, and HubSpot has free CRM tools for up to 2 users."
+  - q: "What is the best option for small businesses that need more than a CRM?"
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns and social posts. It doesn't text or take calls, so if missed call text-back matters most, GoHighLevel fits better."
+offer:
+  kicker: "Morning Telos"
+  title: "Lead follow-up, done by your AI team"
+  text: "Midas replies to new leads and follows up quotes from your own inbox, and Leo plans your posts. Nothing goes out without your OK."
+  points:
+    - "Lead replies from Gmail or Outlook"
+    - "Keeps your CRM up to date"
+    - "You approve before anything sends"
+    - "14-day free trial, no card"
+  cta: "Start your free trial"
+---
+> **Short answer:** GoHighLevel is worth it for marketing agencies and growth-minded owners who want a CRM, funnels, two-way texting and automations under one login, because unlimited contacts and users come on every plan from [$97/month](https://www.gohighlevel.com/pricing). Owners who would rather have the follow-up work done for them, or who don't want to build automations, may be happier with a simpler tool.
+
+GoHighLevel is a sales and marketing platform that puts a CRM, websites, texting, email, booking and AI tools in one account. The company now goes by HighLevel on its own site, though most people still search for the old name. Agencies use it to run client accounts, and plenty of single businesses use it as their whole marketing setup.
+
+This review covers what it does best, the features that matter most, how the bill really works, who it suits and the tools owners weigh next.
+
+By the end, you'll know whether it earns a place in your business. 🔍
+
+**GoHighLevel is an all-in-one marketing and CRM platform that lets agencies and small businesses capture leads, follow up by text and email, book appointments and, on the top plan, resell the software under their own brand.**
+
+![GoHighLevel homepage](/img/blog/shots/gohighlevel.webp)
+
+## What GoHighLevel Is Best At
+
+GoHighLevel is best at replacing a stack of separate apps. A service business might pay for a website builder, an email tool, a booking app, a review tool and a CRM. GoHighLevel bundles all of them. Contacts and users are unlimited on every plan, so adding staff or growing your list doesn't push you to a higher tier.
+
+It's also built around agencies from the ground up. One agency account runs many sub-accounts, one per client, each with its own contacts, calendars and automations. On the Unlimited plan, clients log in to a desktop app that shows the agency's logo. On the Founder plan, the agency can sell the software as its own product and add a markup to texting, email and AI usage.
+
+The third strength is speed to lead. Two-way texting, missed call text-back and workflows that fire the moment a form comes in mean a new lead can hear back within minutes. For a local business that wins jobs by calling back first, that speed can matter more than any other feature.
+
+## GoHighLevel Key Features
+
+### Sub-Accounts for Clients and Locations
+
+Starter includes 3 sub-accounts. Unlimited and Founder include as many as you need. Each one is walled off from the others, which helps agencies keep client data apart and helps owners with several locations run each one on its own.
+
+There's one catch for clients. Only agency admins and agency users can contact GoHighLevel support. A business on a sub-account goes through its agency for help.
+
+### CRM, Pipelines and One Inbox
+
+The CRM stores contacts and tracks deals through custom pipelines, with custom dashboards and reports. Conversations from SMS, email, calls, web chat, social DMs and WhatsApp land in one inbox.
+
+Texting and calling run on GoHighLevel's built-in phone system, called LC Phone, at rates matched to Twilio. WhatsApp costs $10/month per sub-account plus Meta's own fees.
+
+### Websites, Funnels, Booking and Payments
+
+You can build websites, funnels, landing pages, forms, surveys and quizzes on your own domains. Booking calendars send reminders and tie into the CRM, so a lead can book from a funnel page and drop straight into a pipeline.
+
+The same account hosts online courses and member communities. It takes payments and sends invoices through Stripe, PayPal, Square and other providers, which helps when clients already use different processors.
+
+### Workflow Automation
+
+Workflows are built from triggers and actions. Common ones include missed call text-back, follow-up sequences after a form fill and review requests after a job. Most actions are included, while premium actions cost $0.01 per run unless you buy a Workflow Pro tier.
+
+The builder keeps growing. In December 2026, GoHighLevel connected loyalty and referral programs to workflows, with 12 new triggers and 5 new actions. A Workflow AI Builder can draft an automation from a short description.
+
+### AI Assistants and AI Agents
+
+GoHighLevel's AI comes in two groups.
+
+- **Free assistants:** Ask AI, AI Studio, Content AI, Funnel and Website AI, and Workflow AI Builder help you write copy, build pages and set up automations. They're free for agency users on every plan within fair use. Some cost extra for sub-account users who don't have an AI Employee plan.
+- **Paid agents:** Conversation AI answers chats and texts, Voice AI takes phone calls and books appointments, Reviews AI suggests review replies, and Managed Agents run tasks for you.
+
+The paid agents come through AI Employee plans per sub-account. Growth is $50/month and includes 1,000 Conversation AI responses, 100 Voice AI minutes and 100 Managed Agent runs a month. Unlimited is $97/month and removes the caps on Conversation AI, Voice AI and Reviews AI within fair use. A $20/month Starter tier is open only to agencies on the Founder plan. You can also pay per use instead.
+
+## GoHighLevel Pricing
+
+Every plan is billed monthly, with no long-term contract.
+
+| Plan | Price | What it adds |
+|---|---|---|
+| Starter | [$97/month](https://www.gohighlevel.com/pricing) | 3 sub-accounts, workflow and campaign builders, two-way SMS and email, chat and phone support |
+| Unlimited | $297/month | Unlimited sub-accounts, white-label desktop app, basic API, rebilling usage to clients at cost |
+| Founder | $497/month | SaaS mode for reselling, rebilling with markup, advanced API, ready-made industry solutions, project management, meeting rooms and events |
+| Enterprise | Custom pricing, contact sales | Custom plan for high volume businesses and agencies |
+
+![GoHighLevel plans page](/img/blog/shots/gohighlevel-pricing.webp)
+
+The Founder plan used to be called Agency Pro, and some help pages still use the old name.
+
+The plan price is only part of the bill. Usage is paid from a prepaid Agency Wallet that tops itself up from your card when it falls below a minimum you set. Common charges:
+
+- **Phone numbers:** a local number is $1.15/month in the US and Canada
+- **Texts:** $0.00747 per SMS segment in the US and Canada, plus carrier fees
+- **Email:** $0.675 per 1,000 emails through LC Email
+- **AI:** AI Employee plans per sub-account, or pay-per-use rates
+
+Add-ons cover bigger needs. A white-label mobile app is $497/month, SEO tools powered by Search Atlas are $79/month per sub-account, and HIPAA compliance is $297/month account-wide. HIPAA can't be turned off or refunded once it's on. For a line-by-line look at usage rates and ways to trim the bill, read the [GoHighLevel pricing guide](/blog/gohighlevel-pricing/).
+
+### Trial, Cancellation and Refunds
+
+You can try any plan free for 14 days with full access to that tier. Billing starts on its own when the trial ends. Phone and other usage fees can apply during the trial, and you can't run back-to-back trials.
+
+After that, you can cancel any time from Agency Settings, by support ticket or by phone. Your data is kept for 90 days and then deleted, and your phone numbers are released. If you only need a break, a Pause Plan keeps your data for $27/month.
+
+Fees are non-refundable under GoHighLevel's Terms of Service, though the billing team can grant refunds at its own discretion. If you leave with credit in your wallet, ask for it within 30 days of canceling or you lose it.
+
+## Support and Security
+
+Support is open 24/7 by live chat inside the desktop app, with an AI or human agent. You can also join a Zoom support room with a live agent, open a ticket or call. New accounts get a trial team first, then a success team for the first 90 days. A premium support add-on costs $500/month for teams that want more.
+
+On security, GoHighLevel has annual SOC 2 Type II assessments and is certified under the EU-U.S. Data Privacy Framework. It runs on Google Cloud with TLS 1.2 or higher in transit and AES-256 at rest, plus two-factor sign-in, SSO, permissions and audit logs. Accounts can support HIPAA with a Business Associate Agreement, but only after you add the paid HIPAA add-on.
+
+## What to Expect in Setup
+
+GoHighLevel gives you a big box of parts. You or your agency put them together: the pipelines, the calendars, the workflows and the funnel pages. On the Founder plan, ready-made industry solutions give you a head start.
+
+If you'd rather not build it yourself, GoHighLevel sells an Advanced Account Setup for $1,000 one time. Another route is to hire an agency that already runs GoHighLevel, since the product is designed around agencies.
+
+## Who GoHighLevel Is For
+
+- **Marketing agencies:** Sub-accounts, the white-label app and rebilling let you run and charge for many clients from one place.
+- **Freelancers and consultants:** Starter is designed for one business or a few clients, with all core features.
+- **Software resellers:** The Founder plan's SaaS mode creates client accounts on its own when someone buys through Stripe, and locks accounts when payments fail.
+- **Single businesses that live on lead speed:** Real estate teams, dentists, gyms and restaurants use it for texting, booking and reviews. A restaurant edition left private beta in November 2026 as a Founder plan exclusive.
+- **Owners with several locations:** Each location can get its own sub-account and inbox.
+
+It's a weaker fit for owners who want to hand off the work itself, or who don't want to watch a usage wallet each month.
+
+## When Businesses Look Beyond GoHighLevel
+
+GoHighLevel gives you tools to build almost any marketing system. Some owners find the build is the hard part. Others want someone, or something, to write the replies and chase the quotes for them. Some want invoices, payments and listings to sit closer to the center. These are the tools they often look at next.
+
+1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't text or take calls.
+2. **[Thryv](https://www.thryv.com/)**: Software for local service businesses, with booking, estimates, invoices, ThryvPay and listings, plus done-for-you marketing from Thryv staff. Pricing is custom, so you get a quote on a demo call.
+3. **[Keap](https://keap.com/)**: A CRM with marketing automation for following up with leads by email and text. It starts at [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts.
+4. **[HubSpot](https://www.hubspot.com/)**: A CRM platform with free tools for up to 2 users and paid hubs for marketing, sales and service as you grow.
+
+![Morning Telos Reports page with new leads and what moved them (sample data)](/img/blog/shots/morning-telos-reports.webp)
+
+For a side-by-side look at the second option, read [GoHighLevel vs Thryv](/blog/gohighlevel-vs-thryv/). For a wider field, see the [best all-in-one marketing platforms](/blog/best-all-in-one-marketing-platform/).
+
+👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gohighlevel-review)**
+
+[[OFFER]]
+
+## Conclusion
+
+GoHighLevel is a strong choice for agencies and for owners who want one login for their CRM, funnels, texting, booking and reviews. Unlimited contacts and users, plus sub-accounts and reselling, give it room to grow.
+
+Plan for two things. You'll build most of the system yourself, and your monthly bill grows with texts, calls, email and AI. Use the 14-day trial to set up one real workflow before you commit.
+
+If you want the follow-up written and sent for you instead, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
