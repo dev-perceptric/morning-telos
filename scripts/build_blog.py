@@ -393,5 +393,7 @@ if __name__ == "__main__":
     for c in CATEGORIES:
         if any(p["category"] == c for p in posts):
             build_index(posts, c)
+        else:
+            shutil.rmtree(SITE / "blog" / "category" / c, ignore_errors=True)  # no live posts yet
     build_rss(posts)
     print("sitemap urls", build_sitemap())
