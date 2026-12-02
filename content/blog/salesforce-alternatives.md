@@ -481,7 +481,7 @@ faqs:
   - q: "What should a good Salesforce alternative include?"
     a: "Look for contact and deal records, a pipeline you can read quickly, email and calendar sync, reminders and simple reports. Work out the cost for everyone on your team, and look for a free trial. The strongest pick handles follow-up too. Morning Telos drafts each reply and waits for your OK."
   - q: "Which Salesforce alternative is best for businesses that need more than a CRM?"
-    a: "For most small businesses, Morning Telos fits best. It gives you an AI team that does the work for your business, with your OK before anything goes out. Midas handles lead replies and booked calls, and other teammates cover email, support and social posts. If your team lives on the phone and needs a dialer, Close is the better pick."
+    a: "Morning Telos is the one to try first. It gives you an AI team that does the work for your business, with your OK before anything goes out. Midas handles lead replies and booked calls, and other teammates cover email, support and social posts. If your team lives on the phone and needs a dialer, Close is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Leads answered and quotes chased by your AI team"

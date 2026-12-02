@@ -160,7 +160,7 @@ entries:
       **Pricing**
 
       - Free trial: no card needed
-      - Standard: $50/month, 15 accounts and 3 users
+      - Essentials: $30/month, 7 accounts and 1 user
       - Premium: $100/month, 25 accounts, client approval and white label reports
       - Ultimate: $200/month, 50 accounts and unlimited users
     best_for: "Growing agencies that add clients often and want approvals and branded reports at a fair price."
@@ -191,7 +191,7 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Professional: [$199/month per user billed annually](https://www.hootsuite.com/plans), unlimited social accounts
+      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
       - Advanced: $399/month per user billed annually, with team approvals and message routing
       - Enterprise: Custom pricing, request a demo
     best_for: "Agencies with enterprise clients that want listening, routing and approvals in one place."
@@ -222,7 +222,7 @@ entries:
       **Pricing**
 
       - Free trial: 30 days, no card
-      - Standard: [$199/month per seat billed yearly](https://sproutsocial.com/pricing/) or $249/month per seat billed monthly
+      - Essentials: [$79/month per seat billed yearly](https://sproutsocial.com/pricing/) or $99/month per seat billed monthly
       - Professional: $299/month per seat billed yearly or $399/month per seat billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Agencies with a few large clients that want deep reports and a shared inbox for each one."
@@ -346,7 +346,7 @@ entries:
       **Pricing**
 
       - Free: 2 profiles, 1 user, 10 posts per month per profile
-      - Launch: [From $39/month billed yearly](https://www.iconosquare.com/plans-and-pricing) or from $46/month billed monthly, with automated reports
+      - Starter: [From $10/month billed yearly](https://www.iconosquare.com/plans-and-pricing) or from $13/month billed monthly, up to 3 profiles
       - Scale: From $79/month billed yearly or from $95/month billed monthly, 5 profiles and 3 users
       - Custom: From $139/month billed yearly or from $167/month billed monthly, with white-label reports
     best_for: "Agencies that sell detailed reporting and need answers ready before each client call."
@@ -377,8 +377,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Pro, no card
-      - Pro: [$99/month billed monthly](https://socialbee.com/pricing/) or $1,188/year billed annually, 5 workspaces
-      - Pro50 (Agency): $179/month billed monthly or $2,148/year billed annually, 10 workspaces
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 1 workspace
+      - Pro: $99/month billed monthly or $1,188/year billed annually, 5 workspaces
       - Pro150 (Agency): $449/month billed monthly or $5,388/year billed annually, 30 workspaces
     best_for: "Agencies that keep each client's feed full with sorted, recycled evergreen posts."
 
@@ -438,9 +438,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Growth: [$37.50/month billed yearly](https://later.com/pricing/) or $50/month billed monthly, 2 social sets
+      - Starter: [$18.75/month billed yearly](https://later.com/pricing/) or $25/month billed monthly, 1 social set
+      - Growth: $37.50/month billed yearly or $50/month billed monthly, 2 social sets
       - Scale: $82.50/month billed yearly or $110/month billed monthly, 6 social sets
-      - Extra social set: $11.25/month billed yearly or $15/month billed monthly
     best_for: "Agencies with Instagram and TikTok clients that may also want creator campaigns."
 faqs:
   - q: "What is a social media tool for agencies?"

@@ -470,7 +470,7 @@ entries:
     best_for: "Every local landscaper who wants project photos and offers to show up on Google Maps for free."
 faqs:
   - q: "What is a social media tool for landscapers?"
-    a: "A social media tool for landscapers is software that helps a landscaping company plan, create, schedule and track posts on Facebook, Instagram, Google and other networks. Some tools only schedule posts you write. Others design graphics from your photos or use AI to plan and write the posts for you to approve."
+    a: "A social media tool for landscapers is an app a landscaping company uses to plan, create, schedule and track posts on Facebook, Instagram, Google and other networks. Some tools only schedule posts you write. Others design graphics from your photos or use AI to plan and write the posts for you to approve."
   - q: "What should landscapers post on social media?"
     a: "Before-and-after photos of real yards work best. Add short videos of a crew laying sod or pavers, seasonal tips like when to aerate, crew spotlights, client reviews and simple offers, like fall cleanup openings. Post on a steady schedule through the year, including winter, so people remember you when spring arrives."
   - q: "How often should a landscaping company post?"

@@ -171,7 +171,7 @@ entries:
     best_for_short: "Shopify and online stores"
     price_short: "$40/month"
     body: |
-      [Gorgias](https://www.gorgias.com/) is a support desk made for Shopify sellers and other online shops. Every channel from email to Instagram flows into one inbox, and each ticket shows what that shopper bought. Your team can cancel orders, hand out discounts or suggest an upgrade without leaving the thread. Its AI Agent knows store questions well, so it tracks orders, manages returns and recommends products using your rules. You pay by monthly ticket count, however many seats you use. It fits shops where most questions are about orders.
+      [Gorgias](https://www.gorgias.com/) is a helpdesk for online shops, Shopify sellers most of all. Every channel from email to Instagram flows into one inbox, and each ticket shows what that shopper bought. Your team can cancel orders, hand out discounts or suggest an upgrade without leaving the thread. Its AI Agent knows store questions well, so it tracks orders, manages returns and recommends products using your rules. You pay by monthly ticket count, however many seats you use. It fits shops where most questions are about orders.
 
       **Pros**
 
@@ -246,7 +246,7 @@ entries:
 
       - Higher-tier hubs are priced one by one
       - Campaign and quote emails still need a writer
-      - So many tools can be a lot for a tiny team
+      - The full platform can overwhelm a tiny team
 
       **Pricing**
 
@@ -324,7 +324,7 @@ entries:
     best_for_short: "Stores that sell in chat"
     price_short: "$19/user/month"
     body: |
-      [Text by LiveChat](https://www.livechat.com/) is the new name for LiveChat's chat software, aimed at small teams and shops that help and sell in one window. A live view shows each visitor's pages and cart, so staff can jump in before a shopper leaves. The AI Agent answers and suggests products around the clock and looks up order status in Shopify or WooCommerce. It fits stores that see chat as a sales tool.
+      [Text by LiveChat](https://www.livechat.com/) is the new name for LiveChat's chat software, aimed at small teams and shops that help and sell in one window. A live view shows each visitor's pages and cart, so staff can jump in before a shopper leaves. Day and night, its AI Agent fields questions, recommends items and checks orders in Shopify or WooCommerce. It fits stores that see chat as a sales tool.
 
       **Pros**
 
@@ -384,7 +384,7 @@ entries:
     best_for_short: "Teams building a support bot"
     price_short: "$32/month"
     body: |
-      [Chatbase](https://www.chatbase.co/) is a tool for building AI agents that answer customer questions over chat, email and voice from your own content. Upload your content to train one with no code, then place it on your site, on messaging apps or on the phone. With Actions it can check an order, change a record or log a ticket, and a person takes over with the whole chat in view. You choose AI models from OpenAI, Anthropic, Google and others. It suits teams that want a custom support agent fast.
+      [Chatbase](https://www.chatbase.co/) is a tool for building AI agents that answer customer questions over chat, email and voice from your own content. Upload your content to train one with no code, then place it on your site, on messaging apps or on the phone. With Actions it can check an order, change a record or log a ticket, and a person takes over with the whole chat in view. It suits teams that want a custom support agent fast.
 
       **Pros**
 
@@ -415,7 +415,7 @@ entries:
     best_for_short: "Teams automating routine tickets"
     price_short: "$150/month"
     body: |
-      [Botpress](https://botpress.com/) is an AI agent platform for support teams that want routine tickets cleared before a rep sees them. Describe the agent in plain words to build it, and it keeps learning from your help docs and from tickets your reps close. The same agent works on your site, messaging apps, Slack, Teams, SMS and email. Your rules decide when it steps aside, and the rep gets a short summary. Spam never eats into your monthly count. It fits teams with a steady stream of easy questions.
+      [Botpress](https://botpress.com/) is an AI agent platform for support teams that want routine tickets cleared before a rep sees them. Describe the agent in plain words to build it, and it keeps learning from your help docs and from tickets your reps close. The same agent works on your site, messaging apps, Slack, Teams, SMS and email. Your rules decide when it steps aside, and the rep gets a short summary. It fits teams with a steady stream of easy questions.
 
       **Pros**
 
@@ -446,7 +446,7 @@ entries:
     best_for_short: "Builders and agencies"
     price_short: "See pricing"
     body: |
-      [Voiceflow](https://www.voiceflow.com/) is a dedicated agent builder designed for support teams that want both chat and phone bots. Playbooks, flows and a knowledge base shape how each agent talks, and it can run on your site, a phone line, SMS or your own app, passing callers to a person when needed. Before launch you can run test chats and replay recorded calls. Its Atlas helper can draft an agent for you, and agencies can run many client accounts. It fits teams with someone who likes to build.
+      [Voiceflow](https://www.voiceflow.com/) is a dedicated agent builder designed for support teams that want both chat and phone bots. Playbooks, flows and a knowledge base shape how each agent talks, and it can run on your site, a phone line, SMS or your own app, passing callers to a person when needed. Before launch you can run test chats and replay recorded calls. Agencies can run many client accounts from one login. It fits teams with someone who likes to build.
 
       **Pros**
 
@@ -509,7 +509,7 @@ faqs:
   - q: "What should a good Help Scout alternative include?"
     a: "Look for a shared inbox, saved replies, a help center, clear reports and a price that fits your team. Check how AI is billed, by seat, by outcome or by conversation. Then ask whether the AI drafts for review or answers alone. Morning Telos drafts every reply and waits for your OK."
   - q: "Which Help Scout alternative is best for businesses that need more than a shared inbox?"
-    a: "Morning Telos is the strongest fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. On that team, Irene answers support, Midas handles sales leads, and others cover email, social and SEO. If you need order actions for a Shopify store, look at Gorgias."
+    a: "The answer for most small businesses is Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out. On that team, Irene answers support, Midas handles sales leads, and others cover email, social and SEO. If you need order actions for a Shopify store, look at Gorgias."
 offer:
   kicker: "Morning Telos"
   title: "Customer replies drafted for you, sent with your OK"
@@ -531,7 +531,7 @@ Find the right fit and your inbox stops running your afternoon. 📨
 
 ## What Is a Help Scout Alternative?
 
-**A Help Scout alternative is a support app that gathers what customers send by email, chat or social apps and helps you reply, often with a different way to pay, a different main channel or a different kind of AI.** Each tool here gives customers a way to write in and gives your team a place to reply. The history stays with each customer so nobody asks the same question twice.
+**A Help Scout alternative is a support app that gathers what customers send by email, chat or social apps and helps you reply, often with a different way to pay, another main channel or another style of AI.** Each tool here gives customers a way to write in and gives your team a place to reply. The history stays with each customer so nobody asks the same question twice.
 
 The big differences are who answers first and how you pay. Classic help desks put people first and charge per seat. AI agents answer first and charge per conversation or per outcome. A few tools draft the answer and let you decide.
 
