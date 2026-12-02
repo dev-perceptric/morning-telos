@@ -355,7 +355,7 @@ faqs:
   - q: "What features should roofing scheduling software include?"
     a: "Look for a job calendar you can drag, separate views for inspections and builds, crew assignments, automatic reminders and a phone app for the field. Online booking helps after storms. The biggest time saver is a tool that writes back and books the visit on its own, and Morning Telos does exactly that with your OK first."
   - q: "Which scheduling tool is best for roofers who need more than a calendar?"
-    a: "For most roofing companies, Morning Telos is the one to try first. It gives you an AI team that does the work for your business, with your OK before anything goes out. It replies to inspection requests, books visits in your calendar and sends the reminders. If you only need a free booking link for your website, Calendly is a simple choice."
+    a: "Start with Morning Telos if you run a typical roofing company. It gives you an AI team that does the work for your business, with your OK before anything goes out. It replies to inspection requests, books visits in your calendar and sends the reminders. If you only need a free booking link for your website, Calendly is a simple choice."
 offer:
   kicker: "Morning Telos"
   title: "Fill your inspection calendar without the back-and-forth"
@@ -454,4 +454,4 @@ Scheduling software keeps a roofing company moving when storms, rain and deliver
 
 A calendar alone won't book the visit. The best tool replies to each inspection request, offers open times without stacking two visits, sends the reminders and waits for your OK before any invite goes out.
 
-That is why [Morning Telos](/) stands out. Midas answers inspection requests and Cleo books them in your own calendar, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Midas writes back to every homeowner who asks for a visit, and Cleo puts it in your own calendar. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
