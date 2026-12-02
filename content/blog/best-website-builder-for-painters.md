@@ -48,7 +48,7 @@ entries:
     best_for_short: "Painters who like to design"
     price_short: "$17/month"
     body: |
-      [Wix](https://www.wix.com/) is one of the most widely used website builders, and its 2,000+ industry templates give a painter plenty of layouts for showing finished rooms and fresh siding. Wix Harmony drafts a site from a prompt, then you drag sections around until it looks right. From the Core plan up, a homeowner can book a color consultation and pay online. Built-in email and Google and Meta ad tools help you fill the calendar before exterior season starts.
+      [Wix](https://www.wix.com/) is one of the most widely used website builders. Its 2,000+ industry templates give a painter plenty of layouts for showing finished rooms and fresh siding. Wix Harmony drafts a site from a prompt, then you drag sections around until it looks right. From the Core plan up, a homeowner can book a color consultation and pay online. Built-in email and Google and Meta ad tools help you fill the calendar before exterior season starts.
 
       **Pros**
 
@@ -62,7 +62,7 @@ entries:
 
       - Paid plans are billed for a full year up front
       - You still chase every estimate yourself
-      - So many options can slow down a first build
+      - The big menu of options can feel like a lot at first
 
       **Pricing**
 
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Photo-first painting sites"
     price_short: "$19/month"
     body: |
-      [Squarespace](https://www.squarespace.com/) is one of the most widely used website builders for businesses where the pictures do the selling, which is how most homeowners choose a painter. Its designer templates give large before-and-after photos plenty of space. Every plan includes appointment booking and invoicing, so a client can book an estimate visit and you can bill the deposit from the same account. Blueprint AI builds your first version after a few questions, and AI Visibility shows how AI platforms describe your business.
+      [Squarespace](https://www.squarespace.com/) is one of the most widely used website builders, and it shines when pictures do the selling, which is how most homeowners choose a painter. Its designer templates give large before-and-after photos plenty of space. Booking and invoicing come with every plan, so a homeowner can grab an estimate slot and you can bill the deposit from one account. Blueprint AI builds your first version after a few questions, and AI Visibility shows how AI platforms describe your business.
 
       **Pros**
 
@@ -87,7 +87,7 @@ entries:
       - Booking and invoicing on every plan
       - Blueprint AI sets up the site for you
       - AI Visibility checks how AI tools describe you
-      - 14-day free trial, no card needed
+      - Try it free for 14 days without a card
 
       **Cons**
 
@@ -115,8 +115,8 @@ entries:
       **Pros**
 
       - AI drafts a starting site from a sentence
-      - 900+ templates in a drag-and-drop editor
-      - Domain and mailboxes free for the first year
+      - Drag-and-drop editor with 900+ templates
+      - Free domain and mailboxes in year one
       - Connects Google Ads, Meta Pixel and Analytics
       - Build free first, with a 30-day money-back guarantee
 
@@ -141,15 +141,15 @@ entries:
     best_for_short: "Solo painters and small crews"
     price_short: "$22/month"
     body: |
-      [Durable](https://durable.com/) is a dedicated AI website builder designed for small service businesses, with home service trades among its main users. It builds a site in about 30 seconds, then adds booking synced to your calendar and a simple CRM that keeps a list of past clients, which is handy when a house is due for fresh paint again. Review requests go out by email, and its AI replies to Google reviews. AI agents can also write blog posts and research competitors.
+      [Durable](https://durable.com/) is a dedicated AI website builder for small service companies, with home service trades among its main users. A site appears in about 30 seconds. Online booking syncs with your calendar, and a basic CRM keeps a list of past clients, which is handy when a house is due for fresh paint again. It emails review requests, and its AI answers Google reviews. AI agents can also write blog posts and size up competitors.
 
       **Pros**
 
-      - Site built in about 30 seconds
+      - A full site in about 30 seconds
       - Booking synced to your calendar
       - Simple CRM for past clients
       - Review requests and Google review replies
-      - Free plan to preview your site
+      - Free plan to try it before you pay
 
       **Cons**
 
@@ -167,25 +167,25 @@ entries:
   - name: "Square Websites"
     url: "https://squareup.com/us/en/online-store"
     shot: /img/blog/shots/square-online.webp
-    known_for: "Site tied to Square payments"
+    known_for: "Runs on Square's payment system"
     best_for_short: "Painters paid through Square"
     price_short: "$49/location/month"
     body: |
-      [Square Websites](https://squareup.com/us/en/online-store), formerly Square Online, is a website builder built for businesses that already take payments through Square. If you swipe a card for a deposit at the estimate or charge the balance at the final walk-through, your customer records and sales sit in the same system as your site. Lead capture forms collect estimate requests. The free plan includes the builder, SEO tools and hosting with no bandwidth limit, and you pay only when you take a payment.
+      [Square Websites](https://squareup.com/us/en/online-store) is a website builder from Square, known as Square Online until Square renamed it, built for businesses that already take payments through Square. If you swipe a card for a deposit at the estimate or charge the balance at the final walk-through, your customer records and sales sit in the same system as your site. Lead capture forms collect estimate requests. On the free plan there's no monthly bill at all, just a fee each time a customer pays.
 
       **Pros**
 
       - Runs on the same system as Square Point of Sale
-      - Free plan with hosting and SEO tools
+      - Free plan includes SEO tools and hosting
       - Lead capture forms for estimate requests
       - No locked-in contracts
       - 30-day free trial on paid plans
 
       **Cons**
 
-      - Processing fees apply on every plan
+      - Every plan charges card processing fees
       - Built more for selling products than for quotes
-      - Your own domain needs a paid plan
+      - Connecting your domain takes a paid plan
 
       **Pricing**
 
@@ -193,7 +193,7 @@ entries:
       - Square Plus: $49/month per location, adds your own domain and customer accounts
       - Square Premium: $149/month per location, adds advanced reporting
       - Square Pro: Custom pricing, contact sales
-    best_for: "Painters who already charge deposits and final payments with Square and want their site on the same system."
+    best_for: "Painters who already charge deposits and final payments with Square and want one system for both."
 
   - name: "Jimdo"
     url: "https://www.jimdo.com/"
@@ -202,7 +202,7 @@ entries:
     best_for_short: "One-person painting outfits"
     price_short: "$11/month"
     body: |
-      [Jimdo](https://www.jimdo.com/) is a website builder made for the self-employed, which fits a painter who runs the business from the truck. Beyond the site, it handles bookings and invoices. A homeowner can book an estimate visit that syncs with your calendar, and once the last coat is dry, you send an invoice with a payment link and optional reminders. Companion AI gives a daily summary of your numbers, suggests next steps and acts only after you approve.
+      [Jimdo](https://www.jimdo.com/) is a website builder for self-employed people, which fits a painter who runs the business from the truck. Beyond the site, it handles bookings and invoices. A homeowner can book an estimate visit that lands on your calendar. Once the last coat is dry, you bill them with a pay link, and Jimdo can send reminders if the invoice sits unpaid. Companion AI sums up your numbers each day and waits for your approval before it acts.
 
       **Pros**
 
@@ -233,11 +233,11 @@ entries:
     best_for_short: "Commercial painting bids"
     price_short: "$20/month"
     body: |
-      [B12](https://www.b12.io/) is an AI website builder for service firms that want a draft site from a short description. You edit it in a visual editor or by chatting with the AI. The Website + Client Engagement plan adds intake forms, contracts and eSignatures, so a property manager can sign a repaint proposal for a rental building online. It connects to Calendly for booking walk-throughs. If you'd rather skip the work, B12 experts design, write and launch the site on the higher plans.
+      [B12](https://www.b12.io/) is an AI website builder for service firms that want a draft site from a few sentences about the business. You refine it in a visual editor or through AI chat. The Website + Client Engagement plan brings intake forms, contracts and eSignatures, so a property manager can sign a repaint proposal for a rental building online. It connects to Calendly for booking walk-throughs. If you'd rather skip the work, B12 experts design, write and launch the site on the higher plans.
 
       **Pros**
 
-      - Draft site from a short description
+      - Drafts a site from a few sentences
       - Edit by chat or in a visual editor
       - Contracts and eSignatures on the client plan
       - Connects to Calendly, Stripe and Zapier
@@ -264,13 +264,13 @@ entries:
     best_for_short: "Painters who want WordPress"
     price_short: "$10/month"
     body: |
-      [10Web](https://10web.io/) is a strong AI website builder for painters who want a WordPress site without managing hosting. It can build from a prompt, your current website, your Google Business Profile or your social pages, which helps if your best project photos already live on Instagram. Bookings send SMS and email reminders, and an AI form builder can make an estimate form that asks for room count and square footage. Hosting and daily backups come with every paid plan.
+      [10Web](https://10web.io/) is a strong pick for painters who want a WordPress site without managing hosting. Point it at a prompt, your current site, your Google Business Profile or your social pages, which helps if your best project photos already live on Instagram. Clients get SMS and email reminders before a booked estimate, and an AI form builder can ask for room count and square footage. Hosting and daily backups come with every paid plan.
 
       **Pros**
 
       - Builds from your old site or social pages
       - Real WordPress underneath, so you can grow
-      - Bookings with SMS and email reminders
+      - SMS and email reminders before each booking
       - AI form builder for estimate requests
       - Free plan, no card required
 
@@ -286,16 +286,16 @@ entries:
       - AI Starter: $10/month billed annually or $20/month billed monthly
       - AI Premium: $15/month billed annually or $30/month billed monthly
       - AI Ultimate: $22.50/month billed annually or $45/month billed monthly
-    best_for: "Painters who want an AI first draft with WordPress underneath and room to add more later."
+    best_for: "Painters who like the idea of WordPress but want AI to do the first build and the hosting for them."
 
   - name: "SITE123"
     url: "https://www.site123.com/"
     shot: /img/blog/shots/site123.webp
     known_for: "Layout done for you"
-    best_for_short: "First-time site owners"
+    best_for_short: "Owners new to websites"
     price_short: "$12.80/month"
     body: |
-      [SITE123](https://www.site123.com/) is a website builder designed for people who would rather not learn a design editor. You pick a site type, add your text and photos, and SITE123 arranges the layout. Appointment booking and a custom form builder let a homeowner request an estimate and describe the rooms. The AI App Builder can make a site from a chat description, a screenshot or a link, and multilingual sites help if you serve customers in more than one language.
+      [SITE123](https://www.site123.com/) is a website builder designed for people who would rather not learn a design editor. You pick a site type, add your text and photos, and SITE123 arranges the layout. With built-in booking and a custom form builder, a homeowner can request an estimate and describe the rooms. Its AI App Builder, added in November 2026, works from a chat, a screenshot or a link. Multilingual sites help if you serve customers in more than one language.
 
       **Pros**
 
@@ -309,7 +309,7 @@ entries:
 
       - Each website needs its own Premium plan
       - No AI help with follow-ups or social posts
-      - You can't download your site to move it
+      - Hosted only, so the site can't be downloaded
 
       **Pricing**
 
@@ -356,7 +356,7 @@ entries:
     best_for_short: "A spring promo page"
     price_short: "$9/year"
     body: |
-      [Carrd](https://carrd.com/) is a one-page website builder for anyone who needs a clean, cheap page fast. Pick a template, add a few project photos and a short estimate form, and the page fits phones on its own. Pro Standard adds custom domains, forms and embeds, so you can drop in a Stripe or PayPal button to take a deposit. Paid plans bill by the year. It suits a new painter, or a seasonal landing page for spring exterior bookings next to your main site.
+      [Carrd](https://carrd.com/) is a one-page website builder for anyone who needs a clean, cheap page fast. Pick a template, add a few project photos and a short estimate form, and the page fits phones on its own. Pro Standard brings custom domains, forms and embeds, so you can drop in a Stripe or PayPal button for deposits. Paid plans bill by the year. It suits a new painter, or a seasonal landing page for spring exterior bookings next to your main site.
 
       **Pros**
 
@@ -364,7 +364,7 @@ entries:
       - Fits phones, tablets and desktops on its own
       - Stripe and PayPal embeds for deposits
       - Connects to Mailchimp and other email tools
-      - Free plan for up to 3 sites
+      - Free for up to 3 sites
 
       **Cons**
 
@@ -388,7 +388,7 @@ faqs:
     a: "A one-page Carrd site starts at $9/year. Full builders start around $17/month billed yearly on Wix or $19/month billed annually on Squarespace. Add a domain if the plan doesn't include one, plus payment fees. Morning Telos starts at $49/month and builds pages on the site you already have."
   - q: "What features should a painting website builder include?"
     a: "Look for templates that show large photos well, a form you can shape around how you price, booking for estimate visits and an easy way to add new pages. Check what you own if you leave. Morning Telos adds the part most builders skip: Theseus finds what homeowners search, and Archon writes and builds the page, with your OK first."
-  - q: "Which tool is best for painters who need more than a template?"
+  - q: "Which tool is best for painters who want help beyond the site itself?"
     a: "Morning Telos is the best fit for most painters. It gives you an AI team that does the work for your business, with your OK before anything goes out, from service pages and search research to estimate follow-ups. If you only need one simple page with a deposit button, look at Carrd."
 offer:
   kicker: "Morning Telos"
@@ -431,7 +431,7 @@ Referrals and yard signs bring good jobs, but they rarely reach past a few neigh
 - **Your portfolio in one place:** Before-and-after photos sorted by interior, exterior and cabinets show your range at a glance.
 - **Estimates that start with facts:** A form that asks for room count, ceiling height and a few photos lets you rough out a price before the visit.
 - **A head start on the busy season:** You can open exterior bookings in late winter and fill the warm months before they arrive.
-- **Pages written and built for you:** The best tools find what homeowners search, write the page and wait for your OK before it goes live.
+- **Pages written and built for you:** The best tools spot what homeowners search, draft the page and hold it until you give the OK.
 
 ## 12 Best Website Builders for Painters in 2027!
 
@@ -453,8 +453,8 @@ Any of these builders can get a painting site online. These steps help you pick 
 2. **Match the form to how you price.** Some painters quote by the room, others by the square foot, and most exteriors need a site visit. Write down the questions you ask on the phone today, then build them into a test form. 10Web has an AI form builder, SITE123 has a custom form builder and Carrd adds forms on Pro Standard.
 3. **Decide if you want online booking.** Estimate visits and color consultations are appointments. Squarespace includes booking on every plan and Wix adds it from Core up. Jimdo and Durable sync bookings with your calendar.
 4. **Plan how you'll take deposits.** Many painters take a deposit at signing and the balance at the walk-through. Square Websites ties into Square payments, Jimdo and Squarespace send invoices, and Carrd can embed a Stripe or PayPal button.
-5. **Choose who writes the words.** AI builders like Durable, Hostinger and B12 draft a first version. Morning Telos goes further. Theseus finds what people in your area search, and Archon builds the page on Framer, Webflow, WordPress, WordPress.com or Shopify. If your site runs on Wix or Squarespace, he writes the copy for you to paste in.
-6. **Add up two years of costs.** Several builders bill a year or more up front, and some renew at a different rate. Add payment fees and AI credit limits before you compare prices.
+5. **Choose who writes the words.** AI builders like Durable, Hostinger and B12 draft a first version. Morning Telos goes further. Theseus finds what people in your area search, and Archon builds the page on Framer, Webflow, WordPress, WordPress.com or Shopify. For a Wix or Squarespace site, he hands you the finished copy to paste in.
+6. **Add up two years of costs.** Wix, Hostinger and SITE123 bill long terms up front, Jimdo's best rate needs a 12-month term, and Hostinger's renewal rate differs from its regular price. Card fees on Square and AI credit caps on Durable, B12 and 10Web change the real total too.
 
 If you're torn between builders, the guide to [website builders for cleaning businesses](/blog/best-website-builder-for-cleaning-business/) shows how another home service trade weighs booking and quote forms.
 
@@ -470,7 +470,7 @@ A single homepage can't rank for every job you do. Homeowners search for the exa
 - **Service area pages:** One page per town you serve, each with a real job from that town and its photos.
 - **A sorted gallery:** Group photos by interior, exterior, cabinets and commercial so a visitor finds their kind of job fast.
 
-Writing seven pages takes time most painters don't have in May. The [service page templates](/blog/service-page-templates/) give you an outline for each one. Morning Telos can take on the writing too: Archon drafts each page in your voice and builds it on your site once you approve it. See how the team works for painters and other trades on the [home services page](/solutions/home-services/).
+Writing seven pages takes time most painters don't have in May. The [service page templates](/blog/service-page-templates/) give you an outline for each one. Morning Telos can take on the writing too: Archon drafts each page in your voice and builds it on your site once you approve it. The [home services page](/solutions/home-services/) shows how the same team helps painters, cleaners and roofers.
 
 ## Before-and-After Photos That Win the Job
 
@@ -492,6 +492,6 @@ Once the site is live, the next step is bringing people to it. The guide to [mar
 
 A painting website has one main job. It turns a stranger's scroll through your photos into an estimate request, and the right builder makes your work look as good online as it does on the wall.
 
-A gallery and a form are only the start now. The best option also finds what homeowners in your area search for, writes a page for each service and town, builds it on your site and waits for your OK before anything goes live.
+A gallery and a form are only the start now. The best option also learns what homeowners nearby type into Google, turns each service and town into its own page, puts that page on your site and holds it until you say yes.
 
-That is why [Morning Telos](/) stands out. Theseus finds the searches that bring in painting jobs, and Archon turns them into pages on your own site. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Theseus finds the searches that bring in painting jobs, and Archon writes and builds those pages where your site already lives. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

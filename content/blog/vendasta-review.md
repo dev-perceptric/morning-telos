@@ -44,7 +44,7 @@ If an agency pitched you a Vendasta bundle, or you run an agency and are weighin
 
 Vendasta is best at helping a reseller run a software business. Inside Partner Center, an agency browses a marketplace of 250+ products, some built by Vendasta and some by other companies. Each product shows the agency's wholesale cost next to a suggested retail price. The agency picks what to sell, sets its own price and setup fee by market, and bundles products into packages.
 
-It's also strong on the client side. Each local business logs in to Business App, a dashboard the agency can rename and brand. That's where the client uses its products, a shared inbox, the CRM and reports. When a client wants more, it can buy an upgrade from a locked AI Employee card inside Business App, and the agency makes the sale without a phone call.
+It's also strong on the client side. Each local business logs in to Business App, a dashboard the agency can rename and brand. That's where the client uses its products, a shared inbox, the CRM and reports. When a client wants more, it can buy an upgrade from a locked AI Employee card inside Business App, and the sale goes to the agency.
 
 Billing is built in too. Every product a client turns on creates two subscriptions: the wholesale one the agency pays Vendasta and the retail one the client pays the agency. Agencies can send invoices, charge cards or ACH on a schedule, add taxes and discounts, and issue refunds from the same screen.
 
@@ -82,7 +82,7 @@ Vendasta also has a CRM connector in Claude's connector directory, so a partner 
 
 ### Marketplace, Business App and Client Billing
 
-To sell a product, you click Start Selling to add it to your branded store, then set a retail price and setup fee for each market. Free partners and Starter partners on a trial can't sell third-party Marketplace products, so most agencies move to a paid plan before they build out a full catalog.
+To sell a product, you click Start Selling to add it to your branded store, then set a retail price and setup fee for each market. Free partners and Starter partners on a trial can't sell third-party Marketplace products, so check your plan before you promise clients a full catalog.
 
 Business App works on every plan. A custom domain for it needs Professional or Premium. Brands with many locations can use Multi-Location Business App on Premium and Custom plans. Vendasta Payments, which runs on Stripe, handles card and direct debit payments from your clients.
 
@@ -151,7 +151,7 @@ For a wider field of tools that bundle marketing into one login, see the [best a
 
 ## Conclusion
 
-Vendasta is a strong choice for agencies, media companies and telcos that want to resell AI and marketing software to local businesses. The marketplace, wholesale pricing, branded Business App and built-in billing let a reseller run a software line without writing code.
+Vendasta is a strong choice for agencies, media companies and telcos that want to resell AI and marketing software to local businesses. The marketplace, wholesale pricing, branded Business App and built-in billing let a reseller run a software line without building the software themselves.
 
 Go in with clear questions. Plan prices come from Vendasta's pricing page or a rep, wholesale costs show only inside Partner Center, and AI Credits start on January 1, 2027. Get your full cost per client in writing.
 
