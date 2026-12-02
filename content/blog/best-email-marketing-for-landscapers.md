@@ -24,14 +24,14 @@ entries:
       **Pros**
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes seasonal and win-back emails
-      - Sends from your own Gmail or Outlook after a test
+      - Mails go out from your Gmail or Outlook once you test them
       - Nothing goes out until you approve it
       - [Midas](/ai-employees/ai-sales-rep/) follows up design and planting estimates
       - Learns your services and service area from your website
 
       **Cons**
 
-      - Sends a few at a time, so it suits smaller lists
+      - Mails in small batches, best for lists of past clients
       - No texting for rain-day updates
 
       **Pricing**
@@ -48,15 +48,15 @@ entries:
     best_for_short: "Landscapers starting a list"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) is one of the most widely used email marketing tools for small businesses, with pre-built templates, popup forms and automated flows. Segments on Standard and up let you send a mulch offer only to clients with garden beds and a different note to commercial accounts. It connects to 300+ apps, QuickBooks included, so you can pull past clients straight from your books. The free plan covers lists under 250 contacts.
+      [Mailchimp](https://mailchimp.com/) is one of the most widely used email and text marketing platforms for growing businesses, known for ready templates, website popups and automated flows. Segments on Standard and up let you send a mulch offer only to clients with garden beds and a different note to commercial accounts. It connects to 300+ apps, QuickBooks included, so you can pull past clients straight from your books. The free plan covers lists under 250 contacts.
 
       **Pros**
 
       - Templates, scheduling and popup forms
       - Automated flows, up to 200 on Standard
       - Segments and dynamic content on Standard
-      - 300+ integrations, QuickBooks included
-      - Free plan for under 250 contacts
+      - Links with QuickBooks, Canva and 300+ more apps
+      - Free for lists below 250 contacts
 
       **Cons**
 
@@ -66,10 +66,10 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://mailchimp.com/pricing/marketing/) for under 250 contacts
-      - Essentials: From $13/month, billed monthly, starting at 500 contacts
-      - Standard: From $20/month, billed monthly, adds segments and AI tools
-      - Premium: From $350/month, billed monthly, starting at 10,000 contacts
+      - Free: [$0](https://mailchimp.com/pricing/marketing/), fewer than 250 contacts
+      - Essentials: From $13/month billed monthly, 3 seats
+      - Standard: From $20/month billed monthly, 5 seats plus segments and AI
+      - Premium: From $350/month billed monthly, unlimited users
     best_for: "Landscapers building their first email list who want templates, signup popups and simple automated flows."
 
   - name: "Constant Contact"
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Email plus texting"
     price_short: "See pricing"
     body: |
-      [Constant Contact](https://www.constantcontact.com/) is one of the most widely used email services for small businesses, and it adds text marketing in the same account. The Automation Path Builder sends a welcome email or text when someone joins your list, like a homeowner who signs up for spring cleanup reminders at a home show. An AI Content Generator helps write emails and texts. Premium includes up to 500 texts a month, and automated emails don't count against your send allowance.
+      [Constant Contact](https://www.constantcontact.com/) pairs email campaigns with text marketing under one login. Its path builder fires off a welcome message the moment a new contact signs up, for example a homeowner who signs up for spring cleanup reminders at a home show. An AI Content Generator helps write emails and texts. The top plan bundles 500 texts a month, and automated emails are free of your send limit.
 
       **Pros**
 
@@ -97,10 +97,10 @@ entries:
 
       **Pricing**
 
-      - Lite: [See pricing](https://www.constantcontact.com/pricing), set by contact tier
-      - Standard: Set by contact tier, monthly or prepaid
-      - Premium: Set by contact tier, with up to 500 texts a month
-      - Prepay: 10% off for 6 months or 15% off for 12 months
+      - Lite: [See pricing](https://www.constantcontact.com/pricing); the bill is plan plus contact tier
+      - Standard: Plan plus contact tier, with a larger send allowance
+      - Premium: Plan plus contact tier, texting included
+      - Prepaying: save 10% on 6 months or 15% on a year
     best_for: "Landscapers who want email and text campaigns in one account, with welcome messages that start on their own."
 
   - name: "Brevo"
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Seasonal senders"
     price_short: "$8.08/month"
     body: |
-      [Brevo](https://www.brevo.com/) is an email, text and WhatsApp marketing platform with a free sales CRM, priced by how many emails you send each month instead of how many contacts you keep. That suits a landscaper with a long list of past clients who mostly emails in spring and fall. The free plan sends up to 300 emails a day, and Standard adds automation, A/B testing and AI send time. Aura AI agents help write campaign copy and build segments.
+      [Brevo](https://www.brevo.com/) covers email, texts, WhatsApp and a free sales CRM, and its bill follows your monthly email volume rather than the size of your list. That suits a landscaper with a long list of past clients who mostly emails in spring and fall. Free accounts can send 300 emails daily, and Standard brings automation, A/B testing and AI send time. Aura AI agents help write campaign copy and build segments.
 
       **Pros**
 
@@ -118,7 +118,7 @@ entries:
       - Free sales CRM with pipelines
       - Email, texts and WhatsApp in one place
       - Automation and A/B testing on Standard
-      - Free plan with 300 emails a day
+      - Free forever, no card needed
 
       **Cons**
 
@@ -128,10 +128,10 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.brevo.com/pricing/), up to 300 emails a day
-      - Starter: $8.08/month billed yearly or $9/month billed monthly, from 5,000 emails a month
-      - Standard: $16.17/month billed yearly or $18/month billed monthly
-      - Professional: $449.08/month billed yearly or $499/month billed monthly
+      - Free: [$0](https://www.brevo.com/pricing/), 300 sends per day
+      - Starter (5,000 emails a month): $8.08/month billed yearly or $9/month billed monthly
+      - Standard: $16.17/month billed yearly or $18/month billed monthly, adds automation
+      - Professional: $449.08/month billed yearly or $499/month billed monthly, 10 seats
     best_for: "Landscapers with a large list who send in seasonal bursts and want a free CRM for estimates."
 
   - name: "MailerLite"
@@ -141,11 +141,11 @@ entries:
     best_for_short: "Simple seasonal newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is an email marketing tool for small businesses and creators, and every paid plan gets the full feature set. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. You pay more only when your list or sending grows, which keeps the bill easy to plan for a small landscaping company.
+      [MailerLite](https://www.mailerlite.com/) is a budget-friendly newsletter tool that holds nothing back on its paid tiers: Comfort and Power share the same features. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. You pay more only when your list or sending grows, which keeps the bill easy to plan for a small landscaping company.
 
       **Pros**
 
-      - Drag-and-drop editor with newsletter templates
+      - Easy block editor and ready layouts
       - Landing pages, forms and pop-ups
       - HeyLite AI writes copy and pages
       - Click maps and A/B testing
@@ -159,10 +159,10 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.mailerlite.com/pricing), 250 subscribers and 2,500 emails a month
-      - Comfort: $10.80/month billed yearly or $12/month billed monthly for 500 subscribers
-      - Power: $22.50/month billed yearly or $25/month billed monthly for 500 subscribers
-      - Enterprise: Custom pricing, contact sales
+      - Free: [$0](https://www.mailerlite.com/pricing) for 250 subscribers
+      - Comfort (500 subscribers): $10.80/month billed yearly or $12/month billed monthly
+      - Power (500 subscribers): $22.50/month billed yearly or $25/month billed monthly, unlimited sends
+      - Enterprise: Custom pricing, contact sales, 200K+ subscribers
     best_for: "Small landscaping companies that want a clean monthly or seasonal newsletter at a predictable price."
 
   - name: "ActiveCampaign"
@@ -172,7 +172,7 @@ entries:
     best_for_short: "Multi-step seasonal funnels"
     price_short: "$15/month"
     body: |
-      [ActiveCampaign](https://www.activecampaign.com/) is an email marketing and automation platform known for its deep, multi-step automation builder. A landscaper can build a path that sends a spring cleanup offer, waits a week, then offers a mowing contract only to people who booked the cleanup. Active Intelligence builds flows, tests every send and drafts reports for you to approve. The Pro plan adds segmentation, a CRM and attribution tracking.
+      [ActiveCampaign](https://www.activecampaign.com/) is the pick on this list for detailed automation, where each step can branch based on what a contact did. A landscaper can build a path that sends a spring cleanup offer, waits a week, then offers a mowing contract only to people who booked the cleanup. Active Intelligence builds flows, tests every send and drafts reports for you to approve. Moving to Pro unlocks a CRM, attribution and finer segments.
 
       **Pros**
 
@@ -190,10 +190,10 @@ entries:
 
       **Pricing**
 
-      - Free trial: 14 days, no card
-      - Starter: [$15/month billed yearly](https://www.activecampaign.com/pricing) for 1,000 contacts
-      - Plus: $49/month billed yearly for 1,000 contacts
-      - Pro: $79/month billed yearly for 1,000 contacts
+      - Starter (1,000 contacts): [$15/month billed yearly](https://www.activecampaign.com/pricing), 1 user
+      - Plus (1,000 contacts): $49/month billed yearly, adds landing pages
+      - Pro (1,000 contacts): $79/month billed yearly, 3 users
+      - Guarantee: full refund within 30 days
     best_for: "Landscapers who want one offer to lead into the next, like a cleanup that turns into a season-long contract."
 
   - name: "Moosend"
@@ -203,12 +203,12 @@ entries:
     best_for_short: "Twice-a-year senders"
     price_short: "$9/month"
     body: |
-      [Moosend](https://moosend.com/) is an email marketing and automation tool that is now a Constant Contact company and still sells under its own name. Paid plans include unlimited campaigns and sends, and ready-made automation recipes cover welcome series and follow-ups. AI Writer helps draft the copy. Pay-as-you-go credits never expire, which suits a landscaper who mostly emails at the start of spring and fall.
+      [Moosend](https://moosend.com/) is an email marketing and automation tool that is now a Constant Contact company and still sells under its own name. Paid plans include unlimited campaigns and sends, and ready-made automation recipes cover welcome series and follow-ups. AI Writer helps draft the copy. You can also buy email credits that stay on your account until used, handy for a crew that only mails at the turn of each season.
 
       **Pros**
 
-      - Unlimited sends on paid plans
-      - Ready-made automation recipes
+      - No cap on campaigns once you pay
+      - Workflow recipes you can switch on
       - Landing pages and forms with 130+ templates
       - Pay-as-you-go credits never expire
       - 30-day free trial, no card
@@ -221,10 +221,10 @@ entries:
 
       **Pricing**
 
-      - Free trial: 30 days, no card, up to 1,000 contacts
-      - Pro: [$9/month for 500 contacts](https://moosend.com/pricing/), billed monthly
-      - Moosend+: Custom pricing, contact sales
-      - Enterprise: Custom pricing, contact sales
+      - Trial: a full month free for up to 1,000 contacts
+      - Pro: [$9/month for 500 contacts](https://moosend.com/pricing/), billed monthly, 5 team members
+      - Moosend+: Custom pricing, contact sales, with chosen add-ons
+      - Enterprise: Custom pricing, contact sales, 10+ team members
     best_for: "Landscapers who only email a few times a year and want a long trial before they pay."
 
   - name: "GetResponse"
@@ -234,7 +234,7 @@ entries:
     best_for_short: "Snow and cleanup sign-ups"
     price_short: "$19/month"
     body: |
-      [GetResponse](https://www.getresponse.com/) is an email marketing tool with automation, landing pages and signup forms, and every paid plan includes unlimited monthly sends. A landscaper can build a snow removal sign-up page in October and remind the whole list as many times as needed without counting emails. AI writes email and landing page copy and suggests the best send time. A free version stays after the trial, with limits.
+      [GetResponse](https://www.getresponse.com/) is an email marketing tool with automation, landing pages and signup forms, and every paid plan includes unlimited monthly sends. A landscaper can build a snow removal sign-up page in October and remind the whole list as many times as needed without counting emails. Its AI drafts copy for both emails and pages and picks a good hour to send. A free version stays after the trial, with limits.
 
       **Pros**
 
@@ -252,10 +252,10 @@ entries:
 
       **Pricing**
 
-      - Free: Free version after the 14-day trial, with limits
-      - Starter: [$19/month for 1,000 contacts](https://www.getresponse.com/pricing), billed monthly
-      - Marketer: $59/month for 1,000 contacts, billed monthly
-      - Creator: $69/month for 1,000 contacts, billed monthly
+      - Free: a limited free version once the 14-day trial ends
+      - Starter: [$19/month for 1,000 contacts](https://www.getresponse.com/pricing), billed monthly, 1 workflow
+      - Marketer: $59/month for 1,000 contacts, billed monthly, unlimited workflows
+      - Creator: $69/month for 1,000 contacts, billed monthly, adds webinars
     best_for: "Landscapers who run sign-up drives for snow removal or spring cleanups and want a landing page for each."
 
   - name: "AWeber"
@@ -265,28 +265,28 @@ entries:
     best_for_short: "Owners who want setup done"
     price_short: "$12.50/month"
     body: |
-      [AWeber](https://www.aweber.com/) is an email marketing tool for small businesses and creators, with a drag-and-drop builder, automations and landing pages. Its Done For You plan has AWeber's experts build your emails, landing page and workflows in 7 days, which helps an owner who would rather be on a mower than in an editor. AI builds signup forms and landing pages, and 24/7 phone, chat and email support comes on every plan.
+      [AWeber](https://www.aweber.com/) is a long-running newsletter service for small businesses, coaches and creators. On the Done For You plan, its own staff set up your emails, a landing page and your automations within a week, which helps an owner who would rather be on a mower than in an editor. AI builds signup forms and landing pages, and 24/7 phone, chat and email support comes on every plan.
 
       **Pros**
 
-      - Done For You setup in 7 days
+      - Expert setup within a week
       - AI landing page and form builders
       - Ready-made automated campaigns
       - 24/7 phone, chat and email support
-      - Free plan for up to 500 subscribers
+      - Free for up to 500 subscribers
 
       **Cons**
 
-      - Done For You adds a setup fee
+      - Expert setup carries a one-time fee
       - May not write follow-ups for open estimates
       - Lite limits you to one list and 3 automations
 
       **Pricing**
 
-      - Free: [$0](https://www.aweber.com/pricing.htm), up to 500 subscribers and 3,000 emails a month
-      - Lite: $12.50/month billed annually or $15/month billed monthly
-      - Plus: $20/month billed annually or $30/month billed monthly
-      - Done For You: $20/month billed annually or $30/month billed monthly, plus a setup fee
+      - Free: [$0](https://www.aweber.com/pricing.htm), 500 subscribers, AWeber branding
+      - Lite (up to 500 subscribers): $12.50/month billed annually or $15/month billed monthly
+      - Plus (up to 500 subscribers): $20/month billed annually or $30/month billed monthly, unlimited lists
+      - Done For You: Plus pricing plus a setup fee
     best_for: "Landscaping owners who want experts to build their emails and automations so they can stay in the field."
 
   - name: "Sender"
@@ -296,12 +296,12 @@ entries:
     best_for_short: "Big lists, small budgets"
     price_short: "$9/month"
     body: |
-      [Sender](https://www.sender.net/) is an email and SMS marketing tool with a free plan that covers up to 2,500 subscribers and 15,000 emails a month, automation included. Pre-built workflows handle welcome emails, and forms and popups grow your list from your website. Standard adds SMS campaigns. There are no overage charges, since sending simply stops at your monthly limit. It suits landscapers with a big list of past clients and a small budget.
+      [Sender](https://www.sender.net/) gives small businesses room to grow for free: 2,500 subscribers, 15,000 monthly emails and working automations on the no-cost tier. Pre-built workflows handle welcome emails, and forms and popups grow your list from your website. Standard adds SMS campaigns. There are no overage charges, since sending simply stops at your monthly limit. It suits landscapers with a big list of past clients and a small budget.
 
       **Pros**
 
-      - Free plan for 2,500 subscribers
-      - Automation on every plan
+      - Generous free tier
+      - Automations even on Free
       - Forms, popups and landing pages
       - SMS campaigns on Standard
       - 24/7 live chat and email support
@@ -314,10 +314,10 @@ entries:
 
       **Pricing**
 
-      - Free Forever: [$0](https://www.sender.net/pricing/), 2,500 subscribers and 15,000 emails a month
-      - Standard: $9/month billed monthly for 500 subscribers
-      - Professional: $15/month billed monthly for 500 subscribers
-      - Enterprise: Custom pricing, contact sales
+      - Free Forever: [$0](https://www.sender.net/pricing/), with Sender branding
+      - Standard (500 subscribers): $9/month billed monthly, adds SMS campaigns
+      - Professional (500 subscribers): $15/month billed monthly, adds SMS automation
+      - Enterprise: Custom pricing, contact sales, unlimited seats
     best_for: "Landscapers with a large list of past clients who want automation without paying for it."
 
   - name: "beehiiv"
@@ -327,7 +327,7 @@ entries:
     best_for_short: "Garden newsletter writers"
     price_short: "$49/month"
     body: |
-      [beehiiv](https://www.beehiiv.com/) is a newsletter platform for creators and brands, with unlimited sends on every plan, Free included. A design-build landscaper who writes a monthly garden newsletter can grow it with referral tools and even earn from beehiiv's ad network. Landing pages and a no-code website builder come built in, and AI helps write and design each issue. The free plan covers up to 2,500 subscribers.
+      [beehiiv](https://www.beehiiv.com/) is a newsletter platform for creators and brands, with unlimited sends on every plan, Free included. A design-build landscaper who writes a monthly garden newsletter can grow it with referral tools and even earn from beehiiv's ad network. Landing pages and a no-code website builder come built in, and AI helps write and design each issue. You can stay on the free tier until your list passes 2,500 readers.
 
       **Pros**
 
@@ -345,9 +345,9 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.beehiiv.com/pricing), up to 2,500 subscribers
-      - Lite: $49/month billed yearly or $59/month billed monthly at 1,000 subscribers
-      - Pro: $95/month billed yearly or $109/month billed monthly at 1,000 subscribers
+      - Free: [$0](https://www.beehiiv.com/pricing), 1 seat
+      - Lite (1,000 subscribers): $49/month billed yearly or $59/month billed monthly, 2 seats
+      - Pro (1,000 subscribers): $95/month billed yearly or $109/month billed monthly, no beehiiv branding
       - Enterprise: Custom pricing, contact sales
     best_for: "Design-build landscapers who write a real garden newsletter and want to grow its readership."
 
@@ -358,12 +358,12 @@ entries:
     best_for_short: "Photo-rich design emails"
     price_short: "$38/month"
     body: |
-      [Flodesk](https://flodesk.com/) is an email marketing tool for small businesses and creators that charges one flat price no matter how big your list gets. Designer templates and a drag-and-drop builder make before-and-after garden photos look polished, and Prompt to Create builds a branded email from one sentence. Workflows handle welcome series. The free plan covers forms and landing pages but doesn't send email.
+      [Flodesk](https://flodesk.com/) is a design-first email tool whose price never moves, whether you have 200 clients on your list or 20,000. Designer templates and a drag-and-drop builder make before-and-after garden photos look polished, and Prompt to Create builds a branded email from one sentence. Workflows handle welcome series. The free plan covers forms and landing pages but doesn't send email.
 
       **Pros**
 
-      - Flat price with unlimited subscribers
-      - Designer templates for photo-heavy emails
+      - Same bill at any list size
+      - Polished layouts for garden photos
       - Prompt to Create builds emails from a sentence
       - Forms, landing pages and link in bio
       - 14-day free trial, no card
@@ -376,9 +376,9 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://flodesk.com/pricing), forms and pages but no sending
-      - Email: $38/month billed yearly or $46/month billed monthly
-      - Everything: $79/month billed yearly or $99/month billed monthly
+      - Free: [$0](https://flodesk.com/pricing), forms and pages only
+      - Email: $38/month billed yearly or $46/month billed monthly, unlimited subscribers
+      - Everything: $79/month billed yearly or $99/month billed monthly, adds checkout and 3 seats
     best_for: "Landscape designers who want photo-rich emails that look high-end, at one price as the list grows."
 
   - name: "HubSpot"
@@ -392,24 +392,24 @@ entries:
 
       **Pros**
 
-      - Free CRM and email tools for 2 users
-      - Sales pipelines for commercial bids
-      - Meeting links and email templates
+      - Free tools for a two-person office
+      - Deal stages for each commercial bid
+      - Booking links and saved email replies
       - AI agents on paid plans
       - 2,000+ integrations
 
       **Cons**
 
-      - Professional plans add a one-time onboarding fee
+      - Higher tiers charge a setup fee up front
       - May not plan a season of emails for you
       - A big platform with a lot to learn
 
       **Pricing**
 
-      - Free: [$0](https://www.hubspot.com/pricing/crm) for up to 2 users
-      - Starter: $20/month per seat
-      - Marketing Hub Professional: From $800/month billed annually or from $890/month billed monthly, with 3 seats
-      - Marketing Hub Enterprise: From $3,600/month, with 5 seats
+      - Free: [$0](https://www.hubspot.com/pricing/crm), 2 users, HubSpot branding
+      - Starter: $20/month per seat, 1,000 marketing contacts
+      - Marketing Hub Professional (3 seats): From $800/month billed annually or from $890/month billed monthly
+      - Marketing Hub Enterprise (5 seats): From $3,600/month
     best_for: "Landscaping companies that bid on commercial contracts and want email and a sales pipeline in one CRM."
 
   - name: "Jobber"
@@ -419,28 +419,28 @@ entries:
     best_for_short: "Lawn care crews"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is a field service app for home and commercial service pros, and lawn care is one of the industries it names. It runs quotes, scheduling, invoices and payments, and the Connect plan follows up quotes and invoices and reminds clients about visits on its own. The Marketing Tools add-on costs $99 a month on top of your plan. Jobber AI drafts quotes and flags upsell chances, like adding mulch to a spring cleanup.
+      [Jobber](https://www.getjobber.com/) is job software used across 50+ service industries, and lawn care sits near the top of its list. It runs quotes, scheduling, invoices and payments, and the Connect plan follows up quotes and invoices and reminds clients about visits on its own. For campaigns you would add Marketing Tools, priced at $99 a month. Its AI writes quote drafts and points out extras, like mulch on a spring cleanup.
 
       **Pros**
 
       - Quote and invoice follow-ups on Connect
       - Automated client reminders before visits
       - Jobber AI spots upsells on quotes
-      - Built-in website builder
-      - 14-day free trial, no card
+      - A website builder comes included
+      - Free for 14 days
 
       **Cons**
 
-      - Marketing Tools is a paid add-on
+      - Campaign tools cost extra
       - Seasonal newsletters may need another tool
       - Rolling out a full job app takes time
 
       **Pricing**
 
-      - Free trial: 14 days, no card
-      - Core: [$29/month billed annually](https://www.getjobber.com/pricing/) for 1 user
-      - Connect: $99/month billed annually for 1 user
-      - Marketing Tools: $99/month add-on
+      - Trial: two weeks with Plus features, no card
+      - Core (1 user): [$29/month billed annually](https://www.getjobber.com/pricing/)
+      - Connect (1 user): $99/month billed annually, adds follow-ups and reminders
+      - Marketing Tools: $99/month on top of any plan
     best_for: "Lawn care and landscaping crews that want quote follow-ups and visit reminders tied to the app that runs their routes."
 
   - name: "Housecall Pro"
@@ -450,15 +450,15 @@ entries:
     best_for_short: "Design-build teams"
     price_short: "$79/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is field service software that helps home service businesses book jobs, send estimates and invoices, and get paid. Review management and automated follow-ups come built in, and Campaigns is sold as an add-on for marketing emails. Every plan includes live phone and chat support plus access to consumer financing, which can help a homeowner say yes to a bigger planting project. It is aimed mostly at trades like HVAC and plumbing, so check how well it fits route-based lawn work.
+      [Housecall Pro](https://www.housecallpro.com/) runs booking, estimates, invoices and payments for home service teams of 1 to 100+. Follow-ups and review requests are part of the core app, with marketing emails sold separately as Campaigns. Business and consumer financing come with any plan, a real help when a client weighs a large planting or patio job. It is aimed mostly at trades like HVAC and plumbing, so check how well it fits route-based lawn work.
 
       **Pros**
 
       - Automated follow-ups and review requests
       - Campaigns add-on for marketing emails
-      - Consumer financing on every plan
-      - Live phone and chat support
-      - 14-day free trial of Max, no card
+      - Financing for bigger projects
+      - Spanish-language app for crews
+      - Live phone and chat help on every plan
 
       **Cons**
 
@@ -468,10 +468,10 @@ entries:
 
       **Pricing**
 
-      - Free trial: 14 days of Max, no card
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
-      - Essentials: $229/month for 1 user or $299/month with 5 users
-      - Max: $349/month for 1 user or $649/month with 8 users
+      - Trial: two weeks on Max, no card
+      - Basic (1 user): [$79/month](https://www.housecallpro.com/pricing/)
+      - Essentials: $229/month solo, or $299/month for a 5-user team
+      - Max: $349/month solo, or $649/month for an 8-user team
     best_for: "Landscaping teams that sell larger projects and want estimates, follow-ups and financing in one app."
 faqs:
   - q: "What is email marketing software for landscapers?"
@@ -481,9 +481,9 @@ faqs:
   - q: "Can landscapers use email to sell snow removal contracts?"
     a: "Yes, and early fall is the time to do it. Email your mowing and maintenance clients first, since they already trust your crew. Give a clear sign-up deadline and explain how plowing order and storm visits work. A simple landing page, like the ones GetResponse or MailerLite build, makes signing up easy."
   - q: "What features should landscapers look for in email marketing software?"
-    a: "Look for groups or tags so mowing, design and snow clients get different emails, templates that show off photos and automations for renewals. Check how the price changes when you send in bursts. Then ask who will write each email. Morning Telos is strong here, because Cyrus writes the seasonal emails in your voice and waits for your OK."
+    a: "Look for groups or tags so mowing, design and snow clients get different emails, templates that show off photos and automations for renewals. Check how the price changes when you send in bursts. Then ask who will write each email. Morning Telos handles that part: Cyrus drafts each seasonal email to sound like you, and you approve it before it goes."
   - q: "Which tool is best for landscapers who need more than a newsletter?"
-    a: "Morning Telos is the best fit for most landscaping companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, from renewal and spring emails to estimate follow-ups and social posts. If you want quote follow-ups tied to your job and route software, look at Jobber."
+    a: "For most landscaping companies, Morning Telos is the top choice. It gives you an AI team that does the work for your business, with your OK before anything goes out, covering renewals, spring offers, estimate follow-ups and social posts. If you want quote follow-ups tied to your job and route software, look at Jobber."
 offer:
   kicker: "Morning Telos"
   title: "Seasonal emails written by your AI team"
@@ -495,7 +495,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most landscapers is Morning Telos, because its AI team writes your renewal and seasonal emails and follows up open estimates from your own inbox, and nothing goes out until you approve it. For quote follow-ups and visit reminders tied to the software that runs your jobs, Jobber is a good pick.
+> **Short answer:** The best email marketing tool for most landscapers is Morning Telos, because its AI team writes your renewal and seasonal emails and chases open estimates from your own inbox, with nothing sent until you say yes. For quote follow-ups and visit reminders tied to the software that runs your jobs, Jobber is a good pick.
 
 A landscaping year starts long before the grass does. The companies with full spring routes often signed those customers in February. If last year's clients don't hear from you by then, many will book whoever leaves a flyer on the door first.
 
@@ -507,7 +507,7 @@ Send the right note before each season, and your routes fill up before the first
 
 **Email marketing software for landscapers is a tool that sends planned and automatic emails to a landscaping company's clients and leads, so contracts renew and seasonal work gets booked before the rush.** You keep one list and split it into groups, such as weekly mowing clients, one-time cleanup customers, commercial property managers and snow clients. Each group gets the emails that fit it.
 
-The tools on this list work in different ways. Mailchimp, MailerLite and Sender are classic email tools. ActiveCampaign and GetResponse lean into automation and landing pages. HubSpot is a CRM with email built in, while Jobber and Housecall Pro add marketing to the app that runs your jobs. The newest kind is an AI teammate that writes the emails for you.
+The tools on this list work in different ways. Mailchimp, MailerLite and Sender are classic email tools. ActiveCampaign and GetResponse lean into automation and landing pages. HubSpot is a CRM with email built in, while Jobber and Housecall Pro add marketing to the app that runs your jobs. The newest option hands the writing itself to an AI employee.
 
 Most tools include:
 
@@ -525,7 +525,7 @@ Landscaping runs hot and cold. In April you can't return every call, and by Nove
 - **Renewals before the rush:** A renewal email in late winter locks in your mowing and maintenance clients before other crews reach them.
 - **More work from the same route:** Clients you already mow for are the easiest people to sell mulch, planting or aeration to.
 - **A second season in winter:** Snow removal sign-ups sent in early fall keep crews working after the leaves are gone.
-- **Emails written for you, with your OK:** The best tools write each email from what they know about your services, and nothing sends until you approve it.
+- **Drafts that only need your yes:** The best tools draft every email from your services, prices and tone, then hold it until you sign off.
 
 ## 15 Best Email Marketing Tools for Landscapers in 2027!
 
@@ -544,7 +544,7 @@ Each tool below gets a short overview, its strengths and limits, and its current
 Landscapers email in bursts, sell to two kinds of clients and often keep their client list in job software. These steps help you find a tool that fits all three.
 
 1. **Match the pricing to how you send.** If you send a lot in spring and fall and little in between, look at Brevo, which charges by emails sent, or Moosend's credits that never expire. Flodesk charges one flat price. Mailchimp, MailerLite, Sender and AWeber price by list size, and GetResponse includes unlimited sends.
-2. **Start where your client list lives.** If your clients already sit in Jobber or Housecall Pro, look at their follow-ups and add-ons first. If you add a separate email tool, make sure you can export your clients cleanly.
+2. **Start where your client list lives.** If your clients already sit in Jobber or Housecall Pro, look at their follow-ups and add-ons first. Planning to use a standalone email app? Check first that your client list comes out of the job app in one clean file.
 3. **Split homeowners from commercial accounts.** A property manager wants a clear scope and a renewal date. A homeowner wants to see a pretty garden. Mailchimp's Standard plan, ActiveCampaign and HubSpot all handle segments well.
 4. **Decide who will write.** Most tools now have AI writing help, but someone still has to decide what to say and when. Morning Telos's Cyrus writes the email in your voice, then sends it from your own inbox after you approve.
 5. **Check how photos look on a phone.** Before-and-after shots sell landscaping. Flodesk and Mailchimp have strong templates for this. Send a test to your own phone and make sure it loads fast.
@@ -582,6 +582,6 @@ In Morning Telos, Cyrus writes the welcome and renewal emails and sends a test t
 
 Email marketing helps a landscaper smooth out a seasonal business. It keeps clients close over the winter and fills the schedule before each rush.
 
-The best tool does more than send a newsletter. It keeps every contract and estimate warm, speaks to mowing clients and property managers in different ways, sounds like your company and waits for your OK before anything goes out.
+The best tool does more than send a newsletter. It keeps every contract and estimate warm and talks to mowing clients and property managers in different ways. It sounds like your company, and it lets you read every email before a client does.
 
-That is why [Morning Telos](/) stands out. Cyrus writes your seasonal and renewal emails, and Midas follows up every open estimate. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its seasonal and renewal emails come from Cyrus, and Midas chases each open estimate. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

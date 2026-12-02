@@ -417,7 +417,7 @@ entries:
     best_for_short: "Appointment-based businesses"
     price_short: "$7.00/user/month"
     body: |
-      [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) is an appointment booking app that comes with Microsoft 365 Business Basic and higher. Customers pick an open time on a booking page, and Bookings checks your Microsoft 365 calendar to avoid double-booking. Teams can share one page with services and staff, and online visits get a Teams meeting link. You can use it in Outlook, in Teams or on the web. It has no confirmed AI features, but many businesses already pay for it. It suits salons, clinics and consultants.
+      [Microsoft Bookings](https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app) is an appointment booking app that comes with Microsoft 365 Business Basic and higher. Customers pick an open time on a booking page, and Bookings checks your Microsoft 365 calendar to avoid double-booking. Teams can share one page with services and staff, and online visits get a Teams meeting link. You can use it in Outlook, in Teams or on the web. Its strength is booking more than AI, and many businesses already pay for it. It suits salons, clinics and consultants.
 
       **Pros**
 
@@ -431,7 +431,7 @@ entries:
 
       - Only sold as part of Microsoft 365 plans
       - Takes bookings, but sends no follow-up emails
-      - Few AI features to speak of
+      - Each service and staff page needs some setup
 
       **Pricing**
 
@@ -466,7 +466,7 @@ offer:
 
 Outlook is where a lot of Microsoft 365 businesses keep score. Client questions, supplier quotes, meeting invites and new leads all arrive in the same place. Outlook's rules and folders help, but they can't write the reply or notice the lead that went quiet.
 
-AI tools for Outlook take on that part of the job. Copilot is built in. Add-ins draft replies beside your mail, notetakers join your Teams calls and filters clear the clutter. A few work like staff who write the email and wait for your OK before it goes.
+AI tools for Outlook take on that part of the job. Copilot is built in. Add-ins draft replies beside your mail, and notetakers join your Teams calls. A few work like staff who write the email and wait for your OK before it goes.
 
 Pick the right one and your inbox stops being the second job you never applied for. 📥
 
@@ -487,7 +487,7 @@ The upshot is less time in Outlook and more time on the work that pays.
 
 ## Why Do You Need AI Tools for Outlook?
 
-Outlook's rules, flags and focused inbox only go so far. They can sort mail, but they can't write the answer, chase the quote or turn a Teams call into a to-do list. AI tools for Outlook solve this.
+Outlook's rules and folders only go so far. They can sort mail, but they can't write the answer, chase the quote or turn a Teams call into a to-do list. AI tools for Outlook solve this.
 
 - **Replies that start half done:** AI writes a first draft in your voice, so you edit instead of staring at a blank message.
 - **Meetings that turn into tasks:** Notetakers turn each Teams call into a summary and a list of next steps.
