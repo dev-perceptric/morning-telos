@@ -56,7 +56,7 @@ Here's how they differ on price, brand voice, AI and fit. ✍️
 
 ## Focus: Marketing Content vs Sales and Marketing
 
-Jasper is built only for marketing. Every part of it, from the editor to the agents, points at blog posts, ads, emails, social posts and landing pages. It sends each job to the AI model it judges best for that kind of marketing writing.
+Jasper is built only for marketing. Every part of it, from the editor to the agents, points at blog posts, ads, emails, social posts and landing pages. It routes work across several AI models tuned for marketing.
 
 Copy.ai covers a wider span. It writes SEO articles, social posts and other marketing copy, and it also researches leads and drafts sales outreach. Its idea is to run whole go-to-market tasks, like an account plan, instead of single drafts.
 
@@ -78,9 +78,9 @@ This is where the two feel most different day to day.
 
 Jasper gives you 100+ ready-made marketing agents for common tasks, plus a Canvas workspace and a marketing editor for writing and rewriting. On Business, extra agents handle GEO, translation and deep research, and you can build custom agents and use Jasper Grid.
 
-Copy.ai starts with AI chat that reaches models from OpenAI, Anthropic and Gemini. You can pick the model you like for each task. Its Workflows chain AI steps together, so one run can research a topic, outline it and write the article. Workflows, API access and 20+ tech integrations come on Enterprise, and workflows use credits.
+Copy.ai starts with AI chat that reaches models from OpenAI, Anthropic and Gemini. Its Workflows chain AI steps together, so one run can write a full SEO article or an account plan. Workflows, API access and 20+ tech integrations come on Enterprise, and workflows use credits.
 
-**Who wins:** Jasper, for marketers who want ready-made agents on the Pro plan. Copy.ai, for teams that want a choice of AI models in chat today and plan to build repeatable workflows later.
+**Who wins:** Jasper, for marketers who want ready-made agents on the Pro plan. Copy.ai, for teams that want access to several AI models in chat today and plan to build repeatable workflows later.
 
 ## Images and Languages
 
