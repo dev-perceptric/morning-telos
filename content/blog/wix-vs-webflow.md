@@ -54,7 +54,7 @@ Here is how they compare where it counts. 🧩
 
 ![Webflow homepage](/img/blog/shots/webflow.webp)
 
-## Who Each One Is Built For
+## Who Wix and Webflow Are Made For
 
 This is the difference that decides most of the others.
 

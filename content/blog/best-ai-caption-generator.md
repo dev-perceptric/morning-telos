@@ -417,7 +417,7 @@ entries:
     best_for_short: "Visual brands"
     price_short: "$18.75/month"
     body: |
-      [Later](https://later.com/) is a social media scheduler whose Caption Writer turns a photo idea into a caption using AI credits. One credit buys one caption or three post ideas. Starter comes with 5 credits a month, Growth with 50 and Scale with 100, and you can buy more. For Instagram, Facebook and TikTok, the calendar flags good hours to post. Your captions can point to a Link in Bio page, which comes with each plan. It suits visual brands that write a handful of captions each week.
+      [Later](https://later.com/) is a social media scheduler whose Caption Writer turns a photo idea into a caption using AI credits. One credit buys one caption or three post ideas. Starter comes with 5 credits a month, Growth with 50 and Scale with 100, and you can buy more. For Instagram, Facebook and TikTok, the calendar flags good hours to post. Each plan adds a Link in Bio page. It suits visual brands that write a handful of captions each week.
 
       **Pros**
 
