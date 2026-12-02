@@ -2,9 +2,9 @@
 title: "Writesonic Pricing: Plans and Costs Explained (2027)"
 description: "Writesonic pricing for 2027: Starter is $79/month billed yearly or $99 monthly, Growth is $399 or $499, and extra users cost $50/month. Limits fell in 2026."
 category: reviews
-date: 2027-01-01
+date: 2027-04-12
 image: /img/blog/writesonic-pricing.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Theseus beside screenshots of Writesonic"
 team: [theseus, midas]
 faqs:
   - q: "How much does Writesonic cost?"

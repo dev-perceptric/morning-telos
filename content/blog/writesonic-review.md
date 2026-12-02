@@ -2,9 +2,9 @@
 title: "Writesonic Review (2027): Is It Worth It?"
 description: "Writesonic review for 2027: how its AI search tracking, Action Center and article writer work, who the $79/month Starter plan fits, and what changed in 2026."
 category: reviews
-date: 2027-01-01
+date: 2027-04-11
 image: /img/blog/writesonic-review.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Theseus beside screenshots of Writesonic"
 team: [theseus, cyrus]
 faqs:
   - q: "Is Writesonic worth it?"

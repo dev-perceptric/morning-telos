@@ -2,9 +2,9 @@
 title: "16 Best Help Scout Alternatives in 2027"
 description: "Explore the 16 best Help Scout alternatives in 2027, from Morning Telos to Zendesk, Front and Fin, with real prices, free plans and tips for switching."
 category: alternatives
-date: 2027-01-01
+date: 2027-04-28
 image: /img/blog/help-scout-alternatives.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Irene beside screenshots of Zendesk, Freshdesk and Intercom"
 team: [irene, midas]
 list_heading: "16 Best Help Scout Alternatives in 2027!"
 entry_label: "Tool"

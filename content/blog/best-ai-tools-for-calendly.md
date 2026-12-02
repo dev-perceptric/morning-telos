@@ -2,9 +2,9 @@
 title: "12 Best AI Tools for Calendly Users (2027)"
 description: "Compare the 12 best AI tools for Calendly users in 2027, from Morning Telos to Reclaim.ai and Fathom, with what each adds to your booking link and its price."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-03
 image: /img/blog/best-ai-tools-for-calendly.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cleo beside screenshots of Fyxer AI, Reclaim.ai and Motion"
 team: [cleo, alexander]
 list_heading: "12 Best AI Tools for Calendly Users in 2027!"
 entry_label: "Tool"

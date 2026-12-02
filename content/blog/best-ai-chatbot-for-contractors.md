@@ -2,9 +2,9 @@
 title: "15 Best AI Chatbots for Contractors in 2027"
 description: "Compare the 15 best AI chatbots for contractors in 2027, from Morning Telos to Tidio and Smith.ai, with what each answers, pros, cons and current prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-29
 image: /img/blog/best-ai-chatbot-for-contractors.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Irene beside screenshots of Tidio, Chatbase and Botpress"
 team: [irene, cleo]
 list_heading: "15 Best AI Chatbots for Contractors in 2027!"
 entry_label: "Tool"

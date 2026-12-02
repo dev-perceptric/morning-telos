@@ -2,9 +2,9 @@
 title: "40+ Social Media Content Calendar Templates (Copy & Paste)"
 description: "Copy-and-paste social media content calendar templates for small businesses: weekly and monthly plans, content pillars, seasons, launches and trade calendars."
 category: templates
-date: 2027-01-01
+date: 2027-04-04
 image: /img/blog/social-media-content-calendar-templates.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Filling in the calendar by hand?"

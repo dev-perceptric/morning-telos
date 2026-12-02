@@ -2,9 +2,9 @@
 title: "15 Best Scheduling Software for Landscapers (2027)"
 description: "Compare the 15 best scheduling software for landscapers in 2027, from Morning Telos to Jobber and Calendly, for mowing routes, crew days and estimate visits."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-17
 image: /img/blog/best-scheduling-software-for-landscapers.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cleo beside screenshots of Jobber, Housecall Pro and Workiz"
 team: [cleo, midas]
 list_heading: "15 Best Scheduling Software for Landscapers in 2027!"
 entry_label: "Tool"

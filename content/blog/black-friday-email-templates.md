@@ -2,9 +2,9 @@
 title: "30+ Black Friday Email Templates (Copy & Paste)"
 description: "Copy-and-paste Black Friday email templates for small businesses: teasers, early access, launch day, weekend, Cyber Monday, last calls and no-sale emails."
 category: templates
-date: 2027-01-01
+date: 2027-04-30
 image: /img/blog/black-friday-email-templates.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing Black Friday emails by hand?"

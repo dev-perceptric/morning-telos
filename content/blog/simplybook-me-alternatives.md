@@ -2,9 +2,9 @@
 title: "15 Best SimplyBook.me Alternatives in 2027"
 description: "Compare the 15 best SimplyBook.me alternatives in 2027, from Morning Telos to Setmore, Vagaro and Square Appointments, with pros, cons and current prices."
 category: alternatives
-date: 2027-01-01
+date: 2027-04-18
 image: /img/blog/simplybook-me-alternatives.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cleo beside screenshots of Calendly, Acuity Scheduling and Setmore"
 team: [cleo, irene]
 list_heading: "15 Best SimplyBook.me Alternatives in 2027!"
 entry_label: "Tool"

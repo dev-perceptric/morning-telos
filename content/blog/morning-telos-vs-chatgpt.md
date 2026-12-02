@@ -2,9 +2,9 @@
 title: "Morning Telos vs ChatGPT: Which AI Assistant Is Best? (2027)"
 description: "Morning Telos vs ChatGPT in 2027: a do-anything chat assistant or 8 AI employees who work in your inbox, calendar and CRM. Compare jobs, limits and prices."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-05
 image: /img/blog/morning-telos-vs-chatgpt.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and ChatGPT"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than ChatGPT?"

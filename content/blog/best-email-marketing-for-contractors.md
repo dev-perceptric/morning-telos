@@ -2,9 +2,9 @@
 title: "14 Best Email Marketing Tools for Contractors (2027)"
 description: "Compare the 14 best email marketing tools for contractors in 2027, from Morning Telos to Mailchimp and Jobber, with bid follow-ups, pros, cons and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-23
 image: /img/blog/best-email-marketing-for-contractors.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Constant Contact and Brevo"
 team: [cyrus, midas]
 list_heading: "14 Best Email Marketing Tools for Contractors in 2027!"
 entry_label: "Tool"

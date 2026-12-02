@@ -2,9 +2,9 @@
 title: "Copy.ai Pricing: Plans and Costs Explained (2027)"
 description: "Copy.ai pricing for 2027: Chat is $24/month billed yearly or $29 monthly for 5 seats, Enterprise is custom, and Workflow credits are where extra costs hide."
 category: reviews
-date: 2027-01-01
+date: 2027-04-02
 image: /img/blog/copy-ai-pricing.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cyrus beside screenshots of Copy.ai"
 team: [cyrus, midas]
 faqs:
   - q: "How much does Copy.ai cost?"

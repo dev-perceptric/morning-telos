@@ -2,9 +2,9 @@
 title: "12 Best Free Social Media Schedulers in 2027"
 description: "See what the 12 best free social media schedulers in 2027 give you for $0, when you will outgrow each one, and which tools, like Morning Telos, only offer trials."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-19
 image: /img/blog/best-free-social-media-scheduler.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Buffer, Later and Metricool"
 team: [leo, theseus]
 list_heading: "12 Best Free Social Media Schedulers in 2027!"
 entry_label: "Tool"

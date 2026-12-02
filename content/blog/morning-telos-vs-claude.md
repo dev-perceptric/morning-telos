@@ -2,9 +2,9 @@
 title: "Morning Telos vs Claude: Which AI Assistant Is Best? (2027)"
 description: "Morning Telos vs Claude in 2027: an assistant for documents, research and code or an AI team for leads, support and bookings. Compare features and prices."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-15
 image: /img/blog/morning-telos-vs-claude.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Claude"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than Claude?"

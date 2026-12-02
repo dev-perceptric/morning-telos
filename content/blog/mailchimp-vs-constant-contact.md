@@ -2,9 +2,9 @@
 title: "Mailchimp vs Constant Contact: Which Email Tool Is Best? (2027)"
 description: "Mailchimp vs Constant Contact in 2027: compare pricing models, texting, automation and AI writing to see which email tool fits your small business best."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-26
 image: /img/blog/mailchimp-vs-constant-contact.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp and Constant Contact"
 team: [cyrus, midas]
 faqs:
   - q: "Is Mailchimp better than Constant Contact?"

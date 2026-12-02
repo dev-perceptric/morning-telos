@@ -2,9 +2,9 @@
 title: "15 Best Social Media Tools for Landscapers (2027)"
 description: "Compare the 15 best social media tools for landscapers in 2027, from Morning Telos to Buffer, Metricool and Canva, for turning yard photos into steady posts."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-19
 image: /img/blog/best-social-media-tools-for-landscapers.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
 team: [leo, midas]
 list_heading: "15 Best Social Media Tools for Landscapers in 2027!"
 entry_label: "Tool"

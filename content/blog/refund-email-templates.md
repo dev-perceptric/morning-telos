@@ -2,9 +2,9 @@
 title: "40+ Refund Email Templates (Copy & Paste)"
 description: "Copy-and-paste refund emails for small businesses: requests received, full and partial refunds, saying no kindly, returns, status updates and winning customers back."
 category: templates
-date: 2027-01-01
+date: 2027-04-11
 image: /img/blog/refund-email-templates.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Answering refund requests one by one?"

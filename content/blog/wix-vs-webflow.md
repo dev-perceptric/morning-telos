@@ -2,9 +2,9 @@
 title: "Wix vs Webflow: Which Website Builder Is Best? (2027)"
 description: "Wix vs Webflow in 2027: design control, AI tools, stores, CMS and real prices side by side, so you can pick the website builder that fits how you work."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-20
 image: /img/blog/wix-vs-webflow.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Archon beside screenshots of Wix and Webflow"
 team: [archon, theseus]
 faqs:
   - q: "Is Wix better than Webflow?"

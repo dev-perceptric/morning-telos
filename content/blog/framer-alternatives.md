@@ -2,9 +2,9 @@
 title: "16 Best Framer Alternatives in 2027"
 description: "Compare the 16 best Framer alternatives in 2027, from Morning Telos to Webflow, Wix and Relume, with pros, cons, real prices and a plan for leaving Framer."
 category: alternatives
-date: 2027-01-01
+date: 2027-04-08
 image: /img/blog/framer-alternatives.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Archon beside screenshots of Webflow, Wix and Squarespace"
 team: [archon, theseus]
 list_heading: "16 Best Framer Alternatives in 2027!"
 entry_label: "Tool"

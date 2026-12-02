@@ -2,9 +2,9 @@
 title: "Semrush vs Moz: Which SEO Tool Is Best? (2027)"
 description: "Semrush vs Moz in 2027: data, AI answer tracking, users, free tools and prices compared, so you can see which SEO tool fits your business, plus a third pick."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-07
 image: /img/blog/semrush-vs-moz.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Theseus beside screenshots of Semrush and Moz"
 team: [theseus, archon]
 faqs:
   - q: "Is Semrush better than Moz?"

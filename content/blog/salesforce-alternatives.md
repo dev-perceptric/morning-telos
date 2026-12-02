@@ -2,9 +2,9 @@
 title: "15 Best Salesforce Alternatives in 2027"
 description: "Compare the 15 best Salesforce alternatives in 2027, from Morning Telos to HubSpot, Zoho CRM and Pipedrive, with per-user prices, free plans and switch tips."
 category: alternatives
-date: 2027-01-01
+date: 2027-04-25
 image: /img/blog/salesforce-alternatives.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Pipedrive and Zoho CRM"
 team: [midas, alexander]
 list_heading: "15 Best Salesforce Alternatives in 2027!"
 entry_label: "Tool"

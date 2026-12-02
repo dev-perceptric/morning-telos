@@ -2,9 +2,9 @@
 title: "BrightLocal vs Whitespark: Which Local SEO Tool Is Best? (2027)"
 description: "BrightLocal vs Whitespark in 2027: rank tracking, listings, reviews and prices side by side, to help you choose the right local SEO tool for your business."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-17
 image: /img/blog/brightlocal-vs-whitespark.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal and Whitespark"
 team: [theseus, midas]
 faqs:
   - q: "Is BrightLocal better than Whitespark?"

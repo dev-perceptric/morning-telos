@@ -2,9 +2,9 @@
 title: "15 Best AI Social Media Post Generators in 2027"
 description: "Compare the 15 best AI social media post generators in 2027 that turn one idea into captions, images and video, from Morning Telos to Ocoya and Predis.ai."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-05
 image: /img/blog/best-ai-social-media-post-generator.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Predis.ai, Ocoya and Flick"
 team: [leo, cyrus]
 list_heading: "15 Best AI Social Media Post Generators in 2027!"
 entry_label: "Tool"

@@ -2,9 +2,9 @@
 title: "16 Best Brevo Alternatives in 2027"
 description: "See the 16 best Brevo alternatives in 2027, from Morning Telos to MailerLite, Sender and HubSpot, with real prices, free plans and how to move your list."
 category: alternatives
-date: 2027-01-01
+date: 2027-04-16
 image: /img/blog/brevo-alternatives.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, MailerLite and ActiveCampaign"
 team: [cyrus, midas]
 list_heading: "16 Best Brevo Alternatives in 2027!"
 entry_label: "Tool"

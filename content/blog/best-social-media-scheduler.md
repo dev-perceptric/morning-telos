@@ -2,9 +2,9 @@
 title: "14 Best Social Media Schedulers in 2027"
 description: "Compare the 14 best social media schedulers in 2027, from Morning Telos to Buffer and Hootsuite, with networks, posting limits, pros, cons and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-16
 image: /img/blog/best-social-media-scheduler.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
 team: [leo, theseus]
 list_heading: "14 Best Social Media Schedulers in 2027!"
 entry_label: "Tool"

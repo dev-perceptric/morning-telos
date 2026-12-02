@@ -2,9 +2,9 @@
 title: "Morning Telos vs Gemini: Which AI Assistant Is Best? (2027)"
 description: "Morning Telos vs Gemini in 2027: Google's AI helper in Gmail and Docs or an AI team that answers leads and books calls for you. See who each one fits."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-25
 image: /img/blog/morning-telos-vs-gemini.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Alexander beside screenshots of Morning Telos and Gemini"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than Gemini?"

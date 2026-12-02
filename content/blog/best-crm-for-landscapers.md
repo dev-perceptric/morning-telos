@@ -2,9 +2,9 @@
 title: "11 Best CRMs for Landscapers in 2027"
 description: "Compare the 11 best CRMs for landscapers in 2027, from Morning Telos to Jobber, Kickserv and HubSpot, for keeping clients, properties and contracts in order."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-13
 image: /img/blog/best-crm-for-landscapers.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Midas beside screenshots of Jobber, Housecall Pro and Workiz"
 team: [midas, cleo]
 list_heading: "11 Best CRMs for Landscapers in 2027!"
 entry_label: "Tool"

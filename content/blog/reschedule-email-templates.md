@@ -2,9 +2,9 @@
 title: "30+ Reschedule Email Templates (Copy & Paste)"
 description: "Copy-and-paste reschedule emails for when you need to move a visit, when a client asks for a new time, same-day changes, repeat reschedules and meetings."
 category: templates
-date: 2027-01-01
+date: 2027-04-14
 image: /img/blog/reschedule-email-templates.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
   title: "Moving appointments by hand?"

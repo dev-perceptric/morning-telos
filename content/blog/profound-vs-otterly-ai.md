@@ -2,9 +2,9 @@
 title: "Profound vs Otterly.AI: Which AI Visibility Tool Is Best? (2027)"
 description: "Profound vs Otterly.AI in 2027: custom enterprise plans vs credit-based tracking from $29/month. Compare engines, prompts, fixes and who each tool fits."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-10
 image: /img/blog/profound-vs-otterly-ai.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Theseus beside screenshots of Profound and Otterly.AI"
 team: [theseus, archon]
 faqs:
   - q: "Is Profound better than Otterly.AI?"

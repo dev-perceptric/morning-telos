@@ -2,9 +2,9 @@
 title: "Durable Review (2027): Is It Worth It?"
 description: "Durable review for 2027: what the AI website builder does for local service businesses, its bookings, CRM and SEO tools, and what it costs from $22/month."
 category: reviews
-date: 2027-01-01
+date: 2027-04-21
 image: /img/blog/durable-review.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Archon beside screenshots of Durable"
 team: [archon, theseus]
 faqs:
   - q: "Is Durable worth it?"

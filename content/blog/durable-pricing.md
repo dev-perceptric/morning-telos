@@ -2,9 +2,9 @@
 title: "Durable Pricing: Plans and Costs Explained (2027)"
 description: "Durable pricing for 2027: a Free preview plan, Launch at $22/month billed yearly and Grow at $41, plus AI credits, domains and the other costs to plan for."
 category: reviews
-date: 2027-01-01
+date: 2027-04-22
 image: /img/blog/durable-pricing.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Archon beside screenshots of Durable"
 team: [archon, midas]
 faqs:
   - q: "How much does Durable cost?"

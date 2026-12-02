@@ -2,9 +2,9 @@
 title: "14 Best Social Media Calendar Tools in 2027"
 description: "Compare the 14 best social media calendar tools in 2027, from Morning Telos to Loomly and Planoly, with calendar views, team approvals, pros, cons and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-28
 image: /img/blog/best-social-media-calendar.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Loomly, Planoly and Later"
 team: [leo, theseus]
 list_heading: "14 Best Social Media Calendar Tools in 2027!"
 entry_label: "Tool"

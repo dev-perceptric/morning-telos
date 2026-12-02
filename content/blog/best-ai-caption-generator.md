@@ -2,9 +2,9 @@
 title: "16 Best AI Caption Generators in 2027"
 description: "Compare the 16 best AI caption generators in 2027 for every platform and tone, from Morning Telos and Rytr to ChatGPT, Claude and Buffer, with prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-07
 image: /img/blog/best-ai-caption-generator.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Predis.ai, Ocoya and Flick"
 team: [leo, theseus]
 list_heading: "16 Best AI Caption Generators in 2027!"
 entry_label: "Tool"

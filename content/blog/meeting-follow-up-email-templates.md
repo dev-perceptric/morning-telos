@@ -2,9 +2,9 @@
 title: "25+ Meeting Follow-Up Email Templates (Copy & Paste)"
 description: "Copy-and-paste meeting follow-up emails: recaps with action items, first meetings, booking the next one, sending what you promised and nudging on next steps."
 category: templates
-date: 2027-01-01
+date: 2027-04-01
 image: /img/blog/meeting-follow-up-email-templates.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas]
 manual:
   title: "Writing recaps after every meeting?"

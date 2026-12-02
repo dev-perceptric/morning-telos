@@ -2,9 +2,9 @@
 title: "Copy.ai Review (2027): Is It Worth It?"
 description: "Copy.ai review for 2027: what the Fullcast-owned GTM AI platform does, who the $29/month Chat plan for 5 seats fits, and when Enterprise is worth a call."
 category: reviews
-date: 2027-01-01
+date: 2027-04-02
 image: /img/blog/copy-ai-review.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cyrus beside screenshots of Copy.ai"
 team: [cyrus, leo]
 faqs:
   - q: "Is Copy.ai worth it?"

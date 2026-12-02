@@ -2,9 +2,9 @@
 title: "14 Best Social Media Tools for Agencies in 2027"
 description: "Compare the 14 best social media tools for agencies in 2027, from Morning Telos to Agorapulse and Sendible, with client workspaces, approvals and prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-24
 image: /img/blog/best-social-media-tools-for-agencies.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Agorapulse, Sendible and Vista Social"
 team: [leo, theseus]
 list_heading: "14 Best Social Media Tools for Agencies in 2027!"
 entry_label: "Tool"

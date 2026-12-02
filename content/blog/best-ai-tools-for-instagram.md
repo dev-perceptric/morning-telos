@@ -2,9 +2,9 @@
 title: "15 Best AI Tools for Instagram Users (2027)"
 description: "Compare the 15 best AI tools for Instagram in 2027, from Morning Telos to Predis.ai, Canva and Later, for Reels, captions, hashtags, DMs and analytics."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-22
 image: /img/blog/best-ai-tools-for-instagram.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Predis.ai, Canva and Later"
 team: [leo, cyrus]
 list_heading: "15 Best AI Tools for Instagram Users in 2027!"
 entry_label: "Tool"

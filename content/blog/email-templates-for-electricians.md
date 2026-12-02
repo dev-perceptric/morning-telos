@@ -2,9 +2,9 @@
 title: "30+ Email Templates for Electricians (Copy & Paste)"
 description: "Copy-and-paste emails for electricians: service calls, estimates, panel upgrades, EV chargers, permits and inspections, generator installs and repeat work."
 category: templates
-date: 2027-01-01
+date: 2027-04-23
 image: /img/blog/email-templates-for-electricians.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Typing emails after a day on the tools?"

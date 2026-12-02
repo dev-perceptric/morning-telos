@@ -2,9 +2,9 @@
 title: "30+ Landing Page Copy Templates (Copy & Paste)"
 description: "Copy-and-paste landing page copy templates for small businesses: headlines, offers, proof, forms, thank-you pages and full pages for ads, emails and events."
 category: templates
-date: 2027-01-01
+date: 2027-04-20
 image: /img/blog/landing-page-copy-templates.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Archon beside sample templates from this post"
 team: [archon, cyrus]
 manual:
   title: "Building landing pages by hand?"

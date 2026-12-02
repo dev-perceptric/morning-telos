@@ -2,9 +2,9 @@
 title: "14 Best Website Builders for Handymen in 2027"
 description: "Compare the 14 best website builders for handymen in 2027, from Morning Telos to Wix and Jimdo, with booking, service pages, pros, cons and current prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-27
 image: /img/blog/best-website-builder-for-handyman.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Archon beside screenshots of Wix, Squarespace and Hostinger Website Builder"
 team: [archon, theseus]
 list_heading: "14 Best Website Builders for Handymen in 2027!"
 entry_label: "Tool"

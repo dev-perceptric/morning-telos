@@ -2,9 +2,9 @@
 title: "12 Best SE Ranking Alternatives in 2027"
 description: "Compare the 12 best SE Ranking alternatives in 2027, from Morning Telos to Semrush, Mangools and BrightLocal, with pros, cons and current prices for each."
 category: alternatives
-date: 2027-01-01
+date: 2027-04-06
 image: /img/blog/se-ranking-alternatives.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs and Moz"
 team: [theseus, archon]
 list_heading: "12 Best SE Ranking Alternatives in 2027!"
 entry_label: "Tool"

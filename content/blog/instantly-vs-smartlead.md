@@ -2,9 +2,9 @@
 title: "Instantly vs Smartlead: Which Cold Email Tool Is Best? (2027)"
 description: "Instantly vs Smartlead in 2027: plan prices, send limits, lead data, warmup and agency tools compared, so you can choose the right cold email tool."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-29
 image: /img/blog/instantly-vs-smartlead.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Midas beside screenshots of Instantly and Smartlead"
 team: [midas, cyrus]
 faqs:
   - q: "Is Instantly better than Smartlead?"

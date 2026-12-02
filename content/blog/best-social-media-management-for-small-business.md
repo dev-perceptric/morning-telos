@@ -2,9 +2,9 @@
 title: "14 Best Social Media Management Tools for Small Business in 2027"
 description: "Compare the 14 best social media management tools for small business in 2027, from Morning Telos to Buffer and Metricool, with pros, cons and real prices."
 category: best-tools
-date: 2027-01-01
+date: 2027-04-14
 image: /img/blog/best-social-media-management-for-small-business.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
 team: [leo, midas]
 list_heading: "14 Best Social Media Management Tools for Small Business in 2027!"
 entry_label: "Tool"

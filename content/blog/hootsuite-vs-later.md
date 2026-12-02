@@ -2,9 +2,9 @@
 title: "Hootsuite vs Later: Which Social Tool Is Best? (2027)"
 description: "Hootsuite vs Later in 2027: pricing, inbox, listening, AI, Link in Bio and approvals compared, so you can see which social tool fits your business."
 category: comparisons
-date: 2027-01-01
+date: 2027-04-01
 image: /img/blog/hootsuite-vs-later.webp
-image_alt: "Cover image for this post (set by scripts/build_covers.py)"
+image_alt: "Statue of Leo beside screenshots of Hootsuite and Later"
 team: [leo, theseus]
 faqs:
   - q: "Is Hootsuite better than Later?"
