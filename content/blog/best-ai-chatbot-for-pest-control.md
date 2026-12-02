@@ -106,7 +106,7 @@ entries:
   - name: "Botpress"
     url: "https://botpress.com/"
     shot: /img/blog/shots/botpress.webp
-    known_for: "Paid by conversation, not seat"
+    known_for: "Priced per conversation"
     best_for_short: "Many message channels"
     price_short: "$150/month"
     body: |

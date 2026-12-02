@@ -115,7 +115,7 @@ entries:
       **Pros**
 
       - Email, SMS and WhatsApp in one account
-      - Priced by emails sent, not list size
+      - Priced by emails sent each month
       - Free sales CRM with pipelines
       - Transactional email on every plan
       - Free plan with up to 300 emails a day
@@ -437,7 +437,7 @@ Technicians are busy on routes all day, and the office is busy answering calls. 
 
 ## 12 Best Email Marketing Tools for Pest Control Companies in 2027!
 
-Each entry covers what the tool does for a pest control company, where it falls short and what it costs today.
+Each entry covers what the tool does for a pest control company, where it is weaker and what it costs today.
 
 [[ENTRIES]]
 
