@@ -128,7 +128,8 @@ def entries_html(p):
     out = ""
     for i, e in enumerate(p["entries"], 1):
         host = urllib.parse.urlparse(e["url"]).netloc.replace("www.", "")
-        shot = f'<img src="{e["shot"]}" alt="{esc(e["name"])} website homepage" loading="lazy" width="1200" height="750">' if e.get("shot") else ""
+        alt = e.get("shot_alt") or f'{e["name"]} website homepage'
+        shot = f'<img src="{e["shot"]}" alt="{esc(alt)}" loading="lazy" width="1200" height="750">' if e.get("shot") else ""
         bullets = ""
         if e.get("services"):
             bullets += f'<li><b>Services:</b> {esc(", ".join(e["services"]))}.</li>'
