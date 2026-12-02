@@ -2,7 +2,7 @@
 title: "12 Best AI Tools for Electricians in 2027"
 description: "Compare the 12 best AI tools for electricians in 2027, from Morning Telos to Jobber, CompanyCam and QuickBooks, with pros, cons and prices for each one."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-29
 image: /img/blog/best-ai-tools-for-electricians.webp
 image_alt: "Marble statue holding a wrench"
 team: [midas, cleo]

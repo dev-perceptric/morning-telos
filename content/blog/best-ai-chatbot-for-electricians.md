@@ -2,7 +2,7 @@
 title: "11 Best AI Chatbots for Electricians in 2027"
 description: "Compare the 11 best AI chatbots for electricians in 2027, from Morning Telos to Tidio and Botpress, with what each one answers, pros, cons and prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-18
 image: /img/blog/best-ai-chatbot-for-electricians.webp
 image_alt: "Statue of Irene wearing a headset"
 team: [irene, midas]

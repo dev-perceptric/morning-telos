@@ -2,7 +2,7 @@
 title: "11 Best AI Tools for Squarespace Users (2027)"
 description: "The 11 best AI tools for Squarespace users in 2027, from Morning Telos to Acuity and Semrush, to help your site get found and booked, with current prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-03
 image: /img/blog/best-ai-tools-for-squarespace.webp
 image_alt: "Statues of Archon and Leo from the Morning Telos AI team"
 team: [theseus, cyrus]

@@ -2,7 +2,7 @@
 title: "15 Best Email Marketing Tools for Electricians (2027)"
 description: "Compare the 15 best email marketing tools for electricians in 2027, from Morning Telos to Constant Contact and HubSpot, with pros, cons and real prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-12
 image: /img/blog/best-email-marketing-for-electricians.webp
 image_alt: "Marble statue of Hermes with a winged hat"
 team: [cyrus, midas]

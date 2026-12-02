@@ -2,7 +2,7 @@
 title: "15 Best AI Workflow Automation Tools in 2027"
 description: "Compare the 15 best AI workflow automation tools in 2027, from Morning Telos to Zapier, Make and n8n, with AI features, pros, cons and current prices."
 category: best-tools
-date: 2026-12-02
+date: 2026-12-23
 image: /img/blog/best-ai-workflow-automation-tools.webp
 image_alt: "Marble statue moving a globe with a lever"
 team: [alexander, midas]

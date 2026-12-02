@@ -20,7 +20,9 @@ import datetime as dt
 import html
 import json
 import pathlib
+import os
 import re
+import shutil
 import urllib.parse
 
 import markdown
@@ -30,6 +32,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 CONTENT = ROOT / "content" / "blog"
 BASE = "https://morningtelos.com"
+# A post goes live on its `date` (UTC). Earlier, it isn't built and any old page for it is removed, so a daily run
+# (.github/workflows/publish-scheduled-posts.yml) publishes it on the day. BLOG_TODAY=YYYY-MM-DD overrides "today" for tests.
+TODAY = dt.date.fromisoformat(os.environ["BLOG_TODAY"]) if os.environ.get("BLOG_TODAY") else dt.datetime.now(dt.timezone.utc).date()
 
 CATEGORIES = {
     "top-agencies": ("Top agencies", "Honest shortlists of AI agencies and consultants, with services, results and pricing."),
@@ -90,6 +95,7 @@ def head(title, desc, canonical, extra=""):
 
 def load_posts():
     posts = []
+    scheduled = set()
     for f in sorted(CONTENT.glob("*.md")):
         if f.name.startswith("_"):
             continue
@@ -97,6 +103,15 @@ def load_posts():
         m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
         meta, body = yaml.safe_load(m.group(1)), m.group(2)
         meta["body"] = body
+        day = meta["date"] if isinstance(meta["date"], dt.date) else dt.date.fromisoformat(str(meta["date"]))
+        if day > TODAY:
+            slug = meta.get("slug", f.stem)
+            page = SITE / "blog" / slug
+            if re.fullmatch(r"[a-z0-9-]+", slug) and page.is_dir():
+                shutil.rmtree(page)
+            print("scheduled", slug, day)
+            scheduled.add(slug)
+            continue
         meta.setdefault("slug", f.stem)
         meta.setdefault("updated", meta["date"])
         words = len(re.sub(r"[#>*_`\[\]()|-]", " ", body).split())
@@ -106,6 +121,18 @@ def load_posts():
         meta["read"] = max(3, round(words / 230))
         posts.append(meta)
     posts.sort(key=lambda p: str(p["updated"]), reverse=True)
+    # Links to posts that aren't live yet become plain text until their day.
+    if scheduled:
+        dead = re.compile(r"\[([^\]]+)\]\(/blog/(%s)/?(#[^)]*)?\)" % "|".join(map(re.escape, sorted(scheduled))))
+        unlink = lambda t: dead.sub(r"\1", t) if isinstance(t, str) else t
+        for p in posts:
+            p["body"] = unlink(p["body"])
+            for e in p.get("entries", []):
+                e["body"] = unlink(e.get("body", ""))
+            for q in p.get("faqs", []):
+                q["a"] = unlink(q.get("a", ""))
+            if isinstance(p.get("promo"), str):
+                p["promo"] = unlink(p["promo"])
     return posts
 
 
