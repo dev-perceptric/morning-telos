@@ -3,6 +3,7 @@
 # Then SSH in, run deploy/deploy-web.sh there (it restarts the app if its image changed and always refreshes the
 # website), wait until /api/version shows this commit, and check morningtelos.com serves this commit's site/.
 # To deploy by hand: Actions, Build images, Run workflow (or: gh workflow run build-images.yml).
+# Website only, without rebuilding the app: gh workflow run build-images.yml -f site_only=true
 # The deploy job runs only once the repo has the variable DEPLOY_HOST. It needs (Settings, Secrets and variables, Actions):
 #   variables: DEPLOY_HOST (the server's address), DEPLOY_USER (the SSH user), DEPLOY_PORT (optional, default 22),
 #              APP_URL (optional, default https://chat.morningtelos.com)
@@ -20,6 +21,11 @@ on:
       - "docker-compose.yml"
       - ".github/workflows/build-images.yml"
   workflow_dispatch:
+    inputs:
+      site_only:
+        description: "Only refresh the website (no app rebuild). Used by publish-scheduled-posts.yml."
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -34,7 +40,7 @@ jobs:
   changes:
     runs-on: ubuntu-latest
     outputs:
-      app: ${{ github.event_name == 'workflow_dispatch' || steps.filter.outputs.app == 'true' }}
+      app: ${{ (github.event_name == 'workflow_dispatch' && !inputs.site_only) || steps.filter.outputs.app == 'true' }}
     steps:
       - uses: actions/checkout@v4
       - id: filter
