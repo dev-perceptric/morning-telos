@@ -16,7 +16,7 @@ faqs:
   - q: "Does Profound or Otterly.AI have a free plan?"
     a: "Neither one has a free plan. Otterly.AI gives you a 7-day free trial with 7,440 credits and no credit card, which covers about 60 prompts on 4 engines checked daily. Profound doesn't list a trial, so ask its sales team about a pilot when you request a quote."
   - q: "Which is best for small businesses that need more than AI visibility tracking?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus checks AI answers daily and plans content, and Archon builds the pages on your site. If you only want cheap tracking across many brands and engines, Otterly.AI is the better fit."
+    a: "For most small businesses, Morning Telos fits better. You get an AI team that does the work for your business, with your OK before anything goes out. Theseus checks AI answers daily and plans content, and Archon builds the pages on your site. If you only want cheap tracking across many brands and engines, Otterly.AI is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Get named in AI answers"
@@ -28,21 +28,21 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Profound if you run marketing for a larger brand or agency and want tracking plus an AI Marketer that drafts pages, on a custom contract. Pick Otterly.AI if you want a public price from [$29/month](https://otterly.ai/pricing), 11 AI engines and pay-as-you-track credits. For small businesses that want the pages written and built for them, Morning Telos is the stronger pick.
+> **Short answer:** Pick Profound if you're a big brand or agency team that wants AI answer data and an AI Marketer to draft the fixes, and a custom contract suits you. Pick Otterly.AI if you want a public price from [$29/month](https://otterly.ai/pricing), 11 AI engines and pay-as-you-track credits. For small businesses that want the pages written and built for them, Morning Telos is the stronger pick.
 
 When a customer asks ChatGPT or Google AI Mode for a recommendation, the answer names a few businesses and skips the rest. You can't see that list from your own analytics. A visibility tool shows it to you.
 
-Profound is an AI marketing platform that tracks how your brand appears in AI answers and helps create content to show up more. Otterly.AI is a tracking tool that checks whether AI search engines mention your brand and cite your website. This post is for marketing leads, agency owners and business owners comparing the two.
+Profound is an enterprise platform that watches your brand in AI answers and then helps your team write content that earns more mentions. Otterly.AI is a tracking tool that checks whether AI search engines mention your brand and cite your website. This post is for marketing leads, agency owners and business owners comparing the two.
 
 Below, you'll see where each one pulls ahead and what it costs. 🔎
 
-**Profound is an enterprise AI visibility platform that pairs tracking with an AI Marketer that writes pages, while Otterly.AI is a low-cost, credit-based tracker that covers 11 AI engines with unlimited brands and seats on every plan.**
+**Profound is an enterprise AI visibility platform that adds an AI writing assistant on top of its tracking, while Otterly.AI is a low-cost, credit-based tracker that covers 11 AI engines with unlimited brands and seats on every plan.**
 
 ## Profound vs Otterly.AI at a Glance
 
 | | Profound | Otterly.AI |
 |---|---|---|
-| Best for | Marketing teams at larger brands and agencies | Marketing teams, SEO teams, agencies and enterprises |
+| Best for | Brand and agency marketing teams with a budget | Marketing teams, SEO teams, agencies and enterprises |
 | Starting price | [Custom pricing, contact sales](https://www.tryprofound.com/pricing) | $29/month billed monthly (yearly is 15% off) |
 | Free plan or trial | No free plan; trial not stated | 7-day free trial, no card |
 | AI engines | ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and more | 11, from ChatGPT and Google AI Mode to Grok, DeepSeek, Meta AI and Naver |
@@ -60,8 +60,8 @@ This is the first thing most readers notice, and it decides the shortlist for ma
 
 Profound has no public prices. It sells two plans, and both start with a sales conversation:
 
-- Enterprise: Custom pricing, contact sales (for brands)
-- Agency Enterprise: Custom pricing, contact sales (for agencies)
+- Enterprise, made for brands: Custom pricing, contact sales
+- Agency Enterprise, made for agencies: Custom pricing, contact sales
 
 Older reviews may still quote Profound's Starter and Growth plans at $399 and $499. Profound stopped selling both to new customers in September 2026. Its agents also run on credits, and when you use more than your plan holds, the extra can be billed or the work paused.
 
@@ -81,7 +81,7 @@ Standard can add 5,000 credits for $65/month, and Premium can add 10,000 credits
 
 ## Which AI Engines Each Tool Watches
 
-Profound tracks how your brand and your competitors show up in ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and more. Those are the engines most buyers care about, and Profound covers them for brands and rivals alike.
+Profound follows your brand and your rivals across the engines most buyers use: ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and others. For most brand teams, that list covers the answers that matter.
 
 Otterly.AI lists 11 engines: Google AI Overviews, ChatGPT, Perplexity, Google AI Mode, Gemini, Bing AI Mode, Claude, Grok, DeepSeek, Meta AI and Naver. Bing AI Mode took the place of Microsoft Copilot on December 1, 2026. Every plan can track every engine. Each engine uses credits, though, and you need at least 3 engines picked when you set up a plan.
 
@@ -115,17 +115,17 @@ Otterly.AI's prompt research tool suggests the questions buyers ask AI. You can 
 
 A report only helps if someone changes the pages behind it. Here the two tools split clearly.
 
-Profound includes an AI Marketer. It uses your brand context to research, write and report. It drafts and rewrites pages and stages them for your approval. You can set up reusable agents for marketing jobs that come back every month. For a brand with a content team, this cuts the gap between "we're missing here" and "here's the new page."
+Profound comes with an AI Marketer that knows your brand. It can research a topic, write a new page or rework an old one, then hold the draft until a person signs off. You can set up reusable agents for marketing jobs that come back every month. For a brand with a content team, this cuts the gap between "we're missing here" and "here's the new page."
 
 Otterly.AI writes recommendations to help you get cited more: 3 a week on Lite and unlimited on Standard and up. Its GEO audit checks whether AI crawlers can read your site and scores your pages. It also tracks ChatGPT ads and shopping cards. Your own team or agency then writes and publishes the changes.
 
-**Edge:** Profound, if you want help writing the pages. Otterly.AI, if you already have writers and need a clear list of what to fix.
+**Edge:** Profound, for teams that want the first draft written for them. Otterly.AI, for teams with their own writers who need a clear list of what to fix.
 
 ## Reporting, Teams and Integrations
 
 Otterly.AI is built to share. Every plan includes unlimited team members and brands. It has a Google Looker Studio connector, a public API, CSV export, a ChatGPT plugin and an MCP server, so an AI assistant can answer questions about your AI search visibility. Agencies can join its Agency Partner program for pitch workspaces, branded Looker Studio reports and one invoice.
 
-Profound offers exports, an API and SSO. It connects to Google Analytics and WordPress, plus hosting and network services such as Cloudflare, AWS, Akamai, Fastly, Google Cloud Platform, Netlify and Vercel.
+Profound gives larger teams SSO, an API and exports. On the integration side, it works with Google Analytics and WordPress, and with Cloudflare, AWS, Akamai, Fastly, Google Cloud Platform, Netlify and Vercel on the hosting end.
 
 **Edge:** Otterly.AI, for agencies that send client reports. Profound, for large companies that need SSO and links into their hosting setup.
 
@@ -133,13 +133,13 @@ If you're also weighing Profound against another tracker with public prices, the
 
 ## Where Morning Telos Fits
 
-Both tools are made for marketing teams. A small business owner often has no marketing team at all. They want to know what AI says about them, and then they want someone to fix it.
+Both tools assume someone on staff will read the reports and act on them. Many small businesses have no such person. The owner wants the gap found and the page written, without learning a new dashboard.
 
-[Morning Telos](/) gives a small business a team of 8 AI employees. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions people ask about your field. He also does keyword research, tracks rankings and builds a content plan from what he finds. [Archon](/ai-employees/ai-website-builder/), the website builder, writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.
+[Morning Telos](/) is a set of 8 AI employees for small businesses. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, runs your customers' likely questions through ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews each day and notes who gets named. He also does keyword research, tracks rankings and builds a content plan from what he finds. [Archon](/ai-employees/ai-website-builder/), the website builder, writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Know the limits before you choose. Theseus tracks 15 AI questions on Starter and 40 on Pro. That is close to Otterly.AI's Lite plan in reach and far below its larger plans, and it covers fewer engines than Otterly.AI's list of 11. Morning Telos suits one business with one website. Agencies with many clients will get more from Otterly.AI or Profound. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card.
+Know the limits before you choose. On Starter, Theseus follows 15 AI questions, and Pro raises that to 40. That is close to Otterly.AI's Lite plan in reach and far below its larger plans, and it covers fewer engines than Otterly.AI's list of 11. Morning Telos suits one business with one website. Agencies with many clients will get more from Otterly.AI or Profound. Plans are $49/month for Starter and $149/month for Pro, and the 14-day free trial needs no card.
 
 Want rank tracking for Google alongside AI answers? The [SE Ranking alternatives](/blog/se-ranking-alternatives/) list covers classic SEO suites.
 
@@ -147,7 +147,7 @@ Want rank tracking for Google alongside AI answers? The [SE Ranking alternatives
 
 ## Which Should You Pick?
 
-- **Pick Profound if:** you lead marketing at a larger brand or agency, want demand data and AI traffic in one view and want an AI Marketer to draft pages.
+- **Pick Profound if:** you lead marketing at a large brand or agency, you want demand data and AI traffic side by side, and drafts from an AI Marketer would save your writers time.
 - **Pick Otterly.AI if:** you want a public price, a free trial without a card, 11 engines and the freedom to add brands and seats at no extra cost.
 - **Pick Otterly.AI Lite if:** you want to watch a few key questions for one brand on a small budget and plan to do the fixes yourself.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from spotting gaps in AI answers to building the pages that close them.

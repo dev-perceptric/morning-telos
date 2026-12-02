@@ -8,17 +8,17 @@ image_alt: "Cover image for this post (set by scripts/build_covers.py)"
 team: [cyrus, midas]
 manual:
   title: "Typing emails after a day on the tools?"
-  text: "Estimates, permit updates and check-ins pile up while you're on job sites. Your AI team can draft each email from your notes and hold it until you say OK."
-  link_text: "See how Midas follows up estimates"
+  text: "Estimates, permit updates and check-ins pile up while you're on job sites. Your AI team can turn your job notes into ready-to-send drafts that wait for your OK."
+  link_text: "See how Midas chases open estimates"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
   title: "Electrician emails, drafted for you"
-  text: "Midas follows up every estimate, and Cyrus writes seasonal emails and check-ins for past customers. Each draft waits for your approval before it goes out."
+  text: "Midas checks back on each open estimate, while Cyrus handles seasonal emails and notes to past customers. Each draft waits for your approval before it goes out."
   points:
     - "Estimate follow-ups that go out on time"
     - "Seasonal emails to your past customers"
-    - "Sent from your own Gmail or Outlook"
+    - "Emails come from your usual inbox"
     - "You approve every email first"
   cta: "Start your free trial"
 promo: "Panel and EV charger estimates often sit for a week before anyone follows up. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) keeps track of each open estimate and drafts the next email for your OK."
@@ -30,7 +30,7 @@ templates:
 
         Hi [Name],
 
-        You're booked for [Day], [Date], with an arrival window of [Time] to [Time]. [Tech name] will look at [problem, like the breaker that keeps tripping].
+        We'll see you on [Day], [Date]. Expect us between [Time] and [Time]. [Tech name] will look at [problem, like the breaker that keeps tripping].
 
         It helps if you can clear a path to your electrical panel before we arrive.
 
@@ -41,7 +41,7 @@ templates:
 
         Hi [Name],
 
-        Thanks for having us out. Here's what [Tech name] found:
+        Here's a summary of [Tech name]'s visit today:
 
         - Cause: [what was wrong]
         - What we did: [the fix]
@@ -58,7 +58,7 @@ templates:
 
         It's been a few days since we worked on the [circuit or room] circuit. Has the breaker stayed on?
 
-        If it trips again, reply here and we'll come back to take another look.
+        Should it trip again, write back and we'll schedule a return trip.
 
         [Tech name]
         [Business]
@@ -135,11 +135,11 @@ templates:
         [Your name]
     - title: "Estimate is about to expire"
       text: |
-        Subject: Your estimate is good until [Date]
+        Subject: Price hold ends [Date]
 
         Hi [Name],
 
-        A quick heads-up that your [job] estimate expires on [Date]. Material prices change often, so after that date I'd need to update it.
+        The price on your [job] estimate holds through [Date]. Material prices change often, so after that date I'd need to update it.
 
         If you'd like to keep the current price, just reply "yes" before then.
 
@@ -179,7 +179,7 @@ templates:
 
         [Utility name] will disconnect and reconnect your service on [Date]. We've booked your upgrade for that same day.
 
-        Someone over 18 needs to be home to let us in. Does that work?
+        An adult has to be there to open up for us. Will that work?
 
         [Business]
     - title: "New panel is in"
@@ -199,7 +199,7 @@ templates:
 
         Hi [Name],
 
-        It's been a week since we upgraded your panel. Has everything been working the way it should?
+        Your new panel has had a week to settle in. Any breakers tripping or lights acting up?
 
         If you're thinking about an EV charger or a hot tub later, the new panel has room. Just ask when you're ready.
 
@@ -351,7 +351,7 @@ templates:
 
         Hi [Name],
 
-        It's been about a year since your last generator service. A yearly check helps make sure it starts when the power goes out.
+        Your generator is due for its yearly service. A yearly check helps make sure it starts when the power goes out.
 
         Pick a time that works for you: [Link]
 
@@ -371,11 +371,11 @@ templates:
   repeat_work:
     - title: "Review request"
       text: |
-        Subject: How did [Tech name] do?
+        Subject: A favor after your [job]
 
         Hi [Name],
 
-        Thanks for choosing [Business] for your [job]. If you were happy with the work, a short Google review helps other homeowners find a licensed electrician they can trust: [Link]
+        [Tech name] enjoyed working at your place. If the job went well, would you write a few lines on Google about it? Homeowners near you look for reviews when they pick an electrician: [Link]
 
         [Your name]
     - title: "Thank you for a referral"
@@ -467,7 +467,7 @@ templates:
 faqs:
   - q: "What emails should an electrician send customers?"
     a: "Start with a booking confirmation, a recap after each visit, estimate follow-ups and permit and inspection updates. Then add a review request after the job and a few seasonal emails a year for past customers."
-  - q: "How soon should I follow up on an electrical estimate?"
+  - q: "When should I check back on an electrical estimate?"
     a: "Send the estimate the same day as the visit if you can, then follow up two to four days later. Send a final note a few days before the estimate expires."
   - q: "Should I keep customers updated on permits and inspections?"
     a: "Yes. Homeowners rarely know how permits work, and a short email at each step stops the 'what's happening?' calls. It also reminds them that your work is done to code and signed off."
@@ -481,7 +481,7 @@ faqs:
 
 Electrical jobs come with a lot of waiting for the customer. They wait on your estimate, the permit office, the utility and the inspector. A short email at each step keeps them calm and keeps your phone quieter.
 
-These templates are for electrical contractors, office managers and solo electricians who do residential and light commercial work. Each one is an email you can copy, fill in and send from your own inbox.
+These templates are for electrical contractors, office managers and solo electricians who do residential and light commercial work. Copy one, change the details in brackets, and send it from the inbox you already use.
 
 You'll find 37 email templates for electricians, sorted into 8 groups. They run from service calls and estimates to panel upgrades, EV chargers, permits and inspections, generator installs, reviews and repeat work, and seasonal emails for past customers.
 
@@ -492,11 +492,11 @@ You'll find 37 email templates for electricians, sorted into 8 groups. They run 
 - **Plain words:** skip the code numbers and trade terms. Say what the work does for their home.
 - **Power-off warnings:** if the power will be off, say when and for how long, well ahead of time.
 - **One clear ask:** a reply, a booking link or a photo of the panel. One thing per email.
-- **The person who did the work:** sign with your name or your tech's name so it feels personal.
+- **A real signature:** end with the name of the electrician who was on site. Customers reply to people they've met.
 
 ## 37 Email Templates for Electricians
 
-Change everything in [brackets] to your own details. [Price] is your real price, and [Link] can be an invoice, a booking page or a review link.
+Fill in every [bracket] before sending. Use [Price] for your own figure and [Link] for an invoice, booking page or review link.
 
 ### Service Calls
 
@@ -546,9 +546,9 @@ Send these to people who have already hired you, and include an unsubscribe link
 
 ## Which AI Employee Drafts These Emails
 
-In Morning Telos, estimate follow-ups go to Midas, the AI sales rep. He replies to new leads, books the site visit from your Google Calendar or Calendly and drafts each follow-up from your Gmail or Outlook. He also keeps your open estimates current in HubSpot, Pipedrive or Salesforce. If you're still choosing a place to track estimates, here's a guide to the [best CRM for electricians](/blog/best-crm-for-electricians/).
+Midas is the Morning Telos sales teammate. When a lead asks about a panel or a charger, he answers, finds a site visit slot in Google Calendar or Calendly, and later writes the estimate check-ins in Gmail or Outlook. Each open estimate stays up to date in HubSpot, Pipedrive or Salesforce. If you're still choosing a place to track estimates, here's a guide to the [best CRM for electricians](/blog/best-crm-for-electricians/).
 
-Seasonal emails, safety tips and notes to past customers go to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes in your voice and only emails people who already know your business. Morning Telos isn't a field service app, so you'll keep your current tool for dispatch, invoices and payments. Every draft waits on the Approvals page until you OK it.
+For storm season reminders, safety tips and past-customer notes, tag [Cyrus](/ai-employees/ai-email-marketing/), who handles email marketing. He sticks to customers and leads you already have, and never a bought list. Morning Telos isn't a field service app, so you'll keep your current tool for dispatch, invoices and payments. Nothing leaves the Approvals page until you click OK.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -580,4 +580,4 @@ Seasonal emails, safety tips and notes to past customers go to [Cyrus](/ai-emplo
 
 ## More Repeat Work From the Jobs You Already Do
 
-Every panel, charger and generator you install is a customer who will need you again. Clear updates during the job and a few useful emails after it keep your name in their inbox. If you'd like help writing them, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-electricians) and let your AI team draft them for your OK. See how the team fits electrical and other trade businesses on the [home services page](/solutions/home-services/).
+Every panel, charger and generator you install is a customer who will need you again. Clear updates during the job and a few useful emails after it keep your name in their inbox. If you'd like help writing them, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-electricians) and have the team write the first drafts for you to check. See how the team fits electrical and other trade businesses on the [home services page](/solutions/home-services/).
