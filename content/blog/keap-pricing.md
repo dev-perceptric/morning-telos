@@ -164,7 +164,7 @@ Keap is now part of Thryv. Keap says its products, logins, subscriptions and bil
 ## How to Pay Less
 
 - **Watch the tier edges:** Price jumps at set contact counts. If you sit at 2,450 contacts, a clean-up keeps you at $356/month instead of $404/month.
-- **Clean your list often:** Old, bounced and unsubscribed contacts still count toward your tier. Remove the ones you'll never email again.
+- **Clean your list often:** Every contact counts toward your tier. Remove the ones you'll never email again.
 - **Ask about promotions:** Keap tells buyers to ask about current promotional offers. No specific offer is listed, so ask on the call.
 - **Ask how to save on setup:** Call +1 866-800-0004 and ask what options exist for the implementation package.
 - **Use the add-on before a new tier:** If you go over by a few hundred texts, the 500-text add-on at $6/month costs less than paying $0.015 per message.
@@ -194,7 +194,7 @@ What stands out:
 - **For email automation alone,** ActiveCampaign starts lower and also prices by contacts.
 - **For a low-cost CRM,** Zoho CRM charges per user and has a free edition.
 - **For a quote built around a local business,** Thryv sells through a demo call.
-- **For owners who want the follow-up done for them,** Morning Telos Starter costs $49/month with no setup fee. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about your business with real numbers from your connected apps. It doesn't text, take calls or take payments, so it can't replace Keap's texting or checkout tools.
+- **For owners who want the follow-up done for them,** Morning Telos Starter costs $49/month. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about your business with real numbers from your connected apps. It doesn't text, take calls or take payments, so it can't replace Keap's texting or checkout tools.
 
 To see how Keap's costs stack up against GoHighLevel's usage model in more detail, read [GoHighLevel vs Keap](/blog/gohighlevel-vs-keap/).
 
@@ -206,6 +206,6 @@ To see how Keap's costs stack up against GoHighLevel's usage model in more detai
 
 Keap costs $320/month for 2 users and 1,500 contacts, billed monthly. Bigger lists cost up to $800/month, and each extra user adds $39/month.
 
-Plan for the extras too. The implementation package is listed at $1,500, bigger text tiers run up to $279/month, and annual contracts carry a $299 fee if you leave early. Canceling takes a phone call at least 10 days before your next invoice.
+Plan for the extras too. Bigger text tiers run up to $279/month, and annual contracts carry a $299 fee if you leave early. The implementation package adds $1,500 at the start. Canceling takes a phone call at least 10 days before your next invoice.
 
 If you'd rather pay one flat price for help with the follow-up, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.

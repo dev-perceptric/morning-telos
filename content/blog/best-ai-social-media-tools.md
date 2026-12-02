@@ -172,7 +172,7 @@ entries:
     best_for_short: "Full-time social teams"
     price_short: "$99/user/month"
     body: |
-      [Hootsuite](https://www.hootsuite.com/) is a social media management suite whose AI piece is Wisdom, a teammate on every plan. Wisdom writes post and image drafts, flags trends and reads your results to suggest the next move. Around it you get a calendar with best times, an inbox with automated Instagram DMs and listening that tracks sentiment. MCP connectors let you work in Hootsuite from ChatGPT, Claude, Copilot or Gemini. It suits brands where social media is a full-time job.
+      [Hootsuite](https://www.hootsuite.com/) is a social media management suite whose AI piece is Wisdom, a teammate on every plan. Wisdom writes post and image drafts, flags trends and reads your results to suggest the next move. Around it you get a calendar with best times, an inbox with automated Instagram DMs and listening that tracks sentiment. MCP connectors bring Hootsuite into ChatGPT, Claude, Copilot or Gemini. It suits brands where social media is a full-time job.
 
       **Pros**
 
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Low-cost caption help"
     price_short: "$5/channel/month"
     body: |
-      [Buffer](https://buffer.com/) is a social media scheduler whose AI piece is writing help that never runs out. The AI Assistant has unlimited credits for brainstorming, rewriting and tailoring posts to each network. AI replies draft comment answers in your voice, and Takeaways turns your analytics into short notes. Buffer also connects to Claude or ChatGPT, so you can queue posts from a chat. It suits small businesses and creators who want cheap AI caption help.
+      [Buffer](https://buffer.com/) is a social media scheduler whose AI piece is writing help that never runs out. The AI Assistant has unlimited credits for brainstorming, rewriting and tailoring posts to each network. AI replies draft comment answers in your voice, and Takeaways turns your analytics into short notes. You can also plan and queue posts while chatting in Claude or ChatGPT. It suits small businesses and creators who want cheap AI caption help.
 
       **Pros**
 
@@ -233,7 +233,7 @@ entries:
     best_for_short: "Visual brands and creators"
     price_short: "$18.75/month"
     body: |
-      [Later](https://later.com/) is a social media scheduler and influencer marketing company whose AI piece is AI Ideas and Caption Writer. One AI credit gives you three post ideas or one caption, and plans include 5, 50 or 100 credits a month. Best times to post for Instagram, Facebook and TikTok appear on the calendar. For creator campaigns, Later EdgeAI studies creator behavior, trends and sales data. It suits visual brands that work with influencers.
+      [Later](https://later.com/) is a social media scheduler and influencer marketing company whose AI piece is AI Ideas and Caption Writer. One AI credit gives you three post ideas or one caption, and plans include 5, 50 or 100 credits a month. The calendar marks the best hours to post on Instagram, Facebook and TikTok. For creator campaigns, Later EdgeAI studies creator behavior, trends and sales data. It suits visual brands that work with influencers.
 
       **Pros**
 
@@ -295,7 +295,7 @@ entries:
     best_for_short: "Owners who want structure"
     price_short: "$29/month"
     body: |
-      [SocialBee](https://socialbee.com/) is a scheduling tool whose AI piece is planning. AI Copilot asks about your business and returns a strategy, a posting schedule and draft posts. AI writing is unlimited on every plan, and an AI hashtag generator fills in tags. Posts are sorted into categories that recycle evergreen content, and Universal Posting through the mobile app reaches WhatsApp, Telegram and Facebook Groups. It suits owners who want structure without hiring a strategist.
+      [SocialBee](https://socialbee.com/) is a scheduling tool whose AI piece is planning. AI Copilot asks about your business and returns a strategy, a timetable for posting and draft posts. There is no cap on AI writing, and an AI hashtag generator fills in tags. Posts are sorted into categories that recycle evergreen content, and the mobile app can post to WhatsApp, Telegram, Mastodon and Facebook Groups. It suits owners who want structure without hiring a strategist.
 
       **Pros**
 
@@ -388,7 +388,7 @@ entries:
     best_for_short: "Video and podcast makers"
     price_short: "$16/person/month"
     body: |
-      [Descript](https://www.descript.com/) is a video and podcast editor for the talking-head piece of social media. You edit a recording by editing its transcript, the same way you would edit a document. Underlord, its AI co-editor, turns a raw recording into a rough cut when you say what you want. It removes filler words, cleans sound with Studio Sound and turns long videos into captioned clips for YouTube, TikTok and LinkedIn. It suits owners who film tips, interviews or podcasts.
+      [Descript](https://www.descript.com/) is an AI video and podcast editor for the talking-head piece of social media. You change a recording by changing its written transcript, much like fixing a document. Underlord, its AI co-editor, turns a raw recording into a rough cut when you say what you want. It removes filler words, cleans sound with Studio Sound and cuts long videos into short clips with captions for YouTube, TikTok and LinkedIn. It suits owners who film tips, interviews or podcasts.
 
       **Pros**
 
@@ -419,7 +419,7 @@ entries:
     best_for_short: "Teams with many profiles"
     price_short: "$80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) is a social media management tool whose AI piece is a set of ready-made agents. They run on a schedule to sum up the inbox, write morning briefings, draft replies and posts and flag changes in reviews or sentiment. Ask Vista answers questions about your accounts in chat. On Advanced and up, you can train the AI on your brand knowledge. Listening, review management and an MCP connection round it out. It suits teams that juggle many profiles.
+      [Vista Social](https://vistasocial.com/) is a social media suite whose AI piece is a set of ready-made agents. They run on a schedule to sum up the inbox, write morning briefings, draft replies and posts and flag changes in reviews or sentiment. Ask Vista answers questions about your accounts in chat. On Advanced and up, you can train the AI on your brand knowledge. Listening, review management and an MCP connection round it out. It suits teams that juggle many profiles.
 
       **Pros**
 
@@ -478,7 +478,7 @@ faqs:
   - q: "Which AI tools help most with social media video?"
     a: "OpusClip turns long videos into short clips with captions and a virality score. CapCut is a free editor with AI captions, voices and video generation on paid plans. Descript lets you edit by changing the transcript. Predis.ai makes UGC-style video ads with AI actors. Pick by where your video starts: a long recording, raw footage or a product."
   - q: "Are there free AI social media tools?"
-    a: "Yes. Buffer is free for 3 channels with its AI Assistant. Metricool's free plan covers 1 brand with an AI assistant. Publer is free for 3 accounts, and Canva Free stays free for individuals. OpusClip, CapCut and Descript all have free plans for video. Morning Telos has no free plan, but its 14-day trial needs no card."
+    a: "Yes. Buffer is free for 3 channels with its AI Assistant. Metricool's free plan covers 1 brand with an AI assistant. Publer is free for 3 accounts, and Canva Free stays free for individuals. OpusClip, CapCut and Descript all have free plans for video. Morning Telos skips the free plan and offers a 14-day trial with no card instead."
   - q: "What features should AI social media tools include?"
     a: "Look for AI that writes in your voice, help with images or video if you post them, scheduling to every network you use and reports that explain results. Check how each tool charges for AI. Morning Telos is strong here because Leo learns your business from your website, plans and writes the week's posts and waits for your OK."
   - q: "Which AI social media tool is best for businesses that need more than captions?"
@@ -556,9 +556,9 @@ You don't need a tool for every step. Most small businesses do well with one too
 
 You can test AI on your posts before you spend anything. These free plans are a good place to start:
 
-- **Buffer:** Up to 3 channels, 10 scheduled posts per channel and the AI Assistant.
+- **Buffer:** 3 channels with 10 scheduled posts each, plus the AI Assistant.
 - **Metricool:** 1 brand, 20 scheduled posts a month and an AI assistant, though LinkedIn and X are left out.
-- **Publer:** 3 social accounts and 10 scheduled posts each, without X.
+- **Publer:** 3 accounts (X not included) with 10 scheduled posts per account.
 - **Canva Free:** Free templates and content for every individual.
 - **OpusClip:** 60 credits a month, with a watermark on clips.
 - **CapCut:** Free templates and basic editing tools.
