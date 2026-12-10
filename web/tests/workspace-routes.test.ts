@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { ROLE_RANK, type Role } from "../src/lib/workspace.ts";
 import type { Mail } from "../src/lib/workspaceMail.ts";
-import { createInvite, deleteWorkspace, type Gate, type Invite } from "../src/lib/workspaceRoutes.ts";
+import { createInvite, deleteWorkspace, PLAN_NOT_CANCELED, type Gate, type Invite } from "../src/lib/workspaceRoutes.ts";
 
 /** A gate that behaves like requireRole for someone with this role (or no role at all). */
 function gateAs(role: Role | null, asked: Role[] = []): Gate {
@@ -102,15 +102,24 @@ test("invite: rejects bad emails, owner role, unknown roles, yourself and curren
   }
 });
 
-function deleteDeps(role: Role | null, opts: { name?: string | null; send?: (to: string, m: Mail) => Promise<boolean> } = {}) {
+function deleteDeps(role: Role | null, opts: { name?: string | null; send?: (to: string, m: Mail) => Promise<boolean>; cancelPlan?: () => Promise<void> } = {}) {
   const asked: Role[] = [];
-  let removed = 0;
+  // What happened, in order: "cancel" for the Stripe plan, "remove" for the delete.
+  const steps: string[] = [];
+  const reported: unknown[] = [];
   const sent: { to: string; mail: Mail }[] = [];
   const d = {
     gate: gateAs(role, asked),
     workspaceName: async () => (opts.name === undefined ? "Ana's Bakery" : opts.name),
+    cancelPlan: async () => {
+      steps.push("cancel");
+      await opts.cancelPlan?.();
+    },
+    report: (e: unknown) => {
+      reported.push(e);
+    },
     remove: async () => {
-      removed++;
+      steps.push("remove");
     },
     send:
       opts.send ??
@@ -119,16 +128,16 @@ function deleteDeps(role: Role | null, opts: { name?: string | null; send?: (to:
         return true;
       }),
   };
-  return { d, asked, sent, removed: () => removed };
+  return { d, asked, sent, steps, reported, removed: () => steps.filter((x) => x === "remove").length };
 }
 
 for (const role of ["viewer", "editor", "admin", null] as const) {
   test(`a ${role ?? "non-member"} can't delete the workspace, even with the right name typed`, async () => {
-    const { d, asked, sent, removed } = deleteDeps(role);
+    const { d, asked, sent, steps } = deleteDeps(role);
     const r = await deleteWorkspace({ confirm: "Ana's Bakery" }, d);
     assert.equal(r.status, 403);
     assert.deepEqual(asked, ["owner"]);
-    assert.equal(removed(), 0);
+    assert.deepEqual(steps, [], "no plan canceled and nothing deleted");
     assert.equal(sent.length, 0);
   });
 }
@@ -143,18 +152,39 @@ test("the owner deletes after typing the name, and gets a goodbye email", async 
 });
 
 test("delete: the wrong name does nothing", async () => {
-  const { d, removed, sent } = deleteDeps("owner");
+  const { d, steps, sent } = deleteDeps("owner");
   const r = await deleteWorkspace({ confirm: "Ana" }, d);
   assert.equal(r.status, 400);
   assert.match(String(r.body.error), /Type Ana's Bakery to confirm/);
-  assert.equal(removed(), 0);
+  assert.deepEqual(steps, [], "no plan canceled and nothing deleted");
   assert.equal(sent.length, 0);
 });
 
 test("delete: a missing workspace is a 404", async () => {
-  const { d, removed } = deleteDeps("owner", { name: null });
+  const { d, steps } = deleteDeps("owner", { name: null });
   assert.equal((await deleteWorkspace({ confirm: "x" }, d)).status, 404);
-  assert.equal(removed(), 0);
+  assert.deepEqual(steps, []);
+});
+
+test("delete: the paid plan is canceled before anything is deleted", async () => {
+  const { d, steps } = deleteDeps("owner");
+  const r = await deleteWorkspace({ confirm: "Ana's Bakery" }, d);
+  assert.equal(r.status, 200);
+  assert.deepEqual(steps, ["cancel", "remove"]);
+});
+
+test("delete: if Stripe can't cancel the plan, nothing is deleted and no goodbye email goes out", async () => {
+  const down = new Error("Stripe: connection reset");
+  const { d, steps, sent, reported } = deleteDeps("owner", {
+    cancelPlan: async () => {
+      throw down;
+    },
+  });
+  const r = await deleteWorkspace({ confirm: "Ana's Bakery" }, d);
+  assert.deepEqual(r, { status: 502, body: { error: PLAN_NOT_CANCELED } });
+  assert.deepEqual(steps, ["cancel"]);
+  assert.equal(sent.length, 0);
+  assert.deepEqual(reported, [down], "the Stripe error is logged for us");
 });
 
 test("delete: a failed goodbye email still counts as deleted", async () => {

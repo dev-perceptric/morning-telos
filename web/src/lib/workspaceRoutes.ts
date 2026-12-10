@@ -52,10 +52,16 @@ export async function createInvite(input: { email?: unknown; role?: unknown }, d
 export type DeleteDeps = {
   gate: Gate;
   workspaceName: () => Promise<string | null>;
+  /** Cancels the workspace's paid plan in Stripe, if it has one. Throws when Stripe can't do it. */
+  cancelPlan: () => Promise<void>;
+  /** Logs why the plan couldn't be canceled, for us. The person gets one plain line. */
+  report: (e: unknown) => void;
   /** Deletes the workspace. Its members, invites and every other row with its workspace_id go with it. */
   remove: () => Promise<void>;
   send: SendMail;
 };
+
+export const PLAN_NOT_CANCELED = "We couldn't cancel your plan, so nothing was deleted. Try again in a few minutes.";
 
 export async function deleteWorkspace(input: { confirm?: unknown }, d: DeleteDeps): Promise<Result> {
   const who = await d.gate(NEEDS.deleteWorkspace);
@@ -63,6 +69,13 @@ export async function deleteWorkspace(input: { confirm?: unknown }, d: DeleteDep
   const name = await d.workspaceName();
   if (name === null) return fail("We couldn't find that workspace.", 404);
   if (!deleteConfirmMatches(input.confirm, name)) return fail(`Type ${name} to confirm.`);
+  // The plan goes first. If Stripe can't cancel it, nothing is deleted, so the workspace still knows what to cancel next try.
+  try {
+    await d.cancelPlan();
+  } catch (e) {
+    d.report(e);
+    return fail(PLAN_NOT_CANCELED, 502);
+  }
   await d.remove();
   let emailed = false;
   if (who.email) {
