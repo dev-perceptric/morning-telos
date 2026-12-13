@@ -1,11 +1,13 @@
+import { cancelPlans, type BillingIds } from "@/lib/billing";
 import { closeWorkspace } from "@/lib/closeoutDb";
 import { adminClient, resendSettings, roleGate } from "@/lib/serverAuth";
 import { sendMail } from "@/lib/workspaceMail";
 import { deleteWorkspace } from "@/lib/workspaceRoutes";
-import { routeError } from "@/lib/routeError";
+import { logError, routeError } from "@/lib/routeError";
 
 // Delete a whole workspace (owner only). The person types the business name to confirm. Members, invites
 // and everything else with this workspace_id go with it (on delete cascade). Sends a goodbye email when Resend is set.
+// Before anything is deleted, every Stripe subscription still billing the workspace is canceled (src/lib/billing.ts).
 // First its brand keys in Arrowsterr and Capybaroar are revoked and each brand's removal is queued for 30 days later
 // (src/lib/closeout.ts). A partner that is down never stops the delete: its revoke is queued and tried again.
 export async function POST(request: Request) {
@@ -17,6 +19,15 @@ export async function POST(request: Request) {
     const out = await deleteWorkspace(body, {
       gate,
       workspaceName: async () => (await client().from("workspaces").select("name").eq("id", ws).maybeSingle()).data?.name ?? null,
+      cancelPlan: async () => {
+        // The Stripe ids are server only, so reading them needs the full-access client.
+        const db = adminClient();
+        if (!db) throw new Error("Add SUPABASE_SECRET_KEY to the server's settings.");
+        const { data, error } = await db.from("workspaces").select("stripe_customer_id, stripe_subscription_id").eq("id", ws).maybeSingle();
+        if (error) throw error;
+        if (data) await cancelPlans(String(ws), data as BillingIds);
+      },
+      report: (e) => logError(e, "workspace-delete-plan"),
       remove: async () => {
         // services and jobs are server only, so closing the brands needs the full-access client.
         const db = adminClient();

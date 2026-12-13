@@ -1,12 +1,13 @@
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { planOfLookup } from "./plans";
-import { getSubscription, type StripeEvent, type Subscription } from "./stripe";
+import { getSubscription, stripe, type StripeEvent, type Subscription } from "./stripe";
 
 // Keeps each workspace's plan in step with its Stripe subscription. Copied from Arrowsterr's billing.ts
 // and Omniscient's applySubscription.
 
-const iso = (unix: number | null | undefined) => (unix ? new Date(unix * 1000).toISOString() : null);
+const MS_PER_SECOND = 1_000;
+const iso = (unix: number | null | undefined) => (unix ? new Date(unix * MS_PER_SECOND).toISOString() : null);
 const idOf = (x: string | { id: string } | null | undefined) => (typeof x === "string" ? x : (x?.id ?? null));
 const gone = (status: string) => status === "canceled" || status === "incomplete_expired";
 
@@ -19,6 +20,46 @@ export function subscriptionOf(event: StripeEvent): string | null {
     return idOf((o.subscription as string | { id: string } | null | undefined) ?? parent?.subscription_details?.subscription);
   }
   return typeof o.id === "string" ? o.id : null;
+}
+
+/** What Stripe says when the customer or subscription no longer exists there, so there is nothing left to cancel. */
+const NOT_IN_STRIPE = ["No such customer", "No such subscription"];
+const notInStripe = (e: unknown) => NOT_IN_STRIPE.some((m) => String(e instanceof Error ? e.message : e).includes(m));
+
+/** Stripe lists at most this many subscriptions per call. One customer is one workspace, so one call is enough. */
+const LIST_LIMIT = 100;
+
+export type BillingIds = { stripe_customer_id: string | null; stripe_subscription_id: string | null };
+
+/** Every subscription that still bills this workspace: all of its customer's, or the saved one when there's no customer. */
+async function liveSubscriptions(ws: BillingIds): Promise<Subscription[]> {
+  try {
+    if (ws.stripe_customer_id) {
+      // Stripe lists every subscription that isn't canceled yet.
+      const { data } = await stripe<{ data: Subscription[] }>("GET", "subscriptions", { customer: ws.stripe_customer_id, limit: LIST_LIMIT });
+      return data;
+    }
+    return ws.stripe_subscription_id ? [await getSubscription(ws.stripe_subscription_id)] : [];
+  } catch (e) {
+    if (notInStripe(e)) return [];
+    throw e;
+  }
+}
+
+/**
+ * Cancel, right away, every subscription that still bills a workspace. The delete route calls this before it deletes
+ * anything, so a deleted workspace never charges again. Returns the ids it canceled, and throws when Stripe can't do
+ * it, so the delete stops and can be tried again. A workspace that never paid makes no call to Stripe.
+ */
+export async function cancelPlans(workspaceId: string, ws: BillingIds): Promise<string[]> {
+  if (!ws.stripe_customer_id && !ws.stripe_subscription_id) return [];
+  const live = (await liveSubscriptions(ws)).filter((s) => !gone(s.status));
+  // A subscription marked for another workspace is never this delete's to cancel.
+  const mine = live.filter((s) => !s.metadata?.workspace_id || s.metadata.workspace_id === workspaceId);
+  await Promise.all(
+    mine.map((s) => stripe("DELETE", `subscriptions/${s.id}`, { cancellation_details: { comment: "The workspace was deleted." } }, `cancel-${s.id}`)),
+  );
+  return mine.map((s) => s.id);
 }
 
 /** When the workspace's saved subscription was made, so an older one can't replace it. 0 when it has ended. */

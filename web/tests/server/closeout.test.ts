@@ -25,6 +25,7 @@ process.env.SEALING_KEYS = `t1:${randomBytes(32).toString("base64")}`;
 const { trialOver } = await import("../../src/lib/closeout.ts");
 type PlanFields = import("../../src/lib/plans.ts").PlanFields;
 const del = await import("../../src/app/api/workspace/delete/route.ts");
+const { PLAN_NOT_CANCELED } = await import("../../src/lib/workspaceRoutes.ts");
 const webhook = await import("../../src/app/api/billing/webhook/route.ts");
 const worker = await import("../../src/app/api/worker/route.ts");
 
@@ -40,14 +41,34 @@ let down: Set<string>;
 let downBrands: Set<string>;
 let brands: Set<string>;
 let subs: Map<string, unknown>;
+/** Every call to the fake Stripe, like "DELETE subscriptions/sub_1". */
+let stripeCalls: string[];
+/** When true, the fake Stripe answers 503 to everything. */
+let stripeDown: boolean;
+/** Customers deleted in Stripe: listing their subscriptions answers 404, as Stripe does. */
+let goneCustomers: Set<string>;
 
 globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) => {
   const url = new URL(typeof input === "string" || input instanceof URL ? input : input.url);
   const method = init?.method ?? "GET";
   const json = (status: number, body: unknown) => new Response(JSON.stringify(body), { status });
   if (url.hostname === "api.stripe.com") {
+    stripeCalls.push(`${method} ${url.pathname.slice("/v1/".length)}${url.search}`);
+    if (stripeDown) return json(503, { error: { message: "Stripe is down." } });
+    // Stripe's list leaves out canceled subscriptions unless asked for them.
+    if (url.pathname === "/v1/subscriptions" && method === "GET") {
+      const customer = url.searchParams.get("customer") ?? "";
+      if (goneCustomers.has(customer)) return json(404, { error: { message: `No such customer: '${customer}'` } });
+      const listed = [...subs.values()].filter((x) => (x as { customer: string; status: string }).customer === customer && (x as { status: string }).status !== "canceled");
+      return json(200, { data: listed });
+    }
     const m = url.pathname.match(/^\/v1\/subscriptions\/(\w+)$/);
     if (m && method === "GET" && subs.has(m[1])) return json(200, subs.get(m[1]));
+    if (m && method === "DELETE" && subs.has(m[1])) {
+      const canceled = { ...(subs.get(m[1]) as object), status: "canceled" };
+      subs.set(m[1], canceled);
+      return json(200, canceled);
+    }
     throw new Error(`fake Stripe has no ${method} ${url.pathname}`);
   }
   if (url.hostname !== "aw.test" && url.hostname !== "cb.test") throw new Error(`test tried to reach ${url.hostname}`);
@@ -84,6 +105,9 @@ beforeEach(() => {
   downBrands = new Set();
   brands = new Set(["aw.test-brand", "cb.test-brand"]);
   subs = new Map();
+  stripeCalls = [];
+  stripeDown = false;
+  goneCustomers = new Set();
   db = fakeDb({ stripe_events: ["id"] }, { autoId: ["jobs"] });
   db.tables.workspaces = [
     { id: WS, name: "Ana's Bakery", website: "anasbakery.com", plan: "pro", status: "active", trial_ends_at: new Date(Date.now() - 30 * DAY).toISOString(), stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" },
@@ -157,6 +181,54 @@ test("delete: revokes both brands' keys at once, queues removal in 30 days, then
   }
   assert.deepEqual(jobsOf("revoke_keys"), []);
   assert.deepEqual([svc("arrowsterr")!.status, svc("arrowsterr")!.sealed_key], ["removing", null]);
+});
+
+test("delete: cancels the workspace's live Stripe plans first, and only its own", async () => {
+  subs.set("sub_1", sub("sub_1", "active"));
+  subs.set("sub_old", sub("sub_old", "canceled"));
+  // Same customer, but marked for another workspace: never this delete's to cancel.
+  subs.set("sub_elsewhere", { ...sub("sub_elsewhere", "active"), metadata: { workspace_id: "another-workspace" } });
+  const res = await deleteWs();
+  assert.equal(res.status, 200);
+  assert.deepEqual(stripeCalls, ["GET subscriptions?customer=cus_1&limit=100", "DELETE subscriptions/sub_1"]);
+  assert.equal((subs.get("sub_1") as { status: string }).status, "canceled");
+  assert.equal((subs.get("sub_elsewhere") as { status: string }).status, "active");
+  assert.deepEqual(db.tables.workspaces, []);
+
+  // Stripe then tells us the subscription ended. The workspace is gone, so there's nothing left to change.
+  partnerCalls = [];
+  const late = await stripe("evt_after_delete", "customer.subscription.deleted", sub("sub_1", "canceled"));
+  assert.equal(late.status, 200);
+  assert.deepEqual(partnerCalls, []);
+});
+
+test("delete: when Stripe can't cancel the plan, nothing is deleted and no brand key is revoked", async () => {
+  subs.set("sub_1", sub("sub_1", "active"));
+  stripeDown = true;
+  const res = await deleteWs();
+  assert.equal(res.status, 502);
+  assert.deepEqual(await res.json(), { error: PLAN_NOT_CANCELED });
+  assert.equal(db.tables.workspaces.length, 1);
+  assert.equal(db.tables.workspaces[0].stripe_subscription_id, "sub_1", "kept, so the next try knows what to cancel");
+  assert.deepEqual(partnerCalls, []);
+  assert.deepEqual(db.tables.jobs, []);
+  assert.deepEqual([svc("arrowsterr")!.status, svc("capybaroar")!.status], ["ready", "ready"]);
+});
+
+test("delete: a workspace that never paid makes no call to Stripe", async () => {
+  Object.assign(db.tables.workspaces[0], { plan: "trial", status: "trialing", stripe_customer_id: null, stripe_subscription_id: null });
+  const res = await deleteWs();
+  assert.equal(res.status, 200);
+  assert.deepEqual(stripeCalls, []);
+  assert.deepEqual(db.tables.workspaces, []);
+});
+
+test("delete: a customer already gone from Stripe doesn't block the delete", async () => {
+  goneCustomers.add("cus_1");
+  const res = await deleteWs();
+  assert.equal(res.status, 200);
+  assert.deepEqual(stripeCalls, ["GET subscriptions?customer=cus_1&limit=100"]);
+  assert.deepEqual(db.tables.workspaces, []);
 });
 
 test("delete: a partner outage doesn't block the delete; the revoke is queued and the worker retries it", async () => {
