@@ -107,6 +107,65 @@ else
     echo "deploy: couldn't find the app's database (no single supabase/postgres container on its network or on $DB_NETWORK). Skipping database updates. Set MIGRATE_DATABASE_URL in .env to point at it." >&2
   fi
 fi
+# Stripe. The old app (service "app" in the website's compose project, docker-compose.yml) was started with the Stripe
+# key. When this app's .env has none, copy it from that container, so payments work here too. Its webhook secret isn't
+# copied: it belongs to the old app's webhook URL.
+# Then, with a key, scripts/stripe-setup.mjs in the new image makes the plans' prices and this app's webhook
+# (APP_URL/api/billing/webhook) when Stripe lacks them. A new webhook's signing secret goes into .env as
+# STRIPE_WEBHOOK_SECRET. Keys are never printed. If .env can't be written, they are still used for this run.
+# A Stripe problem never stops the deploy.
+save_env() {
+  local name=$1 value=$2
+  export "$name=$value"
+  if { grep -v "^$name=" .env; printf '%s=%s\n' "$name" "$value"; } > .env.new 2>/dev/null && cat .env.new > .env 2>/dev/null; then
+    echo "deploy: saved $name in .env"
+  else
+    echo "deploy: using $name for this run only (couldn't write .env)" >&2
+  fi
+  rm -f .env.new
+}
+old_app() {
+  local site project
+  site=$(docker ps -aq --filter "label=traefik.http.routers.morningtelos.rule" | head -n 1)
+  [ -n "$site" ] || return 0
+  project=$(docker inspect -f '{{index .Config.Labels "com.docker.compose.project"}}' "$site")
+  docker ps -aq --filter "label=com.docker.compose.project=$project" --filter "label=com.docker.compose.service=app" | head -n 1
+}
+copy_stripe_key() {
+  local app value
+  [ -z "${STRIPE_SECRET_KEY:-}" ] || return 0
+  app=$(old_app)
+  if [ -z "$app" ]; then
+    echo "deploy: no Stripe key in .env and no old app to take one from. Payments stay off." >&2
+    return 0
+  fi
+  value=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$app" | sed -n 's/^STRIPE_SECRET_KEY=//p' | head -n 1)
+  if [[ ! "$value" =~ ^(sk|rk)_(live|test)_[A-Za-z0-9]+$ ]]; then
+    echo "deploy: no Stripe key in .env or in the old app. Payments stay off." >&2
+    return 0
+  fi
+  echo "deploy: copying the Stripe key from the old app"
+  save_env STRIPE_SECRET_KEY "$value"
+}
+setup_stripe() {
+  local out secret known=0
+  [ -n "${STRIPE_SECRET_KEY:-}" ] && [ -n "$IMAGE" ] || return 0
+  [[ "${STRIPE_WEBHOOK_SECRET:-}" =~ ^whsec_ ]] && known=1
+  echo "deploy: checking Stripe prices and webhook"
+  if ! out=$(docker run --rm --entrypoint node -e STRIPE_SECRET_KEY -e WEBHOOK_SECRET_KNOWN="$known" \
+      -e WEBHOOK_URL="${APP_URL:-https://chat.morningtelos.com}/api/billing/webhook" "$IMAGE" scripts/stripe-setup.mjs 2>&1); then
+    printf '%s\n' "$out" | grep -v '^STRIPE_WEBHOOK_SECRET=' | sed 's/^/deploy: stripe: /' >&2
+    echo "deploy: Stripe setup failed. Deploying anyway." >&2
+    return 0
+  fi
+  printf '%s\n' "$out" | grep -v '^STRIPE_WEBHOOK_SECRET=' | sed 's/^/deploy: stripe: /'
+  secret=$(printf '%s\n' "$out" | sed -n 's/^STRIPE_WEBHOOK_SECRET=//p' | head -n 1)
+  [[ "$secret" =~ ^whsec_[A-Za-z0-9]+$ ]] && save_env STRIPE_WEBHOOK_SECRET "$secret"
+  return 0
+}
+copy_stripe_key
+setup_stripe
+
 echo "deploy: restarting what changed"
 "${COMPOSE[@]}" up -d
 
