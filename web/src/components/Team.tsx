@@ -32,6 +32,7 @@ import { SeoVisibility } from "./Visibility";
 import { BookingRules, HoraMeetings } from "./Meetings";
 import { AthenaGoals } from "./Goals";
 import { HephaestusPages } from "./Pages";
+import { ArchonSite } from "./Site";
 import { HestiaInbox } from "./Inbox";
 import { HermesLeads } from "./Leads";
 import { IrisCampaigns, MailingSettings } from "./Campaigns";
@@ -632,6 +633,7 @@ export function AgentPage({
         </div>
       ) : tab === "ov" && k === "web" ? (
         <div className="tp on">
+          <ArchonSite sb={sb} ws={ws} editor={editor} onAsk={(text) => onAsk(k, text)} />
           <HephaestusPages sb={sb} ws={ws} editor={editor} onAsk={(text) => onAsk(k, text)} />
         </div>
       ) : tab === "ov" && k === "support" ? (

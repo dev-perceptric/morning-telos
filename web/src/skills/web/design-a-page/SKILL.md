@@ -48,7 +48,7 @@ A plan for one page, section by section, that turns visitors into bookings: what
 8. Check app_search_actions for a connected site builder:
    - Framer: build it the way build-on-framer does. Read the project with app_action (FRAMER_GET_AGENT_SYSTEM_PROMPT, FRAMER_GET_AGENT_CONTEXT, FRAMER_LIST_COMPONENTS_FOR_AGENT), reuse its styles and parts, add the page with FRAMER_CREATE_WEB_PAGE or FRAMER_CLONE_WEB_PAGE, then lay it out with FRAMER_APPLY_AGENT_CHANGES. It stays unpublished and waits for approval.
    - Webflow or WordPress.com: they can't take a new layout from you. Give the plan in chat, and put the words in with write-a-page.
-   - None connected: give the plan and the copy in chat, and say the owner can connect Framer in Settings, Apps.
+   - None connected: build it on our own site builder with build-on-our-site, or give the plan in chat. Say the owner can connect Framer in Settings, Apps.
 9. Run review-the-design on the result before you ask the owner to publish.
 
 ## Output
