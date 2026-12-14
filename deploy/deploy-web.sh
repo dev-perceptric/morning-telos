@@ -117,17 +117,19 @@ fi
 # STRIPE_WEBHOOK_SECRET. Keys are never printed. If .env can't be written, they are still used for this run.
 # A Stripe problem never stops the deploy.
 # Where Stripe keys are saved when the deploy user can't write .env: a file of its own, like the site override below.
-# .env always wins; this file only fills keys .env leaves empty. Without it, every deploy would copy the key again and
-# replace the webhook, so its secret would change each time.
+# The Stripe key there only fills a key .env leaves empty. The webhook's id and secret there always win: the setup below
+# made that webhook, and an older secret in .env can't belong to it. Without this file, every deploy would copy the key
+# again and replace the webhook, so its secret would change each time.
 STRIPE_ENV=${STRIPE_ENV:-$HOME/.morningtelos/stripe.env}
+saved_stripe() { sed -n "s/^$1=//p" "$STRIPE_ENV" | head -n 1; }
 load_saved_stripe() {
-  local name value
+  local value id secret
   [ -r "$STRIPE_ENV" ] || return 0
-  for name in STRIPE_SECRET_KEY STRIPE_WEBHOOK_SECRET; do
-    [ -z "${!name:-}" ] || continue
-    value=$(sed -n "s/^$name=//p" "$STRIPE_ENV" | head -n 1)
-    [ -n "$value" ] && export "$name=$value"
-  done
+  value=$(saved_stripe STRIPE_SECRET_KEY)
+  [ -z "${STRIPE_SECRET_KEY:-}" ] && [ -n "$value" ] && export "STRIPE_SECRET_KEY=$value"
+  id=$(saved_stripe STRIPE_WEBHOOK_ID)
+  secret=$(saved_stripe STRIPE_WEBHOOK_SECRET)
+  if [ -n "$id" ] && [ -n "$secret" ]; then export "STRIPE_WEBHOOK_ID=$id" "STRIPE_WEBHOOK_SECRET=$secret"; fi
   return 0
 }
 # Saves one key: in .env when the deploy user may write it, otherwise in STRIPE_ENV (only the deploy user can read it).
@@ -175,19 +177,23 @@ copy_stripe_key() {
   echo "deploy: no live Stripe key in .env or in the other apps on this server. Payments stay off." >&2
 }
 setup_stripe() {
-  local out secret known=0
+  local out id secret
   [ -n "${STRIPE_SECRET_KEY:-}" ] && [ -n "$IMAGE" ] || return 0
-  [[ "${STRIPE_WEBHOOK_SECRET:-}" =~ ^whsec_ ]] && known=1
   echo "deploy: checking Stripe prices and webhook"
-  if ! out=$(docker run --rm --entrypoint node -e STRIPE_SECRET_KEY -e WEBHOOK_SECRET_KNOWN="$known" \
+  # The saved webhook counts only with its secret.
+  if ! out=$(docker run --rm --entrypoint node -e STRIPE_SECRET_KEY -e WEBHOOK_ID="${STRIPE_WEBHOOK_SECRET:+${STRIPE_WEBHOOK_ID:-}}" \
       -e WEBHOOK_URL="${APP_URL:-https://chat.morningtelos.com}/api/billing/webhook" "$IMAGE" scripts/stripe-setup.mjs 2>&1); then
-    printf '%s\n' "$out" | grep -v '^STRIPE_WEBHOOK_SECRET=' | sed 's/^/deploy: stripe: /' >&2
+    printf '%s\n' "$out" | grep -v '^STRIPE_WEBHOOK_' | sed 's/^/deploy: stripe: /' >&2
     echo "deploy: Stripe setup failed. Deploying anyway." >&2
     return 0
   fi
-  printf '%s\n' "$out" | grep -v '^STRIPE_WEBHOOK_SECRET=' | sed 's/^/deploy: stripe: /'
+  printf '%s\n' "$out" | grep -v '^STRIPE_WEBHOOK_' | sed 's/^/deploy: stripe: /'
+  id=$(printf '%s\n' "$out" | sed -n 's/^STRIPE_WEBHOOK_ID=//p' | head -n 1)
   secret=$(printf '%s\n' "$out" | sed -n 's/^STRIPE_WEBHOOK_SECRET=//p' | head -n 1)
-  [[ "$secret" =~ ^whsec_[A-Za-z0-9]+$ ]] && save_env STRIPE_WEBHOOK_SECRET "$secret"
+  if [[ "$id" =~ ^we_[A-Za-z0-9]+$ ]] && [[ "$secret" =~ ^whsec_[A-Za-z0-9]+$ ]]; then
+    save_env STRIPE_WEBHOOK_ID "$id"
+    save_env STRIPE_WEBHOOK_SECRET "$secret"
+  fi
   return 0
 }
 load_saved_stripe

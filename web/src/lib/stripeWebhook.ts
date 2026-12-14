@@ -24,15 +24,17 @@ export type WebhookPlan = {
 
 /**
  * What to change so Stripe has one working webhook at `url`.
- * Stripe shows a signing secret only when the endpoint is made. So when the server has no secret saved
- * (`secretKnown` false), any endpoint already at the URL can't be checked against, and is replaced.
+ * Stripe shows a signing secret only when the endpoint is made, so the server saves the secret with the endpoint's id
+ * (`savedId`). Only that endpoint's secret is known. Any other endpoint at the URL can't be checked against and is
+ * replaced: a secret saved without an id, or for an endpoint that's gone, belongs to no endpoint we can trust.
  */
-export function planWebhook(endpoints: Endpoint[], url: string, secretKnown: boolean): WebhookPlan {
+export function planWebhook(endpoints: Endpoint[], url: string, savedId: string): WebhookPlan {
   const ours = endpoints.filter((e) => e.url === url);
-  if (!secretKnown || ours.length === 0) return { remove: ours.map((e) => e.id), create: true };
-  const [keep, ...extra] = ours;
+  const keep = savedId ? ours.find((e) => e.id === savedId) : undefined;
+  if (!keep) return { remove: ours.map((e) => e.id), create: true };
+  const extra = ours.filter((e) => e.id !== keep.id).map((e) => e.id);
   const events = [...WEBHOOK_EVENTS];
   const has = new Set(keep.enabled_events ?? []);
   const needsUpdate = keep.status === "disabled" || !(has.has("*") || events.every((e) => has.has(e)));
-  return { remove: extra.map((e) => e.id), create: false, ...(needsUpdate ? { update: { id: keep.id, events } } : {}) };
+  return { remove: extra, create: false, ...(needsUpdate ? { update: { id: keep.id, events } } : {}) };
 }
