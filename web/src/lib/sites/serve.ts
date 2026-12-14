@@ -65,7 +65,7 @@ const policy = (guarded: boolean) =>
   [
     "default-src 'none'",
     guarded ? `script-src ${hashOf(MOTION_JS)} ${hashOf(GUARD_JS)} ${TURNSTILE_ORIGIN}` : `script-src ${hashOf(MOTION_JS)}`,
-    ...(guarded ? [`frame-src ${TURNSTILE_ORIGIN}`, `connect-src ${TURNSTILE_ORIGIN}`] : []),
+    ...(guarded ? [`frame-src ${TURNSTILE_ORIGIN}`, `connect-src 'self' ${TURNSTILE_ORIGIN}`] : ["connect-src 'self'"]),
     "style-src 'unsafe-inline' https://fonts.googleapis.com",
     "font-src https://fonts.gstatic.com",
     "img-src https: data:",
@@ -73,7 +73,10 @@ const policy = (guarded: boolean) =>
     "base-uri 'none'",
     "frame-ancestors 'none'",
   ].join("; ");
-/** Only the motion script runs. Styles are inline, fonts come from Google, and photos from any https address. */
+/**
+ * Only the motion script runs. Styles are inline, fonts come from Google, and photos from any https address. Pages
+ * may read their own files (search tools read robots.txt that way).
+ */
 export const SITE_CSP = policy(false);
 /** The same, plus Turnstile's loader, script and frame, for sites whose forms get the spam check. */
 export const GUARDED_CSP = policy(true);

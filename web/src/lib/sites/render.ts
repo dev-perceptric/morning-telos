@@ -394,8 +394,8 @@ a{color:inherit}
 .mt-hours{border-collapse:collapse;margin-top:12px}
 .mt-hours th{text-align:left;padding:4px 24px 4px 0;font-weight:600}
 .mt-form{display:grid;gap:14px}
-.mt-form label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
-.mt-form input,.mt-form textarea,.mt-form select{font:inherit;font-weight:400;padding:12px 14px;border:1px solid color-mix(in srgb,var(--c-text) 30%,transparent);border-radius:min(var(--radius),10px);background:var(--c-bg);color:var(--c-text);min-height:48px}
+.mt-form label{display:grid;gap:6px;min-width:0;font-weight:600;font-size:.95rem}
+.mt-form input,.mt-form textarea,.mt-form select{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-weight:400;padding:12px 14px;border:1px solid color-mix(in srgb,var(--c-text) 30%,transparent);border-radius:min(var(--radius),10px);background:var(--c-bg);color:var(--c-text);min-height:48px}
 .mt-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .mt-form-note{margin:0;color:var(--c-muted)}
 .mt-s-cta{background:var(--c-primary);color:var(--c-ink);overflow:hidden}
@@ -566,6 +566,7 @@ export function renderPage(site: SiteDoc, page: Page, opts: RenderOptions): stri
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(page.title)}</title>
+<link rel="icon" href="${site.theme.logo ? esc(site.theme.logo.src) : "data:,"}">
 ${page.description ? `<meta name="description" content="${esc(page.description)}">` : ""}
 ${opts.origin ? seoHead(site, page, opts.origin) : ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">

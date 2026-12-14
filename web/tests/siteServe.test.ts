@@ -75,6 +75,8 @@ test("the home page and other pages show with SEO tags and the strict policy", a
   has(home.body, `<link rel="canonical" href="${ORIGIN}/">`);
   has(home.body, "application/ld+json");
   has(home.body, `action="${FORM_PATH}"`);
+  has(home.body, '<link rel="icon" href="data:,">');
+  has(SITE_CSP, "connect-src 'self'");
   has(home.body, 'name="page" value="/"');
   assert.equal(home.headers["Content-Security-Policy"], SITE_CSP);
   has(home.headers["Cache-Control"], "max-age=60");
