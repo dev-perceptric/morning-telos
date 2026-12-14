@@ -803,6 +803,71 @@ test("sites: members read the site and its pages, only the server writes, and on
   assert.equal((await db.query("select count(*)::int n from site_pages where site_id = $1", [site])).rows[0].n, 0);
 });
 
+test("published sites: members read versions, only the server publishes, takes forms and keeps the spam log", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("pub");
+  const other = await team("pub-other");
+  const site = (await db.query("insert into sites (workspace_id, name, theme, header, footer) values ($1, 'Lopez Plumbing', '{}', '{}', '{}') returning id", [ws])).rows[0].id as string;
+  // As the server: publishing makes version 1 live and keeps the first slug.
+  const asServer = async <T>(fn: () => Promise<T>): Promise<T> => {
+    await db!.query("begin");
+    try {
+      await db!.query("set local role service_role");
+      const r = await fn();
+      await db!.query("commit");
+      return r;
+    } catch (e) {
+      await db!.query("rollback");
+      throw e;
+    }
+  };
+  const v1 = await asServer(async () => (await db!.query("select public.site_publish($1, $2, 'lopez') v", [ws, { name: "Lopez" }])).rows[0].v);
+  const v2 = await asServer(async () => (await db!.query("select public.site_publish($1, $2, 'other-slug') v", [ws, { name: "Lopez 2" }])).rows[0].v);
+  assert.deepEqual([v1, v2], [1, 2]);
+  assert.deepEqual((await db.query("select slug, live_version from sites where id = $1", [site])).rows[0], { slug: "lopez", live_version: 2 });
+  await as(owner, async (q) => assert.equal((await q("select version from site_versions where workspace_id = $1", [ws])).rowCount, 2));
+  await as(viewer, async (q) => assert.equal((await q("select version from site_versions where workspace_id = $1", [ws])).rowCount, 2));
+  await as(editor, async (q) => {
+    await assert.rejects(q("insert into site_versions (site_id, workspace_id, version, doc) values ($1, $2, 9, '{}')", [site, ws]), /permission denied/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("select public.site_publish($1, '{}', 'x')", [ws]), /permission denied/);
+  });
+  await as(owner, async (q) => {
+    await assert.rejects(q("select public.site_form_lead($1, 'A', 'a@b.co', '', 'hi')", [ws]), /permission denied/);
+  });
+  await as(owner, async (q) => {
+    await assert.rejects(q("select * from site_form_log"), /permission denied/);
+  });
+  await as(other.owner, async (q) => assert.equal((await q("select * from site_versions where workspace_id = $1", [ws])).rowCount, 0));
+  await as(null, async (q) => {
+    await assert.rejects(q("select public.site_form_allow($1, 'h', 3, 30)", [ws]), /permission denied/);
+  });
+  // A version always belongs to its site's workspace, and slugs are safe and unique.
+  await assert.rejects(db.query("insert into site_versions (site_id, workspace_id, version, doc) values ($1, $2, 5, '{}')", [site, other.ws]), /foreign key/);
+  await assert.rejects(db.query("update sites set slug = 'Bad Slug' where id = $1", [site]), /check constraint/);
+  const otherSite = (await db.query("insert into sites (workspace_id, name, theme, header, footer) values ($1, 'B', '{}', '{}', '{}') returning id", [other.ws])).rows[0].id as string;
+  await assert.rejects(db.query("update sites set slug = 'lopez' where id = $1", [otherSite]), /sites_slug_key/);
+
+  // The form: three per sender, then no; a lead, then a note on the same lead.
+  const allow = () => asServer(async () => (await db!.query("select public.site_form_allow($1, 'who1', 3, 30) ok", [ws])).rows[0].ok as boolean);
+  assert.deepEqual([await allow(), await allow(), await allow(), await allow()], [true, true, true, false]);
+  const siteCap = await asServer(async () => (await db!.query("select public.site_form_allow($1, 'who2', 3, 3) ok", [ws])).rows[0].ok as boolean);
+  assert.equal(siteCap, false, "the whole site already sent 3");
+  await asServer(() => db!.query("select public.site_form_lead($1, 'Ana', 'Ana@Example.com', '512', 'First')", [ws]));
+  await asServer(() => db!.query("select public.site_form_lead($1, 'Ana B', 'ana@example.com', '', 'Second')", [ws]));
+  assert.deepEqual((await db.query("select name, email, phone, notes, source from leads where workspace_id = $1", [ws])).rows, [{ name: "Ana", email: "ana@example.com", phone: "512", notes: "Second\n\nFirst", source: "site" }]);
+
+  // Old versions are trimmed to 30, but the live one stays.
+  await db.query("update sites set live_version = 1 where id = $1", [site]);
+  await db.query("insert into site_versions (site_id, workspace_id, version, doc) select $1, $2, g, '{}' from generate_series(3, 40) g", [site, ws]);
+  const kept = (await db.query("select min(version) lo, count(*)::int n, bool_or(version = 1) live from site_versions where site_id = $1", [site])).rows[0];
+  assert.deepEqual(kept, { lo: 1, n: 31, live: true });
+  await db.query("delete from workspaces where id = $1", [ws]);
+  assert.equal((await db.query("select count(*)::int n from site_versions where site_id = $1", [site])).rows[0].n, 0);
+  assert.equal((await db.query("select count(*)::int n from site_form_log where workspace_id = $1", [ws])).rows[0].n, 0);
+});
+
 test("contacts and campaigns: members read, editors write drafts, only the server schedules and sends", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, editor, viewer } = await team("mail");

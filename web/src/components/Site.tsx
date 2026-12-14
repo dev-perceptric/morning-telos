@@ -12,10 +12,16 @@ import { Icon } from "./icons";
 import type { Workspace } from "./Settings";
 import { ErrorText } from "./ui";
 
-type Loaded = { site: SiteDoc; pages: Page[] } | null;
+type Live = { slug: string | null; version: number | null; at: string | null };
+type Loaded = { site: SiteDoc; pages: Page[]; live: Live } | null;
 type Device = "desktop" | "phone";
 
 const BUILD_ASK = "Build me a website for my business. ";
+const PUBLISH_ASK = "Check my website one last time, then publish it.";
+const PUBLISH_AGAIN_ASK = "Publish the latest changes to my website.";
+
+/** The live site's address, once it's live and the server has a site domain. */
+export const liveUrl = (live: Live, sitesDomain: string): string | null => (live.version !== null && live.slug && sitesDomain ? `https://${live.slug}.${sitesDomain}` : null);
 
 export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
   const [data, setData] = useState<Loaded | undefined>(undefined);
@@ -23,12 +29,29 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
   const [path, setPath] = useState("/");
   const [device, setDevice] = useState<Device>("desktop");
   const [replay, setReplay] = useState(0);
+  const [sitesDomain, setSitesDomain] = useState("");
   const frame = useRef<HTMLIFrameElement>(null);
 
   useEffect(() => {
     let live = true;
     (async () => {
-      const { data: site, error: e } = await sb.from("sites").select("id, name, theme, header, footer").eq("workspace_id", ws.id).maybeSingle();
+      try {
+        const r = await fetch("/api/sites/config");
+        const j = (r.ok ? await r.json() : null) as { sitesDomain?: unknown } | null;
+        if (live && typeof j?.sitesDomain === "string") setSitesDomain(j.sitesDomain);
+      } catch {
+        // No link to the live site. The rest of the tab still works.
+      }
+    })();
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    let live = true;
+    (async () => {
+      const { data: site, error: e } = await sb.from("sites").select("id, name, theme, header, footer, slug, live_version, published_at").eq("workspace_id", ws.id).maybeSingle();
       if (!live) return;
       if (e) return setError("We couldn't load your website. Try again.");
       if (!site) return setData(null);
@@ -36,7 +59,7 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
       if (!live) return;
       if (e2) return setError("We couldn't load your website's pages. Try again.");
       setError("");
-      setData({ site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[] });
+      setData({ site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[], live: { slug: site.slug ?? null, version: site.live_version ?? null, at: site.published_at ?? null } });
     })();
     return () => {
       live = false;
@@ -79,11 +102,18 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
       </div>
     );
 
+  const url = liveUrl(data.live, sitesDomain);
+  const isLive = data.live.version !== null;
   return (
     <section className="site-prev" aria-label="Your website">
       <div className="po-bar">
         <b className="site-name">{data.site.name}</b>
-        <span className="tag amber">Draft</span>
+        {isLive ? <span className="tag green">Live</span> : <span className="tag amber">Draft</span>}
+        {url ? (
+          <a className="site-url" href={url} target="_blank" rel="noopener noreferrer">
+            {url.replace("https://", "")}
+          </a>
+        ) : null}
         <span className="flex-1" />
         {data.pages.length > 1 ? (
           <select className="site-pick" aria-label="Page" value={page?.path ?? "/"} onChange={(e) => setPath(e.target.value)}>
@@ -106,16 +136,21 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
           Replay motion
         </button>
         {editor ? (
-          <button type="button" className="btn primary sm" onClick={() => onAsk("On my website, ")}>
+          <button type="button" className="btn sm" onClick={() => onAsk("On my website, ")}>
             <Icon name="message" small />
             Ask for a change
+          </button>
+        ) : null}
+        {editor && sitesDomain ? (
+          <button type="button" className="btn primary sm" onClick={() => onAsk(isLive ? PUBLISH_AGAIN_ASK : PUBLISH_ASK)}>
+            {isLive ? "Publish changes" : "Publish"}
           </button>
         ) : null}
       </div>
       <div className={`site-frame ${device}`}>
         <iframe key={`${page?.path}-${device}-${replay}`} ref={frame} title={`Preview of ${page?.title ?? "your website"}`} srcDoc={html} sandbox="allow-scripts allow-forms" />
       </div>
-      <p className="hint-s">This is a draft. Only your team can see it.</p>
+      <p className="hint-s">{isLive ? `This is your draft. Visitors see version ${data.live.version}${data.live.at ? `, published ${new Date(data.live.at).toLocaleDateString()}` : ""}. Changes go live when you publish.` : "This is a draft. Only your team can see it."}</p>
     </section>
   );
 }

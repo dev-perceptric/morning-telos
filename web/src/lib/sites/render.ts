@@ -20,6 +20,8 @@ export type RenderOptions = {
   formAction?: string;
   /** For the footer's copyright line. */
   year: number;
+  /** On the live site: its address, like https://lopez-plumbing.example.site, for the canonical link, Open Graph and search data. */
+  origin?: string;
 };
 
 type Ctx = RenderOptions & { site: SiteDoc; page: Page; level: MotionLevel };
@@ -204,7 +206,7 @@ const DRAW: Record<SectionType, Draw> = {
     const form =
       s.form === false
         ? ""
-        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form><input type="hidden" name="section" value="${esc(s.id)}"><div class="mt-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required maxlength="120"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
+        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form><input type="hidden" name="section" value="${esc(s.id)}"><input type="hidden" name="page" value="${esc(ctx.page.path)}"><div class="mt-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required maxlength="120"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
     return sec(s, "mt-soft", `<div class="mt-wrap mt-contact-in"${fx(e)}><div class="mt-contact-info">${heading(s.heading, "none")}${paras(s.text, "mt-lead")}${info}</div>${form}</div>`);
   },
   cta: (s, ctx, e) => {
@@ -467,6 +469,50 @@ const needsScript = (html: string): boolean => html.includes("data-fx") || html.
 export const siteCss = (t: Theme): string => `${themeVars(t)}\n${BASE_CSS}\n${t.motion === "off" ? "" : MOTION_CSS}`;
 
 /** One page of the site as a full HTML document. */
+const firstText = (keys: readonly string[], sections: readonly Section[]): string | undefined =>
+  sections.flatMap((x) => keys.map((k) => x[k])).find((v): v is string => typeof v === "string" && v.trim() !== "");
+
+// Characters that could end a script tag inside JSON. Matches "<" in "</script>".
+// https://regex101.com/?flavor=javascript&flags=g&regex=%3C&testString=%3C%2Fscript%3E
+const LT_RE = /</g;
+
+/** What search engines read about the business: LocalBusiness data from the site's own sections. */
+export function businessData(site: SiteDoc, page: Page, origin: string): Record<string, unknown> {
+  const all = [site.header, ...page.sections, site.footer];
+  const hero = page.sections.find((x) => x.type === "hero")?.photo as Photo | undefined;
+  const data: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    name: site.name,
+    url: `${origin}/`,
+    telephone: firstText(["phone"], all),
+    email: firstText(["email"], all),
+    address: firstText(["address"], all),
+    image: hero?.src ?? site.theme.logo?.src,
+  };
+  return Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined));
+}
+
+/** The canonical link, Open Graph tags and search data for a live page. */
+export function seoHead(site: SiteDoc, page: Page, origin: string): string {
+  const url = `${origin}${page.path}`;
+  const hero = page.sections.find((x) => x.type === "hero")?.photo as Photo | undefined;
+  const json = JSON.stringify(businessData(site, page, origin)).replace(LT_RE, "\\u003c");
+  return [
+    `<link rel="canonical" href="${esc(url)}">`,
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="${esc(site.name)}">`,
+    `<meta property="og:title" content="${esc(page.title)}">`,
+    page.description ? `<meta property="og:description" content="${esc(page.description)}">` : "",
+    `<meta property="og:url" content="${esc(url)}">`,
+    hero ? `<meta property="og:image" content="${esc(hero.src)}">` : "",
+    `<meta name="twitter:card" content="${hero ? "summary_large_image" : "summary"}">`,
+    page.path === "/" ? `<script type="application/ld+json">${json}</script>` : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
 export function renderPage(site: SiteDoc, page: Page, opts: RenderOptions): string {
   const ctx: Ctx = { ...opts, site, page, level: site.theme.motion };
   const body = page.sections.map((s) => renderSection(s, ctx)).join("\n");
@@ -479,6 +525,7 @@ export function renderPage(site: SiteDoc, page: Page, opts: RenderOptions): stri
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(page.title)}</title>
 ${page.description ? `<meta name="description" content="${esc(page.description)}">` : ""}
+${opts.origin ? seoHead(site, page, opts.origin) : ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${esc(fontsHref(site.theme))}">

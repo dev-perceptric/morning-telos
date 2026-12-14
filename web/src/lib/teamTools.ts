@@ -9,6 +9,8 @@
 import { campaignToolSource, type CampaignToolDeps } from "./campaignTools.ts";
 import { leadToolSource, type LeadToolDeps } from "./leadTools.ts";
 import { themeOf, type Page, type Section } from "./sites/schema.ts";
+import { hostEnv } from "./sites/host.ts";
+import { isSiteApproval, publishToolSource, runSiteApproval, type PublishDeps } from "./sites/publish.ts";
 import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
 import { LEAD_COLUMNS, type Lead } from "./leads.ts";
 import "server-only";
@@ -145,7 +147,13 @@ export function runTeamApproval(db: SupabaseClient, log?: (message: string) => v
   const products = productDeps(db, log);
   const apps = appDeps(db, log);
   const wordpress = wordpressDeps(db, log);
-  return (ap) => (isWordpressApproval(ap) ? runWordpressApproval(ap, wordpress) : isAppApproval(ap) ? runAppApproval(ap, apps) : runProductApproval(ap, products));
+  const sites = publishDeps(db, log);
+  const runners: [(ap: Approval) => boolean, (ap: Approval) => Promise<RunResult>][] = [
+    [isWordpressApproval, (ap) => runWordpressApproval(ap, wordpress)],
+    [isAppApproval, (ap) => runAppApproval(ap, apps)],
+    [isSiteApproval, (ap) => runSiteApproval(ap, sites)],
+  ];
+  return (ap) => (runners.find(([is]) => is(ap))?.[1] ?? ((a: Approval) => runProductApproval(a, products)))(ap);
 }
 
 /**
@@ -259,6 +267,44 @@ export function siteDeps(db: SupabaseClient): SiteToolDeps {
   };
 }
 
+/** Versions site_status lists; the database keeps no more than this (036_site_publish.sql). */
+const SITE_VERSIONS_KEPT = 30;
+/** Slugs read when picking a free one for a new site. */
+const SLUGS_READ = 1000;
+
+/** Publishing Archon's site (036_site_publish.sql), as the server. Every call is for one workspace. */
+export function publishDeps(db: SupabaseClient, log?: (message: string) => void): PublishDeps {
+  const store = approvalStore(db);
+  return {
+    load: siteDeps(db).load,
+    async state(ws) {
+      const { data: site, error } = await db.from("sites").select("id, slug, live_version").eq("workspace_id", ws).maybeSingle();
+      if (error) throw new Error(error.message);
+      if (!site) return null;
+      const { data: rows, error: e2 } = await db.from("site_versions").select("version, created_at").eq("workspace_id", ws).eq("site_id", site.id).order("version", { ascending: false }).limit(SITE_VERSIONS_KEPT);
+      if (e2) throw new Error(e2.message);
+      return { slug: site.slug ?? null, liveVersion: site.live_version ?? null, versions: ((rows ?? []) as { version: number; created_at: string }[]).map((r) => ({ version: r.version, at: r.created_at })) };
+    },
+    async takenSlugs(base) {
+      const { data, error } = await db.from("sites").select("slug").like("slug", `${base}%`).limit(SLUGS_READ);
+      if (error) throw new Error(error.message);
+      return new Set(((data ?? []) as { slug: string }[]).map((r) => r.slug));
+    },
+    async publish(ws, doc, slug) {
+      const { data, error } = await db.rpc("site_publish", { p_ws: ws, p_doc: doc, p_slug: slug });
+      if (error) throw new Error(error.message);
+      return Number(data);
+    },
+    async setLive(ws, version) {
+      must(await db.from("sites").update({ live_version: version }).eq("workspace_id", ws), "The website wasn't changed");
+    },
+    saveApproval: (a) => store.save(a),
+    activity: (row) => store.activity(row),
+    sitesDomain: hostEnv(process.env).sitesDomain,
+    log,
+  };
+}
+
 /** Every tool source, in order. The first source's tool wins when two share a name. */
 export function toolSources(db: SupabaseClient, log?: (message: string) => void): ToolSource[] {
   return [
@@ -278,6 +324,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     campaignToolSource(campaignDeps(db)),
     // Archon's website on our own builder (read_site, create_site, save_page, update_section and the rest).
     siteToolSource(siteDeps(db)),
+    // Putting Archon's website live (site_status, publish_site, rollback_site, take_site_offline), with approvals.
+    publishToolSource(publishDeps(db, log)),
   ];
 }
 

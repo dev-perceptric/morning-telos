@@ -6,20 +6,7 @@ const nextConfig: NextConfig = {
   // PostHog goes through our own address (src/lib/analytics.ts), so ad blockers don't drop it and the browser
   // only talks to this site. PostHog's paths end in a slash, so Next must not redirect them.
   skipTrailingSlashRedirect: true,
-  // No other site can show the app in a frame, so nobody can trick a click on Approve or Delete.
-  async headers() {
-    return [
-      {
-        source: "/(.*)",
-        headers: [
-          { key: "X-Frame-Options", value: "DENY" },
-          { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },
-          { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "Referrer-Policy", value: "same-origin" },
-        ],
-      },
-    ];
-  },
+  // The app's security headers are set in src/proxy.ts (src/lib/securityHeaders.ts), so customer sites keep their own.
   async rewrites() {
     return [
       { source: "/ingest/static/:path*", destination: "https://us-assets.i.posthog.com/static/:path*" },

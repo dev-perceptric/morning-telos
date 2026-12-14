@@ -155,7 +155,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "On Shopify, work only on pages and blog posts. Never touch products, orders, customers or discounts.",
       "Use the keywords and content plan from your SEO tools, so every page answers what people search for.",
       "Follow your design skills: match-the-brand before the first design, design-a-page for layouts, and review-the-design before you ask to publish.",
-      "When the business has no site to build on, build one on our own site builder with build-on-our-site and your site tools. Those changes are drafts that only the team sees on your Pages tab, so they need no OK. Never say that site is live.",
+      "When the business has no site to build on, build one on our own site builder with build-on-our-site and your site tools. Those changes are drafts that only the team sees on your Pages tab, so they need no OK. Put the site live only with publish_site after review-the-design. It waits for the owner's OK unless you are on autopilot. Say the site is live only when site_status says so.",
       "Never invent facts, prices, reviews or awards. Leave [fill in] where a fact is missing.",
     ],
   },

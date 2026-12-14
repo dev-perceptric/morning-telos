@@ -1,0 +1,164 @@
+// Live sites (src/lib/sites/serve.ts): pages, robots and sitemap, the contact form, and the security headers.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import test from "node:test";
+import { MOTION_JS } from "../src/lib/sites/render.ts";
+import { cleanSite } from "../src/lib/sites/schema.ts";
+import { cleanForm, FORM_PATH, pathOf, robotsTxt, serveSite, SITE_CSP, sitemapXml, type FormLead, type Found, type ServeDeps, type ServeRequest } from "../src/lib/sites/serve.ts";
+import type { StoredSite } from "../src/lib/sites/siteTools.ts";
+
+const SHOWN = 400;
+const has = (text: string, phrase: string) => assert.ok(text.includes(phrase), `"${phrase}" not in: ${text.slice(0, SHOWN)}`);
+const lacks = (text: string, phrase: string) => assert.ok(!text.includes(phrase), `"${phrase}" should not be in the page`);
+
+const OK = 200;
+const MOVED = 301;
+const BAD = 400;
+const NOT_FOUND = 404;
+const NOT_ALLOWED = 405;
+const TOO_MANY = 429;
+const OFFLINE = 503;
+const YEAR = 2027;
+
+const SITE = {
+  name: "Lopez & Sons",
+  theme: { preset: "warm" },
+  pages: [
+    { path: "/", title: "Lopez Plumbing | Austin", description: "Same-day plumbing in Austin.", sections: [{ type: "hero", variant: "centered", heading: "Same-day plumbing", button: { label: "Book now", to: "#book" } }, { type: "contact", id: "book", heading: "Book a visit", phone: "(512) 555-0100" }] },
+    { path: "/services", title: "Services", sections: [{ type: "about", variant: "plain", heading: "What we fix", text: "Leaks, heaters and drains." }] },
+  ],
+};
+const DOC = ((c) => (c.ok ? c.value : assert.fail(c.error)))(cleanSite(SITE)) as StoredSite;
+const ORIGIN = "https://lopez.mtsites.com";
+
+function fake(found: Found = { live: { workspaceId: "w1", origin: ORIGIN, doc: DOC } }, allowed = true) {
+  const box = { leads: [] as FormLead[], mails: [] as string[], logs: [] as string[] };
+  const deps: ServeDeps = {
+    find: async (host) => (host === "lopez.mtsites.com" ? found : null),
+    formAllowed: async () => allowed,
+    saveLead: async (_ws, lead) => {
+      box.leads.push(lead);
+    },
+    notify: async (ws, _site, lead) => {
+      box.mails.push(`${ws} ${lead.email}`);
+    },
+    log: (m) => box.logs.push(m),
+    year: YEAR,
+  };
+  return { deps, box };
+}
+
+const get = (path: string, host = "lopez.mtsites.com"): ServeRequest => ({ method: "GET", host, path, who: "h1" });
+const post = (form: Record<string, string>, path = FORM_PATH): ServeRequest => ({ method: "POST", host: "lopez.mtsites.com", path, who: "h1", form });
+
+test("the home page and other pages show with SEO tags and the strict policy", async () => {
+  const { deps } = fake();
+  const home = await serveSite(get("/"), deps);
+  assert.equal(home.status, OK);
+  has(home.body, "Same-day plumbing");
+  has(home.body, `<link rel="canonical" href="${ORIGIN}/">`);
+  has(home.body, "application/ld+json");
+  has(home.body, `action="${FORM_PATH}"`);
+  has(home.body, 'name="page" value="/"');
+  assert.equal(home.headers["Content-Security-Policy"], SITE_CSP);
+  has(home.headers["Cache-Control"], "max-age=60");
+  assert.equal(home.headers["Set-Cookie"], undefined);
+  const services = await serveSite(get("/Services/"), deps);
+  assert.equal(services.status, OK);
+  has(services.body, "What we fix");
+  lacks(services.body, "application/ld+json");
+});
+
+test("the policy lets the motion script run and nothing else", () => {
+  const hash = createHash("sha256").update(MOTION_JS).digest("base64");
+  has(SITE_CSP, `script-src 'sha256-${hash}'`);
+  has(SITE_CSP, "default-src 'none'");
+  has(SITE_CSP, "frame-ancestors 'none'");
+  has(SITE_CSP, "form-action 'self'");
+  lacks(SITE_CSP, "unsafe-eval");
+});
+
+test("unknown pages, unknown hosts and offline sites", async () => {
+  const missing = await serveSite(get("/nope"), fake().deps);
+  assert.equal(missing.status, NOT_FOUND);
+  has(missing.body, "This page isn&#39;t here.");
+  has(missing.body, "Lopez &amp; Sons");
+  assert.equal((await serveSite(get("/", "other.mtsites.com"), fake().deps)).status, NOT_FOUND);
+  const off = await serveSite(get("/"), fake({ offline: "Lopez & <Sons>" }).deps);
+  assert.equal(off.status, OFFLINE);
+  has(off.body, "Lopez &amp; &lt;Sons&gt; is offline for now.");
+  const moved = await serveSite(get("/services"), fake({ redirect: "https://www.lopez.com" }).deps);
+  assert.equal(moved.status, MOVED);
+  assert.equal(moved.headers.Location, "https://www.lopez.com/services");
+  assert.equal((await serveSite({ ...get("/"), method: "DELETE" }, fake().deps)).status, NOT_ALLOWED);
+  assert.equal((await serveSite(post({}, "/"), fake().deps)).status, NOT_ALLOWED);
+});
+
+test("robots.txt and sitemap.xml", async () => {
+  assert.equal(robotsTxt(ORIGIN), `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`);
+  const map = sitemapXml("https://a.com", [{ path: "/" }, { path: "/a&b" }]);
+  has(map, "<loc>https://a.com/</loc>");
+  has(map, "<loc>https://a.com/a&amp;b</loc>");
+  const { deps } = fake();
+  const robots = await serveSite(get("/robots.txt"), deps);
+  has(robots.headers["Content-Type"], "text/plain");
+  const sitemap = await serveSite(get("/sitemap.xml"), deps);
+  has(sitemap.headers["Content-Type"], "application/xml");
+  has(sitemap.body, `<loc>${ORIGIN}/services</loc>`);
+  assert.equal(pathOf("/"), "/");
+  assert.equal(pathOf("/About//"), "/about");
+});
+
+test("the form adds a lead and emails the owner", async () => {
+  const f = fake();
+  const r = await serveSite(post({ name: " Ana ", email: "Ana@Example.com", phone: "512", message: "Leaky sink", page: "/services", section: "book" }), f.deps);
+  assert.equal(r.status, OK);
+  has(r.body, "Thanks. We got your message.");
+  assert.deepEqual(f.box.leads, [{ name: "Ana", email: "ana@example.com", phone: "512", message: "Leaky sink", page: "/services" }]);
+  assert.deepEqual(f.box.mails, ["w1 ana@example.com"]);
+});
+
+test("the form refuses bad input, robots and too many messages", async () => {
+  const bot = fake();
+  const r = await serveSite(post({ name: "Bot", email: "bot@spam.com", website: "http://spam" }), bot.deps);
+  assert.equal(r.status, OK, "robots see the same thanks");
+  assert.equal(bot.box.leads.length, 0);
+  const bad = fake();
+  assert.equal((await serveSite(post({ name: "Ana", email: "nope" }), bad.deps)).status, BAD);
+  assert.equal((await serveSite(post({ email: "ana@example.com" }), bad.deps)).status, BAD);
+  assert.equal(bad.box.leads.length, 0);
+  const busy = fake(undefined, false);
+  assert.equal((await serveSite(post({ name: "Ana", email: "ana@example.com" }), busy.deps)).status, TOO_MANY);
+  assert.equal(busy.box.leads.length, 0);
+});
+
+test("a failed email still thanks the visitor and is logged", async () => {
+  const f = fake();
+  f.deps.notify = async () => {
+    throw new Error("Resend returned 500");
+  };
+  const r = await serveSite(post({ name: "Ana", email: "ana@example.com" }), f.deps);
+  assert.equal(r.status, OK);
+  assert.equal(f.box.leads.length, 1);
+  has(f.box.logs[0], "Resend returned 500");
+});
+
+test("form fields are trimmed and cut to size", () => {
+  const NAME_MAX = 120;
+  const MESSAGE_MAX = 2000;
+  const c = cleanForm({ name: "A".repeat(NAME_MAX + NAME_MAX), email: "a@b.co", message: "m".repeat(MESSAGE_MAX + MESSAGE_MAX) });
+  assert.ok(c.ok);
+  if (c.ok) {
+    assert.equal(c.lead.name.length, NAME_MAX);
+    assert.equal(c.lead.message.length, MESSAGE_MAX);
+    assert.equal(c.lead.page, "/");
+  }
+});
+
+test("the app's own headers are set per request, so they never replace a site's", async () => {
+  const { APP_HEADERS } = await import("../src/lib/securityHeaders.ts");
+  assert.equal(APP_HEADERS["X-Frame-Options"], "DENY");
+  assert.equal(APP_HEADERS["Content-Security-Policy"], "frame-ancestors 'none'");
+  const config = (await import("../next.config.ts")).default as { headers?: unknown };
+  assert.equal(config.headers, undefined, "headers in next.config.ts would replace each live site's policy");
+});

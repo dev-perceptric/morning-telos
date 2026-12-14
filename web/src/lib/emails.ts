@@ -296,3 +296,22 @@ export function weeklyDigestEmail(o: OwnerMail, stats: TeamStats, week: { from: 
     },
   });
 }
+
+/** A message from the contact form on the workspace's live website (src/lib/sites/serve.ts). Sent to each owner. */
+export function siteLeadEmail(o: Pick<OwnerMail, "email" | "workspace" | "appUrl">, lead: { name: string; email: string; phone: string; message: string; page: string }, siteUrl: string): Email {
+  const name = clip(lead.name);
+  const facts = [`Email: ${lead.email}`, ...(lead.phone ? [`Phone: ${clip(lead.phone)}`] : []), `Page: ${siteUrl}${lead.page === "/" ? "" : lead.page}`];
+  return renderEmail({
+    subject: `New message from your website: ${name}`,
+    preview: clip(lead.message) || `${name} filled in your contact form.`,
+    title: `${name} sent you a message`,
+    blocks: [
+      { t: "p", text: `${name} filled in the contact form on your website. Midas added them to your leads.` },
+      { t: "list", items: facts },
+      ...(lead.message ? [{ t: "p" as const, text: lead.message }] : []),
+      { t: "small", text: "Reply to this email to write back to them." },
+    ],
+    button: { label: "Open your leads", url: o.appUrl },
+    footer: { text: `Sent to ${o.email} because you own ${clip(o.workspace)} on Morning Telos and your website got a message.` },
+  });
+}
