@@ -116,15 +116,36 @@ fi
 # (APP_URL/api/billing/webhook) when Stripe lacks them. A new webhook's signing secret goes into .env as
 # STRIPE_WEBHOOK_SECRET. Keys are never printed. If .env can't be written, they are still used for this run.
 # A Stripe problem never stops the deploy.
+# Where Stripe keys are saved when the deploy user can't write .env: a file of its own, like the site override below.
+# .env always wins; this file only fills keys .env leaves empty. Without it, every deploy would copy the key again and
+# replace the webhook, so its secret would change each time.
+STRIPE_ENV=${STRIPE_ENV:-$HOME/.morningtelos/stripe.env}
+load_saved_stripe() {
+  local name value
+  [ -r "$STRIPE_ENV" ] || return 0
+  for name in STRIPE_SECRET_KEY STRIPE_WEBHOOK_SECRET; do
+    [ -z "${!name:-}" ] || continue
+    value=$(sed -n "s/^$name=//p" "$STRIPE_ENV" | head -n 1)
+    [ -n "$value" ] && export "$name=$value"
+  done
+  return 0
+}
+# Saves one key: in .env when the deploy user may write it, otherwise in STRIPE_ENV (only the deploy user can read it).
 save_env() {
   local name=$1 value=$2
   export "$name=$value"
-  if { grep -v "^$name=" .env; printf '%s=%s\n' "$name" "$value"; } > .env.new 2>/dev/null && cat .env.new > .env 2>/dev/null; then
+  if { grep -v "^$name=" .env; printf '%s=%s\n' "$name" "$value"; } 2>/dev/null > .env.new && cat .env.new 2>/dev/null > .env; then
+    rm -f .env.new
     echo "deploy: saved $name in .env"
-  else
-    echo "deploy: using $name for this run only (couldn't write .env)" >&2
+    return 0
   fi
-  rm -f .env.new
+  rm -f .env.new 2>/dev/null
+  if mkdir -p "$(dirname "$STRIPE_ENV")" 2>/dev/null && (umask 077; { grep -v "^$name=" "$STRIPE_ENV" 2>/dev/null; printf '%s=%s\n' "$name" "$value"; } > "$STRIPE_ENV.new") 2>/dev/null && mv "$STRIPE_ENV.new" "$STRIPE_ENV" 2>/dev/null; then
+    echo "deploy: saved $name in $STRIPE_ENV (couldn't write .env)"
+  else
+    rm -f "$STRIPE_ENV.new" 2>/dev/null
+    echo "deploy: using $name for this run only (couldn't write .env or $STRIPE_ENV)" >&2
+  fi
 }
 # Containers that may hold a Stripe key, best first: the old app, then the sibling apps' web containers.
 stripe_sources() {
@@ -169,6 +190,7 @@ setup_stripe() {
   [[ "$secret" =~ ^whsec_[A-Za-z0-9]+$ ]] && save_env STRIPE_WEBHOOK_SECRET "$secret"
   return 0
 }
+load_saved_stripe
 copy_stripe_key
 setup_stripe
 
