@@ -59,8 +59,8 @@ const oauth = (toolkit: string) => ({ toolkit, scheme: "OAUTH2" as const, manage
 // OAuth with no app of Composio's: connectable once COMPOSIO_AUTH_CONFIG_<TOOLKIT> names our own app's auth config.
 // Both also take an API key on Composio, but customers never paste keys (one-click sign-in only).
 const ownApp = (toolkit: string) => ({ toolkit, scheme: "OAUTH2" as const, managed: false });
-// An API key only, no sign-in: connectable once COMPOSIO_AUTH_CONFIG_<TOOLKIT> names an API key auth config made in
-// Composio. The owner gives the key on Composio's connect page, not in Morning Telos.
+// An API key, no sign-in: the app makes the API key auth config in Composio the first time (or uses
+// COMPOSIO_AUTH_CONFIG_<TOOLKIT>). The owner gives the key on Composio's connect page, not in Morning Telos.
 const ownKey = (toolkit: string) => ({ toolkit, scheme: "API_KEY" as const, managed: false });
 
 const read = { kind: "read" } as const;
@@ -151,13 +151,13 @@ export const APPS: AppEntry[] = [
   { ...oauth("googlecalendar"), name: "Google Calendar", group: "calendar", blurb: "See when you're free and add the meetings you approve.", forAgents: ["forms", "sales"] },
   { ...oauth("calendly"), name: "Calendly", group: "calendar", blurb: "See your bookings and share your booking links.", forAgents: ["forms", "sales"] },
   { ...oauth("hubspot"), name: "HubSpot", group: "crm", blurb: "Look up contacts and deals, and keep them up to date.", forAgents: ["sales"] },
-  { ...ownApp("pipedrive"), name: "Pipedrive", group: "crm", blurb: "Look up contacts and deals, and keep them up to date.", forAgents: ["sales"] },
+  { ...oauth("pipedrive"), name: "Pipedrive", group: "crm", blurb: "Look up contacts and deals, and keep them up to date.", forAgents: ["sales"] },
   { ...oauth("salesforce"), name: "Salesforce", group: "crm", blurb: "Look up leads and opportunities, and keep them up to date.", forAgents: ["sales"] },
   { ...oauth("slack"), name: "Slack", group: "chat", blurb: "Read your channels and post the updates you approve.", forAgents: ["support"] },
   { ...oauth("zendesk"), name: "Zendesk", group: "support", blurb: "Read your tickets and send the replies you approve.", forAgents: ["support"] },
   { ...ownApp("help_scout"), name: "Help Scout", group: "support", blurb: "Read your conversations and send the replies you approve.", forAgents: ["support"] },
   { ...ownKey("framer"), name: "Framer", group: "website", blurb: "Build and update pages on your site, and publish what you approve.", forAgents: ["web"], actions: FRAMER_ACTIONS },
-  { ...ownApp("webflow"), name: "Webflow", group: "website", blurb: "Add blog posts and site content, and publish what you approve.", forAgents: ["web"], actions: WEBFLOW_ACTIONS },
+  { ...ownKey("webflow"), name: "Webflow", group: "website", blurb: "Add blog posts and site content, and publish what you approve.", forAgents: ["web"], actions: WEBFLOW_ACTIONS },
   { ...ownApp("wordpress_com"), name: "WordPress.com", group: "website", blurb: "Write draft posts for you to check and publish.", forAgents: ["web"], actions: WORDPRESS_COM_ACTIONS },
   { ...ownApp("shopify"), name: "Shopify", group: "website", blurb: "Add pages and blog posts to your store, and publish what you approve.", forAgents: ["web"], actions: SHOPIFY_ACTIONS },
 ];

@@ -1,5 +1,6 @@
 import * as Sentry from "@sentry/nextjs";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { afterPlanChange } from "@/lib/closeoutDb";
 import { adminClient, signedInUser } from "@/lib/serverAuth";
 import { isStaff, STAFF_MESSAGES, staffRoute, type StaffAction, type StaffApproval, type StaffDeps, type StaffJob, type StaffService, type StaffWorkspaceRow } from "@/lib/staff";
 
@@ -53,6 +54,7 @@ function deps(db: SupabaseClient, staff: StaffDeps["staff"]): StaffDeps {
     setPlan: async (who, ws, p) => rows(await db.rpc("staff_set_plan", { p_staff: who.userId, p_email: who.email, p_ws: ws, p_plan: p.plan, p_status: p.status })),
     extendTrial: async (who, ws, days) => rows(await db.rpc("staff_extend_trial", { p_staff: who.userId, p_email: who.email, p_ws: ws, p_days: days })),
     retryJob: async (who, ws, jobId) => rows(await db.rpc("staff_retry_job", { p_staff: who.userId, p_email: who.email, p_ws: ws, p_job: jobId })),
+    afterPlanChange: (ws) => afterPlanChange(db, ws),
   };
 }
 

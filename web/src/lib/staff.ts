@@ -189,6 +189,7 @@ export const STAFF_MESSAGES = {
   days: `Enter a whole number of days from 1 to ${MAX_TRIAL_DAYS}.`,
   noJob: "That job is not a failed job in this workspace. It may have run again already.",
   failed: "Something went wrong. Try again.",
+  toolsNotBack: "The plan changed, but the team's tools didn't turn back on. Check the server log.",
 } as const;
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -245,12 +246,29 @@ export type StaffDeps = {
   setPlan: (who: StaffCaller, ws: string, patch: { plan: PlanId; status: string }) => Promise<Record<string, unknown> | null>;
   extendTrial: (who: StaffCaller, ws: string, days: number) => Promise<Record<string, unknown> | null>;
   retryJob: (who: StaffCaller, ws: string, jobId: number) => Promise<Record<string, unknown> | null>;
+  /**
+   * After a plan or trial change: turn the workspace's Arrowsterr and Capybaroar setup back on when a plan is in force,
+   * the same step Stripe changes run (afterPlanChange). Returns "close", "reopen" or "none".
+   */
+  afterPlanChange: (ws: string) => Promise<string>;
 };
 
 export const STAFF_ACTIONS = ["me", "overview", "workspace", "plan", "trial", "retry"] as const;
 export type StaffRouteAction = (typeof STAFF_ACTIONS)[number];
 
 const fail = (error: string, status = 400): Result => ({ status, body: { error } });
+
+/**
+ * The plan already changed, so a failure here never undoes it: the answer says the tools didn't come back yet, and
+ * the staff member can press the button again.
+ */
+async function reopenAfter(d: StaffDeps, ws: string): Promise<{ services: string } | { services: "error"; warning: string }> {
+  try {
+    return { services: await d.afterPlanChange(ws) };
+  } catch {
+    return { services: "error", warning: STAFF_MESSAGES.toolsNotBack };
+  }
+}
 const NOT_FOUND = (): Result => fail(STAFF_MESSAGES.notFound, 404);
 
 /**
@@ -295,7 +313,7 @@ export async function staffRoute(action: string, body: Record<string, unknown>, 
     if (row.plan === patch.plan && row.status === patch.status) return fail(STAFF_MESSAGES.samePlan);
     const done = await d.setPlan(who, ws, patch);
     if (!done) return fail(STAFF_MESSAGES.noWorkspace, 404);
-    return { status: 200, body: { ok: true, details: done } };
+    return { status: 200, body: { ok: true, details: done, ...(await reopenAfter(d, ws)) } };
   }
 
   if (action === "trial") {
@@ -303,7 +321,7 @@ export async function staffRoute(action: string, body: Record<string, unknown>, 
     if (!days) return fail(STAFF_MESSAGES.days);
     const done = await d.extendTrial(who, ws, days);
     if (!done) return fail(STAFF_MESSAGES.noWorkspace, 404);
-    return { status: 200, body: { ok: true, details: done } };
+    return { status: 200, body: { ok: true, details: done, ...(await reopenAfter(d, ws)) } };
   }
 
   // retry
