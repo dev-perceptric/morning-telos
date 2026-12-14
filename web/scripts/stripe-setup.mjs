@@ -4,9 +4,9 @@
 // Customers already paying keep their old price until you move them in Stripe.
 //
 // With WEBHOOK_URL set, it also makes sure Stripe has one webhook at that URL with the events the app handles
-// (src/lib/stripeWebhook.ts). Set WEBHOOK_SECRET_KNOWN=1 when the server already has that webhook's signing secret.
-// Without it, an endpoint already at the URL is replaced, because Stripe shows a secret only when it makes one.
-// A new endpoint's secret is printed on its own line as STRIPE_WEBHOOK_SECRET=whsec_... for deploy/deploy-web.sh to save.
+// (src/lib/stripeWebhook.ts). WEBHOOK_ID is the endpoint whose signing secret the server saved. Any other endpoint at the
+// URL is replaced, because Stripe shows a secret only when it makes one. A new endpoint's id and secret are printed on
+// their own lines as STRIPE_WEBHOOK_ID=we_... and STRIPE_WEBHOOK_SECRET=whsec_... for deploy/deploy-web.sh to save.
 // The app image runs it on every deploy (deploy/deploy-web.sh).
 // Copied from Omniscient's and Arrowsterr's scripts/stripe-setup.mjs (Arrowsterr's REST client, no stripe package).
 
@@ -82,7 +82,7 @@ if (webhookUrl) {
     if (!page.has_more || page.data.length === 0) break;
     after = page.data[page.data.length - 1].id;
   }
-  const plan = planWebhook(endpoints, webhookUrl, process.env.WEBHOOK_SECRET_KNOWN === "1");
+  const plan = planWebhook(endpoints, webhookUrl, (process.env.WEBHOOK_ID ?? "").trim());
   for (const id of plan.remove) {
     await stripe("DELETE", `webhook_endpoints/${id}`);
     console.log(`Webhook: removed ${id}`);
@@ -94,6 +94,7 @@ if (webhookUrl) {
   if (plan.create) {
     const made = await stripe("POST", "webhook_endpoints", { url: webhookUrl, enabled_events: [...WEBHOOK_EVENTS], description: "Morning Telos app billing" });
     console.log(`Webhook: made ${made.id} for ${webhookUrl}`);
+    console.log(`STRIPE_WEBHOOK_ID=${made.id}`);
     console.log(`STRIPE_WEBHOOK_SECRET=${made.secret}`);
   } else if (!plan.update) {
     console.log(`Webhook: ${webhookUrl} ok`);
