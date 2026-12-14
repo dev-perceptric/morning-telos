@@ -107,9 +107,11 @@ else
     echo "deploy: couldn't find the app's database (no single supabase/postgres container on its network or on $DB_NETWORK). Skipping database updates. Set MIGRATE_DATABASE_URL in .env to point at it." >&2
   fi
 fi
-# Stripe. The old app (service "app" in the website's compose project, docker-compose.yml) was started with the Stripe
-# key. When this app's .env has none, copy it from that container, so payments work here too. Its webhook secret isn't
-# copied: it belongs to the old app's webhook URL.
+# Stripe. When this app's .env has no Stripe key, take it from another app on this server that has one: the old app
+# (service "app" in the website's compose project, docker-compose.yml) first, then Arrowsterr's or Omniscient's web app,
+# which use the same Stripe account. Each app's webhook skips subscriptions that aren't its own, and Morning Telos's
+# prices have their own lookup keys (morningtelos_*), so sharing the account mixes nothing up.
+# Another app's webhook secret is never copied: it belongs to that app's URL.
 # Then, with a key, scripts/stripe-setup.mjs in the new image makes the plans' prices and this app's webhook
 # (APP_URL/api/billing/webhook) when Stripe lacks them. A new webhook's signing secret goes into .env as
 # STRIPE_WEBHOOK_SECRET. Keys are never printed. If .env can't be written, they are still used for this run.
@@ -124,28 +126,32 @@ save_env() {
   fi
   rm -f .env.new
 }
-old_app() {
-  local site project
+# Containers that may hold a Stripe key, best first: the old app, then the sibling apps' web containers.
+stripe_sources() {
+  local site project c
   site=$(docker ps -aq --filter "label=traefik.http.routers.morningtelos.rule" | head -n 1)
-  [ -n "$site" ] || return 0
-  project=$(docker inspect -f '{{index .Config.Labels "com.docker.compose.project"}}' "$site")
-  docker ps -aq --filter "label=com.docker.compose.project=$project" --filter "label=com.docker.compose.service=app" | head -n 1
+  if [ -n "$site" ]; then
+    project=$(docker inspect -f '{{index .Config.Labels "com.docker.compose.project"}}' "$site")
+    docker ps -aq --filter "label=com.docker.compose.project=$project" --filter "label=com.docker.compose.service=app" | head -n 1
+  fi
+  for c in $(docker ps -q); do
+    case "$(docker inspect -f '{{.Config.Image}}' "$c")" in
+      *arrowsterr-web*|*omniscient-web*) echo "$c" ;;
+    esac
+  done
 }
 copy_stripe_key() {
-  local app value
+  local c value name
   [ -z "${STRIPE_SECRET_KEY:-}" ] || return 0
-  app=$(old_app)
-  if [ -z "$app" ]; then
-    echo "deploy: no Stripe key in .env and no old app to take one from. Payments stay off." >&2
+  for c in $(stripe_sources); do
+    value=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$c" | sed -n 's/^STRIPE_SECRET_KEY=//p' | head -n 1)
+    [[ "$value" =~ ^(sk|rk)_live_[A-Za-z0-9]+$ ]] || continue
+    name=$(docker inspect -f '{{.Name}}' "$c")
+    echo "deploy: copying the live Stripe key from ${name#/}"
+    save_env STRIPE_SECRET_KEY "$value"
     return 0
-  fi
-  value=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$app" | sed -n 's/^STRIPE_SECRET_KEY=//p' | head -n 1)
-  if [[ ! "$value" =~ ^(sk|rk)_(live|test)_[A-Za-z0-9]+$ ]]; then
-    echo "deploy: no Stripe key in .env or in the old app. Payments stay off." >&2
-    return 0
-  fi
-  echo "deploy: copying the Stripe key from the old app"
-  save_env STRIPE_SECRET_KEY "$value"
+  done
+  echo "deploy: no live Stripe key in .env or in the other apps on this server. Payments stay off." >&2
 }
 setup_stripe() {
   local out secret known=0
