@@ -135,8 +135,11 @@ export async function reopenServices(workspaceId: string, d: ReopenDeps): Promis
 
 export type BrandJobDeps = {
   partner: PartnerFor;
-  /** The workspace's service row for the product, or null (the workspace was deleted). */
-  service: (workspaceId: string, product: Product) => Promise<ServiceRow | null>;
+  /**
+   * Every service that holds this brand now, in any workspace. A brand can move to another workspace (its old one was
+   * deleted, or staff handed it over), so the job's own workspace isn't enough.
+   */
+  holders: (product: Product, brandId: string) => Promise<ServiceRow[]>;
   /** Marks the service removed, only if it still holds this brand. */
   markRemoved: (workspaceId: string, product: Product, brandId: string) => Promise<void>;
 };
@@ -147,16 +150,15 @@ export function brandPayload(p: Record<string, unknown>): BrandJobPayload | null
   return { product, brand_id: p.brand_id, workspace_id: p.workspace_id };
 }
 
-/** True when the workspace came back and uses this brand again: the job must leave it alone. */
-async function inUseAgain(b: BrandJobPayload, d: BrandJobDeps) {
-  const s = await d.service(b.workspace_id, b.product);
-  return { row: s, inUse: Boolean(s && s.brand_id === b.brand_id && !CLOSED.has(s.status)) };
+/** True when a workspace uses this brand: its own came back, or another workspace holds it now. The job leaves it alone. */
+async function inUse(b: BrandJobPayload, d: BrandJobDeps): Promise<boolean> {
+  return (await d.holders(b.product, b.brand_id)).some((s) => s.brand_id === b.brand_id && !CLOSED.has(s.status));
 }
 
 async function brandCall(job: Job, d: BrandJobDeps, call: (api: Partner, brandId: string) => ReturnType<Partner["revokeKeys"]>, after?: (b: BrandJobPayload) => Promise<void>): Promise<JobResult> {
   const b = brandPayload(job.payload);
   if (!b) return { status: "failed", error: `A ${job.kind} job needs product, brand_id and workspace_id in its payload.` };
-  if ((await inUseAgain(b, d)).inUse) return { status: "done" };
+  if (await inUse(b, d)) return { status: "done" };
   const p = d.partner(b.product);
   if (!p.ok) return { status: "failed", error: p.error };
   const r = await call(p.partner, b.brand_id);

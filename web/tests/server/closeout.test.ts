@@ -259,6 +259,18 @@ test("delete: remove_brand after 30 days treats an already-gone brand (404) as d
   assert.ok(partnerCalls.includes("DELETE aw.test/api/partner/brands/aw.test-brand"));
 });
 
+test("delete: remove_brand leaves a brand alone that another workspace holds now", async () => {
+  await deleteWs();
+  // The deleted workspace's Arrowsterr brand was handed to another workspace, which uses it.
+  db.tables.services = [{ workspace_id: "other-ws", product: "arrowsterr", brand_id: "aw.test-brand", status: "ready" }];
+  timePasses();
+  partnerCalls = [];
+  assert.deepEqual(await tick(), { claimed: 2, done: 2, retry: 0, failed: 0 });
+  assert.ok(!partnerCalls.some((c) => c.includes("aw.test-brand")), "the held brand is never touched");
+  assert.ok(partnerCalls.includes("DELETE cb.test/api/partner/brands/cb.test-brand"), "the brand nobody holds is removed");
+  assert.ok(brands.has("aw.test-brand"));
+});
+
 // ─────────────── cancel and come back ───────────────
 
 test("cancel: a subscription that ends revokes keys and queues removal; coming back cancels it and makes fresh keys", async () => {

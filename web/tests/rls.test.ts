@@ -3151,3 +3151,17 @@ test("033_retry_gave_up_setup: a live workspace's setup run that gave up starts 
   // It is due now, so the worker picks it up on its next run.
   assert.equal((await db.query("select run_at <= now() due from jobs where workspace_id = $1 and kind = 'provision'", [live])).rows[0].due, true);
 });
+
+test("034_remove_orphan_brand: one removal job for the deleted workspace's Capybaroar brand, never twice", async (t) => {
+  if (!db) return t.skip("no test database");
+  const count = async () =>
+    Number((await db!.query("select count(*) from jobs where kind = 'remove_brand' and workspace_id is null and payload ->> 'brand_id' = '3ae8f1bc-7ca4-4be9-b7c4-7b115e3b92d5' and done_at is null")).rows[0].count);
+  // Loading every migration ran it once.
+  assert.equal(await count(), 1);
+  const job = (await db.query("select payload, max_attempts, run_at <= now() due from jobs where kind = 'remove_brand' and payload ->> 'brand_id' = '3ae8f1bc-7ca4-4be9-b7c4-7b115e3b92d5'")).rows[0];
+  assert.deepEqual(job.payload, { product: "capybaroar", brand_id: "3ae8f1bc-7ca4-4be9-b7c4-7b115e3b92d5", workspace_id: "0369730c-5f58-4fb1-a05d-af408ac10578" });
+  assert.equal(job.max_attempts, 12);
+  assert.equal(job.due, true);
+  await db.query(readFileSync(new URL("034_remove_orphan_brand.sql", SQL_DIR), "utf8"));
+  assert.equal(await count(), 1);
+});

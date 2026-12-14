@@ -93,10 +93,10 @@ export async function afterPlanChange(db: SupabaseClient, ws: string, fetcher: t
 export function brandJobHandlers(db: SupabaseClient, fetcher: typeof fetch = fetch): Record<"revoke_keys" | "remove_brand", Handler> {
   const deps = {
     partner: (product: Product) => partnerFor(product, process.env, fetcher),
-    service: async (ws: string, product: Product) => {
-      const { data, error } = await db.from("services").select("product, status, brand_id").eq("workspace_id", ws).eq("product", product).maybeSingle();
+    holders: async (product: Product, brandId: string) => {
+      const { data, error } = await db.from("services").select("product, status, brand_id").eq("product", product).eq("brand_id", brandId);
       if (error) throw new Error(`Could not read services: ${error.message}`);
-      return (data as ServiceRow | null) ?? null;
+      return (data ?? []) as ServiceRow[];
     },
     markRemoved: async (ws: string, product: Product, brandId: string) => {
       const { error } = await db
