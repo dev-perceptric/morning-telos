@@ -25,6 +25,8 @@ export type RenderOptions = {
   booking?: readonly SlotDay[];
   /** On the live site: its address, like https://lopez-plumbing.example.site, for the canonical link, Open Graph and search data. */
   origin?: string;
+  /** Cloudflare Turnstile's site key. Set, each form gets a spam check that loads only when the form comes near. */
+  turnstile?: string;
 };
 
 type Ctx = RenderOptions & { site: SiteDoc; page: Page; level: MotionLevel };
@@ -101,6 +103,9 @@ const head = (s: Section, e: Effect): string =>
 /** The start of every site form: which form it is, the page, a hidden field robots fill in, then name, email and phone. */
 const formTop = (s: Section, ctx: Ctx, kind: string): string =>
   `<input type="hidden" name="kind" value="${kind}"><input type="hidden" name="section" value="${esc(s.id)}"><input type="hidden" name="page" value="${esc(ctx.page.path)}"><div class="mt-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required maxlength="120"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>`;
+
+/** Turnstile's spam check, shown only when Cloudflare needs the visitor to click it. */
+const guard = (ctx: Ctx): string => (ctx.turnstile ? `<div class="cf-turnstile" data-sitekey="${esc(ctx.turnstile)}" data-appearance="interaction-only" data-size="flexible"></div>` : "");
 
 const sec = (s: Section, cls: string, inner: string): string => `<section id="${esc(s.id)}" class="mt-sec mt-s-${s.type} v-${esc(s.variant)} ${cls}">${inner}</section>`;
 
@@ -213,7 +218,7 @@ const DRAW: Record<SectionType, Draw> = {
     const form =
       s.form === false
         ? ""
-        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "contact")}<label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
+        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "contact")}<label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label>${guard(ctx)}<button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
     return sec(s, "mt-soft", `<div class="mt-wrap mt-contact-in"${fx(e)}><div class="mt-contact-info">${heading(s.heading, "none")}${paras(s.text, "mt-lead")}${info}</div>${form}</div>`);
   },
   booking: (s, ctx, e) => {
@@ -221,7 +226,7 @@ const DRAW: Record<SectionType, Draw> = {
     const action = ctx.formAction ? esc(ctx.formAction) : "#";
     const options = days.map((d) => `<optgroup label="${esc(d.label)}">${d.slots.map((x) => `<option value="${esc(x.at)}">${esc(d.label)}, ${esc(x.label)}</option>`).join("")}</optgroup>`).join("");
     const form = days.length
-      ? `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "booking")}<label>Pick a time<select name="at" required><option value="">Choose a day and time</option>${options}</select></label><label>Anything we should know?<textarea name="message" rows="3" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Request this time")}</button><p class="mt-form-note" role="status">${esc(s.note ?? "We confirm by email.")}</p></form>`
+      ? `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "booking")}<label>Pick a time<select name="at" required><option value="">Choose a day and time</option>${options}</select></label><label>Anything we should know?<textarea name="message" rows="3" maxlength="2000"></textarea></label>${guard(ctx)}<button class="mt-btn" type="submit">${esc(s.button ?? "Request this time")}</button><p class="mt-form-note" role="status">${esc(s.note ?? "We confirm by email.")}</p></form>`
       : `<div class="mt-card mt-form"><p>There are no open times right now. Please call or send us a message instead.</p></div>`;
     return sec(s, "mt-soft", `<div class="mt-wrap mt-contact-in"${fx(e)}><div class="mt-contact-info">${heading(s.heading, "none")}${paras(s.text, "mt-lead")}</div>${form}</div>`);
   },
@@ -477,6 +482,14 @@ export const MOTION_CSS = `@keyframes mt-fade{from{opacity:0}}
 export const MOTION_JS = `(()=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var d=document,q=s=>d.querySelectorAll(s),io=()=>new IntersectionObserver((e,w)=>e.forEach(x=>{x.isIntersecting&&(x.target.dispatchEvent(new Event("mt-in")),w.unobserve(x.target))}),{rootMargin:"0px 0px -8% 0px"});if(!CSS.supports("(animation-timeline: view()) and (animation-range: 0% 100%)")){d.documentElement.classList.add("mt-io");var o=io();q("[data-fx]").forEach(e=>{e.addEventListener("mt-in",()=>e.classList.add("mt-in"),{once:1});o.observe(e)})}var c=io();q("[data-count]").forEach(e=>{e.addEventListener("mt-in",()=>{var t=+e.dataset.count,p=(e.dataset.count.split(".")[1]||"").length,s=performance.now(),f=n=>{var k=Math.min((n-s)/1200,1);e.textContent=(t*(1-Math.pow(1-k,3))).toLocaleString("en-US",{minimumFractionDigits:p,maximumFractionDigits:p});k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)},{once:1});c.observe(e)})})();`;
 
 /** In the Pages tab: page links ask the app to switch pages, and the form says it works once the site is live. */
+/** Where Turnstile's script and frame come from. */
+export const TURNSTILE_ORIGIN = "https://challenges.cloudflare.com";
+/**
+ * Loads Turnstile's script once a form is near the screen or someone starts filling it in, so pages without a form in
+ * view load nothing extra. Allowed by its hash in the live site's policy (serve.ts).
+ */
+export const GUARD_JS = `(()=>{var d=document,f=d.querySelectorAll("[data-mt-form]"),l=0,go=()=>{if(l)return;l=1;var s=d.createElement("script");s.src="${TURNSTILE_ORIGIN}/turnstile/v0/api.js";s.async=1;d.head.appendChild(s)};if(!f.length)return;d.addEventListener("focusin",e=>e.target.closest&&e.target.closest("[data-mt-form]")&&go());if(window.IntersectionObserver){var o=new IntersectionObserver(e=>e.some(x=>x.isIntersecting)&&(go(),o.disconnect()),{rootMargin:"300px"});f.forEach(x=>o.observe(x))}else go()})();`;
+
 export const PREVIEW_JS = `document.addEventListener("click",e=>{var a=e.target.closest("a[data-mt-page]");if(a){e.preventDefault();parent.postMessage({mtPage:a.dataset.mtPage},"*")}});document.addEventListener("submit",e=>{if(e.target.matches("[data-mt-form]")){e.preventDefault();var n=e.target.querySelector(".mt-form-note");if(n)n.textContent="This form starts working when your site is live."}});`;
 
 const needsScript = (html: string): boolean => html.includes("data-fx") || html.includes("data-count");
@@ -533,7 +546,8 @@ export function renderPage(site: SiteDoc, page: Page, opts: RenderOptions): stri
   const ctx: Ctx = { ...opts, site, page, level: site.theme.motion };
   const body = page.sections.map((s) => renderSection(s, ctx)).join("\n");
   const html = `${renderSection(site.header, ctx)}\n<main id="main">\n${body}\n</main>\n${renderSection(site.footer, ctx)}`;
-  const scripts = [site.theme.motion !== "off" && needsScript(body) ? MOTION_JS : "", opts.preview ? PREVIEW_JS : ""].filter(Boolean);
+  const guarded = Boolean(opts.turnstile && !opts.preview && body.includes("data-mt-form"));
+  const scripts = [site.theme.motion !== "off" && needsScript(body) ? MOTION_JS : "", opts.preview ? PREVIEW_JS : "", guarded ? GUARD_JS : ""].filter(Boolean);
   return `<!doctype html>
 <html lang="en">
 <head>

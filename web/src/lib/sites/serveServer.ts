@@ -12,6 +12,7 @@ import { siteBookingEmail, siteLeadEmail } from "../emails.ts";
 import { adminClient, resendSettings } from "../serverAuth.ts";
 import { hostEnv, siteOrigin, slugOfHost } from "./host.ts";
 import { openSlots } from "./bookingSlots.ts";
+import { turnstileKeys, verifyTurnstile } from "./turnstile.ts";
 import type { Found, FormLead, Openings, ServeDeps } from "./serve.ts";
 import type { StoredSite } from "./siteTools.ts";
 
@@ -36,12 +37,12 @@ type SiteRow = { id: string; workspace_id: string; name: string; live_version: n
 const SITE_COLUMNS = "id, workspace_id, name, live_version";
 
 /** What a site shows at this origin: its live version, or the offline page. */
-async function shown(db: SupabaseClient, site: SiteRow, origin: string): Promise<Found> {
+async function shown(db: SupabaseClient, site: SiteRow, origin: string, turnstile?: string): Promise<Found> {
   if (site.live_version === null) return { offline: String(site.name) };
   const { data: v, error } = await db.from("site_versions").select("doc").eq("site_id", site.id).eq("workspace_id", site.workspace_id).eq("version", site.live_version).maybeSingle();
   if (error) throw new Error(error.message);
   if (!v) return { offline: String(site.name) };
-  return { live: { workspaceId: String(site.workspace_id), origin, doc: v.doc as StoredSite } };
+  return { live: { workspaceId: String(site.workspace_id), origin, doc: v.doc as StoredSite, ...(turnstile ? { turnstile } : {}) } };
 }
 
 /**
@@ -58,7 +59,7 @@ async function lookup(db: SupabaseClient, host: string): Promise<Found> {
     const { data: own, error: e2 } = await db.from("site_domains").select("hostname").eq("site_id", site.id).eq("state", "live").maybeSingle();
     if (e2) throw new Error(e2.message);
     if (own && site.live_version !== null) return { redirect: `https://${own.hostname}` };
-    return shown(db, site as SiteRow, siteOrigin(slug, env));
+    return shown(db, site as SiteRow, siteOrigin(slug, env), turnstileKeys().site);
   }
   const { data: domain, error } = await db.from("site_domains").select("site_id, workspace_id").eq("hostname", host).eq("state", "live").maybeSingle();
   if (error) throw new Error(error.message);
@@ -107,10 +108,12 @@ async function ownerEmails(db: SupabaseClient, ws: string): Promise<{ emails: st
   return { emails, workspace: String(w?.name ?? "") };
 }
 
-export function serveDeps(log: (message: string) => void): ServeDeps {
+export function serveDeps(log: (message: string) => void, ip = ""): ServeDeps {
   const db = adminClient();
   if (!db) throw new Error("The server key isn't set.");
+  const keys = turnstileKeys();
   return {
+    ...(keys.secret ? { human: (token: string) => verifyTurnstile(token, keys.secret, ip) } : {}),
     async find(host) {
       const hit = cache.get(host);
       if (hit && Date.now() - hit.at < CACHE_MS) return hit.found;

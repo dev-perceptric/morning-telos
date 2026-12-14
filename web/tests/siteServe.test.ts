@@ -3,10 +3,11 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import test from "node:test";
-import { MOTION_JS } from "../src/lib/sites/render.ts";
+import { GUARD_JS, MOTION_JS } from "../src/lib/sites/render.ts";
 import { cleanSite } from "../src/lib/sites/schema.ts";
-import { cleanForm, FORM_PATH, pathOf, robotsTxt, serveSite, SITE_CSP, sitemapXml, type FormLead, type Found, type Openings, type ServeDeps, type ServeRequest } from "../src/lib/sites/serve.ts";
+import { cleanForm, FORM_PATH, GUARDED_CSP, pathOf, robotsTxt, serveSite, SITE_CSP, sitemapXml, type FormLead, type Found, type Openings, type ServeDeps, type ServeRequest } from "../src/lib/sites/serve.ts";
 import type { StoredSite } from "../src/lib/sites/siteTools.ts";
+import { turnstileKeys, verifyTurnstile } from "../src/lib/sites/turnstile.ts";
 
 const SHOWN = 400;
 const has = (text: string, phrase: string) => assert.ok(text.includes(phrase), `"${phrase}" not in: ${text.slice(0, SHOWN)}`);
@@ -211,4 +212,69 @@ test("a time that isn't open, or was just taken, is refused", async () => {
   has(taken.body, "just taken");
   assert.equal(box.leads.length, 0);
   assert.equal(box.mails.length, 0);
+});
+
+const KEY = "0x4AAAAAAAsitekey";
+const TOKEN = "ts-token";
+
+function guarded(answer: (token: string) => Promise<boolean>) {
+  const made = fake({ live: { workspaceId: "w1", origin: ORIGIN, doc: DOC, turnstile: KEY } });
+  made.deps.human = answer;
+  return made;
+}
+
+test("with Turnstile on, forms get the check and the policy lets only its script in", async () => {
+  const { deps } = guarded(async () => true);
+  const home = await serveSite(get("/"), deps);
+  has(home.body, `data-sitekey="${KEY}"`);
+  has(home.body, `<script>${GUARD_JS}</script>`);
+  assert.equal(home.headers["Content-Security-Policy"], GUARDED_CSP);
+  has(GUARDED_CSP, "frame-src https://challenges.cloudflare.com");
+  has(GUARDED_CSP, `'sha256-${createHash("sha256").update(GUARD_JS).digest("base64")}'`);
+  const services = await serveSite(get("/services"), deps);
+  lacks(services.body, "cf-turnstile");
+  lacks(services.body, GUARD_JS);
+  const { deps: off } = fake({ live: { workspaceId: "w1", origin: ORIGIN, doc: DOC, turnstile: KEY } });
+  lacks((await serveSite(get("/"), off)).body, "cf-turnstile");
+});
+
+test("a form without a good Turnstile token is refused, and one with it goes through", async () => {
+  const seen: string[] = [];
+  const { deps, box } = guarded(async (t) => {
+    seen.push(t);
+    return t === TOKEN;
+  });
+  const form = { name: "Ana", email: "ana@example.com", message: "Leak", page: "/" };
+  assert.equal((await serveSite(post(form), deps)).status, BAD);
+  assert.equal((await serveSite(post({ ...form, "cf-turnstile-response": "bad" }), deps)).status, BAD);
+  assert.equal(box.leads.length, 0);
+  assert.equal((await serveSite(post({ ...form, "cf-turnstile-response": TOKEN }), deps)).status, OK);
+  assert.equal(box.leads.length, 1);
+  assert.deepEqual(seen, ["bad", TOKEN]);
+});
+
+test("if Turnstile can't be reached, the form still goes through and it's logged", async () => {
+  const { deps, box } = guarded(async () => {
+    throw new Error("timeout");
+  });
+  const res = await serveSite(post({ name: "Ana", email: "ana@example.com", page: "/", "cf-turnstile-response": TOKEN }), deps);
+  assert.equal(res.status, OK);
+  assert.equal(box.leads.length, 1);
+  has(box.logs.join(" "), "Turnstile couldn't be reached");
+});
+
+test("Turnstile keys need both halves, and siteverify gets the secret, token and address", async () => {
+  assert.deepEqual(turnstileKeys({ SITES_TURNSTILE_SITE_KEY: KEY }), { site: "", secret: "" });
+  assert.deepEqual(turnstileKeys({ SITES_TURNSTILE_SITE_KEY: ` ${KEY} `, SITES_TURNSTILE_SECRET_KEY: "s" }), { site: KEY, secret: "s" });
+  const sent: string[] = [];
+  const f = (async (url: string | URL | Request, init?: RequestInit) => {
+    sent.push(`${String(url)} ${String(init?.body)}`);
+    return new Response(JSON.stringify({ success: sent.length === 1 }), { status: OK });
+  }) as typeof fetch;
+  assert.equal(await verifyTurnstile(TOKEN, "s", "1.2.3.4", f), true);
+  assert.equal(await verifyTurnstile(TOKEN, "s", "unknown", f), false);
+  assert.equal(sent[0], `https://challenges.cloudflare.com/turnstile/v0/siteverify secret=s&response=${TOKEN}&remoteip=1.2.3.4`);
+  lacks(sent[1], "remoteip");
+  const down = (async () => new Response("", { status: OFFLINE })) as typeof fetch;
+  await assert.rejects(verifyTurnstile(TOKEN, "s", "", down), (e: Error) => e.message.includes("503"));
 });
