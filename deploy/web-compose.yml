@@ -40,6 +40,8 @@ services:
       SENTRY_DSN: ${SENTRY_DSN:-}
       SENTRY_ENVIRONMENT: ${SENTRY_ENVIRONMENT:-}
       APP_URL: ${APP_URL:-}
+      # Customer websites (web/.env.example). Empty keeps publishing off.
+      SITES_DOMAIN: ${SITES_DOMAIN:-}
       STAFF_EMAILS: ${STAFF_EMAILS:-}
       EXTENSION_IDS: ${EXTENSION_IDS:-}
       SEALING_KEYS: ${SEALING_KEYS:-}
@@ -71,6 +73,15 @@ services:
       - traefik.http.routers.morningtelos-web.tls.certresolver=letsencrypt
       - traefik.http.routers.morningtelos-web.service=morningtelos-web-new
       - traefik.http.services.morningtelos-web-new.loadbalancer.server.port=3000
+      # Customer websites: hosts on SITES_DOMAIN reach this app too, which shows the site (web/src/proxy.ts).
+      # Set SITES_ROUTER_RULE in the server's environment, like HostRegexp(`^[a-z0-9-]+\.mtsites\.com$`).
+      # Cloudflare sits in front with SSL mode Full, so Traefik's own certificate is enough here.
+      # The default matches no host, so nothing changes until it's set.
+      - traefik.http.routers.morningtelos-sites.rule=${SITES_ROUTER_RULE:-Host(`sites.invalid`)}
+      - traefik.http.routers.morningtelos-sites.priority=1
+      - traefik.http.routers.morningtelos-sites.entrypoints=websecure
+      - traefik.http.routers.morningtelos-sites.tls=true
+      - traefik.http.routers.morningtelos-sites.service=morningtelos-web-new
 
   # Runs the job worker every minute (sign-up setup, key revokes, brand removal, the daily trial check).
   # It calls the app over the project's own network, so the worker URL is never public to the cron.

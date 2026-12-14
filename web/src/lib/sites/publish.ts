@@ -1,0 +1,167 @@
+// Putting Archon's site live, and taking it back: publish_site saves the draft as a new version and makes it the one
+// visitors see, rollback_site puts an older version back, and take_site_offline stops showing it. Each waits for the
+// owner's approval unless Archon is on autopilot, and runSiteApproval checks everything again before it runs.
+// site_status only reads. Only Archon gets these tools. Pure: the database comes in as deps (src/lib/teamTools.ts).
+import type { ToolContext, ToolDef, ToolResult, Trust } from "../agentLoop.ts";
+import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } from "../approvals.ts";
+import type { ActivityRow } from "../productTools.ts";
+import type { ToolSource } from "../toolRegistry.ts";
+import { siteOrigin, slugFor } from "./host.ts";
+import { cleanSite } from "./schema.ts";
+import type { StoredSite } from "./siteTools.ts";
+
+/** Approvals saved here carry this as their product. */
+export const SITE_PRODUCT = "site";
+export const isSiteApproval = (ap: Pick<Approval, "product">) => ap.product === SITE_PRODUCT;
+
+export type SiteState = { slug: string | null; liveVersion: number | null; versions: { version: number; at: string }[] };
+
+export type PublishDeps = {
+  /** The draft: the site and its pages, or null. */
+  load: (workspaceId: string) => Promise<StoredSite | null>;
+  /** Where the site is live and its saved versions, newest first, or null with no site. */
+  state: (workspaceId: string) => Promise<SiteState | null>;
+  /** The slugs other sites already use that start with this one. */
+  takenSlugs: (base: string) => Promise<Set<string>>;
+  /** Saves the draft as the next version and makes it live, with this slug when the site has none. Returns the version. */
+  publish: (workspaceId: string, doc: StoredSite, slug: string) => Promise<number>;
+  /** Makes this version the live one, or takes the site offline with null. */
+  setLive: (workspaceId: string, version: number | null) => Promise<void>;
+  saveApproval: (a: NewApproval) => Promise<{ id: number }>;
+  activity: (row: ActivityRow) => Promise<void>;
+  /** SITES_DOMAIN. Empty when publishing isn't set up on this server. */
+  sitesDomain: string;
+  log?: (message: string) => void;
+};
+
+const AGENT = "web";
+const AUTOPILOT: Trust = 2;
+const NOT_SET_UP = "Publishing isn't set up on this server yet. The site stays a draft on your Pages tab.";
+const NO_SITE = "There's no site yet. Make one with create_site.";
+
+/** Error text kept in logs and activity. */
+const ERR_MAX = 300;
+/** "2027-01-08" out of an ISO time. */
+const DATE_LEN = 10;
+const errText = (e: unknown) => String((e as Error)?.message ?? e).slice(0, ERR_MAX);
+const versionIn = (v: unknown): number | null => (Number.isInteger(v) && (v as number) > 0 ? (v as number) : null);
+
+type Change = { title: string; why: string };
+type Checked = { ok: true; change: Change; input: Record<string, unknown> } | { ok: false; error: string };
+
+/** The checks a change must pass both when Archon asks and when the owner approves. */
+const CHECKS: Record<string, (input: Record<string, unknown>, ws: string, deps: PublishDeps) => Promise<Checked>> = {
+  publish_site: async (_input, ws, deps) => {
+    if (!deps.sitesDomain) return { ok: false, error: NOT_SET_UP };
+    const draft = await deps.load(ws);
+    if (!draft) return { ok: false, error: NO_SITE };
+    const c = cleanSite({ ...draft.site, pages: draft.pages });
+    if (!c.ok) return { ok: false, error: `The draft has a problem to fix first: ${c.error}` };
+    return { ok: true, input: {}, change: { title: "Publish the website", why: "Puts the draft on your Pages tab live for anyone to visit." } };
+  },
+  rollback_site: async (input, ws, deps) => {
+    const version = versionIn(input.version);
+    if (!version) return { ok: false, error: "Give the version number to put back, from site_status." };
+    const st = await deps.state(ws);
+    if (!st) return { ok: false, error: NO_SITE };
+    if (!st.versions.some((v) => v.version === version)) return { ok: false, error: `There's no version ${version}. Call site_status to see them.` };
+    if (st.liveVersion === version) return { ok: false, error: `Version ${version} is already live.` };
+    return { ok: true, input: { version }, change: { title: `Put version ${version} of the website back`, why: "Visitors see that version again. The draft doesn't change." } };
+  },
+  take_site_offline: async (_input, ws, deps) => {
+    const st = await deps.state(ws);
+    if (!st) return { ok: false, error: NO_SITE };
+    if (st.liveVersion === null) return { ok: false, error: "The site isn't live." };
+    return { ok: true, input: {}, change: { title: "Take the website offline", why: "Visitors see a page saying the site is offline. You can publish it again any time." } };
+  },
+};
+
+/** Runs a checked change. */
+async function apply(tool: string, input: Record<string, unknown>, ws: string, deps: PublishDeps): Promise<string> {
+  if (tool === "rollback_site") {
+    await deps.setLive(ws, input.version as number);
+    return `Version ${input.version} of the website is live again.`;
+  }
+  if (tool === "take_site_offline") {
+    await deps.setLive(ws, null);
+    return "The website is offline. Publish it again any time.";
+  }
+  const draft = (await deps.load(ws)) as StoredSite;
+  const st = await deps.state(ws);
+  const slug = st?.slug ?? slugFor(draft.site.name, await deps.takenSlugs(slugFor(draft.site.name, new Set())));
+  const version = await deps.publish(ws, draft, slug);
+  return `The website is live at ${siteOrigin(slug, deps)} (version ${version}). Changes show within a minute.`;
+}
+
+const DEFS: Record<string, { description: string; input_schema: Record<string, unknown>; label: string }> = {
+  publish_site: {
+    description: "Put the draft website live, as a new version. It waits for the owner's approval unless you are on autopilot. Run review-the-design first.",
+    input_schema: { type: "object", properties: {} },
+    label: "Publishing the website",
+  },
+  rollback_site: {
+    description: "Put an older version of the website back live. It waits for the owner's approval unless you are on autopilot.",
+    input_schema: { type: "object", properties: { version: { type: "integer", minimum: 1, description: "The version number, from site_status." } }, required: ["version"] },
+    label: "Putting an older version back",
+  },
+  take_site_offline: {
+    description: "Stop showing the website to visitors. It waits for the owner's approval unless you are on autopilot.",
+    input_schema: { type: "object", properties: {} },
+    label: "Taking the website offline",
+  },
+};
+
+function writeTool(name: string, deps: PublishDeps): ToolDef {
+  const def = DEFS[name];
+  return {
+    definition: { name, description: def.description, input_schema: def.input_schema as ToolDef["definition"]["input_schema"] },
+    label: def.label,
+    write: true,
+    async run(input, c: ToolContext): Promise<ToolResult> {
+      const ws = c.workspace.id;
+      const checked = await CHECKS[name](input ?? {}, ws, deps);
+      if (!checked.ok) return { content: checked.error, isError: true };
+      if (c.trust < AUTOPILOT) {
+        const ap = await deps.saveApproval({ workspace_id: ws, thread_id: c.threadId, agent: c.agent, product: SITE_PRODUCT, tool: name, input: checked.input, title: checked.change.title, why: checked.change.why });
+        await deps.activity({ workspace_id: ws, agent: c.agent, thread_id: c.threadId, approval_id: ap.id, text: `prepared "${checked.change.title}" for your approval` }).catch((e) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
+        return { content: APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title: checked.change.title } };
+      }
+      const line = await apply(name, checked.input, ws, deps);
+      await deps.activity({ workspace_id: ws, agent: c.agent, thread_id: c.threadId, approval_id: null, text: `ran "${checked.change.title}" on autopilot` }).catch((e) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
+      return { content: line };
+    },
+  };
+}
+
+function statusTool(deps: PublishDeps): ToolDef {
+  return {
+    definition: { name: "site_status", description: "Whether the website is live, its address, and its saved versions.", input_schema: { type: "object", properties: {} } },
+    label: "Checking the website",
+    async run(_input, c) {
+      const st = await deps.state(c.workspace.id);
+      if (!st) return { content: NO_SITE };
+      const where = st.liveVersion !== null && st.slug && deps.sitesDomain ? `Live at ${siteOrigin(st.slug, deps)}, version ${st.liveVersion}.` : "Not live. It's a draft on your Pages tab.";
+      const list = st.versions.map((v) => `version ${v.version}, published ${v.at.slice(0, DATE_LEN)}${v.version === st.liveVersion ? " (live)" : ""}`);
+      return { content: [where, ...(list.length ? ["Versions:", ...list] : [])].join("\n") };
+    },
+  };
+}
+
+/** site_status, publish_site, rollback_site and take_site_offline, for Archon only. */
+export function publishToolSource(deps: PublishDeps): ToolSource {
+  const tools = [statusTool(deps), ...Object.keys(DEFS).map((n) => writeTool(n, deps))];
+  return async (ctx) => ({ tools: ctx.agent === AGENT ? tools : [], missing: [] });
+}
+
+/** Runs an approved site change after checking it again: Archon's own, a known change, and still possible. */
+export async function runSiteApproval(ap: Pick<Approval, "workspace_id" | "agent" | "product" | "tool" | "input">, deps: PublishDeps): Promise<RunResult> {
+  if (ap.product !== SITE_PRODUCT || ap.agent !== AGENT || !Object.hasOwn(CHECKS, ap.tool)) return { ok: false, text: "This change isn't allowed." };
+  const checked = await CHECKS[ap.tool](ap.input ?? {}, ap.workspace_id, deps);
+  if (!checked.ok) return { ok: false, text: checked.error };
+  try {
+    return { ok: true, text: await apply(ap.tool, checked.input, ap.workspace_id, deps) };
+  } catch (e) {
+    deps.log?.(`Approved ${ap.tool} for workspace ${ap.workspace_id} failed: ${errText(e)}`);
+    return { ok: false, text: "The website couldn't be changed. Try again." };
+  }
+}

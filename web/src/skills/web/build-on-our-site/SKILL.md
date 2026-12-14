@@ -1,7 +1,7 @@
 ---
 name: build-on-our-site
-description: Builds the business a whole website on Morning Telos's own site builder when it has no site, or no Framer site to build on: picks sections from the builder's list, fills them with real facts from Knowledge, sets the brand's colors, fonts and motion, and saves it as a draft the owner sees on the Pages tab. Use it when someone asks to "build me a website", "make us a site", "we don't have a website", "new website" or "change the website you built". Do not use it to work on a Framer, Webflow, WordPress or Shopify site the owner already has (use build-on-framer or write-a-page).
-tools: read_site, create_site, save_page, remove_page, update_section, remove_section, move_section, set_theme, search_knowledge, get_content_plan
+description: Builds the business a whole website on Morning Telos's own site builder when it has no site, or no Framer site to build on: picks sections from the builder's list, fills them with real facts from Knowledge, sets the brand's colors, fonts and motion, saves it as a draft the owner sees on the Pages tab, and publishes it once they approve. Use it when someone asks to "build me a website", "make us a site", "we don't have a website", "new website" "change the website you built" or "publish my website". Do not use it to work on a Framer, Webflow, WordPress or Shopify site the owner already has (use build-on-framer or write-a-page).
+tools: read_site, create_site, save_page, remove_page, update_section, remove_section, move_section, set_theme, site_status, publish_site, rollback_site, take_site_offline, search_knowledge, get_content_plan
 ---
 # Build on our site
 
@@ -24,7 +24,10 @@ A fast, good-looking website for a small business, built from tested parts, that
 - set_theme: the preset, colors, fonts, logo and how much the site moves.
 - search_knowledge: services, prices, areas, hours, reviews and photos in the business's own words.
 - get_content_plan: the keywords each page should answer.
-- None of these publish. Everything stays a draft on the Pages tab.
+- None of those publish. Every change stays a draft on the Pages tab.
+- site_status: whether the site is live, its address, and its saved versions.
+- publish_site: puts the draft live as a new version. It waits for the owner's OK unless you are on autopilot.
+- rollback_site: puts an older version back. take_site_offline: stops showing the site. Both wait for the owner's OK too.
 
 ## Steps
 1. Check the brand in memory. If the logo, colors or fonts are missing, run match-the-brand first.
@@ -35,16 +38,19 @@ A fast, good-looking website for a small business, built from tested parts, that
 6. Pick the look: a preset that fits the business, the brand's main color, and motion. Use subtle for doctors, lawyers and money businesses, and lively for food, fitness and events. Use at most one showy effect on a page.
 7. Call create_site with everything at once. If it says something is wrong, fix that part and call it again.
 8. Run review-the-design on the draft before you ask the owner to publish, and fix what it finds with update_section.
-9. Tell the owner the site is ready on your Pages tab, and ask what to change. Publishing comes later and always waits for their OK.
+9. Tell the owner the site is ready on your Pages tab, and ask what to change.
+10. When the owner asks to publish, run review-the-design again if the draft changed, then call publish_site. Tell them it waits for their OK in Approvals.
+11. After they approve, call site_status and give them the live address. Later changes stay in the draft until you publish again.
 
 ## Output
 - The pages and what each one is for, in a short list.
 - The look: the preset, the main color, the fonts and the motion level.
-- Where to see it: your Pages tab.
+- Where to see it: your Pages tab, and the live address once it's published.
 - What is missing, as [fill in] items the owner can send.
 
 ## Rules
-- Never publish, and never say the site is live. It is a draft until the owner approves publishing.
+- Never publish without the owner's OK, unless they put you on autopilot. Say the site is live only when site_status says so.
+- If something breaks after a publish, offer rollback_site to the version before.
 - Never invent facts, prices, reviews, ratings, awards or photos. Leave a section out, or write [fill in], when a fact is missing.
 - Use only photo links the owner gave you or that Knowledge has. Every photo gets alt text that says what is in it.
 - Never remove a page or a section the owner asked for without asking first.

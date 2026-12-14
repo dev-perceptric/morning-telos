@@ -80,8 +80,9 @@ test("next.config.ts proxies /ingest to PostHog US and keeps PostHog's trailing 
 });
 
 test("the Content-Security-Policy never blocks the same-origin /ingest calls", async () => {
-  const headers = (await nextConfig.headers!()).flatMap((h) => h.headers);
-  const csp = headers.filter((h) => h.key.toLowerCase() === "content-security-policy").map((h) => h.value);
+  // The app's headers are set in src/proxy.ts from src/lib/securityHeaders.ts.
+  const { APP_HEADERS } = await import("../src/lib/securityHeaders.ts");
+  const csp = Object.entries(APP_HEADERS).filter(([k]) => k.toLowerCase() === "content-security-policy").map(([, v]) => v);
   assert.ok(csp.length > 0);
   for (const v of csp) {
     for (const d of ["connect-src", "script-src", "default-src"]) {

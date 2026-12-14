@@ -72,7 +72,7 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
 const OWN: Partial<Record<AgentKey, string[]>> = {
   sales: ["save_lead", "find_leads"],
   email: ["save_campaign", "mailing_lists"],
-  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme"],
+  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline"],
 };
 
 test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {
@@ -149,10 +149,11 @@ test("Archon: build-on-framer and the page skills put their work on a connected 
   assert.match(web.find((x) => x.name === "improve-a-page")!.body, /a live page changes as soon as they approve/);
 });
 
-test("Archon: build-on-our-site builds a draft with his site tools, never publishes, and runs the design review first", () => {
+test("Archon: build-on-our-site builds a draft with his site tools, publishes only with the owner's OK, and runs the design review first", () => {
   const s = SYSTEM_SKILLS.find((x) => x.agent === "web" && x.name === "build-on-our-site")!;
-  for (const t of ["read_site", "create_site", "update_section", "set_theme", "search_knowledge"]) assert.ok(s.tools.includes(t), t);
-  assert.match(s.body, /Never publish/);
+  for (const t of ["read_site", "create_site", "update_section", "set_theme", "search_knowledge", "publish_site", "site_status"]) assert.ok(s.tools.includes(t), t);
+  assert.match(s.body, /Never publish without the owner's OK/);
+  assert.match(s.body, /live only when site_status says so/);
   assert.match(s.body, /Pages tab/);
   assert.match(s.body, /Never invent facts/);
   assert.match(s.body.split("## Steps")[1], /Run review-the-design .*before you ask the owner to publish/);
