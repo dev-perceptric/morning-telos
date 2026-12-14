@@ -964,6 +964,26 @@ test("site photos: members read their own, only the server writes, and the bucke
   assert.equal((await db.query("select count(*)::int n from site_photos where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
+test("a live site becomes the website only when there's none, and the owner's own domain replaces ours", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("claim");
+  const claim = async (host: string, replace: string | null = null) => (await db!.query("select public.site_claim_website($1, $2, $3) ok", [ws, host, replace])).rows[0].ok as boolean;
+  const website = async () => (await db!.query("select website from workspaces where id = $1", [ws])).rows[0].website as string | null;
+  await db.query("update workspaces set website = null where id = $1", [ws]);
+  assert.equal(await claim("lopez.mtsites.com"), true);
+  assert.equal(await website(), "lopez.mtsites.com");
+  assert.equal(await claim("other.mtsites.com"), false);
+  assert.equal(await claim("www.lopez.com", "lopez.mtsites.com"), true);
+  assert.equal(await website(), "www.lopez.com");
+  assert.equal(await claim("www.lopez.com", "lopez.mtsites.com"), false);
+  await db.query("update workspaces set website = 'lopezplumbing.com' where id = $1", [ws]);
+  assert.equal(await claim("www.lopez.com", "lopez.mtsites.com"), false);
+  assert.equal(await website(), "lopezplumbing.com");
+  await as(owner, async (q) => {
+    await assert.rejects(q("select public.site_claim_website($1, 'x.com')", [ws]), /permission denied/);
+  });
+});
+
 test("contacts and campaigns: members read, editors write drafts, only the server schedules and sends", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, editor, viewer } = await team("mail");
