@@ -262,6 +262,59 @@ refresh_site() {
 echo "deploy: refreshing the website to $SITE_REF"
 refresh_site || SITE_FAILED=1
 
+# Setup report: what the live app is missing, so a gap shows in every deploy's log. It only reads, never fails the
+# deploy, and prints names and counts, never a value. This repo is public, so its Actions logs are too: errors are
+# cut short and stripped of ids and emails.
+setup_report() {
+  local app name state empty="" set_count=0 sql
+  app=$("${COMPOSE[@]}" ps -q "$SERVICE" 2>/dev/null | head -n 1)
+  for name in $("${COMPOSE[@]}" config --services 2>/dev/null); do
+    state=$(docker inspect -f '{{.State.Status}}' "$("${COMPOSE[@]}" ps -aq "$name" 2>/dev/null | head -n 1)" 2>/dev/null || echo "not created")
+    echo "report: container $name: ${state:-not created}"
+  done
+  if [ -n "$app" ]; then
+    while IFS= read -r line; do
+      name=${line%%=*}
+      [[ "$name" =~ ^[A-Z][A-Z0-9_]*$ ]] || continue
+      case "$name" in PATH|HOME|HOSTNAME|NODE_VERSION|YARN_VERSION|NODE_ENV|PORT|NEXT_TELEMETRY_DISABLED|GIT_COMMIT) continue ;; esac
+      if [ -n "${line#*=}" ]; then set_count=$((set_count + 1)); else empty="$empty $name"; fi
+    done < <(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$app")
+    echo "report: app keys set: $set_count"
+    echo "report: app keys empty:${empty:- none}"
+  fi
+  [ -n "${PGHOST:-}" ] && [ -n "${PGPASSWORD:-}" ] || { echo "report: no database access, skipping its counts"; return 0; }
+  sql=$(cat <<'SQL'
+\pset footer off
+\pset border 0
+select 'workspaces by plan: ' || coalesce(string_agg(p || ' ' || n, ', ' order by p), 'none')
+  from (select public.effective_plan(plan, status, trial_ends_at) p, count(*) n from public.workspaces group by 1) x;
+select 'services: ' || coalesce(string_agg(product || ' ' || status || ' ' || n, ', ' order by product, status), 'none')
+  from (select product, status, count(*) n from public.services group by 1, 2) x;
+select 'service error: ' || product || ': ' || err || ' (' || count(*) || ')'
+  from (select product, left(regexp_replace(regexp_replace(last_error, '[0-9a-f]{8}-[0-9a-f-]{27}', '<id>', 'g'), '[^ ]+@[^ ]+', '<email>', 'g'), 140) err
+        from public.services where status = 'failed' and last_error is not null) x group by product, err order by 1 limit 8;
+select 'jobs, last 7 days: ' || coalesce(string_agg(kind || ' ' || done || '/' || total || ' done' || case when stuck > 0 then ', ' || stuck || ' gave up' else '' end, '; ' order by kind), 'none')
+  from (select kind, count(*) total, count(done_at) done, count(*) filter (where done_at is null and attempts >= max_attempts) stuck
+        from public.jobs where created_at > now() - interval '7 days' group by kind) x;
+select 'job error: ' || kind || ': ' || err || ' (' || count(*) || ')'
+  from (select kind, left(regexp_replace(regexp_replace(last_error, '[0-9a-f]{8}-[0-9a-f-]{27}', '<id>', 'g'), '[^ ]+@[^ ]+', '<email>', 'g'), 140) err
+        from public.jobs where created_at > now() - interval '7 days' and done_at is null and last_error is not null) x group by kind, err order by 1 limit 10;
+select 'AI calls, last 7 days: ' || count(*) || ' in ' || count(distinct workspace_id) || ' workspaces, $' || round(coalesce(sum(cost_usd), 0)::numeric, 2)
+  from public.ai_usage where created_at > now() - interval '7 days';
+select 'social channels: ' || coalesce(string_agg(status || ' ' || n, ', '), 'none') from (select status, count(*) n from public.social_channels group by 1) x;
+select 'connected apps: ' || coalesce(string_agg(toolkit || ' ' || status || ' ' || n, ', ' order by toolkit), 'none')
+  from (select toolkit, status, count(*) n from public.app_connections group by 1, 2) x;
+SQL
+)
+  for user in "${MIGRATE_DB_USER:-supabase_admin}" postgres; do
+    if printf '%s\n' "$sql" | docker exec -i -e PGPASSWORD "$PGHOST" psql -h localhost -U "$user" -d postgres -X -q -t -A 2>/dev/null | sed '/^$/d; s/^/report: /'; then
+      return 0
+    fi
+  done
+  echo "report: couldn't read the database counts"
+}
+setup_report || echo "report: failed, skipping"
+
 # Old images pile up with every build. Remove the ones nothing uses.
 docker image prune -f >/dev/null
 if [ -n "$SITE_FAILED" ]; then
