@@ -2,9 +2,16 @@
 // Run it once with the test key and once with the live key. Safe to run again: it only adds what is missing,
 // and moves a lookup key to a new price when a plan's price changed in src/lib/plans.ts.
 // Customers already paying keep their old price until you move them in Stripe.
+//
+// With WEBHOOK_URL set, it also makes sure Stripe has one webhook at that URL with the events the app handles
+// (src/lib/stripeWebhook.ts). Set WEBHOOK_SECRET_KNOWN=1 when the server already has that webhook's signing secret.
+// Without it, an endpoint already at the URL is replaced, because Stripe shows a secret only when it makes one.
+// A new endpoint's secret is printed on its own line as STRIPE_WEBHOOK_SECRET=whsec_... for deploy/deploy-web.sh to save.
+// The app image runs it on every deploy (deploy/deploy-web.sh).
 // Copied from Omniscient's and Arrowsterr's scripts/stripe-setup.mjs (Arrowsterr's REST client, no stripe package).
 
 import { PAID_PLANS, PLANS, lookupKey, priceCents } from "../src/lib/plans.ts";
+import { planWebhook, WEBHOOK_EVENTS } from "../src/lib/stripeWebhook.ts";
 
 const key = (process.env.STRIPE_SECRET_KEY ?? "").trim();
 if (!key) {
@@ -64,5 +71,32 @@ for (const id of PAID_PLANS) {
     metadata: { plan: id, interval },
   });
   console.log(`${lk}: $${cents / 100} ${data[0] ? "updated" : "made"}`);
+}
+const webhookUrl = (process.env.WEBHOOK_URL ?? "").trim();
+if (webhookUrl) {
+  const endpoints = [];
+  let after;
+  for (;;) {
+    const page = await stripe("GET", "webhook_endpoints", { limit: 100, starting_after: after });
+    endpoints.push(...page.data);
+    if (!page.has_more || page.data.length === 0) break;
+    after = page.data[page.data.length - 1].id;
+  }
+  const plan = planWebhook(endpoints, webhookUrl, process.env.WEBHOOK_SECRET_KNOWN === "1");
+  for (const id of plan.remove) {
+    await stripe("DELETE", `webhook_endpoints/${id}`);
+    console.log(`Webhook: removed ${id}`);
+  }
+  if (plan.update) {
+    await stripe("POST", `webhook_endpoints/${plan.update.id}`, { enabled_events: plan.update.events, disabled: false });
+    console.log(`Webhook: ${plan.update.id} now has the app's events and is on`);
+  }
+  if (plan.create) {
+    const made = await stripe("POST", "webhook_endpoints", { url: webhookUrl, enabled_events: [...WEBHOOK_EVENTS], description: "Morning Telos app billing" });
+    console.log(`Webhook: made ${made.id} for ${webhookUrl}`);
+    console.log(`STRIPE_WEBHOOK_SECRET=${made.secret}`);
+  } else if (!plan.update) {
+    console.log(`Webhook: ${webhookUrl} ok`);
+  }
 }
 console.log("Done.");

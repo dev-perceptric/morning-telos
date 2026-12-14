@@ -2,18 +2,12 @@ import { subscriptionOf, syncSubscription } from "@/lib/billing";
 import { afterPlanChange } from "@/lib/closeoutDb";
 import { adminClient } from "@/lib/serverAuth";
 import { getSubscription, readEvent, type Subscription } from "@/lib/stripe";
+import { WEBHOOK_EVENTS } from "@/lib/stripeWebhook";
 
-// Stripe calls this on every billing change. In Stripe, Developers, Webhooks, add
-// https://chat.morningtelos.com/api/billing/webhook with the events below, and put its signing secret in STRIPE_WEBHOOK_SECRET.
-// Copied from Arrowsterr's and Omniscient's billing webhook.
-const EVENTS = new Set([
-  "checkout.session.completed",
-  "customer.subscription.created",
-  "customer.subscription.updated",
-  "customer.subscription.deleted",
-  "invoice.paid",
-  "invoice.payment_failed",
-]);
+// Stripe calls this on every billing change. scripts/stripe-setup.mjs makes the webhook in Stripe for
+// https://chat.morningtelos.com/api/billing/webhook with these events (deploy/deploy-web.sh runs it and saves the signing
+// secret as STRIPE_WEBHOOK_SECRET). Copied from Arrowsterr's and Omniscient's billing webhook.
+const EVENTS = new Set<string>(WEBHOOK_EVENTS);
 
 export async function POST(request: Request) {
   const raw = await request.text();
