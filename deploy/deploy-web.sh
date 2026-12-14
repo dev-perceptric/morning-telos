@@ -299,6 +299,13 @@ select 'jobs, last 7 days: ' || coalesce(string_agg(kind || ' ' || done || '/' |
 select 'job error: ' || kind || ': ' || err || ' (' || count(*) || ')'
   from (select kind, left(regexp_replace(regexp_replace(last_error, '[0-9a-f]{8}-[0-9a-f-]{27}', '<id>', 'g'), '[^ ]+@[^ ]+', '<email>', 'g'), 140) err
         from public.jobs where created_at > now() - interval '7 days' and done_at is null and last_error is not null) x group by kind, err order by 1 limit 10;
+select 'brand jobs waiting: ' || coalesce(string_agg(x, '; ' order by x), 'none')
+  from (select kind || ' ' || coalesce(payload ->> 'product', '?') || ' due ' || to_char(run_at, 'YYYY-MM-DD')
+               || case when attempts >= max_attempts then ' (gave up)' else '' end
+               || case when workspace_id is null then ' (workspace deleted)' else '' end
+               || case when exists (select 1 from public.services s where s.product = j.payload ->> 'product' and s.brand_id = j.payload ->> 'brand_id'
+                                       and s.status not in ('removing', 'removed')) then ' (brand in use, will skip)' else '' end x
+          from public.jobs j where kind in ('revoke_keys', 'remove_brand') and done_at is null) y;
 select 'AI calls, last 7 days: ' || count(*) || ' in ' || count(distinct workspace_id) || ' workspaces, $' || round(coalesce(sum(cost_usd), 0)::numeric, 2)
   from public.ai_usage where created_at > now() - interval '7 days';
 select 'social channels: ' || coalesce(string_agg(status || ' ' || n, ', '), 'none') from (select status, count(*) n from public.social_channels group by 1) x;

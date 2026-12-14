@@ -91,6 +91,7 @@ async function world() {
   const logs: string[] = [];
   let clock = NOW;
   let deleted = false;
+  const elsewhere: ServiceRow[] = [];
   const partner = (p: Product) => ({ ok: true as const, partner: products[p].partner });
   const rows = async (): Promise<ServiceRow[]> => (deleted ? [] : [...services].map(([product, s]) => ({ product, status: s.status, brand_id: s.brand_id })));
   const queue = async (list: NewJob[]) => {
@@ -128,7 +129,11 @@ async function world() {
     });
   const brandDeps: BrandJobDeps = {
     partner,
-    service: async (ws, product) => (deleted || ws !== WS ? null : { product, status: services.get(product)!.status, brand_id: services.get(product)!.brand_id }),
+    holders: async (product, brandId) => [
+      ...(deleted || services.get(product)!.brand_id !== brandId ? [] : [{ product, status: services.get(product)!.status, brand_id: brandId }]),
+      // Services in other workspaces that hold a brand (a brand handed over from a deleted workspace).
+      ...elsewhere.filter((s) => s.product === product && s.brand_id === brandId),
+    ],
     markRemoved: async (ws, product, brandId) => {
       const s = services.get(product)!;
       if (!deleted && ws === WS && s.brand_id === brandId && s.status === "removing") services.set(product, { ...s, status: "removed", sealed_key: null, key_prefix: null });
@@ -159,6 +164,7 @@ async function world() {
     pending: () => jobs.filter((j) => !j.done_at && j.attempts < j.max_attempts).map((j) => `${j.kind} ${String(j.payload.product ?? "")}`.trim()),
     advance: (ms: number) => void (clock = new Date(clock.getTime() + ms)),
     deleteWorkspace: () => void (deleted = true),
+    elsewhere,
   };
 }
 
@@ -310,6 +316,27 @@ test("brand jobs leave a brand alone that the workspace uses again", async () =>
   assert.deepEqual(await removeBrandJob(job("remove_brand"), w.brandDeps), { status: "done" });
   assert.deepEqual(w.products.arrowsterr.calls.filter((c) => /revoke|remove/.test(c)), [], "no partner call");
   assert.equal(w.products.arrowsterr.live().length, 1);
+});
+
+test("brand jobs leave a brand alone that another workspace holds now, and remove it once that one closes too", async () => {
+  const w = await world();
+  await w.close();
+  w.deleteWorkspace();
+  // The deleted workspace's brand was handed to another workspace, which uses it.
+  w.elsewhere.push({ product: "arrowsterr", status: "ready", brand_id: "arrowsterr-b1" });
+  const job = (kind: string): Job => ({ id: 9, kind, workspace_id: null, payload: { product: "arrowsterr", brand_id: "arrowsterr-b1", workspace_id: WS }, attempts: 1, max_attempts: 12 });
+  const before = w.products.arrowsterr.calls.length;
+  assert.deepEqual(await revokeKeysJob(job("revoke_keys"), w.brandDeps), { status: "done" });
+  assert.deepEqual(await removeBrandJob(job("remove_brand"), w.brandDeps), { status: "done" });
+  assert.deepEqual(w.products.arrowsterr.calls.slice(before), [], "no partner call");
+  assert.equal(w.products.arrowsterr.brands.length, 1);
+  // Another brand of the deleted workspace that nobody holds is still removed.
+  assert.deepEqual(await removeBrandJob({ ...job("remove_brand"), payload: { product: "capybaroar", brand_id: "capybaroar-b1", workspace_id: WS } }, w.brandDeps), { status: "done" });
+  assert.equal(w.products.capybaroar.brands.length, 0);
+  // Once the other workspace closes its service too, the brand goes.
+  w.elsewhere[0] = { ...w.elsewhere[0], status: "removing" };
+  assert.deepEqual(await removeBrandJob(job("remove_brand"), w.brandDeps), { status: "done" });
+  assert.equal(w.products.arrowsterr.brands.length, 0);
 });
 
 test("remove_brand: 404 counts as done, a hiccup retries, and a refusal fails for staff to see", async () => {
