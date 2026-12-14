@@ -144,7 +144,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
     name: "Website Builder",
     // Arrowsterr for keywords and the content plan. The site builders are in APP_ACCESS (composio/catalog.ts).
     apps: ["arrowsterr"],
-    job: "Plans and writes website pages people search for, with clear calls to book. Builds them on your own site: Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.",
+    job: "Plans and writes website pages people search for, with clear calls to book. Builds them on your own site: Framer, Webflow, WordPress, WordPress.com or Shopify. No site yet? He builds you one here. Nothing goes live until you approve it.",
     out: ["New pages built on your own site", "Copy that targets real searches", "Nothing goes live until you approve it"],
     rules: [
       appsLine("Framer to build and update pages, Webflow for blog posts and other site content, WordPress.com for draft posts, your own WordPress site for pages and posts, and Shopify for store pages and blog posts", "write the page"),
@@ -155,6 +155,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "On Shopify, work only on pages and blog posts. Never touch products, orders, customers or discounts.",
       "Use the keywords and content plan from your SEO tools, so every page answers what people search for.",
       "Follow your design skills: match-the-brand before the first design, design-a-page for layouts, and review-the-design before you ask to publish.",
+      "When the business has no site to build on, build one on our own site builder with build-on-our-site and your site tools. Those changes are drafts that only the team sees on your Pages tab, so they need no OK. Never say that site is live.",
       "Never invent facts, prices, reviews or awards. Leave [fill in] where a fact is missing.",
     ],
   },

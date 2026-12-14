@@ -8,6 +8,8 @@
 // first tool of each name, leaves out a source that fails, and cuts every result to a safe size.
 import { campaignToolSource, type CampaignToolDeps } from "./campaignTools.ts";
 import { leadToolSource, type LeadToolDeps } from "./leadTools.ts";
+import { themeOf, type Page, type Section } from "./sites/schema.ts";
+import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
 import { LEAD_COLUMNS, type Lead } from "./leads.ts";
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -220,6 +222,43 @@ export function campaignDeps(db: SupabaseClient): CampaignToolDeps {
   };
 }
 
+/** Archon's site on our builder (035_sites.sql), as the server. Every call is for one workspace. */
+export function siteDeps(db: SupabaseClient): SiteToolDeps {
+  const siteId = async (ws: string): Promise<string> => {
+    const { data, error } = await db.from("sites").select("id").eq("workspace_id", ws).single();
+    if (error) throw new Error(error.message);
+    return (data as { id: string }).id;
+  };
+  const pageRow = (ws: string, site: string, p: Page, position: number) => ({ site_id: site, workspace_id: ws, path: p.path, title: p.title, description: p.description, sections: p.sections, position, updated_at: new Date().toISOString() });
+  return {
+    async load(ws) {
+      const { data: site, error } = await db.from("sites").select("id, name, theme, header, footer").eq("workspace_id", ws).maybeSingle();
+      if (error) throw new Error(error.message);
+      if (!site) return null;
+      const { data: pages, error: e2 } = await db.from("site_pages").select("path, title, description, sections").eq("workspace_id", ws).eq("site_id", site.id).order("position").order("path");
+      if (e2) throw new Error(e2.message);
+      return { site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[] };
+    },
+    async create(ws, s) {
+      const row = { workspace_id: ws, name: s.site.name, theme: s.site.theme, header: s.site.header, footer: s.site.footer, updated_at: new Date().toISOString() };
+      const { data, error } = await db.from("sites").upsert(row, { onConflict: "workspace_id" }).select("id").single();
+      if (error) throw new Error(error.message);
+      const id = (data as { id: string }).id;
+      must(await db.from("site_pages").delete().eq("workspace_id", ws).eq("site_id", id), "Old pages weren't removed");
+      must(await db.from("site_pages").insert(s.pages.map((p, i) => pageRow(ws, id, p, i))), "Pages weren't saved");
+    },
+    async saveSite(ws, site) {
+      must(await db.from("sites").update({ name: site.name, theme: site.theme, header: site.header, footer: site.footer, updated_at: new Date().toISOString() }).eq("workspace_id", ws), "The site wasn't saved");
+    },
+    async savePage(ws, p, position) {
+      must(await db.from("site_pages").upsert(pageRow(ws, await siteId(ws), p, position), { onConflict: "site_id,path" }), "The page wasn't saved");
+    },
+    async removePage(ws, path) {
+      must(await db.from("site_pages").delete().eq("workspace_id", ws).eq("path", path), "The page wasn't removed");
+    },
+  };
+}
+
 /** Every tool source, in order. The first source's tool wins when two share a name. */
 export function toolSources(db: SupabaseClient, log?: (message: string) => void): ToolSource[] {
   return [
@@ -237,6 +276,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     leadToolSource(leadDeps(db)),
     // Cyrus's campaign drafts and lists (save_campaign, mailing_lists).
     campaignToolSource(campaignDeps(db)),
+    // Archon's website on our own builder (read_site, create_site, save_page, update_section and the rest).
+    siteToolSource(siteDeps(db)),
   ];
 }
 

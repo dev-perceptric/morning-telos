@@ -1,0 +1,121 @@
+"use client";
+
+// Archon's website on our own builder, on his Pages tab: a live preview of the draft, page by page, on a phone or a
+// desktop. The page is drawn by the same renderer the live site will use (src/lib/sites/render.ts), inside a sandboxed
+// frame. Archon makes every change in chat with his site tools (src/lib/sites/siteTools.ts).
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { renderPage } from "@/lib/sites/render";
+import { themeOf, type Page, type Section, type SiteDoc } from "@/lib/sites/schema";
+import { Face } from "./Chat";
+import { Icon } from "./icons";
+import type { Workspace } from "./Settings";
+import { ErrorText } from "./ui";
+
+type Loaded = { site: SiteDoc; pages: Page[] } | null;
+type Device = "desktop" | "phone";
+
+const BUILD_ASK = "Build me a website for my business. ";
+
+export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
+  const [data, setData] = useState<Loaded | undefined>(undefined);
+  const [error, setError] = useState("");
+  const [path, setPath] = useState("/");
+  const [device, setDevice] = useState<Device>("desktop");
+  const [replay, setReplay] = useState(0);
+  const frame = useRef<HTMLIFrameElement>(null);
+
+  useEffect(() => {
+    let live = true;
+    (async () => {
+      const { data: site, error: e } = await sb.from("sites").select("id, name, theme, header, footer").eq("workspace_id", ws.id).maybeSingle();
+      if (!live) return;
+      if (e) return setError("We couldn't load your website. Try again.");
+      if (!site) return setData(null);
+      const { data: pages, error: e2 } = await sb.from("site_pages").select("path, title, description, sections").eq("workspace_id", ws.id).eq("site_id", site.id).order("position").order("path");
+      if (!live) return;
+      if (e2) return setError("We couldn't load your website's pages. Try again.");
+      setError("");
+      setData({ site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[] });
+    })();
+    return () => {
+      live = false;
+    };
+  }, [sb, ws.id]);
+
+  // Links between pages in the preview ask to switch pages. Only messages from our own frame count.
+  useEffect(() => {
+    const onMessage = (e: MessageEvent) => {
+      if (e.source !== frame.current?.contentWindow) return;
+      const to = (e.data as { mtPage?: unknown } | null)?.mtPage;
+      if (typeof to === "string" && data?.pages.some((p) => p.path === to)) setPath(to);
+    };
+    window.addEventListener("message", onMessage);
+    return () => window.removeEventListener("message", onMessage);
+  }, [data]);
+
+  const page = data?.pages.find((p) => p.path === path) ?? data?.pages[0];
+  const html = useMemo(
+    () => (data && page ? renderPage(data.site, page, { pages: data.pages.map((p) => ({ path: p.path, title: p.title })), preview: true, year: new Date().getFullYear() }) : ""),
+    [data, page],
+  );
+
+  if (error) return <ErrorText>{error}</ErrorText>;
+  if (data === undefined) return null;
+  if (data === null)
+    return (
+      <div className="site-new card">
+        <Face agent="web" size={32} />
+        <div className="main">
+          <b>Archon can build your website</b>
+          <span>He uses what he knows about your business to make a fast site with real photos, clear buttons to book and smooth motion. You see it here before anyone else does.</span>
+        </div>
+        {editor ? (
+          <button type="button" className="btn primary sm" onClick={() => onAsk(BUILD_ASK)}>
+            <Icon name="plus" small />
+            Build my website
+          </button>
+        ) : null}
+      </div>
+    );
+
+  return (
+    <section className="site-prev" aria-label="Your website">
+      <div className="po-bar">
+        <b className="site-name">{data.site.name}</b>
+        <span className="tag amber">Draft</span>
+        <span className="flex-1" />
+        {data.pages.length > 1 ? (
+          <select className="site-pick" aria-label="Page" value={page?.path ?? "/"} onChange={(e) => setPath(e.target.value)}>
+            {data.pages.map((p) => (
+              <option key={p.path} value={p.path}>
+                {p.title} ({p.path})
+              </option>
+            ))}
+          </select>
+        ) : null}
+        <span className="seg" role="radiogroup" aria-label="Screen">
+          <button type="button" role="radio" aria-checked={device === "desktop"} onClick={() => setDevice("desktop")}>
+            Desktop
+          </button>
+          <button type="button" role="radio" aria-checked={device === "phone"} onClick={() => setDevice("phone")}>
+            Phone
+          </button>
+        </span>
+        <button type="button" className="btn sm" onClick={() => setReplay((n) => n + 1)}>
+          Replay motion
+        </button>
+        {editor ? (
+          <button type="button" className="btn primary sm" onClick={() => onAsk("On my website, ")}>
+            <Icon name="message" small />
+            Ask for a change
+          </button>
+        ) : null}
+      </div>
+      <div className={`site-frame ${device}`}>
+        <iframe key={`${page?.path}-${device}-${replay}`} ref={frame} title={`Preview of ${page?.title ?? "your website"}`} srcDoc={html} sandbox="allow-scripts allow-forms" />
+      </div>
+      <p className="hint-s">This is a draft. Only your team can see it.</p>
+    </section>
+  );
+}

@@ -762,6 +762,47 @@ test("leads: members read, editors and up change, viewers and strangers can't; k
   assert.equal((await db.query("select count(*)::int n from leads where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
+test("sites: members read the site and its pages, only the server writes, and one workspace never sees another's", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("sites");
+  const other = await team("sites-other");
+  const site = (await db.query("insert into sites (workspace_id, name, theme, header, footer) values ($1, 'Lopez Plumbing', '{}', '{}', '{}') returning id", [ws])).rows[0].id as string;
+  await db.query("insert into site_pages (site_id, workspace_id, path, title, sections) values ($1, $2, '/', 'Home', '[{}]')", [site, ws]);
+  for (const u of [owner, editor, viewer]) {
+    await as(u, async (q) => {
+      assert.equal((await q("select name from sites where workspace_id = $1", [ws])).rowCount, 1);
+      assert.equal((await q("select path from site_pages where workspace_id = $1", [ws])).rowCount, 1);
+    });
+    await as(u, async (q) => {
+      await assert.rejects(q("update sites set name = 'Hacked' where id = $1", [site]), /permission denied/);
+    });
+    await as(u, async (q) => {
+      await assert.rejects(q("delete from site_pages where site_id = $1", [site]), /permission denied/);
+    });
+    await as(u, async (q) => {
+      await assert.rejects(q("insert into site_pages (site_id, workspace_id, path, title, sections) values ($1, $2, '/x', 'X', '[{}]')", [site, ws]), /permission denied/);
+    });
+  }
+  await as(other.owner, async (q) => {
+    assert.equal((await q("select * from sites where workspace_id = $1", [ws])).rowCount, 0);
+    assert.equal((await q("select * from site_pages where workspace_id = $1", [ws])).rowCount, 0);
+  });
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from sites"), /permission denied/);
+  });
+  // A page always belongs to its site's workspace, and paths are safe and unique.
+  const otherWs = other.ws;
+  await assert.rejects(db.query("insert into site_pages (site_id, workspace_id, path, title, sections) values ($1, $2, '/x', 'X', '[{}]')", [site, otherWs]), /foreign key/);
+  await assert.rejects(db.query("insert into site_pages (site_id, workspace_id, path, title, sections) values ($1, $2, '/About Us', 'X', '[{}]')", [site, ws]), /check constraint/);
+  await assert.rejects(db.query("insert into site_pages (site_id, workspace_id, path, title, sections) values ($1, $2, '/', 'Again', '[{}]')", [site, ws]), /site_pages_site_id_path_key/);
+  await assert.rejects(db.query("insert into site_pages (site_id, workspace_id, path, title, sections) values ($1, $2, '/empty', 'X', '[]')", [site, ws]), /check constraint/);
+  await assert.rejects(db.query("insert into sites (workspace_id, name, theme, header, footer) values ($1, 'Second', '{}', '{}', '{}')", [ws]), /sites_workspace_id_key/);
+  await db.query("insert into site_pages (site_id, workspace_id, path, title, sections) select $1, $2, '/p' || g, 'P', '[{}]' from generate_series(1, 19) g", [site, ws]);
+  await assert.rejects(db.query("insert into site_pages (site_id, workspace_id, path, title, sections) values ($1, $2, '/one-more', 'X', '[{}]')", [site, ws]), /20 pages/);
+  await db.query("delete from workspaces where id = $1", [ws]);
+  assert.equal((await db.query("select count(*)::int n from site_pages where site_id = $1", [site])).rows[0].n, 0);
+});
+
 test("contacts and campaigns: members read, editors write drafts, only the server schedules and sends", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, editor, viewer } = await team("mail");

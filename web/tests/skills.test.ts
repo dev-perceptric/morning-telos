@@ -44,12 +44,12 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
   assert.equal(readFileSync(new URL("../src/skills/index.ts", import.meta.url), "utf8"), renderIndex(files), "Run npm run skills after changing a SKILL.md");
 });
 
-test("every working teammate has 2 to 4 System skills (Archon up to 8, with his design skills), and every skill file is in a working teammate's folder", () => {
+test("every working teammate has 2 to 4 System skills (Archon up to 9, with his design and site builder skills), and every skill file is in a working teammate's folder", () => {
   const files = readSkillFiles();
   for (const path of Object.keys(files)) assert.ok(workingAgents().includes(path.split("/")[0] as AgentKey), `${path} is not in a working teammate's folder`);
   for (const k of workingAgents()) {
     const n = SYSTEM_SKILLS.filter((s) => s.agent === k).length;
-    assert.ok(n >= 2 && n <= (k === "web" ? 8 : 4), `${AGENTS[k].god} has ${n} skills`);
+    assert.ok(n >= 2 && n <= (k === "web" ? 9 : 4), `${AGENTS[k].god} has ${n} skills`);
   }
 });
 
@@ -68,8 +68,12 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
   assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.key)).size, SYSTEM_SKILLS.length);
 });
 
-// Morning Telos's own tools that only one teammate gets: Midas's leads list and Cyrus's campaigns.
-const OWN: Partial<Record<AgentKey, string[]>> = { sales: ["save_lead", "find_leads"], email: ["save_campaign", "mailing_lists"] };
+// Morning Telos's own tools that only one teammate gets: Midas's leads list, Cyrus's campaigns and Archon's site builder.
+const OWN: Partial<Record<AgentKey, string[]>> = {
+  sales: ["save_lead", "find_leads"],
+  email: ["save_campaign", "mailing_lists"],
+  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme"],
+};
 
 test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {
   const product = { arrowsterr: [...TOOLS.arrowsterr.read, ...TOOLS.arrowsterr.write], capybaroar: [...TOOLS.capybaroar.read, ...TOOLS.capybaroar.write] };
@@ -143,6 +147,16 @@ test("Archon: build-on-framer and the page skills put their work on a connected 
   assert.match(write, /Publish with wordpress_publish only when the owner asks/);
   assert.match(write, /Both start hidden/);
   assert.match(web.find((x) => x.name === "improve-a-page")!.body, /a live page changes as soon as they approve/);
+});
+
+test("Archon: build-on-our-site builds a draft with his site tools, never publishes, and runs the design review first", () => {
+  const s = SYSTEM_SKILLS.find((x) => x.agent === "web" && x.name === "build-on-our-site")!;
+  for (const t of ["read_site", "create_site", "update_section", "set_theme", "search_knowledge"]) assert.ok(s.tools.includes(t), t);
+  assert.match(s.body, /Never publish/);
+  assert.match(s.body, /Pages tab/);
+  assert.match(s.body, /Never invent facts/);
+  assert.match(s.body.split("## Steps")[1], /Run review-the-design .*before you ask the owner to publish/);
+  assert.match(SYSTEM_SKILLS.find((x) => x.agent === "web" && x.name === "design-a-page")!.body, /build-on-our-site/);
 });
 
 const body = (n: string) => SYSTEM_SKILLS.find((s) => s.agent === "web" && s.name === n)!.body;
