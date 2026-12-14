@@ -216,6 +216,7 @@ function deps(o: Partial<StaffDeps> = {}) {
     setPlan: rec("setPlan", { from: {}, to: {} }),
     extendTrial: rec("extendTrial", { days: 7 }),
     retryJob: rec("retryJob", { job: 1 }),
+    afterPlanChange: rec("afterPlanChange", "reopen"),
     ...o,
   };
   return { d, calls };
@@ -314,6 +315,36 @@ test("staffRoute trial: 1 to 90 whole days", async () => {
   const ok = await staffRoute("trial", { workspaceId: WS, days: "14" }, d);
   assert.equal(ok.status, 200);
   assert.deepEqual(calls[0].args.slice(1), [WS, 14]);
+});
+
+test("staffRoute plan and trial: the team's tools come back after the change, and a failure there keeps the change", async () => {
+  for (const [action, body] of [
+    ["plan", { plan: "internal" }],
+    ["trial", { days: 7 }],
+  ] as const) {
+    const { d, calls } = deps();
+    const ok = await staffRoute(action, { workspaceId: WS, ...body }, d);
+    assert.equal(ok.status, 200);
+    assert.equal(ok.body.services, "reopen");
+    assert.deepEqual(
+      calls.filter((c) => c.fn !== "pendingBefore").map((c) => c.fn),
+      [action === "plan" ? "setPlan" : "extendTrial", "afterPlanChange"],
+    );
+    assert.deepEqual(calls.at(-1)?.args, [WS]);
+    const { d: broken } = deps({
+      afterPlanChange: async () => {
+        throw new Error("Arrowsterr is down");
+      },
+    });
+    const kept = await staffRoute(action, { workspaceId: WS, ...body }, broken);
+    assert.equal(kept.status, 200);
+    assert.equal(kept.body.ok, true);
+    assert.equal(kept.body.warning, STAFF_MESSAGES.toolsNotBack);
+  }
+  // Nothing changed, so nothing is reopened.
+  const { d, calls } = deps({ setPlan: async () => null });
+  assert.equal((await staffRoute("plan", { workspaceId: WS, plan: "pro" }, d)).status, 404);
+  assert.equal(calls.filter((c) => c.fn === "afterPlanChange").length, 0);
 });
 
 test("staffRoute retry: a failed job in that workspace only", async () => {

@@ -34,7 +34,8 @@ export const authConfigEnv = (toolkit: string, e: Env = process.env) => env(`COM
  */
 export function connectable(t: ComposioTool | undefined, e: Env = process.env): boolean {
   if (!t || !composioKey(e)) return false;
-  return t.managed || !!authConfigEnv(t.toolkit, e);
+  // Composio's own app, an API key the owner gives on Composio's page, or our own app set by hand.
+  return t.managed || t.scheme === "API_KEY" || !!authConfigEnv(t.toolkit, e);
 }
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;

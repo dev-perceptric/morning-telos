@@ -1,5 +1,5 @@
 // Connecting an app on Composio: find the toolkit's auth config (one set by hand in COMPOSIO_AUTH_CONFIG_<TOOLKIT>,
-// else the project's own, else a new Composio-managed one), open Composio's hosted connect page for the workspace's
+// else the project's own, else a new one: Composio-managed, or an API key one for apps the owner signs in to with a key), open Composio's hosted connect page for the workspace's
 // Composio user, and when the person comes back, check the connected account is that workspace's, for that app, and
 // ACTIVE before it's saved. The way there carries a sealed note (the state) of which workspace, person and app, so
 // the way back can't be pointed at another workspace.
@@ -53,11 +53,17 @@ export async function authConfigFor(t: ComposioTool, o: Net = {}): Promise<strin
   const fits = (list.items ?? []).filter((c) => c.status !== "DISABLED" && (c.toolkit?.slug ?? t.toolkit) === t.toolkit && (!c.auth_scheme || c.auth_scheme === t.scheme));
   let id: string | undefined = (t.managed ? fits.find((c) => c.is_composio_managed) : undefined)?.id ?? fits[0]?.id;
   if (!id) {
-    if (!t.managed) throw new Error(`Set COMPOSIO_AUTH_CONFIG_${t.toolkit.toUpperCase()} on the server first.`);
+    // An API key app needs nothing of ours: the owner gives their own key on Composio's connect page. Only OAuth with
+    // no app of Composio's needs our own app set up by hand.
+    const ownKey = !t.managed && t.scheme === "API_KEY";
+    if (!t.managed && !ownKey) throw new Error(`Set COMPOSIO_AUTH_CONFIG_${t.toolkit.toUpperCase()} on the server first.`);
     const made = await composioCall<{ auth_config?: { id?: string } }>("/api/v3.1/auth_configs", {
       ...o,
       method: "POST",
-      body: JSON.stringify({ toolkit: { slug: t.toolkit }, auth_config: { type: "use_composio_managed_auth" } }),
+      body: JSON.stringify({
+        toolkit: { slug: t.toolkit },
+        auth_config: ownKey ? { type: "use_custom_auth", authScheme: "API_KEY", credentials: {} } : { type: "use_composio_managed_auth" },
+      }),
     });
     id = made.auth_config?.id;
     if (!id) throw new Error("Composio didn't make an auth config.");

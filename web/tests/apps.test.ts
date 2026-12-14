@@ -39,9 +39,9 @@ test("catalog: the fourteen apps the team needs, with their Composio slugs, and 
     assert.doesNotMatch(a.blurb, /[–—]/);
     for (const k of a.forAgents) assert.ok(ORDER.includes(k), `${a.toolkit}: ${k}`);
   }
-  // Composio has no app of its own for these, so they need our own auth config. Framer takes only an API key.
-  assert.deepEqual(APPS.filter((a) => !a.managed).map((a) => a.toolkit), ["pipedrive", "help_scout", "framer", "webflow", "wordpress_com", "shopify"]);
-  assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["framer", "API_KEY"]]);
+  // Composio has no app of its own for these. Framer and Webflow take the owner's API key; the rest need our own app.
+  assert.deepEqual(APPS.filter((a) => !a.managed).map((a) => a.toolkit), ["help_scout", "framer", "webflow", "wordpress_com", "shopify"]);
+  assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["framer", "API_KEY"], ["webflow", "API_KEY"]]);
   // The website builders are their own group on the Apps page, for Archon.
   assert.deepEqual(APPS.filter((a) => a.group === "website").map((a) => [a.toolkit, a.name]), [["framer", "Framer"], ["webflow", "Webflow"], ["wordpress_com", "WordPress.com"], ["shopify", "Shopify"]]);
   assert.deepEqual(GROUPS.at(-1), { id: "website", label: "Website" });
@@ -87,16 +87,21 @@ test("access: a teammate marked coming soon loses its apps", async () => {
   assert.equal(access("support").reads, false);
 });
 
-test("connectable: needs the server key; Pipedrive, Help Scout and the website builders also need our own auth config", () => {
+test("connectable: needs the server key; Help Scout, WordPress.com and Shopify also need our own auth config", () => {
   assert.equal(composioOn({}), false);
   assert.equal(connectable(TOOLKITS.gmail, {}), false);
   assert.equal(connectable(TOOLKITS.gmail, ENV), true);
-  assert.equal(connectable(TOOLKITS.pipedrive, ENV), false);
-  assert.equal(connectable(TOOLKITS.pipedrive, { ...ENV, COMPOSIO_AUTH_CONFIG_PIPEDRIVE: "ac_pd" }), true);
+  // Composio has its own Pipedrive app now.
+  assert.equal(connectable(TOOLKITS.pipedrive, ENV), true);
+  assert.equal(connectable(TOOLKITS.help_scout, ENV), false);
   assert.equal(connectable(TOOLKITS.help_scout, { ...ENV, COMPOSIO_AUTH_CONFIG_HELP_SCOUT: " ac_hs " }), true);
   assert.equal(connectable(undefined, ENV), false);
-  // Framer takes only an API key: it still needs the API key auth config we make in Composio.
-  for (const t of ["framer", "webflow", "wordpress_com", "shopify"]) {
+  // Framer and Webflow take the owner's own API key: the app makes that auth config itself.
+  for (const t of ["framer", "webflow"]) {
+    assert.equal(connectable(TOOLKITS[t], ENV), true, t);
+    assert.equal(connectable(TOOLKITS[t], {}), false, t);
+  }
+  for (const t of ["wordpress_com", "shopify"]) {
     assert.equal(connectable(TOOLKITS[t], ENV), false, t);
     assert.equal(connectable(TOOLKITS[t], { ...ENV, [`COMPOSIO_AUTH_CONFIG_${t.toUpperCase()}`]: "ac_ours" }), true, t);
   }
@@ -125,7 +130,7 @@ test("connect state: opens only on the server that sealed it, unchanged, within 
 
 // ─────────────── connecting ───────────────
 
-test("authConfigFor: an auth config set by hand, else Composio's managed one, else a new managed one; never for an app that needs ours", async () => {
+test("authConfigFor: an auth config set by hand, else Composio's managed one, else a new managed or API key one; never for an app that needs our OAuth app", async () => {
   forgetConfigs();
   const c = fakeComposio({ configs: [{ id: "ac_hub", toolkit: "hubspot", is_composio_managed: true }] });
   const net = { fetcher: c.fetch, env: ENV };
@@ -134,7 +139,14 @@ test("authConfigFor: an auth config set by hand, else Composio's managed one, el
   const made = await authConfigFor(TOOLKITS.gmail, net);
   assert.match(made, /^ac_/);
   assert.deepEqual(c.calls.find((x) => x.method === "POST")!.body, { toolkit: { slug: "gmail" }, auth_config: { type: "use_composio_managed_auth" } });
-  await assert.rejects(authConfigFor(TOOLKITS.pipedrive, net), /COMPOSIO_AUTH_CONFIG_PIPEDRIVE/);
+  await assert.rejects(authConfigFor(TOOLKITS.help_scout, net), /COMPOSIO_AUTH_CONFIG_HELP_SCOUT/);
+  // An API key app: a new API key auth config of our own, with no credentials of ours in it.
+  const key = await authConfigFor(TOOLKITS.framer, net);
+  assert.match(key, /^ac_/);
+  assert.deepEqual(c.calls.filter((x) => x.method === "POST").at(-1)!.body, {
+    toolkit: { slug: "framer" },
+    auth_config: { type: "use_custom_auth", authScheme: "API_KEY", credentials: {} },
+  });
   forgetConfigs();
 });
 

@@ -175,7 +175,8 @@ function WorkspaceDetail({ sb, id, onChanged }: { sb: SupabaseClient; id: string
     setError("");
     setDone("");
     try {
-      await callApi(sb, `/api/staff/${action}`, { workspaceId: id, ...body });
+      const out = await callApi<{ warning?: string }>(sb, `/api/staff/${action}`, { workspaceId: id, ...body });
+      if (out?.warning) setError(out.warning);
       setDone(ok);
       setN((x) => x + 1);
       onChanged();

@@ -3048,3 +3048,53 @@ test("queue_goal_checkins: one job per active goal each Monday from 9:00 in the 
     });
   }
 });
+
+// ─────────────── 031: tools back on for workspaces with a plan in force ───────────────
+
+test("031_reopen_live_workspaces: a live workspace's closed services come back with one provision job; expired ones stay closed", async (t) => {
+  if (!db) return t.skip("no test database");
+  const live = await wsOf(await signUp("reopen1@example.com", { business: "Reopen Live" }));
+  const dead = await wsOf(await signUp("reopen2@example.com", { business: "Reopen Dead" }));
+  const fine = await wsOf(await signUp("reopen3@example.com", { business: "Reopen Fine" }));
+  await db.query("update workspaces set plan = 'internal', status = 'active', trial_ends_at = now() - interval '40 days' where id = $1", [live]);
+  await db.query("update workspaces set plan = 'trial', status = 'trialing', trial_ends_at = now() - interval '40 days' where id = $1", [dead]);
+  await db.query("update workspaces set plan = 'pro', status = 'active' where id = $1", [fine]);
+  for (const ws of [live, dead, fine]) {
+    await db.query("delete from services where workspace_id = $1", [ws]);
+    await db.query("delete from jobs where workspace_id = $1", [ws]);
+  }
+  for (const ws of [live, dead]) {
+    await db.query(
+      "insert into services (workspace_id, product, brand_id, status, last_error) values ($1, 'arrowsterr', 'b1', 'removed', 'gone'), ($1, 'capybaroar', 'b2', 'removing', 'closing')",
+      [ws],
+    );
+    await db.query("insert into jobs (kind, workspace_id, payload, run_at) values ('remove_brand', $1, '{}', now() + interval '10 days'), ('revoke_keys', $1, '{}', now())", [ws]);
+  }
+  await db.query("insert into services (workspace_id, product, status) values ($1, 'arrowsterr', 'ready'), ($1, 'capybaroar', 'ready')", [fine]);
+  // A removal that already ran stays as it was.
+  await db.query("insert into jobs (kind, workspace_id, payload, done_at) values ('remove_brand', $1, '{}', now() - interval '1 day')", [live]);
+
+  await db.query(readFileSync(new URL("031_reopen_live_workspaces.sql", SQL_DIR), "utf8"));
+
+  const services = async (ws: string) => (await db!.query("select product, status, last_error, brand_id from services where workspace_id = $1 order by product", [ws])).rows;
+  const jobs = async (ws: string) =>
+    (await db!.query("select kind, done_at is not null done, last_error from jobs where workspace_id = $1 order by id", [ws])).rows.map((j) => `${j.kind}:${j.done ? "done" : "open"}${j.last_error ? `:${j.last_error}` : ""}`);
+  assert.deepEqual(await services(live), [
+    { product: "arrowsterr", status: "pending", last_error: null, brand_id: "b1" },
+    { product: "capybaroar", status: "pending", last_error: null, brand_id: "b2" },
+  ]);
+  assert.deepEqual(await jobs(live), [
+    "remove_brand:done:Canceled: the plan came back.",
+    "revoke_keys:done:Canceled: the plan came back.",
+    "remove_brand:done",
+    "provision:open",
+  ]);
+  assert.deepEqual((await services(dead)).map((s) => s.status), ["removed", "removing"]);
+  assert.deepEqual(await jobs(dead), ["remove_brand:open", "revoke_keys:open"]);
+  assert.deepEqual((await services(fine)).map((s) => s.status), ["ready", "ready"]);
+  assert.deepEqual(await jobs(fine), []);
+
+  // Running it again finds nothing closed, so it queues nothing more.
+  await db.query(readFileSync(new URL("031_reopen_live_workspaces.sql", SQL_DIR), "utf8"));
+  assert.equal((await jobs(live)).filter((j) => j.startsWith("provision")).length, 1);
+});
