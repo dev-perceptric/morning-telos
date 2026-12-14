@@ -40,7 +40,7 @@ beforeEach(() => {
   forgetConfigs();
   forgetTools();
   process.env.COMPOSIO_API_KEY = KEY;
-  delete process.env.COMPOSIO_AUTH_CONFIG_PIPEDRIVE;
+  delete process.env.COMPOSIO_AUTH_CONFIG_HELP_SCOUT;
   db = fakeDb({ app_connections: ["workspace_id", "toolkit"] }, { autoId: ["app_connections", "messages", "activity"] });
   db.tables.workspaces = [{ id: WS, name: "Ana's Bakery" }, { id: OTHER, name: "Other Co" }];
   db.tables.workspace_members = [
@@ -79,7 +79,7 @@ test("list: every member sees which apps connect and their own workspace's conne
   const body = await res.json();
   assert.equal(body.on, true);
   assert.ok(body.connectable.includes("gmail"));
-  assert.ok(!body.connectable.includes("pipedrive"), "Pipedrive needs our own auth config first");
+  assert.ok(!body.connectable.includes("help_scout"), "Help Scout needs our own auth config first");
   assert.equal(body.connections.length, 1);
   assert.deepEqual(Object.keys(body.connections[0]).sort(), ["created_at", "id", "label", "status", "toolkit"]);
   assert.equal(body.connections[0].label, "ana@ana.test");
@@ -122,8 +122,8 @@ test("connect: owners and admins get Composio's page for the workspace's own Com
   assert.equal(cb.origin + cb.pathname, "https://app.test/api/apps/composio");
   assert.ok(cb.searchParams.get("state"));
   assert.equal((await post("connect", "admin1", { workspaceId: WS, toolkit: "linkedin" })).status, 400);
-  const pd = await post("connect", "admin1", { workspaceId: WS, toolkit: "pipedrive" });
-  assert.equal((await pd.json()).error, "Pipedrive isn't set up on the server yet.");
+  const pd = await post("connect", "admin1", { workspaceId: WS, toolkit: "help_scout" });
+  assert.equal((await pd.json()).error, "Help Scout isn't set up on the server yet.");
   assert.deepEqual(db.tables.app_connections, [], "nothing is saved before the way back");
 });
 
