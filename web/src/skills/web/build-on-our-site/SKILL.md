@@ -41,6 +41,7 @@ A fast, good-looking website for a small business, built from tested parts, that
 9. Tell the owner the site is ready on your Pages tab, and ask what to change.
 10. When the owner asks to publish, run review-the-design again if the draft changed, then call publish_site. Tell them it waits for their OK in Approvals.
 11. After they approve, call site_status and give them the live address. Later changes stay in the draft until you publish again.
+12. If they want their own domain, like www.theirbusiness.com, send them to "Your own domain" under the preview on your Pages tab. An admin types the domain there and gets the two records to add. You can't connect it for them.
 
 ## Output
 - The pages and what each one is for, in a short list.
