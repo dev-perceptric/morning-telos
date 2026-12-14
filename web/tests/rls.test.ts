@@ -3098,3 +3098,29 @@ test("031_reopen_live_workspaces: a live workspace's closed services come back w
   await db.query(readFileSync(new URL("031_reopen_live_workspaces.sql", SQL_DIR), "utf8"));
   assert.equal((await jobs(live)).filter((j) => j.startsWith("provision")).length, 1);
 });
+
+test("032_retry_failed_setup: one more setup run for a live workspace with a failed service, none for others or twice", async (t) => {
+  if (!db) return t.skip("no test database");
+  const live = await wsOf(await signUp("retry1@example.com", { business: "Retry Live" }));
+  const dead = await wsOf(await signUp("retry2@example.com", { business: "Retry Dead" }));
+  const fine = await wsOf(await signUp("retry3@example.com", { business: "Retry Fine" }));
+  await db.query("update workspaces set plan = 'internal', status = 'active' where id = $1", [live]);
+  await db.query("update workspaces set plan = 'trial', status = 'trialing', trial_ends_at = now() - interval '40 days' where id = $1", [dead]);
+  await db.query("update workspaces set plan = 'pro', status = 'active' where id = $1", [fine]);
+  for (const ws of [live, dead, fine]) {
+    await db.query("delete from services where workspace_id = $1", [ws]);
+    await db.query("delete from jobs where workspace_id = $1", [ws]);
+  }
+  for (const ws of [live, dead]) await db.query("insert into services (workspace_id, product, status) values ($1, 'arrowsterr', 'failed'), ($1, 'capybaroar', 'ready')", [ws]);
+  await db.query("insert into services (workspace_id, product, status) values ($1, 'arrowsterr', 'ready')", [fine]);
+  // The run that gave up is done; it doesn't count as waiting.
+  await db.query("insert into jobs (kind, workspace_id, payload, attempts, done_at) values ('provision', $1, '{}', 5, now())", [live]);
+  const open = async (ws: string) => Number((await db!.query("select count(*) from jobs where workspace_id = $1 and kind = 'provision' and done_at is null", [ws])).rows[0].count);
+  const sql = readFileSync(new URL("032_retry_failed_setup.sql", SQL_DIR), "utf8");
+  await db.query(sql);
+  assert.equal(await open(live), 1);
+  assert.equal(await open(dead), 0);
+  assert.equal(await open(fine), 0);
+  await db.query(sql);
+  assert.equal(await open(live), 1);
+});
