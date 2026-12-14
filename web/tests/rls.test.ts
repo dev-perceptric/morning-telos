@@ -3113,9 +3113,10 @@ test("032_retry_failed_setup: one more setup run for a live workspace with a fai
   }
   for (const ws of [live, dead]) await db.query("insert into services (workspace_id, product, status) values ($1, 'arrowsterr', 'failed'), ($1, 'capybaroar', 'ready')", [ws]);
   await db.query("insert into services (workspace_id, product, status) values ($1, 'arrowsterr', 'ready')", [fine]);
-  // The run that gave up is done; it doesn't count as waiting.
-  await db.query("insert into jobs (kind, workspace_id, payload, attempts, done_at) values ('provision', $1, '{}', 5, now())", [live]);
-  const open = async (ws: string) => Number((await db!.query("select count(*) from jobs where workspace_id = $1 and kind = 'provision' and done_at is null", [ws])).rows[0].count);
+  // A run that gave up keeps done_at empty with its attempts used up. It doesn't count as waiting.
+  await db.query("insert into jobs (kind, workspace_id, payload, attempts, max_attempts) values ('provision', $1, '{}', 5, 5)", [live]);
+  const open = async (ws: string) =>
+    Number((await db!.query("select count(*) from jobs where workspace_id = $1 and kind = 'provision' and done_at is null and attempts < max_attempts", [ws])).rows[0].count);
   const sql = readFileSync(new URL("032_retry_failed_setup.sql", SQL_DIR), "utf8");
   await db.query(sql);
   assert.equal(await open(live), 1);
@@ -3123,4 +3124,30 @@ test("032_retry_failed_setup: one more setup run for a live workspace with a fai
   assert.equal(await open(fine), 0);
   await db.query(sql);
   assert.equal(await open(live), 1);
+});
+
+test("033_retry_gave_up_setup: a live workspace's setup run that gave up starts again; expired and healthy ones don't", async (t) => {
+  if (!db) return t.skip("no test database");
+  const live = await wsOf(await signUp("gaveup1@example.com", { business: "Gave Up Live" }));
+  const dead = await wsOf(await signUp("gaveup2@example.com", { business: "Gave Up Dead" }));
+  const fine = await wsOf(await signUp("gaveup3@example.com", { business: "Gave Up Fine" }));
+  await db.query("update workspaces set plan = 'internal', status = 'active' where id = $1", [live]);
+  await db.query("update workspaces set plan = 'trial', status = 'trialing', trial_ends_at = now() - interval '40 days' where id = $1", [dead]);
+  await db.query("update workspaces set plan = 'pro', status = 'active' where id = $1", [fine]);
+  for (const ws of [live, dead, fine]) {
+    await db.query("delete from services where workspace_id = $1", [ws]);
+    await db.query("delete from jobs where workspace_id = $1", [ws]);
+    await db.query("insert into jobs (kind, workspace_id, payload, attempts, max_attempts, run_at, last_error) values ('provision', $1, '{}', 5, 5, now() - interval '1 hour', 'domain taken')", [ws]);
+  }
+  for (const ws of [live, dead]) await db.query("insert into services (workspace_id, product, status) values ($1, 'arrowsterr', 'failed')", [ws]);
+  await db.query("insert into services (workspace_id, product, status) values ($1, 'arrowsterr', 'ready')", [fine]);
+  // Another kind of job that gave up is left alone.
+  await db.query("insert into jobs (kind, workspace_id, payload, attempts, max_attempts) values ('scan_website', $1, '{}', 5, 5)", [live]);
+  await db.query(readFileSync(new URL("033_retry_gave_up_setup.sql", SQL_DIR), "utf8"));
+  const tries = async (ws: string) => (await db!.query("select kind, attempts from jobs where workspace_id = $1 order by id", [ws])).rows.map((r) => `${r.kind}:${r.attempts}`);
+  assert.deepEqual(await tries(live), ["provision:0", "scan_website:5"]);
+  assert.deepEqual(await tries(dead), ["provision:5"]);
+  assert.deepEqual(await tries(fine), ["provision:5"]);
+  // It is due now, so the worker picks it up on its next run.
+  assert.equal((await db.query("select run_at <= now() due from jobs where workspace_id = $1 and kind = 'provision'", [live])).rows[0].due, true);
 });
