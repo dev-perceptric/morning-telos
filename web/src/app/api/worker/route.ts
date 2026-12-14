@@ -15,6 +15,8 @@ import { routineJobHandlers } from "@/lib/routinesServer";
 import { seal } from "@/lib/sealing";
 import { knowledgeJobHandlers } from "@/lib/siteScanDb";
 import { adminClient } from "@/lib/serverAuth";
+import { checkPending } from "@/lib/sites/domains";
+import { domainDeps } from "@/lib/sites/domainsServer";
 import { appUrl } from "@/lib/emailKit";
 import { teamEmailDomain } from "@/lib/teamEmail";
 import { teamEmailJobHandlers } from "@/lib/teamEmailServer";
@@ -141,6 +143,14 @@ export async function POST(request: Request) {
     if (mail.failed) warn(`Campaigns: ${mail.failed} emails didn't go out this run.`, "campaigns");
   } catch (e) {
     warn(`Campaigns: ${e instanceof Error ? e.message : String(e)}`, "campaigns");
+  }
+
+  // Custom domains for live sites: checks the ones still waiting for their DNS records (src/lib/sites/domains.ts).
+  try {
+    const domains = await checkPending(domainDeps(db, (m) => warn(m, "site_domains")));
+    if (domains.failed) warn(`Custom domains: ${domains.failed} checks failed this run.`, "site_domains");
+  } catch (e) {
+    warn(`Custom domains: ${e instanceof Error ? e.message : String(e)}`, "site_domains");
   }
 
   const limit = Math.min(50, Math.max(1, Number(new URL(request.url).searchParams.get("limit")) || 10));

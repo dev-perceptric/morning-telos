@@ -1,4 +1,5 @@
-// The real deps for serveSite (src/lib/sites/serve.ts): the live site for a host from the database, the form's spam
+// The real deps for serveSite (src/lib/sites/serve.ts): the live site for a host (ours or the customer's own domain)
+// from the database, the form's spam
 // limits, the lead, and the email to the owner. Sites are read with the server key, so each lookup is by the host's
 // own slug and nothing else. A host's site is kept for 30 seconds so busy sites don't hit the database on each view.
 import "server-only";
@@ -23,18 +24,40 @@ const cache = new Map<string, { at: number; found: Found }>();
 /** Forget every cached site, for tests. */
 export const clearSiteCache = () => cache.clear();
 
+type SiteRow = { id: string; workspace_id: string; name: string; live_version: number | null };
+const SITE_COLUMNS = "id, workspace_id, name, live_version";
+
+/** What a site shows at this origin: its live version, or the offline page. */
+async function shown(db: SupabaseClient, site: SiteRow, origin: string): Promise<Found> {
+  if (site.live_version === null) return { offline: String(site.name) };
+  const { data: v, error } = await db.from("site_versions").select("doc").eq("site_id", site.id).eq("workspace_id", site.workspace_id).eq("version", site.live_version).maybeSingle();
+  if (error) throw new Error(error.message);
+  if (!v) return { offline: String(site.name) };
+  return { live: { workspaceId: String(site.workspace_id), origin, doc: v.doc as StoredSite } };
+}
+
+/**
+ * The site for a host: <slug>.<SITES_DOMAIN>, which moves to the site's own domain once that's live, or a
+ * customer's own domain that Cloudflare says is live (src/lib/sites/domains.ts).
+ */
 async function lookup(db: SupabaseClient, host: string): Promise<Found> {
   const env = hostEnv(process.env);
   const slug = slugOfHost(host, env);
-  if (!slug) return null;
-  const { data: site, error } = await db.from("sites").select("id, workspace_id, name, live_version").eq("slug", slug).maybeSingle();
+  if (slug) {
+    const { data: site, error } = await db.from("sites").select(SITE_COLUMNS).eq("slug", slug).maybeSingle();
+    if (error) throw new Error(error.message);
+    if (!site) return null;
+    const { data: own, error: e2 } = await db.from("site_domains").select("hostname").eq("site_id", site.id).eq("state", "live").maybeSingle();
+    if (e2) throw new Error(e2.message);
+    if (own && site.live_version !== null) return { redirect: `https://${own.hostname}` };
+    return shown(db, site as SiteRow, siteOrigin(slug, env));
+  }
+  const { data: domain, error } = await db.from("site_domains").select("site_id, workspace_id").eq("hostname", host).eq("state", "live").maybeSingle();
   if (error) throw new Error(error.message);
-  if (!site) return null;
-  if (site.live_version === null) return { offline: String(site.name) };
-  const { data: v, error: e2 } = await db.from("site_versions").select("doc").eq("site_id", site.id).eq("workspace_id", site.workspace_id).eq("version", site.live_version).maybeSingle();
+  if (!domain) return null;
+  const { data: site, error: e2 } = await db.from("sites").select(SITE_COLUMNS).eq("id", domain.site_id).eq("workspace_id", domain.workspace_id).maybeSingle();
   if (e2) throw new Error(e2.message);
-  if (!v) return { offline: String(site.name) };
-  return { live: { workspaceId: String(site.workspace_id), origin: siteOrigin(slug, env), doc: v.doc as StoredSite } };
+  return site ? shown(db, site as SiteRow, `https://${host}`) : null;
 }
 
 /** A short, one-way hash of the sender's address, for the form's spam limits. */

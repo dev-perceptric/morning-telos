@@ -8,7 +8,9 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { renderPage } from "@/lib/sites/render";
 import { themeOf, type Page, type Section, type SiteDoc } from "@/lib/sites/schema";
 import { Face } from "./Chat";
+import { can } from "@/lib/workspace";
 import { Icon } from "./icons";
+import { SiteDomain } from "./SiteDomain";
 import type { Workspace } from "./Settings";
 import { ErrorText } from "./ui";
 
@@ -151,6 +153,7 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
         <iframe key={`${page?.path}-${device}-${replay}`} ref={frame} title={`Preview of ${page?.title ?? "your website"}`} srcDoc={html} sandbox="allow-scripts allow-forms" />
       </div>
       <p className="hint-s">{isLive ? `This is your draft. Visitors see version ${data.live.version}${data.live.at ? `, published ${new Date(data.live.at).toLocaleDateString()}` : ""}. Changes go live when you publish.` : "This is a draft. Only your team can see it."}</p>
+      <SiteDomain sb={sb} ws={ws} admin={can(ws.role, "changeTeam")} live={isLive} />
     </section>
   );
 }

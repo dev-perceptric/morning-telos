@@ -868,6 +868,38 @@ test("published sites: members read versions, only the server publishes, takes f
   assert.equal((await db.query("select count(*)::int n from site_form_log where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
+test("site domains: members read their own, only the server writes, and a domain belongs to one site", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("dom");
+  const other = await team("dom-other");
+  const site = (await db.query("insert into sites (workspace_id, name, theme, header, footer) values ($1, 'Lopez', '{}', '{}', '{}') returning id", [ws])).rows[0].id as string;
+  const otherSite = (await db.query("insert into sites (workspace_id, name, theme, header, footer) values ($1, 'B', '{}', '{}', '{}') returning id", [other.ws])).rows[0].id as string;
+  await db.query("insert into site_domains (workspace_id, site_id, hostname, cf_id) values ($1, $2, 'www.lopez.com', 'cf1')", [ws, site]);
+  await as(owner, async (q) => assert.equal((await q("select hostname from site_domains where workspace_id = $1", [ws])).rowCount, 1));
+  await as(viewer, async (q) => assert.equal((await q("select hostname from site_domains where workspace_id = $1", [ws])).rowCount, 1));
+  await as(owner, async (q) => {
+    await assert.rejects(q("update site_domains set state = 'live' where workspace_id = $1", [ws]), /permission denied/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("insert into site_domains (workspace_id, site_id, hostname) values ($1, $2, 'x.com')", [ws, site]), /permission denied/);
+  });
+  await as(owner, async (q) => {
+    await assert.rejects(q("delete from site_domains where workspace_id = $1", [ws]), /permission denied/);
+  });
+  await as(other.owner, async (q) => assert.equal((await q("select * from site_domains")).rowCount, 0));
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from site_domains"), /permission denied/);
+  });
+  // One domain a site, one site a domain, the site in the same workspace, and only real domain names.
+  await assert.rejects(db.query("insert into site_domains (workspace_id, site_id, hostname) values ($1, $2, 'www.lopez.com')", [other.ws, otherSite]), /site_domains_hostname_key/);
+  await assert.rejects(db.query("insert into site_domains (workspace_id, site_id, hostname) values ($1, $2, 'www.second.com')", [ws, site]), /site_domains_workspace_id_key/);
+  await assert.rejects(db.query("insert into site_domains (workspace_id, site_id, hostname) values ($1, $2, 'www.b.com')", [other.ws, site]), /foreign key/);
+  await assert.rejects(db.query("insert into site_domains (workspace_id, site_id, hostname) values ($1, $2, 'Not A Domain')", [other.ws, otherSite]), /check constraint/);
+  await assert.rejects(db.query("insert into site_domains (workspace_id, site_id, hostname, state) values ($1, $2, 'www.b.com', 'done')", [other.ws, otherSite]), /check constraint/);
+  await db.query("delete from workspaces where id = $1", [ws]);
+  assert.equal((await db.query("select count(*)::int n from site_domains where hostname = 'www.lopez.com'")).rows[0].n, 0);
+});
+
 test("contacts and campaigns: members read, editors write drafts, only the server schedules and sends", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, editor, viewer } = await team("mail");
