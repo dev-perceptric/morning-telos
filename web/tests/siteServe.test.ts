@@ -1,10 +1,11 @@
-// Live sites (src/lib/sites/serve.ts): pages, robots and sitemap, the contact form, and the security headers.
+// Live sites (src/lib/sites/serve.ts): pages, robots and sitemap, the contact and booking forms, and the security
+// headers.
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import test from "node:test";
 import { MOTION_JS } from "../src/lib/sites/render.ts";
 import { cleanSite } from "../src/lib/sites/schema.ts";
-import { cleanForm, FORM_PATH, pathOf, robotsTxt, serveSite, SITE_CSP, sitemapXml, type FormLead, type Found, type ServeDeps, type ServeRequest } from "../src/lib/sites/serve.ts";
+import { cleanForm, FORM_PATH, pathOf, robotsTxt, serveSite, SITE_CSP, sitemapXml, type FormLead, type Found, type Openings, type ServeDeps, type ServeRequest } from "../src/lib/sites/serve.ts";
 import type { StoredSite } from "../src/lib/sites/siteTools.ts";
 
 const SHOWN = 400;
@@ -16,6 +17,7 @@ const MOVED = 301;
 const BAD = 400;
 const NOT_FOUND = 404;
 const NOT_ALLOWED = 405;
+const CONFLICT = 409;
 const TOO_MANY = 429;
 const OFFLINE = 503;
 const YEAR = 2027;
@@ -26,13 +28,17 @@ const SITE = {
   pages: [
     { path: "/", title: "Lopez Plumbing | Austin", description: "Same-day plumbing in Austin.", sections: [{ type: "hero", variant: "centered", heading: "Same-day plumbing", button: { label: "Book now", to: "#book" } }, { type: "contact", id: "book", heading: "Book a visit", phone: "(512) 555-0100" }] },
     { path: "/services", title: "Services", sections: [{ type: "about", variant: "plain", heading: "What we fix", text: "Leaks, heaters and drains." }] },
+    { path: "/book", title: "Book a visit", sections: [{ type: "booking", id: "book", heading: "Pick a time" }] },
   ],
 };
+const SLOT = "2027-03-15T14:00:00.000Z";
+const MEETING_MIN = 30;
+const OPEN: Openings = { days: [{ label: "Monday, March 15", slots: [{ at: SLOT, label: "9:00 AM" }] }], minutes: MEETING_MIN, timezone: "America/Chicago" };
 const DOC = ((c) => (c.ok ? c.value : assert.fail(c.error)))(cleanSite(SITE)) as StoredSite;
 const ORIGIN = "https://lopez.mtsites.com";
 
 function fake(found: Found = { live: { workspaceId: "w1", origin: ORIGIN, doc: DOC } }, allowed = true) {
-  const box = { leads: [] as FormLead[], mails: [] as string[], logs: [] as string[] };
+  const box = { leads: [] as FormLead[], mails: [] as string[], logs: [] as string[], booked: [] as string[], taken: new Set<string>() };
   const deps: ServeDeps = {
     find: async (host) => (host === "lopez.mtsites.com" ? found : null),
     formAllowed: async () => allowed,
@@ -41,6 +47,15 @@ function fake(found: Found = { live: { workspaceId: "w1", origin: ORIGIN, doc: D
     },
     notify: async (ws, _site, lead) => {
       box.mails.push(`${ws} ${lead.email}`);
+    },
+    openings: async () => OPEN,
+    book: async (_ws, lead, at, minutes) => {
+      if (box.taken.has(at)) return false;
+      box.booked.push(`${lead.email} ${at} ${minutes}`);
+      return true;
+    },
+    notifyBooking: async (ws, lead, when) => {
+      box.mails.push(`${ws} ${lead.email} ${when}`);
     },
     log: (m) => box.logs.push(m),
     year: YEAR,
@@ -161,4 +176,39 @@ test("the app's own headers are set per request, so they never replace a site's"
   assert.equal(APP_HEADERS["Content-Security-Policy"], "frame-ancestors 'none'");
   const config = (await import("../next.config.ts")).default as { headers?: unknown };
   assert.equal(config.headers, undefined, "headers in next.config.ts would replace each live site's policy");
+});
+
+const BOOKING = { kind: "booking", name: "Ana", email: "ana@example.com", page: "/book", at: SLOT, message: "Kitchen sink." };
+
+test("a booking page lists the open times", async () => {
+  const { deps } = fake();
+  const page = await serveSite(get("/book"), deps);
+  assert.equal(page.status, OK);
+  has(page.body, 'name="kind" value="booking"');
+  has(page.body, `<option value="${SLOT}">`);
+  has(page.body, "Monday, March 15");
+});
+
+test("a booking asks for the time, adds a lead and emails the owner", async () => {
+  const { deps, box } = fake();
+  const res = await serveSite(post(BOOKING), deps);
+  assert.equal(res.status, OK);
+  has(res.body, "You asked for Monday, March 15 at 9:00 AM.");
+  assert.deepEqual(box.booked, [`ana@example.com ${SLOT} ${MEETING_MIN}`]);
+  has(box.leads[0].message, "Asked to book Monday, March 15 at 9:00 AM.");
+  has(box.leads[0].message, "Kitchen sink.");
+  assert.deepEqual(box.mails, ["w1 ana@example.com Monday, March 15 at 9:00 AM"]);
+});
+
+test("a time that isn't open, or was just taken, is refused", async () => {
+  const { deps, box } = fake();
+  const closed = await serveSite(post({ ...BOOKING, at: "2027-03-15T03:00:00.000Z" }), deps);
+  assert.equal(closed.status, CONFLICT);
+  has(closed.body, "isn&#39;t open");
+  box.taken.add(SLOT);
+  const taken = await serveSite(post(BOOKING), deps);
+  assert.equal(taken.status, CONFLICT);
+  has(taken.body, "just taken");
+  assert.equal(box.leads.length, 0);
+  assert.equal(box.mails.length, 0);
 });

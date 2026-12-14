@@ -35,6 +35,7 @@ A fast, good-looking website for a small business, built from tested parts, that
 3. Read the facts with search_knowledge and the keywords with get_content_plan. Note what is real: services and prices, the area, hours, phone, reviews with a first name and town, the rating and the owner's photos with their links.
 4. Plan the pages the way plan-the-site does: a home page, one page per main service, and a contact page if the home page is long. Start with five pages or fewer.
 5. Build the home page in this order, and drop any section with no real content: hero, proof, services, about, steps, reviews, gallery, faq, contact with the id book, cta. Point the buttons to #book.
+   - If the business books appointments, use a booking section with the id book in place of the contact form. It offers the open times from Cleo's booking rules. Each request lands on Cleo's Meetings tab, and the owner confirms or declines it there.
 6. Pick the look: a preset that fits the business, the brand's main color, and motion. Use subtle for doctors, lawyers and money businesses, and lively for food, fitness and events. Use at most one showy effect on a page.
 7. Call create_site with everything at once. If it says something is wrong, fix that part and call it again.
 8. Run review-the-design on the draft before you ask the owner to publish, and fix what it finds with update_section.

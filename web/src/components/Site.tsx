@@ -5,6 +5,8 @@
 // frame. Archon makes every change in chat with his site tools (src/lib/sites/siteTools.ts).
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { cleanBooking, DEFAULT_BOOKING, type Booking } from "@/lib/booking";
+import { openSlots } from "@/lib/sites/bookingSlots";
 import { renderPage } from "@/lib/sites/render";
 import { themeOf, type Page, type Section, type SiteDoc } from "@/lib/sites/schema";
 import { Face } from "./Chat";
@@ -32,7 +34,21 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
   const [device, setDevice] = useState<Device>("desktop");
   const [replay, setReplay] = useState(0);
   const [sitesDomain, setSitesDomain] = useState("");
+  const [rules, setRules] = useState<Booking>(DEFAULT_BOOKING);
   const frame = useRef<HTMLIFrameElement>(null);
+
+  // Cleo's booking rules, so a booking section shows the same open times the live site will.
+  useEffect(() => {
+    let live = true;
+    (async () => {
+      const { data: pref } = await sb.from("agent_prefs").select("settings").eq("workspace_id", ws.id).eq("agent", "forms").maybeSingle();
+      const saved = (pref?.settings as Record<string, unknown> | null)?.booking;
+      if (live && saved) setRules(cleanBooking(saved));
+    })();
+    return () => {
+      live = false;
+    };
+  }, [sb, ws.id]);
 
   useEffect(() => {
     let live = true;
@@ -80,9 +96,10 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
   }, [data]);
 
   const page = data?.pages.find((p) => p.path === path) ?? data?.pages[0];
+  const booking = useMemo(() => (page?.sections.some((x) => x.type === "booking") ? openSlots(rules, ws.timezone, new Date()) : undefined), [page, rules, ws.timezone]);
   const html = useMemo(
-    () => (data && page ? renderPage(data.site, page, { pages: data.pages.map((p) => ({ path: p.path, title: p.title })), preview: true, year: new Date().getFullYear() }) : ""),
-    [data, page],
+    () => (data && page ? renderPage(data.site, page, { pages: data.pages.map((p) => ({ path: p.path, title: p.title })), preview: true, year: new Date().getFullYear(), booking }) : ""),
+    [data, page, booking],
   );
 
   if (error) return <ErrorText>{error}</ErrorText>;

@@ -49,6 +49,7 @@ const SAMPLE: Record<string, Record<string, unknown>> = {
   pricing: { heading: "Prices", items: [{ name: "Visit", price: "$89", features: ["1 hour"], featured: true }, { name: "Install", price: "$499", per: "a job" }] },
   faq: { heading: "Questions", items: [{ q: "Do you work weekends?", a: "Yes." }] },
   contact: { heading: "Book a visit", phone: "(512) 555-0100", email: "hi@lopez.com", address: "1 Main St", hours: [{ days: "Mon to Fri", time: "8am to 6pm" }] },
+  booking: { heading: "Book a visit", text: "Pick a time that suits you.", button: "Request this time", note: "We confirm by email." },
   cta: { heading: "Need a plumber today?", button: { label: "Book now", to: "#book" }, photo: PHOTO },
   footer: { name: "Lopez Plumbing", phone: "(512) 555-0100", email: "hi@lopez.com" },
 };

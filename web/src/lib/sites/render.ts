@@ -9,6 +9,7 @@
 // - At Subtle, Lively-only effects turn into calmer ones; at Off nothing moves.
 // Shared by the Pages tab preview, the server and the tests. Pure.
 import { buttonInk, type Link, type Page, type Photo, type Section, type SiteDoc, type Theme } from "./schema.ts";
+import type { SlotDay } from "./bookingSlots.ts";
 import { LIVELY_ONLY, PRESET_LOOKS, SECTIONS, type Effect, type MotionLevel, type SectionType } from "./catalog.ts";
 
 export type RenderOptions = {
@@ -20,6 +21,8 @@ export type RenderOptions = {
   formAction?: string;
   /** For the footer's copyright line. */
   year: number;
+  /** The open times for a booking section (src/lib/sites/bookingSlots.ts). Left out, it says there are none. */
+  booking?: readonly SlotDay[];
   /** On the live site: its address, like https://lopez-plumbing.example.site, for the canonical link, Open Graph and search data. */
   origin?: string;
 };
@@ -94,6 +97,10 @@ function heading(text: unknown, e: Effect, tag = "h2"): string {
 
 const head = (s: Section, e: Effect): string =>
   s.heading || s.text ? `<div class="mt-head">${heading(s.heading, e)}${paras(s.text, "mt-lead")}</div>` : "";
+
+/** The start of every site form: which form it is, the page, a hidden field robots fill in, then name, email and phone. */
+const formTop = (s: Section, ctx: Ctx, kind: string): string =>
+  `<input type="hidden" name="kind" value="${kind}"><input type="hidden" name="section" value="${esc(s.id)}"><input type="hidden" name="page" value="${esc(ctx.page.path)}"><div class="mt-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required maxlength="120"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>`;
 
 const sec = (s: Section, cls: string, inner: string): string => `<section id="${esc(s.id)}" class="mt-sec mt-s-${s.type} v-${esc(s.variant)} ${cls}">${inner}</section>`;
 
@@ -206,8 +213,17 @@ const DRAW: Record<SectionType, Draw> = {
     const form =
       s.form === false
         ? ""
-        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form><input type="hidden" name="section" value="${esc(s.id)}"><input type="hidden" name="page" value="${esc(ctx.page.path)}"><div class="mt-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required maxlength="120"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
+        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "contact")}<label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
     return sec(s, "mt-soft", `<div class="mt-wrap mt-contact-in"${fx(e)}><div class="mt-contact-info">${heading(s.heading, "none")}${paras(s.text, "mt-lead")}${info}</div>${form}</div>`);
+  },
+  booking: (s, ctx, e) => {
+    const days = ctx.booking ?? [];
+    const action = ctx.formAction ? esc(ctx.formAction) : "#";
+    const options = days.map((d) => `<optgroup label="${esc(d.label)}">${d.slots.map((x) => `<option value="${esc(x.at)}">${esc(d.label)}, ${esc(x.label)}</option>`).join("")}</optgroup>`).join("");
+    const form = days.length
+      ? `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "booking")}<label>Pick a time<select name="at" required><option value="">Choose a day and time</option>${options}</select></label><label>Anything we should know?<textarea name="message" rows="3" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Request this time")}</button><p class="mt-form-note" role="status">${esc(s.note ?? "We confirm by email.")}</p></form>`
+      : `<div class="mt-card mt-form"><p>There are no open times right now. Please call or send us a message instead.</p></div>`;
+    return sec(s, "mt-soft", `<div class="mt-wrap mt-contact-in"${fx(e)}><div class="mt-contact-info">${heading(s.heading, "none")}${paras(s.text, "mt-lead")}</div>${form}</div>`);
   },
   cta: (s, ctx, e) => {
     const photo = s.photo as Photo | undefined;
@@ -362,7 +378,7 @@ a{color:inherit}
 .mt-hours th{text-align:left;padding:4px 24px 4px 0;font-weight:600}
 .mt-form{display:grid;gap:14px}
 .mt-form label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
-.mt-form input,.mt-form textarea{font:inherit;font-weight:400;padding:12px 14px;border:1px solid color-mix(in srgb,var(--c-text) 30%,transparent);border-radius:min(var(--radius),10px);background:var(--c-bg);color:var(--c-text);min-height:48px}
+.mt-form input,.mt-form textarea,.mt-form select{font:inherit;font-weight:400;padding:12px 14px;border:1px solid color-mix(in srgb,var(--c-text) 30%,transparent);border-radius:min(var(--radius),10px);background:var(--c-bg);color:var(--c-text);min-height:48px}
 .mt-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .mt-form-note{margin:0;color:var(--c-muted)}
 .mt-s-cta{background:var(--c-primary);color:var(--c-ink);overflow:hidden}

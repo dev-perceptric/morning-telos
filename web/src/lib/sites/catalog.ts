@@ -3,7 +3,7 @@
 // HTML, CSS or scripts. schema.ts checks his picks against this file, render.ts draws them, and siteTools.ts lists
 // them in his tool. Shared by the browser, the server and the tests. Pure.
 
-export const SECTION_TYPES = ["header", "hero", "proof", "services", "about", "steps", "reviews", "gallery", "pricing", "faq", "contact", "cta", "footer"] as const;
+export const SECTION_TYPES = ["header", "hero", "proof", "services", "about", "steps", "reviews", "gallery", "pricing", "faq", "contact", "booking", "cta", "footer"] as const;
 export type SectionType = (typeof SECTION_TYPES)[number];
 
 /** Sections that belong to the whole site (sites.header, sites.footer), not to one page. */
@@ -207,6 +207,18 @@ export const SECTIONS: Record<SectionType, SectionSpec> = {
       hours: { kind: "list", min: 0, max: DAYS, of: { days: { kind: "text", max: LABEL, need: true }, time: { kind: "text", max: LINE, need: true } } },
       form: { kind: "bool", hint: "Show the contact form. On unless false" },
       button: { kind: "text", max: LABEL, hint: "The form's button, like Get a quote" },
+    },
+  },
+  booking: {
+    about: "Lets visitors ask for a time. It lists open times from Cleo's booking rules, and the owner confirms each one by email. Give it the id book when the buttons link to #book, and then leave the contact form out.",
+    variants: ["picker"],
+    effects: ["none", "fade", "rise"],
+    defaultEffect: "rise",
+    fields: {
+      heading: { ...heading, need: true },
+      text: intro,
+      button: { kind: "text", max: LABEL, hint: "The form's button, like Request this time" },
+      note: { kind: "text", max: NOTE, hint: "A line under the button, like We confirm by email within the hour" },
     },
   },
   cta: {

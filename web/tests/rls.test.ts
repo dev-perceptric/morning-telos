@@ -900,6 +900,39 @@ test("site domains: members read their own, only the server writes, and a domain
   assert.equal((await db.query("select count(*)::int n from site_domains where hostname = 'www.lopez.com'")).rows[0].n, 0);
 });
 
+test("site bookings: members read their own, only the server writes, and a time is asked for once", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("book");
+  const other = await team("book-other");
+  const at = "2027-03-15T14:00:00Z";
+  const add = (w: string, email = "ana@example.com") => db!.query("insert into site_bookings (workspace_id, starts_at, minutes, name, email) values ($1, $2, 30, 'Ana', $3) returning id", [w, at, email]);
+  const id = (await add(ws)).rows[0].id as string;
+  await as(owner, async (q) => assert.equal((await q("select id from site_bookings where workspace_id = $1", [ws])).rowCount, 1));
+  await as(viewer, async (q) => assert.equal((await q("select id from site_bookings where workspace_id = $1", [ws])).rowCount, 1));
+  await as(owner, async (q) => {
+    await assert.rejects(q("update site_bookings set status = 'confirmed' where id = $1", [id]), /permission denied/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("insert into site_bookings (workspace_id, starts_at, minutes, name, email) values ($1, now(), 30, 'B', 'b@example.com')", [ws]), /permission denied/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("delete from site_bookings where id = $1", [id]), /permission denied/);
+  });
+  await as(other.owner, async (q) => assert.equal((await q("select * from site_bookings")).rowCount, 0));
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from site_bookings"), /permission denied/);
+  });
+  // The same time can't be asked for twice, until it's declined. Another workspace has its own times.
+  await assert.rejects(add(ws, "b@example.com"), /site_bookings_time_idx/);
+  await add(other.ws);
+  await db.query("update site_bookings set status = 'declined' where id = $1", [id]);
+  await add(ws, "b@example.com");
+  await assert.rejects(db.query("insert into site_bookings (workspace_id, starts_at, minutes, name, email) values ($1, now(), 30, 'B', 'not an email')", [ws]), /check constraint/);
+  await assert.rejects(db.query("insert into site_bookings (workspace_id, starts_at, minutes, name, email, status) values ($1, now(), 30, 'B', 'b@example.com', 'maybe')", [ws]), /check constraint/);
+  await db.query("delete from workspaces where id = $1", [ws]);
+  assert.equal((await db.query("select count(*)::int n from site_bookings where workspace_id = $1", [ws])).rows[0].n, 0);
+});
+
 test("contacts and campaigns: members read, editors write drafts, only the server schedules and sends", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, editor, viewer } = await team("mail");

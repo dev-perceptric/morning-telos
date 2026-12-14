@@ -1215,6 +1215,11 @@ p.trust-err{margin-top:8px}
 .site-frame{border-radius:var(--r);box-shadow:inset 0 0 0 1px var(--line);background:var(--sunk);padding:12px;display:flex;justify-content:center}
 .site-frame iframe{display:block;width:100%;height:min(72vh,760px);border:0;border-radius:10px;background:#fff;box-shadow:var(--sh),0 0 0 1px var(--line)}
 .site-frame.phone iframe{width:390px;max-width:100%;border-radius:24px}
+.site-bookings{margin:0 0 24px}
+.site-bookings h3{font-size:15px;font-weight:600;margin:0 0 10px}
+.site-bookings .row{flex-wrap:wrap}
+.site-bookings .main small{white-space:normal}
+.site-bookings-act{display:flex;gap:8px}
 .site-domain{margin-top:16px;padding:18px;display:flex;flex-direction:column;gap:12px;font-size:14px;color:var(--ink-2)}
 .site-domain .po-bar{margin:0}
 .site-domain p{margin:0}
