@@ -12,6 +12,8 @@ import { themeOf, type Page, type Section } from "./sites/schema.ts";
 import { hostEnv } from "./sites/host.ts";
 import { isSiteApproval, publishToolSource, runSiteApproval, type PublishDeps } from "./sites/publish.ts";
 import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
+import { photoToolSource } from "./sites/photoTools.ts";
+import { photoDeps } from "./sites/photosServer.ts";
 import { LEAD_COLUMNS, type Lead } from "./leads.ts";
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -324,6 +326,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     campaignToolSource(campaignDeps(db)),
     // Archon's website on our own builder (read_site, create_site, save_page, update_section and the rest).
     siteToolSource(siteDeps(db)),
+    // Photos for Archon's website (list_photos, make_photo with fal).
+    photoToolSource(photoDeps(db)),
     // Putting Archon's website live (site_status, publish_site, rollback_site, take_site_offline), with approvals.
     publishToolSource(publishDeps(db, log)),
   ];

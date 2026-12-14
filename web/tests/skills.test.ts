@@ -72,7 +72,7 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
 const OWN: Partial<Record<AgentKey, string[]>> = {
   sales: ["save_lead", "find_leads"],
   email: ["save_campaign", "mailing_lists"],
-  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline"],
+  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline", "list_photos", "make_photo"],
 };
 
 test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {

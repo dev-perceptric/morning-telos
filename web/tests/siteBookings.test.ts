@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { Email } from "../src/lib/emailKit.ts";
-import { bookingsRoute, isBookingId, type BookingDeps, type BookingRow } from "../src/lib/sites/bookings.ts";
+import { bookingsRoute, isUuid, type BookingDeps, type BookingRow } from "../src/lib/sites/bookings.ts";
 import { ROLE_RANK, type Role } from "../src/lib/workspace.ts";
 import type { Gate } from "../src/lib/workspaceRoutes.ts";
 
@@ -78,5 +78,5 @@ test("viewers can't answer, and bad input is refused", async () => {
   assert.equal((await bookingsRoute("POST", "w2", { id: ID, action: "confirm" }, gateAs("editor"), deps)).status, NOT_FOUND);
   assert.equal(box.rows[0].status, "requested");
   assert.equal(box.mails.length, 0);
-  assert.equal(isBookingId(ID.toUpperCase()), true);
+  assert.equal(isUuid(ID.toUpperCase()), true);
 });

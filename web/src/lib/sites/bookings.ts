@@ -37,8 +37,8 @@ const ANSWERS = { confirm: "confirmed", decline: "declined" } as const;
 
 const fail = (status: number, error: string): RouteOut => ({ status, body: { error } });
 
-/** Whether a string is a booking id. */
-export const isBookingId = (v: unknown): v is string => typeof v === "string" && v.length === ID_RE_EXAMPLE.length && ID_RE.test(v);
+/** Whether a string is a uuid, like a booking or photo id. */
+export const isUuid = (v: unknown): v is string => typeof v === "string" && v.length === ID_RE_EXAMPLE.length && ID_RE.test(v);
 
 export async function bookingsRoute(method: string, ws: string, body: Record<string, unknown>, gate: Gate, deps: BookingDeps): Promise<RouteOut> {
   const allowed = await gate(method === "GET" ? "viewer" : "editor");
@@ -52,7 +52,7 @@ export async function bookingsRoute(method: string, ws: string, body: Record<str
   if (method !== "POST") return fail(HTTP_NOT_ALLOWED, "Not allowed.");
   const action = body.action === "confirm" || body.action === "decline" ? body.action : null;
   if (!action) return fail(HTTP_BAD, "Say confirm or decline.");
-  if (!isBookingId(body.id)) return fail(HTTP_BAD, "That booking isn't right.");
+  if (!isUuid(body.id)) return fail(HTTP_BAD, "That booking isn't right.");
   const row = await deps.decide(ws, body.id, ANSWERS[action]);
   if (!row) return fail(HTTP_NOT_FOUND, "That request was already answered, or it's gone.");
   const when = whenText(row.starts_at, w.timezone);

@@ -10,6 +10,7 @@
 // Shared by the Pages tab preview, the server and the tests. Pure.
 import { buttonInk, type Link, type Page, type Photo, type Section, type SiteDoc, type Theme } from "./schema.ts";
 import type { SlotDay } from "./bookingSlots.ts";
+import { photoSources } from "./photos.ts";
 import { LIVELY_ONLY, PRESET_LOOKS, SECTIONS, type Effect, type MotionLevel, type SectionType } from "./catalog.ts";
 
 export type RenderOptions = {
@@ -81,8 +82,18 @@ function href(to: string, ctx: Ctx): string {
 
 const button = (l: Link | undefined, ctx: Ctx, cls = "mt-btn"): string => (l ? `<a class="${cls}" ${href(l.to, ctx)}>${esc(l.label)}</a>` : "");
 
-const img = (p: Photo, cls: string, first = false): string =>
-  `<div class="mt-ph ${cls}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" ${first ? 'fetchpriority="high" loading="eager"' : 'loading="lazy"'} decoding="async"></div>`;
+/** How wide a photo shows: the whole screen on phones, about half of it on wider screens. */
+const SIZES = "(min-width: 900px) 50vw, 100vw";
+
+/** A photo in its frame. Our own photos (photos.ts) come as AVIF or WebP in the size the screen needs. */
+const img = (p: Photo, cls: string, first = false, sizes = SIZES): string => {
+  const tag = `<img src="${esc(p.src)}" alt="${esc(p.alt)}" ${first ? 'fetchpriority="high" loading="eager"' : 'loading="lazy"'} decoding="async"`;
+  const set = photoSources(p.src);
+  const pic = set
+    ? `<picture><source type="image/avif" srcset="${esc(set.avif)}" sizes="${sizes}"><source type="image/webp" srcset="${esc(set.webp)}" sizes="${sizes}">${tag}></picture>`
+    : `${tag}>`;
+  return `<div class="mt-ph ${cls}">${pic}</div>`;
+};
 
 const fx = (e: Effect): string => (e === "none" ? "" : ` data-fx="${e}"`);
 const item = (i: number): string => ` data-fx-item style="--i:${Math.min(i, STAGGER_CAP)}"`;
@@ -137,7 +148,7 @@ const DRAW: Record<SectionType, Draw> = {
   },
   hero: (s, ctx, e) => {
     const photo = s.photo as Photo | undefined;
-    const media = photo ? `<div class="mt-hero-media"${e === "none" ? "" : ` data-hero-fx="${e}"`}>${img(photo, s.variant === "split-photo" ? "r43" : "r169", true)}</div>` : "";
+    const media = photo ? `<div class="mt-hero-media"${e === "none" ? "" : ` data-hero-fx="${e}"`}>${img(photo, s.variant === "split-photo" ? "r43" : "r169", true, s.variant === "split-photo" ? SIZES : "100vw")}</div>` : "";
     const copy = `<div class="mt-hero-copy"><h1>${esc(s.heading)}</h1>${paras(s.text, "mt-lead")}<div class="mt-btns">${button(s.button as Link, ctx)}${button(s.button2 as Link | undefined, ctx, "mt-btn ghost")}</div></div>`;
     return sec(s, "", `<div class="mt-wrap mt-hero-in">${copy}${media}</div>`);
   },
@@ -307,6 +318,7 @@ a{color:inherit}
 .mt-grid{display:grid;gap:20px;grid-template-columns:1fr}
 .mt-ph{overflow:hidden;border-radius:var(--radius);background:var(--c-soft)}
 .mt-ph img{width:100%;height:100%;object-fit:cover}
+.mt-ph picture{display:contents}
 .r43{aspect-ratio:4/3}.r169{aspect-ratio:16/9}.r11{aspect-ratio:1}.r34{aspect-ratio:3/4}
 .mt-header{position:sticky;top:0;z-index:10;background:var(--c-bg);border-bottom:1px solid var(--c-line)}
 .mt-bar{display:flex;align-items:center;gap:16px;min-height:68px}

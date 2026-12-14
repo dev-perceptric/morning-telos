@@ -933,6 +933,37 @@ test("site bookings: members read their own, only the server writes, and a time 
   assert.equal((await db.query("select count(*)::int n from site_bookings where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
+test("site photos: members read their own, only the server writes, and the bucket is public", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("pho");
+  const other = await team("pho-other");
+  const add = (w: string, extra = "") => db!.query(`insert into site_photos (workspace_id, src, alt, width, height${extra ? ", source" : ""}) values ($1, 'https://db.example.com/a/1600.webp', 'A sink', 1600, 1200${extra ? `, '${extra}'` : ""}) returning id`, [w]);
+  const id = (await add(ws)).rows[0].id as string;
+  await as(owner, async (q) => assert.equal((await q("select id from site_photos where workspace_id = $1", [ws])).rowCount, 1));
+  await as(viewer, async (q) => assert.equal((await q("select id from site_photos where workspace_id = $1", [ws])).rowCount, 1));
+  await as(editor, async (q) => {
+    await assert.rejects(q("insert into site_photos (workspace_id, src, alt, width, height) values ($1, 'https://x.com/a.webp', 'A', 1, 1)", [ws]), /permission denied/);
+  });
+  await as(owner, async (q) => {
+    await assert.rejects(q("update site_photos set alt = 'B' where id = $1", [id]), /permission denied/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("delete from site_photos where id = $1", [id]), /permission denied/);
+  });
+  await as(other.owner, async (q) => assert.equal((await q("select * from site_photos")).rowCount, 0));
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from site_photos"), /permission denied/);
+  });
+  await add(ws, "ai");
+  await assert.rejects(add(ws, "stock"), /check constraint/);
+  await assert.rejects(db.query("insert into site_photos (workspace_id, src, alt, width, height) values ($1, 'http://x.com/a.webp', 'A', 1, 1)", [ws]), /check constraint/);
+  await assert.rejects(db.query("insert into site_photos (workspace_id, src, alt, width, height) values ($1, 'https://x.com/a.webp', ' ', 1, 1)", [ws]), /check constraint/);
+  const bucket = (await db.query("select public, allowed_mime_types from storage.buckets where id = 'site-photos'")).rows[0];
+  assert.deepEqual(bucket, { public: true, allowed_mime_types: ["image/webp", "image/avif"] });
+  await db.query("delete from workspaces where id = $1", [ws]);
+  assert.equal((await db.query("select count(*)::int n from site_photos where workspace_id = $1", [ws])).rows[0].n, 0);
+});
+
 test("contacts and campaigns: members read, editors write drafts, only the server schedules and sends", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, editor, viewer } = await team("mail");
