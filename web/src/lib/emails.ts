@@ -315,3 +315,38 @@ export function siteLeadEmail(o: Pick<OwnerMail, "email" | "workspace" | "appUrl
     footer: { text: `Sent to ${o.email} because you own ${clip(o.workspace)} on Morning Telos and your website got a message.` },
   });
 }
+
+/** A booking request from the workspace's live website (src/lib/sites/serve.ts). Sent to each owner. */
+export function siteBookingEmail(o: Pick<OwnerMail, "email" | "workspace" | "appUrl">, lead: { name: string; email: string; phone: string; message: string }, when: string): Email {
+  const name = clip(lead.name);
+  const facts = [`Time: ${when}`, `Email: ${lead.email}`, ...(lead.phone ? [`Phone: ${clip(lead.phone)}`] : [])];
+  return renderEmail({
+    subject: `${name} asked to book ${when}`,
+    preview: `Confirm or decline it on Cleo's Meetings tab.`,
+    title: `${name} wants to meet`,
+    blocks: [
+      { t: "p", text: `${name} asked for a time on your website. Nothing is booked until you confirm it.` },
+      { t: "list", items: facts },
+      ...(lead.message ? [{ t: "p" as const, text: lead.message }] : []),
+      { t: "small", text: "Open Cleo's Meetings tab to confirm or decline. They get an email either way." },
+    ],
+    button: { label: "Open Meetings", url: o.appUrl },
+    footer: { text: `Sent to ${o.email} because you own ${clip(o.workspace)} on Morning Telos and your website got a booking request.` },
+  });
+}
+
+/** The answer to a visitor's booking request, sent when the owner confirms or declines it (api/sites/bookings). */
+export function bookingAnswerEmail(b: { name: string; business: string; when: string; confirmed: boolean }): Email {
+  const business = clip(b.business);
+  return renderEmail({
+    subject: b.confirmed ? `You're booked with ${business}: ${b.when}` : `${business} can't make ${b.when}`,
+    preview: b.confirmed ? `See you ${b.when}.` : "Please pick another time.",
+    title: b.confirmed ? "You're booked" : "That time doesn't work",
+    blocks: [
+      { t: "p", text: `Hi ${clip(b.name)},` },
+      { t: "p", text: b.confirmed ? `${business} confirmed your time: ${b.when}.` : `${business} can't make ${b.when}. Please pick another time on their website, or reply to this email.` },
+      { t: "small", text: "Reply to this email to reach them." },
+    ],
+    footer: { text: `Sent because you asked ${business} for a time on their website.` },
+  });
+}

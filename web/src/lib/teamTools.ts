@@ -12,6 +12,8 @@ import { themeOf, type Page, type Section } from "./sites/schema.ts";
 import { hostEnv } from "./sites/host.ts";
 import { isSiteApproval, publishToolSource, runSiteApproval, type PublishDeps } from "./sites/publish.ts";
 import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
+import { photoToolSource } from "./sites/photoTools.ts";
+import { photoDeps } from "./sites/photosServer.ts";
 import { LEAD_COLUMNS, type Lead } from "./leads.ts";
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -293,6 +295,12 @@ export function publishDeps(db: SupabaseClient, log?: (message: string) => void)
     async publish(ws, doc, slug) {
       const { data, error } = await db.rpc("site_publish", { p_ws: ws, p_doc: doc, p_slug: slug });
       if (error) throw new Error(error.message);
+      // A workspace with no website gets the live site's address, so Arrowsterr starts tracking it.
+      const sitesDomain = hostEnv(process.env).sitesDomain;
+      if (sitesDomain) {
+        const { error: e2 } = await db.rpc("site_claim_website", { p_ws: ws, p_host: `${slug}.${sitesDomain}` });
+        if (e2) log?.(`The website address wasn't saved for ${ws}: ${e2.message}`);
+      }
       return Number(data);
     },
     async setLive(ws, version) {
@@ -324,6 +332,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     campaignToolSource(campaignDeps(db)),
     // Archon's website on our own builder (read_site, create_site, save_page, update_section and the rest).
     siteToolSource(siteDeps(db)),
+    // Photos for Archon's website (list_photos, make_photo with fal).
+    photoToolSource(photoDeps(db)),
     // Putting Archon's website live (site_status, publish_site, rollback_site, take_site_offline), with approvals.
     publishToolSource(publishDeps(db, log)),
   ];

@@ -9,6 +9,8 @@
 // - At Subtle, Lively-only effects turn into calmer ones; at Off nothing moves.
 // Shared by the Pages tab preview, the server and the tests. Pure.
 import { buttonInk, type Link, type Page, type Photo, type Section, type SiteDoc, type Theme } from "./schema.ts";
+import type { SlotDay } from "./bookingSlots.ts";
+import { photoSources } from "./photos.ts";
 import { LIVELY_ONLY, PRESET_LOOKS, SECTIONS, type Effect, type MotionLevel, type SectionType } from "./catalog.ts";
 
 export type RenderOptions = {
@@ -20,8 +22,12 @@ export type RenderOptions = {
   formAction?: string;
   /** For the footer's copyright line. */
   year: number;
+  /** The open times for a booking section (src/lib/sites/bookingSlots.ts). Left out, it says there are none. */
+  booking?: readonly SlotDay[];
   /** On the live site: its address, like https://lopez-plumbing.example.site, for the canonical link, Open Graph and search data. */
   origin?: string;
+  /** Cloudflare Turnstile's site key. Set, each form gets a spam check that loads only when the form comes near. */
+  turnstile?: string;
 };
 
 type Ctx = RenderOptions & { site: SiteDoc; page: Page; level: MotionLevel };
@@ -76,8 +82,18 @@ function href(to: string, ctx: Ctx): string {
 
 const button = (l: Link | undefined, ctx: Ctx, cls = "mt-btn"): string => (l ? `<a class="${cls}" ${href(l.to, ctx)}>${esc(l.label)}</a>` : "");
 
-const img = (p: Photo, cls: string, first = false): string =>
-  `<div class="mt-ph ${cls}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" ${first ? 'fetchpriority="high" loading="eager"' : 'loading="lazy"'} decoding="async"></div>`;
+/** How wide a photo shows: the whole screen on phones, about half of it on wider screens. */
+const SIZES = "(min-width: 900px) 50vw, 100vw";
+
+/** A photo in its frame. Our own photos (photos.ts) come as AVIF or WebP in the size the screen needs. */
+const img = (p: Photo, cls: string, first = false, sizes = SIZES): string => {
+  const tag = `<img src="${esc(p.src)}" alt="${esc(p.alt)}" ${first ? 'fetchpriority="high" loading="eager"' : 'loading="lazy"'} decoding="async"`;
+  const set = photoSources(p.src);
+  const pic = set
+    ? `<picture><source type="image/avif" srcset="${esc(set.avif)}" sizes="${sizes}"><source type="image/webp" srcset="${esc(set.webp)}" sizes="${sizes}">${tag}></picture>`
+    : `${tag}>`;
+  return `<div class="mt-ph ${cls}">${pic}</div>`;
+};
 
 const fx = (e: Effect): string => (e === "none" ? "" : ` data-fx="${e}"`);
 const item = (i: number): string => ` data-fx-item style="--i:${Math.min(i, STAGGER_CAP)}"`;
@@ -94,6 +110,13 @@ function heading(text: unknown, e: Effect, tag = "h2"): string {
 
 const head = (s: Section, e: Effect): string =>
   s.heading || s.text ? `<div class="mt-head">${heading(s.heading, e)}${paras(s.text, "mt-lead")}</div>` : "";
+
+/** The start of every site form: which form it is, the page, a hidden field robots fill in, then name, email and phone. */
+const formTop = (s: Section, ctx: Ctx, kind: string): string =>
+  `<input type="hidden" name="kind" value="${kind}"><input type="hidden" name="section" value="${esc(s.id)}"><input type="hidden" name="page" value="${esc(ctx.page.path)}"><div class="mt-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required maxlength="120"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>`;
+
+/** Turnstile's spam check, shown only when Cloudflare needs the visitor to click it. */
+const guard = (ctx: Ctx): string => (ctx.turnstile ? `<div class="cf-turnstile" data-sitekey="${esc(ctx.turnstile)}" data-appearance="interaction-only" data-size="flexible"></div>` : "");
 
 const sec = (s: Section, cls: string, inner: string): string => `<section id="${esc(s.id)}" class="mt-sec mt-s-${s.type} v-${esc(s.variant)} ${cls}">${inner}</section>`;
 
@@ -125,7 +148,7 @@ const DRAW: Record<SectionType, Draw> = {
   },
   hero: (s, ctx, e) => {
     const photo = s.photo as Photo | undefined;
-    const media = photo ? `<div class="mt-hero-media"${e === "none" ? "" : ` data-hero-fx="${e}"`}>${img(photo, s.variant === "split-photo" ? "r43" : "r169", true)}</div>` : "";
+    const media = photo ? `<div class="mt-hero-media"${e === "none" ? "" : ` data-hero-fx="${e}"`}>${img(photo, s.variant === "split-photo" ? "r43" : "r169", true, s.variant === "split-photo" ? SIZES : "100vw")}</div>` : "";
     const copy = `<div class="mt-hero-copy"><h1>${esc(s.heading)}</h1>${paras(s.text, "mt-lead")}<div class="mt-btns">${button(s.button as Link, ctx)}${button(s.button2 as Link | undefined, ctx, "mt-btn ghost")}</div></div>`;
     return sec(s, "", `<div class="mt-wrap mt-hero-in">${copy}${media}</div>`);
   },
@@ -206,8 +229,17 @@ const DRAW: Record<SectionType, Draw> = {
     const form =
       s.form === false
         ? ""
-        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form><input type="hidden" name="section" value="${esc(s.id)}"><input type="hidden" name="page" value="${esc(ctx.page.path)}"><div class="mt-hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required maxlength="120"></label><label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label><label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label><button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
+        : `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "contact")}<label>How can we help?<textarea name="message" rows="4" maxlength="2000"></textarea></label>${guard(ctx)}<button class="mt-btn" type="submit">${esc(s.button ?? "Send")}</button><p class="mt-form-note" role="status"></p></form>`;
     return sec(s, "mt-soft", `<div class="mt-wrap mt-contact-in"${fx(e)}><div class="mt-contact-info">${heading(s.heading, "none")}${paras(s.text, "mt-lead")}${info}</div>${form}</div>`);
+  },
+  booking: (s, ctx, e) => {
+    const days = ctx.booking ?? [];
+    const action = ctx.formAction ? esc(ctx.formAction) : "#";
+    const options = days.map((d) => `<optgroup label="${esc(d.label)}">${d.slots.map((x) => `<option value="${esc(x.at)}">${esc(d.label)}, ${esc(x.label)}</option>`).join("")}</optgroup>`).join("");
+    const form = days.length
+      ? `<form class="mt-card mt-form" method="post" action="${action}" data-mt-form>${formTop(s, ctx, "booking")}<label>Pick a time<select name="at" required><option value="">Choose a day and time</option>${options}</select></label><label>Anything we should know?<textarea name="message" rows="3" maxlength="2000"></textarea></label>${guard(ctx)}<button class="mt-btn" type="submit">${esc(s.button ?? "Request this time")}</button><p class="mt-form-note" role="status">${esc(s.note ?? "We confirm by email.")}</p></form>`
+      : `<div class="mt-card mt-form"><p>There are no open times right now. Please call or send us a message instead.</p></div>`;
+    return sec(s, "mt-soft", `<div class="mt-wrap mt-contact-in"${fx(e)}><div class="mt-contact-info">${heading(s.heading, "none")}${paras(s.text, "mt-lead")}</div>${form}</div>`);
   },
   cta: (s, ctx, e) => {
     const photo = s.photo as Photo | undefined;
@@ -286,6 +318,7 @@ a{color:inherit}
 .mt-grid{display:grid;gap:20px;grid-template-columns:1fr}
 .mt-ph{overflow:hidden;border-radius:var(--radius);background:var(--c-soft)}
 .mt-ph img{width:100%;height:100%;object-fit:cover}
+.mt-ph picture{display:contents}
 .r43{aspect-ratio:4/3}.r169{aspect-ratio:16/9}.r11{aspect-ratio:1}.r34{aspect-ratio:3/4}
 .mt-header{position:sticky;top:0;z-index:10;background:var(--c-bg);border-bottom:1px solid var(--c-line)}
 .mt-bar{display:flex;align-items:center;gap:16px;min-height:68px}
@@ -361,8 +394,8 @@ a{color:inherit}
 .mt-hours{border-collapse:collapse;margin-top:12px}
 .mt-hours th{text-align:left;padding:4px 24px 4px 0;font-weight:600}
 .mt-form{display:grid;gap:14px}
-.mt-form label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
-.mt-form input,.mt-form textarea{font:inherit;font-weight:400;padding:12px 14px;border:1px solid color-mix(in srgb,var(--c-text) 30%,transparent);border-radius:min(var(--radius),10px);background:var(--c-bg);color:var(--c-text);min-height:48px}
+.mt-form label{display:grid;gap:6px;min-width:0;font-weight:600;font-size:.95rem}
+.mt-form input,.mt-form textarea,.mt-form select{width:100%;min-width:0;box-sizing:border-box;font:inherit;font-weight:400;padding:12px 14px;border:1px solid color-mix(in srgb,var(--c-text) 30%,transparent);border-radius:min(var(--radius),10px);background:var(--c-bg);color:var(--c-text);min-height:48px}
 .mt-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .mt-form-note{margin:0;color:var(--c-muted)}
 .mt-s-cta{background:var(--c-primary);color:var(--c-ink);overflow:hidden}
@@ -461,6 +494,14 @@ export const MOTION_CSS = `@keyframes mt-fade{from{opacity:0}}
 export const MOTION_JS = `(()=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var d=document,q=s=>d.querySelectorAll(s),io=()=>new IntersectionObserver((e,w)=>e.forEach(x=>{x.isIntersecting&&(x.target.dispatchEvent(new Event("mt-in")),w.unobserve(x.target))}),{rootMargin:"0px 0px -8% 0px"});if(!CSS.supports("(animation-timeline: view()) and (animation-range: 0% 100%)")){d.documentElement.classList.add("mt-io");var o=io();q("[data-fx]").forEach(e=>{e.addEventListener("mt-in",()=>e.classList.add("mt-in"),{once:1});o.observe(e)})}var c=io();q("[data-count]").forEach(e=>{e.addEventListener("mt-in",()=>{var t=+e.dataset.count,p=(e.dataset.count.split(".")[1]||"").length,s=performance.now(),f=n=>{var k=Math.min((n-s)/1200,1);e.textContent=(t*(1-Math.pow(1-k,3))).toLocaleString("en-US",{minimumFractionDigits:p,maximumFractionDigits:p});k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)},{once:1});c.observe(e)})})();`;
 
 /** In the Pages tab: page links ask the app to switch pages, and the form says it works once the site is live. */
+/** Where Turnstile's script and frame come from. */
+export const TURNSTILE_ORIGIN = "https://challenges.cloudflare.com";
+/**
+ * Loads Turnstile's script once a form is near the screen or someone starts filling it in, so pages without a form in
+ * view load nothing extra. Allowed by its hash in the live site's policy (serve.ts).
+ */
+export const GUARD_JS = `(()=>{var d=document,f=d.querySelectorAll("[data-mt-form]"),l=0,go=()=>{if(l)return;l=1;var s=d.createElement("script");s.src="${TURNSTILE_ORIGIN}/turnstile/v0/api.js";s.async=1;d.head.appendChild(s)};if(!f.length)return;d.addEventListener("focusin",e=>e.target.closest&&e.target.closest("[data-mt-form]")&&go());if(window.IntersectionObserver){var o=new IntersectionObserver(e=>e.some(x=>x.isIntersecting)&&(go(),o.disconnect()),{rootMargin:"300px"});f.forEach(x=>o.observe(x))}else go()})();`;
+
 export const PREVIEW_JS = `document.addEventListener("click",e=>{var a=e.target.closest("a[data-mt-page]");if(a){e.preventDefault();parent.postMessage({mtPage:a.dataset.mtPage},"*")}});document.addEventListener("submit",e=>{if(e.target.matches("[data-mt-form]")){e.preventDefault();var n=e.target.querySelector(".mt-form-note");if(n)n.textContent="This form starts working when your site is live."}});`;
 
 const needsScript = (html: string): boolean => html.includes("data-fx") || html.includes("data-count");
@@ -517,13 +558,15 @@ export function renderPage(site: SiteDoc, page: Page, opts: RenderOptions): stri
   const ctx: Ctx = { ...opts, site, page, level: site.theme.motion };
   const body = page.sections.map((s) => renderSection(s, ctx)).join("\n");
   const html = `${renderSection(site.header, ctx)}\n<main id="main">\n${body}\n</main>\n${renderSection(site.footer, ctx)}`;
-  const scripts = [site.theme.motion !== "off" && needsScript(body) ? MOTION_JS : "", opts.preview ? PREVIEW_JS : ""].filter(Boolean);
+  const guarded = Boolean(opts.turnstile && !opts.preview && body.includes("data-mt-form"));
+  const scripts = [site.theme.motion !== "off" && needsScript(body) ? MOTION_JS : "", opts.preview ? PREVIEW_JS : "", guarded ? GUARD_JS : ""].filter(Boolean);
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(page.title)}</title>
+<link rel="icon" href="${site.theme.logo ? esc(site.theme.logo.src) : "data:,"}">
 ${page.description ? `<meta name="description" content="${esc(page.description)}">` : ""}
 ${opts.origin ? seoHead(site, page, opts.origin) : ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -1,7 +1,7 @@
 ---
 name: build-on-our-site
 description: Builds the business a whole website on Morning Telos's own site builder when it has no site, or no Framer site to build on: picks sections from the builder's list, fills them with real facts from Knowledge, sets the brand's colors, fonts and motion, saves it as a draft the owner sees on the Pages tab, and publishes it once they approve. Use it when someone asks to "build me a website", "make us a site", "we don't have a website", "new website" "change the website you built" or "publish my website". Do not use it to work on a Framer, Webflow, WordPress or Shopify site the owner already has (use build-on-framer or write-a-page).
-tools: read_site, create_site, save_page, remove_page, update_section, remove_section, move_section, set_theme, site_status, publish_site, rollback_site, take_site_offline, search_knowledge, get_content_plan
+tools: read_site, create_site, save_page, remove_page, update_section, remove_section, move_section, set_theme, site_status, publish_site, rollback_site, take_site_offline, list_photos, make_photo, search_knowledge, get_content_plan
 ---
 # Build on our site
 
@@ -23,6 +23,8 @@ A fast, good-looking website for a small business, built from tested parts, that
 - update_section, remove_section and move_section: change one part of a page, or the header and footer on every page.
 - set_theme: the preset, colors, fonts, logo and how much the site moves.
 - search_knowledge: services, prices, areas, hours, reviews and photos in the business's own words.
+- list_photos: the photos the owner uploaded on your Pages tab, and the AI photos you made before. Each is already sized for phones and big screens.
+- make_photo: an AI photo from fal, for a spot with no real photo. Only for scenes that don't need to be real. At most 12 a day.
 - get_content_plan: the keywords each page should answer.
 - None of those publish. Every change stays a draft on the Pages tab.
 - site_status: whether the site is live, its address, and its saved versions.
@@ -32,9 +34,10 @@ A fast, good-looking website for a small business, built from tested parts, that
 ## Steps
 1. Check the brand in memory. If the logo, colors or fonts are missing, run match-the-brand first.
 2. Call read_site. If there is a site, change it with the smaller tools. Only start over with create_site and replace when the owner says so.
-3. Read the facts with search_knowledge and the keywords with get_content_plan. Note what is real: services and prices, the area, hours, phone, reviews with a first name and town, the rating and the owner's photos with their links.
+3. Read the facts with search_knowledge and the keywords with get_content_plan. Note what is real: services and prices, the area, hours, phone, reviews with a first name and town, the rating and the owner's photos with their links. Call list_photos too.
 4. Plan the pages the way plan-the-site does: a home page, one page per main service, and a contact page if the home page is long. Start with five pages or fewer.
 5. Build the home page in this order, and drop any section with no real content: hero, proof, services, about, steps, reviews, gallery, faq, contact with the id book, cta. Point the buttons to #book.
+   - If the business books appointments, use a booking section with the id book in place of the contact form. It offers the open times from Cleo's booking rules. Each request lands on Cleo's Meetings tab, and the owner confirms or declines it there.
 6. Pick the look: a preset that fits the business, the brand's main color, and motion. Use subtle for doctors, lawyers and money businesses, and lively for food, fitness and events. Use at most one showy effect on a page.
 7. Call create_site with everything at once. If it says something is wrong, fix that part and call it again.
 8. Run review-the-design on the draft before you ask the owner to publish, and fix what it finds with update_section.
@@ -53,6 +56,7 @@ A fast, good-looking website for a small business, built from tested parts, that
 - Never publish without the owner's OK, unless they put you on autopilot. Say the site is live only when site_status says so.
 - If something breaks after a publish, offer rollback_site to the version before.
 - Never invent facts, prices, reviews, ratings, awards or photos. Leave a section out, or write [fill in], when a fact is missing.
-- Use only photo links the owner gave you or that Knowledge has. Every photo gets alt text that says what is in it.
+- Pick photos in this order: the owner's uploads (list_photos), then photos from their current site in Knowledge, then an AI photo from make_photo. Every photo gets alt text that says what is in it.
+- Never use an AI photo for the owner, the staff, the building, real jobs or customers. Leave the photo out instead, and ask the owner to add one on your Pages tab.
 - Never remove a page or a section the owner asked for without asking first.
 - Plain English, short sentences.
