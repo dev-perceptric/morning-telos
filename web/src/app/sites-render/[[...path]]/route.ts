@@ -27,15 +27,14 @@ async function handle(request: Request, ctx: Ctx): Promise<Response> {
   const header = request.headers.get("host");
   if (!isSiteHost(header, hostEnv(process.env))) return plain(NOT_FOUND, "Not found");
   const { path } = await ctx.params;
-  const ip = clientIp(request.headers);
-  const req: ServeRequest = { method: request.method, host: hostOf(header), path: `/${(path ?? []).join("/")}`, who: whoOf(ip) };
+  const req: ServeRequest = { method: request.method, host: hostOf(header), path: `/${(path ?? []).join("/")}`, who: whoOf(clientIp(request.headers)) };
   if (request.method === "POST") {
     const form = await formOf(request);
     if (!form) return plain(TOO_BIG, "That message is too long.");
     req.form = form;
   }
   try {
-    const res = await serveSite(req, serveDeps((m) => console.error(m), ip));
+    const res = await serveSite(req, serveDeps((m) => console.error(m)));
     return new Response(request.method === "HEAD" ? null : res.body, { status: res.status, headers: res.headers });
   } catch (e) {
     Sentry.captureException(e);

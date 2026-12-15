@@ -45,8 +45,6 @@ services:
       CLOUDFLARE_SITES_TOKEN: ${CLOUDFLARE_SITES_TOKEN:-}
       CLOUDFLARE_SITES_ZONE_ID: ${CLOUDFLARE_SITES_ZONE_ID:-}
       SITES_CNAME_TARGET: ${SITES_CNAME_TARGET:-}
-      SITES_TURNSTILE_SITE_KEY: ${SITES_TURNSTILE_SITE_KEY:-}
-      SITES_TURNSTILE_SECRET_KEY: ${SITES_TURNSTILE_SECRET_KEY:-}
       FAL_KEY: ${FAL_KEY:-}
       STAFF_EMAILS: ${STAFF_EMAILS:-}
       EXTENSION_IDS: ${EXTENSION_IDS:-}
@@ -79,9 +77,8 @@ services:
       - traefik.http.routers.morningtelos-web.tls.certresolver=letsencrypt
       - traefik.http.routers.morningtelos-web.service=morningtelos-web-new
       - traefik.http.services.morningtelos-web-new.loadbalancer.server.port=3000
-      # Customer websites: hosts on SITES_DOMAIN and customers' own domains reach this app too, which shows the site
-      # (web/src/proxy.ts) or a 404 for a host it doesn't know. Set SITES_ROUTER_RULE in the server's environment:
-      # HostRegexp(`^[a-z0-9-]+\.mtsites\.com$`) for our domain only, or HostRegexp(`.+`) once custom domains are on.
+      # Customer websites: customers' own domains reach this app too, which shows the site (web/src/proxy.ts)
+      # or a 404 for a host it doesn't know. Set SITES_ROUTER_RULE=HostRegexp(`.+`) in the server's environment.
       # Priority 1 means every other router on this server still wins for its own hosts.
       # Cloudflare sits in front with SSL mode Full, so Traefik's own certificate is enough here.
       # The default matches no host, so nothing changes until it's set.

@@ -63,11 +63,8 @@ export function domainDeps(db: SupabaseClient, log?: (message: string) => void):
     },
     async announce(row) {
       must(await db.from("activity").insert({ workspace_id: row.workspace_id, agent: "web", thread_id: null, approval_id: null, text: `connected ${row.hostname}. Your website is live at https://${row.hostname}` }));
-      // The owner's own domain takes the place of our address as the workspace's website.
-      const { data: site } = await db.from("sites").select("slug").eq("workspace_id", row.workspace_id).maybeSingle();
-      const env = hostEnv(process.env);
-      const ours = site?.slug && env.sitesDomain ? `${site.slug}.${env.sitesDomain}` : null;
-      const { error } = await db.rpc("site_claim_website", { p_ws: row.workspace_id, p_host: row.hostname, p_replace: ours });
+      // A workspace with no website gets this one, so Arrowsterr starts tracking it.
+      const { error } = await db.rpc("site_claim_website", { p_ws: row.workspace_id, p_host: row.hostname });
       if (error) log?.(`The website address wasn't saved for ${row.workspace_id}: ${error.message}`);
     },
     target: cnameTarget(process.env),

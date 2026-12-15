@@ -6,7 +6,7 @@ import type { ToolContext, ToolDef, ToolResult, Trust } from "../agentLoop.ts";
 import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } from "../approvals.ts";
 import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
-import { siteOrigin, slugFor } from "./host.ts";
+import { slugFor } from "./host.ts";
 import { cleanSite } from "./schema.ts";
 import type { StoredSite } from "./siteTools.ts";
 
@@ -31,6 +31,8 @@ export type PublishDeps = {
   activity: (row: ActivityRow) => Promise<void>;
   /** SITES_DOMAIN. Empty when publishing isn't set up on this server. */
   sitesDomain: string;
+  /** The owner's own domain once it's live, like www.lopezplumbing.com, or null. Sites show only there. */
+  liveDomain: (workspaceId: string) => Promise<string | null>;
   log?: (message: string) => void;
 };
 
@@ -90,7 +92,10 @@ async function apply(tool: string, input: Record<string, unknown>, ws: string, d
   const st = await deps.state(ws);
   const slug = st?.slug ?? slugFor(draft.site.name, await deps.takenSlugs(slugFor(draft.site.name, new Set())));
   const version = await deps.publish(ws, draft, slug);
-  return `The website is live at ${siteOrigin(slug, deps)} (version ${version}). Changes show within a minute.`;
+  const domain = await deps.liveDomain(ws);
+  return domain
+    ? `The website is live at https://${domain} (version ${version}). Changes show within a minute.`
+    : `Version ${version} of the website is published. Visitors see it once the owner connects their own domain under the preview on your Pages tab.`;
 }
 
 const DEFS: Record<string, { description: string; input_schema: Record<string, unknown>; label: string }> = {
@@ -135,12 +140,14 @@ function writeTool(name: string, deps: PublishDeps): ToolDef {
 
 function statusTool(deps: PublishDeps): ToolDef {
   return {
-    definition: { name: "site_status", description: "Whether the website is live, its address, and its saved versions.", input_schema: { type: "object", properties: {} } },
+    definition: { name: "site_status", description: "Whether the website is published, the owner's domain it shows on, and its saved versions.", input_schema: { type: "object", properties: {} } },
     label: "Checking the website",
     async run(_input, c) {
       const st = await deps.state(c.workspace.id);
       if (!st) return { content: NO_SITE };
-      const where = st.liveVersion !== null && st.slug && deps.sitesDomain ? `Live at ${siteOrigin(st.slug, deps)}, version ${st.liveVersion}.` : "Not live. It's a draft on your Pages tab.";
+      const domain = st.liveVersion !== null ? await deps.liveDomain(c.workspace.id) : null;
+      const published = st.liveVersion === null ? "Not live. It's a draft on your Pages tab." : `Version ${st.liveVersion} is published, but no one can see it until the owner connects their own domain under the preview on your Pages tab.`;
+      const where = domain && st.liveVersion !== null ? `Live at https://${domain}, version ${st.liveVersion}.` : published;
       const list = st.versions.map((v) => `version ${v.version}, published ${v.at.slice(0, DATE_LEN)}${v.version === st.liveVersion ? " (live)" : ""}`);
       return { content: [where, ...(list.length ? ["Versions:", ...list] : [])].join("\n") };
     },

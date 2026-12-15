@@ -17,7 +17,8 @@ import { SitePhotos } from "./SitePhotos";
 import type { Workspace } from "./Settings";
 import { ErrorText } from "./ui";
 
-type Live = { slug: string | null; version: number | null; at: string | null };
+/** domain: the owner's own domain once it's live. Sites show only there. */
+type Live = { version: number | null; at: string | null; domain: string | null };
 type Loaded = { site: SiteDoc; pages: Page[]; live: Live } | null;
 type Device = "desktop" | "phone";
 
@@ -25,8 +26,23 @@ const BUILD_ASK = "Build me a website for my business. ";
 const PUBLISH_ASK = "Check my website one last time, then publish it.";
 const PUBLISH_AGAIN_ASK = "Publish the latest changes to my website.";
 
-/** The live site's address, once it's live and the server has a site domain. */
-export const liveUrl = (live: Live, sitesDomain: string): string | null => (live.version !== null && live.slug && sitesDomain ? `https://${live.slug}.${sitesDomain}` : null);
+/** The tag by the site's name: Live only once visitors can reach it on the owner's domain. */
+export const tagOf = (live: Live): { label: string; tone: string } => {
+  if (live.version === null) return { label: "Draft", tone: "amber" };
+  if (!live.domain) return { label: "Published", tone: "amber" };
+  return { label: "Live", tone: "green" };
+};
+
+/** What the owner reads under the preview: who can see the site right now. */
+export const shownText = (live: Live): string => {
+  if (live.version === null) return "This is a draft. Only your team can see it.";
+  const when = live.at ? `, published ${new Date(live.at).toLocaleDateString()}` : "";
+  if (!live.domain) return `Version ${live.version} is published${when}. No one can see it until you connect your own domain below.`;
+  return `This is your draft. Visitors see version ${live.version}${when}. Changes go live when you publish.`;
+};
+
+/** The live site's address: the owner's own domain, once the site is published and the domain is live. */
+export const liveUrl = (live: Live): string | null => (live.version !== null && live.domain ? `https://${live.domain}` : null);
 
 export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
   const [data, setData] = useState<Loaded | undefined>(undefined);
@@ -74,11 +90,14 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
       if (!live) return;
       if (e) return setError("We couldn't load your website. Try again.");
       if (!site) return setData(null);
-      const { data: pages, error: e2 } = await sb.from("site_pages").select("path, title, description, sections").eq("workspace_id", ws.id).eq("site_id", site.id).order("position").order("path");
+      const [{ data: pages, error: e2 }, { data: own }] = await Promise.all([
+        sb.from("site_pages").select("path, title, description, sections").eq("workspace_id", ws.id).eq("site_id", site.id).order("position").order("path"),
+        sb.from("site_domains").select("hostname").eq("workspace_id", ws.id).eq("state", "live").maybeSingle(),
+      ]);
       if (!live) return;
       if (e2) return setError("We couldn't load your website's pages. Try again.");
       setError("");
-      setData({ site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[], live: { slug: site.slug ?? null, version: site.live_version ?? null, at: site.published_at ?? null } });
+      setData({ site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[], live: { version: site.live_version ?? null, at: site.published_at ?? null, domain: (own?.hostname as string | undefined) ?? null } });
     })();
     return () => {
       live = false;
@@ -122,13 +141,13 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
       </div>
     );
 
-  const url = liveUrl(data.live, sitesDomain);
+  const url = liveUrl(data.live);
   const isLive = data.live.version !== null;
   return (
     <section className="site-prev" aria-label="Your website">
       <div className="po-bar">
         <b className="site-name">{data.site.name}</b>
-        {isLive ? <span className="tag green">Live</span> : <span className="tag amber">Draft</span>}
+        <span className={`tag ${tagOf(data.live).tone}`}>{tagOf(data.live).label}</span>
         {url ? (
           <a className="site-url" href={url} target="_blank" rel="noopener noreferrer">
             {url.replace("https://", "")}
@@ -170,7 +189,7 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
       <div className={`site-frame ${device}`}>
         <iframe key={`${page?.path}-${device}-${replay}`} ref={frame} title={`Preview of ${page?.title ?? "your website"}`} srcDoc={html} sandbox="allow-scripts allow-forms" />
       </div>
-      <p className="hint-s">{isLive ? `This is your draft. Visitors see version ${data.live.version}${data.live.at ? `, published ${new Date(data.live.at).toLocaleDateString()}` : ""}. Changes go live when you publish.` : "This is a draft. Only your team can see it."}</p>
+      <p className="hint-s">{shownText(data.live)}</p>
       <SitePhotos sb={sb} ws={ws} editor={editor} />
       <SiteDomain sb={sb} ws={ws} admin={can(ws.role, "changeTeam")} live={isLive} />
     </section>

@@ -295,12 +295,6 @@ export function publishDeps(db: SupabaseClient, log?: (message: string) => void)
     async publish(ws, doc, slug) {
       const { data, error } = await db.rpc("site_publish", { p_ws: ws, p_doc: doc, p_slug: slug });
       if (error) throw new Error(error.message);
-      // A workspace with no website gets the live site's address, so Arrowsterr starts tracking it.
-      const sitesDomain = hostEnv(process.env).sitesDomain;
-      if (sitesDomain) {
-        const { error: e2 } = await db.rpc("site_claim_website", { p_ws: ws, p_host: `${slug}.${sitesDomain}` });
-        if (e2) log?.(`The website address wasn't saved for ${ws}: ${e2.message}`);
-      }
       return Number(data);
     },
     async setLive(ws, version) {
@@ -309,6 +303,11 @@ export function publishDeps(db: SupabaseClient, log?: (message: string) => void)
     saveApproval: (a) => store.save(a),
     activity: (row) => store.activity(row),
     sitesDomain: hostEnv(process.env).sitesDomain,
+    async liveDomain(ws) {
+      const { data, error } = await db.from("site_domains").select("hostname").eq("workspace_id", ws).eq("state", "live").maybeSingle();
+      if (error) throw new Error(error.message);
+      return (data?.hostname as string | undefined) ?? null;
+    },
     log,
   };
 }

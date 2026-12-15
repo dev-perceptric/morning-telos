@@ -119,7 +119,9 @@ export function SiteDomain({ sb, ws, admin, live }: { sb: SupabaseClient; ws: Wo
             act({ hostname: input });
           }}
         >
-          <p className="hint-s">Put your site on the domain you already own, like the one on your business cards. You keep it where you bought it.{live ? "" : " Publish your site first, so people see it there."}</p>
+          <p className="hint-s">
+            Your site shows only on your own domain, so people can&apos;t see it until you connect one. Use the domain you already own, like the one on your business cards. No domain yet? Buy one at GoDaddy, Namecheap or any domain company for about $10 to $20 a year, then come back here.{live ? "" : " Publish your site too, so people see it there."}
+          </p>
           {admin ? (
             <div className="site-domain-row">
               <label className="sr" htmlFor="site-domain-input">
@@ -137,13 +139,19 @@ export function SiteDomain({ sb, ws, admin, live }: { sb: SupabaseClient; ws: Wo
       ) : null}
       {d && d.state === "live" ? (
         <div className="site-domain-live">
-          <p>
-            Your site is live at{" "}
-            <a href={`https://${d.hostname}`} target="_blank" rel="noopener noreferrer">
-              https://{d.hostname}
-            </a>{" "}
-            with a secure lock. It renews on its own, and your old address forwards here.
-          </p>
+          {live ? (
+            <p>
+              Your site is live at{" "}
+              <a href={`https://${d.hostname}`} target="_blank" rel="noopener noreferrer">
+                https://{d.hostname}
+              </a>{" "}
+              with a secure lock. The lock renews on its own.
+            </p>
+          ) : (
+            <p>
+              <b>{d.hostname}</b> is connected. Publish your site so people see it there.
+            </p>
+          )}
           {admin && !confirming ? (
             <button type="button" className="btn sm" onClick={() => setConfirming(true)}>
               Disconnect domain

@@ -1,6 +1,7 @@
-// Which requests are for a customer's live site. Customer sites live on their own domain (SITES_DOMAIN), never on the
-// app's, so they can't share the app's cookies. src/proxy.ts sends every request for a site host to
-// src/app/sites-render, and that route refuses the app's own hosts. Pure.
+// Which requests are for a customer's live site. Sites show only on the customer's own domain, which points at
+// customers.<SITES_DOMAIN> (our Cloudflare zone for them), never on the app's. src/proxy.ts sends every request for a
+// site host to src/app/sites-render, and that route refuses the app's own hosts. Hosts on SITES_DOMAIN itself reach
+// that route too and find no site. Pure.
 
 export type HostEnv = { sitesDomain: string; appHost: string };
 
@@ -10,9 +11,6 @@ const HOST_RE = /^([^:]+)(?::\d+)?$/;
 // Four numbers with dots, an IP address. Matches "149.56.19.140"; rejects "lopez.com".
 // https://regex101.com/?flavor=javascript&regex=%5E%5Cd%2B%5C.%5Cd%2B%5C.%5Cd%2B%5C.%5Cd%2B%24&testString=149.56.19.140
 const IP_RE = /^\d+\.\d+\.\d+\.\d+$/;
-// A site's own name on our domain: lowercase letters, digits and dashes. Matches "lopez-plumbing"; rejects "-lopez".
-// https://regex101.com/?flavor=javascript&regex=%5E%5Ba-z0-9%5D(%3F%3A%5Ba-z0-9-%5D%7B0%2C38%7D%5Ba-z0-9%5D)%3F%24&testString=lopez-plumbing
-export const SLUG_RE = /^[a-z0-9](?:[a-z0-9-]{0,38}[a-z0-9])?$/;
 
 // A dot at the very end of a host name. Matches the last "." in "lopez.com."; rejects "lopez.com".
 // https://regex101.com/?flavor=javascript&regex=%5C.%24&testString=lopez.com.
@@ -45,8 +43,8 @@ export function hostEnv(env: Record<string, string | undefined>): HostEnv {
 const isOurs = (host: string, env: HostEnv): boolean => host === env.appHost || host === "morningtelos.com" || host.endsWith(".morningtelos.com");
 
 /**
- * True when a request for this host is for a customer's site: one of ours on SITES_DOMAIN, or a domain a customer
- * connected. Hosts without a dot (the app's own container name, localhost) and IP addresses are the app's.
+ * True when a request for this host may be for a customer's site: a domain a customer connected, or a name on
+ * SITES_DOMAIN (which shows "no site here"). Hosts without a dot (the app's own container name, localhost) and IP addresses are the app's.
  * With no SITES_DOMAIN, no host is a site.
  */
 export function isSiteHost(header: string | null | undefined, env: HostEnv): boolean {
@@ -54,17 +52,6 @@ export function isSiteHost(header: string | null | undefined, env: HostEnv): boo
   if (!env.sitesDomain || !host.includes(".") || IP_RE.test(host) || isOurs(host, env)) return false;
   return host !== env.sitesDomain;
 }
-
-/** The site's slug when the host is <slug>.<SITES_DOMAIN>, else null (a custom domain, or not ours). */
-export function slugOfHost(host: string, env: HostEnv): string | null {
-  const suffix = `.${env.sitesDomain}`;
-  if (!env.sitesDomain || !host.endsWith(suffix)) return null;
-  const slug = host.slice(0, -suffix.length);
-  return SLUG_RE.test(slug) ? slug : null;
-}
-
-/** The site's address on our domain. */
-export const siteOrigin = (slug: string, env: Pick<HostEnv, "sitesDomain">): string => `https://${slug}.${env.sitesDomain}`;
 
 const SLUG_MAX = 40;
 const BASE36 = 36;
