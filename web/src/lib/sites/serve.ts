@@ -5,12 +5,11 @@
 // No cookies, ever. Pure apart from hashing.
 import { createHash } from "node:crypto";
 import { isOpen, whenText, type SlotDay } from "./bookingSlots.ts";
-import { GUARD_JS, MOTION_JS, renderPage, TURNSTILE_ORIGIN } from "./render.ts";
+import { MOTION_JS, renderPage } from "./render.ts";
 import type { Page, Section, SiteDoc } from "./schema.ts";
 import type { StoredSite } from "./siteTools.ts";
 
-/** turnstile: the Turnstile site key when this host's forms get the spam check (only on our own site domain). */
-export type LiveSite = { workspaceId: string; origin: string; doc: StoredSite; turnstile?: string };
+export type LiveSite = { workspaceId: string; origin: string; doc: StoredSite };
 /** What a host shows: a live site, a site that is offline (with its name), or a move to the site's main address. */
 export type Found = { live: LiveSite } | { offline: string } | { redirect: string } | null;
 
@@ -25,8 +24,6 @@ export type ServeDeps = {
   saveLead: (workspaceId: string, lead: FormLead) => Promise<void>;
   /** Emails the owner about the lead. Failures are the caller's to log; the visitor still sees thanks. */
   notify: (workspaceId: string, site: SiteDoc, lead: FormLead, origin: string) => Promise<void>;
-  /** Asks Turnstile whether a form's token is good. Throws when Turnstile can't be reached. */
-  human?: (token: string) => Promise<boolean>;
   openings: (workspaceId: string) => Promise<Openings>;
   /** Saves a booking request. False when someone asked for that time first. */
   book: (workspaceId: string, lead: FormLead, at: string, minutes: number) => Promise<boolean>;
@@ -60,33 +57,29 @@ const PAGE_MAX = 60;
 const AT_MAX = 40;
 const LIMITS = { name: NAME_MAX, email: EMAIL_MAX, phone: PHONE_MAX, message: MESSAGE_MAX, page: PAGE_MAX };
 
-const hashOf = (js: string) => `'sha256-${createHash("sha256").update(js).digest("base64")}'`;
-const policy = (guarded: boolean) =>
-  [
-    "default-src 'none'",
-    guarded ? `script-src ${hashOf(MOTION_JS)} ${hashOf(GUARD_JS)} ${TURNSTILE_ORIGIN}` : `script-src ${hashOf(MOTION_JS)}`,
-    ...(guarded ? [`frame-src ${TURNSTILE_ORIGIN}`, `connect-src 'self' ${TURNSTILE_ORIGIN}`] : ["connect-src 'self'"]),
-    "style-src 'unsafe-inline' https://fonts.googleapis.com",
-    "font-src https://fonts.gstatic.com",
-    "img-src https: data:",
-    "form-action 'self'",
-    "base-uri 'none'",
-    "frame-ancestors 'none'",
-  ].join("; ");
+const motionHash = createHash("sha256").update(MOTION_JS).digest("base64");
 /**
  * Only the motion script runs. Styles are inline, fonts come from Google, and photos from any https address. Pages
  * may read their own files (search tools read robots.txt that way).
  */
-export const SITE_CSP = policy(false);
-/** The same, plus Turnstile's loader, script and frame, for sites whose forms get the spam check. */
-export const GUARDED_CSP = policy(true);
+export const SITE_CSP = [
+  "default-src 'none'",
+  `script-src 'sha256-${motionHash}'`,
+  "connect-src 'self'",
+  "style-src 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src https://fonts.gstatic.com",
+  "img-src https: data:",
+  "form-action 'self'",
+  "base-uri 'none'",
+  "frame-ancestors 'none'",
+].join("; ");
 
-const html = (status: number, body: string, cache = false, csp = SITE_CSP): ServeResponse => ({
+const html = (status: number, body: string, cache = false): ServeResponse => ({
   status,
   body,
   headers: {
     "Content-Type": "text/html; charset=utf-8",
-    "Content-Security-Policy": csp,
+    "Content-Security-Policy": SITE_CSP,
     "Cache-Control": cache ? `public, max-age=${PAGE_CACHE}` : "no-store",
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin",
@@ -148,23 +141,6 @@ async function bookingReply(form: Record<string, string>, lead: FormLead, site: 
   return say(STATUS.ok, `Thanks. You asked for ${when}.`, `${site.doc.site.name} will confirm by email soon.`);
 }
 
-const TOKEN_MAX = 2048;
-/**
- * Turnstile's answer for a form, when the site has the check. If Turnstile can't be reached, the form still goes
- * through: the hidden field and the rate limits still stop most robots.
- */
-async function passed(form: Record<string, string>, site: LiveSite, deps: ServeDeps): Promise<boolean> {
-  if (!site.turnstile || !deps.human) return true;
-  const token = clip(form["cf-turnstile-response"], TOKEN_MAX);
-  if (!token) return false;
-  try {
-    return await deps.human(token);
-  } catch (e) {
-    deps.log?.(`Turnstile couldn't be reached, so the form went through: ${errText(e)}`);
-    return true;
-  }
-}
-
 async function formReply(req: ServeRequest, site: LiveSite, deps: ServeDeps): Promise<ServeResponse> {
   const form = req.form ?? {};
   const say = (status: number, heading: string, body: string) => html(status, notice(site.doc, heading, heading, body, deps.year));
@@ -172,7 +148,6 @@ async function formReply(req: ServeRequest, site: LiveSite, deps: ServeDeps): Pr
   if (clip(form.website, LIMITS.name)) return say(STATUS.ok, "Thanks. We got your message.", `${site.doc.site.name} will get back to you soon.`);
   const c = cleanForm(form);
   if (!c.ok) return say(STATUS.bad, "Something's missing.", c.error);
-  if (!(await passed(form, site, deps))) return say(STATUS.bad, "The spam check didn't finish.", "Go back, wait a few seconds, and send it again.");
   if (!(await deps.formAllowed(site.workspaceId, req.who))) return say(STATUS.tooMany, "Too many messages.", "Please wait a few minutes and try again, or call us.");
   if (form.kind === "booking") return bookingReply(form, c.lead, site, deps, say);
   await deps.saveLead(site.workspaceId, c.lead);
@@ -196,7 +171,5 @@ export async function serveSite(req: ServeRequest, deps: ServeDeps): Promise<Ser
   const pages = site.doc.pages.map((p) => ({ path: p.path, title: p.title }));
   if (!page) return html(STATUS.notFound, notice(site.doc, "Page not found", "This page isn't here.", "Try the home page, or use the menu above.", deps.year));
   const booking = page.sections.some((x) => x.type === "booking") ? (await deps.openings(site.workspaceId)).days : undefined;
-  const guarded = Boolean(site.turnstile && deps.human);
-  const body = renderPage(site.doc.site, page, { pages, year: deps.year, origin: site.origin, formAction: FORM_PATH, booking, turnstile: guarded ? site.turnstile : undefined });
-  return html(STATUS.ok, body, true, guarded ? GUARDED_CSP : SITE_CSP);
+  return html(STATUS.ok, renderPage(site.doc.site, page, { pages, year: deps.year, origin: site.origin, formAction: FORM_PATH, booking }), true);
 }

@@ -27,7 +27,7 @@ A fast, good-looking website for a small business, built from tested parts, that
 - make_photo: an AI photo from fal, for a spot with no real photo. Only for scenes that don't need to be real. At most 12 a day.
 - get_content_plan: the keywords each page should answer.
 - None of those publish. Every change stays a draft on the Pages tab.
-- site_status: whether the site is live, its address, and its saved versions.
+- site_status: whether the site is live on the owner's domain, and its saved versions.
 - publish_site: puts the draft live as a new version. It waits for the owner's OK unless you are on autopilot.
 - rollback_site: puts an older version back. take_site_offline: stops showing the site. Both wait for the owner's OK too.
 
@@ -43,13 +43,13 @@ A fast, good-looking website for a small business, built from tested parts, that
 8. Run review-the-design on the draft before you ask the owner to publish, and fix what it finds with update_section.
 9. Tell the owner the site is ready on your Pages tab, and ask what to change.
 10. When the owner asks to publish, run review-the-design again if the draft changed, then call publish_site. Tell them it waits for their OK in Approvals.
-11. After they approve, call site_status and give them the live address. Later changes stay in the draft until you publish again.
-12. If they want their own domain, like www.theirbusiness.com, send them to "Your own domain" under the preview on your Pages tab. An admin types the domain there and gets the two records to add. You can't connect it for them.
+11. The site shows only on the owner's own domain, like www.theirbusiness.com. No one can see it until they connect one. Send them to "Your own domain" under the preview on your Pages tab. An admin types the domain there and gets the two records to add. You can't connect it for them. If they have no domain, tell them to buy one at GoDaddy, Namecheap or any domain company first.
+12. After they approve, call site_status. Give them the address only if it says the site is live. Later changes stay in the draft until you publish again.
 
 ## Output
 - The pages and what each one is for, in a short list.
 - The look: the preset, the main color, the fonts and the motion level.
-- Where to see it: your Pages tab, and the live address once it's published.
+- Where to see it: your Pages tab, and the owner's own domain once it's published and connected.
 - What is missing, as [fill in] items the owner can send.
 
 ## Rules

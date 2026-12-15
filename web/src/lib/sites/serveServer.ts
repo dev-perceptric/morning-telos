@@ -1,7 +1,7 @@
-// The real deps for serveSite (src/lib/sites/serve.ts): the live site for a host (ours or the customer's own domain)
-// from the database, the form's spam limits, the lead, booking requests (open times come from Cleo's rules and the
-// workspace's time zone), and the emails to the owner. Sites are read with the server key, so each lookup is by the host's
-// own slug and nothing else. A host's site is kept for 30 seconds so busy sites don't hit the database on each view.
+// The real deps for serveSite (src/lib/sites/serve.ts): the live site for a customer's own domain from the database,
+// the form's spam limits, the lead, booking requests (open times come from Cleo's rules and the workspace's time zone),
+// and the emails to the owner. Sites are read with the server key, so each lookup is by the live domain and nothing
+// else. A host's site is kept for 30 seconds so busy sites don't hit the database on each view.
 import "server-only";
 import { createHash } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -10,9 +10,7 @@ import { appUrl } from "../emailKit.ts";
 import { cleanBooking, DEFAULT_BOOKING } from "../booking.ts";
 import { siteBookingEmail, siteLeadEmail } from "../emails.ts";
 import { adminClient, resendSettings } from "../serverAuth.ts";
-import { hostEnv, siteOrigin, slugOfHost } from "./host.ts";
 import { openSlots } from "./bookingSlots.ts";
-import { turnstileKeys, verifyTurnstile } from "./turnstile.ts";
 import type { Found, FormLead, Openings, ServeDeps } from "./serve.ts";
 import type { StoredSite } from "./siteTools.ts";
 
@@ -37,30 +35,19 @@ type SiteRow = { id: string; workspace_id: string; name: string; live_version: n
 const SITE_COLUMNS = "id, workspace_id, name, live_version";
 
 /** What a site shows at this origin: its live version, or the offline page. */
-async function shown(db: SupabaseClient, site: SiteRow, origin: string, turnstile?: string): Promise<Found> {
+async function shown(db: SupabaseClient, site: SiteRow, origin: string): Promise<Found> {
   if (site.live_version === null) return { offline: String(site.name) };
   const { data: v, error } = await db.from("site_versions").select("doc").eq("site_id", site.id).eq("workspace_id", site.workspace_id).eq("version", site.live_version).maybeSingle();
   if (error) throw new Error(error.message);
   if (!v) return { offline: String(site.name) };
-  return { live: { workspaceId: String(site.workspace_id), origin, doc: v.doc as StoredSite, ...(turnstile ? { turnstile } : {}) } };
+  return { live: { workspaceId: String(site.workspace_id), origin, doc: v.doc as StoredSite } };
 }
 
 /**
- * The site for a host: <slug>.<SITES_DOMAIN>, which moves to the site's own domain once that's live, or a
- * customer's own domain that Cloudflare says is live (src/lib/sites/domains.ts).
+ * The site for a host: a customer's own domain that Cloudflare says is live (src/lib/sites/domains.ts). Sites have no
+ * address on our domain, so every other host finds nothing.
  */
 async function lookup(db: SupabaseClient, host: string): Promise<Found> {
-  const env = hostEnv(process.env);
-  const slug = slugOfHost(host, env);
-  if (slug) {
-    const { data: site, error } = await db.from("sites").select(SITE_COLUMNS).eq("slug", slug).maybeSingle();
-    if (error) throw new Error(error.message);
-    if (!site) return null;
-    const { data: own, error: e2 } = await db.from("site_domains").select("hostname").eq("site_id", site.id).eq("state", "live").maybeSingle();
-    if (e2) throw new Error(e2.message);
-    if (own && site.live_version !== null) return { redirect: `https://${own.hostname}` };
-    return shown(db, site as SiteRow, siteOrigin(slug, env), turnstileKeys().site);
-  }
   const { data: domain, error } = await db.from("site_domains").select("site_id, workspace_id").eq("hostname", host).eq("state", "live").maybeSingle();
   if (error) throw new Error(error.message);
   if (!domain) return null;
@@ -108,12 +95,10 @@ async function ownerEmails(db: SupabaseClient, ws: string): Promise<{ emails: st
   return { emails, workspace: String(w?.name ?? "") };
 }
 
-export function serveDeps(log: (message: string) => void, ip = ""): ServeDeps {
+export function serveDeps(log: (message: string) => void): ServeDeps {
   const db = adminClient();
   if (!db) throw new Error("The server key isn't set.");
-  const keys = turnstileKeys();
   return {
-    ...(keys.secret ? { human: (token: string) => verifyTurnstile(token, keys.secret, ip) } : {}),
     async find(host) {
       const hit = cache.get(host);
       if (hit && Date.now() - hit.at < CACHE_MS) return hit.found;

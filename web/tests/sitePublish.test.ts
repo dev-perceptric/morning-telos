@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { ToolContext, ToolDef } from "../src/lib/agentLoop.ts";
-import { hostEnv, hostOf, isSiteHost, siteOrigin, slugFor, slugOfHost } from "../src/lib/sites/host.ts";
+import { hostEnv, hostOf, isSiteHost, slugFor } from "../src/lib/sites/host.ts";
 import { isSiteApproval, publishToolSource, runSiteApproval, SITE_PRODUCT, type PublishDeps, type SiteState } from "../src/lib/sites/publish.ts";
 import { cleanSite } from "../src/lib/sites/schema.ts";
 import type { StoredSite } from "../src/lib/sites/siteTools.ts";
@@ -32,11 +32,7 @@ test("only customer hosts are sites", () => {
   assert.equal(isSiteHost("lopez.mtsites.com", hostEnv({})), false, "no SITES_DOMAIN means no sites");
 });
 
-test("slugs come from the host and the business name", () => {
-  assert.equal(slugOfHost("lopez-plumbing.mtsites.com", ENV), "lopez-plumbing");
-  assert.equal(slugOfHost("a.b.mtsites.com", ENV), null);
-  assert.equal(slugOfHost("www.lopez.com", ENV), null);
-  assert.equal(siteOrigin("lopez", ENV), "https://lopez.mtsites.com");
+test("slugs come from the business name", () => {
   assert.equal(slugFor("José's Plumbing & Heating", new Set()), "jose-s-plumbing-heating");
   assert.equal(slugFor("Lopez", new Set(["lopez", "lopez-2"])), "lopez-3");
   assert.ok(slugFor("!!!", new Set()).length > 0);
@@ -50,7 +46,7 @@ const SITE = { name: "Lopez Plumbing", theme: { preset: "warm" }, pages: [{ path
 const DRAFT = ((c) => (c.ok ? c.value : assert.fail(c.error)))(cleanSite(SITE)) as StoredSite;
 
 /** A fake database: one draft, its versions, and every approval and write. */
-function fake(o: { domain?: string; draft?: StoredSite | null; taken?: string[] } = {}) {
+function fake(o: { domain?: string; draft?: StoredSite | null; taken?: string[]; own?: string } = {}) {
   const box = { draft: o.draft === undefined ? structuredClone(DRAFT) : o.draft, state: { slug: null, liveVersion: null, versions: [] } as SiteState, approvals: [] as Record<string, unknown>[], activity: [] as string[], writes: [] as string[] };
   const deps: PublishDeps = {
     load: async (ws) => (ws === WS.id ? box.draft : null),
@@ -74,6 +70,7 @@ function fake(o: { domain?: string; draft?: StoredSite | null; taken?: string[] 
       box.activity.push(row.text);
     },
     sitesDomain: o.domain ?? "mtsites.com",
+    liveDomain: async (ws) => (ws === WS.id ? (o.own ?? null) : null),
   };
   return { deps, box };
 }
@@ -108,20 +105,19 @@ test("publish_site saves an approval, and the approval puts the site live", asyn
 
   const done = await runSiteApproval({ workspace_id: "w1", agent: "web", product: SITE_PRODUCT, tool: "publish_site", input: {} }, f.deps);
   assert.equal(done.ok, true);
-  has(done.text, "https://lopez-plumbing-2.mtsites.com");
-  has(done.text, "version 1");
+  has(done.text, "Version 1 of the website is published");
+  has(done.text, "connects their own domain");
   assert.deepEqual(f.box.writes, ["publish w1 lopez-plumbing-2 1"]);
 
   const again = await runSiteApproval({ workspace_id: "w1", agent: "web", product: SITE_PRODUCT, tool: "publish_site", input: {} }, f.deps);
-  has(again.text, "lopez-plumbing-2.mtsites.com");
-  has(again.text, "version 2");
+  has(again.text, "Version 2");
 });
 
 test("on autopilot the change runs at once", async () => {
-  const f = fake();
+  const f = fake({ own: "www.lopezplumbing.com" });
   const { run } = await tools(f, AUTOPILOT);
   const r = await run("publish_site");
-  has(String(r.content), "live at https://lopez-plumbing.mtsites.com");
+  has(String(r.content), "live at https://www.lopezplumbing.com (version 1)");
   assert.equal(f.box.approvals.length, 0);
   has(f.box.activity[0], "autopilot");
 });
@@ -137,7 +133,7 @@ test("publishing needs a site domain, a draft and a draft that checks out", asyn
 });
 
 test("rollback and offline check the versions first", async () => {
-  const f = fake();
+  const f = fake({ own: "www.lopezplumbing.com" });
   const t = await tools(f, AUTOPILOT);
   has(String((await t.run("take_site_offline")).content), "isn't live");
   await t.run("publish_site");
@@ -147,7 +143,7 @@ test("rollback and offline check the versions first", async () => {
   has(String((await t.run("rollback_site", { version: "x" })).content), "version number");
   has(String((await t.run("rollback_site", { version: 1 })).content), "Version 1");
   assert.equal(f.box.state.liveVersion, 1);
-  has(String((await t.run("site_status")).content), "Live at https://lopez-plumbing.mtsites.com, version 1.");
+  has(String((await t.run("site_status")).content), "Live at https://www.lopezplumbing.com, version 1.");
   has(String((await t.run("site_status")).content), "version 1, published 2027-01-08 (live)");
   has(String((await t.run("take_site_offline")).content), "offline");
   assert.equal(f.box.state.liveVersion, null);
@@ -168,4 +164,10 @@ test("an approval runs only for Archon's own known change, checked again", async
   const r = await runSiteApproval(base, failing.deps);
   assert.equal(r.ok, false);
   has(r.text, "couldn't be changed");
+});
+
+test("a published site without the owner's domain says no one can see it yet", async () => {
+  const t = await tools(fake(), AUTOPILOT);
+  await t.run("publish_site");
+  has(String((await t.run("site_status")).content), "Version 1 is published, but no one can see it until the owner connects their own domain");
 });
