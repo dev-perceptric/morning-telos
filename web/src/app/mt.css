@@ -1211,6 +1211,7 @@ p.trust-err{margin-top:8px}
 .site-prev{margin-bottom:32px}
 .site-name{font-size:15px;font-weight:600}
 .site-url{font-size:13px;color:var(--ink-2);text-decoration:underline;text-underline-offset:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:260px}
+.site-stats{font-size:13.5px;color:var(--ink-2);margin-top:6px}
 .site-pick{height:32px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:13px;color:var(--ink)}
 .site-frame{border-radius:var(--r);box-shadow:inset 0 0 0 1px var(--line);background:var(--sunk);padding:12px;display:flex;justify-content:center}
 .site-frame iframe{display:block;width:100%;height:min(72vh,760px);border:0;border-radius:10px;background:#fff;box-shadow:var(--sh),0 0 0 1px var(--line)}

@@ -24,14 +24,15 @@ const PROMPT_MAX = 1000;
 const ALT_MAX = 200;
 const err = (content: string): ToolResult => ({ content, isError: true });
 const str = (v: unknown): string => (typeof v === "string" ? v.trim() : "");
-const line = (p: SitePhoto): string => `- ${p.src} (${p.width}x${p.height}, ${p.source === "ai" ? "AI photo" : "the owner's photo"}): ${p.alt}`;
+const KIND: Record<SitePhoto["source"], string> = { upload: "the owner's photo", site: "from the old website", ai: "AI photo" };
+const line = (p: SitePhoto): string => `- ${p.src} (${p.width}x${p.height}, ${KIND[p.source]}): ${p.alt}`;
 
 export function photoTools(deps: PhotoDeps): ToolDef[] {
   const list: ToolDef = {
     definition: {
       name: "list_photos",
       description:
-        "List the photos the owner uploaded on your Pages tab and the AI photos you made before, with each one's address, size and alt text. Use these addresses in sections as {src, alt}. The owner's own photos come first; use them before anything else.",
+        "List the photos the owner uploaded on your Pages tab, the ones brought over from their old website, and the AI photos you made before, with each one's address, size and alt text. Use these addresses in sections as {src, alt}. Use the owner's uploads first, then photos from their old website, and AI photos last.",
       input_schema: { type: "object", properties: {} },
     },
     label: "Looking at the photos",
@@ -40,7 +41,8 @@ export function photoTools(deps: PhotoDeps): ToolDef[] {
       if (!all.length) return { content: "There are no photos yet. Ask the owner to add some on your Pages tab, under the preview. Photos in Knowledge work too." };
       const own = all.filter((p) => p.source === "upload");
       const ai = all.filter((p) => p.source === "ai");
-      return { content: [own.length ? `The owner's photos:\n${own.map(line).join("\n")}` : "The owner hasn't uploaded photos.", ai.length ? `AI photos you made:\n${ai.map(line).join("\n")}` : ""].filter(Boolean).join("\n\n") };
+      const old = all.filter((p) => p.source === "site");
+      return { content: [own.length ? `The owner's photos:\n${own.map(line).join("\n")}` : "The owner hasn't uploaded photos.", old.length ? `Photos from the owner's old website (import_site):\n${old.map(line).join("\n")}` : "", ai.length ? `AI photos you made:\n${ai.map(line).join("\n")}` : ""].filter(Boolean).join("\n\n") };
     },
   };
 

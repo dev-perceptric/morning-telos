@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { EFFECTS, MOTION_LEVELS, SECTIONS, SECTION_TYPES, catalogText, type MotionLevel } from "../src/lib/sites/catalog.ts";
+import { secretAsk } from "../src/lib/sites/safety.ts";
 import { buttonInk, cleanPage, cleanSection, cleanSite, cleanTheme, contrast, httpsUrl, type Page, type Section, type SiteDoc } from "../src/lib/sites/schema.ts";
 import { MOTION_CSS, MOTION_JS, PREVIEW_JS, effectFor, esc, renderPage, siteCss } from "../src/lib/sites/render.ts";
 
@@ -246,4 +247,51 @@ test("count-up shows the real number in the page, so it reads right without the 
   assert.ok(html.includes('<span data-count="212">212</span>'));
   const calm = render(site("off"), page([section("proof")]));
   assert.ok(!calm.includes("data-count") && calm.includes("4.9"));
+});
+
+// The only fields a live page's forms may have: the hidden ones, the honeypot, name, email, phone, a message and a time.
+const FORM_FIELDS = new Set(["kind", "section", "page", "website", "name", "email", "phone", "message", "at"]);
+// The name of each input, textarea or select on a page. Matches name="email" in <input name="email" type="email">.
+// https://regex101.com/?flavor=javascript&flags=g&regex=%3C(%3F%3Ainput%7Ctextarea%7Cselect)%5Cb%5B%5E%3E%5D*%5Cbname%3D%22(%5B%5E%22%5D%2B)%22&testString=%3Cinput%20name%3D%22email%22%20type%3D%22email%22%3E
+const FIELD_RE = /<(?:input|textarea|select)\b[^>]*\bname="([^"]+)"/g;
+
+test("no section can put a password, card or other secret field on a live page", () => {
+  const all = SECTION_TYPES.filter((t) => t !== "header" && t !== "footer").map((t) => section(t));
+  const slots = [{ label: "Monday", slots: [{ at: "2027-03-15T14:00:00.000Z", label: "9:00 AM" }] }];
+  const html = renderPage(site(), page(all), { pages: PAGES, year: YEAR, origin: "https://www.lopez.com", formAction: "/__form", booking: slots });
+  const names = [...html.matchAll(FIELD_RE)].map((m) => m[1]);
+  assert.ok(names.includes("email") && names.includes("at"), "the contact and booking forms are on the page");
+  for (const n of names) assert.ok(FORM_FIELDS.has(n), `a form asks for "${n}"`);
+  assert.doesNotMatch(html, /type="password"|autocomplete="cc-|autocomplete="(?:current|new)-password"/);
+});
+
+test("only live pages link to Report this site", () => {
+  const p = page([section("faq")]);
+  assert.match(renderPage(site(), p, { pages: PAGES, year: YEAR, origin: "https://www.lopez.com" }), /href="\/__report"/);
+  assert.doesNotMatch(render(site(), p, true), /__report/);
+  assert.doesNotMatch(render(site(), p), /__report/);
+});
+
+test("a site whose words ask visitors for a secret can't be published, and normal words pass", () => {
+  const doc = { site: site(), pages: [page([section("faq")]), { ...page([section("about")]), path: "/services" }] };
+  assert.equal(secretAsk(doc), null);
+  const asks = [
+    ["Enter your card number and CVV below.", "card number"],
+    ["Log in with your bank login to pay.", "bank login"],
+    ["Send us your Password to verify.", "Password"],
+    ["Text us the verification code we sent.", "verification code"],
+    ["We need your social security number.", "social security number"],
+  ];
+  for (const [text, word] of asks) {
+    const bad = structuredClone(doc);
+    bad.pages[1].sections = [section("about", { text })];
+    const why = secretAsk(bad);
+    assert.ok(why?.includes(`"${word}"`) && why.includes("The page /services"), `${text}: ${why}`);
+  }
+  const inFooter = structuredClone(doc);
+  inFooter.site.footer = section("footer", { id: "footer", text: "Pay with your PIN number." });
+  assert.ok(secretAsk(inFooter)?.startsWith("The footer"));
+  const fine = structuredClone(doc);
+  fine.pages[1].sections = [section("about", { text: "Passport photos and card printing, same day. We take cards and cash." })];
+  assert.equal(secretAsk(fine), null);
 });

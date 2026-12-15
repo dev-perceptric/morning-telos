@@ -4,8 +4,10 @@ import test from "node:test";
 import type { ToolContext, ToolDef } from "../src/lib/agentLoop.ts";
 import { siteToolSource, type SiteToolDeps, type StoredSite } from "../src/lib/sites/siteTools.ts";
 
-const WS = { id: "w1", name: "B", website: null } as ToolContext["workspace"];
-const ctx = (agent: ToolContext["agent"]): ToolContext => ({ workspace: WS, agent, threadId: "t1", trust: 0, emit: () => {} });
+const WS = { id: "w1", name: "B", website: null, plan: "internal" } as ToolContext["workspace"];
+/** A workspace in its free trial, which allows 5 pages (src/lib/plans.ts). */
+const TRIAL = { ...WS, plan: "trial", trial_ends_at: "2999-01-01T00:00:00Z" } as ToolContext["workspace"];
+const ctx = (agent: ToolContext["agent"], workspace = WS): ToolContext => ({ workspace, agent, threadId: "t1", trust: 0, emit: () => {} });
 
 const HERO = { type: "hero", variant: "centered", heading: "Same-day plumbing in Austin", button: { label: "Book now", to: "#book" } };
 const FAQ = { type: "faq", items: [{ q: "Weekends?", a: "Yes." }] };
@@ -38,10 +40,10 @@ function fake() {
   return { deps, box };
 }
 
-async function tools(f = fake()) {
+async function tools(f = fake(), workspace = WS) {
   const list = (await siteToolSource(f.deps)(ctx("web"))).tools as ToolDef[];
   const by = Object.fromEntries(list.map((t) => [t.definition.name, t]));
-  const run = (name: string, input: Record<string, unknown>) => by[name].run(input, ctx("web"));
+  const run = (name: string, input: Record<string, unknown>) => by[name].run(input, ctx("web", workspace));
   return { run, box: f.box, names: list.map((t) => t.definition.name) };
 }
 
@@ -53,6 +55,7 @@ const ids = (s: StoredSite | null, path = "/") => s?.pages.find((p) => p.path ==
 test("only Archon gets the site tools, and they make no outside changes", async () => {
   const f = fake();
   assert.equal((await siteToolSource(f.deps)(ctx("sales"))).tools.length, 0);
+  assert.deepEqual((await siteToolSource(f.deps)(ctx("seo"))).tools.map((t) => t.definition.name), ["list_site_pages"]);
   const { names } = await tools(f);
   assert.deepEqual(names, ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme"]);
   const list = (await siteToolSource(f.deps)(ctx("web"))).tools;
@@ -151,4 +154,34 @@ test("set_theme changes only what is sent and refuses colors that are hard to re
   assert.equal((await run("set_theme", { name: "" })).isError, true);
   assert.equal((await run("set_theme", { name: "Lopez & Sons" })).isError, undefined);
   assert.equal(box.s?.site.name, "Lopez & Sons");
+});
+
+const TRIAL_PAGES = 5;
+const page = (n: number) => ({ path: `/p${n}`, title: `Page ${n}`, sections: [FAQ] });
+
+test("the plan caps the pages: create_site and save_page say when the site is full", async () => {
+  const many = { ...SITE, pages: [...SITE.pages, ...Array.from({ length: TRIAL_PAGES }, (_, i) => page(i))] };
+  const t = await tools(fake(), TRIAL);
+  const r = await t.run("create_site", many);
+  assert.equal(r.isError, true);
+  has(r.content, "Free trial plan allows 5 pages");
+  assert.equal(t.box.writes.length, 0);
+  await t.run("create_site", { ...SITE, pages: many.pages.slice(0, TRIAL_PAGES) });
+  const full = await t.run("save_page", page(TRIAL_PAGES));
+  assert.equal(full.isError, true);
+  has(full.content, "Billing page");
+  const same = await t.run("save_page", { ...page(0), title: "Still fine" });
+  assert.equal(same.isError, undefined, "replacing a page is always fine");
+});
+
+test("list_site_pages shows Theseus every page and the plan's limit, and only reads", async () => {
+  const f = fake();
+  const [list] = (await siteToolSource(f.deps)(ctx("seo"))).tools as ToolDef[];
+  has((await list.run({}, ctx("seo"))).content, "no website");
+  await (await tools(f)).run("create_site", { ...SITE, pages: [{ ...SITE.pages[0], description: "Same-day plumbing." }, page(1)] });
+  const out = (await list.run({}, ctx("seo", TRIAL))).content;
+  has(out, "2 of 5 pages");
+  has(out, '/ "Lopez Plumbing | Austin": Same-day plumbing.');
+  has(out, '/p1 "Page 1"');
+  assert.ok(!list.write);
 });

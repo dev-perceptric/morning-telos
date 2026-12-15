@@ -14,18 +14,22 @@ export type Plan = {
   aiAllowance: number; // US dollars of Claude a month, the most one workspace can spend on AI
   // AI questions Theseus tracks in Arrowsterr. Each one is asked of every AI tool daily, about $0.27 a month (Arrowsterr's cost_ledger).
   aiQuestions: number;
+  /** Most pages the website Archon builds may have (src/lib/sites/). */
+  sitePages: number;
+  /** Most megabytes of website photos, all sizes counted (039_site_photos.sql). */
+  photoMb: number;
 };
 
 export const TRIAL_DAYS = 14;
 
 export const PLANS: Record<PlanId, Plan> = {
   // 14 days free, no card. Starts when the person signs up (trial_from_signup in schema.sql).
-  trial: { id: "trial", name: "Free trial", price: 0, aiAllowance: 5, aiQuestions: 15 },
-  starter: { id: "starter", name: "Starter", price: 49, aiAllowance: 12, aiQuestions: 15 },
-  pro: { id: "pro", name: "Pro", price: 149, aiAllowance: 50, aiQuestions: 40 },
+  trial: { id: "trial", name: "Free trial", price: 0, aiAllowance: 5, aiQuestions: 15, sitePages: 5, photoMb: 50 },
+  starter: { id: "starter", name: "Starter", price: 49, aiAllowance: 12, aiQuestions: 15, sitePages: 10, photoMb: 250 },
+  pro: { id: "pro", name: "Pro", price: 149, aiAllowance: 50, aiQuestions: 40, sitePages: 20, photoMb: 1000 },
   // Our own workspaces. Never sold and never set by Stripe: staff set it in the database (015_internal_plan.sql).
   // The allowance is high enough to never stop the team.
-  internal: { id: "internal", name: "Internal", price: 0, aiAllowance: 1_000_000, aiQuestions: 500 },
+  internal: { id: "internal", name: "Internal", price: 0, aiAllowance: 1_000_000, aiQuestions: 500, sitePages: 20, photoMb: 5000 },
 };
 
 /** Plans sold by card. */
@@ -82,6 +86,12 @@ export function effectivePlan(ws: PlanFields, now = Date.now()): PlanState {
   }
   return { plan: "expired", trial: false, daysLeft: 0, paid: false, status, aiAllowance: 0 };
 }
+
+/** Most pages the website may have on this plan. None once the plan has ended. */
+export const sitePageLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].sitePages);
+const BYTES_PER_MB = 1_048_576;
+/** Most bytes of website photos on this plan. None once the plan has ended. */
+export const photoByteLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].photoMb * BYTES_PER_MB);
 
 /** How many AI questions Theseus may track for a workspace on this plan. None once the plan has ended. */
 export const questionLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].aiQuestions);

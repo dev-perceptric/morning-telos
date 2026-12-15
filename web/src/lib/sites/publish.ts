@@ -7,6 +7,7 @@ import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } fr
 import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
 import { slugFor } from "./host.ts";
+import { secretAsk } from "./safety.ts";
 import { cleanSite } from "./schema.ts";
 import type { StoredSite } from "./siteTools.ts";
 
@@ -14,7 +15,8 @@ import type { StoredSite } from "./siteTools.ts";
 export const SITE_PRODUCT = "site";
 export const isSiteApproval = (ap: Pick<Approval, "product">) => ap.product === SITE_PRODUCT;
 
-export type SiteState = { slug: string | null; liveVersion: number | null; versions: { version: number; at: string }[] };
+/** takenDown: our team took the site down (the Staff console), so it can't be published until they restore it. */
+export type SiteState = { slug: string | null; liveVersion: number | null; takenDown: boolean; versions: { version: number; at: string }[] };
 
 export type PublishDeps = {
   /** The draft: the site and its pages, or null. */
@@ -33,6 +35,10 @@ export type PublishDeps = {
   sitesDomain: string;
   /** The owner's own domain once it's live, like www.lopezplumbing.com, or null. Sites show only there. */
   liveDomain: (workspaceId: string) => Promise<string | null>;
+  /** The most pages the workspace's plan allows now (plans.ts). */
+  pageLimit: (workspaceId: string) => Promise<number>;
+  /** Adds Theseus's weekly page routine the first time a site goes live. False when it was added before. */
+  weeklyRoutine: (workspaceId: string) => Promise<boolean>;
   log?: (message: string) => void;
 };
 
@@ -40,6 +46,9 @@ const AGENT = "web";
 const AUTOPILOT: Trust = 2;
 const NOT_SET_UP = "Publishing isn't set up on this server yet. The site stays a draft on your Pages tab.";
 const NO_SITE = "There's no site yet. Make one with create_site.";
+const TAKEN_DOWN = "Our team took this website down because it broke the rules for sites we host. The owner can reply to our email or write to support to talk about it.";
+/** What Archon tells the owner when the weekly page routine is added. */
+export const WEEKLY_NOTE = "From now on, every Monday Theseus picks a search people make that no page answers yet, and Archon adds a page for it. Each one waits for your OK. Change or stop it on the Routines page.";
 
 /** Error text kept in logs and activity. */
 const ERR_MAX = 300;
@@ -57,8 +66,13 @@ const CHECKS: Record<string, (input: Record<string, unknown>, ws: string, deps: 
     if (!deps.sitesDomain) return { ok: false, error: NOT_SET_UP };
     const draft = await deps.load(ws);
     if (!draft) return { ok: false, error: NO_SITE };
+    if ((await deps.state(ws))?.takenDown) return { ok: false, error: TAKEN_DOWN };
     const c = cleanSite({ ...draft.site, pages: draft.pages });
     if (!c.ok) return { ok: false, error: `The draft has a problem to fix first: ${c.error}` };
+    const limit = await deps.pageLimit(ws);
+    if (draft.pages.length > limit) return { ok: false, error: `The draft has ${draft.pages.length} pages, and the plan allows ${limit}. Remove some pages, or the owner can move to a bigger plan on the Billing page.` };
+    const secret = secretAsk(draft);
+    if (secret) return { ok: false, error: secret };
     return { ok: true, input: {}, change: { title: "Publish the website", why: "Puts the draft on your Pages tab live for anyone to visit." } };
   },
   rollback_site: async (input, ws, deps) => {
@@ -66,6 +80,7 @@ const CHECKS: Record<string, (input: Record<string, unknown>, ws: string, deps: 
     if (!version) return { ok: false, error: "Give the version number to put back, from site_status." };
     const st = await deps.state(ws);
     if (!st) return { ok: false, error: NO_SITE };
+    if (st.takenDown) return { ok: false, error: TAKEN_DOWN };
     if (!st.versions.some((v) => v.version === version)) return { ok: false, error: `There's no version ${version}. Call site_status to see them.` };
     if (st.liveVersion === version) return { ok: false, error: `Version ${version} is already live.` };
     return { ok: true, input: { version }, change: { title: `Put version ${version} of the website back`, why: "Visitors see that version again. The draft doesn't change." } };
@@ -93,9 +108,14 @@ async function apply(tool: string, input: Record<string, unknown>, ws: string, d
   const slug = st?.slug ?? slugFor(draft.site.name, await deps.takenSlugs(slugFor(draft.site.name, new Set())));
   const version = await deps.publish(ws, draft, slug);
   const domain = await deps.liveDomain(ws);
-  return domain
+  const weekly = await deps.weeklyRoutine(ws).catch((e) => {
+    deps.log?.(`The weekly page routine wasn't added for ${ws}: ${errText(e)}`);
+    return false;
+  });
+  const line = domain
     ? `The website is live at https://${domain} (version ${version}). Changes show within a minute.`
     : `Version ${version} of the website is published. Visitors see it once the owner connects their own domain under the preview on your Pages tab.`;
+  return weekly ? `${line} ${WEEKLY_NOTE}` : line;
 }
 
 const DEFS: Record<string, { description: string; input_schema: Record<string, unknown>; label: string }> = {
@@ -146,6 +166,7 @@ function statusTool(deps: PublishDeps): ToolDef {
       const st = await deps.state(c.workspace.id);
       if (!st) return { content: NO_SITE };
       const domain = st.liveVersion !== null ? await deps.liveDomain(c.workspace.id) : null;
+      if (st.takenDown) return { content: TAKEN_DOWN };
       const published = st.liveVersion === null ? "Not live. It's a draft on your Pages tab." : `Version ${st.liveVersion} is published, but no one can see it until the owner connects their own domain under the preview on your Pages tab.`;
       const where = domain && st.liveVersion !== null ? `Live at https://${domain}, version ${st.liveVersion}.` : published;
       const list = st.versions.map((v) => `version ${v.version}, published ${v.at.slice(0, DATE_LEN)}${v.version === st.liveVersion ? " (live)" : ""}`);

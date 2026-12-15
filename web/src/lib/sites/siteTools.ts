@@ -4,6 +4,7 @@
 // later and goes through approvals. Only Archon gets these tools. Pure: the database comes in as deps
 // (src/lib/teamTools.ts wires the real one).
 import type { ToolDef, ToolResult } from "../agentLoop.ts";
+import { effectivePlan, PLANS, sitePageLimit, type EffectivePlan } from "../plans.ts";
 import type { ToolSource } from "../toolRegistry.ts";
 import { CHROME, MAX_PAGES, catalogText, type SectionType } from "./catalog.ts";
 import { cleanChrome, cleanName, cleanPage, cleanSection, cleanSite, cleanTheme, type Page, type Section, type SiteDoc } from "./schema.ts";
@@ -35,6 +36,16 @@ const str = (v: unknown): string => (typeof v === "string" ? v.trim() : "");
 const pathIn = (v: unknown): string => str(v).toLowerCase() || HOME;
 const isChrome = (v: unknown): v is { type: "header" | "footer" } =>
   typeof v === "object" && v !== null && CHROME.includes((v as { type?: unknown }).type as SectionType);
+
+/** The most pages this workspace's plan allows. */
+export const pageLimit = (ws: ToolContextWorkspace): number => Math.min(MAX_PAGES, sitePageLimit(effectivePlan(ws).plan));
+type ToolContextWorkspace = Parameters<typeof effectivePlan>[0];
+const planName = (p: EffectivePlan) => (p === "expired" ? "ended plan" : `${PLANS[p].name} plan`);
+/** What Archon says when the plan's page limit is reached. */
+export const pagesFull = (ws: ToolContextWorkspace): string => {
+  const plan = effectivePlan(ws).plan;
+  return `The ${planName(plan)} allows ${pageLimit(ws)} pages. Remove a page first, or the owner can move to a bigger plan on the Billing page.`;
+};
 
 const outline = (p: Page): string => `${p.path} "${p.title}": ${p.sections.map((s) => `${s.id} (${s.type} ${s.variant}${s.motion ? `, ${s.motion}` : ""})`).join(", ")}`;
 
@@ -117,6 +128,7 @@ export function siteTools(deps: SiteToolDeps): ToolDef[] {
         return err("This business already has a site. Change it with update_section, save_page and set_theme, or pass replace: true to start over once the owner says so.");
       const c = cleanSite(input);
       if (!c.ok) return err(c.error);
+      if (c.value.pages.length > pageLimit(ctx.workspace)) return err(pagesFull(ctx.workspace));
       await deps.create(ws, c.value);
       return { content: `Built the draft site "${c.value.site.name}" with ${c.value.pages.length} page${c.value.pages.length === 1 ? "" : "s"}:\n${c.value.pages.map(outline).join("\n")}\n${SEEN}` };
     },
@@ -135,7 +147,7 @@ export function siteTools(deps: SiteToolDeps): ToolDef[] {
         const c = cleanPage(input);
         if (!c.ok) return err(c.error);
         const i = s.pages.findIndex((p) => p.path === c.value.path);
-        if (i < 0 && s.pages.length >= MAX_PAGES) return err(`The site has ${MAX_PAGES} pages, the most it can have. Remove one first.`);
+        if (i < 0 && s.pages.length >= pageLimit(ctx.workspace)) return err(pagesFull(ctx.workspace));
         await deps.savePage(ws, c.value, i < 0 ? s.pages.length : i);
         return { content: `${i < 0 ? "Added" : "Replaced"} the page ${outline(c.value)}. ${SEEN}` };
       });
@@ -288,8 +300,28 @@ export function siteTools(deps: SiteToolDeps): ToolDef[] {
   return [read, create, savePage, removePage, updateSection, removeSection, moveSection, setTheme];
 }
 
-/** The site tools for Archon only. */
+/** The pages of the website, so Theseus can pick a keyword no page answers yet. Only reads. */
+export function sitePagesTool(deps: Pick<SiteToolDeps, "load">): ToolDef {
+  return {
+    definition: {
+      name: "list_site_pages",
+      description: "List the pages of the website Archon built on our builder: each page's path, title and search description. Use it before you suggest a new page, so you never pick one it already has.",
+      input_schema: { type: "object", properties: {} },
+    },
+    label: "Reading the website's pages",
+    async run(_input, ctx) {
+      const s = await deps.load(ctx.workspace.id);
+      if (!s) return { content: "There's no website on our builder yet." };
+      const lines = s.pages.map((p) => `${p.path} "${p.title}"${p.description ? `: ${p.description}` : ""}`);
+      return { content: `${s.pages.length} of ${pageLimit(ctx.workspace)} pages the plan allows:\n${lines.join("\n")}` };
+    },
+  };
+}
+
+/** The site tools for Archon, and the page list for Theseus. */
 export function siteToolSource(deps: SiteToolDeps): ToolSource {
   const tools = siteTools(deps);
-  return async (ctx) => ({ tools: ctx.agent === "web" ? tools : [], missing: [] });
+  const pages = sitePagesTool(deps);
+  const byAgent: Partial<Record<string, ToolDef[]>> = { web: tools, seo: [pages] };
+  return async (ctx) => ({ tools: byAgent[ctx.agent] ?? [], missing: [] });
 }

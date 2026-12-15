@@ -15,7 +15,7 @@ export type PhotoFormat = (typeof PHOTO_FORMATS)[number];
 /** Narrower than this and a photo looks blurry on a phone. */
 export const PHOTO_MIN_WIDTH = PHOTO_WIDTHS[0];
 
-export type SitePhoto = { id: string; src: string; alt: string; width: number; height: number; source: "upload" | "ai"; created_at: string };
+export type SitePhoto = { id: string; src: string; alt: string; width: number; height: number; source: "upload" | "ai" | "site"; created_at: string };
 
 const PUBLIC_PATH = `/storage/v1/object/public/${PHOTO_BUCKET}/`;
 // One of our photos: the bucket's public path, two uuids, then a width and .webp, like

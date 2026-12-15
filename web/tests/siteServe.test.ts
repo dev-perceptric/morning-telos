@@ -38,7 +38,7 @@ const DOC = ((c) => (c.ok ? c.value : assert.fail(c.error)))(cleanSite(SITE)) as
 const ORIGIN = "https://www.lopez.com";
 
 function fake(found: Found = { live: { workspaceId: "w1", origin: ORIGIN, doc: DOC } }, allowed = true) {
-  const box = { leads: [] as FormLead[], mails: [] as string[], logs: [] as string[], booked: [] as string[], taken: new Set<string>() };
+  const box = { leads: [] as FormLead[], mails: [] as string[], logs: [] as string[], booked: [] as string[], taken: new Set<string>(), visits: 0, reports: [] as string[], reportOk: true };
   const deps: ServeDeps = {
     find: async (host) => (host === "www.lopez.com" ? found : null),
     formAllowed: async () => allowed,
@@ -56,6 +56,17 @@ function fake(found: Found = { live: { workspaceId: "w1", origin: ORIGIN, doc: D
     },
     notifyBooking: async (ws, lead, when) => {
       box.mails.push(`${ws} ${lead.email} ${when}`);
+    },
+    countVisit: () => {
+      box.visits += 1;
+    },
+    report: async (ws, host, r, who) => {
+      if (!box.reportOk) return false;
+      box.reports.push(`${ws} ${host} ${r.reason} ${r.email} ${who} ${r.details}`);
+      return true;
+    },
+    notifyReport: async (ws, host, r) => {
+      box.mails.push(`report ${ws} ${host} ${r.reason}`);
     },
     log: (m) => box.logs.push(m),
     year: YEAR,
@@ -213,4 +224,58 @@ test("a time that isn't open, or was just taken, is refused", async () => {
   has(taken.body, "just taken");
   assert.equal(box.leads.length, 0);
   assert.equal(box.mails.length, 0);
+});
+
+const GONE = 451;
+const REPORT = "/__report";
+
+test("views count only for pages a browser gets, never for robots, HEAD, files or forms", async () => {
+  const { deps, box } = fake();
+  await serveSite(get("/"), deps);
+  await serveSite(get("/services/"), deps);
+  await serveSite({ ...get("/"), bot: true }, deps);
+  await serveSite({ ...get("/"), method: "HEAD" }, deps);
+  await serveSite(get("/robots.txt"), deps);
+  await serveSite(get("/nope"), deps);
+  await serveSite(get(REPORT), deps);
+  await serveSite(post({ name: "Ana", email: "ana@x.com" }), deps);
+  assert.equal(box.visits, 2);
+});
+
+test("live pages link to Report this site, and the report form saves a report and emails staff", async () => {
+  const { deps, box } = fake();
+  has((await serveSite(get("/"), deps)).body, `href="${REPORT}"`);
+  const page = await serveSite(get(REPORT), deps);
+  assert.equal(page.status, OK);
+  has(page.body, "Report www.lopez.com");
+  has(page.body, 'name="reason"');
+  has(page.body, "noindex");
+  const sent = await serveSite(post({ reason: "sensitive", details: "It asks for my card", email: "Sam@X.com" }, REPORT), deps);
+  assert.equal(sent.status, OK);
+  has(sent.body, "Thanks. Our team will look at this site.");
+  assert.deepEqual(box.reports, ["w1 www.lopez.com sensitive sam@x.com h1 It asks for my card"]);
+  assert.deepEqual(box.mails, ["report w1 www.lopez.com sensitive"]);
+});
+
+test("a report needs a reason, robots get thanks with nothing saved, and too many reports are refused", async () => {
+  const { deps, box } = fake();
+  assert.equal((await serveSite(post({ details: "x" }, REPORT), deps)).status, BAD);
+  assert.equal((await serveSite(post({ reason: "made-up" }, REPORT), deps)).status, BAD);
+  assert.equal((await serveSite(post({ reason: "spam", email: "nope" }, REPORT), deps)).status, BAD);
+  assert.equal((await serveSite(post({ reason: "spam", website: "http://spam" }, REPORT), deps)).status, OK);
+  assert.equal(box.reports.length, 0);
+  box.reportOk = false;
+  assert.equal((await serveSite(post({ reason: "spam" }, REPORT), deps)).status, TOO_MANY);
+  assert.equal(box.mails.length, 0);
+});
+
+test("a site our team took down shows only that it isn't available, on every path", async () => {
+  const { deps, box } = fake({ takenDown: true });
+  for (const r of [get("/"), get(REPORT), get("/robots.txt"), post({ name: "Ana", email: "ana@x.com" })]) {
+    const res = await serveSite(r, deps);
+    assert.equal(res.status, GONE);
+    has(res.body, "This site isn't available.");
+    lacks(res.body, "Lopez");
+  }
+  assert.equal(box.leads.length + box.visits, 0);
 });

@@ -335,6 +335,22 @@ export function siteBookingEmail(o: Pick<OwnerMail, "email" | "workspace" | "app
   });
 }
 
+/** A visitor reported a customer's website ("Report this site", src/lib/sites/serve.ts). Sent to our staff. */
+export function siteReportEmail(r: { host: string; workspace: string; reason: string; details: string; email: string; appUrl: string }): Email {
+  return renderEmail({
+    subject: `Site report: ${clip(r.host)}`,
+    preview: r.reason,
+    title: `Someone reported ${clip(r.host)}`,
+    blocks: [
+      { t: "list", items: [`Site: https://${r.host}`, `Workspace: ${clip(r.workspace)}`, `Reason: ${r.reason}`, ...(r.email ? [`From: ${r.email}`] : [])] },
+      ...(r.details ? [{ t: "p" as const, text: r.details }] : []),
+      { t: "small", text: "Look at the site, then take it down or close the report in the Staff console." },
+    ],
+    button: { label: "Open the Staff console", url: `${r.appUrl}/staff` },
+    footer: { text: "Sent to the Morning Telos team because a visitor used Report this site." },
+  });
+}
+
 /** The answer to a visitor's booking request, sent when the owner confirms or declines it (api/sites/bookings). */
 export function bookingAnswerEmail(b: { name: string; business: string; when: string; confirmed: boolean }): Email {
   const business = clip(b.business);
