@@ -44,12 +44,15 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
   assert.equal(readFileSync(new URL("../src/skills/index.ts", import.meta.url), "utf8"), renderIndex(files), "Run npm run skills after changing a SKILL.md");
 });
 
-test("every working teammate has 2 to 4 System skills (Archon up to 9, with his design and site builder skills), and every skill file is in a working teammate's folder", () => {
+// Archon has his design and site builder skills, and Theseus his weekly page for that site.
+const MOST_SKILLS: Partial<Record<AgentKey, number>> = { web: 9, seo: 5 };
+
+test("every working teammate has 2 to 4 System skills (Archon up to 9, Theseus up to 5), and every skill file is in a working teammate's folder", () => {
   const files = readSkillFiles();
   for (const path of Object.keys(files)) assert.ok(workingAgents().includes(path.split("/")[0] as AgentKey), `${path} is not in a working teammate's folder`);
   for (const k of workingAgents()) {
     const n = SYSTEM_SKILLS.filter((s) => s.agent === k).length;
-    assert.ok(n >= 2 && n <= (k === "web" ? 9 : 4), `${AGENTS[k].god} has ${n} skills`);
+    assert.ok(n >= 2 && n <= (MOST_SKILLS[k] ?? 4), `${AGENTS[k].god} has ${n} skills`);
   }
 });
 
@@ -68,11 +71,13 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
   assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.key)).size, SYSTEM_SKILLS.length);
 });
 
-// Morning Telos's own tools that only one teammate gets: Midas's leads list, Cyrus's campaigns and Archon's site builder.
+// Morning Telos's own tools that only one teammate gets: Midas's leads list, Cyrus's campaigns, Archon's site builder
+// and Theseus's list of its pages.
 const OWN: Partial<Record<AgentKey, string[]>> = {
   sales: ["save_lead", "find_leads"],
   email: ["save_campaign", "mailing_lists"],
-  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline", "list_photos", "make_photo"],
+  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline", "list_photos", "make_photo", "import_site", "screenshot_site"],
+  seo: ["list_site_pages"],
 };
 
 test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {

@@ -104,7 +104,7 @@ export function SitePhotos({ sb, ws, editor }: { sb: SupabaseClient; ws: Workspa
             <li key={p.id}>
               {/* eslint-disable-next-line @next/next/no-img-element -- our own small WebP from storage */}
               <img src={thumb(p.src)} alt={p.alt} width={p.width} height={p.height} loading="lazy" />
-              <span>{p.source === "ai" ? `AI photo. ${p.alt}` : p.alt}</span>
+              <span>{p.source === "upload" ? p.alt : `${p.source === "ai" ? "AI photo" : "From your old website"}. ${p.alt}`}</span>
               {editor ? (
                 <button type="button" className="btn sm ghost" disabled={busy} onClick={() => remove(p)} aria-label={`Remove ${p.alt}`}>
                   Remove

@@ -161,6 +161,8 @@ export type ToolResult = {
   approval?: { id: number; title: string };
   /** Answer cards the tool made (show_card and the goal tools). Shown under the reply and saved with it. */
   cards?: Card[];
+  /** Pictures for the agent to look at (screenshot_site), as base64 JPEG. Only Claude sees them; they aren't saved. */
+  images?: string[];
 };
 export type AgentTool = {
   definition: Anthropic.Beta.BetaTool;
@@ -648,6 +650,7 @@ async function runAgent(key: AgentKey, prefs: Partial<Record<AgentKey, Partial<P
               d.emit({ type: "card", agent: key, card });
             }
           }
+          if (r.images?.length) return { ...R("", Boolean(r.isError)), content: [{ type: "text", text: r.content || "(empty)" }, ...r.images.map(jpegBlock)] };
           return R(r.content || "(empty)", Boolean(r.isError));
         } catch (e) {
           return R(`Tool failed: ${String((e as Error)?.message ?? e).slice(0, 300)}`, true);
@@ -674,6 +677,9 @@ async function runAgent(key: AgentKey, prefs: Partial<Record<AgentKey, Partial<P
   await say(finalText || (run.cards.length ? "" : TEAM_MESSAGES.done), meta, { used });
   return run;
 }
+
+/** A tool's picture, as Claude reads it in a tool result. */
+const jpegBlock = (data: string): Anthropic.Beta.BetaImageBlockParam => ({ type: "image", source: { type: "base64", media_type: "image/jpeg", data } });
 
 /** What the person sees when a call to Claude fails. Bad keys read as "starting up"; staff get the details. */
 function failureText(e: unknown): { text: string; starting?: boolean } {

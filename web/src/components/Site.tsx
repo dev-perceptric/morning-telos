@@ -14,11 +14,12 @@ import { can } from "@/lib/workspace";
 import { Icon } from "./icons";
 import { SiteDomain } from "./SiteDomain";
 import { SitePhotos } from "./SitePhotos";
+import { SiteStats } from "./SiteStats";
 import type { Workspace } from "./Settings";
 import { ErrorText } from "./ui";
 
-/** domain: the owner's own domain once it's live. Sites show only there. */
-type Live = { version: number | null; at: string | null; domain: string | null };
+/** domain: the owner's own domain once it's live. Sites show only there. takenDown: our team took the site down. */
+type Live = { version: number | null; at: string | null; domain: string | null; takenDown?: boolean };
 type Loaded = { site: SiteDoc; pages: Page[]; live: Live } | null;
 type Device = "desktop" | "phone";
 
@@ -28,6 +29,7 @@ const PUBLISH_AGAIN_ASK = "Publish the latest changes to my website.";
 
 /** The tag by the site's name: Live only once visitors can reach it on the owner's domain. */
 export const tagOf = (live: Live): { label: string; tone: string } => {
+  if (live.takenDown) return { label: "Taken down", tone: "red" };
   if (live.version === null) return { label: "Draft", tone: "amber" };
   if (!live.domain) return { label: "Published", tone: "amber" };
   return { label: "Live", tone: "green" };
@@ -35,6 +37,7 @@ export const tagOf = (live: Live): { label: string; tone: string } => {
 
 /** What the owner reads under the preview: who can see the site right now. */
 export const shownText = (live: Live): string => {
+  if (live.takenDown) return "Our team took your website down because it broke the rules for sites we host. Visitors can't see it. Reply to our email or write to support to talk about it.";
   if (live.version === null) return "This is a draft. Only your team can see it.";
   const when = live.at ? `, published ${new Date(live.at).toLocaleDateString()}` : "";
   if (!live.domain) return `Version ${live.version} is published${when}. No one can see it until you connect your own domain below.`;
@@ -86,7 +89,7 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
   useEffect(() => {
     let live = true;
     (async () => {
-      const { data: site, error: e } = await sb.from("sites").select("id, name, theme, header, footer, slug, live_version, published_at").eq("workspace_id", ws.id).maybeSingle();
+      const { data: site, error: e } = await sb.from("sites").select("id, name, theme, header, footer, slug, live_version, published_at, taken_down_at").eq("workspace_id", ws.id).maybeSingle();
       if (!live) return;
       if (e) return setError("We couldn't load your website. Try again.");
       if (!site) return setData(null);
@@ -97,7 +100,7 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
       if (!live) return;
       if (e2) return setError("We couldn't load your website's pages. Try again.");
       setError("");
-      setData({ site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[], live: { version: site.live_version ?? null, at: site.published_at ?? null, domain: (own?.hostname as string | undefined) ?? null } });
+      setData({ site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[], live: { version: site.live_version ?? null, at: site.published_at ?? null, domain: (own?.hostname as string | undefined) ?? null, takenDown: Boolean(site.taken_down_at) } });
     })();
     return () => {
       live = false;
@@ -190,6 +193,7 @@ export function ArchonSite({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: 
         <iframe key={`${page?.path}-${device}-${replay}`} ref={frame} title={`Preview of ${page?.title ?? "your website"}`} srcDoc={html} sandbox="allow-scripts allow-forms" />
       </div>
       <p className="hint-s">{shownText(data.live)}</p>
+      {data.live.version !== null && !data.live.takenDown ? <SiteStats sb={sb} wsId={ws.id} /> : null}
       <SitePhotos sb={sb} ws={ws} editor={editor} />
       <SiteDomain sb={sb} ws={ws} admin={can(ws.role, "changeTeam")} live={isLive} />
     </section>

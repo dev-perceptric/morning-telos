@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import type { ToolContext, ToolDef } from "../src/lib/agentLoop.ts";
 import { hostEnv, hostOf, isSiteHost, slugFor } from "../src/lib/sites/host.ts";
-import { isSiteApproval, publishToolSource, runSiteApproval, SITE_PRODUCT, type PublishDeps, type SiteState } from "../src/lib/sites/publish.ts";
+import { isSiteApproval, publishToolSource, runSiteApproval, SITE_PRODUCT, WEEKLY_NOTE, type PublishDeps, type SiteState } from "../src/lib/sites/publish.ts";
 import { cleanSite } from "../src/lib/sites/schema.ts";
 import type { StoredSite } from "../src/lib/sites/siteTools.ts";
 
@@ -46,8 +46,8 @@ const SITE = { name: "Lopez Plumbing", theme: { preset: "warm" }, pages: [{ path
 const DRAFT = ((c) => (c.ok ? c.value : assert.fail(c.error)))(cleanSite(SITE)) as StoredSite;
 
 /** A fake database: one draft, its versions, and every approval and write. */
-function fake(o: { domain?: string; draft?: StoredSite | null; taken?: string[]; own?: string } = {}) {
-  const box = { draft: o.draft === undefined ? structuredClone(DRAFT) : o.draft, state: { slug: null, liveVersion: null, versions: [] } as SiteState, approvals: [] as Record<string, unknown>[], activity: [] as string[], writes: [] as string[] };
+function fake(o: { domain?: string; draft?: StoredSite | null; taken?: string[]; own?: string; pages?: number; down?: boolean } = {}) {
+  const box = { draft: o.draft === undefined ? structuredClone(DRAFT) : o.draft, state: { slug: null, liveVersion: null, takenDown: o.down ?? false, versions: [] } as SiteState, approvals: [] as Record<string, unknown>[], activity: [] as string[], writes: [] as string[], weekly: 0 };
   const deps: PublishDeps = {
     load: async (ws) => (ws === WS.id ? box.draft : null),
     state: async (ws) => (ws === WS.id && box.draft ? box.state : null),
@@ -55,7 +55,7 @@ function fake(o: { domain?: string; draft?: StoredSite | null; taken?: string[];
     publish: async (ws, _doc, slug) => {
       const version = box.state.versions.length + 1;
       box.writes.push(`publish ${ws} ${slug} ${version}`);
-      box.state = { slug: box.state.slug ?? slug, liveVersion: version, versions: [{ version, at: "2027-01-08T10:00:00Z" }, ...box.state.versions] };
+      box.state = { ...box.state, slug: box.state.slug ?? slug, liveVersion: version, versions: [{ version, at: "2027-01-08T10:00:00Z" }, ...box.state.versions] };
       return version;
     },
     setLive: async (ws, version) => {
@@ -71,6 +71,11 @@ function fake(o: { domain?: string; draft?: StoredSite | null; taken?: string[];
     },
     sitesDomain: o.domain ?? "mtsites.com",
     liveDomain: async (ws) => (ws === WS.id ? (o.own ?? null) : null),
+    pageLimit: async () => o.pages ?? MISSING,
+    weeklyRoutine: async () => {
+      box.weekly += 1;
+      return box.weekly === 1;
+    },
   };
   return { deps, box };
 }
@@ -170,4 +175,46 @@ test("a published site without the owner's domain says no one can see it yet", a
   const t = await tools(fake(), AUTOPILOT);
   await t.run("publish_site");
   has(String((await t.run("site_status")).content), "Version 1 is published, but no one can see it until the owner connects their own domain");
+});
+
+test("the first publish adds the weekly page routine, and later ones don't say so again", async () => {
+  const f = fake();
+  const { run } = await tools(f, AUTOPILOT);
+  has(String((await run("publish_site")).content), WEEKLY_NOTE);
+  assert.ok(!String((await run("publish_site")).content).includes(WEEKLY_NOTE));
+  assert.equal(f.box.weekly, SECOND, "it asks each time; the database adds it once");
+});
+
+test("a failed weekly routine never stops the publish", async () => {
+  const f = fake();
+  const logs: string[] = [];
+  f.deps.weeklyRoutine = async () => {
+    throw new Error("no owner");
+  };
+  f.deps.log = (m) => logs.push(m);
+  const { run } = await tools(f, AUTOPILOT);
+  const r = await run("publish_site");
+  assert.equal(r.isError, undefined);
+  has(logs.join(" "), "no owner");
+});
+
+test("publish_site refuses a site our team took down, more pages than the plan allows, and pages that ask for secrets", async () => {
+  has(String((await (await tools(fake({ down: true }))).run("publish_site")).content), "took this website down");
+  has(String((await (await tools(fake({ down: true }))).run("site_status")).content), "took this website down");
+  has(String((await (await tools(fake({ pages: 0 }))).run("publish_site")).content), "the plan allows 0");
+  const asks = structuredClone(DRAFT);
+  asks.pages[0].title = "Enter your card number to book";
+  const r = await (await tools(fake({ draft: asks }))).run("publish_site");
+  assert.equal(r.isError, true);
+  has(String(r.content), "card number");
+  has(String(r.content), "The page /");
+});
+
+test("an approved publish is checked again: a takedown after the ask stops it", async () => {
+  const f = fake();
+  await (await tools(f)).run("publish_site");
+  f.box.state = { ...f.box.state, takenDown: true };
+  const out = await runSiteApproval({ ...(f.box.approvals[0] as { workspace_id: string; agent: string; product: string; tool: string; input: Record<string, unknown> }) }, f.deps);
+  assert.equal(out.ok, false);
+  assert.equal(f.box.writes.length, 0);
 });

@@ -1,7 +1,7 @@
 import * as Sentry from "@sentry/nextjs";
 import { hostEnv, hostOf, isSiteHost } from "@/lib/sites/host";
 import { serveSite, type ServeRequest } from "@/lib/sites/serve";
-import { clientIp, serveDeps, whoOf } from "@/lib/sites/serveServer";
+import { clientIp, isBot, serveDeps, whoOf } from "@/lib/sites/serveServer";
 
 // A customer's live site. src/proxy.ts sends every request for a site host here, with the path the visitor asked for
 // after /sites-render. The app's own hosts get a plain 404, so nobody can show a site under the app's address.
@@ -27,7 +27,7 @@ async function handle(request: Request, ctx: Ctx): Promise<Response> {
   const header = request.headers.get("host");
   if (!isSiteHost(header, hostEnv(process.env))) return plain(NOT_FOUND, "Not found");
   const { path } = await ctx.params;
-  const req: ServeRequest = { method: request.method, host: hostOf(header), path: `/${(path ?? []).join("/")}`, who: whoOf(clientIp(request.headers)) };
+  const req: ServeRequest = { method: request.method, host: hostOf(header), path: `/${(path ?? []).join("/")}`, who: whoOf(clientIp(request.headers)), bot: isBot(request.headers.get("user-agent")) };
   if (request.method === "POST") {
     const form = await formOf(request);
     if (!form) return plain(TOO_BIG, "That message is too long.");

@@ -5,13 +5,18 @@
 // No cookies, ever. Pure apart from hashing.
 import { createHash } from "node:crypto";
 import { isOpen, whenText, type SlotDay } from "./bookingSlots.ts";
-import { MOTION_JS, renderPage } from "./render.ts";
+import { esc, MOTION_JS, REPORT_PATH, renderPage } from "./render.ts";
+import { isReason, REPORT_REASONS, type SiteReport } from "./reports.ts";
 import type { Page, Section, SiteDoc } from "./schema.ts";
 import type { StoredSite } from "./siteTools.ts";
 
 export type LiveSite = { workspaceId: string; origin: string; doc: StoredSite };
-/** What a host shows: a live site, a site that is offline (with its name), or a move to the site's main address. */
-export type Found = { live: LiveSite } | { offline: string } | { redirect: string } | null;
+/**
+ * What a host shows: a live site, a site that is offline (with its name), a site our team took down, or a move to the
+ * site's main address.
+ */
+export type Found = { live: LiveSite } | { offline: string } | { takenDown: true } | { redirect: string } | null;
+
 
 export type FormLead = { name: string; email: string; phone: string; message: string; page: string };
 /** The open times a booking section offers now, how long each meeting is, and the workspace's time zone. */
@@ -29,11 +34,18 @@ export type ServeDeps = {
   book: (workspaceId: string, lead: FormLead, at: string, minutes: number) => Promise<boolean>;
   /** Emails the owner about a booking request. */
   notifyBooking: (workspaceId: string, lead: FormLead, when: string, origin: string) => Promise<void>;
+  /** Adds one page view to today's count. Never throws and never waits. */
+  countVisit: (workspaceId: string) => void;
+  /** Saves a report about the site. False when this sender or this site sent too many lately. */
+  report: (workspaceId: string, host: string, report: SiteReport, who: string) => Promise<boolean>;
+  /** Emails our team about a report. */
+  notifyReport: (workspaceId: string, host: string, report: SiteReport) => Promise<void>;
   log?: (message: string) => void;
   year: number;
 };
 
-export type ServeRequest = { method: string; host: string; path: string; form?: Record<string, string>; who: string };
+/** bot: the visitor says it's a crawler, so its views aren't counted. */
+export type ServeRequest = { method: string; host: string; path: string; form?: Record<string, string>; who: string; bot?: boolean };
 export type ServeResponse = { status: number; headers: Record<string, string>; body: string };
 
 export const FORM_PATH = "/__form";
@@ -45,8 +57,9 @@ const HTTP_NOT_FOUND = 404;
 const HTTP_NOT_ALLOWED = 405;
 const HTTP_CONFLICT = 409;
 const HTTP_TOO_MANY = 429;
+const HTTP_GONE = 451;
 const HTTP_OFFLINE = 503;
-const STATUS = { ok: HTTP_OK, moved: HTTP_MOVED, bad: HTTP_BAD, notFound: HTTP_NOT_FOUND, notAllowed: HTTP_NOT_ALLOWED, conflict: HTTP_CONFLICT, tooMany: HTTP_TOO_MANY, offline: HTTP_OFFLINE };
+const STATUS = { ok: HTTP_OK, moved: HTTP_MOVED, bad: HTTP_BAD, notFound: HTTP_NOT_FOUND, notAllowed: HTTP_NOT_ALLOWED, conflict: HTTP_CONFLICT, tooMany: HTTP_TOO_MANY, offline: HTTP_OFFLINE, gone: HTTP_GONE };
 /** Browsers and Cloudflare may keep a page this many seconds, so a publish shows within a minute. */
 const PAGE_CACHE = 60;
 const NAME_MAX = 120;
@@ -56,6 +69,7 @@ const MESSAGE_MAX = 2000;
 const PAGE_MAX = 60;
 const AT_MAX = 40;
 const LIMITS = { name: NAME_MAX, email: EMAIL_MAX, phone: PHONE_MAX, message: MESSAGE_MAX, page: PAGE_MAX };
+const DETAILS_MAX = 2000;
 
 const motionHash = createHash("sha256").update(MOTION_JS).digest("base64");
 /**
@@ -88,6 +102,38 @@ const html = (status: number, body: string, cache = false): ServeResponse => ({
 const text = (status: number, body: string, type: string): ServeResponse => ({ status, body, headers: { "Content-Type": `${type}; charset=utf-8`, "Cache-Control": `public, max-age=${PAGE_CACHE}` } });
 
 const PLAIN = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Not found</title></head><body style="font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem"><h1>There's no site here.</h1></body></html>`;
+
+const TAKEN_DOWN = PLAIN.replace("<title>Not found</title>", "<title>Not available</title>").replace("There's no site here.", "This site isn't available.");
+
+/** The "Report this site" page: a short form in plain styles, with a line on top after it's sent or when something's wrong. */
+export function reportPage(host: string, say = ""): string {
+  const reasons = Object.entries(REPORT_REASONS)
+    .map(([k, v]) => `<label style="display:block;margin:6px 0"><input type="radio" name="reason" value="${k}" required> ${esc(v)}</label>`)
+    .join("");
+  const field = "display:block;width:100%;box-sizing:border-box;margin:4px 0 16px;padding:10px;font:inherit;border:1px solid #bbb;border-radius:8px";
+  const line = say ? `<p role="status" style="padding:12px;background:#f3f3f3;border-radius:8px">${esc(say)}</p>` : "";
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Report this site</title></head><body style="font-family:system-ui,sans-serif;max-width:36rem;margin:3rem auto;padding:0 1rem;line-height:1.5"><h1>Report ${esc(host)}</h1><p>Morning Telos hosts this website for a small business. Tell us what's wrong, and our team will look at it.</p>${line}<form method="post" action="${REPORT_PATH}"><fieldset style="border:0;padding:0;margin:0 0 16px"><legend style="font-weight:600">What's wrong?</legend>${reasons}</fieldset><div aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>What did you see?<textarea name="details" rows="4" maxlength="${DETAILS_MAX}" style="${field}"></textarea></label><label>Your email, if you want an answer<input name="email" type="email" maxlength="${EMAIL_MAX}" autocomplete="email" style="${field}"></label><button type="submit" style="padding:10px 18px;font:inherit;border:0;border-radius:8px;background:#222;color:#fff">Send report</button></form><p><a href="/">Back to the site</a></p></body></html>`;
+}
+
+
+/** A report from the form, or what's wrong with it. */
+export function cleanReport(form: Record<string, string>): { ok: true; report: SiteReport } | { ok: false; error: string } {
+  if (!isReason(form.reason)) return { ok: false, error: "Pick what's wrong, then send it again." };
+  const email = clip(form.email, EMAIL_MAX).toLowerCase();
+  if (email && !EMAIL_RE.test(email)) return { ok: false, error: "That email address doesn't look right. Fix it or leave it empty." };
+  return { ok: true, report: { reason: form.reason, details: clip(form.details, DETAILS_MAX), email } };
+}
+
+async function reportReply(req: ServeRequest, workspaceId: string, deps: ServeDeps): Promise<ServeResponse> {
+  const form = req.form ?? {};
+  const thanks = "Thanks. Our team will look at this site.";
+  if (clip(form.website, LIMITS.name)) return html(STATUS.ok, reportPage(req.host, thanks));
+  const c = cleanReport(form);
+  if (!c.ok) return html(STATUS.bad, reportPage(req.host, c.error));
+  if (!(await deps.report(workspaceId, req.host, c.report, req.who))) return html(STATUS.tooMany, reportPage(req.host, "We got a lot of reports from you or about this site lately. Please wait an hour and try again."));
+  await deps.notifyReport(workspaceId, req.host, c.report).catch((e) => deps.log?.(`Report email for ${workspaceId} failed: ${errText(e)}`));
+  return html(STATUS.ok, reportPage(req.host, thanks));
+}
 
 /** A short page in the site's own look: a heading and a line, with its header and footer. */
 function notice(doc: StoredSite, title: string, heading: string, body: string, year: number): string {
@@ -160,9 +206,14 @@ export async function serveSite(req: ServeRequest, deps: ServeDeps): Promise<Ser
   const found = await deps.find(req.host);
   if (!found) return html(STATUS.notFound, PLAIN);
   if ("redirect" in found) return { status: STATUS.moved, body: "", headers: { Location: `${found.redirect}${req.path}`, "Cache-Control": `public, max-age=${PAGE_CACHE}` } };
+  if ("takenDown" in found) return html(STATUS.gone, TAKEN_DOWN);
   if ("offline" in found) return html(STATUS.offline, PLAIN.replace("There's no site here.", `${found.offline.replace(XML_RE, (c) => XML[c])} is offline for now.`));
   const site = found.live;
   const path = pathOf(req.path);
+  if (path === REPORT_PATH) {
+    if (req.method === "POST") return reportReply(req, site.workspaceId, deps);
+    return req.method === "GET" || req.method === "HEAD" ? html(STATUS.ok, reportPage(req.host)) : html(STATUS.notAllowed, PLAIN);
+  }
   if (req.method === "POST") return path === FORM_PATH ? formReply(req, site, deps) : html(STATUS.notAllowed, PLAIN);
   if (req.method !== "GET" && req.method !== "HEAD") return html(STATUS.notAllowed, PLAIN);
   if (path === "/robots.txt") return text(STATUS.ok, robotsTxt(site.origin), "text/plain");
@@ -171,5 +222,6 @@ export async function serveSite(req: ServeRequest, deps: ServeDeps): Promise<Ser
   const pages = site.doc.pages.map((p) => ({ path: p.path, title: p.title }));
   if (!page) return html(STATUS.notFound, notice(site.doc, "Page not found", "This page isn't here.", "Try the home page, or use the menu above.", deps.year));
   const booking = page.sections.some((x) => x.type === "booking") ? (await deps.openings(site.workspaceId)).days : undefined;
+  if (req.method === "GET" && !req.bot) deps.countVisit(site.workspaceId);
   return html(STATUS.ok, renderPage(site.doc.site, page, { pages, year: deps.year, origin: site.origin, formAction: FORM_PATH, booking }), true);
 }

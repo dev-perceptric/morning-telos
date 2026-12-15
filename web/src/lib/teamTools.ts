@@ -10,10 +10,16 @@ import { campaignToolSource, type CampaignToolDeps } from "./campaignTools.ts";
 import { leadToolSource, type LeadToolDeps } from "./leadTools.ts";
 import { themeOf, type Page, type Section } from "./sites/schema.ts";
 import { hostEnv } from "./sites/host.ts";
+import { MAX_PAGES } from "./sites/catalog.ts";
+import { WEEKLY_ROUTINE } from "./sites/weekly.ts";
+import { screenshotToolSource } from "./sites/screenshot.ts";
+import { screenshotDeps } from "./sites/screenshotServer.ts";
+import { effectivePlan, sitePageLimit } from "./plans.ts";
 import { isSiteApproval, publishToolSource, runSiteApproval, type PublishDeps } from "./sites/publish.ts";
 import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
 import { photoToolSource } from "./sites/photoTools.ts";
-import { photoDeps } from "./sites/photosServer.ts";
+import { importDeps, photoDeps } from "./sites/photosServer.ts";
+import { importToolSource } from "./sites/importSite.ts";
 import { LEAD_COLUMNS, type Lead } from "./leads.ts";
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -280,12 +286,12 @@ export function publishDeps(db: SupabaseClient, log?: (message: string) => void)
   return {
     load: siteDeps(db).load,
     async state(ws) {
-      const { data: site, error } = await db.from("sites").select("id, slug, live_version").eq("workspace_id", ws).maybeSingle();
+      const { data: site, error } = await db.from("sites").select("id, slug, live_version, taken_down_at").eq("workspace_id", ws).maybeSingle();
       if (error) throw new Error(error.message);
       if (!site) return null;
       const { data: rows, error: e2 } = await db.from("site_versions").select("version, created_at").eq("workspace_id", ws).eq("site_id", site.id).order("version", { ascending: false }).limit(SITE_VERSIONS_KEPT);
       if (e2) throw new Error(e2.message);
-      return { slug: site.slug ?? null, liveVersion: site.live_version ?? null, versions: ((rows ?? []) as { version: number; created_at: string }[]).map((r) => ({ version: r.version, at: r.created_at })) };
+      return { slug: site.slug ?? null, liveVersion: site.live_version ?? null, takenDown: Boolean(site.taken_down_at), versions: ((rows ?? []) as { version: number; created_at: string }[]).map((r) => ({ version: r.version, at: r.created_at })) };
     },
     async takenSlugs(base) {
       const { data, error } = await db.from("sites").select("slug").like("slug", `${base}%`).limit(SLUGS_READ);
@@ -307,6 +313,17 @@ export function publishDeps(db: SupabaseClient, log?: (message: string) => void)
       const { data, error } = await db.from("site_domains").select("hostname").eq("workspace_id", ws).eq("state", "live").maybeSingle();
       if (error) throw new Error(error.message);
       return (data?.hostname as string | undefined) ?? null;
+    },
+    async pageLimit(ws) {
+      const { data, error } = await db.from("workspaces").select("plan, status, trial_ends_at").eq("id", ws).maybeSingle();
+      if (error) throw new Error(error.message);
+      return Math.min(MAX_PAGES, sitePageLimit(effectivePlan(data ?? {}).plan));
+    },
+    async weeklyRoutine(ws) {
+      const r = WEEKLY_ROUTINE;
+      const { data, error } = await db.rpc("site_weekly_routine", { p_ws: ws, p_title: r.title, p_instruction: r.instruction, p_day: r.day, p_at: r.at });
+      if (error) throw new Error(error.message);
+      return data === true;
     },
     log,
   };
@@ -335,6 +352,10 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     photoToolSource(photoDeps(db)),
     // Putting Archon's website live (site_status, publish_site, rollback_site, take_site_offline), with approvals.
     publishToolSource(publishDeps(db, log)),
+    // Bringing the owner's current website over to our builder (import_site).
+    importToolSource(importDeps(db, log)),
+    // Phone and desktop pictures of a draft page for review-the-design (screenshot_site).
+    screenshotToolSource(screenshotDeps(siteDeps(db).load, log)),
   ];
 }
 

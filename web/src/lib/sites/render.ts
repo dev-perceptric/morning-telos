@@ -28,6 +28,9 @@ export type RenderOptions = {
   origin?: string;
 };
 
+/** On live sites, the footer's "Report this site" link goes here (serve.ts). */
+export const REPORT_PATH = "/__report";
+
 type Ctx = RenderOptions & { site: SiteDoc; page: Page; level: MotionLevel };
 
 // The five characters HTML needs escaped. Matches the & and < in "Tom & Jerry <3".
@@ -246,7 +249,7 @@ const DRAW: Record<SectionType, Draw> = {
     const name = esc((s.name as string | undefined) ?? ctx.site.name);
     const links = ((s.links as Link[] | undefined) ?? navLinks({ ...s, links: undefined }, ctx)).map((l) => `<a ${href(l.to, ctx)}>${esc(l.label)}</a>`).join("");
     const contact = [s.phone ? `<a href="${esc(tel(s.phone))}">${esc(s.phone)}</a>` : "", s.email ? `<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>` : "", s.address ? `<span>${esc(s.address)}</span>` : ""].filter(Boolean).join("");
-    return `<footer class="mt-footer v-${esc(s.variant)}"><div class="mt-wrap mt-foot-in"><div><b class="mt-foot-name">${name}</b>${paras(s.text)}</div>${links ? `<nav aria-label="Footer">${links}</nav>` : ""}${contact ? `<div class="mt-foot-contact">${contact}</div>` : ""}</div><div class="mt-wrap mt-copy">© ${ctx.year} ${name}</div></footer>`;
+    return `<footer class="mt-footer v-${esc(s.variant)}"><div class="mt-wrap mt-foot-in"><div><b class="mt-foot-name">${name}</b>${paras(s.text)}</div>${links ? `<nav aria-label="Footer">${links}</nav>` : ""}${contact ? `<div class="mt-foot-contact">${contact}</div>` : ""}</div><div class="mt-wrap mt-copy">© ${ctx.year} ${name}${ctx.origin ? ` <a class="mt-report" href="${REPORT_PATH}" rel="nofollow">Report this site</a>` : ""}</div></footer>`;
   },
 };
 
@@ -407,6 +410,7 @@ a{color:inherit}
 .mt-footer nav,.mt-foot-contact{display:grid;gap:8px;align-content:start}
 .mt-footer a{text-decoration:none}
 .mt-copy{margin-top:32px;color:var(--c-muted);font-size:.9rem}
+.mt-report{margin-left:12px;color:inherit}
 @media (min-width:768px){
 .mt-sec{padding-block:var(--pad)}
 .mt-sec.mt-slim{padding-block:28px}

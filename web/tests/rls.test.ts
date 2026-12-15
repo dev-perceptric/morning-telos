@@ -3387,3 +3387,161 @@ test("034_remove_orphan_brand: one removal job for the deleted workspace's Capyb
   await db.query(readFileSync(new URL("034_remove_orphan_brand.sql", SQL_DIR), "utf8"));
   assert.equal(await count(), 1);
 });
+
+// ─────────────── 041: the website keeps growing, and stays safe to host ───────────────
+
+const newSite = (ws: string) => db!.query("insert into sites (workspace_id, name, theme, header, footer) values ($1, 'Lopez Plumbing', '{}', '{}', '{}')", [ws]);
+
+test("site_visits: members read their own counts; only the server adds them", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, viewer } = await team("visits");
+  const other = await team("visits-other");
+  const count = (w: string, n: number) => asService((q) => q("select site_count_visits($1, '2026-12-01', $2)", [w, n]));
+  await count(ws, 5);
+  await count(ws, 7);
+  await count(ws, -3);
+  await count(other.ws, 2);
+  for (const u of [owner, viewer]) {
+    await as(u, async (q) => assert.deepEqual((await q("select workspace_id, views from site_visits")).rows, [{ workspace_id: ws, views: 12 }]));
+  }
+  await as(other.owner, async (q) => assert.equal((await q("select * from site_visits where workspace_id = $1", [ws])).rowCount, 0));
+  for (const sql of [
+    "insert into site_visits (workspace_id, day, views) values ($1, '2026-12-02', 1)",
+    "update site_visits set views = 999 where workspace_id = $1",
+    "delete from site_visits where workspace_id = $1",
+    "select site_count_visits($1, '2026-12-02', 1)",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [ws]), /permission denied/, sql);
+    });
+  }
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from site_visits"), /permission denied/);
+  });
+});
+
+test("site_reports: server only, and site_report_add holds to the per-sender and per-site limits", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin } = await team("reports");
+  const other = await team("reports-other");
+  const add = (w: string, who: string, perWho = 3, perSite = 50) =>
+    asService(async (q) => (await q("select site_report_add($1, 'lopez.com', 'scam', 'Asks for money', '', $2, $3, $4) ok", [w, who, perWho, perSite])).rows[0].ok as boolean);
+  assert.equal(await add(ws, "a"), true);
+  assert.equal(await add(ws, "a"), true);
+  assert.equal(await add(ws, "a"), true);
+  assert.equal(await add(ws, "a"), false, "4th from one sender in an hour");
+  assert.equal(await add(other.ws, "a"), false, "the sender limit counts every site");
+  assert.equal(await add(ws, "b", 3, 4), true);
+  assert.equal(await add(ws, "c", 3, 4), false, "the site had 4 today");
+  assert.equal(await add(other.ws, "c", 3, 4), true);
+  assert.equal((await db.query("select count(*)::int n from site_reports where workspace_id = $1", [ws])).rows[0].n, 4);
+  await assert.rejects(db.query("insert into site_reports (workspace_id, host, reason, who) values ($1, 'x.com', 'bad', 'e')", [ws]), /site_reports_reason_check/);
+  for (const u of [owner, admin, null]) {
+    for (const sql of [
+      "select * from site_reports where workspace_id = $1",
+      "insert into site_reports (workspace_id, host, reason, who) values ($1, 'x.com', 'spam', 'me')",
+      "update site_reports set status = 'closed' where workspace_id = $1",
+      "select site_report_add($1, 'x.com', 'spam', '', '', 'me', 9, 9)",
+    ]) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql, [ws]), /permission denied/, `${u?.email ?? "visitor"}: ${sql}`);
+      });
+    }
+  }
+  // Even with table rights back, RLS with no policies still shows nothing.
+  await db.query("grant select on site_reports to authenticated");
+  try {
+    await as(owner, async (q) => assert.equal((await q("select * from site_reports")).rowCount, 0));
+  } finally {
+    await db.query("revoke select on site_reports from authenticated");
+  }
+});
+
+test("site_weekly_routine: added once for Theseus, owned by the owner; never again, even after it's deleted", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("weekly");
+  const noSite = await team("weekly-none");
+  const add = (w: string) =>
+    asService(async (q) => (await q("select site_weekly_routine($1, 'Weekly website page', 'Pick a page.', 1, '09:00') ok", [w])).rows[0].ok as boolean);
+  assert.equal(await add(noSite.ws), false, "no site");
+  await newSite(ws);
+  assert.equal(await add(ws), true);
+  const rows = (await db.query("select agent, title, days, at_time, created_by, kind from routines where workspace_id = $1", [ws])).rows;
+  assert.deepEqual(rows, [{ agent: "seo", title: "Weekly website page", days: [1], at_time: "09:00", created_by: owner.id, kind: "site_weekly" }]);
+  assert.equal(await add(ws), false);
+  await db.query("delete from routines where workspace_id = $1", [ws]);
+  assert.equal(await add(ws), false, "the owner deleted it");
+  assert.equal((await db.query("select count(*)::int n from routines where workspace_id = $1", [ws])).rows[0].n, 0);
+  // One of each kind a workspace.
+  await db.query("insert into routines (workspace_id, agent, title, instruction, kind) values ($1, 'seo', 'A', 'B', 'site_weekly')", [ws]);
+  await assert.rejects(db.query("insert into routines (workspace_id, agent, title, instruction, kind) values ($1, 'seo', 'A', 'B', 'site_weekly')", [ws]), /routines_kind_idx/);
+  await assert.rejects(db.query("insert into routines (workspace_id, agent, title, instruction, kind) values ($1, 'seo', 'A', 'B', 'other')", [ws]), /routines_kind_check/);
+  await as(owner, async (q) => {
+    await assert.rejects(q("select site_weekly_routine($1, 'T', 'I', 1, '09:00')", [ws]), /permission denied/);
+  });
+});
+
+test("staff site takedown, restore and report close: logged, null when nothing matches, and server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin } = await team("takedown");
+  const other = await team("takedown-other");
+  const staffId = randomUUID();
+  const call = (sql: string, args: unknown[]) => asService(async (q) => (await q(sql, args)).rows[0].d);
+  const down = (w: string, reason: string) => call("select staff_take_down_site($1, 'vin@morningtelos.com', $2, $3) d", [staffId, w, reason]);
+  const restore = (w: string) => call("select staff_restore_site($1, 'vin@morningtelos.com', $2) d", [staffId, w]);
+  const close = (w: string, id: number) => call("select staff_close_report($1, 'vin@morningtelos.com', $2, $3) d", [staffId, w, id]);
+  const report = async (w: string) => {
+    await asService((q) => q("select site_report_add($1, 'lopez.com', 'scam', '', '', $2, 9, 99)", [w, randomUUID()]));
+    return Number((await db!.query("select max(id) id from site_reports where workspace_id = $1", [w])).rows[0].id);
+  };
+  assert.equal(await down(ws, "Scam"), null, "no site");
+  await newSite(ws);
+  await newSite(other.ws);
+  const first = await report(ws);
+  const second = await report(ws);
+  const theirs = await report(other.ws);
+
+  assert.equal(await close(ws, theirs), null, "another workspace's report");
+  assert.deepEqual(await close(ws, first), { report: first, reason: "scam", host: "lopez.com" });
+  assert.equal(await close(ws, first), null, "already closed");
+
+  assert.equal(await restore(ws), null, "not down");
+  assert.deepEqual(await down(ws, "  Asks for card numbers.  "), { reason: "Asks for card numbers.", reports_closed: 1 });
+  assert.equal(await down(ws, "Again"), null, "already down");
+  const site = (await db.query("select taken_down_at is not null down, taken_down_reason from sites where workspace_id = $1", [ws])).rows[0];
+  assert.deepEqual(site, { down: true, taken_down_reason: "Asks for card numbers." });
+  assert.equal((await db.query("select status from site_reports where id = $1", [second])).rows[0].status, "closed");
+  assert.equal((await db.query("select status from site_reports where id = $1", [theirs])).rows[0].status, "open");
+  // Members see the takedown on their own site.
+  await as(owner, async (q) => assert.equal((await q("select taken_down_reason from sites where workspace_id = $1", [ws])).rows[0].taken_down_reason, "Asks for card numbers."));
+
+  assert.deepEqual(await restore(ws), { reason: "Asks for card numbers." });
+  assert.deepEqual((await db.query("select taken_down_at, taken_down_reason from sites where workspace_id = $1", [ws])).rows[0], { taken_down_at: null, taken_down_reason: null });
+  const log = (await db.query("select action, staff_user_id from staff_actions where workspace_id = $1 order by id", [ws])).rows;
+  assert.deepEqual(log.map((r) => r.action), ["close_report", "take_down_site", "restore_site"]);
+  assert.ok(log.every((r) => r.staff_user_id === staffId));
+
+  for (const u of [owner, admin, null]) {
+    for (const [sql, args] of [
+      ["select staff_take_down_site($1, 'x@y.z', $2, 'r')", [staffId, ws]],
+      ["select staff_restore_site($1, 'x@y.z', $2)", [staffId, ws]],
+      ["select staff_close_report($1, 'x@y.z', $2, 1)", [staffId, ws]],
+    ] as const) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql, [...args]), /permission denied/, `${u?.email ?? "visitor"}: ${sql}`);
+      });
+    }
+  }
+  // Members can't take their own site down or bring it back.
+  await as(owner, async (q) => {
+    await assert.rejects(q("update sites set taken_down_at = null where workspace_id = $1", [ws]), /permission denied/);
+  });
+});
+
+test("site_photos: photos from the old website and their size", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws } = await team("pho-site");
+  await db.query("insert into site_photos (workspace_id, src, alt, width, height, source, bytes, prompt) values ($1, 'https://db.example.com/a/1600.webp', 'A van', 1600, 1200, 'site', 250000, 'https://lopez.com/van.jpg')", [ws]);
+  assert.equal((await db.query("select sum(bytes)::int n from site_photos where workspace_id = $1", [ws])).rows[0].n, 250000);
+  await assert.rejects(db.query("insert into site_photos (workspace_id, src, alt, width, height, bytes) values ($1, 'https://db.example.com/a/1.webp', 'A', 1, 1, -1)", [ws]), /check constraint/);
+});

@@ -8,9 +8,11 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { sendBuilt } from "../email.ts";
 import { appUrl } from "../emailKit.ts";
 import { cleanBooking, DEFAULT_BOOKING } from "../booking.ts";
-import { siteBookingEmail, siteLeadEmail } from "../emails.ts";
+import { siteBookingEmail, siteLeadEmail, siteReportEmail } from "../emails.ts";
+import { staffEmails } from "../staff.ts";
 import { adminClient, resendSettings } from "../serverAuth.ts";
 import { openSlots } from "./bookingSlots.ts";
+import { REPORT_REASONS } from "./reports.ts";
 import type { Found, FormLead, Openings, ServeDeps } from "./serve.ts";
 import type { StoredSite } from "./siteTools.ts";
 
@@ -19,6 +21,12 @@ const CACHE_MAX = 500;
 /** At most this many forms from one sender in 10 minutes, and from everyone to one site in an hour. */
 const PER_WHO = 3;
 const PER_SITE = 30;
+/** At most this many reports from one sender in an hour, and about one site in a day. */
+const REPORTS_PER_WHO = 3;
+const REPORTS_PER_SITE = 50;
+/** Page views wait in memory this long, then go to the database in one call a site and day. */
+const VISIT_FLUSH_MS = 30_000;
+const DAY_LEN = "2026-01-01".length;
 
 const cache = new Map<string, { at: number; found: Found }>();
 const openCache = new Map<string, { at: number; open: Openings }>();
@@ -31,11 +39,12 @@ export const clearSiteCache = () => {
   openCache.clear();
 };
 
-type SiteRow = { id: string; workspace_id: string; name: string; live_version: number | null };
-const SITE_COLUMNS = "id, workspace_id, name, live_version";
+type SiteRow = { id: string; workspace_id: string; name: string; live_version: number | null; taken_down_at: string | null };
+const SITE_COLUMNS = "id, workspace_id, name, live_version, taken_down_at";
 
 /** What a site shows at this origin: its live version, or the offline page. */
 async function shown(db: SupabaseClient, site: SiteRow, origin: string): Promise<Found> {
+  if (site.taken_down_at) return { takenDown: true };
   if (site.live_version === null) return { offline: String(site.name) };
   const { data: v, error } = await db.from("site_versions").select("doc").eq("site_id", site.id).eq("workspace_id", site.workspace_id).eq("version", site.live_version).maybeSingle();
   if (error) throw new Error(error.message);
@@ -95,6 +104,31 @@ async function ownerEmails(db: SupabaseClient, ws: string): Promise<{ emails: st
   return { emails, workspace: String(w?.name ?? "") };
 }
 
+/** Page views not sent yet, by workspace and UTC day. */
+const visits = new Map<string, number>();
+let flushing: ReturnType<typeof setTimeout> | null = null;
+
+/** Sends the waiting page views. One failed call loses only its own count. */
+async function flushVisits(db: SupabaseClient, log: (message: string) => void): Promise<void> {
+  flushing = null;
+  const batch = [...visits];
+  visits.clear();
+  await Promise.all(
+    batch.map(async ([key, n]) => {
+      const [ws, day] = key.split("|");
+      const { error } = await db.rpc("site_count_visits", { p_ws: ws, p_day: day, p_n: n });
+      if (error) log(`Site visits for ${ws} weren't saved: ${error.message}`);
+    }),
+  );
+}
+
+// A visitor that says it's a crawler, a checker or a script. Matches "Googlebot/2.1" and "curl/8.4"; rejects
+// "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)".
+// https://regex101.com/?flavor=javascript&flags=i&regex=bot%7Ccrawl%7Cspider%7Cslurp%7Clighthouse%7Cheadless%7Cpreview%7Ccurl%7Cwget%7Cpython%7Chttp-client%7Cmonitor&testString=Googlebot%2F2.1
+const BOT_RE = /bot|crawl|spider|slurp|lighthouse|headless|preview|curl|wget|python|http-client|monitor/i;
+/** True when the visitor is a robot, or sends no browser name at all. */
+export const isBot = (userAgent: string | null): boolean => !userAgent || BOT_RE.test(userAgent);
+
 export function serveDeps(log: (message: string) => void): ServeDeps {
   const db = adminClient();
   if (!db) throw new Error("The server key isn't set.");
@@ -144,6 +178,25 @@ export function serveDeps(log: (message: string) => void): ServeDeps {
       if (!resend.key) return;
       const { emails, workspace } = await ownerEmails(db, ws);
       await Promise.all(emails.map((to) => sendBuilt([to], siteBookingEmail({ email: to, workspace, appUrl: appUrl() }, lead, when), resend, { replyTo: lead.email })));
+    },
+    countVisit(ws) {
+      const key = `${ws}|${new Date().toISOString().slice(0, DAY_LEN)}`;
+      visits.set(key, (visits.get(key) ?? 0) + 1);
+      if (flushing) return;
+      flushing = setTimeout(() => void flushVisits(db, log), VISIT_FLUSH_MS);
+      flushing.unref?.();
+    },
+    async report(ws, host, r, who) {
+      const { data, error } = await db.rpc("site_report_add", { p_ws: ws, p_host: host, p_reason: r.reason, p_details: r.details, p_email: r.email, p_who: who, p_per_who: REPORTS_PER_WHO, p_per_site: REPORTS_PER_SITE });
+      if (error) throw new Error(error.message);
+      return data === true;
+    },
+    async notifyReport(ws, host, r) {
+      const resend = resendSettings();
+      const to = [...staffEmails(process.env.STAFF_EMAILS)];
+      if (!resend.key || !to.length) return;
+      const { workspace } = await ownerEmails(db, ws);
+      await sendBuilt(to, siteReportEmail({ host, workspace, reason: REPORT_REASONS[r.reason], details: r.details, email: r.email, appUrl: appUrl() }), resend, r.email ? { replyTo: r.email } : {});
     },
     log,
     year: new Date().getFullYear(),
