@@ -13,6 +13,14 @@
 #        command="/path/to/deploy-web.sh",no-port-forwarding,no-agent-forwarding,no-X11-forwarding,no-pty ssh-ed25519 AAAA... github-deploy
 set -euo pipefail
 
+# Keys GitHub Actions sends on stdin, one NAME=value per line (only MOLTSETS_API_KEY for now). Read first, before
+# anything else can take stdin. A newer copy of this script (below) gets them through GIVEN_MOLTSETS_KEY.
+if [ -z "${DEPLOY_TMP:-}" ] && [ ! -t 0 ]; then
+  while IFS= read -r -t 5 line; do
+    case "$line" in MOLTSETS_API_KEY=?*) export "GIVEN_MOLTSETS_KEY=${line#MOLTSETS_API_KEY=}" ;; esac
+  done || true
+fi
+
 SELF=$(readlink -f "$0")
 # A newer copy of this script, run from a temp file (below), works in the app's folder all the same.
 cd "${DEPLOY_DIR:-$(dirname "$SELF")}"
@@ -180,8 +188,14 @@ copy_stripe_key() {
 }
 # MoltSets (Midas's lead search). When this app's .env has no MOLTSETS_API_KEY, take it from Omniscient's web app on
 # this server, which uses the same MoltSets account. The key is never printed. Without one, lead search stays off.
+# A key from GitHub (secret MOLTSETS_API_KEY) wins over both, so changing the secret changes the key here.
 copy_moltsets_key() {
   local c value name
+  if [ -n "${GIVEN_MOLTSETS_KEY:-}" ] && [ "$GIVEN_MOLTSETS_KEY" != "${MOLTSETS_API_KEY:-}" ]; then
+    echo "deploy: using the MoltSets key from GitHub"
+    save_env MOLTSETS_API_KEY "$GIVEN_MOLTSETS_KEY"
+    return 0
+  fi
   [ -z "${MOLTSETS_API_KEY:-}" ] || return 0
   for c in $(docker ps -q); do
     case "$(docker inspect -f '{{.Config.Image}}' "$c")" in
