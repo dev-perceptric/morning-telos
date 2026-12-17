@@ -8,13 +8,15 @@
 // first tool of each name, leaves out a source that fails, and cuts every result to a safe size.
 import { campaignToolSource, type CampaignToolDeps } from "./campaignTools.ts";
 import { leadToolSource, type LeadToolDeps } from "./leadTools.ts";
+import { prospectToolSource, type ProspectDeps } from "./prospectTools.ts";
+import { moltsets } from "./moltsets.ts";
 import { themeOf, type Page, type Section } from "./sites/schema.ts";
 import { hostEnv } from "./sites/host.ts";
 import { MAX_PAGES } from "./sites/catalog.ts";
 import { WEEKLY_ROUTINE } from "./sites/weekly.ts";
 import { screenshotToolSource } from "./sites/screenshot.ts";
 import { screenshotDeps } from "./sites/screenshotServer.ts";
-import { effectivePlan, sitePageLimit } from "./plans.ts";
+import { effectivePlan, leadSearchLimit, sitePageLimit } from "./plans.ts";
 import { isSiteApproval, publishToolSource, runSiteApproval, type PublishDeps } from "./sites/publish.ts";
 import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
 import { photoToolSource } from "./sites/photoTools.ts";
@@ -187,6 +189,30 @@ export function decideDeps(db: SupabaseClient, ws: string, log: (message: string
 }
 
 /** The leads table for Midas's tools (028_leads.sql), as the server. Every call is for one workspace. */
+/** "2026-12-17" out of an ISO time. */
+const ISO_DAY = 10;
+/** MoltSets with the server's one shared key (MOLTSETS_API_KEY), and each plan's daily cap on searches. */
+export function prospectDeps(db: SupabaseClient, log?: (message: string) => void, env: Record<string, string | undefined> = process.env): ProspectDeps {
+  const key = env.MOLTSETS_API_KEY?.trim();
+  const limit = async (ws: string) => {
+    const { data, error } = await db.from("workspaces").select("plan, status, trial_ends_at").eq("id", ws).maybeSingle();
+    if (error) throw new Error(error.message);
+    return leadSearchLimit(effectivePlan(data ?? {}).plan);
+  };
+  return {
+    client: key ? moltsets({ key }) : null,
+    limit,
+    async take(ws) {
+      const max = await limit(ws);
+      if (!max) return false;
+      const { data, error } = await db.rpc("lead_search_take", { p_ws: ws, p_day: new Date().toISOString().slice(0, ISO_DAY), p_max: max });
+      if (error) throw new Error(error.message);
+      return data === true;
+    },
+    log,
+  };
+}
+
 export function leadDeps(db: SupabaseClient): LeadToolDeps {
   const num = (l: Lead) => ({ ...l, value: l.value === null ? null : Number(l.value) });
   const one = async (q: PromiseLike<{ data: unknown; error: { message: string } | null }>) => {
@@ -344,6 +370,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     cardToolSource(cardDeps(db, log)),
     // Midas's leads list (save_lead, find_leads).
     leadToolSource(leadDeps(db)),
+    // Midas finds new leads on MoltSets (find_people, find_companies), capped per plan a day.
+    prospectToolSource(prospectDeps(db, log)),
     // Cyrus's campaign drafts and lists (save_campaign, mailing_lists).
     campaignToolSource(campaignDeps(db)),
     // Archon's website on our own builder (read_site, create_site, save_page, update_section and the rest).

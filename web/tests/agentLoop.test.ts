@@ -141,7 +141,7 @@ test("the system prompt keeps the old app's rules: plain English, 9th grade, no 
   assert.match(s, /^You are Theseus, the SEO Specialist on the AI team of Ana's Bakery\. Gets you found/);
   assert.match(s, /plain English at a 9th grade level\. Short sentences\. No em dashes\./);
   assert.match(s, /- Alexander: Chief of Staff\. Runs the owner's day/);
-  assert.match(s, /- Midas: Sales Rep\. Replies to new leads/);
+  assert.match(s, /- Midas: Sales Rep\. Finds new leads/);
   assert.match(s, /- Irene: Customer Support\. \(Paused right now\.\)/);
   assert.match(s, /no tools connected yet/);
   assert.match(s, /call handoff/);
