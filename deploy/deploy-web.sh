@@ -130,6 +130,8 @@ load_saved_stripe() {
   id=$(saved_stripe STRIPE_WEBHOOK_ID)
   secret=$(saved_stripe STRIPE_WEBHOOK_SECRET)
   if [ -n "$id" ] && [ -n "$secret" ]; then export "STRIPE_WEBHOOK_ID=$id" "STRIPE_WEBHOOK_SECRET=$secret"; fi
+  value=$(saved_stripe MOLTSETS_API_KEY)
+  [ -z "${MOLTSETS_API_KEY:-}" ] && [ -n "$value" ] && export "MOLTSETS_API_KEY=$value"
   return 0
 }
 # Saves one key: in .env when the deploy user may write it, otherwise in STRIPE_ENV (only the deploy user can read it).
@@ -176,6 +178,25 @@ copy_stripe_key() {
   done
   echo "deploy: no live Stripe key in .env or in the other apps on this server. Payments stay off." >&2
 }
+# MoltSets (Midas's lead search). When this app's .env has no MOLTSETS_API_KEY, take it from Omniscient's web app on
+# this server, which uses the same MoltSets account. The key is never printed. Without one, lead search stays off.
+copy_moltsets_key() {
+  local c value name
+  [ -z "${MOLTSETS_API_KEY:-}" ] || return 0
+  for c in $(docker ps -q); do
+    case "$(docker inspect -f '{{.Config.Image}}' "$c")" in
+      *omniscient-web*) ;;
+      *) continue ;;
+    esac
+    value=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$c" | sed -n 's/^MOLTSETS_API_KEY=//p' | head -n 1)
+    [[ "$value" =~ ^[A-Za-z0-9_-]{16,}$ ]] || continue
+    name=$(docker inspect -f '{{.Name}}' "$c")
+    echo "deploy: copying the MoltSets key from ${name#/}"
+    save_env MOLTSETS_API_KEY "$value"
+    return 0
+  done
+  echo "deploy: no MoltSets key in .env or in Omniscient on this server. Lead search stays off." >&2
+}
 setup_stripe() {
   local out id secret
   [ -n "${STRIPE_SECRET_KEY:-}" ] && [ -n "$IMAGE" ] || return 0
@@ -199,6 +220,7 @@ setup_stripe() {
 load_saved_stripe
 copy_stripe_key
 setup_stripe
+copy_moltsets_key
 
 echo "deploy: restarting what changed"
 "${COMPOSE[@]}" up -d
