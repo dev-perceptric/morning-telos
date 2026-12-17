@@ -8,6 +8,7 @@
 #   variables: DEPLOY_HOST (the server's address), DEPLOY_USER (the SSH user), DEPLOY_PORT (optional, default 22),
 #              APP_URL (optional, default https://chat.morningtelos.com)
 #   secrets:   DEPLOY_SSH_KEY (a private key made only for this), DEPLOY_KNOWN_HOSTS (the line from ssh-keyscan for the server)
+#              MOLTSETS_API_KEY (optional: Midas's lead search; sent to the server on stdin and saved in its .env)
 # Browser keys come from repo variables (Settings, Secrets and variables, Actions, Variables). Unset means off.
 name: Build images
 
@@ -110,6 +111,7 @@ jobs:
           HOST: ${{ vars.DEPLOY_HOST }}
           USER_NAME: ${{ vars.DEPLOY_USER }}
           PORT: ${{ vars.DEPLOY_PORT || '22' }}
+          MOLTSETS_API_KEY: ${{ secrets.MOLTSETS_API_KEY }}
         run: |
           install -m 700 -d ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
@@ -117,7 +119,9 @@ jobs:
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
           # The server's authorized_keys locks this key to deploy-web.sh, so the command here is only a fallback.
           # The commit tells the server which site/ to download.
-          ssh -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=yes -o BatchMode=yes "$USER_NAME@$HOST" deploy-web.sh "$GITHUB_SHA"
+          # Keys go on stdin so they never show in a command line or a log.
+          printf 'MOLTSETS_API_KEY=%s\n' "$MOLTSETS_API_KEY" |
+            ssh -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=yes -o BatchMode=yes "$USER_NAME@$HOST" deploy-web.sh "$GITHUB_SHA"
       - name: Wait for the new version to answer
         if: ${{ needs.changes.outputs.app == 'true' }}
         env:
