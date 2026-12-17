@@ -3545,3 +3545,22 @@ test("site_photos: photos from the old website and their size", async (t) => {
   assert.equal((await db.query("select sum(bytes)::int n from site_photos where workspace_id = $1", [ws])).rows[0].n, 250000);
   await assert.rejects(db.query("insert into site_photos (workspace_id, src, alt, width, height, bytes) values ($1, 'https://db.example.com/a/1.webp', 'A', 1, 1, -1)", [ws]), /check constraint/);
 });
+
+test("042 lead_searches: server only, and lead_search_take holds each workspace's daily cap", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("lead-search");
+  const other = await team("lead-search-other");
+  const take = (w: string, day: string, max: number) => asService(async (q) => (await q("select lead_search_take($1, $2, $3) ok", [w, day, max])).rows[0].ok as boolean);
+  assert.equal(await take(ws, "2026-12-17", 2), true);
+  assert.equal(await take(ws, "2026-12-17", 2), true);
+  assert.equal(await take(ws, "2026-12-17", 2), false, "the third search that day");
+  assert.equal(await take(ws, "2026-12-18", 2), true, "a new day starts again");
+  assert.equal(await take(other.ws, "2026-12-17", 2), true, "each workspace has its own count");
+  assert.equal(await take(ws, "2026-12-19", 0), false, "an ended plan can't search");
+  assert.equal((await db.query("select searches from lead_searches where workspace_id = $1 and day = '2026-12-17'", [ws])).rows[0].searches, 2);
+  for (const sql of ["select * from lead_searches", "insert into lead_searches (workspace_id, day) values ($1, '2026-12-20')", "select lead_search_take($1, '2026-12-20', 9)"]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, sql.includes("$1") ? [ws] : []), /permission denied/, sql);
+    });
+  }
+});
