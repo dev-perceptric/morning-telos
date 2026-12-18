@@ -5,6 +5,7 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { runTurn, type LoopClient, type TeamStore } from "./agentLoop.ts";
+import { textAlertRows, workspaceAlertDeps } from "./alertsServer.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
 import type { Handler } from "./jobs.ts";
 import { effectivePlan, textSegmentLimit, type PlanFields } from "./plans.ts";
@@ -39,7 +40,6 @@ const must = <T>(r: { data: T; error: { message: string } | null }, what: string
 const PHONE_COLUMNS = "user_id, workspace_id, phone, time_zone, welcomed_at, thread_id, thread_at";
 const ALERT_COLUMNS = `${PHONE_COLUMNS}, alert_approvals, alert_notes, alert_morning, approvals_seen_at, approvals_texted_at, notes_seen_at, morning_sent_on`;
 const MAX_ALERT_PHONES = 1000;
-const MAX_NOTES = 20;
 const EDIT_ROLES = ["owner", "admin", "editor"];
 
 async function countDrop(db: SupabaseClient, reason: SmsDropReason, log: (m: string) => void) {
@@ -223,38 +223,15 @@ export function smsJobHandlers(db: SupabaseClient, deps: SmsServerDeps, appUrl: 
       const config = telnyxConfig(env);
       if (!config) return { status: "done" };
       const send = deliverDeps(db, config, { fetch: deps.fetch });
-      const count = async (q: PromiseLike<{ count: number | null; error: { message: string } | null }>, what: string) => {
-        const r = await q;
-        if (r.error) throw new Error(`${what}: ${r.error.message}`);
-        return r.count ?? 0;
-      };
       const d: AlertDeps = {
         appUrl,
         now: () => Date.now(),
+        // A member who linked Telegram and picked "Telegram only" gets no alert texts.
         phones: async () =>
-          (must(await db.from("sms_phones").select(ALERT_COLUMNS).or("alert_approvals.eq.true,alert_notes.eq.true,alert_morning.eq.true").limit(MAX_ALERT_PHONES), "Phones weren't read") ?? []) as AlertPhone[],
+          textAlertRows(db, (must(await db.from("sms_phones").select(ALERT_COLUMNS).or("alert_approvals.eq.true,alert_notes.eq.true,alert_morning.eq.true").limit(MAX_ALERT_PHONES), "Phones weren't read") ?? []) as AlertPhone[]),
         isStopped: (phone) => isStopped(db, phone),
         role: (w, userId) => roleOf(db, w, userId),
-        pending: async (w, since) => {
-          const head = { count: "exact" as const, head: true };
-          const [total, fresh] = await Promise.all([
-            count(db.from("approvals").select("id", head).eq("workspace_id", w).eq("status", "pending"), "Approvals weren't counted"),
-            count(db.from("approvals").select("id", head).eq("workspace_id", w).eq("status", "pending").gt("created_at", since), "Approvals weren't counted"),
-          ]);
-          return { total, fresh };
-        },
-        notesSince: async (w, since) => {
-          const rows = (must(await db.from("meetings").select("title, todos, created_at").eq("workspace_id", w).gt("created_at", since).order("created_at", { ascending: true }).limit(MAX_NOTES), "Meetings weren't read") ?? []) as { title: string; todos: unknown; created_at: string }[];
-          return rows.map((r) => ({ title: r.title, todos: Array.isArray(r.todos) ? r.todos.length : 0, created_at: r.created_at }));
-        },
-        dayCounts: async (w, since) => {
-          const head = { count: "exact" as const, head: true };
-          const [done, notes] = await Promise.all([
-            count(db.from("activity").select("id", head).eq("workspace_id", w).gte("created_at", since), "Activity wasn't counted"),
-            count(db.from("meetings").select("id", head).eq("workspace_id", w).gte("created_at", since), "Meetings weren't counted"),
-          ]);
-          return { done, notes };
-        },
+        ...workspaceAlertDeps(db),
         claimApprovals: async (userId) => Boolean(must(await db.rpc("sms_claim_approvals_alert", { p_user: userId, p_gap: "1 hour" }), "Approvals text wasn't claimed")),
         mark: async (userId, patch) => {
           must(await db.from("sms_phones").update(patch).eq("user_id", userId), "Alert wasn't saved");

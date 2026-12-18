@@ -33,7 +33,7 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
     items: [
       { id: "account", label: "Account", icon: "user", sub: "Who you are signed in as." },
       { id: "notifications", label: "Notifications", icon: "bell", sub: "Which emails you get from us.", ownerOnly: true },
-      { id: "text", label: "Text your team", icon: "message", sub: "Text your team from your phone, and get texts when something needs you.", need: "chat" },
+      { id: "text", label: "Text your team", icon: "message", sub: "Reach your team by text or Telegram, and hear from them when something needs you.", need: "chat" },
     ],
   },
   {

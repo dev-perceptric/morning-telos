@@ -10,17 +10,12 @@
 // A text from a number nobody verified gets no answer. Only a count per day and reason is kept (sms_drops).
 // Pure: the database, Telnyx and the turn come in as deps. The server's are in src/lib/smsServer.ts.
 import type { ChatEvent } from "./agentLoop.ts";
+import { runAlerts, type AlertCounts, type AlertPatch, type Role } from "./alerts.ts";
+import { channelTurn, THREAD_GAP_MS, threadTitle } from "./channelTurn.ts";
 import type { JobResult } from "./jobs.ts";
 import {
-  APPROVAL_ALERT_GAP_MS,
-  approvalsText,
   cleanPhone,
-  isQuiet,
   keywordOf,
-  localTime,
-  morningDue,
-  morningText,
-  notesText,
   segmentsOf,
   SMS_DISCLOSURE,
   smsAnswer,
@@ -30,23 +25,19 @@ import {
   TELNYX_ID,
   type TelnyxConfig,
 } from "./sms.ts";
-import { AGENTS, type AgentKey } from "./team.ts";
+import { AGENTS } from "./team.ts";
 import { isStopError, verifyTelnyx } from "./telnyx.ts";
 
 const OK = 200;
 const FORBIDDEN = 403;
 const NOT_FOUND = 404;
 const HOUR = 3_600_000;
-const DAY = 86_400_000;
-/** A text within 6 hours of the last one goes on in the same chat; after that it starts a new one. */
-export const THREAD_GAP_MS = 21_600_000;
-const TITLE_CHARS = 60;
 const ERROR_CHARS = 300;
+export { THREAD_GAP_MS };
+export type { AlertCounts, AlertPatch, Role };
 
 export type InboundResult = { status: number; body: string };
 const ANSWERED: InboundResult = { status: OK, body: "" };
-
-export type Role = "owner" | "admin" | "editor" | "viewer";
 
 export type InboundDeps = {
   /** TELNYX_*. Null means texting is off and the route answers 404. */
@@ -218,11 +209,7 @@ export type JobDeps = {
 };
 
 /** A chat's title from the first text: its first words, or "Text from your phone". */
-export function smsThreadTitle(body: string): string {
-  const t = body.split("\n")[0].trim();
-  if (!t) return "Text from your phone";
-  return t.length > TITLE_CHARS ? `${t.slice(0, TITLE_CHARS - 1).trim()}…` : t;
-}
+export const smsThreadTitle = (body: string) => threadTitle(body, "Text from your phone");
 
 /** The worker's sms_in job. Once the words are saved it never runs the turn twice. */
 export async function processSms(job: { workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
@@ -247,20 +234,12 @@ export async function processSms(job: { workspace_id: string | null; payload: Re
   const now = d.now();
   if ((await d.inboundSince(userId, new Date(now - HOUR).toISOString())) > TEXTS_IN_PER_HOUR) return drop("too_many");
 
-  // Texts close together are one conversation, in one chat. A long gap starts a new chat.
-  const recent = row.thread_id && row.thread_at && now - Date.parse(row.thread_at) < THREAD_GAP_MS ? row.thread_id : null;
-  const threadId = recent ?? d.newId();
-  if (!recent) await d.startThread(ws, { id: threadId, title: smsThreadTitle(body), createdBy: userId });
-  await d.saveMessage(ws, threadId, body, { user: who.email ?? userId, sms: true });
-  await d.setThread(userId, threadId, new Date(now).toISOString());
-
-  let last: { agent: AgentKey; text: string } | null = null;
-  const approvals = new Set<number>();
-  await d.runTurn(ws, threadId, body, (ev) => {
-    if (ev.type === "message" && ev.text.trim()) last = { agent: ev.agent, text: ev.text };
-    if (ev.type === "approval") approvals.add(ev.id);
-  });
-  const answer = last as { agent: AgentKey; text: string } | null;
+  const turn = await channelTurn(
+    { workspaceId: ws, userId, body, meta: { user: who.email ?? userId, sms: true }, thread: { id: row.thread_id, at: row.thread_at }, fallbackTitle: "Text from your phone", now },
+    { ...d, setThread: (threadId, at) => d.setThread(userId, threadId, at) },
+  );
+  const answer = turn.answer;
+  const threadId = turn.threadId;
   if (!answer) {
     d.log(`Text ${sid} in workspace ${ws}: the turn gave no answer to send.`);
     return { status: "done" };
@@ -269,7 +248,7 @@ export async function processSms(job: { workspace_id: string | null; payload: Re
     name: AGENTS[answer.agent].god,
     text: answer.text,
     chatUrl: `${d.appUrl}/chat/${threadId}`,
-    approvals: approvals.size,
+    approvals: turn.approvals,
     approvalsUrl: `${d.appUrl}/approvals`,
   });
   try {
@@ -295,8 +274,6 @@ export type AlertPhone = PhoneRow & {
   morning_sent_on: string | null;
 };
 
-export type AlertPatch = { morning_sent_on?: string; approvals_seen_at?: string; notes_seen_at?: string };
-
 export type AlertDeps = {
   appUrl: string;
   now: () => number;
@@ -317,57 +294,13 @@ export type AlertDeps = {
   log: (message: string) => void;
 };
 
-export type AlertCounts = { sent: number; held: number; skipped: number };
-
-/** One member's alerts. Returns how many texts went, or "held" in quiet hours. */
-async function alertsFor(p: AlertPhone, d: AlertDeps, now: number): Promise<number | "held" | "skipped"> {
-  if (await d.isStopped(p.phone)) return "skipped";
-  const role = await d.role(p.workspace_id, p.user_id);
-  if (!role || role === "viewer") return "skipped";
-  if (isQuiet(now, p.time_zone)) return "held";
-  const to: Recipient = { workspaceId: p.workspace_id, userId: p.user_id, phone: p.phone, welcomed: Boolean(p.welcomed_at) };
-  const nowIso = new Date(now).toISOString();
-
-  // The morning summary covers approvals and notes too, so nothing else goes with it.
-  if (p.alert_morning && morningDue(now, p.time_zone, p.morning_sent_on)) {
-    const since = new Date(now - DAY).toISOString();
-    const [counts, waiting] = await Promise.all([d.dayCounts(p.workspace_id, since), d.pending(p.workspace_id, nowIso)]);
-    await d.mark(p.user_id, { morning_sent_on: localTime(now, p.time_zone).date, approvals_seen_at: nowIso, notes_seen_at: nowIso });
-    const text = morningText({ ...counts, approvals: waiting.total }, d.appUrl);
-    return text && (await d.deliver(to, text)) === "sent" ? 1 : 0;
-  }
-
-  let sent = 0;
-  if (p.alert_approvals) {
-    const texted = p.approvals_texted_at ? Date.parse(p.approvals_texted_at) : 0;
-    const waiting = now - texted >= APPROVAL_ALERT_GAP_MS ? await d.pending(p.workspace_id, p.approvals_seen_at) : null;
-    if (waiting?.fresh && (await d.claimApprovals(p.user_id)) && (await d.deliver(to, approvalsText(waiting.total, `${d.appUrl}/approvals`))) === "sent") sent += 1;
-  }
-  if (p.alert_notes) {
-    const notes = await d.notesSince(p.workspace_id, p.notes_seen_at);
-    const newest = notes.at(-1);
-    if (newest) {
-      await d.mark(p.user_id, { notes_seen_at: newest.created_at });
-      if ((await d.deliver(to, notesText(notes, `${d.appUrl}/meetings`))) === "sent") sent += 1;
-    }
-  }
-  return sent;
-}
-
-/** The worker's sms_alerts job. One member's problem is logged and never stops the others. */
+/** The worker's sms_alerts job (src/lib/alerts.ts runs it). A number that replied STOP gets nothing. */
 export async function runSmsAlerts(d: AlertDeps): Promise<AlertCounts> {
-  const now = d.now();
-  const phones = await d.phones();
-  return phones.reduce<Promise<AlertCounts>>(async (before, p) => {
-    const c = await before;
-    try {
-      const out = await alertsFor(p, d, now);
-      if (out === "held") return { ...c, held: c.held + 1 };
-      if (out === "skipped") return { ...c, skipped: c.skipped + 1 };
-      return { ...c, sent: c.sent + out };
-    } catch (e) {
-      d.log(`Text alerts for a member of workspace ${p.workspace_id} failed: ${String((e as Error)?.message ?? e).slice(0, ERROR_CHARS)}`);
-      return { ...c, skipped: c.skipped + 1 };
-    }
-  }, Promise.resolve({ sent: 0, held: 0, skipped: 0 }));
+  return runAlerts<AlertPhone>({
+    ...d,
+    rows: d.phones,
+    blocked: (p) => d.isStopped(p.phone),
+    send: async (p, body) => (await d.deliver({ workspaceId: p.workspace_id, userId: p.user_id, phone: p.phone, welcomed: Boolean(p.welcomed_at) }, body)) === "sent",
+    label: "Text alerts",
+  });
 }

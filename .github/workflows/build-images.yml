@@ -10,8 +10,9 @@
 #   secrets:   DEPLOY_SSH_KEY (a private key made only for this), DEPLOY_KNOWN_HOSTS (the line from ssh-keyscan for the server)
 #              Optional app keys, sent to the server on stdin and saved there (deploy/deploy-web.sh GIVEN_NAMES):
 #              MOLTSETS_API_KEY (Midas's lead search), TELNYX_API_KEY, TELNYX_FROM, TELNYX_MESSAGING_PROFILE_ID and
-#              TELNYX_PUBLIC_KEY (texting the team), DEEPGRAM_API_KEY, COMPOSIO_AUTH_CONFIG_GOOGLEMEET. Unset means
-#              the server keeps what it has.
+#              TELNYX_PUBLIC_KEY (texting the team), TELEGRAM_BOT_TOKEN, TELEGRAM_BOT_USERNAME and
+#              TELEGRAM_WEBHOOK_SECRET (messaging the team on Telegram), DEEPGRAM_API_KEY,
+#              COMPOSIO_AUTH_CONFIG_GOOGLEMEET. Unset means the server keeps what it has.
 # Browser keys come from repo variables (Settings, Secrets and variables, Actions, Variables). Unset means off.
 name: Build images
 
@@ -119,6 +120,9 @@ jobs:
           TELNYX_FROM: ${{ secrets.TELNYX_FROM }}
           TELNYX_MESSAGING_PROFILE_ID: ${{ secrets.TELNYX_MESSAGING_PROFILE_ID }}
           TELNYX_PUBLIC_KEY: ${{ secrets.TELNYX_PUBLIC_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_USERNAME: ${{ secrets.TELEGRAM_BOT_USERNAME }}
+          TELEGRAM_WEBHOOK_SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
           DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
           COMPOSIO_AUTH_CONFIG_GOOGLEMEET: ${{ secrets.COMPOSIO_AUTH_CONFIG_GOOGLEMEET }}
         run: |
@@ -131,7 +135,7 @@ jobs:
           # Keys go on stdin so they never show in a command line or a log: one line of NAME=value words, empty ones
           # left out. It starts with MOLTSETS_API_KEY= because an older deploy-web.sh on the server hands that line on.
           keys="MOLTSETS_API_KEY=$(printf '%s' "$MOLTSETS_API_KEY" | tr -d '[:space:]')"
-          for name in TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET; do
+          for name in TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY TELEGRAM_BOT_TOKEN TELEGRAM_BOT_USERNAME TELEGRAM_WEBHOOK_SECRET DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET; do
             value=$(printenv "$name" | tr -d '[:space:]' || true)
             if [ -n "$value" ]; then keys="$keys $name=$value"; fi
           done

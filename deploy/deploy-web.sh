@@ -18,7 +18,7 @@ set -euo pipefail
 # The workflow puts every key on one line that starts with MOLTSETS_API_KEY=, because an older copy of this script on
 # the server reads stdin itself and hands that whole line on as GIVEN_MOLTSETS_KEY. A newer copy (below) gets the keys
 # through GIVEN_KEYS, or reads stdin itself when the older copy on the server doesn't know to read it.
-GIVEN_NAMES="MOLTSETS_API_KEY TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET"
+GIVEN_NAMES="MOLTSETS_API_KEY TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY TELEGRAM_BOT_TOKEN TELEGRAM_BOT_USERNAME TELEGRAM_WEBHOOK_SECRET DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET"
 if [ -z "${GIVEN_KEYS:-}" ] && [ -n "${GIVEN_MOLTSETS_KEY:-}" ]; then
   GIVEN_KEYS="MOLTSETS_API_KEY=$GIVEN_MOLTSETS_KEY"
 fi
@@ -288,6 +288,23 @@ setup_stripe() {
   fi
   return 0
 }
+# Telegram. With the bot token and the webhook secret set, point the bot at this app's /api/telegram/inbound with the
+# secret (scripts/telegram-setup.mjs in the new image). Safe on every deploy: Telegram just saves the same address
+# again. The token goes to the script through its environment, never a command line, and is never printed.
+# A Telegram problem never stops the deploy.
+setup_telegram() {
+  local out
+  [ -n "${TELEGRAM_BOT_TOKEN:-}" ] && [ -n "${TELEGRAM_WEBHOOK_SECRET:-}" ] && [ -n "$IMAGE" ] || return 0
+  echo "deploy: pointing the Telegram bot at the app"
+  if ! out=$(docker run --rm --entrypoint node -e TELEGRAM_BOT_TOKEN -e TELEGRAM_BOT_USERNAME -e TELEGRAM_WEBHOOK_SECRET \
+      -e WEBHOOK_URL="${APP_URL:-https://chat.morningtelos.com}/api/telegram/inbound" "$IMAGE" scripts/telegram-setup.mjs 2>&1); then
+    printf '%s\n' "$out" | sed 's/^/deploy: telegram: /' >&2
+    echo "deploy: Telegram setup failed. Deploying anyway." >&2
+    return 0
+  fi
+  printf '%s\n' "$out" | sed 's/^/deploy: telegram: /'
+  return 0
+}
 load_saved_stripe
 take_given_keys
 copy_stripe_key
@@ -296,6 +313,8 @@ copy_moltsets_key
 
 echo "deploy: restarting what changed"
 "${COMPOSE[@]}" up -d
+# After the restart, so the bot points at an app that has the route.
+setup_telegram
 
 # The website: the nginx container that serves morningtelos.com, in its own compose project (docker-compose.yml from
 # this repo). It downloads site/ from GitHub each time it starts, so a fresh container serves the newest site.

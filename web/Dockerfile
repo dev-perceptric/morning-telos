@@ -2,7 +2,8 @@
 # Copied from Arrowsterr's Dockerfile. The build context is web/.
 # At runtime it needs the build (.next), public/, next.config.ts and the packages, plus supabase/ and scripts/migrate.mjs,
 # which deploy/deploy-web.sh runs in this image before the app restarts. deploy-web.sh also runs scripts/stripe-setup.mjs
-# here, which reads src/lib/plans.ts and src/lib/stripeWebhook.ts. Nothing else reads files from src/ or tests/.
+# here, which reads src/lib/plans.ts and src/lib/stripeWebhook.ts, and scripts/telegram-setup.mjs, which reads
+# src/lib/telegramApi.ts. Nothing else reads files from src/ or tests/.
 FROM node:22-bookworm-slim AS build
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
@@ -38,8 +39,8 @@ COPY --from=build --chown=web /app/.next ./.next
 COPY --from=build /app/public ./public
 COPY --from=build /app/next.config.ts ./
 COPY --from=build /app/supabase ./supabase
-COPY --from=build /app/scripts/migrate.mjs /app/scripts/stripe-setup.mjs ./scripts/
-COPY --from=build /app/src/lib/plans.ts /app/src/lib/stripeWebhook.ts ./src/lib/
+COPY --from=build /app/scripts/migrate.mjs /app/scripts/stripe-setup.mjs /app/scripts/telegram-setup.mjs ./scripts/
+COPY --from=build /app/src/lib/plans.ts /app/src/lib/stripeWebhook.ts /app/src/lib/telegramApi.ts ./src/lib/
 COPY --from=build /app/deploy-web.sh ./deploy-web.sh
 USER web
 EXPOSE 3000
