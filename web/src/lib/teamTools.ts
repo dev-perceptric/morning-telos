@@ -22,9 +22,7 @@ import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
 import { photoToolSource } from "./sites/photoTools.ts";
 import { importDeps, photoDeps } from "./sites/photosServer.ts";
 import { importToolSource } from "./sites/importSite.ts";
-import { LEAD_COLUMNS, LEAD_MESSAGE_COLUMNS, type Lead, type LeadMessage } from "./leads.ts";
-import { sendsForReal } from "./linkedin/live.ts";
-import { isLinkedInApproval, linkedinToolSource, runLinkedInApproval, type LinkedInToolDeps } from "./linkedin/tools.ts";
+import { LEAD_COLUMNS, type Lead } from "./leads.ts";
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { ToolRegistry } from "./agentLoop.ts";
@@ -160,12 +158,10 @@ export function runTeamApproval(db: SupabaseClient, log?: (message: string) => v
   const apps = appDeps(db, log);
   const wordpress = wordpressDeps(db, log);
   const sites = publishDeps(db, log);
-  const linkedin = linkedinDeps(db, log);
   const runners: [(ap: Approval) => boolean, (ap: Approval) => Promise<RunResult>][] = [
     [isWordpressApproval, (ap) => runWordpressApproval(ap, wordpress)],
     [isAppApproval, (ap) => runAppApproval(ap, apps)],
     [isSiteApproval, (ap) => runSiteApproval(ap, sites)],
-    [isLinkedInApproval, (ap) => runLinkedInApproval(ap, linkedin)],
   ];
   return (ap) => (runners.find(([is]) => is(ap))?.[1] ?? ((a: Approval) => runProductApproval(a, products)))(ap);
 }
@@ -229,7 +225,7 @@ export function leadDeps(db: SupabaseClient): LeadToolDeps {
       let query = db.from("leads").select(LEAD_COLUMNS).eq("workspace_id", ws);
       if (q.stage) query = query.eq("stage", q.stage);
       const t = (q.text ?? "").replace(/[%,()*\\]/g, " ").trim();
-      if (t) query = query.or(`name.ilike.%${t}%,company.ilike.%${t}%,email.ilike.%${t}%,linkedin.ilike.%${t}%`);
+      if (t) query = query.or(`name.ilike.%${t}%,company.ilike.%${t}%,email.ilike.%${t}%`);
       const { data, error } = await query.order("updated_at", { ascending: false }).limit(q.limit);
       if (error) throw new Error(error.message);
       return ((data ?? []) as Lead[]).map(num);
@@ -238,48 +234,6 @@ export function leadDeps(db: SupabaseClient): LeadToolDeps {
     byId: (ws, id) => (/^[0-9a-f-]{36}$/i.test(id) ? (one(db.from("leads").select(LEAD_COLUMNS).eq("workspace_id", ws).eq("id", id).maybeSingle()) as Promise<Lead | null>) : Promise.resolve(null)),
     insert: async (ws, f) => (await one(db.from("leads").insert({ ...f, workspace_id: ws, created_by: null }).select(LEAD_COLUMNS).single())) as Lead,
     update: async (ws, id, f) => (await one(db.from("leads").update({ ...f, updated_at: new Date().toISOString() }).eq("workspace_id", ws).eq("id", id).select(LEAD_COLUMNS).single())) as Lead,
-    // Each lead's newest LinkedIn messages (044_linkedin_inbox.sql), one small read per lead.
-    async messages(ws, ids, perLead) {
-      const each = await Promise.all(
-        ids.map(async (id) => {
-          const { data, error } = await db.from("lead_messages").select(LEAD_MESSAGE_COLUMNS).eq("workspace_id", ws).eq("lead_id", id).order("sent_at", { ascending: false }).limit(perLead);
-          if (error) throw new Error(error.message);
-          return (data ?? []) as LeadMessage[];
-        }),
-      );
-      return each.flat();
-    },
-  };
-}
-
-/** Midas's LinkedIn invites and messages (045_linkedin_send.sql), as the server. Every call is for one workspace. */
-export function linkedinDeps(db: SupabaseClient, log?: (message: string) => void, env: NodeJS.ProcessEnv = process.env): LinkedInToolDeps {
-  const store = approvalStore(db);
-  return {
-    async accounts(ws) {
-      const { data, error } = await db.from("linkedin_accounts").select("id, name, linkedin_sessions!inner(account_id)").eq("workspace_id", ws).eq("status", "live");
-      if (error) throw new Error(error.message);
-      return ((data ?? []) as { id: string; name: string | null }[]).map((a) => ({ id: a.id, name: a.name }));
-    },
-    async lead(ws, id) {
-      if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
-      const { data, error } = await db.from("leads").select("id, name, company, linkedin").eq("workspace_id", ws).eq("id", id).maybeSingle();
-      if (error) throw new Error(error.message);
-      return (data as Awaited<ReturnType<LinkedInToolDeps["lead"]>>) ?? null;
-    },
-    async live(ws) {
-      const { data, error } = await db.from("workspaces").select("linkedin_live").eq("id", ws).maybeSingle();
-      if (error) throw new Error(error.message);
-      return sendsForReal(Boolean((data as { linkedin_live?: boolean } | null)?.linkedin_live), env);
-    },
-    async queue(ws, s) {
-      const { data, error } = await db.rpc("linkedin_send_queue", { p_ws: ws, p_lead: s.leadId, p_kind: s.kind, p_body: s.body, p_approval: s.approvalId, p_by: s.by });
-      if (error) throw new Error(`${error.message}.`.replace("..", "."));
-      return String(data);
-    },
-    saveApproval: store.save,
-    activity: store.activity,
-    log,
   };
 }
 
@@ -418,8 +372,6 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     leadToolSource(leadDeps(db)),
     // Midas finds new leads on MoltSets (find_people, find_companies), capped per plan a day.
     prospectToolSource(prospectDeps(db, log)),
-    // Midas's LinkedIn invites and messages, with approvals, while a LinkedIn is connected (linkedin_invite, linkedin_message).
-    linkedinToolSource(linkedinDeps(db, log)),
     // Cyrus's campaign drafts and lists (save_campaign, mailing_lists).
     campaignToolSource(campaignDeps(db)),
     // Archon's website on our own builder (read_site, create_site, save_page, update_section and the rest).
