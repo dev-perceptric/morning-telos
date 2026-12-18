@@ -131,9 +131,15 @@ const DAY_CHARS = "YYYY-MM-DD".length;
 const SPACES = /\s+/g;
 const squash = (t: string) => t.replace(SPACES, " ").trim();
 
+/** Who wrote a LinkedIn message: the lead, the owner by hand, or Midas (an "out" message he sent, by_hand false). */
+export function messageAuthor(m: Pick<LeadMessage, "direction"> & { by_hand?: boolean }, leadName: string, owner: string): string {
+  if (m.direction === "in") return leadName;
+  return m.by_hand === false ? "Midas" : owner;
+}
+
 /** One message as Midas reads it: who wrote, when, and the words, cut short. */
-export function messageLine(m: Pick<LeadMessage, "direction" | "body" | "sent_at">, leadName: string): string {
-  const who = m.direction === "in" ? leadName : "The owner";
+export function messageLine(m: Pick<LeadMessage, "direction" | "body" | "sent_at"> & { by_hand?: boolean }, leadName: string): string {
+  const who = messageAuthor(m, leadName, "The owner");
   const words = squash(m.body);
   return `${m.sent_at.slice(0, DAY_CHARS)} on LinkedIn, ${who}: ${words.length > SNIPPET_MAX ? `${words.slice(0, SNIPPET_MAX)}...` : words}`;
 }
@@ -148,4 +154,53 @@ export function latestReplies<T extends Pick<LeadMessage, "lead_id" | "direction
       if (!had || Date.parse(m.sent_at) > Date.parse(had.sent_at)) newest.set(m.lead_id, m);
     });
   return [...newest.values()].sort((a, b) => Date.parse(b.sent_at) - Date.parse(a.sent_at));
+}
+
+// ─────────────── Midas's LinkedIn sends (045_linkedin_send.sql) ───────────────
+
+/** One LinkedIn invite or message Midas was cleared to send, as the Leads tab reads it. */
+export type LinkedInSend = {
+  id: string;
+  lead_id: string;
+  kind: "invite" | "message";
+  body: string;
+  status: "queued" | "sending" | "sent" | "done" | "skipped" | "failed" | "stopped" | "unknown";
+  reason: string | null;
+  dry: boolean;
+  accepted_at: string | null;
+  withdrawn_at: string | null;
+  sent_at: string | null;
+  created_at: string;
+};
+export const LINKEDIN_SEND_COLUMNS = "id, lead_id, kind, body, status, reason, dry, accepted_at, withdrawn_at, sent_at, created_at";
+
+const SEND_STATUS: Record<LinkedInSend["status"], (kind: string) => string> = {
+  queued: (k) => `${k} waiting to go`,
+  sending: (k) => `${k} going out now`,
+  sent: (k) => `${k} sent`,
+  done: () => "Already connected, so no invite was needed",
+  skipped: (k) => `${k} not sent`,
+  failed: (k) => `${k} didn't go`,
+  stopped: (k) => `${k} stopped`,
+  unknown: (k) => `${k} may have gone. Check LinkedIn before you send again`,
+};
+
+/** A send's status in a few words: "Invite sent, accepted", "Message waiting to go: Today's ... used up". */
+export function sendStatusText(s: Pick<LinkedInSend, "kind" | "status" | "reason" | "dry" | "accepted_at" | "withdrawn_at">): string {
+  const kind = s.kind === "invite" ? "Invite" : "Message";
+  const head = SEND_STATUS[s.status](kind);
+  if (s.dry) return `Dry run. ${kind} not sent, because LinkedIn sending is off`;
+  if (s.kind === "invite" && s.accepted_at && s.status === "sent") return `${head}, accepted`;
+  if (s.kind === "invite" && s.withdrawn_at) return `${head}, withdrawn with no answer`;
+  return s.reason && s.status !== "sent" && s.status !== "done" ? `${head}: ${s.reason}` : head;
+}
+
+/** The tag on a lead's row: its newest LinkedIn invite or message, in two or three words. Null with none. */
+export function sendTag(sends: readonly Pick<LinkedInSend, "kind" | "status" | "accepted_at" | "created_at">[]): string | null {
+  const newest = [...sends].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0];
+  if (!newest) return null;
+  if (newest.kind === "invite" && (newest.accepted_at || newest.status === "done")) return "Connected on LinkedIn";
+  if (newest.status === "queued" || newest.status === "sending") return newest.kind === "invite" ? "Invite queued" : "Message queued";
+  if (newest.status === "sent") return newest.kind === "invite" ? "Invite sent" : "Messaged on LinkedIn";
+  return null;
 }

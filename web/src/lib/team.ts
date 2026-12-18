@@ -65,7 +65,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
     god: "Midas",
     name: "Sales Rep",
     apps: [],
-    job: "Finds new leads, replies to people who reach out, books the call and follows up every quote from your email, calendar and CRM. Nothing goes out until you approve it.",
+    job: "Finds new leads, replies to people who reach out, books the call and follows up every quote from your email, LinkedIn, calendar and CRM. Nothing goes out until you approve it.",
     out: ["New leads found for you", "Fast replies and every quote followed up", "Your CRM kept up to date"],
     rules: [
       appsLine("Gmail or Outlook for email, Google Calendar or Calendly for calls, and HubSpot, Pipedrive or Salesforce for your CRM", "write the reply or the follow-up"),
@@ -74,6 +74,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "Change the CRM only with facts from the conversation or the email. Never change a deal's value or stage unless the owner said so.",
       "Find new people to sell to with find_people and find_companies when the owner asks for new leads. Save only the ones that fit with save_lead, with a note on why, and never email anyone from a search without the owner's OK.",
       "Keep the leads list on your Leads tab up to date with save_lead: add each new lead, and set the next step and date after each email. With no CRM connected, it's the business's only list. Look a lead up with find_leads before you write to them.",
+      "Reach leads on LinkedIn with linkedin_invite and linkedin_message, through the owner's connected LinkedIn. Write each note and message only from the lead's own details, their LinkedIn messages and Knowledge. Never make up a fact, a name or a shared connection. The owner sees the exact words and approves them first.",
       VOICE,
     ],
   },

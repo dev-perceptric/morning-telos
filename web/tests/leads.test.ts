@@ -135,14 +135,17 @@ test("LinkedIn messages: the newest reply per lead, Open on LinkedIn, and the li
   assert.equal(messageLink(msg({ conversation: null })), "https://www.linkedin.com/in/maria-lopez");
   assert.equal(messageLink(msg({ conversation: null, profile_url: null }), { linkedin: "https://www.linkedin.com/in/m" }), "https://www.linkedin.com/in/m");
   assert.equal(messageLine(msg({}), "Maria Lopez"), "2027-01-08 on LinkedIn, Maria Lopez: Yes, Tuesday works");
-  assert.equal(messageLine(msg({ direction: "out", body: "See\n  you" }), "Maria Lopez"), "2027-01-08 on LinkedIn, The owner: See you");
+  assert.equal(messageLine(msg({ direction: "out", by_hand: true, body: "See\n  you" }), "Maria Lopez"), "2027-01-08 on LinkedIn, The owner: See you");
   assert.ok(messageLine(msg({ body: "x".repeat(400) }), "M").endsWith("..."));
+  // Midas's own sends (045) are "out" with by_hand false; the owner's typed ones are by_hand true.
+  assert.equal(messageLine(msg({ direction: "out", by_hand: false, body: "Hi" }), "Maria Lopez"), "2027-01-08 on LinkedIn, Midas: Hi");
+  assert.equal(messageLine(msg({ direction: "out", by_hand: true, body: "Hi" }), "Maria Lopez"), "2027-01-08 on LinkedIn, The owner: Hi");
 });
 
 test("find_leads shows a few leads' newest LinkedIn messages under each; many leads get none", async () => {
   const f = fake([lead({ linkedin: "https://www.linkedin.com/in/maria-lopez" })]);
   const asked: string[] = [];
-  f.deps.messages = async (ws, ids, perLead) => (asked.push(`${ws} ${ids.join(",")} ${perLead}`), [msg({}), msg({ id: "m0", direction: "out", body: "Hi Maria" })]);
+  f.deps.messages = async (ws, ids, perLead) => (asked.push(`${ws} ${ids.join(",")} ${perLead}`), [msg({}), msg({ id: "m0", direction: "out", by_hand: true, body: "Hi Maria" })]);
   const [, find] = (await leadToolSource(f.deps)(ctx("sales"))).tools;
   const out = String((await find.run({ query: "maria" }, ctx("sales"))).content);
   assert.ok(out.includes("https://www.linkedin.com/in/maria-lopez"));
