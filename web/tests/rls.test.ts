@@ -3862,3 +3862,139 @@ test("049 alerts: the hourly approvals text is claimed once; queue_sms_alerts ma
   const slots = (await db.query("select payload ->> 'slot' s from jobs where kind = 'sms_alerts' order by id")).rows.map((r) => r.s);
   assert.deepEqual(slots, ["2026-12-18T15:00", "2026-12-18T15:05"]);
 });
+
+// ─────────────── 051: messaging the team on Telegram ───────────────
+
+const TG_CHAT_A = 5_550_101;
+const TG_CHAT_B = 5_550_102;
+const TG_CHAT_C = 5_550_103;
+const TG_UPDATE = 9_000_001;
+
+test("051 telegram_chats: a member reads only their own row, only while in the workspace; nobody writes it from the browser", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("tg-own");
+  const other = await team("tg-own-other");
+  await db.query("insert into telegram_chats (user_id, workspace_id, chat_id) values ($1, $2, $3), ($4, $2, $5)", [owner.id, ws, TG_CHAT_A, editor.id, TG_CHAT_B]);
+  await db.query("insert into telegram_chats (user_id, workspace_id, chat_id) values ($1, $2, $3)", [other.owner.id, other.ws, TG_CHAT_C]);
+  await as(owner, async (q) => {
+    assert.deepEqual((await q("select user_id, chat_id::int c from telegram_chats")).rows, [{ user_id: owner.id, c: TG_CHAT_A }]);
+  });
+  await as(editor, async (q) => {
+    assert.deepEqual((await q("select chat_id::int c from telegram_chats")).rows, [{ c: TG_CHAT_B }], "not the owner's chat");
+  });
+  await as(viewer, async (q) => {
+    assert.equal((await q("select * from telegram_chats")).rowCount, 0);
+  });
+  await as(other.owner, async (q) => {
+    assert.deepEqual((await q("select workspace_id from telegram_chats")).rows, [{ workspace_id: other.ws }], "another customer sees only their own");
+  });
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from telegram_chats"), /permission denied/);
+  });
+  for (const sql of [
+    "update telegram_chats set alert_approvals = true where user_id = $1",
+    "delete from telegram_chats where user_id = $1",
+    "insert into telegram_chats (user_id, workspace_id, chat_id) values ($1, (select workspace_id from workspace_members where user_id = $1 limit 1), 1)",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [owner.id]), /permission denied/, sql);
+    });
+  }
+  // The editor left the workspace: their row no longer shows.
+  await db.query("delete from workspace_members where workspace_id = $1 and user_id = $2", [ws, editor.id]);
+  await as(editor, async (q) => {
+    assert.equal((await q("select * from telegram_chats")).rowCount, 0);
+  });
+  // One member per chat; only the three choices for where alerts go.
+  await assert.rejects(db.query("insert into telegram_chats (user_id, workspace_id, chat_id) values ($1, $2, $3)", [viewer.id, ws, TG_CHAT_A]), /duplicate key/);
+  await assert.rejects(db.query("insert into telegram_chats (user_id, workspace_id, chat_id, alerts_via) values ($1, $2, 7, 'fax')", [viewer.id, ws]), /check constraint/);
+});
+
+test("051 telegram link codes: editors start one; it links once, expires, and moves a chat from another member", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("tg-code");
+  const other = await team("tg-code-other");
+  const start = (u: string, w: string, h: string, minutes = LINK_TTL) =>
+    asService(async (q) => (await q("select telegram_code_start($1, $2, $3, 'America/New_York', $4) r", [u, w, h, minutes])).rows[0].r as string);
+  const link = (h: string, chat: number, username: string | null = "ana_b") =>
+    asService(async (q) => (await q("select telegram_link($1, $2, $3) r", [h, chat, username])).rows[0].r as { status: string; user_id?: string; workspace_id?: string });
+
+  assert.equal(await start(viewer.id, ws, hashOf("a")), "not_member", "viewers can't message the team");
+  assert.equal(await start(owner.id, other.ws, hashOf("a")), "not_member", "not their workspace");
+  assert.equal(await start(owner.id, ws, hashOf("a")), "ok");
+  assert.equal(await start(owner.id, ws, hashOf("b")), "ok", "a new code replaces the old one");
+  assert.equal((await link(hashOf("a"), TG_CHAT_A)).status, "missing", "the old code is gone");
+  assert.deepEqual(await link(hashOf("b"), TG_CHAT_A), { status: "ok", user_id: owner.id, workspace_id: ws });
+  const row = (await db.query("select workspace_id, chat_id::int c, username, time_zone, alerts_via, alert_approvals from telegram_chats where user_id = $1", [owner.id])).rows[0];
+  assert.deepEqual(row, { workspace_id: ws, c: TG_CHAT_A, username: "ana_b", time_zone: "America/New_York", alerts_via: "both", alert_approvals: false });
+  assert.equal((await link(hashOf("b"), TG_CHAT_B)).status, "missing", "single use");
+
+  // Expired.
+  assert.equal(await start(editor.id, ws, hashOf("c")), "ok");
+  await db.query("update telegram_link_codes set expires_at = now() - interval '1 second' where user_id = $1", [editor.id]);
+  assert.equal((await link(hashOf("c"), TG_CHAT_B)).status, "expired");
+  assert.equal((await db.query("select count(*)::int n from telegram_link_codes where user_id = $1", [editor.id])).rows[0].n, 0, "an expired code is used up too");
+  // Lost editor access before tapping Start.
+  assert.equal(await start(editor.id, ws, hashOf("d")), "ok");
+  await db.query("update workspace_members set role = 'viewer' where workspace_id = $1 and user_id = $2", [ws, editor.id]);
+  assert.equal((await link(hashOf("d"), TG_CHAT_B)).status, "not_member");
+  // The same Telegram chat linked by another member moves to them; the first member is unlinked.
+  assert.equal(await start(other.owner.id, other.ws, hashOf("e")), "ok");
+  assert.equal((await link(hashOf("e"), TG_CHAT_A)).status, "ok");
+  const owners = (await db.query("select user_id from telegram_chats where chat_id = $1", [TG_CHAT_A])).rows;
+  assert.deepEqual(owners, [{ user_id: other.owner.id }]);
+});
+
+const LINK_TTL = 15;
+
+test("051 telegram server tables and functions: members and visitors can't read, write or call them", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { owner } = await team("tg-server");
+  for (const sql of [
+    "select * from telegram_link_codes",
+    "select * from telegram_updates",
+    "insert into telegram_updates (update_id) values (1)",
+    "select telegram_code_start($1, $1, 'x', 'UTC', 15)",
+    "select telegram_link('x', 1, null)",
+    "select telegram_seen(1)",
+    "select queue_telegram(1, $1, $1, 1, 'hi')",
+    "select telegram_claim_approvals_alert($1, '1 hour')",
+    "select queue_telegram_alerts()",
+  ]) {
+    for (const who of [owner, null]) {
+      await as(who, async (q) => {
+        await assert.rejects(q(sql, sql.includes("$1") ? [owner.id] : []), /permission denied/, sql);
+      });
+    }
+  }
+});
+
+test("051 queue_telegram and telegram_seen: each update once; alerts claimed once an hour; one alerts job per 5 minutes", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("tg-queue");
+  const queue = () => asService(async (q) => (await q("select queue_telegram($1, $2, $3, $4, 'How many leads?') ok", [TG_UPDATE, ws, owner.id, TG_CHAT_A])).rows[0].ok as boolean);
+  assert.equal(await queue(), true);
+  assert.equal(await queue(), false, "Telegram sent it twice");
+  const jobs = (await db.query("select payload, max_attempts from jobs where kind = 'telegram_in' and workspace_id = $1", [ws])).rows;
+  assert.deepEqual(jobs, [{ payload: { update_id: TG_UPDATE, user_id: owner.id, chat_id: TG_CHAT_A, body: "How many leads?" }, max_attempts: 3 }]);
+  const seen = (id: number) => asService(async (q) => (await q("select telegram_seen($1) ok", [id])).rows[0].ok as boolean);
+  assert.equal(await seen(TG_UPDATE), false, "already queued");
+  assert.equal(await seen(TG_UPDATE + 1), true);
+  assert.equal(await seen(TG_UPDATE + 1), false);
+
+  await db.query("delete from jobs where kind = 'telegram_alerts'");
+  await db.query("update telegram_chats set alert_approvals = false, alert_notes = false, alert_morning = false");
+  await db.query("insert into telegram_chats (user_id, workspace_id, chat_id) values ($1, $2, $3)", [owner.id, ws, TG_CHAT_A + TG_UPDATE]);
+  const claim = () => asService(async (q) => (await q("select telegram_claim_approvals_alert($1, '1 hour') ok", [owner.id])).rows[0].ok as boolean);
+  assert.equal(await claim(), true);
+  assert.equal(await claim(), false, "one an hour");
+  const tick = (at: string) => asService(async (q) => (await q("select queue_telegram_alerts($1::timestamptz) n", [at])).rows[0].n as number);
+  assert.equal(await tick("2026-12-18T15:01:00Z"), 0, "no alerts on");
+  await db.query("update telegram_chats set alert_notes = true, alerts_via = 'sms' where user_id = $1", [owner.id]);
+  assert.equal(await tick("2026-12-18T15:01:00Z"), 0, "alerts go by text only");
+  await db.query("update telegram_chats set alerts_via = 'telegram' where user_id = $1", [owner.id]);
+  await Promise.all([tick("2026-12-18T15:01:00Z"), tick("2026-12-18T15:04:00Z")]);
+  await tick("2026-12-18T15:05:00Z");
+  const slots = (await db.query("select payload ->> 'slot' s from jobs where kind = 'telegram_alerts' order by id")).rows.map((r) => r.s);
+  assert.deepEqual(slots, ["2026-12-18T15:00", "2026-12-18T15:05"]);
+});

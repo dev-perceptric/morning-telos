@@ -245,7 +245,7 @@ const givenNames = () => {
   const line = sh.split("\n").find((l) => l.startsWith('GIVEN_NAMES="')) ?? "";
   return line.slice('GIVEN_NAMES="'.length, -'"'.length).split(" ");
 };
-const GITHUB_KEYS = ["MOLTSETS_API_KEY", "TELNYX_API_KEY", "TELNYX_FROM", "TELNYX_MESSAGING_PROFILE_ID", "TELNYX_PUBLIC_KEY", "DEEPGRAM_API_KEY", "COMPOSIO_AUTH_CONFIG_GOOGLEMEET"];
+const GITHUB_KEYS = ["MOLTSETS_API_KEY", "TELNYX_API_KEY", "TELNYX_FROM", "TELNYX_MESSAGING_PROFILE_ID", "TELNYX_PUBLIC_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_BOT_USERNAME", "TELEGRAM_WEBHOOK_SECRET", "DEEPGRAM_API_KEY", "COMPOSIO_AUTH_CONFIG_GOOGLEMEET"];
 
 test("the deploy takes only an allow-list of keys from GitHub, and the workflow sends each of them from a secret", () => {
   assert.deepEqual(givenNames(), GITHUB_KEYS);
@@ -278,4 +278,17 @@ test("the deploy saves GitHub's keys without printing them, and the app gets the
   assert.ok(sh.includes('COMPOSE+=(-f "$KEYS_OVERRIDE")'));
   assert.ok(sh.indexOf('COMPOSE+=(-f "$KEYS_OVERRIDE")') < sh.indexOf('"${COMPOSE[@]}" pull'));
   assert.ok(sh.includes("printf '      %s: ${%s:-}\\n' \"$name\" \"$name\""));
+});
+
+test("the deploy points the Telegram bot at the app after the restart, only with the keys, and never on a command line", () => {
+  const sh = readFileSync(new URL("../../deploy/deploy-web.sh", import.meta.url), "utf8");
+  const fn = sh.slice(sh.indexOf("setup_telegram() {"), sh.indexOf("\n}\n", sh.indexOf("setup_telegram() {")));
+  assert.ok(fn.includes('[ -n "${TELEGRAM_BOT_TOKEN:-}" ] && [ -n "${TELEGRAM_WEBHOOK_SECRET:-}" ]'), "runs only with the token and the secret");
+  assert.ok(fn.includes("-e TELEGRAM_BOT_TOKEN -e TELEGRAM_BOT_USERNAME -e TELEGRAM_WEBHOOK_SECRET"), "the keys go through the environment");
+  assert.ok(!fn.includes("$TELEGRAM_BOT_TOKEN") && !fn.includes("${TELEGRAM_BOT_TOKEN}"), "the token is never written out");
+  assert.ok(fn.includes("/api/telegram/inbound") && fn.includes("scripts/telegram-setup.mjs"));
+  assert.ok(fn.includes("return 0"), "a Telegram problem never stops the deploy");
+  assert.ok(sh.indexOf("\nsetup_telegram\n") > sh.indexOf('"${COMPOSE[@]}" up -d'), "after the app restarts with the route");
+  const dockerfile = read("../Dockerfile");
+  assert.ok(dockerfile.includes("/app/scripts/telegram-setup.mjs") && dockerfile.includes("/app/src/lib/telegramApi.ts"), "the image carries the script and what it reads");
 });

@@ -19,6 +19,7 @@ import { callApi, message, navigate } from "./nav";
 import { SkillsSettings } from "./Skills";
 import { SocialSettings } from "./Social";
 import { TeamEmailSettings } from "./TeamEmail";
+import { TelegramSettings } from "./TelegramTeam";
 import { TextTeamSettings } from "./TextTeam";
 import { ErrorText, input, label, Notice, Switch } from "./ui";
 
@@ -112,7 +113,10 @@ export function SettingsPage({
         ) : open === "email" ? (
           <TeamEmailSettings key={`team-email-${ws.id}`} sb={sb} ws={ws} userId={userId} />
         ) : open === "text" ? (
-          <TextTeamSettings key={`text-${ws.id}`} sb={sb} ws={ws} />
+          <div className="flex flex-col gap-4">
+            <TextTeamSettings key={`text-${ws.id}`} sb={sb} ws={ws} />
+            <TelegramSettings key={`telegram-${ws.id}`} sb={sb} ws={ws} />
+          </div>
         ) : open === "skills" ? (
           <SkillsSettings key={`skills-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "extension" ? (
