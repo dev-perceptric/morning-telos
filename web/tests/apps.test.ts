@@ -64,10 +64,10 @@ const noWait = async () => {};
 
 // ─────────────── the catalog ───────────────
 
-test("catalog: the twenty-four apps the team needs, with their Composio slugs, and the SQL check lists the same ones", () => {
+test("catalog: the twenty-six apps the team needs, with their Composio slugs, and the SQL check lists the same ones", () => {
   assert.deepEqual(
     APPS.map((a) => a.toolkit),
-    ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", ...MORE_APPS, "framer", "webflow", "wordpress_com", "shopify"],
+    ["gmail", "outlook", "googlecalendar", "calendly", "googlemeet", "zoom", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", ...MORE_APPS, "framer", "webflow", "wordpress_com", "shopify"],
   );
   for (const a of APPS) {
     assert.ok(a.name && a.blurb && a.forAgents.length, a.toolkit);
@@ -75,13 +75,14 @@ test("catalog: the twenty-four apps the team needs, with their Composio slugs, a
     for (const k of a.forAgents) assert.ok(ORDER.includes(k), `${a.toolkit}: ${k}`);
   }
   // Composio has no app of its own for these. Framer and Webflow take the owner's API key; the rest need our own app.
-  assert.deepEqual(APPS.filter((a) => !a.managed).map((a) => a.toolkit), ["help_scout", "framer", "webflow", "wordpress_com", "shopify"]);
+  // Google Meet's managed app only sees meetings it made itself, so reading the owner's transcripts needs our own.
+  assert.deepEqual(APPS.filter((a) => !a.managed).map((a) => a.toolkit), ["googlemeet", "help_scout", "framer", "webflow", "wordpress_com", "shopify"]);
   assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["trello", "OAUTH1"], ["framer", "API_KEY"], ["webflow", "API_KEY"]]);
   // The website builders are their own group on the Apps page, for Archon.
   assert.deepEqual(APPS.filter((a) => a.group === "website").map((a) => [a.toolkit, a.name]), [["framer", "Framer"], ["webflow", "Webflow"], ["wordpress_com", "WordPress.com"], ["shopify", "Shopify"]]);
   assert.deepEqual(GROUPS.at(-1), { id: "website", label: "Website" });
-  // The newest migration that sets the list (047) names the same apps.
-  const sql = readFileSync(new URL("../supabase/047_more_apps.sql", import.meta.url), "utf8");
+  // The newest migration that sets the list (048) names the same apps.
+  const sql = readFileSync(new URL("../supabase/048_meeting_notes.sql", import.meta.url), "utf8");
   const listed = sql.match(/toolkit in \(([^)]+)\)/)![1].split(",").map((s) => s.trim().replace(/'/g, ""));
   assert.deepEqual(listed.sort(), Object.keys(TOOLKITS).sort());
 });
@@ -95,7 +96,7 @@ test("access: Alexander reads every app; Cyrus, Cleo, Midas, Irene, Leo and Arch
   assert.deepEqual(Object.keys(APP_ACCESS).sort(), ["chief", "email", "forms", "sales", "social", "support", "web"]);
   assert.deepEqual(access("chief"), { toolkits: APPS.map((a) => a.toolkit), reads: true });
   assert.deepEqual(access("email"), { toolkits: ["gmail", "outlook"], reads: false });
-  assert.deepEqual(access("forms"), { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "asana", "trello", "linear"], reads: false });
+  assert.deepEqual(access("forms"), { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "googlemeet", "zoom", "asana", "trello", "linear"], reads: false });
   assert.deepEqual(access("sales"), { toolkits: ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "googlesheets", "quickbooks"], reads: false });
   assert.deepEqual(access("support"), { toolkits: ["gmail", "outlook", "slack", "zendesk", "help_scout", "notion", "googledrive"], reads: false });
   // Leo: the ads and the Facebook Page.
@@ -922,9 +923,9 @@ test("more apps: each lists a few real Composio actions, not deprecated; every o
 test("more apps: in their own groups on the Apps page, before Website; the team uses them when connected and never nags to connect them", () => {
   assert.deepEqual(
     GROUPS.map((g) => g.id),
-    ["mail", "calendar", "crm", "chat", "support", "files", "projects", "books", "ads", "website"],
+    ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "ads", "website"],
   );
-  assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Notes and files", "Projects and tasks", "Bookkeeping", "Ads and Facebook"]);
+  assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Meeting notes", "Notes and files", "Projects and tasks", "Bookkeeping", "Ads and Facebook"]);
   assert.deepEqual(MORE_APPS.map((t) => groupOf(t)), ["files", "files", "files", "projects", "projects", "projects", "books", "ads", "ads", "ads"]);
   MORE_APPS.forEach((t) => assert.equal(isExtra(t), true, t));
   ["gmail", "hubspot", "framer"].forEach((t) => assert.equal(isExtra(t), false, t));

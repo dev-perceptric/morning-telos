@@ -11,13 +11,19 @@
 // Google Ads, Facebook, Asana, Trello, Linear) were checked the same way on 2026-12-18, saved in
 // tests/fixtures/composio-more-apps.json. Composio has its own app for each (Trello signs in with OAuth 1). Each lists
 // the few actions its teammates use; nothing in them deletes, and ad changes can only pause, restart or edit.
+// The meeting apps (Google Meet and Zoom) were checked the same way on 2026-12-18, saved in
+// tests/fixtures/composio-meetings.json. They only read: the worker turns a finished call's transcript into meeting
+// notes (src/lib/meetingSync.ts). Composio's own Google Meet app only asks to see meetings it made itself
+// (meetings.space.created), so Google Meet needs our own auth config with meetings.space.readonly. Microsoft Teams is
+// left out: Composio's Teams app doesn't ask for OnlineMeetingTranscript.Read.All, and its organizer transcript list
+// needs an app permission a Microsoft admin must grant.
 // Self-hosted WordPress isn't on Composio: Morning Telos connects it itself (src/lib/wordpress), so it is in
 // DIRECT_APPS, not APPS.
 
 import type { AgentKey } from "../team.ts";
 import type { ComposioTool } from "./composio.ts";
 
-export type AppGroup = "mail" | "calendar" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "ads" | "website";
+export type AppGroup = "mail" | "calendar" | "meetings" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "ads" | "website";
 
 /**
  * The Apps page's groups, in its order. `extra`: apps a teammate uses when the owner has them, never needed for the
@@ -26,6 +32,7 @@ export type AppGroup = "mail" | "calendar" | "crm" | "chat" | "support" | "files
 export const GROUPS: { id: AppGroup; label: string; extra?: true }[] = [
   { id: "mail", label: "Email" },
   { id: "calendar", label: "Calendar and booking" },
+  { id: "meetings", label: "Meeting notes", extra: true },
   { id: "crm", label: "CRM" },
   { id: "chat", label: "Team chat" },
   { id: "support", label: "Customer support" },
@@ -316,11 +323,34 @@ export const LINEAR_ACTIONS: Readonly<Record<string, AppAction>> = {
   LINEAR_UPDATE_ISSUE: write("Update an issue in Linear"),
 };
 
+/**
+ * Google Meet: finished calls and their transcripts, read only. Meet writes a transcript when someone on the call turns
+ * transcription on (Google Workspace plans).
+ */
+export const GOOGLEMEET_ACTIONS: Readonly<Record<string, AppAction>> = {
+  GOOGLEMEET_LIST_CONFERENCE_RECORDS: read,
+  GOOGLEMEET_GET_CONFERENCE_RECORD_BY_NAME: read,
+  GOOGLEMEET_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID: read,
+  GOOGLEMEET_LIST_TRANSCRIPT_ENTRIES: read,
+  GOOGLEMEET_LIST_PARTICIPANTS: read,
+};
+
+/** Zoom: cloud recordings and their transcripts, read only. Zoom writes one when cloud recording and audio transcripts are on. */
+export const ZOOM_ACTIONS: Readonly<Record<string, AppAction>> = {
+  ZOOM_LIST_ALL_RECORDINGS: read,
+  ZOOM_GET_MEETING_RECORDINGS: read,
+  ZOOM_GET_MEETING_TRANSCRIPT: read,
+  ZOOM_GET_PAST_MEETING_PARTICIPANTS: read,
+  ZOOM_GET_A_MEETING: read,
+};
+
 export const APPS: AppEntry[] = [
   { ...oauth("gmail"), name: "Gmail", group: "mail", blurb: "Read and answer your email, and send what you approve.", forAgents: ["sales", "support", "forms", "email"] },
   { ...oauth("outlook"), name: "Outlook", group: "mail", blurb: "Read and answer your email, and send what you approve.", forAgents: ["sales", "support", "forms", "email"] },
   { ...oauth("googlecalendar"), name: "Google Calendar", group: "calendar", blurb: "See when you're free and add the meetings you approve.", forAgents: ["forms", "sales"] },
   { ...oauth("calendly"), name: "Calendly", group: "calendar", blurb: "See your bookings and share your booking links.", forAgents: ["forms", "sales"] },
+  { ...ownApp("googlemeet"), name: "Google Meet", group: "meetings", blurb: "Turn your call transcripts into notes, to-dos and a follow-up email.", forAgents: ["forms"], actions: GOOGLEMEET_ACTIONS },
+  { ...oauth("zoom"), name: "Zoom", group: "meetings", blurb: "Turn your recorded calls into notes, to-dos and a follow-up email.", forAgents: ["forms"], actions: ZOOM_ACTIONS },
   { ...oauth("hubspot"), name: "HubSpot", group: "crm", blurb: "Look up contacts and deals, and keep them up to date.", forAgents: ["sales"] },
   { ...oauth("pipedrive"), name: "Pipedrive", group: "crm", blurb: "Look up contacts and deals, and keep them up to date.", forAgents: ["sales"] },
   { ...oauth("salesforce"), name: "Salesforce", group: "crm", blurb: "Look up leads and opportunities, and keep them up to date.", forAgents: ["sales"] },
@@ -429,8 +459,8 @@ export const APP_ACCESS: Partial<Record<AgentKey, { toolkits: "*" | readonly str
   chief: { toolkits: "*", reads: true },
   // Email campaigns and follow-ups, sent from the owner's own inbox.
   email: { toolkits: ["gmail", "outlook"] },
-  // Open times, bookings, invites and reminders, and the tasks in the owner's project app.
-  forms: { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "asana", "trello", "linear"] },
+  // Open times, bookings, invites and reminders, notes from finished calls, and the tasks in the owner's project app.
+  forms: { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "googlemeet", "zoom", "asana", "trello", "linear"] },
   // Leads and quotes: email, booking the call, the CRM, lead lists in Sheets, and quotes and invoices in QuickBooks.
   sales: { toolkits: ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "googlesheets", "quickbooks"] },
   // Customer email and tickets, the team's chat for handing things over, and the docs answers come from.

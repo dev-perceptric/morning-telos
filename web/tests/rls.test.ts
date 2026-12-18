@@ -3575,3 +3575,101 @@ test("042 lead_searches: server only, and lead_search_take holds each workspace'
     });
   }
 });
+
+// ─────────────── 048: meeting notes ───────────────
+
+test("048 meetings: members read their own workspace's notes, editors delete them, nobody writes from the browser", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer } = await team("mtg");
+  const other = await team("mtg-other");
+  const mine = (await db.query("insert into meetings (workspace_id, title, source, external_id, summary, todos) values ($1, 'Pricing call', 'zoom', 'u1', 'Bo wants prices.', '[{\"text\":\"Send prices\",\"who\":\"Ana\",\"due\":null}]') returning id", [ws])).rows[0].id as string;
+  const theirs = (await db.query("insert into meetings (workspace_id, title, source) values ($1, 'Their call', 'upload') returning id", [other.ws])).rows[0].id as string;
+  for (const u of [owner, admin, editor, viewer]) {
+    await as(u, async (q) => {
+      assert.deepEqual((await q("select id, title from meetings")).rows, [{ id: mine, title: "Pricing call" }], u.email);
+    });
+  }
+  await as(other.viewer, async (q) => {
+    assert.deepEqual((await q("select id from meetings")).rows, [{ id: theirs }]);
+  });
+  await as(null, async (q) => {
+    await assert.rejects(q("select id from meetings"), /permission denied/);
+  });
+  // Only the server writes notes.
+  for (const u of [owner, editor]) {
+    for (const [sql, arg] of [
+      ["insert into meetings (workspace_id, title, source) values ($1, 'Mine', 'upload')", ws],
+      ["update meetings set summary = 'x' where id = $1", mine],
+    ]) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql, [arg]), /permission denied/, sql);
+      });
+    }
+  }
+  // A viewer can't delete; an editor can't delete another workspace's; an editor deletes their own.
+  await as(viewer, async (q) => {
+    assert.equal((await q("delete from meetings where id = $1", [mine])).rowCount, 0);
+  });
+  await as(editor, async (q) => {
+    assert.equal((await q("delete from meetings where id = $1", [theirs])).rowCount, 0);
+    assert.equal((await q("delete from meetings where id = $1", [mine])).rowCount, 1);
+  });
+  // The same transcript is saved once per workspace.
+  await db.query("insert into meetings (workspace_id, title, source, external_id) values ($1, 'A', 'meet', 'conferenceRecords/x')", [ws]);
+  await assert.rejects(db.query("insert into meetings (workspace_id, title, source, external_id) values ($1, 'B', 'meet', 'conferenceRecords/x')", [ws]), /duplicate key/);
+  await db.query("insert into meetings (workspace_id, title, source, external_id) values ($1, 'B', 'meet', 'conferenceRecords/x')", [other.ws]);
+  await assert.rejects(db.query("insert into meetings (workspace_id, title, source) values ($1, 'X', 'bot')", [ws]), /check constraint/);
+  await assert.rejects(db.query("insert into meetings (workspace_id, title, source, notes) values ($1, 'X', 'upload', $2)", [ws, "x".repeat(8001)]), /check constraint/);
+});
+
+test("048 meeting_checks and meeting_note_counts: server only; meeting_notes_take holds each workspace's monthly cap", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("mtg-cap");
+  const other = await team("mtg-cap-other");
+  const take = (w: string, month: string, max: number) => asService(async (q) => (await q("select meeting_notes_take($1, $2, $3) ok", [w, month, max])).rows[0].ok as boolean);
+  assert.equal(await take(ws, "2026-12-01", 2), true);
+  assert.equal(await take(ws, "2026-12-01", 2), true);
+  assert.equal(await take(ws, "2026-12-01", 2), false, "the third note that month");
+  assert.equal(await take(ws, "2027-01-01", 2), true, "a new month starts again");
+  assert.equal(await take(other.ws, "2026-12-01", 2), true, "each workspace has its own count");
+  assert.equal(await take(ws, "2027-02-01", 0), false, "an ended plan can't write notes");
+  assert.equal((await db.query("select notes from meeting_note_counts where workspace_id = $1 and month = '2026-12-01'", [ws])).rows[0].notes, 2);
+  await asService(async (q) => {
+    await q("insert into meeting_checks (workspace_id, source, external_id, attempts) values ($1, 'zoom', 'u1', 1)", [ws]);
+  });
+  for (const sql of [
+    "select * from meeting_checks",
+    "insert into meeting_checks (workspace_id, source, external_id) values ($1, 'zoom', 'u2')",
+    "select * from meeting_note_counts",
+    "update meeting_note_counts set notes = 0 where workspace_id = $1",
+    "select meeting_notes_take($1, '2026-12-01', 99)",
+    "select queue_meeting_checks()",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, sql.includes("$1") ? [ws] : []), /permission denied/, sql);
+    });
+  }
+});
+
+test("048 queue_meeting_checks: one meeting_sync job per workspace with Meet or Zoom connected, each half hour, once", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("mtg-q");
+  const none = await team("mtg-q-none");
+  const ended = await team("mtg-q-ended");
+  await db.query("insert into app_connections (workspace_id, toolkit, composio_account, connected_by) values ($1, 'zoom', 'ca_z1', $2), ($1, 'googlemeet', 'ca_m1', $2)", [ws, owner.id]);
+  await db.query("insert into app_connections (workspace_id, toolkit, composio_account, connected_by) values ($1, 'gmail', 'ca_g1', $2)", [none.ws, none.owner.id]);
+  await db.query("insert into app_connections (workspace_id, toolkit, composio_account, connected_by) values ($1, 'zoom', 'ca_z2', $2)", [ended.ws, ended.owner.id]);
+  await db.query("update workspaces set plan = 'trial', status = 'trialing', trial_ends_at = now() - interval '1 day' where id = $1", [ended.ws]);
+  const queue = (at: string) => asService(async (q) => (await q("select queue_meeting_checks($1::timestamptz) n", [at])).rows[0].n as number);
+  const jobs = async (w: string) => (await db!.query("select payload, max_attempts from jobs where kind = 'meeting_sync' and workspace_id = $1 order by id", [w])).rows;
+  await Promise.all([queue("2026-12-18T15:05:00Z"), queue("2026-12-18T15:20:00Z")]);
+  assert.deepEqual(await jobs(ws), [{ payload: { slot: "2026-12-18T15:00" }, max_attempts: 1 }]);
+  await queue("2026-12-18T15:40:00Z");
+  assert.deepEqual((await jobs(ws)).map((j) => j.payload.slot), ["2026-12-18T15:00", "2026-12-18T15:30"]);
+  assert.deepEqual(await jobs(none.ws), [], "no meeting app");
+  assert.deepEqual(await jobs(ended.ws), [], "the plan ended");
+  // A connection that needs signing in again is skipped.
+  await db.query("update app_connections set status = 'reconnect' where workspace_id = $1", [ws]);
+  await queue("2026-12-18T16:10:00Z");
+  assert.equal((await jobs(ws)).length, 2);
+});

@@ -41,6 +41,8 @@ import type { Product } from "./partner.ts";
 import { mcpUrls, productRead, productToolSource, runApproval as runProductApproval, type ActivityRow, type ProductToolDeps, type ServiceRow } from "./productTools.ts";
 import { open } from "./sealing.ts";
 import { composeTools, type ToolSource } from "./toolRegistry.ts";
+import { MEETING_COLUMNS, type Meeting } from "./meetingNotes.ts";
+import { meetingToolSource, type MeetingToolDeps } from "./meetingTools.ts";
 import { wpNet } from "./wordpress/net.ts";
 import { markWordpressBroken, wordpressLogin, wordpressSite } from "./wordpress/store.ts";
 import { isWordpressApproval, runWordpressApproval, wordpressToolSource, type WpToolDeps } from "./wordpress/tools.ts";
@@ -213,6 +215,23 @@ export function prospectDeps(db: SupabaseClient, log?: (message: string) => void
   };
 }
 
+/** How many recent meetings find_meetings searches through for a query. */
+const MEETINGS_SEARCHED = 200;
+
+export function meetingDeps(db: SupabaseClient): MeetingToolDeps {
+  return {
+    async find(ws, q) {
+      const t = (q.text ?? "").toLowerCase();
+      const { data, error } = await db.from("meetings").select(MEETING_COLUMNS).eq("workspace_id", ws).order("created_at", { ascending: false }).limit(t ? MEETINGS_SEARCHED : q.limit);
+      if (error) throw new Error(error.message);
+      const rows = ((data ?? []) as Meeting[]).filter((m) => m.workspace_id === ws);
+      // Searched here, not in the query, so a guest's name inside the attendees list matches too.
+      const hits = t ? rows.filter((m) => [m.title, m.summary, ...m.attendees.flatMap((a) => [a.name, a.email ?? ""])].some((x) => x.toLowerCase().includes(t))) : rows;
+      return hits.slice(0, q.limit);
+    },
+  };
+}
+
 export function leadDeps(db: SupabaseClient): LeadToolDeps {
   const num = (l: Lead) => ({ ...l, value: l.value === null ? null : Number(l.value) });
   const one = async (q: PromiseLike<{ data: unknown; error: { message: string } | null }>) => {
@@ -370,6 +389,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     cardToolSource(cardDeps(db, log)),
     // Midas's leads list (save_lead, find_leads).
     leadToolSource(leadDeps(db)),
+    // Meeting notes for Alexander, Cleo and Midas (find_meetings).
+    meetingToolSource(meetingDeps(db)),
     // Midas finds new leads on MoltSets (find_people, find_companies), capped per plan a day.
     prospectToolSource(prospectDeps(db, log)),
     // Cyrus's campaign drafts and lists (save_campaign, mailing_lists).

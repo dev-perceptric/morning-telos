@@ -8,7 +8,8 @@ import type { ChatEvent } from "../src/lib/agentLoop.ts";
 import type { ReceivedEmail } from "../src/lib/email.ts";
 import type { Email } from "../src/lib/emailKit.ts";
 import { EMAILS_PER_HOUR, type DropReason, type SenderRow } from "../src/lib/teamEmail.ts";
-import { handleInbound, processTeamEmail, type InboundDeps, type JobDeps } from "../src/lib/teamEmailInbound.ts";
+import { MeetingError, type NotesInput } from "../src/lib/meetingNotes.ts";
+import { handleInbound, processTeamEmail, summaryLines, type InboundDeps, type JobDeps } from "../src/lib/teamEmailInbound.ts";
 
 const D = "team.morningtelos.com";
 const RAW = randomBytes(32).toString("base64");
@@ -146,7 +147,8 @@ function email(o: Partial<ReceivedEmail> = {}): ReceivedEmail {
   };
 }
 
-function world(o: { sender?: SenderRow | null; events?: ChatEvent[]; sendFails?: number; inbound?: number } = {}) {
+function world(o: { sender?: SenderRow | null; events?: ChatEvent[]; sendFails?: number; inbound?: number; notesFail?: Error } = {}) {
+  const notes: NotesInput[] = [];
   const db = {
     threads: [] as { id: string; workspace_id: string; title: string; created_by: string | null; subject: string; token: string }[],
     messages: [] as { ws: string; thread: string; id: string; dir: "in" | "out" }[],
@@ -215,9 +217,14 @@ function world(o: { sender?: SenderRow | null; events?: ChatEvent[]; sendFails?:
     },
     newId: () => `id-${++ids}`,
     log: () => {},
+    meetingNotes: async (input) => {
+      if (o.notesFail) throw o.notesFail;
+      notes.push(input);
+      return { id: "m1", title: input.title ?? "Call", summary: "", todos: 0, followUpApproval: null };
+    },
   };
   const job = (id: string) => ({ workspace_id: WS, payload: { email_id: id } });
-  return { d, db, drops, sent, turns, emails, job };
+  return { d, db, drops, sent, turns, emails, job, notes };
 }
 
 test("a new email starts a chat titled from the subject, saves the trimmed words as the person's message, and the answer goes back by email", async () => {
@@ -430,4 +437,93 @@ test("Resend's receiving API: the email and its attachments are read with the ke
   await assert.rejects(getReceivedEmail("missing", { key: "re_test", fetch }), /Resend returned 404/);
   await assert.rejects(getReceivedEmail("../etc", { key: "re_test", fetch }), /not a Resend email id/);
   await assert.rejects(getReceivedEmail("e1", { key: "", fetch }), /RESEND_API_KEY/);
+});
+
+// ─────────────── notetaker summaries (src/lib/notetaker.ts) ───────────────
+
+const OTTER = {
+  from: "Otter.ai <no-reply@otter.ai>",
+  subject: "Meeting notes for \"Pricing call with Bo\"",
+  text: "Summary\n\nBo wants the new price list by Friday.\n\nAction items\n\nAna sends the price list.",
+  headers: { "List-Unsubscribe": "<mailto:x@otter.ai>" },
+  message_id: "<otter1@otter.ai>",
+  attachments: [],
+};
+
+test("webhook: a notetaker's summary is queued though Otter isn't a member", async () => {
+  const { d, queued, drops } = inbound();
+  const r = await handleInbound(signed(received({ email_id: "n1", from: OTTER.from, subject: OTTER.subject })), d);
+  assert.equal(r.status, 200);
+  assert.deepEqual(queued, [["n1", WS]]);
+  assert.deepEqual(drops, []);
+});
+
+test("webhook: other mail from a stranger is still dropped", async () => {
+  const { d, queued, drops } = inbound();
+  await handleInbound(signed(received({ email_id: "n2", from: "news@shop.com", subject: "Meeting notes" })), d);
+  assert.deepEqual(queued, []);
+  assert.deepEqual(drops, ["unknown_sender"]);
+});
+
+test("a notetaker summary sent by the app becomes meeting notes, not a chat or a reply", async () => {
+  const w = world();
+  w.emails.set("n1", email(OTTER));
+  assert.deepEqual(await processTeamEmail(w.job("n1"), w.d), { status: "done" });
+  assert.equal(w.notes.length, 1);
+  const n = w.notes[0];
+  assert.equal(n.workspaceId, WS);
+  assert.equal(n.source, "notetaker");
+  assert.equal(n.summaryFrom, "Otter");
+  assert.equal(n.title, "Pricing call with Bo");
+  assert.equal(n.externalId, "notetaker:<otter1@otter.ai>");
+  assert.equal(n.by, null);
+  assert.ok(n.lines.some((l) => l.text.includes("price list by Friday")));
+  assert.equal(w.db.threads.length, 0);
+  assert.equal(w.sent.length, 0);
+  assert.equal(w.turns.length, 0);
+});
+
+test("a notetaker summary without DMARC is dropped, since anyone can type otter.ai in a From line", async () => {
+  const w = world();
+  w.emails.set("n1", email({ ...OTTER, authentication: { spf: "pass", dkim: "pass", dmarc: "fail" } }));
+  assert.deepEqual(await processTeamEmail(w.job("n1"), w.d), { status: "done" });
+  assert.deepEqual(w.notes, []);
+  assert.deepEqual(w.drops, ["unverified"]);
+});
+
+test("a member forwarding a Fireflies recap gets notes credited to them; a stranger's forward is dropped", async () => {
+  const fwd = {
+    subject: "Fwd: Your meeting recap",
+    text: "---------- Forwarded message ---------\nFrom: Fireflies <fred@fireflies.ai>\nSubject: Weekly sync recap\n\nWe agreed to ship on Monday.",
+    attachments: [],
+  };
+  const w = world();
+  w.emails.set("f1", email(fwd));
+  assert.deepEqual(await processTeamEmail(w.job("f1"), w.d), { status: "done" });
+  assert.equal(w.notes.length, 1);
+  assert.equal(w.notes[0].summaryFrom, "Fireflies");
+  assert.equal(w.notes[0].by, "u-ana");
+
+  const s = world();
+  s.emails.set("f2", email({ ...fwd, from: "eve@else.com" }));
+  await processTeamEmail(s.job("f2"), s.d);
+  assert.deepEqual(s.notes, []);
+  assert.deepEqual(s.drops, ["unknown_sender"]);
+});
+
+test("notes already saved or over the plan's cap finish the job; other errors try again", async () => {
+  const done = world({ notesFail: new MeetingError("You already have notes for this meeting.") });
+  done.emails.set("n1", email(OTTER));
+  assert.deepEqual(await processTeamEmail(done.job("n1"), done.d), { status: "done" });
+  const again = world({ notesFail: new Error("AI hiccup") });
+  again.emails.set("n1", email(OTTER));
+  const r = await processTeamEmail(again.job("n1"), again.d);
+  assert.equal(r.status, "retry");
+});
+
+test("summaryLines: one line per paragraph, blanks left out", () => {
+  assert.deepEqual(summaryLines("One.\n\n\n\nTwo.\n\n  "), [
+    { speaker: "", text: "One." },
+    { speaker: "", text: "Two." },
+  ]);
 });

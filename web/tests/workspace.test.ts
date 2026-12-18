@@ -41,6 +41,7 @@ test("which roles can do which workspace action", () => {
     approve: ["owner", "admin", "editor"],
     viewApps: ["owner", "admin", "editor", "viewer"],
     connectApps: ["owner", "admin"],
+    editMeetings: ["owner", "admin", "editor"],
   };
   assert.deepEqual(Object.keys(expected).sort(), Object.keys(NEEDS).sort());
   for (const [action, allowed] of Object.entries(expected) as [Action, Role[]][]) {
@@ -117,6 +118,7 @@ test("page routes", () => {
   assert.deepEqual(parseRoute("/knowledge/"), { page: "knowledge" });
   assert.deepEqual(parseRoute("/routines"), { page: "routines" });
   assert.deepEqual(parseRoute("/memory/"), { page: "memory" });
+  assert.deepEqual(parseRoute("/meetings"), { page: "meetings" });
   assert.deepEqual(parseRoute("/settings/skills"), { page: "settings", tab: "skills" });
   assert.deepEqual(parseRoute("/settings/apps"), { page: "settings", tab: "apps" });
   assert.deepEqual(parseRoute("/settings/extension"), { page: "settings", tab: "extension" });
@@ -164,6 +166,7 @@ test("page routes", () => {
     { page: "knowledge" },
     { page: "routines" },
     { page: "memory" },
+    { page: "meetings" },
     { page: "settings", tab: "skills" },
     { page: "agent", key: "email" },
     { page: "billing" },
