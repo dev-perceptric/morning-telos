@@ -1,5 +1,5 @@
 // Texting the team on the server: src/lib/smsInbound.ts's and src/lib/smsRoutes.ts's deps over Supabase (service
-// role) and Twilio, and the worker's sms_in and sms_alerts jobs. Every query names the member or the workspace
+// role) and Telnyx, and the worker's sms_in and sms_alerts jobs. Every query names the member or the workspace
 // (CLAUDE.md: server code checks the workspace too).
 import "server-only";
 import { randomUUID } from "node:crypto";
@@ -14,19 +14,20 @@ import {
   CODE_TRIES,
   CODES_PER_HOUR,
   CODES_PER_NUMBER_DAY,
+  HELP_TEXT,
   maskPhone,
   MEMBER_SEGMENTS_PER_DAY,
-  twilioConfig,
+  telnyxConfig,
   welcomeText,
   type SmsDropReason,
-  type TwilioConfig,
+  type TelnyxConfig,
 } from "./sms.ts";
 import { deliver, processSms, runSmsAlerts, type AlertDeps, type AlertPhone, type DeliverDeps, type InboundDeps, type JobDeps, type PhoneRow, type Recipient, type Role } from "./smsInbound.ts";
 import type { AlertKey, Gate, PhoneDeps, PhoneRow as SettingsRow } from "./smsRoutes.ts";
 import { capTrust } from "./teamEmail.ts";
 import { loadWorkspace, teamStore } from "./teamStore.ts";
 import { teamTools } from "./teamTools.ts";
-import { sendSms } from "./twilio.ts";
+import { isStopError, sendSms } from "./telnyx.ts";
 
 type Env = Record<string, string | undefined>;
 
@@ -54,14 +55,25 @@ const roleOf = async (db: SupabaseClient, ws: string, userId: string) =>
   ((must(await db.from("workspace_members").select("role").eq("workspace_id", ws).eq("user_id", userId).maybeSingle(), "Member wasn't read") as { role: Role } | null)?.role ?? null);
 
 /** What POST /api/sms/inbound needs. */
-export function inboundDeps(db: SupabaseClient, config: TwilioConfig | null, log: (m: string) => void): InboundDeps {
+export function inboundDeps(db: SupabaseClient, config: TelnyxConfig | null, log: (m: string) => void): InboundDeps {
   return {
     config,
+    now: () => Date.now(),
     findPhone: async (phone) => must(await db.from("sms_phones").select("user_id, workspace_id").eq("phone", phone).maybeSingle(), "Phone wasn't read") as { user_id: string; workspace_id: string } | null,
     isStopped: (phone) => isStopped(db, phone),
     stop: (phone) => stop(db, phone),
     start: async (phone) => {
       must(await db.rpc("sms_start", { p_phone: phone }), "START wasn't saved");
+    },
+    // The answer to HELP, outside the daily caps like a code. A number that replied STOP gets nothing.
+    help: async (phone) => {
+      if (!config) return;
+      try {
+        await sendSms(config, phone, HELP_TEXT);
+      } catch (e) {
+        if (isStopError(e)) await stop(db, phone).catch(() => {});
+        else log(`HELP text to ${maskPhone(phone)} failed: ${String((e as Error)?.message ?? e)}`);
+      }
     },
     role: (ws, userId) => roleOf(db, ws, userId),
     queue: async (sid, ws, userId, body) => Boolean(must(await db.rpc("queue_sms", { p_sid: sid, p_ws: ws, p_user: userId, p_body: body }), "Text wasn't queued")),
@@ -69,8 +81,8 @@ export function inboundDeps(db: SupabaseClient, config: TwilioConfig | null, log
   };
 }
 
-/** Sending through Twilio under the caps: the member's daily cap and the workspace plan's (src/lib/plans.ts). */
-export function deliverDeps(db: SupabaseClient, config: TwilioConfig, o: { fetch?: typeof fetch } = {}): DeliverDeps {
+/** Sending through Telnyx under the caps: the member's daily cap and the workspace plan's (src/lib/plans.ts). */
+export function deliverDeps(db: SupabaseClient, config: TelnyxConfig, o: { fetch?: typeof fetch } = {}): DeliverDeps {
   return {
     isStopped: (phone) => isStopped(db, phone),
     take: async (ws, userId, segments) => {
@@ -91,7 +103,7 @@ export function deliverDeps(db: SupabaseClient, config: TwilioConfig, o: { fetch
 
 /** What POST /api/sms/phone needs. */
 export function phoneDeps(db: SupabaseClient, gate: Gate, env: Env, log: (m: string) => void): PhoneDeps {
-  const config = twilioConfig(env);
+  const config = telnyxConfig(env);
   const row = async (userId: string) =>
     must(await db.from("sms_phones").select("phone, workspace_id, time_zone, alert_approvals, alert_notes, alert_morning").eq("user_id", userId).maybeSingle(), "Phone wasn't read") as SettingsRow | null;
   return {
@@ -155,8 +167,8 @@ export function smsJobHandlers(db: SupabaseClient, deps: SmsServerDeps, appUrl: 
   const log = deps.log;
   return {
     sms_in: async (job) => {
-      const config = twilioConfig(env);
-      if (!config) return { status: "failed", error: "TWILIO_* is not set, so texting is off." };
+      const config = telnyxConfig(env);
+      if (!config) return { status: "failed", error: "TELNYX_* is not set, so texting is off." };
       const ws = job.workspace_id;
       const workspace = ws ? await loadWorkspace(db, ws) : null;
       if (!ws || !workspace) return { status: "done" };
@@ -208,7 +220,7 @@ export function smsJobHandlers(db: SupabaseClient, deps: SmsServerDeps, appUrl: 
       return processSms(job, d);
     },
     sms_alerts: async () => {
-      const config = twilioConfig(env);
+      const config = telnyxConfig(env);
       if (!config) return { status: "done" };
       const send = deliverDeps(db, config, { fetch: deps.fetch });
       const count = async (q: PromiseLike<{ count: number | null; error: { message: string } | null }>, what: string) => {

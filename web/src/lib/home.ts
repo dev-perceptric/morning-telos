@@ -72,7 +72,7 @@ export type TextState = { ready: boolean; number: string | null; phone: string |
 
 /**
  * Texting on Home: the "Text your team anytime" card while a member who can chat hasn't linked a phone, or the number
- * in the strip once they have. Nothing before the server has Twilio set up.
+ * in the strip once they have. Nothing before the server has Telnyx set up.
  */
 export function textOnHome(s: TextState | null, canChat: boolean): { card: boolean; number: string | null } {
   if (!s?.ready || !canChat) return { card: false, number: null };

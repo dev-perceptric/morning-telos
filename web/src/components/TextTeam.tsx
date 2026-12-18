@@ -2,7 +2,7 @@
 
 // Settings > You > Text your team: link a mobile number with a 6-digit code, then text the team from it and pick
 // which alerts come by text (src/lib/sms.ts, POST /api/sms/phone, supabase/049_sms.sql). Each member manages only
-// their own phone. Before the server has TWILIO_* it says texting isn't set up yet.
+// their own phone. Before the server has TELNYX_* it says texting isn't set up yet.
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";

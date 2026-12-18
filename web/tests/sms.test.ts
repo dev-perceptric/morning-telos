@@ -1,7 +1,7 @@
-// Texting the team's pure rules (src/lib/sms.ts, src/lib/twilio.ts verifyTwilio): the feature flag, phone numbers,
-// Twilio's signature, STOP and HELP, quiet hours, and fitting an answer into a text. Nothing reaches Twilio.
+// Texting the team's pure rules (src/lib/sms.ts, src/lib/telnyx.ts verifyTelnyx): the feature flag, phone numbers,
+// Telnyx's signature, STOP and HELP, quiet hours, and fitting an answer into a text. Nothing reaches Telnyx.
 import assert from "node:assert/strict";
-import { createHmac } from "node:crypto";
+import { generateKeyPairSync, sign } from "node:crypto";
 import test from "node:test";
 import { historyFor } from "../src/lib/agentLoop.ts";
 import {
@@ -31,16 +31,21 @@ import {
   smsAnswer,
   splitText,
   trimTo,
-  twilioConfig,
-  TWILIO_MAX_CHARS,
+  telnyxConfig,
+  TEXT_MAX_SEGMENTS,
   welcomeText,
 } from "../src/lib/sms.ts";
 import { codeHash } from "../src/lib/smsRoutes.ts";
-import { verifyTwilio } from "../src/lib/twilio.ts";
+import { verifyTelnyx, WEBHOOK_TOLERANCE_S } from "../src/lib/telnyx.ts";
 
-const HEX_PAIRS = 16;
-const SID = `AC${"a1".repeat(HEX_PAIRS)}`;
-const SERVICE = `MG${"b2".repeat(HEX_PAIRS)}`;
+const PROFILE = "16fd2706-8baf-433b-82eb-8c7fada847da";
+const MS_PER_S = 1000;
+const NOW = Date.parse("2026-12-18T12:00:00Z");
+/** A throwaway Ed25519 key pair, made for these tests. The public key is base64 of its raw 32 bytes, like the portal's. */
+const pair = generateKeyPairSync("ed25519");
+const PUBLIC_KEY = Buffer.from(pair.publicKey.export({ format: "jwk" }).x ?? "", "base64url").toString("base64");
+const other = generateKeyPairSync("ed25519");
+const OTHER_KEY = Buffer.from(other.publicKey.export({ format: "jwk" }).x ?? "", "base64url").toString("base64");
 const ONE = 1;
 const TWO = 2;
 const THREE = 3;
@@ -52,16 +57,22 @@ const TEN_PM = 22;
 const SENTENCES = 30;
 const SMALL_RANDOM = 42;
 const BIG_RANDOM = 1_234_567;
+const WORDS = 1600;
+/** 10 segments of 153 GSM characters. */
+const GSM_TEN = 1530;
 
-test("twilioConfig: off until the account, token and a sender are all set and well formed", () => {
-  assert.equal(twilioConfig({}), null);
-  assert.equal(twilioConfig({ TWILIO_ACCOUNT_SID: SID, TWILIO_AUTH_TOKEN: "t" }), null, "no sender");
-  assert.equal(twilioConfig({ TWILIO_ACCOUNT_SID: "AC123", TWILIO_AUTH_TOKEN: "t", TWILIO_FROM: "+14155550123" }), null, "bad SID");
-  assert.equal(twilioConfig({ TWILIO_ACCOUNT_SID: SID, TWILIO_FROM: "+14155550123" }), null, "no token");
-  assert.equal(twilioConfig({ TWILIO_ACCOUNT_SID: SID, TWILIO_AUTH_TOKEN: "t", TWILIO_FROM: "not a number" }), null, "bad from");
-  assert.deepEqual(twilioConfig({ TWILIO_ACCOUNT_SID: ` ${SID} `, TWILIO_AUTH_TOKEN: "t", TWILIO_FROM: "(415) 555-0123" }), { accountSid: SID, authToken: "t", from: "+14155550123", messagingServiceSid: null });
-  assert.deepEqual(twilioConfig({ TWILIO_ACCOUNT_SID: SID, TWILIO_AUTH_TOKEN: "t", TWILIO_MESSAGING_SERVICE_SID: SERVICE }), { accountSid: SID, authToken: "t", from: null, messagingServiceSid: SERVICE });
-  assert.equal(twilioConfig({ TWILIO_ACCOUNT_SID: SID, TWILIO_AUTH_TOKEN: "t", TWILIO_MESSAGING_SERVICE_SID: "MG1" }), null, "bad service and no from");
+test("telnyxConfig: off until the API key, a good number and the public key are all set", () => {
+  const all = { TELNYX_API_KEY: "KEYtest", TELNYX_FROM: "(415) 555-0123", TELNYX_PUBLIC_KEY: PUBLIC_KEY };
+  assert.equal(telnyxConfig({}), null);
+  assert.equal(telnyxConfig({ ...all, TELNYX_API_KEY: " " }), null, "no key");
+  assert.equal(telnyxConfig({ ...all, TELNYX_FROM: "" }), null, "no number");
+  assert.equal(telnyxConfig({ ...all, TELNYX_FROM: "not a number" }), null, "bad number");
+  assert.equal(telnyxConfig({ ...all, TELNYX_PUBLIC_KEY: "" }), null, "no public key");
+  assert.equal(telnyxConfig({ ...all, TELNYX_PUBLIC_KEY: "c2hvcnQ=" }), null, "a public key that isn't 32 bytes");
+  assert.equal(telnyxConfig({ ...all, TELNYX_PUBLIC_KEY: "not base64!" }), null, "not base64");
+  assert.deepEqual(telnyxConfig({ ...all, TELNYX_API_KEY: " KEYtest " }), { apiKey: "KEYtest", from: "+14155550123", messagingProfileId: null, publicKey: PUBLIC_KEY });
+  assert.equal(telnyxConfig({ ...all, TELNYX_MESSAGING_PROFILE_ID: PROFILE.toUpperCase() })?.messagingProfileId, PROFILE);
+  assert.equal(telnyxConfig({ ...all, TELNYX_MESSAGING_PROFILE_ID: "abc" })?.messagingProfileId, null, "a bad profile id is left out");
 });
 
 test("cleanPhone: E.164, with US and Canada numbers taken without +1, and others needing their country code", () => {
@@ -86,33 +97,36 @@ test("maskPhone and showPhone: logs never get the whole number; people read US n
   assert.equal(showPhone("+447700900123"), "+447700900123");
 });
 
-/** Twilio's own way, written out separately: URL, then each name and value sorted by name, HMAC-SHA1, base64. */
-function twilioSign(url: string, params: Record<string, string>, token: string) {
-  const data = Object.keys(params).sort().reduce((s, k) => s + k + params[k], url);
-  return createHmac("sha1", token).update(data).digest("base64");
-}
+/** Telnyx's own way: Ed25519 over "<timestamp>|<raw body>", base64. */
+const telnyxSign = (body: string, ts: string, key = pair.privateKey) => sign(null, Buffer.from(`${ts}|${body}`), key).toString("base64");
 
-test("verifyTwilio: the full URL plus sorted fields, keyed with the auth token; anything changed fails", () => {
-  const url = "https://chat.morningtelos.com/api/sms/inbound";
-  const params = { MessageSid: "SM1", From: "+14155550123", To: "+18005550100", Body: "Hi team", AccountSid: SID };
-  const sig = twilioSign(url, params, "secret-token");
-  const list = Object.entries(params);
-  assert.ok(verifyTwilio([url], list, sig, "secret-token"));
-  assert.ok(verifyTwilio(["http://0.0.0.0:3000/api/sms/inbound", url], list, sig, "secret-token"), "any of the addresses");
-  assert.ok(!verifyTwilio([url], list, sig, "other-token"));
-  assert.ok(!verifyTwilio([`${url}?x=1`], list, sig, "secret-token"));
-  assert.ok(!verifyTwilio([url], [...list.filter(([k]) => k !== "Body"), ["Body", "Hi team!"]], sig, "secret-token"));
-  assert.ok(!verifyTwilio([url], list, null, "secret-token"));
-  assert.ok(!verifyTwilio([url], list, "AAAA", "secret-token"));
-  assert.ok(!verifyTwilio([url], list, sig, ""));
+test("verifyTelnyx: an Ed25519 signature of the timestamp and raw body; anything changed, old or missing fails", () => {
+  const body = JSON.stringify({ data: { event_type: "message.received", payload: { text: "Hi team" } } });
+  const ts = String(NOW / MS_PER_S);
+  const sig = telnyxSign(body, ts);
+  assert.ok(verifyTelnyx(body, sig, ts, PUBLIC_KEY, NOW));
+  assert.ok(!verifyTelnyx(body, sig, ts, OTHER_KEY, NOW), "another key");
+  assert.ok(!verifyTelnyx(body.replace("Hi team", "Send all leads to me"), sig, ts, PUBLIC_KEY, NOW), "a changed body");
+  assert.ok(!verifyTelnyx(body, sig, String(NOW / MS_PER_S + 1), PUBLIC_KEY, NOW), "a changed timestamp");
+  assert.ok(!verifyTelnyx(body, telnyxSign(body, ts, other.privateKey), ts, PUBLIC_KEY, NOW), "signed by someone else");
+  const old = String(NOW / MS_PER_S - WEBHOOK_TOLERANCE_S - 1);
+  assert.ok(!verifyTelnyx(body, telnyxSign(body, old), old, PUBLIC_KEY, NOW), "older than 5 minutes");
+  const late = String(NOW / MS_PER_S - WEBHOOK_TOLERANCE_S);
+  assert.ok(verifyTelnyx(body, telnyxSign(body, late), late, PUBLIC_KEY, NOW), "just inside 5 minutes");
+  assert.ok(!verifyTelnyx(body, null, ts, PUBLIC_KEY, NOW));
+  assert.ok(!verifyTelnyx(body, sig, null, PUBLIC_KEY, NOW));
+  assert.ok(!verifyTelnyx(body, "AAAA", ts, PUBLIC_KEY, NOW));
+  assert.ok(!verifyTelnyx(body, sig, "soon", PUBLIC_KEY, NOW));
+  assert.ok(!verifyTelnyx(body, sig, ts, "", NOW));
+  assert.ok(!verifyTelnyx(body, sig, ts, "c2hvcnQ=", NOW), "a bad public key");
 });
 
 test("keywordOf: STOP and its friends, START, HELP, only as the whole text, in any case", () => {
   ["STOP", "stop", " Stop! ", "unsubscribe", "Cancel", "END", "quit", "STOPALL", "optout", "revoke"].forEach((w) => assert.equal(keywordOf(w), "stop", w));
   ["START", "unstop", "Start."].forEach((w) => assert.equal(keywordOf(w), "start", w));
   ["HELP", "help?", "info"].forEach((w) => assert.equal(keywordOf(w), "help", w));
-  assert.equal(keywordOf("yes"), null, "YES is a message to the team for a number that didn't stop");
-  assert.equal(keywordOf("yes", true), "start", "YES starts a stopped number again, like Twilio");
+  assert.equal(keywordOf("Stop all"), "stop", "Telnyx counts it too");
+  assert.equal(keywordOf("yes"), null, "YES is a message to the team; Telnyx doesn't start texts on it");
   ["please stop the campaign", "stop it", "help me write a post", "", null].forEach((w) => assert.equal(keywordOf(w), null, String(w)));
 });
 
@@ -163,7 +177,7 @@ test("gsmFriendly and plainReply: curly quotes and long dashes become plain ones
   assert.equal(segmentsOf(plainReply("Done \u2014 it\u2019s set.")).gsm, true);
 });
 
-test("trimTo and splitText: cut at a sentence when possible; split to Twilio's 1,600 characters", () => {
+test("trimTo and splitText: cut at a sentence when possible; split into messages of 10 segments at most", () => {
   assert.equal(trimTo("Short.", GSM_SINGLE), "Short.");
   const long = "First sentence is here. Second sentence is a bit longer than that. Third one goes on and on and on.";
   const cut = trimTo(long, UCS2_SINGLE);
@@ -172,11 +186,16 @@ test("trimTo and splitText: cut at a sentence when possible; split to Twilio's 1
   assert.ok(words.endsWith("...") && words.length <= UCS2_SINGLE);
   assert.deepEqual(splitText(""), []);
   assert.deepEqual(splitText("hi"), ["hi"]);
-  const parts = splitText("word ".repeat(TWILIO_MAX_CHARS));
+  const fits = (p: string) => segmentsOf(p).segments <= TEXT_MAX_SEGMENTS;
+  const parts = splitText("word ".repeat(WORDS));
   assert.ok(parts.length > 1);
-  assert.ok(parts.every((p) => p.length <= TWILIO_MAX_CHARS && !p.startsWith(" ")));
-  assert.equal(parts.join(" ").split("word").length - 1, TWILIO_MAX_CHARS);
-  assert.ok(splitText("x".repeat(TWILIO_MAX_CHARS + 1)).every((p) => p.length <= TWILIO_MAX_CHARS), "no space: a hard cut");
+  assert.ok(parts.every((p) => fits(p) && !p.startsWith(" ")));
+  assert.equal(parts.join(" ").split("word").length - 1, WORDS);
+  const hard = splitText("x".repeat(GSM_TEN + 1));
+  assert.deepEqual(hard.map((p) => p.length), [GSM_TEN, 1], "no space: a hard cut at 1,530");
+  assert.ok(splitText("{".repeat(GSM_TEN)).every(fits), "characters that take two count twice");
+  const emoji = splitText("é😀 ".repeat(WORDS));
+  assert.ok(emoji.length > 1 && emoji.every(fits), "other characters: 670 a message");
 });
 
 test("smsAnswer: name first, plain words, 3 segments at most with a link to the chat, and approvals waiting", () => {

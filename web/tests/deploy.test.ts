@@ -238,3 +238,44 @@ test("scripts/deploy.sh no longer talks to the destroyed Hostinger server", () =
   assert.equal(/hostinger/i.test(sh), false);
   assert.match(sh, /gh workflow run build-images\.yml/);
 });
+
+/** The names deploy-web.sh takes from GitHub (its GIVEN_NAMES line). */
+const givenNames = () => {
+  const sh = readFileSync(new URL("../../deploy/deploy-web.sh", import.meta.url), "utf8");
+  const line = sh.split("\n").find((l) => l.startsWith('GIVEN_NAMES="')) ?? "";
+  return line.slice('GIVEN_NAMES="'.length, -'"'.length).split(" ");
+};
+const GITHUB_KEYS = ["MOLTSETS_API_KEY", "TELNYX_API_KEY", "TELNYX_FROM", "TELNYX_MESSAGING_PROFILE_ID", "TELNYX_PUBLIC_KEY", "DEEPGRAM_API_KEY", "COMPOSIO_AUTH_CONFIG_GOOGLEMEET"];
+
+test("the deploy takes only an allow-list of keys from GitHub, and the workflow sends each of them from a secret", () => {
+  assert.deepEqual(givenNames(), GITHUB_KEYS);
+  const web = service("web-new");
+  GITHUB_KEYS.forEach((key) => {
+    assert.ok(workflow.includes(`${key}: \${{ secrets.${key} }}`), `the workflow doesn't read the ${key} secret`);
+    assert.ok(exampleKeys.includes(key), `${key} isn't in .env.example`);
+    assert.ok(web.includes(`${key}: \${${key}:-}`), `web-compose.yml doesn't pass ${key}`);
+  });
+  const sendLoop = workflow.split("\n").find((l) => l.trim().startsWith("for name in TELNYX_API_KEY")) ?? "";
+  assert.deepEqual(sendLoop.trim().slice("for name in ".length, -"; do".length).split(" "), GITHUB_KEYS.slice(1), "the workflow sends every other key");
+  // The keys ride on one line that starts with MOLTSETS_API_KEY=, which an older copy on the server hands on whole.
+  assert.ok(workflow.includes(`keys="MOLTSETS_API_KEY=`));
+  assert.ok(workflow.includes(`printf '%s\\n' "$keys" |`));
+});
+
+test("the deploy saves GitHub's keys without printing them, and the app gets them even from an older compose file", () => {
+  const sh = readFileSync(new URL("../../deploy/deploy-web.sh", import.meta.url), "utf8");
+  // An older copy hands keys on through GIVEN_MOLTSETS_KEY; this one through GIVEN_KEYS.
+  assert.ok(sh.includes('GIVEN_KEYS="MOLTSETS_API_KEY=$GIVEN_MOLTSETS_KEY"'));
+  assert.ok(sh.includes('export GIVEN_KEYS="${GIVEN_KEYS:-}"'));
+  assert.ok(sh.indexOf("read -r -t 5 line") < sh.indexOf('SELF=$(readlink'), "stdin is read before anything else");
+  assert.ok(sh.includes('save_env "$name" "$value"'));
+  assert.ok(sh.includes('echo "deploy: using $name from GitHub"'));
+  assert.equal(sh.includes("echo \"deploy: using $name from GitHub: $value"), false);
+  // Saved keys load first, then GitHub's win, all before the app restarts.
+  const order = ["\nload_saved_stripe\n", "\ntake_given_keys\n", '"${COMPOSE[@]}" up -d'].map((s) => sh.indexOf(s));
+  assert.ok(order.every((at, i) => at > 0 && (i === 0 || at > order[i - 1])), "load, take, then up");
+  // The keys file goes on top of the server's compose file for every compose call, and holds names only.
+  assert.ok(sh.includes('COMPOSE+=(-f "$KEYS_OVERRIDE")'));
+  assert.ok(sh.indexOf('COMPOSE+=(-f "$KEYS_OVERRIDE")') < sh.indexOf('"${COMPOSE[@]}" pull'));
+  assert.ok(sh.includes("printf '      %s: ${%s:-}\\n' \"$name\" \"$name\""));
+});

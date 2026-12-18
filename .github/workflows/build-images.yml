@@ -8,7 +8,10 @@
 #   variables: DEPLOY_HOST (the server's address), DEPLOY_USER (the SSH user), DEPLOY_PORT (optional, default 22),
 #              APP_URL (optional, default https://chat.morningtelos.com)
 #   secrets:   DEPLOY_SSH_KEY (a private key made only for this), DEPLOY_KNOWN_HOSTS (the line from ssh-keyscan for the server)
-#              MOLTSETS_API_KEY (optional: Midas's lead search; sent to the server on stdin and saved in its .env)
+#              Optional app keys, sent to the server on stdin and saved there (deploy/deploy-web.sh GIVEN_NAMES):
+#              MOLTSETS_API_KEY (Midas's lead search), TELNYX_API_KEY, TELNYX_FROM, TELNYX_MESSAGING_PROFILE_ID and
+#              TELNYX_PUBLIC_KEY (texting the team), DEEPGRAM_API_KEY, COMPOSIO_AUTH_CONFIG_GOOGLEMEET. Unset means
+#              the server keeps what it has.
 # Browser keys come from repo variables (Settings, Secrets and variables, Actions, Variables). Unset means off.
 name: Build images
 
@@ -112,6 +115,12 @@ jobs:
           USER_NAME: ${{ vars.DEPLOY_USER }}
           PORT: ${{ vars.DEPLOY_PORT || '22' }}
           MOLTSETS_API_KEY: ${{ secrets.MOLTSETS_API_KEY }}
+          TELNYX_API_KEY: ${{ secrets.TELNYX_API_KEY }}
+          TELNYX_FROM: ${{ secrets.TELNYX_FROM }}
+          TELNYX_MESSAGING_PROFILE_ID: ${{ secrets.TELNYX_MESSAGING_PROFILE_ID }}
+          TELNYX_PUBLIC_KEY: ${{ secrets.TELNYX_PUBLIC_KEY }}
+          DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
+          COMPOSIO_AUTH_CONFIG_GOOGLEMEET: ${{ secrets.COMPOSIO_AUTH_CONFIG_GOOGLEMEET }}
         run: |
           install -m 700 -d ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
@@ -119,8 +128,14 @@ jobs:
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
           # The server's authorized_keys locks this key to deploy-web.sh, so the command here is only a fallback.
           # The commit tells the server which site/ to download.
-          # Keys go on stdin so they never show in a command line or a log.
-          printf 'MOLTSETS_API_KEY=%s\n' "$MOLTSETS_API_KEY" |
+          # Keys go on stdin so they never show in a command line or a log: one line of NAME=value words, empty ones
+          # left out. It starts with MOLTSETS_API_KEY= because an older deploy-web.sh on the server hands that line on.
+          keys="MOLTSETS_API_KEY=$(printf '%s' "$MOLTSETS_API_KEY" | tr -d '[:space:]')"
+          for name in TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET; do
+            value=$(printenv "$name" | tr -d '[:space:]' || true)
+            if [ -n "$value" ]; then keys="$keys $name=$value"; fi
+          done
+          printf '%s\n' "$keys" |
             ssh -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=yes -o BatchMode=yes "$USER_NAME@$HOST" deploy-web.sh "$GITHUB_SHA"
       - name: Wait for the new version to answer
         if: ${{ needs.changes.outputs.app == 'true' }}

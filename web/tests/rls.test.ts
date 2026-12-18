@@ -3794,7 +3794,7 @@ test("049 queue_sms once per text; count_sms_drop per day and reason; STOP and S
   const sid = "SM0123456789abcdef0123456789abcd01";
   const queue = () => asService(async (q) => (await q("select queue_sms($1, $2, $3, 'How many leads?') ok", [sid, ws, owner.id])).rows[0].ok as boolean);
   assert.equal(await queue(), true);
-  assert.equal(await queue(), false, "Twilio sent it twice");
+  assert.equal(await queue(), false, "sent twice");
   const jobs = (await db.query("select payload, max_attempts from jobs where kind = 'sms_in' and workspace_id = $1", [ws])).rows;
   assert.deepEqual(jobs, [{ payload: { message_sid: sid, user_id: owner.id, body: "How many leads?" }, max_attempts: 3 }]);
   await assert.rejects(asService(async (q) => q("select queue_sms('../x', $1, $2, 'x')", [ws, owner.id])), /check constraint/);
@@ -3812,6 +3812,18 @@ test("049 queue_sms once per text; count_sms_drop per day and reason; STOP and S
     await q("select sms_start('+14155550130')");
   });
   assert.equal((await db.query("select count(*)::int n from sms_stops where phone = '+14155550130'")).rows[0].n, 0);
+});
+
+test("050 queue_sms takes Telnyx's message ids (UUIDs), once each, and still refuses anything else", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("sms-telnyx");
+  const id = "84cca175-9755-4859-b67f-4730d7f58aa3";
+  const queue = (sid: string) => asService(async (q) => (await q("select queue_sms($1, $2, $3, 'Hi') ok", [sid, ws, owner.id])).rows[0].ok as boolean);
+  assert.equal(await queue(id), true);
+  assert.equal(await queue(id), false, "Telnyx sent it twice");
+  for (const bad of ["84CCA175-9755-4859-B67F-4730D7F58AA3", "84cca175", "../x"]) {
+    await assert.rejects(queue(bad), /check constraint/, bad);
+  }
 });
 
 test("049 sms_take: each member's and each workspace's daily cap holds; a new day starts again", async (t) => {

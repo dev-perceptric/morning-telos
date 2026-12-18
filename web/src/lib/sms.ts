@@ -1,7 +1,7 @@
 // Texting the team: a member links their phone in Settings, then texts the Morning Telos number to reach their AI
 // team and gets the answer back by text, plus the alerts they turn on. Only members are ever texted, never customers.
 // This file is the pure part (and safe in the browser), shared by the server (src/lib/smsInbound.ts, src/lib/smsServer.ts), the Settings screen
-// (src/components/TextTeam.tsx), the agent loop and tests: the feature flag, phone numbers, Twilio's signature, the
+// (src/components/TextTeam.tsx), the agent loop and tests: the feature flag, phone numbers, the
 // STOP and HELP words, quiet hours, and fitting an answer into a text.
 //
 // The tables and their rules are supabase/049_sms.sql. Nothing here reads the environment: callers pass it in.
@@ -11,37 +11,41 @@ type Env = Record<string, string | undefined>;
 
 // ─────────────── the feature flag ───────────────
 
-export type TwilioConfig = {
-  accountSid: string;
-  authToken: string;
-  /** The number texts come from, in E.164. Null when only a Messaging Service is set. */
-  from: string | null;
-  messagingServiceSid: string | null;
+export type TelnyxConfig = {
+  /** The API key (KEY...), sent as a Bearer token. */
+  apiKey: string;
+  /** The Morning Telos number texts come from, in E.164. Also the number Settings shows. */
+  from: string;
+  /** The messaging profile the number is in, or null. Sent with each text when set. */
+  messagingProfileId: string | null;
+  /** The portal's public key (base64), for checking webhook signatures. */
+  publicKey: string;
 };
 
-// An Account SID: "AC" and 32 hex digits. Matches "AC" + "0123456789abcdef" twice, rejects "AC123" and "SK0123...".
-// https://regex101.com/?regex=%5EAC%5B0-9a-f%5D%7B32%7D%24&testString=AC123
-const ACCOUNT_SID = /^AC[0-9a-f]{32}$/;
-// A Messaging Service SID: "MG" and 32 hex digits. Matches "MG" + "0123456789abcdef" twice, rejects "MG12".
-// https://regex101.com/?regex=%5EMG%5B0-9a-f%5D%7B32%7D%24&testString=MG12
-const SERVICE_SID = /^MG[0-9a-f]{32}$/;
+// A Telnyx id: a lowercase UUID. Matches "16fd2706-8baf-433b-82eb-8c7fada847da", rejects "16fd2706" and "x-y".
+// https://regex101.com/?regex=%5E%5B0-9a-f%5D%7B8%7D-%5B0-9a-f%5D%7B4%7D-%5B0-9a-f%5D%7B4%7D-%5B0-9a-f%5D%7B4%7D-%5B0-9a-f%5D%7B12%7D%24&testString=16fd2706-8baf-433b-82eb-8c7fada847da
+export const TELNYX_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+const ED25519_KEY_BYTES = 32;
+// Standard base64. Matches "AAAA+/8=", rejects "AA-_" and "a b".
+// https://regex101.com/?regex=%5E%5BA-Za-z0-9%2B%2F%5D%2B%3D%7B0%2C2%7D%24&testString=AAAA%2B%2F8%3D
+const BASE64 = /^[A-Za-z0-9+/]+={0,2}$/;
+
+/** How many bytes a base64 string holds, without decoding it (this file runs in the browser too). BASE64 above keeps "=" at the end only. */
+const base64Bytes = (s: string) => Math.floor((s.length * "xxx".length) / "xxxx".length) - (s.split("=").length - 1);
 
 /**
- * TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN and TWILIO_FROM or TWILIO_MESSAGING_SERVICE_SID, or null when any is missing
- * or wrong. Null turns texting off: Settings says it isn't set up yet and /api/sms/inbound answers 404.
+ * TELNYX_API_KEY, TELNYX_FROM and TELNYX_PUBLIC_KEY, plus TELNYX_MESSAGING_PROFILE_ID when set, or null when any
+ * needed one is missing or wrong. Null turns texting off: Settings says it isn't set up yet and /api/sms/inbound
+ * answers 404.
  */
-export function twilioConfig(env: Env): TwilioConfig | null {
-  const accountSid = (env.TWILIO_ACCOUNT_SID ?? "").trim();
-  const authToken = (env.TWILIO_AUTH_TOKEN ?? "").trim();
-  const fromRaw = (env.TWILIO_FROM ?? "").trim();
-  const from = fromRaw ? cleanPhone(fromRaw) : null;
-  const service = (env.TWILIO_MESSAGING_SERVICE_SID ?? "").trim();
-  const messagingServiceSid = SERVICE_SID.test(service) ? service : null;
-  if (!ACCOUNT_SID.test(accountSid) || !authToken) return null;
-  if (from && !from.ok) return null;
-  const fromNumber = from?.ok ? from.value : null;
-  if (!fromNumber && !messagingServiceSid) return null;
-  return { accountSid, authToken, from: fromNumber, messagingServiceSid };
+export function telnyxConfig(env: Env): TelnyxConfig | null {
+  const apiKey = (env.TELNYX_API_KEY ?? "").trim();
+  const from = cleanPhone((env.TELNYX_FROM ?? "").trim());
+  const publicKey = (env.TELNYX_PUBLIC_KEY ?? "").trim();
+  const profile = (env.TELNYX_MESSAGING_PROFILE_ID ?? "").trim().toLowerCase();
+  if (!apiKey || !from.ok) return null;
+  if (!BASE64.test(publicKey) || base64Bytes(publicKey) !== ED25519_KEY_BYTES) return null;
+  return { apiKey, from: from.value, messagingProfileId: TELNYX_ID.test(profile) ? profile : null, publicKey };
 }
 
 // ─────────────── phone numbers ───────────────
@@ -103,11 +107,12 @@ export function showPhone(phone: string): string {
 
 // ─────────────── STOP, START and HELP ───────────────
 
-/** The words carriers and Twilio treat as stop, start and help. A text that is just one of them, in any case. */
+/**
+ * The words carriers and Telnyx treat as stop, start and help, plus OPTOUT and REVOKE. A text that is just one of
+ * them, in any case. "Stop all" counts too, since spaces are dropped first.
+ */
 export const STOP_WORDS: readonly string[] = ["STOP", "STOPALL", "UNSUBSCRIBE", "CANCEL", "END", "QUIT", "OPTOUT", "REVOKE"];
 export const START_WORDS: readonly string[] = ["START", "UNSTOP"];
-/** YES also starts texts again on Twilio, but only for a number that stopped. Otherwise it's a message to the team. */
-export const START_IF_STOPPED: readonly string[] = ["YES"];
 export const HELP_WORDS: readonly string[] = ["HELP", "INFO"];
 
 export type Keyword = "stop" | "start" | "help" | null;
@@ -116,12 +121,11 @@ export type Keyword = "stop" | "start" | "help" | null;
 // https://regex101.com/?regex=%5B%5Cs.!%3F%5D&testString=Stop!
 const KEYWORD_NOISE = /[\s.!?]/g;
 
-/** Whether a text is a STOP, START or HELP word. `stopped` says the number had stopped, so YES starts it again. */
-export function keywordOf(body: unknown, stopped = false): Keyword {
+/** Whether a text is a STOP, START or HELP word. */
+export function keywordOf(body: unknown): Keyword {
   const w = String(body ?? "").replace(KEYWORD_NOISE, "").toUpperCase();
   if (STOP_WORDS.includes(w)) return "stop";
   if (START_WORDS.includes(w)) return "start";
-  if (stopped && START_IF_STOPPED.includes(w)) return "start";
   if (HELP_WORDS.includes(w)) return "help";
   return null;
 }
@@ -170,8 +174,8 @@ export function morningDue(now: number, zone: string, sentOn: string | null): bo
 
 // ─────────────── fitting an answer into a text ───────────────
 
-/** Twilio sends at most 1,600 characters in one message. */
-export const TWILIO_MAX_CHARS = 1600;
+/** Most carriers take at most 10 segments in one message (1,530 GSM characters, or 670 others). Telnyx refuses more. */
+export const TEXT_MAX_SEGMENTS = 10;
 /** Answers by text are kept to 3 segments (about 450 characters). Anything longer ends with a link to the chat. */
 export const REPLY_SEGMENTS = 3;
 const GSM_SINGLE = 160;
@@ -256,15 +260,24 @@ export function trimTo(text: string, max: number): string {
   return `${(space > half ? room.slice(0, space) : room).trim()}...`;
 }
 
-/** Splits text into messages Twilio takes (1,600 characters each), at line breaks or spaces where it can. */
-export function splitText(text: string, max = TWILIO_MAX_CHARS): string[] {
+/** How many characters from the start of `t` fit in `segments` segments, counting GSM characters that take two. */
+function fits(t: string, room: number, segments: number): number {
+  const s = segmentsOf(t.slice(0, room));
+  const most = segmentRoom(segments, s.gsm);
+  // A character takes at most two units, so dropping half the overshoot never drops too much.
+  return s.units <= most ? room : fits(t, room - Math.ceil((s.units - most) / "xx".length), segments);
+}
+
+/** Splits text into messages of at most 10 segments each (what Telnyx sends), at line breaks or spaces where it can. */
+export function splitText(text: string, segments = TEXT_MAX_SEGMENTS): string[] {
   const t = text.trim();
   if (!t) return [];
-  if (t.length <= max) return [t];
+  if (segmentsOf(t).segments <= segments) return [t];
+  const max = fits(t, segmentRoom(segments, segmentsOf(t).gsm), segments);
   const head = t.slice(0, max);
   const at = Math.max(head.lastIndexOf("\n"), head.lastIndexOf(" "));
   const cut = at > 0 ? at : max;
-  return [t.slice(0, cut).trim(), ...splitText(t.slice(cut), max)];
+  return [t.slice(0, cut).trim(), ...splitText(t.slice(cut), segments)];
 }
 
 export type SmsAnswer = {
