@@ -210,8 +210,13 @@ test("Cyrus, Cleo, Midas and Irene: their prompts name their apps, where to conn
   assert.match(heph, /Never publish, add or change anything on the website without the owner's OK, unless the owner put you on autopilot\./);
   assert.doesNotMatch(heph, /[—–]/);
   assert.ok(!heph.includes(ESCALATE));
-  // Alexander and the product teammates have no app lines.
-  for (const k of ["chief", "social", "seo"] as AgentKey[]) assert.doesNotMatch(systemPrompt({ name: "B", website: null }, k, { tools: true, missing: [], teammates: [] }), /Settings, Apps/, k);
+  // Leo reads the ads and the Facebook Page, and only pauses, restarts or changes a budget after the owner's OK.
+  const leo = systemPrompt({ name: "B", website: null }, "social", { tools: true, writes: "ask", missing: [], teammates: [] });
+  (APP_ACCESS.social!.toolkits as string[]).forEach((t) => assert.ok(leo.includes(appName(t)), `Leo's prompt names ${appName(t)}`));
+  assert.ok(leo.includes("only pause, restart or change the budget of a campaign, and only after the owner's OK"));
+  assert.ok(!leo.includes("—") && !leo.includes("–"));
+  // Alexander and Theseus have no app lines.
+  (["chief", "seo"] as AgentKey[]).forEach((k) => assert.ok(!systemPrompt({ name: "B", website: null }, k, { tools: true, missing: [], teammates: [] }).includes("Settings, Apps"), k));
 });
 
 test("the handoff tool lists only the teammates given", () => {

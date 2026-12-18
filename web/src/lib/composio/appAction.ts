@@ -14,7 +14,7 @@ import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
 import { AGENTS, type AgentKey } from "../team.ts";
 import { AppSetupError, needsReconnect, runTool, toolsOf, type ActionOpts, type Conn, type JsonSchema, type Sorted } from "./actions.ts";
-import { appAction, appArgs, appName, appsFor, changeTitle, directFor, groupOf, GROUPS, isToolkit, TOOLKITS } from "./catalog.ts";
+import { appAction, appArgs, appName, appsFor, changeTitle, directFor, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
 import { composioUser } from "./composio.ts";
 import type { ConnRow } from "./store.ts";
 
@@ -69,8 +69,9 @@ export const missingApp = (toolkit: string) => `${appName(toolkit)} (it needs to
  */
 export function notConnected(toolkits: string[], have: string[], on: boolean, direct: string[] = []): string[] {
   const or = (names: string[]) => (names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} or ${names[names.length - 1]}`);
-  if (!toolkits.length && !direct.length) return [];
-  const all = [...toolkits, ...direct];
+  // Apps in an extra group (notes, projects, bookkeeping, ads) are used when connected and never asked for.
+  const all = [...toolkits, ...direct].filter((t) => !isExtra(t));
+  if (!all.length) return [];
   const covered = (g: string | undefined) => all.some((t) => groupOf(t) === g && have.includes(t));
   const wants = (list: string[]) =>
     GROUPS.flatMap((g) => {
@@ -78,7 +79,7 @@ export function notConnected(toolkits: string[], have: string[], on: boolean, di
       return kit.length && !covered(g.id) ? [`${g.label} (connect ${or(kit.map(appName))} in Settings, Apps)`] : [];
     });
   if (on) return wants(all);
-  const off = toolkits.filter((t) => !covered(groupOf(t)));
+  const off = toolkits.filter((t) => !isExtra(t) && !covered(groupOf(t)));
   return [...(off.length ? [`${or(off.map(appName))} (connecting apps isn't ready yet, so do the work here in chat)`] : []), ...wants(direct)];
 }
 
