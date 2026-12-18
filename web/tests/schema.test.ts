@@ -37,7 +37,7 @@ test("policies check roles through has_role or the signed-in user", () => {
 });
 
 test("server-only tables have no policies", () => {
-  for (const t of ["stripe_events", "services", "jobs", "webhook_events", "ai_usage", "email_log", "staff_actions", "wordpress_logins", "team_email_threads", "team_email_messages", "team_email_inbound", "team_email_drops", "approval_links"]) {
+  for (const t of ["stripe_events", "services", "jobs", "webhook_events", "ai_usage", "email_log", "staff_actions", "wordpress_logins", "team_email_threads", "team_email_messages", "team_email_inbound", "team_email_drops", "approval_links", "linkedin_sessions", "linkedin_proxies", "linkedin_refusals"]) {
     assert.ok(tables.some((x) => x.name === t), `${t} not found`);
     assert.doesNotMatch(sql, new RegExp(`create policy "[^"]+" on public\\.${t}\\b`), `${t} is server-only but has a policy`);
   }
@@ -54,5 +54,5 @@ test("members can't edit plan or billing columns", () => {
   const grant = sql.match(/grant update \(([^)]+)\) on public\.workspaces to authenticated/);
   assert.ok(grant, "no column grant on workspaces");
   const cols = grant[1].split(",").map((c) => c.trim());
-  for (const c of ["plan", "status", "trial_ends_at", "stripe_customer_id", "stripe_subscription_id"]) assert.ok(!cols.includes(c), `${c} is editable`);
+  for (const c of ["plan", "status", "trial_ends_at", "stripe_customer_id", "stripe_subscription_id", "linkedin_live", "linkedin_limits"]) assert.ok(!cols.includes(c), `${c} is editable`);
 });

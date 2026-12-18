@@ -45,9 +45,9 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
 });
 
 // Archon has his design and site builder skills, and Theseus his weekly page for that site.
-const MOST_SKILLS: Partial<Record<AgentKey, number>> = { web: 9, seo: 5 };
+const MOST_SKILLS: Partial<Record<AgentKey, number>> = { web: 9, seo: 5, sales: 5 };
 
-test("every working teammate has 2 to 4 System skills (Archon up to 9, Theseus up to 5), and every skill file is in a working teammate's folder", () => {
+test("every working teammate has 2 to 4 System skills (Archon up to 9, Theseus and Midas up to 5), and every skill file is in a working teammate's folder", () => {
   const files = readSkillFiles();
   for (const path of Object.keys(files)) assert.ok(workingAgents().includes(path.split("/")[0] as AgentKey), `${path} is not in a working teammate's folder`);
   for (const k of workingAgents()) {
@@ -74,7 +74,7 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
 // Morning Telos's own tools that only one teammate gets: Midas's leads list, Cyrus's campaigns, Archon's site builder
 // and Theseus's list of its pages.
 const OWN: Partial<Record<AgentKey, string[]>> = {
-  sales: ["save_lead", "find_leads", "find_people", "find_companies"],
+  sales: ["save_lead", "find_leads", "find_people", "find_companies", "linkedin_invite", "linkedin_message"],
   email: ["save_campaign", "mailing_lists"],
   web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline", "list_photos", "make_photo", "import_site", "screenshot_site"],
   seo: ["list_site_pages"],
@@ -101,11 +101,11 @@ test("System skills name only tools their teammate has: its products' tools from
   }
 });
 
-test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say where to connect and that changes wait", () => {
+test("Cyrus, Cleo, Midas and Irene each have their skills; app skills say where to connect and that changes wait", () => {
   const names = (k: AgentKey) => SYSTEM_SKILLS.filter((s) => s.agent === k).map((s) => s.name);
   assert.deepEqual(names("email"), ["welcome-series", "win-back", "write-a-campaign"]);
   assert.deepEqual(names("forms"), ["book-a-meeting", "reminder-emails", "weekly-schedule"]);
-  assert.deepEqual(names("sales"), ["find-new-leads", "follow-up-new-leads", "quote-follow-up", "update-the-crm"]);
+  assert.deepEqual(names("sales"), ["find-new-leads", "follow-up-new-leads", "linkedin-outreach", "quote-follow-up", "update-the-crm"]);
   assert.deepEqual(names("support"), ["answer-an-email", "build-an-faq", "daily-inbox-triage"]);
   for (const s of SYSTEM_SKILLS.filter((x) => ["email", "forms", "sales", "support"].includes(x.agent!))) {
     // A campaign is saved for the Campaigns tab, which sends it; it only checks the inbox with app_search_actions.

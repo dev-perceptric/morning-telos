@@ -10,6 +10,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { AppsSettings } from "./Apps";
 import { BrandSettings } from "./Brand";
 import { ExtensionSettings } from "./Extension";
+import { LinkedInSettings } from "./LinkedIn";
 import { settingsGroups, settingsItem, settingsPath, type SettingsTab } from "@/lib/routes";
 import { BillingPage } from "./Billing";
 import { Icon, type IconName } from "./icons";
@@ -114,6 +115,8 @@ export function SettingsPage({
           <SkillsSettings key={`skills-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "extension" ? (
           <ExtensionSettings sb={sb} />
+        ) : open === "linkedin" ? (
+          <LinkedInSettings key={`linkedin-${ws.id}`} sb={sb} ws={ws} userId={userId} />
         ) : (
           <SocialSettings key={`social-${ws.id}`} sb={sb} ws={ws} />
         )}
