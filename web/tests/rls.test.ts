@@ -3793,3 +3793,432 @@ test("043 staff LinkedIn IPs: added once, removed only when free, each logged; s
     await assert.rejects(q("select staff_linkedin_ip_add($1, 'x@y.z', '1.2.3.4', 1, 'GB')", [staffId]), /permission denied/);
   });
 });
+
+// ─────────────── 044: LinkedIn inboxes ───────────────
+
+/** A message as linkedinSync hands it to linkedin_record_messages. */
+const liMsg = (id: string, o: Record<string, unknown> = {}) => ({
+  id: `urn:li:msg_message:${id}`,
+  conversation: "urn:li:msg_conversation:(urn:li:fsd_profile:ACoAAself,2-abc)",
+  direction: "in",
+  member_id: "ACoAAlead1",
+  profile_url: "https://www.linkedin.com/in/maria-lopez",
+  name: "Maria Lopez",
+  text: "Yes, Tuesday works",
+  at: "2026-12-17T10:00:00Z",
+  ...o,
+});
+const liRecord = (acc: string, msgs: unknown[], syncedTo: string | null = null) =>
+  asService(async (q) => (await q("select linkedin_record_messages($1, $2::jsonb, $3) r", [acc, JSON.stringify(msgs), syncedTo])).rows[0].r);
+
+test("044 linkedin_profile_key: one shape for every way a profile link is written", async (t) => {
+  if (!db) return t.skip("no test database");
+  const key = async (v: string | null) => (await db!.query("select linkedin_profile_key($1) k", [v])).rows[0].k;
+  assert.equal(await key("HTTPS://LinkedIn.com/in/Jane-Doe/?trk=1"), "https://www.linkedin.com/in/jane-doe");
+  assert.equal(await key("www.linkedin.com/in/jane-doe"), "https://www.linkedin.com/in/jane-doe");
+  assert.equal(await key("https://uk.linkedin.com/in/jane-doe#about"), "https://www.linkedin.com/in/jane-doe");
+  assert.equal(await key("https://www.linkedin.com/in/ACoAAabc"), null, "a member id is no profile link");
+  assert.equal(await key("https://www.linkedin.com/company/acme"), null);
+  assert.equal(await key(null), null);
+});
+
+test("044 leads.linkedin: editors set it; a new link forgets the member id learned for the old one", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, editor } = await team("li-lead");
+  const lead = (await db.query("insert into leads (workspace_id, name, linkedin, linkedin_member_id) values ($1, 'Maria', 'https://www.linkedin.com/in/maria', 'ACoAAm') returning id", [ws])).rows[0].id;
+  await asCommit(editor, (q) => q("update leads set notes = 'Met at the fair' where id = $1", [lead]));
+  assert.equal((await db.query("select linkedin_member_id from leads where id = $1", [lead])).rows[0].linkedin_member_id, "ACoAAm", "other changes keep it");
+  await asCommit(editor, (q) => q("update leads set linkedin = 'https://www.linkedin.com/in/maria-l' where id = $1", [lead]));
+  assert.equal((await db.query("select linkedin_member_id from leads where id = $1", [lead])).rows[0].linkedin_member_id, null);
+  await assert.rejects(db.query("insert into leads (workspace_id, name, linkedin) values ($1, 'X', $2)", [ws, `https://www.linkedin.com/in/${"x".repeat(300)}`]), /check constraint/);
+});
+
+test("044 lead_messages: members read their own, only the server writes, other workspaces see nothing", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer } = await team("li-msgs");
+  const other = await team("li-msgs-other");
+  await db.query("update workspaces set linkedin_live = true where id = $1", [ws]);
+  await db.query("insert into leads (workspace_id, name, linkedin) values ($1, 'Maria Lopez', 'https://www.linkedin.com/in/maria-lopez')", [ws]);
+  const acc = await linkedinConnect({ ws, user: owner, member: "ACoAAmsgs" });
+  await liRecord(acc, [liMsg("m1")]);
+  for (const u of [owner, admin, editor, viewer]) {
+    await as(u, async (q) => {
+      assert.equal((await q("select linkedin_live from workspaces where id = $1", [ws])).rows[0].linkedin_live, true, "Settings shows the switch");
+      assert.deepEqual((await q("select direction, body, channel from lead_messages")).rows, [{ direction: "in", body: "Yes, Tuesday works", channel: "linkedin" }]);
+    });
+  }
+  await as(other.owner, async (q) => assert.equal((await q("select * from lead_messages")).rowCount, 0));
+  const lead = (await db.query("select id from leads where workspace_id = $1", [ws])).rows[0].id;
+  for (const sql of [
+    "insert into lead_messages (workspace_id, lead_id, direction, external_id, body, sent_at) values ($1, $2, 'in', 'x', 'hi', now())",
+    "update lead_messages set body = 'changed' where workspace_id = $1 and lead_id = $2",
+    "delete from lead_messages where workspace_id = $1 and lead_id = $2",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [ws, lead]), /permission denied/, sql);
+    });
+  }
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from lead_messages"), /permission denied/);
+  });
+  await db.query("delete from leads where id = $1", [lead]);
+  assert.equal((await db.query("select count(*)::int n from lead_messages where workspace_id = $1", [ws])).rows[0].n, 0, "gone with the lead");
+});
+
+test("044 linkedin_record_messages: matched by member id then profile link, saved once, member id learned, owner's own marked by hand", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("li-rec");
+  const other = await team("li-rec-other");
+  const maria = (await db.query("insert into leads (workspace_id, name, linkedin) values ($1, 'Maria Lopez', 'https://www.linkedin.com/in/maria-lopez') returning id", [ws])).rows[0].id;
+  const dan = (await db.query("insert into leads (workspace_id, name, linkedin_member_id) values ($1, 'Dan Price', 'ACoAAdan') returning id", [ws])).rows[0].id;
+  // The same person is a lead in another workspace too: it never gets this workspace's messages.
+  await db.query("insert into leads (workspace_id, name, linkedin, linkedin_member_id) values ($1, 'Maria Lopez', 'https://www.linkedin.com/in/maria-lopez', 'ACoAAlead1')", [other.ws]);
+  const acc = await linkedinConnect({ ws, user: owner, member: "ACoAArec" });
+  const r = await liRecord(
+    acc,
+    [
+      liMsg("r1", { profile_url: "HTTPS://LinkedIn.com/in/Maria-Lopez/?trk=x" }),
+      liMsg("r2", { direction: "out", text: "Great, see you then", at: "2026-12-17T11:00:00Z" }),
+      liMsg("r3", { member_id: "ACoAAdan", profile_url: null, name: "Dan Price", text: "Not now" }),
+      liMsg("r4", { member_id: "ACoAAnobody", profile_url: "https://www.linkedin.com/in/nobody" }),
+      liMsg("r1"),
+      { id: "", text: "no id" },
+    ],
+    "2026-12-17T12:00:00Z",
+  );
+  assert.deepEqual(r, { saved: 3, unmatched: 1, by_hand: 1 });
+  const rows = (await db.query("select lead_id, direction, by_hand, linkedin_account_id, user_id, profile_url from lead_messages where workspace_id = $1 order by external_id", [ws])).rows;
+  assert.deepEqual(
+    rows.map((x) => [x.lead_id, x.direction, x.by_hand]),
+    [
+      [maria, "in", false],
+      [maria, "out", true],
+      [dan, "in", false],
+    ],
+  );
+  assert.equal(rows[0].linkedin_account_id, acc);
+  assert.equal(rows[0].user_id, owner.id);
+  assert.equal(rows[0].profile_url, "https://www.linkedin.com/in/maria-lopez");
+  assert.equal((await db.query("select count(*)::int n from lead_messages where workspace_id = $1", [other.ws])).rows[0].n, 0);
+  const m = (await db.query("select linkedin_member_id, last_contact from leads where id = $1", [maria])).rows[0];
+  assert.equal(m.linkedin_member_id, "ACoAAlead1", "learned");
+  assert.equal(new Date(m.last_contact).toISOString(), "2026-12-17T11:00:00.000Z");
+  assert.equal(new Date((await db.query("select last_sync_at from linkedin_accounts where id = $1", [acc])).rows[0].last_sync_at).toISOString(), "2026-12-17T12:00:00.000Z");
+  // Now Maria matches by member id even when her link changes on LinkedIn's side.
+  assert.deepEqual(await liRecord(acc, [liMsg("r5", { profile_url: "https://www.linkedin.com/in/maria-new" })]), { saved: 1, unmatched: 0, by_hand: 0 });
+  // A batch without p_synced_to leaves last_sync_at alone; an earlier time never moves it back.
+  await liRecord(acc, [], "2026-12-17T08:00:00Z");
+  assert.equal(new Date((await db.query("select last_sync_at from linkedin_accounts where id = $1", [acc])).rows[0].last_sync_at).toISOString(), "2026-12-17T12:00:00.000Z");
+  await assert.rejects(liRecord(randomUUID(), []), /LinkedIn account not found/);
+});
+
+test("044 linkedin_sync_claim: only live accounts in workspaces with LinkedIn on, when due, once per claim", async (t) => {
+  if (!db) return t.skip("no test database");
+  await db.query("update linkedin_accounts set sync_claimed_until = now() + interval '1 hour'"); // other tests' accounts stay out
+  const on = await team("li-claim");
+  const off = await team("li-claim-off");
+  await db.query("update workspaces set linkedin_live = true where id = $1", [on.ws]);
+  const due = await linkedinConnect({ ws: on.ws, user: on.owner, member: "ACoAAdue" });
+  const fresh = await linkedinConnect({ ws: on.ws, user: on.editor, member: "ACoAAfresh" });
+  const quiet = await linkedinConnect({ ws: on.ws, user: on.admin, member: "ACoAAquiet" });
+  const elsewhere = await linkedinConnect({ ws: off.ws, user: off.owner, member: "ACoAAoff" });
+  await db.query("update linkedin_accounts set last_sync_at = now() - interval '6 minutes' where id = $1", [due]);
+  await db.query("update linkedin_accounts set last_sync_at = now() - interval '2 minutes' where id = $1", [fresh]);
+  // Connected long ago and sent nothing in 14 days: read every 60 minutes, so 30 minutes ago isn't due.
+  await db.query("update linkedin_accounts set last_sync_at = now() - interval '30 minutes', connected_on = current_date - 30 where id = $1", [quiet]);
+  await db.query("update linkedin_accounts set last_sync_at = null where id = $1", [elsewhere]);
+  const claim = () => asService(async (q) => (await q("select id, sealed, last_sync_at from linkedin_sync_claim(10)")).rows);
+  const first = await claim();
+  assert.deepEqual(first.map((x) => x.id), [due]);
+  assert.equal(first[0].sealed, "v2.k.sealed");
+  assert.deepEqual(await claim(), [], "claimed for 10 minutes");
+  // A quiet account that sent something lately is read every 5 minutes again.
+  await db.query("insert into linkedin_usage (account_id, workspace_id, day, messages) values ($1, $2, current_date, 1)", [quiet, on.ws]);
+  assert.deepEqual((await claim()).map((x) => x.id), [quiet]);
+  // Signed out: not read, until it is connected again.
+  await db.query("update linkedin_accounts set sync_claimed_until = null, last_sync_at = null where id = $1", [due]);
+  await asService((q) => q("select linkedin_account_mark($1, 'reconnect', 'x')", [due]));
+  assert.deepEqual(await claim(), []);
+  // Turning the switch off stops reading.
+  await asCommit(on.owner, (q) => q("select linkedin_set_live($1, false)", [on.ws]));
+  await db.query("update linkedin_accounts set status = 'live', sync_claimed_until = null, last_sync_at = null where id = $1", [due]);
+  assert.deepEqual(await claim(), []);
+});
+
+test("044 the sync's functions are server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("li-sync-perm");
+  const acc = await linkedinConnect({ ws, user: owner, member: "ACoAAperm" });
+  for (const sql of ["select linkedin_sync_claim(1) where $1::uuid is not null and $2::uuid is not null", "select linkedin_record_messages($1, '[]'::jsonb, null) where $2::uuid is not null", "select linkedin_lead($2, 'ACoAAx', null) where $1::uuid is not null"]) {
+    for (const u of [owner, null]) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql, [acc, ws]), /permission denied/, sql);
+      });
+    }
+  }
+});
+
+// ─────────────── 045: Midas sends LinkedIn invites and messages ───────────────
+
+/** A lead with a LinkedIn profile, and a connected account, in a workspace with LinkedIn on. */
+async function liSendSetup(tag: string) {
+  const t = await team(tag);
+  await db!.query("update workspaces set linkedin_live = true where id = $1", [t.ws]);
+  const lead = (await db!.query("insert into leads (workspace_id, name, linkedin) values ($1, 'Maria Lopez', 'https://www.linkedin.com/in/maria-lopez') returning id", [t.ws])).rows[0].id as string;
+  const acc = await linkedinConnect({ ws: t.ws, user: t.owner, member: `ACoAA${tag.split("-").join("")}` });
+  return { ...t, lead, acc };
+}
+const liQueue = (ws: string, lead: string, kind: string, body: string, by: string | null = null) =>
+  asService(async (q) => (await q("select linkedin_send_queue($1, $2, $3, $4, null, $5) id", [ws, lead, kind, body, by])).rows[0].id as string);
+/** Claims the due sends and returns this send's claim (other tests' sends are left out). */
+const liClaim = async (send: string) => {
+  const rows = await asService(async (q) => (await q("select send_id, claim_id from linkedin_send_claim(50)")).rows);
+  return (rows.find((r) => r.send_id === send)?.claim_id as string | undefined) ?? null;
+};
+const liSend = async (id: string) => (await db!.query("select status, reason, dry, attempts, account_id, member_id, accepted_at, withdrawn_at, sent_at, claim from linkedin_sends where id = $1", [id])).rows[0];
+const liBegin = (send: string, claim: string, acc: string, cap = 10, week = 80) =>
+  asService(async (q) => (await q("select linkedin_send_begin($1, $2, $3, $4, $5, 0) r", [send, claim, acc, cap, week])).rows[0].r as { state: string; at?: string });
+const liEnd = (send: string, claim: string, status: string, o: { acc?: string | null; member?: string | null; messageId?: string | null; accepted?: boolean; dry?: boolean } = {}) =>
+  asService(async (q) =>
+    (await q("select linkedin_send_end($1, $2, $3, null, $4, $5, $6, null, 'urn:conv', $7, $8) ok", [send, claim, status, o.acc ?? null, o.member ?? null, o.messageId ?? null, o.accepted ?? false, o.dry ?? false])).rows[0].ok as boolean,
+  );
+
+test("045 linkedin_sends and linkedin_senders: members read their own; only the server writes; refusals are server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer, lead } = await liSendSetup("li-send-read");
+  const other = await team("li-send-read-other");
+  await liQueue(ws, lead, "invite", "Hi Maria");
+  for (const u of [owner, admin, editor, viewer]) {
+    await as(u, async (q) => {
+      assert.deepEqual((await q("select kind, body, status from linkedin_sends")).rows, [{ kind: "invite", body: "Hi Maria", status: "queued" }]);
+      assert.equal((await q("select queued, invites_waiting, messages_week, pending_invites, invite_pause_step from linkedin_accounts_list where workspace_id = $1", [ws])).rows[0].queued, 1);
+    });
+  }
+  await as(other.owner, async (q) => {
+    assert.equal((await q("select * from linkedin_sends")).rowCount, 0);
+    assert.equal((await q("select * from linkedin_senders")).rowCount, 0);
+  });
+  for (const sql of [
+    "insert into linkedin_sends (workspace_id, lead_id, kind) values ($1, $2, 'invite')",
+    "update linkedin_sends set status = 'sent' where workspace_id = $1 and lead_id = $2",
+    "delete from linkedin_sends where workspace_id = $1 and lead_id = $2",
+    "insert into linkedin_senders (workspace_id, lead_id, account_id) select $1, $2, id from linkedin_accounts limit 1",
+    "select * from linkedin_refusals where $1::uuid is not null and $2::uuid is not null",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [ws, lead]), /permission denied/, sql);
+    });
+  }
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from linkedin_sends"), /permission denied/);
+  });
+  await db.query("delete from leads where id = $1", [lead]);
+  assert.equal((await db.query("select count(*)::int n from linkedin_sends where workspace_id = $1", [ws])).rows[0].n, 0, "gone with the lead");
+});
+
+test("045 linkedin_send_queue: a lead in the workspace with a profile, words in range, one of each kind waiting", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, lead, owner } = await liSendSetup("li-queue");
+  const other = await team("li-queue-other");
+  await assert.rejects(liQueue(other.ws, lead, "invite", ""), /That lead was not found/, "another workspace's lead");
+  const bare = (await db.query("insert into leads (workspace_id, name) values ($1, 'No Profile') returning id", [ws])).rows[0].id;
+  await assert.rejects(liQueue(ws, bare, "invite", ""), /no LinkedIn profile/);
+  await assert.rejects(liQueue(ws, lead, "invite", "x".repeat(201)), /200 letters/);
+  await assert.rejects(liQueue(ws, lead, "message", "  "), /1 to 8,000/);
+  await assert.rejects(liQueue(ws, lead, "poke", "hi"), /Unknown LinkedIn send/);
+  const invite = await liQueue(ws, lead, "invite", "", owner.id);
+  await assert.rejects(liQueue(ws, lead, "invite", ""), /already waiting/);
+  await liQueue(ws, lead, "message", "Hello");
+  await assert.rejects(liQueue(ws, lead, "message", "Again"), /already waiting/);
+  // An invite that went (and wasn't withdrawn) can't be sent again.
+  const claim = (await liClaim(invite))!;
+  await db.query("update linkedin_sends set status = 'sending' where id = $1", [invite]);
+  assert.equal(await liEnd(invite, claim, "sent"), true);
+  await assert.rejects(liQueue(ws, lead, "invite", ""), /already has a LinkedIn invite/);
+  await db.query("update linkedin_sends set withdrawn_at = now() where id = $1", [invite]);
+  await liQueue(ws, lead, "invite", "");
+});
+
+test("045 a send's life: claimed once, begun under the caps and gap, counted only when sent, saved as Midas's own", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, lead, acc, owner } = await liSendSetup("li-life");
+  const send = await liQueue(ws, lead, "message", "Thanks for connecting", owner.id);
+  const claim = (await liClaim(send))!;
+  assert.ok(claim);
+  assert.equal(await liClaim(send), null, "claimed for 10 minutes");
+  const loaded = await asService(async (q) => (await q("select linkedin_send_load($1, $2) l", [send, claim])).rows[0].l);
+  assert.equal(loaded.lead.linkedin, "https://www.linkedin.com/in/maria-lopez");
+  assert.equal(loaded.live, true);
+  assert.equal(loaded.mine.id, acc);
+  assert.deepEqual(loaded.team.map((a: { id: string }) => a.id), [acc]);
+  assert.equal(loaded.sticky, null);
+  assert.equal(await asService(async (q) => (await q("select linkedin_send_load($1, $2) l", [send, randomUUID()])).rows[0].l), null, "another worker's claim");
+  assert.equal((await liBegin(send, claim, acc, 0)).state, "cap");
+  assert.equal((await liBegin(send, randomUUID(), acc)).state, "lost");
+  const go = await liBegin(send, claim, acc);
+  assert.equal(go.state, "go");
+  assert.equal((await liSend(send)).status, "sending");
+  assert.equal((await db.query("select account_id from linkedin_senders where lead_id = $1", [lead])).rows[0].account_id, acc, "the lead stays with this account");
+  assert.equal((await db.query("select count(*)::int n from linkedin_usage where account_id = $1", [acc])).rows[0].n, 0, "nothing counted before LinkedIn takes it");
+  assert.equal(await liEnd(send, claim, "sent", { acc, member: "ACoAAmaria", messageId: "urn:li:msg_message:m1" }), true);
+  assert.equal(await liEnd(send, claim, "sent", { acc }), false, "once");
+  const row = await liSend(send);
+  assert.deepEqual([row.status, row.member_id, row.claim], ["sent", "ACoAAmaria", null]);
+  assert.equal((await db.query("select messages from linkedin_usage where account_id = $1", [acc])).rows[0].messages, 1);
+  assert.deepEqual((await db.query("select direction, by_hand, body from lead_messages where lead_id = $1", [lead])).rows, [{ direction: "out", by_hand: false, body: "Thanks for connecting" }]);
+  assert.equal((await db.query("select linkedin_member_id from leads where id = $1", [lead])).rows[0].linkedin_member_id, "ACoAAmaria", "learned");
+  // The sync reads the same message back later: still Midas's own.
+  await liRecord(acc, [liMsg("m1", { direction: "out", member_id: "ACoAAmaria", text: "Thanks for connecting" })]);
+  assert.equal((await db.query("select bool_or(by_hand) h from lead_messages where lead_id = $1", [lead])).rows[0].h, false);
+  // The gap: the next send from this account waits.
+  await db.query("update linkedin_accounts set next_send_at = now() + interval '5 minutes' where id = $1", [acc]);
+  const next = await liQueue(ws, lead, "invite", "");
+  const c2 = (await liClaim(next))!;
+  assert.equal((await liBegin(next, c2, acc)).state, "later");
+  await db.query("update linkedin_accounts set next_send_at = null, invites_paused_until = now() + interval '1 hour' where id = $1", [acc]);
+  assert.equal((await liBegin(next, c2, acc)).state, "paused");
+  await db.query("update linkedin_accounts set invites_paused_until = null where id = $1", [acc]);
+  await db.query("insert into linkedin_usage (account_id, workspace_id, day, invites) values ($1, $2, current_date - 1, 80) on conflict (account_id, day) do update set invites = 80", [acc, ws]);
+  assert.equal((await liBegin(next, c2, acc)).state, "week");
+  await asService((q) => q("select linkedin_account_mark($1, 'restricted', 'x')", [acc]));
+  assert.equal((await liBegin(next, c2, acc)).state, "account", "a restricted account sends nothing");
+});
+
+test("045 park, abort, dry run and the stale try: waits keep the queue, a dry run counts nothing, a dead worker's try is unknown", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, lead, acc } = await liSendSetup("li-park");
+  const send = await liQueue(ws, lead, "invite", "Hi");
+  const claim = (await liClaim(send))!;
+  assert.equal(await asService(async (q) => (await q("select linkedin_send_park($1, $2, now() + interval '1 day', 'Waiting', 2) ok", [send, claim])).rows[0].ok), true);
+  const parked = await liSend(send);
+  assert.deepEqual([parked.status, parked.reason, parked.attempts, parked.claim], ["queued", "Waiting", 2, null]);
+  assert.equal(await liClaim(send), null, "not due yet");
+  await db.query("update linkedin_sends set wake_at = now() where id = $1", [send]);
+  const c2 = (await liClaim(send))!;
+  assert.equal((await liBegin(send, c2, acc)).state, "go");
+  assert.equal(await asService(async (q) => (await q("select linkedin_send_abort($1, $2) ok", [send, c2])).rows[0].ok), true);
+  assert.equal((await liSend(send)).status, "queued");
+  assert.equal((await db.query("select count(*)::int n from linkedin_senders where lead_id = $1", [lead])).rows[0].n, 0, "nothing reached them");
+  assert.equal(await liEnd(send, c2, "skipped", { dry: true }), true);
+  const dry = await liSend(send);
+  assert.deepEqual([dry.status, dry.dry], ["skipped", true]);
+  assert.equal((await db.query("select count(*)::int n from linkedin_usage where account_id = $1", [acc])).rows[0].n, 0);
+  // A worker died mid-send: the next claim marks it unknown, and it is never claimed again.
+  const lost = await liQueue(ws, lead, "invite", "");
+  const c3 = (await liClaim(lost))!;
+  await liBegin(lost, c3, acc);
+  await db.query("update linkedin_sends set locked_until = now() - interval '1 minute' where id = $1", [lost]);
+  assert.equal(await liClaim(lost), null);
+  assert.equal((await liSend(lost)).status, "unknown");
+  assert.equal(await liEnd(lost, c3, "failed"), false, "an unknown send isn't ended again");
+  assert.equal(await liEnd(lost, c3, "sent", { acc }), true, "the worker that came back can still say it went");
+  await assert.rejects(liQueue(ws, lead, "invite", ""), /already has a LinkedIn invite/);
+});
+
+test("045 already connected: the invite is done and accepted; a reply or a hand-typed message stops queued messages", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, lead, acc } = await liSendSetup("li-stop");
+  const invite = await liQueue(ws, lead, "invite", "");
+  const claim = (await liClaim(invite))!;
+  assert.equal(await liEnd(invite, claim, "done", { acc, member: "ACoAAlead1", accepted: true }), true);
+  assert.ok((await liSend(invite)).accepted_at);
+  assert.equal((await db.query("select count(*)::int n from linkedin_usage where account_id = $1", [acc])).rows[0].n, 0);
+  const message = await liQueue(ws, lead, "message", "Hello");
+  await db.query("update linkedin_sends set created_at = now() - interval '1 hour' where id = $1", [message]);
+  await liRecord(acc, [liMsg("in1", { at: new Date().toISOString() })]);
+  assert.deepEqual([(await liSend(message)).status, (await liSend(message)).reason], ["stopped", "They replied on LinkedIn"]);
+  const typed = await liQueue(ws, lead, "message", "Hello again");
+  await db.query("update linkedin_sends set created_at = now() - interval '1 hour' where id = $1", [typed]);
+  const r = await liRecord(acc, [liMsg("out1", { direction: "out", text: "I wrote this myself", at: new Date().toISOString() })]);
+  assert.equal(r.by_hand, 1);
+  assert.equal((await liSend(typed)).reason, "You wrote to them on LinkedIn yourself");
+  // An invite note LinkedIn files into the chat isn't typed by hand.
+  const noted = await liSendSetup("li-note");
+  const inv = await liQueue(noted.ws, noted.lead, "invite", "Hi Maria,  great to meet you");
+  const c = (await liClaim(inv))!;
+  await liBegin(inv, c, noted.acc);
+  await liEnd(inv, c, "sent", { acc: noted.acc });
+  const r2 = await liRecord(noted.acc, [liMsg("note1", { direction: "out", text: "Hi Maria, great to meet you" })]);
+  assert.equal(r2.by_hand, 0);
+});
+
+test("045 the brake, notices, accepts, withdraw and canary bookkeeping", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, lead, acc, owner, admin } = await liSendSetup("li-brake");
+  const pause = (until: string) => asService(async (q) => (await q("select linkedin_invite_pause($1, $2, 1) ok", [acc, until])).rows[0].ok);
+  assert.equal(await pause(new Date(Date.now() + 3_600_000).toISOString()), true);
+  assert.equal(await pause(new Date(Date.now() + 7_200_000).toISOString()), false, "a running pause stays");
+  const refuse = (l: string) => asService(async (q) => (await q("select linkedin_invite_refused($1, $2) n", [acc, l])).rows[0].n);
+  assert.equal(await refuse(lead), 1);
+  assert.equal(await refuse(lead), 1, "the same lead counts once");
+  assert.equal(await refuse(randomUUID()), 2);
+  const notice = () => asService(async (q) => (await q("select linkedin_notice($1, 'LinkedIn restricted Dana Demo.') e", [acc])).rows.map((x) => x.e).sort());
+  assert.deepEqual(await notice(), [admin.email, owner.email].sort());
+  assert.deepEqual(await notice(), [], "once a day");
+  assert.equal((await db.query("select count(*)::int n from activity where workspace_id = $1 and text like 'LinkedIn restricted%'", [ws])).rows[0].n, 1);
+  // An invite out: the sweep sees it accepted, and Home says so.
+  await db.query("update linkedin_accounts set invites_paused_until = null where id = $1", [acc]);
+  const inv = await liQueue(ws, lead, "invite", "");
+  const c = (await liClaim(inv))!;
+  await liBegin(inv, c, acc);
+  await liEnd(inv, c, "sent", { acc, member: "ACoAAmaria" });
+  assert.equal((await db.query("select invites_paused_until, invite_pause_step from linkedin_accounts where id = $1", [acc])).rows[0].invite_pause_step, 0, "an invite that went clears the brake");
+  await db.query("update linkedin_accounts set last_accept_sweep_at = now() + interval '1 day' where workspace_id <> $1", [ws]);
+  const accepts = await asService(async (q) => (await q("select a from linkedin_accept_claim(20) a")).rows.map((x) => x.a));
+  assert.deepEqual(accepts, [acc]);
+  assert.deepEqual(await asService(async (q) => (await q("select a from linkedin_accept_claim(20) a")).rows), [], "swept 2 hours apart");
+  assert.deepEqual(await asService(async (q) => (await q("select m from linkedin_invites_waiting($1) m", [acc])).rows.map((x) => x.m)), ["ACoAAmaria"]);
+  assert.equal(await asService(async (q) => (await q("select linkedin_accepts_record($1, array['ACoAAmaria', 'ACoAAnobody']) n", [acc])).rows[0].n), 1);
+  assert.equal((await db.query("select count(*)::int n from activity where workspace_id = $1 and text = 'Maria Lopez accepted your LinkedIn invite.'", [ws])).rows[0].n, 1);
+  // Withdraw: once a day, only invites older than the setting, counted.
+  await db.query("update linkedin_accounts set last_withdraw_at = now() where workspace_id <> $1", [ws]);
+  const w = await asService(async (q) => (await q("select * from linkedin_withdraw_claim(20)")).rows);
+  assert.deepEqual(w, [{ account_id: acc, withdraw_days: 28, withdrawn_today: 0 }]);
+  assert.deepEqual(await asService(async (q) => (await q("select * from linkedin_withdraw_claim(20)")).rows), []);
+  await db.query("update linkedin_sends set accepted_at = null, sent_at = now() - interval '30 days' where id = $1", [inv]);
+  assert.deepEqual(await asService(async (q) => (await q("select m from linkedin_withdraw_due($1, 28) m", [acc])).rows.map((x) => x.m)), ["ACoAAmaria"]);
+  assert.deepEqual(await asService(async (q) => (await q("select m from linkedin_withdraw_due($1, 40) m", [acc])).rows), []);
+  await asService((q) => q("select linkedin_withdrawn($1, 'ACoAAmaria')", [acc]));
+  assert.ok((await liSend(inv)).withdrawn_at);
+  assert.equal((await db.query("select withdrawals from linkedin_usage where account_id = $1", [acc])).rows[0].withdrawals, 1);
+  await asService((q) => q("select linkedin_pending_set($1, 12)", [acc]));
+  await as(owner, async (q) => assert.equal((await q("select pending_invites from linkedin_accounts_list where id = $1", [acc])).rows[0].pending_invites, 12));
+  const canary = () => asService(async (q) => (await q("select linkedin_canary_due($1) ok", [acc])).rows[0].ok);
+  assert.equal(await canary(), true);
+  assert.equal(await canary(), false, "once a day");
+  assert.equal((await asService(async (q) => (await q("select sealed from linkedin_open($1)", [acc])).rows))[0].sealed, "v2.k.sealed");
+});
+
+test("045 the sending functions are server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, acc, lead } = await liSendSetup("li-send-perm");
+  const sqls = [
+    "select linkedin_send_queue($1, $3, 'invite', '', null, null) where $2::uuid is not null",
+    "select linkedin_send_claim(1) where $1::uuid is not null and $2::uuid is not null and $3::uuid is not null",
+    "select linkedin_send_load($1, $2) where $3::uuid is not null",
+    "select linkedin_send_begin($1, $2, $2, 1, 1, 0) where $3::uuid is not null",
+    "select linkedin_send_end($1, $2, 'sent') where $3::uuid is not null",
+    "select linkedin_send_park($1, $2, now()) where $3::uuid is not null",
+    "select linkedin_send_abort($1, $2) where $3::uuid is not null",
+    "select linkedin_invite_pause($2, now(), 1) where $1::uuid is not null and $3::uuid is not null",
+    "select linkedin_invite_refused($2, $3) where $1::uuid is not null",
+    "select linkedin_notice($2, 'x') where $1::uuid is not null and $3::uuid is not null",
+    "select * from linkedin_open($2) where $1::uuid is not null and $3::uuid is not null",
+    "select linkedin_accept_claim(1) where $1::uuid is not null and $2::uuid is not null and $3::uuid is not null",
+    "select linkedin_invites_waiting($2) where $1::uuid is not null and $3::uuid is not null",
+    "select linkedin_accepts_record($2, array['x']) where $1::uuid is not null and $3::uuid is not null",
+    "select * from linkedin_withdraw_claim(1) where $1::uuid is not null and $2::uuid is not null and $3::uuid is not null",
+    "select linkedin_withdraw_due($2, 28) where $1::uuid is not null and $3::uuid is not null",
+    "select linkedin_withdrawn($2, 'x') where $1::uuid is not null and $3::uuid is not null",
+    "select linkedin_pending_set($2, 1) where $1::uuid is not null and $3::uuid is not null",
+    "select linkedin_canary_due($2) where $1::uuid is not null and $3::uuid is not null",
+    "select linkedin_account_json(a) from linkedin_accounts a where $1::uuid is not null and $2::uuid is not null and $3::uuid is not null",
+  ];
+  for (const sql of sqls) {
+    for (const u of [owner, null]) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql, [ws, acc, lead]), /permission denied/, sql);
+      });
+    }
+  }
+});
