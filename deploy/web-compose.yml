@@ -35,6 +35,11 @@ services:
       # The email door (web/.env.example): empty keeps it off.
       TEAM_EMAIL_DOMAIN: ${TEAM_EMAIL_DOMAIN:-}
       RESEND_INBOUND_SECRET: ${RESEND_INBOUND_SECRET:-}
+      # Texting the team (web/.env.example): empty keeps it off.
+      TWILIO_ACCOUNT_SID: ${TWILIO_ACCOUNT_SID:-}
+      TWILIO_AUTH_TOKEN: ${TWILIO_AUTH_TOKEN:-}
+      TWILIO_FROM: ${TWILIO_FROM:-}
+      TWILIO_MESSAGING_SERVICE_SID: ${TWILIO_MESSAGING_SERVICE_SID:-}
       TURNSTILE_SITE_KEY: ${TURNSTILE_SITE_KEY:-}
       TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:-}
       SENTRY_DSN: ${SENTRY_DSN:-}

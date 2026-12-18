@@ -19,6 +19,7 @@ import { callApi, message, navigate } from "./nav";
 import { SkillsSettings } from "./Skills";
 import { SocialSettings } from "./Social";
 import { TeamEmailSettings } from "./TeamEmail";
+import { TextTeamSettings } from "./TextTeam";
 import { ErrorText, input, label, Notice, Switch } from "./ui";
 
 export type Workspace = { id: string; name: string; website: string | null; timezone: string; plan: string; status: string | null; trial_ends_at: string; created_at?: string; role: Role };
@@ -110,6 +111,8 @@ export function SettingsPage({
           <AppsSettings key={`apps-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "email" ? (
           <TeamEmailSettings key={`team-email-${ws.id}`} sb={sb} ws={ws} userId={userId} />
+        ) : open === "text" ? (
+          <TextTeamSettings key={`text-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "skills" ? (
           <SkillsSettings key={`skills-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "extension" ? (

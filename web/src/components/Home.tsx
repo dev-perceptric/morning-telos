@@ -13,11 +13,14 @@ import {
   greeting,
   reachChannels,
   showSlackBanner,
+  textOnHome,
   slackBannerKey,
   trialPill,
   type ReachDoors,
   type SetupRow,
+  type TextState,
 } from "@/lib/home";
+import { SMS_MESSAGES } from "@/lib/sms";
 import type { ModelChoice } from "@/lib/models";
 import { effectivePlan } from "@/lib/plans";
 import { AGENTS } from "@/lib/team";
@@ -144,8 +147,22 @@ export function Home({
     slackConnected: connected.includes("slack"),
     dismissed,
   });
-  // The email, text and Slack doors fill these as each one ships. Until then the strip stays hidden.
-  const doors: ReachDoors = {};
+  // Texting: a card to set it up, or the number in the strip once this member linked their phone.
+  const [textState, setTextState] = useState<TextState | null>(null);
+  useEffect(() => {
+    let live = true;
+    if (!editor) return;
+    (async () => {
+      const s = await callApi<TextState>(sb, "/api/sms/phone", { workspaceId: ws.id, action: "status" }).catch(() => null);
+      if (live) setTextState(s);
+    })();
+    return () => {
+      live = false;
+    };
+  }, [sb, ws.id, editor]);
+  const text = textOnHome(textState, editor);
+  // The email and Slack doors fill these as each one ships. Until then the strip stays hidden.
+  const doors: ReachDoors = { textNumber: text.number };
   const reach = reachChannels(doors);
   const rows =
     apps && social !== null
@@ -293,6 +310,18 @@ export function Home({
       </div>
 
       {error ? <ErrorText>{error}</ErrorText> : null}
+      {text.card ? (
+        <section className="card pad mt-4 flex flex-wrap items-center gap-3">
+          <Icon name="message" />
+          <span className="min-w-0 flex-1">
+            <b className="block text-[14px]">{SMS_MESSAGES.homeTitle}</b>
+            <small className="block text-[12.5px] text-ink-4">{SMS_MESSAGES.homeText}</small>
+          </span>
+          <a className="btn sm" href={to("/settings/text")} onClick={(e) => go(e, "/settings/text")}>
+            {SMS_MESSAGES.homeCta}
+          </a>
+        </section>
+      ) : null}
       <NetworkChooserSheet sb={sb} ws={ws} open={chooser} onClose={() => setChooser(false)} />
 
       {rows.length ? (

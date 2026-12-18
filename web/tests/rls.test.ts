@@ -3673,3 +3673,180 @@ test("048 queue_meeting_checks: one meeting_sync job per workspace with Meet or 
   await queue("2026-12-18T16:10:00Z");
   assert.equal((await jobs(ws)).length, 2);
 });
+
+// ─────────────── 049: texting the team ───────────────
+
+const PHONE_A = "+14155550123";
+const PHONE_B = "+14155550124";
+const PHONE_C = "+14155550150";
+const PHONE_D = "+14155550151";
+const hashOf = (c: string) => c.repeat(64).slice(0, 64);
+
+test("049 sms_phones: a member reads only their own row; nobody writes it from the browser", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("sms-own");
+  const other = await team("sms-own-other");
+  await db.query("insert into sms_phones (user_id, workspace_id, phone) values ($1, $2, $3), ($4, $2, $5)", [owner.id, ws, PHONE_A, editor.id, PHONE_B]);
+  await db.query("insert into sms_phones (user_id, workspace_id, phone) values ($1, $2, '+14155550125')", [other.owner.id, other.ws]);
+  await as(owner, async (q) => {
+    assert.deepEqual((await q("select user_id, phone from sms_phones")).rows, [{ user_id: owner.id, phone: PHONE_A }]);
+  });
+  await as(editor, async (q) => {
+    assert.deepEqual((await q("select phone from sms_phones")).rows, [{ phone: PHONE_B }], "not the owner's number");
+  });
+  await as(viewer, async (q) => {
+    assert.equal((await q("select * from sms_phones")).rowCount, 0);
+  });
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from sms_phones"), /permission denied/);
+  });
+  for (const sql of [
+    "update sms_phones set alert_approvals = true where user_id = $1",
+    "delete from sms_phones where user_id = $1",
+    "insert into sms_phones (user_id, workspace_id, phone) values ($1, (select workspace_id from workspace_members where user_id = $1 limit 1), '+14155550199')",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [owner.id]), /permission denied/, sql);
+    });
+  }
+  // One member per number; only E.164 numbers.
+  await assert.rejects(db.query("insert into sms_phones (user_id, workspace_id, phone) values ($1, $2, $3)", [viewer.id, ws, PHONE_A]), /duplicate key/);
+  await assert.rejects(db.query("insert into sms_phones (user_id, workspace_id, phone) values ($1, $2, '4155550123')", [viewer.id, ws]), /check constraint/);
+});
+
+test("049 sms codes: editors start one; 10 minutes, limited tries, a number linked once; codes per hour and day are capped", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("sms-code");
+  const other = await team("sms-code-other");
+  const start = (u: string, w: string, phone: string, h: string, perHour = 5, perDay = 5) =>
+    asService(async (q) => (await q("select sms_code_start($1, $2, $3, $4, 'America/New_York', 10, $5, $6) r", [u, w, phone, h, perHour, perDay])).rows[0].r as string);
+  const check = (u: string, h: string, tries = 3) => asService(async (q) => (await q("select sms_code_check($1, $2, $3) r", [u, h, tries])).rows[0].r as string);
+
+  assert.equal(await start(viewer.id, ws, PHONE_C, hashOf("a")), "not_member", "viewers can't text the team");
+  assert.equal(await start(owner.id, other.ws, PHONE_C, hashOf("a")), "not_member", "not their workspace");
+  assert.equal(await start(owner.id, ws, PHONE_C, hashOf("a")), "ok");
+  assert.equal(await check(owner.id, hashOf("b")), "wrong");
+  assert.equal(await check(owner.id, hashOf("c")), "wrong");
+  assert.equal(await check(owner.id, hashOf("d")), "locked", "the third wrong try locks it");
+  assert.equal(await check(owner.id, hashOf("a")), "locked", "even the right code, once locked");
+  assert.equal(await start(owner.id, ws, PHONE_C, hashOf("e")), "ok", "a new code starts over");
+  assert.equal(await check(owner.id, hashOf("e")), "ok");
+  const row = (await db.query("select workspace_id, phone, time_zone, alert_approvals, welcomed_at from sms_phones where user_id = $1", [owner.id])).rows[0];
+  assert.deepEqual(row, { workspace_id: ws, phone: PHONE_C, time_zone: "America/New_York", alert_approvals: false, welcomed_at: null });
+  assert.equal((await db.query("select count(*)::int n from sms_codes where user_id = $1", [owner.id])).rows[0].n, 0, "the code is gone once used");
+  assert.equal(await check(owner.id, hashOf("e")), "missing");
+
+  // Someone else's number.
+  assert.equal(await start(editor.id, ws, PHONE_C, hashOf("f")), "taken");
+  // Expired.
+  assert.equal(await start(editor.id, ws, PHONE_D, hashOf("1")), "ok");
+  await db.query("update sms_codes set expires_at = now() - interval '1 second' where user_id = $1", [editor.id]);
+  assert.equal(await check(editor.id, hashOf("1")), "expired");
+  // Per member an hour, and per number a day.
+  assert.equal(await start(editor.id, ws, PHONE_D, hashOf("2"), 1), "too_many", "a code this hour already, with a limit of one");
+  assert.equal(await start(other.owner.id, other.ws, PHONE_D, hashOf("3"), TWO_CODES, 1), "too_many", "this number had one today, with a limit of one");
+  // A stopped number gets no code.
+  await asService(async (q) => {
+    await q("select sms_stop($1)", ["+14155550126"]);
+  });
+  assert.equal(await start(other.owner.id, other.ws, "+14155550126", hashOf("4")), "stopped");
+  // Two at once: only one links the number.
+  const a = await team("sms-race-a");
+  const b = await team("sms-race-b");
+  assert.equal(await start(a.owner.id, a.ws, "+14155550127", hashOf("5")), "ok");
+  assert.equal(await start(b.owner.id, b.ws, "+14155550127", hashOf("6")), "ok");
+  assert.equal(await check(a.owner.id, hashOf("5")), "ok");
+  assert.equal(await check(b.owner.id, hashOf("6")), "taken");
+});
+
+const TWO_CODES = 2;
+
+test("049 sms server tables and functions: members and visitors can't read, write or call them", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("sms-server");
+  for (const sql of [
+    "select * from sms_codes",
+    "select * from sms_code_sends",
+    "select * from sms_stops",
+    "insert into sms_stops (phone) values ('+14155550123')",
+    "select * from sms_inbound",
+    "select * from sms_drops",
+    "select * from sms_usage",
+    "select sms_code_start($1, $1, '+14155550123', 'x', 'UTC', 10, 5, 5)",
+    "select sms_code_check($1, 'x', 5)",
+    "select sms_stop('+14155550123')",
+    "select sms_start('+14155550123')",
+    "select queue_sms('SM0123456789abcdef0123456789abcdef', $1, $1, 'hi')",
+    "select count_sms_drop('x')",
+    "select sms_take($1, $1, '2026-12-18', 1, 9, 9)",
+    "select sms_claim_approvals_alert($1, '1 hour')",
+    "select queue_sms_alerts()",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, sql.includes("$1") ? [sql.includes("sms_take") || sql.includes("queue_sms(") ? ws : owner.id] : []), /permission denied/, sql);
+    });
+  }
+});
+
+test("049 queue_sms once per text; count_sms_drop per day and reason; STOP and START", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("sms-queue");
+  const sid = "SM0123456789abcdef0123456789abcd01";
+  const queue = () => asService(async (q) => (await q("select queue_sms($1, $2, $3, 'How many leads?') ok", [sid, ws, owner.id])).rows[0].ok as boolean);
+  assert.equal(await queue(), true);
+  assert.equal(await queue(), false, "Twilio sent it twice");
+  const jobs = (await db.query("select payload, max_attempts from jobs where kind = 'sms_in' and workspace_id = $1", [ws])).rows;
+  assert.deepEqual(jobs, [{ payload: { message_sid: sid, user_id: owner.id, body: "How many leads?" }, max_attempts: 3 }]);
+  await assert.rejects(asService(async (q) => q("select queue_sms('../x', $1, $2, 'x')", [ws, owner.id])), /check constraint/);
+  await asService(async (q) => {
+    await q("select count_sms_drop('unknown_number')");
+    await q("select count_sms_drop('unknown_number')");
+  });
+  assert.ok((await db.query("select count from sms_drops where reason = 'unknown_number'")).rows[0].count >= TWO_CODES);
+  await asService(async (q) => {
+    await q("select sms_stop('+14155550130')");
+    await q("select sms_stop('+14155550130')");
+  });
+  assert.equal((await db.query("select count(*)::int n from sms_stops where phone = '+14155550130'")).rows[0].n, 1);
+  await asService(async (q) => {
+    await q("select sms_start('+14155550130')");
+  });
+  assert.equal((await db.query("select count(*)::int n from sms_stops where phone = '+14155550130'")).rows[0].n, 0);
+});
+
+test("049 sms_take: each member's and each workspace's daily cap holds; a new day starts again", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor } = await team("sms-cap");
+  const other = await team("sms-cap-other");
+  const take = (w: string, u: string, day: string, units: number, memberMax: number, wsMax: number) =>
+    asService(async (q) => (await q("select sms_take($1, $2, $3, $4, $5, $6) ok", [w, u, day, units, memberMax, wsMax])).rows[0].ok as boolean);
+  assert.equal(await take(ws, owner.id, "2026-12-18", 2, 3, 4), true);
+  assert.equal(await take(ws, owner.id, "2026-12-18", 2, 3, 4), false, "the member would pass 3");
+  assert.equal(await take(ws, owner.id, "2026-12-18", 1, 3, 4), true);
+  assert.equal(await take(ws, editor.id, "2026-12-18", 1, 3, 4), true);
+  assert.equal(await take(ws, editor.id, "2026-12-18", 1, 3, 4), false, "the workspace would pass 4");
+  assert.equal(await take(other.ws, other.owner.id, "2026-12-18", 2, 3, 4), true, "each workspace has its own count");
+  assert.equal(await take(ws, owner.id, "2026-12-19", 3, 3, 4), true, "a new day starts again");
+  assert.equal(await take(ws, editor.id, "2026-12-20", 1, 3, 0), false, "an ended plan can't text");
+  assert.equal(await take(ws, editor.id, "2026-12-20", 0, 3, 4), false, "nothing to count");
+});
+
+test("049 alerts: the hourly approvals text is claimed once; queue_sms_alerts makes one job per 5 minutes while an alert is on", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("sms-alert");
+  await db.query("delete from jobs where kind = 'sms_alerts'");
+  await db.query("update sms_phones set alert_approvals = false, alert_notes = false, alert_morning = false");
+  await db.query("insert into sms_phones (user_id, workspace_id, phone) values ($1, $2, '+14155550140')", [owner.id, ws]);
+  const claim = () => asService(async (q) => (await q("select sms_claim_approvals_alert($1, '1 hour') ok", [owner.id])).rows[0].ok as boolean);
+  assert.equal(await claim(), true);
+  assert.equal(await claim(), false, "one an hour");
+  await db.query("update sms_phones set approvals_texted_at = now() - interval '61 minutes' where user_id = $1", [owner.id]);
+  assert.equal(await claim(), true);
+  const queue = (at: string) => asService(async (q) => (await q("select queue_sms_alerts($1::timestamptz) n", [at])).rows[0].n as number);
+  assert.equal(await queue("2026-12-18T15:01:00Z"), 0, "no alerts on");
+  await db.query("update sms_phones set alert_notes = true where user_id = $1", [owner.id]);
+  await Promise.all([queue("2026-12-18T15:01:00Z"), queue("2026-12-18T15:04:00Z")]);
+  await queue("2026-12-18T15:05:00Z");
+  const slots = (await db.query("select payload ->> 'slot' s from jobs where kind = 'sms_alerts' order by id")).rows.map((r) => r.s);
+  assert.deepEqual(slots, ["2026-12-18T15:00", "2026-12-18T15:05"]);
+});
