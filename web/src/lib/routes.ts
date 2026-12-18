@@ -2,7 +2,7 @@
 import { agentByGod, isAgentKey, type AgentKey } from "./team.ts";
 import { can, inviteTokenFromPath, type Action, type Role } from "./workspace.ts";
 
-export type SettingsTab = "general" | "account" | "notifications" | "brand" | "members" | "billing" | "social" | "apps" | "skills" | "email" | "extension";
+export type SettingsTab = "general" | "account" | "notifications" | "brand" | "members" | "billing" | "social" | "apps" | "skills" | "email" | "extension" | "text";
 export type Route =
   | { page: "home" }
   | { page: "useCases" }
@@ -33,6 +33,7 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
     items: [
       { id: "account", label: "Account", icon: "user", sub: "Who you are signed in as." },
       { id: "notifications", label: "Notifications", icon: "bell", sub: "Which emails you get from us.", ownerOnly: true },
+      { id: "text", label: "Text your team", icon: "message", sub: "Text your team from your phone, and get texts when something needs you.", need: "chat" },
     ],
   },
   {
@@ -81,6 +82,7 @@ export function parseRoute(path: string): Route {
   if (p === "/settings/notifications") return { page: "settings", tab: "notifications" };
   if (p === "/settings/brand") return { page: "settings", tab: "brand" };
   if (p === "/settings/email") return { page: "settings", tab: "email" };
+  if (p === "/settings/text") return { page: "settings", tab: "text" };
   if (p === "/settings/billing") return { page: "billing" };
   if (p === "/use-cases") return { page: "useCases" };
   if (p === "/team") return { page: "team" };

@@ -28,6 +28,7 @@ import { cardsNote, hideNames, LIMITS, storedCards, type Card } from "./cards.ts
 import { FILE_RULE, fileBlocks, filesNamed, filesToSend, ONLY_FILES, storedFiles, type LoadedFile, type StoredFile } from "./attachments.ts";
 import { PAGE_RULE, pageBlock, storedPage, type Screenshot } from "./pageContext.ts";
 import { emailBlock, storedEmail } from "./teamEmail.ts";
+import { isSmsMeta, smsBlock } from "./sms.ts";
 import { progressLine, usedName } from "./progress.ts";
 import { ROUTER_MODEL, routeMessage, SKIP_META, type RouteHow, type RouterAsk } from "./router.ts";
 import { AGENTS, agentByGod, LEAD, ORDER, parseMentions, workingAgents, type AgentKey } from "./team.ts";
@@ -359,7 +360,9 @@ export function historyFor(rows: StoredMessage[], key: AgentKey, shot?: Screensh
     const email = m.role === "user" ? storedEmail(m.meta) : null;
     const here = attached.flatMap((f) => (loaded.has(f.path) ? [loaded.get(f.path)!] : []));
     const named = filesNamed(attached.filter((f) => !loaded.has(f.path)));
-    const words = [m.content?.trim() ? m.content : attached.length ? ONLY_FILES : "", named].filter(Boolean).join("\n\n");
+    const typed = [m.content?.trim() ? m.content : attached.length ? ONLY_FILES : "", named].filter(Boolean).join("\n\n");
+    // A text from the person's phone (src/lib/sms.ts) asks for a short, plain answer.
+    const words = m.role === "user" && isSmsMeta(m.meta) ? smsBlock(typed) : typed;
     const t =
       m.role === "agent" && m.agent === key
         ? { role: "assistant" as const, text: content, files: [] }

@@ -230,6 +230,10 @@ test("settings sections: addresses, routes and who sees them", () => {
   assert.ok(!ids("admin").includes("notifications"));
   assert.ok(ids("admin").includes("brand"));
   assert.ok(!ids("editor").includes("brand"));
+  // Texting the team: anyone who can chat links their own phone.
+  assert.ok(ids("editor").includes("text"));
+  assert.ok(!ids("viewer").includes("text"));
+  assert.deepEqual(parseRoute("/settings/text"), { page: "settings", tab: "text" });
   assert.deepEqual(ids("viewer").slice(0, 2), ["account", "general"]);
   // No empty groups.
   for (const role of ["owner", "admin", "editor", "viewer"] as const) assert.ok(settingsGroups(role).every((g) => g.items.length > 0));

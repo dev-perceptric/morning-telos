@@ -21,6 +21,7 @@ import { domainDeps } from "@/lib/sites/domainsServer";
 import { appUrl } from "@/lib/emailKit";
 import { teamEmailDomain } from "@/lib/teamEmail";
 import { teamEmailJobHandlers } from "@/lib/teamEmailServer";
+import { smsJobHandlers } from "@/lib/smsServer";
 
 // One worker tick: claim the jobs that are due (supabase/006_jobs.sql) and run them a few at a time.
 // Copied from Arrowsterr's and Omniscient's /api/worker.
@@ -65,6 +66,8 @@ function handlers(db: SupabaseClient): Record<string, Handler> {
     ...goalJobHandlers(db, { client: teamClient, log: (m) => warn(m, "goal_checkin") }),
     // An email to the workspace's team address: the team answers by email (src/lib/teamEmailInbound.ts).
     ...teamEmailJobHandlers(db, { client: teamClient, log: (m) => warn(m, "team_email") }, teamEmailDomain(process.env), appUrl()),
+    // A text from a member's linked phone: the team answers by text. Every 5 minutes: alerts by text (src/lib/smsInbound.ts).
+    ...smsJobHandlers(db, { client: teamClient, log: (m) => warn(m, "sms") }, appUrl()),
     // Every 30 minutes: new call transcripts in Google Meet and Zoom become meeting notes (src/lib/meetingSync.ts).
     ...meetingJobHandlers(db, { log: (m) => warn(m, "meeting_sync") }),
     provision: async (job) => {
@@ -139,6 +142,10 @@ export async function POST(request: Request) {
   // Every 30 minutes, each workspace with Google Meet or Zoom connected looks for new transcripts (supabase/048_meeting_notes.sql).
   const meetings = await db.rpc("queue_meeting_checks");
   if (meetings.error) warn(/queue_meeting_checks/.test(meetings.error.message) ? "Run supabase/048_meeting_notes.sql in Supabase." : `Meeting checks: ${meetings.error.message}`, "meeting_sync");
+
+  // Every 5 minutes, while any member has a text alert on, one sms_alerts job (supabase/049_sms.sql).
+  const smsAlerts = await db.rpc("queue_sms_alerts");
+  if (smsAlerts.error) warn(/queue_sms_alerts/.test(smsAlerts.error.message) ? "Run supabase/049_sms.sql in Supabase." : `Text alerts: ${smsAlerts.error.message}`, "sms");
 
   // An approved change whose call never finished (the server restarted mid-call) is failed, so a person checks it.
   const stale = await db.rpc("fail_stale_approvals", { p_older: STALE_AFTER });

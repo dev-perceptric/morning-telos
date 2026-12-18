@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { ago, finishSetup, firstName, greeting, homeIdeas, initial, paletteMatch, reachChannels, showSlackBanner, slackBannerKey, trialPill, type PaletteItem, type SetupState } from "../src/lib/home.ts";
+import { ago, finishSetup, firstName, greeting, homeIdeas, initial, paletteMatch, reachChannels, showSlackBanner, slackBannerKey, textOnHome, trialPill, type PaletteItem, type SetupState } from "../src/lib/home.ts";
 import { effectivePlan } from "../src/lib/plans.ts";
 
 test("greeting: by the hour, with the first name", () => {
@@ -112,4 +112,14 @@ test("paletteMatch: every typed word must match", () => {
   assert.deepEqual(paletteMatch(items, "seo").map((i) => i.path), ["/team/seo", "/chat/1"]);
   assert.deepEqual(paletteMatch(items, "theseus  seo").map((i) => i.path), ["/team/seo"]);
   assert.deepEqual(paletteMatch(items, "zzz"), []);
+});
+
+test("textOnHome: the set-up card until this member links a phone, then the number in the strip; nothing before Twilio", () => {
+  const ready = { ready: true, number: "+18005550100", phone: null };
+  assert.deepEqual(textOnHome(ready, true), { card: true, number: null });
+  assert.deepEqual(textOnHome({ ...ready, phone: "+14155550123" }, true), { card: false, number: "+18005550100" });
+  assert.deepEqual(textOnHome({ ...ready, ready: false }, true), { card: false, number: null }, "Twilio isn't set up");
+  assert.deepEqual(textOnHome(ready, false), { card: false, number: null }, "viewers can't text the team");
+  assert.deepEqual(textOnHome(null, true), { card: false, number: null }, "still loading");
+  assert.deepEqual(reachChannels({ textNumber: "+18005550100" }), [{ id: "text", label: "Text", detail: "+18005550100" }]);
 });

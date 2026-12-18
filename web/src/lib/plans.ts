@@ -22,18 +22,20 @@ export type Plan = {
   leadSearches: number;
   /** Most meetings the team writes AI notes for in a month (048_meeting_notes.sql). Each one is one Claude call. */
   meetingNotes: number;
+  /** Most text segments the workspace's members may get a day, answers and alerts together (049_sms.sql sms_take). */
+  textSegments: number;
 };
 
 export const TRIAL_DAYS = 14;
 
 export const PLANS: Record<PlanId, Plan> = {
   // 14 days free, no card. Starts when the person signs up (trial_from_signup in schema.sql).
-  trial: { id: "trial", name: "Free trial", price: 0, aiAllowance: 5, aiQuestions: 15, sitePages: 5, photoMb: 50, leadSearches: 3, meetingNotes: 5 },
-  starter: { id: "starter", name: "Starter", price: 49, aiAllowance: 12, aiQuestions: 15, sitePages: 10, photoMb: 250, leadSearches: 10, meetingNotes: 30 },
-  pro: { id: "pro", name: "Pro", price: 149, aiAllowance: 50, aiQuestions: 40, sitePages: 20, photoMb: 1000, leadSearches: 25, meetingNotes: 100 },
+  trial: { id: "trial", name: "Free trial", price: 0, aiAllowance: 5, aiQuestions: 15, sitePages: 5, photoMb: 50, leadSearches: 3, meetingNotes: 5, textSegments: 30 },
+  starter: { id: "starter", name: "Starter", price: 49, aiAllowance: 12, aiQuestions: 15, sitePages: 10, photoMb: 250, leadSearches: 10, meetingNotes: 30, textSegments: 150 },
+  pro: { id: "pro", name: "Pro", price: 149, aiAllowance: 50, aiQuestions: 40, sitePages: 20, photoMb: 1000, leadSearches: 25, meetingNotes: 100, textSegments: 400 },
   // Our own workspaces. Never sold and never set by Stripe: staff set it in the database (015_internal_plan.sql).
   // The allowance is high enough to never stop the team.
-  internal: { id: "internal", name: "Internal", price: 0, aiAllowance: 1_000_000, aiQuestions: 500, sitePages: 20, photoMb: 5000, leadSearches: 100, meetingNotes: 500 },
+  internal: { id: "internal", name: "Internal", price: 0, aiAllowance: 1_000_000, aiQuestions: 500, sitePages: 20, photoMb: 5000, leadSearches: 100, meetingNotes: 500, textSegments: 2000 },
 };
 
 /** Plans sold by card. */
@@ -98,6 +100,8 @@ const BYTES_PER_MB = 1_048_576;
 export const leadSearchLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].leadSearches);
 /** Most meetings with AI notes a month on this plan. None once the plan has ended. */
 export const meetingNoteLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].meetingNotes);
+/** Most text segments a day on this plan. None once the plan has ended. */
+export const textSegmentLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].textSegments);
 /** Most bytes of website photos on this plan. None once the plan has ended. */
 export const photoByteLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].photoMb * BYTES_PER_MB);
 
