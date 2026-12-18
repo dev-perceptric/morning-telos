@@ -1,6 +1,7 @@
 import * as Sentry from "@sentry/nextjs";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { afterPlanChange } from "@/lib/closeoutDb";
+import { isLinkedInIpAction, linkedinIpRoute, type IpDeps, type LinkedInIpRow } from "@/lib/linkedin/staffIps";
 import { adminClient, signedInUser } from "@/lib/serverAuth";
 import { isStaff, STAFF_MESSAGES, staffRoute, type StaffAction, type StaffApproval, type StaffDeps, type StaffJob, type StaffReport, type StaffService, type StaffWorkspaceRow } from "@/lib/staff";
 
@@ -12,8 +13,18 @@ export const dynamic = "force-dynamic";
 
 /** Reports shown at once: the newest open ones, or the newest about one workspace. */
 const REPORTS_READ = 50;
+/** LinkedIn IPs shown at once. */
+const LINKEDIN_IPS_READ = 1000;
+/** Rows read for the failed-job count and the dropped-email count. */
+const COUNT_READ = 5000;
+const JOBS_READ = 200;
+const APPROVALS_READ = 100;
+const ACTIONS_READ = 20;
+const OK = 200;
+const NOT_FOUND = 404;
+const SERVER_ERROR = 500;
 
-const reply = (body: Record<string, unknown>, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
+const reply = (body: Record<string, unknown>, status = OK) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
 function log(message: string) {
   console.error(message);
@@ -32,9 +43,9 @@ function deps(db: SupabaseClient, staff: StaffDeps["staff"]): StaffDeps {
     now: () => Date.now(),
     workspaces: async (since, id) => rows<StaffWorkspaceRow[]>(await db.rpc("staff_workspaces", { p_since: since, ...(id ? { p_ws: id } : {}) })) ?? [],
     aiTotal: async (since) => rows<number | string>(await db.rpc("staff_ai_total", { p_since: since })) ?? 0,
-    openJobsSince: async (since) => rows<StaffJob[]>(await db.from("jobs").select("attempts, max_attempts, done_at").is("done_at", null).gte("run_at", since).limit(5000)) ?? [],
+    openJobsSince: async (since) => rows<StaffJob[]>(await db.from("jobs").select("attempts, max_attempts, done_at").is("done_at", null).gte("run_at", since).limit(COUNT_READ)) ?? [],
     openJobs: async (ws) =>
-      rows<StaffJob[]>(await db.from("jobs").select("id, kind, attempts, max_attempts, last_error, run_at, created_at, done_at").eq("workspace_id", ws).is("done_at", null).order("id", { ascending: false }).limit(200)) ?? [],
+      rows<StaffJob[]>(await db.from("jobs").select("id, kind, attempts, max_attempts, last_error, run_at, created_at, done_at").eq("workspace_id", ws).is("done_at", null).order("id", { ascending: false }).limit(JOBS_READ)) ?? [],
     // Never the sealed brand key: only these fields are read, and only these are sent on.
     services: async (ws) =>
       (rows<StaffService[]>(await db.from("services").select("product, status, brand_id, key_prefix, last_error, updated_at").eq("workspace_id", ws).order("product")) ?? []).map((s) => ({
@@ -46,10 +57,10 @@ function deps(db: SupabaseClient, staff: StaffDeps["staff"]): StaffDeps {
         updated_at: s.updated_at,
       })),
     pendingBefore: async (ws, before) =>
-      rows<StaffApproval[]>(await db.from("approvals").select("id, agent, title, created_at").eq("workspace_id", ws).eq("status", "pending").lt("created_at", before).order("created_at").limit(100)) ?? [],
-    actions: async (ws) => rows<StaffAction[]>(await db.from("staff_actions").select("id, staff_email, action, details, created_at").eq("workspace_id", ws).order("id", { ascending: false }).limit(20)) ?? [],
+      rows<StaffApproval[]>(await db.from("approvals").select("id, agent, title, created_at").eq("workspace_id", ws).eq("status", "pending").lt("created_at", before).order("created_at").limit(APPROVALS_READ)) ?? [],
+    actions: async (ws) => rows<StaffAction[]>(await db.from("staff_actions").select("id, staff_email, action, details, created_at").eq("workspace_id", ws).order("id", { ascending: false }).limit(ACTIONS_READ)) ?? [],
     droppedEmails: async (sinceDay) => {
-      const r = await db.from("team_email_drops").select("count").gte("day", sinceDay).limit(5000);
+      const r = await db.from("team_email_drops").select("count").gte("day", sinceDay).limit(COUNT_READ);
       // Before 023_team_email.sql runs there is no table: no count, and the console still loads.
       if (r.error) return 0;
       return ((r.data ?? []) as { count: number }[]).reduce((n, x) => n + (Number(x.count) || 0), 0);
@@ -76,6 +87,16 @@ function deps(db: SupabaseClient, staff: StaffDeps["staff"]): StaffDeps {
   };
 }
 
+/** The LinkedIn IPs (src/lib/linkedin/staffIps.ts). Only the columns staff see are read. */
+function linkedinIpDeps(db: SupabaseClient): IpDeps {
+  return {
+    now: () => Date.now(),
+    list: async () => rows<LinkedInIpRow[]>(await db.from("linkedin_proxies").select("id, host, port, country, account_id, held_until, released_at, created_at").order("country").order("host").limit(LINKEDIN_IPS_READ)) ?? [],
+    add: async (who, ip) => rows(await db.rpc("staff_linkedin_ip_add", { p_staff: who.userId, p_email: who.email, p_host: ip.host, p_port: ip.port, p_country: ip.country })),
+    remove: async (who, id) => rows(await db.rpc("staff_linkedin_ip_remove", { p_staff: who.userId, p_email: who.email, p_proxy: id })),
+  };
+}
+
 export async function POST(request: Request, ctx: { params: Promise<{ action: string }> }) {
   const { action } = await ctx.params;
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
@@ -84,15 +105,19 @@ export async function POST(request: Request, ctx: { params: Promise<{ action: st
   // It says only whether they are staff.
   if (action === "me" && user && !isStaff(user, process.env.STAFF_EMAILS)) return reply({ staff: false });
   // Not staff: 404 before anything else, with no hint that the other staff routes exist.
-  if (!isStaff(user, process.env.STAFF_EMAILS)) return reply({ error: STAFF_MESSAGES.notFound }, 404);
+  if (!isStaff(user, process.env.STAFF_EMAILS)) return reply({ error: STAFF_MESSAGES.notFound }, NOT_FOUND);
   const db = adminClient();
-  if (!db) return reply({ error: "Add SUPABASE_SECRET_KEY to the server's settings." }, 500);
+  if (!db) return reply({ error: "Add SUPABASE_SECRET_KEY to the server's settings." }, SERVER_ERROR);
   const staff = async () => ({ userId: user!.id, email: user!.email!.toLowerCase() });
   try {
+    if (isLinkedInIpAction(action)) {
+      const out = await linkedinIpRoute(action, body && typeof body === "object" ? body : {}, await staff(), linkedinIpDeps(db));
+      return reply(out.body, out.status);
+    }
     const out = await staffRoute(action, body && typeof body === "object" ? body : {}, deps(db, staff));
     return reply(out.body, out.status);
   } catch (e) {
     log(`Staff ${action} by ${user!.id} failed: ${e instanceof Error ? e.message : String(e)}`);
-    return reply({ error: STAFF_MESSAGES.failed }, 500);
+    return reply({ error: STAFF_MESSAGES.failed }, SERVER_ERROR);
   }
 }

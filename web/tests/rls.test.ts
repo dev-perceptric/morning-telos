@@ -3564,3 +3564,232 @@ test("042 lead_searches: server only, and lead_search_take holds each workspace'
     });
   }
 });
+
+// ─────────────── 043: connect LinkedIn ───────────────
+
+/** One LinkedIn connect as the server saves it (linkedin_account_save), with a held IP or none. */
+async function linkedinConnect(o: { ws: string; user: User; member: string; proxy?: string | null; account?: string }) {
+  const id = o.account ?? randomUUID();
+  if (o.proxy) assert.equal(await asService(async (q) => (await q("select linkedin_proxy_hold($1, $2) ok", [o.proxy, o.user.id])).rows[0].ok), true, "held");
+  return asService(async (q) =>
+    (await q("select linkedin_account_save($1, $2, $3, $4, 'Dana Demo', 'https://www.linkedin.com/in/dana', 'Mozilla/5.0 (Mac)', 'Europe/London', $5, 'v2.k.sealed') id", [id, o.ws, o.user.id, o.member, o.proxy ?? null])).rows[0].id as string,
+  );
+}
+const linkedinIp = async (host: string, country = "GB") =>
+  (await db!.query("insert into linkedin_proxies (host, port, country) values ($1, 8000, $2) returning id", [host, country])).rows[0].id as string;
+
+test("043 linkedin_accounts: members read the safe columns only; nobody writes them directly; other workspaces see nothing", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer } = await team("li-read");
+  const other = await team("li-read-other");
+  const ip = await linkedinIp("10.0.0.1");
+  const acc = await linkedinConnect({ ws, user: editor, member: "ACoAAread1", proxy: ip });
+  const row = (await db.query("select status, proxy_id, user_agent, timezone, warm_from is not null warm, connected_on is not null since, limits from linkedin_accounts where id = $1", [acc])).rows[0];
+  assert.deepEqual(row, { status: "live", proxy_id: ip, user_agent: "Mozilla/5.0 (Mac)", timezone: "Europe/London", warm: true, since: true, limits: { invites_day: 15, invites_week: 80, messages_day: 40, withdraw_days: 28 } });
+  assert.equal((await db.query("select account_id from linkedin_proxies where id = $1", [ip])).rows[0].account_id, acc);
+  for (const u of [owner, admin, editor, viewer]) {
+    await as(u, async (q) => {
+      assert.deepEqual((await q("select id, user_id, name, status from linkedin_accounts")).rows, [{ id: acc, user_id: editor.id, name: "Dana Demo", status: "live" }]);
+      assert.equal((await q("select display_name, invites_today, invites_week from linkedin_accounts_list")).rows[0].display_name, "Dana Demo");
+      for (const col of ["user_agent", "proxy_id", "next_action_at", "sync_claimed_until"]) {
+        await q("savepoint s");
+        await assert.rejects(q(`select ${col} from linkedin_accounts`), /permission denied/, col);
+        await q("rollback to savepoint s");
+      }
+    });
+  }
+  await as(other.owner, async (q) => {
+    assert.equal((await q("select id, name from linkedin_accounts")).rowCount, 0);
+    assert.equal((await q("select id from linkedin_accounts_list")).rowCount, 0);
+  });
+  for (const sql of [
+    "insert into linkedin_accounts (workspace_id, user_id, member_id) values ($1, auth.uid(), 'ACoAAmine')",
+    "update linkedin_accounts set status = 'live' where workspace_id = $1",
+    "delete from linkedin_accounts where workspace_id = $1",
+    "update workspaces set linkedin_live = true where id = $1",
+  ]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [ws]), /permission denied/, sql);
+    });
+  }
+  for (const sql of ["select id from linkedin_accounts", "select id from linkedin_accounts_list"]) {
+    await as(null, async (q) => {
+      await assert.rejects(q(sql), /permission denied/, sql);
+    });
+  }
+});
+
+test("043 linkedin_sessions and linkedin_proxies: server only, even for owners", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin } = await team("li-server");
+  await linkedinConnect({ ws, user: owner, member: "ACoAAsrv1", proxy: await linkedinIp("10.0.0.2") });
+  for (const u of [owner, admin, null]) {
+    for (const sql of [
+      "select * from linkedin_sessions",
+      "select * from linkedin_proxies",
+      "insert into linkedin_proxies (host, port, country) values ('1.1.1.1', 1, 'GB')",
+      "update linkedin_sessions set sealed = 'x'",
+      "delete from linkedin_proxies",
+    ]) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql), /permission denied/, `${u?.email ?? "visitor"}: ${sql}`);
+      });
+    }
+  }
+  // Even with table rights back, RLS with no policies still shows nothing.
+  await db.query("grant select on linkedin_sessions, linkedin_proxies to authenticated");
+  try {
+    await as(owner, async (q) => {
+      assert.equal((await q("select * from linkedin_sessions")).rowCount, 0);
+      assert.equal((await q("select * from linkedin_proxies")).rowCount, 0);
+    });
+  } finally {
+    await db.query("revoke select on linkedin_sessions, linkedin_proxies from authenticated");
+  }
+});
+
+test("043 linkedin_account_save: editors and up only, one LinkedIn each, never a teammate's, and a reconnect keeps its IP", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("li-save");
+  const ipA = await linkedinIp("10.0.1.1");
+  const ipB = await linkedinIp("10.0.1.2");
+  await assert.rejects(linkedinConnect({ ws, user: viewer, member: "ACoAAview" }), /Not an editor/);
+  const acc = await linkedinConnect({ ws, user: editor, member: "ACoAAsave1", proxy: ipA });
+  await assert.rejects(linkedinConnect({ ws, user: owner, member: "ACoAAsave1" }), /LinkedIn account changed/, "sealed for another id");
+  await assert.rejects(linkedinConnect({ ws, user: owner, member: "ACoAAsave1", account: acc }), /A teammate already connected this LinkedIn/);
+  await assert.rejects(linkedinConnect({ ws, user: editor, member: "ACoAAsave2" }), /Disconnect your other LinkedIn first/);
+  // Another connect can't take an IP that is held or in use.
+  assert.equal(await asService(async (q) => (await q("select linkedin_proxy_hold($1, $2) ok", [ipA, owner.id])).rows[0].ok), false);
+  // Signed out, then connected again: same IP, the one it held goes back, a new session revision, and warm-up again.
+  await asService((q) => q("select linkedin_account_mark($1, 'reconnect', 'LinkedIn signed this account out')", [acc]));
+  await db.query("update linkedin_accounts set warm_from = '2026-01-01' where id = $1", [acc]);
+  assert.equal(await linkedinConnect({ ws, user: editor, member: "ACoAAsave1", proxy: ipB, account: acc }), acc);
+  const after = (await db.query("select a.status, a.proxy_id, a.warm_from <> '2026-01-01' warm, s.cookie_revision from linkedin_accounts a join linkedin_sessions s on s.account_id = a.id where a.id = $1", [acc])).rows[0];
+  assert.deepEqual(after, { status: "live", proxy_id: ipA, warm: true, cookie_revision: 2 });
+  assert.deepEqual((await db.query("select account_id, held_by from linkedin_proxies where id = $1", [ipB])).rows[0], { account_id: null, held_by: null });
+  for (const u of [owner, editor]) {
+    await as(u, async (q) => {
+      await assert.rejects(q("select linkedin_account_save($1, $2, $3, 'ACoAAx', 'X', null, 'Mozilla/5.0', 'UTC', null, 'v2.k.s')", [randomUUID(), ws, u.id]), /permission denied/);
+    });
+    await as(u, async (q) => {
+      await assert.rejects(q("select linkedin_proxy_hold($1, $2)", [ipB, u.id]), /permission denied/);
+    });
+  }
+});
+
+test("043 linkedin_account_disconnect: the person who connected it or an admin; the IP rests 30 days; leaving disconnects", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer } = await team("li-off");
+  const other = await team("li-off-other");
+  const ip = await linkedinIp("10.0.2.1");
+  const acc = await linkedinConnect({ ws, user: editor, member: "ACoAAoff1", proxy: ip });
+  for (const u of [viewer, other.owner]) {
+    await as(u, async (q) => {
+      await assert.rejects(q("select linkedin_account_disconnect($1)", [acc]), /Only the person who connected|not found/);
+    });
+  }
+  await asCommit(editor, (q) => q("select linkedin_account_disconnect($1)", [acc]));
+  assert.equal((await db.query("select status from linkedin_accounts where id = $1", [acc])).rows[0].status, "off");
+  assert.equal((await db.query("select count(*)::int n from linkedin_sessions where account_id = $1", [acc])).rows[0].n, 0);
+  assert.deepEqual((await db.query("select account_id, released_at is not null resting from linkedin_proxies where id = $1", [ip])).rows[0], { account_id: null, resting: true });
+  assert.equal(await asService(async (q) => (await q("select linkedin_proxy_hold($1, $2) ok", [ip, owner.id])).rows[0].ok), false, "resting");
+  // A new IP for the next connect; an admin can disconnect a teammate's.
+  const again = await linkedinConnect({ ws, user: editor, member: "ACoAAoff1", proxy: await linkedinIp("10.0.2.2"), account: acc });
+  await asCommit(admin, (q) => q("select linkedin_account_disconnect($1)", [again]));
+  assert.equal((await db.query("select status from linkedin_accounts where id = $1", [acc])).rows[0].status, "off");
+  // Someone removed from the workspace takes their LinkedIn with them.
+  const ip3 = await linkedinIp("10.0.2.3");
+  await linkedinConnect({ ws, user: editor, member: "ACoAAoff1", proxy: ip3, account: acc });
+  await db.query("delete from workspace_members where workspace_id = $1 and user_id = $2", [ws, editor.id]);
+  assert.equal((await db.query("select status from linkedin_accounts where id = $1", [acc])).rows[0].status, "off");
+  assert.equal((await db.query("select released_at is not null resting from linkedin_proxies where id = $1", [ip3])).rows[0].resting, true);
+  // A deleted account's IP rests too.
+  const ip4 = await linkedinIp("10.0.2.4");
+  const gone = await linkedinConnect({ ws, user: owner, member: "ACoAAoff2", proxy: ip4 });
+  await db.query("delete from linkedin_accounts where id = $1", [gone]);
+  assert.deepEqual((await db.query("select account_id, released_at is not null resting from linkedin_proxies where id = $1", [ip4])).rows[0], { account_id: null, resting: true });
+});
+
+test("043 linkedin_usage: members read their own, only the server writes; the list shows today's use", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, viewer } = await team("li-use");
+  const other = await team("li-use-other");
+  const acc = await linkedinConnect({ ws, user: owner, member: "ACoAAuse1" });
+  await asService((q) => q("insert into linkedin_usage (account_id, workspace_id, day, invites, messages) values ($1, $2, (now() at time zone 'Europe/London')::date, 3, 2)", [acc, ws]));
+  await as(viewer, async (q) => {
+    assert.equal((await q("select invites from linkedin_usage")).rows[0].invites, 3);
+    assert.deepEqual((await q("select invites_today, messages_today, invites_week from linkedin_accounts_list")).rows[0], { invites_today: 3, messages_today: 2, invites_week: 3 });
+  });
+  await as(other.owner, async (q) => assert.equal((await q("select * from linkedin_usage")).rowCount, 0));
+  for (const sql of ["insert into linkedin_usage (account_id, workspace_id, day) values ($1, $2, '2026-12-01')", "update linkedin_usage set invites = 0 where account_id = $1 and workspace_id = $2", "delete from linkedin_usage where account_id = $1 and workspace_id = $2"]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [acc, ws]), /permission denied/, sql);
+    });
+  }
+});
+
+test("043 linkedin_set_live and linkedin_set_limits: admins only, limits held to their ranges", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor } = await team("li-live");
+  const acc = await linkedinConnect({ ws, user: editor, member: "ACoAAlive1" });
+  assert.equal((await db.query("select linkedin_live from workspaces where id = $1", [ws])).rows[0].linkedin_live, false, "off by default");
+  await as(editor, async (q) => {
+    await assert.rejects(q("select linkedin_set_live($1, true)", [ws]), /Only owners and admins/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("select linkedin_set_limits($1, '{\"invites_day\": 5}')", [ws]), /Only owners and admins/);
+  });
+  await asCommit(admin, (q) => q("select linkedin_set_live($1, true)", [ws]));
+  assert.equal((await db.query("select linkedin_live from workspaces where id = $1", [ws])).rows[0].linkedin_live, true);
+  await asCommit(owner, (q) => q("select linkedin_set_live($1, false)", [ws]));
+  const merged = await asCommit(admin, async (q) => (await q("select linkedin_set_limits($1, '{\"invites_day\": 99, \"withdraw_days\": 1, \"messages_day\": \"30\"}') m", [ws])).rows[0].m);
+  assert.deepEqual(merged, { invites_day: 25, invites_week: 80, messages_day: 30, withdraw_days: 14 });
+  assert.equal((await db.query("select limits ->> 'invites_day' n from linkedin_accounts where id = $1", [acc])).rows[0].n, "25");
+  await as(admin, async (q) => {
+    await assert.rejects(q("select linkedin_set_limits($1, '{\"invites_day\": \"lots\"}')", [ws]), /whole numbers/);
+  });
+});
+
+test("043 linkedin_pace, linkedin_defer and linkedin_account_mark: one shared gap per account, server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("li-pace");
+  const acc = await linkedinConnect({ ws, user: owner, member: "ACoAApace1" });
+  const pace = (gap: number, max: number) => asService(async (q) => Number((await q("select linkedin_pace($1, $2, $3) ms", [acc, gap, max])).rows[0].ms));
+  assert.equal(await pace(1000, 30000), 0, "the first request goes now");
+  const second = await pace(1000, 30000);
+  assert.ok(second > 0 && second <= 1000, `waits for the gap: ${second}`);
+  assert.equal(await pace(1000, 10), -1, "too far off: rate limited, nothing taken");
+  await asService((q) => q("select linkedin_defer($1, 600000)", [acc]));
+  assert.equal(await pace(1000, 30000), -1, "resting after a 429");
+  assert.equal(await asService(async (q) => (await q("select linkedin_account_mark($1, 'restricted', 'Security check') ok", [acc])).rows[0].ok), true);
+  assert.equal(await asService(async (q) => (await q("select linkedin_account_mark($1, 'reconnect', 'x') ok", [acc])).rows[0].ok), false, "already held");
+  assert.deepEqual((await db.query("select status, state_reason from linkedin_accounts where id = $1", [acc])).rows[0], { status: "restricted", state_reason: "Security check" });
+  await assert.rejects(asService((q) => q("select linkedin_account_mark($1, 'live')", [acc])), /Unknown LinkedIn state/);
+  for (const sql of ["select linkedin_pace($1, 1, 1)", "select linkedin_defer($1, 1)", "select linkedin_account_mark($1, 'reconnect')", "select linkedin_account_off($1)"]) {
+    await as(owner, async (q) => {
+      await assert.rejects(q(sql, [acc]), /permission denied/, sql);
+    });
+  }
+});
+
+test("043 staff LinkedIn IPs: added once, removed only when free, each logged; server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("li-staff");
+  const staffId = randomUUID();
+  const add = (host: string, port: number, country: string) =>
+    asService(async (q) => (await q("select staff_linkedin_ip_add($1, 'vin@morningtelos.com', $2, $3, $4) d", [staffId, host, port, country])).rows[0].d);
+  const remove = (id: string) => asService(async (q) => (await q("select staff_linkedin_ip_remove($1, 'vin@morningtelos.com', $2) d", [staffId, id])).rows[0].d);
+  const added = await add("203.0.113.7", 8080, "fr");
+  assert.deepEqual({ ...added, id: undefined }, { id: undefined, host: "203.0.113.7", port: 8080, country: "FR" });
+  assert.equal(await add("203.0.113.7", 8080, "FR"), null, "already there");
+  await assert.rejects(add("user:pass@evil", 1, "GB"), /linkedin_proxies_host_check/);
+  const used = await add("203.0.113.8", 8080, "GB");
+  await linkedinConnect({ ws, user: owner, member: "ACoAAstaff", proxy: used.id });
+  assert.equal(await remove(used.id), null, "in use");
+  assert.equal((await remove(added.id)).host, "203.0.113.7");
+  assert.equal(await remove(added.id), null, "gone");
+  assert.deepEqual((await db.query("select action from staff_actions where staff_user_id = $1 order by id", [staffId])).rows.map((r) => r.action), ["linkedin_ip_add", "linkedin_ip_add", "linkedin_ip_remove"]);
+  await as(owner, async (q) => {
+    await assert.rejects(q("select staff_linkedin_ip_add($1, 'x@y.z', '1.2.3.4', 1, 'GB')", [staffId]), /permission denied/);
+  });
+});

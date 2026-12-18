@@ -41,6 +41,7 @@ test("which roles can do which workspace action", () => {
     approve: ["owner", "admin", "editor"],
     viewApps: ["owner", "admin", "editor", "viewer"],
     connectApps: ["owner", "admin"],
+    connectLinkedIn: ["owner", "admin", "editor"],
   };
   assert.deepEqual(Object.keys(expected).sort(), Object.keys(NEEDS).sort());
   for (const [action, allowed] of Object.entries(expected) as [Action, Role[]][]) {
@@ -121,6 +122,8 @@ test("page routes", () => {
   assert.deepEqual(parseRoute("/settings/apps"), { page: "settings", tab: "apps" });
   assert.deepEqual(parseRoute("/settings/extension"), { page: "settings", tab: "extension" });
   assert.equal(routePath({ page: "settings", tab: "extension" }), "/settings/extension");
+  assert.deepEqual(parseRoute("/settings/linkedin"), { page: "settings", tab: "linkedin" });
+  assert.equal(routePath({ page: "settings", tab: "linkedin" }), "/settings/linkedin");
   assert.equal(routePath({ page: "settings", tab: "apps" }), "/settings/apps");
   assert.deepEqual(parseRoute("/nope"), { page: "home" });
   // The staff console, and one workspace in it.
