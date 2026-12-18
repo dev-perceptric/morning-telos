@@ -2,6 +2,8 @@
 //   handleInbound      POST /api/email/inbound. Resend calls it for every email to the receiving domain. Checks the
 //                      signature, finds the workspace by the address and the sender by the From line, and queues one
 //                      team_email job. It answers in milliseconds, so Resend never times out.
+//                      A meeting summary sent by a notetaker app (Otter, Fireflies, Fathom: src/lib/notetaker.ts) is
+//                      queued too, whoever the workspace's members are, because the app sends it, not a person.
 //   processTeamEmail   the worker's team_email job. Reads the whole email, checks it really came from that sender,
 //                      finds or starts its chat, saves the person's words, runs the team's turn and emails the answer.
 // Anything that isn't for a workspace, or isn't from someone it accepts, gets no reply. Only a count per day and
@@ -13,6 +15,9 @@ import type { Email } from "./emailKit.ts";
 import type { ReceivedEmail } from "./email.ts";
 import { emailText, trimEmail } from "./emailText.ts";
 import type { JobResult } from "./jobs.ts";
+import { MeetingError, type NotesInput, type NotesResult } from "./meetingNotes.ts";
+import { notetakerEmail, notetakerOf, notetakerTitle, VENDOR_NAME } from "./notetaker.ts";
+import type { Line } from "./transcript.ts";
 import { verifyWebhook } from "./standardWebhooks.ts";
 import type { AgentKey } from "./team.ts";
 import {
@@ -54,7 +59,7 @@ export type InboundDeps = {
   drop: (reason: DropReason) => Promise<void>;
 };
 
-type Payload = { type?: unknown; data?: { email_id?: unknown; from?: unknown; to?: unknown; cc?: unknown; received_for?: unknown } };
+type Payload = { type?: unknown; data?: { email_id?: unknown; from?: unknown; to?: unknown; cc?: unknown; received_for?: unknown; subject?: unknown } };
 const list = (v: unknown): unknown[] => (Array.isArray(v) ? v : []);
 const ok = (body: Record<string, unknown> = {}): Result => ({ status: 200, body: { ok: true, ...body } });
 
@@ -86,8 +91,11 @@ export async function handleInbound(req: { headers: Headers; body: string }, d: 
   if (!from) return dropped("unknown_sender");
   // Our own answers coming back (a forwarding rule, an auto reply) would start a loop.
   if (from.endsWith(`@${d.domain}`)) return dropped("loop");
-  const v = senderVerdict(await d.sender(where.workspace_id, from));
-  if (!v.ok) return dropped(v.reason);
+  // A notetaker's summary comes from the app, not a member. The job checks the app really sent it.
+  if (!notetakerOf(from, typeof data.subject === "string" ? data.subject : null)) {
+    const v = senderVerdict(await d.sender(where.workspace_id, from));
+    if (!v.ok) return dropped(v.reason);
+  }
   const queued = await d.queue(emailId, where.workspace_id);
   return ok({ queued });
 }
@@ -130,9 +138,71 @@ export type JobDeps = {
   send: (to: string, mail: Email, o: { from: string; replyTo: string; headers: Record<string, string>; idempotencyKey: string }) => Promise<void>;
   newId: () => string;
   log: (message: string) => void;
+  /** Writes meeting notes from a notetaker's summary (src/lib/meetingNotes.ts writeMeetingNotes). */
+  meetingNotes: (input: NotesInput) => Promise<NotesResult>;
 };
 
 const HOUR = 3_600_000;
+const MAX_MESSAGE_ID = 300;
+const ERROR_CHARS = 300;
+
+/** A notetaker summary as lines the notes AI reads: one per paragraph. */
+export const summaryLines = (text: string): Line[] =>
+  text
+    .split("\n\n")
+    .map((p) => p.trim())
+    .filter(Boolean)
+    .map((p) => ({ speaker: "", text: p }));
+
+/**
+ * A notetaker's meeting summary becomes notes on the Meetings page instead of a chat. One the app sent itself must pass
+ * DMARC, so the From line is proven. One a person forwarded must come from someone the address accepts.
+ */
+async function notetakerJob(
+  ws: string,
+  e: ReceivedEmail,
+  from: string,
+  emailId: string,
+  d: JobDeps,
+  drop: (reason: DropReason) => Promise<JobResult>,
+): Promise<JobResult | null> {
+  const forward = isForward(e.subject);
+  const raw = emailText(e);
+  const nt = notetakerEmail({ from, subject: e.subject, text: raw, forward });
+  if (!nt) return null;
+  let by: string | null = null;
+  if (nt.direct) {
+    if (e.authentication?.dmarc !== "pass") return drop("unverified");
+  } else {
+    const v = senderVerdict(await d.sender(ws, from));
+    if (!v.ok) return drop(v.reason);
+    by = v.sender.kind === "member" ? v.sender.userId : null;
+  }
+  if ((await d.inboundSince(ws, new Date(d.now() - HOUR).toISOString())) >= EMAILS_PER_HOUR) return drop("too_many");
+  const lines = summaryLines(trimEmail(raw, { forward }));
+  if (!lines.length) return drop("empty");
+  const id = (e.message_id ?? "").trim() || emailId;
+  try {
+    const out = await d.meetingNotes({
+      workspaceId: ws,
+      source: "notetaker",
+      lines,
+      externalId: `notetaker:${id}`.slice(0, MAX_MESSAGE_ID),
+      title: notetakerTitle(nt.subject),
+      summaryFrom: VENDOR_NAME[nt.vendor],
+      by,
+    });
+    d.log(`Team email ${emailId}: ${VENDOR_NAME[nt.vendor]} notes saved as meeting ${out.id}.`);
+    return { status: "done" };
+  } catch (err) {
+    // Already saved, or the plan has no notes left this month: nothing to try again.
+    if (err instanceof MeetingError) {
+      d.log(`Team email ${emailId}: no meeting notes: ${err.message}`);
+      return { status: "done" };
+    }
+    return { status: "retry", error: `Meeting notes from team email ${emailId}: ${String((err as Error)?.message ?? err).slice(0, ERROR_CHARS)}` };
+  }
+}
 
 /** The worker's team_email job. A hiccup reading the email is tried again; once the words are saved it never runs twice. */
 export async function processTeamEmail(job: { workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
@@ -151,6 +221,11 @@ export async function processTeamEmail(job: { workspace_id: string | null; paylo
   if (!from) return drop("unknown_sender");
   // The From line can be faked. Only an email the receiving server proved came from that address is answered.
   if (!authPassed(e.authentication)) return drop("unverified");
+  // Notetaker mail is automatic, so it's picked out before the loop check below would drop it.
+  if (!from.endsWith(`@${d.domain}`)) {
+    const notes = await notetakerJob(ws, e, from, emailId, d, drop);
+    if (notes) return notes;
+  }
   if (from.endsWith(`@${d.domain}`) || isAutomatic(from, e.headers)) return drop("loop");
   const v = senderVerdict(await d.sender(ws, from));
   if (!v.ok) return drop(v.reason);

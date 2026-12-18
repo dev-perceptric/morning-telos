@@ -9,6 +9,7 @@ import { STALE_AFTER } from "@/lib/approvals";
 import { goalJobHandlers } from "@/lib/goalsServer";
 import { runJob, type Handler, type Job } from "@/lib/jobs";
 import { lifecycleEmailsHandler } from "@/lib/lifecycleDb";
+import { meetingJobHandlers } from "@/lib/meetingServer";
 import { partnerFor, type Product } from "@/lib/partner";
 import { provision, type ServicePatch, type ServiceStatus } from "@/lib/provision";
 import { routineJobHandlers } from "@/lib/routinesServer";
@@ -64,6 +65,8 @@ function handlers(db: SupabaseClient): Record<string, Handler> {
     ...goalJobHandlers(db, { client: teamClient, log: (m) => warn(m, "goal_checkin") }),
     // An email to the workspace's team address: the team answers by email (src/lib/teamEmailInbound.ts).
     ...teamEmailJobHandlers(db, { client: teamClient, log: (m) => warn(m, "team_email") }, teamEmailDomain(process.env), appUrl()),
+    // Every 30 minutes: new call transcripts in Google Meet and Zoom become meeting notes (src/lib/meetingSync.ts).
+    ...meetingJobHandlers(db, { log: (m) => warn(m, "meeting_sync") }),
     provision: async (job) => {
       const ws = job.workspace_id;
       if (!ws) return { status: "failed", error: "A provision job needs a workspace." };
@@ -132,6 +135,10 @@ export async function POST(request: Request) {
   // Monday check-ins for active goals, once a week each in the workspace's time zone (supabase/024_goals.sql).
   const checkins = await db.rpc("queue_goal_checkins");
   if (checkins.error) warn(/queue_goal_checkins/.test(checkins.error.message) ? "Run supabase/024_goals.sql in Supabase." : `Goal check-ins: ${checkins.error.message}`, "goal_checkin");
+
+  // Every 30 minutes, each workspace with Google Meet or Zoom connected looks for new transcripts (supabase/048_meeting_notes.sql).
+  const meetings = await db.rpc("queue_meeting_checks");
+  if (meetings.error) warn(/queue_meeting_checks/.test(meetings.error.message) ? "Run supabase/048_meeting_notes.sql in Supabase." : `Meeting checks: ${meetings.error.message}`, "meeting_sync");
 
   // An approved change whose call never finished (the server restarted mid-call) is failed, so a person checks it.
   const stale = await db.rpc("fail_stale_approvals", { p_older: STALE_AFTER });

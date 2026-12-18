@@ -71,10 +71,12 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
   assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.key)).size, SYSTEM_SKILLS.length);
 });
 
-// Morning Telos's own tools that only one teammate gets: Midas's leads list, Cyrus's campaigns, Archon's site builder
-// and Theseus's list of its pages.
+// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, Archon's site builder,
+// Theseus's list of its pages, and the meeting notes Alexander, Cleo and Midas read (src/lib/meetingTools.ts).
 const OWN: Partial<Record<AgentKey, string[]>> = {
-  sales: ["save_lead", "find_leads", "find_people", "find_companies"],
+  chief: ["find_meetings"],
+  forms: ["find_meetings"],
+  sales: ["save_lead", "find_leads", "find_people", "find_companies", "find_meetings"],
   email: ["save_campaign", "mailing_lists"],
   web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline", "list_photos", "make_photo", "import_site", "screenshot_site"],
   seo: ["list_site_pages"],
@@ -104,7 +106,7 @@ test("System skills name only tools their teammate has: its products' tools from
 test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say where to connect and that changes wait", () => {
   const names = (k: AgentKey) => SYSTEM_SKILLS.filter((s) => s.agent === k).map((s) => s.name);
   assert.deepEqual(names("email"), ["welcome-series", "win-back", "write-a-campaign"]);
-  assert.deepEqual(names("forms"), ["book-a-meeting", "reminder-emails", "weekly-schedule"]);
+  assert.deepEqual(names("forms"), ["book-a-meeting", "meeting-follow-up", "reminder-emails", "weekly-schedule"]);
   assert.deepEqual(names("sales"), ["find-new-leads", "follow-up-new-leads", "quote-follow-up", "update-the-crm"]);
   assert.deepEqual(names("support"), ["answer-an-email", "build-an-faq", "daily-inbox-triage"]);
   for (const s of SYSTEM_SKILLS.filter((x) => ["email", "forms", "sales", "support"].includes(x.agent!))) {

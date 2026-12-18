@@ -15,6 +15,7 @@ import { envKeyring } from "./sealing.ts";
 import { capTrust, pickAttachments, type DropReason, type SenderRow } from "./teamEmail.ts";
 import type { InboundDeps, JobDeps } from "./teamEmailInbound.ts";
 import { processTeamEmail } from "./teamEmailInbound.ts";
+import { meetingNotesFor } from "./meetingServer.ts";
 import { loadWorkspace, teamStore } from "./teamStore.ts";
 import { teamTools } from "./teamTools.ts";
 
@@ -153,6 +154,7 @@ export function teamEmailJobHandlers(db: SupabaseClient, deps: TeamEmailServerDe
         },
         newId: () => randomUUID(),
         log,
+        meetingNotes: meetingNotesFor(db, log, env),
       };
       return processTeamEmail(job, d);
     },

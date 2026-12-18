@@ -9,6 +9,7 @@ import { emailInputWith } from "@/lib/cards";
 import { ago } from "@/lib/home";
 import { cleanLead, followupsByEmail, LEAD_COLUMNS, leadsSummary, type Lead, type Stage } from "@/lib/leads";
 import { Face } from "./Chat";
+import { LeadMeetings } from "./MeetingNotes";
 import { Icon } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
@@ -152,6 +153,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
             onFollow={(f, action, input) => run(() => decide(f.approvalId, action, input), action === "approve" ? "Follow-up sent." : "Turned down. Nothing was sent.")}
           />
         ) : null}
+        {open?.lead ? <LeadMeetings key={open.lead.id} sb={sb} wsId={ws.id} leadId={open.lead.id} /> : null}
       </Drawer>
     </>
   );

@@ -1,0 +1,3761 @@
+{
+ "_about": "Composio's real actions for the meeting apps, from the endpoints the app calls (GET https://backend.composio.dev/api/v3.1/toolkits/<slug> and /api/v3.1/tools?toolkit_slug=<slug>&limit=200, every page, 2026-12-18): slug, name, tags and the required inputs. Deprecated actions left out. Counts: Google Meet 25 (25 not deprecated, OAUTH2, Composio's own app asks only for meetings.space.created and meetings.space.settings); Zoom 113 (98 not deprecated, OAUTH2, Composio's own app asks only for cloud_recording:read:list_user_recordings, cloud_recording:read:meeting_transcript and other scopes). Microsoft Teams (394 actions) is left out: Composio's own Teams app asks for OnlineMeetings.ReadWrite but not OnlineMeetingTranscript.Read.All, and MICROSOFT_TEAMS_LIST_ORGANIZER_MEETING_TRANSCRIPTS says it needs the application permission OnlineMeetingTranscript.Read.All granted by a tenant admin. tests/apps.test.ts sorts every one.",
+ "googlemeet": [
+  {
+   "slug": "GOOGLEMEET_BATCH_UPDATE_MEMBERS",
+   "name": "Batch Update Google Meet Members",
+   "tags": [
+    "googlemeet",
+    "members",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "parent": {
+      "type": "string"
+     },
+     "requests": {
+      "type": "array"
+     },
+     "updateMask": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "parent",
+     "requests"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_CREATE_MEET",
+   "name": "Create Google Meet Space",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "spaces",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "config": {
+      "type": "object"
+     }
+    }
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_CREATE_MEMBER",
+   "name": "Create Member",
+   "tags": [
+    "members",
+    "openWorldHint",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "role": {
+      "type": "string"
+     },
+     "email": {
+      "type": "string"
+     },
+     "fields": {
+      "type": "string"
+     },
+     "parent": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "parent",
+     "email"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_DELETE_MEMBER",
+   "name": "Delete Google Meet Space Member",
+   "tags": [
+    "googlemeet",
+    "spaces",
+    "members",
+    "destructiveHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_END_ACTIVE_CONFERENCE",
+   "name": "End active conference",
+   "tags": [
+    "important",
+    "updateHint",
+    "idempotentHint",
+    "openWorldHint",
+    "meeting_control"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "space_name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "space_name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_CONFERENCE_RECORD_BY_NAME",
+   "name": "Get conference record by name",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "conferenceRecords"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_MEET",
+   "name": "Get Meet details",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "space_name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "space_name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_MEMBER",
+   "name": "Get Member",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "members"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "fields": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_PARTICIPANT",
+   "name": "Get Participant",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "participants"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_PARTICIPANT_SESSION",
+   "name": "Get Participant Details",
+   "tags": [
+    "important",
+    "conferenceRecords",
+    "participants",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_RECORDING",
+   "name": "Get Recording",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "recordings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_RECORDINGS_BY_CONFERENCE_RECORD_ID",
+   "name": "Get recordings by conference record ID",
+   "tags": [
+    "readOnlyHint",
+    "openWorldHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "conference_record_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "conference_record_id"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_SMART_NOTE",
+   "name": "Get Smart Note",
+   "tags": [
+    "readOnlyHint",
+    "openWorldHint",
+    "smartNotes"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_TRANSCRIPT",
+   "name": "Get Transcript",
+   "tags": [
+    "readOnlyHint",
+    "openWorldHint",
+    "transcript"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID",
+   "name": "Get transcripts by conference record ID",
+   "tags": [
+    "readOnlyHint",
+    "openWorldHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     },
+     "conference_record_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "conference_record_id"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_GET_TRANSCRIPT_ENTRY",
+   "name": "Get Transcript Entry",
+   "tags": [
+    "readOnlyHint",
+    "openWorldHint",
+    "conferenceRecords"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_LIST_CONFERENCE_RECORDS",
+   "name": "List Conference Records",
+   "tags": [
+    "googlemeet",
+    "conference",
+    "list",
+    "important",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "filter": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_LIST_MEMBERS",
+   "name": "List Members",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "members"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "fields": {
+      "type": "string"
+     },
+     "parent": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "parent"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_LIST_PARTICIPANTS",
+   "name": "List Participants",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "participants"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "filter": {
+      "type": "string"
+     },
+     "parent": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "parent"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_LIST_PARTICIPANT_SESSIONS",
+   "name": "List Participant Sessions",
+   "tags": [
+    "important",
+    "googlemeet",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "filter": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     },
+     "participant_id": {
+      "type": "string"
+     },
+     "conference_record_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "conference_record_id",
+     "participant_id"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_LIST_RECORDINGS",
+   "name": "List Recordings",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "recordings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "parent": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "parent"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_LIST_SMART_NOTES",
+   "name": "List Smart Notes",
+   "tags": [
+    "important",
+    "readOnlyHint",
+    "openWorldHint",
+    "smartNotes"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "parent": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "parent"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_LIST_TRANSCRIPT_ENTRIES",
+   "name": "List Transcript Entries",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "readOnlyHint",
+    "transcript"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "page_token": {
+      "type": "string"
+     },
+     "transcript_id": {
+      "type": "string"
+     },
+     "conference_record_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "conference_record_id",
+     "transcript_id"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_UPDATE_MEMBER",
+   "name": "Update Google Meet Member",
+   "tags": [
+    "googlemeet",
+    "members",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "role": {
+      "type": "string"
+     },
+     "email": {
+      "type": "string"
+     },
+     "update_mask": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  },
+  {
+   "slug": "GOOGLEMEET_UPDATE_SPACE",
+   "name": "Update Google Meet Space",
+   "tags": [
+    "googlemeet",
+    "spaces",
+    "important",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "config": {
+      "type": "object"
+     },
+     "updateMask": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "name"
+    ]
+   }
+  }
+ ],
+ "zoom": [
+  {
+   "slug": "ZOOM_ADD_A_MEETING_REGISTRANT",
+   "name": "Add a meeting registrant",
+   "tags": [
+    "Meetings",
+    "openWorldHint",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "org": {
+      "type": "string"
+     },
+     "zip": {
+      "type": "string"
+     },
+     "city": {
+      "type": "string"
+     },
+     "email": {
+      "type": "string"
+     },
+     "phone": {
+      "type": "string"
+     },
+     "state": {
+      "type": "string"
+     },
+     "address": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string"
+     },
+     "comments": {
+      "type": "string"
+     },
+     "industry": {
+      "type": "string"
+     },
+     "language": {
+      "type": "string"
+     },
+     "job_title": {
+      "type": "string"
+     },
+     "last_name": {
+      "type": "string"
+     },
+     "first_name": {
+      "type": "string"
+     },
+     "meeting_id": {
+      "type": "integer"
+     },
+     "auto_approve": {
+      "type": "boolean"
+     },
+     "occurrence_ids": {
+      "type": "string"
+     },
+     "no_of_employees": {
+      "type": "string"
+     },
+     "custom_questions": {
+      "type": "array"
+     },
+     "purchasing_time_frame": {
+      "type": "string"
+     },
+     "role_in_purchase_process": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id",
+     "first_name",
+     "last_name",
+     "email"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_ADD_A_WEBINAR_REGISTRANT",
+   "name": "Add a webinar registrant",
+   "tags": [
+    "Webinars",
+    "openWorldHint",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "org": {
+      "type": "string"
+     },
+     "zip": {
+      "type": "string"
+     },
+     "city": {
+      "type": "string"
+     },
+     "email": {
+      "type": "string"
+     },
+     "phone": {
+      "type": "string"
+     },
+     "state": {
+      "type": "string"
+     },
+     "address": {
+      "type": "string"
+     },
+     "country": {
+      "type": "string"
+     },
+     "comments": {
+      "type": "string"
+     },
+     "industry": {
+      "type": "string"
+     },
+     "language": {
+      "type": "string"
+     },
+     "job_title": {
+      "type": "string"
+     },
+     "last_name": {
+      "type": "string"
+     },
+     "source_id": {
+      "type": "string"
+     },
+     "first_name": {
+      "type": "string"
+     },
+     "webinar_id": {
+      "type": "string"
+     },
+     "occurrence_ids": {
+      "type": "string"
+     },
+     "no_of_employees": {
+      "type": "string"
+     },
+     "custom_questions": {
+      "type": "array"
+     },
+     "purchasing_time_frame": {
+      "type": "string"
+     },
+     "role_in_purchase_process": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "webinar_id",
+     "first_name",
+     "email"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_ADD_PROJECT_COLLABORATORS",
+   "name": "Add project collaborators",
+   "tags": [
+    "openWorldHint",
+    "Whiteboard",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "project_id": {
+      "type": "string"
+     },
+     "collaborators": {
+      "type": "array"
+     },
+     "invite_message": {
+      "type": "string"
+     },
+     "skip_notifications": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "project_id",
+     "collaborators"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_ADD_WHITEBOARD_COLLABORATOR",
+   "name": "Add whiteboard collaborator",
+   "tags": [
+    "openWorldHint",
+    "Whiteboard",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "collaborators": {
+      "type": "array"
+     },
+     "whiteboard_id": {
+      "type": "string"
+     },
+     "invite_message": {
+      "type": "string"
+     },
+     "skip_notifications": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "whiteboard_id",
+     "collaborators"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_APPLY_CLASSIFICATION_TO_WHITEBOARD",
+   "name": "Apply classification to whiteboard",
+   "tags": [
+    "idempotentHint",
+    "openWorldHint",
+    "Whiteboard",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboard_id": {
+      "type": "string"
+     },
+     "classification_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "whiteboard_id",
+     "classification_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_A_MEETING",
+   "name": "Create a meeting",
+   "tags": [
+    "Meetings",
+    "important",
+    "openWorldHint",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "integer"
+     },
+     "topic": {
+      "type": "string"
+     },
+     "agenda": {
+      "type": "string"
+     },
+     "user_id": {
+      "type": "string"
+     },
+     "duration": {
+      "type": "integer"
+     },
+     "password": {
+      "type": "string"
+     },
+     "timezone": {
+      "type": "string"
+     },
+     "start_time": {
+      "type": "string"
+     },
+     "template_id": {
+      "type": "string"
+     },
+     "pre_schedule": {
+      "type": "boolean"
+     },
+     "schedule_for": {
+      "type": "string"
+     },
+     "settings__audio": {
+      "type": "string"
+     },
+     "tracking_fields": {
+      "type": "array"
+     },
+     "default_password": {
+      "type": "boolean"
+     },
+     "recurrence__type": {
+      "type": "integer"
+     },
+     "settings__use__pmi": {
+      "type": "boolean"
+     },
+     "settings__jbh__time": {
+      "type": "integer"
+     },
+     "settings__resources": {
+      "type": "array"
+     },
+     "settings__watermark": {
+      "type": "boolean"
+     },
+     "settings__cn__meeting": {
+      "type": "boolean"
+     },
+     "settings__focus__mode": {
+      "type": "boolean"
+     },
+     "settings__host__video": {
+      "type": "boolean"
+     },
+     "settings__in__meeting": {
+      "type": "boolean"
+     },
+     "recurrence__end__times": {
+      "type": "integer"
+     },
+     "settings__contact__name": {
+      "type": "string"
+     },
+     "settings__waiting__room": {
+      "type": "boolean"
+     },
+     "recurrence__monthly__day": {
+      "type": "integer"
+     },
+     "recurrence__weekly__days": {
+      "type": "string"
+     },
+     "settings__approval__type": {
+      "type": "integer"
+     },
+     "settings__contact__email": {
+      "type": "string"
+     },
+     "recurrence__monthly__week": {
+      "type": "integer"
+     },
+     "settings__auto__recording": {
+      "type": "string"
+     },
+     "settings__encryption__type": {
+      "type": "string"
+     },
+     "settings__private__meeting": {
+      "type": "boolean"
+     },
+     "recurrence__end__date__time": {
+      "type": "string"
+     },
+     "settings__internal__meeting": {
+      "type": "boolean"
+     },
+     "settings__meeting__invitees": {
+      "type": "array"
+     },
+     "settings__mute__upon__entry": {
+      "type": "boolean"
+     },
+     "recurrence__repeat__interval": {
+      "type": "integer"
+     },
+     "settings__alternative__hosts": {
+      "type": "string"
+     },
+     "settings__join__before__host": {
+      "type": "boolean"
+     },
+     "settings__participant__video": {
+      "type": "boolean"
+     },
+     "settings__registration__type": {
+      "type": "integer"
+     },
+     "settings__close__registration": {
+      "type": "boolean"
+     },
+     "settings__email__notification": {
+      "type": "boolean"
+     },
+     "settings__show__share__button": {
+      "type": "boolean"
+     },
+     "recurrence__monthly__week__day": {
+      "type": "integer"
+     },
+     "settings__breakout__room__rooms": {
+      "type": "array"
+     },
+     "settings__authentication__option": {
+      "type": "string"
+     },
+     "settings__breakout__room__enable": {
+      "type": "boolean"
+     },
+     "settings__audio__conference__info": {
+      "type": "string"
+     },
+     "settings__authentication__domains": {
+      "type": "string"
+     },
+     "settings__meeting__authentication": {
+      "type": "boolean"
+     },
+     "settings__allow__multiple__devices": {
+      "type": "boolean"
+     },
+     "settings__host__save__video__order": {
+      "type": "boolean"
+     },
+     "settings__authentication__exception": {
+      "type": "array"
+     },
+     "settings__push__change__to__calendar": {
+      "type": "boolean"
+     },
+     "settings__global__dial__in__countries": {
+      "type": "array"
+     },
+     "settings__auto__start__meeting__summary": {
+      "type": "boolean"
+     },
+     "settings__participant__focused__meeting": {
+      "type": "boolean"
+     },
+     "settings__alternative__host__update__polls": {
+      "type": "boolean"
+     },
+     "settings__language__interpretation__enable": {
+      "type": "boolean"
+     },
+     "settings__registrants__confirmation__email": {
+      "type": "boolean"
+     },
+     "settings__registrants__email__notification": {
+      "type": "boolean"
+     },
+     "settings__additional__data__center__regions": {
+      "type": "array"
+     },
+     "settings__continuous__meeting__chat__enable": {
+      "type": "boolean"
+     },
+     "settings__approved_denied_regions__denied__list": {
+      "type": "array"
+     },
+     "settings__auto__start__ai__companion__questions": {
+      "type": "boolean"
+     },
+     "settings__language__interpretation__interpreters": {
+      "type": "array"
+     },
+     "settings__sign__language__interpretation__enable": {
+      "type": "boolean"
+     },
+     "settings__alternative__hosts__email__notification": {
+      "type": "boolean"
+     },
+     "settings__approved_denied_regions__approved__list": {
+      "type": "array"
+     },
+     "settings__meeting__chat__auto__add__external__users": {
+      "type": "boolean"
+     },
+     "settings__sign__language__interpretation__interpreters": {
+      "type": "array"
+     },
+     "settings__approved__or__denied__countries__or__regions__enable": {
+      "type": "boolean"
+     },
+     "settings__approved__or__denied__countries__or__regions__method": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_PROJECT",
+   "name": "Create whiteboard project",
+   "tags": [
+    "openWorldHint",
+    "Whiteboard",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "owner_email": {
+      "type": "string"
+     },
+     "project_name": {
+      "type": "string"
+     },
+     "collaborators": {
+      "type": "array"
+     },
+     "invite_message": {
+      "type": "string"
+     },
+     "whiteboard_ids": {
+      "type": "array"
+     },
+     "skip_notifications": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "project_name"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_WHITEBOARD",
+   "name": "Create a whiteboard",
+   "tags": [
+    "openWorldHint",
+    "Whiteboard",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_WHITEBOARD_EXPORT",
+   "name": "Create whiteboard export",
+   "tags": [
+    "openWorldHint",
+    "Whiteboards",
+    "Export",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboard_ids": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "whiteboard_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_CONVERSATION",
+   "name": "Create ZRA conversation",
+   "tags": [
+    "openWorldHint",
+    "Conversations",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "deal_id": {
+      "type": "string"
+     },
+     "file_id": {
+      "type": "string"
+     },
+     "host_id": {
+      "type": "string"
+     },
+     "timeline": {
+      "type": "array"
+     },
+     "timezone": {
+      "type": "string"
+     },
+     "download_url": {
+      "type": "string"
+     },
+     "participants": {
+      "type": "array"
+     },
+     "meeting_end_time": {
+      "type": "string"
+     },
+     "primary_language": {
+      "type": "string"
+     },
+     "conversation_type": {
+      "type": "string"
+     },
+     "conversation_topic": {
+      "type": "string"
+     },
+     "meeting_start_time": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "conversation_type",
+     "meeting_start_time"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_CONVERSATION_COMMENT",
+   "name": "Create ZRA conversation comment",
+   "tags": [
+    "openWorldHint",
+    "Comments",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "comment": {
+      "type": "string"
+     },
+     "is_private": {
+      "type": "boolean"
+     },
+     "mention_team_ids": {
+      "type": "array"
+     },
+     "mention_user_ids": {
+      "type": "array"
+     },
+     "parent_comment_id": {
+      "type": "string"
+     },
+     "time_in_recording": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id",
+     "comment"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_CRM_ACCOUNTS",
+   "name": "Create ZRA CRM accounts",
+   "tags": [
+    "openWorldHint",
+    "Accounts",
+    "destructiveHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "data": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "data"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_CRM_CONTACTS",
+   "name": "Create ZRA CRM contacts",
+   "tags": [
+    "openWorldHint",
+    "CRM",
+    "destructiveHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "data": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "data"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_CRM_DEALS",
+   "name": "Create ZRA CRM deals",
+   "tags": [
+    "openWorldHint",
+    "Deals",
+    "destructiveHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "data": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "data"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_CRM_LEADS",
+   "name": "Bulk import ZRA CRM leads",
+   "tags": [
+    "openWorldHint",
+    "Leads",
+    "destructiveHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "data": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "data"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_CRM_SETTINGS",
+   "name": "Create ZRA CRM settings",
+   "tags": [
+    "openWorldHint",
+    "Settings",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "crm_name": {
+      "type": "string"
+     },
+     "crm_type": {
+      "type": "string"
+     },
+     "deal_stages": {
+      "type": "array"
+     },
+     "currency_type": {
+      "type": "string"
+     },
+     "url_pattern_deal": {
+      "type": "string"
+     },
+     "url_pattern_lead": {
+      "type": "string"
+     },
+     "url_pattern_account": {
+      "type": "string"
+     },
+     "url_pattern_contact": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "crm_type",
+     "deal_stages"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_CREATE_ZRA_USER_CONVERSATION",
+   "name": "Create ZRA user conversation",
+   "tags": [
+    "openWorldHint",
+    "Conversations",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "topic": {
+      "type": "string"
+     },
+     "start_time": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id",
+     "topic",
+     "start_time"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_A_MEETING",
+   "name": "Delete a meeting",
+   "tags": [
+    "important",
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Meetings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "meeting_id": {},
+     "occurrence_id": {
+      "type": "string"
+     },
+     "schedule_for_reminder": {
+      "type": "boolean"
+     },
+     "cancel_meeting_reminder": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_MEETING_RECORDINGS",
+   "name": "Delete meeting recordings",
+   "tags": [
+    "Cloud Recording",
+    "destructiveHint",
+    "openWorldHint",
+    "idempotentHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "action": {
+      "type": "string"
+     },
+     "meetingId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meetingId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_PROJECT",
+   "name": "Delete whiteboard project",
+   "tags": [
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "projectId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "projectId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_PROJECT_COLLABORATOR",
+   "name": "Remove project collaborator",
+   "tags": [
+    "updateHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "project_id": {
+      "type": "string"
+     },
+     "collaborator_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "project_id",
+     "collaborator_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_RECORDING_FILE",
+   "name": "Delete recording file",
+   "tags": [
+    "important",
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Cloud Recording"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "action": {
+      "type": "string"
+     },
+     "meetingId": {
+      "type": "string"
+     },
+     "recordingId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meetingId",
+     "recordingId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_WHITEBOARD",
+   "name": "Delete whiteboard",
+   "tags": [
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboardId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "whiteboardId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_WHITEBOARD_COLLABORATOR",
+   "name": "Delete whiteboard collaborator",
+   "tags": [
+    "updateHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboardId": {
+      "type": "string"
+     },
+     "collaboratorId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "whiteboardId",
+     "collaboratorId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_ZRA_CONVERSATION",
+   "name": "Delete ZRA conversation",
+   "tags": [
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Conversations"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_ZRA_CONVERSATION_COMMENT",
+   "name": "Delete ZRA conversation comment",
+   "tags": [
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Comments"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "comment_id": {
+      "type": "string"
+     },
+     "conversation_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "conversation_id",
+     "comment_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_ZRA_CRM_SETTINGS",
+   "name": "Delete ZRA CRM settings",
+   "tags": [
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Settings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  },
+  {
+   "slug": "ZOOM_DELETE_ZRA_DEAL_ACTIVITIES",
+   "name": "Delete ZRA deal activities",
+   "tags": [
+    "destructiveHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Revenue Accelerator"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "activity_ids": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id",
+     "activity_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DOWNLOAD_IMPORTED_WHITEBOARD_FILE",
+   "name": "Download imported whiteboard file",
+   "tags": [
+    "openWorldHint",
+    "Whiteboard",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "fileId": {
+      "type": "string"
+     },
+     "whiteboardId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "whiteboardId",
+     "fileId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DOWNLOAD_RECORDING_FILE",
+   "name": "Download recording file",
+   "tags": [
+    "Cloud Recording",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "file_name": {
+      "type": "string"
+     },
+     "download_url": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "download_url"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DOWNLOAD_WHITEBOARD_EXPORT",
+   "name": "Download whiteboard export",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "taskId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "taskId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_DOWNLOAD_WHITEBOARD_SESSION_ACTIVITY",
+   "name": "Download whiteboard session activity",
+   "tags": [
+    "readOnlyHint",
+    "openWorldHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "path": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "path"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_A_MEETING",
+   "name": "Get a meeting",
+   "tags": [
+    "Meetings",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "meeting_id": {
+      "type": "string"
+     },
+     "occurrence_id": {
+      "type": "string"
+     },
+     "show_previous_occurrences": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_A_MEETING_SUMMARY",
+   "name": "Get a meeting summary (Paid accounts only)",
+   "tags": [
+    "Meetings",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "meetingId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meetingId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_A_WEBINAR",
+   "name": "Get a webinar",
+   "tags": [
+    "Webinars",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "webinar_id": {
+      "type": "string"
+     },
+     "occurrence_id": {
+      "type": "string"
+     },
+     "show_previous_occurrences": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "webinar_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_DAILY_USAGE_REPORT",
+   "name": "Get daily usage report",
+   "tags": [
+    "Reports",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "year": {
+      "type": "integer"
+     },
+     "month": {
+      "type": "integer"
+     },
+     "group_id": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_GET_IQ_CONVERSATION_CONTENT_ANALYSIS",
+   "name": "Get IQ conversation content analysis",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Analytics"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_IQ_DEAL",
+   "name": "Get IQ deal",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Deals"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_MARKETPLACE_USER_APPS",
+   "name": "Get marketplace user apps",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Marketplace"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_MARKETPLACE_USER_ENTITLEMENTS",
+   "name": "Get marketplace user entitlements",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Marketplace"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_MEETING_RECORDINGS",
+   "name": "Get meeting recordings",
+   "tags": [
+    "Cloud Recording",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "ttl": {
+      "type": "integer"
+     },
+     "meeting_id": {
+      "type": "string"
+     },
+     "include_fields": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_MEETING_TRANSCRIPT",
+   "name": "Get meeting transcript",
+   "tags": [
+    "Cloud Recording",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "file_name": {
+      "type": "string"
+     },
+     "meeting_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_PAST_MEETING_PARTICIPANTS",
+   "name": "Get past meeting participants",
+   "tags": [
+    "Meetings",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "meeting_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_PROJECT",
+   "name": "Get whiteboard project",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "project_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "project_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_USER",
+   "name": "Get a user",
+   "tags": [
+    "Users",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "user_id": {
+      "type": "string"
+     },
+     "login_type": {
+      "type": "integer"
+     },
+     "encrypted_email": {
+      "type": "boolean"
+     },
+     "search_by_unique_id": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "user_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_WHITEBOARD",
+   "name": "Get a whiteboard",
+   "tags": [
+    "readOnlyHint",
+    "openWorldHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboardId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "whiteboardId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_WHITEBOARD_EXPORT_STATUS",
+   "name": "Get whiteboard export status",
+   "tags": [
+    "readOnlyHint",
+    "Whiteboards",
+    "Export"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "task_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "task_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_WHITEBOARD_SESSION",
+   "name": "Get a whiteboard session",
+   "tags": [
+    "readOnlyHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "session_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "session_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_ZRA_CONVERSATION_COMMENTS",
+   "name": "Get ZRA conversation comments",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Comments"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_ZRA_CONVERSATION_INTERACTIONS",
+   "name": "Get ZRA conversation interactions",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Conversations"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_ZRA_CONVERSATION_SCORECARDS",
+   "name": "Get ZRA conversation scorecards",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Scorecards"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_GET_ZRA_DEAL_ACTIVITIES",
+   "name": "Get ZRA deal activities",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Deals"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_IMPORT_WHITEBOARD",
+   "name": "Import whiteboard",
+   "tags": [
+    "Whiteboards",
+    "Import",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "integer"
+     },
+     "file_id": {
+      "type": "string"
+     },
+     "project_id": {
+      "type": "string"
+     },
+     "owner_email": {
+      "type": "string"
+     },
+     "collaborators": {
+      "type": "array"
+     },
+     "whiteboard_name": {
+      "type": "string"
+     },
+     "skip_notifications": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "file_id",
+     "type"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ALL_RECORDINGS",
+   "name": "List all recordings",
+   "tags": [
+    "Cloud Recording",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "mc": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     },
+     "from": {
+      "type": "string"
+     },
+     "trash": {
+      "type": "boolean"
+     },
+     "user_id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "meeting_id": {
+      "type": "integer"
+     },
+     "trash_type": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "user_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ARCHIVED_FILES",
+   "name": "List archived files",
+   "tags": [
+    "Archiving",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "to": {
+      "type": "string"
+     },
+     "from": {
+      "type": "string"
+     },
+     "group_id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     },
+     "query_date_type": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_DEVICES",
+   "name": "List devices",
+   "tags": [
+    "Devices",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "device_type": {
+      "type": "integer"
+     },
+     "platform_os": {
+      "type": "string"
+     },
+     "search_text": {
+      "type": "string"
+     },
+     "device_model": {
+      "type": "string"
+     },
+     "device_status": {
+      "type": "integer"
+     },
+     "device_vendor": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     },
+     "is_enrolled_in_zdm": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_MARKETPLACE_APP_CUSTOM_FIELDS",
+   "name": "List marketplace app custom fields",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Marketplace"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_MEETINGS",
+   "name": "List meetings",
+   "tags": [
+    "Meetings",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "to": {
+      "type": "string"
+     },
+     "from": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     },
+     "user_id": {
+      "type": "string"
+     },
+     "timezone": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_number": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "user_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_MEETING_NOTES",
+   "name": "List meeting notes",
+   "tags": [
+    "Meetings",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "meeting_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_MEETING_REGISTRANTS",
+   "name": "List meeting registrants",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "readOnlyHint",
+    "Meetings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "meeting_id": {
+      "type": "integer"
+     },
+     "occurrence_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_MEETING_SUMMARY_TEMPLATES",
+   "name": "List meeting summary templates",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "readOnlyHint",
+    "Meetings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "userId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "userId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_PAST_MEETING_INSTANCES",
+   "name": "List past meeting instances",
+   "tags": [
+    "Meetings",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "meetingId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meetingId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_PROJECTS",
+   "name": "List whiteboard projects",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "user_id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "search_key": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_PROJECT_COLLABORATORS",
+   "name": "List project collaborators",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "project_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "project_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_RECORDING_REGISTRANTS",
+   "name": "List recording registrants",
+   "tags": [
+    "Cloud Recording",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "meeting_id": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_TASKS",
+   "name": "List tasks",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "readOnlyHint",
+    "Tasks"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "unread": {
+      "type": "boolean"
+     },
+     "sort_by": {
+      "type": "string"
+     },
+     "starred": {
+      "type": "boolean"
+     },
+     "sort_asc": {
+      "type": "boolean"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "search_key": {
+      "type": "string"
+     },
+     "source_type": {
+      "type": "string"
+     },
+     "due_date_end": {
+      "type": "string"
+     },
+     "assignee_email": {
+      "type": "string"
+     },
+     "due_date_start": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_USERS",
+   "name": "List users",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "readOnlyHint",
+    "Users"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "license": {
+      "type": "string"
+     },
+     "role_id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_number": {
+      "type": "string"
+     },
+     "include_fields": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_USERS_COLLABORATION_DEVICES",
+   "name": "List user collaboration devices",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Devices"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "userId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "userId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_USERS_SETTINGS",
+   "name": "Get user settings",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Settings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "option": {
+      "type": "string"
+     },
+     "user_id": {
+      "type": "string"
+     },
+     "login_type": {
+      "type": "integer"
+     },
+     "custom_query_fields": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "user_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_WEBINARS",
+   "name": "List webinars",
+   "tags": [
+    "Webinars",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "string"
+     },
+     "user_id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "page_number": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "user_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_WEBINAR_PARTICIPANTS",
+   "name": "List webinar participants",
+   "tags": [
+    "Webinars",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "webinar_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "webinar_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_WEBINAR_REGISTRANTS",
+   "name": "List webinar registrants",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "readOnlyHint",
+    "Webinars"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "webinar_id": {},
+     "occurrence_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     },
+     "tracking_source_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "webinar_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_WHITEBOARDS",
+   "name": "List whiteboards",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "to": {
+      "type": "string"
+     },
+     "from": {
+      "type": "string"
+     },
+     "user_id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "project_id": {
+      "type": "string"
+     },
+     "search_key": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     },
+     "date_filter_type": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_CONVERSATIONS",
+   "name": "List ZRA conversations",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Conversations"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "to": {
+      "type": "string"
+     },
+     "from": {
+      "type": "string"
+     },
+     "deal_id": {
+      "type": "string"
+     },
+     "host_id": {
+      "type": "string"
+     },
+     "team_id": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "period_type": {
+      "type": "string"
+     },
+     "participant_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     },
+     "conversation_type": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_CRM_ACCOUNTS",
+   "name": "List ZRA CRM accounts",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Accounts"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "crm_account_ids": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "crm_account_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_CRM_CONTACTS",
+   "name": "List ZRA CRM contacts",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Contacts"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "crm_contact_ids": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "crm_contact_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_CRM_DEALS",
+   "name": "List ZRA CRM deals",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Deals"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "crm_deal_ids": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "crm_deal_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_CRM_LEADS",
+   "name": "List ZRA CRM leads",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Leads"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "crm_lead_ids": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "crm_lead_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_CRM_SETTINGS",
+   "name": "List ZRA CRM settings",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Settings"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_DEALS",
+   "name": "List ZRA deals",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Deals"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_SCHEDULED",
+   "name": "List ZRA scheduled items",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Scheduled"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_SETTINGS_INDICATORS",
+   "name": "List ZRA settings indicators",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Indicators"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "string"
+     },
+     "page_size": {
+      "type": "integer"
+     },
+     "category_id": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "slug": "ZOOM_LIST_ZRA_USER_CONVERSATION_PLAYLISTS",
+   "name": "List ZRA user conversation playlists",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Playlists"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_MOVE_WHITEBOARDS_TO_PROJECT",
+   "name": "Move whiteboards to project",
+   "tags": [
+    "openWorldHint",
+    "Whiteboard",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "project_id": {
+      "type": "string"
+     },
+     "whiteboard_ids": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "project_id",
+     "whiteboard_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_REMOVE_WHITEBOARDS_FROM_PROJECT",
+   "name": "Remove whiteboards from project",
+   "tags": [
+    "updateHint",
+    "idempotentHint",
+    "openWorldHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "project_id": {
+      "type": "string"
+     },
+     "whiteboard_ids": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "project_id",
+     "whiteboard_ids"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_REMOVE_WHITEBOARD_CLASSIFICATION",
+   "name": "Remove whiteboard classification",
+   "tags": [
+    "idempotentHint",
+    "openWorldHint",
+    "Whiteboard",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboardId": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "whiteboardId"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_SEARCH_COMPANY_CONTACTS",
+   "name": "Search company contacts",
+   "tags": [
+    "Contacts",
+    "important",
+    "openWorldHint",
+    "readOnlyHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "page_size": {
+      "type": "integer"
+     },
+     "search_key": {
+      "type": "string"
+     },
+     "next_page_token": {
+      "type": "string"
+     },
+     "query_presence_status": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "search_key"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_A_MEETING",
+   "name": "Update a meeting",
+   "tags": [
+    "Meetings",
+    "openWorldHint",
+    "updateHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "integer"
+     },
+     "topic": {
+      "type": "string"
+     },
+     "agenda": {
+      "type": "string"
+     },
+     "duration": {
+      "type": "integer"
+     },
+     "password": {
+      "type": "string"
+     },
+     "timezone": {
+      "type": "string"
+     },
+     "meeting_id": {
+      "type": "integer"
+     },
+     "start_time": {
+      "type": "string"
+     },
+     "template_id": {
+      "type": "string"
+     },
+     "pre_schedule": {
+      "type": "boolean"
+     },
+     "schedule_for": {
+      "type": "string"
+     },
+     "occurrence_id": {
+      "type": "string"
+     },
+     "settings__audio": {
+      "type": "string"
+     },
+     "tracking_fields": {
+      "type": "array"
+     },
+     "recurrence__type": {
+      "type": "integer"
+     },
+     "settings__use__pmi": {
+      "type": "boolean"
+     },
+     "settings__jbh__time": {
+      "type": "integer"
+     },
+     "settings__resources": {
+      "type": "array"
+     },
+     "settings__watermark": {
+      "type": "boolean"
+     },
+     "settings__cn__meeting": {
+      "type": "boolean"
+     },
+     "settings__focus__mode": {
+      "type": "boolean"
+     },
+     "settings__host__video": {
+      "type": "boolean"
+     },
+     "settings__in__meeting": {
+      "type": "boolean"
+     },
+     "recurrence__end__times": {
+      "type": "integer"
+     },
+     "settings__custom__keys": {
+      "type": "array"
+     },
+     "settings__contact__name": {
+      "type": "string"
+     },
+     "settings__waiting__room": {
+      "type": "boolean"
+     },
+     "recurrence__monthly__day": {
+      "type": "integer"
+     },
+     "recurrence__weekly__days": {
+      "type": "string"
+     },
+     "settings__approval__type": {
+      "type": "integer"
+     },
+     "settings__calendar__type": {
+      "type": "integer"
+     },
+     "settings__contact__email": {
+      "type": "string"
+     },
+     "settings__enforce__login": {
+      "type": "boolean"
+     },
+     "recurrence__monthly__week": {
+      "type": "integer"
+     },
+     "settings__auto__recording": {
+      "type": "string"
+     },
+     "settings__encryption__type": {
+      "type": "string"
+     },
+     "settings__private__meeting": {
+      "type": "boolean"
+     },
+     "recurrence__end__date__time": {
+      "type": "string"
+     },
+     "settings__internal__meeting": {
+      "type": "boolean"
+     },
+     "settings__meeting__invitees": {
+      "type": "array"
+     },
+     "settings__mute__upon__entry": {
+      "type": "boolean"
+     },
+     "recurrence__repeat__interval": {
+      "type": "integer"
+     },
+     "settings__alternative__hosts": {
+      "type": "string"
+     },
+     "settings__join__before__host": {
+      "type": "boolean"
+     },
+     "settings__participant__video": {
+      "type": "boolean"
+     },
+     "settings__registration__type": {
+      "type": "integer"
+     },
+     "settings__close__registration": {
+      "type": "boolean"
+     },
+     "settings__email__notification": {
+      "type": "boolean"
+     },
+     "settings__show__share__button": {
+      "type": "boolean"
+     },
+     "recurrence__monthly__week__day": {
+      "type": "integer"
+     },
+     "settings__authentication__name": {
+      "type": "string"
+     },
+     "settings__breakout__room__rooms": {
+      "type": "array"
+     },
+     "settings__authentication__option": {
+      "type": "string"
+     },
+     "settings__breakout__room__enable": {
+      "type": "boolean"
+     },
+     "settings__audio__conference__info": {
+      "type": "string"
+     },
+     "settings__authentication__domains": {
+      "type": "string"
+     },
+     "settings__enforce__login__domains": {
+      "type": "string"
+     },
+     "settings__meeting__authentication": {
+      "type": "boolean"
+     },
+     "settings__allow__multiple__devices": {
+      "type": "boolean"
+     },
+     "settings__host__save__video__order": {
+      "type": "boolean"
+     },
+     "settings__authentication__exception": {
+      "type": "array"
+     },
+     "settings__global__dial__in__numbers": {
+      "type": "array"
+     },
+     "settings__global__dial__in__countries": {
+      "type": "array"
+     },
+     "settings__auto__start__meeting__summary": {
+      "type": "boolean"
+     },
+     "settings__participant__focused__meeting": {
+      "type": "boolean"
+     },
+     "settings__alternative__host__update__polls": {
+      "type": "boolean"
+     },
+     "settings__language__interpretation__enable": {
+      "type": "boolean"
+     },
+     "settings__registrants__confirmation__email": {
+      "type": "boolean"
+     },
+     "settings__registrants__email__notification": {
+      "type": "boolean"
+     },
+     "settings__continuous__meeting__chat__enable": {
+      "type": "boolean"
+     },
+     "settings__approved_denied_regions__denied__list": {
+      "type": "array"
+     },
+     "settings__auto__start__ai__companion__questions": {
+      "type": "boolean"
+     },
+     "settings__language__interpretation__interpreters": {
+      "type": "array"
+     },
+     "settings__sign__language__interpretation__enable": {
+      "type": "boolean"
+     },
+     "settings__alternative__hosts__email__notification": {
+      "type": "boolean"
+     },
+     "settings__approved_denied_regions__approved__list": {
+      "type": "array"
+     },
+     "settings__meeting__chat__auto__add__external__users": {
+      "type": "boolean"
+     },
+     "settings__sign__language__interpretation__interpreters": {
+      "type": "array"
+     },
+     "settings__approved__or__denied__countries__or__regions__enable": {
+      "type": "boolean"
+     },
+     "settings__approved__or__denied__countries__or__regions__method": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "meeting_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_CLASSIFICATION_LABEL",
+   "name": "Update classification label",
+   "tags": [
+    "openWorldHint",
+    "updateHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "color": {
+      "type": "string"
+     },
+     "is_default": {
+      "type": "boolean"
+     },
+     "description": {
+      "type": "string"
+     },
+     "guideline_url": {
+      "type": "string"
+     },
+     "classification_id": {
+      "type": "string"
+     },
+     "sensitivity_level": {
+      "type": "integer"
+     }
+    },
+    "required": [
+     "classification_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_PROJECT",
+   "name": "Update a whiteboard project",
+   "tags": [
+    "openWorldHint",
+    "updateHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "project_id": {
+      "type": "string"
+     },
+     "project_name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "project_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_PROJECT_COLLABORATORS",
+   "name": "Update project collaborators",
+   "tags": [
+    "openWorldHint",
+    "updateHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "project_id": {
+      "type": "string"
+     },
+     "collaborators": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "project_id",
+     "collaborators"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_TASK",
+   "name": "Update task",
+   "tags": [
+    "important",
+    "openWorldHint",
+    "updateHint",
+    "Tasks"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "title": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string"
+     },
+     "starred": {
+      "type": "boolean"
+     },
+     "task_id": {
+      "type": "string"
+     },
+     "due_date": {
+      "type": "string"
+     },
+     "priority": {
+      "type": "string"
+     },
+     "is_public": {
+      "type": "boolean"
+     },
+     "description": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "task_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_WHITEBOARD_COLLABORATOR",
+   "name": "Update whiteboard collaborator",
+   "tags": [
+    "openWorldHint",
+    "updateHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboardId": {
+      "type": "string"
+     },
+     "collaborators": {
+      "type": "array"
+     }
+    },
+    "required": [
+     "whiteboardId",
+     "collaborators"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_WHITEBOARD_SHARE_SETTINGS",
+   "name": "Update whiteboard share settings",
+   "tags": [
+    "openWorldHint",
+    "updateHint",
+    "Whiteboard"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "whiteboard_id": {
+      "type": "string"
+     },
+     "share_link_setting": {
+      "type": "object"
+     },
+     "advanced_share_setting": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "whiteboard_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_ZRA_CONVERSATION_COMMENT",
+   "name": "Update ZRA conversation comment",
+   "tags": [
+    "updateHint",
+    "openWorldHint",
+    "Comments"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "comment": {
+      "type": "string"
+     },
+     "comment_id": {
+      "type": "string"
+     },
+     "conversation_id": {
+      "type": "string"
+     },
+     "mention_team_ids": {
+      "type": "array"
+     },
+     "mention_user_ids": {
+      "type": "array"
+     },
+     "time_in_recording": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "conversation_id",
+     "comment_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPDATE_ZRA_CONVERSATION_HOST",
+   "name": "Update ZRA conversation host",
+   "tags": [
+    "updateHint",
+    "openWorldHint",
+    "Conversations"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "host_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id",
+     "host_id"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_UPLOAD_WHITEBOARD_FILE",
+   "name": "Upload Whiteboard File",
+   "tags": [
+    "openWorldHint",
+    "Whiteboard",
+    "createHint"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "file": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "file"
+    ]
+   }
+  },
+  {
+   "slug": "ZOOM_VALIDATE_MARKETPLACE_APP_MANIFEST",
+   "name": "Validate marketplace app manifest",
+   "tags": [
+    "openWorldHint",
+    "readOnlyHint",
+    "Marketplace"
+   ],
+   "input_parameters": {
+    "type": "object",
+    "properties": {
+     "app_id": {
+      "type": "string"
+     },
+     "manifest": {
+      "type": "object"
+     }
+    },
+    "required": [
+     "manifest"
+    ]
+   }
+  }
+ ]
+}
