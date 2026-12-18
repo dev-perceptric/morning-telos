@@ -108,7 +108,7 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
       labels: strings("chart: 2 to 60 labels along the bottom, like months."),
       values: { type: "array", items: { type: "number" }, description: "chart: one number per label." },
       unit: s("chart: optional unit, like 'visits'."),
-      app: s("connect: the app id, like gmail, outlook, googlecalendar, calendly, hubspot, pipedrive, salesforce, slack, zendesk, help_scout, framer, webflow, wordpress_com or shopify; 'social' for the social accounts; 'wordpress' for a self-hosted WordPress site."),
+      app: s("connect: the app id, like gmail, outlook, googlecalendar, calendly, hubspot, pipedrive, salesforce, slack, zendesk, help_scout, notion, googledrive, googlesheets, asana, trello, linear, quickbooks, metaads, googleads, facebook, framer, webflow, wordpress_com or shopify; 'social' for the social accounts; 'wordpress' for a self-hosted WordPress site."),
       text: s("connect: one line on why, like 'Connect your LinkedIn page so I can post it. You only do this once.'"),
       brand: s("post_preview: the name the posts appear under. Defaults to the business."),
       posts: {

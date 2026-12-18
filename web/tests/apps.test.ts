@@ -9,7 +9,40 @@ import type { TeamWorkspace, ToolContext, ToolDef, Trust } from "../src/lib/agen
 import type { Approval, NewApproval } from "../src/lib/approvals.ts";
 import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, verbOf } from "../src/lib/composio/actions.ts";
 import { access, ACTION_TOOL, appToolSource, isAppApproval, missingApp, notConnected, runApproval, SEARCH_TOOL, toolkitOf, type AppToolDeps } from "../src/lib/composio/appAction.ts";
-import { APP_ACCESS, appAction, appArgs, appName, APPS, appsFor, changesApps, changeTitle, DIRECT, DIRECT_APPS, directFor, FRAMER_ACTIONS, groupOf, GROUPS, isAppId, isToolkit, publishes, SHOPIFY_ACTIONS, TOOLKITS, WEBFLOW_ACTIONS, WORDPRESS_COM_ACTIONS } from "../src/lib/composio/catalog.ts";
+import {
+  APP_ACCESS,
+  appAction,
+  appArgs,
+  appName,
+  APPS,
+  appsFor,
+  ASANA_ACTIONS,
+  changesApps,
+  changeTitle,
+  DIRECT,
+  DIRECT_APPS,
+  directFor,
+  FACEBOOK_ACTIONS,
+  FRAMER_ACTIONS,
+  GOOGLEADS_ACTIONS,
+  GOOGLEDRIVE_ACTIONS,
+  GOOGLESHEETS_ACTIONS,
+  groupOf,
+  GROUPS,
+  isAppId,
+  isExtra,
+  isToolkit,
+  LINEAR_ACTIONS,
+  METAADS_ACTIONS,
+  NOTION_ACTIONS,
+  publishes,
+  QUICKBOOKS_ACTIONS,
+  SHOPIFY_ACTIONS,
+  TOOLKITS,
+  TRELLO_ACTIONS,
+  WEBFLOW_ACTIONS,
+  WORDPRESS_COM_ACTIONS,
+} from "../src/lib/composio/catalog.ts";
 import { composioOn, composioUser, connectable } from "../src/lib/composio/composio.ts";
 import { accountLabel, activeAccount, authConfigFor, connectLink, dropAccount, forgetConfigs, readState, signState, STATE_TTL_MS } from "../src/lib/composio/connect.ts";
 import { closeApps, type ConnRow } from "../src/lib/composio/store.ts";
@@ -21,6 +54,8 @@ import { fakeDb } from "./server/fakeDb.ts";
 import { withSoon } from "./soon.ts";
 
 const ENV = { COMPOSIO_API_KEY: KEY, COMPOSIO_BASE_URL: BASE };
+/** The notes, files, projects, bookkeeping and ads apps (047_more_apps.sql), in the catalog's order. */
+const MORE_APPS = ["notion", "googledrive", "googlesheets", "asana", "trello", "linear", "quickbooks", "metaads", "googleads", "facebook"] as const;
 const WS_ID = "11111111-2222-4333-8444-555555555555";
 const OTHER_ID = "11111111-2222-4333-8444-666666666666";
 const WS: TeamWorkspace = { id: WS_ID, name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: new Date(Date.now() + 864e6).toISOString(), period_start: new Date().toISOString() };
@@ -29,10 +64,10 @@ const noWait = async () => {};
 
 // ─────────────── the catalog ───────────────
 
-test("catalog: the fourteen apps the team needs, with their Composio slugs, and the SQL check lists the same ones", () => {
+test("catalog: the twenty-four apps the team needs, with their Composio slugs, and the SQL check lists the same ones", () => {
   assert.deepEqual(
     APPS.map((a) => a.toolkit),
-    ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", "framer", "webflow", "wordpress_com", "shopify"],
+    ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", ...MORE_APPS, "framer", "webflow", "wordpress_com", "shopify"],
   );
   for (const a of APPS) {
     assert.ok(a.name && a.blurb && a.forAgents.length, a.toolkit);
@@ -41,12 +76,12 @@ test("catalog: the fourteen apps the team needs, with their Composio slugs, and 
   }
   // Composio has no app of its own for these. Framer and Webflow take the owner's API key; the rest need our own app.
   assert.deepEqual(APPS.filter((a) => !a.managed).map((a) => a.toolkit), ["help_scout", "framer", "webflow", "wordpress_com", "shopify"]);
-  assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["framer", "API_KEY"], ["webflow", "API_KEY"]]);
+  assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["trello", "OAUTH1"], ["framer", "API_KEY"], ["webflow", "API_KEY"]]);
   // The website builders are their own group on the Apps page, for Archon.
   assert.deepEqual(APPS.filter((a) => a.group === "website").map((a) => [a.toolkit, a.name]), [["framer", "Framer"], ["webflow", "Webflow"], ["wordpress_com", "WordPress.com"], ["shopify", "Shopify"]]);
   assert.deepEqual(GROUPS.at(-1), { id: "website", label: "Website" });
-  // The newest migration that sets the list (020) names the same apps.
-  const sql = readFileSync(new URL("../supabase/020_wordpress.sql", import.meta.url), "utf8");
+  // The newest migration that sets the list (047) names the same apps.
+  const sql = readFileSync(new URL("../supabase/047_more_apps.sql", import.meta.url), "utf8");
   const listed = sql.match(/toolkit in \(([^)]+)\)/)![1].split(",").map((s) => s.trim().replace(/'/g, ""));
   assert.deepEqual(listed.sort(), Object.keys(TOOLKITS).sort());
 });
@@ -56,26 +91,28 @@ test("catalog: each app's own auth config can be set in .env.example (and so in 
   for (const k of ["COMPOSIO_API_KEY", "COMPOSIO_BASE_URL", ...APPS.map((a) => `COMPOSIO_AUTH_CONFIG_${a.toolkit.toUpperCase()}`)]) assert.match(example, new RegExp(`^${k}=$`, "m"), k);
 });
 
-test("access: Alexander reads every app; Cyrus, Cleo, Midas, Irene and Archon use their own apps and may change things; the rest get none", () => {
-  assert.deepEqual(Object.keys(APP_ACCESS).sort(), ["chief", "email", "forms", "sales", "support", "web"]);
+test("access: Alexander reads every app; Cyrus, Cleo, Midas, Irene, Leo and Archon use their own apps and may change things; Theseus gets none", () => {
+  assert.deepEqual(Object.keys(APP_ACCESS).sort(), ["chief", "email", "forms", "sales", "social", "support", "web"]);
   assert.deepEqual(access("chief"), { toolkits: APPS.map((a) => a.toolkit), reads: true });
   assert.deepEqual(access("email"), { toolkits: ["gmail", "outlook"], reads: false });
-  assert.deepEqual(access("forms"), { toolkits: ["googlecalendar", "calendly", "gmail", "outlook"], reads: false });
-  assert.deepEqual(access("sales"), { toolkits: ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce"], reads: false });
-  assert.deepEqual(access("support"), { toolkits: ["gmail", "outlook", "slack", "zendesk", "help_scout"], reads: false });
+  assert.deepEqual(access("forms"), { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "asana", "trello", "linear"], reads: false });
+  assert.deepEqual(access("sales"), { toolkits: ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "googlesheets", "quickbooks"], reads: false });
+  assert.deepEqual(access("support"), { toolkits: ["gmail", "outlook", "slack", "zendesk", "help_scout", "notion", "googledrive"], reads: false });
+  // Leo: the ads and the Facebook Page.
+  assert.deepEqual(access("social"), { toolkits: ["metaads", "googleads", "facebook"], reads: false });
   // Archon: the owner's own site builder.
   assert.deepEqual(access("web"), { toolkits: ["framer", "webflow", "wordpress_com", "shopify"], reads: false });
   // And his own WordPress site, which Morning Telos connects itself.
   assert.deepEqual(directFor("web", false), ["wordpress"]);
   for (const k of ORDER.filter((x) => x !== "web")) assert.deepEqual(directFor(k, false), [], k);
   assert.deepEqual(directFor("web", true), [], "coming soon gets nothing");
-  for (const k of ["social", "seo"] as AgentKey[]) assert.deepEqual(access(k), { toolkits: [], reads: true }, k);
+  assert.deepEqual(access("seo"), { toolkits: [], reads: true });
   // The Apps page's "for" list says the same as the access map.
   for (const a of APPS) assert.deepEqual([...a.forAgents].sort(), ORDER.filter((k) => k !== "chief" && access(k).toolkits.includes(a.toolkit)).sort(), a.toolkit);
   // Every toolkit named is a real one.
   for (const v of Object.values(APP_ACCESS)) if (Array.isArray(v.toolkits)) for (const t of v.toolkits) assert.ok(TOOLKITS[t], t);
   // Who gets the Ask me first or Autopilot setting for apps.
-  assert.deepEqual(ORDER.filter((k) => changesApps(k)), ["sales", "support", "forms", "email", "web"]);
+  assert.deepEqual(ORDER.filter((k) => changesApps(k)), ["sales", "support", "forms", "email", "social", "web"]);
   // A teammate that is coming soon gets nothing, whatever the map says.
   assert.deepEqual(appsFor("sales", true), { toolkits: [], reads: true });
   assert.equal(changesApps("sales", true), false);
@@ -331,7 +368,7 @@ test("app tools: a read runs at once on the workspace's own account; a change is
 
 test("app tools: nothing without the Composio key, for teammates with no apps, for apps not connected or not allowed", async () => {
   assert.deepEqual(await setup({ on: false }).source(ctx("chief")), { tools: [], missing: [] });
-  for (const k of ["social", "seo"] as AgentKey[]) assert.deepEqual(await setup().source(ctx(k)), { tools: [], missing: [] }, k);
+  assert.deepEqual(await setup().source(ctx("seo")), { tools: [], missing: [] });
   await withSoon("sales", async () => assert.deepEqual(await setup().source(ctx("sales")), { tools: [], missing: [] }));
   assert.deepEqual(await setup({ rows: [] }).source(ctx("chief")), { tools: [], missing: [] });
   // An app that needs signing in again is said in the prompt, not offered.
@@ -473,7 +510,7 @@ test("runApproval checks again: a disconnected app, a lost sign-in, a teammate n
   const theirs = setup({ rows: [{ id: "r9", workspace_id: OTHER_ID, toolkit: "gmail", composio_account: "ca_9", status: "active", account_label: null }], access: { sales: { toolkits: ["gmail"], reads: false } } });
   assert.equal((await runApproval(approved(), theirs.deps)).ok, false);
   assert.deepEqual(await runApproval(approved({ agent: "chief" }), setup().deps), { ok: false, text: "This teammate can't make this change any more." });
-  assert.deepEqual(await runApproval(approved({ agent: "social" }), setup().deps), { ok: false, text: "This teammate can't make this change any more." }, "the real map gives Leo no apps");
+  assert.deepEqual(await runApproval(approved({ agent: "social" }), setup().deps), { ok: false, text: "This teammate can't make this change any more." }, "the real map gives Leo no email app");
   await withSoon("sales", async () => assert.deepEqual(await runApproval(approved(), setup().deps), { ok: false, text: "This teammate can't make this change any more." }, "a coming soon teammate"));
   assert.deepEqual(await runApproval(approved(), { ...s.deps, on: false }), { ok: false, text: "Apps aren't set up on the server yet." });
   assert.deepEqual(await runApproval(approved({ tool: "GMAIL_DELETE_MESSAGE" }), s.deps), { ok: false, text: "This change isn't allowed." });
@@ -573,9 +610,9 @@ test("website builders: a listed publish is a change even though Composio hints 
   assert.deepEqual(k("wordpress_com", "WORDPRESS_COM_LIST_CONTENT"), { kind: "read" });
 });
 
-function builderSetup(o: { rows?: string[]; direct?: string[] } = {}) {
+function builderSetup(o: { rows?: string[]; direct?: string[]; tools?: Record<string, FixtureTool[]> } = {}) {
   forgetTools();
-  const c = fakeComposio({ tools: { framer: BUILDERS.framer, webflow: BUILDERS.webflow, wordpress_com: BUILDERS.wordpress_com, shopify: BUILDERS.shopify, gmail: [] } });
+  const c = fakeComposio({ tools: o.tools ?? { framer: BUILDERS.framer, webflow: BUILDERS.webflow, wordpress_com: BUILDERS.wordpress_com, shopify: BUILDERS.shopify, gmail: [] } });
   const user = composioUser(WS_ID);
   const accounts: Record<string, string> = {};
   const rows: ConnRow[] = (o.rows ?? ["framer", "webflow", "wordpress_com"]).map((toolkit, i) => {
@@ -799,4 +836,173 @@ test("Archon with Composio off but WordPress connected: no line telling him to c
     throw new Error("db down");
   };
   assert.equal((await appToolSource(broken.deps)(ctx("web"))).tools.length, 2);
+});
+
+// ─────────────── notes and files, projects, bookkeeping and ads (047_more_apps.sql) ───────────────
+
+const MORE = JSON.parse(readFileSync(new URL("./fixtures/composio-more-apps.json", import.meta.url), "utf8")) as Record<(typeof MORE_APPS)[number], FixtureTool[]>;
+const MORE_LISTS = {
+  notion: NOTION_ACTIONS,
+  googledrive: GOOGLEDRIVE_ACTIONS,
+  googlesheets: GOOGLESHEETS_ACTIONS,
+  asana: ASANA_ACTIONS,
+  trello: TRELLO_ACTIONS,
+  linear: LINEAR_ACTIONS,
+  quickbooks: QUICKBOOKS_ACTIONS,
+  metaads: METAADS_ACTIONS,
+  googleads: GOOGLEADS_ACTIONS,
+  facebook: FACEBOOK_ACTIONS,
+} as const;
+const MS_PER_SECOND = 1000;
+const writesOf = (l: Readonly<Record<string, { kind: string }>>) => Object.keys(l).filter((k) => l[k].kind === "write");
+
+/** Every app has far more actions on Composio than the few it lists. */
+const MIN_REAL_ACTIONS = 40;
+/** A short list per app: a handful of reads and a few changes. */
+const MIN_LIST = 5;
+const MAX_LIST = 13;
+/** An approval card's title fits on one line. */
+const MAX_TITLE = 60;
+const NEVER_WORDS = ["DELETE", "REMOVE", "ARCHIVE", "TRASH", "CLEAR", "SEND", "REFUND"];
+
+/** Checks one app's list against Composio's real actions for it. */
+function checkList(toolkit: (typeof MORE_APPS)[number]) {
+  const list = MORE_LISTS[toolkit];
+  assert.equal(TOOLKITS[toolkit].actions, list, toolkit);
+  assert.ok(TOOLKITS[toolkit].managed, `${toolkit}: Composio has its own app`);
+  // The fixture is Composio's real list without deprecated actions, so a listed action is live there.
+  const real = new Set(MORE[toolkit].map((t) => t.slug));
+  assert.ok(real.size > MIN_REAL_ACTIONS, `${toolkit} has ${real.size} actions`);
+  Object.keys(list).forEach((slug) => assert.ok(real.has(slug), `${slug} is one of Composio's live ${toolkit} actions`));
+  // A short list: mostly reads, a few changes.
+  const n = Object.keys(list).length;
+  assert.ok(n >= MIN_LIST && n <= MAX_LIST, `${toolkit} lists ${n}`);
+  const changes = writesOf(list).length;
+  assert.ok(changes < n - changes, `${toolkit}: mostly reads`);
+  // Every one of Composio's actions sorted: the listed ones as listed, every other one blocked.
+  MORE[toolkit].forEach((t) => assert.equal(kindOf(toolkit, { ...t, description: "" }).kind, list[t.slug]?.kind ?? "blocked", t.slug));
+  Object.entries(list).forEach(([slug, a]) => {
+    NEVER_WORDS.forEach((word) => assert.ok(!slug.includes(word), slug));
+    if (a.kind !== "write") return;
+    assert.ok(a.title.length <= MAX_TITLE && !a.title.includes("_") && !a.title.includes("—") && !a.title.includes("–"), slug);
+    assert.equal(a.title[0], a.title[0].toUpperCase(), slug);
+    assert.equal(changeTitle(toolkit, slug, "x"), a.title);
+  });
+}
+
+test("more apps: each lists a few real Composio actions, not deprecated; every other one is blocked; nothing deletes; changes have plain titles", () => {
+  assert.deepEqual(Object.keys(MORE_LISTS), [...MORE_APPS]);
+  MORE_APPS.forEach(checkList);
+  assert.deepEqual(writesOf(QUICKBOOKS_ACTIONS), ["QUICKBOOKS_CREATE_CUSTOMER", "QUICKBOOKS_CREATE_ESTIMATE", "QUICKBOOKS_CREATE_INVOICE"]);
+  assert.deepEqual(writesOf(METAADS_ACTIONS), ["METAADS_SET_AD_OBJECT_STATUS", "METAADS_UPDATE_CAMPAIGN"]);
+  assert.deepEqual(writesOf(GOOGLEADS_ACTIONS), ["GOOGLEADS_MUTATE_CAMPAIGNS", "GOOGLEADS_MUTATE_CAMPAIGN_BUDGETS"]);
+  assert.deepEqual(writesOf(FACEBOOK_ACTIONS), ["FACEBOOK_CREATE_POST"]);
+  // Sending from QuickBooks, Facebook messages, deleting tasks and campaigns, and GraphQL by hand stay blocked.
+  const blocked: [string, string][] = [
+    ["quickbooks", "QUICKBOOKS_SEND_INVOICE"],
+    ["quickbooks", "QUICKBOOKS_CREATE_PAYMENT"],
+    ["quickbooks", "QUICKBOOKS_CREATE_REFUND_RECEIPT"],
+    ["facebook", "FACEBOOK_SEND_MESSAGE"],
+    ["facebook", "FACEBOOK_DELETE_POST"],
+    ["facebook", "FACEBOOK_PUBLISH_SCHEDULED_POST"],
+    ["metaads", "METAADS_DELETE_CAMPAIGN"],
+    ["metaads", "METAADS_CREATE_CAMPAIGN"],
+    ["googleads", "GOOGLEADS_BATCH_MUTATE"],
+    ["linear", "LINEAR_DELETE_LINEAR_ISSUE"],
+    ["linear", "LINEAR_RUN_QUERY_OR_MUTATION"],
+    ["asana", "ASANA_DELETE_TASK"],
+    ["trello", "TRELLO_UPDATE_CARDS_CLOSED_BY_ID_CARD"],
+    ["notion", "NOTION_ARCHIVE_NOTION_PAGE"],
+    ["googledrive", "GOOGLEDRIVE_CREATE_PERMISSION"],
+    ["googlesheets", "GOOGLESHEETS_CLEAR_VALUES"],
+  ];
+  blocked.forEach(([toolkit, slug]) => assert.equal(kindOf(toolkit, { slug, name: slug, description: "", tags: [] }).kind, "blocked", slug));
+});
+
+test("more apps: in their own groups on the Apps page, before Website; the team uses them when connected and never nags to connect them", () => {
+  assert.deepEqual(
+    GROUPS.map((g) => g.id),
+    ["mail", "calendar", "crm", "chat", "support", "files", "projects", "books", "ads", "website"],
+  );
+  assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Notes and files", "Projects and tasks", "Bookkeeping", "Ads and Facebook"]);
+  assert.deepEqual(MORE_APPS.map((t) => groupOf(t)), ["files", "files", "files", "projects", "projects", "projects", "books", "ads", "ads", "ads"]);
+  MORE_APPS.forEach((t) => assert.equal(isExtra(t), true, t));
+  ["gmail", "hubspot", "framer"].forEach((t) => assert.equal(isExtra(t), false, t));
+  // Midas with nothing connected is told about email, calendar and CRM, not Sheets or QuickBooks.
+  assert.deepEqual(notConnected(access("sales").toolkits, [], true), [
+    "Email (connect Gmail or Outlook in Settings, Apps)",
+    "Calendar and booking (connect Google Calendar or Calendly in Settings, Apps)",
+    "CRM (connect HubSpot, Pipedrive or Salesforce in Settings, Apps)",
+  ]);
+  assert.deepEqual(notConnected(access("social").toolkits, [], true), [], "Leo posts through his social tools without an ad app");
+  assert.deepEqual(notConnected(access("social").toolkits, [], false), []);
+  assert.deepEqual(notConnected(["gmail", "notion"], [], false), ["Gmail (connecting apps isn't ready yet, so do the work here in chat)"]);
+});
+
+test("appArgs: a Meta change can only pause or restart, a Google Ads batch can only update, a Facebook post never goes live at once", () => {
+  assert.deepEqual(appArgs("metaads", "METAADS_SET_AD_OBJECT_STATUS", { object_id: "1", status: "PAUSED" }), { object_id: "1", status: "PAUSED" });
+  assert.deepEqual(appArgs("metaads", "METAADS_SET_AD_OBJECT_STATUS", { object_id: "1", status: "DELETED" }), { object_id: "1" });
+  const budget = { campaign_id: "1", daily_budget: "40" };
+  assert.deepEqual(appArgs("metaads", "METAADS_UPDATE_CAMPAIGN", { ...budget, status: "ARCHIVED" }), budget);
+  const ops = [
+    { operation_type: "update", update: { resource_name: "customers/1/campaigns/2", status: "paused" }, update_mask: "status" },
+    { operation_type: "remove", remove: "customers/1/campaigns/3" },
+    { operation_type: "create", create: { name: "New" } },
+    { operation_type: "update", update: { resource_name: "customers/1/campaigns/4" }, remove: "customers/1/campaigns/4" },
+    "junk",
+  ];
+  assert.deepEqual(appArgs("googleads", "GOOGLEADS_MUTATE_CAMPAIGNS", { customer_id: "1", operations: ops }), {
+    customer_id: "1",
+    operations: [
+      { operation_type: "update", update: { resource_name: "customers/1/campaigns/2", status: "paused" }, update_mask: "status" },
+      { operation_type: "update", update: { resource_name: "customers/1/campaigns/4" } },
+    ],
+  });
+  assert.deepEqual(appArgs("googleads", "GOOGLEADS_MUTATE_CAMPAIGN_BUDGETS", { operations: "x" }), { operations: [] });
+  // A Facebook post is a draft, or scheduled for the time the owner approved.
+  assert.deepEqual(appArgs("facebook", "FACEBOOK_CREATE_POST", { page_id: "1", message: "Hi", published: true }), { page_id: "1", message: "Hi", published: false });
+  const later = { page_id: "1", message: "Hi", scheduled_publish_time: Date.parse("2027-01-04T09:00:00Z") / MS_PER_SECOND };
+  assert.deepEqual(appArgs("facebook", "FACEBOOK_CREATE_POST", later), { ...later, published: false });
+  // Reads and other changes keep their inputs.
+  const q = { query: "SELECT campaign.name FROM campaign" };
+  assert.equal(appArgs("googleads", "GOOGLEADS_SEARCH_GAQL", q), q);
+  const task = { data: { name: "Call Bob" } };
+  assert.equal(appArgs("asana", "ASANA_CREATE_A_TASK", task), task);
+});
+
+test("more apps on the team: Leo's ad change and Midas's invoice wait for the owner and run as checked; Alexander only reads", async () => {
+  const s = builderSetup({ rows: [...MORE_APPS], tools: { ...MORE, gmail: [] } });
+  const leo = await s.source(ctx("social"));
+  const enumOf = (tools: ToolDef[]) => (tool(tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } }).properties.app.enum;
+  assert.deepEqual(enumOf(leo.tools), ["metaads", "googleads", "facebook"]);
+  assert.deepEqual(leo.missing, []);
+  const listed = JSON.parse((await run(leo.tools, SEARCH_TOOL, { app: "Meta Ads" }, ctx("social"))).content);
+  assert.deepEqual(listed.actions.map((a: { action: string }) => a.action).sort(), Object.keys(METAADS_ACTIONS).sort());
+  // A read runs at once.
+  assert.equal((await run(leo.tools, ACTION_TOOL, { app: "metaads", action: "METAADS_GET_INSIGHTS", arguments: { object_id: "act_1" } }, ctx("social"))).isError, undefined);
+  assert.deepEqual(s.c.ran.map((x) => x.slug), ["METAADS_GET_INSIGHTS"]);
+  // Asked to delete a campaign: the status is dropped from the change saved for approval, so nothing is deleted.
+  const del = await run(leo.tools, ACTION_TOOL, { app: "metaads", action: "METAADS_SET_AD_OBJECT_STATUS", arguments: { object_id: "9", status: "DELETED" } }, ctx("social"));
+  assert.ok(del.approval);
+  assert.deepEqual([s.approvals[0].title, s.approvals[0].input], ["Pause or restart a Meta ad or campaign", { object_id: "9" }]);
+  // An approval edited to delete still can't.
+  assert.equal((await runApproval({ workspace_id: WS_ID, agent: "social", product: "metaads", tool: "METAADS_SET_AD_OBJECT_STATUS", input: { object_id: "9", status: "DELETED" } }, s.deps)).ok, true);
+  assert.deepEqual(s.c.ran.at(-1)!.args, { object_id: "9" });
+  // Midas makes an invoice: it waits, under a plain title.
+  const midas = await s.source(ctx("sales"));
+  assert.deepEqual(enumOf(midas.tools), ["googlesheets", "quickbooks"]);
+  const inv = await run(midas.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_INVOICE", arguments: { customer_id: "5", lines: [{ amount: "120.00" }] } }, ctx("sales"));
+  assert.ok(inv.approval);
+  assert.equal(s.approvals.at(-1)!.title, "Make an invoice in QuickBooks");
+  // Cleo and Irene get their own apps; Theseus none.
+  assert.deepEqual(enumOf((await s.source(ctx("forms"))).tools), ["asana", "trello", "linear"]);
+  assert.deepEqual(enumOf((await s.source(ctx("support"))).tools), ["notion", "googledrive"]);
+  assert.deepEqual(await s.source(ctx("seo")), { tools: [], missing: [] });
+  // Alexander reads QuickBooks and every other one, and changes nothing.
+  const alex = await s.source(ctx("chief"));
+  assert.deepEqual(enumOf(alex.tools), [...MORE_APPS]);
+  assert.equal(tool(alex.tools, ACTION_TOOL).write, false);
+  assert.equal((await run(alex.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_GET_PROFIT_AND_LOSS_REPORT", arguments: {} }, ctx("chief"))).isError, undefined);
+  assert.equal((await run(alex.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_INVOICE", arguments: { customer_id: "5", lines: [] } }, ctx("chief"))).isError, true);
+  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: "chief", product: "quickbooks", tool: "QUICKBOOKS_CREATE_INVOICE", input: {} }, s.deps), { ok: false, text: "This teammate can't make this change any more." });
 });

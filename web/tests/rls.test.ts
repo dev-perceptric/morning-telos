@@ -2353,6 +2353,17 @@ test("app_connections takes Shopify (020_wordpress.sql)", async (t) => {
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'wordpress', 'ca_wp1')", [ws]), /app_connections_toolkit_check/);
 });
 
+test("app_connections takes the notes, projects, bookkeeping and ads apps (047_more_apps.sql), and still nothing else", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws } = await team("apps-more");
+  const conn = db;
+  const add = (toolkit: string) => conn.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, $2, $3)", [ws, toolkit, `ca_${toolkit}`]);
+  const apps = ["notion", "googledrive", "googlesheets", "asana", "trello", "linear", "quickbooks", "metaads", "googleads", "facebook"];
+  await Promise.all(apps.map(add));
+  assert.equal((await db.query("select count(*)::int n from app_connections where workspace_id = $1", [ws])).rows[0].n, apps.length);
+  await assert.rejects(add("xero"), /app_connections_toolkit_check/);
+});
+
 // ─────────────── lifecycle emails (018_email_log.sql) ───────────────
 
 test("email_log: server only, and each email once per person, kind and period", async (t) => {
