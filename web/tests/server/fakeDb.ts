@@ -75,7 +75,6 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
       upsert: (p: Row, o: { onConflict: string }) => ((op = "upsert"), (payload = p), (conflict = o.onConflict.split(",").map((k) => k.trim())), q),
       delete: () => ((op = "delete"), q),
       eq: (c: string, v: unknown) => (filters.push((r) => r[c] === v), q),
-      neq: (c: string, v: unknown) => (filters.push((r) => r[c] !== v), q),
       is: (c: string, v: unknown) => (filters.push((r) => (r[c] ?? null) === v), q),
       // Compares as strings, which is right for ISO times and same-length ids.
       gte: (c: string, v: unknown) => (filters.push((r) => r[c] != null && String(r[c]) >= String(v)), q),

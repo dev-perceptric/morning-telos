@@ -12,7 +12,6 @@ import type { EffectivePlan } from "@/lib/plans";
 import { PLANS } from "@/lib/plans";
 import { isStaffPlan, MAX_TRIAL_DAYS, PLAN_ORDER, planPatch, readDays, searchWorkspaces, STAFF_PLANS, trialEndingSoon, type StaffAction, type StaffApproval, type StaffJob, type StaffReport, type StaffService, type StaffSite, type StaffSummary, type StaffWorkspace } from "@/lib/staff";
 import { OpenReports, StaffSitePanel } from "./StaffSite";
-import { StaffLinkedInIps } from "./StaffLinkedIn";
 import { AGENTS, isAgentKey } from "@/lib/team";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
@@ -148,7 +147,6 @@ export function StaffPage({ sb, id }: { sb: SupabaseClient; id: string | null })
           </div>
         </div>
       </Section>
-      {data ? <StaffLinkedInIps sb={sb} /> : null}
     </>
   );
 }

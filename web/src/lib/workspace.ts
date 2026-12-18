@@ -39,8 +39,6 @@ export const NEEDS = {
   approve: "editor",
   viewApps: "viewer",
   connectApps: "admin",
-  // Each person connects their own LinkedIn; admins can disconnect anyone's.
-  connectLinkedIn: "editor",
 } as const satisfies Record<string, Role>;
 export type Action = keyof typeof NEEDS;
 
