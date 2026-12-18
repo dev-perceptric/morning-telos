@@ -14,8 +14,9 @@
 set -euo pipefail
 
 # Keys GitHub Actions sends on stdin, one NAME=value per line (only MOLTSETS_API_KEY for now). Read first, before
-# anything else can take stdin. A newer copy of this script (below) gets them through GIVEN_MOLTSETS_KEY.
-if [ -z "${DEPLOY_TMP:-}" ] && [ ! -t 0 ]; then
+# anything else can take stdin. A newer copy of this script (below) gets them through GIVEN_MOLTSETS_KEY, or reads
+# stdin itself when the older copy on the server doesn't know to read it.
+if [ -z "${GIVEN_MOLTSETS_KEY:-}" ] && [ ! -t 0 ]; then
   while IFS= read -r -t 5 line; do
     case "$line" in MOLTSETS_API_KEY=?*) export "GIVEN_MOLTSETS_KEY=${line#MOLTSETS_API_KEY=}" ;; esac
   done || true
