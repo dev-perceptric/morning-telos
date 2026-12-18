@@ -366,3 +366,30 @@ export function bookingAnswerEmail(b: { name: string; business: string; when: st
     footer: { text: `Sent because you asked ${business} for a time on their website.` },
   });
 }
+
+/** How much of a LinkedIn note the inbox preview shows. */
+const LINKEDIN_PREVIEW = 160;
+
+/** Something about a LinkedIn account that the owner should know (src/lib/linkedin/jobs.ts): restricted, or invites paused. */
+export function linkedinNoticeEmail(o: { email: string; workspace: string; appUrl: string }, text: string): Email {
+  return renderEmail({
+    subject: "Midas: a note about your LinkedIn",
+    preview: clip(text, LINKEDIN_PREVIEW),
+    title: "A note about LinkedIn",
+    blocks: [{ t: "p", text }, { t: "small", text: "You see your LinkedIn limits and what Midas sent in Settings, LinkedIn." }],
+    button: { label: "Open Settings", url: `${o.appUrl}/settings/linkedin` },
+    footer: { text: `Sent to ${o.email} because you work in ${clip(o.workspace)} on Morning Telos and Midas sends on LinkedIn there.` },
+  });
+}
+
+/** The daily LinkedIn check failed (src/lib/linkedin/jobs.ts linkedinCanary). Sent to our staff. */
+export function linkedinCanaryEmail(text: string, appUrl: string): Email {
+  return renderEmail({
+    subject: "LinkedIn check failed",
+    preview: clip(text, LINKEDIN_PREVIEW),
+    title: "The daily LinkedIn check failed",
+    blocks: [{ t: "p", text }],
+    button: { label: "Open the Staff console", url: `${appUrl}/staff` },
+    footer: { text: "Sent to the Morning Telos team because LINKEDIN_CANARY_ACCOUNT is set." },
+  });
+}

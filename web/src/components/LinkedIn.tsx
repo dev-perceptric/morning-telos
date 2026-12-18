@@ -9,14 +9,14 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
-import { statusLook, type AccountStatus } from "@/lib/linkedin/limits";
+import { clampLimit, LIMIT_SPECS, limitsOf, statusLook, usageLines, type AccountStatus, type AccountUse, type Limits } from "@/lib/linkedin/limits";
 import { can } from "@/lib/workspace";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { NetworkMark } from "./Social";
 import { Empty, ErrorText, input, label, Notice } from "./ui";
 
-type Account = {
+type Account = AccountUse & {
   id: string;
   user_id: string;
   display_name: string | null;
@@ -27,7 +27,7 @@ type Account = {
   limits: unknown;
   warm_from: string | null;
 };
-type Data = { accounts: Account[]; emails: Map<string, string>; live: boolean };
+type Data = { accounts: Account[]; emails: Map<string, string>; live: boolean; limits: Limits };
 
 const LOGO_SIZE = 30;
 const STEPS = [
@@ -40,13 +40,16 @@ const WARNING = "LinkedIn can limit or close accounts that use automation. Midas
 
 async function loadLinkedIn(sb: SupabaseClient, ws: string): Promise<Data> {
   const [accounts, members, workspace] = await Promise.all([
-    sb.from("linkedin_accounts_list").select("id, user_id, display_name, profile_url, status, state_reason, invites_paused_until, limits, warm_from").eq("workspace_id", ws).neq("status", "off").order("display_name"),
+    sb
+      .from("linkedin_accounts_list")
+      .select("id, user_id, display_name, profile_url, status, state_reason, invites_paused_until, limits, warm_from, invites_today, messages_today, invites_week, messages_week, pending_invites, invites_waiting, queued").eq("workspace_id", ws).neq("status", "off").order("display_name"),
     sb.from("workspace_members").select("user_id, email").eq("workspace_id", ws),
-    sb.from("workspaces").select("linkedin_live").eq("id", ws).maybeSingle(),
+    sb.from("workspaces").select("linkedin_live, linkedin_limits").eq("id", ws).maybeSingle(),
   ]);
   if (accounts.error) throw new Error("Couldn't load LinkedIn. Try again.");
   const emails = new Map(((members.data ?? []) as { user_id: string; email: string | null }[]).map((m) => [m.user_id, m.email ?? ""]));
-  return { accounts: (accounts.data ?? []) as Account[], emails, live: Boolean((workspace.data as { linkedin_live?: boolean } | null)?.linkedin_live) };
+  const w = workspace.data as { linkedin_live?: boolean; linkedin_limits?: unknown } | null;
+  return { accounts: (accounts.data ?? []) as Account[], emails, live: Boolean(w?.linkedin_live), limits: limitsOf(w?.linkedin_limits) };
 }
 
 function StatusTag({ a }: { a: Account }) {
@@ -161,6 +164,13 @@ function AccountRow({ a, who, mine, canDisconnect, onReconnect, onDisconnect }: 
         )}
         <small className="wrap">{mine ? "You" : who}</small>
         {a.state_reason && a.status !== "live" ? <small className="wrap">{a.state_reason}</small> : null}
+        {a.status === "live"
+          ? usageLines(a).map((line) => (
+              <small key={line} className="wrap block">
+                {line}
+              </small>
+            ))
+          : null}
       </span>
       <StatusTag a={a} />
       {mine ? (
@@ -191,6 +201,67 @@ function AccountRow({ a, who, mine, canDisconnect, onReconnect, onDisconnect }: 
         </button>
       ) : null}
     </div>
+  );
+}
+
+/** The workspace's LinkedIn limits, for every account in it (linkedin_set_limits). Owners and admins change them. */
+function LimitsForm({ sb, ws, limits, admin, onSaved }: { sb: SupabaseClient; ws: Workspace; limits: Limits; admin: boolean; onSaved: () => void }) {
+  const [draft, setDraft] = useState<Record<string, string>>(() => Object.fromEntries(LIMIT_SPECS.map((x) => [x.key, String(limits[x.key])])));
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [saved, setSaved] = useState(false);
+  const save = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setBusy(true);
+    setError("");
+    setSaved(false);
+    const next = Object.fromEntries(LIMIT_SPECS.map((x) => [x.key, clampLimit(x, draft[x.key] ?? "", limits[x.key])]));
+    const { error: err } = await sb.rpc("linkedin_set_limits", { p_ws: ws.id, p_limits: next });
+    setBusy(false);
+    if (err) return setError("That didn't save. Try again.");
+    setSaved(true);
+    onSaved();
+  };
+  return (
+    <section className="mb-4">
+      <div className="sh">
+        <h2>Limits</h2>
+      </div>
+      <form className="card pad flex flex-col gap-3" onSubmit={save}>
+        <p className="hint-s">Midas stays under these on every LinkedIn in this workspace. New accounts start at 5 invites a day and add 2 a day up to the limit. LinkedIn allows at most 25 invites and 80 messages a day here.</p>
+        <div className="row2">
+          {LIMIT_SPECS.map((x) => (
+            <div key={x.key}>
+              <label className={label} htmlFor={`li-${x.key}`}>
+                {x.label}
+                {x.unit ? ` (${x.unit})` : ""}
+              </label>
+              <input
+                id={`li-${x.key}`}
+                className={input}
+                type="number"
+                min={x.min}
+                max={x.max}
+                disabled={!admin || busy}
+                value={draft[x.key] ?? ""}
+                onChange={(e) => setDraft((d) => ({ ...d, [x.key]: e.target.value }))}
+              />
+            </div>
+          ))}
+        </div>
+        {error ? <ErrorText>{error}</ErrorText> : null}
+        {saved ? <Notice>Saved. Midas uses the new limits from his next send.</Notice> : null}
+        {admin ? (
+          <div>
+            <button type="submit" className="btn primary" disabled={busy}>
+              {busy ? "Saving" : "Save limits"}
+            </button>
+          </div>
+        ) : (
+          <small className="hint-s">Only owners and admins can change these.</small>
+        )}
+      </form>
+    </section>
   );
 }
 
@@ -264,6 +335,7 @@ export function LinkedInSettings({ sb, ws, userId }: { sb: SupabaseClient; ws: W
           ))}
         </div>
       ) : null}
+      {data.accounts.length ? <LimitsForm key={JSON.stringify(data.limits)} sb={sb} ws={ws} limits={data.limits} admin={admin} onSaved={reload} /> : null}
       {!data.accounts.length && !canConnect ? (
         <section className="card">
           <Empty title="No LinkedIn connected">Editors and admins can connect their own LinkedIn here.</Empty>

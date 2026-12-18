@@ -57,6 +57,7 @@ let db: ReturnType<typeof fakeDb>;
 let claims: Record<string, unknown>[];
 let stale: Record<string, unknown>[];
 let linkedinClaims: Record<string, unknown>[];
+let sendClaims: Record<string, unknown>[];
 
 beforeEach(() => {
   answer = null;
@@ -86,6 +87,9 @@ beforeEach(() => {
   // supabase/044_linkedin_inbox.sql: no LinkedIn inbox is due a read.
   linkedinClaims = [];
   db.rpcs.linkedin_sync_claim = (args) => (linkedinClaims.push(args), []);
+  // supabase/045_linkedin_send.sql: no approved LinkedIn send is due.
+  sendClaims = [];
+  db.rpcs.linkedin_send_claim = (args) => (sendClaims.push(args), []);
   auth.db = db;
 });
 
@@ -225,4 +229,14 @@ test("each tick reads the LinkedIn inboxes that are due, even when the job queue
   const res = await call({ Authorization: `Bearer ${SECRET}` });
   assert.equal(res.status, 500);
   assert.equal(linkedinClaims.length, 2);
+});
+
+test("each tick runs the approved LinkedIn sends that are due, even when the job queue fails", async () => {
+  db.tables.jobs = [];
+  await call({ Authorization: `Bearer ${SECRET}` });
+  assert.deepEqual(sendClaims, [{ p_limit: 4 }]);
+  const rpc = db.rpc;
+  db.rpc = async (name: string, args: Record<string, unknown> = {}) => (name === "claim_jobs" ? { data: null, error: { message: "Queue down" } } : rpc(name, args));
+  await call({ Authorization: `Bearer ${SECRET}` });
+  assert.equal(sendClaims.length, 2);
 });

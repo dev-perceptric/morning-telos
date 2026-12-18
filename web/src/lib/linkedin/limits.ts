@@ -73,3 +73,36 @@ export function linkedinBannerText(status: string | null | undefined): string | 
   if (status === "reconnect") return "LinkedIn signed you out. Connect it again in Settings so LinkedIn replies from your leads keep coming in.";
   return null;
 }
+
+/** One account's use, as linkedin_accounts_list (045) gives it. */
+export type AccountUse = {
+  limits: unknown;
+  warm_from: string | null;
+  invites_paused_until: string | null;
+  invites_today: number;
+  messages_today: number;
+  invites_week: number;
+  messages_week: number;
+  pending_invites: number | null;
+  invites_waiting: number;
+  queued: number;
+};
+
+const plural = (n: number, one: string, many: string) => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
+const PAUSE_FORMAT: Intl.DateTimeFormatOptions = { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" };
+
+/** The lines Settings, LinkedIn shows under an account: today, this week, what waits, warm-up and a pause. */
+export function usageLines(a: AccountUse, now = Date.now()): string[] {
+  const l = limitsOf(a.limits);
+  const cap = warmCap(l.invites_day, a.warm_from, now);
+  const lines = [
+    `Today: ${a.invites_today} of ${cap} invites, ${a.messages_today} of ${l.messages_day} messages.`,
+    `This week: ${a.invites_week} of ${l.invites_week} invites, ${plural(a.messages_week, "message", "messages")}.`,
+  ];
+  if (cap < l.invites_day) lines.push(`Warming up: ${cap} invites a day now, 2 more each day, up to ${l.invites_day}.`);
+  if (a.invites_paused_until && Date.parse(a.invites_paused_until) > now) lines.push(`Invites paused until ${new Date(a.invites_paused_until).toLocaleString("en-US", PAUSE_FORMAT)}. LinkedIn refused too many. Messages still go.`);
+  if (a.queued) lines.push(`${plural(a.queued, "send waits", "sends wait")} in the queue.`);
+  if (a.invites_waiting) lines.push(`${plural(a.invites_waiting, "invite waits", "invites wait")} for an answer. Midas withdraws them after ${l.withdraw_days} days.`);
+  if (a.pending_invites !== null && a.pending_invites > PENDING_WARN) lines.push(`${a.pending_invites} invites are pending on LinkedIn. LinkedIn may limit accounts with over ${PENDING_WARN}, so send fewer for a while.`);
+  return lines;
+}
