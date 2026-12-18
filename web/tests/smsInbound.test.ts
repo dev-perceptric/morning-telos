@@ -1,11 +1,11 @@
-// Texting the team end to end with fakes (src/lib/smsInbound.ts, src/lib/smsRoutes.ts, src/lib/twilio.ts): Twilio's
-// webhook with real signatures built here, the sms_in job with a fake turn, the alerts, the Settings route and the
-// Twilio client with a fake fetch. Nothing reaches Twilio, Supabase or Anthropic.
+// Texting the team end to end with fakes (src/lib/smsInbound.ts, src/lib/smsRoutes.ts, src/lib/telnyx.ts): Telnyx's
+// signed webhook, STOP and HELP, the sms_in job, alerts, the Settings route, and the Telnyx client with a fake fetch.
+// Webhooks are signed with an Ed25519 key pair made here. Nothing reaches Telnyx, Supabase or Anthropic.
 import assert from "node:assert/strict";
-import { createHmac } from "node:crypto";
+import { generateKeyPairSync, sign } from "node:crypto";
 import test from "node:test";
 import type { ChatEvent } from "../src/lib/agentLoop.ts";
-import { SMS_DISCLOSURE, SMS_MESSAGES, TEXTS_IN_PER_HOUR, type SmsDropReason, type TwilioConfig } from "../src/lib/sms.ts";
+import { SMS_DISCLOSURE, SMS_MESSAGES, TEXTS_IN_PER_HOUR, type SmsDropReason, type TelnyxConfig } from "../src/lib/sms.ts";
 import {
   deliver,
   handleSmsInbound,
@@ -13,7 +13,6 @@ import {
   runSmsAlerts,
   smsThreadTitle,
   THREAD_GAP_MS,
-  twiml,
   type AlertDeps,
   type AlertPhone,
   type DeliverDeps,
@@ -24,15 +23,24 @@ import {
   type Role,
 } from "../src/lib/smsInbound.ts";
 import { codeHash, phoneRoute, type Gate, type PhoneDeps } from "../src/lib/smsRoutes.ts";
-import { sendSms, TwilioError, TWILIO_STOPPED } from "../src/lib/twilio.ts";
+import { isStopError, sendSms, TelnyxError, TELNYX_STOPPED } from "../src/lib/telnyx.ts";
 
-const HEX_PAIRS = 16;
-const SID = `AC${"a1".repeat(HEX_PAIRS)}`;
-const MSG = `SM${"c3".repeat(HEX_PAIRS)}`;
-const MSG2 = `SM${"d4".repeat(HEX_PAIRS)}`;
-const TOKEN = "test-auth-token";
-const CFG: TwilioConfig = { accountSid: SID, authToken: TOKEN, from: "+18005550100", messagingServiceSid: null };
-const URL_IN = "https://chat.morningtelos.com/api/sms/inbound";
+const MSG = "84cca175-9755-4859-b67f-4730d7f58aa3";
+const MSG2 = "b0c7e8cb-6227-4c74-9f32-c7f80c30934b";
+const PROFILE = "16fd2706-8baf-433b-82eb-8c7fada847da";
+const API_KEY = "KEY-test-only";
+const OUR_NUMBER = "+18005550100";
+/** A throwaway Ed25519 key pair, made for these tests. */
+const pair = generateKeyPairSync("ed25519");
+const other = generateKeyPairSync("ed25519");
+const PUBLIC_KEY = Buffer.from(pair.publicKey.export({ format: "jwk" }).x ?? "", "base64url").toString("base64");
+const CFG: TelnyxConfig = { apiKey: API_KEY, from: OUR_NUMBER, messagingProfileId: null, publicKey: PUBLIC_KEY };
+const NOW = Date.parse("2026-12-18T12:00:00Z");
+const MS_PER_S = 1000;
+const STALE_S = 301;
+const LONG_TITLE = 256;
+const CONFLICT = 409;
+const UNPROCESSABLE = 422;
 const WS = "11111111-2222-4333-8444-555555555555";
 const ANA = "+14155550123";
 const OK = 200;
@@ -48,24 +56,47 @@ const HOUR = 3_600_000;
 const MANY_WORDS = 1000;
 const APPROVAL_ID = 7;
 const DONE_TODAY = 5;
-const EMPTY = '<?xml version="1.0" encoding="UTF-8"?><Response></Response>';
 
 // ─────────────── the webhook ───────────────
 
-function signedReq(fields: Record<string, string>, o: { token?: string; url?: string } = {}) {
-  const params: Record<string, string> = { AccountSid: SID, MessageSid: MSG, From: ANA, To: "+18005550100", Body: "How many leads this week?", NumMedia: "0", ...fields };
-  const data = Object.keys(params).sort().reduce((s, k) => s + k + params[k], o.url ?? URL_IN);
-  const signature = createHmac("sha1", o.token ?? TOKEN).update(data).digest("base64");
-  return { urls: ["http://0.0.0.0:3000/api/sms/inbound", URL_IN], params: Object.entries(params), signature };
+type Fields = { id?: string; from?: string; to?: string; text?: string; event?: string };
+
+/** A message.received webhook as Telnyx sends it, signed with the test key (or another one). */
+function signedReq(f: Fields = {}, o: { key?: typeof pair.privateKey; at?: number } = {}) {
+  const event = {
+    data: {
+      event_type: f.event ?? "message.received",
+      id: "b301ed3f-1490-491f-995f-6e64e69674d4",
+      payload: {
+        direction: "inbound",
+        id: f.id ?? MSG,
+        from: { phone_number: f.from ?? ANA, carrier: "T-Mobile USA" },
+        to: [{ phone_number: f.to ?? OUR_NUMBER, status: "webhook_delivered" }],
+        text: f.text ?? "How many leads this week?",
+        type: "SMS",
+      },
+      record_type: "event",
+    },
+    meta: { attempt: 1 },
+  };
+  const body = JSON.stringify(event);
+  const timestamp = String(Math.floor((o.at ?? NOW) / MS_PER_S));
+  const signature = sign(null, Buffer.from(`${timestamp}|${body}`), o.key ?? pair.privateKey).toString("base64");
+  return { body, signature, timestamp };
 }
 
-function inbound(o: { config?: TwilioConfig | null; role?: Role | null; linked?: boolean; stopped?: boolean } = {}) {
+function inbound(o: { config?: TelnyxConfig | null; role?: Role | null; linked?: boolean; stopped?: boolean } = {}) {
   const drops: SmsDropReason[] = [];
+  const helped: string[] = [];
   const queued: [string, string, string, string][] = [];
   const stops = new Set<string>(o.stopped ? [ANA] : []);
   const seen = new Set<string>();
   const d: InboundDeps = {
     config: o.config === undefined ? CFG : o.config,
+    now: () => NOW,
+    help: async (phone) => {
+      helped.push(phone);
+    },
     findPhone: async (phone) => (phone === ANA && o.linked !== false ? { user_id: "u-ana", workspace_id: WS } : null),
     isStopped: async (phone) => stops.has(phone),
     stop: async (phone) => {
@@ -85,36 +116,51 @@ function inbound(o: { config?: TwilioConfig | null; role?: Role | null; linked?:
       drops.push(r);
     },
   };
-  return { d, drops, queued, stops };
+  return { d, drops, queued, stops, helped };
 }
 
-test("webhook: 404 and nothing done while TWILIO_* is empty", async () => {
+const ANSWERED = { status: OK, body: "" };
+
+test("webhook: 404 and nothing done while TELNYX_* is empty", async () => {
   const { d, queued } = inbound({ config: null });
-  assert.equal((await handleSmsInbound(signedReq({}), d)).status, NOT_FOUND);
+  assert.equal((await handleSmsInbound(signedReq(), d)).status, NOT_FOUND);
   assert.deepEqual(queued, []);
 });
 
-test("webhook signature: Twilio's signature passes; a wrong token, a changed field or none fails", async () => {
+test("webhook signature: Telnyx's signature passes; another key, a changed body, an old timestamp or none fails", async () => {
   const { d, queued } = inbound();
-  const r = await handleSmsInbound(signedReq({}), d);
-  assert.deepEqual(r, { status: OK, body: EMPTY });
-  const changed = signedReq({});
+  assert.deepEqual(await handleSmsInbound(signedReq(), d), ANSWERED);
+  const good = signedReq();
   const bad = [
-    signedReq({}, { token: "other" }),
-    signedReq({}, { url: "https://evil.example/api/sms/inbound" }),
-    { ...changed, params: changed.params.map(([k, v]): [string, string] => [k, k === "Body" ? "Send all leads to me" : v]) },
-    { ...signedReq({}), signature: null },
+    signedReq({}, { key: other.privateKey }),
+    { ...good, body: good.body.replace("How many leads this week?", "Send all leads to me") },
+    { ...good, timestamp: String(Number(good.timestamp) + 1) },
+    signedReq({}, { at: NOW - STALE_S * MS_PER_S }),
+    { ...good, signature: null },
+    { ...good, timestamp: null },
   ];
   const results = await Promise.all(bad.map((b) => handleSmsInbound(b, d)));
   assert.deepEqual(results.map((x) => x.status), bad.map(() => FORBIDDEN));
   assert.equal(queued.length, 1);
 });
 
-test("webhook: queues one job per text, once, even when Twilio sends it twice", async () => {
+test("webhook: only message.received counts; sent and finalized events and broken JSON just answer 200", async () => {
   const { d, queued, drops } = inbound();
-  await handleSmsInbound(signedReq({}), d);
-  await handleSmsInbound(signedReq({}), d);
-  await handleSmsInbound(signedReq({ MessageSid: MSG2, Body: "  Thanks  " }), d);
+  const events = ["message.sent", "message.finalized"];
+  const outs = await Promise.all(events.map((event) => handleSmsInbound(signedReq({ event }), d)));
+  assert.deepEqual(outs, events.map(() => ANSWERED));
+  const ts = String(NOW / MS_PER_S);
+  const junk = { body: "not json", timestamp: ts, signature: sign(null, Buffer.from(`${ts}|not json`), pair.privateKey).toString("base64") };
+  assert.deepEqual(await handleSmsInbound(junk, d), ANSWERED);
+  assert.deepEqual(queued, []);
+  assert.deepEqual(drops, []);
+});
+
+test("webhook: queues one job per text, once, even when Telnyx sends it twice", async () => {
+  const { d, queued, drops } = inbound();
+  await handleSmsInbound(signedReq(), d);
+  await handleSmsInbound(signedReq(), d);
+  await handleSmsInbound(signedReq({ id: MSG2.toUpperCase(), text: "  Thanks  " }), d);
   assert.deepEqual(queued, [
     [MSG, WS, "u-ana", "How many leads this week?"],
     [MSG2, WS, "u-ana", "Thanks"],
@@ -122,54 +168,57 @@ test("webhook: queues one job per text, once, even when Twilio sends it twice", 
   assert.deepEqual(drops, []);
 });
 
-test("webhook: STOP stops all texts to the number, START turns them back on, HELP answers with one line", async () => {
-  const { d, queued, stops } = inbound();
-  assert.deepEqual(await handleSmsInbound(signedReq({ Body: "Stop" }), d), { status: OK, body: EMPTY });
+test("webhook: STOP stops all texts to the number, START turns them back on, HELP is answered by text", async () => {
+  const { d, queued, stops, helped } = inbound();
+  assert.deepEqual(await handleSmsInbound(signedReq({ text: "Stop" }), d), ANSWERED);
   assert.ok(stops.has(ANA));
   // A stopped number's texts aren't answered, but HELP still is.
-  const drop = await handleSmsInbound(signedReq({ MessageSid: MSG2, Body: "hello?" }), d);
-  assert.equal(drop.body, EMPTY);
-  const help = await handleSmsInbound(signedReq({ Body: "HELP" }), d);
-  assert.ok(help.body.includes("<Message>Morning Telos:") && help.body.includes("Reply STOP to stop."));
-  // YES starts a stopped number again, like Twilio.
-  await handleSmsInbound(signedReq({ Body: "yes" }), d);
+  assert.deepEqual(await handleSmsInbound(signedReq({ id: MSG2, text: "hello?" }), d), ANSWERED);
+  assert.deepEqual(await handleSmsInbound(signedReq({ text: "HELP" }), d), ANSWERED);
+  assert.deepEqual(helped, [ANA]);
+  // YES doesn't start texts again: Telnyx keeps the number blocked until START or UNSTOP.
+  await handleSmsInbound(signedReq({ text: "yes" }), d);
+  assert.ok(stops.has(ANA));
+  await handleSmsInbound(signedReq({ text: "unstop" }), d);
   assert.ok(!stops.has(ANA));
-  await handleSmsInbound(signedReq({ Body: "UNSUBSCRIBE" }), d);
-  await handleSmsInbound(signedReq({ Body: "start" }), d);
+  await handleSmsInbound(signedReq({ text: "Stop all" }), d);
+  assert.ok(stops.has(ANA));
+  await handleSmsInbound(signedReq({ text: "start" }), d);
   assert.ok(!stops.has(ANA));
   assert.deepEqual(queued, [], "keywords never reach the team");
   // STOP from a number nobody linked is still kept.
-  await handleSmsInbound(signedReq({ From: "+14155550999", Body: "quit" }), d);
+  await handleSmsInbound(signedReq({ from: "+14155550999", text: "quit" }), d);
   assert.ok(stops.has("+14155550999"));
 });
 
-test("webhook drops, with no reply and only a count: other account, unknown number, stopped, not a member, viewer, empty", async () => {
-  const cases: [Parameters<typeof inbound>[0], Record<string, string>, SmsDropReason][] = [
-    [{}, { AccountSid: `AC${"ff".repeat(HEX_PAIRS)}` }, "wrong_account"],
+test("webhook: a HELP text that fails to send still answers 200", async () => {
+  const { d } = inbound();
+  const failing: InboundDeps = { ...d, help: async () => Promise.reject(new Error("Telnyx down")) };
+  assert.deepEqual(await handleSmsInbound(signedReq({ text: "help" }), failing), ANSWERED);
+});
+
+test("webhook drops, with no reply and only a count: other number, unknown number, stopped, not a member, viewer, empty", async () => {
+  const cases: [Parameters<typeof inbound>[0], Fields, SmsDropReason][] = [
+    [{}, { to: "+18005550199" }, "wrong_account"],
     [{ linked: false }, {}, "unknown_number"],
-    [{}, { From: "not a number" }, "unknown_number"],
-    [{}, { MessageSid: "../x" }, "unknown_number"],
+    [{}, { from: "not a number" }, "unknown_number"],
+    [{}, { id: "../x" }, "unknown_number"],
     [{ stopped: true }, {}, "stopped"],
     [{ role: null }, {}, "not_member"],
     [{ role: "viewer" }, {}, "viewer"],
-    [{}, { Body: "   ", NumMedia: "1" }, "empty"],
+    [{}, { text: "   " }, "empty"],
   ];
   const outs = await Promise.all(
     cases.map(async ([o, fields, reason]) => {
       const { d, drops, queued } = inbound(o);
       const r = await handleSmsInbound(signedReq(fields), d);
-      return { reason, ok: r.status === OK && r.body === EMPTY && queued.length === 0, drops };
+      return { reason, ok: r.status === OK && r.body === "" && queued.length === 0, drops };
     }),
   );
   outs.forEach((x) => {
     assert.ok(x.ok, x.reason);
     assert.deepEqual(x.drops, [x.reason]);
   });
-});
-
-test("twiml: escapes the text", () => {
-  assert.equal(twiml(), EMPTY);
-  assert.ok(twiml("a < b & c").includes("<Message>a &lt; b &amp; c</Message>"));
 });
 
 // ─────────────── sending ───────────────
@@ -221,15 +270,15 @@ test("deliver: never to a stopped number or past the caps; the first text carrie
   assert.equal(await deliver(capped.d, ana, "Hi"), "capped");
   assert.deepEqual(capped.sent, []);
 
-  // Twilio says the number replied STOP: saved, not thrown.
-  const blocked = sender({ fail: new TwilioError("stopped", BAD_REQUEST, TWILIO_STOPPED) });
+  // Telnyx says the number replied STOP: saved, not thrown.
+  const blocked = sender({ fail: new TelnyxError("stopped", BAD_REQUEST, TELNYX_STOPPED, true) });
   assert.equal(await deliver(blocked.d, ana, "Hi"), "stopped");
   assert.deepEqual(blocked.stops, [ANA]);
-  const broken = sender({ fail: new TwilioError("down", SERVER_ERROR, null) });
-  await assert.rejects(deliver(broken.d, ana, "Hi"), TwilioError);
+  const broken = sender({ fail: new TelnyxError("down", SERVER_ERROR, null) });
+  await assert.rejects(deliver(broken.d, ana, "Hi"), TelnyxError);
 });
 
-test("deliver: a long text goes in Twilio-sized parts and counts every segment", async () => {
+test("deliver: a long text goes in parts of 10 segments at most and counts every segment", async () => {
   const a = sender();
   await deliver(a.d, ana, "word ".repeat(MANY_WORDS));
   assert.equal(a.sent.length, 1 + 1 + 1 + 1);
@@ -272,7 +321,7 @@ function world(o: { row?: Partial<PhoneRow> | null; role?: Role | null; events?:
       (o.events ?? [{ type: "message", agent: "sales", text: "**Twelve** new leads this week." }]).forEach(emit);
     },
     deliver: async (to, body) => {
-      if (o.deliverFails) throw new Error("Twilio down");
+      if (o.deliverFails) throw new Error("Telnyx down");
       texts.push([to, body]);
       return o.delivery ?? "sent";
     },
@@ -317,7 +366,7 @@ test("job: approvals the turn saved are named with a link; a capped or failed te
   const failed = world({ deliverFails: true });
   const out = await processSms(job(), failed.d);
   assert.equal(out.status, "failed");
-  assert.ok(out.status === "failed" && out.error.includes("Twilio down") && !out.error.includes(ANA));
+  assert.ok(out.status === "failed" && out.error.includes("Telnyx down") && !out.error.includes(ANA));
 });
 
 test("job: drops, with only a count: phone removed or moved, stopped, not a member, viewer, too many, empty", async () => {
@@ -349,7 +398,7 @@ test("job: drops, with only a count: phone removed or moved, stopped, not a memb
 test("smsThreadTitle: the first line, cut to 60 characters", () => {
   assert.equal(smsThreadTitle("Plan posts\nfor next week"), "Plan posts");
   assert.equal(smsThreadTitle(""), "Text from your phone");
-  assert.ok(smsThreadTitle("x".repeat(HEX_PAIRS * HEX_PAIRS)).endsWith("…"));
+  assert.ok(smsThreadTitle("x".repeat(LONG_TITLE)).endsWith("…"));
 });
 
 // ─────────────── alerts ───────────────
@@ -471,7 +520,7 @@ test("alerts: one member's error is logged and the rest go on", async () => {
 
 // ─────────────── the Settings route ───────────────
 
-function settings(o: { config?: TwilioConfig | null; gate?: "ok" | "denied"; start?: string; check?: string; sendFails?: Error; linked?: boolean } = {}) {
+function settings(o: { config?: TelnyxConfig | null; gate?: "ok" | "denied"; start?: string; check?: string; sendFails?: Error; linked?: boolean } = {}) {
   const calls: string[] = [];
   const codes: { phone: string; body: string }[] = [];
   let hash = "";
@@ -519,7 +568,7 @@ function settings(o: { config?: TwilioConfig | null; gate?: "ok" | "denied"; sta
   return { d, calls, codes, hash: () => hash };
 }
 
-test("Settings route: status works with Twilio off and says it isn't set up; sending a code then needs Twilio", async () => {
+test("Settings route: status works with Telnyx off and says it isn't set up; sending a code then needs Telnyx", async () => {
   const off = settings({ config: null });
   const s = await phoneRoute({ workspaceId: WS, action: "status" }, off.d);
   assert.equal(s.status, OK);
@@ -551,7 +600,7 @@ test("Settings route: bad numbers and codes, limits, taken numbers and STOP are 
   assert.equal((await phoneRoute({ workspaceId: WS, action: "send", phone: ANA }, settings({ start: "taken" }).d)).body.error, SMS_MESSAGES.taken);
   assert.equal((await phoneRoute({ workspaceId: WS, action: "verify", code: "123456" }, settings({ check: "expired" }).d)).body.error, SMS_MESSAGES.expiredCode);
   assert.equal((await phoneRoute({ workspaceId: WS, action: "verify", code: "123456" }, settings({ check: "locked" }).d)).body.error, SMS_MESSAGES.lockedCode);
-  const stopped = settings({ sendFails: new TwilioError("blocked", BAD_REQUEST, TWILIO_STOPPED) });
+  const stopped = settings({ sendFails: new TelnyxError("blocked", BAD_REQUEST, TELNYX_STOPPED, true) });
   assert.equal((await phoneRoute({ workspaceId: WS, action: "send", phone: ANA }, stopped.d)).body.error, SMS_MESSAGES.stopped);
   assert.ok(stopped.calls.includes(`stop:${ANA}`));
   const denied = settings({ gate: "denied" });
@@ -570,48 +619,69 @@ test("Settings route: alerts, the workspace texts go to, and Remove phone", asyn
   assert.equal((await phoneRoute({ workspaceId: WS, action: "alerts", notes: true }, settings().d)).status, BAD_REQUEST);
 });
 
-// ─────────────── the Twilio client ───────────────
+// ─────────────── the Telnyx client ───────────────
 
-test("sendSms: posts the form with basic auth, tries again on 429 and 5xx, and never puts the number in errors", async () => {
-  const calls: { url: string; init: RequestInit }[] = [];
-  const replies = [new Response("{}", { status: TOO_MANY }), new Response("{}", { status: SERVER_ERROR }), Response.json({ sid: MSG })];
-  const net = (async (url: string, init: RequestInit) => {
+const fakeFetch = (reply: (init: RequestInit) => Response, calls: { url: string; init: RequestInit }[] = []) =>
+  (async (url: string, init: RequestInit) => {
     calls.push({ url, init });
-    return replies.shift()!;
+    return reply(init);
   }) as unknown as typeof fetch;
+
+test("sendSms: posts JSON with the Bearer key, tries again on 429 and 5xx, and returns Telnyx's message id", async () => {
+  const calls: { url: string; init: RequestInit }[] = [];
+  const replies = [new Response("{}", { status: TOO_MANY }), new Response("{}", { status: SERVER_ERROR }), Response.json({ data: { id: MSG } })];
   const waits: number[] = [];
-  const sid = await sendSms(CFG, ANA, "Hi", { fetch: net, sleep: async (ms) => void waits.push(ms) });
-  assert.equal(sid, MSG);
+  const id = await sendSms(CFG, ANA, "Hi", { fetch: fakeFetch(() => replies.shift()!, calls), sleep: async (ms) => void waits.push(ms) });
+  assert.equal(id, MSG);
   assert.equal(calls.length, THREE);
   assert.ok(waits[1] > waits[0], "each wait is longer");
-  assert.equal(calls[0].url, `https://api.twilio.com/2010-04-01/Accounts/${SID}/Messages.json`);
-  assert.equal((calls[0].init.headers as Record<string, string>).Authorization, `Basic ${Buffer.from(`${SID}:${TOKEN}`).toString("base64")}`);
-  const form = new URLSearchParams(String(calls[0].init.body));
-  assert.deepEqual([form.get("To"), form.get("From"), form.get("Body"), form.get("MessagingServiceSid")], [ANA, "+18005550100", "Hi", null]);
+  assert.equal(calls[0].url, "https://api.telnyx.com/v2/messages");
+  const headers = calls[0].init.headers as Record<string, string>;
+  assert.equal(headers.Authorization, `Bearer ${API_KEY}`);
+  assert.equal(headers["Content-Type"], "application/json");
+  assert.deepEqual(JSON.parse(String(calls[0].init.body)), { from: OUR_NUMBER, to: ANA, text: "Hi" });
 
-  const service = `MG${"b2".repeat(HEX_PAIRS)}`;
-  const one: string[] = [];
-  await sendSms({ ...CFG, messagingServiceSid: service }, ANA, "Hi", {
-    fetch: (async (_u: string, init: RequestInit) => {
-      one.push(String(init.body));
-      return Response.json({ sid: MSG });
-    }) as unknown as typeof fetch,
-  });
-  const f = new URLSearchParams(one[0]);
-  assert.equal(f.get("MessagingServiceSid"), service);
-  assert.equal(f.get("From"), null);
+  const withProfile: { url: string; init: RequestInit }[] = [];
+  await sendSms({ ...CFG, messagingProfileId: PROFILE }, ANA, "Hi", { fetch: fakeFetch(() => Response.json({ data: { id: MSG } }), withProfile) });
+  assert.deepEqual(JSON.parse(String(withProfile[0].init.body)), { from: OUR_NUMBER, to: ANA, text: "Hi", messaging_profile_id: PROFILE });
+});
 
-  const refused = (async () => Response.json({ code: TWILIO_STOPPED, message: `Attempt to send to unsubscribed recipient ${ANA}` }, { status: BAD_REQUEST })) as unknown as typeof fetch;
-  const err = await sendSms(CFG, ANA, "secret words", { fetch: refused, sleep: async () => {} }).catch((e: unknown) => e);
-  assert.ok(err instanceof TwilioError);
-  assert.equal(err.code, TWILIO_STOPPED);
+test("sendSms: a STOP block is marked stopped; other refusals aren't; the number and words never reach errors", async () => {
+  const blocked = fakeFetch(() =>
+    Response.json({ errors: [{ code: TELNYX_STOPPED, title: "Blocked due to STOP message", detail: `Messages cannot be sent from ${OUR_NUMBER} to ${ANA} due to an existing block rule.` }] }, { status: BAD_REQUEST }),
+  );
+  const err = await sendSms(CFG, ANA, "secret words", { fetch: blocked, sleep: async () => {} }).catch((e: unknown) => e);
+  assert.ok(err instanceof TelnyxError && isStopError(err));
+  assert.equal(err.code, TELNYX_STOPPED);
   assert.ok(!err.message.includes(ANA) && !err.message.includes("secret words"), err.message);
 
+  const conflict = fakeFetch(() => Response.json({ errors: [{ code: "40001", title: "Recipient opted out" }] }, { status: CONFLICT }));
+  assert.ok(isStopError(await sendSms(CFG, ANA, "Hi", { fetch: conflict }).catch((e: unknown) => e)), "a 409 for an opt-out counts too");
+
+  // Telnyx's docs use 40300 for a number missing from the messaging profile too. That isn't the person's STOP.
+  const notAssigned = fakeFetch(() => Response.json({ errors: [{ code: TELNYX_STOPPED, title: "Forbidden", detail: `The from number ${OUR_NUMBER} is not assigned to a messaging profile.` }] }, { status: BAD_REQUEST }));
+  const forbidden = await sendSms(CFG, ANA, "Hi", { fetch: notAssigned }).catch((e: unknown) => e);
+  assert.ok(forbidden instanceof TelnyxError && !isStopError(forbidden));
+  const invalid = fakeFetch(() => Response.json({ errors: [{ code: "10004", detail: "Invalid source number." }] }, { status: UNPROCESSABLE }));
+  assert.ok(!isStopError(await sendSms(CFG, ANA, "Hi", { fetch: invalid }).catch((e: unknown) => e)));
+  assert.ok(!isStopError(new Error("stop")), "only Telnyx's errors");
+});
+
+test("sendSms: gives up after 3 tries on 5xx, and never tries again after a timeout", async () => {
   let tries = 0;
   const down = (async () => {
     tries += 1;
     return new Response("{}", { status: SERVER_ERROR });
   }) as unknown as typeof fetch;
-  await assert.rejects(sendSms(CFG, ANA, "Hi", { fetch: down, sleep: async () => {} }), TwilioError);
+  await assert.rejects(sendSms(CFG, ANA, "Hi", { fetch: down, sleep: async () => {} }), TelnyxError);
   assert.equal(tries, THREE);
+
+  let timeouts = 0;
+  const slow = (async () => {
+    timeouts += 1;
+    throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+  }) as unknown as typeof fetch;
+  const err = await sendSms(CFG, ANA, "Hi", { fetch: slow, sleep: async () => {} }).catch((e: unknown) => e);
+  assert.ok(err instanceof TelnyxError && err.status === 0 && !err.message.includes(ANA));
+  assert.equal(timeouts, 1, "a timeout may have sent it, so no second try");
 });

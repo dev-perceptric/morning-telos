@@ -1,21 +1,20 @@
 // Texting the team, step by step (src/lib/sms.ts says what it is). Copied from the email door (teamEmailInbound.ts):
-//   handleSmsInbound  POST /api/sms/inbound. Twilio calls it for every text to the Morning Telos number. Checks the
+//   handleSmsInbound  POST /api/sms/inbound. Telnyx calls it for every text to the Morning Telos number. Checks the
 //                     signature, handles STOP, START and HELP, finds the member by their verified number, and queues
-//                     one sms_in job. It answers with empty TwiML in milliseconds, so Twilio never times out.
+//                     one sms_in job. It answers 200 in milliseconds, well inside Telnyx's 10 seconds.
 //   processSms        the worker's sms_in job. Finds or starts the member's text chat, saves their words, runs the
 //                     team's turn and texts the answer back.
 //   runSmsAlerts      the worker's sms_alerts job, every 5 minutes: approvals waiting, meeting notes ready and the
 //                     morning summary, for members who turned them on, never from 9 pm to 8 am their time.
 //   deliver           every text we send goes through it: never to a stopped number, always under the daily caps.
 // A text from a number nobody verified gets no answer. Only a count per day and reason is kept (sms_drops).
-// Pure: the database, Twilio and the turn come in as deps. The server's are in src/lib/smsServer.ts.
+// Pure: the database, Telnyx and the turn come in as deps. The server's are in src/lib/smsServer.ts.
 import type { ChatEvent } from "./agentLoop.ts";
 import type { JobResult } from "./jobs.ts";
 import {
   APPROVAL_ALERT_GAP_MS,
   approvalsText,
   cleanPhone,
-  HELP_TEXT,
   isQuiet,
   keywordOf,
   localTime,
@@ -28,10 +27,11 @@ import {
   splitText,
   TEXTS_IN_PER_HOUR,
   type SmsDropReason,
-  type TwilioConfig,
+  TELNYX_ID,
+  type TelnyxConfig,
 } from "./sms.ts";
 import { AGENTS, type AgentKey } from "./team.ts";
-import { TwilioError, TWILIO_STOPPED, verifyTwilio } from "./twilio.ts";
+import { isStopError, verifyTelnyx } from "./telnyx.ts";
 
 const OK = 200;
 const FORBIDDEN = 403;
@@ -43,64 +43,91 @@ export const THREAD_GAP_MS = 21_600_000;
 const TITLE_CHARS = 60;
 const ERROR_CHARS = 300;
 
-export type TwimlResult = { status: number; body: string };
-
-const EMPTY_TWIML = '<?xml version="1.0" encoding="UTF-8"?><Response></Response>';
-const xmlEscape = (s: string) => s.split("&").join("&amp;").split("<").join("&lt;").split(">").join("&gt;");
-/** TwiML that answers with one text, or with none. */
-export const twiml = (message?: string) =>
-  message ? `<?xml version="1.0" encoding="UTF-8"?><Response><Message>${xmlEscape(message)}</Message></Response>` : EMPTY_TWIML;
+export type InboundResult = { status: number; body: string };
+const ANSWERED: InboundResult = { status: OK, body: "" };
 
 export type Role = "owner" | "admin" | "editor" | "viewer";
 
 export type InboundDeps = {
-  /** TWILIO_*. Null means texting is off and the route answers 404. */
-  config: TwilioConfig | null;
+  /** TELNYX_*. Null means texting is off and the route answers 404. */
+  config: TelnyxConfig | null;
+  now: () => number;
   /** The verified number's member and the workspace their texts go to. */
   findPhone: (phone: string) => Promise<{ user_id: string; workspace_id: string } | null>;
   isStopped: (phone: string) => Promise<boolean>;
   stop: (phone: string) => Promise<void>;
   start: (phone: string) => Promise<void>;
+  /** Texts HELP_TEXT back. Not awaited, so the webhook still answers fast. Never throws to the caller. */
+  help: (phone: string) => Promise<void>;
   /** The member's role in the workspace, or null when they aren't in it. */
   role: (workspaceId: string, userId: string) => Promise<Role | null>;
   /** queue_sms(): true when this call queued the job, false when it was already queued. */
-  queue: (sid: string, workspaceId: string, userId: string, body: string) => Promise<boolean>;
+  queue: (id: string, workspaceId: string, userId: string, body: string) => Promise<boolean>;
   /** count_sms_drop(). Never throws to the caller. */
   drop: (reason: SmsDropReason) => Promise<void>;
 };
 
-// Twilio's message id: two capital letters and 32 hex digits. Matches "SM0123456789abcdef0123456789abcdef", rejects "SM1".
-// https://regex101.com/?regex=%5E%5BA-Z%5D%7B2%7D%5B0-9a-f%5D%7B32%7D%24&testString=SM0123456789abcdef0123456789abcdef
-const MESSAGE_SID = /^[A-Z]{2}[0-9a-f]{32}$/;
+/** The parts of Telnyx's message.received webhook this uses. */
+type TelnyxEvent = {
+  data?: {
+    event_type?: unknown;
+    payload?: { id?: unknown; text?: unknown; from?: { phone_number?: unknown }; to?: { phone_number?: unknown }[] | unknown };
+  };
+};
 
-/** POST /api/sms/inbound. Anything but a bad signature answers 200 with TwiML, so Twilio doesn't send it again. */
-export async function handleSmsInbound(req: { urls: string[]; params: [string, string][]; signature: string | null }, d: InboundDeps): Promise<TwimlResult> {
+/** Sends the HELP answer without holding up the webhook. A failure is d.help's to log; it never reaches Telnyx. */
+async function answerHelp(d: InboundDeps, phone: string) {
+  try {
+    await d.help(phone);
+  } catch {
+    // Nothing to do: the webhook already answered.
+  }
+}
+
+const text = (v: unknown) => (typeof v === "string" ? v : "");
+
+/**
+ * POST /api/sms/inbound, with the raw body and Telnyx's two signature headers. Anything but a bad signature answers
+ * 200, so Telnyx doesn't send it again. Events other than message.received (like message.sent) are ignored.
+ */
+export async function handleSmsInbound(req: { body: string; signature: string | null; timestamp: string | null }, d: InboundDeps): Promise<InboundResult> {
   if (!d.config) return { status: NOT_FOUND, body: "Not found." };
-  if (!verifyTwilio(req.urls, req.params, req.signature, d.config.authToken)) return { status: FORBIDDEN, body: "Bad or missing signature." };
-  const field = (name: string) => req.params.find(([k]) => k === name)?.[1] ?? "";
+  if (!verifyTelnyx(req.body, req.signature, req.timestamp, d.config.publicKey, d.now())) return { status: FORBIDDEN, body: "Bad or missing signature." };
   const dropped = async (reason: SmsDropReason) => {
     await d.drop(reason).catch(() => {});
-    return { status: OK, body: EMPTY_TWIML };
+    return ANSWERED;
   };
-  if (field("AccountSid") !== d.config.accountSid) return dropped("wrong_account");
-  const from = cleanPhone(field("From"));
-  const sid = field("MessageSid");
-  if (!from.ok || !MESSAGE_SID.test(sid)) return dropped("unknown_number");
+  let event: TelnyxEvent;
+  try {
+    event = JSON.parse(req.body) as TelnyxEvent;
+  } catch {
+    return ANSWERED;
+  }
+  if (event?.data?.event_type !== "message.received") return ANSWERED;
+  const p = event.data.payload ?? {};
+  const to = (Array.isArray(p.to) ? p.to : []) as { phone_number?: unknown }[];
+  if (!to.some((t) => text(t?.phone_number) === d.config?.from)) return dropped("wrong_account");
+  const from = cleanPhone(text(p.from?.phone_number));
+  const id = text(p.id).toLowerCase();
+  if (!from.ok || !TELNYX_ID.test(id)) return dropped("unknown_number");
   const phone = from.value;
-  const body = field("Body").trim();
+  const body = text(p.text).trim();
 
   const stopped = await d.isStopped(phone);
-  const word = keywordOf(body, stopped);
-  // Twilio sends its own STOP and START answers and blocks the number at the carrier. We keep the same list.
+  const word = keywordOf(body);
+  // Telnyx blocks a number that replied STOP at its end too, and START or UNSTOP opens it again. We keep the same list.
   if (word === "stop") {
     await d.stop(phone);
-    return { status: OK, body: EMPTY_TWIML };
+    return ANSWERED;
   }
   if (word === "start") {
     await d.start(phone);
-    return { status: OK, body: EMPTY_TWIML };
+    return ANSWERED;
   }
-  if (word === "help") return { status: OK, body: twiml(HELP_TEXT) };
+  if (word === "help") {
+    void answerHelp(d, phone);
+    return ANSWERED;
+  }
   if (stopped) return dropped("stopped");
 
   const who = await d.findPhone(phone);
@@ -109,8 +136,8 @@ export async function handleSmsInbound(req: { urls: string[]; params: [string, s
   if (!role) return dropped("not_member");
   if (role === "viewer") return dropped("viewer");
   if (!body) return dropped("empty");
-  await d.queue(sid, who.workspace_id, who.user_id, body);
-  return { status: OK, body: EMPTY_TWIML };
+  await d.queue(id, who.workspace_id, who.user_id, body);
+  return ANSWERED;
 }
 
 // ─────────────── sending ───────────────
@@ -123,7 +150,7 @@ export type DeliverDeps = {
   isStopped: (phone: string) => Promise<boolean>;
   /** sms_take(): counts the segments if the member and the workspace stay under today's caps. */
   take: (workspaceId: string, userId: string, segments: number) => Promise<boolean>;
-  /** One message through Twilio (src/lib/twilio.ts sendSms). */
+  /** One message through Telnyx (src/lib/telnyx.ts sendSms). */
   send: (phone: string, body: string) => Promise<void>;
   stop: (phone: string) => Promise<void>;
   /** Saves that the first text, with the rates line, went. */
@@ -132,7 +159,7 @@ export type DeliverDeps = {
 
 /**
  * Sends one text to a member. Never to a stopped number, never past the caps. The first text after a number is
- * linked carries "Msg & data rates may apply. Reply STOP to stop." A number Twilio says replied STOP is saved as stopped.
+ * linked carries "Msg & data rates may apply. Reply STOP to stop." A number Telnyx says replied STOP is saved as stopped.
  */
 export async function deliver(d: DeliverDeps, to: Recipient, body: string): Promise<Delivery> {
   if (await d.isStopped(to.phone)) return "stopped";
@@ -146,7 +173,7 @@ export async function deliver(d: DeliverDeps, to: Recipient, body: string): Prom
       await d.send(to.phone, part);
     }, Promise.resolve());
   } catch (e) {
-    if (e instanceof TwilioError && e.code === TWILIO_STOPPED) {
+    if (isStopError(e)) {
       await d.stop(to.phone);
       return "stopped";
     }
@@ -201,6 +228,7 @@ export function smsThreadTitle(body: string): string {
 export async function processSms(job: { workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
   const ws = job.workspace_id;
   const userId = typeof job.payload.user_id === "string" ? job.payload.user_id : "";
+  // message_sid (named in 049) holds Telnyx's message id.
   const sid = typeof job.payload.message_sid === "string" ? job.payload.message_sid : "";
   const body = typeof job.payload.body === "string" ? job.payload.body.trim() : "";
   if (!ws || !userId || !sid) return { status: "failed", error: "An sms_in job needs a workspace, a member and a message id." };

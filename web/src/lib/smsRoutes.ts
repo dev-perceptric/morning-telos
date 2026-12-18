@@ -1,5 +1,5 @@
-// Settings > Text your team, as a pure route (POST /api/sms/phone). The gate, the database and Twilio come in as deps,
-// so tests run it without Supabase or Twilio. One body, one action:
+// Settings > Text your team, as a pure route (POST /api/sms/phone). The gate, the database and Telnyx come in as deps,
+// so tests run it without Supabase or Telnyx. One body, one action:
 //   status     where things stand: is texting set up, the number to text, this member's phone, alerts and workspaces
 //   send       texts a 6-digit code to a number (editors and up)
 //   verify     checks the code and links the number to this member
@@ -7,8 +7,8 @@
 //   workspace  picks the workspace texts go to (editors and up in it)
 //   remove     unlinks the phone. Nothing is texted to it again.
 import { createHmac } from "node:crypto";
-import { cleanCode, cleanPhone, cleanZone, codeText, newCode, SMS_MESSAGES as M, type TwilioConfig } from "./sms.ts";
-import { TwilioError, TWILIO_STOPPED } from "./twilio.ts";
+import { cleanCode, cleanPhone, cleanZone, codeText, newCode, SMS_MESSAGES as M, type TelnyxConfig } from "./sms.ts";
+import { isStopError } from "./telnyx.ts";
 
 export type Result = { status: number; body: Record<string, unknown> };
 type Min = "viewer" | "editor" | "admin" | "owner";
@@ -26,7 +26,7 @@ export const ALERT_KEYS: readonly AlertKey[] = ["approvals", "notes", "morning"]
 
 export type PhoneDeps = {
   gate: Gate;
-  config: TwilioConfig | null;
+  config: TelnyxConfig | null;
   row: (userId: string) => Promise<PhoneRow | null>;
   /** The workspaces this member edits in, so they can pick where texts go. */
   workspaces: (userId: string) => Promise<{ id: string; name: string }[]>;
@@ -118,7 +118,7 @@ export async function phoneRoute(b: Record<string, unknown>, d: PhoneDeps): Prom
     try {
       await d.sendCode(phone.value, codeText(code));
     } catch (e) {
-      if (e instanceof TwilioError && e.code === TWILIO_STOPPED) {
+      if (isStopError(e)) {
         await d.stop(phone.value);
         return fail(BAD_REQUEST, M.stopped);
       }

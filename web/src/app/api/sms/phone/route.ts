@@ -4,7 +4,7 @@ import { phoneRoute } from "@/lib/smsRoutes";
 import { phoneDeps } from "@/lib/smsServer";
 
 // Settings > Text your team (src/lib/smsRoutes.ts): POST { workspaceId, action, ... }. Each member links and manages
-// only their own phone. Works with TWILIO_* empty too: status then says texting isn't set up yet.
+// only their own phone. Works with TELNYX_* empty too: status then says texting isn't set up yet.
 export const dynamic = "force-dynamic";
 
 const SERVER_ERROR = 500;

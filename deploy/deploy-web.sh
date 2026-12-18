@@ -13,14 +13,33 @@
 #        command="/path/to/deploy-web.sh",no-port-forwarding,no-agent-forwarding,no-X11-forwarding,no-pty ssh-ed25519 AAAA... github-deploy
 set -euo pipefail
 
-# Keys GitHub Actions sends on stdin, one NAME=value per line (only MOLTSETS_API_KEY for now). Read first, before
-# anything else can take stdin. A newer copy of this script (below) gets them through GIVEN_MOLTSETS_KEY, or reads
-# stdin itself when the older copy on the server doesn't know to read it.
-if [ -z "${GIVEN_MOLTSETS_KEY:-}" ] && [ ! -t 0 ]; then
-  while IFS= read -r -t 5 line; do
-    case "$line" in MOLTSETS_API_KEY=?*) export "GIVEN_MOLTSETS_KEY=${line#MOLTSETS_API_KEY=}" ;; esac
+# Keys GitHub Actions sends on stdin (.github/workflows/build-images.yml), as NAME=value words. Only the names in
+# GIVEN_NAMES are ever taken, and values are never printed. Read first, before anything else can take stdin.
+# The workflow puts every key on one line that starts with MOLTSETS_API_KEY=, because an older copy of this script on
+# the server reads stdin itself and hands that whole line on as GIVEN_MOLTSETS_KEY. A newer copy (below) gets the keys
+# through GIVEN_KEYS, or reads stdin itself when the older copy on the server doesn't know to read it.
+GIVEN_NAMES="MOLTSETS_API_KEY TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET"
+if [ -z "${GIVEN_KEYS:-}" ] && [ -n "${GIVEN_MOLTSETS_KEY:-}" ]; then
+  GIVEN_KEYS="MOLTSETS_API_KEY=$GIVEN_MOLTSETS_KEY"
+fi
+if [ -z "${GIVEN_KEYS:-}" ] && [ ! -t 0 ]; then
+  while IFS= read -r -t 5 line || [ -n "${line:-}" ]; do
+    GIVEN_KEYS="${GIVEN_KEYS:-} $line"
+    line=""
   done || true
 fi
+export GIVEN_KEYS="${GIVEN_KEYS:-}"
+unset GIVEN_MOLTSETS_KEY
+# The value GitHub gave for one name, or nothing. Words are split on spaces only, never expanded.
+given() {
+  local word words
+  [ -n "$GIVEN_KEYS" ] || return 0
+  read -r -a words <<< "$GIVEN_KEYS"
+  for word in "${words[@]}"; do
+    case "$word" in "$1="?*) printf '%s' "${word#"$1"=}"; return 0 ;; esac
+  done
+  return 0
+}
 
 SELF=$(readlink -f "$0")
 # A newer copy of this script, run from a temp file (below), works in the app's folder all the same.
@@ -49,6 +68,25 @@ if [ -z "$SERVICE" ]; then
   echo "deploy: no service in $FILE uses the morningtelos-web image. Not restarting the app." >&2
   exit 1
 fi
+# The compose file on the server may be older than this repo's and miss the keys GitHub sends, and the deploy user
+# can't edit it. So a small file of its own (KEYS_OVERRIDE) goes on top, passing each of GIVEN_NAMES to the app from
+# this script's environment, like web-compose.yml does. It holds names only, never a value.
+write_keys_override() {
+  local name
+  { echo "# Written by deploy-web.sh on every deploy. It passes the keys GitHub sends to the app. Names only."
+    echo "services:"
+    echo "  $SERVICE:"
+    echo "    environment:"
+    for name in $GIVEN_NAMES; do printf '      %s: ${%s:-}\n' "$name" "$name"; done
+  } > "$1"
+}
+KEYS_OVERRIDE=${KEYS_OVERRIDE:-$HOME/.morningtelos/keys-override.yml}
+mkdir -p "$(dirname "$KEYS_OVERRIDE")" 2>/dev/null || true
+if ! write_keys_override "$KEYS_OVERRIDE" 2>/dev/null; then
+  KEYS_OVERRIDE=$(mktemp --suffix=-keys-override.yml)
+  write_keys_override "$KEYS_OVERRIDE"
+fi
+COMPOSE+=(-f "$KEYS_OVERRIDE")
 # The app's image, as the compose file names it, to run the update with.
 IMAGE=$(awk -v svc="$SERVICE" '/^  [A-Za-z0-9_.-]+:[[:space:]]*$/{cur=$1; sub(":","",cur)} cur==svc && /^    image:/{print $2; exit}' "$FILE")
 
@@ -132,15 +170,19 @@ fi
 STRIPE_ENV=${STRIPE_ENV:-$HOME/.morningtelos/stripe.env}
 saved_stripe() { sed -n "s/^$1=//p" "$STRIPE_ENV" | head -n 1; }
 load_saved_stripe() {
-  local value id secret
+  local value id secret name
   [ -r "$STRIPE_ENV" ] || return 0
   value=$(saved_stripe STRIPE_SECRET_KEY)
   [ -z "${STRIPE_SECRET_KEY:-}" ] && [ -n "$value" ] && export "STRIPE_SECRET_KEY=$value"
   id=$(saved_stripe STRIPE_WEBHOOK_ID)
   secret=$(saved_stripe STRIPE_WEBHOOK_SECRET)
   if [ -n "$id" ] && [ -n "$secret" ]; then export "STRIPE_WEBHOOK_ID=$id" "STRIPE_WEBHOOK_SECRET=$secret"; fi
-  value=$(saved_stripe MOLTSETS_API_KEY)
-  [ -z "${MOLTSETS_API_KEY:-}" ] && [ -n "$value" ] && export "MOLTSETS_API_KEY=$value"
+  # Keys GitHub sent on an earlier deploy, saved here when .env couldn't be written. They fill only keys .env leaves
+  # empty. A value GitHub sends on this deploy wins over both (take_given_keys).
+  for name in $GIVEN_NAMES; do
+    value=$(saved_stripe "$name")
+    [ -z "${!name:-}" ] && [ -n "$value" ] && export "$name=$value"
+  done
   return 0
 }
 # Saves one key: in .env when the deploy user may write it, otherwise in STRIPE_ENV (only the deploy user can read it).
@@ -189,14 +231,9 @@ copy_stripe_key() {
 }
 # MoltSets (Midas's lead search). When this app's .env has no MOLTSETS_API_KEY, take it from Omniscient's web app on
 # this server, which uses the same MoltSets account. The key is never printed. Without one, lead search stays off.
-# A key from GitHub (secret MOLTSETS_API_KEY) wins over both, so changing the secret changes the key here.
+# A key from GitHub (secret MOLTSETS_API_KEY, through take_given_keys) wins over both.
 copy_moltsets_key() {
   local c value name
-  if [ -n "${GIVEN_MOLTSETS_KEY:-}" ] && [ "$GIVEN_MOLTSETS_KEY" != "${MOLTSETS_API_KEY:-}" ]; then
-    echo "deploy: using the MoltSets key from GitHub"
-    save_env MOLTSETS_API_KEY "$GIVEN_MOLTSETS_KEY"
-    return 0
-  fi
   [ -z "${MOLTSETS_API_KEY:-}" ] || return 0
   for c in $(docker ps -q); do
     case "$(docker inspect -f '{{.Config.Image}}' "$c")" in
@@ -211,6 +248,25 @@ copy_moltsets_key() {
     return 0
   done
   echo "deploy: no MoltSets key in .env or in Omniscient on this server. Lead search stays off." >&2
+}
+# Keys from GitHub secrets (GIVEN_NAMES). Each one GitHub sent that differs from what this server has is saved, so
+# changing a secret changes the key here. An empty secret changes nothing. Only names and counts are printed.
+# A value is taken only when it has characters a key can have, since .env is read by the shell.
+SAFE_VALUE='^[A-Za-z0-9+/=_.:@-]+$'
+take_given_keys() {
+  local name value
+  for name in $GIVEN_NAMES; do
+    value=$(given "$name")
+    [ -n "$value" ] || continue
+    if ! [[ "$value" =~ $SAFE_VALUE ]]; then
+      echo "deploy: skipping $name from GitHub: it has characters a key can't have" >&2
+      continue
+    fi
+    [ "$value" = "${!name:-}" ] && continue
+    echo "deploy: using $name from GitHub"
+    save_env "$name" "$value"
+  done
+  return 0
 }
 setup_stripe() {
   local out id secret
@@ -233,6 +289,7 @@ setup_stripe() {
   return 0
 }
 load_saved_stripe
+take_given_keys
 copy_stripe_key
 setup_stripe
 copy_moltsets_key
