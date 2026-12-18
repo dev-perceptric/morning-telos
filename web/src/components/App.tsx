@@ -24,6 +24,7 @@ import { ThreadPage, type StartChat } from "./Chat";
 import { Home } from "./Home";
 import { Icon, Mark, type IconName } from "./icons";
 import { KnowledgePage } from "./Knowledge";
+import { LinkedInBanner } from "./LinkedInBanner";
 import { MemoryPage } from "./Memory";
 import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
 import { RoutinesPage } from "./Routines";
@@ -444,6 +445,7 @@ function Frame2({
                 </button>
               </div>
             ) : null}
+            <LinkedInBanner sb={sb} ws={ws.id} userId={session.user.id} path={path} />
             {route.page === "socialReturn" ? (
               <SocialReturn sb={sb} ws={ws} onPick={onPick} onNotice={onNotice} />
             ) : route.page === "settings" ? (

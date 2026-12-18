@@ -3,7 +3,7 @@
 // may have taken, sessions LinkedIn ends, cookie rotation, profiles, invites, connections, the inbox read past
 // previews, history paging, sending with the id the conversation knows, the conversation lookup, the hand-typed check,
 // and opening an account for server work. LinkedIn is faked throughout: nothing here reaches it, and every answer is
-// invented. The inbox sync's own tests come with the sync.
+// invented. The inbox sync (linkedinSync) runs against a fake database at the end.
 // Run with: node --conditions=react-server --test tests/server/*.test.ts (part of npm test).
 
 import { randomBytes } from "node:crypto";
@@ -23,6 +23,8 @@ const { mapConversation, mapMessage, ATTACHMENT_TEXT } = await import("../../src
 const { sealSession, unsealSession } = await import("../../src/lib/linkedin/seal.ts");
 const { dbPacer, MAX_WAIT_MS } = await import("../../src/lib/linkedin/pacing.ts");
 const { openAccount } = await import("../../src/lib/linkedin/account.ts");
+const { linkedinSync, readFrom, toRecord, SYNC_OVERLAP_MS, FIRST_READ_MS, RECORD_BATCH } = await import("../../src/lib/linkedin/sync.ts");
+const { linkedinBannerText } = await import("../../src/lib/linkedin/limits.ts");
 
 type Call = { url: string; init: Record<string, unknown> };
 type Answer = { status?: number; body?: unknown; headers?: Record<string, string>; setCookies?: string[] };
@@ -438,4 +440,112 @@ test("pacing: each request takes its slot from the database; a slot too far off 
   await rejectsKind(pacer.take(true, 1), "rate_limited");
   await pacer.defer(MINUTE_MS);
   assert.deepEqual(asked[TWO], { p_account: "acc-1", p_ms: MINUTE_MS });
+});
+
+// ------------------------------------------------------------------ the sync
+
+const UNAUTHORIZED = 401;
+
+test("sync: reads from the last read less the overlap (24 hours the first time)", () => {
+  assert.equal(readFrom(new Date(NOW).toISOString(), NOW), NOW - SYNC_OVERLAP_MS);
+  assert.equal(readFrom(null, NOW), NOW - FIRST_READ_MS);
+  assert.equal(readFrom("not a time", NOW), NOW - FIRST_READ_MS);
+});
+
+test("sync: a message goes to the database with its direction and the profile link in the shape leads keep", () => {
+  const r = toRecord({ id: "m1", conversationUrn: "c1", fromSelf: true, memberId: F.ALICE, profileUrl: "https://www.linkedin.com/in/Alice-Ash/", name: "Alice Ash", text: "hi", at: "2026-12-17T10:00:00Z" });
+  assert.deepEqual(r, { id: "m1", conversation: "c1", direction: "out", member_id: F.ALICE, profile_url: "https://www.linkedin.com/in/alice-ash", name: "Alice Ash", text: "hi", at: "2026-12-17T10:00:00Z" });
+  assert.equal(toRecord({ id: "m2", conversationUrn: "c1", fromSelf: false, memberId: F.ALICE, text: "x", at: "" }).profile_url, null);
+});
+
+test("sync: claimed accounts are read and their messages saved, with the direction and the time the read began", async () => {
+  const recorded: Record<string, unknown>[] = [];
+  const row = accountRow({ last_sync_at: new Date(t0 + SYNC_OVERLAP_MS).toISOString() });
+  const db = fakeDb();
+  const claimed: Record<string, unknown>[] = [];
+  db.rpcs.linkedin_sync_claim = (a) => (claimed.push(a), [row]);
+  db.rpcs.linkedin_pace = () => 0;
+  db.rpcs.linkedin_record_messages = (a) => (recorded.push(a), { saved: TWO, unmatched: 1, by_hand: 1 });
+  const route = inbox();
+  const r = await linkedinSync(db as unknown as SupabaseClient, { env: ENV, fetcher: async (url, init) => reply((await route({ url, init })) as Answer), now: () => NOW });
+  assert.deepEqual(r, { accounts: 1, saved: TWO, unmatched: 1, byHand: 1, failed: 0 });
+  assert.deepEqual(claimed, [{ p_limit: TWO }]);
+  assert.equal(recorded.length, 1);
+  assert.equal(recorded[0]!.p_account, row.id);
+  assert.equal(recorded[0]!.p_synced_to, new Date(NOW).toISOString());
+  const msgs = recorded[0]!.p_msgs as Record<string, unknown>[];
+  assert.deepEqual(msgs.map((m) => m.direction), ["in", "in", "out"]);
+  assert.equal(msgs[1]!.member_id, F.ALICE);
+  assert.equal(msgs[1]!.profile_url, "https://www.linkedin.com/in/alice-ash");
+  assert.equal(msgs[1]!.text, "Yes, Tuesday works");
+});
+
+test("sync: a quiet inbox still moves last_sync_at; a long one is saved in batches, the time moving on the last", async () => {
+  const recorded: Record<string, unknown>[] = [];
+  const db = fakeDb();
+  db.rpcs.linkedin_sync_claim = () => [accountRow()];
+  db.rpcs.linkedin_pace = () => 0;
+  db.rpcs.linkedin_record_messages = (a) => (recorded.push(a), { saved: (a.p_msgs as unknown[]).length });
+  const r = await linkedinSync(db as unknown as SupabaseClient, { env: ENV, fetcher: async () => reply(conversationsAnswer([])), now: () => NOW });
+  assert.equal(r.failed, 0);
+  assert.deepEqual(recorded, [{ p_account: recorded[0]!.p_account, p_msgs: [], p_synced_to: new Date(NOW).toISOString() }]);
+  assert.ok(RECORD_BATCH > 1);
+});
+
+test("sync: a save that keeps failing is tried again, then moves nothing", async () => {
+  const db = fakeDb();
+  db.rpcs.linkedin_sync_claim = () => [accountRow()];
+  db.rpcs.linkedin_pace = () => 0;
+  let tries = 0;
+  const rpc = db.rpc;
+  db.rpc = async (name: string, args: Record<string, unknown> = {}) => (name === "linkedin_record_messages" ? (tries++, { data: null, error: { message: "down" } }) : rpc(name, args));
+  const waits: number[] = [];
+  const r = await linkedinSync(db as unknown as SupabaseClient, { env: ENV, fetcher: async () => reply(conversationsAnswer([])), now: () => NOW, wait: async (ms) => void waits.push(ms) });
+  assert.deepEqual(r, { accounts: 1, saved: 0, unmatched: 0, byHand: 0, failed: 1 });
+  assert.equal(tries, 4);
+  assert.deepEqual(waits, [1000, 2000, 4000]);
+});
+
+test("sync: a signed-out session marks the account reconnect; a failed read moves nothing; no claim, no reads", async () => {
+  const marks: Record<string, unknown>[] = [];
+  const recorded: unknown[] = [];
+  const rows = [accountRow(), accountRow()];
+  const db = fakeDb();
+  db.rpcs.linkedin_sync_claim = () => rows;
+  db.rpcs.linkedin_pace = () => 0;
+  db.rpcs.linkedin_account_mark = (a) => (marks.push(a), true);
+  db.rpcs.linkedin_record_messages = (a) => (recorded.push(a), {});
+  let n = 0;
+  const fetcher: T.Fetcher = async () => reply(++n === 1 ? { status: UNAUTHORIZED } : { status: SERVER_ERROR });
+  const r = await linkedinSync(db as unknown as SupabaseClient, { env: ENV, fetcher, now: () => NOW });
+  assert.equal(r.failed, TWO);
+  assert.equal(recorded.length, 0);
+  assert.equal(marks[0]!.p_account, rows[0]!.id);
+  assert.equal(marks[0]!.p_status, "reconnect");
+  assert.ok(marks.every((m) => m.p_account === rows[0]!.id), "a server error marks nothing");
+  // An account that can't be opened here (no IP of its own with the pool set up) is never read.
+  const pooled = fakeDb();
+  pooled.rpcs.linkedin_sync_claim = () => [accountRow({ proxy_id: null, proxy_host: null })];
+  let reads = 0;
+  const none = await linkedinSync(pooled as unknown as SupabaseClient, { env: POOL_ENV, fetcher: async () => (reads++, reply({})), now: () => NOW });
+  assert.deepEqual([none.failed, reads], [1, 0]);
+  const broken = fakeDb();
+  assert.deepEqual(await linkedinSync(broken as unknown as SupabaseClient, { env: ENV }), { accounts: 0, saved: 0, unmatched: 0, byHand: 0, failed: 0 });
+});
+
+test("sync: a security check marks the account restricted", async () => {
+  const marks: Record<string, unknown>[] = [];
+  const db = fakeDb();
+  db.rpcs.linkedin_sync_claim = () => [accountRow()];
+  db.rpcs.linkedin_pace = () => 0;
+  db.rpcs.linkedin_account_mark = (a) => (marks.push(a), true);
+  await linkedinSync(db as unknown as SupabaseClient, { env: ENV, fetcher: async () => reply({ status: BLOCKED }), now: () => NOW });
+  assert.equal(marks[0]?.p_status, "restricted");
+});
+
+test("the bar on every page: a signed-out or held LinkedIn, nothing otherwise", () => {
+  assert.ok(linkedinBannerText("reconnect")!.includes("signed you out"));
+  assert.ok(linkedinBannerText("restricted")!.includes("security check"));
+  assert.equal(linkedinBannerText("live"), null);
+  assert.equal(linkedinBannerText(null), null);
 });

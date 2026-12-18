@@ -1,6 +1,7 @@
 // Midas's leads: the list he keeps for a business with no CRM (028_leads.sql). Shared by the Leads tab
 // (src/components/Leads.tsx), his save_lead and find_leads tools (src/lib/leadTools.ts) and the tests.
 import { emailWords } from "./cards.ts";
+import { linkedinLinkOf, profileKey } from "./linkedin/ids.ts";
 
 export type Stage = "open" | "won" | "lost";
 export type Lead = {
@@ -9,6 +10,8 @@ export type Lead = {
   company: string;
   email: string | null;
   phone: string | null;
+  /** Their LinkedIn profile link, in one shape (profileKey). The inbox sync matches LinkedIn messages to it (044). */
+  linkedin: string | null;
   value: number | null;
   stage: Stage;
   next_step: string;
@@ -20,14 +23,15 @@ export type Lead = {
   created_at: string;
   updated_at: string;
 };
-export const LEAD_COLUMNS = "id, name, company, email, phone, value, stage, next_step, next_date, last_contact, notes, source, created_at, updated_at";
+export const LEAD_COLUMNS = "id, name, company, email, phone, linkedin, value, stage, next_step, next_date, last_contact, notes, source, created_at, updated_at";
 export const STAGES: Stage[] = ["open", "won", "lost"];
 
 /** The fields a person or Midas may set, checked. */
-export type LeadFields = { name: string; company: string; email: string | null; phone: string | null; value: number | null; stage: Stage; next_step: string; next_date: string | null; notes: string };
+export type LeadFields = { name: string; company: string; email: string | null; phone: string | null; linkedin: string | null; value: number | null; stage: Stage; next_step: string; next_date: string | null; notes: string };
 
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const LINKEDIN_MAX = 300;
 const str = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
 /** Checks what came in. `partial` (a change to a saved lead) keeps fields that weren't sent. */
@@ -45,6 +49,12 @@ export function cleanLead(v: Record<string, unknown>, partial = false): { ok: tr
     out.email = email || null;
   }
   if ("phone" in v) out.phone = str(v.phone, 40) || null;
+  if ("linkedin" in v) {
+    const raw = str(v.linkedin, LINKEDIN_MAX);
+    const key = raw ? profileKey(raw) : null;
+    if (raw && !key) return { ok: false, error: "That LinkedIn link doesn't look right. Use the link to their profile, like linkedin.com/in/their-name." };
+    out.linkedin = key;
+  }
   if ("value" in v) {
     const raw = typeof v.value === "string" ? v.value.replace(/[$,\s]/g, "") : v.value;
     if (raw === "" || raw === null || raw === undefined) out.value = null;
@@ -90,4 +100,52 @@ export function followupsByEmail(rows: readonly { id: number; product: string; i
     }
   }
   return out;
+}
+
+// ─────────────── LinkedIn messages (044_linkedin_inbox.sql) ───────────────
+
+/** One LinkedIn message with a lead, as lead_messages keeps it. "in" is the lead writing; "out" is the owner. */
+export type LeadMessage = {
+  id: string;
+  lead_id: string;
+  channel: "linkedin";
+  direction: "in" | "out";
+  /** An "out" message the owner typed in LinkedIn themselves, not one Midas sent. */
+  by_hand: boolean;
+  conversation: string | null;
+  profile_url: string | null;
+  name: string | null;
+  body: string;
+  sent_at: string;
+};
+export const LEAD_MESSAGE_COLUMNS = "id, lead_id, channel, direction, by_hand, conversation, profile_url, name, body, sent_at";
+
+/** Where "Open on LinkedIn" goes for a message: its conversation, else the lead's profile. */
+export const messageLink = (m: Pick<LeadMessage, "conversation" | "profile_url">, lead?: Pick<Lead, "linkedin"> | null) =>
+  linkedinLinkOf({ conversation: m.conversation, profile_url: m.profile_url }) ?? lead?.linkedin ?? null;
+
+const SNIPPET_MAX = 280;
+const DAY_CHARS = "YYYY-MM-DD".length;
+// Each run of spaces and line breaks: accepts " \n " (becomes one space); leaves "ab" alone.
+// https://regex101.com/?regex=%5Cs%2B&testString=a%20%0A%20b
+const SPACES = /\s+/g;
+const squash = (t: string) => t.replace(SPACES, " ").trim();
+
+/** One message as Midas reads it: who wrote, when, and the words, cut short. */
+export function messageLine(m: Pick<LeadMessage, "direction" | "body" | "sent_at">, leadName: string): string {
+  const who = m.direction === "in" ? leadName : "The owner";
+  const words = squash(m.body);
+  return `${m.sent_at.slice(0, DAY_CHARS)} on LinkedIn, ${who}: ${words.length > SNIPPET_MAX ? `${words.slice(0, SNIPPET_MAX)}...` : words}`;
+}
+
+/** The newest reply from each lead, newest lead first: what the Leads tab shows under "New on LinkedIn". */
+export function latestReplies<T extends Pick<LeadMessage, "lead_id" | "direction" | "sent_at">>(messages: readonly T[]): T[] {
+  const newest = new Map<string, T>();
+  messages
+    .filter((m) => m.direction === "in")
+    .forEach((m) => {
+      const had = newest.get(m.lead_id);
+      if (!had || Date.parse(m.sent_at) > Date.parse(had.sent_at)) newest.set(m.lead_id, m);
+    });
+  return [...newest.values()].sort((a, b) => Date.parse(b.sent_at) - Date.parse(a.sent_at));
 }

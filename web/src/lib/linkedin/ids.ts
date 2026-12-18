@@ -79,7 +79,7 @@ export function cleanProfileUrl(value: unknown): string | undefined {
 
 export const profileUrlFor = (publicIdentifier: string | undefined) => (publicIdentifier ? `https://www.linkedin.com/in/${publicIdentifier}` : undefined);
 
-/** Where "Open on LinkedIn" goes for a saved LinkedIn message (the inbox sync, coming next): its conversation, else the profile. */
+/** Where "Open on LinkedIn" goes for a saved LinkedIn message (lead_messages, 044): its conversation, else the profile. */
 export function linkedinLinkOf(meta: unknown): string | null {
   const m = meta && typeof meta === "object" ? (meta as Record<string, unknown>) : {};
   const conversation = typeof m.conversation === "string" ? conversationUrl(m.conversation) : null;

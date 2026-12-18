@@ -22,7 +22,7 @@ import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
 import { photoToolSource } from "./sites/photoTools.ts";
 import { importDeps, photoDeps } from "./sites/photosServer.ts";
 import { importToolSource } from "./sites/importSite.ts";
-import { LEAD_COLUMNS, type Lead } from "./leads.ts";
+import { LEAD_COLUMNS, LEAD_MESSAGE_COLUMNS, type Lead, type LeadMessage } from "./leads.ts";
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { ToolRegistry } from "./agentLoop.ts";
@@ -225,7 +225,7 @@ export function leadDeps(db: SupabaseClient): LeadToolDeps {
       let query = db.from("leads").select(LEAD_COLUMNS).eq("workspace_id", ws);
       if (q.stage) query = query.eq("stage", q.stage);
       const t = (q.text ?? "").replace(/[%,()*\\]/g, " ").trim();
-      if (t) query = query.or(`name.ilike.%${t}%,company.ilike.%${t}%,email.ilike.%${t}%`);
+      if (t) query = query.or(`name.ilike.%${t}%,company.ilike.%${t}%,email.ilike.%${t}%,linkedin.ilike.%${t}%`);
       const { data, error } = await query.order("updated_at", { ascending: false }).limit(q.limit);
       if (error) throw new Error(error.message);
       return ((data ?? []) as Lead[]).map(num);
@@ -234,6 +234,17 @@ export function leadDeps(db: SupabaseClient): LeadToolDeps {
     byId: (ws, id) => (/^[0-9a-f-]{36}$/i.test(id) ? (one(db.from("leads").select(LEAD_COLUMNS).eq("workspace_id", ws).eq("id", id).maybeSingle()) as Promise<Lead | null>) : Promise.resolve(null)),
     insert: async (ws, f) => (await one(db.from("leads").insert({ ...f, workspace_id: ws, created_by: null }).select(LEAD_COLUMNS).single())) as Lead,
     update: async (ws, id, f) => (await one(db.from("leads").update({ ...f, updated_at: new Date().toISOString() }).eq("workspace_id", ws).eq("id", id).select(LEAD_COLUMNS).single())) as Lead,
+    // Each lead's newest LinkedIn messages (044_linkedin_inbox.sql), one small read per lead.
+    async messages(ws, ids, perLead) {
+      const each = await Promise.all(
+        ids.map(async (id) => {
+          const { data, error } = await db.from("lead_messages").select(LEAD_MESSAGE_COLUMNS).eq("workspace_id", ws).eq("lead_id", id).order("sent_at", { ascending: false }).limit(perLead);
+          if (error) throw new Error(error.message);
+          return (data ?? []) as LeadMessage[];
+        }),
+      );
+      return each.flat();
+    },
   };
 }
 

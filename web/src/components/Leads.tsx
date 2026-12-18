@@ -7,23 +7,36 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { emailInputWith } from "@/lib/cards";
 import { ago } from "@/lib/home";
-import { cleanLead, followupsByEmail, LEAD_COLUMNS, leadsSummary, type Lead, type Stage } from "@/lib/leads";
+import { cleanLead, followupsByEmail, latestReplies, LEAD_COLUMNS, LEAD_MESSAGE_COLUMNS, leadsSummary, messageLink, type Lead, type LeadMessage, type Stage } from "@/lib/leads";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
+import { NetworkMark } from "./Social";
 import { Drawer, Empty, ErrorText, Notice } from "./ui";
 
 type Followup = { approvalId: number; to: string; subject: string | null; body: string | null; input: Record<string, unknown> };
 const STAGE_WORD: Record<Stage, string> = { open: "Open", won: "Won", lost: "Lost" };
 const money = (n: number | null) => (n === null ? "" : `$${n.toLocaleString("en-US", { maximumFractionDigits: 0 })}`);
 const initials = (n: string) => n.split(/\s+/).map((p) => p[0] ?? "").join("").slice(0, 2).toUpperCase();
+const DAY_MS = 86_400_000;
+/** LinkedIn messages the tab loads: the last 30 days. */
+const MESSAGE_DAYS = 30;
+const MESSAGE_ROWS = 500;
+/** A reply this recent shows under "New on LinkedIn". */
+const NEW_DAYS = 7;
+const NEW_ROWS = 5;
+/** The drawer shows a lead's newest messages, this many. */
+const THREAD_ROWS = 10;
+const LOGO = 26;
+const isNew = (m: Pick<LeadMessage, "sent_at">) => Date.now() - Date.parse(m.sent_at) < NEW_DAYS * DAY_MS;
 const dayText = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" });
 
 export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
   const [view, setView] = useState<Stage>("open");
   const [leads, setLeads] = useState<Lead[] | null>(null);
   const [follow, setFollow] = useState<Map<string, Followup[]>>(new Map());
+  const [messages, setMessages] = useState<LeadMessage[]>([]);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<{ lead: Lead | null } | null>(null);
@@ -35,12 +48,20 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
     Promise.all([
       sb.from("leads").select(LEAD_COLUMNS).eq("workspace_id", ws.id).order("next_date", { ascending: true, nullsFirst: false }).order("updated_at", { ascending: false }).limit(500),
       sb.from("approvals").select("id, product, input, status").eq("workspace_id", ws.id).eq("agent", "sales").eq("status", "pending").in("product", ["gmail", "outlook"]).limit(200),
-    ]).then(([l, a]) => {
+      sb
+        .from("lead_messages")
+        .select(LEAD_MESSAGE_COLUMNS)
+        .eq("workspace_id", ws.id)
+        .gte("sent_at", new Date(Date.now() - MESSAGE_DAYS * DAY_MS).toISOString())
+        .order("sent_at", { ascending: false })
+        .limit(MESSAGE_ROWS),
+    ]).then(([l, a, m]) => {
       if (!live) return;
       if (l.error) return setError("We couldn't load Midas's leads. Try again.");
       setError("");
       setLeads(((l.data ?? []) as Lead[]).map((x) => ({ ...x, value: x.value === null ? null : Number(x.value) })));
       setFollow(followupsByEmail((a.data ?? []) as Parameters<typeof followupsByEmail>[0]));
+      setMessages((m.data ?? []) as LeadMessage[]);
     });
     return () => {
       live = false;
@@ -52,6 +73,10 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
   const waitingFor = (l: Lead) => (l.email ? (follow.get(l.email.toLowerCase()) ?? []) : []);
   const waitingCount = [...new Set([...follow.values()].flat().map((f) => f.approvalId))].length;
   const summary = leadsSummary(all, waitingCount);
+  const byId = new Map(all.map((l) => [l.id, l]));
+  const fresh = latestReplies(messages.filter(isNew)).filter((m) => byId.has(m.lead_id)).slice(0, NEW_ROWS);
+  const repliedRecently = new Set(fresh.map((m) => m.lead_id));
+  const threadOf = (l: Lead) => messages.filter((m) => m.lead_id === l.id).slice(0, THREAD_ROWS).reverse();
 
   async function run(fn: () => PromiseLike<unknown>, done: string) {
     setBusy(true);
@@ -80,6 +105,36 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
       ) : null}
       {error ? <ErrorText>{error}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
+      {fresh.length ? (
+        <section className="mb-4" aria-label="New on LinkedIn">
+          <div className="sh">
+            <h2>New on LinkedIn</h2>
+          </div>
+          <div className="card list">
+            {fresh.map((m) => {
+              const lead = byId.get(m.lead_id)!;
+              const link = messageLink(m, lead);
+              return (
+                <div key={m.id} className="row flex-wrap">
+                  <NetworkMark network="linkedin" size={LOGO} />
+                  <button type="button" className="main text-left" onClick={() => setOpen({ lead })}>
+                    <b>
+                      {lead.name} replied on LinkedIn <span className="tag">LinkedIn</span>
+                    </b>
+                    <small className="wrap">{m.body}</small>
+                  </button>
+                  <small>{ago(m.sent_at)}</small>
+                  {link ? (
+                    <a className="btn sm" href={link} target="_blank" rel="noopener noreferrer">
+                      Open on LinkedIn
+                    </a>
+                  ) : null}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      ) : null}
       <div className="po-bar">
         <span className="seg" role="radiogroup" aria-label="Show">
           {(["open", "won", "lost"] as const).map((s) => (
@@ -113,6 +168,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
                 </small>
               </span>
               <span className="goal-r">
+                {repliedRecently.has(l.id) ? <span className="tag">Replied on LinkedIn</span> : null}
                 {w ? <span className="tag clay wt">Follow-up waiting</span> : null}
                 {l.value !== null ? <b className="lead-v">{money(l.value)}</b> : null}
               </span>
@@ -135,6 +191,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
             key={open.lead?.id ?? "new"}
             lead={open.lead}
             follow={open.lead ? waitingFor(open.lead) : []}
+            thread={open.lead ? threadOf(open.lead) : []}
             editor={editor}
             busy={busy}
             onAsk={() => onAsk(open.lead ? `About ${open.lead.name}${open.lead.company ? ` at ${open.lead.company}` : ""}: ` : undefined)}
@@ -160,6 +217,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
 function LeadDrawer({
   lead,
   follow,
+  thread,
   editor,
   busy,
   onAsk,
@@ -170,6 +228,8 @@ function LeadDrawer({
 }: {
   lead: Lead | null;
   follow: Followup[];
+  /** The lead's LinkedIn messages, oldest first. */
+  thread: LeadMessage[];
   editor: boolean;
   busy: boolean;
   onAsk: () => void;
@@ -182,6 +242,7 @@ function LeadDrawer({
     name: lead?.name ?? "",
     company: lead?.company ?? "",
     email: lead?.email ?? "",
+    linkedin: lead?.linkedin ?? "",
     value: lead?.value === null || lead?.value === undefined ? "" : String(lead.value),
     next_step: lead?.next_step ?? "",
     next_date: lead?.next_date ?? "",
@@ -242,6 +303,10 @@ function LeadDrawer({
               <input id="l-val" type="text" inputMode="decimal" value={f.value} placeholder="$2,000" onChange={set("value")} />
             </div>
           </div>
+          <label htmlFor="l-li" className="mt-3">
+            LinkedIn profile
+          </label>
+          <input id="l-li" type="url" value={f.linkedin} maxLength={300} placeholder="https://www.linkedin.com/in/their-name" onChange={set("linkedin")} />
           <div className="row2">
             <div>
               <label htmlFor="l-next">Next step</label>
@@ -271,8 +336,17 @@ function LeadDrawer({
             <small>Email</small>
             <b className="wrap-any">{lead.email ?? "None"}</b>
           </div>
+          {lead.linkedin ? (
+            <div>
+              <small>LinkedIn</small>
+              <a className="link-u wrap-any" href={lead.linkedin} target="_blank" rel="noopener noreferrer">
+                {lead.linkedin.replace("https://www.", "")}
+              </a>
+            </div>
+          ) : null}
         </div>
       ) : null}
+      {lead && thread.length ? <LinkedInThread lead={lead} thread={thread} /> : null}
       {problem ? <ErrorText>{problem}</ErrorText> : null}
       <div className="po-foot">
         {editor ? (
@@ -319,5 +393,33 @@ function LeadDrawer({
         ) : null}
       </div>
     </>
+  );
+}
+
+/** A lead's LinkedIn messages in the drawer, oldest first, with a link to the conversation on LinkedIn. */
+function LinkedInThread({ lead, thread }: { lead: Lead; thread: LeadMessage[] }) {
+  const link = messageLink(thread[thread.length - 1]!, lead);
+  return (
+    <div className="dsec">
+      <h4 className="flex items-center gap-2">
+        <NetworkMark network="linkedin" size={LOGO} />
+        LinkedIn
+      </h4>
+      <div className="flex flex-col gap-2">
+        {thread.map((m) => (
+          <div key={m.id}>
+            <small className="hint-s">
+              {m.direction === "in" ? lead.name : "You"}, {ago(m.sent_at)}
+            </small>
+            <p className="wrap">{m.body}</p>
+          </div>
+        ))}
+      </div>
+      {link ? (
+        <a className="btn sm mt-3" href={link} target="_blank" rel="noopener noreferrer">
+          Open on LinkedIn
+        </a>
+      ) : null}
+    </div>
   );
 }

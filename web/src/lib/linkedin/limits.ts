@@ -66,3 +66,10 @@ export function statusLook(a: { status: AccountStatus; warm_from: string | null;
 
 /** Pending invites past which Settings, LinkedIn warns: LinkedIn limits accounts with many unanswered invites. */
 export const PENDING_WARN = 200;
+
+/** The bar on every page for the person whose LinkedIn needs them (src/components/LinkedInBanner.tsx). Null when it doesn't. */
+export function linkedinBannerText(status: string | null | undefined): string | null {
+  if (status === "restricted") return "LinkedIn asked for a security check on your account. Open LinkedIn, finish the check, then connect it again in Settings.";
+  if (status === "reconnect") return "LinkedIn signed you out. Connect it again in Settings so LinkedIn replies from your leads keep coming in.";
+  return null;
+}

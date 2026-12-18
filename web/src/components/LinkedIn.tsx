@@ -3,8 +3,9 @@
 // Settings, LinkedIn: each person connects their own LinkedIn by pasting two cookies (li_at and JSESSIONID) from
 // Chrome. POST /api/linkedin/connect checks them with one LinkedIn read through an IP of the account's own, then seals
 // and saves them (src/lib/linkedin/connect.ts, supabase/043_linkedin.sql). The list shows who is connected and how it
-// is going; the person who connected an account, or an admin, can disconnect it. Midas's LinkedIn outreach builds on
-// this. Ported from Omniscient's LinkedInSettings.tsx, with a paste form instead of the Chrome extension.
+// is going; the person who connected an account, or an admin, can disconnect it. Owners and admins turn the workspace's
+// LinkedIn switch on (linkedin_set_live): reading LinkedIn messages with leads starts then (044); sending also needs the
+// server's LINKEDIN_LIVE. Midas's LinkedIn outreach builds on this. Ported from Omniscient's LinkedInSettings.tsx, with a paste form instead of the Chrome extension.
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
@@ -26,7 +27,7 @@ type Account = {
   limits: unknown;
   warm_from: string | null;
 };
-type Data = { accounts: Account[]; emails: Map<string, string> };
+type Data = { accounts: Account[]; emails: Map<string, string>; live: boolean };
 
 const LOGO_SIZE = 30;
 const STEPS = [
@@ -38,18 +39,49 @@ const STEPS = [
 const WARNING = "LinkedIn can limit or close accounts that use automation. Midas works slowly, but the risk stays with your account. Connect only if you accept it.";
 
 async function loadLinkedIn(sb: SupabaseClient, ws: string): Promise<Data> {
-  const [accounts, members] = await Promise.all([
+  const [accounts, members, workspace] = await Promise.all([
     sb.from("linkedin_accounts_list").select("id, user_id, display_name, profile_url, status, state_reason, invites_paused_until, limits, warm_from").eq("workspace_id", ws).neq("status", "off").order("display_name"),
     sb.from("workspace_members").select("user_id, email").eq("workspace_id", ws),
+    sb.from("workspaces").select("linkedin_live").eq("id", ws).maybeSingle(),
   ]);
   if (accounts.error) throw new Error("Couldn't load LinkedIn. Try again.");
   const emails = new Map(((members.data ?? []) as { user_id: string; email: string | null }[]).map((m) => [m.user_id, m.email ?? ""]));
-  return { accounts: (accounts.data ?? []) as Account[], emails };
+  return { accounts: (accounts.data ?? []) as Account[], emails, live: Boolean((workspace.data as { linkedin_live?: boolean } | null)?.linkedin_live) };
 }
 
 function StatusTag({ a }: { a: Account }) {
   const look = statusLook(a);
   return <span className={`tag ${look.tone}`}>{look.label}</span>;
+}
+
+const LIVE_ON = "On. Midas reads your team's LinkedIn messages with your leads every few minutes. Sending also needs Morning Telos to turn it on. Until then, Midas only shows what he would send.";
+const LIVE_OFF = "Off. Midas doesn't read or send anything on LinkedIn. Turn it on and he starts reading LinkedIn messages with your leads now.";
+
+/** The workspace's LinkedIn switch (workspaces.linkedin_live, linkedin_set_live). Owners and admins change it. */
+function LiveSwitch({ sb, ws, on, admin, onChanged }: { sb: SupabaseClient; ws: Workspace; on: boolean; admin: boolean; onChanged: () => void }) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const flip = async (next: boolean) => {
+    setBusy(true);
+    setError("");
+    const { error: e } = await sb.rpc("linkedin_set_live", { p_ws: ws.id, p_on: next });
+    setBusy(false);
+    if (e) return setError("That didn't save. Try again.");
+    onChanged();
+  };
+  return (
+    <section className="card pad mb-4">
+      <label className="flex items-start gap-3" htmlFor="li-live">
+        <input id="li-live" type="checkbox" checked={on} disabled={!admin || busy} onChange={(e) => flip(e.target.checked)} />
+        <span>
+          <b>Read and send on LinkedIn</b>
+          <small className="hint-s block">{on ? LIVE_ON : LIVE_OFF}</small>
+          {admin ? null : <small className="hint-s block">Only owners and admins can change this.</small>}
+        </span>
+      </label>
+      {error ? <ErrorText>{error}</ErrorText> : null}
+    </section>
+  );
 }
 
 /** The two-cookie form, with the steps to find them. */
@@ -214,6 +246,7 @@ export function LinkedInSettings({ sb, ws, userId }: { sb: SupabaseClient; ws: W
   return (
     <>
       <p className="hint-s mb-3">{WARNING}</p>
+      <LiveSwitch sb={sb} ws={ws} on={data.live} admin={admin} onChanged={reload} />
       {done ? <Notice>{done}</Notice> : null}
       {error ? <ErrorText>{error}</ErrorText> : null}
       {data.accounts.length ? (

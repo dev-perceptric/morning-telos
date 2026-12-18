@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import type { ToolContext } from "../src/lib/agentLoop.ts";
 import { leadToolSource, type LeadToolDeps } from "../src/lib/leadTools.ts";
-import { cleanLead, followupsByEmail, leadsSummary, type Lead } from "../src/lib/leads.ts";
+import { cleanLead, followupsByEmail, latestReplies, leadsSummary, messageLine, messageLink, type Lead, type LeadMessage } from "../src/lib/leads.ts";
 
 test("cleanLead checks every field, and a change keeps what wasn't sent", () => {
   assert.deepEqual(cleanLead({ name: " Maria Lopez ", company: "Lopez Dental", email: "MARIA@Lopez.com", value: "$4,800", stage: "open", next_step: "Follow up", next_date: "2027-01-10", notes: "Wants SEO" }), {
@@ -44,7 +44,7 @@ test("followupsByEmail: Midas's waiting emails by the address they go to", () =>
 
 const WS = { id: "w1", name: "B", website: null } as ToolContext["workspace"];
 const ctx = (agent: ToolContext["agent"]): ToolContext => ({ workspace: WS, agent, threadId: "t1", trust: 0, emit: () => {} });
-const lead = (o: Partial<Lead>): Lead => ({ id: "11111111-1111-4111-8111-111111111111", name: "Maria Lopez", company: "Lopez Dental", email: "maria@lopez.com", phone: null, value: 4800, stage: "open", next_step: "", next_date: null, last_contact: null, notes: "", source: "hermes", created_at: "", updated_at: "", ...o });
+const lead = (o: Partial<Lead>): Lead => ({ id: "11111111-1111-4111-8111-111111111111", name: "Maria Lopez", company: "Lopez Dental", email: "maria@lopez.com", phone: null, linkedin: null, value: 4800, stage: "open", next_step: "", next_date: null, last_contact: null, notes: "", source: "hermes", created_at: "", updated_at: "", ...o });
 
 function fake(saved: Lead[] = []) {
   const calls: string[] = [];
@@ -96,4 +96,60 @@ test("find_leads lists what matches, in the agent's own workspace", async () => 
   const none = fake();
   const [, find2] = (await leadToolSource(none.deps)(ctx("sales"))).tools;
   assert.equal((await find2.run({}, ctx("sales"))).content, "No leads yet.");
+});
+
+// ─────────────── LinkedIn (044_linkedin_inbox.sql) ───────────────
+
+const CONVERSATION = "urn:li:msg_conversation:(urn:li:fsd_profile:ACoAAself,2-abc)";
+const msg = (o: Partial<LeadMessage>): LeadMessage => ({
+  id: "m1",
+  lead_id: "11111111-1111-4111-8111-111111111111",
+  channel: "linkedin",
+  direction: "in",
+  by_hand: false,
+  conversation: CONVERSATION,
+  profile_url: "https://www.linkedin.com/in/maria-lopez",
+  name: "Maria Lopez",
+  body: "Yes, Tuesday works",
+  sent_at: "2027-01-08T10:00:00Z",
+  ...o,
+});
+
+test("cleanLead keeps a LinkedIn profile link in one shape, and refuses anything else", () => {
+  assert.deepEqual(cleanLead({ linkedin: "linkedin.com/in/Maria-Lopez/?trk=x" }, true), { ok: true, value: { linkedin: "https://www.linkedin.com/in/maria-lopez" } });
+  assert.deepEqual(cleanLead({ linkedin: " " }, true), { ok: true, value: { linkedin: null } });
+  for (const bad of ["https://www.linkedin.com/company/acme", "https://example.com/in/maria", "maria"]) {
+    const r = cleanLead({ linkedin: bad }, true);
+    assert.equal(r.ok, false, bad);
+    assert.ok(!r.ok && r.error.includes("LinkedIn link"), bad);
+  }
+});
+
+test("LinkedIn messages: the newest reply per lead, Open on LinkedIn, and the line Midas reads", () => {
+  const older = msg({ id: "a", sent_at: "2027-01-07T10:00:00Z" });
+  const newer = msg({ id: "b", sent_at: "2027-01-08T10:00:00Z" });
+  const mine = msg({ id: "c", direction: "out", sent_at: "2027-01-09T10:00:00Z" });
+  const dan = msg({ id: "d", lead_id: "dan", sent_at: "2027-01-06T10:00:00Z" });
+  assert.deepEqual(latestReplies([older, mine, dan, newer]).map((m) => m.id), ["b", "d"]);
+  assert.equal(messageLink(msg({})), "https://www.linkedin.com/messaging/thread/2-abc/");
+  assert.equal(messageLink(msg({ conversation: null })), "https://www.linkedin.com/in/maria-lopez");
+  assert.equal(messageLink(msg({ conversation: null, profile_url: null }), { linkedin: "https://www.linkedin.com/in/m" }), "https://www.linkedin.com/in/m");
+  assert.equal(messageLine(msg({}), "Maria Lopez"), "2027-01-08 on LinkedIn, Maria Lopez: Yes, Tuesday works");
+  assert.equal(messageLine(msg({ direction: "out", body: "See\n  you" }), "Maria Lopez"), "2027-01-08 on LinkedIn, The owner: See you");
+  assert.ok(messageLine(msg({ body: "x".repeat(400) }), "M").endsWith("..."));
+});
+
+test("find_leads shows a few leads' newest LinkedIn messages under each; many leads get none", async () => {
+  const f = fake([lead({ linkedin: "https://www.linkedin.com/in/maria-lopez" })]);
+  const asked: string[] = [];
+  f.deps.messages = async (ws, ids, perLead) => (asked.push(`${ws} ${ids.join(",")} ${perLead}`), [msg({}), msg({ id: "m0", direction: "out", body: "Hi Maria" })]);
+  const [, find] = (await leadToolSource(f.deps)(ctx("sales"))).tools;
+  const out = String((await find.run({ query: "maria" }, ctx("sales"))).content);
+  assert.ok(out.includes("https://www.linkedin.com/in/maria-lopez"));
+  assert.ok(out.includes("\n   2027-01-08 on LinkedIn, Maria Lopez: Yes, Tuesday works\n   2027-01-08 on LinkedIn, The owner: Hi Maria"), out);
+  assert.deepEqual(asked, ["w1 11111111-1111-4111-8111-111111111111 3"]);
+  const many = fake(Array.from({ length: 6 }, (_, i) => lead({ id: `id-${i}` })));
+  many.deps.messages = async () => assert.fail("not read for a long list");
+  const [, find2] = (await leadToolSource(many.deps)(ctx("sales"))).tools;
+  assert.ok(String((await find2.run({}, ctx("sales"))).content).startsWith("1. Maria Lopez"));
 });

@@ -9,6 +9,7 @@ import { STALE_AFTER } from "@/lib/approvals";
 import { goalJobHandlers } from "@/lib/goalsServer";
 import { runJob, type Handler, type Job } from "@/lib/jobs";
 import { lifecycleEmailsHandler } from "@/lib/lifecycleDb";
+import { linkedinSync } from "@/lib/linkedin/sync";
 import { partnerFor, type Product } from "@/lib/partner";
 import { provision, type ServicePatch, type ServiceStatus } from "@/lib/provision";
 import { routineJobHandlers } from "@/lib/routinesServer";
@@ -108,6 +109,16 @@ function warn(message: string, kind = "daily") {
   Sentry.captureMessage(message, { level: kind === "daily" ? "error" : "warning", tags: { job_kind: kind } });
 }
 
+/** One round of LinkedIn inbox reads (src/lib/linkedin/sync.ts). Null when it couldn't run. */
+async function readLinkedIn(db: SupabaseClient) {
+  try {
+    return await linkedinSync(db);
+  } catch (e) {
+    warn(`LinkedIn sync: ${e instanceof Error ? e.message : String(e)}`, "linkedin_sync");
+    return null;
+  }
+}
+
 async function pool<T>(items: T[], n: number, fn: (item: T) => Promise<void>) {
   let i = 0;
   await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => {
@@ -153,9 +164,17 @@ export async function POST(request: Request) {
     warn(`Custom domains: ${e instanceof Error ? e.message : String(e)}`, "site_domains");
   }
 
+  // LinkedIn inboxes (supabase/044_linkedin_inbox.sql): the accounts due a read (every 5 minutes, 60 when quiet; only in
+  // workspaces with the LinkedIn switch on) are read through their own IPs while the jobs below run. Each read is paced,
+  // so it doesn't hold up the queue; a tick that dies leaves the claim to run out in 10 minutes.
+  const linkedin = readLinkedIn(db);
+
   const limit = Math.min(50, Math.max(1, Number(new URL(request.url).searchParams.get("limit")) || 10));
   const { data, error } = await db.rpc("claim_jobs", { n: limit, lease: LEASE });
-  if (error) return Response.json({ error: /claim_jobs/.test(error.message) ? "Run supabase/006_jobs.sql in Supabase." : `Queue: ${error.message}` }, { status: 500 });
+  if (error) {
+    await linkedin;
+    return Response.json({ error: /claim_jobs/.test(error.message) ? "Run supabase/006_jobs.sql in Supabase." : `Queue: ${error.message}` }, { status: 500 });
+  }
 
   const jobs = (data ?? []) as Job[];
   const run = handlers(db);
@@ -168,5 +187,7 @@ export async function POST(request: Request) {
     // The lease runs out on its own, so a job whose row couldn't be saved comes back later.
     if (error) console.error(`Job ${job.id} could not be saved: ${error.message}`);
   });
+  const read = await linkedin;
+  if (read?.failed) console.error(`LinkedIn sync: ${read.failed} of ${read.accounts} inboxes weren't read this run.`);
   return Response.json({ claimed: jobs.length, ...counts }, { headers: { "Cache-Control": "no-store" } });
 }
