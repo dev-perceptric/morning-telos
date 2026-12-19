@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Relevanc
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Relevance AI?"
-    a: "They suit different buyers. Morning Telos is better for small business owners who want 8 ready-made AI employees for leads, support, email, social posts, SEO and web pages. Relevance AI is better for sales and marketing teams who want to build their own agents and workforces, often with someone on staff who can design and test them."
+    a: "They suit different buyers. Morning Telos is better for small business owners who want 8 ready-made AI employees for leads, support, email, social posts, SEO and app automations. Relevance AI is better for sales and marketing teams who want to build their own agents and workforces, often with someone on staff who can design and test them."
   - q: "Which is cheaper, Morning Telos or Relevance AI?"
     a: "Relevance AI Pro starts lower, at $19/month billed annually or $29/month billed monthly, but it covers 2 build users and 1 project. Team costs $234/month billed annually or $349/month billed monthly. Morning Telos costs $49/month for Starter or $149/month for Pro, billed monthly, with every teammate included."
   - q: "Can I switch from Relevance AI to Morning Telos?"
@@ -46,7 +46,7 @@ A few minutes here can save you weeks of setup. ⚖️
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-relevance-ai) billed monthly | [$19/month billed annually](https://relevanceai.com/pricing) or $29/month billed monthly (Pro) |
 | Free plan or trial | 14-day free trial, no card | No free plan or trial; the Free plan is retired |
 | How you start | Chat with 8 ready-made teammates | Build agents with Invent from a plain-language description |
-| Jobs covered | Leads, support, email, social posts, SEO and web pages | Prospect research, outreach, meeting booking and deal risk |
+| Jobs covered | Leads, support, email, social posts, SEO and app automations | Prospect research, outreach, meeting booking and deal risk |
 | Phone and meetings | No phone or texting; books meetings | Calling and meeting agents on Team and Enterprise |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with approvals and escalations by email and Slack |
 
@@ -86,9 +86,9 @@ Relevance AI agents research prospects and accounts, qualify and score leads, wr
 
 Relevance AI is mostly about sales and marketing pipelines. Its Enterprise plan adds Zendesk triggers, and it can sync knowledge from Confluence. Support teams build agents on it too, though you design those yourself.
 
-Morning Telos has ready-made teammates for the rest of a small business's week. [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, and sends them from your own inbox after you send a test and approve. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. [Theseus](/ai-employees/ai-seo-specialist/) works on keywords, rankings and AI visibility, and [Archon](/ai-employees/ai-website-builder/) writes and builds website pages.
+Morning Telos has ready-made teammates for the rest of a small business's week. [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, and sends them from your own inbox after you send a test and approve. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. [Theseus](/ai-employees/ai-seo-specialist/) works on keywords, rankings and AI visibility, and [Archon](/ai-employees/ai-automation-builder/) builds automations that link your apps.
 
-**Who wins:** Morning Telos, if you want social posts, email campaigns, SEO and web pages handled without building agents for each one.
+**Who wins:** Morning Telos, if you want social posts, email campaigns, SEO and app automations handled without building agents for each one.
 
 ## Approvals and Control
 
@@ -138,7 +138,7 @@ Morning Telos connects to a focused list: Gmail, Outlook, Google Calendar, Calen
 
 - **Pick Relevance AI if:** you run a sales or marketing team and want custom agents for prospect research, outreach and booking meetings.
 - **Pick Relevance AI if:** you need calling agents, meeting agents or enterprise controls like SSO, audit logs and agent evaluations. Read the full [Relevance AI review](/blog/relevance-ai-review/) for more.
-- **Pick Morning Telos if:** you own a small business and want leads answered, customers helped, posts planned and web pages written without building anything.
+- **Pick Morning Telos if:** you own a small business and want leads answered, customers helped, posts planned and apps linked without building anything.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and a free trial before you pay.
 
 [[OFFER]]

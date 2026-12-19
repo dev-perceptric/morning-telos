@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-alternatives)
       - Pro: $149/month
-    best_for: "Small businesses that want an AI team to work their leads, customers, posts and web pages inside their own apps, with the owner's OK first."
+    best_for: "Small businesses that want an AI team to work their leads, customers, posts and app automations inside their own apps, with the owner's OK first."
 
   - name: "Sintra AI"
     url: "https://sintra.ai/"
@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Each active user adds a seat to the bill
-      - No set roles for social posts or website pages
+      - No set roles for social posts or app automations
       - Its many options can take time to set up
 
       **Pricing**
@@ -359,7 +359,7 @@ faqs:
   - q: "What should a good Marblism alternative include?"
     a: "Look for named roles with clear jobs, links to your inbox, calendar and CRM, a memory of your business you can edit, and a clear way to see what it costs each month. It should also show you drafts before they go out. Morning Telos does this by default: nothing goes out until you approve it."
   - q: "Which Marblism alternative is best for businesses that need more than an AI receptionist?"
-    a: "Morning Telos is the strongest pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, quote follow-ups, support emails, email campaigns, social posts and web pages. If phone calls are the main job, Smith.ai is the better fit."
+    a: "Morning Telos is the strongest pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, quote follow-ups, support emails, email campaigns, social posts and app automations. If phone calls are the main job, Smith.ai is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Swap busywork for an AI team"

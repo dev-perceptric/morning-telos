@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Smart routes only on the priciest plan
-      - No AI help with SEO or web pages
+      - No AI help with SEO or app automations
       - Add-ons can make the bill hard to predict
 
       **Pricing**
@@ -246,7 +246,7 @@ entries:
       **Cons**
 
       - Custom pricing aimed at larger shops
-      - No help with SEO or web pages
+      - No help with SEO or app automations
       - Takes real time to roll out
 
       **Pricing**

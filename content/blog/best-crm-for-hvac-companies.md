@@ -248,7 +248,7 @@ entries:
       **Cons**
 
       - Prices aren't public, and Genius tools cost extra
-      - May not handle SEO or website pages
+      - May not handle SEO or app automations
       - Automation limits depend on your plan
 
       **Pricing**
@@ -449,7 +449,7 @@ The best time to set up a CRM is the shoulder season, before the first heat wave
 5. **Write your tune-up emails early.** Draft the spring cooling tune-up email and the fall heating tune-up email now, so they go out on time. In Morning Telos, Cyrus writes them in your voice and sends them from your own Gmail or Outlook after you send a test and approve.
 6. **Set a Monday check.** Look at new leads and open quotes every week. In Morning Telos, Alexander answers questions with real numbers from your connected apps, and a Routine can deliver a Monday report on its own.
 
-Your website is where most of these leads start, so make sure it asks visitors to book. The [best website builders for HVAC companies](/blog/best-website-builder-for-hvac-companies/) can help if yours needs work.
+Your website is where most of these leads start, so make sure it asks visitors to book. The best website builders for HVAC companies can help if yours needs work.
 
 [[OFFER]]
 

@@ -152,7 +152,7 @@ entries:
       **Cons**
 
       - Per-seat prices add up fast
-      - No help writing emails or web pages
+      - No help writing emails or app automations
       - More features than a one-crew shop needs
 
       **Pricing**

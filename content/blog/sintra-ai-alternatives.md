@@ -510,7 +510,7 @@ faqs:
   - q: "What should a good Sintra AI alternative include?"
     a: "Look for clear roles, links to your inbox, calendar and CRM, and a memory of your business that you can edit. Check how the tool charges for AI, since credits can run out. Approvals matter most. Morning Telos is strong here because its AI employees learn your business from your website, and nothing goes out until you approve it."
   - q: "Which Sintra AI alternative is best for businesses that need more than content?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, booking, email, social posts, SEO and website pages. If you mostly need help with your inbox and meeting notes, Lindy is a good choice."
+    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, booking, email, social posts, SEO and app automations. If you mostly need help with your inbox and meeting notes, Lindy is a good choice."
 offer:
   kicker: "Morning Telos"
   title: "Switch to an AI team that follows up"
@@ -607,4 +607,4 @@ A good Sintra AI alternative gives you more of the help you need most. For some 
 
 For most small businesses, the bar is higher than good content. The best tool answers leads and customers in your own apps, keeps your CRM current, learns your business from your website and waits for your OK before anything goes out.
 
-That is why [Morning Telos](/) stands out. It handles sales, support, booking, email, social posts, SEO and web pages with one team in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It handles sales, support, booking, email, social posts, SEO and app automations with one team in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

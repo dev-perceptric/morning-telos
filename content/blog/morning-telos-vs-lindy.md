@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Lindy"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Lindy?"
-    a: "It depends on the work you want off your plate. Morning Telos suits owners who want 8 ready-made AI employees for leads, support, email campaigns, social posts, SEO and web pages. Lindy suits people who live in their inbox and meetings and want one assistant that also makes phone calls. Both ask for your OK before work goes out."
+    a: "It depends on the work you want off your plate. Morning Telos suits owners who want 8 ready-made AI employees for leads, support, email campaigns, social posts, SEO and app automations. Lindy suits people who live in their inbox and meetings and want one assistant that also makes phone calls. Both ask for your OK before work goes out."
   - q: "Which is cheaper, Morning Telos or Lindy?"
     a: "For one person, the starting prices are close. Morning Telos Starter is $49/month for the whole workspace, and Lindy Team is $49.99/month per active user with 5,000 credits. The gap grows with your team size, because Lindy bills every active user and Morning Telos charges one flat monthly price."
   - q: "Can I switch from Lindy to Morning Telos?"
@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Lindy have a free plan?"
     a: "Lindy has a Free plan with $50 in credits that last 7 days, and you don't need a card to start. Morning Telos has a 14-day free trial with no card, then you choose Starter or Pro. Neither one stays free for good, so plan to pay once the trial or the credits run out."
   - q: "Which is best for small businesses that need more than an inbox assistant?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and website pages. If you mainly want meeting notes and an AI phone line, Lindy is the better fit."
+    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. If you mainly want meeting notes and an AI phone line, Lindy is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Get a full AI team, with your OK first"
-  text: "Eight AI employees reply to leads, answer customers, plan your posts and write your web pages. Nothing goes out until you approve it."
+  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps. Nothing goes out until you approve it."
   points:
     - "8 ready-made AI employees"
     - "One flat monthly price"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Lindy if your day runs on email and meetings, and you want one assistant that learns your habits. Pick Morning Telos if you want a ready-made team of 8 AI employees that covers sales, support, email campaigns, social posts, SEO and web pages for one flat price. For most small businesses that want the work done for them, Morning Telos is the stronger pick.
+> **Short answer:** Pick Lindy if your day runs on email and meetings, and you want one assistant that learns your habits. Pick Morning Telos if you want a ready-made team of 8 AI employees that covers sales, support, email campaigns, social posts, SEO and app automations for one flat price. For most small businesses that want the work done for them, Morning Telos is the stronger pick.
 
 You want AI to take real work off your desk, and both of these tools promise to do that. The question is which kind of help fits the way your business runs.
 
@@ -47,7 +47,7 @@ By the end, you'll know which one earns its monthly fee for you. ⚖️
 | Free plan or trial | 14-day free trial, no card | Free plan with $50 in credits that last 7 days, no card |
 | Ready-made roles | 8 AI employees, from sales rep to website builder | One assistant you teach with routines and skills |
 | Meetings and calls | Books meetings and sends invites; no phone or texting | Joins calls, takes notes and has its own phone number |
-| Marketing work | Social posts, email campaigns, SEO and web pages | Reports, decks, dashboards and shareable pages |
+| Marketing work | Social posts, email campaigns and SEO | Reports, decks, dashboards and shareable pages |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with your OK until you trust it on a job |
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
@@ -78,7 +78,7 @@ For a morning overview, Morning Telos has [Alexander, the AI chief of staff](/ai
 
 Most small businesses need more than a tidy inbox. They need posts on social media, emails to past customers and pages that show up on Google.
 
-Morning Telos has a teammate for each of those jobs. Leo writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, then sends them from your own Gmail or Outlook after you send a test and approve. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan, rankings and AI visibility, checking the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. [Archon](/ai-employees/ai-website-builder/) writes website pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify.
+Morning Telos has a teammate for each of those jobs. Leo writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, then sends them from your own Gmail or Outlook after you send a test and approve. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan, rankings and AI visibility, checking the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. [Archon](/ai-employees/ai-automation-builder/) builds automations that link hundreds of apps, from a plain-English ask in chat, and turns each one on only after your OK.
 
 Lindy can do a lot of this kind of work too, though you shape it yourself. It writes client reports and decks, builds dashboards and web pages hosted on a link, and makes talking-head videos and video ads. It adds new leads to your CRM, chases invoices and builds simple internal apps on top of your connected tools. Agencies use it for paid ads, account management and client reporting.
 
@@ -140,7 +140,7 @@ Morning Telos connects to a shorter, focused list: Gmail, Outlook, Google Calend
 
 - **Pick Lindy if:** you spend most of the day in email and meetings, you want notes from every call, or you need an AI that makes and answers phone calls. It's also a good match for agencies that build client reports and for teams that work in Slack. Read the full [Lindy review](/blog/lindy-review/) for more.
 - **Pick Lindy if you need Enterprise security:** its Enterprise plan adds a HIPAA BAA, SSO and SCIM, and audit logs.
-- **Pick Morning Telos if:** you run a small business and want one team to reply to leads, answer customers, send email campaigns, post on social media and write web pages, all for one flat monthly price.
+- **Pick Morning Telos if:** you run a small business and want one team to reply to leads, answer customers, send email campaigns, post on social media and link your apps, all for one flat monthly price.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and you'd rather not build or teach the assistant yourself.
 
 If you're also weighing a content-focused app, the [Sintra AI vs Lindy comparison](/blog/sintra-ai-vs-lindy/) covers that match-up.
@@ -149,7 +149,7 @@ If you're also weighing a content-focused app, the [Sintra AI vs Lindy compariso
 
 ## Conclusion
 
-Lindy is a smart assistant for people whose work lives in email and meetings. Morning Telos is a ready-made team for owners who want leads, customers, posts and web pages handled in their name.
+Lindy is a smart assistant for people whose work lives in email and meetings. Morning Telos is a ready-made team for owners who want leads, customers, posts and app automations handled in their name.
 
 The bar for an AI tool keeps rising. It should know your business from day one and cover more than one job. Most of all, it should show you every draft before it goes out.
 

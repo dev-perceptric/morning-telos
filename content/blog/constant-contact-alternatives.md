@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - AI credits are small on the lower plans
-      - Social posts and web pages need other tools
+      - Social posts and app automations need other tools
       - Texts and other channels start on Plus
 
       **Pricing**

@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Business plans are billed yearly and auto-renew
-      - May not plan social posts or website pages
+      - May not plan social posts or app automations
       - Setup may need someone who manages your Microsoft apps
 
       **Pricing**
@@ -216,7 +216,7 @@ entries:
       **Cons**
 
       - Billing counts every active user in the workspace
-      - Little help with social posts or website pages
+      - Little help with social posts or app automations
       - Credit use per job can be hard to guess
 
       **Pricing**

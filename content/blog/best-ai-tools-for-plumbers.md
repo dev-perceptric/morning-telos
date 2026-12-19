@@ -26,7 +26,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) answers web leads and chases open quotes
       - [Irene](/ai-employees/ai-customer-support/) answers customer emails from your own knowledge
       - Nothing goes out until you approve it
-      - One team, from [win-back emails](/ai-employees/ai-email-marketing/) to [web pages](/ai-employees/ai-website-builder/)
+      - One team, from [win-back emails](/ai-employees/ai-email-marketing/) to [app automations](/ai-employees/ai-automation-builder/)
       - Reads your website to learn your services and prices
 
       **Cons**
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Prices aren't public, so expect a sales call
-      - May not write website pages or social posts
+      - May not link your apps or plan social posts
       - Setup can take a while for a system this big
 
       **Pricing**
@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - CSR AI and other add-ons cost extra
-      - May not write web pages or plan social posts
+      - May not link your apps or plan social posts
       - QuickBooks sync and job costing start on Essentials
 
       **Pricing**
@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - AI Receptionist is a paid monthly add-on
-      - Little help with social posts or web pages
+      - Little help with social posts or app automations
       - Custom automations wait until the top plan
 
       **Pricing**
@@ -216,7 +216,7 @@ entries:
       **Cons**
 
       - Plans start high, and AI Employee costs extra
-      - May not write web pages or plan SEO
+      - May not link your apps or plan SEO
       - Phone seats and setup fees can add up
 
       **Pricing**
@@ -492,7 +492,7 @@ entries:
       **Cons**
 
       - Prices aren't public, so you start with a demo
-      - May not handle email follow-up or web pages
+      - May not handle email follow-up or app automations
       - Works best if you already use its main job software
 
       **Pricing**
@@ -511,7 +511,7 @@ faqs:
   - q: "What features should AI tools for plumbers include?"
     a: "Look for links to your job software and inbox, plus a way to review what the AI sends. Check the AI limits and add-on prices on each plan. Approvals matter most, since the AI speaks for your business. Morning Telos is strong here, because its AI team replies to leads and customers from your own inbox, and nothing goes out until you approve it."
   - q: "Which tool is best for plumbers who need more than a field service app?"
-    a: "Morning Telos is the best fit for most plumbing businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to customer emails and web pages. If your biggest problem is missed calls after hours, look at Avoca."
+    a: "Morning Telos is the best fit for most plumbing businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to customer emails and app automations. If your biggest problem is missed calls after hours, look at Avoca."
 offer:
   kicker: "Morning Telos"
   title: "An AI office team for your plumbing business"

@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - The Team plan bills every active user
-      - Little help with social posts or website pages
+      - Little help with social posts or app automations
       - Work pauses when shared credits run low
 
       **Pricing**
@@ -358,7 +358,7 @@ faqs:
   - q: "What features should AI agents for small business include?"
     a: "Look for links to the inbox and CRM you already use, a memory of your business and a log of each action. Check how it charges for AI. Approvals before anything goes out matter most. Morning Telos is strong here because its agents learn your business from your website and wait for your OK."
   - q: "Which AI agent is best for small businesses that want the work done for them?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and bookings to support, email, social posts and web pages. If you mostly need slide decks and reports, look at Genspark."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and bookings to support, email, social posts and app automations. If you mostly need slide decks and reports, look at Genspark."
 offer:
   kicker: "Morning Telos"
   title: "AI agents that follow through"

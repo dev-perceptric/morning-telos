@@ -428,7 +428,7 @@ entries:
       **Cons**
 
       - Costs more to start, and setup services are required
-      - No AI teammates for SEO or website pages
+      - No AI teammates for SEO or app automations
       - So many features can take a while to set up
 
       **Pricing**

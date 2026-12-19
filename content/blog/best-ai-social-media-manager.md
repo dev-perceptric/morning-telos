@@ -215,7 +215,7 @@ entries:
       **Cons**
 
       - Each extra person adds a full seat price
-      - Email and web pages sit outside its job
+      - Email and app automations sit outside its job
       - More AI credits cost extra through Trellis Plus
 
       **Pricing**

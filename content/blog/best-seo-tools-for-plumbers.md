@@ -17,29 +17,29 @@ entries:
     best_for_short: "Plumbers who want pages written"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant SEO tools for plumbing businesses that want an AI team that does the work, with their OK first. Instead of only listing keywords and rankings, its AI employees research what homeowners search when a pipe leaks and write the service pages that answer them, and nothing goes out until the owner approves it. That makes it a strong fit for plumbing owners who want more calls from Google without hiring an agency or juggling several tools.
+      Morning Telos is one of the most relevant SEO tools for plumbing businesses that want an AI team that does the work, with their OK first. Instead of only listing keywords and rankings, its AI employees research what homeowners search when a pipe leaks and plan the service pages worth writing, and nothing goes out until the owner approves it. That makes it a strong fit for plumbing owners who want more calls from Google without hiring an agency or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-plumbers)**
 
       **Pros**
 
       - [Theseus](/ai-employees/ai-seo-specialist/) finds the searches that bring plumbing calls
-      - [Archon](/ai-employees/ai-website-builder/) writes service pages on your own site
-      - Nothing goes live until you approve it
+      - [Archon](/ai-employees/ai-automation-builder/) sends new leads to your CRM and inbox
+      - Nothing goes out until you approve it
       - One team that also follows up [leads](/ai-employees/ai-sales-rep/)
       - Learns your services and area from your website
 
       **Cons**
 
       - Doesn't post to your Google Business Profile
-      - No direct publishing to Wix or Squarespace
+      - Doesn't write or publish pages on your site
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-plumbers)
       - Pro: $149/month
-    best_for: "Plumbing owners who want the keyword research done and the service pages written, with their OK before anything goes live."
+    best_for: "Plumbing owners who want the keyword research done and the service pages planned, with their OK before anything goes out."
 
   - name: "Semrush"
     url: "https://www.semrush.com/"
@@ -245,7 +245,7 @@ entries:
       **Cons**
 
       - Big grids can burn through credits fast
-      - May not write website pages for you
+      - May not link your apps for you
       - Credit math can take a while to learn
 
       **Pricing**
@@ -479,21 +479,21 @@ faqs:
   - q: "Why use an SEO tool instead of paying for leads?"
     a: "Paid lead services charge you for each lead, and the leads stop the day you stop paying. Good rankings can keep sending calls month after month. An SEO tool shows you what to fix, so the work you put into your site and Google profile keeps paying off. Many plumbers use both while their rankings grow."
   - q: "What features should SEO tools for plumbers include?"
-    a: "Look for local rank tracking by town, keyword research for service searches, website checks and Google Business Profile tools. AI answer tracking helps too, since some homeowners now ask ChatGPT for a plumber. Morning Telos is strong here because Theseus researches the searches and Archon writes the pages on your own site, and nothing goes live until you approve it."
+    a: "Look for local rank tracking by town, keyword research for service searches, website checks and Google Business Profile tools. AI answer tracking helps too, since some homeowners now ask ChatGPT for a plumber. Morning Telos is strong here because Theseus researches the searches, plans the pages and checks AI answers every day, with your OK first."
   - q: "Which tool is best for plumbers who need more than rank tracking?"
-    a: "Morning Telos is the best fit for most plumbing businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from keyword research and content plans to service pages on your own site. If you mainly want map grid scans that show your Google Maps rank street by street, look at Local Falcon."
+    a: "Morning Telos is the best fit for most plumbing businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from keyword research and content plans to daily AI answer checks. If you mainly want map grid scans that show your Google Maps rank street by street, look at Local Falcon."
 offer:
   kicker: "Morning Telos"
   title: "Get found when pipes burst"
-  text: "Theseus finds the searches that bring plumbing calls, and Archon writes the pages on your own site. Nothing goes live without your OK."
+  text: "Theseus finds the searches that bring plumbing calls and turns them into a content plan. Nothing goes out without your OK."
   points:
     - "Keyword research and a content plan"
-    - "Service and town pages written for you"
+    - "Service and town pages planned for you"
     - "Daily checks on AI answers"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best SEO tool for most plumbers is Morning Telos, because its AI team researches what local homeowners search for and writes the service pages that win those calls, with your OK before anything goes live. For tracking your Google Maps rank across your service area, BrightLocal is a good pick.
+> **Short answer:** The best SEO tool for most plumbers is Morning Telos, because its AI team researches what local homeowners search for and plans the service pages that win those calls, with your OK before anything goes out. For tracking your Google Maps rank across your service area, BrightLocal is a good pick.
 
 When a water heater floods a basement, the homeowner doesn't browse. They search for a plumber on their phone and call one of the first names on the map. If your shop isn't there, you never learn the job existed.
 
@@ -558,7 +558,7 @@ Most plumbing sites have a home page, a contact page and one long list of servic
 - **An FAQ page:** Answer the questions you hear on the phone every week, like what a camera inspection is or when to replace a water heater instead of fixing it.
 - **Real reviews near the call button:** A few recent reviews next to your phone number help a nervous homeowner pick up the phone.
 
-This is the work most owners never get to. In Morning Telos, Theseus builds the content plan from keyword research, and Archon writes each page on your own WordPress, Webflow, Framer, WordPress.com or Shopify site. New WordPress pages start as drafts, and nothing goes live until you approve it. If your site runs on Wix or Squarespace, Archon can still write the copy for you to paste in. See how it fits a trade business on the [home services page](/solutions/home-services/).
+This is the work most owners never get to. In Morning Telos, Theseus builds the content plan from keyword research, so you know which page to write next and why. You or your writer write the pages, and Theseus tracks how they rank. See how it fits a trade business on the [home services page](/solutions/home-services/).
 
 ## What a Small Plumbing Shop Needs and What It Can Skip
 
@@ -568,7 +568,7 @@ A one or two truck shop doesn't need an agency's toolbox. Spend your money where
 
 1. **Google Business Profile and Search Console.** Both are free, and they cover your Maps listing and your website's search data.
 2. **One way to track your Maps rank by town.** BrightLocal, Local Falcon, Localo and Whitespark all do this at a small business price.
-3. **A page for each job and each town.** Write them yourself, hire a writer or let an AI team draft them for you.
+3. **A page for each job and each town.** Write them yourself or hire a writer, and let an AI team plan which ones come first.
 4. **A steady flow of reviews.** Reviews sit right on your Maps listing, and homeowners read them before they call.
 
 ### What you can skip for now
@@ -588,4 +588,4 @@ SEO tools help a plumbing business win calls from people searching right now. Th
 
 The bar should be higher than a ranking report. The best SEO tool for a plumber finds the searches that bring real jobs, writes the pages that answer them, works on your own site and waits for your OK before anything goes live.
 
-That is why [Morning Telos](/) stands out. Theseus plans the content and Archon builds the pages in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Theseus plans the content, tracks your rankings and checks AI answers in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

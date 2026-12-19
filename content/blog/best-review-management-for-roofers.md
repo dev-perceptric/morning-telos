@@ -152,7 +152,7 @@ entries:
       **Cons**
 
       - A yearly agreement is required on every package
-      - May not write website pages or quote follow-ups
+      - May not link your apps or follow up quotes
       - Some top-plan features are still coming soon
 
       **Pricing**
@@ -307,7 +307,7 @@ entries:
       **Cons**
 
       - Costs climb with every location
-      - May not help with quotes or website pages
+      - May not help with quotes or app automations
       - A sales call is needed for every plan
 
       **Pricing**
@@ -338,7 +338,7 @@ entries:
       **Cons**
 
       - Texts use SMS credits, which can run out
-      - May not follow up quotes or write web pages
+      - May not follow up quotes or link your apps
       - Some AI tools are still in early access
 
       **Pricing**
@@ -369,7 +369,7 @@ entries:
       **Cons**
 
       - Pricing only after a demo
-      - May not help with quotes or web pages
+      - May not help with quotes or app automations
       - Built for big brands, so it may be more than you need
 
       **Pricing**
@@ -535,7 +535,7 @@ A big storm can bring a month of work in a week. It can also bring delays and in
 1. **Ask in batches once the rush calms.** If your crews are slammed, send requests once a week instead of after every job. A steady weekly batch beats a pile of requests nobody sends.
 2. **Answer insurance complaints with care.** Some bad reviews are really about a claim payout. Thank the customer, explain what you can control and offer to help with the paperwork.
 3. **Keep an eye out for fake reviews.** A run of strange reviews from people you never worked for may show up after a busy season. GatherUp's Review Defense checks for policy-breaking reviews and can dispute supported cases.
-4. **Show storm work on your website.** Put recent reviews and photos on your storm damage and roof replacement pages. The guide to [website builders for roofers](/blog/best-website-builder-for-roofers/) covers sites that make this easy.
+4. **Show storm work on your website.** Put recent reviews and photos on your storm damage and roof replacement pages. The guide to website builders for roofers covers sites that make this easy.
 5. **Keep marketing going between storms.** Good reviews make your ads, posts and emails work harder in slow months. See the [best marketing tools for roofers](/blog/best-marketing-tools-for-roofers/) for ways to stay busy.
 
 [[OFFER]]

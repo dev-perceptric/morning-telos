@@ -16,11 +16,11 @@ faqs:
   - q: "What are the best Writesonic alternatives?"
     a: "It depends on what you need next. Morning Telos suits owners who want pages written and built and emails sent after they approve. Otterly.AI is a lower-cost tracker that watches many AI engines. Semrush covers classic SEO plus AI search, and Frase focuses on audits and content briefs that rank in Google and AI answers."
   - q: "What is the best option for small businesses that need more than AI search tracking?"
-    a: "For most small businesses, Morning Telos is the better pick. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus checks AI answers every day, Archon builds the pages on your site and Cyrus sends your emails. If daily tracking of a few hundred prompts is the whole job, Writesonic goes deeper."
+    a: "For most small businesses, Morning Telos is the better pick. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus checks AI answers every day and plans the content, and Cyrus sends your emails. If daily tracking of a few hundred prompts is the whole job, Writesonic goes deeper."
 offer:
   kicker: "Morning Telos"
   title: "Show up in Google and AI answers"
-  text: "Theseus checks what AI chatbots say about your field every day and plans the content to fix it. Archon writes and builds the pages, and nothing goes live until you approve."
+  text: "Theseus checks what AI chatbots say about your field every day and plans the content to fix it. Nothing goes out until you approve."
   points:
     - "AI answers checked every day"
     - "Keyword research and a content plan"
@@ -138,7 +138,7 @@ Writesonic shows you the gap and drafts the content to close it. Some small busi
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, the content plan and rankings, and runs a daily check on the questions people put to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. [Archon](/ai-employees/ai-website-builder/) turns that plan into finished pages on your own site, whether it runs on WordPress, WordPress.com, Webflow, Framer or Shopify, after your OK. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and routes each task. Starter is $49/month and Pro is $149/month after a 14-day free trial with no card. The trade-off is depth: Theseus follows 15 AI questions on Starter (40 on Pro), far fewer than Writesonic's prompt counts, and Archon can't publish to Wix or Squarespace.
+1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, the content plan and rankings, and runs a daily check on the questions people put to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and routes each task. Starter is $49/month and Pro is $149/month after a 14-day free trial with no card. The trade-off is depth: Theseus follows 15 AI questions on Starter (40 on Pro), far fewer than Writesonic's prompt counts, and Morning Telos doesn't write or publish pages on your site.
 2. **[Otterly.AI](https://otterly.ai/)**: A lean visibility tracker that shows when AI engines bring up your brand and link to your pages. Lite is [$29/month billed monthly](https://otterly.ai/pricing), with a 7-day free trial and no card.
 3. **[Semrush](https://www.semrush.com/)**: A full SEO suite with AI search tracking on its higher plans. The SEO plan is [$117.33/month billed annually](https://www.semrush.com/pricing/seo-ai-search/), and there is a free plan.
 4. **[Frase](https://www.frase.io/)**: A content tool that audits your site, finds topics and drafts articles for Google and AI answers. Starter is [$39/month billed yearly](https://www.frase.io/pricing), with a 7-day free trial and no card.

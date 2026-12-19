@@ -17,29 +17,29 @@ entries:
     best_for_short: "Landscapers who want pages"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant SEO tools for landscaping companies that want an AI team that does the work, with their OK first. Instead of only handing over a ranking report, its AI employees find what homeowners search each season, from spring cleanup to paver patios, and build those pages on the company's own site, and nothing goes live until the owner approves it. That makes it a strong fit for landscapers who want a full route and more project work from Google without paying an agency or juggling several tools.
+      Morning Telos is one of the most relevant SEO tools for landscaping companies that want an AI team that does the work, with their OK first. Instead of only handing over a ranking report, its AI employees find what homeowners search each season, from spring cleanup to paver patios, and turn them into a content plan of pages worth writing, and nothing goes out until the owner approves it. That makes it a strong fit for landscapers who want a full route and more project work from Google without paying an agency or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-landscapers)**
 
       **Pros**
 
       - [Theseus](/ai-employees/ai-seo-specialist/) maps the searches behind each season's work
-      - [Archon](/ai-employees/ai-website-builder/) builds service and town pages on your site
+      - [Archon](/ai-employees/ai-automation-builder/) sends new leads to your CRM and inbox
       - Checks what AI answers say about you every day
-      - No page goes live until you approve it
+      - Nothing goes out until you approve it
       - Learns your services and towns from your website
 
       **Cons**
 
       - Doesn't post to Google Business Profile for you
-      - Can't publish straight to Wix or Squarespace
+      - Doesn't write or publish pages on your site
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-landscapers)
       - Pro: $149/month
-    best_for: "Landscaping companies on WordPress, Webflow, Framer or Shopify that want seasonal service and town pages planned and built for them, with their OK first."
+    best_for: "Landscaping companies that want seasonal searches researched, planned and tracked, with their OK first."
 
   - name: "Semrush"
     url: "https://www.semrush.com/"
@@ -508,21 +508,21 @@ faqs:
   - q: "Do landscapers need local SEO or website SEO?"
     a: "Most need both. Mowing and cleanup customers often pick from the map, so your Google profile, reviews and Maps rank matter most there. Patio, retaining wall and design customers read websites before they call, so detailed project pages with photos matter more. Track the two groups of searches separately so one doesn't hide the other."
   - q: "What features should SEO tools for landscapers include?"
-    a: "Look for map rank tracking across your whole service area, keyword data by town, site checks for slow photo pages and help with your Google profile. AI answer tracking is a growing plus. Morning Telos goes further, since Theseus plans pages by season and Archon builds them on your own site, with your OK first."
+    a: "Look for map rank tracking across your whole service area, keyword data by town, site checks for slow photo pages and help with your Google profile. AI answer tracking is a growing plus. Morning Telos goes further, since Theseus plans pages by season and checks AI answers every day, with your OK first."
   - q: "Which tool is best for landscapers who want more than ranking reports?"
-    a: "Morning Telos is the best fit for most landscapers. It gives you an AI team that does the work for your business, with your OK before anything goes out, from seasonal keyword research and AI answer checks to service and town pages on your own site. If you only want a short weekly list of Maps tasks, look at Localo."
+    a: "Morning Telos is the best fit for most landscapers. It gives you an AI team that does the work for your business, with your OK before anything goes out, from seasonal keyword research and content plans to daily AI answer checks. If you only want a short weekly list of Maps tasks, look at Localo."
 offer:
   kicker: "Morning Telos"
   title: "Landscaping pages, planned by season"
-  text: "Theseus finds what homeowners search each season, and Archon writes those pages and builds them where your site lives. You approve each one first."
+  text: "Theseus finds what homeowners search each season and turns it into a content plan. You approve each one first."
   points:
     - "Searches mapped by service and town"
     - "AI answers checked every day"
-    - "Pages built on your own site"
+    - "A content plan, ranked by value"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best SEO tool for most landscapers is Morning Telos, because Theseus finds what homeowners search each season, from spring cleanup to paver patios, and Archon builds those pages on your own site once you approve them. For checking your Google Maps rank point by point across a wide service area, Local Falcon is a good pick.
+> **Short answer:** The best SEO tool for most landscapers is Morning Telos, because Theseus finds what homeowners search each season, from spring cleanup to paver patios, and turns them into a content plan you approve. For checking your Google Maps rank point by point across a wide service area, Local Falcon is a good pick.
 
 Landscaping searches come in waves. Spring brings a flood of lawn care and cleanup searches, summer brings patio and irrigation questions, and fall brings leaf removal. If your site has one general services page, those searches go to the company down the road that wrote a page for each job.
 
@@ -573,7 +573,7 @@ Sixteen tools is more than any landscaper needs. Work through these steps, and y
 1. **Set up the two free Google tools first.** Google Business Profile controls how you look on Maps, and Google Search Console shows which searches reach your website. Both cost nothing and feed every other tool on this list.
 2. **Split maintenance and project searches.** Mowing and cleanup are mostly map searches. Patios, walls and design work are mostly website searches. Track each group on its own so a strong mowing rank doesn't hide a weak patio page.
 3. **Measure your service area before you compare prices.** Local Falcon charges one credit per map point, so a 7x7 scan uses 49 credits. BrightLocal prices rise with each location, and Whitespark counts each keyword in each city separately.
-4. **Decide who will write the pages.** Surfer and Yoast SEO coach you while you write. Search Atlas writes and publishes by itself. Morning Telos drafts each page and waits for your OK, and Archon builds it on Framer, Webflow, WordPress, WordPress.com or Shopify. For a Wix or Squarespace site, he gives you the copy to paste in.
+4. **Decide who will write the pages.** Surfer and Yoast SEO coach you while you write. Search Atlas writes and publishes by itself. Morning Telos plans which pages to write from real searches, and you or your writer write them.
 5. **Check AI answers as well.** More homeowners now type a question like "who's a good landscaper near me" into ChatGPT or Google's AI. Semrush, Moz, Mangools, Local Falcon and Morning Telos all track those answers. Theseus checks 15 questions every day on Starter and 40 on Pro.
 6. **Run your trial in winter.** January and February are quiet for most crews. That's the time to test a tool, fix what it finds and get spring pages live before the phones get busy.
 
@@ -586,7 +586,7 @@ Search demand for landscaping follows the weather. New pages can take weeks to s
 - **June to August:** Push your project pages, like patios, retaining walls, irrigation and outdoor lighting. Add new photos with the town name in the caption. Start your fall cleanup page in August.
 - **September to November:** Fall cleanup, leaf removal and overseeding take center stage. If you plow, get your snow removal page live by October.
 
-Morning Telos can run this on a schedule. Theseus builds a content plan from keyword research and checks AI answers about your business every day, and Archon writes each page on your site. WordPress pages arrive as drafts, and you approve each one before it's public. Morning Telos doesn't post to your Google Business Profile, so keep that weekly job on your own list or use a local tool for it. Landscapers and other trades can see how the team fits their work on the [home services page](/solutions/home-services/).
+Morning Telos can run this on a schedule. Theseus builds a content plan from keyword research and checks AI answers about your business every day, and the plan lists each page to write next. You approve the plan before anything goes out. Morning Telos doesn't post to your Google Business Profile, so keep that weekly job on your own list or use a local tool for it. Landscapers and other trades can see how the team fits their work on the [home services page](/solutions/home-services/).
 
 ## Maintenance Searches vs Project Searches
 
@@ -607,4 +607,4 @@ SEO tools help a landscaping company get found when homeowners start planning th
 
 A rank report is only half the job. The best SEO tool for a landscaper also spots the seasonal searches early, writes a page for each service and town, builds it on your site and holds it for your OK before it goes live.
 
-That is why [Morning Telos](/) stands out. Theseus plans the pages season by season, and Archon builds them where your site already lives. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Theseus plans the pages season by season and checks how AI answers talk about you every day. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Try an AI team before you pay"
-  text: "Eight AI employees reply to leads, answer customers, plan your posts and write web pages. Nothing goes out without your OK, and the first 14 days are free."
+  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps. Nothing goes out without your OK, and the first 14 days are free."
   points:
     - "Two simple monthly plans"
     - "No card to start the trial"

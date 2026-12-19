@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - Prices take a sales request to learn
-      - No help ranking on Google or building pages
+      - No help ranking on Google
       - Many Genius add-ons to choose between
 
       **Pricing**
@@ -185,7 +185,7 @@ entries:
       **Cons**
 
       - Custom pricing and no free trial
-      - No AI that writes posts or SEO pages
+      - No AI that writes posts or plans SEO content
       - Many premium products to pick between
 
       **Pricing**

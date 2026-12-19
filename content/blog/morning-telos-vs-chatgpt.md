@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or ChatGPT have a free plan?"
     a: "ChatGPT does. Text chats with GPT-6 have no cap on its Free plan, within OpenAI's abuse guardrails, while uploads, images, voice and deep research get smaller allowances. Morning Telos has no free plan. There's a 14-day free trial, no card required, then Starter ($49/month) or Pro ($149/month)."
   - q: "Which is best for small businesses that need more than a chat assistant?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, support, scheduling, campaigns, posts, SEO and website pages. If you mostly need images, voice chats or help inside Excel, ChatGPT is the better fit."
+    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, support, scheduling, campaigns, posts, SEO and app automations. If you mostly need images, voice chats or help inside Excel, ChatGPT is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Give the weekly jobs to your AI team"
@@ -112,7 +112,7 @@ Morning Telos connects to the apps where that work lives. Working from your Gmai
 
 ChatGPT gives you a draft, and you decide what to do with it. That keeps you in control, and it also keeps you as the person who moves every piece of work.
 
-Morning Telos flips that around. The team does the moving, and you make the final call. Emails, posts, web pages and bookings all wait in line for your OK. Once you trust a teammate's drafts, you can switch that one teammate to Autopilot while the rest still wait for you. If you're weighing other assistants on this point, the [Morning Telos vs Claude](/blog/morning-telos-vs-claude/) guide looks at the same question from another angle.
+Morning Telos flips that around. The team does the moving, and you make the final call. Emails, posts, app automations and bookings all wait in line for your OK. Once you trust a teammate's drafts, you can switch that one teammate to Autopilot while the rest still wait for you. If you're weighing other assistants on this point, the [Morning Telos vs Claude](/blog/morning-telos-vs-claude/) guide looks at the same question from another angle.
 
 **The verdict:** Morning Telos, for owners who want the work done for them with a final check.
 
@@ -158,7 +158,7 @@ Morning Telos has clear limits too:
 
 ## Using ChatGPT and Morning Telos Together
 
-Many owners will keep ChatGPT open for ideas, research and odd jobs. Morning Telos then takes over the work that repeats: lead replies, support emails, bookings, campaigns, social posts, search and web pages. [Archon](/ai-employees/ai-website-builder/) can even take a page idea you sketched in ChatGPT and build the finished page on Framer, Webflow, WordPress, WordPress.com or Shopify. The page stays unpublished until you say yes.
+Many owners will keep ChatGPT open for ideas, research and odd jobs. Morning Telos then takes over the work that repeats: lead replies, support emails, bookings, campaigns, social posts, search and the busywork between your apps. [Archon](/ai-employees/ai-automation-builder/) can even take a task you copy between apps every week and turn it into an automation. It stays off until you say yes.
 
 If your business runs on Google apps, see how Morning Telos stacks up against Google's assistant in [Morning Telos vs Gemini](/blog/morning-telos-vs-gemini/).
 

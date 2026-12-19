@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Costs more than chat tools, and the AI Employee is an add-on
-      - Little help with SEO or new website pages
+      - Little help with SEO or app automations
       - You talk to sales before you can buy
 
       **Pricing**
@@ -184,7 +184,7 @@ entries:
       **Cons**
 
       - Prices only come after a quote request
-      - No tool for writing new website pages
+      - No tool for linking your apps
       - May feel large for a one-truck plumbing shop
 
       **Pricing**

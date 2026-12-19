@@ -5,7 +5,7 @@ category: comparisons
 date: 2027-01-18
 image: /img/blog/semrush-vs-ahrefs.webp
 image_alt: "Statue of Theseus beside screenshots of Semrush and Ahrefs"
-team: [theseus, archon]
+team: [theseus]
 faqs:
   - q: "Is Semrush better than Ahrefs?"
     a: "It depends on what you need. Semrush suits marketers who want Google rankings and AI search tracking in one plan, with a free trial to start. Ahrefs suits people who care most about backlink data from its own crawler, or who want a cheap Starter plan for keyword research. Both are strong, mature SEO tools."
@@ -16,15 +16,15 @@ faqs:
   - q: "Does Semrush or Ahrefs have a free plan?"
     a: "Both do. Semrush has a free plan with 1 demo project and 10 reports a day, plus a 7-day free trial of its paid plans. Ahrefs Free gives website owners limited access to Site Explorer and Site Audit. Ahrefs doesn't offer a free trial of its paid plans."
   - q: "Which is best for small businesses that need more than SEO reports?"
-    a: "Morning Telos is the stronger pick when you want the work done. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus plans content and tracks AI answers, and Archon builds the pages. If you need deep backlink research, Ahrefs is still the better tool for that one job."
+    a: "Morning Telos is the stronger pick when you want the work done. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus plans content and tracks AI answers. If you need deep backlink research, Ahrefs is still the better tool for that one job."
 offer:
   kicker: "Morning Telos"
-  title: "From keyword report to live page"
-  text: "Theseus plans what to write from real searches, and Archon builds the pages on your site. Nothing goes live without your OK."
+  title: "From keyword report to a clear plan"
+  text: "Theseus plans what to write from real searches and checks AI answers every day. Nothing goes out without your OK."
   points:
     - "Keyword research and a content plan"
     - "Daily checks of AI answers"
-    - "Pages built on your own site"
+    - "Pages ranked by value"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -143,11 +143,11 @@ Ahrefs connects to Google Search Console and Data Studio. It also has two beta f
 
 Semrush and Ahrefs both show you what to do. Neither one builds the finished page on your website for you. For many small businesses, that last step is where SEO stalls.
 
-[Morning Telos](/) works as a third option for owners who want the work done. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions your customers ask. [Archon](/ai-employees/ai-website-builder/) then writes the pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.
+[Morning Telos](/) works as a third option for owners who want the work done. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions your customers ask. Nothing goes out until you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos has honest limits next to these two. It isn't a backlink research suite, and it tracks 15 AI questions on Starter or 40 on Pro. It doesn't post to Google Business Profile, and Archon can't publish straight to Wix or Squarespace, though Archon can still write the copy for you to paste in. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Morning Telos has honest limits next to these two. It isn't a backlink research suite, and it tracks 15 AI questions on Starter or 40 on Pro. It doesn't post to Google Business Profile, and it doesn't write or publish pages on your site. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-vs-ahrefs)**
 
@@ -155,7 +155,7 @@ Morning Telos has honest limits next to these two. It isn't a backlink research 
 
 - **Pick Semrush if:** you want rank tracking and AI search tracking in one plan, you manage a few websites, or you want a 7-day free trial before paying.
 - **Pick Ahrefs if:** backlink research is your main job, you want long rank history, or you only need keyword research and can start on the $29 Starter plan.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from the content plan to the finished page on your site.
+- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from keyword research to a content plan and daily AI answer checks.
 
 Still weighing other tools? See the [14 best Semrush alternatives](/blog/semrush-alternatives/) and the [14 best Ahrefs alternatives](/blog/ahrefs-alternatives/).
 

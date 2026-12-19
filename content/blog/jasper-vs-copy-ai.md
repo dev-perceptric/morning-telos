@@ -128,7 +128,7 @@ Jasper and Copy.ai both write drafts. You still copy each one into your email to
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos gives a small business a team of 8 AI employees that write the work and then do it. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns, welcome emails, win-back emails and follow-ups in your voice. He sends them from your own Gmail or Outlook, a few at a time, after you send yourself a test and approve. [Leo](/ai-employees/ai-social-media-manager/) writes and schedules your social posts. [Archon](/ai-employees/ai-website-builder/) writes website pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify once you approve.
+Morning Telos gives a small business a team of 8 AI employees that write the work and then do it. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns, welcome emails, win-back emails and follow-ups in your voice. He sends them from your own Gmail or Outlook, a few at a time, after you send yourself a test and approve. [Leo](/ai-employees/ai-social-media-manager/) writes and schedules your social posts. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations, and turns each one on only after you approve.
 
 You don't need to know which teammate to ask. Tell [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), what you need, and he hands it to the right one. At sign-up, Morning Telos reads your website to learn your services, prices and tone, and keeps it all in Knowledge, which you can edit.
 

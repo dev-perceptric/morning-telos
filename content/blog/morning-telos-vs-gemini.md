@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Gemini have a free plan?"
     a: "Gemini does. Anyone with a Google Account can use it for $0/month, and that comes with 15 GB of storage. The Workspace plan also offers a trial. Morning Telos has no free plan. You can test the whole team for 14 days without a card. To keep going, pick Starter ($49/month) or Pro ($149/month)."
   - q: "Which is best for small businesses that need more than a writing helper?"
-    a: "Morning Telos suits most small businesses best here. It gives you an AI team that does the work for your business, with your OK before anything goes out, covering leads, support, scheduling, email campaigns, social media, search and website pages. If drafting faster in Gmail and Docs is all you need, Gemini covers that well."
+    a: "Morning Telos suits most small businesses best here. It gives you an AI team that does the work for your business, with your OK before anything goes out, covering leads, support, scheduling, email campaigns, social media, search and app automations. If drafting faster in Gmail and Docs is all you need, Gemini covers that well."
 offer:
   kicker: "Morning Telos"
   title: "Turn your Gmail into a working team"
@@ -100,7 +100,7 @@ Morning Telos doesn't make images or video and has no voice chat. [Leo](/ai-empl
 
 Gemini comes bundled with a lot of Google. Each paid personal plan raises your storage, starting at 400 GB on Google AI Plus and climbing to 20 TB or more on Ultra. For businesses, the Workspace plan bundles professional email, AI meeting notes, booking pages and eSignature, and each user adds 2 TB to a shared storage pool, up to 300 seats. Google keeps company data on that plan out of AI model training and ads.
 
-Morning Telos is not an office suite. It doesn't host email, store files, take meeting notes or collect signatures. It plugs into the email and calendar you already have and works the jobs inside them. It also writes and builds web pages: [Archon](/ai-employees/ai-website-builder/) writes pages around what people search for and adds them to your Framer, Webflow, WordPress, WordPress.com or Shopify site. A page goes live only after your OK.
+Morning Telos is not an office suite. It doesn't host email, store files, take meeting notes or collect signatures. It plugs into the email and calendar you already have and works the jobs inside them. It also builds automations: [Archon](/ai-employees/ai-automation-builder/) links the apps you already use, like sending each new form lead to your CRM and inbox. An automation turns on only after your OK.
 
 **Bottom line:** Gemini Workspace, if you want email, storage, signatures and AI on one Google bill. Morning Telos, if you already have those and want the work in them done.
 

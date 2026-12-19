@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Marblism have a free plan?"
     a: "Neither one has a free plan. Morning Telos has a 14-day free trial, and you don't need a card to start it. Marblism has no free trial. You pay for the plan up front and can ask for a full refund within 7 days of your first purchase."
   - q: "Which is best for small businesses that need more than a chatbot?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support emails to social posts and web pages. If your main need is an AI receptionist that answers your business phone, choose Marblism."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support emails to social posts and app automations. If your main need is an AI receptionist that answers your business phone, choose Marblism."
 offer:
   kicker: "Morning Telos"
   title: "Get an AI team that follows up for you"
@@ -59,7 +59,7 @@ By the end, you'll know which team fits the way your business runs. ⚖️
 
 This is the biggest difference, so it comes first. Marblism's Rachel answers your business phone 24/7. She works from a dedicated US number or the line you forward to her. She answers questions from the documents you upload, books appointments into Google or Outlook calendar and transfers urgent calls to you. After each call, she texts you a summary.
 
-Morning Telos does not answer phone calls, and it does not send texts. Its team works in email, calendar, CRM, help desk, social posts, search and website pages. If calls are how most of your customers reach you, and missed calls cost you jobs, Marblism covers a job Morning Telos can't.
+Morning Telos does not answer phone calls, and it does not send texts. Its team works in email, calendar, CRM, help desk, social posts, search and app automations. If calls are how most of your customers reach you, and missed calls cost you jobs, Marblism covers a job Morning Telos can't.
 
 Each call uses 10 minutes of Marblism's monthly hours. Spam and test calls are free. On the base plan's 50 hours, that is about 300 calls if Rachel did nothing else, so a busy phone line can eat into the time left for the other workers.
 
@@ -86,7 +86,7 @@ Both products give you named AI employees with set jobs. The rosters overlap in 
 - **[Cyrus](/ai-employees/ai-email-marketing/):** writes and sends email campaigns, welcome emails and win-back emails
 - **[Leo](/ai-employees/ai-social-media-manager/):** plans, writes and schedules posts on 8 social networks
 - **[Theseus](/ai-employees/ai-seo-specialist/):** handles keyword research, rankings and how often AI answers mention you
-- **[Archon](/ai-employees/ai-website-builder/):** plans and writes website pages on your own site
+- **[Archon](/ai-employees/ai-automation-builder/):** builds automations that link the apps you already use
 
 Marblism has jobs Morning Telos skips: phone answering, contracts, video and a lead database. Morning Telos has jobs Marblism doesn't list as their own role: a support desk agent, an email marketer, a scheduling assistant and a chief of staff who reads every connected app.
 
@@ -120,9 +120,9 @@ Ask Alexander "how many quotes are still open?" and he answers with real numbers
 
 Walter, Marblism's website builder, builds a site from a prompt, connects your domain and keeps editing it by chat. Your first site build is free. Penny writes SEO articles, tracks rankings, audits site health and publishes to your site. Sonny makes photos and videos, with your first two videos free.
 
-Morning Telos does not host websites. Archon builds pages on the site you already have: Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it. It can't publish straight to Wix or Squarespace, though Archon can still write the page copy for you to paste in. Theseus checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day and tells you whether your business shows up.
+Morning Telos does not build or host websites. Archon links the apps you already use instead, like sending each new form lead to your CRM and inbox, and nothing turns on until you approve it. Theseus checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day and tells you whether your business shows up.
 
-If you have no website yet, Walter gets you one fast. If you already have a site you like, Archon adds pages to it without moving you.
+If you have no website yet, Walter gets you one fast. If you already have a site you like, Morning Telos works around it without moving you.
 
 ## Pricing
 

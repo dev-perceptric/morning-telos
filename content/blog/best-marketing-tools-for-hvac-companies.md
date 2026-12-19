@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes tune-up and win-back emails to past customers
       - [Leo](/ai-employees/ai-social-media-manager/) plans, schedules and reports on your social posts
       - Nothing goes out until you approve it
-      - One team of 8, from [SEO](/ai-employees/ai-seo-specialist/) to [service pages](/ai-employees/ai-website-builder/)
+      - One team of 8, from [SEO](/ai-employees/ai-seo-specialist/) to [app automations](/ai-employees/ai-automation-builder/)
       - Learns your business from your website
 
       **Cons**
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Prices come only after a demo
-      - Little help with social posts or website pages
+      - Little help with social posts or app automations
       - Setup can take a while for a small shop
 
       **Pricing**
@@ -337,7 +337,7 @@ entries:
       **Cons**
 
       - HVAC companies need a sales quote for pricing
-      - Little help with SEO or website pages
+      - Little help with SEO or app automations
       - Phone setup fees can add to the first bill
 
       **Pricing**
@@ -532,7 +532,7 @@ Morning Telos can run parts of this plan on a schedule. Its Routines let a teamm
 
 Most HVAC companies end up with a small stack of tools. Here is how the ones on this list fit together, from getting found to bringing customers back.
 
-- **Getting found:** Google Business Profile and Local Services Ads put you on the map. Semrush and BrightLocal show where you rank and what to fix. Your website matters just as much, and the [best website builders for HVAC companies](/blog/best-website-builder-for-hvac-companies/) cover that piece.
+- **Getting found:** Google Business Profile and Local Services Ads put you on the map. Semrush and BrightLocal show where you rank and what to fix. Your website matters just as much, and the best website builders for HVAC companies cover that piece.
 - **Earning trust:** NiceJob, Birdeye and Podium ask for reviews after each job. You can compare more options in the [best review tools for HVAC companies](/blog/best-review-management-for-hvac-companies/).
 - **Staying in touch:** Mailchimp sends campaigns to your list. Morning Telos's Cyrus writes tune-up and win-back emails and sends them from your own Gmail or Outlook after you send a test and approve.
 - **Showing up on social:** Canva makes the graphics, and Hootsuite or Morning Telos's Leo schedules the posts.

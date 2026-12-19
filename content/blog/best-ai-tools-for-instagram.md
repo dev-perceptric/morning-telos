@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - The Core plan can't auto-post for you
-      - No help with emails or website pages
+      - No help with emails or app automations
       - The trial needs a card and bills after day three
 
       **Pricing**
@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - Starter includes only a few AI credits
-      - No emails or web pages from the same tool
+      - No emails or app automations from the same tool
       - Starter limits monthly posts per profile
 
       **Pricing**
@@ -483,7 +483,7 @@ faqs:
   - q: "What features should AI tools for Instagram include?"
     a: "Look for caption and hashtag help, Reels support, a visual planner, best times to post and clear analytics. DM automations help if you get a lot of messages. Morning Telos covers the planning side best, because Leo writes and schedules your Instagram posts weekly, and you approve every one first."
   - q: "Which tool is best for businesses that need more than captions?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. That covers Instagram posts plus emails and website pages. If you mainly need short Reels cut from long videos, look at OpusClip."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. That covers Instagram posts plus emails and app automations. If you mainly need short Reels cut from long videos, look at OpusClip."
 offer:
   kicker: "Morning Telos"
   title: "Keep your Instagram feed full"
@@ -548,7 +548,7 @@ Most Instagram accounts need two or three tools at most. These steps help you fi
 3. **Check that it posts to Instagram.** Some tools only make content. If you want posts to go out on their own, pair a creative tool with a scheduler or pick one that does both.
 4. **Watch for AI credits.** Later, Predis.ai, CapCut, Ocoya and Photoroom all limit AI use by plan. Guess how many posts and videos you make in a busy month.
 5. **Test with real posts.** Use the trial to build one full week of posts. If you rewrite every caption, the AI isn't saving you time.
-6. **Think about the rest of your marketing.** Instagram is one channel. If you also need emails or website pages, a tool that covers more ground can replace several apps.
+6. **Think about the rest of your marketing.** Instagram is one channel. If you also need emails or SEO, a tool that covers more ground can replace several apps.
 
 If you already use Later and want something different, the list of [Later alternatives](/blog/later-alternatives/) compares other planners in detail.
 
@@ -586,4 +586,4 @@ AI tools for Instagram take on the jobs that make the app tiring, from Reels edi
 
 The bar keeps rising. A top pick should map out your posts, match your voice, know your business, help with marketing beyond Instagram and hold every post until you say yes.
 
-That is why [Morning Telos](/) stands out. Leo keeps your Instagram calendar full, while Cyrus, Theseus and Archon cover email, search and site pages. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Leo keeps your Instagram calendar full, while Cyrus, Theseus and Archon cover email, search and the apps you connect. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

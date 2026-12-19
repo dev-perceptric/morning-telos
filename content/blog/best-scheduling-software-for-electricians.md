@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Pricing only comes after a sales demo
-      - May not write social posts or website pages
+      - May not write social posts or link your apps
       - Some Max tools, like rescheduling, are still coming soon
 
       **Pricing**
@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Prices take a request, and Genius tools cost extra
-      - Little help with SEO or website pages
+      - Little help with SEO or app automations
       - Automations are capped on lower plans
 
       **Pricing**
@@ -371,7 +371,7 @@ entries:
       **Cons**
 
       - Prices come only through a demo
-      - May not draft emails or web pages
+      - May not draft emails or app automations
       - Many tools are built with roofers in mind
 
       **Pricing**

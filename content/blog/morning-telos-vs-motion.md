@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Motion"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Motion?"
-    a: "It depends on the job. Motion is better if you want AI to plan your tasks, projects and calendar, and to take meeting notes. Morning Telos is better if you want AI employees to draft lead replies, customer answers, email campaigns, social posts and web pages, then wait for your OK. Pick the one that matches the work that slips most."
+    a: "It depends on the job. Motion is better if you want AI to plan your tasks, projects and calendar, and to take meeting notes. Morning Telos is better if you want AI employees to draft lead replies, customer answers, email campaigns, social posts and app automations, then wait for your OK. Pick the one that matches the work that slips most."
   - q: "Which is cheaper, Morning Telos or Motion?"
     a: "Motion starts at $19/month per seat billed annually on Pro AI for teams, or $29/month billed annually for one person. Morning Telos costs $49/month for Starter or $149/month for Pro. For a solo owner, Motion is cheaper. Motion charges per seat, so its bill grows with each person you add."
   - q: "Can I switch from Motion to Morning Telos?"
@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Motion have a free plan?"
     a: "Neither has a free plan. Morning Telos has a 14-day free trial with no card needed. Motion has a free trial too, but it asks for billing details at signup and places a $1 hold on your card that is released after a couple of days. Both charge once the trial ends."
   - q: "Which is best for small businesses that need more than a task planner?"
-    a: "Morning Telos is the better fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and web pages. If what you mainly need is AI that plans your day and your projects, Motion does that job very well."
+    a: "Morning Telos is the better fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. If what you mainly need is AI that plans your day and your projects, Motion does that job very well."
 offer:
   kicker: "Morning Telos"
   title: "Get the work done, with your OK first"
@@ -32,7 +32,7 @@ offer:
 
 Both tools promise to give you time back. They go after very different parts of your week, so the right pick depends on where your hours go.
 
-Motion is an AI work app that plans your tasks, projects, calendar, meetings and docs in one place. Morning Telos gives a small business a team of 8 AI employees who draft and send work in sales, support, email, social media, SEO and web pages after the owner approves it. This comparison is for owners and small teams deciding which one to pay for first.
+Motion is an AI work app that plans your tasks, projects, calendar, meetings and docs in one place. Morning Telos gives a small business a team of 8 AI employees who draft and send work in sales, support, email, social media, SEO and app automations after the owner approves it. This comparison is for owners and small teams deciding which one to pay for first.
 
 By the end, you'll know which tool matches the work that keeps slipping. ⚖️
 
@@ -59,7 +59,7 @@ By the end, you'll know which tool matches the work that keeps slipping. ⚖️
 
 Motion's core job is planning. Its AI Task Planner ranks your tasks by deadline, priority, dependencies and length, then blocks time for each one on your calendar. When a meeting moves or a task runs long, it re-plans your day many times over. The AI Project Manager builds a full project with tasks, deadlines, owners and stages from a short description. Motion also predicts when each project will finish and warns you when one starts to slip.
 
-Morning Telos's core job is doing the work. Each of its 8 AI employees has one role. You chat with them, tag one with @ to hand over a job, and approve what they make. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules social posts. The rest of the team covers email campaigns, scheduling, SEO and website pages.
+Morning Telos's core job is doing the work. Each of its 8 AI employees has one role. You chat with them, tag one with @ to hand over a job, and approve what they make. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules social posts. The rest of the team covers email campaigns, scheduling, SEO and app automations.
 
 **Who wins:** Motion wins if your problem is a messy calendar and too many open projects. Morning Telos wins if your problem is the emails, posts and replies that never get written.
 
@@ -69,7 +69,7 @@ Motion's AI writes in a few places. The AI Meeting Notetaker records meetings, w
 
 Most of that output lands back on your plate as tasks. Motion tells you what to do and when to do it. You still write the quote follow-up, answer the customer and plan next week's posts yourself.
 
-Morning Telos takes those jobs off your list. Midas drafts the reply to a new lead from your Gmail or Outlook and books the call. [Cyrus](/ai-employees/ai-email-marketing/) writes welcome emails, win-back emails and campaigns in your voice, then sends them from your own inbox a few at a time after you send a test and approve. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings, and checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about your kind of business. [Archon](/ai-employees/ai-website-builder/) writes website pages and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify.
+Morning Telos takes those jobs off your list. Midas drafts the reply to a new lead from your Gmail or Outlook and books the call. [Cyrus](/ai-employees/ai-email-marketing/) writes welcome emails, win-back emails and campaigns in your voice, then sends them from your own inbox a few at a time after you send a test and approve. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings, and checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about your kind of business. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations and turns each one on only after your OK.
 
 Every draft waits for you. Nothing goes out until you approve it. Once one teammate earns your trust, you can put that teammate on Autopilot and keep approvals on for the rest.
 
@@ -134,7 +134,7 @@ Morning Telos starts by reading your website to learn your services, area, price
 - **Pick Motion if:** you juggle many projects and deadlines, your calendar is the bottleneck, and you want AI to tell you what to work on next. It also suits agencies and teams that need Gantt charts, time tracking and capacity planning.
 - **Pick Motion if:** you spend much of your day in meetings and want notes and follow-up drafts written for you.
 - **Pick Morning Telos if:** new leads wait too long for a reply, quotes go without a follow-up, or support emails pile up.
-- **Pick Morning Telos if:** your marketing keeps slipping and you want someone to plan social posts, write email campaigns and build web pages.
+- **Pick Morning Telos if:** your marketing keeps slipping and you want someone to plan social posts, write email campaigns and build automations.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first.
 - **Use both if:** you want Motion to run your own day while Morning Telos handles the customer-facing work.
 

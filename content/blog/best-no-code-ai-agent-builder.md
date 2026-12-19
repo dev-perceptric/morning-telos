@@ -24,7 +24,7 @@ entries:
       **Pros**
 
       - [Alexander](/ai-employees/ai-chief-of-staff/) hands each job to the right teammate
-      - [Archon](/ai-employees/ai-website-builder/) builds pages on your own site
+      - [Archon](/ai-employees/ai-automation-builder/) builds automations from a plain-English ask
       - Nothing goes out until you approve it
       - Change Skills and Routines with no code
       - Learns your business from your website
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Seat pricing grows with every active user
-      - No set helpers for social posts or web pages
+      - No set helpers for social posts or app automations
       - Big builds can use a lot of credits
 
       **Pricing**
@@ -388,7 +388,7 @@ faqs:
   - q: "What features should a no-code AI agent builder include?"
     a: "Look for plain-language setup, templates, the app connections you need and a way to test before going live. Approvals and readable logs matter too. Morning Telos is strong here because its agents come ready-made, learn your business from your website, change with Skills you can edit and wait for your OK."
   - q: "Which no-code AI agent tool is best for small businesses that don't want to build?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, with 8 ready-made agents for leads, support, email, social posts, SEO and web pages. If you want to build visual automations across many apps, look at Make."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, with 8 ready-made agents for leads, support, email, social posts, SEO and app automations. If you want to build visual automations across many apps, look at Make."
 offer:
   kicker: "Morning Telos"
   title: "AI agents with nothing to build"
@@ -468,7 +468,7 @@ Your first agent should be small and easy to check. Here is a simple path that w
 
 ## When a Ready-Made AI Team Beats Building
 
-Building your own agent makes sense when your process is unusual or tied to a niche tool. For the jobs nearly every small business has, building can be more work than it's worth. Lead replies, support emails, social posts, SEO and website pages follow patterns that a ready-made team already knows.
+Building your own agent makes sense when your process is unusual or tied to a niche tool. For the jobs nearly every small business has, building can be more work than it's worth. Lead replies, support emails, social posts, SEO and app automations follow patterns that a ready-made team already knows.
 
 That is where Morning Telos fits. Its 8 AI employees start on day one, and you change how they work by editing their Skills and Routines. [Alexander](/ai-employees/ai-chief-of-staff/) plans the week with you and hands each job to the right teammate, so you never wire agents together yourself. If you still want to compare builders for one custom job, the guide to [AI agent platforms](/blog/best-ai-agent-platforms/) goes deeper on hosting and controls, and the list of [AI employees](/blog/best-ai-employees/) covers ready-made options for every company size.
 
@@ -480,4 +480,4 @@ No-code AI agent builders put agents within reach of people who don't write code
 
 The bar is higher than an easy canvas. The best option for a small business does common jobs from day one, learns your business from your website, changes without code and waits for your OK before anything goes out.
 
-That is why [Morning Telos](/) stands out. Its 8 AI agents handle leads, customers, email, social posts, SEO and web pages in one place, with nothing to build. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its 8 AI agents handle leads, customers, email, social posts, SEO and app automations in one place, with nothing to build. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

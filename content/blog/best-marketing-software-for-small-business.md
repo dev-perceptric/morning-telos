@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who want marketing done"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant marketing software options for small businesses that want an AI team that does the work, with their OK first. Instead of handing you one more dashboard to fill in, its AI employees write and send email campaigns, plan and schedule social posts, track search rankings and write website pages, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want most of the marketing stack covered without hiring or juggling several tools.
+      Morning Telos is one of the most relevant marketing software options for small businesses that want an AI team that does the work, with their OK first. Instead of handing you one more dashboard to fill in, its AI employees write and send email campaigns, plan and schedule social posts, track search rankings and link your apps, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want most of the marketing stack covered without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-software-for-small-business)**
 
@@ -26,20 +26,20 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) drafts newsletters in your voice and sends them
       - [Leo](/ai-employees/ai-social-media-manager/) keeps a social calendar full on 8 networks
       - Nothing goes out until you approve it
-      - One team for [SEO](/ai-employees/ai-seo-specialist/), [web pages](/ai-employees/ai-website-builder/) and lead replies
+      - One team for [SEO](/ai-employees/ai-seo-specialist/), [app automations](/ai-employees/ai-automation-builder/) and lead replies
       - Learns your business from your website
 
       **Cons**
 
       - Doesn't post to Google Business Profile
-      - No direct publishing to Wix or Squarespace
+      - Doesn't write or publish pages on your site
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-software-for-small-business)
       - Pro: $149/month
-    best_for: "Small businesses that want email, social posts, SEO and web pages handled by one AI team, with the owner's OK before anything goes out."
+    best_for: "Small businesses that want email, social posts, SEO and app automations handled by one AI team, with the owner's OK before anything goes out."
 
   - name: "HubSpot"
     url: "https://www.hubspot.com/"
@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Per-user pricing can add up for a team
-      - Email campaigns and web pages need other tools
+      - Email campaigns and app automations need other tools
       - Trials have daily posting limits and no bulk scheduling
 
       **Pricing**
@@ -339,7 +339,7 @@ entries:
       **Cons**
 
       - The price climbs with contacts and plan level
-      - Social posts and web pages need other tools
+      - Social posts and app automations need other tools
       - The builder can take time to master
 
       **Pricing**
@@ -463,7 +463,7 @@ entries:
       **Cons**
 
       - Per-seat prices can be high for a small team
-      - Email campaigns and web pages need other tools
+      - Email campaigns and app automations need other tools
       - Essentials caps you at 5 social profiles
 
       **Pricing**
@@ -512,7 +512,7 @@ faqs:
   - q: "What features should small business marketing software include?"
     a: "Look for templates, scheduling, a contact list you control and simple reports that show where leads came from. Check that it links to your inbox, CRM and website. Then ask who writes the content. Morning Telos is strong here because its AI employees write the emails and posts for you, and nothing goes out until you approve it."
   - q: "Which marketing software is best for businesses that need more than an email tool?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across email, social posts, SEO, website pages and lead replies. If you mainly need a free listing on Google Search and Maps, start with Google Business Profile."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across email, social posts, SEO, app automations and lead replies. If you mainly need a free listing on Google Search and Maps, start with Google Business Profile."
 offer:
   kicker: "Morning Telos"
   title: "Your marketing stack, run by an AI team"
@@ -524,7 +524,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best marketing software for most small businesses is Morning Telos, because one AI team writes your emails, schedules your posts, tracks your rankings and drafts your web pages, and nothing goes out until you approve it. For a free listing on Google Search and Maps, Google Business Profile belongs in every stack.
+> **Short answer:** The best marketing software for most small businesses is Morning Telos, because one AI team writes your emails, schedules your posts, tracks your rankings and links your apps, and nothing goes out until you approve it. For a free listing on Google Search and Maps, Google Business Profile belongs in every stack.
 
 Most owners build their marketing tools one panic at a time. A newsletter app after a slow month. A post scheduler after a friend said Instagram works. A design app for one flyer. A year later you pay for six logins and still can't say which one brings in work.
 
@@ -586,7 +586,7 @@ If you would rather have one login for most of these jobs, the guide to the [bes
 Think of your stack as a short list of jobs. Here is what each job needs, which tools on this list do it, and what a small business can safely skip.
 
 - **Get found on Google Maps:** Google Business Profile is free and shows your hours, photos and reviews to people nearby. Keep it current. You can skip paid listing tools until you have more than one location. Morning Telos doesn't post to your Google profile, but it can write review request emails and reply drafts for you to post.
-- **Have a website that books work:** Wix hosts your site and adds a store or booking page. Morning Telos's [Archon](/ai-employees/ai-website-builder/) writes pages people search for and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. On Wix or Squarespace, he writes the copy for you to paste in. You can skip a custom design agency at the start.
+- **Have a website that books work:** Wix hosts your site and adds a store or booking page. Morning Telos's [Archon](/ai-employees/ai-automation-builder/) sends each form lead from your site to your CRM and inbox, so no request gets lost. You can skip a custom design agency at the start.
 - **Stay in touch by email:** Mailchimp and Brevo are easy starts. Constant Contact adds texts, ActiveCampaign adds deep automation and Klaviyo fits online stores. Cyrus in Morning Telos writes campaigns in your voice and sends them from your own Gmail or Outlook after you send a test and approve. When you want emails to send on their own after a sign-up or a purchase, see the [best marketing automation for small business](/blog/best-marketing-automation-for-small-business/).
 - **Stay visible on social media:** Buffer and Later suit small accounts. Hootsuite and Sprout Social suit teams with a shared inbox. Leo in Morning Telos plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. You can skip social listening until people talk about you online often.
 - **Make graphics:** Canva covers flyers, posts and short videos. Most small businesses can skip a paid stock photo site once they have Canva.
@@ -614,4 +614,4 @@ Marketing software lets a small business show up in the right places every week.
 
 The bar is higher than sending and scheduling. The best marketing software writes the emails and posts for you, learns your business from your website, covers several jobs as one team and asks for your approval first.
 
-That is why [Morning Telos](/) stands out. One team covers email campaigns, social posts, SEO, website pages and lead replies in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. One team covers email campaigns, social posts, SEO, app automations and lead replies in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

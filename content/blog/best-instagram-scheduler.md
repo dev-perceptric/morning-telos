@@ -306,7 +306,7 @@ entries:
       **Cons**
 
       - The starting price may be high for one account
-      - No AI that writes your emails or web pages
+      - No AI that writes your emails
       - Add-ons can make the final cost harder to see
 
       **Pricing**
@@ -337,7 +337,7 @@ entries:
       **Cons**
 
       - Per-user prices can grow with your team
-      - No AI that writes emails or web pages
+      - No AI that writes your emails
       - The free plan after the trial is limited
 
       **Pricing**
@@ -481,7 +481,7 @@ faqs:
   - q: "What features should an Instagram scheduler include?"
     a: "Look for auto-posting, a grid preview, first comment scheduling, best times to post and simple analytics. A link in bio page and DM help are nice extras. Morning Telos goes a step further, since Leo writes the captions and plans the week, and every post waits for your approval."
   - q: "Which tool is best for businesses that need more than scheduling?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. That covers Instagram posts plus email, search and website pages. If you mainly want to plan a pretty grid, look at Planoly."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. That covers Instagram posts plus email, search and app automations. If you mainly want to plan a pretty grid, look at Planoly."
 offer:
   kicker: "Morning Telos"
   title: "Instagram posts that write themselves"

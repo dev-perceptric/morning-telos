@@ -16,7 +16,7 @@ faqs:
   - q: "Does ChatGPT or Claude have a free plan?"
     a: "Both do. ChatGPT's free plan has unlimited text chats with GPT-6, within abuse guardrails, plus limited uploads, images, voice and deep research. Claude's free plan costs $0 with limited usage that resets every 5 hours and every week. Heavy free users will hit Claude's limits sooner."
   - q: "Which is best for small businesses that need more than a chat assistant?"
-    a: "Morning Telos is the better fit when you want the work done in your own apps. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, support, email, social posts, SEO and web pages. If you mainly need web research with sources, Perplexity is a good fit."
+    a: "Morning Telos is the better fit when you want the work done in your own apps. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, support, email, social posts, SEO and app automations. If you mainly need web research with sources, Perplexity is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Stop copying AI answers into your inbox"

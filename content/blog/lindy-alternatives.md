@@ -385,7 +385,7 @@ faqs:
   - q: "What should a good Lindy alternative include?"
     a: "Look for links to the inbox, calendar and CRM you already use, a memory of your business you can edit and a price you can predict. Check who needs a seat. Approvals matter most. Morning Telos is strong here because its AI employees learn your business from your website, and nothing goes out until you approve it."
   - q: "Which Lindy alternative is best for businesses that need more than an inbox assistant?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, booking, email campaigns, social posts, SEO and website pages. If you mostly want AI to plan your calendar and take meeting notes, Motion is a good choice."
+    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, booking, email campaigns, social posts, SEO and app automations. If you mostly want AI to plan your calendar and take meeting notes, Motion is a good choice."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that follows up for you"
@@ -484,4 +484,4 @@ A good Lindy alternative gives you more of the help you need most. For some owne
 
 For most small businesses, the bar is higher than a tidy inbox. The best tool answers leads and customers in your own apps, keeps your CRM current, learns your business from your website and waits for your OK before anything goes out.
 
-That is why [Morning Telos](/) stands out. It handles sales, support, booking, email campaigns, social posts, SEO and web pages with one team for one flat price. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It handles sales, support, booking, email campaigns, social posts, SEO and app automations with one team for one flat price. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

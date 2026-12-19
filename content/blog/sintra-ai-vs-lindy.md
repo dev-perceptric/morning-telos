@@ -16,7 +16,7 @@ faqs:
   - q: "Does Sintra AI or Lindy have a free plan?"
     a: "Lindy has a Free plan with $50 in credits that last 7 days, and you don't need a card to start. Sintra AI has no free plan or free trial, but it gives a full refund if you ask within 14 days of your first web purchase. After a paid Sintra plan ends, you keep a Free plan with 20 credits a month."
   - q: "Which is best for small businesses that need more than content and inbox help?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, quote follow-ups, support, bookings, social posts and website pages. If you need an AI to answer your business phone, Lindy is the better choice for that one job."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, quote follow-ups, support, bookings, social posts and app automations. If you need an AI to answer your business phone, Lindy is the better choice for that one job."
 offer:
   kicker: "Morning Telos"
   title: "One AI team for leads, support and posts"

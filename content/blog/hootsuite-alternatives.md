@@ -398,7 +398,7 @@ entries:
       **Cons**
 
       - Approvals and custom reports need Premium
-      - No help with email campaigns or website pages
+      - No help with email campaigns or app automations
       - Works best if you already use Zoho apps
 
       **Pricing**

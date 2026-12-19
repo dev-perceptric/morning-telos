@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Relevance AI?"
     a: "Pay annually to save 33% once you know the plan fits. Bring your own AI keys so your agents skip Vendor Credits. Stay subscribed so unused Vendor Credits keep rolling over. Watch your Action count each month, since extra Actions cost $80 per 1,000 and can add up fast on the Pro plan."
   - q: "What is a good option for small businesses that need more than sales agents?"
-    a: "Morning Telos is a strong pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and web pages. It costs $49/month for Starter. If you want to build your own agents across thousands of apps, Zapier Agents is a good fit."
+    a: "Morning Telos is a strong pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. It costs $49/month for Starter. If you want to build your own agents across thousands of apps, Zapier Agents is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Sales help at one flat monthly price"

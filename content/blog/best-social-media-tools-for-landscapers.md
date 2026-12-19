@@ -152,7 +152,7 @@ entries:
       **Cons**
 
       - Seat-based billing grows with every login
-      - May not write emails or web pages
+      - May not write emails or app automations
       - More than a solo owner needs
 
       **Pricing**

@@ -5,20 +5,20 @@ category: templates
 date: 2027-02-12
 image: /img/blog/blog-post-outline-templates.webp
 image_alt: "Statue of Theseus beside sample templates from this post"
-team: [theseus, archon]
+team: [theseus, leo]
 manual:
   title: "Planning every post yourself?"
-  text: "Picking topics, checking what people search for and outlining each post can take longer than writing it. Your AI team can research the keywords, plan the posts and draft them for your OK."
+  text: "Picking topics, checking what people search for and outlining each post can take longer than writing it. Your AI team can research the keywords and plan the posts for your OK."
   link_text: "See how Theseus works"
   link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
   title: "Blog posts, planned for you"
-  text: "Theseus finds what your customers search for and builds a content plan. Archon writes the posts and adds them to your site. Nothing goes live until you approve it."
+  text: "Theseus finds what your customers search for and builds a content plan. Leo and Cyrus share each post once it's live. Nothing goes out until you approve it."
   points:
     - "Topics based on real searches"
     - "A content plan you approve"
-    - "Posts written in your voice"
+    - "Posts shared on social and by email"
     - "Nothing published without your OK"
   cta: "Start your free trial"
 promo: "Not sure what to write about next? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) builds a content plan from what people in your area search for, and every topic waits for your OK."
@@ -622,7 +622,7 @@ Ready-made outlines for a few common trades, clinics and shops.
 
 In Morning Telos, the content plan belongs to [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist. He does keyword research, turns it into a list of post ideas and tracks your rankings. He also checks every day how your business shows up in AI answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, which helps you see which questions are worth a post. His content plan waits for your OK before anyone writes a word.
 
-[Archon](/ai-employees/ai-website-builder/), the AI website builder, writes the posts and adds them to your site. On WordPress they start as drafts, on Shopify blog posts stay hidden until you approve them, and on Webflow he adds them as blog content. If your blog is on Wix or Squarespace, he can still write the post for you to paste in.
+You or your writer then write each post from the outline. Once a post is live, [Leo](/ai-employees/ai-social-media-manager/) can share it on social and [Cyrus](/ai-employees/ai-email-marketing/) can send it to your list, both after your OK.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

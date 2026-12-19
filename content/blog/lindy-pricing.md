@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "One flat price for a whole AI team"
-  text: "Eight AI employees reply to leads, answer customers, plan your posts and write web pages for one monthly price. Nothing goes out until you approve it."
+  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps for one monthly price. Nothing goes out until you approve it."
   points:
     - "8 AI employees in every plan"
     - "No per-user fees"
@@ -150,7 +150,7 @@ Lindy charges per active user plus credits. Here is how that compares with other
 
 The biggest difference is how the price grows. Lindy, Fyxer AI and Motion all charge per person, so a team of four pays four times. Morning Telos, Sintra AI and Marblism charge one price for the workspace.
 
-Morning Telos is the closest match if you want more than an inbox helper. Its 8 AI employees cover leads, support, email campaigns, social posts, SEO and web pages. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions with real numbers from your connected apps and hands each job to the right teammate, and [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes. Nothing goes out until you approve it. Morning Telos has no phone answering or texting, so Lindy is the better pick if calls are the main job.
+Morning Telos is the closest match if you want more than an inbox helper. Its 8 AI employees cover leads, support, email campaigns, social posts, SEO and app automations. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions with real numbers from your connected apps and hands each job to the right teammate, and [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes. Nothing goes out until you approve it. Morning Telos has no phone answering or texting, so Lindy is the better pick if calls are the main job.
 
 If you're weighing the two side by side, see [Morning Telos vs Lindy](/blog/morning-telos-vs-lindy/).
 

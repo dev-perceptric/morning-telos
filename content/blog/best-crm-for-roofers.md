@@ -305,7 +305,7 @@ entries:
       **Cons**
 
       - A setup fee comes on top of the plan
-      - No AI for social posts or website pages
+      - No AI for social posts or app automations
       - No self-serve trial before you commit
 
       **Pricing**
@@ -427,7 +427,7 @@ entries:
       **Cons**
 
       - You pay for a seat even when nobody uses it
-      - No help with posts, SEO or web pages
+      - No help with posts, SEO or app automations
       - Email sync and automations skip the Lite plan
 
       **Pricing**
@@ -457,7 +457,7 @@ entries:
       **Cons**
 
       - Monthly billing costs more than yearly
-      - No AI teammates for posts or web pages
+      - No AI teammates for posts or app automations
       - Many settings to work through at the start
 
       **Pricing**

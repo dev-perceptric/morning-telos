@@ -216,7 +216,7 @@ entries:
       **Cons**
 
       - Every added user raises the price
-      - No AI teammate for newsletters or site pages
+      - No AI teammate for newsletters or app automations
       - How far back data goes depends on your plan
 
       **Pricing**
@@ -247,7 +247,7 @@ entries:
       **Cons**
 
       - Benchmarking waits until the top plan
-      - Your newsletters and site pages need other tools
+      - Your newsletters and app automations need other tools
       - Starter limits how much each profile can post
 
       **Pricing**
@@ -461,4 +461,4 @@ Social media analytics tools show you which posts work, when to post and how you
 
 The bar is higher than a pretty chart. The best tool reads the results for you, turns them into a plan, covers the rest of your marketing and still waits for your OK before anything goes out.
 
-That is why [Morning Telos](/) stands out. Leo reports what works and plans the next posts, while Cyrus, Theseus and Archon handle email, search and site pages under one login. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Leo reports what works and plans the next posts, while Cyrus, Theseus and Archon handle email, search and app automations under one login. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes and sends your email campaigns
       - [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts on 8 networks
       - Nothing goes out until you approve it
-      - One team for [SEO](/ai-employees/ai-seo-specialist/), [leads](/ai-employees/ai-sales-rep/) and [web pages](/ai-employees/ai-website-builder/)
+      - One team for [SEO](/ai-employees/ai-seo-specialist/), [leads](/ai-employees/ai-sales-rep/) and [app automations](/ai-employees/ai-automation-builder/)
       - Learns your business from your website
 
       **Cons**
@@ -515,7 +515,7 @@ faqs:
   - q: "What features should an all-in-one marketing platform include?"
     a: "Look for email campaigns, social scheduling, review requests, simple reports and one contact list that every tool shares. Check how it prices contacts, seats and add-ons. AI that writes the work saves the most time. Morning Telos is strong here because its AI employees learn your business from your website and wait for your OK before anything goes out."
   - q: "Which platform is best for businesses that need more than email marketing?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across email campaigns, social posts, SEO, lead replies and web pages. If you run many locations and reviews are your main channel, look at Birdeye."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across email campaigns, social posts, SEO, lead replies and app automations. If you run many locations and reviews are your main channel, look at Birdeye."
 offer:
   kicker: "Morning Telos"
   title: "Your marketing, done by an AI team"

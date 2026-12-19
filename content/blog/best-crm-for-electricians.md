@@ -153,7 +153,7 @@ entries:
       **Cons**
 
       - Prices come only on request, and AI tools cost extra
-      - SEO and website pages need other tools
+      - SEO and app automations need other tools
       - The number of automations depends on your plan
 
       **Pricing**

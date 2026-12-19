@@ -370,7 +370,7 @@ entries:
       **Cons**
 
       - You pay for every active user
-      - Little help with posts or web pages
+      - Little help with posts or app automations
       - Credits per job can be hard to guess
 
       **Pricing**

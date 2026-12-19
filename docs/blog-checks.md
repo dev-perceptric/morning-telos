@@ -100,3 +100,7 @@ Checked 2026-12-19 on each vendor's own pricing page.
 - Flick: prices are in pounds and billed monthly only (Solo £14, Pro £30, Agency £68).
 - Publer: prices scale with the number of social accounts; $4/$5 and $8/$10 are the base shown for the default account count.
 - Not used (unconfirmed): any ratings, user counts, Later's Link in Bio shopping features.
+
+## Website builder posts removed
+
+Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: every website builder list, builder alternatives, reviews, pricing and "vs" post, the site page copy templates, the AI blog writer and content writing lists, and the AI tools for WordPress, Wix, Shopify, Squarespace, Webflow and Framer posts. Their queue rows are gone too. The 8 that were live redirect to /blog/ in deploy/nginx.conf.

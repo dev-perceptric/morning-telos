@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Motion?"
     a: "Pay annually to save 33%. Choose a Teams plan if you work with others, since a Pro AI seat costs $19 on Teams and $29 on the Individuals plan, billed annually. If you buy a lot of extra AI credits, Business AI may cost less overall because its extra credits are cheaper."
   - q: "What is a good option for small businesses that need more than task planning?"
-    a: "Morning Telos is a strong choice. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and web pages. It costs $49/month for Starter. If you only want a simple daily planner for one person, Sunsama is a good fit."
+    a: "Morning Telos is a strong choice. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. It costs $49/month for Starter. If you only want a simple daily planner for one person, Sunsama is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Get the work done for one monthly price"

@@ -483,7 +483,7 @@ faqs:
   - q: "What features should AI tools for small business include?"
     a: "Look for links to the email and calendar you already use, plus a memory of your business you can edit. Check the pricing, and check whether the tool only drafts or also does the work. Morning Telos stands out here because its AI employees learn your business from your website and nothing goes out until you approve it."
   - q: "Which AI tool is best for businesses that need more than a chatbot?"
-    a: "For most small businesses, Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, customer emails, campaigns, social posts, SEO and website pages. If you mainly need AI help with bookkeeping and invoices, look at QuickBooks."
+    a: "For most small businesses, Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, customer emails, campaigns, social posts, SEO and app automations. If you mainly need AI help with bookkeeping and invoices, look at QuickBooks."
 offer:
   kicker: "Morning Telos"
   title: "One AI tool that covers your whole front office"

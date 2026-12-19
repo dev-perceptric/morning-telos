@@ -183,7 +183,7 @@ entries:
       **Cons**
 
       - Costs more each month than asking by hand
-      - No help with social posts or website pages
+      - No help with social posts or app automations
       - Its managed website add-on has a setup fee
 
       **Pricing**
@@ -214,7 +214,7 @@ entries:
       **Cons**
 
       - Prices need a quote for each location
-      - May not write or build your website pages
+      - May not link your apps for you
       - Setup suits companies with several branches
 
       **Pricing**
@@ -244,7 +244,7 @@ entries:
       **Cons**
 
       - Plans start high, and phone seats cost extra
-      - No AI for website pages or SEO plans
+      - No AI for app automations or SEO plans
       - Many features to set up and learn
 
       **Pricing**
@@ -398,7 +398,7 @@ entries:
       **Cons**
 
       - Price climbs fast past the Basic plan
-      - No AI for social posts or website pages
+      - No AI for social posts or app automations
       - Prices can differ by trade
 
       **Pricing**
@@ -532,7 +532,7 @@ Morning Telos can run much of this through Routines, which are jobs a teammate r
 
 Office, clinic and building contracts bring steady income, but they're sold differently from house cleans. The buyer is an office manager or property manager who wants proof, a clear bid and fast answers.
 
-- **Give commercial work its own page.** List the kinds of buildings you clean, how often you can come, after-hours options and the insurance you carry. If your site needs work first, the [website builders for cleaning businesses](/blog/best-website-builder-for-cleaning-business/) guide compares your options.
+- **Give commercial work its own page.** List the kinds of buildings you clean, how often you can come, after-hours options and the insurance you carry. If your site needs work first, the website builders for cleaning businesses guide compares your options.
 - **Show up where managers look.** Office managers check Google and LinkedIn. Leo can post to your LinkedIn page as well as Facebook and Instagram, so your commercial work gets seen by the people who hire for it.
 - **Make the walk-through easy to book.** Most bids start with a site visit. Morning Telos's Cleo finds an open time in Google Calendar or Calendly and sends the invite from your inbox once you approve.
 - **Follow up every bid.** Commercial buyers often compare three or four quotes and decide slowly. Midas follows up every quote from your own Gmail or Outlook, so a bid doesn't fade just because you got busy.

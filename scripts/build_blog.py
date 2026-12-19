@@ -59,7 +59,7 @@ TEAM = {
     "cyrus": ("Cyrus the Messenger", "AI Email Marketer", "ai-email-marketing"),
     "leo": ("Leo the Storyteller", "AI Social Media Manager", "ai-social-media-manager"),
     "theseus": ("Theseus the Librarian", "AI SEO Specialist", "ai-seo-specialist"),
-    "archon": ("Archon the Builder", "AI Website Builder", "ai-website-builder"),
+    "archon": ("Archon the Connector", "AI Automation Builder", "ai-automation-builder"),
 }
 
 HOME = (SITE / "index.html").read_text()

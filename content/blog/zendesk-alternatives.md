@@ -359,7 +359,7 @@ faqs:
   - q: "What should a good Zendesk alternative include?"
     a: "Look for a shared inbox, a knowledge base, simple automations and clear reports. Check how the tool charges for AI, since many bill per resolution. Make sure it hands hard cases to a person. Morning Telos does this well: Irene drafts answers from your knowledge, and nothing goes out until you approve it."
   - q: "Which Zendesk alternative is best for businesses that need more than a ticket inbox?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene answers customers, Midas follows up leads and the rest of the team covers email, social posts and web pages. If you mainly need live chat on your website, Tidio is the better pick."
+    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene answers customers, Midas follows up leads and the rest of the team covers email, social posts and app automations. If you mainly need live chat on your website, Tidio is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Customer emails answered by your AI team"

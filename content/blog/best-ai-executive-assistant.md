@@ -91,7 +91,7 @@ entries:
       **Cons**
 
       - Team features cost much more per person
-      - No help with social posts or web pages
+      - No help with social posts or app automations
       - Shared Spaces need care about what you share
 
       **Pricing**
@@ -122,7 +122,7 @@ entries:
       **Cons**
 
       - No free plan for the email app
-      - No help with social posts or website pages
+      - No help with social posts or app automations
       - Shortcuts can take a while to learn
 
       **Pricing**

@@ -8,19 +8,19 @@ image_alt: "Statue of Alexander beside screenshots of Lindy"
 team: [alexander, midas]
 faqs:
   - q: "Is Lindy worth it?"
-    a: "Lindy is worth it if your day runs on email, meetings and Slack, and you want one assistant that drafts replies, takes notes and follows up. It also suits people who want an AI to make and answer phone calls. Owners who need help with social posts, SEO and web pages may get more from a tool with ready-made marketing roles."
+    a: "Lindy is worth it if your day runs on email, meetings and Slack, and you want one assistant that drafts replies, takes notes and follows up. It also suits people who want an AI to make and answer phone calls. Owners who need help with social posts, SEO and email campaigns may get more from a tool with ready-made marketing roles."
   - q: "Is Lindy free?"
     a: "Lindy has a Free plan that gives you $50 in credits, and those credits last 7 days. You don't need a card to start. After the week ends, you need the Team plan at $49.99/month per active user to keep going. So the Free plan works best as a trial with real work."
   - q: "What is Lindy best for?"
     a: "Lindy is best for inbox and meeting work. It labels email as it arrives, drafts replies in your voice, joins Google Meet, Zoom and Teams calls, writes notes and sends recap emails. Agencies also use it for client reports and account work, and its phone line can call vendors or answer as a receptionist."
   - q: "What are the best Lindy alternatives?"
-    a: "It depends on the job you want covered. Morning Telos gives you 8 ready-made AI employees for sales, support, email campaigns, social posts, SEO and web pages. Fyxer AI focuses on email drafts and meeting notes. Motion plans your tasks on your calendar. Marblism bundles an AI phone receptionist with other AI workers."
+    a: "It depends on the job you want covered. Morning Telos gives you 8 ready-made AI employees for sales, support, email campaigns, social posts, SEO and app automations. Fyxer AI focuses on email drafts and meeting notes. Motion plans your tasks on your calendar. Marblism bundles an AI phone receptionist with other AI workers."
   - q: "What is the best option for small businesses that need more than an inbox assistant?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, support, email, social posts, SEO and website pages. If you mainly want email drafts and meeting notes, look at Fyxer AI."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, support, email, social posts, SEO and app automations. If you mainly want email drafts and meeting notes, look at Fyxer AI."
 offer:
   kicker: "Morning Telos"
   title: "Hand your busywork to an AI team"
-  text: "Eight AI employees reply to leads, answer customers, plan your posts and write your web pages. Nothing goes out until you approve it."
+  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps. Nothing goes out until you approve it."
   points:
     - "8 ready-made AI employees"
     - "Learns your business from your website"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Lindy is worth it for busy owners, agencies and teams whose work lives in email, meetings and Slack, because it drafts replies, takes meeting notes and runs routines with your OK first. If you mostly need help with marketing jobs like social posts, SEO and web pages, a tool with ready-made roles for that work may suit you better.
+> **Short answer:** Lindy is worth it for busy owners, agencies and teams whose work lives in email, meetings and Slack, because it drafts replies, takes meeting notes and runs routines with your OK first. If you mostly need help with marketing jobs like social posts, SEO and email campaigns, a tool with ready-made roles for that work may suit you better.
 
 Lindy is an AI assistant that works in your email, calendar, Slack, texts and phone, and it's used by small businesses, agencies and executives who are drowning in follow-ups.
 
@@ -111,7 +111,7 @@ Lindy may be a weaker fit if you want ready-made helpers for social posts, email
 
 Lindy is a strong inbox and meeting assistant. Some owners find they want help with a wider set of jobs, or a price that doesn't grow with each new user. Others want a narrower tool that does one thing for less. Here are the options people often look at next.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. Its 8 AI employees cover leads, support, email campaigns, social posts, SEO and web pages, and [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and hands each job to the right teammate. It costs $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card. It has no phone answering or texting.
+1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. Its 8 AI employees cover leads, support, email campaigns, social posts, SEO and app automations, and [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and hands each job to the right teammate. It costs $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card. It has no phone answering or texting.
 2. **[Fyxer AI](https://www.fyxer.com/)**: An assistant for client-facing teams that sorts email, drafts replies in your tone and takes meeting notes, with a free plan to start.
 3. **[Motion](https://www.usemotion.com/)**: A work app that uses AI to plan your tasks and projects on your calendar and re-plan when things change.
 4. **[Marblism](https://www.marblism.com/)**: Seven AI workers in one plan, including an AI receptionist that answers your phone and books jobs.
@@ -128,4 +128,4 @@ Lindy is a smart, fast-moving assistant for people whose work lives in email and
 
 The main things to weigh are the per-user billing and how far you need help beyond the inbox. Test it with real email during the free week, and track how many credits a normal day uses.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, across leads, support, posts and web pages, Morning Telos is the strongest option.
+If you want an AI team that does the work for your business, with your OK before anything goes out, across leads, support, posts and app automations, Morning Telos is the strongest option.
