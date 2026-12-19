@@ -40,7 +40,7 @@ Add tests for every pure function, route handler and SQL policy you write. New t
 - Never commit keys. Keys live in the server's environment. Add each new one to `web/.env.example` with an empty value and a comment saying where it comes from.
 - One customer must never see another's data: RLS on every table, and server code checks the workspace too.
 - Agent tools that change something outside the app go through approvals. No send, publish or delete without the owner's OK, unless the agent's trust level is autopilot.
-- User-facing text: plain English, 9th grade level, short sentences, no em dashes.
+- User-facing text: plain English, 9th grade level, a warm tone, no em dashes. Keep UI labels short, and mix sentence lengths in longer text.
 - If you'd write a comment telling the next agent "don't do X", write a lint rule or a test that fails on X instead.
 - Do not write new markdown files (notes, plans, summaries) unless the issue asks for one.
 - Do not edit `docker-compose.yml`, `scripts/deploy.sh` or anything under `.github/` unless the issue is about deploys or CI.
