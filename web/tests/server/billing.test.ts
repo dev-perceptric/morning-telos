@@ -19,6 +19,7 @@ process.env.APP_URL = "https://app.test";
 const webhook = await import("../../src/app/api/billing/webhook/route.ts");
 const checkout = await import("../../src/app/api/billing/checkout/route.ts");
 const portal = await import("../../src/app/api/billing/portal/route.ts");
+const credits = await import("../../src/app/api/billing/credits/route.ts");
 const { effectivePlan } = await import("../../src/lib/plans.ts");
 
 // ─────────────── fake Stripe ───────────────
@@ -35,6 +36,8 @@ type Sub = {
 const PRICES = [
   { id: "price_starter_live", lookup_key: "morningtelos_starter_month", unit_amount: 4900, recurring: { interval: "month" } },
   { id: "price_pro_live", lookup_key: "morningtelos_pro_month", unit_amount: 14900, recurring: { interval: "month" } },
+  { id: "price_credits_1000", lookup_key: "morningtelos_credits_1000", unit_amount: 1000, recurring: null },
+  { id: "price_credits_5000", lookup_key: "morningtelos_credits_5000", unit_amount: 4500, recurring: null },
 ];
 const priceOf = (plan: string) => PRICES.find((p) => p.lookup_key === `morningtelos_${plan}_month`) ?? { id: "price_other", lookup_key: null };
 const PERIOD = 1_790_000_000; // a period start, in Unix seconds
@@ -223,6 +226,58 @@ test("webhook: skips events it doesn't handle", async () => {
   assert.equal(db.writes.length, 0);
 });
 
+// ─────────────── top-ups ───────────────
+
+const paidPack = (id: string, pack: string, o: Record<string, unknown> = {}) => ({
+  id,
+  object: "checkout.session",
+  mode: "payment",
+  payment_status: "paid",
+  customer: "cus_1",
+  client_reference_id: "ws1",
+  metadata: { workspace_id: "ws1", credit_pack: pack },
+  ...o,
+});
+
+test("webhook: a paid top-up adds its credits once, keyed on the Checkout session, and never touches the plan", async () => {
+  const added: Record<string, unknown>[] = [];
+  const refs = new Set<string>();
+  db.rpcs.ai_credit_topup = (args) => {
+    added.push(args);
+    if (refs.has(String(args.p_ref))) return false;
+    refs.add(String(args.p_ref));
+    return true;
+  };
+  const res = await hook(subEvent("evt_pack", "checkout.session.completed", paidPack("cs_1", "5000")));
+  assert.equal(res.status, 200);
+  assert.deepEqual(added, [{ p_ws: "ws1", p_usd: 25, p_credits: 5000, p_ref: "cs_1" }]);
+  // No subscription is read and the plan stays as it was.
+  assert.equal(calls.length, 0);
+  assert.equal(wsWrites().length, 0);
+  assert.equal(ws().plan, "trial");
+  // The same session again under a new event id: the database adds nothing the second time.
+  assert.equal((await hook(subEvent("evt_pack_again", "checkout.session.async_payment_succeeded", paidPack("cs_1", "5000")))).status, 200);
+  assert.equal(added.length, 2);
+  assert.equal(refs.size, 1);
+  // The same event id again never reaches the database at all.
+  assert.deepEqual(await (await hook(subEvent("evt_pack", "checkout.session.completed", paidPack("cs_1", "5000")))).json(), { received: true, duplicate: true });
+  assert.equal(added.length, 2);
+});
+
+test("webhook: an unpaid or unknown pack adds nothing; a database error answers 500 so Stripe retries", async () => {
+  let n = 0;
+  db.rpcs.ai_credit_topup = () => (n++, true);
+  assert.equal((await hook(subEvent("evt_unpaid", "checkout.session.completed", paidPack("cs_2", "1000", { payment_status: "unpaid" })))).status, 200);
+  assert.equal((await hook(subEvent("evt_odd", "checkout.session.completed", paidPack("cs_3", "77")))).status, 200);
+  assert.equal(n, 0);
+  assert.equal(calls.length, 0);
+  db.rpcs.ai_credit_topup = () => {
+    throw new Error("database down");
+  };
+  assert.equal((await hook(subEvent("evt_fail", "checkout.session.completed", paidPack("cs_4", "1000")))).status, 500);
+  assert.equal(db.tables.stripe_events.some((r) => r.id === "evt_fail"), false);
+});
+
 // ─────────────── checkout and portal ───────────────
 
 const post = (route: { POST: (r: Request) => Promise<Response> }, user: string | null, body: unknown) =>
@@ -290,6 +345,42 @@ test("portal: only the owner, and only after a plan was picked", async () => {
   assert.equal(session.get("return_url"), "https://app.test/billing");
 });
 
+// ─────────────── buying credits ───────────────
+
+test("credits: only the owner of a paid plan can buy, and only a pack we sell", async () => {
+  Object.assign(ws(), { plan: "starter", status: "active" });
+  assert.equal((await post(credits, null, { workspaceId: "ws1", pack: "1000" })).status, 401);
+  assert.equal((await post(credits, "admin1", { workspaceId: "ws1", pack: "1000" })).status, 403);
+  assert.equal((await post(credits, "stranger", { workspaceId: "ws1", pack: "1000" })).status, 403);
+  assert.equal((await post(credits, "owner1", { workspaceId: "ws1", pack: "250" })).status, 400);
+  // The trial picks a plan first.
+  Object.assign(ws(), { plan: "trial", status: "trialing", trial_ends_at: new Date(Date.now() + 5 * 864e5).toISOString() });
+  const trial = await post(credits, "owner1", { workspaceId: "ws1", pack: "1000" });
+  assert.equal(trial.status, 400);
+  assert.match((await trial.json()).error, /Pick a plan first/);
+  assert.equal(calls.length, 0);
+  assert.equal(db.writes.length, 0);
+});
+
+test("credits: opens a one-time Checkout for the pack's price, with the workspace and pack in the metadata", async () => {
+  Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1" });
+  const res = await post(credits, "owner1", { workspaceId: "ws1", pack: "5000" });
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), { url: "https://checkout.stripe.test/c/1" });
+  assert.equal(calls.find((c) => c.path === "prices")!.body.get("lookup_keys[0]"), "morningtelos_credits_5000");
+  // The customer already exists, so none is made.
+  assert.equal(calls.filter((c) => c.path === "customers").length, 0);
+  const session = calls.find((c) => c.path === "checkout/sessions")!.body;
+  assert.equal(session.get("mode"), "payment");
+  assert.equal(session.get("customer"), "cus_1");
+  assert.equal(session.get("line_items[0][price]"), "price_credits_5000");
+  assert.equal(session.get("metadata[workspace_id]"), "ws1");
+  assert.equal(session.get("metadata[credit_pack]"), "5000");
+  assert.equal(session.get("payment_intent_data[metadata][credit_pack]"), "5000");
+  assert.equal(session.get("success_url"), "https://app.test/billing?credits=done");
+  assert.equal(session.get("subscription_data[metadata][workspace_id]"), null);
+});
+
 // ─────────────── usage ───────────────
 
 const usage = await import("../../src/app/api/billing/usage/route.ts");
@@ -298,6 +389,7 @@ test("usage: anyone in the workspace sees this period's AI use, never the Stripe
   auth.roles.set("viewer1:ws1", "viewer");
   const asked: Record<string, unknown>[] = [];
   db.rpcs.ai_spend = (args) => (asked.push(args), 1.234);
+  db.rpcs.ai_topup_balance = () => 0;
   Object.assign(ws(), { trial_ends_at: new Date(Date.now() + 10 * 864e5).toISOString(), stripe_customer_id: "cus_1" });
   const res = await post(usage, "viewer1", { workspaceId: "ws1" });
   assert.equal(res.status, 200);
@@ -307,14 +399,37 @@ test("usage: anyone in the workspace sees this period's AI use, never the Stripe
   assert.equal(out.allowance, 5);
   assert.equal(out.percent, 25);
   assert.equal(out.hasBilling, true);
+  // In credits: $1.234 of the trial's $5 is 246 used, so 753 of 1,000 left, until the trial ends. No top-ups on the trial.
+  assert.deepEqual(out.credits, { monthly: 1000, monthlyLeft: 753, topup: 0, resetsAt: ws().trial_ends_at, canBuy: false });
   assert.equal(JSON.stringify(out).includes("cus_1"), false);
   assert.equal(asked[0].p_ws, "ws1");
   assert.equal(db.writes.length, 0);
   assert.equal(calls.length, 0);
 });
 
+test("usage: a paid plan shows its monthly credits, the top-up credits left and when the month resets", async () => {
+  auth.roles.set("viewer1:ws1", "viewer");
+  db.rpcs.ai_spend = () => 12;
+  const balance: unknown[] = [];
+  db.rpcs.ai_topup_balance = (args) => (balance.push(args.p_ws), 7.5);
+  const start = new Date(Date.now() - 3 * 864e5);
+  Object.assign(ws(), { plan: "starter", status: "active", period_start: start.toISOString() });
+  const out = await (await post(usage, "viewer1", { workspaceId: "ws1" })).json();
+  const reset = new Date(start);
+  reset.setUTCMonth(reset.getUTCMonth() + 1);
+  assert.deepEqual(out.credits, { monthly: 2400, monthlyLeft: 0, topup: 1500, resetsAt: reset.toISOString(), canBuy: true });
+  assert.equal(out.percent, 100);
+  assert.deepEqual(balance, ["ws1"]);
+  // A balance that can't be read is an error, not zero.
+  db.rpcs.ai_topup_balance = () => {
+    throw new Error("down");
+  };
+  assert.equal((await post(usage, "viewer1", { workspaceId: "ws1" })).status, 500);
+});
+
 test("usage: strangers and signed-out people get nothing; the internal plan has no meter", async () => {
   db.rpcs.ai_spend = () => 3;
+  db.rpcs.ai_topup_balance = () => 0;
   assert.equal((await post(usage, null, { workspaceId: "ws1" })).status, 401);
   assert.equal((await post(usage, "stranger", { workspaceId: "ws1" })).status, 403);
   Object.assign(ws(), { plan: "internal" });
@@ -327,7 +442,7 @@ test("checkout and portal: with no Stripe key on the server, the owner gets one 
   const key = process.env.STRIPE_SECRET_KEY;
   delete process.env.STRIPE_SECRET_KEY;
   try {
-    for (const route of [checkout, portal]) {
+    for (const route of [checkout, portal, credits]) {
       const res = await post(route, "owner1", { workspaceId: "ws1", plan: "starter" });
       assert.equal(res.status, 503);
       const { error } = (await res.json()) as { error: string };
@@ -338,4 +453,28 @@ test("checkout and portal: with no Stripe key on the server, the owner gets one 
   } finally {
     process.env.STRIPE_SECRET_KEY = key;
   }
+});
+
+// ─────────────── the meter's database side (src/lib/aiUsageDb.ts) ───────────────
+
+const { meterCall, topupBalance } = await import("../../src/lib/aiUsageDb.ts");
+
+test("meterCall pays each call against the workspace's own window and monthly allowance", async () => {
+  const sent: Record<string, unknown>[] = [];
+  db.rpcs.ai_record_usage = (args) => (sent.push(args), 0.25);
+  Object.assign(ws(), { plan: "pro", status: "active", period_start: "2026-11-05T00:00:00.000Z" });
+  const row = { workspace_id: "ws1", thread_id: null, agent: null, model: "claude-haiku-5-5", input_tokens: 1, output_tokens: 1, cache_read_tokens: 0, cache_write_tokens: 0, cost_usd: 0.3 };
+  assert.equal(await meterCall(db as never, row, Date.parse("2026-11-20T00:00:00Z")), 0.25);
+  assert.deepEqual(sent, [{ p_row: row, p_since: "2026-11-05T00:00:00.000Z", p_allowance: 50 }]);
+  // A failed save throws, so callers can log it.
+  db.rpcs.ai_record_usage = () => {
+    throw new Error("down");
+  };
+  await assert.rejects(meterCall(db as never, row), /down/);
+});
+
+test("topupBalance reads the workspace's top-up dollars, and a bad answer is 0", async () => {
+  db.rpcs.ai_topup_balance = (args) => (args.p_ws === "ws1" ? "7.5" : null);
+  assert.equal(await topupBalance(db as never, "ws1"), 7.5);
+  assert.equal(await topupBalance(db as never, "other"), 0);
 });

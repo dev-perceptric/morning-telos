@@ -1,9 +1,11 @@
-import { spendWindowStart } from "@/lib/meter";
-import { effectivePlan } from "@/lib/plans";
+import { topupBalance } from "@/lib/aiUsageDb";
+import { creditsResetAt, spendWindowStart } from "@/lib/meter";
+import { canBuyCredits, creditsOf, effectivePlan } from "@/lib/plans";
 import { adminClient, requireRole } from "@/lib/serverAuth";
 
-// How much of this period's AI allowance the workspace used, for the Billing page's meter. Anyone in the workspace
-// may read it. AI spend (ai_usage) is server only, so this route reads it with the server key, for this workspace only.
+// How much of this period's AI allowance the workspace used, for the Billing page's meter, in credits (src/lib/plans.ts)
+// and in dollars, plus the top-up credits left. Anyone in the workspace may read it. AI spend (ai_usage) and top-ups
+// (ai_credit_balances) are server only, so this route reads them with the server key, for this workspace only.
 // Never returns the Stripe ids: just whether billing is set up, so the owner sees Manage billing.
 export async function POST(request: Request) {
   const body = await request.json().catch(() => ({}));
@@ -16,10 +18,19 @@ export async function POST(request: Request) {
   const plan = effectivePlan(ws);
   const since = spendWindowStart(ws);
   const { data: spent, error } = await db.rpc("ai_spend", { p_ws: body.workspaceId, p_since: since });
-  if (error) return Response.json({ error: "We couldn't read your AI use. Try again." }, { status: 500 });
-  const used = Math.round(Number(spent ?? 0) * 100) / 100;
+  const topupUsd = error ? 0 : await topupBalance(db, body.workspaceId).catch(() => null);
+  if (error || topupUsd === null) return Response.json({ error: "We couldn't read your AI use. Try again." }, { status: 500 });
+  const spentUsd = Number(spent ?? 0);
+  const used = Math.round(spentUsd * 100) / 100;
   // The internal plan has no real limit, so no meter.
   const allowance = plan.plan === "internal" ? null : plan.aiAllowance;
-  const percent = allowance ? Math.min(100, Math.round((used / allowance) * 100)) : 0;
-  return Response.json({ plan: plan.plan, daysLeft: plan.daysLeft, status: plan.status, used, allowance, percent, since, hasBilling: Boolean(ws.stripe_customer_id) });
+  const percent = allowance ? Math.min(100, Math.round((spentUsd / allowance) * 100)) : 0;
+  const credits = {
+    monthly: allowance === null ? null : creditsOf(allowance),
+    monthlyLeft: allowance === null ? null : creditsOf(allowance - spentUsd),
+    topup: creditsOf(topupUsd),
+    resetsAt: creditsResetAt(ws),
+    canBuy: canBuyCredits(plan.plan),
+  };
+  return Response.json({ plan: plan.plan, daysLeft: plan.daysLeft, status: plan.status, used, allowance, percent, since, credits, hasBilling: Boolean(ws.stripe_customer_id) });
 }

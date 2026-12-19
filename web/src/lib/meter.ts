@@ -17,23 +17,25 @@ export type Price = {
   long?: { over: number; input: number; output: number; cacheRead: number; cacheWrite: number };
 };
 
-// Prices from the claude-api skill's model table (cached 2026-10-06) and its prompt-caching notes:
-// cache writes are 1.25x input for the 5-minute TTL; cache reads are $0.20 on Opus 5.5 and Sonnet 5.5.
+// Prices from the claude-api skill's model table (cached 2026-11-03), its model notes and its prompt-caching notes:
+// cache writes are 1.25x input for the 5-minute TTL. Cache reads are 0.05x input on Opus 5.5 ($0.20) and Sonnet 5.5
+// ($0.10, half Sonnet 5's), and 0.1x input on the others.
 export const PRICES: Record<string, Price> = {
   "claude-opus-5-5": { input: 4, output: 20, cacheRead: 0.2, cacheWrite: 5 },
-  "claude-sonnet-5-5": { input: 2, output: 10, cacheRead: 0.2, cacheWrite: 2.5 },
-  // $0.10 / $0.50 up to 100K prompt tokens, $0.50 / $2.50 above. Cache reads at 0.1x input: check.
+  "claude-sonnet-5-5": { input: 2, output: 10, cacheRead: 0.1, cacheWrite: 2.5 },
+  // $0.10 / $0.50 up to 100K prompt tokens, $0.50 / $2.50 above.
   "claude-haiku-5-5": {
     input: 0.1,
     output: 0.5,
-    cacheRead: 0.01, // check
+    cacheRead: 0.01,
     cacheWrite: 0.125,
-    long: { over: 100_000, input: 0.5, output: 2.5, cacheRead: 0.05 /* check */, cacheWrite: 0.625 },
+    long: { over: 100_000, input: 0.5, output: 2.5, cacheRead: 0.05, cacheWrite: 0.625 },
   },
-  // Models a refused request can fall back to (fallbacks: "default"). Cache reads at 0.1x input: check.
-  "claude-opus-5": { input: 5, output: 25, cacheRead: 0.5 /* check */, cacheWrite: 6.25 },
-  "claude-opus-4-8": { input: 5, output: 25, cacheRead: 0.5 /* check */, cacheWrite: 6.25 },
-  "claude-sonnet-5": { input: 2, output: 10, cacheRead: 0.2 /* check */, cacheWrite: 2.5 },
+  // Models a refused request can fall back to (fallbacks: "default"): Opus 5.5 falls back to Opus 5 or Opus 4.8,
+  // Sonnet 5.5 to Sonnet 5.
+  "claude-opus-5": { input: 5, output: 25, cacheRead: 0.5, cacheWrite: 6.25 },
+  "claude-opus-4-8": { input: 5, output: 25, cacheRead: 0.5, cacheWrite: 6.25 },
+  "claude-sonnet-5": { input: 2, output: 10, cacheRead: 0.2, cacheWrite: 2.5 },
 };
 
 /** A model we have no price for is counted at Opus 5 rates, so the allowance is never under-counted by much. */
@@ -80,27 +82,50 @@ export function spendWindowStart(ws: MeterWorkspace, now = Date.now()): string {
   return new Date(Number.isFinite(start) && start > floor && start <= now ? start : floor).toISOString();
 }
 
+/**
+ * When this period's credits reset: a month after the paid period started, or the trial's end (the trial's credits
+ * cover the whole trial and don't reset). Null with no plan, or on the internal plan, which has no limit.
+ */
+export function creditsResetAt(ws: MeterWorkspace, now = Date.now()): string | null {
+  const plan = effectivePlan(ws, now);
+  if (plan.plan === "trial") return ws.trial_ends_at ?? null;
+  if (!plan.paid || plan.plan === "internal") return null;
+  const next = new Date(spendWindowStart(ws, now));
+  next.setUTCMonth(next.getUTCMonth() + 1);
+  return next.toISOString();
+}
+
 export type Blocked = { reason: "expired" | "allowance"; text: string };
 
 /** What the team says when it can't start a turn. Plain words, shown in the chat. */
 export const CAP_MESSAGES = {
   trialOver: "Your free trial has ended. Pick a plan to keep your team working.",
   stopped: "Your plan isn't active right now. Pick a plan to keep your team working.",
-  trialAllowance: "Your team has used the AI allowance for the free trial. Pick a plan to keep your team working.",
-  allowance: "Your team has used this month's AI allowance. Upgrade your plan for more, or wait for next month.",
+  trialAllowance: "Your team has used all the AI credits in the free trial. Pick a plan to keep your team working.",
+  allowance: "Your team has used this month's AI credits. Buy more credits to keep working now. Or wait for your credits to reset next month.",
   startingUp: "Your AI team is starting up. Please try again in a few minutes.",
 } as const;
 
 /**
  * Whether the workspace may start a turn. Null means yes. Checked before every turn:
- * the plan in force must not be expired, and this period's spend must be under the plan's allowance (plans.ts).
+ * the plan in force must not be expired, and this period's spend must be under the plan's monthly credits plus any
+ * top-up credits left. `spentUsd` is this period's spend from the monthly credits (ai_spend), plus what the turn has
+ * spent since; `topupUsd` is the top-up balance when the turn started (ai_topup_balance). Both are US dollars.
  */
-export function aiBlock(ws: MeterWorkspace, spentUsd: number, now = Date.now()): Blocked | null {
+export function aiBlock(ws: MeterWorkspace, spentUsd: number, now = Date.now(), topupUsd = 0): Blocked | null {
   const plan = effectivePlan(ws, now);
   if (plan.plan === "expired") {
     const stopped = ws.plan !== "trial" && STOPPED.includes(ws.status ?? "");
     return { reason: "expired", text: stopped ? CAP_MESSAGES.stopped : CAP_MESSAGES.trialOver };
   }
-  if (spentUsd >= plan.aiAllowance) return { reason: "allowance", text: plan.trial ? CAP_MESSAGES.trialAllowance : CAP_MESSAGES.allowance };
+  const extra = Number.isFinite(topupUsd) && topupUsd > 0 ? topupUsd : 0;
+  if (spentUsd >= plan.aiAllowance + extra) return { reason: "allowance", text: plan.trial ? CAP_MESSAGES.trialAllowance : CAP_MESSAGES.allowance };
   return null;
+}
+
+/** What ai_record_usage needs to split a call's cost between the monthly credits and the top-up balance. */
+export type MeterCap = { since: string; allowanceUsd: number };
+/** The window and monthly allowance the meter charges against right now. Expired plans have none left to use. */
+export function meterCap(ws: MeterWorkspace, now = Date.now()): MeterCap {
+  return { since: spendWindowStart(ws, now), allowanceUsd: effectivePlan(ws, now).aiAllowance };
 }

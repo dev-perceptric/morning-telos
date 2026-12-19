@@ -8,6 +8,8 @@ import type { NewMessage, Pref, StoredMessage, TeamStore, TeamWorkspace, UsageRo
 import { HISTORY } from "./agentLoop.ts";
 import { storedFiles } from "./attachments.ts";
 import { brandTone, type BrandRow } from "./brand.ts";
+import { meterWorkspace, recordAiUsage, topupBalance } from "./aiUsageDb.ts";
+import { meterCap, type MeterWorkspace } from "./meter.ts";
 import { isModelChoice } from "./models.ts";
 import { isAgentKey, type AgentKey } from "./team.ts";
 
@@ -58,6 +60,7 @@ export function threadTitle(text: string): string {
 }
 
 export function teamStore(db: SupabaseClient, workspaceId: string): TeamStore {
+  let plan: Promise<MeterWorkspace | null> | undefined;
   return {
     async history(threadId) {
       // The newest messages, put back in order.
@@ -84,8 +87,12 @@ export function teamStore(db: SupabaseClient, workspaceId: string): TeamStore {
     },
     async recordUsage(u: UsageRow) {
       if (u.workspace_id !== workspaceId) throw new Error("That usage is for another workspace.");
-      must(await db.from("ai_usage").insert(u));
+      // The plan is read once per store (one turn), then each call is paid from the month's credits, then top-ups.
+      plan ??= meterWorkspace(db, workspaceId);
+      const ws = await plan;
+      await recordAiUsage(db, u, ws ? meterCap(ws) : null);
     },
+    topupUsd: () => topupBalance(db, workspaceId),
     async spendSince(since) {
       const r = await db.rpc("ai_spend", { p_ws: workspaceId, p_since: since });
       // Without the meter's numbers the team can't tell if it's over the allowance, so it doesn't run.

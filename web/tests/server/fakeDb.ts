@@ -15,7 +15,22 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
   /** Make the next write to a table fail, to test error handling. */
   const failNext = new Map<string, string>();
   /** Stand-ins for SQL functions, by name. */
-  const rpcs: Record<string, (args: Record<string, unknown>) => unknown> = {};
+  const rpcs: Record<string, (args: Record<string, unknown>) => unknown> = {
+    // The AI meter (supabase/053_ai_credits.sql) as a plain insert into ai_usage, with nothing paid from top-ups.
+    // A test can replace either one.
+    ai_record_usage: (args) => {
+      const row = { ...(args.p_row as Row) };
+      writes.push({ table: "ai_usage", op: "insert", payload: row });
+      const fail = failNext.get("ai_usage");
+      if (fail) {
+        failNext.delete("ai_usage");
+        throw new Error(fail);
+      }
+      table("ai_usage").push(row);
+      return 0;
+    },
+    ai_topup_balance: () => 0,
+  };
 
   function from(name: string) {
     const filters: Filter[] = [];

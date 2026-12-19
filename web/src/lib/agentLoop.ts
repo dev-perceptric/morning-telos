@@ -100,6 +100,8 @@ export type TeamStore = {
   recordUsage: (u: UsageRow) => Promise<void>;
   /** US dollars of AI spent since this time. */
   spendSince: (since: string) => Promise<number>;
+  /** US dollars of AI the workspace's top-up credits still pay for. A store without it has none. */
+  topupUsd?: () => Promise<number>;
   touchThread: (threadId: string) => Promise<void>;
 };
 
@@ -751,8 +753,10 @@ export async function runTurn(input: TurnInput, deps: TurnDeps): Promise<void> {
       },
     }),
   );
+  // This period's spend from the month's credits, and the top-up credits left. Top-ups are used once the month's run out.
   let spent = await store.spendSince(spendWindowStart(ws, now));
-  const over = aiBlock(ws, spent, now);
+  const topup = (await store.topupUsd?.()) ?? 0;
+  const over = aiBlock(ws, spent, now, topup);
   if (over) return stop(over.text, over.reason);
 
   const [route, prefs, history] = await Promise.all([routeP, prefsP, historyP]);
@@ -768,7 +772,7 @@ export async function runTurn(input: TurnInput, deps: TurnDeps): Promise<void> {
     if (seen.has(k)) continue;
     // A handoff can't take the workspace past its allowance.
     if (runs > 0) {
-      const capped = aiBlock(ws, spent, now);
+      const capped = aiBlock(ws, spent, now, topup);
       if (capped) {
         await stop(capped.text, capped.reason);
         break;

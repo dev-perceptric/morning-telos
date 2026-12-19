@@ -11,6 +11,7 @@ import type { Metric } from "./cards.ts";
 import { applyReading, checkinPrompt, METRIC_SOURCE, type GoalRow } from "./goals.ts";
 import type { Handler } from "./jobs.ts";
 import { aiBlock, spendWindowStart } from "./meter.ts";
+import { ROUTINE_MODEL } from "./models.ts";
 import { AGENTS } from "./team.ts";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -46,7 +47,7 @@ export function checkinHandler(deps: CheckinDeps): Handler {
     const client = deps.client();
     if (!client) return { status: "done" };
     const now = deps.now?.() ?? Date.now();
-    if (aiBlock(workspace, 0, now) ?? aiBlock(workspace, await store.spendSince(spendWindowStart(workspace, now)), now)) return { status: "done" };
+    if (aiBlock(workspace, 0, now) ?? aiBlock(workspace, await store.spendSince(spendWindowStart(workspace, now)), now, (await store.topupUsd?.()) ?? 0)) return { status: "done" };
 
     // The number from real data first, so the check-in starts from today's figure.
     if (METRIC_SOURCE[g.metric]) {
@@ -60,7 +61,8 @@ export function checkinHandler(deps: CheckinDeps): Handler {
     const text = checkinPrompt(g, now);
     await store.addMessage({ thread_id: g.thread_id, workspace_id: ws, role: "note", agent: g.agent, content: text, meta: { checkin: g.id, week: job.payload.week ?? null } });
     await (deps.runTurn ?? realRunTurn)(
-      { workspace, threadId: g.thread_id, text, forced: g.agent },
+      // A weekly check-in is a routine too, so it runs on the routine model.
+      { workspace, threadId: g.thread_id, text, forced: g.agent, model: ROUTINE_MODEL },
       { client, store, emit: () => {}, log: deps.log, now: deps.now, tools: deps.tools(ws), context: deps.context(text) },
     );
     return { status: "done" };

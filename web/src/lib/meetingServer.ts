@@ -14,6 +14,7 @@ import { FOLLOW_UP_AGENT, followUpArgs, SEND_ACTION, writeMeetingNotes, type Not
 import { syncMeetings, type Check, type MeetingApp } from "./meetingSync.ts";
 import { effectivePlan, meetingNoteLimit } from "./plans.ts";
 import { askWith } from "./siteScanDb.ts";
+import { meterCall } from "./aiUsageDb.ts";
 
 type Env = Record<string, string | undefined>;
 
@@ -118,7 +119,10 @@ export function notesDeps(db: SupabaseClient, log: (m: string) => void, env: Env
       must(await db.from("activity").insert({ workspace_id: ws, agent, text, approval_id: approvalId }), "Activity wasn't saved");
     },
     meter: async (row) => {
-      must(await db.from("ai_usage").insert(row), "AI usage wasn't saved");
+      // Paid from the month's credits, then top-ups (supabase/053_ai_credits.sql).
+      await meterCall(db, row).catch((e: Error) => {
+        throw new Error(`AI usage wasn't saved: ${e.message}`);
+      });
     },
     log,
   };

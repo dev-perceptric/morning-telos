@@ -256,21 +256,18 @@ export function trialEndedEmail(o: OwnerMail): Email {
 /** 80% of this period's AI allowance is used. */
 export function aiAllowanceEmail(o: OwnerMail, u: { percent: number; trial: boolean; top: boolean }): Email {
   const pct = Math.max(0, Math.min(100, Math.round(u.percent)));
-  const what = u.trial ? "the AI allowance for your free trial" : "this month's AI allowance";
-  const next = u.trial
-    ? "When it runs out, your team stops until you pick a plan."
-    : u.top
-      ? "When it runs out, your team stops until next month."
-      : "When it runs out, your team stops until next month. Upgrade your plan for more.";
+  const what = u.trial ? "the AI credits for your free trial" : "this month's AI credits";
+  const paid = `When they run out, your team stops until they reset next month. You can buy more credits at any time. Those never expire.${u.top ? "" : " Upgrade your plan for more credits each month."}`;
+  const next = u.trial ? "When they run out, your team stops until you pick a plan." : paid;
   return renderEmail({
-    subject: `Your team used ${pct}% of its AI allowance`,
+    subject: `Your team used ${pct}% of its AI credits`,
     preview: next,
-    title: "Your AI allowance is running low",
+    title: "Your AI credits are running low",
     blocks: [
       { t: "p", text: `Your team at ${clip(o.workspace)} used ${pct}% of ${what}.` },
       { t: "p", text: next },
     ],
-    button: { label: u.trial ? "Pick a plan" : "See your plan", url: billingUrl(o) },
+    button: { label: u.trial ? "Pick a plan" : "Buy more credits", url: billingUrl(o) },
     footer: ownerFooter(o),
   });
 }

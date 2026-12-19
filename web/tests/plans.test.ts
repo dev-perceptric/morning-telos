@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { PAID_PLANS, PLANS, TRIAL_DAYS, effectivePlan, isPaidPlan, lookupKey, planOfLookup, priceCents, questionLimit, textSegmentLimit } from "../src/lib/plans.ts";
+import { canBuyCredits, CREDIT_PACKS, creditsLine, creditLookupKey, creditsOf, CREDITS_PER_USD, formatCredits, isCreditPack, monthlyCredits, PACK_IDS, packCents, packUsd, PAID_PLANS, PLANS, TRIAL_DAYS, effectivePlan, isPaidPlan, lookupKey, planOfLookup, priceCents, questionLimit, textSegmentLimit, usdOfCredits } from "../src/lib/plans.ts";
 
 const now = Date.parse("2026-11-17T12:00:00Z");
 const day = 864e5;
@@ -89,4 +89,57 @@ test("textSegmentLimit: more texts a day on bigger plans, none once the plan end
   assert.ok(textSegmentLimit("starter") > textSegmentLimit("trial"));
   assert.ok(textSegmentLimit("pro") > textSegmentLimit("starter"));
   assert.equal(textSegmentLimit("expired"), 0);
+});
+
+test("credits: one credit is half a cent of AI cost, so plans show 1,000, 2,400 and 10,000 credits", () => {
+  assert.equal(CREDITS_PER_USD, 200);
+  assert.equal(monthlyCredits("trial"), 1000);
+  assert.equal(monthlyCredits("starter"), 2400);
+  assert.equal(monthlyCredits("pro"), 10_000);
+  assert.equal(usdOfCredits(1000), 5);
+  // Rounded down, never shown bigger than it is, and never below 0.
+  assert.equal(creditsOf(0.0049), 0);
+  assert.equal(creditsOf(0.005), 1);
+  assert.equal(creditsOf(11.999), 2399);
+  assert.equal(creditsOf(-2), 0);
+  assert.equal(creditsOf(Number.NaN), 0);
+  assert.equal(formatCredits(10_000), "10,000");
+  assert.equal(formatCredits(-4), "0");
+});
+
+test("top-up packs: 1,000 credits for $10 and 5,000 for $45, with their own lookup keys", () => {
+  assert.deepEqual(PACK_IDS, ["1000", "5000"]);
+  assert.deepEqual(CREDIT_PACKS, { "1000": { credits: 1000, price: 10 }, "5000": { credits: 5000, price: 45 } });
+  assert.equal(packCents("1000"), 1000);
+  assert.equal(packCents("5000"), 4500);
+  assert.equal(packUsd("1000"), 5);
+  assert.equal(packUsd("5000"), 25);
+  assert.equal(creditLookupKey("1000"), "morningtelos_credits_1000");
+  assert.equal(creditLookupKey("5000"), "morningtelos_credits_5000");
+  // Pack keys never read as plans.
+  assert.equal(planOfLookup(creditLookupKey("1000")), null);
+  // Every pack sells for well over its AI cost.
+  PACK_IDS.forEach((p) => assert.ok(CREDIT_PACKS[p].price >= packUsd(p) * 1.8, p));
+  assert.equal(isCreditPack("1000"), true);
+  assert.equal(isCreditPack(1000), false);
+  assert.equal(isCreditPack("toString"), false);
+  assert.equal(isCreditPack("250"), false);
+});
+
+test("only paid plans can buy top-ups", () => {
+  assert.equal(canBuyCredits("starter"), true);
+  assert.equal(canBuyCredits("pro"), true);
+  assert.equal(canBuyCredits("trial"), false);
+  assert.equal(canBuyCredits("expired"), false);
+  assert.equal(canBuyCredits("internal"), false);
+});
+
+test("creditsLine: credits left and when they reset, in plain words", () => {
+  const c = { monthly: 2400, monthlyLeft: 1234, topup: 0, resetsAt: "2026-12-05T10:00:00.000Z", canBuy: true };
+  assert.equal(creditsLine("starter", c), "1,234 of 2,400 monthly credits left. Resets Dec 5.");
+  assert.equal(creditsLine("trial", { ...c, monthly: 1000, monthlyLeft: 0, canBuy: false }), "0 of 1,000 trial credits left. They last until your trial ends on Dec 5.");
+  assert.equal(creditsLine("pro", { ...c, resetsAt: null }), "1,234 of 2,400 monthly credits left.");
+  assert.equal(creditsLine("internal", { ...c, monthly: null, monthlyLeft: null }), "No limits for the Morning Telos team.");
+  // No dashes in the words: rejects "left — resets" and "left – resets".
+  [creditsLine("starter", c), creditsLine("trial", c)].forEach((line) => assert.ok(!line.includes("\u2014") && !line.includes("\u2013"), line));
 });

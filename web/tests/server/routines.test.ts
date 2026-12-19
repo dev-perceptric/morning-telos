@@ -120,6 +120,8 @@ test("run_routine: a new chat called Routine: <title>, the instruction as the me
   );
   assert.deepEqual(db.tables.messages[0].meta, { routine: R1 });
   assert.equal(requests.length, 1);
+  // Routines always run on the faster, cheaper Sonnet, even when the agent's setting says Opus.
+  assert.equal(requests[0].model, "claude-sonnet-5-5");
   assert.match(requests[0].system[0].text, /^You are Leo/);
   // Knowledge, Memory, the skills list and the skill the instruction picked.
   const extra = requests[0].system[1].text;
@@ -134,6 +136,14 @@ test("run_routine: a new chat called Routine: <title>, the instruction as the me
   assert.equal(routine().last_thread_id, t.id);
   assert.equal(routine().last_note, null);
   assert.equal(db.tables.ai_usage[0].workspace_id, WS);
+});
+
+test("run_routine: an agent set to Opus still runs its routine on Sonnet", async () => {
+  db.tables.agent_prefs = [{ workspace_id: WS, agent: "social", enabled: true, trust: 0, model: "opus", settings: null }];
+  db.tables.jobs = [routineJob()];
+  await tick();
+  assert.equal(requests.length, 1);
+  assert.equal(requests[0].model, "claude-sonnet-5-5");
 });
 
 test("run_routine: Cyrus, Cleo, Midas and Irene take routines, with their own skills and the line on connecting apps", async () => {

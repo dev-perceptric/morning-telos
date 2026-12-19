@@ -7,17 +7,48 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
-import { effectivePlan, PAID_PLANS, PLANS, type PaidPlan } from "@/lib/plans";
+import { CREDIT_PACKS, creditsLine, effectivePlan, formatCredits, monthlyCredits, PACK_IDS, PAID_PLANS, PLANS, type CreditPack, type CreditsView, type PaidPlan } from "@/lib/plans";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { ErrorText, Notice, PageHead, Section } from "./ui";
 
-type Usage = { plan: string; daysLeft: number; used: number; allowance: number | null; percent: number; hasBilling: boolean };
+type Usage = { plan: string; daysLeft: number; used: number; allowance: number | null; percent: number; credits?: CreditsView; hasBilling: boolean };
 
 const BLURB: Record<PaidPlan, string> = {
-  starter: "Your full AI team with a monthly AI allowance.",
-  pro: "Your full AI team with a bigger AI allowance.",
+  starter: `Your full AI team with ${formatCredits(monthlyCredits("starter"))} AI credits a month.`,
+  pro: `Your full AI team with ${formatCredits(monthlyCredits("pro"))} AI credits a month.`,
 };
+
+/** The two top-up buttons. Owner only (the route checks too). Opens Stripe Checkout for a one-time payment. */
+export function BuyCredits({ sb, ws, small = false }: { sb: SupabaseClient; ws: Workspace; small?: boolean }) {
+  const [busy, setBusy] = useState<CreditPack | "">("");
+  const [error, setError] = useState("");
+  if (ws.role !== "owner") return <p className="text-[13px] text-ink-3">Ask the workspace owner to buy more credits.</p>;
+  const buy = async (pack: CreditPack) => {
+    setBusy(pack);
+    setError("");
+    try {
+      const out = await callApi<{ url: string }>(sb, "/api/billing/credits", { workspaceId: ws.id, pack });
+      track("credits_chosen", { pack });
+      return window.location.assign(out.url);
+    } catch (e) {
+      setError(message(e));
+    }
+    setBusy("");
+  };
+  return (
+    <div className="flex flex-col gap-2">
+      <div className="flex flex-wrap gap-2">
+        {PACK_IDS.map((p) => (
+          <button key={p} type="button" className={`btn${small ? " sm" : ""}`} disabled={busy !== ""} onClick={() => buy(p)}>
+            {busy === p ? "Opening..." : `Buy ${formatCredits(CREDIT_PACKS[p].credits)} credits for $${CREDIT_PACKS[p].price}`}
+          </button>
+        ))}
+      </div>
+      {error ? <ErrorText>{error}</ErrorText> : null}
+    </div>
+  );
+}
 
 /** `embedded`: drawn inside Settings, which shows the title, so only the Manage billing button stays. */
 export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: SupabaseClient; ws: Workspace; onChanged: () => void; embedded?: boolean }) {
@@ -27,10 +58,15 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
   const [error, setError] = useState("");
   const [usageError, setUsageError] = useState(false);
   const [busy, setBusy] = useState("");
-  const [done, setDone] = useState(() => (new URLSearchParams(window.location.search).get("checkout") === "done" ? "Thanks! Your plan is active." : ""));
+  const [done, setDone] = useState(() => {
+    const q = new URLSearchParams(window.location.search);
+    if (q.get("checkout") === "done") return "Thanks! Your plan is active.";
+    return q.get("credits") === "done" ? "Thanks! Your new credits will show here in a moment." : "";
+  });
 
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).has("checkout")) window.history.replaceState(null, "", window.location.pathname);
+    const q = new URLSearchParams(window.location.search);
+    if (q.has("checkout") || q.has("credits")) window.history.replaceState(null, "", window.location.pathname);
     let live = true;
     callApi<Usage>(sb, "/api/billing/usage", { workspaceId: ws.id })
       .then((u) => live && setUsage(u))
@@ -83,7 +119,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
         return embedded ? (
           manage ? <div className="set-act">{manage}</div> : null
         ) : (
-          <PageHead title="Billing" sub="Your plan and how much of this period's AI allowance your team has used.">
+          <PageHead title="Billing" sub="Your plan and how many AI credits your team has left.">
             {manage}
           </PageHead>
         );
@@ -102,8 +138,8 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
             <div className="meter">
               <i style={{ width: `${usage?.percent ?? 0}%` }} />
             </div>
-            <p className="text-[13px] text-ink-3">{usage
-                ? `${usage.percent}% of this period's AI allowance used.`
+            <p className="text-[13px] text-ink-3">{usage?.credits
+                ? creditsLine(usage.plan, usage.credits)
                 : plan.plan === "expired"
                   ? "Pick a plan to keep your team working."
                   : usageError
@@ -112,6 +148,18 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
           </>
         )}
       </div>
+      {usage?.credits && usage.plan !== "internal" ? (
+        <div className="card pad mt-3" id="credits">
+          <div className="sh mb-1">
+            <h2>Top-up credits</h2>
+            <span className="status">{formatCredits(usage.credits.topup)} left</span>
+          </div>
+          <p className="mb-3 text-[13px] text-ink-3">
+            Top-up credits never expire. Your team uses them only after this month&apos;s credits run out.
+          </p>
+          {usage.credits.canBuy ? <BuyCredits sb={sb} ws={ws} /> : <p className="text-[13px] text-ink-3">Pick a plan first. Then you can buy more credits.</p>}
+        </div>
+      ) : null}
       <Section title="Plans">
         <div className="plans">
           {PAID_PLANS.map((p) => {

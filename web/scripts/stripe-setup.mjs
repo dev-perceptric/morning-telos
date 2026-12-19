@@ -10,7 +10,7 @@
 // The app image runs it on every deploy (deploy/deploy-web.sh).
 // Copied from Omniscient's and Arrowsterr's scripts/stripe-setup.mjs (Arrowsterr's REST client, no stripe package).
 
-import { PAID_PLANS, PLANS, lookupKey, priceCents } from "../src/lib/plans.ts";
+import { CREDIT_PACKS, PACK_IDS, PAID_PLANS, PLANS, creditLookupKey, lookupKey, packCents, priceCents } from "../src/lib/plans.ts";
 import { planWebhook, WEBHOOK_EVENTS } from "../src/lib/stripeWebhook.ts";
 
 const key = (process.env.STRIPE_SECRET_KEY ?? "").trim();
@@ -72,6 +72,36 @@ for (const id of PAID_PLANS) {
   });
   console.log(`${lk}: $${cents / 100} ${data[0] ? "updated" : "made"}`);
 }
+// Top-up packs of AI credits: one product, one one-time price per pack (src/lib/plans.ts CREDIT_PACKS). Bought through
+// POST /api/billing/credits, added by the webhook (src/lib/creditTopup.ts).
+const creditsProduct = "morningtelos_credits";
+const made = await stripe("GET", `products/${creditsProduct}`).catch(() => null);
+if (!made) {
+  await stripe("POST", "products", { id: creditsProduct, name: "Morning Telos AI credits", metadata: { kind: "credits" } });
+  console.log("Made product", creditsProduct);
+} else if (!made.active) {
+  await stripe("POST", `products/${creditsProduct}`, { active: true });
+}
+for (const pack of PACK_IDS) {
+  const lk = creditLookupKey(pack);
+  const cents = packCents(pack);
+  const { data } = await stripe("GET", "prices", { lookup_keys: [lk], active: true, limit: 1 });
+  if (data[0]?.unit_amount === cents && !data[0]?.recurring) {
+    console.log(`${lk}: $${cents / 100} ok`);
+    continue;
+  }
+  await stripe("POST", "prices", {
+    product: creditsProduct,
+    currency: "usd",
+    unit_amount: cents,
+    lookup_key: lk,
+    transfer_lookup_key: true,
+    tax_behavior: "exclusive",
+    metadata: { credit_pack: pack, credits: CREDIT_PACKS[pack].credits },
+  });
+  console.log(`${lk}: $${cents / 100} ${data[0] ? "updated" : "made"}`);
+}
+
 const webhookUrl = (process.env.WEBHOOK_URL ?? "").trim();
 if (webhookUrl) {
   const endpoints = [];

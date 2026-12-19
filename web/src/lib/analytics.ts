@@ -10,7 +10,7 @@
 import type { CaptureResult, PostHog, PostHogConfig } from "posthog-js";
 
 /** The events we count, named object_verb in the past tense. */
-export type EventName = "signed_up" | "trial_started" | "first_chat_sent" | "approval_decided" | "plan_chosen";
+export type EventName = "signed_up" | "trial_started" | "first_chat_sent" | "approval_decided" | "plan_chosen" | "credits_chosen";
 export type EventProps = Record<string, string | number | boolean | null | undefined>;
 
 // ─────────────── pure parts (tests/analytics.test.ts) ───────────────
