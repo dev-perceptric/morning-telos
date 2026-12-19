@@ -17,7 +17,9 @@ import { cleanWebsite } from "@/lib/signup";
 import { agentFace, AGENTS, ORDER, type AgentKey } from "@/lib/team";
 import { can, inviteTokenFromPath, roleLabel } from "@/lib/workspace";
 import { effectivePlan, PLANS } from "@/lib/plans";
+import { CONNECT_KEY, connectQuery } from "@/lib/mcpConnect";
 import { ApprovalsPage } from "./Approvals";
+import { ConnectApp } from "./ConnectApp";
 import { GoalsNav } from "./Cards";
 import { AuthScreen, NewPassword } from "./AuthScreen";
 import { ThreadPage, type StartChat } from "./Chat";
@@ -54,6 +56,17 @@ export function App({ supabase, turnstileSiteKey, google = false }: { supabase: 
     if (fromPath) writeLocal(INVITE_KEY, fromPath);
     return fromPath ?? readLocal(INVITE_KEY);
   });
+  // Read once on load: an AI app's sign-in link (/connect?client_id=...), or one saved before a sign-in redirect.
+  const [connect, setConnect] = useState<string | null>(() => {
+    const fromPath = connectQuery(window.location.pathname, window.location.search);
+    if (fromPath) writeLocal(CONNECT_KEY, fromPath);
+    return fromPath ?? readLocal(CONNECT_KEY);
+  });
+  const clearConnect = useCallback(() => {
+    writeLocal(CONNECT_KEY, null);
+    setConnect(null);
+    if (connectQuery(window.location.pathname, window.location.search)) navigate("/", true);
+  }, []);
   // Read once on load: the site's "Start free trial" link (#signup or /signup) opens the sign-up form.
   const [signup] = useState(() => wantsSignup(window.location.pathname, window.location.hash));
 
@@ -110,6 +123,7 @@ export function App({ supabase, turnstileSiteKey, google = false }: { supabase: 
   if (recovering && session) return <NewPassword sb={sb} onDone={() => setRecovering(false)} />;
   if (!session) return <AuthScreen sb={sb} invited={Boolean(invite)} signup={signup} turnstileSiteKey={turnstileSiteKey} google={google} notice={linkNotice} />;
   if (invite) return <JoinInvite sb={sb} session={session} token={invite} onDone={clearInvite} />;
+  if (connect) return <ConnectApp sb={sb} session={session} search={connect} onDone={clearConnect} />;
   return <Shell sb={sb} session={session} />;
 }
 

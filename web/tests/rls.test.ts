@@ -3998,3 +3998,63 @@ test("051 queue_telegram and telegram_seen: each update once; alerts claimed onc
   const slots = (await db.query("select payload ->> 'slot' s from jobs where kind = 'telegram_alerts' order by id")).rows.map((r) => r.s);
   assert.deepEqual(slots, ["2026-12-18T15:00", "2026-12-18T15:05"]);
 });
+
+// ─────────────── 052 the MCP server's OAuth tables ───────────────
+
+const MCP_CLIENT = "mtc_abcdefghijklmnopqrstuvwx";
+const MCP_CHALLENGE = "E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM";
+
+test("052 oauth tables are server only: members and visitors can't read, write or count them", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor } = await team("mcp-server");
+  await asService(async (q) => {
+    await q("insert into oauth_clients (id, name, redirect_uris) values ($1, 'Claude', array['https://claude.ai/cb'])", [MCP_CLIENT]);
+    await q("insert into oauth_codes (hash, client_id, redirect_uri, code_challenge, workspace_id, user_id, expires_at) values ($1, $2, 'https://claude.ai/cb', $3, $4, $5, now() + interval '10 minutes')", [hashOf("a"), MCP_CLIENT, MCP_CHALLENGE, ws, owner.id]);
+    await q("insert into oauth_tokens (workspace_id, user_id, client_id, client_name, access_hash, refresh_hash, expires_at, refresh_expires_at) values ($1, $2, $3, 'Claude', $4, $5, now() + interval '1 hour', now() + interval '30 days')", [ws, owner.id, MCP_CLIENT, hashOf("b"), hashOf("c")]);
+  });
+  const reads = ["select * from oauth_clients", "select * from oauth_codes", "select * from oauth_tokens"];
+  const writes = [
+    "update oauth_tokens set revoked_at = now()",
+    "delete from oauth_tokens",
+    "insert into oauth_clients (id, name, redirect_uris) values ('mtc_zzzzzzzzzzzzzzzzzzzzzzzz', 'x', array['https://x.test'])",
+    "update oauth_codes set used_at = null",
+  ];
+  for (const who of [owner, editor, null]) {
+    for (const sql of [...reads, ...writes]) {
+      await as(who, async (q) => {
+        await assert.rejects(q(sql), /permission denied/, sql);
+      });
+    }
+  }
+  const n = (await db.query("select count(*)::int n from oauth_tokens where workspace_id = $1", [ws])).rows[0].n;
+  assert.equal(n, 1, "the server still has the row");
+});
+
+test("052 oauth rows: hashes only, one app per id, a token's chat must be in its own workspace, and they go with the workspace", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("mcp-rows");
+  const other = await team("mcp-rows-other");
+  const client = "mtc_rowsrowsrowsrowsrowsrows";
+  await db.query("insert into oauth_clients (id, name, redirect_uris) values ($1, 'Claude', array['https://claude.ai/cb'])", [client]);
+  await assert.rejects(db.query("insert into oauth_clients (id, name, redirect_uris) values ($1, 'Again', array['https://claude.ai/cb'])", [client]), /duplicate key/);
+  await assert.rejects(db.query("insert into oauth_clients (id, name, redirect_uris) values ('bad id', 'x', array['https://x.test'])"), /check constraint/);
+  await assert.rejects(db.query("insert into oauth_clients (id, name, redirect_uris) values ('mtc_nourisnourisnourisnouris', 'x', array[]::text[])"), /check constraint/);
+  const token = (access: string, threadWs: string | null, thread: string | null) =>
+    db!.query(
+      "insert into oauth_tokens (workspace_id, user_id, client_id, client_name, access_hash, expires_at, refresh_expires_at, thread_id) values ($1, $2, $3, 'Claude', $4, now(), now(), $5) returning id",
+      [threadWs ?? ws, owner.id, client, access, thread],
+    );
+  await assert.rejects(token("mta_plain_token_not_a_hash", null, null), /check constraint/, "the token itself is never stored");
+  const theirThread = randomUUID();
+  await db.query("insert into threads (id, workspace_id, title) values ($1, $2, 'Theirs')", [theirThread, other.ws]);
+  await assert.rejects(token(hashOf("d"), ws, theirThread), /foreign key/, "a chat from another workspace");
+  const mine = randomUUID();
+  await db.query("insert into threads (id, workspace_id, title) values ($1, $2, 'Mine')", [mine, ws]);
+  const id = (await token(hashOf("e"), ws, mine)).rows[0].id;
+  await assert.rejects(token(hashOf("e"), ws, null), /duplicate key/, "one row per access token");
+  // Deleting the chat keeps the connection; deleting the workspace removes it.
+  await db.query("delete from threads where id = $1", [mine]);
+  assert.equal((await db.query("select thread_id, workspace_id from oauth_tokens where id = $1", [id])).rows[0].thread_id, null);
+  await db.query("delete from workspaces where id = $1", [ws]);
+  assert.equal((await db.query("select count(*)::int n from oauth_tokens where id = $1", [id])).rows[0].n, 0);
+});
