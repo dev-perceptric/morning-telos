@@ -318,10 +318,6 @@ async function isConnected(sb: SupabaseClient, ws: string, app: string, network 
     const r = await sb.from("social_channels").select("network").eq("workspace_id", ws).eq("status", "connected");
     return !r.error && ((r.data ?? []) as { network: string }[]).some((c) => !network || sameNetwork(c.network, network));
   }
-  if (app === "wordpress") {
-    const r = await sb.from("wordpress_sites").select("status").eq("workspace_id", ws).maybeSingle();
-    return !r.error && (r.data as { status?: string } | null)?.status === "active";
-  }
   const r = await sb.from("app_connections").select("status").eq("workspace_id", ws).eq("toolkit", app).maybeSingle();
   return !r.error && (r.data as { status?: string } | null)?.status === "active";
 }
@@ -335,7 +331,6 @@ function Connect({ card, answered }: { card: ConnectCard; answered: boolean }) {
   const allowed = can(env.ws.role, card.app === "social" ? "connectSocial" : "connectApps");
   const [state, setState] = useState<"idle" | "opening" | "waiting" | "done">("idle");
   const [error, setError] = useState("");
-  const [site, setSite] = useState("");
   const [already, setAlready] = useState(false);
   // The network picked in the chooser (social only), so the chat carries on once that one is in.
   const [network, setNetwork] = useState("");
@@ -379,10 +374,7 @@ function Connect({ card, answered }: { card: ConnectCard; answered: boolean }) {
     // The tab opens on the click, so pop-up blockers let it through.
     const tab = window.open("", "_blank");
     try {
-      const { url } =
-        card.app === "wordpress"
-            ? await callApi<{ url: string }>(sb, "/api/apps/wordpress", { workspaceId: ws.id, action: "connect", site })
-            : await callApi<{ url: string }>(sb, "/api/apps/connect", { workspaceId: ws.id, toolkit: card.app });
+      const { url } = await callApi<{ url: string }>(sb, "/api/apps/connect", { workspaceId: ws.id, toolkit: card.app });
       if (tab) {
         tab.opener = null;
         tab.location.href = url;
@@ -429,10 +421,7 @@ function Connect({ card, answered }: { card: ConnectCard; answered: boolean }) {
         </div>
       ) : (
         <div className="acard-b">
-          {card.app === "wordpress" ? (
-            <input className="inp aconn-site" aria-label="Your WordPress site's address" placeholder="yoursite.com" value={site} onChange={(e) => setSite(e.target.value)} />
-          ) : null}
-          <button type="button" className="btn primary sm" disabled={state === "opening" || (card.app === "wordpress" && !site.trim())} onClick={open}>
+          <button type="button" className="btn primary sm" disabled={state === "opening"} onClick={open}>
             {state === "opening" ? "Opening..." : state === "waiting" ? `Open ${name} again` : `Connect ${name}`}
           </button>
           {state === "waiting" ? <span className="acard-hint">Finish in the new tab. We carry on when it&apos;s done.</span> : null}

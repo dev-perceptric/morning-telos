@@ -103,9 +103,11 @@ test("show_card: a good card is shown and saved with the reply; a bad one says w
 test("show_card: a connect card names an app the business can connect here", async () => {
   const { deps } = fakes();
   const show = tool(deps, "show_card");
-  for (const app of ["gmail", "hubspot", "social", "wordpress"]) assert.equal((await show({ kind: "connect", app, text: "Connect it." })).isError, undefined, app);
+  for (const app of ["gmail", "hubspot", "social"]) assert.equal((await show({ kind: "connect", app, text: "Connect it." })).isError, undefined, app);
   const r = await show({ kind: "connect", app: "myspace", text: "Connect it." });
   assert.equal(r.isError, true);
+  // The website builders were removed with website building.
+  for (const app of ["wordpress", "framer", "shopify"]) assert.equal((await show({ kind: "connect", app, text: "Connect it." })).isError, true, app);
   assert.match(r.content, /isn't an app/);
   assert.equal(connectable("gmail"), true);
   assert.equal(connectable("capybaroar"), false);

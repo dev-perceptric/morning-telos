@@ -26,9 +26,8 @@ import {
   type SkillRow,
 } from "../src/lib/skills.ts";
 import { ACTION_TOOL, SEARCH_TOOL } from "../src/lib/composio/appAction.ts";
-import { APP_ACCESS, appAction } from "../src/lib/composio/catalog.ts";
+import { APP_ACCESS } from "../src/lib/composio/catalog.ts";
 import { HIDDEN, toolName } from "../src/lib/productTools.ts";
-import { mayUseWordpress, WP_TOOLS, WP_WRITES } from "../src/lib/wordpress/tools.ts";
 import { skillTool } from "../src/lib/skillTool.ts";
 import { AGENTS, workingAgents, type AgentKey } from "../src/lib/team.ts";
 import { withSoon } from "./soon.ts";
@@ -44,15 +43,16 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
   assert.equal(readFileSync(new URL("../src/skills/index.ts", import.meta.url), "utf8"), renderIndex(files), "Run npm run skills after changing a SKILL.md");
 });
 
-// Archon has his design and site builder skills, and Theseus his weekly page for that site.
-const MOST_SKILLS: Partial<Record<AgentKey, number>> = { web: 9, seo: 5 };
+// Theseus has up to 5. Archon's site skills went with website building; his new skills come with his next job.
+const MOST_SKILLS: Partial<Record<AgentKey, number>> = { seo: 5 };
+const FEWEST_SKILLS: Partial<Record<AgentKey, number>> = { web: 0 };
 
-test("every working teammate has 2 to 4 System skills (Archon up to 9, Theseus up to 5), and every skill file is in a working teammate's folder", () => {
+test("every working teammate has 2 to 4 System skills (Theseus up to 5, Archon none for now), and every skill file is in a working teammate's folder", () => {
   const files = readSkillFiles();
   for (const path of Object.keys(files)) assert.ok(workingAgents().includes(path.split("/")[0] as AgentKey), `${path} is not in a working teammate's folder`);
   for (const k of workingAgents()) {
     const n = SYSTEM_SKILLS.filter((s) => s.agent === k).length;
-    assert.ok(n >= 2 && n <= (MOST_SKILLS[k] ?? 4), `${AGENTS[k].god} has ${n} skills`);
+    assert.ok(n >= (FEWEST_SKILLS[k] ?? 2) && n <= (MOST_SKILLS[k] ?? 4), `${AGENTS[k].god} has ${n} skills`);
   }
 });
 
@@ -71,15 +71,12 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
   assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.key)).size, SYSTEM_SKILLS.length);
 });
 
-// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, Archon's site builder,
-// Theseus's list of its pages, and the meeting notes Alexander, Cleo and Midas read (src/lib/meetingTools.ts).
+// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, and the meeting notes Alexander, Cleo and Midas read (src/lib/meetingTools.ts).
 const OWN: Partial<Record<AgentKey, string[]>> = {
   chief: ["find_meetings"],
   forms: ["find_meetings"],
   sales: ["save_lead", "find_leads", "find_people", "find_companies", "find_meetings"],
   email: ["save_campaign", "mailing_lists"],
-  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline", "list_photos", "make_photo", "import_site", "screenshot_site"],
-  seo: ["list_site_pages"],
 };
 
 test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {
@@ -90,15 +87,14 @@ test("System skills name only tools their teammate has: its products' tools from
     const a = AGENTS[s.agent!];
     const apps = a.apps.includes("*") ? (["arrowsterr", "capybaroar"] as const) : a.apps.filter((x): x is "arrowsterr" | "capybaroar" => x !== "*");
     // app_search_actions and app_action only for a teammate in APP_ACCESS (src/lib/composio/catalog.ts).
-    // The WordPress tools (src/lib/wordpress/tools.ts) only for a teammate who may use WordPress.
-    const allowed = new Set([...TOOLS.morningtelos, ...(OWN[s.agent!] ?? []), ...apps.flatMap((p) => product[p]), ...(APP_ACCESS[s.agent!] ? appTools : []), ...(mayUseWordpress(s.agent!) ? Object.keys(WP_TOOLS) : [])]);
+    const allowed = new Set([...TOOLS.morningtelos, ...(OWN[s.agent!] ?? []), ...apps.flatMap((p) => product[p]), ...(APP_ACCESS[s.agent!] ? appTools : [])]);
     for (const t of s.tools) assert.ok(allowed.has(t), `${s.key} names ${t}, which ${a.god} doesn't have`);
-    if (a.readOnly) for (const t of s.tools) assert.ok(!writes.has(t) && !WP_WRITES.includes(t), `${s.key}: ${a.god} only reads, but the skill names ${t}`);
+    if (a.readOnly) for (const t of s.tools) assert.ok(!writes.has(t), `${s.key}: ${a.god} only reads, but the skill names ${t}`);
     // Tools Morning Telos never gives an agent (src/lib/productTools.ts HIDDEN).
     for (const t of s.tools) for (const p of apps) assert.ok(!HIDDEN[p].has(t), `${s.key} names ${t}, which agents never get`);
     // Each tool in the header is used in the steps, and each tool the steps lean on is in the header.
     for (const t of s.tools) assert.ok(s.body.includes(t), `${s.key} lists ${t} but never says how to use it`);
-    const known = new Set([...product.arrowsterr, ...product.capybaroar, ...TOOLS.morningtelos, ...Object.values(OWN).flat(), ...appTools, ...Object.keys(WP_TOOLS)]);
+    const known = new Set([...product.arrowsterr, ...product.capybaroar, ...TOOLS.morningtelos, ...Object.values(OWN).flat(), ...appTools]);
     for (const w of s.body.match(/\b[a-z]+(?:_[a-z]+)+\b/g) ?? []) if (known.has(w)) assert.ok(s.tools.includes(w), `${s.key} uses ${w} but doesn't list it in tools`);
   }
 });
@@ -126,85 +122,12 @@ test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say 
   }
 });
 
-test("Archon: build-on-framer and the page skills put their work on a connected site builder, never publish on their own, and never delete", () => {
-  const web = SYSTEM_SKILLS.filter((s) => s.agent === "web");
-  for (const n of ["build-on-framer", "design-a-page", "improve-a-page", "match-the-brand", "plan-the-site", "review-the-design", "write-a-page"]) assert.ok(web.some((s) => s.name === n), n);
-  for (const n of ["build-on-framer", "design-a-page", "improve-a-page", "match-the-brand", "review-the-design", "write-a-page"]) {
-    const s = web.find((x) => x.name === n)!;
-    assert.ok(s.tools.includes("app_search_actions") && s.tools.includes("app_action"), `${n} works through the site builder`);
-    assert.match(s.body, /in Settings, Apps/, `${n} says where to connect a site builder`);
-    assert.match(s.body, /approv|agreed/, `${n} says changes wait for the owner's OK`);
-    if (n !== "match-the-brand") assert.match(s.body, /Never publish/, n);
-    assert.doesNotMatch(s.body, /\b(FRAMER|WEBFLOW|WORDPRESS_COM|SHOPIFY)_\w*(DELETE|REMOVE)|wordpress_\w*(delete|remove)/, `${n} never names a delete`);
-    // Every action a skill names is one Archon may run.
-    for (const slug of s.body.match(/\b(?:FRAMER|WEBFLOW|WORDPRESS_COM|SHOPIFY)_[A-Z0-9_]+\b/g) ?? []) {
-      const toolkit = slug.startsWith("WORDPRESS_COM_") ? "wordpress_com" : slug.split("_")[0].toLowerCase();
-      assert.ok(appAction(toolkit, slug), `${n} names ${slug}, which isn't in the catalog`);
-    }
+test("website building is gone: no site skill, site tool or site builder action in any System skill", () => {
+  assert.deepEqual(SYSTEM_SKILLS.filter((s) => s.agent === "web").map((s) => s.name), []);
+  for (const s of SYSTEM_SKILLS) {
+    assert.doesNotMatch(s.body, /\b(read_site|create_site|publish_site|site_status|list_site_pages|make_photo|screenshot_site|wordpress_[a-z_]+)\b/, s.key);
+    assert.doesNotMatch(s.body, /\b(FRAMER|WEBFLOW|WORDPRESS_COM|SHOPIFY)_[A-Z0-9_]+\b/, s.key);
   }
-  const framer = web.find((x) => x.name === "build-on-framer")!.body;
-  assert.match(framer, /search_knowledge/);
-  assert.match(framer, /FRAMER_DEPLOY/);
-  assert.match(framer, /Ask before you publish/);
-  for (const n of ["write-a-page", "improve-a-page"]) assert.match(web.find((x) => x.name === n)!.body, /Framer.*\n.*Webflow.*\n.*WordPress\.com.*\n.*WordPress \(the owner's own site\).*\n.*Shopify/, `${n} covers each builder`);
-  // On WordPress a new page is a draft with a preview link, and publishing waits for the owner.
-  const write = web.find((x) => x.name === "write-a-page")!.body;
-  assert.match(write, /wordpress_add_draft_page/);
-  assert.match(write, /preview link/);
-  assert.match(write, /Publish with wordpress_publish only when the owner asks/);
-  assert.match(write, /Both start hidden/);
-  assert.match(web.find((x) => x.name === "improve-a-page")!.body, /a live page changes as soon as they approve/);
-});
-
-test("Archon: build-on-our-site builds a draft with his site tools, publishes only with the owner's OK, and runs the design review first", () => {
-  const s = SYSTEM_SKILLS.find((x) => x.agent === "web" && x.name === "build-on-our-site")!;
-  for (const t of ["read_site", "create_site", "update_section", "set_theme", "search_knowledge", "publish_site", "site_status"]) assert.ok(s.tools.includes(t), t);
-  assert.match(s.body, /Never publish without the owner's OK/);
-  assert.match(s.body, /live only when site_status says so/);
-  assert.match(s.body, /Pages tab/);
-  assert.match(s.body, /Never invent facts/);
-  assert.match(s.body.split("## Steps")[1], /Run review-the-design .*before you ask the owner to publish/);
-  assert.match(SYSTEM_SKILLS.find((x) => x.agent === "web" && x.name === "design-a-page")!.body, /build-on-our-site/);
-});
-
-const body = (n: string) => SYSTEM_SKILLS.find((s) => s.agent === "web" && s.name === n)!.body;
-const steps = (n: string) => body(n).split("## Steps")[1].split("\n## ")[0];
-
-test("Archon runs review-the-design before asking to publish in build-on-framer, write-a-page, improve-a-page, design-a-page and publish-to-wordpress", () => {
-  for (const n of ["build-on-framer", "write-a-page", "improve-a-page", "design-a-page", "publish-to-wordpress"]) {
-    assert.match(steps(n), /^\d+\. Run review-the-design .*before you ask (the owner )?to publish/m, `${n} has a step that runs review-the-design before publishing`);
-  }
-  // On WordPress: a draft first, the preview link, the review, and wordpress_publish last, after the owner's OK.
-  const wp = steps("publish-to-wordpress");
-  assert.ok(wp.indexOf("wordpress_add_draft_page") < wp.indexOf("preview link"), "draft before the preview link");
-  assert.ok(wp.indexOf("review-the-design") < wp.indexOf("wordpress_publish only when the owner says so"), "review before publishing");
-  assert.match(body("publish-to-wordpress"), /Never publish without the owner's OK/);
-  assert.doesNotMatch(body("publish-to-wordpress"), /delete_|remove_/);
-  // review-the-design reads and fixes pages on WordPress and Shopify too.
-  for (const t of ["wordpress_get_page", "wordpress_update_page", "SHOPIFY_GET_PAGE_BY_ID", "SHOPIFY_UPDATE_PAGE"]) assert.ok(body("review-the-design").includes(t), `review-the-design uses ${t}`);
-  // In build-on-framer the review comes before the step that publishes.
-  const framer = steps("build-on-framer");
-  assert.ok(framer.indexOf("review-the-design") < framer.indexOf("FRAMER_PUBLISH"), "review before FRAMER_PUBLISH");
-});
-
-test("Archon's design skills: the brand comes from real sources and is saved to memory, the review lists at most 7 problems and works from the page's structure", () => {
-  const brand = body("match-the-brand");
-  for (const t of ["search_knowledge", "remember", "FRAMER_GET_AGENT_CONTEXT"]) assert.ok(brand.includes(t), `match-the-brand uses ${t}`);
-  assert.match(brand, /Never invent a logo, colors or fonts/);
-  assert.match(brand, /Ask the owner/);
-  const design = body("design-a-page");
-  assert.match(design, /match-the-brand/, "design-a-page starts from the brand");
-  for (const w of ["Hero", "Proof", "Services", "How it works", "FAQ", "Book or contact", "phone first", "4.5 to 1", "44px", "gradients", "emoji"]) assert.ok(design.includes(w), `design-a-page covers ${w}`);
-  assert.match(design, /Never invent a logo or brand colors/);
-  const review = body("review-the-design");
-  assert.match(review, /up to 7 problems, biggest first/i);
-  assert.match(review, /one approval/);
-  assert.match(review, /can't see the page as a picture/, "says it has no screenshot");
-  for (const t of ["FRAMER_SERIALIZE_FOR_AGENT", "WEBFLOW_GET_PAGE_DOM", "alt text", "4.5 to 1", "44px", "60 characters", "155"]) assert.ok(review.includes(t), `review-the-design checks ${t}`);
-  // Every skill keeps the two rules: nothing goes live without the owner, and no invented facts.
-  for (const n of ["design-a-page", "match-the-brand", "review-the-design"]) assert.match(body(n), /Never invent facts, (prices, )?reviews/, n);
-  // The Apache 2.0 credit for the parts adapted from Anthropic's frontend-design skill stays in the header.
-  for (const n of ["design-a-page", "review-the-design"]) assert.match(readSkillFiles()[`web/${n}`], /^ {2}source: .*frontend-design.*Apache License 2\.0/m, n);
 });
 
 test("a teammate marked coming soon can't own a skill, and the / menu skips it", async () => {

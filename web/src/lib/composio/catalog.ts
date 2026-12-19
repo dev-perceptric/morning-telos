@@ -2,12 +2,10 @@
 // the app tools (src/lib/appTools.ts), the routes and the tests read it. Shared with the browser.
 // Copied from Omniscient's src/lib/composio/catalog.ts and trimmed to the apps the AI team needs. Each toolkit was
 // checked on its Composio page (composio.dev/toolkits/<slug>.md) on 2026-11-18: slug, auth and whether Composio has
-// its own app for it (managed). supabase/019_website_builders.sql lists the same toolkits.
-// The website builders (Framer, Webflow, WordPress.com) were checked on Composio's API (GET /api/v3.1/toolkits/<slug>
-// and /api/v3.1/tools?toolkit_slug=<slug>, saved in tests/fixtures/composio-builders.json) on 2026-11-18. Framer has
-// over 150 actions, so each builder lists the few the team uses (`actions`); every other action of theirs is blocked.
-// Shopify was checked the same way on 2026-11-18 (478 actions, 386 not deprecated): only its pages and blog posts.
-// The notes, files, bookkeeping, ads and project apps (Notion, Google Drive, Google Sheets, QuickBooks, Meta Ads,
+// its own app for it (managed). Apps that list their actions (`actions`) were checked on Composio's API
+// (GET /api/v3.1/toolkits/<slug> and /api/v3.1/tools?toolkit_slug=<slug>); every other action of theirs is blocked.
+// The website builders (Framer, Webflow, WordPress.com, Shopify, 019_website_builders.sql) were removed with website
+// building. The notes, files, bookkeeping, ads and project apps (Notion, Google Drive, Google Sheets, QuickBooks, Meta Ads,
 // Google Ads, Facebook, Asana, Trello, Linear) were checked the same way on 2026-12-18, saved in
 // tests/fixtures/composio-more-apps.json. Composio has its own app for each (Trello signs in with OAuth 1). Each lists
 // the few actions its teammates use; nothing in them deletes, and ad changes can only pause, restart or edit.
@@ -17,13 +15,12 @@
 // (meetings.space.created), so Google Meet needs our own auth config with meetings.space.readonly. Microsoft Teams is
 // left out: Composio's Teams app doesn't ask for OnlineMeetingTranscript.Read.All, and its organizer transcript list
 // needs an app permission a Microsoft admin must grant.
-// Self-hosted WordPress isn't on Composio: Morning Telos connects it itself (src/lib/wordpress), so it is in
-// DIRECT_APPS, not APPS.
+// The self-hosted WordPress connection (020_wordpress.sql) was removed with website building too.
 
 import type { AgentKey } from "../team.ts";
 import type { ComposioTool } from "./composio.ts";
 
-export type AppGroup = "mail" | "calendar" | "meetings" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "ads" | "website";
+export type AppGroup = "mail" | "calendar" | "meetings" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "ads";
 
 /**
  * The Apps page's groups, in its order. `extra`: apps a teammate uses when the owner has them, never needed for the
@@ -40,13 +37,12 @@ export const GROUPS: { id: AppGroup; label: string; extra?: true }[] = [
   { id: "projects", label: "Projects and tasks", extra: true },
   { id: "books", label: "Bookkeeping", extra: true },
   { id: "ads", label: "Ads and Facebook", extra: true },
-  { id: "website", label: "Website" },
 ];
 
 /**
  * One action a teammate may run in an app that lists its actions. `kind`: whether it only reads or changes something.
  * A change waits for the owner's approval below autopilot, under `title` on the approval card. `long`: its answer may be
- * longer than most (Framer's own guide to building pages).
+ * longer than most.
  */
 export type AppAction =
   | { kind: "read"; long?: boolean }
@@ -86,91 +82,9 @@ const oauth1 = (toolkit: string) => ({ toolkit, scheme: "OAUTH1" as const, manag
 // OAuth with no app of Composio's: connectable once COMPOSIO_AUTH_CONFIG_<TOOLKIT> names our own app's auth config.
 // Both also take an API key on Composio, but customers never paste keys (one-click sign-in only).
 const ownApp = (toolkit: string) => ({ toolkit, scheme: "OAUTH2" as const, managed: false });
-// An API key, no sign-in: the app makes the API key auth config in Composio the first time (or uses
-// COMPOSIO_AUTH_CONFIG_<TOOLKIT>). The owner gives the key on Composio's connect page, not in Morning Telos.
-const ownKey = (toolkit: string) => ({ toolkit, scheme: "API_KEY" as const, managed: false });
 
 const read = { kind: "read" } as const;
 const write = (title: string) => ({ kind: "write", title }) as const;
-
-/**
- * Framer: one connection is one Framer project. A page is built with Framer's agent tools: read its guide and the
- * project (GET_AGENT_SYSTEM_PROMPT, GET_AGENT_CONTEXT, READ_PROJECT_FOR_AGENT), then add or copy a page and fill it in
- * one step (APPLY_AGENT_CHANGES runs a list of Framer's commands), so the owner approves one card per page. Changes
- * stay unpublished until PUBLISH makes a preview and DEPLOY puts it live, each after its own approval.
- * Removing pages, layers, styles, code, redirects and branches is left out.
- */
-export const FRAMER_ACTIONS: Readonly<Record<string, AppAction>> = {
-  FRAMER_GET_PROJECT_INFO: read,
-  FRAMER_GET_PUBLISH_INFO: read,
-  FRAMER_GET_UNPUBLISHED_PAGE_CHANGES: read,
-  FRAMER_GET_AGENT_SYSTEM_PROMPT: { kind: "read", long: true },
-  FRAMER_GET_AGENT_CONTEXT: { kind: "read", long: true },
-  FRAMER_READ_PROJECT_FOR_AGENT: read,
-  FRAMER_GET_NODES_WITH_TYPE: read,
-  FRAMER_SERIALIZE_FOR_AGENT: read,
-  FRAMER_LIST_COMPONENTS_FOR_AGENT: read,
-  FRAMER_GET_COLLECTIONS: read,
-  FRAMER_GET_COLLECTION_FIELDS: read,
-  FRAMER_GET_COLLECTION_ITEMS: read,
-  FRAMER_CREATE_WEB_PAGE: write("Add a page to your Framer site"),
-  FRAMER_CLONE_WEB_PAGE: write("Copy a page on your Framer site"),
-  FRAMER_APPLY_AGENT_CHANGES: write("Change a page on your Framer site"),
-  FRAMER_REPLACE_TEXT_FOR_AGENT: write("Change words on your Framer site"),
-  FRAMER_ADD_COLLECTION_ITEMS: write("Add or update posts in your Framer CMS"),
-  FRAMER_PUBLISH: write("Make a preview of your Framer site"),
-  FRAMER_DEPLOY: write("Publish your Framer site"),
-};
-
-/**
- * Webflow: blog posts and other CMS items, a page's search title and description, and publishing. It can't design
- * new pages. Deleting and unpublishing are left out.
- */
-export const WEBFLOW_ACTIONS: Readonly<Record<string, AppAction>> = {
-  WEBFLOW_LIST_WEBFLOW_SITES: read,
-  WEBFLOW_GET_SITE_INFO: read,
-  WEBFLOW_LIST_CUSTOM_DOMAINS: read,
-  WEBFLOW_LIST_PAGES: read,
-  WEBFLOW_GET_PAGE: read,
-  WEBFLOW_GET_PAGE_DOM: read,
-  WEBFLOW_LIST_COLLECTIONS: read,
-  WEBFLOW_GET_COLLECTION: read,
-  WEBFLOW_LIST_COLLECTION_ITEMS: read,
-  WEBFLOW_GET_COLLECTION_ITEM: read,
-  WEBFLOW_CREATE_COLLECTION_ITEM: write("Add a blog post or CMS item to Webflow"),
-  WEBFLOW_UPDATE_COLLECTION_ITEM_V2: write("Update a blog post or CMS item on Webflow"),
-  WEBFLOW_UPDATE_PAGE_METADATA: write("Change a page's search title on Webflow"),
-  WEBFLOW_PUBLISH_SITE: write("Publish your Webflow site"),
-};
-
-/** WordPress.com: drafts only. Composio's tools never publish there; the owner does in WordPress. No deleting drafts. */
-export const WORDPRESS_COM_ACTIONS: Readonly<Record<string, AppAction>> = {
-  WORDPRESS_COM_LIST_SITES: read,
-  WORDPRESS_COM_GET_SITE_OVERVIEW: read,
-  WORDPRESS_COM_LIST_CONTENT: read,
-  WORDPRESS_COM_GET_POST: read,
-  WORDPRESS_COM_LIST_CMS_RESOURCES: read,
-  WORDPRESS_COM_CREATE_DRAFT_POST: write("Add a draft post to WordPress.com"),
-  WORDPRESS_COM_UPDATE_DRAFT_POST: write("Update a draft post on WordPress.com"),
-};
-
-/**
- * Shopify: the store's own pages and blog posts, nothing else (no products, orders, customers, discounts, refunds or
- * payments). New pages and posts are made unpublished, whatever the inputs say. Publishing is an update that sets
- * published to true, under its own title. Deleting stays blocked.
- */
-export const SHOPIFY_ACTIONS: Readonly<Record<string, AppAction>> = {
-  SHOPIFY_GET_SHOP_INFO: read,
-  SHOPIFY_LIST_PAGES: read,
-  SHOPIFY_GET_PAGE_BY_ID: read,
-  SHOPIFY_LIST_BLOGS: read,
-  SHOPIFY_LIST_BLOG_ARTICLES: read,
-  SHOPIFY_GET_ARTICLE: read,
-  SHOPIFY_CREATE_PAGE: { kind: "write", title: "Add a hidden page to Shopify", draft: true },
-  SHOPIFY_UPDATE_PAGE: { kind: "write", title: "Update a page on Shopify", publish: "Publish a page on Shopify" },
-  SHOPIFY_CREATE_ARTICLE: { kind: "write", title: "Add a hidden blog post to Shopify", draft: true },
-  SHOPIFY_UPDATE_ARTICLE: { kind: "write", title: "Update a blog post on Shopify", publish: "Publish a blog post on Shopify" },
-};
 
 /** Notion: find and read pages and databases; add a page, add to one, add a database row or comment. No archiving. */
 export const NOTION_ACTIONS: Readonly<Record<string, AppAction>> = {
@@ -367,34 +281,17 @@ export const APPS: AppEntry[] = [
   { ...oauth("metaads"), name: "Meta Ads", group: "ads", blurb: "Read how your ads are doing, and pause or change the ones you approve.", forAgents: ["social"], actions: METAADS_ACTIONS },
   { ...oauth("googleads"), name: "Google Ads", group: "ads", blurb: "Read how your ads are doing, and pause or change the ones you approve.", forAgents: ["social"], actions: GOOGLEADS_ACTIONS },
   { ...oauth("facebook"), name: "Facebook", group: "ads", blurb: "Read your Page and its results, and add the posts you approve.", forAgents: ["social"], actions: FACEBOOK_ACTIONS },
-  { ...ownKey("framer"), name: "Framer", group: "website", blurb: "Build and update pages on your site, and publish what you approve.", forAgents: ["web"], actions: FRAMER_ACTIONS },
-  { ...ownKey("webflow"), name: "Webflow", group: "website", blurb: "Add blog posts and site content, and publish what you approve.", forAgents: ["web"], actions: WEBFLOW_ACTIONS },
-  { ...ownApp("wordpress_com"), name: "WordPress.com", group: "website", blurb: "Write draft posts for you to check and publish.", forAgents: ["web"], actions: WORDPRESS_COM_ACTIONS },
-  { ...ownApp("shopify"), name: "Shopify", group: "website", blurb: "Add pages and blog posts to your store, and publish what you approve.", forAgents: ["web"], actions: SHOPIFY_ACTIONS },
 ];
-
-/** An app Morning Telos connects itself, not through Composio. Shown on the Apps page in its group. */
-export type DirectApp = { id: string; name: string; group: AppGroup; blurb: string; forAgents: AgentKey[] };
-
-/**
- * Self-hosted WordPress: the owner approves Morning Telos on their own site (WordPress's Application Passwords), and
- * the server calls the site's REST API itself (src/lib/wordpress). supabase/020_wordpress.sql keeps the login.
- */
-export const DIRECT_APPS: DirectApp[] = [
-  { id: "wordpress", name: "WordPress", group: "website", blurb: "Add draft pages and posts to your own WordPress site, and publish what you approve.", forAgents: ["web"] },
-];
-export const DIRECT: Readonly<Record<string, DirectApp>> = Object.fromEntries(DIRECT_APPS.map((a) => [a.id, a]));
-export const isDirect = (v: unknown): boolean => typeof v === "string" && Object.hasOwn(DIRECT, v);
 
 export const TOOLKITS: Readonly<Record<string, AppEntry>> = Object.fromEntries(APPS.map((a) => [a.toolkit, a]));
 export const isToolkit = (v: unknown): boolean => typeof v === "string" && Object.hasOwn(TOOLKITS, v);
-/** A Composio app or one Morning Telos connects itself. */
-export const isAppId = (v: unknown): boolean => isToolkit(v) || isDirect(v);
-export const appName = (toolkit: string) => (Object.hasOwn(TOOLKITS, toolkit) ? TOOLKITS[toolkit].name : Object.hasOwn(DIRECT, toolkit) ? DIRECT[toolkit].name : toolkit);
+/** An app on the Apps page. */
+export const isAppId = (v: unknown): boolean => isToolkit(v);
+export const appName = (toolkit: string) => (Object.hasOwn(TOOLKITS, toolkit) ? TOOLKITS[toolkit].name : toolkit);
 /** True for an app in an `extra` group: a teammate uses it when it's there and is never told to connect it. */
 export const isExtra = (id: string): boolean => GROUPS.some((g) => g.extra && g.id === groupOf(id));
-/** The app's group on the Apps page, for a Composio app or a direct one. */
-export const groupOf = (id: string): AppGroup | undefined => (Object.hasOwn(TOOLKITS, id) ? TOOLKITS[id].group : Object.hasOwn(DIRECT, id) ? DIRECT[id].group : undefined);
+/** The app's group on the Apps page. */
+export const groupOf = (id: string): AppGroup | undefined => (Object.hasOwn(TOOLKITS, id) ? TOOLKITS[id].group : undefined);
 /** The listed action, for an app that lists its actions. Undefined for one that doesn't, or an action it leaves out. */
 export function appAction(toolkit: string, slug: string): AppAction | undefined {
   const list = TOOLKITS[toolkit]?.actions;
@@ -451,11 +348,11 @@ export const appLogo = (toolkit: string) => `https://logos.composio.dev/api/${en
 /**
  * Which connected apps each teammate may use, in one place. "*" is every app. `reads`: only actions that read.
  * A teammate that is coming soon gets nothing, whatever this says (appsFor).
- * Alexander reads every app. Cyrus, Cleo, Midas and Irene (plan phase 4, step 2), Leo and Archon read and change
+ * Alexander reads every app. Cyrus, Cleo, Midas and Irene (plan phase 4, step 2) and Leo read and change
  * their own apps; every change waits for the owner's approval below autopilot (src/lib/composio/appAction.ts), and
  * runApproval checks again.
  */
-export const APP_ACCESS: Partial<Record<AgentKey, { toolkits: "*" | readonly string[]; reads?: boolean; direct?: readonly string[] }>> = {
+export const APP_ACCESS: Partial<Record<AgentKey, { toolkits: "*" | readonly string[]; reads?: boolean }>> = {
   chief: { toolkits: "*", reads: true },
   // Email campaigns and follow-ups, sent from the owner's own inbox.
   email: { toolkits: ["gmail", "outlook"] },
@@ -467,9 +364,6 @@ export const APP_ACCESS: Partial<Record<AgentKey, { toolkits: "*" | readonly str
   support: { toolkits: ["gmail", "outlook", "slack", "zendesk", "help_scout", "notion", "googledrive"] },
   // How the ads and the Facebook Page are doing, and the pauses, budgets and posts the owner approves.
   social: { toolkits: ["metaads", "googleads", "facebook"] },
-  // The owner's own site builder: pages on Framer, blog posts and CMS items on Webflow, drafts on WordPress.com, pages
-  // and blog posts on Shopify, and pages and posts on a self-hosted WordPress (direct, src/lib/wordpress).
-  web: { toolkits: ["framer", "webflow", "wordpress_com", "shopify"], direct: ["wordpress"] },
 };
 
 /** The apps a teammate may use, and whether only to read. Nothing for a teammate that is coming soon. */
@@ -480,17 +374,10 @@ export function appsFor(agent: AgentKey, soon: boolean): { toolkits: string[]; r
   return { toolkits, reads: a.reads === true };
 }
 
-/** The apps Morning Telos connects itself that a teammate may use (and change). Nothing for one coming soon. */
-export function directFor(agent: AgentKey, soon: boolean): string[] {
-  const a = APP_ACCESS[agent];
-  if (!a || soon || a.reads) return [];
-  return (a.direct ?? []).filter(isDirect);
-}
-
 /** True when a teammate may change something in a connected app (it gets the Ask me first or Autopilot setting). */
 export function changesApps(agent: AgentKey, soon = false): boolean {
   const a = appsFor(agent, soon);
-  return (a.toolkits.length > 0 && !a.reads) || directFor(agent, soon).length > 0;
+  return a.toolkits.length > 0 && !a.reads;
 }
 
 // ─────────────── words ───────────────

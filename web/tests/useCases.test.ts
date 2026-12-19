@@ -2,7 +2,7 @@
 // it has, the starter messages "Try in chat" sends, the starter packs Home suggests, and the /use-cases route.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { appsFor, directFor } from "../src/lib/composio/catalog.ts";
+import { appsFor } from "../src/lib/composio/catalog.ts";
 import { productsFor } from "../src/lib/productTools.ts";
 import { parseRoute, routePath } from "../src/lib/routes.ts";
 import { pickedSkill, skillsFor } from "../src/lib/skills.ts";
@@ -52,9 +52,9 @@ test("catalog: the rows asked for, in their groups", () => {
   assert.deepEqual(titles("sales"), ["Speed-to-lead", "Quote follow-up", "Outreach drafts", "Pipeline clean-up", "Meeting prep", "Call follow-up", "Pitch research"]);
   assert.deepEqual(titles("service"), ["Inbox answers", "Help desk", "FAQ builder", "Upset customer alert", "Review requests"]);
   assert.deepEqual(titles("operations"), ["Booking assistant", "Reminders and no-shows", "My week", "Form follow-up", "Morning brief", "Weekly business report", "Hand-off desk"]);
-  assert.deepEqual(titles("website"), ["AI visibility tracker", "SEO specialist", "Competitor traffic check", "Content plan", "Page writer", "Website checkup", "Page fixer"]);
+  assert.deepEqual(titles("website"), ["AI visibility tracker", "SEO specialist", "Competitor traffic check", "Content plan"]);
   // Left out until the team has the tools for them.
-  for (const t of [/lead research/i, /review repl/i, /\bads?\b manager/i, /invoice/i, /social inbox/i, /order question/i, /meeting notes/i, /starter website/i])
+  for (const t of [/lead research/i, /review repl/i, /\bads?\b manager/i, /invoice/i, /social inbox/i, /order question/i, /meeting notes/i, /starter website/i, /page writer/i, /page fixer/i, /website checkup/i])
     assert.ok(!USE_CASES.some((u) => t.test(u.title)), String(t));
 });
 
@@ -64,11 +64,10 @@ test("catalog: every teammate exists, takes work, and has a tool or app for each
     assert.ok(!AGENTS[u.agent].soon, u.id);
     const products = productsFor(u.agent);
     const toolkits = appsFor(u.agent, false).toolkits;
-    const direct = directFor(u.agent, false);
-    assert.ok(products.length + toolkits.length + direct.length > 0, `${u.id}: ${u.agent} has no tools`);
+    assert.ok(products.length + toolkits.length > 0, `${u.id}: ${u.agent} has no tools`);
     for (const a of u.apps) {
       assert.ok(isUseCaseApp(a), `${u.id}: unknown app ${a}`);
-      const can = (SOCIAL_APPS as readonly string[]).includes(a) ? products.includes("capybaroar") : toolkits.includes(a) || direct.includes(a);
+      const can = (SOCIAL_APPS as readonly string[]).includes(a) ? products.includes("capybaroar") : toolkits.includes(a);
       assert.ok(can, `${u.id}: ${AGENTS[u.agent].god} can't use ${a}`);
       assert.ok(caseAppName(a).trim(), a);
     }
@@ -127,7 +126,7 @@ test("starter packs: three real use cases for each kind of business, and the def
   assert.deepEqual(STARTER_PACKS.recruiting.map((id) => findUseCase(id)!.title), ["Outreach drafts", "Inbox answers", "Weekly business report"]);
   assert.deepEqual(suggestedUseCases(null).map((u) => u.title), ["Social media manager", "Morning brief", "AI visibility tracker"]);
   assert.deepEqual(suggestedUseCases(null).map((u) => u.id), DEFAULT_PACK);
-  assert.deepEqual(suggestedUseCases("law").map((u) => u.title), ["Speed-to-lead", "Booking assistant", "Page writer"]);
+  assert.deepEqual(suggestedUseCases("law").map((u) => u.title), ["Speed-to-lead", "Booking assistant", "SEO specialist"]);
 });
 
 test("industryOf: reads the kind of business from its own words", () => {

@@ -15,7 +15,7 @@ import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
 import { AGENTS, type AgentKey } from "../team.ts";
 import { AppSetupError, needsReconnect, runTool, toolsOf, type ActionOpts, type Conn, type JsonSchema, type Sorted } from "./actions.ts";
-import { appAction, appArgs, appName, appsFor, changeTitle, directFor, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
+import { appAction, appArgs, appName, appsFor, changeTitle, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
 import { composioUser } from "./composio.ts";
 import type { ConnRow } from "./store.ts";
 
@@ -35,18 +35,13 @@ export type AppToolDeps = {
   net?: ActionOpts;
   /** Who may use which app. Defaults to APP_ACCESS through access(); tests pass their own. */
   access?: (agent: AgentKey) => { toolkits: string[]; reads: boolean };
-  /**
-   * The apps Morning Telos connects itself (self-hosted WordPress) that this workspace has, working or not, so a
-   * teammate with one isn't told to connect a site builder. Their tools come from their own source.
-   */
-  direct?: (workspaceId: string) => Promise<string[]>;
   log?: (message: string) => void;
 };
 
 const errText = (e: unknown) => String((e as Error)?.message ?? e).slice(0, 300);
 const autopilot = (trust: Trust) => trust >= 2;
 const MAX_DATA = 8000;
-/** For an action marked `long` in the catalog (Framer's guide to its own commands). Under the registry's cut. */
+/** For an action marked `long` in the catalog. Under the registry's cut. */
 const MAX_LONG_DATA = 14_000;
 const MAX_ARGS = 20_000;
 
@@ -63,25 +58,23 @@ export const missingApp = (toolkit: string) => `${appName(toolkit)} (it needs to
 
 /**
  * For a teammate who works through its apps: each kind of app it has none of yet, with the apps to connect, for the
- * prompt ("Email (connect Gmail or Outlook in Settings, Apps)"). `direct` are the apps Morning Telos connects itself
- * (self-hosted WordPress): they count like the rest and connect without Composio. Without Composio on the server, one
+ * prompt ("Email (connect Gmail or Outlook in Settings, Apps)"). Without Composio on the server, one
  * line saying the Composio apps aren't ready, so the teammate does the work in chat instead of sending people to a
  * page that can't connect them.
  */
-export function notConnected(toolkits: string[], have: string[], on: boolean, direct: string[] = []): string[] {
+export function notConnected(toolkits: string[], have: string[], on: boolean): string[] {
   const or = (names: string[]) => (names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} or ${names[names.length - 1]}`);
   // Apps in an extra group (notes, projects, bookkeeping, ads) are used when connected and never asked for.
-  const all = [...toolkits, ...direct].filter((t) => !isExtra(t));
+  const all = toolkits.filter((t) => !isExtra(t));
   if (!all.length) return [];
   const covered = (g: string | undefined) => all.some((t) => groupOf(t) === g && have.includes(t));
-  const wants = (list: string[]) =>
-    GROUPS.flatMap((g) => {
-      const kit = list.filter((t) => groupOf(t) === g.id);
+  if (on)
+    return GROUPS.flatMap((g) => {
+      const kit = all.filter((t) => groupOf(t) === g.id);
       return kit.length && !covered(g.id) ? [`${g.label} (connect ${or(kit.map(appName))} in Settings, Apps)`] : [];
     });
-  if (on) return wants(all);
-  const off = toolkits.filter((t) => !isExtra(t) && !covered(groupOf(t)));
-  return [...(off.length ? [`${or(off.map(appName))} (connecting apps isn't ready yet, so do the work here in chat)`] : []), ...wants(direct)];
+  const off = all.filter((t) => !covered(groupOf(t)));
+  return off.length ? [`${or(off.map(appName))} (connecting apps isn't ready yet, so do the work here in chat)`] : [];
 }
 
 const WHY = (toolkit: string) => `This changes something in your ${appName(toolkit)} account.`;
@@ -109,10 +102,8 @@ const fail = (text: string): ToolResult => ({ content: text, isError: true });
 /** What the teammate can use now: allowed apps the workspace connected and that still work. */
 async function usable(ctx: ToolContext, deps: AppToolDeps) {
   const { toolkits, reads } = (deps.access ?? access)(ctx.agent);
-  const direct = reads ? [] : directFor(ctx.agent, AGENTS[ctx.agent]?.soon === true);
-  const own = direct.length && deps.direct ? (await deps.direct(ctx.workspace.id).catch(() => [] as string[])).filter((d) => direct.includes(d)) : [];
   // Only a teammate that changes things is told what to connect: Alexander just reads whatever is there.
-  const unset = (have: string[]) => (reads ? [] : notConnected(toolkits, [...have, ...own], deps.on, direct));
+  const unset = (have: string[]) => (reads ? [] : notConnected(toolkits, have, deps.on));
   if (!deps.on || !toolkits.length) return { conns: [] as Conn[], gone: [] as string[], unset: unset([]), reads };
   const rows = (await deps.connections(ctx.workspace.id)).filter((r) => r.workspace_id === ctx.workspace.id && toolkits.includes(r.toolkit));
   const user = composioUser(ctx.workspace.id);
@@ -177,7 +168,7 @@ async function act(input: Record<string, unknown>, ctx: ToolContext, conns: Conn
   if (missing.length) return fail(`Missing ${missing.join(", ")}. app_search_actions with this action lists the inputs.`);
   if (JSON.stringify(args).length > MAX_ARGS) return fail("Those inputs are too long.");
 
-  // A new Shopify page or post is made unpublished, whatever the inputs say (appArgs).
+  // Inputs an app's list limits are cut back to what it allows (appArgs).
   const runArgs = appArgs(toolkit, t.slug, args);
   const title = changeTitle(toolkit, t.slug, t.name, runArgs);
   if (t.kind === "write" && !autopilot(ctx.trust)) {

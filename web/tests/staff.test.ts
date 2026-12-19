@@ -11,7 +11,6 @@ import {
   planPatch,
   readDays,
   readJobId,
-  REASON_MAX,
   searchWorkspaces,
   staffEmails,
   staffRoute,
@@ -361,58 +360,15 @@ test("staffRoute retry: a failed job in that workspace only", async () => {
   assert.equal(gone.body.error, STAFF_MESSAGES.noJob);
 });
 
-const REPORT = { id: 4, workspace_id: WS, host: "www.lopez.com", reason: "sensitive", details: "Asks for my card", email: "", status: "open", created_at: iso(NOW) };
-const SITE = { name: "Lopez Plumbing", liveVersion: 3, domain: "www.lopez.com", takenDownAt: null, takenDownReason: null };
-
-test("staffRoute overview: open site reports, with each one's workspace name", async () => {
-  const { d } = deps({ reports: async (ws) => (ws ? [] : [REPORT, { ...REPORT, id: 5, workspace_id: "gone" }]) });
-  const out = await staffRoute("overview", {}, d);
-  const reports = out.body.reports as { id: number; workspace: string }[];
-  assert.deepEqual(
-    reports.map((r) => [r.id, r.workspace]),
-    [
-      [4, "Ana's Bakery"],
-      [5, ""],
-    ],
-  );
-});
-
-test("staffRoute workspace: the website and its reports; old deps without them still work", async () => {
-  const { d } = deps({ site: async () => SITE, reports: async (ws) => (ws === WS ? [REPORT] : []) });
+test("staffRoute: the website takedown, restore and report actions are gone with website building", async () => {
+  const { d } = deps();
+  for (const action of ["takedown", "restore", "close_report"]) assert.equal((await staffRoute(action, { workspaceId: WS, reason: "x", reportId: 4 }, d)).status, 404, action);
   const out = await staffRoute("workspace", { workspaceId: WS }, d);
-  assert.deepEqual(out.body.site, SITE);
-  assert.deepEqual(out.body.reports, [REPORT]);
-  const bare = await staffRoute("workspace", { workspaceId: WS }, deps().d);
-  assert.equal(bare.body.site, null);
-  assert.deepEqual(bare.body.reports, []);
+  assert.equal("site" in out.body, false);
+  assert.equal("reports" in out.body, false);
 });
 
-test("staffRoute takedown needs a reason, and runs once with the reason cut to size", async () => {
-  const { d, calls } = deps({ takeDown: async (...a) => (calls.push({ fn: "takeDown", args: a }), { reason: a[2] }) });
-  assert.equal((await staffRoute("takedown", { workspaceId: WS, reason: "  " }, d)).body.error, STAFF_MESSAGES.reason);
-  const ok = await staffRoute("takedown", { workspaceId: WS, reason: ` Asks for card numbers ${"x".repeat(REASON_MAX)}` }, d);
-  assert.equal(ok.status, 200);
-  const [who, ws, reason] = calls.find((c) => c.fn === "takeDown")!.args as [unknown, string, string];
-  assert.deepEqual(who, { userId: "staff1", email: "vin@morningtelos.com" });
-  assert.equal(ws, WS);
-  assert.equal(reason.length, REASON_MAX);
-  assert.ok(reason.startsWith("Asks for card numbers"));
-  const none = await staffRoute("takedown", { workspaceId: WS, reason: "x" }, deps({ takeDown: async () => null }).d);
-  assert.equal(none.status, 404);
-  assert.equal(none.body.error, STAFF_MESSAGES.noSite);
-});
-
-test("staffRoute restore and close_report: 404 when nothing matched, and a report id must be a number", async () => {
-  assert.equal((await staffRoute("restore", { workspaceId: WS }, deps({ restoreSite: async () => ({ reason: "x" }) }).d)).status, 200);
-  assert.equal((await staffRoute("restore", { workspaceId: WS }, deps({ restoreSite: async () => null }).d)).body.error, STAFF_MESSAGES.notDown);
-  const { d, calls } = deps({ closeReport: async (...a) => (calls.push({ fn: "close", args: a }), { report: a[2] }) });
-  assert.equal((await staffRoute("close_report", { workspaceId: WS, reportId: "4" }, d)).status, 200);
-  assert.equal(calls.find((c) => c.fn === "close")!.args[2], 4);
-  assert.equal((await staffRoute("close_report", { workspaceId: WS, reportId: "drop table" }, d)).body.error, STAFF_MESSAGES.noReport);
-  assert.equal((await staffRoute("close_report", { workspaceId: WS, reportId: 4 }, deps({ closeReport: async () => null }).d)).status, 404);
-});
-
-test("actionLine says what each website change did", () => {
+test("actionLine still reads the website changes staff made before website building was removed", () => {
   assert.equal(actionLine({ action: "take_down_site", details: { reason: "Phishing" } }), "Website taken down: Phishing");
   assert.equal(actionLine({ action: "restore_site", details: {} }), "Website restored");
   assert.equal(actionLine({ action: "close_report", details: { host: "www.lopez.com" } }), "Report about www.lopez.com closed");

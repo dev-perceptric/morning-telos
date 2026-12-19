@@ -17,18 +17,18 @@ import { withSoon } from "./soon.ts";
 const WS: TeamWorkspace = { id: "11111111-2222-4333-8444-555555555555", name: "Ana's Bakery", website: null, plan: "trial", status: "trialing", trial_ends_at: "2027-01-01T00:00:00Z", period_start: "2026-12-01T00:00:00Z" };
 const OTHER = "99999999-2222-4333-8444-555555555555";
 
-const blank: IntegrationState = { on: true, connectable: APPS.filter((a) => a.managed).map((a) => a.toolkit), connections: [], wordpress: null, social: 0 };
+const blank: IntegrationState = { on: true, connectable: APPS.filter((a) => a.managed).map((a) => a.toolkit), connections: [], social: 0 };
 const with_ = (o: Partial<IntegrationState>): IntegrationState => ({ ...blank, ...o });
 
 // ─────────────── tiles ───────────────
 
-test("tiles: every catalog app, the WordPress site and our own ways in, once each; popular apps are real ones", () => {
+test("tiles: every catalog app and our own ways in, once each; popular apps are real ones", () => {
   const ids = TILES.map((t) => t.id);
   assert.equal(new Set(ids).size, ids.length);
   for (const a of APPS) assert.ok(ids.includes(a.toolkit), a.toolkit);
-  assert.ok(ids.includes("wordpress"));
+  for (const gone of ["wordpress", "framer", "shopify"]) assert.ok(!ids.includes(gone), gone);
   assert.deepEqual(OWN_TILES.map((t) => t.id), ["social", "team_email", "text", "extension", "mcp"]);
-  assert.equal(POPULAR.length, 12);
+  assert.equal(POPULAR.length, 11);
   for (const id of POPULAR) assert.ok(isToolkit(id), id);
   // Each own tile opens a real Settings screen.
   for (const t of OWN_TILES) assert.equal(parseRoute(t.path!).page, "settings", t.id);
@@ -50,10 +50,6 @@ test("tileState: connected, sign in again, ready, needs setup and open", () => {
   assert.equal(tileState(tileOf("help_scout")!, blank), "needs_setup");
   // A connection still shows, even when the server can't connect new ones.
   assert.equal(tileState(gmail, with_({ on: false, connections: [{ toolkit: "gmail", status: "active" }] })), "connected");
-  const wp = tileOf("wordpress")!;
-  assert.equal(tileState(wp, with_({ on: false })), "ready", "WordPress doesn't need Composio");
-  assert.equal(tileState(wp, with_({ wordpress: "active" })), "connected");
-  assert.equal(tileState(wp, with_({ wordpress: "reconnect" })), "reconnect");
   assert.equal(tileState(tileOf("social")!, blank), "open");
   assert.equal(tileState(tileOf("social")!, with_({ social: 2 })), "connected");
   assert.equal(tileState(tileOf("team_email")!, with_({ social: 2 })), "open");
@@ -109,13 +105,13 @@ test("connectedNote: names the apps and the teammates who can use them now", () 
 
 test("accessOf: Alexander reads every app; the others read and change their own; nobody else's", () => {
   assert.equal(accessOf("chief", "gmail"), "read");
-  assert.equal(accessOf("chief", "shopify"), "read");
+  assert.equal(accessOf("chief", "zendesk"), "read");
   assert.equal(accessOf("chief", "social"), "read");
   assert.equal(accessOf("chief", "wordpress"), "none");
   assert.equal(accessOf("sales", "gmail"), "read and change");
   assert.equal(accessOf("sales", "slack"), "none");
   assert.equal(accessOf("social", "social"), "read and change");
-  assert.equal(accessOf("web", "wordpress"), "read and change");
+  assert.equal(accessOf("web", "wordpress"), "none");
   assert.equal(accessOf("seo", "gmail"), "none");
   assert.equal(accessOf("sales", "team_email"), "none");
   // Every app is readable by Alexander, so he can answer from any connected one.
@@ -130,7 +126,6 @@ const deps = (o: Partial<IntegrationToolDeps> = {}): IntegrationToolDeps => ({
     { workspace_id: WS.id, toolkit: "hubspot", status: "reconnect" },
     { workspace_id: OTHER, toolkit: "slack", status: "active" },
   ],
-  wordpress: async () => null,
   social: async () => 0,
   ...o,
 });
@@ -198,7 +193,7 @@ const cardDeps: CardToolDeps = { approval: async () => null, activeGoal: async (
 test("show_card connect_apps: only apps the business can connect here", async () => {
   const show = cardTools(ctx("chief"), cardDeps).find((t) => t.definition.name === "show_card")!;
   const run = (apps: { app: string; why: string }[]) => show.run({ kind: "connect_apps", apps }, ctx("chief"));
-  const good = await run([{ app: "gmail", why: "Email." }, { app: "social", why: "Posts." }, { app: "wordpress", why: "Pages." }]);
+  const good = await run([{ app: "gmail", why: "Email." }, { app: "social", why: "Posts." }]);
   assert.equal(good.isError, undefined);
   assert.equal(good.cards?.[0].kind, "connect_apps");
   const no = await run([{ app: "gmail", why: "Email." }, { app: "myspace", why: "Old friends." }]);
@@ -217,7 +212,7 @@ test("Alexander checks list_integrations and suggests 1 to 3 apps in a connect_a
   assert.match(CONNECT_HELP.join(" "), /1 to 3 apps/);
   assert.match(CONNECT_HELP.join(" "), /connect_apps/);
   // The teammates who work through apps send the owner to the card or to Alexander, not to a settings page.
-  for (const k of ["sales", "support", "forms", "email", "web"] as AgentKey[]) assert.match(AGENTS[k].rules!.join(" "), /list_integrations, then show a connect_apps card .* Alexander/, k);
+  for (const k of ["sales", "support", "forms", "email"] as AgentKey[]) assert.match(AGENTS[k].rules!.join(" "), /list_integrations, then show a connect_apps card .* Alexander/, k);
   for (const line of CONNECT_HELP) assert.ok(!line.includes("\u2014"));
 });
 

@@ -1,18 +1,17 @@
 // The Integrations page (src/components/Integrations.tsx) and Alexander's connect_apps card: every tool the business
-// can connect, as tiles. The apps through Composio (composio/catalog.ts APPS), the self-hosted WordPress site
-// (DIRECT_APPS), and Morning Telos's own ways in (social accounts, team email, texting, the Chrome extension and
+// can connect, as tiles. The apps through Composio (composio/catalog.ts APPS) and Morning Telos's own ways in (social accounts, team email, texting, the Chrome extension and
 // connected AI apps), which link to their own setup screens. Also what list_integrations tells the team.
 // Pure and shared with the browser: the page and the tool pass in what the server said.
 
-import { APPS, DIRECT_APPS, GROUPS, type AppGroup } from "./composio/catalog.ts";
+import { APPS, GROUPS, type AppGroup } from "./composio/catalog.ts";
 import { AGENTS, ORDER, type AgentKey } from "./team.ts";
 
 /** Morning Telos's own connections. Each opens its own screen in Settings. */
 export type OwnId = "social" | "team_email" | "text" | "extension" | "mcp";
 /** The page's own groups, besides the catalog's. */
 export type TileGroup = AppGroup | "social" | "reach";
-/** How a tile connects: Composio's sign-in, our own WordPress connect, or a screen of its own. */
-export type TileKind = "composio" | "direct" | "own";
+/** How a tile connects: Composio's sign-in, or a screen of its own. */
+export type TileKind = "composio" | "own";
 
 export type Tile = {
   id: string;
@@ -39,17 +38,16 @@ export const OWN_TILES: (Tile & { id: OwnId })[] = [
   { id: "mcp", name: "Claude and ChatGPT", blurb: "Reach your team from the AI apps you already use.", group: "reach", kind: "own", agents: [], path: "/settings/connected", icon: "shield" },
 ];
 
-/** Every tile, in catalog order, then the self-hosted WordPress site, then our own ways in. */
+/** Every tile, in catalog order, then our own ways in. */
 export const TILES: Tile[] = [
   ...APPS.map((a): Tile => ({ id: a.toolkit, name: a.name, blurb: a.blurb, group: a.group, kind: "composio", agents: [...a.forAgents] })),
-  ...DIRECT_APPS.map((a): Tile => ({ id: a.id, name: a.name, blurb: a.blurb, group: a.group, kind: "direct", agents: [...a.forAgents] })),
   ...OWN_TILES,
 ];
 const BY_ID: Readonly<Record<string, Tile>> = Object.fromEntries(TILES.map((t) => [t.id, t]));
 export const tileOf = (id: string): Tile | undefined => (Object.hasOwn(BY_ID, id) ? BY_ID[id] : undefined);
 
 /** The apps most small businesses start with, in this order. tests/integrations.test.ts checks each is in the catalog. */
-export const POPULAR: readonly string[] = ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "googlesheets", "googledrive", "notion", "slack", "quickbooks", "zoom", "shopify"];
+export const POPULAR: readonly string[] = ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "googlesheets", "googledrive", "notion", "slack", "quickbooks", "zoom"];
 
 /** What the server says about the workspace's connections (POST /api/apps/list), plus its social accounts. */
 export type IntegrationState = {
@@ -58,7 +56,6 @@ export type IntegrationState = {
   /** Composio apps this server can connect now. */
   connectable: readonly string[];
   connections: readonly { toolkit: string; status: "active" | "reconnect" }[];
-  wordpress: "active" | "reconnect" | null;
   /** Connected social accounts. */
   social: number;
 };
@@ -70,11 +67,8 @@ export type IntegrationState = {
  */
 export type TileState = "connected" | "reconnect" | "ready" | "needs_setup" | "open";
 
-const WP_STATE: Record<"active" | "reconnect", TileState> = { active: "connected", reconnect: "reconnect" };
-
 export function tileState(t: Tile, s: IntegrationState): TileState {
   if (t.kind === "own") return t.id === "social" && s.social > 0 ? "connected" : "open";
-  if (t.kind === "direct") return s.wordpress ? WP_STATE[s.wordpress] : "ready";
   const c = s.connections.find((x) => x.toolkit === t.id);
   if (c) return c.status === "active" ? "connected" : "reconnect";
   return s.on && s.connectable.includes(t.id) ? "ready" : "needs_setup";

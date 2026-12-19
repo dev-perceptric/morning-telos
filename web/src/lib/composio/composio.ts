@@ -30,7 +30,7 @@ export const authConfigEnv = (toolkit: string, e: Env = process.env) => env(`COM
 
 /**
  * Whether a toolkit connects now: the server has a key, and Composio has its own app for the toolkit or we set our
- * own auth config (our OAuth app, or an API key config like Framer's).
+ * own auth config (our OAuth app, or an API key config).
  */
 export function connectable(t: ComposioTool | undefined, e: Env = process.env): boolean {
   if (!t || !composioKey(e)) return false;

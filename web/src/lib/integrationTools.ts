@@ -5,7 +5,7 @@
 
 import type { ToolDef } from "./agentLoop.ts";
 import { access } from "./composio/appAction.ts";
-import { APPS, directFor, isDirect, isToolkit } from "./composio/catalog.ts";
+import { APPS, isToolkit } from "./composio/catalog.ts";
 import { integrationLines, type IntegrationState, type Use } from "./integrations.ts";
 import { AGENTS, workingAgents, type AgentKey } from "./team.ts";
 import type { ToolSource } from "./toolRegistry.ts";
@@ -19,8 +19,6 @@ export type IntegrationToolDeps = {
   connectable: (toolkit: string) => boolean;
   /** The workspace's app connections. */
   connections: (workspaceId: string) => Promise<{ workspace_id: string; toolkit: string; status: "active" | "reconnect" }[]>;
-  /** The self-hosted WordPress site's state, or null when there is none. */
-  wordpress: (workspaceId: string) => Promise<"active" | "reconnect" | null>;
   /** How many social accounts are connected. */
   social: (workspaceId: string) => Promise<number>;
 };
@@ -37,7 +35,6 @@ export function accessOf(agent: AgentKey, app: string): Use {
     if (agent === SOCIAL_WRITER) return "read and change";
     return a.apps.includes("*") ? "read" : "none";
   }
-  if (isDirect(app)) return directFor(agent, false).includes(app) ? "read and change" : "none";
   if (!isToolkit(app)) return "none";
   const got = access(agent);
   if (!got.toolkits.includes(app)) return "none";
@@ -46,10 +43,10 @@ export function accessOf(agent: AgentKey, app: string): Use {
 
 /** The workspace's integrations as the tool reads them. Another workspace's rows never count. */
 export async function integrationState(workspaceId: string, deps: IntegrationToolDeps): Promise<IntegrationState> {
-  const [rows, wordpress, social] = await Promise.all([deps.connections(workspaceId), deps.wordpress(workspaceId), deps.social(workspaceId)]);
+  const [rows, social] = await Promise.all([deps.connections(workspaceId), deps.social(workspaceId)]);
   const connections = rows.filter((r) => r.workspace_id === workspaceId).map((r) => ({ toolkit: r.toolkit, status: r.status }));
   const connectable = deps.on ? APPS.map((a) => a.toolkit).filter((t) => deps.connectable(t)) : [];
-  return { on: deps.on, connectable, connections, wordpress, social };
+  return { on: deps.on, connectable, connections, social };
 }
 
 export function integrationTools(deps: IntegrationToolDeps): ToolDef[] {

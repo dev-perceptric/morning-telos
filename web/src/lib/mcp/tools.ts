@@ -2,7 +2,7 @@ import "server-only";
 import type { TeamWorkspace, ToolContext, ToolDef } from "../agentLoop.ts";
 import { workspaceAlertDeps } from "../alertsServer.ts";
 import { approvalId, clip, decide, STATUS_LABEL, type Approval, type Decision } from "../approvals.ts";
-import { APPS, DIRECT } from "../composio/catalog.ts";
+import { APPS } from "../composio/catalog.ts";
 import { connectionsOf } from "../composio/store.ts";
 import { leadTools } from "../leadTools.ts";
 import { meetingTools } from "../meetingTools.ts";
@@ -12,7 +12,6 @@ import { morningText } from "../sms.ts";
 import { AGENTS, agentByGod, isAgentKey, ORDER, type AgentKey } from "../team.ts";
 import { decideDeps, leadDeps, meetingDeps } from "../teamTools.ts";
 import { agentStatus, agentToolkits, PRODUCT_BADGE } from "../teamView.ts";
-import { wordpressSite } from "../wordpress/store.ts";
 import { can, NEEDS, type Action } from "../workspace.ts";
 import type { McpCtx } from "./auth.ts";
 import { textResult, ToolError, type Schema, type ToolResult } from "./protocol.ts";
@@ -91,16 +90,15 @@ const listTeam: Tool = {
   inputSchema: { type: "object", properties: {}, additionalProperties: false },
   annotations: READ,
   async run(ctx) {
-    const [prefs, services, conns, wp] = await Promise.all([
+    const [prefs, services, conns] = await Promise.all([
       one<{ agent: string; enabled: boolean; trust: number }[]>(ctx.db.from("agent_prefs").select("agent, enabled, trust").eq("workspace_id", ctx.ws), "Team wasn't read"),
       one<{ product: string; status: string }[]>(ctx.db.from("services").select("product, status").eq("workspace_id", ctx.ws), "Services weren't read"),
       connectionsOf(ctx.db, ctx.ws),
-      wordpressSite(ctx.db, ctx.ws),
     ]);
     const pref = (k: AgentKey) => (prefs ?? []).find((p) => p.agent === k);
     const ready = Object.fromEntries((services ?? []).map((s) => [s.product, s.status]));
-    const connected = [...conns.filter((c) => c.status === "active").map((c) => c.toolkit), ...(wp ? ["wordpress"] : [])];
-    const nameOf = (t: string) => APPS.find((a) => a.toolkit === t)?.name ?? DIRECT[t]?.name ?? t;
+    const connected = conns.filter((c) => c.status === "active").map((c) => c.toolkit);
+    const nameOf = (t: string) => APPS.find((a) => a.toolkit === t)?.name ?? t;
     const team = ORDER.map((k) => {
       const a = AGENTS[k];
       const paused = pref(k)?.enabled === false;

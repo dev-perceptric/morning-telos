@@ -1,8 +1,7 @@
 "use client";
 
 // Cleo's Calendar tab: the business's meetings, busy time and Cleo's waiting invites on one calendar, one drawer for
-// any meeting, the times visitors asked for on the live website (SiteBookings), and her booking rules on the Settings
-// tab. The data and the rules are in src/lib/formsWork.ts and
+// any meeting, and her booking rules on the Settings tab. The data and the rules are in src/lib/formsWork.ts and
 // src/lib/booking.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useMemo, useState } from "react";
@@ -10,7 +9,6 @@ import { bookingProblem, cleanBooking, DAY_NAMES, GAPS, LENGTHS, type Booking } 
 import { fromInputs, inputsOf, sameDay, startOfDay, step, timeOf, viewDays, viewTitle, weekStart } from "@/lib/calendar";
 import { appName } from "@/lib/composio/catalog";
 import type { Meeting } from "@/lib/formsWork";
-import type { BookingView } from "@/lib/sites/bookings";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, getApi, message, navigate } from "./nav";
@@ -98,7 +96,6 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
       ) : null}
       {error || (data?.source && data.error) ? <ErrorText>{error || data?.error}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
-      <SiteBookings sb={sb} ws={ws} editor={editor} />
 
       <div className="po-bar">
         <div className="po-nav">
@@ -461,83 +458,5 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
         )}
       </div>
     </section>
-  );
-}
-
-const ASKED: Record<BookingView["status"], string> = { requested: "Waiting for you", confirmed: "Confirmed", declined: "Declined" };
-
-/** Times visitors asked for on the live website. Shown only when there are some. */
-function SiteBookings({ sb, ws, editor }: { sb: SupabaseClient; ws: Workspace; editor: boolean }) {
-  const [list, setList] = useState<BookingView[]>([]);
-  const [error, setError] = useState("");
-  const [note, setNote] = useState("");
-  const [busy, setBusy] = useState("");
-  const [tick, setTick] = useState(0);
-
-  useEffect(() => {
-    let on = true;
-    (async () => {
-      try {
-        const d = await getApi<{ bookings: BookingView[] }>(sb, `/api/sites/bookings?${new URLSearchParams({ workspaceId: ws.id })}`);
-        if (on) setList(d.bookings);
-      } catch (e) {
-        if (on) setError(message(e));
-      }
-    })();
-    return () => {
-      on = false;
-    };
-  }, [sb, ws.id, tick]);
-
-  async function answer(b: BookingView, action: "confirm" | "decline") {
-    setBusy(b.id);
-    setError("");
-    setNote("");
-    try {
-      const r = await callApi<{ sent: boolean }>(sb, "/api/sites/bookings", { workspaceId: ws.id, id: b.id, action });
-      const told = r.sent ? `${b.name} got an email.` : `Email isn't set up, so let ${b.name} know yourself.`;
-      setNote(`${action === "confirm" ? "Confirmed" : "Declined"} ${b.when}. ${told}`);
-      setTick((t) => t + 1);
-    } catch (e) {
-      setError(message(e));
-    }
-    setBusy("");
-  }
-
-  if (!list.length && !error) return null;
-  return (
-    <div className="sec site-bookings">
-      <h3>Asked for on your website</h3>
-      {error ? <ErrorText>{error}</ErrorText> : null}
-      {note ? <Notice>{note}</Notice> : null}
-      <div className="card list">
-        {list.map((b) => (
-          <div key={b.id} className="row">
-            <span className="main">
-              <b>
-                {b.name}, {b.when}
-              </b>
-              <small>
-                {b.minutes} minutes. {b.email}
-                {b.phone ? `, ${b.phone}` : ""}
-                {b.note ? `. ${b.note}` : ""}
-              </small>
-            </span>
-            {editor && b.status === "requested" ? (
-              <span className="site-bookings-act">
-                <button type="button" className="btn sm ghost" disabled={busy !== ""} onClick={() => answer(b, "decline")}>
-                  Decline
-                </button>
-                <button type="button" className="btn sm primary" disabled={busy !== ""} onClick={() => answer(b, "confirm")}>
-                  Confirm
-                </button>
-              </span>
-            ) : (
-              <span className={`tag${b.status === "requested" ? " clay" : ""}`}>{ASKED[b.status]}</span>
-            )}
-          </div>
-        ))}
-      </div>
-    </div>
   );
 }

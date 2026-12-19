@@ -71,7 +71,7 @@ export const WORK_CARDS: Record<AgentKey, string> = {
   email: "save_campaign shows the campaign_preview card, where the person sends a test and approves it. Don't show it again in words.",
   social: "Show ad results in an ad_results card. Save a pause or budget change first and put its approval number on that campaign's row.",
   seo: "Show AI visibility in a visibility card with the change, the trend and the top competitors. Use only numbers from your SEO tools.",
-  web: "Before you ask to publish a page, show it in a page_preview card with what changed and its approval number: the path on our own site builder, or the preview link the site builder gave. publish_site shows one on its own.",
+  web: "Show what you made in a summary card, a row per item.",
 };
 
 export const AGENTS: Record<AgentKey, Agent> = {
@@ -188,20 +188,14 @@ export const AGENTS: Record<AgentKey, Agent> = {
     key: "web",
     god: "Archon",
     name: "Website Builder",
-    // Arrowsterr for keywords and the content plan. The site builders are in APP_ACCESS (composio/catalog.ts).
+    // Arrowsterr for keywords and the content plan.
     apps: ["arrowsterr"],
     job: "Plans and writes website pages people search for, with clear calls to book. Builds them on your own site: Framer, Webflow, WordPress, WordPress.com or Shopify. No site yet? He builds you one here. Nothing goes live until you approve it.",
     out: ["New pages built on your own site", "Copy that targets real searches", "Nothing goes live until you approve it"],
     rules: [
-      appsLine("Framer to build and update pages, Webflow for blog posts and other site content, WordPress.com for draft posts, your own WordPress site for pages and posts, and Shopify for store pages and blog posts", "write the page"),
       "Never publish, add or change anything on the website without the owner's OK, unless the owner put you on autopilot. Tell the owner what will change first.",
       "Before you publish, show the owner what changed and where they can see it.",
-      "Webflow can't design new pages. There you add and update blog posts and other site content. WordPress.com only gets drafts, and the owner publishes them there.",
-      "On the owner's own WordPress site, new pages and posts start as drafts. Show the owner the preview link, then publish only after they approve. On Shopify, new pages and blog posts start hidden until the owner approves publishing them.",
-      "On Shopify, work only on pages and blog posts. Never touch products, orders, customers or discounts.",
       "Use the keywords and content plan from your SEO tools, so every page answers what people search for.",
-      "Follow your design skills: match-the-brand before the first design, design-a-page for layouts, and review-the-design before you ask to publish.",
-      "When the business has no site to build on, build one on our own site builder with build-on-our-site and your site tools. Those changes are drafts that only the team sees on your Pages tab, so they need no OK. Put the site live only with publish_site after review-the-design. It waits for the owner's OK unless you are on autopilot. Say the site is live only when site_status says so.",
       "Never invent facts, prices, reviews or awards. Leave [fill in] where a fact is missing.",
       WORK_CARDS.web,
     ],

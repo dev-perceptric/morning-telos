@@ -51,7 +51,6 @@
 /* connect */
 .aconn{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--ink-2)}
 .aconn-ic{width:32px;height:32px;border-radius:8px;flex:none;display:grid;place-items:center;background:var(--sunk);color:var(--ink-2);object-fit:contain}
-.aconn-site{max-width:240px;height:30px;padding:4px 10px;font-size:13px}
 
 /* connect several apps (Alexander's connect_apps card) */
 .capps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -62,7 +61,6 @@
 .capp-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:13.5px}
 .capp-m b{font-weight:600;color:var(--ink)}
 .capp-m small{color:var(--ink-3);font-size:12.5px}
-.capp-m .aconn-site{margin-top:4px}
 .capp .faces img{width:20px;height:20px}
 
 /* social post look-alikes */
@@ -180,9 +178,6 @@
 .abar{height:8px;border-radius:99px;background:var(--sunk-2);overflow:hidden}
 .abar i{display:block;height:100%;background:var(--ink-4);border-radius:99px}
 .abars li.you .abar i{background:var(--acc)}
-.apage{position:relative;overflow:hidden;border-radius:10px;background:var(--sunk);box-shadow:inset 0 0 0 1px var(--line)}
-.apage iframe{position:absolute;top:0;left:0;border:0;background:#fff;transform-origin:0 0}
-.apage-gone{position:absolute;inset:0;display:grid;place-items:center}
 .asum{list-style:none;display:grid;margin:0;padding:0}
 .asum li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)}
 .asum li:first-child{border-top:0;padding-top:2px}
