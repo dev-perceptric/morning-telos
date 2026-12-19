@@ -27,12 +27,14 @@ test("the same 8 agents, job titles and order as the old app, with the new names
   for (const k of ORDER) {
     const a = AGENTS[k];
     assert.equal(a.key, k);
-    assert.ok(old.includes(`god: "${oldName(k)}", name: "${a.name}"`), `${k} name`);
+    // Archon became the Connector here; the old app still calls him the Website Builder.
+    const name = k === "web" ? "Website Builder" : a.name;
+    assert.ok(old.includes(`god: "${oldName(k)}", name: "${name}"`), `${k} name`);
     const appsTeammate = ["sales", "support", "forms", "email"].includes(k);
     assert.equal(old.includes(`${k}: { god: "${oldName(k)}", name: "${a.name}", apps: [], soon: true`), appsTeammate, `${k} is coming soon only in the old app`);
-    // Archon's job starts with the old app's, then says he also builds on the owner's own site builder.
-    if (k === "web") assert.ok(old.includes(`job: "${a.job.split(". ")[0]}."`), "web job");
-    else if (!appsTeammate) assert.ok(old.includes(a.job), `${k} job`);
+    // Archon builds automations here, a new job the old app doesn't have (checked in the Archon test below).
+    if (k === "web") continue;
+    if (!appsTeammate) assert.ok(old.includes(a.job), `${k} job`);
     assert.doesNotMatch(a.job + a.out.join(" ") + (a.rules ?? []).join(" "), /[—–]/);
   }
 });
@@ -51,26 +53,21 @@ test("Cyrus, Cleo, Midas and Irene: honest jobs that name their apps and the own
   }
 });
 
-test("Archon: an honest job that names Framer, Webflow, WordPress, WordPress.com and Shopify and the owner's OK, and keeps Arrowsterr", () => {
+test("Archon the Connector: an honest job about automations, the owner's OK, and approval rules for anything live", () => {
   const a = AGENTS.web;
-  assert.deepEqual(a.apps, ["arrowsterr"]);
-  assert.match(a.job, /Framer/);
-  assert.match(a.job, /Webflow/);
-  assert.match(a.job, /WordPress\.com/);
-  assert.match(a.job, /WordPress,/);
-  assert.match(a.job, /Shopify/);
-  assert.match(a.job, /Nothing goes live until you approve it/);
+  assert.equal(a.god, "Archon");
+  assert.equal(a.name, "Connector");
+  // His tools are the automation tools, not one of our products.
+  assert.deepEqual(a.apps, []);
+  assert.match(a.job, /Connects your apps/);
+  assert.match(a.job, /after you approve/);
   assert.equal(a.out.length, 3);
-  assert.ok(a.rules && a.rules.length >= 4);
-  assert.match(a.rules.join(" "), /Never publish, add or change anything on the website without the owner's OK, unless the owner put you on autopilot\./);
-  assert.match(a.rules.join(" "), /Never invent/);
-  // His own WordPress and Shopify: drafts and hidden pages first, the preview link, and nothing about the store's sales.
-  const rules = a.rules.join(" ");
-  assert.match(rules, /your own WordPress site/);
-  assert.match(rules, /start as drafts\. Show the owner the preview link, then publish only after they approve\./);
-  assert.match(rules, /On Shopify, new pages and blog posts start hidden/);
-  assert.match(rules, /Never touch products, orders, customers or discounts\./);
-  for (const r of a.rules) assert.doesNotMatch(r, /[–—]/);
+  const rules = a.rules!.join(" ");
+  assert.match(rules, /Never turn on, change a live automation, turn off or delete one without the owner's OK, unless the owner put you on autopilot\./);
+  assert.match(rules, /Never ask for a password, key or code in chat\./);
+  assert.match(rules, /Never invent/);
+  assert.doesNotMatch(rules, /Framer|Webflow|Shopify|publish_site/);
+  for (const r of a.rules!) assert.doesNotMatch(r, /[–—]/);
   for (const s of a.job.split(/\. /)) assert.ok(s.split(" ").length <= 25, s);
 });
 
@@ -128,7 +125,7 @@ test("the @ menu: what's being typed, who matches, and putting the name in", () 
   assert.deepEqual(mentionMatches("a"), ["chief", "web"]);
   // A job title word matches too, after the names.
   assert.deepEqual(mentionMatches("so"), ["social"]);
-  assert.deepEqual(mentionMatches("web"), ["web"]);
+  assert.deepEqual(mentionMatches("conn"), ["web"]);
   assert.deepEqual(mentionMatches("sales"), ["sales"]);
   assert.deepEqual(mentionMatches("zzz"), []);
   assert.deepEqual(insertMention("hi @the please", 7, "seo"), { text: "hi @Theseus  please", cursor: 12 });

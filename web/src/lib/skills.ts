@@ -98,10 +98,15 @@ export function skillProblems(md: string): string[] {
 }
 
 /** The System skills, from src/skills (keys "<agent>/<name>"). A file in a folder that isn't a working teammate is left out. */
+/** Site skills nobody uses now that Archon builds automations. Their files go in a separate change. */
+export const RETIRED_SKILLS: ReadonlySet<string> = new Set(
+  [...["build-on-framer", "build-on-our-site", "design-a-page", "improve-a-page", "match-the-brand", "plan-the-site", "publish-to-wordpress", "review-the-design", "write-a-page"].map((n) => `web/${n}`), "seo/weekly-site-page"],
+);
+
 export function systemSkills(files: Record<string, string> = SKILL_FILES): Skill[] {
   return Object.entries(files).flatMap(([path, md]) => {
     const [agent] = path.split("/");
-    if (!isAgentKey(agent)) return [];
+    if (!isAgentKey(agent) || RETIRED_SKILLS.has(path)) return [];
     const s = parseSkill(md);
     return [{ key: `system:${path}`, scope: "system" as const, agent, name: s.name, title: s.title, description: s.description, tools: s.tools, body: s.body }];
   });

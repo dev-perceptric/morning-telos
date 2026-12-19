@@ -7,6 +7,7 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
+import { mayAutomate } from "@/lib/automations/tools";
 import { appLogo, appName, changesApps } from "@/lib/composio/catalog";
 import { ago } from "@/lib/home";
 import { skillsFor, type SkillRow } from "@/lib/skills";
@@ -42,11 +43,11 @@ import { Empty, ErrorText, PageHead, Section, Switch, to } from "./ui";
 
 export { Face } from "./Chat";
 
-/** Teammates whose tools can change something, in our products or the business's own apps (not Alexander, who only reads, and not the ones coming soon). */
+/** Teammates whose tools can change something, in our products, the business's own apps or automations (not Alexander, who only reads, and not the ones coming soon). */
 const makesChanges = (k: AgentKey) =>
   !AGENTS[k].soon &&
   !AGENTS[k].readOnly &&
-  (AGENTS[k].apps.length > 0 || changesApps(k));
+  (AGENTS[k].apps.length > 0 || changesApps(k) || mayAutomate(k));
 
 /** What every Team screen needs: who is paused or on autopilot, our products' setup, and the connected apps. */
 function useTeam(sb: SupabaseClient, ws: Workspace) {

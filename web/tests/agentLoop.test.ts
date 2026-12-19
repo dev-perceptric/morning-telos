@@ -208,11 +208,12 @@ test("Cyrus, Cleo, Midas and Irene: their prompts name their apps, where to conn
   assert.match(ESCALATE, /refunds, legal questions, medical questions or angry customers/);
   assert.match(ESCALATE, /send nothing to the customer/);
   for (const k of ["email", "forms", "sales", "chief", "social"] as AgentKey[]) assert.ok(!systemPrompt({ name: "B", website: null }, k, { tools: true, missing: [], teammates: [] }).includes(ESCALATE), k);
-  // Archon's prompt names his site builders, where to connect them, and that nothing goes live without the OK.
+  // Archon's prompt says how he builds automations, that logins happen on the Automations tab, and that nothing turns on
+  // without the owner's OK.
   const heph = systemPrompt({ name: "B", website: null }, "web", { tools: true, writes: "ask", missing: [], teammates: [] });
-  for (const t of APP_ACCESS.web!.toolkits as string[]) assert.ok(heph.includes(appName(t)), `Archon's prompt names ${appName(t)}`);
-  assert.match(heph, /If the app you need isn't connected, check list_integrations, then show a connect_apps card with that app and why, or hand the owner to Alexander to help connect it\. Then still do the useful part here in chat: write the page/);
-  assert.match(heph, /Never publish, add or change anything on the website without the owner's OK, unless the owner put you on autopilot\./);
+  for (const t of ["list_apps", "connect_app", "build_flow", "test_flow", "flow_runs"]) assert.ok(heph.includes(t), `Archon's prompt names ${t}`);
+  assert.match(heph, /Never ask for a password, key or code in chat\./);
+  assert.match(heph, /Never turn on, change a live automation, turn off or delete one without the owner's OK, unless the owner put you on autopilot\./);
   assert.doesNotMatch(heph, /[—–]/);
   assert.ok(!heph.includes(ESCALATE));
   // Leo reads the ads and the Facebook Page, and only pauses, restarts or changes a budget after the owner's OK.

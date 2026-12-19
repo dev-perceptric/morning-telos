@@ -217,7 +217,7 @@ test("Alexander checks list_integrations and suggests 1 to 3 apps in a connect_a
   assert.match(CONNECT_HELP.join(" "), /1 to 3 apps/);
   assert.match(CONNECT_HELP.join(" "), /connect_apps/);
   // The teammates who work through apps send the owner to the card or to Alexander, not to a settings page.
-  for (const k of ["sales", "support", "forms", "email", "web"] as AgentKey[]) assert.match(AGENTS[k].rules!.join(" "), /list_integrations, then show a connect_apps card .* Alexander/, k);
+  for (const k of ["sales", "support", "forms", "email"] as AgentKey[]) assert.match(AGENTS[k].rules!.join(" "), /list_integrations, then show a connect_apps card .* Alexander/, k);
   for (const line of CONNECT_HELP) assert.ok(!line.includes("\u2014"));
 });
 

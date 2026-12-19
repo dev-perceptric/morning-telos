@@ -53,7 +53,7 @@ export const TOPICS: Record<AgentKey, RegExp> = {
   email: /\b(newsletters?|campaigns?|welcome emails?|win-?back|email (blast|list|campaign)s?|emails? to (my|our|the) (list|customers|subscribers))\b/i,
   social: /\b(social|instagram|facebook|tiktok|linkedin|twitter|threads|posts?|captions?|reels?|hashtags?)\b/i,
   seo: /\b(seo|traffic|keywords?|rank\w*|google|ai visibility|backlinks?|search results?|content plan|chatgpt|perplexity)\b/i,
-  web: /\b(website|web ?site|web page|landing page|home ?page|pages?|framer|webflow|wordpress|shopify|site)\b/i,
+  web: /\b(automat\w*|workflows?|zapier|n8n|make\.com|integrat\w*|connect (my|our|the) apps?|link (my|our|the) apps?)\b/i,
 };
 
 /** Teammates whose work the message names. */
@@ -95,8 +95,8 @@ const EXAMPLES: [string, AgentKey][] = [
   ["Find times next week for a call with Sam", "forms"],
   ["Follow up with this lead", "sales"],
   ["Answer this customer", "support"],
-  ["Build a new page for our website", "web"],
-  ["Fix the contact page on our site", "web"],
+  ["When a form comes in, add the lead to the CRM and email me", "web"],
+  ["My automation stopped working", "web"],
   ["What should I focus on this week?", "chief"],
   ["How is the business doing overall?", "chief"],
   ["Post about our new menu and send it to our email list too", "chief"],

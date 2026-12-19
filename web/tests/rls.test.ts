@@ -4284,3 +4284,48 @@ test("ai_thread_usage sums one chat's AI use by teammate, for the server only", 
     });
   }
 });
+
+// ─────────────── Archon's automations (056_automations.sql) ───────────────
+
+const AP_SEALED = "v2.t1.aXY=.dGFn.Ym9keQ==";
+
+test("automation_accounts: server only; no member, other workspace or visitor reads or writes it; the server does", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer } = await team("ap-rls");
+  const other = await team("ap-other");
+  await asService(async (q) => {
+    await q("insert into automation_accounts (workspace_id, sealed_login, ap_user_id, ap_project_id) values ($1, $2, 'user_aaaaaaaa', 'proj_aaaaaaaa')", [ws, AP_SEALED]);
+    await q("insert into automation_accounts (workspace_id, sealed_login, ap_user_id, ap_project_id) values ($1, $2, 'user_bbbbbbbb', 'proj_bbbbbbbb')", [other.ws, AP_SEALED]);
+  });
+  for (const u of [owner, admin, editor, viewer, other.owner, null]) {
+    for (const [sql, args] of [
+      ["select * from automation_accounts", []],
+      ["select sealed_login from automation_accounts where workspace_id = $1", [ws]],
+      ["insert into automation_accounts (workspace_id, sealed_login, ap_user_id, ap_project_id) values ($1, 'v2.t1.x', 'user_cccccccc', 'proj_cccccccc')", [ws]],
+      ["update automation_accounts set ap_project_id = 'proj_bbbbbbbb' where workspace_id = $1", [ws]],
+      ["delete from automation_accounts where workspace_id = $1", [ws]],
+    ] as const) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql, [...args]), /permission denied/, sql);
+      });
+    }
+  }
+  assert.deepEqual((await db.query("select ap_user_id, ap_project_id from automation_accounts where workspace_id = $1", [ws])).rows, [{ ap_user_id: "user_aaaaaaaa", ap_project_id: "proj_aaaaaaaa" }]);
+});
+
+test("automation_accounts: a sealed login only, safe ids, one workspace per project, and it goes with its workspace", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("ap-shape");
+  const other = await team("ap-shape2");
+  const save = (w: string, sealed: string, user: string, project: string) =>
+    asService((q) => q("insert into automation_accounts (workspace_id, sealed_login, ap_user_id, ap_project_id) values ($1, $2, $3, $4)", [w, sealed, user, project]));
+  await assert.rejects(save(ws, '{"email":"a@b.c","password":"plain"}', "user_aaaaaaaa", "proj_aaaaaaaa"), /automation_accounts_sealed_login_check/);
+  await assert.rejects(save(ws, AP_SEALED, "bad id!", "proj_aaaaaaaa"), /automation_accounts_ap_user_id_check/);
+  await assert.rejects(save(ws, AP_SEALED, "user_aaaaaaaa", "../proj"), /automation_accounts_ap_project_id_check/);
+  await save(ws, AP_SEALED, "user_dddddddd", "proj_dddddddd");
+  // One row per workspace, and a project belongs to one workspace only.
+  await assert.rejects(save(ws, AP_SEALED, "user_eeeeeeee", "proj_eeeeeeee"), /automation_accounts_pkey/);
+  await assert.rejects(save(other.ws, AP_SEALED, "user_ffffffff", "proj_dddddddd"), /automation_accounts_ap_project_id_key/);
+  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  assert.equal((await db.query("select count(*)::int n from automation_accounts where workspace_id = $1", [ws])).rows[0].n, 0);
+});

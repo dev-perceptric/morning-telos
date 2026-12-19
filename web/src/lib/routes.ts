@@ -12,6 +12,7 @@ export type Route =
   | { page: "billing" }
   | { page: "knowledge" }
   | { page: "routines" }
+  | { page: "automations" }
   | { page: "integrations" }
   | { page: "memory" }
   | { page: "meetings" }
@@ -104,6 +105,7 @@ export function parseRoute(path: string): Route {
   if (chat && UUID.test(chat[1])) return { page: "thread", id: chat[1].toLowerCase() };
   if (p === "/knowledge") return { page: "knowledge" };
   if (p === "/routines") return { page: "routines" };
+  if (p === "/automations") return { page: "automations" };
   if (p === "/memory") return { page: "memory" };
   if (p === "/meetings") return { page: "meetings" };
   if (p === "/approvals") return { page: "approvals", id: null };
@@ -126,6 +128,7 @@ export function routePath(r: Route): string {
   if (r.page === "billing") return "/billing";
   if (r.page === "knowledge") return "/knowledge";
   if (r.page === "routines") return "/routines";
+  if (r.page === "automations") return "/automations";
   if (r.page === "integrations") return "/integrations";
   if (r.page === "memory") return "/memory";
   if (r.page === "meetings") return "/meetings";

@@ -13,6 +13,7 @@ import {
   parseSkill,
   pickedSkill,
   pickedSkillPrompt,
+  RETIRED_SKILLS,
   skillCatalog,
   skillFromRow,
   skillProblems,
@@ -25,8 +26,9 @@ import {
   USE_SKILL,
   type SkillRow,
 } from "../src/lib/skills.ts";
+import { AUTOMATION_TOOLS } from "../src/lib/automations/tools.ts";
 import { ACTION_TOOL, SEARCH_TOOL } from "../src/lib/composio/appAction.ts";
-import { APP_ACCESS, appAction } from "../src/lib/composio/catalog.ts";
+import { APP_ACCESS } from "../src/lib/composio/catalog.ts";
 import { HIDDEN, toolName } from "../src/lib/productTools.ts";
 import { mayUseWordpress, WP_TOOLS, WP_WRITES } from "../src/lib/wordpress/tools.ts";
 import { skillTool } from "../src/lib/skillTool.ts";
@@ -45,7 +47,7 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
 });
 
 // Archon has his design and site builder skills, and Theseus his weekly page for that site.
-const MOST_SKILLS: Partial<Record<AgentKey, number>> = { web: 9, seo: 5 };
+const MOST_SKILLS: Partial<Record<AgentKey, number>> = { seo: 5 };
 
 test("every working teammate has 2 to 4 System skills (Archon up to 9, Theseus up to 5), and every skill file is in a working teammate's folder", () => {
   const files = readSkillFiles();
@@ -71,14 +73,14 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
   assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.key)).size, SYSTEM_SKILLS.length);
 });
 
-// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, Archon's site builder,
+// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, Archon's automations,
 // Theseus's list of its pages, and the meeting notes Alexander, Cleo and Midas read (src/lib/meetingTools.ts).
 const OWN: Partial<Record<AgentKey, string[]>> = {
   chief: ["find_meetings"],
   forms: ["find_meetings"],
   sales: ["save_lead", "find_leads", "find_people", "find_companies", "find_meetings"],
   email: ["save_campaign", "mailing_lists"],
-  web: ["read_site", "create_site", "save_page", "remove_page", "update_section", "remove_section", "move_section", "set_theme", "site_status", "publish_site", "rollback_site", "take_site_offline", "list_photos", "make_photo", "import_site", "screenshot_site"],
+  web: Object.keys(AUTOMATION_TOOLS),
   seo: ["list_site_pages"],
 };
 
@@ -126,85 +128,30 @@ test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say 
   }
 });
 
-test("Archon: build-on-framer and the page skills put their work on a connected site builder, never publish on their own, and never delete", () => {
-  const web = SYSTEM_SKILLS.filter((s) => s.agent === "web");
-  for (const n of ["build-on-framer", "design-a-page", "improve-a-page", "match-the-brand", "plan-the-site", "review-the-design", "write-a-page"]) assert.ok(web.some((s) => s.name === n), n);
-  for (const n of ["build-on-framer", "design-a-page", "improve-a-page", "match-the-brand", "review-the-design", "write-a-page"]) {
-    const s = web.find((x) => x.name === n)!;
-    assert.ok(s.tools.includes("app_search_actions") && s.tools.includes("app_action"), `${n} works through the site builder`);
-    assert.match(s.body, /in Settings, Apps/, `${n} says where to connect a site builder`);
-    assert.match(s.body, /approv|agreed/, `${n} says changes wait for the owner's OK`);
-    if (n !== "match-the-brand") assert.match(s.body, /Never publish/, n);
-    assert.doesNotMatch(s.body, /\b(FRAMER|WEBFLOW|WORDPRESS_COM|SHOPIFY)_\w*(DELETE|REMOVE)|wordpress_\w*(delete|remove)/, `${n} never names a delete`);
-    // Every action a skill names is one Archon may run.
-    for (const slug of s.body.match(/\b(?:FRAMER|WEBFLOW|WORDPRESS_COM|SHOPIFY)_[A-Z0-9_]+\b/g) ?? []) {
-      const toolkit = slug.startsWith("WORDPRESS_COM_") ? "wordpress_com" : slug.split("_")[0].toLowerCase();
-      assert.ok(appAction(toolkit, slug), `${n} names ${slug}, which isn't in the catalog`);
-    }
-  }
-  const framer = web.find((x) => x.name === "build-on-framer")!.body;
-  assert.match(framer, /search_knowledge/);
-  assert.match(framer, /FRAMER_DEPLOY/);
-  assert.match(framer, /Ask before you publish/);
-  for (const n of ["write-a-page", "improve-a-page"]) assert.match(web.find((x) => x.name === n)!.body, /Framer.*\n.*Webflow.*\n.*WordPress\.com.*\n.*WordPress \(the owner's own site\).*\n.*Shopify/, `${n} covers each builder`);
-  // On WordPress a new page is a draft with a preview link, and publishing waits for the owner.
-  const write = web.find((x) => x.name === "write-a-page")!.body;
-  assert.match(write, /wordpress_add_draft_page/);
-  assert.match(write, /preview link/);
-  assert.match(write, /Publish with wordpress_publish only when the owner asks/);
-  assert.match(write, /Both start hidden/);
-  assert.match(web.find((x) => x.name === "improve-a-page")!.body, /a live page changes as soon as they approve/);
-});
-
-test("Archon: build-on-our-site builds a draft with his site tools, publishes only with the owner's OK, and runs the design review first", () => {
-  const s = SYSTEM_SKILLS.find((x) => x.agent === "web" && x.name === "build-on-our-site")!;
-  for (const t of ["read_site", "create_site", "update_section", "set_theme", "search_knowledge", "publish_site", "site_status"]) assert.ok(s.tools.includes(t), t);
-  assert.match(s.body, /Never publish without the owner's OK/);
-  assert.match(s.body, /live only when site_status says so/);
-  assert.match(s.body, /Pages tab/);
-  assert.match(s.body, /Never invent facts/);
-  assert.match(s.body.split("## Steps")[1], /Run review-the-design .*before you ask the owner to publish/);
-  assert.match(SYSTEM_SKILLS.find((x) => x.agent === "web" && x.name === "design-a-page")!.body, /build-on-our-site/);
-});
-
 const body = (n: string) => SYSTEM_SKILLS.find((s) => s.agent === "web" && s.name === n)!.body;
 const steps = (n: string) => body(n).split("## Steps")[1].split("\n## ")[0];
 
-test("Archon runs review-the-design before asking to publish in build-on-framer, write-a-page, improve-a-page, design-a-page and publish-to-wordpress", () => {
-  for (const n of ["build-on-framer", "write-a-page", "improve-a-page", "design-a-page", "publish-to-wordpress"]) {
-    assert.match(steps(n), /^\d+\. Run review-the-design .*before you ask (the owner )?to publish/m, `${n} has a step that runs review-the-design before publishing`);
-  }
-  // On WordPress: a draft first, the preview link, the review, and wordpress_publish last, after the owner's OK.
-  const wp = steps("publish-to-wordpress");
-  assert.ok(wp.indexOf("wordpress_add_draft_page") < wp.indexOf("preview link"), "draft before the preview link");
-  assert.ok(wp.indexOf("review-the-design") < wp.indexOf("wordpress_publish only when the owner says so"), "review before publishing");
-  assert.match(body("publish-to-wordpress"), /Never publish without the owner's OK/);
-  assert.doesNotMatch(body("publish-to-wordpress"), /delete_|remove_/);
-  // review-the-design reads and fixes pages on WordPress and Shopify too.
-  for (const t of ["wordpress_get_page", "wordpress_update_page", "SHOPIFY_GET_PAGE_BY_ID", "SHOPIFY_UPDATE_PAGE"]) assert.ok(body("review-the-design").includes(t), `review-the-design uses ${t}`);
-  // In build-on-framer the review comes before the step that publishes.
-  const framer = steps("build-on-framer");
-  assert.ok(framer.indexOf("review-the-design") < framer.indexOf("FRAMER_PUBLISH"), "review before FRAMER_PUBLISH");
+test("Archon the Connector has the four automation skills and none of the old site skills", () => {
+  const names = SYSTEM_SKILLS.filter((s) => s.agent === "web").map((s) => s.name);
+  assert.deepEqual(names, ["build-an-automation", "connect-an-app", "fix-a-broken-flow", "weekly-automation-check"]);
+  for (const path of RETIRED_SKILLS) assert.ok(path in readSkillFiles(), `${path} is still on disk, so hiding it does something`);
+  assert.equal(systemSkills({ "web/write-a-page": "---\nname: write-a-page\ndescription: d\n---\n# W\n" }).length, 0);
 });
 
-test("Archon's design skills: the brand comes from real sources and is saved to memory, the review lists at most 7 problems and works from the page's structure", () => {
-  const brand = body("match-the-brand");
-  for (const t of ["search_knowledge", "remember", "FRAMER_GET_AGENT_CONTEXT"]) assert.ok(brand.includes(t), `match-the-brand uses ${t}`);
-  assert.match(brand, /Never invent a logo, colors or fonts/);
-  assert.match(brand, /Ask the owner/);
-  const design = body("design-a-page");
-  assert.match(design, /match-the-brand/, "design-a-page starts from the brand");
-  for (const w of ["Hero", "Proof", "Services", "How it works", "FAQ", "Book or contact", "phone first", "4.5 to 1", "44px", "gradients", "emoji"]) assert.ok(design.includes(w), `design-a-page covers ${w}`);
-  assert.match(design, /Never invent a logo or brand colors/);
-  const review = body("review-the-design");
-  assert.match(review, /up to 7 problems, biggest first/i);
-  assert.match(review, /one approval/);
-  assert.match(review, /can't see the page as a picture/, "says it has no screenshot");
-  for (const t of ["FRAMER_SERIALIZE_FOR_AGENT", "WEBFLOW_GET_PAGE_DOM", "alt text", "4.5 to 1", "44px", "60 characters", "155"]) assert.ok(review.includes(t), `review-the-design checks ${t}`);
-  // Every skill keeps the two rules: nothing goes live without the owner, and no invented facts.
-  for (const n of ["design-a-page", "match-the-brand", "review-the-design"]) assert.match(body(n), /Never invent facts, (prices, )?reviews/, n);
-  // The Apache 2.0 credit for the parts adapted from Anthropic's frontend-design skill stays in the header.
-  for (const n of ["design-a-page", "review-the-design"]) assert.match(readSkillFiles()[`web/${n}`], /^ {2}source: .*frontend-design.*Apache License 2\.0/m, n);
+test("Archon's automation skills: logins happen on the Automations tab, nothing goes live without the owner, and the check only reads", () => {
+  for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow"]) assert.match(body(n), /Never ask for a password, key or code in chat/, n);
+  assert.match(body("build-an-automation"), /Never turn on an automation without the owner's OK/);
+  assert.match(body("fix-a-broken-flow"), /Never change, turn off or delete an automation without the owner's OK/);
+  // Build: check what exists first, test before turning it on.
+  const build = steps("build-an-automation");
+  assert.ok(build.indexOf("list_flows") < build.indexOf("build_flow"), "looks for a match before building");
+  assert.ok(build.indexOf("test_flow") < build.indexOf("turn_on_flow"), "tests before turning it on");
+  // Fix: read the failed run before changing anything.
+  const fix = steps("fix-a-broken-flow");
+  assert.ok(fix.indexOf("flow_runs") < fix.indexOf("build_flow"), "reads the run before the fix");
+  assert.match(body("weekly-automation-check"), /Read only/);
+  for (const t of SYSTEM_SKILLS.find((s) => s.name === "weekly-automation-check")!.tools) assert.ok(["list_flows", "flow_runs"].includes(t), t);
+  for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow", "weekly-automation-check"]) assert.doesNotMatch(body(n), /\u2014/, `${n} has no em dash`);
 });
 
 test("a teammate marked coming soon can't own a skill, and the / menu skips it", async () => {

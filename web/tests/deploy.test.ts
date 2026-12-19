@@ -44,21 +44,47 @@ const R2_KEYS = ["R2_ENDPOINT", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_
 const BACKUP_SERVICE_ONLY = new Set([...BACKUP_ONLY, ...R2_KEYS]);
 // Only deploy-web.sh uses it, to run scripts/migrate.mjs. The running app never gets the database password.
 const DEPLOY_ONLY = new Set(["MIGRATE_DATABASE_URL"]);
+// Keys for our own Activepieces (the activepieces services). The web app talks to it as each workspace's own user, so
+// it never gets Activepieces' encryption key, its token secret or its database password.
+const AUTOMATIONS_ONLY = new Set(["ACTIVEPIECES_HOST", "AP_FRONTEND_URL", "AP_ENCRYPTION_KEY", "AP_JWT_SECRET", "AP_POSTGRES_PASSWORD"]);
+// Fixed settings written in the compose file. None is a secret.
+const FIXED: Record<string, string> = {
+  NODE_ENV: "production",
+  PORT: '"3000"',
+  AP_EDITION: "ce",
+  AP_ENVIRONMENT: "prod",
+  AP_DB_TYPE: "POSTGRES",
+  AP_ALLOW_OPEN_SIGN_UP: '"true"',
+  AP_EXECUTION_MODE: "SANDBOX_CODE_ONLY",
+  AP_TELEMETRY_ENABLED: '"false"',
+  AP_POSTGRES_HOST: "activepieces-db",
+  AP_POSTGRES_PORT: '"5432"',
+  AP_POSTGRES_DATABASE: "activepieces",
+  AP_POSTGRES_USERNAME: "activepieces",
+  AP_REDIS_HOST: "activepieces-redis",
+  AP_REDIS_PORT: '"6379"',
+  POSTGRES_DB: "activepieces",
+  POSTGRES_USER: "activepieces",
+};
+// The Postgres image reads its password under its own name.
+const RENAMED: Record<string, string> = { POSTGRES_PASSWORD: "AP_POSTGRES_PASSWORD" };
 
 test("web-compose.yml passes every key in .env.example from the server environment", () => {
   const web = service("web-new");
   for (const key of exampleKeys) {
-    if (BACKUP_SERVICE_ONLY.has(key) || DEPLOY_ONLY.has(key)) continue;
+    if (BACKUP_SERVICE_ONLY.has(key) || DEPLOY_ONLY.has(key) || AUTOMATIONS_ONLY.has(key)) continue;
     assert.ok(web.includes(`${key}: \${${key}:-}`), `the web-new service is missing ${key}: \${${key}:-}`);
   }
 });
 
 test("web-compose.yml has no key values written in it", () => {
   const values = [...compose.matchAll(/^\s+([A-Z][A-Z0-9_]*):\s*(.+)$/gm)];
-  const allowed = new Set(["NODE_ENV", "PORT"]);
   for (const [, key, value] of values) {
-    if (allowed.has(key)) continue;
-    assert.equal(value.trim(), `\${${key}:-}`, `${key} must come from the server environment`);
+    if (key in FIXED) {
+      assert.equal(value.trim(), FIXED[key], `${key} has an unexpected fixed value`);
+      continue;
+    }
+    assert.equal(value.trim(), `\${${RENAMED[key] ?? key}:-}`, `${key} must come from the server environment`);
   }
 });
 
@@ -74,6 +100,28 @@ test("web-compose.yml never gives the web app or the cron the backup job's keys"
   for (const name of ["web-new", "cron"]) {
     for (const key of BACKUP_SERVICE_ONLY) assert.ok(!service(name).includes(key), `${key} must not be in the ${name} service`);
   }
+});
+
+test("Activepieces runs only with the automations profile, with no published port, and only its webhooks are public", () => {
+  for (const name of ["activepieces", "activepieces-db", "activepieces-redis"]) {
+    const block = service(name);
+    assert.match(block, /profiles: \[automations\]/, name);
+    assert.doesNotMatch(block, /ports:/, `${name} publishes no port`);
+  }
+  const ap = service("activepieces");
+  assert.match(ap, /image: activepieces\/activepieces:0\.95\.0\n/);
+  assert.match(ap, /AP_EDITION: ce\n/);
+  assert.match(ap, /routers\.morningtelos-automations\.rule=Host\(`\$\{ACTIVEPIECES_HOST:-automations\.invalid\}`\) && PathPrefix\(`\/api\/v1\/webhooks\/`\)\n/);
+  // The database and the queue are only on the internal network.
+  for (const name of ["activepieces-db", "activepieces-redis"]) assert.match(service(name), /networks: \[automations\]\n/, name);
+  assert.match(compose, /\n  automations:\n    internal: true\n/);
+});
+
+test("the web app and the cron never get Activepieces' own keys, and Activepieces never gets the app's", () => {
+  for (const name of ["web-new", "cron"]) for (const key of AUTOMATIONS_ONLY) assert.ok(!envKeys(service(name)).includes(key), `${key} must not be in the ${name} service`);
+  for (const key of AUTOMATIONS_ONLY) assert.ok(exampleKeys.includes(key), `${key} is missing from .env.example`);
+  for (const key of envKeys(service("activepieces"))) assert.match(key, /^AP_/, `activepieces gets ${key}`);
+  for (const key of ["ACTIVEPIECES_URL", "ACTIVEPIECES_ADMIN_EMAIL", "ACTIVEPIECES_ADMIN_PASSWORD", "ACTIVEPIECES_OAUTH_APPS"]) assert.ok(envKeys(service("web-new")).includes(key), key);
 });
 
 test("every backup-only key is in .env.example", () => {

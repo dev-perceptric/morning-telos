@@ -50,6 +50,8 @@ import { wpNet } from "./wordpress/net.ts";
 import { markWordpressBroken, wordpressLogin, wordpressSite } from "./wordpress/store.ts";
 import { isWordpressApproval, runWordpressApproval, wordpressToolSource, type WpToolDeps } from "./wordpress/tools.ts";
 import { passwordAad } from "./wordpress/wordpress.ts";
+import { automationToolSource, isAutomationApproval, runAutomationApproval, type AutomationToolDeps } from "./automations/tools.ts";
+import { automationsBase, sessionOf } from "./automations/server.ts";
 
 // One MCP client for the process, so sessions and tool lists are shared between requests (kept per brand key).
 let shared: McpClient | null = null;
@@ -157,16 +159,37 @@ export function cardDeps(db: SupabaseClient, log?: (message: string) => void): C
   };
 }
 
+/** How often and how long test_flow checks a step's test run (each step of a test runs once). */
+const TEST_POLL_MS = 1500;
+const TEST_STEP_MAX_MS = 45_000;
+
+/** What Archon's automation tools need on the server: the workspace's own Activepieces login, approvals. */
+export function automationDeps(db: SupabaseClient, log?: (message: string) => void): AutomationToolDeps {
+  const store = approvalStore(db);
+  const base = automationsBase();
+  return {
+    on: base !== null,
+    base: base ?? "",
+    session: (ws, create) => sessionOf(db, ws, create),
+    saveApproval: store.save,
+    activity: store.activity,
+    wait: { sleep: (ms) => new Promise((r) => setTimeout(r, ms)), pollMs: TEST_POLL_MS, maxMs: TEST_STEP_MAX_MS },
+    log,
+  };
+}
+
 /** Runs an approved change where it belongs: the customer's own app or WordPress site, or Arrowsterr and Capybaroar. */
 export function runTeamApproval(db: SupabaseClient, log?: (message: string) => void): (ap: Approval) => Promise<RunResult> {
   const products = productDeps(db, log);
   const apps = appDeps(db, log);
   const wordpress = wordpressDeps(db, log);
   const sites = publishDeps(db, log);
+  const automations = automationDeps(db, log);
   const runners: [(ap: Approval) => boolean, (ap: Approval) => Promise<RunResult>][] = [
     [isWordpressApproval, (ap) => runWordpressApproval(ap, wordpress)],
     [isAppApproval, (ap) => runAppApproval(ap, apps)],
     [isSiteApproval, (ap) => runSiteApproval(ap, sites)],
+    [isAutomationApproval, (ap) => runAutomationApproval(ap, automations)],
   ];
   return (ap) => (runners.find(([is]) => is(ap))?.[1] ?? ((a: Approval) => runProductApproval(a, products)))(ap);
 }
@@ -396,6 +419,8 @@ export function integrationDeps(db: SupabaseClient): IntegrationToolDeps {
 /** Every tool source, in order. The first source's tool wins when two share a name. */
 export function toolSources(db: SupabaseClient, log?: (message: string) => void): ToolSource[] {
   return [
+    // Archon's automations on our own Activepieces, in the workspace's own project, with approvals.
+    automationToolSource(automationDeps(db, log)),
     // Arrowsterr and Capybaroar through the workspace's brand keys, with approvals.
     productToolSource(productDeps(db, log)),
     // The customer's own apps through Composio (app_search_actions, app_action), with approvals.
