@@ -7,7 +7,8 @@ import { CHAT_MESSAGES, ndjsonLine, rateLimiter, readChat } from "@/lib/chat";
 import { preflight, refuseOtherExtension, withCors } from "@/lib/cors";
 import { pageForStore, readPage, readScreenshot } from "@/lib/pageContext";
 import { brainTools, teamContext } from "@/lib/brainServer";
-import { teamClient } from "@/lib/claude";
+import { nameThreadLater } from "@/lib/chatTitleServer";
+import { teamClient, titleClient } from "@/lib/claude";
 import { loadRoutine, startRoutineThread } from "@/lib/routinesServer";
 import { adminClient, roleGate } from "@/lib/serverAuth";
 import { claudeRouter } from "@/lib/router";
@@ -35,6 +36,8 @@ import { NEEDS } from "@/lib/workspace";
 // `files`: paths of files uploaded first through POST /api/chat/files, in this workspace's folder. Each is read again
 // here, saved on the message (meta.files) and sent to Claude as image, document or text blocks; later turns read them
 // again from the message (src/lib/attachments.ts). A message can be only files.
+// Once the reply is sent, a chat that still has its first message as its name gets a short smart name in the
+// background (src/lib/chatTitleServer.ts). Routine chats and chats a person renamed keep theirs.
 export const dynamic = "force-dynamic";
 
 // 60 messages an hour per workspace, the same as the old app.
@@ -169,6 +172,9 @@ async function chat(request: Request) {
       }
       emit({ type: "done" });
       if (open) controller.close();
+      // After the reply is sent: a new chat gets a short name (src/lib/chatTitle.ts). Not waited for.
+      const titler = titleClient();
+      if (titler) nameThreadLater({ db, client: titler, workspaceId: ws, threadId: thread, log });
     },
     cancel() {
       open = false;

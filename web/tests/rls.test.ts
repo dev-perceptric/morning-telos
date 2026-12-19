@@ -4188,3 +4188,99 @@ test("052 oauth rows: hashes only, one app per id, a token's chat must be in its
   await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from oauth_tokens where id = $1", [id])).rows[0].n, 0);
 });
+
+// ─────────────── chat names, pins and a chat's AI use (054_chat_threads.sql) ───────────────
+
+test("chat names: a person's rename marks the name as theirs; the server's smart name doesn't; people can't set the marks", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor } = await team("chat-names");
+  const id = await chatIn(ws, owner);
+  const marks = async () => (await db!.query("select title, title_set_by_user, title_smart_at is not null smart from threads where id = $1", [id])).rows[0];
+  assert.deepEqual(await marks(), { title: "Plan my week", title_set_by_user: false, smart: false });
+  // The server names it.
+  await asServer((q) => q("update threads set title = 'Weekly plan', title_smart_at = now() where id = $1", [id]), true);
+  assert.deepEqual(await marks(), { title: "Weekly plan", title_set_by_user: false, smart: true });
+  // A person renames it.
+  await asCommit(editor, (q) => q("update threads set title = 'My week' where id = $1", [id]));
+  assert.deepEqual(await marks(), { title: "My week", title_set_by_user: true, smart: true });
+  // The marks aren't theirs to change.
+  await as(editor, async (q) => {
+    await assert.rejects(q("update threads set title_set_by_user = false where id = $1", [id]), /permission denied/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("update threads set title_smart_at = null where id = $1", [id]), /permission denied/);
+  });
+  // The server's guarded update leaves a renamed chat alone.
+  const r = await asServer((q) => q("update threads set title = 'Smart' where id = $1 and title_set_by_user = false", [id]));
+  assert.equal(r.rowCount, 0);
+});
+
+test("thread pins: each member pins chats in their own workspace and sees only their own pins", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor, viewer } = await team("chat-pins");
+  const other = await team("chat-pins-other");
+  const id = await chatIn(ws, owner);
+  const theirs = await chatIn(other.ws, other.owner);
+  for (const u of [owner, viewer]) {
+    await asCommit(u, (q) => q("insert into thread_pins (user_id, thread_id, workspace_id) values ($1, $2, $3)", [u.id, id, ws]));
+  }
+  await as(viewer, async (q) => {
+    assert.deepEqual((await q("select user_id from thread_pins")).rows, [{ user_id: viewer.id }]);
+  });
+  await as(editor, async (q) => {
+    assert.equal((await q("select * from thread_pins")).rowCount, 0);
+    // Not for someone else, and not another workspace's chat.
+    await assert.rejects(q("insert into thread_pins (user_id, thread_id, workspace_id) values ($1, $2, $3)", [viewer.id, id, ws]), /row-level security/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("insert into thread_pins (user_id, thread_id, workspace_id) values ($1, $2, $3)", [editor.id, theirs, other.ws]), /row-level security/);
+  });
+  await as(editor, async (q) => {
+    // A chat id with the wrong workspace doesn't fit the key.
+    await assert.rejects(q("insert into thread_pins (user_id, thread_id, workspace_id) values ($1, $2, $3)", [editor.id, theirs, ws]), /foreign key|row-level security/);
+  });
+  await as(editor, async (q) => {
+    assert.equal((await q("delete from thread_pins where thread_id = $1", [id])).rowCount, 0, "can't unpin someone else's");
+  });
+  await as(other.owner, async (q) => {
+    assert.equal((await q("select * from thread_pins")).rowCount, 0);
+  });
+  await as(null, async (q) => {
+    await assert.rejects(q("select * from thread_pins"), /permission denied/);
+  });
+  await as(viewer, async (q) => {
+    assert.equal((await q("delete from thread_pins where thread_id = $1", [id])).rowCount, 1);
+  });
+  // Deleting the chat removes the pins.
+  await db.query("delete from threads where id = $1", [id]);
+  assert.equal((await db.query("select count(*)::int n from thread_pins where thread_id = $1", [id])).rows[0].n, 0);
+});
+
+test("ai_thread_usage sums one chat's AI use by teammate, for the server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, viewer } = await team("chat-usage");
+  const id = await chatIn(ws, owner);
+  const other = await chatIn(ws, owner);
+  await asServer(async (q) => {
+    const since = new Date(Date.now() - 864e5).toISOString();
+    for (const [thread, agent, cost] of [
+      [id, "chief", 0.05],
+      [id, "chief", 0.01],
+      [id, null, 0.0004],
+      [other, "seo", 1],
+    ] as const) {
+      await q("select ai_record_usage($1::jsonb, $2, 100)", [usageRow(ws, cost, { thread_id: thread, agent }), since]);
+    }
+  }, true);
+  const rows = (await asServer((q) => q("select agent, usd from ai_thread_usage($1, $2) order by agent nulls last", [ws, id]))).rows;
+  assert.deepEqual(rows.map((r) => [r.agent, Number(r.usd)]), [
+    ["chief", 0.06],
+    [null, 0.0004],
+  ]);
+  assert.equal((await asServer((q) => q("select * from ai_thread_usage($1, $2)", [randomUUID(), id]))).rowCount, 0, "another workspace's id finds nothing");
+  for (const u of [owner, viewer, null]) {
+    await as(u, async (q) => {
+      await assert.rejects(q("select * from ai_thread_usage($1, $2)", [ws, id]), /permission denied for function ai_thread_usage/);
+    });
+  }
+});

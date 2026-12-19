@@ -20,6 +20,7 @@ import { MODEL_CHOICES, type ModelChoice } from "@/lib/models";
 import { canBuyCredits, effectivePlan, PLANS, type PaidPlan } from "@/lib/plans";
 import { usedNote } from "@/lib/progress";
 import { quickRoute } from "@/lib/router";
+import { tabTitle, TITLE_CHECKS_MS } from "@/lib/threadList";
 import { checkUpload, UPLOAD_TYPES } from "@/lib/knowledge";
 import { micError, MIC_WORDS, speechLang, speechRecognition, spokenText, withSpoken, type Recognition } from "@/lib/speech";
 import { attachFile, saveToKnowledge } from "@/lib/uploads";
@@ -33,6 +34,7 @@ import { callApi, message, navigate } from "./nav";
 import { BuyCredits } from "./Billing";
 import type { Workspace } from "./Settings";
 import { Empty, ErrorText, Notice, to } from "./ui";
+import { announceThreads, RenameField, renameThread, ThreadMenu, useThreadsChanged } from "./ThreadMenu";
 
 type Item =
   /**
@@ -927,6 +929,9 @@ export function ThreadPage({
     itemsRef.current = items;
   }, [items]);
   const [title, setTitle] = useState("");
+  const [renaming, setRenaming] = useState(false);
+  const [pinnedHere, setPinnedHere] = useState(false);
+  const [pinTick, setPinTick] = useState(0);
   // The reply being written (src/lib/liveReply.ts). Deltas land in the ref and reach the screen once a frame.
   const [live, setLive] = useState<Live>(IDLE);
   const liveRef = useRef<Live>(IDLE);
@@ -954,6 +959,50 @@ export function ThreadPage({
   const lastAgent = [...items].reverse().find((x): x is Extract<Item, { kind: "agent" }> => x.kind === "agent")?.agent ?? LEAD;
   const lastUserItem = [...items].reverse().find((x): x is Extract<Item, { kind: "user" }> => x.kind === "user");
   const lastUser = lastUserItem?.text ?? "";
+
+  // The browser tab shows the chat's name.
+  useEffect(() => {
+    document.title = `${tabTitle(title)} · Morning Telos`;
+  }, [title]);
+  // Whether the person pinned this chat, read again when a pin changes anywhere on the page.
+  useEffect(() => {
+    if (!threadId) return;
+    let live = true;
+    const load = async () => {
+      const r = await sb.from("thread_pins").select("thread_id").eq("thread_id", threadId).eq("workspace_id", ws.id).maybeSingle();
+      if (live) setPinnedHere(Boolean(r.data));
+    };
+    void load();
+    return () => {
+      live = false;
+    };
+  }, [sb, ws.id, threadId, pinTick]);
+  // A rename in the sidebar shows here too.
+  useThreadsChanged((c) => {
+    if (c.id !== thread.current) return;
+    if (c.title) setTitle(c.title);
+    setPinTick((n) => n + 1);
+  });
+  // A new chat gets a short name from the server once the first reply is sent (src/lib/chatTitleServer.ts). The page
+  // looks for it a few times, then shows it here and in the sidebar.
+  const watchTitle = useCallback(
+    (id: string) => {
+      const check = async (attempt: number): Promise<void> => {
+        await new Promise((done) => setTimeout(done, TITLE_CHECKS_MS[attempt]));
+        if (thread.current !== id) return;
+        const r = await sb.from("threads").select("title, title_smart_at").eq("id", id).eq("workspace_id", ws.id).maybeSingle();
+        const row = r.data as { title: string; title_smart_at: string | null } | null;
+        if (row?.title_smart_at) {
+          setTitle(row.title);
+          announceThreads({ id, title: row.title });
+          return;
+        }
+        if (attempt + 1 < TITLE_CHECKS_MS.length) return check(attempt + 1);
+      };
+      return check(0);
+    },
+    [sb, ws.id],
+  );
 
   const show = useCallback((next: Live, now = false) => {
     liveRef.current = next;
@@ -1022,6 +1071,7 @@ export function ThreadPage({
     async (text: string, opts: SendOpts = {}) => {
       const { routine, agent, again } = opts;
       const files = again || routine ? [] : (opts.files ?? []);
+      const fresh = !thread.current && !routine;
       const ctrl = new AbortController();
       stopper.current = ctrl;
       setBusy(true);
@@ -1103,8 +1153,9 @@ export function ThreadPage({
       })();
       running.current = work;
       await work;
+      if (fresh && thread.current) void watchTitle(thread.current);
     },
-    [sb, ws.id, onThread, model, show],
+    [sb, ws.id, onThread, model, show, watchTitle],
   );
 
   const stop = useCallback(() => stopper.current?.abort(), []);
@@ -1153,7 +1204,27 @@ export function ThreadPage({
         >
           <Icon name="back" />
         </a>
-        <h1>{title || (loading ? "" : "New chat")}</h1>
+        {renaming && threadId ? (
+          <RenameField
+            className="th-rename-h"
+            value={title}
+            onDone={async (next) => {
+              setRenaming(false);
+              if (!next) return;
+              const before = title;
+              setTitle(next);
+              try {
+                await renameThread(sb, ws.id, threadId, next);
+              } catch (e) {
+                setTitle(before);
+                setError(message(e));
+              }
+            }}
+          />
+        ) : (
+          <h1 onDoubleClick={() => editor && threadId && setRenaming(true)}>{title || (loading ? "" : "New chat")}</h1>
+        )}
+        {threadId ? <ThreadMenu sb={sb} ws={ws.id} thread={{ id: threadId, title }} pinned={pinnedHere} editor={editor} onRename={() => setRenaming(true)} /> : null}
       </div>
       <ThemeFont theme={theme} />
       <GoalPin sb={sb} ws={ws.id} threadId={threadId} tick={goalTick + items.length} style={theme.vars as React.CSSProperties} />
