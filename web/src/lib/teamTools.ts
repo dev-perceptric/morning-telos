@@ -7,6 +7,7 @@
 // teamTools() below. Each source decides which agents get its tools. composeTools runs them all at once, keeps the
 // first tool of each name, leaves out a source that fails, and cuts every result to a safe size.
 import { campaignToolSource, type CampaignToolDeps } from "./campaignTools.ts";
+import { inboxOf } from "./campaignSendServer.ts";
 import { leadToolSource, type LeadToolDeps } from "./leadTools.ts";
 import { prospectToolSource, type ProspectDeps } from "./prospectTools.ts";
 import { moltsets } from "./moltsets.ts";
@@ -259,6 +260,7 @@ export function leadDeps(db: SupabaseClient): LeadToolDeps {
 /** Cyrus's campaigns and lists (029_campaigns.sql), as the server. Every call is for one workspace. */
 export function campaignDeps(db: SupabaseClient): CampaignToolDeps {
   return {
+    inbox: (ws) => inboxOf(db, ws),
     async byId(ws, id) {
       const { data, error } = await db.from("campaigns").select("id, status, subject").eq("workspace_id", ws).eq("id", id).maybeSingle();
       if (error) throw new Error(error.message);

@@ -123,10 +123,86 @@
 .agoal-nav small.gst.needs_you{color:var(--clay-2)}
 .agoal-nav small.gst.done{color:var(--ink-4)}
 
+
+/* work cards (src/components/WorkCards.tsx): one look for leads, quotes, docs, times, notes, campaigns, ads, visibility, pages and the summary */
+.alist{list-style:none;display:grid;gap:0;margin:0;padding:0}
+.alist>li{display:grid;gap:6px;padding:12px 0;border-top:1px solid var(--line)}
+.alist>li:first-child{border-top:0;padding-top:2px}
+.alist>li:last-child{padding-bottom:0}
+.alead-top{display:flex;align-items:center;gap:10px}
+.alead-top b{display:block;font-weight:600;font-size:14px;color:var(--ink);line-height:1.3}
+.alead-top small{display:block;font-size:12.5px;color:var(--ink-3)}
+.aav{width:32px;height:32px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:600;font-size:13px;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--surface))}
+.alead-why{font-size:13.5px;color:var(--ink-2);line-height:1.45}
+.atable tfoot th{background:transparent;border-top:1px solid var(--line-2);text-align:right;font-weight:600}
+.atable tfoot td{border-top:1px solid var(--line-2)}
+.atable .atotal{font-weight:600;color:var(--ink)}
+.adoc{display:grid;gap:8px}
+.adoc b{font-size:15px;font-weight:600;color:var(--ink)}
+.adoc-body{font-size:13.5px;line-height:1.5;color:var(--ink-2);white-space:pre-wrap;overflow:auto;background:var(--sunk);border-radius:10px;padding:10px 12px}
+.anotes{display:grid;gap:4px}
+.anotes b{font-size:15px;font-weight:600;color:var(--ink)}
+.anotes p{font-size:13.5px;color:var(--ink-2);line-height:1.5;white-space:pre-wrap}
+.atodos{list-style:none;display:grid;gap:2px;margin:6px 0 0;padding:0}
+.atodos li{display:flex;gap:10px;align-items:flex-start;padding:5px 2px;font-size:13.5px;color:var(--ink)}
+.atodos .amark{width:18px;height:18px;margin-top:1px}
+.atodos small{display:block;color:var(--ink-3);font-size:12.5px}
+.acamp{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.acamp-h{padding:10px 14px;border-bottom:1px solid var(--line);background:var(--tint);display:grid;gap:2px}
+.acamp-h b{font-weight:600;font-size:14px;color:var(--ink)}
+.acamp-h small{font-size:12.5px;color:var(--ink-3)}
+.acamp-body{padding:12px 14px;font-size:13.5px;line-height:1.55;color:var(--ink-2);white-space:pre-wrap;max-height:240px;overflow:auto}
+.astats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0}
+.astats div{background:var(--sunk);border-radius:9px;padding:6px 10px;min-width:0}
+.astats dt{font-size:11.5px;color:var(--ink-3)}
+.astats dd{margin:0;font-weight:600;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.aspark{flex:none;overflow:visible}
+.aspark polyline{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.avis{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.avis small{display:block;font-size:12.5px;color:var(--ink-3)}
+.avis-n{font:500 30px/1.1 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}
+.abars{list-style:none;display:grid;gap:6px;margin:6px 0 0;padding:0}
+.abars li{display:grid;grid-template-columns:minmax(80px,30%) 1fr 48px;align-items:center;gap:10px;font-size:13px;color:var(--ink-2)}
+.abars li.you{color:var(--ink);font-weight:600}
+.abars b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.abar{height:8px;border-radius:99px;background:var(--sunk-2);overflow:hidden}
+.abar i{display:block;height:100%;background:var(--ink-4);border-radius:99px}
+.abars li.you .abar i{background:var(--acc)}
+.apage{position:relative;overflow:hidden;border-radius:10px;background:var(--sunk);box-shadow:inset 0 0 0 1px var(--line)}
+.apage iframe{position:absolute;top:0;left:0;border:0;background:#fff;transform-origin:0 0}
+.apage-gone{position:absolute;inset:0;display:grid;place-items:center}
+.asum{list-style:none;display:grid;margin:0;padding:0}
+.asum li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink)}
+.asum li:first-child{border-top:0;padding-top:2px}
+.asum li small{display:block;font-size:12.5px;color:var(--ink-3)}
+.asum-n{flex:none;width:5.5ch;font:500 20px/1.2 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums;text-align:right}
+
 @media (max-width:900px){
   .acard{padding:12px}
+  .astats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .agoal{font-size:19px}
   .agpin{top:calc(env(safe-area-inset-top) + 52px)}
 }
 }
 .acard-b.col{flex-direction:column;align-items:stretch}
+
+/* icons on the work cards: the source app's logo in the header, small line icons on rows and buttons */
+.acard-t{display:inline-flex;align-items:center;gap:7px;min-width:0}
+.acard-t .aico{color:var(--ink-3)}
+.alogo{width:16px;height:16px;flex:none;border-radius:4px;object-fit:contain}
+.alogo.big{width:20px;height:20px;border-radius:5px}
+.aico{flex:none;color:var(--ink-4)}
+.btn .aico{color:currentColor}
+.aline{display:inline-flex;align-items:center;gap:6px}
+.alead-meta,.alead-top small.alead-meta{display:flex;flex-wrap:wrap;gap:2px 10px}
+.alead-meta>span{display:inline-flex;align-items:center;gap:4px}
+.alead-meta .ico.sm{width:13px;height:13px}
+.aopt{display:inline-flex;align-items:center;gap:6px}
+.aopt .aico{color:currentColor;opacity:.7}
+.astats dt{display:inline-flex;align-items:center;gap:5px}
+.astats dt .ico.sm{width:13px;height:13px}
+.atrend{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;flex:none}
+.atrend.up{color:var(--green);background:var(--green-bg)}
+.atrend.down{color:var(--red);background:#fbeae4}
+.tag.aline{gap:4px}
+.asum-ic{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--sunk);color:var(--ink-3)}

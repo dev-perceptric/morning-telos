@@ -2,16 +2,16 @@
 
 // Answer cards on screen (src/lib/cards.ts): questions with options, quick replies, tables, charts, Connect buttons,
 // social posts and emails to approve, goals, plans and progress, shaped like the approved Outcome Chat demo. Also the
-// goal pinned at the top of its chat and the Goals list in the sidebar.
+// goal pinned at the top of its chat and the Goals list in the sidebar. The work cards (leads, quotes, docs, times,
+// call notes, campaigns, ads, AI visibility, pages, the summary) are drawn in src/components/WorkCards.tsx.
 //
 // Every word on a card is shown as text (React escapes it); nothing is put in as HTML. A card's buttons only send a
 // message as the person, decide an approval through POST /api/approvals/:id, or start a goal or a plan, which the
 // browser saves as the signed-in person (row level security: editors and up, supabase/024_goals.sql).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
-  approvalRequest,
   CHART_BOX,
   chartBoxFor,
   chartPoints,
@@ -54,39 +54,20 @@ import {
 import { connectName } from "@/lib/cardTools";
 import { appLogo } from "@/lib/composio/catalog";
 import { GOAL_COLUMNS, goalInsert, goalOf, startError, STEP_COLUMNS, stepInserts, type GoalRow, type StepRow } from "@/lib/goals";
-import { STATUS_LABEL, type ApprovalStatus } from "@/lib/approvals";
-import { AGENTS, type AgentKey } from "@/lib/team";
+import { STATUS_LABEL } from "@/lib/approvals";
+import { AGENTS } from "@/lib/team";
 import { networkName, sameNetwork } from "@/lib/socialChannels";
 import { can } from "@/lib/workspace";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
-import type { Workspace } from "./Settings";
 import { NetworkChooser } from "./Social";
 import { ErrorText } from "./ui";
+import { approvedish, Done, decided, Shell, useApprovalRows, useEnv } from "./cardParts";
+import { WorkCardView } from "./WorkCards";
+
+export { CardsProvider, type CardsEnv } from "./cardParts";
 
 type StepStatus = StepRow["status"];
-
-/** What every card in a chat shares: who is looking, how to answer, and what changed live on the stream. */
-export type CardsEnv = {
-  sb: SupabaseClient;
-  ws: Workspace;
-  threadId: string | null;
-  /** Sends the person's answer as their next message, to the teammate who showed the card. */
-  reply: (text: string, agent: AgentKey) => void;
-  busy: boolean;
-  /** Steps moved on the stream (update_step), by plan and position. */
-  steps: Record<string, Record<number, StepStatus>>;
-  /** Goes up when a goal changes (log_progress, a goal started here), so goal views read it again. */
-  goalTick: number;
-  onGoal: () => void;
-};
-const CardsContext = createContext<CardsEnv | null>(null);
-export const CardsProvider = CardsContext.Provider;
-const useEnv = () => {
-  const env = useContext(CardsContext);
-  if (!env) throw new Error("Cards need a CardsProvider.");
-  return env;
-};
 
 /**
  * The cards under one reply. `answer`: the person's next message after this reply, if any. A card that asked
@@ -125,28 +106,10 @@ function CardView({ card, answer }: { card: Card; answer: string | null }) {
       return <PlanView card={card} answered={answer !== null} />;
     case "progress":
       return <ProgressView card={card} />;
+    default:
+      return <WorkCardView card={card} answer={answer} />;
   }
 }
-
-/** The card's frame: a small gray heading on the left, a note on the right, then its body. */
-function Shell({ title, note, accent, children, label }: { title: string; note?: React.ReactNode; accent?: boolean; label?: string; children: React.ReactNode }) {
-  return (
-    <section className={`acard${accent ? " accent" : ""}`} aria-label={label ?? title}>
-      <div className="acard-h">
-        <span>{title}</span>
-        {note ? <span>{note}</span> : null}
-      </div>
-      {children}
-    </section>
-  );
-}
-
-const Done = ({ children }: { children: React.ReactNode }) => (
-  <div className="acard-ok" role="status">
-    <Icon name="tick" small />
-    <span className="wrap">{children}</span>
-  </div>
-);
 
 // ─────────────── choices and quick replies ───────────────
 
@@ -476,43 +439,6 @@ function Connect({ card, answered }: { card: ConnectCard; answered: boolean }) {
     </Shell>
   );
 }
-
-// ─────────────── approvals behind previews ───────────────
-
-type ApRow = { id: number; status: ApprovalStatus; input: Record<string, unknown>; result: string | null };
-
-/** The approvals a preview points at, read as the signed-in person, and a way to decide one. */
-function useApprovalRows(ids: number[]) {
-  const { sb, ws } = useEnv();
-  const [rows, setRows] = useState<Record<number, ApRow>>({});
-  const key = ids.join(",");
-  useEffect(() => {
-    const list = key ? key.split(",").map(Number) : [];
-    if (!list.length) return;
-    let live = true;
-    sb.from("approvals")
-      .select("id, status, input, result")
-      .eq("workspace_id", ws.id)
-      .in("id", list)
-      .then(({ data }) => live && setRows(Object.fromEntries(((data ?? []) as ApRow[]).map((r) => [r.id, r]))));
-    return () => {
-      live = false;
-    };
-  }, [sb, ws.id, key]);
-  const decide = useCallback(
-    async (id: number, action: "approve" | "deny", input?: Record<string, unknown> | null) => {
-      const req = approvalRequest(ws.id, id, action, input);
-      const out = await callApi<{ status?: ApprovalStatus; result?: string }>(sb, req.path, req.body);
-      setRows((r) => ({ ...r, [id]: { ...(r[id] ?? { id, input: {}, result: null }), status: out.status ?? (action === "deny" ? "denied" : "done"), result: out.result ?? null } }));
-      return out;
-    },
-    [sb, ws.id],
-  );
-  return { rows, decide };
-}
-
-const decided = (s: ApprovalStatus | undefined) => s !== undefined && s !== "pending";
-const approvedish = (s: ApprovalStatus | undefined) => s === "done" || s === "approved" || s === "running";
 
 // ─────────────── social posts ───────────────
 

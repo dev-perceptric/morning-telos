@@ -5,6 +5,9 @@
 import type { ToolContext, ToolDef, ToolResult, Trust } from "../agentLoop.ts";
 import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } from "../approvals.ts";
 import type { ActivityRow } from "../productTools.ts";
+import { CARD_RESULTS } from "../cardTools.ts";
+import { readCard, type Card } from "../cards.ts";
+import type { AgentKey } from "../team.ts";
 import type { ToolSource } from "../toolRegistry.ts";
 import { slugFor } from "./host.ts";
 import { secretAsk } from "./safety.ts";
@@ -136,6 +139,16 @@ const DEFS: Record<string, { description: string; input_schema: Record<string, u
   },
 };
 
+/** The home page of the draft as a page preview card, with Publish tied to the approval just saved. */
+async function publishCard(approvalId: number, ws: string, agent: AgentKey, deps: PublishDeps): Promise<Card | null> {
+  const draft = await deps.load(ws).catch(() => null);
+  const home = draft?.pages.find((p) => p.path === "/") ?? draft?.pages[0];
+  if (!home) return null;
+  const r = readCard({ kind: "page_preview", approval_id: approvalId, page_title: home.title || draft!.site.name, changed: PUBLISH_CHANGE, path: home.path }, agent);
+  return r.ok ? r.card : null;
+}
+const PUBLISH_CHANGE = "Puts your draft website live as a new version. Approve to publish it.";
+
 function writeTool(name: string, deps: PublishDeps): ToolDef {
   const def = DEFS[name];
   return {
@@ -149,7 +162,8 @@ function writeTool(name: string, deps: PublishDeps): ToolDef {
       if (c.trust < AUTOPILOT) {
         const ap = await deps.saveApproval({ workspace_id: ws, thread_id: c.threadId, agent: c.agent, product: SITE_PRODUCT, tool: name, input: checked.input, title: checked.change.title, why: checked.change.why });
         await deps.activity({ workspace_id: ws, agent: c.agent, thread_id: c.threadId, approval_id: ap.id, text: `prepared "${checked.change.title}" for your approval` }).catch((e) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
-        return { content: APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title: checked.change.title } };
+        const card = name === "publish_site" ? await publishCard(ap.id, ws, c.agent, deps) : null;
+        return { content: card ? `${APPROVAL_MESSAGES.saved(ap.id)} ${CARD_RESULTS.page_preview}` : APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title: checked.change.title }, ...(card ? { cards: [card] } : {}) };
       }
       const line = await apply(name, checked.input, ws, deps);
       await deps.activity({ workspace_id: ws, agent: c.agent, thread_id: c.threadId, approval_id: null, text: `ran "${checked.change.title}" on autopilot` }).catch((e) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
