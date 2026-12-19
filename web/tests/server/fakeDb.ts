@@ -27,6 +27,8 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
     let cap: number | null = null;
     /** .insert(...).select() returns the saved row, like PostgREST's return=representation. */
     let returning = false;
+    /** select("id", { count: "exact", head: true }) answers how many rows match. */
+    let counting = false;
 
     const run = () => {
       const rows = table(name);
@@ -54,7 +56,9 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
       const hit = rows.filter((r) => filters.every((f) => f(r)));
       if (op === "update") {
         hit.forEach((r) => Object.assign(r, payload));
-        return { data: null, error: null };
+        // .update(...).select() returns the changed rows, like PostgREST's return=representation.
+        if (!returning) return { data: null, error: null };
+        return { data: one ? (hit[0] ?? null) : hit, error: null };
       }
       if (op === "delete") {
         tables[name] = rows.filter((r) => !hit.includes(r));
@@ -64,12 +68,13 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
         const { col, asc } = sort;
         hit.sort((a, b) => (a[col] === b[col] ? 0 : (a[col] as number) < (b[col] as number) === asc ? -1 : 1));
       }
+      if (counting) return { data: null, count: hit.length, error: null };
       const capped = cap === null ? hit : hit.slice(0, cap);
       return one ? { data: capped[0] ?? null, error: null } : { data: capped, error: null };
     };
 
     const q = {
-      select: () => ((returning = op !== "select"), q),
+      select: (_cols?: string, o?: { count?: string }) => ((returning = op !== "select"), (counting = Boolean(o?.count)), q),
       insert: (p: Row) => ((op = "insert"), (payload = p), q),
       update: (p: Row) => ((op = "update"), (payload = p), q),
       upsert: (p: Row, o: { onConflict: string }) => ((op = "upsert"), (payload = p), (conflict = o.onConflict.split(",").map((k) => k.trim())), q),
@@ -79,6 +84,7 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
       in: (c: string, vs: unknown[]) => (filters.push((r) => vs.includes(r[c])), q),
       // Compares as strings, which is right for ISO times and same-length ids.
       gte: (c: string, v: unknown) => (filters.push((r) => r[c] != null && String(r[c]) >= String(v)), q),
+      gt: (c: string, v: unknown) => (filters.push((r) => r[c] != null && String(r[c]) > String(v)), q),
       lt: (c: string, v: unknown) => (filters.push((r) => r[c] != null && String(r[c]) < String(v)), q),
       // PostgREST's or=(a.is.null,a.eq.x): only "is.null" and "eq" are understood.
       or: (expr: string) => {

@@ -9,6 +9,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { AppsSettings } from "./Apps";
 import { BrandSettings } from "./Brand";
+import { ConnectedApps } from "./ConnectedApps";
 import { ExtensionSettings } from "./Extension";
 import { settingsGroups, settingsItem, settingsPath, type SettingsTab } from "@/lib/routes";
 import { BillingPage } from "./Billing";
@@ -121,6 +122,8 @@ export function SettingsPage({
           <SkillsSettings key={`skills-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "extension" ? (
           <ExtensionSettings sb={sb} />
+        ) : open === "connected" ? (
+          <ConnectedApps key={`connected-${ws.id}`} sb={sb} ws={ws} />
         ) : (
           <SocialSettings key={`social-${ws.id}`} sb={sb} ws={ws} />
         )}

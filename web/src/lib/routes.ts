@@ -2,7 +2,7 @@
 import { agentByGod, isAgentKey, type AgentKey } from "./team.ts";
 import { can, inviteTokenFromPath, type Action, type Role } from "./workspace.ts";
 
-export type SettingsTab = "general" | "account" | "notifications" | "brand" | "members" | "billing" | "social" | "apps" | "skills" | "email" | "extension" | "text";
+export type SettingsTab = "general" | "account" | "notifications" | "brand" | "members" | "billing" | "social" | "apps" | "skills" | "email" | "extension" | "text" | "connected";
 export type Route =
   | { page: "home" }
   | { page: "useCases" }
@@ -53,6 +53,7 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
       { id: "email", label: "Team email", icon: "mail", sub: "An address that sends email straight to your team." },
       { id: "skills", label: "Skills", icon: "idea", sub: "How your team does each job." },
       { id: "extension", label: "Chrome extension", icon: "puzzle", sub: "Send any web page to your team." },
+      { id: "connected", label: "Connected apps", icon: "shield", sub: "AI apps like Claude and ChatGPT that reach your team as you." },
     ],
   },
 ];
@@ -78,6 +79,7 @@ export function parseRoute(path: string): Route {
   if (p === "/settings/apps") return { page: "settings", tab: "apps" };
   if (p === "/settings/skills") return { page: "settings", tab: "skills" };
   if (p === "/settings/extension") return { page: "settings", tab: "extension" };
+  if (p === "/settings/connected") return { page: "settings", tab: "connected" };
   if (p === "/settings/account") return { page: "settings", tab: "account" };
   if (p === "/settings/notifications") return { page: "settings", tab: "notifications" };
   if (p === "/settings/brand") return { page: "settings", tab: "brand" };

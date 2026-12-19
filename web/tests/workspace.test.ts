@@ -123,6 +123,8 @@ test("page routes", () => {
   assert.deepEqual(parseRoute("/settings/apps"), { page: "settings", tab: "apps" });
   assert.deepEqual(parseRoute("/settings/extension"), { page: "settings", tab: "extension" });
   assert.equal(routePath({ page: "settings", tab: "extension" }), "/settings/extension");
+  assert.deepEqual(parseRoute("/settings/connected"), { page: "settings", tab: "connected" });
+  assert.equal(routePath({ page: "settings", tab: "connected" }), "/settings/connected");
   assert.equal(routePath({ page: "settings", tab: "apps" }), "/settings/apps");
   assert.deepEqual(parseRoute("/nope"), { page: "home" });
   // The staff console, and one workspace in it.
