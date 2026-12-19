@@ -44,13 +44,13 @@ export const namesInternal = (text: string) => SWAP.some(([re]) => new RegExp(re
 
 /** Kinds that show one teammate's work: leads, a quote, a doc, open times, call notes, a campaign, ads, AI visibility, a page, the morning summary. */
 export const WORK_KINDS = ["lead_list", "quote_preview", "doc_preview", "times", "meeting_notes", "campaign_preview", "ad_results", "visibility", "page_preview", "summary"] as const;
-export const CARD_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "post_preview", "email_preview", "goal", "plan", "progress", ...WORK_KINDS] as const;
+export const CARD_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "connect_apps", "post_preview", "email_preview", "goal", "plan", "progress", ...WORK_KINDS] as const;
 export type CardKind = (typeof CARD_KINDS)[number];
 /**
  * Kinds the show_card tool makes. Goal, plan and progress come from set_goal, set_plan and log_progress. A campaign
  * preview comes only from save_campaign, so it always points at a real draft.
  */
-export const SHOW_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "post_preview", "email_preview", ...WORK_KINDS.filter((k) => k !== "campaign_preview")] as const;
+export const SHOW_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "connect_apps", "post_preview", "email_preview", ...WORK_KINDS.filter((k) => k !== "campaign_preview")] as const;
 export type ShowKind = (typeof SHOW_KINDS)[number];
 
 export const NETWORKS = ["linkedin", "instagram", "facebook", "x"] as const;
@@ -76,6 +76,10 @@ export type QuickRepliesCard = Base & { kind: "quick_replies"; replies: string[]
 export type TableCard = Base & { kind: "table"; columns: string[]; numeric: boolean[]; rows: { cells: TableCell[]; action: SendAction | null }[]; actions: SendAction[] };
 export type ChartCard = Base & { kind: "chart"; type: "line" | "bar"; labels: string[]; values: number[]; unit: string | null };
 export type ConnectCard = Base & { kind: "connect"; app: string; text: string };
+/** One app on a connect_apps card, with why it helps. */
+export type ConnectAppItem = { app: string; why: string };
+/** Several apps to connect, each with a short reason, picked with checkboxes (Alexander's connect help). */
+export type ConnectAppsCard = Base & { kind: "connect_apps"; apps: ConnectAppItem[]; text: string | null };
 export type PostPreviewCard = Base & { kind: "post_preview"; brand: string; posts: PostItem[] };
 export type EmailPreviewCard = Base & { kind: "email_preview"; approval_id: number | null; to: string; subject: string; body: string };
 export type GoalCard = Base & { kind: "goal"; metric: Metric; lead: string; target: number; unit: string; due: string; step: number };
@@ -134,7 +138,7 @@ export type VisibilityCard = Base & { kind: "visibility"; score: number; change:
 export type PagePreviewCard = Base & { kind: "page_preview"; approval_id: number | null; page_title: string; changed: string; path: string | null; url: string | null };
 export type SummaryCard = Base & { kind: "summary"; rows: SummaryRow[] };
 export type WorkCard = LeadListCard | QuotePreviewCard | DocPreviewCard | TimesCard | MeetingNotesCard | CampaignPreviewCard | AdResultsCard | VisibilityCard | PagePreviewCard | SummaryCard;
-export type Card = ChoicesCard | QuickRepliesCard | TableCard | ChartCard | ConnectCard | PostPreviewCard | EmailPreviewCard | GoalCard | PlanCard | ProgressCard | WorkCard;
+export type Card = ChoicesCard | QuickRepliesCard | TableCard | ChartCard | ConnectCard | ConnectAppsCard | PostPreviewCard | EmailPreviewCard | GoalCard | PlanCard | ProgressCard | WorkCard;
 
 export type GoalStatus = "on_track" | "needs_you" | "done";
 export const GOAL_STATUS_LABEL: Record<GoalStatus, string> = { on_track: "On track", needs_you: "Needs you", done: "Done" };
@@ -159,6 +163,7 @@ export const LIMITS = {
   points: [2, 60] as const,
   chartLabel: 24,
   connectText: 160,
+  connectApps: 6,
   posts: 10,
   postText: 5000,
   imageText: 80,
@@ -465,6 +470,20 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
       const app = typeof o.app === "string" ? o.app.trim().toLowerCase() : "";
       if (!app) bad("app", "must name the app");
       return { kind: "connect", app, text: text(o.text, "text", LIMITS.connectText) };
+    },
+  },
+  connect_apps: {
+    fields: ["apps", "text"],
+    read: (o) => {
+      const apps = list(o.apps, "apps", 1, LIMITS.connectApps).map((x, i) => {
+        const p = `apps[${i}]`;
+        const f = fields(x, p, ["app", "why"]);
+        const app = typeof f.app === "string" ? f.app.trim().toLowerCase() : "";
+        if (!app) bad(`${p}.app`, "must name the app");
+        return { app, why: text(f.why, `${p}.why`, LIMITS.connectText) };
+      });
+      uniq(apps.map((a) => a.app), "apps");
+      return { kind: "connect_apps", apps, text: maybeText(o.text, "text", LIMITS.connectText) };
     },
   },
   post_preview: {
@@ -1034,6 +1053,8 @@ export function cardsNote(cards: Card[]): string {
         return `[Card: ${c.type} chart${c.title ? ` "${c.title}"` : ""}. ${c.labels.map((l, i) => `${l} ${c.values[i]}`).join(", ")}]`;
       case "connect":
         return `[Card: connect ${c.app}]`;
+      case "connect_apps":
+        return `[Card: connect apps. ${c.apps.map((a) => a.app).join(", ")}]`;
       case "post_preview":
         return `[Card: post preview. ${c.posts.map((p) => `${NETWORK_NAME[p.network]} post${p.approval_id ? ` (approval #${p.approval_id})` : ""}`).join(", ")}]`;
       case "email_preview":

@@ -83,9 +83,21 @@ test("list: every member sees which apps connect and their own workspace's conne
   assert.equal(body.connections.length, 1);
   assert.deepEqual(Object.keys(body.connections[0]).sort(), ["created_at", "id", "label", "status", "toolkit"]);
   assert.equal(body.connections[0].label, "ana@ana.test");
+  assert.equal(body.social, 0);
   assert.equal((await post("list", "owner2", { workspaceId: WS })).status, 403);
   assert.equal((await post("list", null, { workspaceId: WS })).status, 401);
   assert.equal((await post("nope", "owner1", { workspaceId: WS })).status, 404);
+});
+
+test("list: counts the workspace's own connected social accounts for the Integrations page", async () => {
+  db.tables.social_channels = [
+    { workspace_id: WS, network: "linkedin", status: "connected" },
+    { workspace_id: WS, network: "x", status: "disconnected" },
+    { workspace_id: OTHER, network: "instagram", status: "connected" },
+  ];
+  const body = await (await post("list", "viewer1", { workspaceId: WS })).json();
+  assert.equal(body.social, 1);
+  db.tables.social_channels = [];
 });
 
 test("without COMPOSIO_API_KEY: the list says apps are off, nothing connects, and the team gets no app tools", async () => {
@@ -132,7 +144,7 @@ test("the way back saves the workspace's own ACTIVE account with its label, for 
   const state = signState(envKeyring(), { ws: WS, user: "admin1", toolkit: "gmail" });
   const res = await comeBack({ state, status: "success", connected_account_id: id });
   assert.equal(res.status, 302);
-  assert.deepEqual(where(res), { path: "/settings/apps", app: "connected", toolkit: "gmail" });
+  assert.deepEqual(where(res), { path: "/integrations", app: "connected", toolkit: "gmail" });
   assert.deepEqual(
     db.tables.app_connections.map((r) => [r.workspace_id, r.toolkit, r.composio_account, r.status, r.account_label, r.connected_by]),
     [[WS, "gmail", id, "active", "ana@anasbakery.com", "admin1"]],
@@ -150,7 +162,7 @@ test("the way back refuses another workspace's account, a changed or expired not
   const state = signState(ring, { ws: WS, user: "admin1", toolkit: "gmail" });
   // Another workspace's real, ACTIVE account named in the address.
   const r1 = await comeBack({ state, status: "success", connected_account_id: theirs });
-  assert.deepEqual(where(r1), { path: "/settings/apps", app: "error", reason: "We couldn't connect that app. Try again." });
+  assert.deepEqual(where(r1), { path: "/integrations", app: "error", reason: "We couldn't connect that app. Try again." });
   assert.deepEqual(composio.deleted, [], "another workspace's account is never removed");
   // A note sealed for the other workspace can't be used for this one, and a forged note doesn't open.
   const mine = composio.addAccount(ME, "gmail");

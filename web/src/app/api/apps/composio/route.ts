@@ -11,7 +11,7 @@ import { atLeast, isRole } from "@/lib/workspace";
 // person and app; it only opens on this server and runs out after 30 minutes. The connected account Composio names
 // must be that workspace's own (its Composio user), for that app, and ACTIVE, and the person must still be an owner
 // or admin there, before it's saved. An account it replaces is removed at Composio, as is a new one that didn't make
-// it. Then back to Settings, Apps with one line to show.
+// it. Then back to the Integrations page with one line to show.
 // Copied from Omniscient's src/app/api/apps/composio/route.ts and trimmed.
 export const dynamic = "force-dynamic";
 
@@ -23,7 +23,7 @@ function log(message: string) {
 export async function GET(request: Request) {
   const url = new URL(request.url);
   const base = appOrigin(request);
-  const go = (q: Record<string, string>) => Response.redirect(`${base}/settings/apps?${new URLSearchParams(q)}`, 302);
+  const go = (q: Record<string, string>) => Response.redirect(`${base}/integrations?${new URLSearchParams(q)}`, 302);
   let state = null;
   try {
     state = readState(envKeyring(), url.searchParams.get("state") ?? "");

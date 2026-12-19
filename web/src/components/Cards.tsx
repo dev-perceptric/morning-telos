@@ -64,6 +64,7 @@ import { NetworkChooser } from "./Social";
 import { ErrorText } from "./ui";
 import { approvedish, Done, decided, Shell, useApprovalRows, useEnv } from "./cardParts";
 import { WorkCardView } from "./WorkCards";
+import { ConnectApps } from "./ConnectAppsCard";
 
 export { CardsProvider, type CardsEnv } from "./cardParts";
 
@@ -96,6 +97,8 @@ function CardView({ card, answer }: { card: Card; answer: string | null }) {
       return <ChartView card={card} />;
     case "connect":
       return <Connect card={card} answered={answer !== null} />;
+    case "connect_apps":
+      return <ConnectApps card={card} answered={answer !== null} />;
     case "post_preview":
       return <PostPreview card={card} />;
     case "email_preview":

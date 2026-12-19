@@ -50,6 +50,7 @@ export const CARD_RESULTS: Record<CardKind, string> = {
   table: "The table is on screen below your words. Don't repeat its rows; sum it up in a sentence instead.",
   chart: "The chart is on screen below your words. Don't list its numbers; say in a sentence what it shows.",
   connect: "The connect card is on screen. Stop here and wait. When the app is connected, the person's next message says so. Then carry on.",
+  connect_apps: "The connect card is on screen. Stop here and wait. The person picks the apps and connects them there. Their next message says which ones are connected. Then carry on.",
   post_preview: "The post preview is on screen. The owner can edit and approve each post there. Stop here and wait.",
   email_preview: "The email preview is on screen. The owner can edit and approve it there. Stop here and wait.",
   goal: "The goal card is on screen. Stop here and wait for Start. The person can change the number and the date first.",
@@ -105,7 +106,7 @@ const sendAction = { type: "object", properties: { label: s("The button's words.
 export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
   name: "show_card",
   description:
-    "Show an interactive card under your answer. Kinds: choices (questions with options to tap; their picks come back as the person's next message), quick_replies (2 to 4 short replies to tap), table (a list of items, up to 50 rows, with optional buttons that send a message), chart (numbers over time as a line or bars), connect (a Connect button for an app that isn't connected), post_preview (social posts as the network shows them, linked to their approvals), email_preview (an email linked to its approval), lead_list (leads with why each fits and the next step), quote_preview (a QuickBooks quote or invoice linked to its approval), doc_preview (a Notion or Google Drive page linked to its approval), times (open times to tap), meeting_notes (a call's summary and to-dos), ad_results (ad campaigns' spend and results), visibility (AI visibility from your SEO data), page_preview (a live view of a page before it is published), summary (the morning summary, a row per item). Only fill the fields the kind uses. Text is plain words, no Markdown or HTML.",
+    "Show an interactive card under your answer. Kinds: choices (questions with options to tap; their picks come back as the person's next message), quick_replies (2 to 4 short replies to tap), table (a list of items, up to 50 rows, with optional buttons that send a message), chart (numbers over time as a line or bars), connect (a Connect button for an app that isn't connected), connect_apps (1 to 6 apps to connect, each with a short reason; the person ticks the ones they want and connects them one at a time), post_preview (social posts as the network shows them, linked to their approvals), email_preview (an email linked to its approval), lead_list (leads with why each fits and the next step), quote_preview (a QuickBooks quote or invoice linked to its approval), doc_preview (a Notion or Google Drive page linked to its approval), times (open times to tap), meeting_notes (a call's summary and to-dos), ad_results (ad campaigns' spend and results), visibility (AI visibility from your SEO data), page_preview (a live view of a page before it is published), summary (the morning summary, a row per item). Only fill the fields the kind uses. Text is plain words, no Markdown or HTML.",
   input_schema: {
     type: "object",
     properties: {
@@ -162,7 +163,12 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
       values: { type: "array", items: { type: "number" }, description: "chart: one number per label." },
       unit: s("chart: optional unit, like 'visits'."),
       app: s("connect: the app id. times: optional, googlecalendar or calendly. meeting_notes: optional, googlemeet or zoom, the app the call was on. The connect app id is like gmail, outlook, googlecalendar, calendly, hubspot, pipedrive, salesforce, slack, zendesk, help_scout, notion, googledrive, googlesheets, asana, trello, linear, quickbooks, metaads, googleads, facebook, framer, webflow, wordpress_com or shopify; 'social' for the social accounts; 'wordpress' for a self-hosted WordPress site."),
-      text: s("connect: one line on why, like 'Connect your LinkedIn page so I can post it. You only do this once.'"),
+      text: s("connect: one line on why, like 'Connect your LinkedIn page so I can post it. You only do this once.' connect_apps: optional, one line at the top."),
+      apps: {
+        type: "array",
+        description: "connect_apps: 1 to 6 apps that aren't connected yet, best first. Check list_integrations first.",
+        items: { type: "object", properties: { app: s("The app id, the same ids as connect's app."), why: s("Why it helps, in one short line, like 'So Midas can answer leads from your inbox.'") }, required: ["app", "why"] },
+      },
       brand: s("post_preview: the name the posts appear under. Defaults to the business."),
       posts: {
         type: "array",
@@ -376,6 +382,8 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
       if (!checked.ok) return fail(`The card wasn't shown. ${checked.error}.`);
       const card = checked.card;
       if (card.kind === "connect" && !connectable(card.app)) return fail(`The card wasn't shown. "${card.app}" isn't an app the business can connect here.`);
+      const unknown = card.kind === "connect_apps" ? card.apps.find((a) => !connectable(a.app)) : undefined;
+      if (unknown) return fail(`The card wasn't shown. "${unknown.app}" isn't an app the business can connect here. Use list_integrations for the app ids.`);
       if (card.kind === "post_preview") {
         for (const [i, p] of card.posts.entries()) {
           if (p.approval_id === null) continue;

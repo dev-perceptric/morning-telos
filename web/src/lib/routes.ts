@@ -12,6 +12,7 @@ export type Route =
   | { page: "billing" }
   | { page: "knowledge" }
   | { page: "routines" }
+  | { page: "integrations" }
   | { page: "memory" }
   | { page: "meetings" }
   | { page: "approvals"; id: number | null }
@@ -62,8 +63,9 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
 export const settingsGroups = (role: Role) =>
   SETTINGS_GROUPS.map((g) => ({ ...g, items: g.items.filter((i) => (i.ownerOnly ? role === "owner" : i.need ? can(role, i.need) : true)) })).filter((g) => g.items.length);
 
-/** A section's address. Billing keeps /billing, where Stripe sends people back. */
-export const settingsPath = (tab: SettingsTab) => (tab === "general" ? "/settings" : tab === "billing" ? "/billing" : `/settings/${tab}`);
+/** A section's address. Billing keeps /billing, where Stripe sends people back. Apps is the Integrations page. */
+const TAB_PATHS: Partial<Record<SettingsTab, string>> = { general: "/settings", billing: "/billing", apps: "/integrations" };
+export const settingsPath = (tab: SettingsTab) => TAB_PATHS[tab] ?? `/settings/${tab}`;
 
 /** A section's label and short line. */
 export const settingsItem = (tab: SettingsTab) => SETTINGS_GROUPS.flatMap((g) => g.items).find((i) => i.id === tab)!;
@@ -76,7 +78,8 @@ export function parseRoute(path: string): Route {
   if (p === "/settings/members") return { page: "settings", tab: "members" };
   if (p === "/settings/social") return { page: "settings", tab: "social" };
   if (p === "/settings/social/return") return { page: "socialReturn" };
-  if (p === "/settings/apps") return { page: "settings", tab: "apps" };
+  // Settings, Apps is the Integrations page now. The old address still opens it.
+  if (p === "/settings/apps" || p === "/integrations") return { page: "integrations" };
   if (p === "/settings/skills") return { page: "settings", tab: "skills" };
   if (p === "/settings/extension") return { page: "settings", tab: "extension" };
   if (p === "/settings/connected") return { page: "settings", tab: "connected" };
@@ -123,6 +126,7 @@ export function routePath(r: Route): string {
   if (r.page === "billing") return "/billing";
   if (r.page === "knowledge") return "/knowledge";
   if (r.page === "routines") return "/routines";
+  if (r.page === "integrations") return "/integrations";
   if (r.page === "memory") return "/memory";
   if (r.page === "meetings") return "/meetings";
   if (r.page === "approvals") return r.id ? `/approvals/${r.id}` : "/approvals";

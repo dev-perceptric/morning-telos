@@ -53,6 +53,18 @@
 .aconn-ic{width:32px;height:32px;border-radius:8px;flex:none;display:grid;place-items:center;background:var(--sunk);color:var(--ink-2);object-fit:contain}
 .aconn-site{max-width:240px;height:30px;padding:4px 10px;font-size:13px}
 
+/* connect several apps (Alexander's connect_apps card) */
+.capps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.capp{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line);min-width:0}
+.capp:first-child{border-top:0}
+.capp.on{background:var(--tint)}
+.capp input[type=checkbox]{width:16px;height:16px;flex:none;accent-color:var(--acc)}
+.capp-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:13.5px}
+.capp-m b{font-weight:600;color:var(--ink)}
+.capp-m small{color:var(--ink-3);font-size:12.5px}
+.capp-m .aconn-site{margin-top:4px}
+.capp .faces img{width:20px;height:20px}
+
 /* social post look-alikes */
 .pframe{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;color:#2e2926;font-size:14px;position:relative}
 .pf-head{display:flex;gap:10px;align-items:center;padding:12px 14px 6px}

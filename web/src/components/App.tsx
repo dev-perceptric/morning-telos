@@ -30,6 +30,7 @@ import { MeetingNotesPage } from "./MeetingNotes";
 import { MemoryPage } from "./Memory";
 import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
 import { RoutinesPage } from "./Routines";
+import { IntegrationsPage } from "./Integrations";
 import { SettingsPage, type Workspace } from "./Settings";
 import { StaffPage, useIsStaff } from "./Staff";
 import { ConnectSocialCard, SocialReturn } from "./Social";
@@ -263,6 +264,7 @@ const MAIN_NAV: NavItem[] = [
   { page: "approvals", label: "Approvals", path: "/approvals", icon: "inbox", count: true },
   { page: "team", label: "Team", path: "/team", icon: "team" },
   { page: "routines", label: "Routines", path: "/routines", icon: "clock" },
+  { page: "integrations", label: "Integrations", path: "/integrations", icon: "puzzle" },
   { page: "meetings", label: "Meetings", path: "/meetings", icon: "mic" },
 ];
 const SETUP_NAV: NavItem[] = [
@@ -273,7 +275,7 @@ const SETUP_NAV: NavItem[] = [
 // The phone's bottom bar, like the current app: four pages and More.
 const navItem = (page: string) => [...MAIN_NAV, ...SETUP_NAV].find((n) => n.page === page)!;
 const TAB_NAV = ["home", "approvals", "team", "knowledge"].map(navItem);
-const MORE_NAV = ["useCases", "routines", "meetings", "memory", "settings"].map(navItem);
+const MORE_NAV = ["useCases", "routines", "integrations", "meetings", "memory", "settings"].map(navItem);
 // Only for Morning Telos staff (STAFF_EMAILS on the server). Everyone else never sees it.
 const STAFF_NAV: NavItem = { page: "staff", label: "Staff", path: "/staff", icon: "shield" };
 
@@ -485,6 +487,8 @@ function Frame2({
               <KnowledgePage sb={sb} ws={ws} />
             ) : route.page === "routines" ? (
               <RoutinesPage sb={sb} ws={ws} onRun={runRoutine} />
+            ) : route.page === "integrations" ? (
+              <IntegrationsPage key={ws.id} sb={sb} ws={ws} onAsk={ask} />
             ) : route.page === "memory" ? (
               <MemoryPage sb={sb} ws={ws} />
             ) : route.page === "meetings" ? (
@@ -564,7 +568,7 @@ function Frame2({
   );
 }
 
-const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", thread: "Chat", team: "Team", knowledge: "Knowledge", routines: "Routines", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
+const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", thread: "Chat", team: "Team", knowledge: "Knowledge", routines: "Routines", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
 const pageTitle = (r: Route) => (r.page === "agent" ? AGENTS[r.key].god : TITLES[r.page]);
 
 /** Put the cursor in Home's message box once Home is on screen. */
@@ -697,7 +701,7 @@ const PAGES: PaletteItem[] = [
   { label: "Settings", group: "Pages", path: "/settings", keywords: "business" },
   { label: "Members", group: "Pages", path: "/settings/members", keywords: "settings people invite" },
   { label: "Social accounts", group: "Pages", path: "/settings/social", keywords: "settings" },
-  { label: "Apps", group: "Pages", path: "/settings/apps", keywords: "settings gmail outlook" },
+  { label: "Integrations", group: "Pages", path: "/integrations", keywords: "apps settings connect gmail outlook hubspot slack" },
   { label: "Skills", group: "Pages", path: "/settings/skills", keywords: "settings" },
 ];
 

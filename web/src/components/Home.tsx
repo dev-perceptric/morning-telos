@@ -328,6 +328,11 @@ export function Home({
         <Section
           title={<span className="setup-h">Finish setup</span>}
           num={rows.length}
+          more={
+            <a href={to("/integrations")} onClick={(e) => go(e, "/integrations")}>
+              See all integrations
+            </a>
+          }
         >
           <div className="card list setup">
             {rows.map((r) => (

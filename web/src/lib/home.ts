@@ -136,7 +136,7 @@ export function finishSetup(s: SetupState): SetupRow[] {
   if (!has(CALENDAR_APPS) && ready(CALENDAR_APPS).length)
     out.push({ key: "calendar", title: "Connect your calendar", text: "Google Calendar or Calendly, so Cleo can book meetings for you.", logos: [...CALENDAR_APPS], connect: { kind: "apps", apps: ready(CALENDAR_APPS) } });
   if (!has(SITE_APPS))
-    out.push({ key: "website", title: "Connect your website builder", text: "WordPress, Shopify, Framer or Webflow, so Archon can build pages for you.", logos: ["wordpress", "shopify", "framer", "webflow"], connect: { kind: "page", path: "/settings/apps" } });
+    out.push({ key: "website", title: "Connect your website builder", text: "WordPress, Shopify, Framer or Webflow, so Archon can build pages for you.", logos: ["wordpress", "shopify", "framer", "webflow"], connect: { kind: "page", path: "/integrations" } });
   return out;
 }
 

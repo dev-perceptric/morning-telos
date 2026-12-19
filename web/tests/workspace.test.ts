@@ -120,12 +120,14 @@ test("page routes", () => {
   assert.deepEqual(parseRoute("/memory/"), { page: "memory" });
   assert.deepEqual(parseRoute("/meetings"), { page: "meetings" });
   assert.deepEqual(parseRoute("/settings/skills"), { page: "settings", tab: "skills" });
-  assert.deepEqual(parseRoute("/settings/apps"), { page: "settings", tab: "apps" });
+  assert.deepEqual(parseRoute("/settings/apps"), { page: "integrations" });
+  assert.deepEqual(parseRoute("/integrations"), { page: "integrations" });
+  assert.equal(routePath({ page: "integrations" }), "/integrations");
   assert.deepEqual(parseRoute("/settings/extension"), { page: "settings", tab: "extension" });
   assert.equal(routePath({ page: "settings", tab: "extension" }), "/settings/extension");
   assert.deepEqual(parseRoute("/settings/connected"), { page: "settings", tab: "connected" });
   assert.equal(routePath({ page: "settings", tab: "connected" }), "/settings/connected");
-  assert.equal(routePath({ page: "settings", tab: "apps" }), "/settings/apps");
+  assert.equal(routePath({ page: "settings", tab: "apps" }), "/integrations");
   assert.deepEqual(parseRoute("/nope"), { page: "home" });
   // The staff console, and one workspace in it.
   const staffWs = "11111111-2222-4333-8444-555555555555";
@@ -225,7 +227,9 @@ test("settings sections: addresses, routes and who sees them", () => {
   // Every section opens at an address that leads back to it.
   for (const i of SETTINGS_GROUPS.flatMap((g) => g.items)) {
     const back = parseRoute(settingsPath(i.id));
-    assert.ok(i.id === "billing" ? back.page === "billing" : back.page === "settings" && back.tab === i.id, i.id);
+    // Billing has its own page, and Apps is the Integrations page.
+    const own: Record<string, string> = { billing: "billing", apps: "integrations" };
+    assert.ok(own[i.id] ? back.page === own[i.id] : back.page === "settings" && back.tab === i.id, i.id);
   }
   const ids = (role: "owner" | "admin" | "editor" | "viewer") => settingsGroups(role).flatMap((g) => g.items.map((i) => i.id));
   assert.ok(ids("owner").includes("notifications"));

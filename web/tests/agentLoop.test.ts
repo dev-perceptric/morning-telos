@@ -194,7 +194,7 @@ test("Cyrus, Cleo, Midas and Irene: their prompts name their apps, where to conn
     const access = APP_ACCESS[k]!;
     assert.ok(Array.isArray(access.toolkits));
     for (const t of access.toolkits as string[]) assert.ok(s.includes(appName(t)), `${k}'s prompt names ${appName(t)}`);
-    assert.match(s, /If the app you need isn't connected, say which one to connect in Settings, Apps\. Then still do the useful part here in chat/, k);
+    assert.match(s, /If the app you need isn't connected, check list_integrations, then show a connect_apps card with that app and why, or hand the owner to Alexander to help connect it\. Then still do the useful part here in chat/, k);
     assert.match(s, /Never send, book, post or change anything without the owner's OK, unless the owner put you on autopilot\./, k);
     assert.match(s, /Never invent/, k);
     assert.match(s, /in the business's own voice, from Knowledge and Memory/, k);
@@ -211,7 +211,7 @@ test("Cyrus, Cleo, Midas and Irene: their prompts name their apps, where to conn
   // Archon's prompt names his site builders, where to connect them, and that nothing goes live without the OK.
   const heph = systemPrompt({ name: "B", website: null }, "web", { tools: true, writes: "ask", missing: [], teammates: [] });
   for (const t of APP_ACCESS.web!.toolkits as string[]) assert.ok(heph.includes(appName(t)), `Archon's prompt names ${appName(t)}`);
-  assert.match(heph, /If the app you need isn't connected, say which one to connect in Settings, Apps\. Then still do the useful part here in chat: write the page/);
+  assert.match(heph, /If the app you need isn't connected, check list_integrations, then show a connect_apps card with that app and why, or hand the owner to Alexander to help connect it\. Then still do the useful part here in chat: write the page/);
   assert.match(heph, /Never publish, add or change anything on the website without the owner's OK, unless the owner put you on autopilot\./);
   assert.doesNotMatch(heph, /[—–]/);
   assert.ok(!heph.includes(ESCALATE));
