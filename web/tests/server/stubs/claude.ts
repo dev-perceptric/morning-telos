@@ -17,3 +17,7 @@ export const routerReply = (god: string, model = "claude-haiku-5-5") => ({
   stop_reason: "end_turn",
   usage: { input_tokens: 400, output_tokens: 20, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 },
 });
+
+/** The chat namer's client (src/lib/chatTitleServer.ts). Null unless a test sets one, so other chat tests never name chats. */
+export const titler = { client: null as unknown };
+export const titleClient = () => titler.client;

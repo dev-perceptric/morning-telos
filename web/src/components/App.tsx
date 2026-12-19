@@ -18,6 +18,7 @@ import { agentFace, AGENTS, ORDER, type AgentKey } from "@/lib/team";
 import { can, inviteTokenFromPath, roleLabel } from "@/lib/workspace";
 import { effectivePlan, PLANS } from "@/lib/plans";
 import { CONNECT_KEY, connectQuery } from "@/lib/mcpConnect";
+import { arrangeThreads, parseView, PINS_SHOWN, RECENT_SHOWN, SORT_COLUMN, THREADS_LOADED, VIEW_KEY, type ThreadRow, type ThreadView } from "@/lib/threadList";
 import { ApprovalsPage } from "./Approvals";
 import { ConnectApp } from "./ConnectApp";
 import { GoalsNav } from "./Cards";
@@ -32,6 +33,7 @@ import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
 import { RoutinesPage } from "./Routines";
 import { IntegrationsPage } from "./Integrations";
 import { SettingsPage, type Workspace } from "./Settings";
+import { ChatLists, useThreadsChanged } from "./ThreadMenu";
 import { StaffPage, useIsStaff } from "./Staff";
 import { ConnectSocialCard, SocialReturn } from "./Social";
 import { AgentPage, TeamPage } from "./Team";
@@ -238,23 +240,41 @@ function Shell({ sb, session }: { sb: SupabaseClient; session: Session }) {
   return <Frame2 key={ws.id} sb={sb} session={session} list={list} ws={ws} notice={notice} onNotice={setNotice} onPick={pick} onChanged={load} onGone={gone} />;
 }
 
-type Chrome = { pending: number; threads: { id: string; title: string; updated_at: string }[] };
+type Chrome = { pending: number; threads: ThreadRow[]; pinned: ThreadRow[] };
 
-/** The approvals count and the latest chats for the sidebar. Looked up again on every page change. */
-function useChrome(sb: SupabaseClient, workspaceId: string, key: string): Chrome & { reload: () => void } {
-  const [c, setC] = useState<Chrome>({ pending: 0, threads: [] });
+/**
+ * The approvals count and the chats for the sidebar: the person's pinned chats and the latest ones, filtered and sorted
+ * the way they chose (src/lib/threadList.ts). Looked up again on every page change and when a chat changes.
+ */
+function useChrome(sb: SupabaseClient, workspaceId: string, key: string, userId: string, view: ThreadView): Chrome & { reload: () => void } {
+  const [c, setC] = useState<Chrome>({ pending: 0, threads: [], pinned: [] });
   const [n, setN] = useState(0);
   useEffect(() => {
     let live = true;
-    Promise.all([
-      sb.from("approvals").select("id", { count: "exact", head: true }).eq("workspace_id", workspaceId).eq("status", "pending"),
-      sb.from("threads").select("id, title, updated_at").eq("workspace_id", workspaceId).order("updated_at", { ascending: false }).limit(30),
-    ]).then(([a, t]) => live && setC({ pending: a.error ? 0 : (a.count ?? 0), threads: t.error ? [] : ((t.data ?? []) as Chrome["threads"]) }));
+    const cols = "id, title, updated_at, created_at, created_by";
+    let threads = sb.from("threads").select(cols).eq("workspace_id", workspaceId);
+    if (view.who === "mine") threads = threads.eq("created_by", userId);
+    const load = async () => {
+      const [a, t, p] = await Promise.all([
+        sb.from("approvals").select("id", { count: "exact", head: true }).eq("workspace_id", workspaceId).eq("status", "pending"),
+        threads.order(SORT_COLUMN[view.sort], { ascending: false }).limit(THREADS_LOADED),
+        sb.from("thread_pins").select("thread_id").eq("workspace_id", workspaceId).eq("user_id", userId).order("created_at", { ascending: false }).limit(PINS_SHOWN),
+      ]);
+      const pinIds = p.error ? [] : ((p.data ?? []) as { thread_id: string }[]).map((r) => r.thread_id);
+      const pinRows = pinIds.length ? await sb.from("threads").select(cols).eq("workspace_id", workspaceId).in("id", pinIds) : null;
+      if (!live) return;
+      const all = t.error ? [] : ((t.data ?? []) as ThreadRow[]);
+      const split = arrangeThreads(all, pinRows && !pinRows.error ? ((pinRows.data ?? []) as ThreadRow[]) : [], pinIds);
+      setC({ pending: a.error ? 0 : (a.count ?? 0), threads: split.recent, pinned: split.pinned });
+    };
+    void load();
     return () => {
       live = false;
     };
-  }, [sb, workspaceId, key, n]);
-  return { ...c, reload: useCallback(() => setN((x) => x + 1), []) };
+  }, [sb, workspaceId, key, n, userId, view.who, view.sort]);
+  const reload = useCallback(() => setN((x) => x + 1), []);
+  useThreadsChanged(reload);
+  return { ...c, reload };
 }
 
 type NavItem = { page: string; label: string; path: string; icon: IconName; count?: boolean };
@@ -312,7 +332,12 @@ function Frame2({
 }) {
   const route = useRoute();
   const path = routePath(route);
-  const chrome = useChrome(sb, ws.id, path);
+  const [view, setView] = useState<ThreadView>(() => parseView(readLocal(VIEW_KEY)));
+  const pickView = useCallback((v: ThreadView) => {
+    setView(v);
+    writeLocal(VIEW_KEY, JSON.stringify(v));
+  }, []);
+  const chrome = useChrome(sb, ws.id, path, session.user.id, view);
   const staff = useIsStaff(sb);
   const setupNav = staff ? [...SETUP_NAV, STAFF_NAV] : SETUP_NAV;
   const moreNav = staff ? [...MORE_NAV, STAFF_NAV] : MORE_NAV;
@@ -333,7 +358,7 @@ function Frame2({
     if (ws.role === "owner" && ws.plan === "trial" && isRecent(ws.created_at, Date.now())) trackOnce(`trial.${ws.id}`, "trial_started");
   }, [ws.id, ws.plan, ws.role, ws.created_at]);
   // The workspace's first chat, once (the chat list may still be loading, so the mark keeps it from counting twice).
-  const firstChat = chrome.threads.length === 0;
+  const firstChat = chrome.threads.length + chrome.pinned.length === 0;
   const wsId = ws.id;
   const startChat = useCallback((text: string, files: StoredFile[] = []) => {
     if (firstChat) trackOnce(`firstchat.${wsId}`, "first_chat_sent");
@@ -383,7 +408,8 @@ function Frame2({
   // A new page starts at the top, like the current app. A chat keeps its own scroll.
   useEffect(() => {
     if (route.page !== "thread") window.scrollTo({ top: 0 });
-    document.title = `${pageTitle(route)} · Morning Telos`;
+    // A chat names the tab after itself (ThreadPage).
+    if (route.page !== "thread") document.title = `${pageTitle(route)} · Morning Telos`;
   }, [path, route]);
 
   const active = navPage(route.page);
@@ -415,18 +441,18 @@ function Frame2({
           </div>
         </nav>
         <GoalsNav sb={sb} ws={ws.id} reloadKey={`${path}:${chrome.threads[0]?.updated_at ?? ""}`} current={route.page === "thread" ? (route.id ?? null) : null} />
-        <div className="grp">
-          <h6>Recent</h6>
-          {chrome.threads.length ? (
-            chrome.threads.slice(0, 6).map((t) => (
-              <a key={t.id} className={`rc${route.page === "thread" && route.id === t.id ? " on" : ""}`} href={`/chat/${t.id}`} onClick={(e) => go(e, `/chat/${t.id}`)}>
-                <span>{t.title || "Chat"}</span>
-              </a>
-            ))
-          ) : (
-            <span className="rc none">No chats yet</span>
-          )}
-        </div>
+        <ChatLists
+          sb={sb}
+          ws={ws.id}
+          pinned={chrome.pinned}
+          recent={chrome.threads}
+          current={route.page === "thread" ? (route.id ?? null) : null}
+          editor={can(ws.role, "chat")}
+          view={view}
+          onView={pickView}
+          onNew={newChat}
+          shown={RECENT_SHOWN}
+        />
         <div className="sb-foot">
           <a className="me-btn" href={to("/settings/account")} onClick={(e) => go(e, "/settings/account")}>
             <span className="avatar-me">{initial(name || email)}</span>
@@ -563,7 +589,7 @@ function Frame2({
         </div>
       </Drawer>
 
-      {palette ? <Palette ws={ws} staff={staff} threads={chrome.threads} onClose={() => setPalette(false)} onNew={newChat} /> : null}
+      {palette ? <Palette ws={ws} staff={staff} threads={[...chrome.pinned, ...chrome.threads]} onClose={() => setPalette(false)} onNew={newChat} /> : null}
     </div>
   );
 }
