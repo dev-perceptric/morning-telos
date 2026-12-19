@@ -10,15 +10,14 @@ import { ago } from "@/lib/home";
 import { PRODUCT_NAME, type Product } from "@/lib/partner";
 import type { EffectivePlan } from "@/lib/plans";
 import { PLANS } from "@/lib/plans";
-import { isStaffPlan, MAX_TRIAL_DAYS, PLAN_ORDER, planPatch, readDays, searchWorkspaces, STAFF_PLANS, trialEndingSoon, type StaffAction, type StaffApproval, type StaffJob, type StaffReport, type StaffService, type StaffSite, type StaffSummary, type StaffWorkspace } from "@/lib/staff";
-import { OpenReports, StaffSitePanel } from "./StaffSite";
+import { isStaffPlan, MAX_TRIAL_DAYS, PLAN_ORDER, planPatch, readDays, searchWorkspaces, STAFF_PLANS, trialEndingSoon, type StaffAction, type StaffApproval, type StaffJob, type StaffService, type StaffSummary, type StaffWorkspace } from "@/lib/staff";
 import { AGENTS, isAgentKey } from "@/lib/team";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
 import { Dropdown, Empty, ErrorText, input, Notice, PageHead, Section, to } from "./ui";
 
-type Overview = { summary: StaffSummary; workspaces: StaffWorkspace[]; reports?: (StaffReport & { workspace: string })[] };
-type Detail = { workspace: StaffWorkspace; services: StaffService[]; failedJobs: StaffJob[]; staleApprovals: StaffApproval[]; actions: (StaffAction & { line: string })[]; site?: StaffSite | null; reports?: StaffReport[] };
+type Overview = { summary: StaffSummary; workspaces: StaffWorkspace[] };
+type Detail = { workspace: StaffWorkspace; services: StaffService[]; failedJobs: StaffJob[]; staleApprovals: StaffApproval[]; actions: (StaffAction & { line: string })[] };
 
 const PLAN_LABEL: Record<EffectivePlan, string> = { trial: "Trial", starter: "Starter", pro: "Pro", internal: "Internal", expired: "Expired" };
 const PLAN_TONE: Record<EffectivePlan, string> = { trial: "clay", starter: "green", pro: "green", internal: "", expired: "red" };
@@ -83,7 +82,6 @@ export function StaffPage({ sb, id }: { sb: SupabaseClient; id: string | null })
     ["Failed jobs", s ? String(s.failedJobs) : "·", "In the last day"],
     ["AI spend", s ? usd(s.aiMonth) : "·", "This month"],
     ["Dropped emails", s ? String(s.droppedEmails ?? 0) : "·", "To team addresses, this month"],
-    ["Site reports", data ? String(data.reports?.length ?? 0) : "·", "Open, from visitors"],
   ];
 
   return (
@@ -104,11 +102,6 @@ export function StaffPage({ sb, id }: { sb: SupabaseClient; id: string | null })
           </div>
         ))}
       </div>
-      {data?.reports?.length ? (
-        <Section title="Site reports" num={data.reports.length}>
-          <OpenReports reports={data.reports} />
-        </Section>
-      ) : null}
       <Section title="Workspaces" num={data ? rows.length : undefined}>
         <div className="field mb-3">
           <Icon name="search" small className="ico" />
@@ -279,11 +272,6 @@ function WorkspaceDetail({ sb, id, onChanged }: { sb: SupabaseClient; id: string
         </div>
         {!pickedDays ? <p className="hint-s">Enter 1 to {MAX_TRIAL_DAYS} days.</p> : null}
       </div>
-
-      <StaffSitePanel sb={sb} id={id} site={d.site ?? null} reports={d.reports ?? []} onChanged={() => {
-          setN((x) => x + 1);
-          onChanged();
-        }} />
 
       <Part title="Setup" num={d.services.length}>
         {d.services.length ? (

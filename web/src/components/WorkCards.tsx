@@ -2,26 +2,22 @@
 
 // The work cards (src/lib/cards.ts WORK_KINDS): each teammate shows their own work right in the chat. Leads with why
 // they fit, a quote or invoice, a doc before it goes to Notion or Google Drive, open times to tap, call notes, a
-// campaign, ad results, AI visibility, a live view of a page, and the morning summary.
+// campaign, ad results, AI visibility, and the morning summary.
 //
 // Every word is shown as text (React escapes it). A button only sends a message as the person, opens a page of the app
 // (CARD_LINKS), decides an approval through POST /api/approvals/:id (ApproveBar), or approves or tests a campaign draft
-// through its Campaigns tab route (campaignRequest). A page preview frames our own renderer's output (srcDoc) or a site
-// builder's preview host (previewUrl), sandboxed with scripts but never the app's origin.
+// through its Campaigns tab route (campaignRequest).
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import {
   AD_NETWORK_NAME,
   bookText,
-  builderOf,
   campaignRequest,
   CARD_LINKS,
   dayLabel,
   DOC_PLACE_NAME,
-  editPageText,
   followUpText,
   numLabel,
-  previewUrl,
   writeToText,
   type AdResultsCard,
   type CampaignPreviewCard,
@@ -29,7 +25,6 @@ import {
   type DocPreviewCard,
   type LeadListCard,
   type MeetingNotesCard,
-  type PagePreviewCard,
   type QuotePreviewCard,
   type SummaryCard,
   type SummaryIcon,
@@ -37,8 +32,6 @@ import {
   type VisibilityCard,
   type WorkCard,
 } from "@/lib/cards";
-import { renderPage } from "@/lib/sites/render";
-import { themeOf, type Page, type Section } from "@/lib/sites/schema";
 import { can } from "@/lib/workspace";
 import { AppLogo, ApproveBar, Done, Ico, Shell, useEnv } from "./cardParts";
 import { Icon, type IconName } from "./icons";
@@ -56,7 +49,6 @@ const VIEWS: Views = {
   campaign_preview: ({ card }) => <CampaignPreview card={card} />,
   ad_results: ({ card }) => <AdResults card={card} />,
   visibility: ({ card }) => <Visibility card={card} />,
-  page_preview: ({ card }) => <PagePreview card={card} />,
   summary: ({ card }) => <Summary card={card} />,
 };
 
@@ -560,93 +552,6 @@ function Visibility({ card }: { card: VisibilityCard }) {
           </ul>
         </div>
       ) : null}
-    </Shell>
-  );
-}
-
-// ─────────────── Archon: a page before it goes live ───────────────
-
-/** The page is drawn this wide, then scaled to fit the card, so it looks like the real page. */
-const FRAME_W = 1200;
-const FRAME_H = 760;
-/** The scale before the card's width is known. */
-const FIRST_SCALE = 0.5;
-
-/** Our own site's draft page, drawn by the same renderer as the Pages tab. Empty until it loads; null when it's gone. */
-function useSitePage(path: string | null): string | null | undefined {
-  const { sb, ws } = useEnv();
-  const [html, setHtml] = useState<string | null | undefined>(undefined);
-  useEffect(() => {
-    if (path === null) return;
-    let live = true;
-    (async () => {
-      const { data: site } = await sb.from("sites").select("id, name, theme, header, footer").eq("workspace_id", ws.id).maybeSingle();
-      if (!site) return live && setHtml(null);
-      const { data: pages } = await sb.from("site_pages").select("path, title, description, sections").eq("workspace_id", ws.id).eq("site_id", site.id).order("position");
-      const list = (pages ?? []) as Page[];
-      const page = list.find((p) => p.path === path);
-      if (!live) return;
-      if (!page) return setHtml(null);
-      const doc = { name: site.name as string, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section };
-      setHtml(renderPage(doc, page, { pages: list.map((p) => ({ path: p.path, title: p.title })), preview: true, year: new Date().getFullYear() }));
-    })();
-    return () => {
-      live = false;
-    };
-  }, [sb, ws.id, path]);
-  return html;
-}
-
-function PagePreview({ card }: { card: PagePreviewCard }) {
-  const env = useEnv();
-  const html = useSitePage(card.path);
-  // Checked again on screen: a builder's preview host, or nothing.
-  const url = card.url ? previewUrl(card.url) : null;
-  const box = useRef<HTMLDivElement>(null);
-  const [scale, setScale] = useState(FIRST_SCALE);
-  useEffect(() => {
-    const el = box.current;
-    if (!el) return;
-    const fit = (w: number) => setScale(w > 0 ? w / FRAME_W : FIRST_SCALE);
-    fit(el.clientWidth);
-    if (typeof ResizeObserver === "undefined") return;
-    const ro = new ResizeObserver(([e]) => fit(e.contentRect.width));
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
-  const frame = { width: FRAME_W, height: FRAME_H, transform: `scale(${scale})` };
-  const builder = builderOf(url);
-  return (
-    <Shell title={card.title ?? "Page preview"} note={card.note ?? (card.path ?? "Preview")} icon={builder ? <AppLogo app={builder} /> : <Ico name="globe" />}>
-      <div ref={box} className="apage" style={{ height: FRAME_H * scale }}>
-        {url ? <iframe title={`Preview of ${card.page_title}`} src={url} sandbox="allow-scripts" referrerPolicy="no-referrer" loading="lazy" style={frame} /> : null}
-        {!url && html ? <iframe title={`Preview of ${card.page_title}`} srcDoc={html} sandbox="allow-scripts" style={frame} /> : null}
-        {!url && html === null ? <p className="acard-hint apage-gone">This page isn&apos;t in the draft any more.</p> : null}
-      </div>
-      <div className="anotes">
-        <b className="wrap">{card.page_title}</b>
-        <p className="wrap-any">{card.changed}</p>
-      </div>
-      <ApproveBar id={card.approval_id} approve="Publish" icon="globe" done={`Published: ${card.page_title}`} showTitle />
-      <div className="acard-b">
-        {can(env.ws.role, "chat") ? (
-          <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(editPageText(card.page_title), card.agent)}>
-            <Ico name="edit" />
-            Edit
-          </button>
-        ) : null}
-        {url ? (
-          <a className="btn sm" href={url} target="_blank" rel="noopener noreferrer">
-            <Ico name="external" />
-            Open preview
-          </a>
-        ) : (
-          <AppLink to="pages">
-            <Ico name="next" />
-            Open in Pages
-          </AppLink>
-        )}
-      </div>
     </Shell>
   );
 }

@@ -166,12 +166,6 @@ export const isFailedJob = (j: Pick<StaffJob, "attempts" | "max_attempts" | "don
 export type StaffService = { product: string; status: string; brand_id: string | null; key_prefix: string | null; last_error: string | null; updated_at: string };
 export type StaffApproval = { id: number; agent: string; title: string; created_at: string };
 export type StaffAction = { id: number; staff_email: string | null; action: string; details: Record<string, unknown>; created_at: string };
-/** The workspace's website on our builder, for the takedown buttons. */
-export type StaffSite = { name: string; liveVersion: number | null; domain: string | null; takenDownAt: string | null; takenDownReason: string | null };
-/** A visitor's "Report this site" (041_site_growth.sql). */
-export type StaffReport = { id: number; workspace_id: string; host: string; reason: string; details: string; email: string; status: string; created_at: string };
-/** Most characters in a takedown reason. */
-export const REASON_MAX = 500;
 
 // ─────────────── changes ───────────────
 
@@ -194,10 +188,6 @@ export const STAFF_MESSAGES = {
   samePlan: "The workspace is already on that plan.",
   days: `Enter a whole number of days from 1 to ${MAX_TRIAL_DAYS}.`,
   noJob: "That job is not a failed job in this workspace. It may have run again already.",
-  reason: "Say why the site is coming down. The owner may ask.",
-  noSite: "This workspace's website isn't up, or it's already down.",
-  notDown: "This workspace's website isn't taken down.",
-  noReport: "That report is closed already, or it isn't in this workspace.",
   failed: "Something went wrong. Try again.",
   toolsNotBack: "The plan changed, but the team's tools didn't turn back on. Check the server log.",
 } as const;
@@ -264,17 +254,9 @@ export type StaffDeps = {
    * the same step Stripe changes run (afterPlanChange). Returns "close", "reopen" or "none".
    */
   afterPlanChange: (ws: string) => Promise<string>;
-  /** The workspace's website, or null with none. */
-  site?: (ws: string) => Promise<StaffSite | null>;
-  /** Reports about one workspace's website, newest first; or, with no workspace, every open report. */
-  reports?: (ws?: string) => Promise<StaffReport[]>;
-  /** staff_take_down_site(), staff_restore_site(), staff_close_report(). Null when nothing matched. */
-  takeDown?: (who: StaffCaller, ws: string, reason: string) => Promise<Record<string, unknown> | null>;
-  restoreSite?: (who: StaffCaller, ws: string) => Promise<Record<string, unknown> | null>;
-  closeReport?: (who: StaffCaller, ws: string, reportId: number) => Promise<Record<string, unknown> | null>;
 };
 
-export const STAFF_ACTIONS = ["me", "overview", "workspace", "plan", "trial", "retry", "takedown", "restore", "close_report"] as const;
+export const STAFF_ACTIONS = ["me", "overview", "workspace", "plan", "trial", "retry"] as const;
 export type StaffRouteAction = (typeof STAFF_ACTIONS)[number];
 
 const fail = (error: string, status = 400): Result => ({ status, body: { error } });
@@ -300,9 +282,6 @@ const NOT_FOUND = (): Result => fail(STAFF_MESSAGES.notFound, 404);
  *   plan       { workspaceId, plan }
  *   trial      { workspaceId, days }
  *   retry      { workspaceId, jobId }
- *   takedown   { workspaceId, reason }: the website stops showing, and Archon can't publish it again
- *   restore    { workspaceId }: the website shows again
- *   close_report { workspaceId, reportId }: a report closed with no change to the site
  */
 export async function staffRoute(action: string, body: Record<string, unknown>, d: StaffDeps): Promise<Result> {
   const who = await d.staff();
@@ -314,12 +293,10 @@ export async function staffRoute(action: string, body: Record<string, unknown>, 
 
   if (action === "overview") {
     const dayAgo = new Date(now - DAY).toISOString();
-    const [rows, total, jobs, dropped, open] = await Promise.all([d.workspaces(since), d.aiTotal(since), d.openJobsSince(dayAgo), d.droppedEmails?.(since.slice(0, 10)) ?? 0, d.reports?.() ?? []]);
+    const [rows, total, jobs, dropped] = await Promise.all([d.workspaces(since), d.aiTotal(since), d.openJobsSince(dayAgo), d.droppedEmails?.(since.slice(0, 10)) ?? 0]);
     const all = rows.map((r) => toStaffWorkspace(r, now));
     const summary = summarize(all, { failedJobs: jobs.filter(isFailedJob).length, aiTotal: total, droppedEmails: dropped }, now);
-    const names = new Map(all.map((w) => [w.id, w.name]));
-    const reports = open.map((r) => ({ ...r, workspace: names.get(r.workspace_id) ?? "" }));
-    return { status: 200, body: { summary, workspaces: searchWorkspaces(all, body.q), reports, since } };
+    return { status: 200, body: { summary, workspaces: searchWorkspaces(all, body.q), since } };
   }
 
   const ws = body.workspaceId;
@@ -329,36 +306,13 @@ export async function staffRoute(action: string, body: Record<string, unknown>, 
   const current = toStaffWorkspace(row, now);
 
   if (action === "workspace") {
-    const [services, jobs, approvals, actions, site, reports] = await Promise.all([
+    const [services, jobs, approvals, actions] = await Promise.all([
       d.services(ws),
       d.openJobs(ws),
       d.pendingBefore(ws, new Date(now - STALE_APPROVAL_MS).toISOString()),
       d.actions(ws),
-      d.site?.(ws) ?? null,
-      d.reports?.(ws) ?? [],
     ]);
-    return { status: 200, body: { workspace: current, services, failedJobs: jobs.filter(isFailedJob), staleApprovals: approvals, actions: actions.map((a) => ({ ...a, line: actionLine(a) })), site, reports } };
-  }
-
-  if (action === "takedown") {
-    const reason = typeof body.reason === "string" ? body.reason.trim().slice(0, REASON_MAX) : "";
-    if (!reason) return fail(STAFF_MESSAGES.reason);
-    const done = d.takeDown ? await d.takeDown(who, ws, reason) : null;
-    if (!done) return fail(STAFF_MESSAGES.noSite, 404);
-    return { status: 200, body: { ok: true, details: done } };
-  }
-
-  if (action === "restore") {
-    const done = d.restoreSite ? await d.restoreSite(who, ws) : null;
-    if (!done) return fail(STAFF_MESSAGES.notDown, 404);
-    return { status: 200, body: { ok: true, details: done } };
-  }
-
-  if (action === "close_report") {
-    const id = readJobId(body.reportId);
-    const done = id && d.closeReport ? await d.closeReport(who, ws, id) : null;
-    if (!done) return fail(STAFF_MESSAGES.noReport, 404);
-    return { status: 200, body: { ok: true, details: done } };
+    return { status: 200, body: { workspace: current, services, failedJobs: jobs.filter(isFailedJob), staleApprovals: approvals, actions: actions.map((a) => ({ ...a, line: actionLine(a) })) } };
   }
 
   if (action === "plan") {

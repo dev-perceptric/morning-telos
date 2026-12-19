@@ -11,7 +11,6 @@ import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, verbOf } from "..
 import { access, ACTION_TOOL, appToolSource, isAppApproval, missingApp, notConnected, runApproval, SEARCH_TOOL, toolkitOf, type AppToolDeps } from "../src/lib/composio/appAction.ts";
 import {
   APP_ACCESS,
-  appAction,
   appArgs,
   appName,
   APPS,
@@ -19,11 +18,7 @@ import {
   ASANA_ACTIONS,
   changesApps,
   changeTitle,
-  DIRECT,
-  DIRECT_APPS,
-  directFor,
   FACEBOOK_ACTIONS,
-  FRAMER_ACTIONS,
   GOOGLEADS_ACTIONS,
   GOOGLEDRIVE_ACTIONS,
   GOOGLESHEETS_ACTIONS,
@@ -31,17 +26,13 @@ import {
   GROUPS,
   isAppId,
   isExtra,
-  isToolkit,
   LINEAR_ACTIONS,
   METAADS_ACTIONS,
   NOTION_ACTIONS,
   publishes,
   QUICKBOOKS_ACTIONS,
-  SHOPIFY_ACTIONS,
   TOOLKITS,
   TRELLO_ACTIONS,
-  WEBFLOW_ACTIONS,
-  WORDPRESS_COM_ACTIONS,
 } from "../src/lib/composio/catalog.ts";
 import { composioOn, composioUser, connectable } from "../src/lib/composio/composio.ts";
 import { accountLabel, activeAccount, authConfigFor, connectLink, dropAccount, forgetConfigs, readState, signState, STATE_TTL_MS } from "../src/lib/composio/connect.ts";
@@ -64,27 +55,31 @@ const noWait = async () => {};
 
 // ─────────────── the catalog ───────────────
 
-test("catalog: the twenty-six apps the team needs, with their Composio slugs, and the SQL check lists the same ones", () => {
+test("catalog: the twenty-two apps the team needs, with their Composio slugs, and the SQL check allows each one", () => {
   assert.deepEqual(
     APPS.map((a) => a.toolkit),
-    ["gmail", "outlook", "googlecalendar", "calendly", "googlemeet", "zoom", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", ...MORE_APPS, "framer", "webflow", "wordpress_com", "shopify"],
+    ["gmail", "outlook", "googlecalendar", "calendly", "googlemeet", "zoom", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", ...MORE_APPS],
   );
   for (const a of APPS) {
     assert.ok(a.name && a.blurb && a.forAgents.length, a.toolkit);
     assert.doesNotMatch(a.blurb, /[–—]/);
     for (const k of a.forAgents) assert.ok(ORDER.includes(k), `${a.toolkit}: ${k}`);
   }
-  // Composio has no app of its own for these. Framer and Webflow take the owner's API key; the rest need our own app.
+  // Composio has no app of its own for these, so they need our own app.
   // Google Meet's managed app only sees meetings it made itself, so reading the owner's transcripts needs our own.
-  assert.deepEqual(APPS.filter((a) => !a.managed).map((a) => a.toolkit), ["googlemeet", "help_scout", "framer", "webflow", "wordpress_com", "shopify"]);
-  assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["trello", "OAUTH1"], ["framer", "API_KEY"], ["webflow", "API_KEY"]]);
-  // The website builders are their own group on the Apps page, for Archon.
-  assert.deepEqual(APPS.filter((a) => a.group === "website").map((a) => [a.toolkit, a.name]), [["framer", "Framer"], ["webflow", "Webflow"], ["wordpress_com", "WordPress.com"], ["shopify", "Shopify"]]);
-  assert.deepEqual(GROUPS.at(-1), { id: "website", label: "Website" });
-  // The newest migration that sets the list (048) names the same apps.
+  assert.deepEqual(APPS.filter((a) => !a.managed).map((a) => a.toolkit), ["googlemeet", "help_scout"]);
+  assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["trello", "OAUTH1"]]);
+  // The website builders were removed with website building (055_remove_site_builder.sql). No app is in a website group.
+  assert.equal(GROUPS.some((g) => (g.id as string) === "website"), false);
+  // The newest migration that sets the list (048) allows every app. It still allows the removed website builders, so
+  // old connections stay valid rows.
   const sql = readFileSync(new URL("../supabase/048_meeting_notes.sql", import.meta.url), "utf8");
   const listed = sql.match(/toolkit in \(([^)]+)\)/)![1].split(",").map((s) => s.trim().replace(/'/g, ""));
-  assert.deepEqual(listed.sort(), Object.keys(TOOLKITS).sort());
+  assert.deepEqual(listed.filter((t) => !TOOLKITS[t]).sort(), ["framer", "shopify", "webflow", "wordpress_com"]);
+  for (const t of Object.keys(TOOLKITS)) assert.ok(listed.includes(t), t);
+  for (const t of ["framer", "shopify", "wordpress", "wordpress_com"]) assert.equal(isAppId(t), false, t);
+  assert.equal(isAppId("gmail"), true);
+  assert.equal(appName("framer"), "framer", "a removed app keeps its id as its name");
 });
 
 test("catalog: each app's own auth config can be set in .env.example (and so in web-compose.yml)", () => {
@@ -92,8 +87,8 @@ test("catalog: each app's own auth config can be set in .env.example (and so in 
   for (const k of ["COMPOSIO_API_KEY", "COMPOSIO_BASE_URL", ...APPS.map((a) => `COMPOSIO_AUTH_CONFIG_${a.toolkit.toUpperCase()}`)]) assert.match(example, new RegExp(`^${k}=$`, "m"), k);
 });
 
-test("access: Alexander reads every app; Cyrus, Cleo, Midas, Irene, Leo and Archon use their own apps and may change things; Theseus gets none", () => {
-  assert.deepEqual(Object.keys(APP_ACCESS).sort(), ["chief", "email", "forms", "sales", "social", "support", "web"]);
+test("access: Alexander reads every app; Cyrus, Cleo, Midas, Irene and Leo use their own apps and may change things; Theseus and Archon get none", () => {
+  assert.deepEqual(Object.keys(APP_ACCESS).sort(), ["chief", "email", "forms", "sales", "social", "support"]);
   assert.deepEqual(access("chief"), { toolkits: APPS.map((a) => a.toolkit), reads: true });
   assert.deepEqual(access("email"), { toolkits: ["gmail", "outlook"], reads: false });
   assert.deepEqual(access("forms"), { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "googlemeet", "zoom", "asana", "trello", "linear"], reads: false });
@@ -101,19 +96,15 @@ test("access: Alexander reads every app; Cyrus, Cleo, Midas, Irene, Leo and Arch
   assert.deepEqual(access("support"), { toolkits: ["gmail", "outlook", "slack", "zendesk", "help_scout", "notion", "googledrive"], reads: false });
   // Leo: the ads and the Facebook Page.
   assert.deepEqual(access("social"), { toolkits: ["metaads", "googleads", "facebook"], reads: false });
-  // Archon: the owner's own site builder.
-  assert.deepEqual(access("web"), { toolkits: ["framer", "webflow", "wordpress_com", "shopify"], reads: false });
-  // And his own WordPress site, which Morning Telos connects itself.
-  assert.deepEqual(directFor("web", false), ["wordpress"]);
-  for (const k of ORDER.filter((x) => x !== "web")) assert.deepEqual(directFor(k, false), [], k);
-  assert.deepEqual(directFor("web", true), [], "coming soon gets nothing");
+  // Archon's website builders were removed with website building.
+  assert.deepEqual(access("web"), { toolkits: [], reads: true });
   assert.deepEqual(access("seo"), { toolkits: [], reads: true });
   // The Apps page's "for" list says the same as the access map.
   for (const a of APPS) assert.deepEqual([...a.forAgents].sort(), ORDER.filter((k) => k !== "chief" && access(k).toolkits.includes(a.toolkit)).sort(), a.toolkit);
   // Every toolkit named is a real one.
   for (const v of Object.values(APP_ACCESS)) if (Array.isArray(v.toolkits)) for (const t of v.toolkits) assert.ok(TOOLKITS[t], t);
   // Who gets the Ask me first or Autopilot setting for apps.
-  assert.deepEqual(ORDER.filter((k) => changesApps(k)), ["sales", "support", "forms", "email", "social", "web"]);
+  assert.deepEqual(ORDER.filter((k) => changesApps(k)), ["sales", "support", "forms", "email", "social"]);
   // A teammate that is coming soon gets nothing, whatever the map says.
   assert.deepEqual(appsFor("sales", true), { toolkits: [], reads: true });
   assert.equal(changesApps("sales", true), false);
@@ -125,7 +116,7 @@ test("access: a teammate marked coming soon loses its apps", async () => {
   assert.equal(access("support").reads, false);
 });
 
-test("connectable: needs the server key; Help Scout, WordPress.com and Shopify also need our own auth config", () => {
+test("connectable: needs the server key; Help Scout also needs our own auth config", () => {
   assert.equal(composioOn({}), false);
   assert.equal(connectable(TOOLKITS.gmail, {}), false);
   assert.equal(connectable(TOOLKITS.gmail, ENV), true);
@@ -134,15 +125,10 @@ test("connectable: needs the server key; Help Scout, WordPress.com and Shopify a
   assert.equal(connectable(TOOLKITS.help_scout, ENV), false);
   assert.equal(connectable(TOOLKITS.help_scout, { ...ENV, COMPOSIO_AUTH_CONFIG_HELP_SCOUT: " ac_hs " }), true);
   assert.equal(connectable(undefined, ENV), false);
-  // Framer and Webflow take the owner's own API key: the app makes that auth config itself.
-  for (const t of ["framer", "webflow"]) {
-    assert.equal(connectable(TOOLKITS[t], ENV), true, t);
-    assert.equal(connectable(TOOLKITS[t], {}), false, t);
-  }
-  for (const t of ["wordpress_com", "shopify"]) {
-    assert.equal(connectable(TOOLKITS[t], ENV), false, t);
-    assert.equal(connectable(TOOLKITS[t], { ...ENV, [`COMPOSIO_AUTH_CONFIG_${t.toUpperCase()}`]: "ac_ours" }), true, t);
-  }
+  // An app that takes the owner's own API key: the app makes that auth config itself.
+  const keyApp = { ...TOOLKITS.gmail, toolkit: "keyapp", scheme: "API_KEY" as const, managed: false };
+  assert.equal(connectable(keyApp, ENV), true);
+  assert.equal(connectable(keyApp, {}), false);
 });
 
 test("composioUser: one Composio user per workspace, never shared, and only for a workspace id", () => {
@@ -179,10 +165,10 @@ test("authConfigFor: an auth config set by hand, else Composio's managed one, el
   assert.deepEqual(c.calls.find((x) => x.method === "POST")!.body, { toolkit: { slug: "gmail" }, auth_config: { type: "use_composio_managed_auth" } });
   await assert.rejects(authConfigFor(TOOLKITS.help_scout, net), /COMPOSIO_AUTH_CONFIG_HELP_SCOUT/);
   // An API key app: a new API key auth config of our own, with no credentials of ours in it.
-  const key = await authConfigFor(TOOLKITS.framer, net);
+  const key = await authConfigFor({ ...TOOLKITS.gmail, toolkit: "keyapp", scheme: "API_KEY", managed: false }, net);
   assert.match(key, /^ac_/);
   assert.deepEqual(c.calls.filter((x) => x.method === "POST").at(-1)!.body, {
-    toolkit: { slug: "framer" },
+    toolkit: { slug: "keyapp" },
     auth_config: { type: "use_custom_auth", authScheme: "API_KEY", credentials: {} },
   });
   forgetConfigs();
@@ -549,74 +535,24 @@ test("closeApps removes every account of the workspace at Composio and here, and
   assert.equal(await closeApps(db as never, WS_ID, { fetcher: c.fetch, env: ENV }), 0);
 });
 
-// ─────────────── the website builders (Archon) ───────────────
+// ─────────────── app tools with a fake Composio ───────────────
 
 type FixtureTool = { slug: string; name: string; tags: string[]; input_parameters: Record<string, unknown> };
-const BUILDERS = JSON.parse(readFileSync(new URL("./fixtures/composio-builders.json", import.meta.url), "utf8")) as Record<"framer" | "webflow" | "wordpress_com" | "shopify", FixtureTool[]>;
-const LISTS = { framer: FRAMER_ACTIONS, webflow: WEBFLOW_ACTIONS, wordpress_com: WORDPRESS_COM_ACTIONS, shopify: SHOPIFY_ACTIONS } as const;
-const sortReal = (toolkit: keyof typeof LISTS) => BUILDERS[toolkit].map((t) => [t.slug, kindOf(toolkit, { ...t, description: "" }).kind] as const);
 
-test("website builders: Archon gets the listed actions only, each real on Composio; reads read, changes wait, nothing deletes", () => {
-  for (const toolkit of ["framer", "webflow", "wordpress_com", "shopify"] as const) {
-    const list = LISTS[toolkit];
-    assert.equal(TOOLKITS[toolkit].actions, list);
-    const real = new Set(BUILDERS[toolkit].map((t) => t.slug));
-    for (const slug of Object.keys(list)) assert.ok(real.has(slug), `${slug} is one of Composio's ${toolkit} actions`);
-    // Every one of Composio's actions sorted: the listed ones as listed, every other one blocked.
-    for (const [slug, kind] of sortReal(toolkit)) assert.equal(kind, list[slug]?.kind ?? "blocked", slug);
-    // Every change has an approval title in plain words, and no listed action deletes.
-    for (const [slug, a] of Object.entries(list)) {
-      assert.doesNotMatch(slug, /DELETE|REMOVE|REFUND|CANCEL|ARCHIVE/, slug);
-      if (a.kind === "write") {
-        assert.match(a.title, /^[A-Z][a-z]/, slug);
-        assert.doesNotMatch(a.title, /[–—]|_/, slug);
-        assert.ok(a.title.length <= 60, slug);
-      }
-    }
-  }
-  const writes = (l: Record<string, { kind: string }>) => Object.keys(l).filter((k) => l[k].kind === "write");
-  assert.deepEqual(writes(FRAMER_ACTIONS), ["FRAMER_CREATE_WEB_PAGE", "FRAMER_CLONE_WEB_PAGE", "FRAMER_APPLY_AGENT_CHANGES", "FRAMER_REPLACE_TEXT_FOR_AGENT", "FRAMER_ADD_COLLECTION_ITEMS", "FRAMER_PUBLISH", "FRAMER_DEPLOY"]);
-  assert.deepEqual(writes(WEBFLOW_ACTIONS), ["WEBFLOW_CREATE_COLLECTION_ITEM", "WEBFLOW_UPDATE_COLLECTION_ITEM_V2", "WEBFLOW_UPDATE_PAGE_METADATA", "WEBFLOW_PUBLISH_SITE"]);
-  assert.deepEqual(writes(WORDPRESS_COM_ACTIONS), ["WORDPRESS_COM_CREATE_DRAFT_POST", "WORDPRESS_COM_UPDATE_DRAFT_POST"]);
-  assert.equal(changeTitle("framer", "FRAMER_DEPLOY", "Deploy"), "Publish your Framer site");
-  assert.equal(changeTitle("framer", "FRAMER_PUBLISH", "Publish"), "Make a preview of your Framer site");
-  assert.equal(changeTitle("webflow", "WEBFLOW_CREATE_COLLECTION_ITEM", "Create collection item"), "Add a blog post or CMS item to Webflow");
-  assert.equal(changeTitle("webflow", "WEBFLOW_PUBLISH_SITE", "Publish site"), "Publish your Webflow site");
-  assert.equal(changeTitle("wordpress_com", "WORDPRESS_COM_CREATE_DRAFT_POST", "Create draft post"), "Add a draft post to WordPress.com");
-  // Apps without a list keep their old title.
-  assert.equal(changeTitle("gmail", "GMAIL_SEND_EMAIL", "Send email"), "Send email (Gmail)");
-  assert.equal(appAction("gmail", "GMAIL_SEND_EMAIL"), undefined);
-  assert.equal(appAction("framer", "constructor"), undefined);
+test("publishes: true only when the inputs put something live", () => {
+  assert.equal(publishes({ published: true }), true);
+  assert.equal(publishes({ published_at: "2026-12-01T09:00:00Z" }), true);
+  assert.equal(publishes({ published: false }), false);
+  assert.equal(publishes({ published_at: " " }), false);
+  assert.deepEqual(appArgs("gmail", "GMAIL_SEND_EMAIL", { body: "x" }), { body: "x" });
 });
 
-test("website builders: a listed publish is a change even though Composio hints it is destructive; deleting and unlisted actions never run", () => {
-  const k = (toolkit: string, slug: string, tags: string[] = []) => kindOf(toolkit, { slug, name: slug, description: "", tags });
-  // Framer marks publishing destructive. Listed, it is a change that waits for the owner.
-  assert.deepEqual(k("framer", "FRAMER_PUBLISH", ["updateHint", "destructiveHint"]), { kind: "write" });
-  assert.deepEqual(k("framer", "FRAMER_DEPLOY", ["destructiveHint"]), { kind: "write" });
-  // Deleting is blocked even when Composio calls it something else.
-  assert.equal(k("framer", "FRAMER_REMOVE_NODES", ["destructiveHint"]).kind, "blocked");
-  assert.equal(k("webflow", "WEBFLOW_DELETE_COLLECTION_ITEM").kind, "blocked");
-  assert.equal(k("wordpress_com", "WORDPRESS_COM_DELETE_DRAFT_POST").kind, "blocked");
-  // Not on the list: blocked, read or not.
-  assert.deepEqual(k("framer", "FRAMER_GET_CODE_FILES", ["readOnlyHint"]), { kind: "blocked", why: "Your team doesn't run that action." });
-  assert.equal(k("framer", "FRAMER_SET_CUSTOM_CODE").kind, "blocked");
-  assert.equal(k("webflow", "WEBFLOW_REFUND_ORDER").kind, "blocked");
-  assert.equal(k("webflow", "WEBFLOW_LIST_ORDERS", ["readOnlyHint"]).kind, "blocked");
-  // Composio has more Webflow and WordPress.com actions than the team uses; ones that publish or delete stay out.
-  for (const slug of ["WEBFLOW_UPDATE_LIVE_COLLECTION_ITEM", "WEBFLOW_CREATE_LIVE_COLLECTION_ITEM", "WEBFLOW_PUBLISH_COLLECTION_ITEMS", "WEBFLOW_UPDATE_SITE"]) assert.equal(k("webflow", slug).kind, "blocked", slug);
-  for (const slug of ["WORDPRESS_COM_UPDATE_POST", "WORDPRESS_COM_CREATE_PAGE", "WORDPRESS_COM_UPDATE_SITE_SETTINGS", "WORDPRESS_COM_DELETE_POST"]) assert.equal(k("wordpress_com", slug).kind, "blocked", slug);
-  // A listed read is a read.
-  assert.deepEqual(k("framer", "FRAMER_GET_AGENT_CONTEXT", ["readOnlyHint"]), { kind: "read" });
-  assert.deepEqual(k("wordpress_com", "WORDPRESS_COM_LIST_CONTENT"), { kind: "read" });
-});
-
-function builderSetup(o: { rows?: string[]; direct?: string[]; tools?: Record<string, FixtureTool[]> } = {}) {
+function appSetup(o: { rows?: string[]; tools?: Record<string, FixtureTool[]> } = {}) {
   forgetTools();
-  const c = fakeComposio({ tools: o.tools ?? { framer: BUILDERS.framer, webflow: BUILDERS.webflow, wordpress_com: BUILDERS.wordpress_com, shopify: BUILDERS.shopify, gmail: [] } });
+  const c = fakeComposio({ tools: o.tools ?? { gmail: [] } });
   const user = composioUser(WS_ID);
   const accounts: Record<string, string> = {};
-  const rows: ConnRow[] = (o.rows ?? ["framer", "webflow", "wordpress_com"]).map((toolkit, i) => {
+  const rows: ConnRow[] = (o.rows ?? []).map((toolkit, i) => {
     accounts[toolkit] = c.addAccount(user, toolkit);
     return { id: `b${i}`, workspace_id: WS_ID, toolkit, composio_account: accounts[toolkit], status: "active", account_label: null, connected_by: "u1", created_at: "2026-11-18" };
   });
@@ -632,212 +568,9 @@ function builderSetup(o: { rows?: string[]; direct?: string[]; tools?: Record<st
     activity: async (r) => void activity.push(r),
     markReconnect: async () => {},
     net: { fetcher: c.fetch, env: ENV, sleep: noWait },
-    ...(o.direct ? { direct: async () => o.direct! } : {}),
   };
   return { c, deps, approvals, activity, accounts, source: appToolSource(deps) };
 }
-
-test("Archon: app tools for Framer, Webflow and WordPress.com; reads run at once, every change waits with a clear title", async () => {
-  const s = builderSetup();
-  const set = await s.source(ctx("web"));
-  assert.deepEqual((tool(set.tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } }).properties.app.enum, ["framer", "webflow", "wordpress_com"]);
-  assert.equal(tool(set.tools, ACTION_TOOL).write, true);
-  assert.deepEqual(set.missing, []);
-  // He sees only the listed actions.
-  const list = JSON.parse((await run(set.tools, SEARCH_TOOL, { app: "Framer" }, ctx("web"))).content);
-  assert.deepEqual(list.actions.map((a: { action: string }) => a.action).sort(), Object.keys(FRAMER_ACTIONS).sort());
-  const wp = JSON.parse((await run(set.tools, SEARCH_TOOL, { app: "WordPress.com" }, ctx("web"))).content);
-  assert.deepEqual(wp.actions.map((a: { action: string }) => a.action).sort(), Object.keys(WORDPRESS_COM_ACTIONS).sort());
-  // A read runs at once.
-  const r = await run(set.tools, ACTION_TOOL, { app: "framer", action: "FRAMER_GET_UNPUBLISHED_PAGE_CHANGES" }, ctx("web"));
-  assert.equal(r.isError, undefined);
-  assert.deepEqual(s.c.ran.map((x) => [x.slug, x.account]), [["FRAMER_GET_UNPUBLISHED_PAGE_CHANGES", s.accounts.framer]]);
-  // Every change waits for the owner, even ones Composio calls destructive, under the catalog's title.
-  const asks: [string, string, Record<string, unknown>][] = [
-    ["framer", "FRAMER_CREATE_WEB_PAGE", { page_path: "/roof-repair" }],
-    ["framer", "FRAMER_APPLY_AGENT_CHANGES", { dsl: "add hero", page_path: "/roof-repair" }],
-    ["framer", "FRAMER_PUBLISH", {}],
-    ["framer", "FRAMER_DEPLOY", { deployment_id: "d1" }],
-    ["webflow", "WEBFLOW_CREATE_COLLECTION_ITEM", { collection_id: "c1", field_data: { name: "Spring tips", slug: "spring-tips" }, is_draft: true }],
-    ["webflow", "WEBFLOW_PUBLISH_SITE", { site_id: "s1" }],
-    ["wordpress_com", "WORDPRESS_COM_CREATE_DRAFT_POST", { site: "1", title: "Spring tips" }],
-  ];
-  for (const [app, action, args] of asks) {
-    const missing = BUILDERS[app as keyof typeof BUILDERS].find((t) => t.slug === action)!.input_parameters.required as string[];
-    const filled = Object.fromEntries(missing.map((k) => [k, args[k] ?? "x"]));
-    const out = await run(set.tools, ACTION_TOOL, { app, action, arguments: { ...filled, ...args } }, ctx("web", 1));
-    assert.ok(out.approval, `${action} waits`);
-  }
-  assert.deepEqual(
-    s.approvals.map((a) => [a.agent, a.product, a.title]),
-    [
-      ["web", "framer", "Add a page to your Framer site"],
-      ["web", "framer", "Change a page on your Framer site"],
-      ["web", "framer", "Make a preview of your Framer site"],
-      ["web", "framer", "Publish your Framer site"],
-      ["web", "webflow", "Add a blog post or CMS item to Webflow"],
-      ["web", "webflow", "Publish your Webflow site"],
-      ["web", "wordpress_com", "Add a draft post to WordPress.com"],
-    ],
-  );
-  assert.equal(s.approvals[3].why, "This changes something in your Framer account.");
-  assert.equal(s.c.ran.length, 1, "nothing changed on the site");
-  // Deleting and unlisted actions never run, even on autopilot.
-  for (const [app, action] of [["framer", "FRAMER_REMOVE_NODES"], ["framer", "FRAMER_SET_CUSTOM_CODE"], ["webflow", "WEBFLOW_DELETE_COLLECTION_ITEM"], ["wordpress_com", "WORDPRESS_COM_DELETE_DRAFT_POST"]]) {
-    assert.equal((await run(set.tools, ACTION_TOOL, { app, action, arguments: { id: "1" } }, ctx("web", 2))).isError, true, action);
-  }
-  // On autopilot a publish runs, and is logged.
-  await run(set.tools, ACTION_TOOL, { app: "webflow", action: "WEBFLOW_PUBLISH_SITE", arguments: { site_id: "s1" } }, ctx("web", 2));
-  assert.deepEqual(s.c.ran.at(-1), { slug: "WEBFLOW_PUBLISH_SITE", account: s.accounts.webflow, user: `mt_${WS_ID}`, args: { site_id: "s1" } });
-  assert.equal(s.activity.at(-1)!.text, 'ran "Publish your Webflow site" on autopilot');
-});
-
-test("Archon: told which site builder to connect when none is; others can't reach his builders; approved publishes are checked again", async () => {
-  const none = builderSetup({ rows: [] });
-  assert.deepEqual(await none.source(ctx("web")), { tools: [], missing: ["Website (connect Framer, Webflow, WordPress.com, Shopify or WordPress in Settings, Apps)"] });
-  // His own WordPress site counts as a site builder: nothing to connect.
-  assert.deepEqual(await builderSetup({ rows: [], direct: ["wordpress"] }).source(ctx("web")), { tools: [], missing: [] });
-  assert.deepEqual(await builderSetup().source({ ...ctx("social") }), { tools: [], missing: [] });
-  // Cyrus can't use Framer, even when it's connected.
-  const s = builderSetup();
-  assert.deepEqual(await s.source(ctx("email")), { tools: [], missing: ["Email (connect Gmail or Outlook in Settings, Apps)"] });
-  // Alexander only reads the builders.
-  const chief = await s.source(ctx("chief"));
-  assert.equal((await run(chief.tools, ACTION_TOOL, { app: "framer", action: "FRAMER_DEPLOY", arguments: { deployment_id: "d1" } }, ctx("chief", 2))).content, "You can only read from this app.");
-  // The approved publish runs on the workspace's own Framer account; a delete saved somehow never would.
-  const ok = await runApproval({ workspace_id: WS_ID, agent: "web", product: "framer", tool: "FRAMER_DEPLOY", input: { deployment_id: "d1" } }, s.deps);
-  assert.equal(ok.ok, true);
-  assert.deepEqual(s.c.ran.at(-1), { slug: "FRAMER_DEPLOY", account: s.accounts.framer, user: `mt_${WS_ID}`, args: { deployment_id: "d1" } });
-  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: "web", product: "framer", tool: "FRAMER_REMOVE_NODES", input: {} }, s.deps), { ok: false, text: "This change isn't allowed." });
-  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: "email", product: "framer", tool: "FRAMER_DEPLOY", input: {} }, s.deps), { ok: false, text: "This teammate can't make this change any more." });
-});
-
-test("Archon: Framer's guide to its own commands comes back longer than other answers before it is cut", async () => {
-  const s = builderSetup({ rows: ["framer"] });
-  const set = await s.source(ctx("web"));
-  const big = "x".repeat(20_000);
-  const fetcher = (async (input: RequestInfo | URL, init?: RequestInit) => {
-    const url = String(input instanceof Request ? input.url : input);
-    if (/execute\/FRAMER_/.test(url)) return new Response(JSON.stringify({ successful: true, data: big }), { status: 200 });
-    return s.c.fetch(input, init);
-  }) as typeof fetch;
-  s.deps.net = { ...s.deps.net, fetcher };
-  const guide = JSON.parse((await run(set.tools, ACTION_TOOL, { app: "framer", action: "FRAMER_GET_AGENT_SYSTEM_PROMPT" }, ctx("web"))).content);
-  const info = JSON.parse((await run(set.tools, ACTION_TOOL, { app: "framer", action: "FRAMER_GET_PROJECT_INFO" }, ctx("web"))).content);
-  assert.ok(guide.data.length > 13_000 && guide.data.length < 15_000, String(guide.data.length));
-  assert.ok(info.data.length < 8_100, String(info.data.length));
-  assert.match(guide.data, /cut short/);
-});
-
-// ─────────────── Shopify (through Composio) and the apps Morning Telos connects itself ───────────────
-
-test("Shopify: only pages and blog posts, each listed action real on Composio; products, orders, customers, discounts, payments and deletes stay blocked", () => {
-  const writes = Object.keys(SHOPIFY_ACTIONS).filter((k) => SHOPIFY_ACTIONS[k].kind === "write");
-  assert.deepEqual(writes, ["SHOPIFY_CREATE_PAGE", "SHOPIFY_UPDATE_PAGE", "SHOPIFY_CREATE_ARTICLE", "SHOPIFY_UPDATE_ARTICLE"]);
-  assert.deepEqual(Object.keys(SHOPIFY_ACTIONS).filter((k) => SHOPIFY_ACTIONS[k].kind === "read"), ["SHOPIFY_GET_SHOP_INFO", "SHOPIFY_LIST_PAGES", "SHOPIFY_GET_PAGE_BY_ID", "SHOPIFY_LIST_BLOGS", "SHOPIFY_LIST_BLOG_ARTICLES", "SHOPIFY_GET_ARTICLE"]);
-  for (const slug of Object.keys(SHOPIFY_ACTIONS)) assert.doesNotMatch(slug, /PRODUCT|ORDER|CUSTOMER|DISCOUNT|REFUND|PAYMENT|PRICE|GIFT|INVENTORY|FULFILL|THEME|DELETE/, slug);
-  const sorted = new Map(sortReal("shopify"));
-  // The real list has hundreds of store actions: every one not listed is blocked.
-  assert.ok(BUILDERS.shopify.length > 300, String(BUILDERS.shopify.length));
-  for (const t of BUILDERS.shopify) if (/PRODUCT|ORDER|CUSTOMER|DISCOUNT|REFUND|PAYMENT|DELETE|THEME|METAFIELD|REDIRECT/.test(t.slug)) assert.equal(sorted.get(t.slug), "blocked", t.slug);
-  for (const slug of ["SHOPIFY_DELETE_PAGE", "SHOPIFY_DELETE_ARTICLE", "SHOPIFY_CREATE_BLOG", "SHOPIFY_GRAPH_QL_SHOP", "SHOPIFY_CREATE_REDIRECT"]) assert.equal(sorted.get(slug), "blocked", slug);
-  // Approval titles in plain words; an update that puts it live says so.
-  assert.equal(changeTitle("shopify", "SHOPIFY_CREATE_PAGE", "Create a new page"), "Add a hidden page to Shopify");
-  assert.equal(changeTitle("shopify", "SHOPIFY_UPDATE_PAGE", "Update Page", { page_id: "1", body_html: "<p>x</p>" }), "Update a page on Shopify");
-  assert.equal(changeTitle("shopify", "SHOPIFY_UPDATE_PAGE", "Update Page", { page_id: "1", published: true }), "Publish a page on Shopify");
-  assert.equal(changeTitle("shopify", "SHOPIFY_UPDATE_ARTICLE", "Update Article", { blog_id: "1", article_id: "2", published_at: "2026-12-01T09:00:00Z" }), "Publish a blog post on Shopify");
-  assert.equal(changeTitle("shopify", "SHOPIFY_CREATE_ARTICLE", "Create Article", { published: true }), "Add a hidden blog post to Shopify", "a create has no publish title");
-  assert.equal(publishes({ published: false }), false);
-  assert.equal(publishes({ published_at: " " }), false);
-});
-
-test("appArgs: a new Shopify page or post is always made unpublished; other actions keep their inputs", () => {
-  assert.deepEqual(appArgs("shopify", "SHOPIFY_CREATE_PAGE", { title: "Roof repair", body_html: "<p>Hi</p>", published: true, published_at: "2026-11-18T00:00:00Z" }), { title: "Roof repair", body_html: "<p>Hi</p>", published: false });
-  assert.deepEqual(appArgs("shopify", "SHOPIFY_CREATE_ARTICLE", { blog_id: "7", title: "Tips" }), { blog_id: "7", title: "Tips", published: false });
-  const upd = { page_id: "1", published: true };
-  assert.equal(appArgs("shopify", "SHOPIFY_UPDATE_PAGE", upd), upd);
-  assert.deepEqual(appArgs("webflow", "WEBFLOW_PUBLISH_SITE", { site_id: "s1" }), { site_id: "s1" });
-  assert.deepEqual(appArgs("gmail", "GMAIL_SEND_EMAIL", { body: "x" }), { body: "x" });
-});
-
-test("Archon on Shopify: reads run at once; a new page waits and is saved unpublished; publishing waits under its own title and is checked again", async () => {
-  const s = builderSetup({ rows: ["shopify"] });
-  const set = await s.source(ctx("web"));
-  const listed = JSON.parse((await run(set.tools, SEARCH_TOOL, { app: "Shopify" }, ctx("web"))).content);
-  assert.deepEqual(listed.actions.map((a: { action: string }) => a.action).sort(), Object.keys(SHOPIFY_ACTIONS).sort());
-  assert.equal((await run(set.tools, ACTION_TOOL, { app: "shopify", action: "SHOPIFY_LIST_PAGES" }, ctx("web"))).isError, undefined);
-  assert.deepEqual(s.c.ran.map((x) => x.slug), ["SHOPIFY_LIST_PAGES"]);
-  // The model asks for a live page: it is saved for approval as a hidden one.
-  const made = await run(set.tools, ACTION_TOOL, { app: "shopify", action: "SHOPIFY_CREATE_PAGE", arguments: { title: "Roof repair", body_html: "<h1>Roof repair</h1>", published: true } }, ctx("web"));
-  assert.ok(made.approval);
-  assert.deepEqual([s.approvals[0].title, s.approvals[0].input], ["Add a hidden page to Shopify", { title: "Roof repair", body_html: "<h1>Roof repair</h1>", published: false }]);
-  const pub = await run(set.tools, ACTION_TOOL, { app: "shopify", action: "SHOPIFY_UPDATE_PAGE", arguments: { page_id: "42", published: true } }, ctx("web"));
-  assert.ok(pub.approval);
-  assert.equal(s.approvals[1].title, "Publish a page on Shopify");
-  assert.equal(s.c.ran.length, 1, "nothing changed in the store yet");
-  // Even on autopilot a new post goes in hidden.
-  await run(set.tools, ACTION_TOOL, { app: "shopify", action: "SHOPIFY_CREATE_ARTICLE", arguments: { blog_id: "7", title: "Spring tips", published: true } }, ctx("web", 2));
-  assert.deepEqual(s.c.ran.at(-1)!.args, { blog_id: "7", title: "Spring tips", published: false });
-  // An approval edited to publish a new page still runs it hidden.
-  const ok = await runApproval({ workspace_id: WS_ID, agent: "web", product: "shopify", tool: "SHOPIFY_CREATE_PAGE", input: { title: "Roof repair", published: true } }, s.deps);
-  assert.equal(ok.ok, true);
-  assert.deepEqual(s.c.ran.at(-1), { slug: "SHOPIFY_CREATE_PAGE", account: s.accounts.shopify, user: `mt_${WS_ID}`, args: { title: "Roof repair", published: false } });
-  // The approved publish runs as asked; a delete or a product change never would.
-  assert.equal((await runApproval({ workspace_id: WS_ID, agent: "web", product: "shopify", tool: "SHOPIFY_UPDATE_PAGE", input: { page_id: "42", published: true } }, s.deps)).ok, true);
-  assert.deepEqual(s.c.ran.at(-1)!.args, { page_id: "42", published: true });
-  for (const tool of ["SHOPIFY_DELETE_PAGE", "SHOPIFY_CREATE_PRODUCT", "SHOPIFY_CREATE_ORDER"]) {
-    assert.equal((await runApproval({ workspace_id: WS_ID, agent: "web", product: "shopify", tool, input: {} }, s.deps)).ok, false, tool);
-  }
-  // Only Archon changes things on Shopify; Alexander only reads.
-  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: "chief", product: "shopify", tool: "SHOPIFY_UPDATE_PAGE", input: { page_id: "42" } }, s.deps), { ok: false, text: "This teammate can't make this change any more." });
-});
-
-test("direct apps: WordPress is Morning Telos's own connection, in the Website group, for Archon, never a Composio toolkit", () => {
-  assert.deepEqual(DIRECT_APPS.map((a) => [a.id, a.name, a.group, a.forAgents]), [["wordpress", "WordPress", "website", ["web"]]]);
-  assert.doesNotMatch(DIRECT.wordpress.blurb, /[–—]/);
-  assert.equal(isToolkit("wordpress"), false);
-  assert.equal(isAppId("wordpress"), true);
-  assert.equal(isAppId("shopify"), true);
-  assert.equal(isAppId("constructor"), false);
-  assert.equal(appName("wordpress"), "WordPress");
-  assert.equal(appName("wordpress_com"), "WordPress.com");
-  assert.equal(groupOf("wordpress"), "website");
-  assert.equal(groupOf("gmail"), "mail");
-  assert.equal(groupOf("nope"), undefined);
-  assert.equal(toolkitOf("WordPress"), null, "WordPress isn't run through app_action");
-  assert.equal(changesApps("web"), true);
-});
-
-test("notConnected with a direct app: it counts for its group and connects without Composio", () => {
-  const kits = ["framer", "shopify"];
-  assert.deepEqual(notConnected(kits, [], true, ["wordpress"]), ["Website (connect Framer, Shopify or WordPress in Settings, Apps)"]);
-  assert.deepEqual(notConnected(kits, ["wordpress"], true, ["wordpress"]), []);
-  assert.deepEqual(notConnected(kits, ["shopify"], true, ["wordpress"]), []);
-  // Composio off: the Composio apps can't connect, but WordPress still can.
-  assert.deepEqual(notConnected(kits, [], false, ["wordpress"]), ["Framer or Shopify (connecting apps isn't ready yet, so do the work here in chat)", "Website (connect WordPress in Settings, Apps)"]);
-  assert.deepEqual(notConnected(kits, ["wordpress"], false, ["wordpress"]), []);
-  assert.deepEqual(notConnected([], [], true, ["wordpress"]), ["Website (connect WordPress in Settings, Apps)"]);
-  // Before: unchanged without direct apps.
-  assert.deepEqual(notConnected(["gmail"], [], false), ["Gmail (connecting apps isn't ready yet, so do the work here in chat)"]);
-});
-
-test("Archon with Composio off but WordPress connected: no line telling him to connect a site builder", async () => {
-  const s = builderSetup({ rows: [], direct: ["wordpress"] });
-  s.deps.on = false;
-  assert.deepEqual(await appToolSource(s.deps)(ctx("web")), { tools: [], missing: [] });
-  const none = builderSetup({ rows: [], direct: [] });
-  none.deps.on = false;
-  assert.deepEqual((await appToolSource(none.deps)(ctx("web"))).missing, [
-    "Framer, Webflow, WordPress.com or Shopify (connecting apps isn't ready yet, so do the work here in chat)",
-    "Website (connect WordPress in Settings, Apps)",
-  ]);
-  // A direct app list that fails is read as none, and never stops the app tools.
-  const broken = builderSetup({ rows: ["framer"] });
-  broken.deps.direct = async () => {
-    throw new Error("db down");
-  };
-  assert.equal((await appToolSource(broken.deps)(ctx("web"))).tools.length, 2);
-});
 
 // ─────────────── notes and files, projects, bookkeeping and ads (047_more_apps.sql) ───────────────
 
@@ -920,15 +653,15 @@ test("more apps: each lists a few real Composio actions, not deprecated; every o
   blocked.forEach(([toolkit, slug]) => assert.equal(kindOf(toolkit, { slug, name: slug, description: "", tags: [] }).kind, "blocked", slug));
 });
 
-test("more apps: in their own groups on the Apps page, before Website; the team uses them when connected and never nags to connect them", () => {
+test("more apps: in their own groups on the Apps page; the team uses them when connected and never nags to connect them", () => {
   assert.deepEqual(
     GROUPS.map((g) => g.id),
-    ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "ads", "website"],
+    ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "ads"],
   );
   assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Meeting notes", "Notes and files", "Projects and tasks", "Bookkeeping", "Ads and Facebook"]);
   assert.deepEqual(MORE_APPS.map((t) => groupOf(t)), ["files", "files", "files", "projects", "projects", "projects", "books", "ads", "ads", "ads"]);
   MORE_APPS.forEach((t) => assert.equal(isExtra(t), true, t));
-  ["gmail", "hubspot", "framer"].forEach((t) => assert.equal(isExtra(t), false, t));
+  ["gmail", "hubspot", "zendesk"].forEach((t) => assert.equal(isExtra(t), false, t));
   // Midas with nothing connected is told about email, calendar and CRM, not Sheets or QuickBooks.
   assert.deepEqual(notConnected(access("sales").toolkits, [], true), [
     "Email (connect Gmail or Outlook in Settings, Apps)",
@@ -972,7 +705,7 @@ test("appArgs: a Meta change can only pause or restart, a Google Ads batch can o
 });
 
 test("more apps on the team: Leo's ad change and Midas's invoice wait for the owner and run as checked; Alexander only reads", async () => {
-  const s = builderSetup({ rows: [...MORE_APPS], tools: { ...MORE, gmail: [] } });
+  const s = appSetup({ rows: [...MORE_APPS], tools: { ...MORE, gmail: [] } });
   const leo = await s.source(ctx("social"));
   const enumOf = (tools: ToolDef[]) => (tool(tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } }).properties.app.enum;
   assert.deepEqual(enumOf(leo.tools), ["metaads", "googleads", "facebook"]);

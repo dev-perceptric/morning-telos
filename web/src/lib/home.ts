@@ -93,18 +93,16 @@ export function showSlackBanner(s: { canConnect: boolean; slackReady: boolean; s
 
 export const MAIL_APPS = ["gmail", "outlook"] as const;
 export const CALENDAR_APPS = ["googlecalendar", "calendly"] as const;
-/** Site builders connected through the apps page. "wordpress" is a self-hosted site, connected directly. */
-export const SITE_APPS = ["wordpress", "shopify", "framer", "webflow", "wordpress_com"] as const;
 
 export type SetupRow = {
-  key: "social" | "email" | "calendar" | "website";
+  key: "social" | "email" | "calendar";
   title: string;
   text: string;
   /** App logos on the row, first one biggest. */
   logos: string[];
   /**
    * What Connect does: open the social accounts' connect page, open one app's sign-in (one button per app), or go
-   * to Settings, Apps (a self-hosted WordPress site needs its address typed there).
+   * to a page of the app.
    */
   connect: { kind: "social" } | { kind: "apps"; apps: string[] } | { kind: "page"; path: string };
 };
@@ -119,14 +117,12 @@ export type SetupState = {
   connected: readonly string[];
   /** Apps this server can connect right now. */
   connectable: readonly string[];
-  /** A self-hosted WordPress site is connected. */
-  wordpress: boolean;
 };
 
 /** Home's Finish setup rows: what's left to connect, in order. Done rows are left out, so empty hides the section. */
 export function finishSetup(s: SetupState): SetupRow[] {
   if (!s.canConnect) return [];
-  const has = (apps: readonly string[]) => apps.some((a) => s.connected.includes(a) || (a === "wordpress" && s.wordpress));
+  const has = (apps: readonly string[]) => apps.some((a) => s.connected.includes(a));
   const ready = (apps: readonly string[]) => apps.filter((a) => s.connectable.includes(a));
   const out: SetupRow[] = [];
   if (!s.socialAccounts)
@@ -135,8 +131,6 @@ export function finishSetup(s: SetupState): SetupRow[] {
     out.push({ key: "email", title: "Connect your email", text: "Gmail or Outlook, so Cyrus, Midas and Irene can work in your inbox.", logos: [...MAIL_APPS], connect: { kind: "apps", apps: ready(MAIL_APPS) } });
   if (!has(CALENDAR_APPS) && ready(CALENDAR_APPS).length)
     out.push({ key: "calendar", title: "Connect your calendar", text: "Google Calendar or Calendly, so Cleo can book meetings for you.", logos: [...CALENDAR_APPS], connect: { kind: "apps", apps: ready(CALENDAR_APPS) } });
-  if (!has(SITE_APPS))
-    out.push({ key: "website", title: "Connect your website builder", text: "WordPress, Shopify, Framer or Webflow, so Archon can build pages for you.", logos: ["wordpress", "shopify", "framer", "webflow"], connect: { kind: "page", path: "/integrations" } });
   return out;
 }
 

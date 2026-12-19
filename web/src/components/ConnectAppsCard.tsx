@@ -52,7 +52,6 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
   const [waiting, setWaiting] = useState("");
   const [done, setDone] = useState<string[]>([]);
   const [sent, setSent] = useState(false);
-  const [site, setSite] = useState("");
   const [error, setError] = useState("");
 
   const ticked = card.apps.map((a) => a.app).filter((a) => !unticked.includes(a) && open(a) && !done.includes(a));
@@ -100,7 +99,7 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
     try {
       // Social accounts are picked on their own screen, in a new tab.
       if (app === "social") window.open("/settings/social", "_blank", "noopener");
-      else await openConnectTab(sb, ws.id, app, site);
+      else await openConnectTab(sb, ws.id, app);
       setWaiting(app);
     } catch (e) {
       setError(message(e));
@@ -132,7 +131,6 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
               <span className="capp-m">
                 <b>{connectName(a.app)}</b>
                 <small className="wrap">{a.why}</small>
-                {a.app === "wordpress" && canAct ? <input className="inp aconn-site" aria-label="Your WordPress site's address" placeholder="yoursite.com" value={site} onChange={(e) => setSite(e.target.value)} /> : null}
               </span>
               <span className="faces" aria-label={users.length ? `Used by ${users.map((k) => AGENTS[k].god).join(", ")}` : undefined}>
                 {users.slice(0, MAX_FACES).map((k) => (
@@ -142,7 +140,7 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
               </span>
               {pill ? <span className={`pillst ${pill.tone}`}>{pill.text}</span> : null}
               {canAct && !pill ? (
-                <button type="button" className="btn sm" disabled={!!waiting || (a.app === "wordpress" && !site.trim())} onClick={() => connect(a.app)}>
+                <button type="button" className="btn sm" disabled={!!waiting} onClick={() => connect(a.app)}>
                   Connect
                 </button>
               ) : null}
@@ -154,7 +152,7 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
       {!answered && anyAllowed ? (
         <div className="acard-b">
           {next ? (
-            <button type="button" className="btn primary sm" disabled={!!waiting || (next === "wordpress" && !site.trim())} onClick={() => connect(next)}>
+            <button type="button" className="btn primary sm" disabled={!!waiting} onClick={() => connect(next)}>
               {done.length ? `Next: ${connectName(next)}` : "Continue"}
             </button>
           ) : null}

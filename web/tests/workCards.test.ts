@@ -1,27 +1,24 @@
 // The work cards (src/lib/cards.ts WORK_KINDS): each teammate shows their own work in the chat. The strict schema and
 // its limits, URLs and links, what the buttons send, reading quotes and docs from their approvals, show_card's checks
 // that every approval is real and of the right kind, the tools that show a card on their own (app_action for quotes and
-// docs, save_campaign, publish_site), the screens and the prompts. Fakes only: nothing reaches Supabase or any app.
+// docs, save_campaign), the screens and the prompts. Fakes only: nothing reaches Supabase or any app.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { systemPrompt, type TeamWorkspace, type ToolContext } from "../src/lib/agentLoop.ts";
 import { campaignTools, previewText, type CampaignToolDeps } from "../src/lib/campaignTools.ts";
-import { approvalCard, cardTools, CARD_RESULTS, PAGE_PRODUCTS, type ApprovalFace, type CardToolDeps } from "../src/lib/cardTools.ts";
+import { approvalCard, cardTools, CARD_RESULTS, type ApprovalFace, type CardToolDeps } from "../src/lib/cardTools.ts";
 import {
   bookText,
-  builderOf,
   campaignRequest,
   CARD_KINDS,
   CARD_LINKS,
   cardsNote,
   costPer,
   docWords,
-  editPageText,
   followUpText,
   INTERNAL_NAMES,
   LIMITS,
-  previewUrl,
   quoteWords,
   readCard,
   SHOW_KINDS,
@@ -30,9 +27,7 @@ import {
   writeToText,
   type Card,
 } from "../src/lib/cards.ts";
-import { SITE_PRODUCT } from "../src/lib/sites/publish.ts";
 import { AGENTS, ORDER, WORK_CARDS, type AgentKey } from "../src/lib/team.ts";
-import { WP_PRODUCT } from "../src/lib/wordpress/tools.ts";
 
 const WS: TeamWorkspace = { id: "11111111-2222-4333-8444-555555555555", name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: null, period_start: null };
 const THREAD = "aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee";
@@ -63,7 +58,6 @@ const GOOD: Record<(typeof WORK_KINDS)[number], Record<string, unknown>> = {
   campaign_preview: { kind: "campaign_preview", campaign_id: CAMPAIGN, subject: "Fresh bread on Fridays", preview_text: "Hi there", body: "Hi {{first_name}},\nFridays are back.", list: "Customers", people: 212 },
   ad_results: { kind: "ad_results", rows: [{ campaign: "Winter promo", network: "meta", spend: 120, clicks: 340, results: 12, result_label: "leads", trend: [2, 3, 5, 2], approval_id: 9 }, { campaign: "Search", network: "google", spend: 50, clicks: 20, results: 0, actions: [{ label: "Pause it", message: "Pause the Search campaign." }] }] },
   visibility: { kind: "visibility", score: 23.5, change: -2, period: "last 30 days", trend: [20, 22, 25, 23.5], competitors: [{ name: "Crumb Co", score: 41 }] },
-  page_preview: { kind: "page_preview", approval_id: 10, page_title: "Roof repair", changed: "New page with prices and a Book button.", path: "/roof-repair" },
   summary: { kind: "summary", rows: [{ label: "Approvals waiting", value: "3", link: "approvals" }, { label: "Meetings today", value: "2", detail: "First at 10 AM", action: { label: "Prep me", message: "Prep me for today's meetings." } }] },
 };
 
@@ -76,7 +70,6 @@ const VIEW_NAME: Record<(typeof WORK_KINDS)[number], string> = {
   campaign_preview: "CampaignPreview",
   ad_results: "AdResults",
   visibility: "Visibility",
-  page_preview: "PagePreview",
   summary: "Summary",
 };
 
@@ -131,34 +124,8 @@ test("bad work cards are refused with the reason", () => {
   no({ kind: "visibility", score: 140 }, /score: must be at most 100/);
   no({ kind: "summary", rows: [{ label: "A", value: "1", link: "https://evil.example" }] }, /link: must be one of approvals/);
   no({ kind: "summary", rows: [{ label: "A", value: "1", link: "settings" }] }, /link: must be one of/);
-  no({ ...GOOD.page_preview, path: undefined }, /needs path .* or url/);
-  no({ ...GOOD.page_preview, url: "https://acme.framer.app/x" }, /give path or url, not both/);
-  no({ ...GOOD.page_preview, path: "about" }, /path: must be a page's path/);
-  no({ ...GOOD.page_preview, path: "/a b" }, /path: must be a page.s path/);
-  no({ ...GOOD.page_preview, path: "//evil.example" }, /path: must be a page's path/);
-  no({ ...GOOD.page_preview, path: undefined, url: "https://evil.example/page" }, /url: must be an https preview link/);
-});
-
-test("page previews frame only a site builder's https preview host", () => {
-  for (const good of ["https://acme.framer.app/", "https://acme.framer.website/about", "https://acme-1.webflow.io/blog/x", "https://shop.myshopify.com/pages/a?preview_theme_id=1", "https://acme.wordpress.com/?p=3&preview=true"]) assert.ok(previewUrl(good), good);
-  for (const bad of [
-    "http://acme.framer.app/",
-    "https://framer.app/",
-    "https://acme.framer.app.evil.example/",
-    "https://evilframer.app/",
-    "https://user:pw@acme.framer.app/",
-    "https://acme.framer.app:8443/",
-    "javascript:alert(1)",
-    "data:text/html,<script>alert(1)</script>",
-    "https://lopezplumbing.com/?p=3&preview=true",
-    "//acme.framer.app/",
-    "not a url",
-    `https://acme.framer.app/${"a".repeat(LIMITS.url)}`,
-    42,
-  ])
-    assert.equal(previewUrl(bad), null, String(bad));
-  const c = as(ok({ ...GOOD.page_preview, path: undefined, url: "https://acme.framer.app/roof" }, "web"), "page_preview");
-  assert.deepEqual([c.path, c.url], [null, "https://acme.framer.app/roof"]);
+  // Page previews went with website building: the kind is no longer known.
+  no({ kind: "page_preview", approval_id: 10, page_title: "Roof repair", changed: "New page.", path: "/roof-repair" }, /kind: must be one of/);
 });
 
 test("work card text stays plain text and never names the services behind the team", () => {
@@ -179,8 +146,7 @@ test("work card buttons send plain messages, and only to our own routes and page
   assert.equal(writeToText({ name: "Sam Lee", company: "Lee Roofing" }), "Write to Sam Lee at Lee Roofing.");
   assert.equal(writeToText({ name: "Ana", company: null }), "Write to Ana.");
   assert.equal(followUpText("Intro"), 'Draft the follow-up email for "Intro".');
-  assert.equal(editPageText("Roof repair"), "I want to change the Roof repair page.");
-  for (const t of [bookText("a", "b"), writeToText({ name: "a", company: null }), followUpText("a"), editPageText("a")]) assert.doesNotMatch(t, /—/);
+  for (const t of [bookText("a", "b"), writeToText({ name: "a", company: null }), followUpText("a")]) assert.doesNotMatch(t, /—/);
   assert.deepEqual(campaignRequest("ws-1", CAMPAIGN, "test"), { path: "/api/work/email", body: { workspaceId: "ws-1", action: "test", campaignId: CAMPAIGN } });
   assert.deepEqual(campaignRequest("ws-1", CAMPAIGN, "schedule").body.action, "schedule");
   for (const path of Object.values(CARD_LINKS)) assert.match(path, /^\/[a-z/]+$/, "links are our own pages");
@@ -231,7 +197,6 @@ test("approvalCard: a QuickBooks quote or a Notion or Drive page shows as its pr
   assert.equal(approvalCard({ id: 7, product: "quickbooks", tool: "QUICKBOOKS_CREATE_CUSTOMER", input: { Line: [{ Amount: 1, Description: "x" }] } }, "sales"), null);
   assert.equal(approvalCard({ id: 8, product: "gmail", tool: "GMAIL_SEND_EMAIL", input: { body: "x" } }, "sales"), null);
   assert.equal(approvalCard({ id: 9, product: "notion", tool: "NOTION_CREATE_NOTION_PAGE", input: { title: "x" } }, "support"), null, "no words: no card");
-  assert.deepEqual([PAGE_PRODUCTS.site, PAGE_PRODUCTS.wordpress], [SITE_PRODUCT, WP_PRODUCT]);
 });
 
 // ─────────────── show_card checks every approval ───────────────
@@ -260,9 +225,8 @@ test("show_card: each work card's approvals must be saved in this chat and be th
     ap(7, "quickbooks", "QUICKBOOKS_CREATE_ESTIMATE", { CustomerRef: { name: "Lee Roofing" }, Line: [{ Amount: 900, Description: "New roof" }], TotalAmt: 900 }),
     ap(8, "notion", "NOTION_CREATE_NOTION_PAGE", { title: "Shipping FAQ", markdown: "The real words." }),
     ap(9, "metaads", "METAADS_UPDATE_CAMPAIGN"),
-    ap(10, "site", "publish_site"),
+    ap(10, "slack", "SLACK_SEND_MESSAGE"),
     ap(11, "googlecalendar", "GOOGLECALENDAR_CREATE_EVENT"),
-    ap(12, "framer", "FRAMER_PUBLISH"),
   ]);
   // Good ones.
   const leads = await show("sales", GOOD.lead_list);
@@ -273,8 +237,6 @@ test("show_card: each work card's approvals must be saved in this chat and be th
   const doc = as((await show("support", GOOD.doc_preview)).cards![0], "doc_preview");
   assert.equal(doc.body, "The real words.");
   assert.equal((await show("social", GOOD.ad_results)).isError, undefined);
-  assert.equal((await show("web", GOOD.page_preview)).isError, undefined);
-  assert.equal((await show("web", { ...GOOD.page_preview, approval_id: 12, path: undefined, url: "https://acme.framer.app/roof" })).isError, undefined);
   const times = await show("forms", { ...GOOD.times, approval_id: 11, app: "calendly" });
   assert.equal(times.isError, undefined);
   assert.equal(as(times.cards![0], "times").app, "googlecalendar", "the logo is the approval's own app");
@@ -287,9 +249,8 @@ test("show_card: each work card's approvals must be saved in this chat and be th
     ["sales", { ...GOOD.quote_preview, approval_id: 4 }, /isn't a QuickBooks quote or invoice/],
     ["support", { ...GOOD.doc_preview, approval_id: 7 }, /isn't a Notion or Google Drive page/],
     ["social", { kind: "ad_results", rows: [{ campaign: "A", network: "meta", spend: 1, approval_id: 10 }] }, /rows\[0\]: approval #10 isn't a change to an ad campaign/],
-    ["web", { ...GOOD.page_preview, approval_id: 9 }, /isn't a change to the website/],
     ["forms", { ...GOOD.times, approval_id: 9 }, /isn't an invite/],
-    ["web", { ...GOOD.page_preview, approval_id: 99 }, /approval #99 isn't one saved in this chat/],
+    ["forms", { ...GOOD.times, approval_id: 99 }, /approval #99 isn't one saved in this chat/],
     ["email", GOOD.campaign_preview, /kind: must be one of/],
   ];
   for (const [agent, input, why] of refused) {
@@ -349,28 +310,13 @@ test("work card logos and icons: only known apps, and summary rows get an icon f
   const rows = as(ok({ kind: "summary", rows: [{ label: "A", value: "1", link: "approvals" }, { label: "B", value: "2" }, { label: "C", value: "3", link: "leads", icon: "money" }] }, "chief"), "summary").rows;
   assert.deepEqual(rows.map((r) => r.icon), ["approvals", "chart", "money"]);
   no({ kind: "summary", rows: [{ label: "A", value: "1", icon: "rocket" }] }, /icon: must be one of/);
-  assert.equal(builderOf("https://acme.framer.app/roof"), "framer");
-  assert.equal(builderOf("https://acme.webflow.io/"), "webflow");
-  assert.equal(builderOf("https://acme.myshopify.com/"), "shopify");
-  assert.equal(builderOf("https://acme.wordpress.com/?p=3"), "wordpress_com");
-  assert.equal(builderOf("https://evil.example/"), null);
-  assert.equal(builderOf(null), null);
 });
 
 // ─────────────── screens and prompts ───────────────
 
-test("the work card screens: plain text, sandboxed frames of allowed pages only, and buttons only through our routes", () => {
+test("the work card screens: plain text, no frames, and buttons only through our routes", () => {
   const src = readFileSync(new URL("../src/components/WorkCards.tsx", import.meta.url), "utf8");
-  assert.doesNotMatch(src, /dangerouslySetInnerHTML|innerHTML|\bfetch\(/);
-  const frames = [...src.matchAll(/<iframe[^>]*>/g)].map((m) => m[0]);
-  assert.equal(frames.length, 2);
-  for (const f of frames) {
-    assert.match(f, /sandbox="allow-scripts"/, "scripts only, never with the app's origin");
-    assert.doesNotMatch(f, /allow-same-origin/);
-    assert.match(f, /src=\{url\}|srcDoc=\{html\}/);
-  }
-  assert.match(src, /const url = card\.url \? previewUrl\(card\.url\) : null/, "checked again on screen");
-  assert.match(src, /rel="noopener noreferrer"/);
+  assert.doesNotMatch(src, /dangerouslySetInnerHTML|innerHTML|\bfetch\(|<iframe/);
   for (const k of WORK_KINDS) assert.match(src, new RegExp(`\\b${k}: \\(`), `${k} has a view`);
   for (const k of WORK_KINDS) {
     const view = src.slice(src.indexOf(`function ${VIEW_NAME[k]}(`));
@@ -381,7 +327,7 @@ test("the work card screens: plain text, sandboxed frames of allowed pages only,
 });
 
 test("every teammate's prompt says how to show their work, naming their card", () => {
-  const kind: Record<AgentKey, string> = { chief: "summary card", sales: "lead_list", support: "doc_preview", forms: "times card", email: "campaign_preview", social: "ad_results", seo: "visibility card", web: "page_preview" };
+  const kind: Record<AgentKey, string> = { chief: "summary card", sales: "lead_list", support: "doc_preview", forms: "times card", email: "campaign_preview", social: "ad_results", seo: "visibility card", web: "summary card" };
   for (const k of ORDER) {
     assert.ok(WORK_CARDS[k].includes(kind[k]), `${AGENTS[k].god}: ${kind[k]}`);
     assert.doesNotMatch(WORK_CARDS[k], /[—–]/);

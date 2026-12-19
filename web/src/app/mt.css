@@ -1245,47 +1245,6 @@ p.trust-err{margin-top:8px}
 .po-nets img{width:18px;height:18px;border-radius:999px;box-shadow:0 0 0 2px var(--surface)}
 .po-nets img+img{margin-left:-5px}
 .po-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
-.site-prev{margin-bottom:32px}
-.site-name{font-size:15px;font-weight:600}
-.site-url{font-size:13px;color:var(--ink-2);text-decoration:underline;text-underline-offset:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:260px}
-.site-stats{font-size:13.5px;color:var(--ink-2);margin-top:6px}
-.site-pick{height:32px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:13px;color:var(--ink)}
-.site-frame{border-radius:var(--r);box-shadow:inset 0 0 0 1px var(--line);background:var(--sunk);padding:12px;display:flex;justify-content:center}
-.site-frame iframe{display:block;width:100%;height:min(72vh,760px);border:0;border-radius:10px;background:#fff;box-shadow:var(--sh),0 0 0 1px var(--line)}
-.site-frame.phone iframe{width:390px;max-width:100%;border-radius:24px}
-.site-bookings{margin:0 0 24px}
-.site-bookings h3{font-size:15px;font-weight:600;margin:0 0 10px}
-.site-bookings .row{flex-wrap:wrap}
-.site-bookings .main small{white-space:normal}
-.site-bookings-act{display:flex;gap:8px}
-.site-photos{margin-top:16px;padding:18px;display:flex;flex-direction:column;gap:12px;font-size:14px;color:var(--ink-2)}
-.site-photos p{margin:2px 0 0}
-.site-photos-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.site-photos-grid li{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--ink-3)}
-.site-photos-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:var(--sunk)}
-.site-photos-grid span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.site-photos-grid .btn{align-self:flex-start}
-.site-photos-add{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.site-photos-add .inp{flex:1 1 260px;max-width:420px}
-.site-domain{margin-top:16px;padding:18px;display:flex;flex-direction:column;gap:12px;font-size:14px;color:var(--ink-2)}
-.site-domain .po-bar{margin:0}
-.site-domain p{margin:0}
-.site-domain-form,.site-domain-steps,.site-domain-live{display:flex;flex-direction:column;gap:12px}
-.site-domain-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.site-domain-row .inp{flex:1 1 260px;max-width:420px}
-.site-domain .seg{flex-wrap:wrap;align-self:flex-start}
-.site-domain-how{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
-.site-domain-table{overflow-x:auto;border-radius:12px;box-shadow:inset 0 0 0 1px var(--line)}
-.site-domain-table table{width:100%;border-collapse:collapse;min-width:520px}
-.site-domain-table th{text-align:left;font-size:12.5px;font-weight:500;color:var(--ink-3);padding:10px 14px}
-.site-domain-table td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:middle}
-.site-domain-table code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;word-break:break-all;color:var(--ink);margin-right:6px}
-.site-domain-fix{font-weight:600;color:var(--red)}
-.site-domain-confirm{padding:14px 16px;border-radius:12px;background:var(--sunk);display:flex;flex-direction:column;gap:10px}
-.site-new{display:flex;align-items:center;gap:14px;padding:18px;margin-bottom:24px}
-.site-new .main{display:flex;flex-direction:column;gap:4px;flex:1;font-size:14px;color:var(--ink-2)}
-.site-new .main b{color:var(--ink);font-weight:600}
-@media (max-width:640px){.site-new{flex-wrap:wrap}}
 .po-nav{display:flex;align-items:center;gap:4px;margin-right:auto}
 .po-nav b{font-size:15px;font-weight:600;padding:0 6px;min-width:150px}
 .po-cal{border-radius:var(--r);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
@@ -1426,12 +1385,6 @@ p.trust-err{margin-top:8px}
 @media (max-width:860px){.goal-r{width:100%;justify-content:flex-start;padding-left:48px}}
 
 /* ─────────────── Archon's Pages tab (src/components/Pages.tsx) ─────────────── */
-.webprev{border-radius:var(--r);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
-.webprev .wp-bar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--sunk);font-size:12.5px;color:var(--ink-3)}
-.webprev .wp-bar img{width:16px;height:16px}
-.webprev .pg-in{padding:20px}
-.webprev h3{font-size:20px;font-weight:600;line-height:1.3;margin-bottom:8px;overflow-wrap:break-word}
-.webprev p{font-size:13.5px;line-height:1.6;color:var(--ink-2);overflow-wrap:break-word}
 .lg-img img{width:20px;height:20px;object-fit:contain}
 
 /* ─────────────── Irene's Inbox tab (src/components/Inbox.tsx) ─────────────── */

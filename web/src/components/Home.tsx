@@ -42,7 +42,6 @@ type AppsList = {
   on: boolean;
   connectable: string[];
   connections: { toolkit: string; status: string }[];
-  wordpress?: { status: string } | null;
 };
 
 /** What Home needs to know about the workspace: its apps (owners and admins), its social accounts and its kind of business. */
@@ -63,7 +62,6 @@ function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
               on: false,
               connectable: [],
               connections: [],
-              wordpress: null,
             }),
         );
     sb.from("social_channels")
@@ -171,7 +169,6 @@ export function Home({
           socialAccounts: social,
           connected,
           connectable: apps.on ? apps.connectable : [],
-          wordpress: Boolean(apps.wordpress),
         })
       : [];
   const suggested = suggestedUseCases(industry);
