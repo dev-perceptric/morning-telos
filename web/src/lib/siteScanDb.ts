@@ -6,10 +6,16 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import type { FoundBrand } from "./brand.ts";
 import { fetchCss, learnBrandJob, type BrandDeps } from "./brandScan.ts";
 import type { Handler } from "./jobs.ts";
+import { meterCall } from "./aiUsageDb.ts";
 import { fetchPage } from "./siteFetch.ts";
+import { FALLBACK_BETA, SERVER_FALLBACK } from "./models.ts";
 import { scanWebsite, usageRow, type AiUsage, type AskClaude } from "./siteScan.ts";
 
-type MessagesClient = { messages: { create: (body: Anthropic.MessageCreateParamsNonStreaming) => Promise<Anthropic.Message> } };
+type MessagesClient = {
+  messages: { create: (body: Anthropic.MessageCreateParamsNonStreaming) => Promise<Anthropic.Message> };
+  /** The beta endpoint, for the server-side refusal fallback. A client without it sends every call to `messages`. */
+  beta?: { messages: { create: (body: Anthropic.Beta.MessageCreateParamsNonStreaming) => Promise<Anthropic.Beta.BetaMessage> } };
+};
 
 /** A hiccup worth trying again: rate limited, overloaded, a server error or the network. */
 export function retryableClaudeError(e: unknown): boolean {
@@ -21,13 +27,15 @@ export function retryableClaudeError(e: unknown): boolean {
 export function askWith(client: MessagesClient): AskClaude {
   return async ({ model, system, user, schema, maxTokens }) => {
     try {
-      const res = await client.messages.create({
+      const body = {
         model,
         max_tokens: maxTokens,
         system,
-        messages: [{ role: "user", content: user }],
-        output_config: { effort: "low", format: { type: "json_schema", schema } },
-      });
+        messages: [{ role: "user" as const, content: user }],
+        output_config: { effort: "low" as const, format: { type: "json_schema" as const, schema } },
+      };
+      // A model with the server-side fallback runs a declined request again on a fallback model in the same call.
+      const res = client.beta && SERVER_FALLBACK.has(model) ? await client.beta.messages.create({ ...body, betas: [FALLBACK_BETA], fallbacks: "default" }) : await client.messages.create(body);
       // A response can start with thinking blocks, so read the text blocks by type.
       const text = res.content.map((b) => (b.type === "text" ? b.text : "")).join("");
       return { text, stopReason: res.stop_reason ?? null, model: res.model, usage: res.usage };
@@ -37,12 +45,11 @@ export function askWith(client: MessagesClient): AskClaude {
   };
 }
 
-/** The AI meter for the scan's one Claude call: a row in ai_usage, so it counts against the month's allowance.
+/** The AI meter for the scan's one Claude call: a row in ai_usage, paid from the month's credits, then top-ups.
  *  A failed write is logged and never fails the scan. */
 function meterWith(db: SupabaseClient) {
   return async (u: AiUsage): Promise<void> => {
-    const { error } = await db.from("ai_usage").insert(usageRow(u));
-    if (error) warn(`AI usage for the website scan of workspace ${u.workspaceId} wasn't saved: ${error.message}`);
+    await meterCall(db, usageRow(u)).catch((e: Error) => warn(`AI usage for the website scan of workspace ${u.workspaceId} wasn't saved: ${e.message}`));
   };
 }
 

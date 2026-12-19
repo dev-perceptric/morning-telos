@@ -214,6 +214,28 @@ test("askWith sends Haiku a structured-output request and reads only the text bl
   });
 });
 
+test("askWith turns on the server-side refusal fallback for the notes model, through the beta endpoint", async () => {
+  const plain: unknown[] = [];
+  const beta: Record<string, unknown>[] = [];
+  const reply = (model: string) => ({ model, stop_reason: "end_turn", usage: { input_tokens: 1, output_tokens: 1 }, content: [{ type: "text", text: "{}" }] });
+  const client = {
+    messages: { create: async (body: Anthropic.MessageCreateParamsNonStreaming) => (plain.push(body), reply(body.model) as unknown as Anthropic.Message) },
+    beta: { messages: { create: async (body: Anthropic.Beta.MessageCreateParamsNonStreaming) => (beta.push(body as unknown as Record<string, unknown>), reply("claude-sonnet-5") as unknown as Anthropic.Beta.BetaMessage) } },
+  };
+  const ask = askWith(client);
+  const out = await ask({ model: "claude-sonnet-5-5", system: "S", user: "U", schema: {}, maxTokens: 10 });
+  // The served model comes back, so the meter prices the fallback's tokens.
+  assert.equal(out.model, "claude-sonnet-5");
+  assert.equal(plain.length, 0);
+  assert.deepEqual(beta[0].betas, ["server-side-fallback-2026-07-01"]);
+  assert.equal(beta[0].fallbacks, "default");
+  assert.equal("thinking" in beta[0], false);
+  // A model with no server-side fallback stays on the plain endpoint.
+  await ask({ model: "claude-haiku-5-5", system: "S", user: "U", schema: {}, maxTokens: 10 });
+  assert.equal(plain.length, 1);
+  assert.equal(beta.length, 1);
+});
+
 test("Claude errors: rate limits, overload, server errors and the network retry; bad requests and keys don't", async () => {
   const h = new Headers();
   assert.equal(retryableClaudeError(new Anthropic.RateLimitError(429, {}, "slow down", h)), true);

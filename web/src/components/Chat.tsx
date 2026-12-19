@@ -17,7 +17,7 @@ import { hideNames, storedCards, type Card } from "@/lib/cards";
 import { CHECKIN_LABEL } from "@/lib/goals";
 import { parseMarkdown, partialMarkdown, type Block, type Inline, type List, type Table } from "@/lib/markdown";
 import { MODEL_CHOICES, type ModelChoice } from "@/lib/models";
-import { PLANS, type PaidPlan } from "@/lib/plans";
+import { canBuyCredits, effectivePlan, PLANS, type PaidPlan } from "@/lib/plans";
 import { usedNote } from "@/lib/progress";
 import { quickRoute } from "@/lib/router";
 import { checkUpload, UPLOAD_TYPES } from "@/lib/knowledge";
@@ -30,6 +30,7 @@ import { ApprovalCard } from "./Approvals";
 import { AnswerCards, CardsProvider, GoalPin, type CardsEnv } from "./Cards";
 import { Icon, type IconName } from "./icons";
 import { callApi, message, navigate } from "./nav";
+import { BuyCredits } from "./Billing";
 import type { Workspace } from "./Settings";
 import { Empty, ErrorText, Notice, to } from "./ui";
 
@@ -231,7 +232,7 @@ export function ThemeFont({ theme }: { theme: AnswerTheme }) {
 // ─────────────── the message box ───────────────
 
 const MODEL_INFO: Record<ModelChoice, [string, string, string]> = {
-  auto: ["Auto", "Opus 5.5 for everything", "Best"],
+  auto: ["Auto", "Sonnet 5.5 for everything", "Fast"],
   opus: ["Opus 5.5", "Smartest, for plans and research", "Slower"],
   sonnet: ["Sonnet 5.5", "Great writing, quicker", "Fast"],
   haiku: ["Haiku 5.5", "Short tasks and quick answers", "Fastest"],
@@ -1408,7 +1409,7 @@ function ItemView({ item, sb, ws, last, canAgain, onAgain, answer = null }: { it
             {used ? <span>{used}</span> : null}
           </div>
         ) : null}
-        {item.blocked === "expired" || item.blocked === "allowance" ? <PickPlan sb={sb} ws={ws} /> : null}
+        {item.blocked ? <LimitActions blocked={item.blocked} sb={sb} ws={ws} /> : null}
         {!item.blocked && !item.error ? (
           <div className="acts">
             <CopyButton text={item.text} />
@@ -1433,6 +1434,23 @@ function ItemView({ item, sb, ws, last, canAgain, onAgain, answer = null }: { it
       </div>
     </div>
   );
+}
+
+/**
+ * Under a limit message. Out of credits on a paid plan: buy more credits (a top-up). Out of the trial's credits, or
+ * with no plan: pick a plan.
+ */
+export function LimitActions({ blocked, sb, ws }: { blocked: string; sb: SupabaseClient; ws: Workspace }) {
+  if (blocked === "allowance" && canBuyCredits(effectivePlan(ws).plan)) {
+    return (
+      <div className="mt-2">
+        <p className="mb-2 text-[13.5px] font-medium">Buy more credits</p>
+        <BuyCredits sb={sb} ws={ws} small />
+      </div>
+    );
+  }
+  if (blocked === "expired" || blocked === "allowance") return <PickPlan sb={sb} ws={ws} />;
+  return null;
 }
 
 /** Under a limit message: the owner picks a plan (Stripe Checkout); everyone else is told who can. */

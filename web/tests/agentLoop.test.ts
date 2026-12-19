@@ -77,7 +77,7 @@ function fakeClaude(scripts: Partial<Record<AgentKey, (Reply | Error)[]>>) {
   return { client, calls };
 }
 
-function memoryStore(o: { spent?: number; prefs?: Partial<Record<AgentKey, Partial<Pref>>>; history?: StoredMessage[] } = {}) {
+function memoryStore(o: { spent?: number; topup?: number; prefs?: Partial<Record<AgentKey, Partial<Pref>>>; history?: StoredMessage[] } = {}) {
   const messages: NewMessage[] = [];
   const usage: UsageRow[] = [];
   const spendAsked: string[] = [];
@@ -88,6 +88,7 @@ function memoryStore(o: { spent?: number; prefs?: Partial<Record<AgentKey, Parti
     prefs: async () => o.prefs ?? {},
     recordUsage: async (u) => void usage.push(u),
     spendSince: async (since) => (spendAsked.push(since), o.spent ?? 0),
+    ...(o.topup === undefined ? {} : { topupUsd: async () => o.topup! }),
     touchThread: async () => void touched++,
   };
   return { store, messages, usage, spendAsked, touched: () => touched };
@@ -116,6 +117,10 @@ test("no tag: Alexander answers with a cached prompt, medium effort and the refu
   assert.equal(calls.length, 1);
   const p = calls[0].params;
   assert.equal(p.model, MODELS.auto);
+  assert.equal(p.model, "claude-sonnet-5-5");
+  // Sonnet 5.5 answers disabled thinking and a forced tool_choice with a 400, so neither is ever sent.
+  assert.equal("thinking" in p, false);
+  assert.equal("tool_choice" in p, false);
   assert.equal(p.max_tokens, 16000);
   assert.deepEqual(p.output_config, { effort: "medium" });
   assert.deepEqual(p.cache_control, { type: "ephemeral" });
@@ -583,13 +588,13 @@ test("every call writes a usage row with its cost, priced by the model that serv
     workspace_id: "ws-1",
     thread_id: "t-1",
     agent: "chief",
-    model: "claude-opus-5-5",
+    model: "claude-sonnet-5-5",
     input_tokens: 2000,
     output_tokens: 100,
     cache_read_tokens: 0,
     cache_write_tokens: 4000,
-    // 2000 x $4 + 100 x $20 + 4000 x $5 per million
-    cost_usd: 0.03,
+    // 2000 x $2 + 100 x $10 + 4000 x $2.50 per million
+    cost_usd: 0.015,
   });
   assert.equal(r.usage[1].model, "claude-opus-4-8");
   assert.equal(r.usage[1].cost_usd, costOf("claude-opus-4-8", { input: 10, output: 10, cacheRead: 6000, cacheWrite: 0 }));
@@ -615,9 +620,22 @@ test("allowance: a trial that spent its $5 is stopped before Claude is called; u
   assert.equal(r2.said[0].content, CAP_MESSAGES.allowance);
 });
 
+test("top-up credits: the team keeps working after the month's credits run out, and stops when both are used", async () => {
+  const pro: TeamWorkspace = { ...WS, plan: "pro", status: "active" };
+  const ok = fakeClaude({ chief: [say("Sure.")] });
+  await turn("Hi", { client: ok.client, ws: pro, store: memoryStore({ spent: 50, topup: 0.5 }) });
+  assert.equal(ok.calls.length, 1);
+  const over = fakeClaude({});
+  const r = await turn("Hi", { client: over.client, ws: pro, store: memoryStore({ spent: 50.5, topup: 0.5 }) });
+  assert.equal(over.calls.length, 0);
+  assert.equal(r.said[0].content, CAP_MESSAGES.allowance);
+  assert.match(r.said[0].content, /Buy more credits/);
+});
+
 test("allowance: a handoff doesn't run once the turn has used up what was left", async () => {
   const { client, calls } = fakeClaude({
-    chief: [{ content: [toolUse("1", "handoff", { teammate: "Theseus", note: "go" })], stop_reason: "tool_use", usage: { input_tokens: 1_000_000, output_tokens: 0, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } }, say("Passed on.")],
+    // 2M input tokens on Sonnet 5.5 is $4, which with the $1 spent before uses up the trial's $5.
+    chief: [{ content: [toolUse("1", "handoff", { teammate: "Theseus", note: "go" })], stop_reason: "tool_use", usage: { input_tokens: 2_000_000, output_tokens: 0, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } }, say("Passed on.")],
   });
   const r = await turn("Go", { client, store: memoryStore({ spent: 1 }) });
   assert.deepEqual(

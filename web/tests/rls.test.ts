@@ -1524,6 +1524,136 @@ test("ai_spend sums a workspace's AI cost since a time; cost_by_workspace adds i
   }
 });
 
+// ─────────────── AI credits and top-ups (053_ai_credits.sql) ───────────────
+
+/** Runs fn as the server (service_role) in a transaction, then rolls it back unless `keep`. */
+async function asServer<T>(fn: (q: (sql: string, args?: unknown[]) => Promise<pg.QueryResult>) => Promise<T>, keep = false): Promise<T> {
+  await db!.query("begin");
+  try {
+    await db!.query("set local role service_role");
+    const out = await fn((sql, args) => db!.query(sql, args));
+    await db!.query(keep ? "commit" : "rollback");
+    return out;
+  } catch (e) {
+    await db!.query("rollback");
+    throw e;
+  }
+}
+const usageRow = (ws: string, cost: number, o: Record<string, unknown> = {}) => JSON.stringify({ workspace_id: ws, thread_id: null, agent: "chief", model: "claude-sonnet-5-5", input_tokens: 10, output_tokens: 5, cache_read_tokens: 0, cache_write_tokens: 0, cost_usd: cost, ...o });
+
+test("AI credits: balances, the ledger and the four functions are server only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, viewer } = await team("credits-rls");
+  await db.query("select ai_credit_topup($1, 5, 1000, 'cs_rls_1')", [ws]);
+  // Every member, and someone signed out, is refused each of these. Run one at a time: `as` shares one connection.
+  const refused: [string, unknown[], RegExp][] = [
+    ["select * from ai_credit_balances", [], /permission denied/],
+    ["select * from ai_credit_ledger", [], /permission denied/],
+    ["insert into ai_credit_balances (workspace_id, usd) values ($1, 100)", [ws], /permission denied/],
+    ["insert into ai_credit_ledger (workspace_id, kind, usd, ref) values ($1, 'topup', 100, 'cs_fake')", [ws], /permission denied/],
+    ["select ai_topup_balance($1)", [ws], /permission denied for function ai_topup_balance/],
+    ["select ai_credit_topup($1, 100, 20000, 'cs_free')", [ws], /permission denied for function ai_credit_topup/],
+    ["select ai_record_usage($1::jsonb, now(), 1000)", [usageRow(ws, 0)], /permission denied for function ai_record_usage/],
+  ];
+  const checks = [owner, admin, viewer, null].flatMap((u) => refused.map(([sql, args, err]) => ({ u, sql, args, err })));
+  await checks.reduce(
+    (prev, c) => prev.then(() => as(c.u, async (q) => assert.rejects(q(c.sql, c.args), c.err))),
+    Promise.resolve(),
+  );
+  assert.equal(Number((await db.query("select usd from ai_credit_balances where workspace_id = $1", [ws])).rows[0].usd), 5);
+});
+
+test("ai_credit_topup adds a pack once per Checkout session, and nothing for a workspace that is gone", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws } = await team("credits-topup");
+  await asServer(async (q) => {
+    const add = async (usd: number, ref: string, w = ws) => (await q("select ai_credit_topup($1, $2, $3, $4) ok", [w, usd, usd * 200, ref])).rows[0].ok;
+    const balance = async () => Number((await q("select ai_topup_balance($1) usd", [ws])).rows[0].usd);
+    assert.equal(await balance(), 0);
+    assert.equal(await add(5, "cs_a"), true);
+    assert.equal(await add(5, "cs_a"), false);
+    assert.equal(await add(25, "cs_b"), true);
+    assert.equal(await balance(), 30);
+    assert.equal(await add(5, "cs_c", randomUUID()), false);
+    const ledger = (await q("select kind, usd, credits, ref from ai_credit_ledger where workspace_id = $1 order by id", [ws])).rows;
+    assert.deepEqual(ledger, [
+      { kind: "topup", usd: "5.000000", credits: 1000, ref: "cs_a" },
+      { kind: "topup", usd: "25.000000", credits: 5000, ref: "cs_b" },
+    ]);
+    await assert.rejects(q("select ai_credit_topup($1, 0, 0, 'cs_zero')", [ws]), /needs an amount/);
+  });
+});
+
+test("ai_record_usage pays from the month's credits first, then top-ups; ai_spend counts only the month's part", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws } = await team("credits-meter");
+  await asServer(async (q) => {
+    await q("select ai_credit_topup($1, 1, 200, 'cs_meter')", [ws]);
+    const since = new Date(Date.now() - 864e5).toISOString();
+    const record = async (cost: number) => Number((await q("select ai_record_usage($1::jsonb, $2, 2) usd", [usageRow(ws, cost), since])).rows[0].usd);
+    const spend = async () => Number((await q("select ai_spend($1, $2) usd", [ws, since])).rows[0].usd);
+    const balance = async () => Number((await q("select ai_topup_balance($1) usd", [ws])).rows[0].usd);
+    // $1.50 of the month's $2: all from the month.
+    assert.equal(await record(1.5), 0);
+    assert.equal(await spend(), 1.5);
+    assert.equal(await balance(), 1);
+    // $0.80 more: $0.50 left on the month, $0.30 from top-ups.
+    assert.equal(await record(0.8), 0.3);
+    assert.equal(await spend(), 2);
+    assert.equal(await balance(), 0.7);
+    // $1 more: $0.70 from top-ups, the rest stays on the month (now over, so the next turn stops).
+    assert.equal(await record(1), 0.7);
+    assert.equal(await balance(), 0);
+    assert.equal(await spend(), 2.3);
+    // The whole cost is still on each row, for the Anthropic bill and cost_by_workspace.
+    const rows = (await q("select cost_usd, topup_usd from ai_usage where workspace_id = $1 order by id", [ws])).rows;
+    assert.deepEqual(rows, [
+      { cost_usd: "1.500000", topup_usd: "0.000000" },
+      { cost_usd: "0.800000", topup_usd: "0.300000" },
+      { cost_usd: "1.000000", topup_usd: "0.700000" },
+    ]);
+    const spent = (await q("select usd, usage_id is not null linked from ai_credit_ledger where workspace_id = $1 and kind = 'spend' order by id", [ws])).rows;
+    assert.deepEqual(spent, [
+      { usd: "-0.300000", linked: true },
+      { usd: "-0.700000", linked: true },
+    ]);
+    // Calls before the window don't use up this month's credits.
+    await q("insert into ai_usage (workspace_id, model, cost_usd, created_at) values ($1, 'x', 50, now() - interval '40 days')", [ws]);
+    assert.equal(await spend(), 2.3);
+    // A row with no workspace (a deleted one) is saved and takes nothing.
+    assert.equal(Number((await q("select ai_record_usage($1::jsonb, $2, 2) usd", [usageRow("", 0.1, { workspace_id: null }), since])).rows[0].usd), 0);
+  });
+});
+
+test("ai_record_usage: two calls finishing at once can't both spend the same credits", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws } = await team("credits-race");
+  await db.query("select ai_credit_topup($1, 1, 200, 'cs_race')", [ws]);
+  await db.query("insert into ai_usage (workspace_id, model, cost_usd) values ($1, 'x', 0.8)", [ws]);
+  const since = new Date(Date.now() - 864e5).toISOString();
+  const c1 = await connect(dbUrl);
+  const c2 = await connect(dbUrl);
+  try {
+    await Promise.all([c1, c2].map((c) => c.query("begin; set local role service_role")));
+    // The month has $0.20 left of $1. The first call holds the meter until it commits.
+    const first = Number((await c1.query("select ai_record_usage($1::jsonb, $2, 1) usd", [usageRow(ws, 0.3), since])).rows[0].usd);
+    const secondP = c2.query("select ai_record_usage($1::jsonb, $2, 1) usd", [usageRow(ws, 0.3), since]);
+    await new Promise((r) => setTimeout(r, 200));
+    await c1.query("commit");
+    const second = Number((await secondP).rows[0].usd);
+    await c2.query("commit");
+    // The first used the month's $0.20 and $0.10 of top-ups; the second saw the month was used up.
+    assert.equal(first, 0.1);
+    assert.equal(second, 0.3);
+    const spend = Number((await db.query("select ai_spend($1, $2) usd", [ws, since])).rows[0].usd);
+    assert.equal(spend, 1);
+    assert.equal(Number((await db.query("select usd from ai_credit_balances where workspace_id = $1", [ws])).rows[0].usd), 0.6);
+  } finally {
+    await c1.end();
+    await c2.end();
+  }
+});
+
 test("deleting a workspace deletes its chats and settings, and keeps its AI usage without a workspace", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, owner } = await team("chat-gone");

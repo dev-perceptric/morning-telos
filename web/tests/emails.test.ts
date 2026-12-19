@@ -161,10 +161,14 @@ test("day 7 shows the stats, or a nudge when the team has done nothing yet", () 
   assert.doesNotMatch(life[1][1].text, /0 chats/);
 });
 
-test("the AI allowance email rounds the percent and says what happens next", () => {
-  assert.equal(life[5][1].subject, "Your team used 82% of its AI allowance");
+test("the AI credits email rounds the percent and says what happens next", () => {
+  assert.equal(life[5][1].subject, "Your team used 82% of its AI credits");
   assert.match(life[5][1].text, /free trial/);
+  assert.doesNotMatch(life[5][1].text, /buy more credits/i);
   assert.match(life[6][1].text, /Upgrade your plan for more/);
+  // Paid plans can buy top-ups, which never expire.
+  assert.match(life[6][1].text, /buy more credits at any time\. Those never expire/);
+  assert.match(life[6][1].html, /Buy more credits/);
   assert.doesNotMatch(aiAllowanceEmail(owner, { percent: 85, trial: false, top: true }).text, /Upgrade/);
 });
 

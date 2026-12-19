@@ -105,3 +105,15 @@ export async function syncSubscription(db: SupabaseClient, sub: Subscription): P
   if (error) throw new Error(error.message);
   return ws.id;
 }
+
+/**
+ * The workspace's Stripe customer, made the first time it pays for anything (a plan or a top-up). The idempotency key
+ * means two clicks at once still make one customer.
+ */
+export async function customerFor(db: SupabaseClient, ws: { id: string; name: string; stripe_customer_id: string | null }, email: string | undefined): Promise<string> {
+  if (ws.stripe_customer_id) return ws.stripe_customer_id;
+  const made = await stripe<{ id: string }>("POST", "customers", { email, name: ws.name, metadata: { workspace_id: ws.id } }, `customer-${ws.id}`);
+  const { error } = await db.from("workspaces").update({ stripe_customer_id: made.id }).eq("id", ws.id);
+  if (error) throw new Error(error.message);
+  return made.id;
+}

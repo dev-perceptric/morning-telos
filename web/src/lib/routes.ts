@@ -42,7 +42,7 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
       { id: "general", label: "General", icon: "building", sub: "Your business name, website and time zone." },
       { id: "brand", label: "Brand", icon: "palette", sub: "The colors and fonts your team writes in.", need: "editSettings" },
       { id: "members", label: "Members", icon: "team", sub: "The people in this workspace and what they can do." },
-      { id: "billing", label: "Plans & billing", icon: "card", sub: "Your plan and this period's AI use." },
+      { id: "billing", label: "Plans & billing", icon: "card", sub: "Your plan and your AI credits." },
     ],
   },
   {

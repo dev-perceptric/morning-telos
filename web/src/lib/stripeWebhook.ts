@@ -4,6 +4,8 @@
 /** The billing events the webhook route handles (src/app/api/billing/webhook/route.ts). */
 export const WEBHOOK_EVENTS = [
   "checkout.session.completed",
+  // A top-up paid by bank debit is paid later than its Checkout (src/lib/creditTopup.ts).
+  "checkout.session.async_payment_succeeded",
   "customer.subscription.created",
   "customer.subscription.updated",
   "customer.subscription.deleted",

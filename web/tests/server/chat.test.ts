@@ -116,7 +116,7 @@ test("an editor's message starts a thread and streams NDJSON: thread, route, sta
     db.tables.ai_usage.map((u) => [u.workspace_id, u.thread_id, u.agent, u.model, u.cost_usd]),
     [
       [WS, id, null, "claude-haiku-5-5", 0.00005],
-      [WS, id, "chief", "claude-opus-5-5", 0.0008],
+      [WS, id, "chief", "claude-sonnet-5-5", 0.0004],
     ],
   );
   assert.match(requests[0].system[0].text, /AI team of Ana's Bakery \(anasbakery\.com\)/);
@@ -244,7 +244,7 @@ test("Stop: cancelling the stream stops the reply and saves what was written, ma
               return current;
             },
             async finalMessage() {
-              current = { model: "claude-opus-5-5", usage: { input_tokens: 100, output_tokens: 1, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } };
+              current = { model: "claude-sonnet-5-5", usage: { input_tokens: 100, output_tokens: 1, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } };
               onText("Here is the first part", "Here is the first part");
               release();
               await new Promise<void>((_r, reject) => o?.signal?.addEventListener("abort", () => reject(new Error("aborted"))));

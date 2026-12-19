@@ -12,6 +12,7 @@ import { runTurn, type LoopClient } from "./agentLoop.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
 import type { Handler } from "./jobs.ts";
 import { aiBlock, spendWindowStart } from "./meter.ts";
+import { ROUTINE_MODEL } from "./models.ts";
 import { routineThreadTitle, SKIP_NOTES, type Routine } from "./routines.ts";
 import { isAgentKey, AGENTS } from "./team.ts";
 import { isUuid, loadWorkspace, teamStore } from "./teamStore.ts";
@@ -92,7 +93,7 @@ export function routineJobHandlers(db: SupabaseClient, deps: RoutineDeps): Recor
         return { status: "done" };
       }
       const now = deps.now?.() ?? Date.now();
-      const blocked = aiBlock(workspace, 0, now) ?? aiBlock(workspace, await store.spendSince(spendWindowStart(workspace, now)), now);
+      const blocked = aiBlock(workspace, 0, now) ?? aiBlock(workspace, await store.spendSince(spendWindowStart(workspace, now)), now, (await store.topupUsd?.()) ?? 0);
       if (blocked) {
         await note(db, r, SKIP_NOTES.blocked(blocked.text));
         return { status: "done" };
@@ -100,7 +101,8 @@ export function routineJobHandlers(db: SupabaseClient, deps: RoutineDeps): Recor
 
       const threadId = await startRoutineThread(db, r, { userId: r.created_by });
       await runTurn(
-        { workspace, threadId, text: r.instruction, forced: r.agent },
+        // Routines always run on the routine model, whatever the agent's setting.
+        { workspace, threadId, text: r.instruction, forced: r.agent, model: ROUTINE_MODEL },
         {
           client,
           store,

@@ -46,12 +46,69 @@ export const isPaidPlan = (p: unknown): p is PaidPlan => typeof p === "string" &
 /** The Stripe lookup key for a plan's price, like morningtelos_pro_month. Made by scripts/stripe-setup.mjs, never hard-coded ids. */
 export const lookupKey = (plan: PaidPlan, interval: Interval = "month") => `morningtelos_${plan}_${interval}`;
 /** What Stripe charges for each billing period, in cents. */
-export const priceCents = (plan: PaidPlan) => Math.round(PLANS[plan].price * 100);
+export const priceCents = (plan: PaidPlan) => Math.round(PLANS[plan].price * CENTS_PER_DOLLAR);
+const CENTS_PER_DOLLAR = 100;
 /** Which plan and interval a lookup key stands for. Keys from other products never match. */
 export function planOfLookup(key: string | null | undefined): { plan: PaidPlan; interval: Interval } | null {
+  // Our plan keys only: matches "morningtelos_pro_month", rejects "omniscient_pro_month" and "morningtelos_trial_month".
+  // Try it: https://regex101.com/?regex=%5Emorningtelos_(starter%7Cpro)_(month)%24&testString=morningtelos_pro_month%0Aomniscient_pro_month%0Amorningtelos_trial_month
   const m = key?.match(/^morningtelos_(starter|pro)_(month)$/);
   return m ? { plan: m[1] as PaidPlan, interval: m[2] as Interval } : null;
 }
+
+// ─────────────── credits ───────────────
+// People see the AI allowance as credits. Inside, the meter keeps US dollars of AI cost (meter.ts, ai_usage).
+// One credit is half a cent of AI cost, so a top-up sold at $10 per 1,000 credits ($5 of AI) keeps a 2x margin.
+// A plan's monthly credits reset each period and don't roll over. Top-up credits never expire and are used only once
+// the monthly credits run out (ai_record_usage in supabase/053_ai_credits.sql).
+
+/** Credits in one US dollar of AI cost. */
+export const CREDITS_PER_USD = 200;
+/** Rounding slack, so 12 dollars is 2,400 credits and never 2,399. */
+const CREDIT_SLACK = 1e-6;
+/** Whole credits in an amount of AI cost, rounded down so a balance is never shown bigger than it is. */
+export const creditsOf = (usd: number) => (Number.isFinite(usd) && usd > 0 ? Math.floor(usd * CREDITS_PER_USD + CREDIT_SLACK) : 0);
+/** US dollars of AI cost that a number of credits pays for. */
+export const usdOfCredits = (credits: number) => credits / CREDITS_PER_USD;
+/** A plan's credits for a month (for the trial, for the whole trial). */
+export const monthlyCredits = (plan: PlanId) => creditsOf(PLANS[plan].aiAllowance);
+/** "2,400": credits as people read them. */
+export const formatCredits = (credits: number) => Math.max(0, Math.floor(credits)).toLocaleString("en-US");
+
+/** Top-up packs, one-time payments. Credits from a pack never expire. */
+export type CreditPack = "1000" | "5000";
+const SMALL_PACK_CREDITS = 1000;
+const SMALL_PACK_PRICE = 10;
+const BIG_PACK_CREDITS = 5000;
+// A 10% discount for the bigger pack.
+const BIG_PACK_PRICE = 45;
+const SMALL_PACK = { credits: SMALL_PACK_CREDITS, price: SMALL_PACK_PRICE };
+const BIG_PACK = { credits: BIG_PACK_CREDITS, price: BIG_PACK_PRICE };
+export const CREDIT_PACKS: Record<CreditPack, { credits: number; price: number }> = { "1000": SMALL_PACK, "5000": BIG_PACK };
+export const PACK_IDS = Object.keys(CREDIT_PACKS) as CreditPack[];
+export const isCreditPack = (p: unknown): p is CreditPack => typeof p === "string" && Object.hasOwn(CREDIT_PACKS, p);
+/** The Stripe lookup key for a pack's price, like morningtelos_credits_1000. Made by scripts/stripe-setup.mjs. */
+export const creditLookupKey = (pack: CreditPack) => `morningtelos_credits_${pack}`;
+/** What Stripe charges for a pack, in cents. */
+export const packCents = (pack: CreditPack) => Math.round(CREDIT_PACKS[pack].price * CENTS_PER_DOLLAR);
+/** US dollars of AI cost a pack adds to the top-up balance. */
+export const packUsd = (pack: CreditPack) => usdOfCredits(CREDIT_PACKS[pack].credits);
+/** The credits part of POST /api/billing/usage. Monthly numbers are null on the internal plan, which has no limit. */
+export type CreditsView = { monthly: number | null; monthlyLeft: number | null; topup: number; resetsAt: string | null; canBuy: boolean };
+
+/** "Jan 5", in UTC, so the server and the browser agree. */
+const shortDate = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+
+/** The line under the Billing page's meter: credits left, and when they reset. */
+export function creditsLine(plan: string, c: CreditsView): string {
+  if (c.monthly === null || c.monthlyLeft === null) return "No limits for the Morning Telos team.";
+  const left = `${formatCredits(c.monthlyLeft)} of ${formatCredits(c.monthly)}`;
+  if (plan === "trial") return `${left} trial credits left.${c.resetsAt ? ` They last until your trial ends on ${shortDate(c.resetsAt)}.` : ""}`;
+  return `${left} monthly credits left.${c.resetsAt ? ` Resets ${shortDate(c.resetsAt)}.` : ""}`;
+}
+
+/** Plans that may buy top-ups: paid plans. The trial picks a plan instead. */
+export const canBuyCredits = (plan: EffectivePlan) => isPaidPlan(plan);
 
 /** Stripe statuses that mean the plan is paid for. Past due keeps the plan while Stripe retries the card. */
 export const PAID_STATUSES = ["trialing", "active", "past_due"];

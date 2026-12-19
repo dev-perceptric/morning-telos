@@ -133,7 +133,7 @@ test("turning off the digest never stops trial and billing emails", async () => 
   s.at("2026-11-20T15:00:00Z");
   const run = await sendLifecycleEmails(s.deps);
   assert.equal(run.sent, 1);
-  assert.equal(s.sent[0].body.subject, "Your team used 83% of its AI allowance");
+  assert.equal(s.sent[0].body.subject, "Your team used 83% of its AI credits");
   assert.match(String(s.sent[0].body.text), /Upgrade your plan for more/);
 });
 

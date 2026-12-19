@@ -1,4 +1,4 @@
-import { syncSubscription } from "@/lib/billing";
+import { customerFor, syncSubscription } from "@/lib/billing";
 import { isPaidPlan, lookupKey } from "@/lib/plans";
 import { adminClient, requireRole } from "@/lib/serverAuth";
 import { getSubscription, originOf, priceFor, PAYMENTS_OFF, stripe, stripeReady, type Subscription } from "@/lib/stripe";
@@ -43,13 +43,7 @@ export async function POST(request: Request) {
       }
     }
 
-    let customer = ws.stripe_customer_id as string | null;
-    if (!customer) {
-      const made = await stripe<{ id: string }>("POST", "customers", { email: auth.user.email, name: ws.name, metadata: { workspace_id: ws.id } }, `customer-${ws.id}`);
-      customer = made.id;
-      const { error: saveError } = await db.from("workspaces").update({ stripe_customer_id: customer }).eq("id", ws.id);
-      if (saveError) throw new Error(saveError.message);
-    }
+    const customer = await customerFor(db, ws, auth.user.email);
     const session = await stripe<{ url: string }>("POST", "checkout/sessions", {
       mode: "subscription",
       customer,

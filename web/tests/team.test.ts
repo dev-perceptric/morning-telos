@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { MODEL_CHOICES, MODELS, modelFor } from "../src/lib/models.ts";
+import { MODEL_CHOICES, MODELS, modelFor, ROUTINE_MODEL } from "../src/lib/models.ts";
 import { agentByGod, agentFace, agentPicture, AGENTS, insertMention, LEAD, mentionMatches, mentionQuery, OLD_NAMES, ORDER, parseMentions, workingAgents } from "../src/lib/team.ts";
 
 test("the same 8 agents, job titles and order as the old app, with the new names; every one works now", () => {
@@ -140,5 +140,9 @@ test("modelFor: an explicit choice, then the agent's setting, then auto", () => 
   assert.equal(modelFor("auto", "sonnet"), MODELS.sonnet);
   assert.equal(modelFor(null, "opus"), MODELS.opus);
   assert.equal(modelFor("gpt", "nope"), MODELS.auto);
-  assert.equal(MODELS.auto, "claude-opus-5-5");
+  // The team's default is the current Sonnet; Opus stays a choice in the picker.
+  assert.equal(MODELS.auto, "claude-sonnet-5-5");
+  assert.equal(MODELS.opus, "claude-opus-5-5");
+  assert.equal(modelFor(null), "claude-sonnet-5-5");
+  assert.equal(modelFor(ROUTINE_MODEL, "opus"), "claude-sonnet-5-5");
 });

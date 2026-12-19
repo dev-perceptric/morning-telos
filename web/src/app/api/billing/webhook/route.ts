@@ -1,5 +1,6 @@
 import { subscriptionOf, syncSubscription } from "@/lib/billing";
 import { afterPlanChange } from "@/lib/closeoutDb";
+import { isPaymentCheckout, topupOf } from "@/lib/creditTopup";
 import { adminClient } from "@/lib/serverAuth";
 import { getSubscription, readEvent, type Subscription } from "@/lib/stripe";
 import { WEBHOOK_EVENTS } from "@/lib/stripeWebhook";
@@ -25,6 +26,16 @@ export async function POST(request: Request) {
   }
 
   try {
+    // A one-time Checkout is a top-up pack, never a plan: add its credits once (keyed on the session id) and stop.
+    if (isPaymentCheckout(event)) {
+      const t = topupOf(event);
+      if (t) {
+        const { data: added, error } = await db.rpc("ai_credit_topup", { p_ws: t.workspaceId, p_usd: t.usd, p_credits: t.credits, p_ref: t.ref });
+        if (error) throw new Error(error.message);
+        if (added !== true) console.warn(`Stripe top-up ${t.ref} for workspace ${t.workspaceId} added nothing (already added, or the workspace is gone).`);
+      }
+      return Response.json({ received: true });
+    }
     const subId = subscriptionOf(event);
     if (subId) {
       // Events can arrive out of order, so read the subscription as it is now. A deleted one can't be read, so its event copy is used.
