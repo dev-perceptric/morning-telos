@@ -49,16 +49,8 @@ services:
       SENTRY_DSN: ${SENTRY_DSN:-}
       SENTRY_ENVIRONMENT: ${SENTRY_ENVIRONMENT:-}
       APP_URL: ${APP_URL:-}
-      # Customer websites (web/.env.example). Empty keeps publishing off.
-      SITES_DOMAIN: ${SITES_DOMAIN:-}
-      CLOUDFLARE_SITES_TOKEN: ${CLOUDFLARE_SITES_TOKEN:-}
-      CLOUDFLARE_SITES_ZONE_ID: ${CLOUDFLARE_SITES_ZONE_ID:-}
-      SITES_CNAME_TARGET: ${SITES_CNAME_TARGET:-}
-      FAL_KEY: ${FAL_KEY:-}
       MOLTSETS_API_KEY: ${MOLTSETS_API_KEY:-}
       DEEPGRAM_API_KEY: ${DEEPGRAM_API_KEY:-}
-      CLOUDFLARE_ACCOUNT_ID: ${CLOUDFLARE_ACCOUNT_ID:-}
-      CLOUDFLARE_BROWSER_TOKEN: ${CLOUDFLARE_BROWSER_TOKEN:-}
       STAFF_EMAILS: ${STAFF_EMAILS:-}
       EXTENSION_IDS: ${EXTENSION_IDS:-}
       SEALING_KEYS: ${SEALING_KEYS:-}
@@ -75,10 +67,6 @@ services:
       COMPOSIO_AUTH_CONFIG_SLACK: ${COMPOSIO_AUTH_CONFIG_SLACK:-}
       COMPOSIO_AUTH_CONFIG_ZENDESK: ${COMPOSIO_AUTH_CONFIG_ZENDESK:-}
       COMPOSIO_AUTH_CONFIG_HELP_SCOUT: ${COMPOSIO_AUTH_CONFIG_HELP_SCOUT:-}
-      COMPOSIO_AUTH_CONFIG_FRAMER: ${COMPOSIO_AUTH_CONFIG_FRAMER:-}
-      COMPOSIO_AUTH_CONFIG_WEBFLOW: ${COMPOSIO_AUTH_CONFIG_WEBFLOW:-}
-      COMPOSIO_AUTH_CONFIG_WORDPRESS_COM: ${COMPOSIO_AUTH_CONFIG_WORDPRESS_COM:-}
-      COMPOSIO_AUTH_CONFIG_SHOPIFY: ${COMPOSIO_AUTH_CONFIG_SHOPIFY:-}
       COMPOSIO_AUTH_CONFIG_NOTION: ${COMPOSIO_AUTH_CONFIG_NOTION:-}
       COMPOSIO_AUTH_CONFIG_GOOGLEDRIVE: ${COMPOSIO_AUTH_CONFIG_GOOGLEDRIVE:-}
       COMPOSIO_AUTH_CONFIG_GOOGLESHEETS: ${COMPOSIO_AUTH_CONFIG_GOOGLESHEETS:-}
@@ -107,16 +95,6 @@ services:
       - traefik.http.routers.morningtelos-web.tls.certresolver=letsencrypt
       - traefik.http.routers.morningtelos-web.service=morningtelos-web-new
       - traefik.http.services.morningtelos-web-new.loadbalancer.server.port=3000
-      # Customer websites: customers' own domains reach this app too, which shows the site (web/src/proxy.ts)
-      # or a 404 for a host it doesn't know. Set SITES_ROUTER_RULE=HostRegexp(`.+`) in the server's environment.
-      # Priority 1 means every other router on this server still wins for its own hosts.
-      # Cloudflare sits in front with SSL mode Full, so Traefik's own certificate is enough here.
-      # The default matches no host, so nothing changes until it's set.
-      - traefik.http.routers.morningtelos-sites.rule=${SITES_ROUTER_RULE:-Host(`sites.invalid`)}
-      - traefik.http.routers.morningtelos-sites.priority=1
-      - traefik.http.routers.morningtelos-sites.entrypoints=websecure
-      - traefik.http.routers.morningtelos-sites.tls=true
-      - traefik.http.routers.morningtelos-sites.service=morningtelos-web-new
 
   # Runs the job worker every minute (sign-up setup, key revokes, brand removal, the daily trial check).
   # It calls the app over the project's own network, so the worker URL is never public to the cron.

@@ -13,7 +13,6 @@ import {
   parseSkill,
   pickedSkill,
   pickedSkillPrompt,
-  RETIRED_SKILLS,
   skillCatalog,
   skillFromRow,
   skillProblems,
@@ -30,7 +29,6 @@ import { AUTOMATION_TOOLS } from "../src/lib/automations/tools.ts";
 import { ACTION_TOOL, SEARCH_TOOL } from "../src/lib/composio/appAction.ts";
 import { APP_ACCESS } from "../src/lib/composio/catalog.ts";
 import { HIDDEN, toolName } from "../src/lib/productTools.ts";
-import { mayUseWordpress, WP_TOOLS, WP_WRITES } from "../src/lib/wordpress/tools.ts";
 import { skillTool } from "../src/lib/skillTool.ts";
 import { AGENTS, workingAgents, type AgentKey } from "../src/lib/team.ts";
 import { withSoon } from "./soon.ts";
@@ -46,15 +44,16 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
   assert.equal(readFileSync(new URL("../src/skills/index.ts", import.meta.url), "utf8"), renderIndex(files), "Run npm run skills after changing a SKILL.md");
 });
 
-// Archon has his design and site builder skills, and Theseus his weekly page for that site.
+// Theseus has up to 5.
 const MOST_SKILLS: Partial<Record<AgentKey, number>> = { seo: 5 };
+const FEWEST_SKILLS: Partial<Record<AgentKey, number>> = {};
 
-test("every working teammate has 2 to 4 System skills (Archon up to 9, Theseus up to 5), and every skill file is in a working teammate's folder", () => {
+test("every working teammate has 2 to 4 System skills (Theseus up to 5, Archon none for now), and every skill file is in a working teammate's folder", () => {
   const files = readSkillFiles();
   for (const path of Object.keys(files)) assert.ok(workingAgents().includes(path.split("/")[0] as AgentKey), `${path} is not in a working teammate's folder`);
   for (const k of workingAgents()) {
     const n = SYSTEM_SKILLS.filter((s) => s.agent === k).length;
-    assert.ok(n >= 2 && n <= (MOST_SKILLS[k] ?? 4), `${AGENTS[k].god} has ${n} skills`);
+    assert.ok(n >= (FEWEST_SKILLS[k] ?? 2) && n <= (MOST_SKILLS[k] ?? 4), `${AGENTS[k].god} has ${n} skills`);
   }
 });
 
@@ -81,7 +80,6 @@ const OWN: Partial<Record<AgentKey, string[]>> = {
   sales: ["save_lead", "find_leads", "find_people", "find_companies", "find_meetings"],
   email: ["save_campaign", "mailing_lists"],
   web: Object.keys(AUTOMATION_TOOLS),
-  seo: ["list_site_pages"],
 };
 
 test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {
@@ -92,15 +90,14 @@ test("System skills name only tools their teammate has: its products' tools from
     const a = AGENTS[s.agent!];
     const apps = a.apps.includes("*") ? (["arrowsterr", "capybaroar"] as const) : a.apps.filter((x): x is "arrowsterr" | "capybaroar" => x !== "*");
     // app_search_actions and app_action only for a teammate in APP_ACCESS (src/lib/composio/catalog.ts).
-    // The WordPress tools (src/lib/wordpress/tools.ts) only for a teammate who may use WordPress.
-    const allowed = new Set([...TOOLS.morningtelos, ...(OWN[s.agent!] ?? []), ...apps.flatMap((p) => product[p]), ...(APP_ACCESS[s.agent!] ? appTools : []), ...(mayUseWordpress(s.agent!) ? Object.keys(WP_TOOLS) : [])]);
+    const allowed = new Set([...TOOLS.morningtelos, ...(OWN[s.agent!] ?? []), ...apps.flatMap((p) => product[p]), ...(APP_ACCESS[s.agent!] ? appTools : [])]);
     for (const t of s.tools) assert.ok(allowed.has(t), `${s.key} names ${t}, which ${a.god} doesn't have`);
-    if (a.readOnly) for (const t of s.tools) assert.ok(!writes.has(t) && !WP_WRITES.includes(t), `${s.key}: ${a.god} only reads, but the skill names ${t}`);
+    if (a.readOnly) for (const t of s.tools) assert.ok(!writes.has(t), `${s.key}: ${a.god} only reads, but the skill names ${t}`);
     // Tools Morning Telos never gives an agent (src/lib/productTools.ts HIDDEN).
     for (const t of s.tools) for (const p of apps) assert.ok(!HIDDEN[p].has(t), `${s.key} names ${t}, which agents never get`);
     // Each tool in the header is used in the steps, and each tool the steps lean on is in the header.
     for (const t of s.tools) assert.ok(s.body.includes(t), `${s.key} lists ${t} but never says how to use it`);
-    const known = new Set([...product.arrowsterr, ...product.capybaroar, ...TOOLS.morningtelos, ...Object.values(OWN).flat(), ...appTools, ...Object.keys(WP_TOOLS)]);
+    const known = new Set([...product.arrowsterr, ...product.capybaroar, ...TOOLS.morningtelos, ...Object.values(OWN).flat(), ...appTools]);
     for (const w of s.body.match(/\b[a-z]+(?:_[a-z]+)+\b/g) ?? []) if (known.has(w)) assert.ok(s.tools.includes(w), `${s.key} uses ${w} but doesn't list it in tools`);
   }
 });
@@ -134,7 +131,6 @@ const steps = (n: string) => body(n).split("## Steps")[1].split("\n## ")[0];
 test("Archon the Connector has the four automation skills and none of the old site skills", () => {
   const names = SYSTEM_SKILLS.filter((s) => s.agent === "web").map((s) => s.name);
   assert.deepEqual(names, ["build-an-automation", "connect-an-app", "fix-a-broken-flow", "weekly-automation-check"]);
-  for (const path of RETIRED_SKILLS) assert.ok(path in readSkillFiles(), `${path} is still on disk, so hiding it does something`);
   assert.equal(systemSkills({ "web/write-a-page": "---\nname: write-a-page\ndescription: d\n---\n# W\n" }).length, 0);
 });
 
@@ -152,6 +148,13 @@ test("Archon's automation skills: logins happen on the Automations tab, nothing 
   assert.match(body("weekly-automation-check"), /Read only/);
   for (const t of SYSTEM_SKILLS.find((s) => s.name === "weekly-automation-check")!.tools) assert.ok(["list_flows", "flow_runs"].includes(t), t);
   for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow", "weekly-automation-check"]) assert.doesNotMatch(body(n), /\u2014/, `${n} has no em dash`);
+});
+
+test("website building is gone: no site tool or site builder action in any System skill", () => {
+  for (const s of SYSTEM_SKILLS) {
+    assert.doesNotMatch(s.body, /\b(read_site|create_site|publish_site|site_status|list_site_pages|make_photo|screenshot_site|wordpress_[a-z_]+)\b/, s.key);
+    assert.doesNotMatch(s.body, /\b(FRAMER|WEBFLOW|WORDPRESS_COM|SHOPIFY)_[A-Z0-9_]+\b/, s.key);
+  }
 });
 
 test("a teammate marked coming soon can't own a skill, and the / menu skips it", async () => {

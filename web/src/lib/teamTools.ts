@@ -1,6 +1,6 @@
 // The AI team's tools on the server: every tool source, put together (toolRegistry.ts), and the database side of
 // approvals (supabase/013_approvals.sql). Approvals run through runTeamApproval: Arrowsterr and Capybaroar changes
-// through productTools.ts, changes in the customer's own apps through src/lib/composio/appAction.ts, changes on their own WordPress site through src/lib/wordpress/tools.ts. Used by POST /api/chat and POST /api/approvals/:id, and by anything else
+// through productTools.ts, changes in the customer's own apps through src/lib/composio/appAction.ts. Used by POST /api/chat and POST /api/approvals/:id, and by anything else
 // that runs a turn (routines).
 //
 // To add tools, write a ToolSource (a function from ToolContext to { tools, missing }) and add it to the list in
@@ -11,18 +11,7 @@ import { inboxOf } from "./campaignSendServer.ts";
 import { leadToolSource, type LeadToolDeps } from "./leadTools.ts";
 import { prospectToolSource, type ProspectDeps } from "./prospectTools.ts";
 import { moltsets } from "./moltsets.ts";
-import { themeOf, type Page, type Section } from "./sites/schema.ts";
-import { hostEnv } from "./sites/host.ts";
-import { MAX_PAGES } from "./sites/catalog.ts";
-import { WEEKLY_ROUTINE } from "./sites/weekly.ts";
-import { screenshotToolSource } from "./sites/screenshot.ts";
-import { screenshotDeps } from "./sites/screenshotServer.ts";
-import { effectivePlan, leadSearchLimit, sitePageLimit } from "./plans.ts";
-import { isSiteApproval, publishToolSource, runSiteApproval, type PublishDeps } from "./sites/publish.ts";
-import { siteToolSource, type SiteToolDeps } from "./sites/siteTools.ts";
-import { photoToolSource } from "./sites/photoTools.ts";
-import { importDeps, photoDeps } from "./sites/photosServer.ts";
-import { importToolSource } from "./sites/importSite.ts";
+import { effectivePlan, leadSearchLimit } from "./plans.ts";
 import { LEAD_COLUMNS, type Lead } from "./leads.ts";
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -46,10 +35,6 @@ import { open } from "./sealing.ts";
 import { composeTools, type ToolSource } from "./toolRegistry.ts";
 import { MEETING_COLUMNS, type Meeting } from "./meetingNotes.ts";
 import { meetingToolSource, type MeetingToolDeps } from "./meetingTools.ts";
-import { wpNet } from "./wordpress/net.ts";
-import { markWordpressBroken, wordpressLogin, wordpressSite } from "./wordpress/store.ts";
-import { isWordpressApproval, runWordpressApproval, wordpressToolSource, type WpToolDeps } from "./wordpress/tools.ts";
-import { passwordAad } from "./wordpress/wordpress.ts";
 import { automationToolSource, isAutomationApproval, runAutomationApproval, type AutomationToolDeps } from "./automations/tools.ts";
 import { automationsBase, sessionOf } from "./automations/server.ts";
 
@@ -112,22 +97,6 @@ export function appDeps(db: SupabaseClient, log?: (message: string) => void): Ap
     saveApproval: store.save,
     activity: store.activity,
     markReconnect: (workspaceId, toolkit, why) => markReconnect(db, workspaceId, toolkit, why),
-    // Self-hosted WordPress counts as a connected site builder (src/lib/wordpress).
-    direct: async (workspaceId) => ((await wordpressSite(db, workspaceId)) ? ["wordpress"] : []),
-    log,
-  };
-}
-
-/** What the WordPress tools need on the server: the site and its sealed login, the sealing key, approvals. */
-export function wordpressDeps(db: SupabaseClient, log?: (message: string) => void): WpToolDeps {
-  const store = approvalStore(db);
-  return {
-    site: (workspaceId) => wordpressLogin(db, workspaceId),
-    openPassword: (sealed, workspaceId) => open(sealed, passwordAad(workspaceId)),
-    saveApproval: store.save,
-    activity: store.activity,
-    markBroken: (workspaceId, why) => markWordpressBroken(db, workspaceId, why),
-    net: wpNet(),
     log,
   };
 }
@@ -178,17 +147,13 @@ export function automationDeps(db: SupabaseClient, log?: (message: string) => vo
   };
 }
 
-/** Runs an approved change where it belongs: the customer's own app or WordPress site, or Arrowsterr and Capybaroar. */
+/** Runs an approved change where it belongs: the customer's own app, or Arrowsterr and Capybaroar. */
 export function runTeamApproval(db: SupabaseClient, log?: (message: string) => void): (ap: Approval) => Promise<RunResult> {
   const products = productDeps(db, log);
   const apps = appDeps(db, log);
-  const wordpress = wordpressDeps(db, log);
-  const sites = publishDeps(db, log);
   const automations = automationDeps(db, log);
   const runners: [(ap: Approval) => boolean, (ap: Approval) => Promise<RunResult>][] = [
-    [isWordpressApproval, (ap) => runWordpressApproval(ap, wordpress)],
     [isAppApproval, (ap) => runAppApproval(ap, apps)],
-    [isSiteApproval, (ap) => runSiteApproval(ap, sites)],
     [isAutomationApproval, (ap) => runAutomationApproval(ap, automations)],
   ];
   return (ap) => (runners.find(([is]) => is(ap))?.[1] ?? ((a: Approval) => runProductApproval(a, products)))(ap);
@@ -310,104 +275,12 @@ export function campaignDeps(db: SupabaseClient): CampaignToolDeps {
   };
 }
 
-/** Archon's site on our builder (035_sites.sql), as the server. Every call is for one workspace. */
-export function siteDeps(db: SupabaseClient): SiteToolDeps {
-  const siteId = async (ws: string): Promise<string> => {
-    const { data, error } = await db.from("sites").select("id").eq("workspace_id", ws).single();
-    if (error) throw new Error(error.message);
-    return (data as { id: string }).id;
-  };
-  const pageRow = (ws: string, site: string, p: Page, position: number) => ({ site_id: site, workspace_id: ws, path: p.path, title: p.title, description: p.description, sections: p.sections, position, updated_at: new Date().toISOString() });
-  return {
-    async load(ws) {
-      const { data: site, error } = await db.from("sites").select("id, name, theme, header, footer").eq("workspace_id", ws).maybeSingle();
-      if (error) throw new Error(error.message);
-      if (!site) return null;
-      const { data: pages, error: e2 } = await db.from("site_pages").select("path, title, description, sections").eq("workspace_id", ws).eq("site_id", site.id).order("position").order("path");
-      if (e2) throw new Error(e2.message);
-      return { site: { name: site.name, theme: themeOf(site.theme), header: site.header as Section, footer: site.footer as Section }, pages: (pages ?? []) as Page[] };
-    },
-    async create(ws, s) {
-      const row = { workspace_id: ws, name: s.site.name, theme: s.site.theme, header: s.site.header, footer: s.site.footer, updated_at: new Date().toISOString() };
-      const { data, error } = await db.from("sites").upsert(row, { onConflict: "workspace_id" }).select("id").single();
-      if (error) throw new Error(error.message);
-      const id = (data as { id: string }).id;
-      must(await db.from("site_pages").delete().eq("workspace_id", ws).eq("site_id", id), "Old pages weren't removed");
-      must(await db.from("site_pages").insert(s.pages.map((p, i) => pageRow(ws, id, p, i))), "Pages weren't saved");
-    },
-    async saveSite(ws, site) {
-      must(await db.from("sites").update({ name: site.name, theme: site.theme, header: site.header, footer: site.footer, updated_at: new Date().toISOString() }).eq("workspace_id", ws), "The site wasn't saved");
-    },
-    async savePage(ws, p, position) {
-      must(await db.from("site_pages").upsert(pageRow(ws, await siteId(ws), p, position), { onConflict: "site_id,path" }), "The page wasn't saved");
-    },
-    async removePage(ws, path) {
-      must(await db.from("site_pages").delete().eq("workspace_id", ws).eq("path", path), "The page wasn't removed");
-    },
-  };
-}
-
-/** Versions site_status lists; the database keeps no more than this (036_site_publish.sql). */
-const SITE_VERSIONS_KEPT = 30;
-/** Slugs read when picking a free one for a new site. */
-const SLUGS_READ = 1000;
-
-/** Publishing Archon's site (036_site_publish.sql), as the server. Every call is for one workspace. */
-export function publishDeps(db: SupabaseClient, log?: (message: string) => void): PublishDeps {
-  const store = approvalStore(db);
-  return {
-    load: siteDeps(db).load,
-    async state(ws) {
-      const { data: site, error } = await db.from("sites").select("id, slug, live_version, taken_down_at").eq("workspace_id", ws).maybeSingle();
-      if (error) throw new Error(error.message);
-      if (!site) return null;
-      const { data: rows, error: e2 } = await db.from("site_versions").select("version, created_at").eq("workspace_id", ws).eq("site_id", site.id).order("version", { ascending: false }).limit(SITE_VERSIONS_KEPT);
-      if (e2) throw new Error(e2.message);
-      return { slug: site.slug ?? null, liveVersion: site.live_version ?? null, takenDown: Boolean(site.taken_down_at), versions: ((rows ?? []) as { version: number; created_at: string }[]).map((r) => ({ version: r.version, at: r.created_at })) };
-    },
-    async takenSlugs(base) {
-      const { data, error } = await db.from("sites").select("slug").like("slug", `${base}%`).limit(SLUGS_READ);
-      if (error) throw new Error(error.message);
-      return new Set(((data ?? []) as { slug: string }[]).map((r) => r.slug));
-    },
-    async publish(ws, doc, slug) {
-      const { data, error } = await db.rpc("site_publish", { p_ws: ws, p_doc: doc, p_slug: slug });
-      if (error) throw new Error(error.message);
-      return Number(data);
-    },
-    async setLive(ws, version) {
-      must(await db.from("sites").update({ live_version: version }).eq("workspace_id", ws), "The website wasn't changed");
-    },
-    saveApproval: (a) => store.save(a),
-    activity: (row) => store.activity(row),
-    sitesDomain: hostEnv(process.env).sitesDomain,
-    async liveDomain(ws) {
-      const { data, error } = await db.from("site_domains").select("hostname").eq("workspace_id", ws).eq("state", "live").maybeSingle();
-      if (error) throw new Error(error.message);
-      return (data?.hostname as string | undefined) ?? null;
-    },
-    async pageLimit(ws) {
-      const { data, error } = await db.from("workspaces").select("plan, status, trial_ends_at").eq("id", ws).maybeSingle();
-      if (error) throw new Error(error.message);
-      return Math.min(MAX_PAGES, sitePageLimit(effectivePlan(data ?? {}).plan));
-    },
-    async weeklyRoutine(ws) {
-      const r = WEEKLY_ROUTINE;
-      const { data, error } = await db.rpc("site_weekly_routine", { p_ws: ws, p_title: r.title, p_instruction: r.instruction, p_day: r.day, p_at: r.at });
-      if (error) throw new Error(error.message);
-      return data === true;
-    },
-    log,
-  };
-}
-
-/** What list_integrations reads: the app connections, the WordPress site and the social accounts. */
+/** What list_integrations reads: the app connections and the social accounts. */
 export function integrationDeps(db: SupabaseClient): IntegrationToolDeps {
   return {
     on: composioOn(),
     connectable: (toolkit) => connectable(TOOLKITS[toolkit]),
     connections: (ws) => connectionsOf(db, ws),
-    wordpress: async (ws) => (await wordpressSite(db, ws))?.status ?? null,
     social: async (ws) => {
       const { count, error } = await db.from("social_channels").select("network", { count: "exact", head: true }).eq("workspace_id", ws).eq("status", "connected");
       if (error) throw new Error(`Social accounts weren't read: ${error.message}`);
@@ -425,8 +298,6 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     productToolSource(productDeps(db, log)),
     // The customer's own apps through Composio (app_search_actions, app_action), with approvals.
     appToolSource(appDeps(db, log)),
-    // The customer's own self-hosted WordPress site, called directly, with approvals.
-    wordpressToolSource(wordpressDeps(db, log)),
     // search_knowledge for every working agent.
     knowledgeToolSource((ws, q, n) => searchKnowledge(ws, q, n, db)),
     // Which apps are connected and what each teammate can read in them (list_integrations), for every working agent.
@@ -441,16 +312,6 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     prospectToolSource(prospectDeps(db, log)),
     // Cyrus's campaign drafts and lists (save_campaign, mailing_lists).
     campaignToolSource(campaignDeps(db)),
-    // Archon's website on our own builder (read_site, create_site, save_page, update_section and the rest).
-    siteToolSource(siteDeps(db)),
-    // Photos for Archon's website (list_photos, make_photo with fal).
-    photoToolSource(photoDeps(db)),
-    // Putting Archon's website live (site_status, publish_site, rollback_site, take_site_offline), with approvals.
-    publishToolSource(publishDeps(db, log)),
-    // Bringing the owner's current website over to our builder (import_site).
-    importToolSource(importDeps(db, log)),
-    // Phone and desktop pictures of a draft page for review-the-design (screenshot_site).
-    screenshotToolSource(screenshotDeps(siteDeps(db).load, log)),
   ];
 }
 

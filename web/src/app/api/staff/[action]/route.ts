@@ -2,16 +2,13 @@ import * as Sentry from "@sentry/nextjs";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { afterPlanChange } from "@/lib/closeoutDb";
 import { adminClient, signedInUser } from "@/lib/serverAuth";
-import { isStaff, STAFF_MESSAGES, staffRoute, type StaffAction, type StaffApproval, type StaffDeps, type StaffJob, type StaffReport, type StaffService, type StaffWorkspaceRow } from "@/lib/staff";
+import { isStaff, STAFF_MESSAGES, staffRoute, type StaffAction, type StaffApproval, type StaffDeps, type StaffJob, type StaffService, type StaffWorkspaceRow } from "@/lib/staff";
 
 // The staff console's routes (src/lib/staff.ts says what each one does). POST /api/staff/<action> with the signed-in
 // person's token. Only people whose confirmed email is in STAFF_EMAILS get past the first check; everyone else gets
 // 404, the same as a page that doesn't exist. Staff read every workspace, so this uses the service role, and every
 // change runs in one SQL function that also writes its staff_actions row (supabase/017_staff.sql).
 export const dynamic = "force-dynamic";
-
-/** Reports shown at once: the newest open ones, or the newest about one workspace. */
-const REPORTS_READ = 50;
 
 const reply = (body: Record<string, unknown>, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
@@ -58,21 +55,6 @@ function deps(db: SupabaseClient, staff: StaffDeps["staff"]): StaffDeps {
     extendTrial: async (who, ws, days) => rows(await db.rpc("staff_extend_trial", { p_staff: who.userId, p_email: who.email, p_ws: ws, p_days: days })),
     retryJob: async (who, ws, jobId) => rows(await db.rpc("staff_retry_job", { p_staff: who.userId, p_email: who.email, p_ws: ws, p_job: jobId })),
     afterPlanChange: (ws) => afterPlanChange(db, ws),
-    site: async (ws) => {
-      const s = rows<{ name: string; live_version: number | null; taken_down_at: string | null; taken_down_reason: string | null } | null>(
-        await db.from("sites").select("name, live_version, taken_down_at, taken_down_reason").eq("workspace_id", ws).maybeSingle(),
-      );
-      if (!s) return null;
-      const domain = rows<{ hostname: string } | null>(await db.from("site_domains").select("hostname").eq("workspace_id", ws).eq("state", "live").maybeSingle());
-      return { name: s.name, liveVersion: s.live_version, domain: domain?.hostname ?? null, takenDownAt: s.taken_down_at, takenDownReason: s.taken_down_reason };
-    },
-    reports: async (ws) => {
-      const q = db.from("site_reports").select("id, workspace_id, host, reason, details, email, status, created_at").order("id", { ascending: false }).limit(REPORTS_READ);
-      return rows<StaffReport[]>(await (ws ? q.eq("workspace_id", ws) : q.eq("status", "open"))) ?? [];
-    },
-    takeDown: async (who, ws, reason) => rows(await db.rpc("staff_take_down_site", { p_staff: who.userId, p_email: who.email, p_ws: ws, p_reason: reason })),
-    restoreSite: async (who, ws) => rows(await db.rpc("staff_restore_site", { p_staff: who.userId, p_email: who.email, p_ws: ws })),
-    closeReport: async (who, ws, id) => rows(await db.rpc("staff_close_report", { p_staff: who.userId, p_email: who.email, p_ws: ws, p_report: id })),
   };
 }
 

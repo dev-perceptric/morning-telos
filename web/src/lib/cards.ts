@@ -9,9 +9,8 @@
 //
 // Buttons on cards can only do three things: send a message as the person (choices, quick replies, row actions), open a
 // page of the app (CARD_LINKS), or decide something a tool already saved for the owner: an approval (post, email,
-// quote, doc, invite, ad change and page previews) through POST /api/approvals/:id like the Approvals page, or a
-// campaign draft through its Campaigns tab route (campaignRequest). Nothing on a card posts, sends or changes anything
-// by itself. A page preview frames only our own renderer's output or a site builder's preview host (previewUrl).
+// quote, doc, invite and ad change) through POST /api/approvals/:id like the Approvals page, or a campaign draft
+// through its Campaigns tab route (campaignRequest). Nothing on a card posts, sends or changes anything by itself.
 // Pure and shared with the browser.
 
 import { setPath } from "./approvals.ts";
@@ -42,8 +41,8 @@ export const namesInternal = (text: string) => SWAP.some(([re]) => new RegExp(re
 
 // ─────────────── the cards ───────────────
 
-/** Kinds that show one teammate's work: leads, a quote, a doc, open times, call notes, a campaign, ads, AI visibility, a page, the morning summary. */
-export const WORK_KINDS = ["lead_list", "quote_preview", "doc_preview", "times", "meeting_notes", "campaign_preview", "ad_results", "visibility", "page_preview", "summary"] as const;
+/** Kinds that show one teammate's work: leads, a quote, a doc, open times, call notes, a campaign, ads, AI visibility, the morning summary. */
+export const WORK_KINDS = ["lead_list", "quote_preview", "doc_preview", "times", "meeting_notes", "campaign_preview", "ad_results", "visibility", "summary"] as const;
 export const CARD_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "connect_apps", "post_preview", "email_preview", "goal", "plan", "progress", ...WORK_KINDS] as const;
 export type CardKind = (typeof CARD_KINDS)[number];
 /**
@@ -135,9 +134,8 @@ export type MeetingNotesCard = Base & { kind: "meeting_notes"; call_title: strin
 export type CampaignPreviewCard = Base & { kind: "campaign_preview"; campaign_id: string; subject: string; preview_text: string | null; body: string; list: string | null; people: number | null; app: (typeof MAIL_APPS)[number] | null };
 export type AdResultsCard = Base & { kind: "ad_results"; currency: string; rows: AdRow[] };
 export type VisibilityCard = Base & { kind: "visibility"; score: number; change: number | null; period: string | null; trend: number[]; competitors: Competitor[] };
-export type PagePreviewCard = Base & { kind: "page_preview"; approval_id: number | null; page_title: string; changed: string; path: string | null; url: string | null };
 export type SummaryCard = Base & { kind: "summary"; rows: SummaryRow[] };
-export type WorkCard = LeadListCard | QuotePreviewCard | DocPreviewCard | TimesCard | MeetingNotesCard | CampaignPreviewCard | AdResultsCard | VisibilityCard | PagePreviewCard | SummaryCard;
+export type WorkCard = LeadListCard | QuotePreviewCard | DocPreviewCard | TimesCard | MeetingNotesCard | CampaignPreviewCard | AdResultsCard | VisibilityCard | SummaryCard;
 export type Card = ChoicesCard | QuickRepliesCard | TableCard | ChartCard | ConnectCard | ConnectAppsCard | PostPreviewCard | EmailPreviewCard | GoalCard | PlanCard | ProgressCard | WorkCard;
 
 export type GoalStatus = "on_track" | "needs_you" | "done";
@@ -201,9 +199,6 @@ export const LIMITS = {
   maxCount: 1_000_000_000,
   competitors: 5,
   period: 40,
-  changed: 400,
-  path: 200,
-  url: 2000,
   summaryRows: 8,
   value: 40,
   detail: 120,
@@ -354,47 +349,6 @@ function uuid(v: unknown, path: string): string {
   return s;
 }
 const maybeUuid = (v: unknown, path: string) => (v === undefined || v === null || v === "" ? null : uuid(v, path));
-
-/** Site builders' own preview hosts. A page preview frames only these, or our own site renderer. */
-export const PREVIEW_HOSTS = ["framer.app", "framer.website", "webflow.io", "myshopify.com", "wordpress.com"] as const;
-
-/** The address when it is a site builder's https preview page, else null. No other host, port or sign-in. */
-export function previewUrl(v: unknown): string | null {
-  if (typeof v !== "string" || v.length > LIMITS.url) return null;
-  let u: URL;
-  try {
-    u = new URL(v.trim());
-  } catch {
-    return null;
-  }
-  if (u.protocol !== "https:" || u.username || u.password || u.port) return null;
-  const host = u.hostname.toLowerCase();
-  return PREVIEW_HOSTS.some((h) => host.endsWith(`.${h}`)) ? u.toString() : null;
-}
-
-/** The site builder a preview link belongs to, by its host, for the card's logo. Null for any other address. */
-const BUILDER_HOSTS: [string, string][] = [
-  ["framer.app", "framer"],
-  ["framer.website", "framer"],
-  ["webflow.io", "webflow"],
-  ["myshopify.com", "shopify"],
-  ["wordpress.com", "wordpress_com"],
-];
-export function builderOf(url: string | null): string | null {
-  const ok = previewUrl(url);
-  if (!ok) return null;
-  const host = new URL(ok).hostname;
-  return BUILDER_HOSTS.find(([h]) => host.endsWith(`.${h}`))?.[1] ?? null;
-}
-
-// A page's path on our own site builder. Matches "/", "/about" and "/teeth-whitening"; not "about" or "/About".
-// https://regex101.com/?flavor=javascript&flags=&regex=%5E%5C%2F%5Ba-z0-9%5C-%2F%5D%2A%24&testString=%2Fteeth-whitening
-const SITE_PATH = /^\/[a-z0-9\-/]*$/;
-function sitePath(v: unknown, path: string): string {
-  const s = typeof v === "string" ? v.trim().toLowerCase() : "";
-  if (!SITE_PATH.test(s) || s.length > LIMITS.path || s.includes("//")) bad(path, "must be a page's path on the site, like / or /about");
-  return s;
-}
 
 const maybeOneOf = <T extends string>(v: unknown, path: string, options: readonly T[]): T | null => (v === undefined || v === null || v === "" ? null : oneOf(v, path, options));
 const link = (v: unknown, path: string): CardLink | null => (v === undefined || v === null || v === "" ? null : oneOf(v, path, LINK_NAMES));
@@ -684,18 +638,6 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
       }),
     }),
   },
-  page_preview: {
-    fields: ["approval_id", "page_title", "changed", "path", "url"],
-    read: (o) => {
-      const path = o.path === undefined || o.path === null || o.path === "" ? null : sitePath(o.path, "path");
-      const given = o.url === undefined || o.url === null || o.url === "" ? null : o.url;
-      const url = given === null ? null : previewUrl(given);
-      if (given !== null && !url) bad("url", `must be an https preview link on ${PREVIEW_HOSTS.join(", ")}. For a page on our own site builder, give path instead`);
-      if (path === null && url === null) bad("page_preview", "needs path (a page on our own site builder) or url (the site builder's preview link)");
-      if (path !== null && url !== null) bad("page_preview", "give path or url, not both");
-      return { kind: "page_preview", approval_id: approvalRef(o.approval_id, "approval_id"), page_title: text(o.page_title, "page_title", LIMITS.title), changed: text(o.changed, "changed", LIMITS.changed, { lines: true }), path, url };
-    },
-  },
   summary: {
     fields: ["rows"],
     read: (o) => ({
@@ -933,8 +875,6 @@ export const bookText = (slot: string, zone: string) => `Book ${slot.replace(END
 export const writeToText = (l: Pick<LeadItem, "name" | "company">) => `Write to ${l.name}${l.company ? ` at ${l.company}` : ""}.`;
 /** Meeting notes' follow-up button. */
 export const followUpText = (title: string) => `Draft the follow-up email for "${title}".`;
-/** A page preview's Edit button. */
-export const editPageText = (title: string) => `I want to change the ${title} page.`;
 
 // ─────────────── goals ───────────────
 
@@ -1081,8 +1021,6 @@ export function cardsNote(cards: Card[]): string {
         return `[Card: ad results. ${c.rows.map((r) => `${r.campaign} ${c.currency} ${numLabel(r.spend)} spent, ${numLabel(r.results)} results${r.approval_id ? ` (approval #${r.approval_id})` : ""}`).join("; ")}]`;
       case "visibility":
         return `[Card: AI visibility ${numLabel(c.score)}%${c.change !== null ? `, ${c.change >= 0 ? "+" : ""}${numLabel(c.change)} points` : ""}]`;
-      case "page_preview":
-        return `[Card: page preview "${c.page_title}"${c.approval_id ? ` (approval #${c.approval_id})` : ""}]`;
       case "summary":
         return `[Card: summary. ${c.rows.map((r) => `${r.label}: ${r.value}`).join("; ")}]`;
     }

@@ -1,8 +1,8 @@
 // What the chat says while a teammate's tool runs, in plain words: "Theseus is checking katalon.com" instead of
 // "SEO and AI visibility: domain overview". And the short name that goes in the "Used: ..." note under the answer.
 // Pure, so the agent loop and the tests share it. Tool names come from src/lib/productTools.ts (product__tool), the
-// Morning Telos tools (search_knowledge, use_skill, remember) and the WordPress and Apps tools, whose labels already
-// read "WordPress: reading pages".
+// Morning Telos tools (search_knowledge, use_skill, remember) and the Apps tools, whose labels already say what
+// happens ("Apps: running an action").
 
 /** The tool as the loop knows it: its API name and the label it was given. */
 export type ToolFace = { name: string; label: string };
@@ -98,7 +98,7 @@ export function progressLine(god: string, tool: ToolFace, input?: unknown): stri
     const t = targetOf(input);
     return `${god} is ${t && withT.includes("{t}") ? withT.replace("{t}", t) : without}`;
   }
-  // Labels that already say what happens ("WordPress: reading pages", "Apps: running an action").
+  // Labels that already say what happens ("Apps: running an action").
   const rest = afterColon(tool.label);
   if (startsWithVerb(rest)) return `${god} is ${rest[0].toLowerCase()}${rest.slice(1)}`;
   const thing = usedName(tool);
@@ -113,7 +113,7 @@ export function usedName(tool: ToolFace): string {
   const at = tool.label.indexOf(":");
   if (at >= 0) {
     const rest = afterColon(tool.label);
-    // "WordPress: reading pages" was WordPress. "SEO and AI visibility: domain overview" was the domain overview.
+    // "Apps: running an action" was Apps. "SEO and AI visibility: domain overview" was the domain overview.
     if (startsWithVerb(rest)) return tool.label.slice(0, at).trim();
     return rest.replace(/^(get|list)\s+/i, "").toLowerCase() || base.replace(/_/g, " ");
   }

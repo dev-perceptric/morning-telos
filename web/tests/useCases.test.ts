@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { mayAutomate } from "../src/lib/automations/tools.ts";
-import { appsFor, directFor } from "../src/lib/composio/catalog.ts";
+import { appsFor } from "../src/lib/composio/catalog.ts";
 import { productsFor } from "../src/lib/productTools.ts";
 import { parseRoute, routePath } from "../src/lib/routes.ts";
 import { pickedSkill, skillsFor } from "../src/lib/skills.ts";
@@ -65,12 +65,11 @@ test("catalog: every teammate exists, takes work, and has a tool or app for each
     assert.ok(!AGENTS[u.agent].soon, u.id);
     const products = productsFor(u.agent);
     const toolkits = appsFor(u.agent, false).toolkits;
-    const direct = directFor(u.agent, false);
     // Archon's tools are the automation tools (src/lib/automations/tools.ts), not a product or an app.
-    assert.ok(products.length + toolkits.length + direct.length > 0 || mayAutomate(u.agent), `${u.id}: ${u.agent} has no tools`);
+    assert.ok(products.length + toolkits.length > 0 || mayAutomate(u.agent), `${u.id}: ${u.agent} has no tools`);
     for (const a of u.apps) {
       assert.ok(isUseCaseApp(a), `${u.id}: unknown app ${a}`);
-      const can = (SOCIAL_APPS as readonly string[]).includes(a) ? products.includes("capybaroar") : toolkits.includes(a) || direct.includes(a);
+      const can = (SOCIAL_APPS as readonly string[]).includes(a) ? products.includes("capybaroar") : toolkits.includes(a);
       assert.ok(can, `${u.id}: ${AGENTS[u.agent].god} can't use ${a}`);
       assert.ok(caseAppName(a).trim(), a);
     }

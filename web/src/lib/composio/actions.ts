@@ -37,8 +37,8 @@ export function verbOf(toolkit: string, slug: string): string {
 /**
  * Read, write or blocked, from the action's name, Composio's hints (its tags) and the verb list the products' tools
  * use (isWrite in approvals.ts). Anything unclear is a write, so it waits for the owner.
- * An app that lists its actions (the website builders in catalog.ts) runs only those. A listed change is a write even
- * when Composio hints it is destructive (Framer marks publishing that way), so it waits for the owner like any change.
+ * An app that lists its actions (catalog.ts) runs only those. A listed change is a write even when Composio hints it
+ * is destructive, so it waits for the owner like any change.
  * A listed read is a read only when its name says so too. Deleting is blocked whatever a list says.
  */
 export function kindOf(toolkit: string, t: Pick<Tool, "slug" | "name" | "description" | "tags">): { kind: ToolKind; why?: string } {

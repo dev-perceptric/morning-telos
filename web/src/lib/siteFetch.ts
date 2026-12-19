@@ -208,7 +208,7 @@ export type RequestOpts = {
 };
 
 /**
- * One call to a customer's own site (their WordPress, an image to upload): https on the normal port only, never a
+ * One call to a customer's own site (a page to read): https on the normal port only, never a
  * private address (checked here and again on the IP it connects to, by safeFetch), 15 seconds and 2 MB unless
  * asked otherwise. A call with an Authorization header never follows a redirect, so the login can't be sent on to
  * another address; the redirect comes back as the answer. Never throws.

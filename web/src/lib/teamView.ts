@@ -1,7 +1,7 @@
 // How the Team page groups the teammates and what each card's status dot says. Ported from the old app's renderTeam
 // (app/public/app.js CATS and st()). Pure: the screens and tests share it. Reads src/lib/team.ts, never changes it.
 
-import { appsFor, directFor } from "./composio/catalog.ts";
+import { appsFor } from "./composio/catalog.ts";
 import { mayAutomate } from "./automations/tools.ts";
 import { AGENTS, type AgentKey } from "./team.ts";
 
@@ -32,12 +32,12 @@ export function agentStatus(k: AgentKey, s: { paused: boolean; services: Readonl
 }
 
 /**
- * The business apps a teammate works in, for the logos on its card: its Composio apps, then the ones Morning Telos
- * connects itself (self-hosted WordPress). Alexander reads all of them, so none are shown.
+ * The business apps a teammate works in, for the logos on its card: its Composio apps. Alexander reads all of them,
+ * so none are shown.
  */
 export function agentToolkits(k: AgentKey): string[] {
   const a = AGENTS[k];
   if (a.apps.includes("*")) return [];
-  return [...appsFor(k, Boolean(a.soon)).toolkits, ...directFor(k, Boolean(a.soon))];
+  return appsFor(k, Boolean(a.soon)).toolkits;
 }
 

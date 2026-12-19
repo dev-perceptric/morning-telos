@@ -34,7 +34,7 @@ test("@ tagging works like the app", () => {
   assert.deepEqual(parseMentions("@hermes and @Artemis"), ["sales", "seo"]);
   assert.equal(mentionQuery("ask @art"), "art");
   assert.equal(mentionQuery("mail@x"), null);
-  assert.deepEqual(mentionMatches("c"), ["forms", "email", "chief", "support"]);
+  assert.deepEqual(mentionMatches("c"), ["forms", "email", "chief", "support", "web"]);
   assert.deepEqual(mentionMatches("sales"), ["sales"]);
   assert.equal(mentionMatches("").length, AGENTS.length);
   assert.deepEqual(insertMention("hi @mid", 7, "sales"), { text: "hi @Midas ", cursor: 10 });

@@ -41,16 +41,15 @@ test("homeIdeas: SEO and social ideas wait for their product", () => {
   assert.deepEqual(homeIdeas(ideas, { arrowsterr: false, capybaroar: true }), ["@Leo plan posts", "@Cyrus write an email", "What can my team do?"]);
 });
 
-const ALL_APPS = ["gmail", "outlook", "googlecalendar", "calendly", "slack", "shopify", "framer", "webflow", "wordpress_com"];
-const fresh: SetupState = { canConnect: true, socialAccounts: 0, connected: [], connectable: ALL_APPS, wordpress: false };
+const ALL_APPS = ["gmail", "outlook", "googlecalendar", "calendly", "slack"];
+const fresh: SetupState = { canConnect: true, socialAccounts: 0, connected: [], connectable: ALL_APPS };
 
 test("finishSetup: every row for a new workspace, in order, each with its logos and connect flow", () => {
   const rows = finishSetup(fresh);
-  assert.deepEqual(rows.map((r) => r.key), ["social", "email", "calendar", "website"]);
+  assert.deepEqual(rows.map((r) => r.key), ["social", "email", "calendar"]);
   assert.deepEqual(rows[0].connect, { kind: "social" });
   assert.deepEqual(rows[1].connect, { kind: "apps", apps: ["gmail", "outlook"] });
   assert.deepEqual(rows[2].connect, { kind: "apps", apps: ["googlecalendar", "calendly"] });
-  assert.deepEqual(rows[3].connect, { kind: "page", path: "/integrations" });
   assert.deepEqual(rows[1].logos, ["gmail", "outlook"]);
   for (const r of rows) {
     assert.ok(r.logos.length > 0);
@@ -59,19 +58,17 @@ test("finishSetup: every row for a new workspace, in order, each with its logos 
 });
 
 test("finishSetup: finished rows go, and the section empties when all is done", () => {
-  assert.deepEqual(finishSetup({ ...fresh, socialAccounts: 2 }).map((r) => r.key), ["email", "calendar", "website"]);
+  assert.deepEqual(finishSetup({ ...fresh, socialAccounts: 2 }).map((r) => r.key), ["email", "calendar"]);
   // Either mail app finishes the email row, and either calendar app the calendar row.
-  assert.deepEqual(finishSetup({ ...fresh, connected: ["outlook", "calendly"] }).map((r) => r.key), ["social", "website"]);
-  // Any site builder finishes the website row, a self-hosted WordPress site too.
-  assert.deepEqual(finishSetup({ ...fresh, connected: ["framer"] }).map((r) => r.key), ["social", "email", "calendar"]);
-  assert.deepEqual(finishSetup({ ...fresh, wordpress: true }).map((r) => r.key), ["social", "email", "calendar"]);
-  assert.deepEqual(finishSetup({ ...fresh, socialAccounts: 1, connected: ["gmail", "googlecalendar", "shopify"] }), []);
+  assert.deepEqual(finishSetup({ ...fresh, connected: ["outlook", "calendly"] }).map((r) => r.key), ["social"]);
+  // Website building is gone, so a site builder isn't asked for.
+  assert.deepEqual(finishSetup({ ...fresh, socialAccounts: 1, connected: ["gmail", "googlecalendar"] }), []);
 });
 
 test("finishSetup: owners and admins only, and only apps this server can connect", () => {
   assert.deepEqual(finishSetup({ ...fresh, canConnect: false }), []);
   // No app sign-in on this server: the email and calendar rows can't be done here, so they don't show.
-  assert.deepEqual(finishSetup({ ...fresh, connectable: [] }).map((r) => r.key), ["social", "website"]);
+  assert.deepEqual(finishSetup({ ...fresh, connectable: [] }).map((r) => r.key), ["social"]);
   const some = finishSetup({ ...fresh, connectable: ["outlook"] });
   assert.deepEqual(some.find((r) => r.key === "email")?.connect, { kind: "apps", apps: ["outlook"] });
 });

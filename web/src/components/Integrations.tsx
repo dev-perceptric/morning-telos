@@ -6,8 +6,8 @@
 // connect yet say Needs setup instead of a broken button. Our own ways in (social accounts, team email, texting, the
 // Chrome extension, Claude and ChatGPT) open their own screens in Settings.
 // Owners and admins connect each app in one click: Composio's sign-in page opens, and it comes back here
-// (POST /api/apps/connect, GET /api/apps/composio) with a short note. A self-hosted WordPress site takes its address
-// first (POST /api/apps/wordpress). Ask Alexander starts a chat where he suggests what to connect.
+// (POST /api/apps/connect, GET /api/apps/composio) with a short note. Ask Alexander starts a chat where he suggests
+// what to connect.
 // /settings/apps opens this page too (src/lib/routes.ts).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -66,14 +66,11 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
   const [query, setQuery] = useState("");
   const [group, setGroup] = useState<TileGroup | "all">("all");
 
-  const connect = async (id: string, site = "") => {
+  const connect = async (id: string) => {
     setError("");
     setBusy(id);
     try {
-      const { url } =
-        id === "wordpress"
-          ? await callApi<{ url: string }>(sb, "/api/apps/wordpress", { workspaceId: ws.id, action: "connect", site })
-          : await callApi<{ url: string }>(sb, "/api/apps/connect", { workspaceId: ws.id, toolkit: id });
+      const { url } = await callApi<{ url: string }>(sb, "/api/apps/connect", { workspaceId: ws.id, toolkit: id });
       window.location.assign(url);
     } catch (e) {
       setError(message(e));
@@ -84,13 +81,8 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
     setError("");
     setBusy(id);
     try {
-      if (id === "wordpress") {
-        const out = await callApi<{ note?: string }>(sb, "/api/apps/wordpress", { workspaceId: ws.id, action: "disconnect" });
-        if (out.note) setNote({ ok: true, text: out.note });
-      } else {
-        const c = list?.connections.find((x) => x.toolkit === id);
-        if (c) await callApi(sb, "/api/apps/disconnect", { workspaceId: ws.id, id: c.id });
-      }
+      const c = list?.connections.find((x) => x.toolkit === id);
+      if (c) await callApi(sb, "/api/apps/disconnect", { workspaceId: ws.id, id: c.id });
       await load();
     } catch (e) {
       setError(message(e));
@@ -103,7 +95,7 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
   const state = list ? stateOf(list) : null;
   const sections = state ? tileSections(shown, state, filtering) : null;
   const tile = (t: Tile) =>
-    state ? <IntegrationTile key={t.id} tile={t} st={tileState(t, state)} list={list!} admin={admin} busy={busy === t.id} onConnect={(site) => connect(t.id, site)} onDisconnect={() => disconnect(t.id)} /> : null;
+    state ? <IntegrationTile key={t.id} tile={t} st={tileState(t, state)} list={list!} admin={admin} busy={busy === t.id} onConnect={() => connect(t.id)} onDisconnect={() => disconnect(t.id)} /> : null;
 
   return (
     <div className="intg">
@@ -161,12 +153,10 @@ function TileRow({ title, n, children }: { title: string; n?: number; children: 
 }
 
 /** One app: logo, name, what the team does with it, who uses it, and what can be done now. */
-function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: boolean; busy: boolean; onConnect: (site?: string) => void; onDisconnect: () => void }) {
+function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: boolean; busy: boolean; onConnect: () => void; onDisconnect: () => void }) {
   const { tile: t, st } = p;
   const [menu, setMenu] = useState(false);
   const [asking, setAsking] = useState(false);
-  const [site, setSite] = useState("");
-  const [siteForm, setSiteForm] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const away = useCallback((e: MouseEvent) => !box.current?.contains(e.target as Node) && setMenu(false), []);
   useEffect(() => {
@@ -176,9 +166,7 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
   }, [menu, away]);
 
   const conn = p.list.connections.find((c) => c.toolkit === t.id);
-  const wp = t.id === "wordpress" ? p.list.wordpress : null;
-  const label = conn?.label ? `Connected as ${conn.label}` : t.blurb;
-  const sub = wp ? `${wp.site}, as ${wp.login}` : label;
+  const sub = conn?.label ? `Connected as ${conn.label}` : t.blurb;
   const connected = st === "connected" || st === "reconnect";
   const canMenu = p.admin && connected && t.kind !== "own";
   const who = t.agents.length ? t.agents.map((k) => AGENTS[k].god).join(", ") : "Your whole team";
@@ -201,13 +189,13 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
     if (!p.admin) return st === "connected" ? null : <span className="pillst off">Not connected</span>;
     if (st === "reconnect")
       return (
-        <button type="button" className="btn sm" disabled={p.busy} onClick={() => (t.id === "wordpress" ? setSiteForm(true) : p.onConnect())}>
+        <button type="button" className="btn sm" disabled={p.busy} onClick={() => p.onConnect()}>
           {p.busy ? "Opening..." : "Sign in again"}
         </button>
       );
     if (st === "ready")
       return (
-        <button type="button" className="btn sm" disabled={p.busy} onClick={() => (t.id === "wordpress" ? setSiteForm(true) : p.onConnect())}>
+        <button type="button" className="btn sm" disabled={p.busy} onClick={() => p.onConnect()}>
           {p.busy ? "Opening..." : "Connect"}
         </button>
       );
@@ -242,8 +230,7 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
               role="menuitem"
               onClick={() => {
                 setMenu(false);
-                if (t.id === "wordpress") setSiteForm(true);
-                else p.onConnect();
+                p.onConnect();
               }}
             >
               <Icon name="refresh" small />
@@ -278,26 +265,7 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
           </span>
         </div>
       ) : null}
-      {!asking && siteForm ? (
-        <form
-          className="intg-ask"
-          onSubmit={(e) => {
-            e.preventDefault();
-            p.onConnect(site || p.list.wordpress?.site || "");
-          }}
-        >
-          <input className={input} aria-label="Your WordPress site's address" placeholder={p.list.wordpress?.site ?? "yourbusiness.com"} value={site} onChange={(e) => setSite(e.target.value)} maxLength={300} autoFocus />
-          <span className="flex gap-2">
-            <button type="submit" className="btn sm primary" disabled={p.busy || (!site.trim() && !p.list.wordpress)}>
-              {p.busy ? "Opening..." : "Connect WordPress"}
-            </button>
-            <button type="button" className="btn sm" onClick={() => setSiteForm(false)}>
-              Cancel
-            </button>
-          </span>
-        </form>
-      ) : null}
-      {!asking && !siteForm ? (
+      {!asking ? (
         <div className="intg-foot">
           <span className="intg-who" title={`Used by ${who}`}>
             {t.agents.length ? (

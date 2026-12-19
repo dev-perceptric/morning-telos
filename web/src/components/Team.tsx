@@ -32,8 +32,6 @@ import { SocialPosts } from "./Posts";
 import { SeoVisibility } from "./Visibility";
 import { BookingRules, HoraMeetings } from "./Meetings";
 import { AthenaGoals } from "./Goals";
-import { HephaestusPages } from "./Pages";
-import { ArchonSite } from "./Site";
 import { HestiaInbox } from "./Inbox";
 import { HermesLeads } from "./Leads";
 import { IrisCampaigns, MailingSettings } from "./Campaigns";
@@ -95,18 +93,17 @@ function useTeam(sb: SupabaseClient, ws: Workspace) {
           ),
         ),
     );
-    // Composio apps, and the self-hosted WordPress site (wordpress_sites, supabase/020_wordpress.sql).
-    Promise.all([
-      sb.from("app_connections").select("toolkit, status").eq("workspace_id", ws.id),
-      sb.from("wordpress_sites").select("status").eq("workspace_id", ws.id),
-    ]).then(([apps, wp]) => {
-      if (!live || apps.error) return;
-      const on = ((apps.data ?? []) as { toolkit: string; status: string }[])
-        .filter((r) => r.status === "active")
-        .map((r) => r.toolkit);
-      if (!wp.error && ((wp.data ?? []) as { status: string }[]).some((r) => r.status === "active")) on.push("wordpress");
-      setConnected(on);
-    });
+    // Composio apps.
+    sb.from("app_connections")
+      .select("toolkit, status")
+      .eq("workspace_id", ws.id)
+      .then((apps) => {
+        if (!live || apps.error) return;
+        const on = ((apps.data ?? []) as { toolkit: string; status: string }[])
+          .filter((r) => r.status === "active")
+          .map((r) => r.toolkit);
+        setConnected(on);
+      });
     return () => {
       live = false;
     };
@@ -364,7 +361,7 @@ function TrustChips({
 
 type Tab = "ov" | "chat" | "set";
 /** Each teammate's work tab. The others keep their overview until their own tab is built. */
-const WORK_TAB: Partial<Record<AgentKey, string>> = { chief: "Goals", social: "Posts", seo: "Visibility", forms: "Calendar", web: "Pages", support: "Inbox", sales: "Leads", email: "Campaigns" };
+const WORK_TAB: Partial<Record<AgentKey, string>> = { chief: "Goals", social: "Posts", seo: "Visibility", forms: "Calendar", support: "Inbox", sales: "Leads", email: "Campaigns" };
 const WEEK = () => new Date(Date.now() - 7 * 864e5).toISOString();
 type ApRow = { id: number; title: string; tool: string; created_at: string };
 type ActRow = {
@@ -631,11 +628,6 @@ export function AgentPage({
       ) : tab === "ov" && k === "chief" ? (
         <div className="tp on">
           <AthenaGoals sb={sb} ws={ws} editor={editor} onAsk={(text) => onAsk(k, text)} />
-        </div>
-      ) : tab === "ov" && k === "web" ? (
-        <div className="tp on">
-          <ArchonSite sb={sb} ws={ws} editor={editor} onAsk={(text) => onAsk(k, text)} />
-          <HephaestusPages sb={sb} ws={ws} editor={editor} onAsk={(text) => onAsk(k, text)} />
         </div>
       ) : tab === "ov" && k === "support" ? (
         <div className="tp on">

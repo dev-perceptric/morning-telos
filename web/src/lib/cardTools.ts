@@ -16,7 +16,7 @@ import type Anthropic from "@anthropic-ai/sdk";
 import type { AgentTool, ToolContext, ToolResult } from "./agentLoop.ts";
 import type { Approval } from "./approvals.ts";
 import { AD_NETWORKS, BILL_KINDS, CALENDAR_APPS, DOC_PLACES, docWords, emailWords, goalSentence, isDay, LINK_NAMES, METRICS, NETWORKS, postWords, quoteWords, readCard, SHOW_KINDS, SUMMARY_ICONS, type Card, type CardKind, type DocPlace, type Metric } from "./cards.ts";
-import { appName, groupOf, isDirect, isToolkit } from "./composio/catalog.ts";
+import { appName, groupOf, isToolkit } from "./composio/catalog.ts";
 import { applyReading, goalLine, METRIC_SOURCE, progressCard, type GoalRow, type StepRow } from "./goals.ts";
 import type { ToolSource } from "./toolRegistry.ts";
 import { AGENTS, workingAgents, type AgentKey } from "./team.ts";
@@ -64,15 +64,8 @@ export const CARD_RESULTS: Record<CardKind, string> = {
   campaign_preview: "The campaign preview is on screen. The person can send a test and approve it there or on your Campaigns tab. Stop here and wait.",
   ad_results: "The ad results are on screen. Don't list the numbers again; say what stands out in a sentence.",
   visibility: "The AI visibility card is on screen. Say in a sentence what changed and what to do next.",
-  page_preview: "The page preview is on screen. The owner can publish it there. Stop here and wait.",
   summary: "The summary is on screen. Don't repeat its rows; say the one thing that needs the owner most.",
 };
-
-/**
- * Approval products of Archon's own site (sites/publish.ts SITE_PRODUCT) and the owner's WordPress site
- * (wordpress/tools.ts WP_PRODUCT). Named here so the browser doesn't load those server files; tests check they match.
- */
-export const PAGE_PRODUCTS = { site: "site", wordpress: "wordpress" } as const;
 
 const PERCENT = 100;
 /** AI visibility shows to one decimal place. */
@@ -85,7 +78,6 @@ export const FITS = {
   doc: (ap: ApprovalFace) => (DOC_TOOLS as Record<string, readonly string[]>)[ap.product]?.includes(ap.tool) === true,
   invite: (ap: ApprovalFace) => groupOf(ap.product) === "calendar" || groupOf(ap.product) === "mail",
   ad: (ap: ApprovalFace) => ap.product === "metaads" || ap.product === "googleads",
-  page: (ap: ApprovalFace) => (ap.product === PAGE_PRODUCTS.site && ap.tool === "publish_site") || ap.product === PAGE_PRODUCTS.wordpress || groupOf(ap.product) === "website",
 } as const;
 const QUOTE_TOOLS: readonly string[] = ["QUICKBOOKS_CREATE_ESTIMATE", "QUICKBOOKS_CREATE_INVOICE"];
 /** The doc approvals a doc preview shows, by app. */
@@ -94,8 +86,8 @@ export const DOC_TOOLS = { notion: ["NOTION_CREATE_NOTION_PAGE", "NOTION_ADD_MUL
 const fail = (content: string): ToolResult => ({ content, isError: true });
 const why = (e: unknown) => String((e as Error)?.message ?? e).slice(0, 300);
 
-/** Apps a connect card can name: an app on Settings, Apps, social accounts, or a self-hosted WordPress site. */
-export const connectable = (app: string) => app === "social" || isToolkit(app) || isDirect(app);
+/** Apps a connect card can name: an app on Settings, Apps, or social accounts. */
+export const connectable = (app: string) => app === "social" || isToolkit(app);
 /** The app's name on the card. */
 export const connectName = (app: string) => (app === "social" ? "Social accounts" : appName(app));
 
@@ -106,7 +98,7 @@ const sendAction = { type: "object", properties: { label: s("The button's words.
 export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
   name: "show_card",
   description:
-    "Show an interactive card under your answer. Kinds: choices (questions with options to tap; their picks come back as the person's next message), quick_replies (2 to 4 short replies to tap), table (a list of items, up to 50 rows, with optional buttons that send a message), chart (numbers over time as a line or bars), connect (a Connect button for an app that isn't connected), connect_apps (1 to 6 apps to connect, each with a short reason; the person ticks the ones they want and connects them one at a time), post_preview (social posts as the network shows them, linked to their approvals), email_preview (an email linked to its approval), lead_list (leads with why each fits and the next step), quote_preview (a QuickBooks quote or invoice linked to its approval), doc_preview (a Notion or Google Drive page linked to its approval), times (open times to tap), meeting_notes (a call's summary and to-dos), ad_results (ad campaigns' spend and results), visibility (AI visibility from your SEO data), page_preview (a live view of a page before it is published), summary (the morning summary, a row per item). Only fill the fields the kind uses. Text is plain words, no Markdown or HTML.",
+    "Show an interactive card under your answer. Kinds: choices (questions with options to tap; their picks come back as the person's next message), quick_replies (2 to 4 short replies to tap), table (a list of items, up to 50 rows, with optional buttons that send a message), chart (numbers over time as a line or bars), connect (a Connect button for an app that isn't connected), connect_apps (1 to 6 apps to connect, each with a short reason; the person ticks the ones they want and connects them one at a time), post_preview (social posts as the network shows them, linked to their approvals), email_preview (an email linked to its approval), lead_list (leads with why each fits and the next step), quote_preview (a QuickBooks quote or invoice linked to its approval), doc_preview (a Notion or Google Drive page linked to its approval), times (open times to tap), meeting_notes (a call's summary and to-dos), ad_results (ad campaigns' spend and results), visibility (AI visibility from your SEO data), summary (the morning summary, a row per item). Only fill the fields the kind uses. Text is plain words, no Markdown or HTML.",
   input_schema: {
     type: "object",
     properties: {
@@ -162,7 +154,7 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
       labels: strings("chart: 2 to 60 labels along the bottom, like months."),
       values: { type: "array", items: { type: "number" }, description: "chart: one number per label." },
       unit: s("chart: optional unit, like 'visits'."),
-      app: s("connect: the app id. times: optional, googlecalendar or calendly. meeting_notes: optional, googlemeet or zoom, the app the call was on. The connect app id is like gmail, outlook, googlecalendar, calendly, hubspot, pipedrive, salesforce, slack, zendesk, help_scout, notion, googledrive, googlesheets, asana, trello, linear, quickbooks, metaads, googleads, facebook, framer, webflow, wordpress_com or shopify; 'social' for the social accounts; 'wordpress' for a self-hosted WordPress site."),
+      app: s("connect: the app id. times: optional, googlecalendar or calendly. meeting_notes: optional, googlemeet or zoom, the app the call was on. The connect app id is like gmail, outlook, googlecalendar, calendly, hubspot, pipedrive, salesforce, slack, zendesk, help_scout, notion, googledrive, googlesheets, asana, trello, linear, quickbooks, metaads, googleads or facebook; 'social' for the social accounts."),
       text: s("connect: one line on why, like 'Connect your LinkedIn page so I can post it. You only do this once.' connect_apps: optional, one line at the top."),
       apps: {
         type: "array",
@@ -185,7 +177,7 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
           required: ["network", "text"],
         },
       },
-      approval_id: { type: "integer", description: "email_preview, quote_preview, doc_preview, times (the invite) and page_preview: the approval number the save returned." },
+      approval_id: { type: "integer", description: "email_preview, quote_preview, doc_preview and times (the invite): the approval number the save returned." },
       to: s("email_preview: who it goes to."),
       subject: s("email_preview: the subject line."),
       body: s("email_preview: the email's words. doc_preview: the page's words, plain text."),
@@ -233,10 +225,6 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
       period: s("visibility: optional, like 'last 30 days'."),
       trend: { type: "array", items: { type: "number" }, description: "visibility: optional, the score over time, oldest first." },
       competitors: { type: "array", description: "visibility: optional, up to 5.", items: { type: "object", properties: { name: s("The competitor."), score: { type: "number" } }, required: ["name", "score"] } },
-      page_title: s("page_preview: the page's title."),
-      changed: s("page_preview: what changed, in a sentence or two."),
-      path: s("page_preview: for a site on our own site builder, the page's path, like / or /about."),
-      url: s("page_preview: for Framer, Webflow, Shopify or WordPress.com, the preview link the site builder returned."),
     },
     required: ["kind"],
   },
@@ -346,7 +334,6 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
       if (typeof ap === "string") return ap;
       return { ...card, app: CALENDAR_APPS.find((a) => a === ap.product) ?? card.app };
     },
-    page_preview: async (card, c) => (await allOwn([card.approval_id], c, FITS.page, "a change to the website", () => "")) ?? card,
     quote_preview: async (card, c) => {
       if (card.approval_id === null) return card;
       const ap = await own(card.approval_id, c, "", FITS.quote, "a QuickBooks quote or invoice");
