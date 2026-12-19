@@ -87,10 +87,11 @@ test("composeTools: sources run together, a failing source is left out, the firs
 
 // ─────────────── which agent gets what ───────────────
 
-test("productsFor: social on Capybaroar, seo and web on Arrowsterr, Alexander on both; Cyrus, Cleo, Midas and Irene work through the customer's own apps instead", async () => {
+test("productsFor: social on Capybaroar, seo on Arrowsterr, Alexander on both; Cyrus, Cleo, Midas and Irene work through the customer's own apps instead", async () => {
   assert.deepEqual(productsFor("social"), ["capybaroar"]);
   assert.deepEqual(productsFor("seo"), ["arrowsterr"]);
-  assert.deepEqual(productsFor("web"), ["arrowsterr"]);
+  // Archon works through the automation tools (src/lib/automations/tools.ts), not one of our products.
+  assert.deepEqual(productsFor("web"), []);
   assert.deepEqual(productsFor("chief"), ["arrowsterr", "capybaroar"]);
   for (const k of ["sales", "support", "forms", "email"] as AgentKey[]) assert.deepEqual(productsFor(k), [], k);
   await withSoon("social", () => assert.deepEqual(productsFor("social"), [], "coming soon teammates get none"));

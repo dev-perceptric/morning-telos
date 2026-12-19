@@ -25,6 +25,7 @@ import {
   USE_SKILL,
   type SkillRow,
 } from "../src/lib/skills.ts";
+import { AUTOMATION_TOOLS } from "../src/lib/automations/tools.ts";
 import { ACTION_TOOL, SEARCH_TOOL } from "../src/lib/composio/appAction.ts";
 import { APP_ACCESS } from "../src/lib/composio/catalog.ts";
 import { HIDDEN, toolName } from "../src/lib/productTools.ts";
@@ -43,9 +44,9 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
   assert.equal(readFileSync(new URL("../src/skills/index.ts", import.meta.url), "utf8"), renderIndex(files), "Run npm run skills after changing a SKILL.md");
 });
 
-// Theseus has up to 5. Archon's site skills went with website building; his new skills come with his next job.
+// Theseus has up to 5.
 const MOST_SKILLS: Partial<Record<AgentKey, number>> = { seo: 5 };
-const FEWEST_SKILLS: Partial<Record<AgentKey, number>> = { web: 0 };
+const FEWEST_SKILLS: Partial<Record<AgentKey, number>> = {};
 
 test("every working teammate has 2 to 4 System skills (Theseus up to 5, Archon none for now), and every skill file is in a working teammate's folder", () => {
   const files = readSkillFiles();
@@ -71,12 +72,14 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
   assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.key)).size, SYSTEM_SKILLS.length);
 });
 
-// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, and the meeting notes Alexander, Cleo and Midas read (src/lib/meetingTools.ts).
+// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, Archon's automations,
+// Theseus's list of its pages, and the meeting notes Alexander, Cleo and Midas read (src/lib/meetingTools.ts).
 const OWN: Partial<Record<AgentKey, string[]>> = {
   chief: ["find_meetings"],
   forms: ["find_meetings"],
   sales: ["save_lead", "find_leads", "find_people", "find_companies", "find_meetings"],
   email: ["save_campaign", "mailing_lists"],
+  web: Object.keys(AUTOMATION_TOOLS),
 };
 
 test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {
@@ -122,8 +125,32 @@ test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say 
   }
 });
 
-test("website building is gone: no site skill, site tool or site builder action in any System skill", () => {
-  assert.deepEqual(SYSTEM_SKILLS.filter((s) => s.agent === "web").map((s) => s.name), []);
+const body = (n: string) => SYSTEM_SKILLS.find((s) => s.agent === "web" && s.name === n)!.body;
+const steps = (n: string) => body(n).split("## Steps")[1].split("\n## ")[0];
+
+test("Archon the Connector has the four automation skills and none of the old site skills", () => {
+  const names = SYSTEM_SKILLS.filter((s) => s.agent === "web").map((s) => s.name);
+  assert.deepEqual(names, ["build-an-automation", "connect-an-app", "fix-a-broken-flow", "weekly-automation-check"]);
+  assert.equal(systemSkills({ "web/write-a-page": "---\nname: write-a-page\ndescription: d\n---\n# W\n" }).length, 0);
+});
+
+test("Archon's automation skills: logins happen on the Automations tab, nothing goes live without the owner, and the check only reads", () => {
+  for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow"]) assert.match(body(n), /Never ask for a password, key or code in chat/, n);
+  assert.match(body("build-an-automation"), /Never turn on an automation without the owner's OK/);
+  assert.match(body("fix-a-broken-flow"), /Never change, turn off or delete an automation without the owner's OK/);
+  // Build: check what exists first, test before turning it on.
+  const build = steps("build-an-automation");
+  assert.ok(build.indexOf("list_flows") < build.indexOf("build_flow"), "looks for a match before building");
+  assert.ok(build.indexOf("test_flow") < build.indexOf("turn_on_flow"), "tests before turning it on");
+  // Fix: read the failed run before changing anything.
+  const fix = steps("fix-a-broken-flow");
+  assert.ok(fix.indexOf("flow_runs") < fix.indexOf("build_flow"), "reads the run before the fix");
+  assert.match(body("weekly-automation-check"), /Read only/);
+  for (const t of SYSTEM_SKILLS.find((s) => s.name === "weekly-automation-check")!.tools) assert.ok(["list_flows", "flow_runs"].includes(t), t);
+  for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow", "weekly-automation-check"]) assert.doesNotMatch(body(n), /\u2014/, `${n} has no em dash`);
+});
+
+test("website building is gone: no site tool or site builder action in any System skill", () => {
   for (const s of SYSTEM_SKILLS) {
     assert.doesNotMatch(s.body, /\b(read_site|create_site|publish_site|site_status|list_site_pages|make_photo|screenshot_site|wordpress_[a-z_]+)\b/, s.key);
     assert.doesNotMatch(s.body, /\b(FRAMER|WEBFLOW|WORDPRESS_COM|SHOPIFY)_[A-Z0-9_]+\b/, s.key);

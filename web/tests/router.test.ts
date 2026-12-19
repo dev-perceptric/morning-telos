@@ -65,8 +65,8 @@ const CASES: [string, AgentKey][] = [
   ["find times next week", "forms"],
   ["follow up with this lead", "sales"],
   ["answer this customer", "support"],
-  ["build our website page", "web"],
-  ["fix our website page", "web"],
+  ["automate my new leads", "web"],
+  ["my automation stopped working", "web"],
   ["what should I focus on this week", "chief"],
 ];
 const answers = new Map(CASES.map(([q, k]) => [q, AGENTS[k].god]));
@@ -284,7 +284,8 @@ test("topicPick: the one teammate whose work the message names; Alexander's word
   assert.equal(topicPick("who handles our social media?", all), "social");
   assert.equal(topicPick("check traffic of katalon.com", all), "seo");
   assert.equal(topicPick("What should I focus on this week?", all), null, "only Alexander's words");
-  assert.equal(topicPick("Post about the menu and fix the website", all), null, "two teammates: Alexander plans it");
+  assert.equal(topicPick("Post about the menu and automate the posting", all), null, "two teammates: Alexander plans it");
+  assert.equal(topicPick("Connect my apps so it happens on its own", all), "web");
   assert.equal(topicPick("Show the prices as a table", all), null);
   assert.equal(topicPick("who handles our social media?", all.filter((k) => k !== "social")), null, "paused or soon teammates don't count");
 });

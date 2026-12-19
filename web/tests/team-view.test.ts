@@ -23,11 +23,10 @@ test("agentStatus: paused, setting up, connect an app, working", () => {
   assert.deepEqual(agentToolkits("chief"), []);
 });
 
-test("Archon's card shows no apps now that website building is gone; Arrowsterr decides his status", () => {
-  assert.deepEqual(agentToolkits("web"), []);
+test("Archon logs in to apps on the Automations tab, so a missing app never says Connect an app", () => {
   const none = { paused: false, services: {} as Record<string, string>, connected: [] as string[] };
-  assert.deepEqual(agentStatus("web", { ...none, services: { arrowsterr: "pending" } }), { tone: "wait", label: "Setting up" });
-  assert.deepEqual(agentStatus("web", { ...none, services: { arrowsterr: "ready" } }), { tone: "ok", label: "Working" });
+  assert.deepEqual(agentStatus("web", none), { tone: "ok", label: "Working" });
+  assert.deepEqual(agentStatus("web", { ...none, paused: true }), { tone: "idle", label: "Paused" });
   assert.deepEqual(agentToolkits("seo"), []);
 });
 

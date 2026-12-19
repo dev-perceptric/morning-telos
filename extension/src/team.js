@@ -9,7 +9,7 @@ export const AGENTS = [
   { key: "email", god: "Cyrus", name: "Email Marketing" },
   { key: "social", god: "Leo", name: "Social Media" },
   { key: "seo", god: "Theseus", name: "SEO Specialist" },
-  { key: "web", god: "Archon", name: "Website Builder" },
+  { key: "web", god: "Archon", name: "Connector" },
 ];
 
 export const byKey = (k) => AGENTS.find((a) => a.key === k) ?? AGENTS[0];

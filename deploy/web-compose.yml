@@ -79,6 +79,11 @@ services:
       COMPOSIO_AUTH_CONFIG_FACEBOOK: ${COMPOSIO_AUTH_CONFIG_FACEBOOK:-}
       COMPOSIO_AUTH_CONFIG_GOOGLEMEET: ${COMPOSIO_AUTH_CONFIG_GOOGLEMEET:-}
       COMPOSIO_AUTH_CONFIG_ZOOM: ${COMPOSIO_AUTH_CONFIG_ZOOM:-}
+      # Archon the Connector's automations, on our own Activepieces below (web/.env.example). Empty keeps them off.
+      ACTIVEPIECES_URL: ${ACTIVEPIECES_URL:-}
+      ACTIVEPIECES_ADMIN_EMAIL: ${ACTIVEPIECES_ADMIN_EMAIL:-}
+      ACTIVEPIECES_ADMIN_PASSWORD: ${ACTIVEPIECES_ADMIN_PASSWORD:-}
+      ACTIVEPIECES_OAUTH_APPS: ${ACTIVEPIECES_OAUTH_APPS:-}
       # The browser copies of these are set at build time from repo variables. These are for server code.
       NEXT_PUBLIC_SENTRY_DSN: ${NEXT_PUBLIC_SENTRY_DSN:-}
       NEXT_PUBLIC_POSTHOG_KEY: ${NEXT_PUBLIC_POSTHOG_KEY:-}
@@ -131,7 +136,73 @@ services:
       R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
       R2_BUCKET: ${R2_BUCKET:-}
 
+  # Activepieces Community Edition, the engine under Archon the Connector's automations. The app reaches it at
+  # http://activepieces:80 (ACTIVEPIECES_URL) and signs in as each workspace's own Activepieces user
+  # (web/src/lib/automations/tenant.ts). It has no published port. Only its webhook path is public, on
+  # ACTIVEPIECES_HOST, so apps can start a flow. The sign-in pages and the API stay on the private network.
+  # These three services run only with COMPOSE_PROFILES=automations in the server's .env, so a deploy without it
+  # starts nothing new. Its keys (AP_*) go to these services only, never to the web app (web/tests/deploy.test.ts).
+  activepieces:
+    image: activepieces/activepieces:0.95.0
+    profiles: [automations]
+    restart: unless-stopped
+    depends_on: [activepieces-db, activepieces-redis]
+    networks: [default, automations]
+    environment:
+      AP_EDITION: ce
+      AP_ENVIRONMENT: prod
+      AP_DB_TYPE: POSTGRES
+      # Sign-up stays open on the private network: the app signs up one user per workspace. The first user is our
+      # admin (ACTIVEPIECES_ADMIN_EMAIL), made by the app before any customer.
+      AP_ALLOW_OPEN_SIGN_UP: "true"
+      # Code steps run in a sandbox. Archon never builds them, and the app blocks raw HTTP and database steps.
+      AP_EXECUTION_MODE: SANDBOX_CODE_ONLY
+      AP_TELEMETRY_ENABLED: "false"
+      AP_FRONTEND_URL: ${AP_FRONTEND_URL:-}
+      AP_ENCRYPTION_KEY: ${AP_ENCRYPTION_KEY:-}
+      AP_JWT_SECRET: ${AP_JWT_SECRET:-}
+      AP_POSTGRES_HOST: activepieces-db
+      AP_POSTGRES_PORT: "5432"
+      AP_POSTGRES_DATABASE: activepieces
+      AP_POSTGRES_USERNAME: activepieces
+      AP_POSTGRES_PASSWORD: ${AP_POSTGRES_PASSWORD:-}
+      AP_REDIS_HOST: activepieces-redis
+      AP_REDIS_PORT: "6379"
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.morningtelos-automations.rule=Host(`${ACTIVEPIECES_HOST:-automations.invalid}`) && PathPrefix(`/api/v1/webhooks/`)
+      - traefik.http.routers.morningtelos-automations.entrypoints=websecure
+      - traefik.http.routers.morningtelos-automations.tls.certresolver=letsencrypt
+      - traefik.http.services.morningtelos-automations.loadbalancer.server.port=80
+
+  activepieces-db:
+    image: postgres:16-alpine
+    profiles: [automations]
+    restart: unless-stopped
+    networks: [automations]
+    environment:
+      POSTGRES_DB: activepieces
+      POSTGRES_USER: activepieces
+      POSTGRES_PASSWORD: ${AP_POSTGRES_PASSWORD:-}
+    volumes:
+      - activepieces-db:/var/lib/postgresql/data
+
+  activepieces-redis:
+    image: redis:7-alpine
+    profiles: [automations]
+    restart: unless-stopped
+    networks: [automations]
+    volumes:
+      - activepieces-redis:/data
+
 # The self-hosted Supabase runs as its own Docker project (sb-morningtelos). Only the backup service joins its network.
 networks:
   sb-morningtelos:
     external: true
+  # Activepieces' database and queue. Internal: nothing on it reaches the internet.
+  automations:
+    internal: true
+
+volumes:
+  activepieces-db:
+  activepieces-redis:

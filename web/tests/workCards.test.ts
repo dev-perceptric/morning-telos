@@ -327,7 +327,7 @@ test("the work card screens: plain text, no frames, and buttons only through our
 });
 
 test("every teammate's prompt says how to show their work, naming their card", () => {
-  const kind: Record<AgentKey, string> = { chief: "summary card", sales: "lead_list", support: "doc_preview", forms: "times card", email: "campaign_preview", social: "ad_results", seo: "visibility card", web: "summary card" };
+  const kind: Record<AgentKey, string> = { chief: "summary card", sales: "lead_list", support: "doc_preview", forms: "times card", email: "campaign_preview", social: "ad_results", seo: "visibility card", web: "table card" };
   for (const k of ORDER) {
     assert.ok(WORK_CARDS[k].includes(kind[k]), `${AGENTS[k].god}: ${kind[k]}`);
     assert.doesNotMatch(WORK_CARDS[k], /[—–]/);

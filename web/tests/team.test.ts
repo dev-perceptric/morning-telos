@@ -27,12 +27,14 @@ test("the same 8 agents, job titles and order as the old app, with the new names
   for (const k of ORDER) {
     const a = AGENTS[k];
     assert.equal(a.key, k);
-    assert.ok(old.includes(`god: "${oldName(k)}", name: "${a.name}"`), `${k} name`);
+    // Archon became the Connector here; the old app still calls him the Website Builder.
+    const name = k === "web" ? "Website Builder" : a.name;
+    assert.ok(old.includes(`god: "${oldName(k)}", name: "${name}"`), `${k} name`);
     const appsTeammate = ["sales", "support", "forms", "email"].includes(k);
     assert.equal(old.includes(`${k}: { god: "${oldName(k)}", name: "${a.name}", apps: [], soon: true`), appsTeammate, `${k} is coming soon only in the old app`);
-    // Archon's job starts with the old app's, then says he also builds on the owner's own site builder.
-    if (k === "web") assert.ok(old.includes(`job: "${a.job.split(". ")[0]}."`), "web job");
-    else if (!appsTeammate) assert.ok(old.includes(a.job), `${k} job`);
+    // Archon builds automations here, a new job the old app doesn't have (checked in the Archon test below).
+    if (k === "web") continue;
+    if (!appsTeammate) assert.ok(old.includes(a.job), `${k} job`);
     assert.doesNotMatch(a.job + a.out.join(" ") + (a.rules ?? []).join(" "), /[—–]/);
   }
 });
@@ -51,15 +53,22 @@ test("Cyrus, Cleo, Midas and Irene: honest jobs that name their apps and the own
   }
 });
 
-test("Archon: keeps Arrowsterr and the owner's OK; website building is gone, so no site tool, site skill or site builder app in his rules", () => {
+test("Archon the Connector: an honest job about automations, the owner's OK, and approval rules for anything live", () => {
   const a = AGENTS.web;
-  assert.deepEqual(a.apps, ["arrowsterr"]);
+  assert.equal(a.god, "Archon");
+  assert.equal(a.name, "Connector");
+  // His tools are the automation tools, not one of our products.
+  assert.deepEqual(a.apps, []);
+  assert.match(a.job, /Connects your apps/);
+  assert.match(a.job, /after you approve/);
   assert.equal(a.out.length, 3);
-  const rules = (a.rules ?? []).join(" ");
-  assert.match(rules, /Never publish, add or change anything on the website without the owner's OK, unless the owner put you on autopilot\./);
+  const rules = a.rules!.join(" ");
+  assert.match(rules, /Never turn on, change a live automation, turn off or delete one without the owner's OK, unless the owner put you on autopilot\./);
+  assert.match(rules, /Never ask for a password, key or code in chat\./);
   assert.match(rules, /Never invent/);
-  assert.doesNotMatch(rules, /Framer|Webflow|WordPress|Shopify|publish_site|site_status|build-on-our-site|match-the-brand|design-a-page|review-the-design|page_preview/);
-  for (const r of a.rules ?? []) assert.doesNotMatch(r, /[–—]/);
+  assert.doesNotMatch(rules, /Framer|Webflow|Shopify|publish_site/);
+  for (const r of a.rules!) assert.doesNotMatch(r, /[–—]/);
+  for (const s of a.job.split(/\. /)) assert.ok(s.split(" ").length <= 25, s);
 });
 
 test("every agent has both pictures in public/img/agents", () => {
@@ -116,7 +125,7 @@ test("the @ menu: what's being typed, who matches, and putting the name in", () 
   assert.deepEqual(mentionMatches("a"), ["chief", "web"]);
   // A job title word matches too, after the names.
   assert.deepEqual(mentionMatches("so"), ["social"]);
-  assert.deepEqual(mentionMatches("web"), ["web"]);
+  assert.deepEqual(mentionMatches("conn"), ["web"]);
   assert.deepEqual(mentionMatches("sales"), ["sales"]);
   assert.deepEqual(mentionMatches("zzz"), []);
   assert.deepEqual(insertMention("hi @the please", 7, "seo"), { text: "hi @Theseus  please", cursor: 12 });

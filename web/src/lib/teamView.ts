@@ -2,6 +2,7 @@
 // (app/public/app.js CATS and st()). Pure: the screens and tests share it. Reads src/lib/team.ts, never changes it.
 
 import { appsFor } from "./composio/catalog.ts";
+import { mayAutomate } from "./automations/tools.ts";
 import { AGENTS, type AgentKey } from "./team.ts";
 
 /** The small colored badges for our own products, like the old app's SVC_ICON. */
@@ -22,7 +23,8 @@ export function agentStatus(k: AgentKey, s: { paused: boolean; services: Readonl
   if (s.paused) return { tone: "idle", label: "Paused" };
   const products = a.apps.filter((p) => p !== "*");
   if (products.some((p) => s.services[p] !== "ready")) return { tone: "wait", label: "Setting up" };
-  if (!products.length && !a.apps.includes("*")) {
+  // Archon logs in to apps on the Automations tab, so a missing app never stops him.
+  if (!products.length && !a.apps.includes("*") && !mayAutomate(k)) {
     const tk = agentToolkits(k);
     if (tk.length && !tk.some((t) => s.connected.includes(t))) return { tone: "wait", label: "Connect an app" };
   }

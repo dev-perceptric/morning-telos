@@ -2,6 +2,7 @@
 // it has, the starter messages "Try in chat" sends, the starter packs Home suggests, and the /use-cases route.
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { mayAutomate } from "../src/lib/automations/tools.ts";
 import { appsFor } from "../src/lib/composio/catalog.ts";
 import { productsFor } from "../src/lib/productTools.ts";
 import { parseRoute, routePath } from "../src/lib/routes.ts";
@@ -51,7 +52,7 @@ test("catalog: the rows asked for, in their groups", () => {
   assert.deepEqual(titles("marketing"), ["Social media manager", "Content repurposer", "Social analyst", "Email newsletter", "Welcome and win-back emails", "Promotions planner", "Competitor watch", "Brand mentions", "Ad copy writer"]);
   assert.deepEqual(titles("sales"), ["Speed-to-lead", "Quote follow-up", "Outreach drafts", "Pipeline clean-up", "Meeting prep", "Call follow-up", "Pitch research"]);
   assert.deepEqual(titles("service"), ["Inbox answers", "Help desk", "FAQ builder", "Upset customer alert", "Review requests"]);
-  assert.deepEqual(titles("operations"), ["Booking assistant", "Reminders and no-shows", "My week", "Form follow-up", "Morning brief", "Weekly business report", "Hand-off desk"]);
+  assert.deepEqual(titles("operations"), ["Booking assistant", "Reminders and no-shows", "My week", "Form follow-up", "Morning brief", "Weekly business report", "Hand-off desk", "Automation builder", "Automation fixer"]);
   assert.deepEqual(titles("website"), ["AI visibility tracker", "SEO specialist", "Competitor traffic check", "Content plan"]);
   // Left out until the team has the tools for them.
   for (const t of [/lead research/i, /review repl/i, /\bads?\b manager/i, /invoice/i, /social inbox/i, /order question/i, /meeting notes/i, /starter website/i, /page writer/i, /page fixer/i, /website checkup/i])
@@ -64,7 +65,8 @@ test("catalog: every teammate exists, takes work, and has a tool or app for each
     assert.ok(!AGENTS[u.agent].soon, u.id);
     const products = productsFor(u.agent);
     const toolkits = appsFor(u.agent, false).toolkits;
-    assert.ok(products.length + toolkits.length > 0, `${u.id}: ${u.agent} has no tools`);
+    // Archon's tools are the automation tools (src/lib/automations/tools.ts), not a product or an app.
+    assert.ok(products.length + toolkits.length > 0 || mayAutomate(u.agent), `${u.id}: ${u.agent} has no tools`);
     for (const a of u.apps) {
       assert.ok(isUseCaseApp(a), `${u.id}: unknown app ${a}`);
       const can = (SOCIAL_APPS as readonly string[]).includes(a) ? products.includes("capybaroar") : toolkits.includes(a);
