@@ -7,7 +7,7 @@ Morning Telos (morningtelos.com) builds software and AI automation for founders,
 
 Industry pages you may link: `/solutions/clinics/`, `/solutions/home-services/`, `/solutions/real-estate/`, `/solutions/law-firms/`, `/solutions/ecommerce/`, `/solutions/accounting/`, `/solutions/fitness/`, `/solutions/logistics/`, `/solutions/agencies/`, `/solutions/saas/`, `/solutions/insurance/`, `/solutions/recruiting/`.
 AI team pages: `/ai-employees/ai-chief-of-staff/`, `/ai-employees/ai-sales-rep/`, `/ai-employees/ai-customer-support/`, `/ai-employees/ai-scheduling-assistant/`, `/ai-employees/ai-email-marketing/`, `/ai-employees/ai-social-media-manager/`, `/ai-employees/ai-seo-specialist/`, `/ai-employees/ai-website-builder/`. Only promise what the team does: email, calendar, CRM, help desk, social posts, search and website pages, with the owner's OK. No phone answering or texting.
-Existing posts you may link: `/blog/ai-receptionist-cost/`, `/blog/how-to-automate-customer-service/`, `/blog/best-ai-automation-agencies/`, and the other Cluster 1 posts by slug (list below).
+Existing posts you may link: `/blog/ai-receptionist-cost/`, `/blog/how-to-automate-customer-service/`, and the other Cluster 1 posts by slug (list below).
 
 ## Writing rules (strict)
 - Plain English, 9th-grade reading level. Short paragraphs (1-3 sentences). Short sentences.
