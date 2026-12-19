@@ -10,7 +10,7 @@ import { WP_MESSAGES } from "@/lib/wordpress/wordpress";
 // user_login and password (the new Application Password) to this address, or success=false when the owner said no.
 // The sealed note (state) says which workspace, person and site; it only opens on this server and runs out after 15
 // minutes. The person must still be an owner or admin there, the site must be the one asked for, and the login must
-// work (one read) before the password is sealed and saved. Then back to Settings, Apps with one line to show.
+// work (one read) before the password is sealed and saved. Then back to the Integrations page with one line to show.
 // The password is never logged: only the workspace and a short reason are.
 export const dynamic = "force-dynamic";
 
@@ -22,7 +22,7 @@ function log(message: string) {
 export async function GET(request: Request) {
   const q = new URL(request.url).searchParams;
   const base = appOrigin(request);
-  const go = (p: Record<string, string>) => new Response(null, { status: 302, headers: { Location: `${base}/settings/apps?${new URLSearchParams(p)}`, "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } });
+  const go = (p: Record<string, string>) => new Response(null, { status: 302, headers: { Location: `${base}/integrations?${new URLSearchParams(p)}`, "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } });
   const db = adminClient();
   if (!db) return go({ app: "error", reason: WP_MESSAGES.failed });
   try {

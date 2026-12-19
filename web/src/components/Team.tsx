@@ -871,10 +871,10 @@ export function AgentPage({
               title="Apps"
               more={
                 <a
-                  href={to("/settings/apps")}
+                  href={to("/integrations")}
                   onClick={(e) => {
                     e.preventDefault();
-                    navigate("/settings/apps");
+                    navigate("/integrations");
                   }}
                 >
                   Manage apps

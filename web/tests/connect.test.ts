@@ -488,8 +488,8 @@ test("the chat's connect card and Home's Finish setup open our own chooser of ne
   assert.match(social, /function NetworkChooserSheet[\s\S]{0,400}from=\{\{ to: "home" \}\}/, "Home's sheet says it started from Home");
   assert.match(social, /openIn\(mode, from\)/, "the chooser opens a tab or goes there by the pure rule");
   assert.doesNotMatch(social, /\/api\/social\/connect-link/, "only the start route, which falls back by itself");
-  const apps = src("Apps.tsx");
-  assert.match(apps, /\{admin \? <ToolsSection/, "Settings, Apps lists SEO tools like Cloudflare for owners and admins");
+  const apps = src("Integrations.tsx");
+  assert.match(apps, /\{admin \? <ToolsSection/, "Integrations lists SEO tools like Cloudflare for owners and admins");
   assert.match(apps, /start\(t\.id, "branded", \{ to: "settings" \}, TOOLS_PRODUCT\)/);
   assert.equal(TOOLS.cloudflare.logo, "/img/tools/cloudflare.svg");
   assert.ok(readFileSync(new URL("../public/img/tools/cloudflare.svg", import.meta.url), "utf8").length < 2000);

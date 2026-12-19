@@ -113,7 +113,7 @@ test("the way back saves the sealed password after one read, and members then se
   const { body } = await connect();
   const res = await approveOn(body.url);
   assert.equal(res.status, 302);
-  assert.deepEqual(where(res), { path: "/settings/apps", app: "connected", toolkit: "wordpress" });
+  assert.deepEqual(where(res), { path: "/integrations", app: "connected", toolkit: "wordpress" });
   assert.equal(res.headers.get("referrer-policy"), "no-referrer");
   assert.deepEqual(db.tables.wordpress_sites.map((r) => [r.workspace_id, r.site_url, r.user_login, r.status, r.connected_by]), [[WS, SITE, LOGIN, "active", "owner1"]]);
   const login = db.tables.wordpress_logins[0];
@@ -128,7 +128,7 @@ test("the way back saves the sealed password after one read, and members then se
 
 test("the way back refuses another site, a wrong password, an owner who said no, an expired or forged note, and someone no longer an admin", async () => {
   const { body } = await connect("admin1");
-  assert.deepEqual(where(await approveOn(body.url, { site: "https://evil.example" })), { path: "/settings/apps", app: "error", reason: "WordPress sent back a different site than the one you typed. Try again." });
+  assert.deepEqual(where(await approveOn(body.url, { site: "https://evil.example" })), { path: "/integrations", app: "error", reason: "WordPress sent back a different site than the one you typed. Try again." });
   assert.equal(where(await approveOn(body.url, { password: "guess" })).reason, "WordPress didn't accept the new login. Try again.");
   const reject = new URL(new URL(body.url).searchParams.get("reject_url")!);
   reject.searchParams.set("success", "false");

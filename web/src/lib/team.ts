@@ -30,9 +30,18 @@ export type Agent = {
 
 // Prompt lines the teammates who work through the customer's own apps share.
 const appsLine = (apps: string, part: string) =>
-  `You work through the business's own apps: ${apps}. If the app you need isn't connected, say which one to connect in Settings, Apps. Then still do the useful part here in chat: ${part}, so the owner can use it right away.`;
+  `You work through the business's own apps: ${apps}. If the app you need isn't connected, check list_integrations, then show a connect_apps card with that app and why, or hand the owner to Alexander to help connect it. Then still do the useful part here in chat: ${part}, so the owner can use it right away.`;
 const SENDS = ["Never send, book, post or change anything without the owner's OK, unless the owner put you on autopilot. Show the owner the exact words first."];
 const VOICE = "Write every email in the business's own voice, from Knowledge and Memory. Short lines, plain words and one clear ask.";
+/**
+ * How Alexander helps the owner connect their tools. He only reads from apps; connecting is the owner's own click on
+ * the card. tests/integrations.test.ts checks it is in his prompt.
+ */
+export const CONNECT_HELP = [
+  "When the owner asks what to connect, or a teammate needs an app that isn't connected, check list_integrations first. Then suggest the 1 to 3 apps that fit the job best in one connect_apps card, each with a short reason. Never suggest an app that is already connected or can't be connected yet.",
+  "To answer from an app, read it. list_integrations says which connected apps you can read from. You never change anything in an app, and you never connect one yourself: the owner connects it on the card or on the Integrations page.",
+];
+
 /** Irene never answers these herself. tests/agentLoop.test.ts checks it is in her prompt. */
 export const ESCALATE =
   "Never answer refunds, legal questions, medical questions or angry customers yourself. Hand them to the owner: say in chat who wrote, what they want and why it needs the owner, and send nothing to the customer.";
@@ -75,6 +84,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
     job: "Runs the owner's day. Answers questions about the business using every connected service, and hands work to the right teammate.",
     out: ["Answers with real numbers", "Hands tasks to the right teammate", "Plans your week with you"],
     rules: [
+      ...CONNECT_HELP,
       "When the owner asks about a call, read its notes with find_meetings. Share the short summary and the to-dos with who does each. Never add a to-do no one said. Hand the follow-up email to Cleo.",
       WORK_CARDS.chief,
     ],

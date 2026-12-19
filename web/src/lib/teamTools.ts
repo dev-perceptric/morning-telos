@@ -31,7 +31,9 @@ import type { Approval, DecideDeps, Decision, NewApproval, RunResult } from "./a
 import { cardToolSource, type CardToolDeps } from "./cardTools.ts";
 import type { Metric } from "./cards.ts";
 import { appToolSource, isAppApproval, runApproval as runAppApproval, type AppToolDeps } from "./composio/appAction.ts";
-import { composioOn } from "./composio/composio.ts";
+import { composioOn, connectable } from "./composio/composio.ts";
+import { TOOLKITS } from "./composio/catalog.ts";
+import { integrationToolSource, type IntegrationToolDeps } from "./integrationTools.ts";
 import { connectionsOf, markReconnect } from "./composio/store.ts";
 import { activeGoal, approvalFace, pendingIn, planSteps, saveGoal, setStep } from "./goalStore.ts";
 import { METRIC_SOURCE, pickMetric } from "./goals.ts";
@@ -376,6 +378,21 @@ export function publishDeps(db: SupabaseClient, log?: (message: string) => void)
   };
 }
 
+/** What list_integrations reads: the app connections, the WordPress site and the social accounts. */
+export function integrationDeps(db: SupabaseClient): IntegrationToolDeps {
+  return {
+    on: composioOn(),
+    connectable: (toolkit) => connectable(TOOLKITS[toolkit]),
+    connections: (ws) => connectionsOf(db, ws),
+    wordpress: async (ws) => (await wordpressSite(db, ws))?.status ?? null,
+    social: async (ws) => {
+      const { count, error } = await db.from("social_channels").select("network", { count: "exact", head: true }).eq("workspace_id", ws).eq("status", "connected");
+      if (error) throw new Error(`Social accounts weren't read: ${error.message}`);
+      return count ?? 0;
+    },
+  };
+}
+
 /** Every tool source, in order. The first source's tool wins when two share a name. */
 export function toolSources(db: SupabaseClient, log?: (message: string) => void): ToolSource[] {
   return [
@@ -387,6 +404,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     wordpressToolSource(wordpressDeps(db, log)),
     // search_knowledge for every working agent.
     knowledgeToolSource((ws, q, n) => searchKnowledge(ws, q, n, db)),
+    // Which apps are connected and what each teammate can read in them (list_integrations), for every working agent.
+    integrationToolSource(integrationDeps(db)),
     // Answer cards and goals for every working agent (show_card, set_goal, set_plan, update_step, log_progress).
     cardToolSource(cardDeps(db, log)),
     // Midas's leads list (save_lead, find_leads).

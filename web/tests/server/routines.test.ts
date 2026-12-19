@@ -131,7 +131,7 @@ test("run_routine: a new chat called Routine: <title>, the instruction as the me
   assert.match(extra, /The person picked the skill "plan-weekly-posts"/);
   assert.deepEqual(
     requests[0].tools?.map((x) => x.name),
-    ["log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
+    ["list_integrations", "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
   );
   assert.equal(routine().last_thread_id, t.id);
   assert.equal(routine().last_note, null);
@@ -160,18 +160,18 @@ test("run_routine: Cyrus, Cleo, Midas and Irene take routines, with their own sk
     assert.match(requests[0].system[0].text, new RegExp(`^You are ${gods[agent]},`));
     // No Composio key in tests: the teammate is told apps aren't ready, so it works in chat.
     assert.match(requests[0].system[0].text, /connecting apps isn't ready yet, so do the work here in chat/, agent);
-    assert.match(requests[0].system[0].text, /If the app you need isn't connected, say which one to connect in Settings, Apps\./, agent);
+    assert.match(requests[0].system[0].text, /If the app you need isn't connected, check list_integrations, then show a connect_apps card with that app and why, or hand the owner to Alexander to help connect it\./, agent);
     assert.match(requests[0].system[1].text, new RegExp(`The person picked the skill "${skill[agent]}"`), agent);
     assert.deepEqual(
       requests[0].tools?.map((x) => x.name),
       // Midas also keeps the leads list (src/lib/leadTools.ts).
       agent === "sales"
-        ? ["find_leads", "find_meetings", "log_progress", "remember", "save_lead", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
+        ? ["find_leads", "find_meetings", "list_integrations", "log_progress", "remember", "save_lead", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
         : agent === "email"
           ? // Cyrus also writes campaign drafts (src/lib/campaignTools.ts).
-            ["log_progress", "mailing_lists", "remember", "save_campaign", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
+            ["list_integrations", "log_progress", "mailing_lists", "remember", "save_campaign", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
           : // Cleo also reads meeting notes for follow-ups (src/lib/meetingTools.ts).
-            [...(agent === "forms" ? ["find_meetings"] : []), "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
+            [...(agent === "forms" ? ["find_meetings"] : []), "list_integrations", "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
       agent,
     );
     assert.equal(routine().last_note, null, agent);

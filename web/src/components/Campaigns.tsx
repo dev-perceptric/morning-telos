@@ -94,7 +94,7 @@ export function IrisCampaigns({ sb, ws, editor, onAsk, onSettings }: { sb: Supab
       {setup && !setup.inbox ? (
         <div className="ag-alert">
           <span>Connect Gmail or Outlook. Campaigns go out from your own inbox.</span>
-          <button type="button" className="btn sm" onClick={() => navigate("/settings/apps")}>
+          <button type="button" className="btn sm" onClick={() => navigate("/integrations")}>
             Connect
           </button>
         </div>

@@ -7,10 +7,10 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { AppsSettings } from "./Apps";
 import { BrandSettings } from "./Brand";
 import { ConnectedApps } from "./ConnectedApps";
 import { ExtensionSettings } from "./Extension";
+import { IntegrationsPage } from "./Integrations";
 import { settingsGroups, settingsItem, settingsPath, type SettingsTab } from "@/lib/routes";
 import { BillingPage } from "./Billing";
 import { Icon, type IconName } from "./icons";
@@ -110,7 +110,7 @@ export function SettingsPage({
         ) : open === "billing" ? (
           <BillingPage sb={sb} ws={ws} onChanged={onChanged} embedded />
         ) : open === "apps" ? (
-          <AppsSettings key={`apps-${ws.id}`} sb={sb} ws={ws} />
+          <IntegrationsPage key={`apps-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "email" ? (
           <TeamEmailSettings key={`team-email-${ws.id}`} sb={sb} ws={ws} userId={userId} />
         ) : open === "text" ? (

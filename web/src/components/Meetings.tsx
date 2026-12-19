@@ -77,7 +77,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
       {(data?.lost ?? []).map((t) => (
         <div key={t} className="ag-alert">
           <span>{appName(t)} stopped working. Cleo can&apos;t see new meetings until you reconnect.</span>
-          <button type="button" className="btn sm" onClick={() => navigate("/settings/apps")}>
+          <button type="button" className="btn sm" onClick={() => navigate("/integrations")}>
             Reconnect
           </button>
         </div>
@@ -91,7 +91,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
       {data && !data.source && !data.lost.length ? (
         <div className="ag-alert">
           <span>Connect Google Calendar or Calendly so Cleo can see your meetings.</span>
-          <button type="button" className="btn sm" onClick={() => navigate("/settings/apps")}>
+          <button type="button" className="btn sm" onClick={() => navigate("/integrations")}>
             Connect a calendar
           </button>
         </div>

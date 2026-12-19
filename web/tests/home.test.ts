@@ -50,7 +50,7 @@ test("finishSetup: every row for a new workspace, in order, each with its logos 
   assert.deepEqual(rows[0].connect, { kind: "social" });
   assert.deepEqual(rows[1].connect, { kind: "apps", apps: ["gmail", "outlook"] });
   assert.deepEqual(rows[2].connect, { kind: "apps", apps: ["googlecalendar", "calendly"] });
-  assert.deepEqual(rows[3].connect, { kind: "page", path: "/settings/apps" });
+  assert.deepEqual(rows[3].connect, { kind: "page", path: "/integrations" });
   assert.deepEqual(rows[1].logos, ["gmail", "outlook"]);
   for (const r of rows) {
     assert.ok(r.logos.length > 0);
