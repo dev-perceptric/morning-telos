@@ -10,6 +10,7 @@ import { campaignTools, previewText, type CampaignToolDeps } from "../src/lib/ca
 import { approvalCard, cardTools, CARD_RESULTS, PAGE_PRODUCTS, type ApprovalFace, type CardToolDeps } from "../src/lib/cardTools.ts";
 import {
   bookText,
+  builderOf,
   campaignRequest,
   CARD_KINDS,
   CARD_LINKS,
@@ -64,6 +65,19 @@ const GOOD: Record<(typeof WORK_KINDS)[number], Record<string, unknown>> = {
   visibility: { kind: "visibility", score: 23.5, change: -2, period: "last 30 days", trend: [20, 22, 25, 23.5], competitors: [{ name: "Crumb Co", score: 41 }] },
   page_preview: { kind: "page_preview", approval_id: 10, page_title: "Roof repair", changed: "New page with prices and a Book button.", path: "/roof-repair" },
   summary: { kind: "summary", rows: [{ label: "Approvals waiting", value: "3", link: "approvals" }, { label: "Meetings today", value: "2", detail: "First at 10 AM", action: { label: "Prep me", message: "Prep me for today's meetings." } }] },
+};
+
+const VIEW_NAME: Record<(typeof WORK_KINDS)[number], string> = {
+  lead_list: "LeadList",
+  quote_preview: "QuotePreview",
+  doc_preview: "DocPreview",
+  times: "Times",
+  meeting_notes: "MeetingNotes",
+  campaign_preview: "CampaignPreview",
+  ad_results: "AdResults",
+  visibility: "Visibility",
+  page_preview: "PagePreview",
+  summary: "Summary",
 };
 
 // ─────────────── the schema ───────────────
@@ -261,7 +275,9 @@ test("show_card: each work card's approvals must be saved in this chat and be th
   assert.equal((await show("social", GOOD.ad_results)).isError, undefined);
   assert.equal((await show("web", GOOD.page_preview)).isError, undefined);
   assert.equal((await show("web", { ...GOOD.page_preview, approval_id: 12, path: undefined, url: "https://acme.framer.app/roof" })).isError, undefined);
-  assert.equal((await show("forms", { ...GOOD.times, approval_id: 11 })).isError, undefined);
+  const times = await show("forms", { ...GOOD.times, approval_id: 11, app: "calendly" });
+  assert.equal(times.isError, undefined);
+  assert.equal(as(times.cards![0], "times").app, "googlecalendar", "the logo is the approval's own app");
   assert.equal((await show("chief", GOOD.summary)).isError, undefined);
   assert.equal((await show("chief", GOOD.meeting_notes)).isError, undefined);
   // Not saved here, or not this kind of work.
@@ -313,8 +329,32 @@ test("save_campaign shows the campaign card with its list's size", async () => {
   assert.deepEqual([all.list, all.people], [null, 252], "no list: everyone");
   const failing = campaignTools({ ...deps, lists: async () => Promise.reject(new Error("down")) })[0];
   assert.equal(as((await failing.run({ subject: "A", body: "B" }, ctx("email"))).cards![0], "campaign_preview").people, null, "the card still shows without the count");
+  assert.equal(c.app, null, "no inbox dep: no logo");
+  const gmail = campaignTools({ ...deps, inbox: async () => "gmail" })[0];
+  assert.equal(as((await gmail.run({ subject: "A", body: "B" }, ctx("email"))).cards![0], "campaign_preview").app, "gmail", "the inbox it sends from");
+  const noInbox = campaignTools({ ...deps, inbox: async () => Promise.reject(new Error("down")) })[0];
+  assert.equal(as((await noInbox.run({ subject: "A", body: "B" }, ctx("email"))).cards![0], "campaign_preview").app, null);
   assert.equal(previewText("x".repeat(200)).length, 120);
   assert.ok(previewText("x".repeat(200)).endsWith("..."));
+});
+
+test("work card logos and icons: only known apps, and summary rows get an icon from their link", () => {
+  assert.equal(as(ok({ ...GOOD.times, app: "calendly" }, "forms"), "times").app, "calendly");
+  assert.equal(as(ok(GOOD.times, "forms"), "times").app, null);
+  assert.equal(as(ok({ ...GOOD.meeting_notes, app: "zoom" }, "forms"), "meeting_notes").app, "zoom");
+  assert.equal(as(ok({ ...GOOD.campaign_preview, app: "outlook" }, "email"), "campaign_preview").app, "outlook");
+  no({ ...GOOD.times, app: "hubspot" }, /app: must be one of/);
+  no({ ...GOOD.meeting_notes, app: "https://evil.example/logo.svg" }, /app: must be one of/);
+  no({ ...GOOD.campaign_preview, app: "gmail.com" }, /app: must be one of/);
+  const rows = as(ok({ kind: "summary", rows: [{ label: "A", value: "1", link: "approvals" }, { label: "B", value: "2" }, { label: "C", value: "3", link: "leads", icon: "money" }] }, "chief"), "summary").rows;
+  assert.deepEqual(rows.map((r) => r.icon), ["approvals", "chart", "money"]);
+  no({ kind: "summary", rows: [{ label: "A", value: "1", icon: "rocket" }] }, /icon: must be one of/);
+  assert.equal(builderOf("https://acme.framer.app/roof"), "framer");
+  assert.equal(builderOf("https://acme.webflow.io/"), "webflow");
+  assert.equal(builderOf("https://acme.myshopify.com/"), "shopify");
+  assert.equal(builderOf("https://acme.wordpress.com/?p=3"), "wordpress_com");
+  assert.equal(builderOf("https://evil.example/"), null);
+  assert.equal(builderOf(null), null);
 });
 
 // ─────────────── screens and prompts ───────────────
@@ -332,6 +372,12 @@ test("the work card screens: plain text, sandboxed frames of allowed pages only,
   assert.match(src, /const url = card\.url \? previewUrl\(card\.url\) : null/, "checked again on screen");
   assert.match(src, /rel="noopener noreferrer"/);
   for (const k of WORK_KINDS) assert.match(src, new RegExp(`\\b${k}: \\(`), `${k} has a view`);
+  for (const k of WORK_KINDS) {
+    const view = src.slice(src.indexOf(`function ${VIEW_NAME[k]}(`));
+    assert.match(view.slice(0, view.indexOf("<Shell")+400), /icon=\{/, `${k} has a header icon`);
+  }
+  const parts = readFileSync(new URL("../src/components/cardParts.tsx", import.meta.url), "utf8");
+  assert.match(parts, /<img src=\{appLogo\(app\)\} alt="" aria-hidden/, "logos are decoration: the words name the app");
 });
 
 test("every teammate's prompt says how to show their work, naming their card", () => {

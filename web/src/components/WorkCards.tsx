@@ -13,6 +13,7 @@ import { useEffect, useRef, useState } from "react";
 import {
   AD_NETWORK_NAME,
   bookText,
+  builderOf,
   campaignRequest,
   CARD_LINKS,
   dayLabel,
@@ -31,6 +32,7 @@ import {
   type PagePreviewCard,
   type QuotePreviewCard,
   type SummaryCard,
+  type SummaryIcon,
   type TimesCard,
   type VisibilityCard,
   type WorkCard,
@@ -38,7 +40,8 @@ import {
 import { renderPage } from "@/lib/sites/render";
 import { themeOf, type Page, type Section } from "@/lib/sites/schema";
 import { can } from "@/lib/workspace";
-import { ApproveBar, Done, Shell, useEnv } from "./cardParts";
+import { AppLogo, ApproveBar, Done, Ico, Shell, useEnv } from "./cardParts";
+import { Icon, type IconName } from "./icons";
 import { callApi, message, navigate } from "./nav";
 import { ErrorText } from "./ui";
 
@@ -113,13 +116,27 @@ function Spark({ values, label }: { values: number[]; label: string }) {
   );
 }
 
+/** An arrow for which way a trend went, with the words for screen readers. Nothing when it has under two numbers. */
+function TrendArrow({ values, what }: { values: number[]; what: string }) {
+  if (values.length < SPARK.least) return null;
+  const up = values[values.length - 1] >= values[0];
+  return (
+    <span className={`atrend ${up ? "up" : "down"}`}>
+      <Icon name={up ? "trendUp" : "trendDown"} small />
+      <span className="sr">
+        {what} {up ? "went up" : "went down"}
+      </span>
+    </span>
+  );
+}
+
 // ─────────────── Midas: leads and quotes ───────────────
 
 function LeadList({ card }: { card: LeadListCard }) {
   const env = useEnv();
   const editor = can(env.ws.role, "chat");
   return (
-    <Shell title={card.title ?? "Leads"} note={card.note ?? plural(card.leads.length, "lead")}>
+    <Shell title={card.title ?? "Leads"} note={card.note ?? plural(card.leads.length, "lead")} icon={<Ico name="user" />}>
       <ul className="alist">
         {card.leads.map((l, i) => (
           <li key={l.lead_id ?? `${l.name}-${i}`} className="alead">
@@ -129,23 +146,40 @@ function LeadList({ card }: { card: LeadListCard }) {
               </span>
               <span className="min-w-0 flex-1">
                 <b className="wrap">{l.name}</b>
-                {l.role || l.company ? <small className="wrap">{[l.role, l.company].filter(Boolean).join(" · ")}</small> : null}
+                {l.role || l.company ? (
+                  <small className="alead-meta">
+                    {l.role ? (
+                      <span>
+                        <Ico name="user" />
+                        {l.role}
+                      </span>
+                    ) : null}
+                    {l.company ? (
+                      <span>
+                        <Ico name="building" />
+                        {l.company}
+                      </span>
+                    ) : null}
+                  </small>
+                ) : null}
               </span>
               {editor && l.approval_id === null ? (
                 <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(writeToText(l), card.agent)}>
+                  <Ico name="mail" />
                   Write to {l.name.split(" ")[0]}
                 </button>
               ) : null}
             </div>
             <p className="alead-why wrap">{l.why}</p>
             {l.next ? (
-              <p className="acard-hint wrap">
+              <p className="acard-hint aline wrap">
+                <Ico name="calendar" />
                 <span className="sr">Next step: </span>
                 <span aria-hidden>Next: </span>
                 {l.next}
               </p>
             ) : null}
-            {l.approval_id !== null ? <ApproveBar id={l.approval_id} approve="Approve email" done={`Email to ${l.name} approved`} showTitle /> : null}
+            {l.approval_id !== null ? <ApproveBar id={l.approval_id} approve="Approve email" icon="send" done={`Email to ${l.name} approved`} showTitle /> : null}
           </li>
         ))}
       </ul>
@@ -156,7 +190,7 @@ function LeadList({ card }: { card: LeadListCard }) {
 function QuotePreview({ card }: { card: QuotePreviewCard }) {
   const word = card.doc === "invoice" ? "Invoice" : "Quote";
   return (
-    <Shell title={card.title ?? `${word} for ${card.customer}`} note={card.note ?? (card.due ? `${card.doc === "invoice" ? "Due" : "Good until"} ${dayLabel(card.due)}` : "QuickBooks")}>
+    <Shell title={card.title ?? `${word} for ${card.customer}`} note={card.note ?? (card.due ? `${card.doc === "invoice" ? "Due" : "Good until"} ${dayLabel(card.due)}` : "QuickBooks")} icon={<AppLogo app="quickbooks" />}>
       <div className="md-table atable" role="region" aria-label={`${word} lines`} tabIndex={0}>
         <table>
           <thead>
@@ -186,14 +220,17 @@ function QuotePreview({ card }: { card: QuotePreviewCard }) {
           <tfoot>
             <tr>
               <th scope="row" colSpan={3}>
-                Total
+                <span className="aline">
+                  <Ico name="money" />
+                  Total
+                </span>
               </th>
               <td className="num al-r atotal">{moneyLabel(card.total, card.currency)}</td>
             </tr>
           </tfoot>
         </table>
       </div>
-      <ApproveBar id={card.approval_id} approve={`Approve ${card.doc}`} done={`${word} for ${card.customer} approved`} />
+      <ApproveBar id={card.approval_id} approve={`Approve ${card.doc}`} icon="tick" done={`${word} for ${card.customer} approved`} />
     </Shell>
   );
 }
@@ -202,14 +239,17 @@ function QuotePreview({ card }: { card: QuotePreviewCard }) {
 
 function DocPreview({ card }: { card: DocPreviewCard }) {
   return (
-    <Shell title={card.title ?? "Doc preview"} note={card.note ?? `Goes to ${DOC_PLACE_NAME[card.place]}`}>
+    <Shell title={card.title ?? "Doc preview"} note={card.note ?? `Goes to ${DOC_PLACE_NAME[card.place]}`} icon={<AppLogo app={card.place} />}>
       <div className="adoc">
-        <b className="wrap">{card.doc_title}</b>
+        <b className="aline wrap">
+          <Ico name="file" />
+          {card.doc_title}
+        </b>
         <div className="adoc-body wrap-any" tabIndex={0} role="region" aria-label="The page's words" style={{ maxHeight: `${DOC_ROWS_MAX * DOC_LINE_EM}em` }}>
           {card.body}
         </div>
       </div>
-      <ApproveBar id={card.approval_id} approve={`Approve and add to ${DOC_PLACE_NAME[card.place]}`} done={`Added to ${DOC_PLACE_NAME[card.place]}: ${card.doc_title}`} />
+      <ApproveBar id={card.approval_id} approve={`Approve and add to ${DOC_PLACE_NAME[card.place]}`} icon="upload" done={`Added to ${DOC_PLACE_NAME[card.place]}: ${card.doc_title}`} />
     </Shell>
   );
 }
@@ -225,7 +265,7 @@ function Times({ card, answer }: { card: TimesCard; answer: string | null }) {
   const [picked, setPicked] = useState<string | null>(() => card.slots.find((s) => bookText(s, card.zone) === answer) ?? null);
   const locked = picked !== null || answer !== null || !editor;
   return (
-    <Shell title={card.title ?? "Open times"} note={card.note ?? card.zone}>
+    <Shell title={card.title ?? "Open times"} note={card.note ?? card.zone} icon={card.app ? <AppLogo app={card.app} /> : <Ico name="calendar" />}>
       <div className="aopts" role="group" aria-label={`Open times, ${card.zone}`}>
         {card.slots.map((s) => (
           <button
@@ -239,12 +279,16 @@ function Times({ card, answer }: { card: TimesCard; answer: string | null }) {
               env.reply(bookText(s, card.zone), card.agent);
             }}
           >
+            <Ico name="clock" />
             {s}
           </button>
         ))}
       </div>
-      <p className="acard-hint">Times are in {card.zone}. Tap one to book it.</p>
-      {card.approval_id !== null ? <ApproveBar id={card.approval_id} approve="Send the invite" done="Invite sent" showTitle /> : null}
+      <p className="acard-hint aline">
+        <Ico name="globe" />
+        Times are in {card.zone}. Tap one to book it.
+      </p>
+      {card.approval_id !== null ? <ApproveBar id={card.approval_id} approve="Send the invite" icon="send" done="Invite sent" showTitle /> : null}
     </Shell>
   );
 }
@@ -252,21 +296,39 @@ function Times({ card, answer }: { card: TimesCard; answer: string | null }) {
 function MeetingNotes({ card }: { card: MeetingNotesCard }) {
   const env = useEnv();
   return (
-    <Shell title={card.title ?? "Call notes"} note={card.note ?? dayLabel(card.date)}>
+    <Shell title={card.title ?? "Call notes"} note={card.note ?? dayLabel(card.date)} icon={card.app ? <AppLogo app={card.app} /> : <Ico name="mic" />}>
       <div className="anotes">
         <b className="wrap">{card.call_title}</b>
         <p className="wrap-any">{card.summary}</p>
       </div>
       {card.todos.length ? (
         <div>
-          <span className="aq-l">To-dos</span>
+          <span className="aq-l aline">
+            <Ico name="checkCircle" />
+            To-dos
+          </span>
           <ul className="atodos">
             {card.todos.map((t, i) => (
               <li key={i}>
                 <span className="amark" aria-hidden />
                 <span className="min-w-0 flex-1">
                   <span className="wrap">{t.text}</span>
-                  {t.who || t.due ? <small>{[t.who, t.due ? `by ${dayLabel(t.due)}` : null].filter(Boolean).join(" · ")}</small> : null}
+                  {t.who || t.due ? (
+                    <small className="alead-meta">
+                      {t.who ? (
+                        <span>
+                          <Ico name="user" />
+                          {t.who}
+                        </span>
+                      ) : null}
+                      {t.due ? (
+                        <span>
+                          <Ico name="calendar" />
+                          by {dayLabel(t.due)}
+                        </span>
+                      ) : null}
+                    </small>
+                  ) : null}
                 </span>
               </li>
             ))}
@@ -276,10 +338,14 @@ function MeetingNotes({ card }: { card: MeetingNotesCard }) {
       <div className="acard-b">
         {can(env.ws.role, "chat") ? (
           <button type="button" className="btn primary sm" disabled={env.busy} onClick={() => env.reply(followUpText(card.call_title), card.agent)}>
+            <Ico name="mail" />
             Draft follow-up
           </button>
         ) : null}
-        <AppLink to="meetings">Open in Meetings</AppLink>
+        <AppLink to="meetings">
+          <Ico name="next" />
+          Open in Meetings
+        </AppLink>
       </div>
     </Shell>
   );
@@ -326,7 +392,7 @@ function CampaignPreview({ card }: { card: CampaignPreviewCard }) {
   const who = `${card.list ?? "Everyone"}${card.people !== null ? `, ${plural(card.people, "person").replace("persons", "people")}` : ""}`;
   if (status === "scheduled" || status === "sending" || status === "sent") return <Done>Campaign approved: {card.subject}. It goes out from your inbox a few at a time.</Done>;
   return (
-    <Shell title={card.title ?? "Campaign"} note={card.note ?? who}>
+    <Shell title={card.title ?? "Campaign"} note={card.note ?? who} icon={card.app ? <AppLogo app={card.app} /> : <Ico name="mail" />}>
       <div className="acamp">
         <div className="acamp-h">
           <b className="wrap">{card.subject}</b>
@@ -342,6 +408,7 @@ function CampaignPreview({ card }: { card: CampaignPreviewCard }) {
             <>
               <span className="acard-hint">Send it to {who} now?</span>
               <button type="button" className="btn primary sm" disabled={busy} onClick={() => run("schedule")}>
+                {busy ? null : <Ico name="send" />}
                 {busy ? "Working..." : "Yes, send it"}
               </button>
               <button type="button" className="btn sm" disabled={busy} onClick={() => setAsking(false)}>
@@ -351,19 +418,27 @@ function CampaignPreview({ card }: { card: CampaignPreviewCard }) {
           ) : (
             <>
               <button type="button" className="btn sm" disabled={busy} onClick={() => run("test")}>
+                <Ico name="mail" />
                 Send me a test
               </button>
               <button type="button" className="btn primary sm" disabled={busy} onClick={() => setAsking(true)}>
+                <Ico name="send" />
                 Approve and send
               </button>
-              <AppLink to="campaigns">Open in Campaigns</AppLink>
+              <AppLink to="campaigns">
+                <Ico name="next" />
+                Open in Campaigns
+              </AppLink>
             </>
           )}
         </div>
       ) : (
         <div className="acard-b">
           {status && status !== "draft" ? <span className="acard-hint">This campaign isn&apos;t a draft any more.</span> : null}
-          <AppLink to="campaigns">Open in Campaigns</AppLink>
+          <AppLink to="campaigns">
+                <Ico name="next" />
+                Open in Campaigns
+              </AppLink>
         </div>
       )}
       {note ? <p className="acard-hint" role="status">{note}</p> : null}
@@ -379,36 +454,50 @@ function AdResults({ card }: { card: AdResultsCard }) {
   const editor = can(env.ws.role, "chat");
   const spent = card.rows.reduce((t, r) => t + r.spend, 0);
   return (
-    <Shell title={card.title ?? "Ad results"} note={card.note ?? `${moneyLabel(spent, card.currency)} spent`}>
+    <Shell title={card.title ?? "Ad results"} note={card.note ?? `${moneyLabel(spent, card.currency)} spent`} icon={<Ico name="chart" />}>
       <ul className="alist">
         {card.rows.map((r, i) => (
           <li key={`${r.campaign}-${i}`} className="aad">
             <div className="alead-top">
+              <AppLogo app={AD_APP[r.network]} big />
               <span className="min-w-0 flex-1">
                 <b className="wrap">{r.campaign}</b>
                 <small>{AD_NETWORK_NAME[r.network]}</small>
               </span>
+              <TrendArrow values={r.trend} what={r.result_label ?? "Results"} />
               <Spark values={r.trend} label={`${r.campaign} ${r.result_label ?? "results"} over time`} />
             </div>
             <dl className="astats">
               <div>
-                <dt>Spend</dt>
+                <dt>
+                  <Ico name="money" />
+                  Spend
+                </dt>
                 <dd>{moneyLabel(r.spend, card.currency)}</dd>
               </div>
               <div>
-                <dt>Clicks</dt>
+                <dt>
+                  <Ico name="pointer" />
+                  Clicks
+                </dt>
                 <dd>{numLabel(r.clicks)}</dd>
               </div>
               <div>
-                <dt>{r.result_label ? r.result_label[0].toUpperCase() + r.result_label.slice(1) : "Results"}</dt>
+                <dt>
+                  <Ico name="checkCircle" />
+                  {r.result_label ? r.result_label[0].toUpperCase() + r.result_label.slice(1) : "Results"}
+                </dt>
                 <dd>{numLabel(r.results)}</dd>
               </div>
               <div>
-                <dt>Cost per result</dt>
+                <dt>
+                  <Ico name="chart" />
+                  Cost per result
+                </dt>
                 <dd>{r.cost_per_result === null ? "None yet" : moneyLabel(r.cost_per_result, card.currency)}</dd>
               </div>
             </dl>
-            {r.approval_id !== null ? <ApproveBar id={r.approval_id} approve="Approve change" showTitle /> : null}
+            {r.approval_id !== null ? <ApproveBar id={r.approval_id} approve="Approve change" icon="tick" showTitle /> : null}
             {r.approval_id === null && editor && r.actions.length ? (
               <div className="acard-b">
                 {r.actions.map((a) => (
@@ -425,6 +514,9 @@ function AdResults({ card }: { card: AdResultsCard }) {
   );
 }
 
+/** The app each ad network's logo comes from. */
+const AD_APP: Record<AdResultsCard["rows"][number]["network"], string> = { meta: "metaads", google: "googleads" };
+
 // ─────────────── Theseus: AI visibility ───────────────
 
 const PERCENT = 100;
@@ -434,14 +526,15 @@ function Visibility({ card }: { card: VisibilityCard }) {
   const best = Math.max(card.score, ...card.competitors.map((c) => c.score), 1);
   const rows = [{ name: "You", score: card.score, you: true }, ...card.competitors.map((c) => ({ ...c, you: false }))];
   return (
-    <Shell title={card.title ?? "AI visibility"} note={card.note ?? card.period ?? undefined}>
+    <Shell title={card.title ?? "AI visibility"} note={card.note ?? card.period ?? undefined} icon={<Ico name="eye" />}>
       <div className="avis">
         <div>
           <b className="avis-n">{numLabel(card.score)}%</b>
           <small>of AI answers name you</small>
         </div>
         {card.change !== null ? (
-          <span className={`tag ${up ? "green" : "red"}`}>
+          <span className={`tag aline ${up ? "green" : "red"}`}>
+            <Icon name={up ? "trendUp" : "trendDown"} small />
             {up ? "Up" : "Down"} {numLabel(Math.abs(card.change))} points
           </span>
         ) : null}
@@ -450,7 +543,10 @@ function Visibility({ card }: { card: VisibilityCard }) {
       </div>
       {card.competitors.length ? (
         <div>
-          <span className="aq-l">You and top competitors</span>
+          <span className="aq-l aline">
+            <Ico name="team" />
+            You and top competitors
+          </span>
           <ul className="abars">
             {rows.map((r) => (
               <li key={r.name} className={r.you ? "you" : undefined}>
@@ -519,8 +615,9 @@ function PagePreview({ card }: { card: PagePreviewCard }) {
     return () => ro.disconnect();
   }, []);
   const frame = { width: FRAME_W, height: FRAME_H, transform: `scale(${scale})` };
+  const builder = builderOf(url);
   return (
-    <Shell title={card.title ?? "Page preview"} note={card.note ?? (card.path ?? "Preview")}>
+    <Shell title={card.title ?? "Page preview"} note={card.note ?? (card.path ?? "Preview")} icon={builder ? <AppLogo app={builder} /> : <Ico name="globe" />}>
       <div ref={box} className="apage" style={{ height: FRAME_H * scale }}>
         {url ? <iframe title={`Preview of ${card.page_title}`} src={url} sandbox="allow-scripts" referrerPolicy="no-referrer" loading="lazy" style={frame} /> : null}
         {!url && html ? <iframe title={`Preview of ${card.page_title}`} srcDoc={html} sandbox="allow-scripts" style={frame} /> : null}
@@ -530,19 +627,24 @@ function PagePreview({ card }: { card: PagePreviewCard }) {
         <b className="wrap">{card.page_title}</b>
         <p className="wrap-any">{card.changed}</p>
       </div>
-      <ApproveBar id={card.approval_id} approve="Publish" done={`Published: ${card.page_title}`} showTitle />
+      <ApproveBar id={card.approval_id} approve="Publish" icon="globe" done={`Published: ${card.page_title}`} showTitle />
       <div className="acard-b">
         {can(env.ws.role, "chat") ? (
           <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(editPageText(card.page_title), card.agent)}>
+            <Ico name="edit" />
             Edit
           </button>
         ) : null}
         {url ? (
           <a className="btn sm" href={url} target="_blank" rel="noopener noreferrer">
+            <Ico name="external" />
             Open preview
           </a>
         ) : (
-          <AppLink to="pages">Open in Pages</AppLink>
+          <AppLink to="pages">
+            <Ico name="next" />
+            Open in Pages
+          </AppLink>
         )}
       </div>
     </Shell>
@@ -555,10 +657,13 @@ function Summary({ card }: { card: SummaryCard }) {
   const env = useEnv();
   const editor = can(env.ws.role, "chat");
   return (
-    <Shell title={card.title ?? "Your morning"} note={card.note ?? undefined}>
+    <Shell title={card.title ?? "Your morning"} note={card.note ?? undefined} icon={<Ico name="idea" />}>
       <ul className="asum">
         {card.rows.map((r, i) => (
           <li key={i}>
+            <span className="asum-ic">
+              <Icon name={SUMMARY_ICON[r.icon]} small />
+            </span>
             <b className="asum-n">{r.value}</b>
             <span className="min-w-0 flex-1">
               <span className="wrap">{r.label}</span>
@@ -571,6 +676,7 @@ function Summary({ card }: { card: SummaryCard }) {
             ) : null}
             {r.link && !(r.action && editor) ? (
               <AppLink to={r.link} label={`Open ${r.label}`}>
+                <Ico name="next" />
                 Open
               </AppLink>
             ) : null}
@@ -580,3 +686,17 @@ function Summary({ card }: { card: SummaryCard }) {
     </Shell>
   );
 }
+
+/** Each summary row's line icon, the same ones the sidebar uses where it has one. */
+const SUMMARY_ICON: Record<SummaryIcon, IconName> = {
+  approvals: "inbox",
+  leads: "user",
+  meetings: "calendar",
+  visits: "globe",
+  money: "money",
+  posts: "message",
+  email: "mail",
+  tasks: "checkCircle",
+  visibility: "eye",
+  chart: "chart",
+};

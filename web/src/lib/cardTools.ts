@@ -15,7 +15,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import type { AgentTool, ToolContext, ToolResult } from "./agentLoop.ts";
 import type { Approval } from "./approvals.ts";
-import { AD_NETWORKS, BILL_KINDS, DOC_PLACES, docWords, emailWords, goalSentence, isDay, LINK_NAMES, METRICS, NETWORKS, postWords, quoteWords, readCard, SHOW_KINDS, type Card, type CardKind, type DocPlace, type Metric } from "./cards.ts";
+import { AD_NETWORKS, BILL_KINDS, CALENDAR_APPS, DOC_PLACES, docWords, emailWords, goalSentence, isDay, LINK_NAMES, METRICS, NETWORKS, postWords, quoteWords, readCard, SHOW_KINDS, SUMMARY_ICONS, type Card, type CardKind, type DocPlace, type Metric } from "./cards.ts";
 import { appName, groupOf, isDirect, isToolkit } from "./composio/catalog.ts";
 import { applyReading, goalLine, METRIC_SOURCE, progressCard, type GoalRow, type StepRow } from "./goals.ts";
 import type { ToolSource } from "./toolRegistry.ts";
@@ -152,6 +152,7 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
             value: s("summary: the number or short answer, like '3'."),
             detail: s("summary: optional, a few words more."),
             link: { type: "string", enum: [...LINK_NAMES], description: "summary: optional, a page of the app to open." },
+            icon: { type: "string", enum: [...SUMMARY_ICONS], description: "summary: optional, the row's small icon. Defaults from the link." },
           },
         },
       },
@@ -160,7 +161,7 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
       labels: strings("chart: 2 to 60 labels along the bottom, like months."),
       values: { type: "array", items: { type: "number" }, description: "chart: one number per label." },
       unit: s("chart: optional unit, like 'visits'."),
-      app: s("connect: the app id, like gmail, outlook, googlecalendar, calendly, hubspot, pipedrive, salesforce, slack, zendesk, help_scout, notion, googledrive, googlesheets, asana, trello, linear, quickbooks, metaads, googleads, facebook, framer, webflow, wordpress_com or shopify; 'social' for the social accounts; 'wordpress' for a self-hosted WordPress site."),
+      app: s("connect: the app id. times: optional, googlecalendar or calendly. meeting_notes: optional, googlemeet or zoom, the app the call was on. The connect app id is like gmail, outlook, googlecalendar, calendly, hubspot, pipedrive, salesforce, slack, zendesk, help_scout, notion, googledrive, googlesheets, asana, trello, linear, quickbooks, metaads, googleads, facebook, framer, webflow, wordpress_com or shopify; 'social' for the social accounts; 'wordpress' for a self-hosted WordPress site."),
       text: s("connect: one line on why, like 'Connect your LinkedIn page so I can post it. You only do this once.'"),
       brand: s("post_preview: the name the posts appear under. Defaults to the business."),
       posts: {
@@ -333,7 +334,12 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
   const WORK_CHECKS: { [K in Card["kind"]]?: Check<K> } = {
     lead_list: async (card, c) => (await allOwn(card.leads.map((l) => l.approval_id), c, FITS.email, "an email", (i) => `leads[${i}]: `)) ?? card,
     ad_results: async (card, c) => (await allOwn(card.rows.map((r) => r.approval_id), c, FITS.ad, "a change to an ad campaign", (i) => `rows[${i}]: `)) ?? card,
-    times: async (card, c) => (await allOwn([card.approval_id], c, FITS.invite, "an invite", () => "")) ?? card,
+    times: async (card, c) => {
+      if (card.approval_id === null) return card;
+      const ap = await own(card.approval_id, c, "", FITS.invite, "an invite");
+      if (typeof ap === "string") return ap;
+      return { ...card, app: CALENDAR_APPS.find((a) => a === ap.product) ?? card.app };
+    },
     page_preview: async (card, c) => (await allOwn([card.approval_id], c, FITS.page, "a change to the website", () => "")) ?? card,
     quote_preview: async (card, c) => {
       if (card.approval_id === null) return card;

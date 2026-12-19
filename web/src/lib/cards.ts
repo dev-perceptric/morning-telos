@@ -103,7 +103,7 @@ export type QuoteLine = { item: string; qty: number; price: number; amount: numb
 export type TodoItem = { text: string; who: string | null; due: string | null };
 export type AdRow = { campaign: string; network: AdNetwork; spend: number; clicks: number; results: number; result_label: string | null; cost_per_result: number | null; trend: number[]; approval_id: number | null; actions: SendAction[] };
 export type Competitor = { name: string; score: number };
-export type SummaryRow = { label: string; value: string; detail: string | null; action: SendAction | null; link: CardLink | null };
+export type SummaryRow = { label: string; value: string; detail: string | null; action: SendAction | null; link: CardLink | null; icon: SummaryIcon };
 
 export const AD_NETWORKS = ["meta", "google"] as const;
 export type AdNetwork = (typeof AD_NETWORKS)[number];
@@ -112,14 +112,23 @@ export const DOC_PLACES = ["notion", "googledrive"] as const;
 export type DocPlace = (typeof DOC_PLACES)[number];
 export const DOC_PLACE_NAME: Record<DocPlace, string> = { notion: "Notion", googledrive: "Google Drive" };
 export const BILL_KINDS = ["quote", "invoice"] as const;
+/** The apps a card's logo can name, by kind of work. */
+export const CALENDAR_APPS = ["googlecalendar", "calendly"] as const;
+export const MEETING_APPS = ["googlemeet", "zoom"] as const;
+export const MAIL_APPS = ["gmail", "outlook"] as const;
+/** The small icon on a summary row. */
+export const SUMMARY_ICONS = ["approvals", "leads", "meetings", "visits", "money", "posts", "email", "tasks", "visibility", "chart"] as const;
+export type SummaryIcon = (typeof SUMMARY_ICONS)[number];
+/** A summary row's icon when the teammate gives none: from its link, else a chart. */
+const LINK_ICON: Partial<Record<CardLink, SummaryIcon>> = { approvals: "approvals", meetings: "meetings", leads: "leads", campaigns: "email", posts: "posts", visibility: "visibility", calendar: "meetings", inbox: "email", goals: "chart", pages: "visits" };
 export type BillKind = (typeof BILL_KINDS)[number];
 
 export type LeadListCard = Base & { kind: "lead_list"; leads: LeadItem[] };
 export type QuotePreviewCard = Base & { kind: "quote_preview"; approval_id: number | null; doc: BillKind; customer: string; lines: QuoteLine[]; total: number; currency: string; due: string | null };
 export type DocPreviewCard = Base & { kind: "doc_preview"; approval_id: number | null; doc_title: string; place: DocPlace; body: string };
-export type TimesCard = Base & { kind: "times"; zone: string; slots: string[]; approval_id: number | null };
-export type MeetingNotesCard = Base & { kind: "meeting_notes"; call_title: string; date: string; summary: string; todos: TodoItem[] };
-export type CampaignPreviewCard = Base & { kind: "campaign_preview"; campaign_id: string; subject: string; preview_text: string | null; body: string; list: string | null; people: number | null };
+export type TimesCard = Base & { kind: "times"; zone: string; slots: string[]; approval_id: number | null; app: (typeof CALENDAR_APPS)[number] | null };
+export type MeetingNotesCard = Base & { kind: "meeting_notes"; call_title: string; date: string; summary: string; todos: TodoItem[]; app: (typeof MEETING_APPS)[number] | null };
+export type CampaignPreviewCard = Base & { kind: "campaign_preview"; campaign_id: string; subject: string; preview_text: string | null; body: string; list: string | null; people: number | null; app: (typeof MAIL_APPS)[number] | null };
 export type AdResultsCard = Base & { kind: "ad_results"; currency: string; rows: AdRow[] };
 export type VisibilityCard = Base & { kind: "visibility"; score: number; change: number | null; period: string | null; trend: number[]; competitors: Competitor[] };
 export type PagePreviewCard = Base & { kind: "page_preview"; approval_id: number | null; page_title: string; changed: string; path: string | null; url: string | null };
@@ -358,6 +367,21 @@ export function previewUrl(v: unknown): string | null {
   return PREVIEW_HOSTS.some((h) => host.endsWith(`.${h}`)) ? u.toString() : null;
 }
 
+/** The site builder a preview link belongs to, by its host, for the card's logo. Null for any other address. */
+const BUILDER_HOSTS: [string, string][] = [
+  ["framer.app", "framer"],
+  ["framer.website", "framer"],
+  ["webflow.io", "webflow"],
+  ["myshopify.com", "shopify"],
+  ["wordpress.com", "wordpress_com"],
+];
+export function builderOf(url: string | null): string | null {
+  const ok = previewUrl(url);
+  if (!ok) return null;
+  const host = new URL(ok).hostname;
+  return BUILDER_HOSTS.find(([h]) => host.endsWith(`.${h}`))?.[1] ?? null;
+}
+
 // A page's path on our own site builder. Matches "/", "/about" and "/teeth-whitening"; not "about" or "/About".
 // https://regex101.com/?flavor=javascript&flags=&regex=%5E%5C%2F%5Ba-z0-9%5C-%2F%5D%2A%24&testString=%2Fteeth-whitening
 const SITE_PATH = /^\/[a-z0-9\-/]*$/;
@@ -367,6 +391,7 @@ function sitePath(v: unknown, path: string): string {
   return s;
 }
 
+const maybeOneOf = <T extends string>(v: unknown, path: string, options: readonly T[]): T | null => (v === undefined || v === null || v === "" ? null : oneOf(v, path, options));
 const link = (v: unknown, path: string): CardLink | null => (v === undefined || v === null || v === "" ? null : oneOf(v, path, LINK_NAMES));
 
 /** A short list of numbers for a small trend line. */
@@ -564,16 +589,17 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
     }),
   },
   times: {
-    fields: ["zone", "slots", "approval_id"],
+    fields: ["zone", "slots", "approval_id", "app"],
     read: (o) => ({
       kind: "times",
       zone: text(o.zone, "zone", LIMITS.zone),
       slots: uniq(list(o.slots, "slots", 1, LIMITS.slots).map((x, i) => text(x, `slots[${i}]`, LIMITS.slot)), "slots"),
       approval_id: approvalRef(o.approval_id, "approval_id"),
+      app: maybeOneOf(o.app, "app", CALENDAR_APPS),
     }),
   },
   meeting_notes: {
-    fields: ["call_title", "date", "summary", "todos"],
+    fields: ["call_title", "date", "summary", "todos", "app"],
     read: (o) => ({
       kind: "meeting_notes",
       call_title: text(o.call_title, "call_title", LIMITS.docTitle),
@@ -584,10 +610,11 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
         const f = fields(x, p, ["text", "who", "due"]);
         return { text: text(f.text, `${p}.text`, LIMITS.todo), who: maybeText(f.who, `${p}.who`, LIMITS.who), due: f.due === undefined || f.due === null || f.due === "" ? null : day(f.due, `${p}.due`) };
       }),
+      app: maybeOneOf(o.app, "app", MEETING_APPS),
     }),
   },
   campaign_preview: {
-    fields: ["campaign_id", "subject", "preview_text", "body", "list", "people"],
+    fields: ["campaign_id", "subject", "preview_text", "body", "list", "people", "app"],
     read: (o) => ({
       kind: "campaign_preview",
       campaign_id: uuid(o.campaign_id, "campaign_id"),
@@ -596,6 +623,7 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
       body: text(o.body, "body", LIMITS.campaignBody, { lines: true }),
       list: maybeText(o.list, "list", LIMITS.name),
       people: maybeNum(o.people, (x) => count(x, "people")),
+      app: maybeOneOf(o.app, "app", MAIL_APPS),
     }),
   },
   ad_results: {
@@ -655,13 +683,15 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
       kind: "summary",
       rows: list(o.rows, "rows", 1, LIMITS.summaryRows).map((x, i) => {
         const p = `rows[${i}]`;
-        const f = fields(x, p, ["label", "value", "detail", "action", "link"]);
+        const f = fields(x, p, ["label", "value", "detail", "action", "link", "icon"]);
+        const to = link(f.link, `${p}.link`);
         return {
           label: text(f.label, `${p}.label`, LIMITS.option),
           value: text(f.value, `${p}.value`, LIMITS.value),
           detail: maybeText(f.detail, `${p}.detail`, LIMITS.detail),
           action: f.action ? sendAction(f.action, `${p}.action`) : null,
-          link: link(f.link, `${p}.link`),
+          link: to,
+          icon: maybeOneOf(f.icon, `${p}.icon`, SUMMARY_ICONS) ?? (to ? LINK_ICON[to] : undefined) ?? "chart",
         };
       }),
     }),

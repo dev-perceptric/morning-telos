@@ -14,6 +14,8 @@ export type CampaignToolDeps = {
   update: (workspaceId: string, id: string, c: { subject: string; body: string; list: string | null }) => Promise<void>;
   /** Each list with how many people on it can get email (not unsubscribed). */
   lists: (workspaceId: string) => Promise<{ list: string; people: number }[]>;
+  /** Optional. The connected inbox campaigns send from, for the logo on the card. */
+  inbox?: (workspaceId: string) => Promise<"gmail" | "outlook" | null>;
 };
 
 /** The words an inbox shows next to the subject: the email's first line, cut short. */
@@ -27,9 +29,9 @@ const DOTS = "...";
 export function campaignTools(deps: CampaignToolDeps): ToolDef[] {
   /** The saved draft as a campaign card under the reply, with how many people its list reaches. */
   const withCard = async (content: string, id: string, c: { subject: string; body: string; list: string | null }, ws: string, agent: AgentKey): Promise<ToolResult> => {
-    const lists = await deps.lists(ws).catch(() => null);
+    const [lists, app] = await Promise.all([deps.lists(ws).catch(() => null), deps.inbox ? deps.inbox(ws).catch(() => null) : null]);
     const people = lists && (c.list ? (lists.find((l) => l.list === c.list)?.people ?? 0) : lists.reduce((t, l) => t + l.people, 0));
-    const r = readCard({ kind: "campaign_preview", campaign_id: id, subject: c.subject, preview_text: previewText(c.body) || null, body: c.body, list: c.list, people }, agent);
+    const r = readCard({ kind: "campaign_preview", campaign_id: id, subject: c.subject, preview_text: previewText(c.body) || null, body: c.body, list: c.list, people, app }, agent);
     return r.ok ? { content: `${content} ${CARD_RESULTS.campaign_preview}`, cards: [r.card] } : { content };
   };
   const save: ToolDef = {

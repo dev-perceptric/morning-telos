@@ -11,7 +11,8 @@ import type { StepRow } from "@/lib/goals";
 import { STATUS_LABEL, type ApprovalStatus } from "@/lib/approvals";
 import type { AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
-import { Icon } from "./icons";
+import { appLogo } from "@/lib/composio/catalog";
+import { Icon, type IconName } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { ErrorText } from "./ui";
@@ -41,17 +42,36 @@ export const useEnv = () => {
 };
 
 /** The card's frame: a small gray heading on the left, a note on the right, then its body. */
-export function Shell({ title, note, accent, children, label }: { title: string; note?: React.ReactNode; accent?: boolean; label?: string; children: React.ReactNode }) {
+/**
+ * A card's frame. `icon` is the small picture before the title: the app the work comes from (AppLogo) or a line icon.
+ * It is only decoration, so the title and note still say everything.
+ */
+export function Shell({ title, note, accent, children, label, icon }: { title: string; note?: React.ReactNode; accent?: boolean; label?: string; icon?: React.ReactNode; children: React.ReactNode }) {
   return (
     <section className={`acard${accent ? " accent" : ""}`} aria-label={label ?? title}>
       <div className="acard-h">
-        <span>{title}</span>
+        <span className="acard-t">
+          {icon}
+          <span>{title}</span>
+        </span>
         {note ? <span>{note}</span> : null}
       </div>
       {children}
     </section>
   );
 }
+
+/** An app's logo (the same as on Apps and "Finish setup"), as decoration next to words that name it. */
+export function AppLogo({ app, big }: { app: string; big?: boolean }) {
+  const size = big ? LOGO_BIG : LOGO_SMALL;
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src={appLogo(app)} alt="" aria-hidden width={size} height={size} className={`alogo${big ? " big" : ""}`} loading="lazy" />;
+}
+const LOGO_SMALL = 16;
+const LOGO_BIG = 20;
+
+/** A line icon inside a card's button or row, before its words. */
+export const Ico = ({ name }: { name: IconName }) => <Icon name={name} small className="aico" />;
 
 export const Done = ({ children }: { children: React.ReactNode }) => (
   <div className="acard-ok" role="status">
@@ -100,7 +120,7 @@ export const approvedish = (s: ApprovalStatus | undefined) => s === "done" || s 
  * Approve and Skip for one approval a card points at, approving its details as saved. Shows where it stands once
  * decided, and a hint for people who can't approve. showTitle: the approval's own title above the buttons.
  */
-export function ApproveBar({ id, approve = "Approve", done, showTitle }: { id: number | null; approve?: string; done?: string; showTitle?: boolean }) {
+export function ApproveBar({ id, approve = "Approve", done, showTitle, icon }: { id: number | null; approve?: string; done?: string; showTitle?: boolean; icon?: IconName }) {
   const env = useEnv();
   const editor = can(env.ws.role, "approve");
   const { rows, decide } = useApprovalRows(id === null ? [] : [id]);
@@ -127,6 +147,7 @@ export function ApproveBar({ id, approve = "Approve", done, showTitle }: { id: n
       {showTitle && row?.title ? <p className="acard-hint">Waiting for you: {row.title}</p> : null}
       <div className="acard-b">
         <button type="button" className="btn primary sm" disabled={busy || !row} onClick={() => act("approve")}>
+          {icon && !busy ? <Icon name={icon} small /> : null}
           {busy ? "Working..." : approve}
         </button>
         <button type="button" className="btn sm" disabled={busy || !row} onClick={() => act("deny")}>
