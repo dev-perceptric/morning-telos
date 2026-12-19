@@ -1,0 +1,102 @@
+
+## podium-review
+
+- Customer count: podium.com homepage says "60,000+ businesses", the pricing page says "Over 100,000". Left out of the post.
+- AI Employee (Jerry) price: add-on to any plan, no price published. Post says "price on request".
+- Whether $399 and $599 are billed monthly or paid yearly: the pricing page says "per month"; the terms of service default to yearly in advance unless the order says otherwise. Post states the terms default only.
+- Payment processing rates: the pricing page data holds rate strings (2.6% + $0.30 and others) in rows that don't match their labels and don't render on the page. Left out; post says Pro lists lower fees and Signature has custom rates.
+- Free trial: none on the pricing page. The terms allow "Free Access Subscriptions" if the order says so. Post says no free plan and suggests asking about a trial.
+- Operator: named on podium.com as a dealership AI agent; launch date and price not confirmed. Post only names it.
+
+## podium-pricing
+
+- Same open items as podium-review (AI Employee price, monthly vs yearly billing, payment rates, customer count).
+- Core $15/month items: page data also lists $15/month for Bulk Actions, Review Response Templates, Review Response Controls, Review Notes and Close Review on Core, but only High-Volume Carrier-Verified Messaging shows $15/month on the rendered page. Post names only that one.
+- Secondary currency prices in the page data (459 for Core, 689 for Pro), likely CAD. Not used.
+- Price of extra bulk text credits and overage rates: not published.
+- Birdeye: prices per location by AI coworker (Jay, Myna, Robin), shown only after a business email. GatherUp month-to-month price for one location not captured (annual shown: $99/month).
+
+## morning-telos-vs-taskade
+
+- Taskade Starter monthly price: the pricing page shows only $6/month billed yearly ($72/year). No monthly figure is shown, so the post lists Starter yearly only.
+- Taskade pricing page showed a "30% off · CYBER" banner on 2026-12-19. The post uses the list prices ($6, $10, $25, $100 yearly). Re-check before 2027-02-25 in case list prices change after the sale.
+- Taskade approvals: no human approval step before an agent acts is described on taskade.com/agents or the homepage (only read/write permissions, Owner to Viewer roles and retries). The post says control depends on how you build the automation. Confirm whether Taskade has an approval or human-in-the-loop step.
+- Taskade Enterprise: the page says "Custom", but its structured data lists $250/month yearly or $500/month monthly. The post says "Custom pricing".
+
+## calendly-vs-cal-com
+
+- Calendly Callie: the pricing FAQ calls it "Calendly's AI assistant" on Standard Plus and Teams Plus. Whether it is still in beta was not confirmed today, so the post doesn't say.
+- Calendly text reminders: the help center says texts come with paid plans, with 250 text credits per seat per month (from search results on calendly.com/help). The post only says "a monthly limit of text credits per seat". Confirm the number if you want to add it.
+- Cal.com self-hosting license: github.com/calcom/cal.com now shows "Cal.diy", an MIT-licensed self-hosted edition with Teams, Organizations, Workflows and SSO removed. The post only says the code is on GitHub and developers can run their own copy with Docker or Railway (cal.com homepage). Confirm which features a self-hosted copy keeps before saying more.
+- Cal.ai phone agent price was not checked. The post names the feature only.
+- Cal.com lists SOC 2, HIPAA and ISO 27001 compliance on Organizations. Whether Cal.com signs a HIPAA BAA was not checked.
+
+## best-marketing-tools-for-handyman
+
+Checked 2026-12-19. Left out of the post because they could not be confirmed on the vendor's own live page:
+
+- Canva Pro and Business prices: canva.com/pricing returns a bot check (403) to our tools. Search results show Pro at US$144/year for one person and Business at US$250/year per person, but this was not seen on the live page. The post lists Free at $0 and describes Pro and Business without prices.
+- Nextdoor Ads minimum budget or daily price: not on business.nextdoor.com. The post only says you set the budget in Ads Manager.
+- Thumbtack lead prices: not published. Thumbtack's pro page says there's no charge to join and you choose your weekly lead budget. Third-party sites quote about $10 to $100+ per lead; not used.
+- Jobber Plus plan: $399/month billed annually per the FAQ, no monthly price shown; left out of the Pricing list. Marketing Suite price not shown (Marketing Tools add-on listed at $99/month).
+- Housecall Pro Campaigns and Websites add-on prices: not shown on the pricing page.
+- CompanyCam monthly-billing prices and free trial length: not shown; post lists the annual prices only. Marketing Suite add-on shows $99 and $79 without labels.
+- CallRail annual prices: page says "save up to 10%" but shows no annual figures.
+- Mailchimp after-offer prices: page shows Essentials $13, Standard $20, Premium $350 "for 12 months"; the regular price after 12 months is blank on the page.
+- Wix monthly-billing prices: page shows yearly prices only (Light $17, Core $29, Business $39, Business Elite $159 per month).
+
+## quote-email-templates
+
+- No stats, prices or vendor claims used. 55 templates in front matter; title says 50+.
+- Screenshot reuses site/img/blog/shots/morning-telos-approvals.webp (Example data). It shows a Midas quote follow-up draft in the approvals list; alt text says so. Swap in a shot of a first-quote email draft if one is taken later.
+
+## best-ai-tools-for-facebook (checked 2026-12-19)
+
+- Meta Business Suite: listed as free. Meta's own tool page and creators page do not state a price. Confirm on a Meta help page before publish.
+- Meta Business Suite: no confirmed built-in AI caption writer on Meta's pages, so the post only names Advantage+ (ads AI). Left out any Meta AI caption claim.
+- Buffer: pricing page shows annual per-channel prices only ($5 Essentials, $10 Team). Monthly-billed prices not shown, so left out.
+- Sprout Social: Professional $299/seat is shown as one figure on an "annual billing" page; monthly rate not shown. Standard ($199) left out of the post.
+- Publer: per-account prices ($4/$5 Professional, $8/$10 Business) are what the page shows at its default account count. Confirm they scale per social account.
+- Predis.ai: page shows a Christmas sale ($19/$40/$212). Post uses the struck-through regular monthly prices ($32/$79/$249). Re-check after the sale ends.
+- Zoho Social: only "billed annually" prices shown ($10/$30/$40); monthly rates left out.
+- Jasper: Pro $59/month per seat on the monthly toggle; yearly price ("save ~20%") and any free trial not confirmed, so left out.
+- OpusClip: monthly prices only ($15 Starter, $29 Pro); credit or minute limits not stated on the page.
+- Canva, ManyChat and CapCut were dropped from the list: their pricing pages blocked automated checks (403 or bot wall), so prices could not be confirmed.
+- Ratings left out of every entry (no G2 scores checked).
+
+## best-instagram-scheduler (checked 2026-12-19)
+
+- Later: pricing page shows yearly prices only ($18.75 / $37.50 / $82.50 per month); monthly-billed prices not shown.
+- Planoly: monthly prices shown ($24 / $38 / $64); annual prices ("save up to 20%") not listed.
+- Pallyy: monthly prices only ($25 / $99 / $199); annual ("save up to 25%") not listed. Free and paid Instagram feature marks were inferred from the table text.
+- Loomly: trial length not stated on the pricing page (only "no credit card required").
+- Iconosquare and Flick were dropped: Iconosquare's page shows euro prices only and Flick shows pounds only, so no USD price could be confirmed. Tailwind's pricing page is Pinterest-only now.
+- Same notes as above for Meta Business Suite (free), Buffer, Sprout Social, Publer and Zoho Social.
+
+## artisan-alternatives
+
+Checked 2026-12-19 on each vendor's own pricing page.
+
+- Artisan: paid plan prices only show after clicking the "Startups" tab on artisan.co/pricing (Free 300 credits, Intern $250/mo and Employee $600/mo billed annually). The default tab shows "Talk to sales" only. Re-check before publish.
+- 11x and Relevance AI: no public prices (demo or talk to sales only). Relevance's BDR agent is sold through sales.
+- HubSpot Sales Hub Starter: page shows $7/mo/seat next to "Pay Annually" with "*Discounts available for new customers only", and $20/mo/seat otherwise. Post says $20/month billed monthly with lower annual prices for new customers. Enterprise shows $150/seat with no annual/monthly split.
+- Reply.io Jason AI SDR: page shows annual prices ($400/mo for 1,000 contacts) about 50% under monthly ($800), while it labels the annual discount 20% and runs a promo code. Post only says "from $800/month billed monthly, with lower annual prices".
+- Apollo.io free plan: 900 credits on the annual view, 75 on the monthly view. Post says "a small credit allowance".
+- lemlist: not clear if Email and Multichannel prices are per user (Email shows "Users Unlimited"). Post states the plan price without "per user".
+- Instantly: the pricing page does not state a free trial length; homepage says "No credit card required". Yearly prices show with decimals ($37.6, $85.58, $286.3).
+- Amplemarket: Startup $600/mo shown "on an annual term" with no monthly price; Growth and Elite are custom.
+- Agentforce: page says prices are for information only and may change.
+- Not used (unconfirmed): any G2 or Capterra ratings, Artisan customer counts, 11x prices.
+
+## best-instagram-management-tools
+
+Checked 2026-12-19 on each vendor's own pricing page.
+
+- Planoly: $24 / $38 / $64 shown; the annual toggle did not change the numbers, so the billing period is not confirmed. Post says "$24/month, with savings on annual plans" and no annual price.
+- Iconosquare: only yearly prices shown ("from $10/month billed yearly, save $36/year"). Post lists yearly prices only.
+- Hootsuite: only annual prices shown; no monthly prices in the post.
+- Sprout Social: Standard and Professional show per-seat prices with "Annual billing"; only Essentials shows a monthly price ($99).
+- Meta Business Suite: the product page does not say "free"; the free claim links Meta's help center (facebook.com/business/help/205614130852988).
+- Flick: prices are in pounds and billed monthly only (Solo £14, Pro £30, Agency £68).
+- Publer: prices scale with the number of social accounts; $4/$5 and $8/$10 are the base shown for the default account count.
+- Not used (unconfirmed): any ratings, user counts, Later's Link in Bio shopping features.
