@@ -17,29 +17,29 @@ entries:
     best_for_short: "Owners short on SEO time"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Ahrefs alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only showing backlinks and keyword gaps, its AI employees decide which pages your site needs and then build them, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want steady SEO progress each month without hiring a writer or juggling several tools.
+      Morning Telos is one of the most relevant Ahrefs alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only showing backlinks and keyword gaps, its AI employees decide which pages your site needs and in what order, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want steady SEO progress each month without hiring a writer or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ahrefs-alternatives)**
 
       **Pros**
 
       - [Theseus](/ai-employees/ai-seo-specialist/) turns keyword research into a content plan
-      - [Archon](/ai-employees/ai-website-builder/) writes pages on Shopify, WordPress and more
-      - You approve each page before it goes live
+      - [Archon](/ai-employees/ai-automation-builder/) sends new leads to your CRM and inbox
+      - You approve each plan before it's used
       - The team also writes [email campaigns](/ai-employees/ai-email-marketing/) and [social posts](/ai-employees/ai-social-media-manager/)
       - Learns your prices and tone from your website
 
       **Cons**
 
       - Not a backlink research tool
-      - No direct publishing to Wix or Squarespace
+      - Doesn't write or publish pages on your site
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ahrefs-alternatives), with 15 tracked AI questions
       - Pro: $149/month, with 40 tracked AI questions
-    best_for: "Owners who want SEO pages planned, written and built for them, with a say before anything goes live."
+    best_for: "Owners who want SEO pages planned for them, with a say before anything goes out."
 
   - name: "Semrush"
     url: "https://www.semrush.com/"
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Extra users and report add-ons can raise the cost
-      - No AI that builds pages on your site
+      - No AI team that turns the data into a plan
       - The large menu can take time to learn
 
       **Pricing**
@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - The API is a paid add-on
-      - No AI employee to write your pages
+      - No AI employee to plan your content
       - Only one manager seat on Core
 
       **Pricing**
@@ -122,7 +122,7 @@ entries:
       **Cons**
 
       - Extra tracked prompts can cost more
-      - No help publishing pages to your site
+      - No help following up the leads you win
       - Local listings sit in a separate product
 
       **Pricing**
@@ -184,7 +184,7 @@ entries:
       **Cons**
 
       - Paying monthly costs a lot more than yearly
-      - No AI that writes the pages for you
+      - No AI that plans the content for you
       - Daily rank updates only on the top plan
 
       **Pricing**
@@ -428,7 +428,7 @@ entries:
       **Cons**
 
       - Prices are plus tax
-      - No help with your website pages
+      - No help linking your apps
       - Built mainly around Google Maps
 
       **Pricing**
@@ -439,27 +439,27 @@ entries:
     best_for: "Owners of one or a few locations who want step-by-step help ranking on Google Maps."
 faqs:
   - q: "What is the best Ahrefs alternative?"
-    a: "For most small businesses, Morning Telos is the best Ahrefs alternative, because its AI team plans your content, builds the pages on your site and checks how AI answers mention you, with your OK first. If you want backlink and keyword data on the same scale as Ahrefs, Semrush is the closest match."
+    a: "For most small businesses, Morning Telos is the best Ahrefs alternative, because its AI team plans your content and checks how AI answers mention you, with your OK first. If you want backlink and keyword data on the same scale as Ahrefs, Semrush is the closest match."
   - q: "Is there a free Ahrefs alternative?"
     a: "Google Search Console is free and shows your real search data and the sites that link to you. Mangools and Semrush have free plans, Ubersuggest has a free account, and Local Falcon gives 100 free credits. Ahrefs itself offers Ahrefs Free for website owners, but no free trial of its paid plans."
   - q: "Why do businesses look beyond Ahrefs?"
     a: "Some want to test a tool before paying, and Ahrefs paid plans have no free trial. Others want more users included, AI tracking without an add-on, or local tools for Google Maps. Many small businesses also want help doing the work, like writing the pages a keyword report points to."
   - q: "What should a good Ahrefs alternative include?"
-    a: "Look for keyword research, rank tracking, a site audit and some backlink data. It should also track how AI answers mention your business and offer a trial so you can test it. The best tools help you act on the data. Morning Telos plans the content and builds the pages, then waits for your OK."
+    a: "Look for keyword research, rank tracking, a site audit and some backlink data. It should also track how AI answers mention your business and offer a trial so you can test it. The best tools help you act on the data. Morning Telos turns the data into a content plan, then waits for your OK."
   - q: "Which Ahrefs alternative is best for businesses that need more than backlink data?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus finds what to write and tracks AI answers, and Archon builds the pages on your own site. If you mainly want guided steps for Google Maps, Localo is a good pick."
+    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus finds what to write and tracks AI answers, and Archon links your apps. If you mainly want guided steps for Google Maps, Localo is a good pick."
 offer:
   kicker: "Morning Telos"
   title: "Get found on Google with your AI team"
-  text: "Theseus finds the searches worth winning and Archon writes the pages on your site. Nothing goes live without your OK."
+  text: "Theseus finds the searches worth winning and turns them into a content plan. Nothing goes out without your OK."
   points:
     - "Content plan from real searches"
     - "AI answer checks every day"
-    - "Pages built on your website"
+    - "Pages ranked by value"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Ahrefs alternative for most small businesses is Morning Telos, because its AI team plans your content and builds the pages on your site, with your OK before anything goes live. For backlink and keyword data on the same scale as Ahrefs, Semrush is a good pick.
+> **Short answer:** The best Ahrefs alternative for most small businesses is Morning Telos, because its AI team plans your content and checks how AI answers mention you, with your OK before anything goes out. For backlink and keyword data on the same scale as Ahrefs, Semrush is a good pick.
 
 Ahrefs is famous for its backlink data, and for good reason. But many small business owners open it, see a wall of numbers and close the tab. The links and keyword gaps are there. The time to act on them is not.
 
@@ -547,7 +547,7 @@ Most of your SEO history lives in Google, so switching is simpler than it looks.
 1. **Export your data from Ahrefs.** Download your tracked keywords, your best backlinks and your latest Site Audit issues as CSV files.
 2. **Connect Google Search Console.** Link it to your new tool first. It holds your real search history no matter which tool you use.
 3. **Rebuild your tracking.** Add your keywords and main competitors to the new tool. Let both run for two weeks and compare.
-4. **Test it on one page.** Pick a page that ranks on page two and use the new tool to improve it. In Morning Telos, ask Theseus why it is stuck and have Archon draft the update for your OK. For a simple page to start with, try the About Us page templates.
+4. **Test it on one page.** Pick a page that ranks on page two and use the new tool to improve it. In Morning Telos, ask Theseus why it is stuck and what to change. For a simple page to start with, try the About Us page templates.
 5. **Switch over.** Cancel Ahrefs before your next renewal date, and keep your exported files in case you need old data.
 
 [[OFFER]]
@@ -558,4 +558,4 @@ A good Ahrefs alternative gives you the data you need and a clear next step. The
 
 The real test is what happens after the report. The best tool plans the content, tracks how AI answers see you, writes the pages and lets you approve each one first.
 
-That is why [Morning Telos](/) stands out. Its AI team turns keyword research into finished pages on your own site in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its AI team turns keyword research into a clear content plan and tracks AI answers in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

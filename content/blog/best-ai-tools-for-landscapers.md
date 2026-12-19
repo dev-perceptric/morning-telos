@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - Prices take a sales request to learn
-      - No AI help with SEO or web pages
+      - No AI help with SEO or app automations
       - A week is short to learn a full system
 
       **Pricing**
@@ -309,7 +309,7 @@ entries:
       **Cons**
 
       - Monthly cost is high for a small crew
-      - No help with SEO or website pages
+      - No help with SEO or app automations
       - Buying starts with a sales call
 
       **Pricing**
@@ -400,7 +400,7 @@ entries:
       **Cons**
 
       - Prices need a demo to learn
-      - No help with SEO or website pages
+      - No help with SEO or app automations
       - Best fit if you already use ServiceTitan
 
       **Pricing**

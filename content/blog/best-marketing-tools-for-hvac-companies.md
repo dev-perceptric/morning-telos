@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes tune-up and win-back emails to past customers
       - [Leo](/ai-employees/ai-social-media-manager/) plans, schedules and reports on your social posts
       - Nothing goes out until you approve it
-      - One team of 8, from [SEO](/ai-employees/ai-seo-specialist/) to [service pages](/ai-employees/ai-website-builder/)
+      - One team of 8, from [SEO](/ai-employees/ai-seo-specialist/) to [app automations](/ai-employees/ai-automation-builder/)
       - Learns your business from your website
 
       **Cons**
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Prices come only after a demo
-      - Little help with social posts or website pages
+      - Little help with social posts or app automations
       - Setup can take a while for a small shop
 
       **Pricing**
@@ -337,7 +337,7 @@ entries:
       **Cons**
 
       - HVAC companies need a sales quote for pricing
-      - Little help with SEO or website pages
+      - Little help with SEO or app automations
       - Phone setup fees can add to the first bill
 
       **Pricing**

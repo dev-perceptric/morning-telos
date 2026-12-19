@@ -481,7 +481,7 @@ faqs:
   - q: "What features should AI tools for Slack include?"
     a: "Look for summaries, answers drawn from your own messages and docs, clear billing per seat, and approvals before an agent acts. Check whether people who only mention the tool get billed. Morning Telos is strong here because you can hand work to its AI team from Slack, and nothing goes out until you approve it."
   - q: "Which AI tool is best for Slack teams that need more than summaries?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from customer replies and lead follow-ups to posts and web pages. If you only want summaries and search on your own Slack messages, look at Slack AI on a paid plan."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from customer replies and lead follow-ups to posts and app automations. If you only want summaries and search on your own Slack messages, look at Slack AI on a paid plan."
 offer:
   kicker: "Morning Telos"
   title: "Hand off work from Slack to your AI team"

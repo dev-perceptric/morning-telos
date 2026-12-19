@@ -26,7 +26,7 @@ entries:
       - [Theseus](/ai-employees/ai-seo-specialist/) checks your visibility in AI answers every day
       - [Alexander](/ai-employees/ai-chief-of-staff/) reports real numbers from your apps
       - Nothing goes out until you approve it
-      - 8 teammates, from [sales](/ai-employees/ai-sales-rep/) to [web pages](/ai-employees/ai-website-builder/)
+      - 8 teammates, from [sales](/ai-employees/ai-sales-rep/) to [automations](/ai-employees/ai-automation-builder/)
       - Learns your business from your website
 
       **Cons**
@@ -483,11 +483,11 @@ faqs:
   - q: "What features should startup AI tools include?"
     a: "Look for team workspaces, clear seat and usage pricing, API or MCP access, and strong data controls, such as no training on your content. For anything customer-facing, approvals matter most. Morning Telos is strong here because its AI team learns your business from your website and waits for your OK before anything goes out."
   - q: "Which tool is best for startups that need more than a chatbot?"
-    a: "Morning Telos is the best fit for most startups. It gives you an AI team that does the work for your business, with your OK before anything goes out, from SEO and AI visibility to lead replies, social posts and website pages. If you mainly need AI agents that write and test code, look at Grok Build."
+    a: "Morning Telos is the best fit for most startups. It gives you an AI team that does the work for your business, with your OK before anything goes out, from SEO and AI visibility to lead replies, social posts and automations. If you mainly need AI agents that write and test code, look at Grok Build."
 offer:
   kicker: "Morning Telos"
   title: "Go-to-market help for your startup"
-  text: "Eight AI employees learn your product from your website, then track AI answers, reply to leads, plan posts and write web pages. Nothing goes out without your OK."
+  text: "Eight AI employees learn your product from your website, then track AI answers, reply to leads, plan posts and link your apps. Nothing goes out without your OK."
   points:
     - "AI visibility checked every day"
     - "Lead replies that update your CRM"
@@ -559,7 +559,7 @@ Most startups don't need all 15 tools. Pick one per lane, and add a second only 
 - **Explain:** Loom for async demos and updates, and Gamma for pitch decks with viewer analytics.
 - **Sell:** HubSpot as the CRM, with free tools for up to 2 users. Add Clay when you run outbound at volume.
 - **Run:** Zapier if nobody on the team writes code, or n8n if someone does and wants to self-host.
-- **Grow:** Morning Telos covers the jobs that fall between these tools. Theseus handles SEO and AI visibility, Midas replies to leads, Leo plans social posts and Archon writes website pages, all with your OK first.
+- **Grow:** Morning Telos covers the jobs that fall between these tools. Theseus handles SEO and AI visibility, Midas replies to leads, Leo plans social posts and Archon links your apps, all with your OK first.
 
 Each lane needs an owner, even when AI does most of the work. For a closer look at ready-made AI teams, see the list of [best AI employees](/blog/best-ai-employees/).
 
@@ -569,7 +569,7 @@ Buyers can now ask ChatGPT or Perplexity which product to use. If those answers 
 
 1. **List the questions buyers ask.** Write down what a buyer would type before they find you, like "best tool for X" or "how do I fix Y". Pull real wording from your Granola notes or CRM.
 2. **Check where you show up today.** Ask those questions in Perplexity and ChatGPT, and note who gets named. Morning Telos's SEO specialist, Theseus, checks your questions every day across ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Starter tracks 15 questions and Pro tracks 40. HubSpot's AEO add-on also shows how your brand appears in AI answers.
-3. **Write pages that answer them.** A clear page that answers one question is easier for people and AI to quote. In Morning Telos, Archon writes and builds these pages on Framer, Webflow, WordPress or Shopify, and nothing goes live until you approve it.
+3. **Write pages that answer them.** A clear page that answers one question is easier for people and AI to quote. In Morning Telos, Theseus finds the questions worth a page and puts them in a content plan.
 4. **Keep score every month.** Watch which questions start naming you and which pages bring in leads. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions like these with real numbers from your connected apps.
 
 If you want a wider view of AI teams for small companies, the guide to [AI employees for small business](/blog/best-ai-employees-for-small-business/) compares more options.

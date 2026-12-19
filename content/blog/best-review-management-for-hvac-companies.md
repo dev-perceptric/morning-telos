@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - HVAC shops need a sales quote to get a price
-      - May not help with SEO or website pages
+      - May not help with SEO or app automations
       - So many channels can take time to set up
 
       **Pricing**

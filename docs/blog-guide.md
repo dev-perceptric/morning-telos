@@ -21,7 +21,7 @@ Morning Telos's value line. Use it in the #1 overview, the recap table, the conc
 
 **An AI team that does the work for your business, with your OK before anything goes out.**
 
-Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, Starter $49/month, Pro $149/month. The team works in email, calendar, CRM, help desk, social posts, search and website pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
+Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, Starter $49/month, Pro $149/month. The team works in email, calendar, CRM, help desk, social posts and search. Archon the Connector builds automations that link hundreds of apps, and nothing turns on without the owner's OK. Owners see each automation and its runs. Morning Telos doesn't build, write or host websites or site pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
 
 ## 1. Titles
 

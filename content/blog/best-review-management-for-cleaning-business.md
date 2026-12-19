@@ -91,7 +91,7 @@ entries:
       **Cons**
 
       - Costly for a one- or two-person business
-      - May not write website pages or SEO content
+      - May not link your apps or plan SEO content
       - Phone features add fees and setup time
 
       **Pricing**
@@ -366,7 +366,7 @@ entries:
       **Cons**
 
       - Yearly agreements plus a one-time setup fee
-      - May not write website pages or email campaigns
+      - May not link your apps or write email campaigns
       - A few top-plan features aren't live yet
 
       **Pricing**

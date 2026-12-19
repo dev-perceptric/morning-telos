@@ -184,7 +184,7 @@ entries:
       **Cons**
 
       - Prices aren't shown until you request a quote
-      - Little help with website pages or blog posts
+      - Little help with app automations or blog posts
       - Setup across many locations can take time
 
       **Pricing**
@@ -388,7 +388,7 @@ faqs:
   - q: "What features should AI tools for local businesses include?"
     a: "Look for help with Google visibility, review requests, customer replies and steady social posts. Check whether the tool charges per location, per seat or by list size. Above all, check what happens before anything goes out in your name. Morning Telos does this well, because its AI employees learn your business from your website and wait for your OK."
   - q: "Which tool is best for local businesses that need more than a chatbot?"
-    a: "Morning Telos is the best fit for most local businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from social posts and customer emails to SEO and website pages. If your customers mostly reach you by text and phone, look at Podium."
+    a: "Morning Telos is the best fit for most local businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from social posts and customer emails to SEO and app automations. If your customers mostly reach you by text and phone, look at Podium."
 offer:
   kicker: "Morning Telos"
   title: "Stay visible in your town with an AI team"

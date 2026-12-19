@@ -462,7 +462,7 @@ entries:
       **Cons**
 
       - Higher starting price, plus required setup services
-      - No help with SEO, social posts or web pages
+      - No help with SEO, social posts or app automations
       - An all-in-one platform can take time to learn
 
       **Pricing**
@@ -481,7 +481,7 @@ faqs:
   - q: "What should a good HubSpot CRM alternative include?"
     a: "Look for a clear pipeline, email and calendar sync, reminders for follow-ups, simple reports and an easy import. Check the price per user at your team size. The best option also does the follow-up for you. Morning Telos does that: Midas replies to leads and follows up quotes, and nothing goes out until you approve it."
   - q: "Which HubSpot CRM alternative is best for businesses that need more than a contact database?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. Midas works your leads and quotes, and the rest of the team covers support, email, social posts and web pages. If your team sells by phone all day, Close is the better pick."
+    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. Midas works your leads and quotes, and the rest of the team covers support, email, social posts and app automations. If your team sells by phone all day, Close is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Every lead worked by your AI sales rep"

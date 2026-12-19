@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Manus alternatives?"
     a: "Morning Telos suits owners who want daily sales, support and marketing work done by ready-made AI employees, with approvals first. Genspark is a close match for research, slides, docs and sheets. Lindy is built for inbox, meeting and phone work. Zapier Agents fits teams that already run their apps through Zapier."
   - q: "What is the best option for small businesses that need more than one-off projects?"
-    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to customer emails, social posts and web pages. If you mainly want research reports and slide decks, Genspark is worth a look."
+    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to customer emails, social posts and app automations. If you mainly want research reports and slide decks, Genspark is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "An AI team for the work that repeats"

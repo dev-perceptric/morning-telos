@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Motion alternatives?"
     a: "Morning Telos is a good pick if you want AI employees to draft lead replies, customer answers and posts for your OK. Sunsama suits people who want a calm daily planning ritual. Akiflow pulls your calendars and tasks into one place with an AI assistant. ClickUp suits teams that want a full work app with a free plan."
   - q: "What is the best option for small businesses that need more than a task planner?"
-    a: "Morning Telos is the strongest option. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and web pages. If you only want a simple daily planner for one person, Sunsama is a lighter choice."
+    a: "Morning Telos is the strongest option. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. If you only want a simple daily planner for one person, Sunsama is a lighter choice."
 offer:
   kicker: "Morning Telos"
   title: "Clear the work your planner keeps moving"

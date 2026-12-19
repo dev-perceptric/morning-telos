@@ -183,7 +183,7 @@ entries:
       **Cons**
 
       - Costs more each month than asking by hand
-      - No help with social posts or website pages
+      - No help with social posts or app automations
       - Its managed website add-on has a setup fee
 
       **Pricing**
@@ -214,7 +214,7 @@ entries:
       **Cons**
 
       - Prices need a quote for each location
-      - May not write or build your website pages
+      - May not link your apps for you
       - Setup suits companies with several branches
 
       **Pricing**
@@ -244,7 +244,7 @@ entries:
       **Cons**
 
       - Plans start high, and phone seats cost extra
-      - No AI for website pages or SEO plans
+      - No AI for app automations or SEO plans
       - Many features to set up and learn
 
       **Pricing**
@@ -398,7 +398,7 @@ entries:
       **Cons**
 
       - Price climbs fast past the Basic plan
-      - No AI for social posts or website pages
+      - No AI for social posts or app automations
       - Prices can differ by trade
 
       **Pricing**

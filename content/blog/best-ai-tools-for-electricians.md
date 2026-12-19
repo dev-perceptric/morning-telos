@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Setup fee on top of plans with no public prices
-      - May not plan social posts or write web pages
+      - May not plan social posts or link your apps
       - No self-serve trial, so you start with a demo
 
       **Pricing**
@@ -216,7 +216,7 @@ entries:
       **Cons**
 
       - No public prices, and Genius tools cost extra
-      - May not write SEO content or web pages
+      - May not write SEO content or app automations
       - Automation counts depend on the plan you pick
 
       **Pricing**

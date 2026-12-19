@@ -215,7 +215,7 @@ entries:
       **Cons**
 
       - Every active user adds to the monthly bill
-      - No ready-made helpers for SEO or website pages
+      - No ready-made helpers for SEO or app automations
       - Credit use per job can be hard to predict
 
       **Pricing**

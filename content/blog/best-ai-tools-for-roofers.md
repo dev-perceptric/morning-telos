@@ -245,7 +245,7 @@ entries:
       **Cons**
 
       - Custom pricing can make costs hard to compare
-      - May not help with web pages or SEO
+      - May not help with app automations or SEO
       - Setup can be a big project for a small crew
 
       **Pricing**
@@ -400,7 +400,7 @@ entries:
       **Cons**
 
       - Plans start high, and AI Employee costs extra
-      - No help with SEO or website pages
+      - No help with SEO or app automations
       - Phone setup adds a fee per location
 
       **Pricing**
@@ -510,7 +510,7 @@ faqs:
   - q: "What features should AI tools for roofers include?"
     a: "Look for help with the slow parts of your week, like measurements, photo reports, lead replies and estimate follow-ups. The tool should connect to the inbox, calendar and CRM you use now. Most of all, it should show you every draft first. Morning Telos is strong here, since nothing goes out until you approve it."
   - q: "Which AI tool is best for roofers who need more than measurements?"
-    a: "For most roofing companies, Morning Telos is the strongest pick. It's an AI team that does the work for your business, with your OK before anything goes out, covering inspection replies and estimate follow-ups to posts and web pages. If you mainly need roof measurements from a phone scan, look at Hover."
+    a: "For most roofing companies, Morning Telos is the strongest pick. It's an AI team that does the work for your business, with your OK before anything goes out, covering inspection replies and estimate follow-ups to posts and app automations. If you mainly need roof measurements from a phone scan, look at Hover."
 offer:
   kicker: "Morning Telos"
   title: "Hand your roofing office work to an AI team"

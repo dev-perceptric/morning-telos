@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Microsof
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than Microsoft Copilot?"
-    a: "They do different kinds of work. Microsoft Copilot is better for documents, spreadsheets, slides and meetings inside Microsoft 365. Morning Telos is better for owners who want 8 AI employees to answer leads, help customers, book meetings, send campaigns, post on social media and write web pages, with every draft waiting for the owner's OK."
+    a: "They do different kinds of work. Microsoft Copilot is better for documents, spreadsheets, slides and meetings inside Microsoft 365. Morning Telos is better for owners who want 8 AI employees to answer leads, help customers, book meetings, send campaigns, post on social media and link your apps, with every draft waiting for the owner's OK."
   - q: "Which is cheaper, Morning Telos or Microsoft Copilot?"
     a: "Microsoft 365 Copilot Business costs $21/user/month paid yearly, and Business Standard with Copilot costs $23.50/user/month paid yearly. Morning Telos costs $49/month on Starter or $149/month on Pro, billed monthly, for the whole workspace. Copilot is cheaper for one person, while Morning Telos doesn't grow with each user you add."
   - q: "Does Morning Telos work with Outlook?"
@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Microsoft Copilot have a free trial?"
     a: "Both do. Microsoft offers a one-month free trial on its business plans, and it asks for a credit card. Morning Telos has a 14-day free trial with no card, then you choose Starter at $49/month or Pro at $149/month. Neither one is free for good after the trial ends."
   - q: "Which is best for small businesses that need more than an office assistant?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, support, booking, campaigns, social posts, SEO and web pages. If you mainly want help writing documents and analyzing spreadsheets, Microsoft Copilot is the better fit."
+    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, support, booking, campaigns, social posts, SEO and app automations. If you mainly want help writing documents and analyzing spreadsheets, Microsoft Copilot is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Hand whole jobs to your AI team"
@@ -47,7 +47,7 @@ Let's see which one earns its place in your week. ⚖️
 | Free plan or trial | 14-day free trial, no card | One-month free trial on business plans, card required |
 | Documents and spreadsheets | No | Drafts documents, analyzes spreadsheets and builds slides |
 | Meetings | Books meetings and sends invites | Summarizes meetings and works in Teams |
-| Marketing work | Social posts, email campaigns, SEO and web pages | Drafts on request in the Office apps |
+| Marketing work | Social posts, email campaigns and SEO | Drafts on request in the Office apps |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with Cowork for multi-step tasks |
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
@@ -94,9 +94,9 @@ Copilot helps around meetings in Teams, with chats, calls and catch-ups, and it 
 
 Copilot can draft almost anything you ask for, and Agent Builder makes simple agents from plain language. Cowork can run multi-step tasks across your Microsoft apps. Still, you start each job, and you shape each agent yourself.
 
-Morning Telos comes with roles for the jobs a small business repeats every week. [Leo](/ai-employees/ai-social-media-manager/) keeps your social accounts busy. He plans and writes posts, schedules them on Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, and tells you which ones land. [Theseus](/ai-employees/ai-seo-specialist/) works on getting you found. He researches keywords, builds a content plan, watches rankings and runs a daily check on what AI tools like ChatGPT and Google AI Overviews say when people ask about your trade. [Archon](/ai-employees/ai-website-builder/) writes pages people search for and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. Routines let any teammate repeat a job on a schedule, like a weekly post plan or a Monday report.
+Morning Telos comes with roles for the jobs a small business repeats every week. [Leo](/ai-employees/ai-social-media-manager/) keeps your social accounts busy. He plans and writes posts, schedules them on Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, and tells you which ones land. [Theseus](/ai-employees/ai-seo-specialist/) works on getting you found. He researches keywords, builds a content plan, watches rankings and runs a daily check on what AI tools like ChatGPT and Google AI Overviews say when people ask about your trade. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations and turns each one on only after your OK. Routines let any teammate repeat a job on a schedule, like a weekly post plan or a Monday report.
 
-**Who it suits:** Morning Telos, for owners who want posts, search work and web pages to keep moving without a new prompt each week. Copilot, for people who like to build small agents of their own.
+**Who it suits:** Morning Telos, for owners who want posts, search work and app automations to keep moving without a new prompt each week. Copilot, for people who like to build small agents of their own.
 
 ## Security, Approvals and Control
 

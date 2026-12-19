@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Every active user adds a paid seat
-      - No ready-made roles for SEO or web pages
+      - No ready-made roles for SEO or app automations
       - Plan names and limits can be confusing
 
       **Pricing**
@@ -388,7 +388,7 @@ faqs:
   - q: "What features should an AI agent platform include?"
     a: "Look for the app connections you need, human approval steps, clear logs and a way to choose or swap AI models. Check where it runs and how it charges for runs or credits. Morning Telos is strong here because its agents come ready-made, learn your business from your website and wait for your OK."
   - q: "Which AI agent platform is best for businesses that don't want to build agents?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, with 8 ready-made agents for sales, support, email, social posts, SEO and web pages. If you have developers and want to self-host, look at n8n."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, with 8 ready-made agents for sales, support, email, social posts, SEO and app automations. If you have developers and want to self-host, look at n8n."
 offer:
   kicker: "Morning Telos"
   title: "AI agents that are ready on day one"

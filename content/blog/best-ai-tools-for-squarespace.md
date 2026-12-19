@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who want to be found"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI tools for Squarespace users who want an AI team that does the work, with their OK first. Instead of only suggesting keywords, its AI employees plan content that gets you found on Google and in AI answers and write email campaigns that bring clients back, and nothing goes out until the owner approves it. Squarespace isn't one of the builders Archon publishes to, so he writes the page copy for you to paste in. That makes it a strong fit for owners who want to be found and booked without hiring or juggling several tools.
+      Morning Telos is one of the most relevant AI tools for Squarespace users who want an AI team that does the work, with their OK first. Instead of only suggesting keywords, its AI employees plan content that gets you found on Google and in AI answers and write email campaigns that bring clients back, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want to be found and booked without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-squarespace)**
 
@@ -26,12 +26,12 @@ entries:
       - [Theseus](/ai-employees/ai-seo-specialist/) plans content and tracks your AI answers
       - [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns that win clients back
       - Nothing goes out until you approve it
-      - One team for [bookings](/ai-employees/ai-scheduling-assistant/), [leads](/ai-employees/ai-sales-rep/), [social posts](/ai-employees/ai-social-media-manager/) and [page copy](/ai-employees/ai-website-builder/)
+      - One team for [bookings](/ai-employees/ai-scheduling-assistant/), [leads](/ai-employees/ai-sales-rep/), [social posts](/ai-employees/ai-social-media-manager/) and [automations](/ai-employees/ai-automation-builder/)
       - Learns your business from your Squarespace site
 
       **Cons**
 
-      - No direct publishing to Squarespace pages
+      - Doesn't write or publish pages on your site
       - No phone answering or texting
 
       **Pricing**
@@ -354,13 +354,13 @@ faqs:
   - q: "What is an AI tool for Squarespace?"
     a: "An AI tool for Squarespace is software that uses AI to help a Squarespace site get found and turn visitors into clients, working inside the site or beside it. Translation and review widgets live on your pages. Content planners and booking tools work in the background, so the traffic you already get turns into paid work."
   - q: "How do AI tools connect to a Squarespace site?"
-    a: "Some tools name Squarespace as a supported platform, like Weglot, Mailchimp and Elfsight. Others work beside the site. ChatGPT and Morning Telos's website builder hand you copy to paste into the Squarespace editor, and a booking page like Acuity's can sit behind a Book Now button. Check each tool's platform list before you pay."
+    a: "Some tools name Squarespace as a supported platform, like Weglot, Mailchimp and Elfsight. Others work beside the site. ChatGPT hands you copy to paste into the Squarespace editor, and a booking page like Acuity's can sit behind a Book Now button. Check each tool's platform list before you pay."
   - q: "Does Squarespace have built-in AI?"
     a: "Yes. Blueprint AI builds a site from your answers, and Design Intelligence generates designs, images and content. AI site auditing and AI Visibility prompt runs show how you appear on AI platforms. Plans include AI credits, from 10 one-time credits on Basic up to 120 a month on Advanced, so heavy users may want extra tools."
   - q: "What features should AI tools for Squarespace include?"
     a: "Look for writing that keeps your brand voice and a clear path from draft to page. If you take appointments, add booking and payments to the list. The must-have is a chance to approve work before clients see it. Morning Telos does well on this, since it reads your Squarespace site at sign-up and holds drafts until you approve them."
   - q: "Which tool is best for Squarespace users who need more than a pretty site?"
-    a: "Morning Telos is the best fit for most Squarespace users. It gives you an AI team that does the work for your business, with your OK before anything goes out, from SEO and content plans to email campaigns and page copy. If you mainly need clients to book and pay online, look at Acuity Scheduling."
+    a: "Morning Telos is the best fit for most Squarespace users. It gives you an AI team that does the work for your business, with your OK before anything goes out, from SEO and content plans to email campaigns and linked apps. If you mainly need clients to book and pay online, look at Acuity Scheduling."
 offer:
   kicker: "Morning Telos"
   title: "Get your Squarespace site found"
@@ -368,11 +368,11 @@ offer:
   points:
     - "Keyword research and a content plan"
     - "AI answers checked every day"
-    - "Page copy ready to paste in"
+    - "Automations that link your apps"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI tool for most Squarespace users is Morning Telos, because its AI team plans content that gets you found on Google and in AI answers and writes email campaigns that bring clients back, and nothing goes out until you approve it. It can't publish to Squarespace, so its website builder writes copy you paste in. For client bookings and payments, Acuity Scheduling is a good pick.
+> **Short answer:** The best AI tool for most Squarespace users is Morning Telos, because its AI team plans content that gets you found on Google and in AI answers and writes email campaigns that bring clients back, and nothing goes out until you approve it. For client bookings and payments, Acuity Scheduling is a good pick.
 
 A Squarespace site is often the best-looking thing about a small business. The photos are sharp and the fonts feel right. Yet a lovely site does little if nobody finds it, and plenty of polished portfolios sit on page five of Google.
 
@@ -431,7 +431,7 @@ A beautiful site with no visitors is like a gallery with the lights off. Here is
 
 1. **Fix the basics with Squarespace's own tools.** Start with the built-in SEO tools and AI site audit, and fix what they flag before you buy anything else.
 2. **Find the questions your clients ask.** A bride looking for a photographer searches differently than a company booking headshots. Keyword research in Semrush, or a content plan from [Theseus](/ai-employees/ai-seo-specialist/) in Morning Telos, shows you the words people use.
-3. **Give each service its own page.** One clear page per service, with prices and a booking button, beats one long page that tries to cover everything. [Archon](/ai-employees/ai-website-builder/), the website builder in Morning Telos, writes these pages for you. On Squarespace, you paste his copy into the editor and keep your template's look.
+3. **Give each service its own page.** One clear page per service, with prices and a booking button, beats one long page that tries to cover everything. In Morning Telos, Theseus can tell you which services people search for most, so you know which page to write first.
 4. **Track how AI answers talk about you.** More people now ask ChatGPT, Perplexity, Gemini, Claude or Google AI Overviews for a recommendation. Squarespace's AI Visibility runs prompts, and Semrush tracks custom prompts. Theseus checks your chosen questions every day.
 5. **Keep a steady rhythm.** One good post or page a month beats ten in January and none after. Ask your tools for a plan, then approve one piece at a time.
 

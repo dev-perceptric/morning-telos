@@ -5,23 +5,23 @@ category: templates
 date: 2027-01-17
 image: /img/blog/about-us-page-templates.webp
 image_alt: "Statue of Archon beside sample templates from this post"
-team: [archon, theseus]
+team: [theseus, archon]
 manual:
   title: "Writing your About page from scratch?"
-  text: "A good About page can take a whole weekend of writing and rewriting. Your AI team can draft the page from what your website already says and build it on your site once you approve it."
-  link_text: "See how Archon works"
-  link: "/ai-employees/ai-website-builder/"
+  text: "A good About page can take a whole weekend of writing and rewriting. Start from a template above, and let Theseus tell you which words people in your area search for."
+  link_text: "See how Theseus works"
+  link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
-  title: "Your About page, written and built"
-  text: "Archon writes website pages in your voice and builds them on Framer, Webflow, WordPress or Shopify. Nothing goes live until you approve it."
+  title: "An AI team around your website"
+  text: "Theseus finds what people in your area search for, Archon sends every form lead to your CRM and inbox, and Midas replies. Nothing goes out without your OK."
   points:
-    - "Pages written from your own details"
-    - "Built on your own website"
-    - "Clear calls to book or buy"
-    - "Nothing live without your OK"
+    - "Content plans from real searches"
+    - "Form leads sent to your CRM and inbox"
+    - "Replies to every new lead"
+    - "Nothing goes out without your OK"
   cta: "Start your free trial"
-promo: "Staring at a blank page? At Morning Telos, [Archon](/ai-employees/ai-website-builder/) drafts website pages like your About page from what your site already says, and waits for your OK before anything goes live."
+promo: "Staring at a blank page? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) finds the words people in your area search for, so your About page uses them too."
 templates:
   headlines:
     - title: "Simple and local"
@@ -443,13 +443,13 @@ Use these on your Google Business Profile, social media bios and directory listi
 
 [[TPL short]]
 
-## Who Writes About Us Pages in Morning Telos
+## Where Morning Telos Helps With Your About Page
 
-In Morning Telos, website pages are a job for [Archon](/ai-employees/ai-website-builder/), the AI website builder. He plans and writes pages like your About page with a clear call to book, using what Morning Telos learned from your website at sign-up. Then he builds the page on your own site: Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it.
+Morning Telos doesn't write or publish pages on your site, so the templates above are where your About page starts. The team helps around the page. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, does keyword research and a content plan, so the words on the page match what people in your area search for.
 
-If your site runs on Wix or Squarespace, Archon can't publish there directly, but he can still write the page copy for you to paste in. Theseus, the AI SEO specialist, does keyword research and a content plan, so the words on the page match what people in your area search for.
+When the page brings in a message, [Archon](/ai-employees/ai-automation-builder/), the AI automation builder, can send each form lead to your CRM and inbox, and [Midas](/ai-employees/ai-sales-rep/) drafts the reply. Nothing goes out until you approve it.
 
-![Archon, the AI website builder in Morning Telos, with the pages he built this week (sample data)](/img/blog/shots/morning-telos-agent-web.webp)
+![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 [[MANUAL]]
 
@@ -482,4 +482,4 @@ If you want to see which words people use to search for businesses like yours, a
 
 ## Get an About Page That Brings in Calls
 
-Your About page should make a stranger feel like they already know you. If writing it keeps slipping down your list, let an AI teammate draft it for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=about-us-page-templates) and ask Archon for a first draft. If you run a trade business, see how it works for [home services](/solutions/home-services/).
+Your About page should make a stranger feel like they already know you. Pick a template above and fill in your story this week. Then [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=about-us-page-templates) and ask Theseus which words people in your area search for, so the page gets found. If you run a trade business, see how it works for [home services](/solutions/home-services/).

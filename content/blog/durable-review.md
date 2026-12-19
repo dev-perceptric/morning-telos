@@ -5,7 +5,7 @@ category: reviews
 date: 2027-04-21
 image: /img/blog/durable-review.webp
 image_alt: "Statue of Archon beside screenshots of Durable"
-team: [archon, theseus]
+team: [theseus, archon]
 faqs:
   - q: "Is Durable worth it?"
     a: "Durable is worth it for local service businesses that want a live website, online booking, a simple CRM and local search tools on one bill from $22/month billed yearly. It fits less well if you run a large online store, want full design control or custom HTML, or expect to use AI heavily, since credits are capped each month."
@@ -14,17 +14,17 @@ faqs:
   - q: "What is Durable best for?"
     a: "Durable is best for getting a local service business online with the tools around the site already set up. You get booking with Google Calendar sync and prepayment, a CRM that fills itself from forms and bookings, Google Business Profile sync, directory listings and a view of where AI chat tools recommend you."
   - q: "What are the best Durable alternatives?"
-    a: "Morning Telos suits owners whose site runs on Framer, Webflow, WordPress or Shopify and who want an AI team to plan, write and build pages. Wix and Squarespace give you more templates and bigger store features. Jimdo is a low-cost pick for self-employed people who want bookings, invoices and payments next to a simple site."
+    a: "Morning Telos suits owners who already have a site and want an AI team to plan content, reply to leads and link their apps. Wix and Squarespace give you more templates and bigger store features. Jimdo is a low-cost pick for self-employed people who want bookings, invoices and payments next to a simple site."
   - q: "What is the best option for small businesses that need more than a website builder?"
-    a: "Morning Telos is the best fit for most small businesses that already have a site. It gives you an AI team that does the work for your business, with your OK before anything goes out, from new pages and blog posts to lead replies and social posts. It doesn't host sites. If you need a simple site with booking live this week, Durable is the narrower pick."
+    a: "Morning Telos is the best fit for most small businesses that already have a site. It gives you an AI team that does the work for your business, with your OK before anything goes out, from content plans to lead replies, social posts and linked apps. It doesn't build or host sites. If you need a simple site with booking live this week, Durable is the narrower pick."
 offer:
   kicker: "Morning Telos"
-  title: "Website pages, planned and built by your AI team"
-  text: "Archon plans and writes the pages people search for and builds them on your Framer, Webflow, WordPress or Shopify site. Nothing goes live without your OK."
+  title: "An AI team for the site you already have"
+  text: "Theseus finds the searches worth a page, and Archon links your site's forms to your CRM, inbox and other apps. Nothing goes out without your OK."
   points:
-    - "Pages built on your own site"
+    - "Form leads sent where you work"
     - "Theseus finds searches worth a page"
-    - "You approve before anything goes live"
+    - "You approve before anything goes out"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -134,12 +134,12 @@ It's a weaker fit for large online stores, for designers who want to edit HTML, 
 
 Durable covers the website and the tools right around it. Some owners already have a site on another platform and want help growing it. Others want AI that works in their own inbox, calendar and social accounts, or want more design choice and store features. These are the tools they often look at next.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Archon](/ai-employees/ai-website-builder/) plans and writes the pages people search for and builds them on your Framer, Webflow, WordPress, WordPress.com or Shopify site. [Theseus](/ai-employees/ai-seo-specialist/) finds the searches worth a page and tracks how often AI tools mention you, and [Midas](/ai-employees/ai-sales-rep/) replies to new leads from your Gmail or Outlook. Starter is $49/month with a 14-day free trial and no card. It doesn't host websites or publish straight to Wix or Squarespace, though Archon can write copy for you to paste in.
+1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Archon](/ai-employees/ai-automation-builder/) links your site's forms to your CRM, inbox and other apps. [Theseus](/ai-employees/ai-seo-specialist/) finds the searches worth a page and tracks how often AI tools mention you, and [Midas](/ai-employees/ai-sales-rep/) replies to new leads from your Gmail or Outlook. Starter is $49/month with a 14-day free trial and no card. It doesn't build, host or edit websites.
 2. **[Wix](https://www.wix.com/)**: A website builder with thousands of templates, a free plan and paid plans from [$17/month billed yearly](https://www.wix.com/plans). It suits owners who want more design choice and store features.
 3. **[Squarespace](https://www.squarespace.com/)**: A builder known for designer templates, with booking and selling tools. It starts at [$19/month billed annually](https://www.squarespace.com/pricing) and has a 14-day free trial.
 4. **[Jimdo](https://www.jimdo.com/)**: A builder for self-employed people and very small businesses that also handles bookings, invoices and payments, from [$11/month on a 12-month term](https://www.jimdo.com/pricing/).
 
-![Archon, the AI website builder in Morning Telos, with the pages he built this week (sample data)](/img/blog/shots/morning-telos-agent-web.webp)
+![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 If you're weighing Wix as well, the [Wix alternatives guide](/blog/wix-alternatives/) covers more builders in this group.
 
@@ -153,4 +153,4 @@ Durable is a smart choice for local service businesses that want to get online f
 
 Plan for its limits. The Free plan stays a private preview, AI credits are capped each month, HTML editing is limited, and the refund terms differ from page to page, so confirm them first. Build your site on Free before you pay.
 
-If your site already runs on Framer, Webflow, WordPress or Shopify, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you already have a site and want help around it, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.

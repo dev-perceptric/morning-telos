@@ -5,7 +5,7 @@ category: reviews
 date: 2027-04-22
 image: /img/blog/durable-pricing.webp
 image_alt: "Statue of Archon beside screenshots of Durable"
-team: [archon, midas]
+team: [midas, archon]
 faqs:
   - q: "How much does Durable cost?"
     a: "Durable has three plans. Free costs $0 but only builds a private preview. Launch costs $22/month billed yearly or $25/month billed monthly. Grow costs $41/month billed yearly or $49/month billed monthly. Card fees from Stripe, domains above your credit and add-ons like Business Formation come on top."
@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Durable?"
     a: "Pay yearly to save 15%. On Grow, that drops the cost from $588 to $492 a year. Build your site on the Free plan before you pay, use the free domain that comes with Launch and Grow, and pick Launch unless you truly need Grow's extra credits or seats. Check your AI credit use each month too."
   - q: "What is a good option for small businesses that need more than a website builder?"
-    a: "Morning Telos is a strong option for owners who already have a site. It gives you an AI team that does the work for your business, with your OK before anything goes out, from new pages to lead replies and email campaigns. Starter is $49/month after a 14-day free trial. For a low-cost site with invoices, Jimdo is worth a look."
+    a: "Morning Telos is a strong option for owners who already have a site. It gives you an AI team that does the work for your business, with your OK before anything goes out, from content plans to lead replies and email campaigns. Starter is $49/month after a 14-day free trial. For a low-cost site with invoices, Jimdo is worth a look."
 offer:
   kicker: "Morning Telos"
-  title: "One monthly price for pages and lead follow-up"
-  text: "Archon writes and builds pages on your own site, and Midas replies to the leads they bring in. Nothing goes out without your OK."
+  title: "One monthly price for lead follow-up and linked apps"
+  text: "Archon sends your site's form leads to your CRM and inbox, and Midas replies to them. Nothing goes out without your OK."
   points:
-    - "Pages built on your own site"
+    - "Form leads sent where you work"
     - "Midas follows up every new lead"
     - "You approve before anything goes out"
     - "Plans from $49/month"
@@ -156,7 +156,7 @@ Durable bundles a site, booking, a CRM and payments for a low monthly price. Oth
 | Tool | Starting price | Free plan or trial | What you get |
 |---|---|---|---|
 | Durable | $22/month billed yearly, or $25/month billed monthly | Free plan, private preview only | AI site, bookings, CRM, payments and local search tools |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | An AI team that builds pages on your own site and handles leads, email and social |
+| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | An AI team that handles leads, email and social and links your apps |
 | Wix | [$17/month billed yearly](https://www.wix.com/plans) | Free plan with Wix branding | Website builder; scheduling starts on Core at $29/month billed yearly |
 | Squarespace | [$19/month billed annually](https://www.squarespace.com/pricing), or $25/month billed monthly | 14-day free trial, no card | Designer templates, selling and booking tools |
 | Webflow | [$15/month billed yearly](https://webflow.com/pricing), or $25/month billed monthly | Free Starter plan on a webflow.io domain | Visual builder for custom-designed sites |
@@ -165,7 +165,7 @@ Durable bundles a site, booking, a CRM and payments for a low monthly price. Oth
 What stands out:
 
 - **For a live site with booking on a small budget,** Durable Launch is hard to beat. Unlimited bookings come in the first paid plan, while Wix puts scheduling on its Core plan.
-- **For owners who already have a site,** Morning Telos does a different job. [Archon](/ai-employees/ai-website-builder/) plans and writes pages people search for and builds them on your Framer, Webflow, WordPress, WordPress.com or Shopify site, and [Midas](/ai-employees/ai-sales-rep/) replies to the leads they bring in from your Gmail or Outlook. It doesn't host websites or publish straight to Wix or Squarespace, so it can't replace Durable's hosting.
+- **For owners who already have a site,** Morning Telos does a different job. [Archon](/ai-employees/ai-automation-builder/) links your site's forms to your CRM and inbox, and [Midas](/ai-employees/ai-sales-rep/) replies to the leads they bring in from your Gmail or Outlook. It doesn't build or host websites, so it can't replace Durable's hosting.
 - **For more templates and bigger stores,** Wix and Squarespace give you more room to design. The [Squarespace alternatives guide](/blog/squarespace-alternatives/) compares more builders in that group.
 - **For full design control,** Webflow's Basic plan suits owners or designers who want to shape every page.
 - **For the lowest monthly price,** Jimdo's Start plan costs less than Launch, and Jimdo also offers bookings and invoices.
@@ -182,4 +182,4 @@ Durable costs $0 for a private preview, $22/month billed yearly for Launch and $
 
 For most service businesses, Launch is the plan to buy, since it puts your site live with booking and a CRM. Pay yearly to save 15%, watch your AI credits, and confirm the refund terms before you pay.
 
-If your site already runs on Framer, Webflow, WordPress or Shopify and you want help growing it, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you already have a site and want help around it, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.

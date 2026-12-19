@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who want SEO done"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Moz alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only scoring your site and listing keywords, its AI employees turn keyword research into a content plan and write the pages that plan calls for, and nothing goes live until the owner approves it. It also checks every day whether AI answers mention your business. That makes it a strong fit for owners who want search growth without hiring or juggling several tools.
+      Morning Telos is one of the most relevant Moz alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only scoring your site and listing keywords, its AI employees turn keyword research into a content plan you can act on, and nothing goes out until the owner approves it. It also checks every day whether AI answers mention your business. That makes it a strong fit for owners who want search growth without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=moz-alternatives)**
 
@@ -25,8 +25,8 @@ entries:
 
       - [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research and a content plan
       - Checks ChatGPT, Perplexity, Gemini and Google AI answers daily
-      - Nothing goes live until you approve it
-      - [Archon](/ai-employees/ai-website-builder/) builds the planned pages on your site
+      - Nothing goes out until you approve it
+      - [Archon](/ai-employees/ai-automation-builder/) sends new leads to your CRM and inbox
       - Learns your business from your website
 
       **Cons**
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=moz-alternatives)
       - Pro: $149/month, tracks 40 AI questions instead of 15
-    best_for: "Small businesses that want keyword research, AI answer tracking and new pages handled by one team, with their OK first."
+    best_for: "Small businesses that want keyword research, AI answer tracking and content plans handled by one team, with their OK first."
 
   - name: "Semrush"
     url: "https://www.semrush.com/"
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Higher starting price than most tools here
-      - No AI team to write the pages it suggests
+      - No AI team to act on what it suggests
       - So many reports can overwhelm beginners
 
       **Pricing**
@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - Agency and API add-ons cost extra
-      - No AI that writes pages from the research
+      - No AI that turns the research into a plan
       - Many settings to learn at first
 
       **Pricing**
@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Paid add-ons can add up
-      - No AI that builds pages on your site
+      - No AI team that turns the data into a plan
       - No plans with API access
 
       **Pricing**
@@ -185,7 +185,7 @@ entries:
       **Cons**
 
       - Monthly billing costs much more than yearly
-      - No AI that writes or builds pages
+      - No AI that plans content for you
       - Lower plans update ranks only weekly
 
       **Pricing**
@@ -216,7 +216,7 @@ entries:
       **Cons**
 
       - Extra users cost more on each plan
-      - No AI that writes the pages you need
+      - No AI that plans the pages you need
       - Ad data may be more than SEO-only users need
 
       **Pricing**
@@ -247,7 +247,7 @@ entries:
       **Cons**
 
       - AI Visibility needs Team or higher
-      - No AI that writes your pages
+      - No AI that plans your content
       - Daily search limits on the Individual plan
 
       **Pricing**
@@ -309,7 +309,7 @@ entries:
       **Cons**
 
       - Prices rise with each location you add
-      - No AI that writes a page for each town
+      - No AI that plans a page for each town
       - Covers only a few countries
 
       **Pricing**
@@ -387,17 +387,17 @@ faqs:
   - q: "Why do businesses look beyond Moz?"
     a: "Most want one thing Moz Pro doesn't give them in the same plan. Local businesses may want map tracking and reviews alongside their SEO. Link-focused SEOs may want a bigger backlink index. Content teams may want live writing guidance. Many owners simply want the pages written and built for them, with a plan they can approve."
   - q: "What should a good Moz alternative include?"
-    a: "Look for keyword research with difficulty scores, rank tracking for the keywords you care about, a site audit and AI answer tracking. Local businesses should add map rankings. Then ask who does the work after the report. Morning Telos covers that step, with Theseus planning content and Archon building the pages after you approve."
+    a: "Look for keyword research with difficulty scores, rank tracking for the keywords you care about, a site audit and AI answer tracking. Local businesses should add map rankings. Then ask who does the work after the report. Morning Telos covers that step, with Theseus turning the report into a content plan you approve."
   - q: "Which Moz alternative is best for businesses that need more than SEO reports?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, from keyword research and AI answer tracking to new pages on your site. If you only need to track Google Maps rankings and reviews, look at BrightLocal."
+    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, from keyword research and AI answer tracking to content plans. If you only need to track Google Maps rankings and reviews, look at BrightLocal."
 offer:
   kicker: "Morning Telos"
-  title: "SEO that turns into finished pages"
-  text: "Theseus plans your content around real searches and AI answers, and Archon builds the pages on your site. Nothing goes live until you approve it."
+  title: "SEO that turns into a plan"
+  text: "Theseus plans your content around real searches and AI answers. Nothing goes out until you approve it."
   points:
     - "Keyword research and a content plan"
     - "AI answers checked every day"
-    - "Every page waits for your OK"
+    - "Every plan waits for your OK"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -475,7 +475,7 @@ Every tool here can show you keywords. These steps help you pick the one that ch
 2. **Check how local your business is.** If customers find you on Google Maps, look at BrightLocal or SE Ranking's local tools. Map rankings may matter more to you than national keywords.
 3. **Count your sites, keywords and prompts.** Plans differ on how many sites, tracked keywords and AI prompts they include. Match them to what you track in Moz today.
 4. **Make sure AI answers are covered.** People now ask ChatGPT, Perplexity and Gemini for recommendations. Check which plan tracks AI answers, and how often.
-5. **Decide who makes the changes.** Search Atlas can apply fixes to your site on its own. Morning Telos drafts the work and waits for your approval. Pick the level of control you're comfortable with.
+5. **Decide who makes the changes.** Search Atlas can apply fixes to your site on its own. Morning Telos plans the work and waits for your approval. Pick the level of control you're comfortable with.
 6. **Test with your own keywords.** Use a free trial or free plan on your real site. Check its rankings against what Google Search Console shows.
 
 ## How to Move from Moz
@@ -486,7 +486,7 @@ Switching SEO tools is simpler than it sounds, because your real search history 
 2. **Keep the free Moz tools.** MozBar, Link Explorer and Domain Analysis stay free, so you can still check Domain Authority after you cancel Moz Pro.
 3. **Connect Google Search Console to the new tool.** It holds your search history no matter which tool you use.
 4. **Rebuild your tracking.** Add the same keywords and competitors, then run both tools for two weeks and compare.
-5. **Run one real job.** Choose a service page that gets few visits and see what the new tool tells you to change. With Morning Telos, Theseus suggests the keywords and Archon rewrites the page, which you read before it goes live. If you'll write it yourself, the [blog post outline templates](/blog/blog-post-outline-templates/) help you turn a keyword into a draft.
+5. **Run one real job.** Choose a service page that gets few visits and see what the new tool tells you to change. With Morning Telos, Theseus suggests the keywords and what to change. If you'll write it yourself, the [blog post outline templates](/blog/blog-post-outline-templates/) help you turn a keyword into a draft.
 6. **Cancel before you renew.** End Moz Pro before your next billing date, and keep your saved files.
 
 [[OFFER]]
@@ -497,4 +497,4 @@ A good Moz alternative gives you the SEO help you'll really use, at a price that
 
 A number on a dashboard is only the start. The tool worth paying for turns research into a plan, watches what AI tools say about you, puts new pages on your site and asks for your OK on each one.
 
-That is why [Morning Telos](/) stands out. Theseus plans the content and checks AI answers daily, and Archon builds the pages, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Theseus plans the content and checks AI answers daily, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

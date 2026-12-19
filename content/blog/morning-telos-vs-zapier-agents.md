@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Zapier A
 team: [alexander, irene]
 faqs:
   - q: "Is Morning Telos better than Zapier Agents?"
-    a: "It depends on who will do the setup. Morning Telos suits an owner who wants a staffed AI team on day one, covering leads, customer email, campaigns, posts, search and site pages. Zapier Agents suits teams that already run on Zapier and want to build their own agents that act across 10,000+ apps, with someone who enjoys setting them up."
+    a: "It depends on who will do the setup. Morning Telos suits an owner who wants a staffed AI team on day one, covering leads, customer email, campaigns, posts, search and app automations. Zapier Agents suits teams that already run on Zapier and want to build their own agents that act across 10,000+ apps, with someone who enjoys setting them up."
   - q: "Which is cheaper, Morning Telos or Zapier Agents?"
     a: "Zapier starts lower. Its Free plan costs $0 with 100 tasks a month, and Professional starts at $19.99/month billed yearly or $29.99/month billed monthly for 750 tasks. Prices rise with more tasks. Morning Telos has two monthly plans, Starter at $49/month and Pro at $149/month, and neither counts tasks."
   - q: "Can I switch from Zapier Agents to Morning Telos?"
@@ -60,7 +60,7 @@ This is the biggest difference between the two.
 
 Zapier Agents starts with a blank agent. Zapier Copilot helps you set it up, and you give it company knowledge to work from. Templates cover common jobs like meeting prep, lead qualification, content creation and Zendesk tickets. You decide what the agent does and which apps it can touch. That gives you a lot of freedom. It also means someone has to design and test each agent, then fix it when a step goes wrong.
 
-Morning Telos starts with a team. Midas is the sales rep, Irene handles customer support, Cleo books meetings, Cyrus writes email campaigns, Leo runs social media, Theseus works on SEO and Archon builds website pages. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, looks across every connected service to answer questions with real numbers, then routes work to whoever owns it. Your part is to describe the job in chat, mention the teammate by name and sign off on the result.
+Morning Telos starts with a team. Midas is the sales rep, Irene handles customer support, Cleo books meetings, Cyrus writes email campaigns, Leo runs social media, Theseus works on SEO and Archon builds automations that link your apps. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, looks across every connected service to answer questions with real numbers, then routes work to whoever owns it. Your part is to describe the job in chat, mention the teammate by name and sign off on the result.
 
 **Best fit:** Zapier Agents, if you like building and want agents shaped exactly to your process. Morning Telos, if you want jobs off your desk by Friday with no design work.
 

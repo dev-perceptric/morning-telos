@@ -444,7 +444,7 @@ faqs:
   - q: "What features should AI marketing agents include?"
     a: "Look for goal handoff in plain words, links to your real apps, a memory of your business you can edit, approvals before anything goes out and a log of what the agent did. Morning Telos is strong here because its chief of staff splits a goal across 8 AI employees, and nothing goes out until you approve it."
   - q: "Which AI marketing agent is best for businesses that need more than content drafts?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across social posts, email, SEO, web pages and lead replies. If you want to build custom sales agents from scratch, look at Relevance AI."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across social posts, email, SEO, app automations and lead replies. If you want to build custom sales agents from scratch, look at Relevance AI."
 offer:
   kicker: "Morning Telos"
   title: "Hand off a marketing goal, approve the results"
@@ -527,11 +527,11 @@ Here is what a multi-step goal looks like in practice. Picture a dog grooming sa
 
 1. **Alexander makes the plan.** He pulls real numbers from the connected apps, such as how busy last December was, and splits the goal into jobs for each teammate.
 2. **Theseus checks search.** He finds what people nearby search for, such as holiday grooming, and adds it to the content plan.
-3. **Archon writes a page.** He drafts a holiday grooming page with a clear way to book and builds it on the salon's WordPress site as a draft.
-4. **Leo plans posts.** He writes two weeks of posts for Facebook and Instagram, each pointing to the new page, and lines them up on the calendar.
+3. **Archon connects the apps.** He builds an automation that sends each holiday booking request from the salon's web form to its CRM and inbox, and turns it on after the owner's OK.
+4. **Leo plans posts.** He writes two weeks of posts for Facebook and Instagram, each pointing to the salon's booking page, and lines them up on the calendar.
 5. **Cyrus emails past customers.** He writes a short holiday note to people who already know the salon and sends the owner a test first.
 6. **Midas and Cleo handle replies.** Midas answers new leads that come in from the campaign. Cleo finds open times in Google Calendar or Calendly and sends invites.
-7. **The owner approves.** Every page, post and email waits for an OK. Nothing reaches a customer until then.
+7. **The owner approves.** Every automation, post and email waits for an OK. Nothing reaches a customer until then.
 
 The same flow works for a dentist's whitening offer or a bakery's catering push. Only the goal changes.
 

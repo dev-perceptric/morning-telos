@@ -152,7 +152,7 @@ entries:
       **Cons**
 
       - A yearly agreement is required on every package
-      - May not write website pages or quote follow-ups
+      - May not link your apps or follow up quotes
       - Some top-plan features are still coming soon
 
       **Pricing**
@@ -307,7 +307,7 @@ entries:
       **Cons**
 
       - Costs climb with every location
-      - May not help with quotes or website pages
+      - May not help with quotes or app automations
       - A sales call is needed for every plan
 
       **Pricing**
@@ -338,7 +338,7 @@ entries:
       **Cons**
 
       - Texts use SMS credits, which can run out
-      - May not follow up quotes or write web pages
+      - May not follow up quotes or link your apps
       - Some AI tools are still in early access
 
       **Pricing**
@@ -369,7 +369,7 @@ entries:
       **Cons**
 
       - Pricing only after a demo
-      - May not help with quotes or web pages
+      - May not help with quotes or app automations
       - Built for big brands, so it may be more than you need
 
       **Pricing**

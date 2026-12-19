@@ -5,21 +5,21 @@ category: templates
 date: 2027-01-20
 image: /img/blog/meta-description-templates.webp
 image_alt: "Statue of Theseus beside sample templates from this post"
-team: [theseus, archon]
+team: [theseus]
 manual:
   title: "Writing meta descriptions one page at a time?"
-  text: "Going page by page through a site to write and fit each description can take an afternoon. Your AI team can research the words people search for and draft the pages for your OK."
+  text: "Going page by page through a site to write and fit each description can take an afternoon. Your AI team can research the words people search for and plan the pages for your OK."
   link_text: "See how Theseus works"
   link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
   title: "Get found on Google, with less guesswork"
-  text: "Theseus finds the words people search for and plans your content, and Archon writes the pages. Nothing goes live until you approve it."
+  text: "Theseus finds the words people search for and plans your content. Nothing goes out until you approve it."
   points:
     - "Keyword research for your area"
     - "A content plan you approve"
     - "Rankings and AI answers tracked"
-    - "Pages built on your own site"
+    - "Pages ranked by value"
   cta: "Start your free trial"
 promo: "Not sure which words to use? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) does the keyword research and builds a content plan for your OK, so every page targets what people really search for."
 templates:
@@ -220,7 +220,7 @@ Filled-in starting points for common kinds of small business.
 
 In Morning Telos, getting found on Google is the job of [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist. He does keyword research, builds a content plan, tracks your rankings and checks how often your business shows up in AI answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. That tells you which words belong in your titles and descriptions.
 
-Archon, the AI website builder, plans and writes the pages people search for and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify. You can ask him in chat for a meta description to go with a page. Theseus's content plan and Archon's pages both wait for your OK before anything goes live.
+Morning Telos doesn't write or publish pages on your site, so the templates above are where your descriptions start. Theseus's content plan waits for your OK before anything goes out.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

@@ -26,7 +26,7 @@ entries:
       - [Irene](/ai-employees/ai-customer-support/) drafts customer replies from your own facts
       - [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and follow-ups in your voice
       - Nothing goes out until you approve it
-      - One team that also writes [lead replies](/ai-employees/ai-sales-rep/) and [web pages](/ai-employees/ai-website-builder/)
+      - One team that also writes [lead replies](/ai-employees/ai-sales-rep/) and [social posts](/ai-employees/ai-social-media-manager/)
       - Learns your business from your website
 
       **Cons**

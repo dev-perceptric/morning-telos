@@ -475,7 +475,7 @@ Your inbox holds years of customer details, so it is worth testing a new tool wi
 4. **Keep a list of misses.** Write down each draft you had to fix and why. The list shows you whether the drafts get better as the trial goes on.
 5. **Mark the trial end date.** SaneBox gives 7 days with no card. Shortwave and Google Workspace give 14 days, and Boomerang gives 30 days of Pro with no card. Note the date so the trial doesn't roll into a bill you forgot about.
 
-If you want AI help beyond email, like social posts and website pages, the [11 best AI employees for small business](/blog/best-ai-employees-for-small-business/) covers tools that work across more jobs. Store owners can also see the [12 best AI tools for Shopify users](/blog/best-ai-tools-for-shopify/).
+If you want AI help beyond email, like social posts and app automations, the [11 best AI employees for small business](/blog/best-ai-employees-for-small-business/) covers tools that work across more jobs. Store owners can also see the [12 best AI tools for Shopify users](/blog/best-ai-tools-for-shopify/).
 
 [[OFFER]]
 

@@ -16,15 +16,15 @@ faqs:
   - q: "Does BrightLocal or Whitespark have a free plan?"
     a: "Neither offers a free plan for its main software. BrightLocal has a 14-day free trial with no card, and a free account that lets you buy citations only. Whitespark offers a free 14-day trial of Local Rank Tracker, plus free tools such as Review Checker, Google Review Link Generator and Local Ranking Checker."
   - q: "Which is best for small businesses that want help beyond map rankings?"
-    a: "Morning Telos is a strong pick when you want the work done. It is an AI team that does the work for your business, with your OK before anything goes out, from finding local searches to writing the pages that answer them. It doesn't manage listings, so if you only need your citations cleaned up once, Whitespark's Listings Service fits that job better."
+    a: "Morning Telos is a strong pick when you want the work done. It is an AI team that does the work for your business, with your OK before anything goes out, from finding local searches to planning the pages that answer them. It doesn't manage listings, so if you only need your citations cleaned up once, Whitespark's Listings Service fits that job better."
 offer:
   kicker: "Morning Telos"
-  title: "Pages for every service and town"
-  text: "Theseus finds what people nearby search for, and Archon writes the service and town pages on your site. You approve each page before it goes live."
+  title: "A plan for every service and town"
+  text: "Theseus finds what people nearby search for and plans your service and town pages. You approve each plan first."
   points:
     - "Local keyword research"
     - "AI answers checked daily"
-    - "Service and town pages drafted"
+    - "Service and town pages planned"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -156,11 +156,11 @@ Every plan starts with a 14-day free trial, no card needed, and prices rise as y
 
 BrightLocal and Whitespark keep your listings right, track your map rank and help with reviews. Neither one writes the pages on your own website that explain each service and town you cover, which is often what search engines and AI tools pull from.
 
-[Morning Telos](/) can fill that gap as an add-on. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and checks every day what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Archon](/ai-employees/ai-website-builder/) turns that plan into pages on your Framer, Webflow, WordPress, WordPress.com or Shopify site. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
+[Morning Telos](/) can fill that gap as an add-on. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and checks every day what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Be clear about the limits. Listings and citations are outside its job, it can't post to your Google Business Profile, and it won't answer reviews on Google, Yelp or similar sites. What it can do is draft review request emails and review replies that you post yourself. That's why it works best next to BrightLocal or Whitespark, with the local tool on listings and map rank and the AI team on pages and lead replies. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
+Be clear about the limits. Listings and citations are outside its job, it can't post to your Google Business Profile, and it won't answer reviews on Google, Yelp or similar sites. What it can do is draft review request emails and review replies that you post yourself. That's why it works best next to BrightLocal or Whitespark, with the local tool on listings and map rank and the AI team on content plans and lead replies. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
 
 Trades owners can see how local tools stack up for one industry in the list of [SEO tools for pest control](/blog/best-seo-tools-for-pest-control/). If you're weighing an enterprise listings network, the [BrightLocal vs Yext](/blog/brightlocal-vs-yext/) comparison covers that choice.
 
@@ -170,7 +170,7 @@ Trades owners can see how local tools stack up for one industry in the list of [
 
 - **Pick BrightLocal if:** you have a handful of locations or fewer and want rank tracking, listings, reviews and AI visibility in one plan, with a free trial to test it all.
 - **Pick Whitespark if:** you want one tool at a time, need Bing or organic tracking next to Maps, want to guard many Google profiles cheaply, or want people to clean up your listings for you.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, that turns nearby searches into pages on your own site.
+- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, that turns nearby searches into a content plan and replies to your leads.
 
 [[OFFER]]
 

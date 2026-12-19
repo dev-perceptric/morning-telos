@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Manus have a free plan?"
     a: "Manus has a Free plan with 300 credits a day for Manus 2.0 Lite, plus 1,000 credits at sign-up. Morning Telos has a 14-day free trial with no card, then you choose Starter at $49/month or Pro at $149/month. Morning Telos has no free plan after the trial."
   - q: "Which is best for small businesses that need more than one-off projects?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, booking, email, social posts, SEO and website pages. If you mainly need a hosted web app or a short edited video, Manus is the better fit."
+    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, booking, email, social posts, SEO and app automations. If you mainly need a hosted web app or a short edited video, Manus is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "A standing AI team for your daily work"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Manus if you want one AI agent that turns a request into a finished project, like a research report, a hosted website, a slide deck or a short video. Pick Morning Telos if you want a standing team of 8 AI employees who handle leads, customers, bookings, email campaigns, social posts and web pages every week, with your OK first. For small businesses that want the daily work done for them, Morning Telos is the stronger pick.
+> **Short answer:** Pick Manus if you want one AI agent that turns a request into a finished project, like a research report, a hosted website, a slide deck or a short video. Pick Morning Telos if you want a standing team of 8 AI employees who handle leads, customers, bookings, email campaigns, social posts and app automations every week, with your OK first. For small businesses that want the daily work done for them, Morning Telos is the stronger pick.
 
 Both tools promise AI that does the work instead of just chatting about it. The real question is what kind of work you need done: a big project now and then, or the same jobs every single day.
 
@@ -80,9 +80,9 @@ This is where Manus shines.
 
 Manus builds full-stack websites and apps with AI features and hosts them on manus.space or your own domain. Since May 2026, Shopify on Manus lets you build and run a store from one chat. It makes slide decks from a prompt, including PowerPoint slides, and it cuts short videos like product ads, tutorials and vlogs. The Video Editor then lets you trim, swap music, change subtitles or drop in your own footage. Wide Research, on paid plans, reads hundreds of sources at once and returns cited results.
 
-Morning Telos has a narrower lane here. [Archon](/ai-employees/ai-website-builder/) plans and writes website pages people search for, with clear calls to book. He builds them on your own Framer, Webflow, WordPress, WordPress.com or Shopify site, and nothing goes live until you approve it. On Shopify, he only touches store pages and blog posts, never products, orders or customers. Morning Telos doesn't host sites, and it doesn't make slide decks or videos. If you use Wix or Squarespace, Archon can write the page copy for you to paste in.
+Morning Telos has a narrower lane here. Morning Telos doesn't build or host websites, and it doesn't make slide decks or videos. What it builds is automations. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use, like sending each new form lead to your CRM and inbox, and he turns each one on only after you approve it.
 
-**Who wins:** Manus, clearly, for new apps, hosted sites, slides and video. Morning Telos, for adding pages to the site you already have.
+**Who wins:** Manus, clearly, for new apps, hosted sites, slides and video. Morning Telos, for automations that link the apps you already use.
 
 ## Marketing That Repeats: Posts, Emails and Search
 

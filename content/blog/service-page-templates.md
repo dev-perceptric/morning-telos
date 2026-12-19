@@ -5,23 +5,23 @@ category: templates
 date: 2027-03-15
 image: /img/blog/service-page-templates.webp
 image_alt: "Statue of Archon beside sample templates from this post"
-team: [archon, theseus]
+team: [theseus, archon]
 manual:
   title: "Writing every service page by hand?"
-  text: "A business with eight services needs eight pages, and most owners give up after the second one. An AI teammate can write the whole set from what it already knows about your services, then put each page on your site after you sign off."
-  link_text: "See how Archon works"
-  link: "/ai-employees/ai-website-builder/"
+  text: "A business with eight services needs eight pages, and most owners give up after the second one. Theseus can tell you which services people search for most, so you write those pages first."
+  link_text: "See how Theseus works"
+  link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
-  title: "Service pages, written and built"
-  text: "Archon turns each service you sell into its own page, with prices, steps and a button to book, and adds it to your website once you approve it."
+  title: "An AI team around your website"
+  text: "Theseus finds the services people in your area search for, Archon sends every form lead to your CRM and inbox, and Midas replies. Nothing goes out without your OK."
   points:
-    - "A page for each service you sell"
-    - "Uses your real services and area"
-    - "Works with Framer, Webflow and WordPress"
-    - "You approve each page first"
+    - "Content plans from real searches"
+    - "Form leads sent to your CRM and inbox"
+    - "Replies to every new lead"
+    - "Nothing goes out without your OK"
   cta: "Start your free trial"
-promo: "Only have one page that lists everything you do? At Morning Telos, [Archon](/ai-employees/ai-website-builder/) drafts a full page for each service and waits for your OK before any of it goes live."
+promo: "Only have one page that lists everything you do? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) finds which of your services people search for most, so you know which page to write first."
 templates:
   headline:
     - title: "Service and city"
@@ -384,15 +384,13 @@ Six finished examples, from drain cleaning to tax prep. Use one as a model for y
 
 [[TPL full_pages]]
 
-## How Archon Builds Service Pages in Morning Telos
+## Where Morning Telos Helps With Service Pages
 
-Morning Telos hands website work to [Archon](/ai-employees/ai-website-builder/), its AI website builder. When Morning Telos reads your site at sign-up, it picks up your services, area and prices. Archon uses that to plan which service pages people search for, then writes each one with a clear way to book.
+Morning Telos doesn't write or publish pages on your site, so the templates above are where each service page starts. The team helps around the pages. When Morning Telos reads your site at sign-up, it picks up your services, area and prices.
 
-Where the page ends up depends on your site. On Framer, Archon builds the page and keeps it updated. On Webflow, he adds site content. On WordPress and WordPress.com, each new page starts as a draft, and on Shopify it stays hidden. In every case, nothing is public until you approve it. If you use Wix, Squarespace or GoDaddy, he writes the copy and you paste it into your builder.
+[Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, adds keyword research and a content plan, so you know which service and city pages to build first. When the pages bring in requests, [Archon](/ai-employees/ai-automation-builder/), the AI automation builder, can send each form lead to your CRM and inbox, and [Midas](/ai-employees/ai-sales-rep/) drafts the reply. Nothing goes out until you approve it.
 
-[Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, adds keyword research and a content plan, so you know which service and city pages to build first.
-
-![Archon, the AI website builder in Morning Telos, with the pages he built this week (sample data)](/img/blog/shots/morning-telos-agent-web.webp)
+![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 [[MANUAL]]
 
@@ -432,4 +430,4 @@ Your homepage points people to these pages, so it helps to fix both at once. The
 
 ## Give Every Service Its Own Page
 
-Each service page is another way for a new customer to find you and book. If you've had "write service pages" on your list since last year, hand the first set to an AI teammate. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=service-page-templates) and ask Archon for a page for your best-selling service. Plumbers, roofers and other trades can also read how the team helps [home services](/solutions/home-services/) companies.
+Each service page is another way for a new customer to find you and book. If you've had "write service pages" on your list since last year, start with your best-selling service this week. Then [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=service-page-templates) and ask Theseus which service page to write next. Plumbers, roofers and other trades can also read how the team helps [home services](/solutions/home-services/) companies.

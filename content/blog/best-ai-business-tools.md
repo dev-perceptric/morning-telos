@@ -17,7 +17,7 @@ entries:
     best_for_short: "Companies covering many departments"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI business tools for small businesses that want an AI team that does the work, with their OK first. Instead of one assistant per department, its 8 AI employees cover sales, support, email, social media, SEO and web pages, and nothing goes out until the owner approves it. Alexander answers questions with real numbers from your connected apps. That makes it a strong fit for companies that want results across departments without hiring or juggling several tools.
+      Morning Telos is one of the most relevant AI business tools for small businesses that want an AI team that does the work, with their OK first. Instead of one assistant per department, its 8 AI employees cover sales, support, email, social media, SEO and app automations, and nothing goes out until the owner approves it. Alexander answers questions with real numbers from your connected apps. That makes it a strong fit for companies that want results across departments without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-business-tools)**
 
@@ -389,7 +389,7 @@ faqs:
   - q: "What features should AI business tools include?"
     a: "Look for admin controls, clear rules on how your data is used, links to the apps each team already uses and pricing you can predict. Approvals matter whenever AI acts in your company's name. Morning Telos is strong here because its AI employees work across departments, and nothing goes out until you approve it."
   - q: "Which tool is best for businesses that need more than an AI assistant?"
-    a: "Morning Telos is the best fit for most small and growing companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and web pages. If your main need is AI inside your accounting, look at QuickBooks."
+    a: "Morning Telos is the best fit for most small and growing companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. If your main need is AI inside your accounting, look at QuickBooks."
 offer:
   kicker: "Morning Telos"
   title: "Cover sales and marketing with one AI team"
@@ -461,7 +461,7 @@ Buying AI for a whole company is different from picking one app for yourself. Se
 Most companies don't need every tool on this list. Here is where each one does its best work, so you can match tools to teams.
 
 - **Sales:** HubSpot keeps every lead and deal in one CRM. Morning Telos's [Midas](/ai-employees/ai-sales-rep/) replies to new leads from your own inbox and keeps the CRM current.
-- **Marketing:** Jasper suits larger teams that need one brand voice across many writers. Canva keeps designs on brand. Morning Telos covers email campaigns, social posts, SEO and website pages with an owner's OK on each piece.
+- **Marketing:** Jasper suits larger teams that need one brand voice across many writers. Canva keeps designs on brand. Morning Telos covers email campaigns, social posts, SEO and app automations with an owner's OK on each piece.
 - **Customer support:** Morning Telos answers customer emails in Gmail, Outlook, Zendesk or Help Scout after you approve, and hands refunds and upset customers to you.
 - **Finance:** QuickBooks puts AI agents on bookkeeping, payments, payroll and sales tax. It also drafts invoices and sends reminders after you approve.
 - **Operations:** Zapier moves data between apps, and Notion AI keeps company guides and projects searchable.

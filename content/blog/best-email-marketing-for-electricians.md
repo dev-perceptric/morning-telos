@@ -185,7 +185,7 @@ entries:
       **Cons**
 
       - Generative AI starts on the Plus plan
-      - No help with social posts or website pages
+      - No help with social posts or app automations
       - Lots of options can slow down setup
 
       **Pricing**
@@ -465,7 +465,7 @@ entries:
       **Cons**
 
       - No public prices, so budgeting takes a sales call
-      - May not cover social posts or website pages
+      - May not cover social posts or app automations
       - A big system can take a while to roll out
 
       **Pricing**

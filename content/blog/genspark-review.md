@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Genspark alternatives?"
     a: "Morning Telos is the top pick for small businesses that want an AI team working in their inbox, calendar, CRM and social accounts. Manus is the closest match if you want another general AI agent that runs whole jobs. Lindy suits people who want help with email, meetings and calls, and Claude is a good pick for writing and research."
   - q: "What is the best option for small businesses that need more than research and slides?"
-    a: "Most small businesses will be better served by Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. It handles lead replies, quote follow-ups, support emails, social posts and web pages. If you mainly want decks, reports and videos made from a prompt, Genspark is the better fit."
+    a: "Most small businesses will be better served by Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. It handles lead replies, quote follow-ups, support emails, social posts and app automations. If you mainly want decks, reports and videos made from a prompt, Genspark is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "An AI team for your daily business work"

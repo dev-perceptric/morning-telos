@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Genspark have a free plan?"
     a: "Only Genspark does. Its Free plan needs no credit card and refills 100 credits daily until a lifetime cap runs out, though Free users can't download or export files and images carry a watermark. Morning Telos offers a 14-day free trial, no card needed, and after that you choose Starter or Pro."
   - q: "Which is best for small businesses that need more than decks and research?"
-    a: "For most small businesses, Morning Telos is the better choice. It is an AI team that does the work for your business, with your OK before anything goes out, covering lead replies, customer emails, social posts and web pages. If you need AI to place phone calls or make video, Genspark is the better fit for that job."
+    a: "For most small businesses, Morning Telos is the better choice. It is an AI team that does the work for your business, with your OK before anything goes out, covering lead replies, customer emails, social posts and app automations. If you need AI to place phone calls or make video, Genspark is the better fit for that job."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that works in your own apps"
@@ -46,7 +46,7 @@ Ten minutes here can save you a month on the wrong plan. ⚖️
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-genspark) billed monthly | [$19.99/month billed annually](https://www.genspark.ai/business/pricing) or $24.99/month billed monthly (Plus) |
 | Free plan or trial | 14-day free trial, no card | Free plan: 100 daily credits until a lifetime cap |
 | How work gets done | 8 ready-made teammates you chat with and tag with @ | Super Agent plans and runs jobs on its own cloud computer |
-| Main output | Emails, bookings, CRM updates, social posts, SEO plans and web pages | Reports, slides, sheets, docs, images, video, music and hosted sites |
+| Main output | Emails, bookings, CRM updates, social posts, SEO plans and app automations | Reports, slides, sheets, docs, images, video, music and hosted sites |
 | Phone calls | No phone answering or texting | Call For Me places calls on Plus and Pro |
 | AI that does the work | Yes, with your approval before anything is sent | Yes, and it hands back files you can open |
 
@@ -86,7 +86,7 @@ Genspark gives you an AI Drive for files: 1 GB on Free, 50 GB on Plus, 1 TB on P
 
 Genspark covers ground Morning Telos doesn't. Call For Me places phone calls to businesses or people on Plus and Pro. AI Meeting Notes turns a live or uploaded meeting into a transcript and summary, and paid plans can handle as much as 24 hours of audio a day without spending credits. For video and sound, Media Studio draws on models such as Veo, Kling, Runway and ElevenLabs.
 
-Morning Telos has no phone answering and no texting. Its team works in email, calendar, CRM, help desk, social posts, search and website pages.
+Morning Telos has no phone answering and no texting. Its team works in email, calendar, CRM, help desk, social posts, search and app automations.
 
 **Who wins:** Genspark, clearly. If phone calls or video are a big part of your week, it does work Morning Telos won't.
 
@@ -94,7 +94,7 @@ Morning Telos has no phone answering and no texting. Its team works in email, ca
 
 Ask Genspark Code for a website or app and it builds one, and on Plus or higher Genspark Hosting keeps it online. Paid plans can also publish public forms made in AgentBase.
 
-Morning Telos doesn't host websites. [Archon](/ai-employees/ai-website-builder/) plans and writes the pages people search for, with clear calls to book, and builds them on your own Framer, Webflow, WordPress, WordPress.com or Shopify site. Nothing goes live until you approve it. For Wix, Squarespace or GoDaddy, Archon writes the copy for you to paste in. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks every day how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+Morning Telos doesn't build or host websites. [Archon](/ai-employees/ai-automation-builder/) builds automations that link the apps you already use, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks every day how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
 
 **Who wins:** Genspark for a fresh site or app from scratch. Morning Telos if you already have a site and want it to bring in more searches and bookings.
 

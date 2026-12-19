@@ -48,7 +48,7 @@ entries:
     best_for_short: "A first website chat"
     price_short: "$24/month"
     body: |
-      [Tidio](https://www.tidio.com/) is one of the most widely used live chat and AI customer service tools for small businesses. Lyro, its AI agent, reads your FAQ and site pages and uses them to handle easy questions like "Do you treat for fleas?" When it can't help, a person on your team takes over. Messages from your site, email, WhatsApp, Instagram and Facebook Messenger all show up together. You pay by the number of conversations, so adding a second person at the desk doesn't raise the bill.
+      [Tidio](https://www.tidio.com/) is one of the most widely used live chat and AI customer service tools for small businesses. Lyro, its AI agent, reads your FAQ and website pages and uses them to handle easy questions like "Do you treat for fleas?" When it can't help, a person on your team takes over. Messages from your site, email, WhatsApp, Instagram and Facebook Messenger all show up together. You pay by the number of conversations, so adding a second person at the desk doesn't raise the bill.
 
       **Pros**
 

@@ -17,21 +17,21 @@ entries:
     best_for_short: "Electricians who want pages built"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant SEO tools for electrical contractors that want an AI team that does the work, with their OK first. Instead of only reporting rankings, its AI employees find the searches behind panel upgrades and EV charger installs and build the pages that answer them, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want more install jobs from Google without paying a marketing firm or juggling several tools.
+      Morning Telos is one of the most relevant SEO tools for electrical contractors that want an AI team that does the work, with their OK first. Instead of only reporting rankings, its AI employees find the searches behind panel upgrades and EV charger installs and plan the pages worth writing, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want more install jobs from Google without paying a marketing firm or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-electricians)**
 
       **Pros**
 
       - [Theseus](/ai-employees/ai-seo-specialist/) researches keywords and checks AI answers daily
-      - [Archon](/ai-employees/ai-website-builder/) builds pages on WordPress, Webflow or Framer
-      - Every page waits for your approval
+      - [Archon](/ai-employees/ai-automation-builder/) sends new leads to your CRM and inbox
+      - Nothing goes out until you approve it
       - The same team handles [quote follow-ups](/ai-employees/ai-sales-rep/)
       - Reads your website to learn your services
 
       **Cons**
 
-      - Doesn't publish to Wix, Squarespace or GoDaddy
+      - Doesn't write or publish pages on your site
       - No posting to your Google Business Profile
 
       **Pricing**
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-electricians)
       - Pro: $149/month
-    best_for: "Electrical contractors who want the searches for their best jobs found and the pages built, with their OK first."
+    best_for: "Electrical contractors who want the searches for their best jobs found and the pages planned, with their OK first."
 
   - name: "BrightLocal"
     url: "https://www.brightlocal.com/"
@@ -510,21 +510,21 @@ faqs:
   - q: "Are free SEO tools enough for an electrician?"
     a: "Free tools cover a lot. Google Business Profile runs your Maps listing, Google Search Console shows your search data, and the free Rank Math and Yoast SEO plugins handle on-page basics on WordPress. Paid tools earn their cost once you want to track several towns, watch rivals or get pages written for you."
   - q: "What features should SEO tools for electricians include?"
-    a: "Look for rank tracking by town and service, keyword research and site audits, plus tools for your Google Business Profile. Tracking AI answers is worth having too. Morning Telos is strong here because Theseus finds the searches behind your best jobs and Archon builds the pages on your own site, and nothing goes live until you approve it."
+    a: "Look for rank tracking by town and service, keyword research and site audits, plus tools for your Google Business Profile. Tracking AI answers is worth having too. Morning Telos is strong here because Theseus finds the searches behind your best jobs, plans the pages and checks AI answers every day, with your OK first."
   - q: "Which tool is best for electricians who need more than rank tracking?"
-    a: "Morning Telos is the best fit for most electrical contractors. It gives you an AI team that does the work for your business, with your OK before anything goes out, from keyword research to finished pages on WordPress, Webflow or Framer. If you mainly want software that applies technical SEO fixes to your site on its own, look at Search Atlas."
+    a: "Morning Telos is the best fit for most electrical contractors. It gives you an AI team that does the work for your business, with your OK before anything goes out, from keyword research and content plans to daily AI answer checks. If you mainly want software that applies technical SEO fixes to your site on its own, look at Search Atlas."
 offer:
   kicker: "Morning Telos"
   title: "Rank for panel upgrades and EV chargers"
-  text: "Theseus researches the searches behind your best jobs, and Archon writes the pages on your own site. Nothing goes live without your OK."
+  text: "Theseus researches the searches behind your best jobs and turns them into a content plan. Nothing goes out without your OK."
   points:
     - "Keyword research by service and town"
-    - "Pages built on WordPress, Webflow or Framer"
+    - "A content plan, ranked by value"
     - "AI answer checks every day"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best SEO tool for most electricians is Morning Telos, because Theseus finds the searches behind high-ticket jobs like panel upgrades and EV charger installs, and Archon builds the pages on your own site, with your OK first. For a free plugin that handles on-page SEO on a WordPress site, Rank Math is a good pick.
+> **Short answer:** The best SEO tool for most electricians is Morning Telos, because Theseus finds the searches behind high-ticket jobs like panel upgrades and EV charger installs and plans the pages worth writing, with your OK first. For a free plugin that handles on-page SEO on a WordPress site, Rank Math is a good pick.
 
 A homeowner who just bought an electric car searches for an EV charger installer that same week. A family stuck with an old fuse box asks Google what a panel upgrade costs. These are some of the best jobs an electrician can get, and they go to whoever shows up first.
 
@@ -574,7 +574,7 @@ The right tool depends on your website, your service area and how much time you 
 
 1. **Check what your website runs on.** If it runs on WordPress, a plugin like Rank Math or Yoast SEO handles page titles and schema inside the editor. If it runs on Wix or Squarespace, you will lean more on outside tools.
 2. **Split home and commercial work.** A homeowner searches for an EV charger installer. A property manager searches for a commercial electrician. Track both groups of keywords so one doesn't hide the other.
-3. **Decide how hands-on you want to be.** Localo hands you weekly tasks. Search Atlas makes technical fixes on your site by itself. Morning Telos drafts the pages and waits for your OK before anything goes live. Pick the style you will keep up with in a busy month.
+3. **Decide how hands-on you want to be.** Localo hands you weekly tasks. Search Atlas makes technical fixes on your site by itself. Morning Telos plans the pages and waits for your OK before anything goes out. Pick the style you will keep up with in a busy month.
 4. **Do the credit and location math.** BrightLocal prices rise with each location you add. Local Falcon uses one credit per map point, so a single 5x5 scan uses 25 credits. Guess your monthly use before you compare plans.
 5. **Track AI answers next to Google.** Some people now ask ChatGPT and Google's AI to recommend a local electrician. Semrush, SE Ranking, Moz and Morning Telos can show whether those answers name you.
 6. **Follow one job through the trial.** Pick panel upgrades or EV charger installs. Watch the tool take that job from keyword research to a page and then to a ranking you can track.
@@ -589,7 +589,7 @@ Not every search is worth a page. These groups tend to bring the work electricia
 - **Trust searches:** Licensed electrician near me is a common search. Showing your license number and real reviews helps you win it, and so does a complete Google profile.
 - **Commercial work:** Tenant build-outs, lighting retrofits, new office wiring and service calls. A separate commercial page keeps these buyers from landing on a page about home EV chargers.
 
-Planning and writing all of these pages is the part most contractors put off. In Morning Telos, Theseus runs the keyword research, builds a content plan and tracks your rankings. He also checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day, with 15 questions on Starter and 40 on Pro. Archon then writes the pages on your WordPress, Webflow, Framer, WordPress.com or Shopify site. You approve each page before it goes live. The [home services page](/solutions/home-services/) shows how the team works for trades.
+Planning and writing all of these pages is the part most contractors put off. In Morning Telos, Theseus runs the keyword research, builds a content plan and tracks your rankings. He also checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day, with 15 questions on Starter and 40 on Pro. You then write the pages from his plan. The [home services page](/solutions/home-services/) shows how the team works for trades.
 
 ## How These Tools Work Together
 
@@ -598,7 +598,7 @@ You don't need sixteen tools. Most electrical contractors do well with a small s
 - **The free base:** Google Business Profile runs your Maps listing, and Google Search Console shows how your website does in search. Set up both first.
 - **On your site:** If you use WordPress, add Rank Math or Yoast SEO for page titles and schema, plus a check on every page you write.
 - **Tracking:** Pick one local tracker, like BrightLocal, Local Falcon, Whitespark or Localo. If you have a marketer, a full suite like Semrush, Ahrefs, SE Ranking or Moz adds deeper research.
-- **The writing:** Someone still has to plan and write the pages. Search Atlas can write content, and Morning Telos plans the pages and builds them with your OK.
+- **The writing:** Someone still has to plan and write the pages. Search Atlas can write content, and Morning Telos plans the pages with your OK.
 - **Beyond search:** Past customers are the easiest jobs to win back. The guide to [email marketing tools for electricians](/blog/best-email-marketing-for-electricians/) covers that. Morning Telos has no chat bubble for your website, so if you want one, see the [best AI chatbots for electricians](/blog/best-ai-chatbot-for-electricians/).
 
 [[OFFER]]
@@ -609,4 +609,4 @@ SEO tools help an electrical contractor get found for the jobs that pay best. Th
 
 A ranking report is only the start. The best SEO tool for an electrician also finds the searches behind panel upgrades and EV charger installs, writes the pages that answer them, builds them on your own site and waits for your OK.
 
-That is why [Morning Telos](/) stands out. It plans the content and builds the pages in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It plans the content, tracks rankings and checks AI answers in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - No public prices, and Genius add-ons cost extra
-      - May not handle SEO or website pages
+      - May not handle SEO or app automations
       - Lower plans cap the automations you can run
 
       **Pricing**

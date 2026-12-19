@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Relevance AI"
 team: [alexander, midas]
 faqs:
   - q: "Is Relevance AI worth it?"
-    a: "Relevance AI is worth it for sales and marketing teams that want to build custom AI agents for prospect research, outreach and booking meetings. It rewards teams with someone who likes to design and test agents. Small business owners who want ready-made help across support, social posts and web pages may find a done-for-you tool easier."
+    a: "Relevance AI is worth it for sales and marketing teams that want to build custom AI agents for prospect research, outreach and booking meetings. It rewards teams with someone who likes to design and test agents. Small business owners who want ready-made help across support, social posts and app automations may find a done-for-you tool easier."
   - q: "Is Relevance AI free?"
     a: "No. Relevance AI retired its Free plan for new signups and existing accounts, and it offers no free trial. The lowest plan is Pro at $19/month billed annually or $29/month billed monthly. You pay by credit card, since debit cards aren't accepted, and fees aren't refunded for a change of mind."
   - q: "What is Relevance AI best for?"
@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Relevance AI alternatives?"
     a: "It depends on how much you want to build. Morning Telos gives small businesses 8 ready-made AI employees with no build step. Gumloop and Zapier Agents let you build agents across your tools. Artisan offers ready-made AI sales reps for B2B outbound and inbound selling. Read Morning Telos vs Relevance AI for a full side-by-side."
   - q: "What is the best option for small businesses that need more than an agent builder?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, support, email, social posts, SEO and website pages. If you want ready-made AI reps only for B2B outbound sales, look at Artisan."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across leads, support, email, social posts, SEO and app automations. If you want ready-made AI reps only for B2B outbound sales, look at Artisan."
 offer:
   kicker: "Morning Telos"
   title: "Skip the build and get an AI team"
@@ -117,7 +117,7 @@ Relevance AI may not suit an owner who wants help this week with no build step. 
 
 Relevance AI is a strong builder for teams with a process to automate. Some businesses find they'd rather start with ready-made help, or they need a trial before paying. Others want AI for jobs beyond the sales pipeline. These are the tools they often consider.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. Its 8 ready-made AI employees handle leads, support, email campaigns, social posts, SEO and web pages, and [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), hands each task to the right teammate. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes. It costs $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card. It has no phone answering or texting.
+1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. Its 8 ready-made AI employees handle leads, support, email campaigns, social posts, SEO and app automations, and [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), hands each task to the right teammate. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes. It costs $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card. It has no phone answering or texting.
 2. **[Gumloop](https://www.gumloop.com/)**: A platform for building and sharing AI agents across your company's tools, with unlimited seats on its Pro plan.
 3. **[Zapier Agents](https://zapier.com/agents)**: AI teammates that work across thousands of apps on Zapier's connections, with a free plan to start.
 4. **[Artisan](https://www.artisan.co/)**: Ready-made AI sales reps for B2B companies, with Ava for outbound and Aaron for website visitors.

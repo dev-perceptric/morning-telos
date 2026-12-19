@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who want work done"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant all-in-one business software options for small businesses that want an AI team that does the work, with their OK first. Instead of only storing your customers and tasks, its 8 AI employees reply to leads, answer customers, plan the week and write web pages across the apps you already use, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want one place to run the daily work without hiring or juggling several tools.
+      Morning Telos is one of the most relevant all-in-one business software options for small businesses that want an AI team that does the work, with their OK first. Instead of only storing your customers and tasks, its 8 AI employees reply to leads, answer customers, plan the week and link your apps across the apps you already use, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want one place to run the daily work without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-all-in-one-business-software)**
 
@@ -26,7 +26,7 @@ entries:
       - [Alexander](/ai-employees/ai-chief-of-staff/) answers questions with numbers from your apps
       - [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes
       - Nothing goes out until you approve it
-      - One team, from [support](/ai-employees/ai-customer-support/) to [web pages](/ai-employees/ai-website-builder/)
+      - One team, from [support](/ai-employees/ai-customer-support/) to [app automations](/ai-employees/ai-automation-builder/)
       - Learns your business from your website
 
       **Cons**
@@ -124,7 +124,7 @@ entries:
       **Cons**
 
       - Prices climb fast above the Starter plan
-      - No ready-made helpers for posts or web pages
+      - No ready-made helpers for posts or app automations
       - Free tools carry HubSpot branding
 
       **Pricing**
@@ -361,7 +361,7 @@ faqs:
   - q: "What features should all-in-one business software include?"
     a: "Look for one customer record, booking or job tracking, invoices or payment links, team tasks and clear reports. Check that it connects to the email and calendar you already use. AI that does real work matters more each year. Morning Telos is strong here because its AI employees learn your business from your website and wait for your OK before anything goes out."
   - q: "Which tool is best for businesses that need more than one place to log in?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and customer answers to weekly plans and web pages. If you run a field service business and mainly need quotes, scheduling and invoices, look at Jobber."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and customer answers to weekly plans and app automations. If you run a field service business and mainly need quotes, scheduling and invoices, look at Jobber."
 offer:
   kicker: "Morning Telos"
   title: "Run your business with an AI team"
@@ -459,4 +459,4 @@ All-in-one business software gives you one view of your customers, jobs, money a
 
 The bar is higher than one login, though. The best option should learn your business from your website. Then it should do the daily work inside your apps and check with you before anything goes out.
 
-That is why [Morning Telos](/) stands out. Its AI employees reply to leads, answer customers, plan the week and write web pages in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its AI employees reply to leads, answer customers, plan the week and link your apps in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

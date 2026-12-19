@@ -247,7 +247,7 @@ entries:
       **Cons**
 
       - Reply drafts and inbox sorting need a paid plan
-      - No help with social posts or website pages
+      - No help with social posts or app automations
       - Drafts still need a read before you send
 
       **Pricing**

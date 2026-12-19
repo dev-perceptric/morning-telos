@@ -32,7 +32,7 @@ entries:
       **Cons**
 
       - No free plan after the 14-day trial
-      - No direct publishing to Wix or Squarespace sites
+      - Doesn't write or publish pages on your site
 
       **Pricing**
 

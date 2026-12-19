@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Claude have a free plan?"
     a: "Claude has a Free plan at $0, with usage limits that reset every 5 hours and every week. Morning Telos has no free plan. The 14-day free trial needs no card. After that, the team keeps working on Starter for $49/month or Pro for $149/month."
   - q: "Which is best for small businesses that need more than a writing assistant?"
-    a: "For most small businesses, Morning Telos is the better pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support to bookings, campaigns, social posts, search work and web pages. For writing code or building slide decks, Claude is the better fit."
+    a: "For most small businesses, Morning Telos is the better pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support to bookings, campaigns, social posts, search work and app automations. For writing code or building slide decks, Claude is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Hand your customer work to an AI team"
@@ -32,7 +32,7 @@ offer:
 
 Claude has a reputation as a careful writer and a sharp thinking partner. If you already use it to draft proposals or untangle a spreadsheet, you may wonder whether it could also run the customer side of your business.
 
-Claude is Anthropic's AI assistant for writing, research, analysis, coding and building files. Morning Telos is a small business team of 8 AI employees, each owning one job, from answering leads to building web pages. This guide is for owners who want to know which one earns a place in their week.
+Claude is Anthropic's AI assistant for writing, research, analysis, coding and building files. Morning Telos is a small business team of 8 AI employees, each owning one job, from answering leads to building automations. This guide is for owners who want to know which one earns a place in their week.
 
 The answer depends on the kind of work you want off your plate. ⚖️
 
@@ -70,7 +70,7 @@ Claude is the clear choice here, and Morning Telos doesn't compete.
 
 Claude creates documents, slides, spreadsheets and other files right in the chat. Artifacts show what it builds in a panel next to the conversation, so you can review and adjust it as you go. There's also Claude Design, Slides and Docs, each a dedicated space for that kind of file. If you need a client proposal, a training guide or a deck for the bank, Claude can take you from a rough idea to a finished file in one sitting.
 
-Morning Telos doesn't make documents, slide decks or spreadsheets. The one thing it builds is website pages. [Archon](/ai-employees/ai-website-builder/), the website builder, picks topics people search for and writes pages that ask the reader to book. The pages go onto your existing site on Framer, Webflow, WordPress, WordPress.com or Shopify, and each one stays hidden or in draft until you approve it.
+Morning Telos doesn't make documents, slide decks or spreadsheets. The one thing it builds is automations. [Archon](/ai-employees/ai-automation-builder/), the automation builder, links the apps you already use, like sending each new form lead to your CRM and inbox. He tests each automation and turns it on only after you approve it.
 
 **Best fit:** Claude, for any file you'd print, send or present. Morning Telos, for new pages on the website you already have.
 

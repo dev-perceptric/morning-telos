@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Fuller marketing plans jump in price and add setup fees
-      - Social posts and web pages may need other tools
+      - Social posts and app automations may need other tools
       - Starter automation is fairly basic
 
       **Pricing**

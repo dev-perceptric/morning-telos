@@ -26,7 +26,7 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books visits and sends the reminders
       - [Midas](/ai-employees/ai-sales-rep/) answers replacement leads and books the call
       - Nothing goes out until you approve it
-      - One team that also writes [seasonal emails](/ai-employees/ai-email-marketing/) and [web pages](/ai-employees/ai-website-builder/)
+      - One team that also writes [seasonal emails](/ai-employees/ai-email-marketing/) and builds [app automations](/ai-employees/ai-automation-builder/)
       - Learns your services, prices and area from your website
 
       **Cons**
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - No public prices, so you start with a demo
-      - May not write web pages or SEO content
+      - May not link your apps or plan SEO content
       - A big system takes time to learn before peak season
 
       **Pricing**
@@ -216,7 +216,7 @@ entries:
       **Cons**
 
       - No public prices, and Genius add-ons cost more
-      - May not write web pages or SEO content
+      - May not link your apps or plan SEO content
       - Service plans need the top plan
 
       **Pricing**
@@ -308,7 +308,7 @@ entries:
       **Cons**
 
       - Setup fee, and prices aren't public
-      - May not plan social posts or web pages
+      - May not plan social posts or app automations
       - No self-serve trial before you commit
 
       **Pricing**

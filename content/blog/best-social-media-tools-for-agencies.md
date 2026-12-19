@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Per-user pricing grows with every hire
-      - No SEO or site pages for clients here
+      - No SEO or app automations for clients here
       - Profile limits push big rosters to Custom
 
       **Pricing**
@@ -278,7 +278,7 @@ entries:
       **Cons**
 
       - Annual plans are paid upfront with no early exit
-      - No keyword research or site pages included
+      - No keyword research or app automations included
       - A big jump in accounts between the two plans
 
       **Pricing**
@@ -371,7 +371,7 @@ entries:
       **Cons**
 
       - Adding people raises the monthly cost
-      - No SEO or site pages for clients
+      - No SEO or app automations for clients
       - Post approvals skip the entry plan
 
       **Pricing**
@@ -452,7 +452,7 @@ faqs:
   - q: "What features should agency social media tools include?"
     a: "Look for client workspaces, approval workflows, white-label reports, bulk scheduling and a clear way to add users. Check how the price grows when you sign ten more clients. Writing is often the slowest part, so AI drafting matters. Morning Telos helps most there: Leo prepares each week's posts for you, and you sign off on each one first."
   - q: "Which tool is best for agencies that need more than scheduling?"
-    a: "Morning Telos is the best fit for most small agencies. It gives you an AI team that does the work for your business, with your OK before anything goes out, covering posts, SEO, email and web pages. If you mainly need many client workspaces with unlimited users, look at Sendible."
+    a: "Morning Telos is the best fit for most small agencies. It gives you an AI team that does the work for your business, with your OK before anything goes out, covering posts, SEO, email and app automations. If you mainly need many client workspaces with unlimited users, look at Sendible."
 offer:
   kicker: "Morning Telos"
   title: "Let an AI teammate draft the posts"

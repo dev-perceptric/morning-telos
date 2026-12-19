@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Pricing comes only after a demo
-      - Little help with web pages or social calendars
+      - Little help with app automations or social calendars
       - Some MAX features are still in early access
 
       **Pricing**
@@ -215,7 +215,7 @@ entries:
       **Cons**
 
       - Genius tools are sold separately
-      - No help with website pages or rankings
+      - No help with app automations or rankings
       - Service plans wait for the top tier
 
       **Pricing**
@@ -276,7 +276,7 @@ entries:
       **Cons**
 
       - HVAC quotes come from sales, with AI Employee on top
-      - May not plan social posts or web pages
+      - May not plan social posts or app automations
       - Phone setup adds a fee per location
 
       **Pricing**

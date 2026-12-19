@@ -5,23 +5,23 @@ category: templates
 date: 2027-04-20
 image: /img/blog/landing-page-copy-templates.webp
 image_alt: "Statue of Archon beside sample templates from this post"
-team: [archon, cyrus]
+team: [cyrus, archon]
 manual:
   title: "Building landing pages by hand?"
-  text: "Writing the copy, building the page and checking the form can eat a whole day for each offer. An AI teammate can write and build the page on your site, then wait for your OK before it goes live."
-  link_text: "See how Archon works"
-  link: "/ai-employees/ai-website-builder/"
+  text: "Writing the copy, building the page and checking the form can eat a whole day for each offer. Start from a template above, and let your AI team handle the leads the page brings."
+  link_text: "See how Theseus works"
+  link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
-  title: "Landing pages, written and built for you"
-  text: "Archon writes landing pages around one offer and builds them on your own website. Nothing goes live until you approve it."
+  title: "An AI team for the leads your page brings"
+  text: "Archon sends every form lead to your CRM and inbox, Midas replies and Cyrus emails past customers about the offer. Nothing goes out without your OK."
   points:
-    - "One clear offer per page"
-    - "Built on Framer, Webflow, WordPress or Shopify"
-    - "Copy to paste for other site builders"
-    - "Every page waits for your OK"
+    - "Form leads sent to your CRM and inbox"
+    - "Replies to every new lead"
+    - "Emails that send people to the page"
+    - "Nothing goes out without your OK"
   cta: "Start your free trial"
-promo: "Running an ad next week with nowhere to send people? At Morning Telos, [Archon](/ai-employees/ai-website-builder/) can write the landing page, build it on your site and hold it until you approve it."
+promo: "Running an ad next week with nowhere to send people? Build the page from a template below. At Morning Telos, [Archon](/ai-employees/ai-automation-builder/) can then send every form lead to your CRM and inbox, with your OK first."
 templates:
   headlines:
     - title: "Match the ad word for word"
@@ -403,13 +403,13 @@ Complete pages you can adapt. Each one has a headline, an offer, proof, a form a
 
 [[TPL full_pages]]
 
-## Hand the Page to Archon
+## Where Morning Telos Helps With Landing Pages
 
-In Morning Telos, website pages belong to [Archon](/ai-employees/ai-website-builder/), the AI website builder. Tell him the offer, who it's for and where the traffic comes from, and he writes the page with a clear call to book. He builds it on your own site: Framer, Webflow, WordPress, WordPress.com or Shopify. Nothing goes live until you approve it. If your site runs on Wix or Squarespace, he can still write the copy for you to paste in.
+Morning Telos doesn't write or publish pages on your site, so you build the page from a template above in the builder you use. The team helps around it. [Archon](/ai-employees/ai-automation-builder/), the AI automation builder, can link the page's form to your CRM and inbox, so every lead lands where you work. Nothing turns on until you approve it.
 
 A landing page needs visitors. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, can write the email that sends past customers to the page and send it from your Gmail or Outlook after you approve a test. When the leads start coming in, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can reply to them, book the call and follow up on each quote.
 
-![Archon, the AI website builder in Morning Telos, with the pages he built this week (sample data)](/img/blog/shots/morning-telos-agent-web.webp)
+![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 [[MANUAL]]
 
@@ -449,4 +449,4 @@ If you build on Framer today and you're weighing other site builders for your la
 
 ## Give Every Offer Its Own Page
 
-A landing page turns a click into a booking by keeping one offer front and center. Start with one page for your next ad or email, then reuse the layout for every offer after it. If you'd like the page written and built for you, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=landing-page-copy-templates) and ask Archon for your first one. Trade businesses can also see how the team helps [home services](/solutions/home-services/) companies.
+A landing page turns a click into a booking by keeping one offer front and center. Start with one page for your next ad or email, then reuse the layout for every offer after it. To handle the leads it brings, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=landing-page-copy-templates) and ask Archon to send the page's form leads to your CRM and inbox. Trade businesses can also see how the team helps [home services](/solutions/home-services/) companies.

@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Gumloop"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Gumloop?"
-    a: "Each one wins for a different buyer. An owner-run business that wants finished drafts in sales, support, email, social, SEO and web pages will get more from Morning Telos. A company that wants many teams building and sharing their own agents, with 35+ AI models and a view of AI spend across the company, will get more from Gumloop."
+    a: "Each one wins for a different buyer. An owner-run business that wants finished drafts in sales, support, email, social, SEO and app automations will get more from Morning Telos. A company that wants many teams building and sharing their own agents, with 35+ AI models and a view of AI spend across the company, will get more from Gumloop."
   - q: "Which is cheaper, Morning Telos or Gumloop?"
     a: "Gumloop Pro costs $37/month with 20k credits a month, unlimited agents and seats, and an 8% orchestration fee. Unused credits don't roll over. Morning Telos is $49/month on Starter and $149/month on Pro. Both bill monthly and include the whole team and its AI use. Your real Gumloop bill depends on how many credits your agents burn."
   - q: "Can I switch from Gumloop to Morning Telos?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Gumloop if you run a company where many teams want to build and share AI agents, pick their own AI models and track AI spend. Pick Morning Telos if you run a small business and would rather hire a finished AI team than build one, with roles for leads, customer email, campaigns, posts, search and website pages. If you want the work itself handled, with your sign-off on each piece, Morning Telos is the better match for a small business.
+> **Short answer:** Pick Gumloop if you run a company where many teams want to build and share AI agents, pick their own AI models and track AI spend. Pick Morning Telos if you run a small business and would rather hire a finished AI team than build one, with roles for leads, customer email, campaigns, posts, search and app automations. If you want the work itself handled, with your sign-off on each piece, Morning Telos is the better match for a small business.
 
 Gumloop and Morning Telos both put AI to work in your real apps. They come at it from opposite ends, so the right choice depends on the size of your team and who will run the tool.
 
@@ -86,7 +86,7 @@ Gumloop lists lead generation, CRM updates and meeting prep among its use cases.
 
 Gumloop's use cases also include support, SEO and Shopify stores. You can build an agent for each, and many teams will. The trade-off is that each one is a build of its own.
 
-Morning Telos has a ready-made teammate for each of these jobs. [Irene](/ai-employees/ai-customer-support/) replies to customer emails using what the team knows about your business, once you approve, and she sends refunds, legal questions and angry customers back to you. Cyrus drafts campaigns, welcome emails and win-back emails in your voice, then mails them from your own account after you send yourself a test. Leo builds a posting plan and schedules posts across eight networks, from Facebook and Instagram to TikTok and YouTube. Theseus researches keywords, tracks rankings and checks daily whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. Archon builds pages on sites made with Framer, Webflow, WordPress or Shopify, and nothing goes live without your yes.
+Morning Telos has a ready-made teammate for each of these jobs. [Irene](/ai-employees/ai-customer-support/) replies to customer emails using what the team knows about your business, once you approve, and she sends refunds, legal questions and angry customers back to you. Cyrus drafts campaigns, welcome emails and win-back emails in your voice, then mails them from your own account after you send yourself a test. Leo builds a posting plan and schedules posts across eight networks, from Facebook and Instagram to TikTok and YouTube. Theseus researches keywords, tracks rankings and checks daily whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. Archon links the apps you already use into automations, and none of them turns on without your yes.
 
 **The verdict:** Morning Telos, if you'd like each of those jobs staffed on day one. Gumloop, if you want custom agents shaped to each team's process.
 

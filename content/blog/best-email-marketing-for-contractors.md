@@ -453,7 +453,7 @@ faqs:
   - q: "What features should contractor email tools include?"
     a: "Look for lists you can split by project type, automated emails after a bid or a finished job, photo-friendly templates and a clear view of open bids. Check that it connects to the inbox or job app you use now. Morning Telos is strong here because Cyrus writes the emails, Midas chases each bid, and nothing goes out until you approve it."
   - q: "Which tool is best for contractors who need more than a newsletter?"
-    a: "Morning Telos is the best fit for most contractors. It gives you an AI team that does the work for your business, with your OK before anything goes out, across bid follow-ups, client emails, social posts and website pages. If you run several trucks and want marketing inside a full field service platform, look at ServiceTitan."
+    a: "Morning Telos is the best fit for most contractors. It gives you an AI team that does the work for your business, with your OK before anything goes out, across bid follow-ups, client emails, social posts and app automations. If you run several trucks and want marketing inside a full field service platform, look at ServiceTitan."
 offer:
   kicker: "Morning Telos"
   title: "Bid follow-ups and client emails, written for you"

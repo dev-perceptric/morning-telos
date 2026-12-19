@@ -215,7 +215,7 @@ entries:
       **Cons**
 
       - No public prices, so you request a quote
-      - No help writing new website pages
+      - No help linking your apps
       - Multi-location tools may be more than one shop needs
 
       **Pricing**

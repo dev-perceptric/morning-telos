@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Marblism alternatives?"
     a: "Morning Telos is a strong pick for small businesses that want an AI team inside their own inbox, CRM and help desk, with approval on every step. Sintra AI suits solo owners who mostly need content. Smith.ai suits businesses that want live people on the phone. See the full list of [Marblism alternatives](/blog/marblism-alternatives/)."
   - q: "What is the best option for small businesses that need more than an AI receptionist?"
-    a: "Morning Telos is the best fit for most small businesses that want more than calls answered. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support emails to social posts and web pages. If you want live human receptionists as backup, look at Smith.ai."
+    a: "Morning Telos is the best fit for most small businesses that want more than calls answered. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support emails to social posts and app automations. If you want live human receptionists as backup, look at Smith.ai."
 offer:
   kicker: "Morning Telos"
   title: "Hand your follow-up to an AI team"

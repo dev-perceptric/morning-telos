@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) plans, writes and schedules your posts
       - Posts to 8 networks, LinkedIn pages included
       - Nothing goes out until you approve it
-      - Same team writes [service pages](/ai-employees/ai-website-builder/) for your site
+      - Same team builds [automations](/ai-employees/ai-automation-builder/) that link your apps
       - Learns your services and towns from your website
 
       **Cons**
@@ -91,7 +91,7 @@ entries:
       **Cons**
 
       - Per-user pricing adds up fast for a small shop
-      - No help with email or website pages
+      - No help with email or app automations
       - Trials limit daily posts and bulk scheduling
 
       **Pricing**
@@ -153,7 +153,7 @@ entries:
       **Cons**
 
       - Paying by seat gets costly for small shops
-      - No help with email campaigns or web pages
+      - No help with email campaigns or app automations
       - Essentials caps you at a handful of profiles
 
       **Pricing**
@@ -215,7 +215,7 @@ entries:
       **Cons**
 
       - X posting and deeper stats are paid add-ons
-      - No help with email or website pages
+      - No help with email or app automations
       - Free plan leaves out LinkedIn and X
 
       **Pricing**
@@ -400,7 +400,7 @@ entries:
       **Cons**
 
       - A card is needed for a short trial
-      - Little help with email or web pages
+      - Little help with email or app automations
       - Credits can run low in busy months
 
       **Pricing**
@@ -582,4 +582,4 @@ A social media tool keeps an electrical business visible between jobs. It turns 
 
 The best tool does more than send posts on time. It plans the week around your real jobs and writes in your voice. It posts where your customers scroll, and it asks you first.
 
-That is why [Morning Telos](/) stands out. Leo writes and schedules your posts, and Archon and Theseus help the same customers find you on Google. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Leo writes and schedules your posts, Theseus helps the same customers find you on Google, and Archon sends their requests to your CRM and inbox. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -156,7 +156,7 @@ Morning Telos is not a form builder, so you'll still want Typeform or Jotform fo
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
-When form replies land in your Gmail or Outlook inbox, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), follows up, finds an open time in Google Calendar or Calendly and books the meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads and follows up every quote. [Archon](/ai-employees/ai-website-builder/) writes website pages with clear calls to book, so the page around your form does its job too. If you're rewriting that page yourself, these [homepage copy templates](/blog/homepage-copy-templates/) give you a head start.
+When form replies land in your Gmail or Outlook inbox, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), follows up, finds an open time in Google Calendar or Calendly and books the meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads and follows up every quote. [Archon](/ai-employees/ai-automation-builder/) can link your form to your CRM and inbox, so every reply lands where you work. If you're rewriting that page yourself, these [homepage copy templates](/blog/homepage-copy-templates/) give you a head start.
 
 Its limits matter here. Morning Telos doesn't build forms, take payments or collect signatures, and it doesn't send texts.
 

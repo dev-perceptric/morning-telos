@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who want work done"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI employee platforms for small businesses that want an AI team that does the work, with their OK first. Instead of only answering questions in a chat window, its 8 AI employees reply to leads, answer customers, plan social posts and write website pages, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want a full team on day one without hiring or juggling several tools.
+      Morning Telos is one of the most relevant AI employee platforms for small businesses that want an AI team that does the work, with their OK first. Instead of only answering questions in a chat window, its 8 AI employees reply to leads, answer customers, plan social posts and link your apps, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want a full team on day one without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-employees-for-small-business)**
 
@@ -26,7 +26,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes
       - [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your social posts
       - Nothing goes out until you approve it
-      - One team of 8, from [SEO](/ai-employees/ai-seo-specialist/) to [web pages](/ai-employees/ai-website-builder/)
+      - One team of 8, from [SEO](/ai-employees/ai-seo-specialist/) to [app automations](/ai-employees/ai-automation-builder/)
       - Learns your business from your website
 
       **Cons**
@@ -358,11 +358,11 @@ faqs:
   - q: "What features should AI employee tools include?"
     a: "Look for clear roles, links to your inbox and calendar, a CRM connection if you use one, and a memory of your business that you can edit. Check how each tool charges for AI. Approvals matter most of all. Morning Telos is strong here because its 8 AI employees learn your business from your website, and nothing goes out until you approve it."
   - q: "Which tool is best for businesses that need more than a chatbot?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and website pages. If you mainly need an AI receptionist that answers your business phone, look at Marblism."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. If you mainly need an AI receptionist that answers your business phone, look at Marblism."
 offer:
   kicker: "Morning Telos"
   title: "Hire your AI team today"
-  text: "Eight AI employees learn your business from your website, then reply to leads, answer customers, plan your posts and write web pages. Nothing goes out without your OK."
+  text: "Eight AI employees learn your business from your website, then reply to leads, answer customers, plan your posts and link your apps. Nothing goes out without your OK."
   points:
     - "8 ready-made AI employees"
     - "Learns from your website"
@@ -456,4 +456,4 @@ AI employees give a small business extra hands without a new hire. The right one
 
 The bar is higher than a good draft. The best AI employees cover many jobs as one team, work in your real apps, learn your business from your website and wait for your OK before anything goes out.
 
-That is why [Morning Telos](/) stands out. Its 8 AI employees handle sales, support, email, social posts, SEO and web pages in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its 8 AI employees handle sales, support, email, social posts, SEO and app automations in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

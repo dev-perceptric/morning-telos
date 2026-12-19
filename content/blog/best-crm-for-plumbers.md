@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - No public prices, so plan on a sales call first
-      - May not write social posts or website pages
+      - May not write social posts or link your apps
       - Rollout can take a lot of setup and training
 
       **Pricing**
@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Prices aren't public, and Genius tools are sold separately
-      - Little help with SEO or new website pages
+      - Little help with SEO or app automations
       - Lower plans cap how many automations you can run
 
       **Pricing**
@@ -402,7 +402,7 @@ entries:
       **Cons**
 
       - Every seat is billed, even ones nobody uses
-      - No help with social posts or website pages
+      - No help with social posts or app automations
       - Built for sales deals, so job details need custom fields
 
       **Pricing**

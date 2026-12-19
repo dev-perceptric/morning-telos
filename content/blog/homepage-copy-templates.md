@@ -5,23 +5,23 @@ category: templates
 date: 2027-02-07
 image: /img/blog/homepage-copy-templates.webp
 image_alt: "Statue of Archon beside sample templates from this post"
-team: [archon, theseus]
+team: [theseus, archon]
 manual:
   title: "Rewriting your homepage by hand?"
-  text: "Most owners rewrite the top of their homepage a dozen times and still aren't sure it works. Your AI team can draft every section from what your business does and build the page on your site once you approve it."
-  link_text: "See how Archon works"
-  link: "/ai-employees/ai-website-builder/"
+  text: "Most owners rewrite the top of their homepage a dozen times and still aren't sure it works. Start from a template above, and let Theseus tell you which words people in your area search for."
+  link_text: "See how Theseus works"
+  link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
-  title: "Homepage copy, written and built"
-  text: "Archon writes your homepage sections in your voice, with a clear call to book, and builds the page on your own website. Nothing goes live until you approve it."
+  title: "An AI team around your website"
+  text: "Theseus finds what people in your area search for, Archon sends every form lead to your CRM and inbox, and Midas replies. Nothing goes out without your OK."
   points:
-    - "Every section drafted from your details"
-    - "Works with Framer, WordPress and more"
-    - "A clear button to book or call"
-    - "Nothing goes live without your OK"
+    - "Content plans from real searches"
+    - "Form leads sent to your CRM and inbox"
+    - "Replies to every new lead"
+    - "Nothing goes out without your OK"
   cta: "Start your free trial"
-promo: "Stuck on the first line? At Morning Telos, [Archon](/ai-employees/ai-website-builder/) drafts homepage sections from what your business already says about itself and waits for your OK before a word goes live."
+promo: "Stuck on the first line? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) finds the words people in your area search for, so your headline and service names match them."
 templates:
   hero:
     - title: "Service plus town"
@@ -358,13 +358,13 @@ Complete pages you can fill in, one for each of six common kinds of small busine
 
 [[TPL full_pages]]
 
-## Who Writes Homepage Copy in Morning Telos
+## Where Morning Telos Helps With Your Homepage
 
-In Morning Telos, website pages are the job of [Archon](/ai-employees/ai-website-builder/), the AI website builder. He plans and writes the pages people search for, with a clear call to book, and starts from what Morning Telos learned when it read your website at sign-up. He builds and updates pages on Framer, adds content to Webflow, saves new pages as drafts on WordPress and WordPress.com, and keeps Shopify pages hidden. Each page waits for your approval before it goes live.
+Morning Telos doesn't write or publish pages on your site, so the templates above are where your homepage copy starts. The team helps around the page. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, does keyword research, so your headline and service names match what people in your area type into Google.
 
-Does your site run on Wix, Squarespace or GoDaddy? Archon can't publish there directly. He can still write the homepage copy for you to paste in yourself. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, does keyword research, so your headline and service names match what people in your area type into Google.
+When the homepage brings in a message, [Archon](/ai-employees/ai-automation-builder/), the AI automation builder, can send each form lead to your CRM and inbox, and [Midas](/ai-employees/ai-sales-rep/) drafts the reply. Nothing goes out until you approve it.
 
-![Archon, the AI website builder in Morning Telos, with the pages he built this week (sample data)](/img/blog/shots/morning-telos-agent-web.webp)
+![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 [[MANUAL]]
 
@@ -398,4 +398,4 @@ Your homepage and your About page do different jobs. Once the homepage is done, 
 
 ## Get a Homepage That Brings in Bookings
 
-Your homepage is often the first meeting between you and a new customer. If rewriting it keeps falling down the list, let an AI teammate write the first draft. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=homepage-copy-templates) and ask Archon for a new homepage. Trade businesses can see how it works for [home services](/solutions/home-services/).
+Your homepage is often the first meeting between you and a new customer. Pick a template above and fill in your details this week. Then [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=homepage-copy-templates) and ask Theseus which words people in your area search for, so the page gets found. Trade businesses can see how it works for [home services](/solutions/home-services/).

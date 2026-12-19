@@ -100,3 +100,31 @@ Checked 2026-12-19 on each vendor's own pricing page.
 - Flick: prices are in pounds and billed monthly only (Solo £14, Pro £30, Agency £68).
 - Publer: prices scale with the number of social accounts; $4/$5 and $8/$10 are the base shown for the default account count.
 - Not used (unconfirmed): any ratings, user counts, Later's Link in Bio shopping features.
+
+## Archon the Connector: posts that lean on website building
+
+Checked 2026-12-19. Archon now builds automations that link apps. Morning Telos no longer builds, writes or hosts websites or site pages. Every post below was rewritten so the Morning Telos entry is honest: it says Morning Telos doesn't build or host the site, and names what the team does next to the builder (Theseus plans pages from real searches, Archon sends leads to the CRM and inbox, Leo and Cyrus share posts). The structure and counts are unchanged. Morning Telos is still #1 in the lists, as the guide asks, but these posts only fully make sense with website building. Decide for each one: keep it as is, drop Morning Telos from #1, or unpublish.
+
+Already live (date on or before 2026-12-19):
+
+- best-website-builder-for-hvac-companies (2026-12-02)
+- best-website-builder-for-roofers (2026-12-16)
+- best-ai-tools-for-wordpress, best-ai-tools-for-wix, best-ai-tools-for-shopify (2026-12-02)
+- best-ai-tools-for-squarespace (2026-12-03)
+- best-ai-tools-for-webflow (2026-12-11)
+- best-ai-tools-for-framer (2026-12-19)
+
+Scheduled:
+
+- Website builder lists: best-website-builder-for-cleaning-business (2027-02-20), best-website-builder-for-painters (2027-03-25), best-website-builder-for-handyman (2027-04-27)
+- Builder alternatives: wix-alternatives (2027-01-08), squarespace-alternatives (2027-01-30), webflow-alternatives (2027-02-28), framer-alternatives (2027-04-08)
+- Page copy templates: about-us-page-templates (2027-01-17), homepage-copy-templates (2027-02-07), service-page-templates (2027-03-15), landing-page-copy-templates (2027-04-20). The [[MANUAL]] box now links to Theseus. The queue's "screenshot of a template as a draft waiting for approval" note no longer fits, since the team doesn't write site pages.
+- Writing tools: best-ai-content-writing-tools (2027-03-18), best-ai-blog-writer (2027-03-20). The entry now says Morning Telos doesn't write or publish posts on your site.
+- Builder comparisons, where Morning Telos is a side option: wix-vs-squarespace (2027-01-25), wix-vs-webflow (2027-04-20), durable-review (2027-04-21), durable-pricing (2027-04-22)
+
+Queued topics in docs/blog-queue.csv that assume website building and need a decision before anyone writes them: every best-website-builder-for-* row, best-website-builders, best-ai-website-builder, best-free-website-builder, best-landing-page-builder, best-ai-landing-page-builder, best-ecommerce-website-builder, best-wordpress-page-builder, the *-templates rows for site pages, the builder alternatives, reviews, pricing and "vs" rows (Wix, Squarespace, Webflow, Framer, Durable, GoDaddy, Hostinger, WordPress.com, Shopify), and morning-telos-vs-wix, -squarespace, -webflow, -framer, -durable and -10web. Their internal link now points to /ai-employees/ai-automation-builder/ (templates point to /ai-employees/ai-seo-specialist/).
+
+Other open items:
+
+- Covers still show Archon's statue, with alt text "Statue of Archon…". That is still true, so they were left alone.
+- Ecommerce and Shopify copy says Archon can link a store to other apps. Confirm the store apps are in the connector list before launch.

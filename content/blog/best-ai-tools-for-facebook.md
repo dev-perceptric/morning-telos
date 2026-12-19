@@ -182,7 +182,7 @@ entries:
       **Cons**
 
       - Paid plans charge per user, which can add up
-      - No AI that writes your emails or web pages
+      - No AI that writes your emails
       - The free plan after the trial is limited
 
       **Pricing**
@@ -275,7 +275,7 @@ entries:
       **Cons**
 
       - The entry price may be high for one small Page
-      - No AI that writes emails or website pages
+      - No AI that writes your emails
       - Many add-ons can make costs harder to read
 
       **Pricing**
@@ -510,7 +510,7 @@ faqs:
   - q: "What features should AI tools for Facebook include?"
     a: "Look for post writing, a calendar, best times to post, help with comments and messages, and clear reports. If you post video, check for clip and caption tools. Morning Telos leads on the planning side, since Leo writes and schedules the week of Facebook posts and holds each one for your approval."
   - q: "Which tool is best for businesses that need more than Facebook posts?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. That covers Facebook posts, plus email, support, search and website pages. If you mainly need short clips cut from long videos, look at OpusClip."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. That covers Facebook posts, plus email, support, search and app automations. If you mainly need short clips cut from long videos, look at OpusClip."
 offer:
   kicker: "Morning Telos"
   title: "Keep your Facebook Page busy"
@@ -610,4 +610,4 @@ AI tools for Facebook keep your Page active when you are busy with real work. Th
 
 The bar is higher now. The best tool should plan your posts, write them in your voice, know your business from your website, help beyond Facebook and wait for your OK before anything goes live.
 
-That is why [Morning Telos](/) stands out. Leo plans and schedules your Facebook posts, while Irene, Cyrus, Theseus and Archon cover support, email, search and your website. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Leo plans and schedules your Facebook posts, while Irene, Cyrus, Theseus and Archon cover support, email, search and the apps you connect. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

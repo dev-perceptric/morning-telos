@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Taskade"
 team: [alexander, archon]
 faqs:
   - q: "Is Morning Telos better than Taskade?"
-    a: "It depends on whether you want to build or hand off. Taskade suits people who like to design their own AI agents and apps, and it covers project work too. Morning Telos suits owners who want 8 ready-made AI employees for leads, support, email, social posts, SEO and web pages, with a draft to approve before anything goes out."
+    a: "It depends on whether you want to build or hand off. Taskade suits people who like to design their own AI agents and apps, and it covers project work too. Morning Telos suits owners who want 8 ready-made AI employees for leads, support, email, social posts, SEO and app automations, with a draft to approve before anything goes out."
   - q: "Which is cheaper, Morning Telos or Taskade?"
     a: "Taskade is cheaper. It has a free plan, Starter is $6/month billed yearly with 3 users, and Pro is $10/month billed yearly with 10 users. Morning Telos Starter is $49/month and Pro is $149/month. The gap pays for ready-made roles. With Taskade, you or someone on your team builds and tests each agent."
   - q: "Can I switch from Taskade to Morning Telos?"
@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Taskade have a free plan?"
     a: "Taskade has a free forever plan for 2 users with 3 AI apps, 1 AI agent and 10 automation runs a month. It has no monthly AI credits, though. Morning Telos has no free plan. It gives you a 14-day free trial with no card, then you pick Starter at $49/month or Pro at $149/month."
   - q: "Which is best for small businesses that need more than an AI workspace?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies to web pages. If you mainly want to build your own apps and agents on a tight budget, Taskade is the better fit."
+    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies to app automations. If you mainly want to build your own apps and agents on a tight budget, Taskade is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "A ready-made AI team, with your OK first"
-  text: "Eight AI employees reply to leads, answer customers, write your posts and build your web pages. Nothing goes out until you approve it."
+  text: "Eight AI employees reply to leads, answer customers, write your posts and link your apps. Nothing goes out until you approve it."
   points:
     - "8 AI employees, ready on day one"
     - "Learns your business from your website"
@@ -58,7 +58,7 @@ By the end, you'll know whether you want a toolkit or a team. ⚖️
 
 This is the biggest difference, and it decides the choice for most people.
 
-Morning Telos starts you with 8 AI employees. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), runs your day, answers questions with numbers from your connected apps and hands each task to the right teammate. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up every quote. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. The other five cover scheduling, email campaigns, social posts, SEO and website pages. At sign-up, the team reads your website to learn your business, so you skip most of the setup.
+Morning Telos starts you with 8 AI employees. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), runs your day, answers questions with numbers from your connected apps and hands each task to the right teammate. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up every quote. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. The other five cover scheduling, email campaigns, social posts, SEO and app automations. At sign-up, the team reads your website to learn your business, so you skip most of the setup.
 
 Taskade hands you the parts and lets you build. You write a prompt, and [Taskade Genesis](https://www.taskade.com/) builds a hosted app with agents and automations inside it. You can train an agent on your files, links and project data, give it tools and let it remember past work. On Pro, you get unlimited agents and AI teams, so a research agent can pass work to a writer agent. You can also start from one of 1,000+ app kits.
 
@@ -82,7 +82,7 @@ Morning Telos has a teammate for each outside job a small business does every we
 - **Customers:** Irene answers emails and tickets in Gmail, Outlook, Zendesk or Help Scout. She hands refunds, legal questions and angry customers to you.
 - **Email campaigns:** [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and follow-ups in your voice and sends them from your Gmail or Outlook after you approve.
 - **Social and search:** [Leo](/ai-employees/ai-social-media-manager/) plans, writes and schedules your posts. [Theseus](/ai-employees/ai-seo-specialist/) handles keywords, a content plan, rankings and how often AI answers name you.
-- **Website:** [Archon](/ai-employees/ai-website-builder/) writes pages people search for and builds them on Framer, Webflow, WordPress, WordPress.com or Shopify.
+- **Automations:** [Archon](/ai-employees/ai-automation-builder/) links the apps you already use, from a plain-English ask in chat, and turns each automation on only after your OK.
 
 Taskade can do much of this, as long as you build it. Its [integrations list](https://www.taskade.com/integrations) includes Gmail, Outlook, Google Calendar, Calendly, HubSpot, WordPress and Webflow. An agent can draft emails and send them through your email integration. You can also embed an agent on your website to chat with visitors. The catch is time. Someone has to design each flow and fix it when it breaks.
 
@@ -145,7 +145,7 @@ Taskade covers a wide range, but it leaves the shape of the work to you. If nobo
 
 - **Pick Taskade if:** you like building, you want projects and AI agents in one workspace, or you need a very low price for a team of up to 10.
 - **Pick Taskade if:** you want a chat agent on your website, or you want to turn an idea into a small hosted app.
-- **Pick Morning Telos if:** you run a small business and want leads, customers, email campaigns, social posts, SEO and web pages handled by ready-made roles.
+- **Pick Morning Telos if:** you run a small business and want leads, customers, email campaigns, social posts, SEO and app automations handled by ready-made roles.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and you don't want to build it yourself.
 
 Still comparing? The roundup of the [best AI employees for small business](/blog/best-ai-employees-for-small-business/) covers ready-made teams. The list of [AI agents for small business](/blog/best-ai-agents-for-small-business/) covers more build-your-own tools. The [Morning Telos vs Lindy](/blog/morning-telos-vs-lindy/) post compares it with an inbox-first assistant.

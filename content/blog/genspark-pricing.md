@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Genspark?"
     a: "Pay yearly to save about 20%. Use the weekly Free Quota and the core chat and image models, which don't cost credits. Start tasks in Standard mode, skip Auto-select for audio and music, and compress long chats. If you run short, a $20 credit pack may cost less than moving to a bigger tier."
   - q: "What is a good option for small businesses that need more than an AI workspace?"
-    a: "Morning Telos fits that need. It is an AI team that does the work for your business, with your OK before anything goes out, from answering leads and customers to planning posts, SEO and web pages. Starter is $49/month with a 14-day free trial. If you only want a lower-cost general AI agent, Manus Pro starts at $17/month billed yearly."
+    a: "Morning Telos fits that need. It is an AI team that does the work for your business, with your OK before anything goes out, from answering leads and customers to planning posts, SEO and app automations. Starter is $49/month with a 14-day free trial. If you only want a lower-cost general AI agent, Manus Pro starts at $17/month billed yearly."
 offer:
   kicker: "Morning Telos"
   title: "An AI team at one flat monthly price"

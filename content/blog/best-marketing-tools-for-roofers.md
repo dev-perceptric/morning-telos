@@ -367,7 +367,7 @@ entries:
       **Cons**
 
       - Pricing needs a quote request
-      - No help writing website pages or blog posts
+      - No help linking your apps or blog posts
       - Multi-location setup may be more than one office needs
 
       **Pricing**
