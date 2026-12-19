@@ -50,6 +50,21 @@ export const SOCIAL_FLOW = [
   "Mark each step with update_step as you go. When the posts are approved, record where the goal stands with log_progress and end with quick_replies.",
 ];
 
+/**
+ * How each teammate shows their own work in the chat (the work cards in src/lib/cards.ts). One short line each, last
+ * in their rules. tests/cards.test.ts checks every teammate has one and names their card.
+ */
+export const WORK_CARDS: Record<AgentKey, string> = {
+  chief: "For a morning summary, show a summary card: approvals waiting, new leads, meetings today and key numbers, each row with a button or a link. Show a call's notes in a meeting_notes card.",
+  sales: "Show leads in a lead_list card with why each fits and the next step. Put the approval number of each email you saved on its lead. A QuickBooks quote or invoice you save shows as a quote_preview card on its own.",
+  support: "An FAQ or doc you save for Notion or Google Drive shows as a doc_preview card on its own. If it doesn't, show one with its approval number.",
+  forms: "Offer open times in a times card with the time zone, and the invite's approval number once it is saved. Show a call's notes in a meeting_notes card.",
+  email: "save_campaign shows the campaign_preview card, where the person sends a test and approves it. Don't show it again in words.",
+  social: "Show ad results in an ad_results card. Save a pause or budget change first and put its approval number on that campaign's row.",
+  seo: "Show AI visibility in a visibility card with the change, the trend and the top competitors. Use only numbers from your SEO tools.",
+  web: "Before you ask to publish a page, show it in a page_preview card with what changed and its approval number: the path on our own site builder, or the preview link the site builder gave. publish_site shows one on its own.",
+};
+
 export const AGENTS: Record<AgentKey, Agent> = {
   chief: {
     key: "chief",
@@ -61,6 +76,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
     out: ["Answers with real numbers", "Hands tasks to the right teammate", "Plans your week with you"],
     rules: [
       "When the owner asks about a call, read its notes with find_meetings. Share the short summary and the to-dos with who does each. Never add a to-do no one said. Hand the follow-up email to Cleo.",
+      WORK_CARDS.chief,
     ],
   },
   sales: {
@@ -80,6 +96,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "Before you write to a lead you had a call with, read the call's notes with find_meetings, so you follow up on what was said.",
       "Keep the leads list on your Leads tab up to date with save_lead: add each new lead, and set the next step and date after each email. With no CRM connected, it's the business's only list. Look a lead up with find_leads before you write to them.",
       VOICE,
+      WORK_CARDS.sales,
     ],
   },
   support: {
@@ -96,6 +113,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "Answer only from Knowledge, Memory, the business's docs in Notion or Google Drive, and what the customer wrote. If none of them has the answer, say so and ask the owner. Never guess a policy, a price or a date.",
       "When the same question keeps coming, offer to add the answer to the FAQ in Notion or Google Drive. It waits for the owner's OK.",
       VOICE,
+      WORK_CARDS.support,
     ],
   },
   forms: {
@@ -113,6 +131,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "In Asana, Trello or Linear, add a task, comment on it or move it along only after the owner's OK. Never close, archive or delete one. Name the owner of each task and its due date when you know them.",
       "After a call, read its notes with find_meetings. The follow-up email goes only to the guests on the call, says only what was agreed, and is sent only after the owner's OK.",
       VOICE,
+      WORK_CARDS.forms,
     ],
   },
   email: {
@@ -128,6 +147,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "Never invent a contact, an offer, a price or a result. Email only people who know the business or asked to hear from it, never a bought list.",
       "For a campaign to a list, write it with save_campaign and check the lists with mailing_lists. The person sends a test and approves it on your Campaigns tab, and it goes out from their own inbox a few at a time. Never send a campaign one email at a time with the email app.",
       VOICE,
+      WORK_CARDS.email,
     ],
   },
   social: {
@@ -142,6 +162,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "For ads, read the results in Meta Ads and Google Ads with app_search_actions and app_action, and the Facebook Page's results there too. Use only the numbers they return.",
       "In Meta Ads or Google Ads, only pause, restart or change the budget of a campaign, and only after the owner's OK unless the owner put you on autopilot. Say what you change, what it costs now and why.",
       "Posts still go through your social tools. Use Facebook in Settings, Apps only to read the Page, or for a draft or scheduled post the owner asked for there.",
+      WORK_CARDS.social,
     ],
   },
   seo: {
@@ -151,6 +172,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
     apps: ["arrowsterr"],
     job: "Gets you found on Google and in AI answers: keywords, content plan, rankings and AI visibility.",
     out: ["AI visibility tracked", "Content plan built for you", "Knows what to write next"],
+    rules: [WORK_CARDS.seo],
   },
   web: {
     key: "web",
@@ -171,6 +193,7 @@ export const AGENTS: Record<AgentKey, Agent> = {
       "Follow your design skills: match-the-brand before the first design, design-a-page for layouts, and review-the-design before you ask to publish.",
       "When the business has no site to build on, build one on our own site builder with build-on-our-site and your site tools. Those changes are drafts that only the team sees on your Pages tab, so they need no OK. Put the site live only with publish_site after review-the-design. It waits for the owner's OK unless you are on autopilot. Say the site is live only when site_status says so.",
       "Never invent facts, prices, reviews or awards. Leave [fill in] where a fact is missing.",
+      WORK_CARDS.web,
     ],
   },
 };

@@ -1,8 +1,10 @@
 // The card tools every teammate has (src/lib/cards.ts): show_card, and the goal tools set_goal, set_plan,
 // update_step and log_progress (src/lib/goals.ts). They only shape the answer or the workspace's own goals, never
 // anything outside the app, so they need no approval:
-//   show_card    checks the card and shows it. A post or email preview must point at an approval this chat already
-//                saved, and shows that approval's own words, so Approve on the card approves exactly what is shown.
+//   show_card    checks the card and shows it. A preview (post, email, quote, doc, invite, ad change, page) must point
+//                at an approval this chat already saved for that kind of work, and shows the approval's own words where
+//                it has them, so Approve on the card approves exactly what is shown. AI visibility is read again from
+//                the SEO data. approvalCard builds a quote or doc preview straight from a new app approval.
 //   set_goal     a goal card the person starts (the browser saves the goal as them, through row level security).
 //   set_plan     a plan card the person starts with Go (the browser saves the steps).
 //   update_step  moves a step to running or done, live on the plan card.
@@ -13,11 +15,11 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import type { AgentTool, ToolContext, ToolResult } from "./agentLoop.ts";
 import type { Approval } from "./approvals.ts";
-import { emailWords, goalSentence, isDay, METRICS, NETWORKS, postWords, readCard, SHOW_KINDS, type Card, type CardKind, type Metric } from "./cards.ts";
+import { AD_NETWORKS, BILL_KINDS, DOC_PLACES, docWords, emailWords, goalSentence, isDay, LINK_NAMES, METRICS, NETWORKS, postWords, quoteWords, readCard, SHOW_KINDS, type Card, type CardKind, type DocPlace, type Metric } from "./cards.ts";
 import { appName, groupOf, isDirect, isToolkit } from "./composio/catalog.ts";
 import { applyReading, goalLine, METRIC_SOURCE, progressCard, type GoalRow, type StepRow } from "./goals.ts";
 import type { ToolSource } from "./toolRegistry.ts";
-import { AGENTS, workingAgents } from "./team.ts";
+import { AGENTS, workingAgents, type AgentKey } from "./team.ts";
 
 export type ApprovalFace = Pick<Approval, "id" | "thread_id" | "product" | "tool" | "status" | "input">;
 export type GoalPatch = Pick<GoalRow, "current" | "baseline" | "history" | "checked_at" | "status">;
@@ -53,7 +55,40 @@ export const CARD_RESULTS: Record<CardKind, string> = {
   goal: "The goal card is on screen. Stop here and wait for Start. The person can change the number and the date first.",
   plan: "The plan card is on screen. Stop here and wait for Go. The person's next message lists the steps they kept. Then start on step 1 and mark it with update_step.",
   progress: "The progress card is on screen.",
+  lead_list: "The leads are on screen. Don't list them again in words.",
+  quote_preview: "The quote preview is on screen. The owner approves or skips it there. Stop here and wait.",
+  doc_preview: "The doc preview is on screen. The owner can edit and approve it there. Stop here and wait.",
+  times: "The open times are on screen. Stop here and wait. The person's pick comes as their next message.",
+  meeting_notes: "The call notes are on screen. Don't repeat the to-dos in words.",
+  campaign_preview: "The campaign preview is on screen. The person can send a test and approve it there or on your Campaigns tab. Stop here and wait.",
+  ad_results: "The ad results are on screen. Don't list the numbers again; say what stands out in a sentence.",
+  visibility: "The AI visibility card is on screen. Say in a sentence what changed and what to do next.",
+  page_preview: "The page preview is on screen. The owner can publish it there. Stop here and wait.",
+  summary: "The summary is on screen. Don't repeat its rows; say the one thing that needs the owner most.",
 };
+
+/**
+ * Approval products of Archon's own site (sites/publish.ts SITE_PRODUCT) and the owner's WordPress site
+ * (wordpress/tools.ts WP_PRODUCT). Named here so the browser doesn't load those server files; tests check they match.
+ */
+export const PAGE_PRODUCTS = { site: "site", wordpress: "wordpress" } as const;
+
+const PERCENT = 100;
+/** AI visibility shows to one decimal place. */
+const TENTHS = 10;
+
+/** Which approvals each preview may point at, by the app and action that saved them. */
+export const FITS = {
+  email: (ap: ApprovalFace) => groupOf(ap.product) === "mail",
+  quote: (ap: ApprovalFace) => ap.product === "quickbooks" && QUOTE_TOOLS.includes(ap.tool),
+  doc: (ap: ApprovalFace) => (DOC_TOOLS as Record<string, readonly string[]>)[ap.product]?.includes(ap.tool) === true,
+  invite: (ap: ApprovalFace) => groupOf(ap.product) === "calendar" || groupOf(ap.product) === "mail",
+  ad: (ap: ApprovalFace) => ap.product === "metaads" || ap.product === "googleads",
+  page: (ap: ApprovalFace) => (ap.product === PAGE_PRODUCTS.site && ap.tool === "publish_site") || ap.product === PAGE_PRODUCTS.wordpress || groupOf(ap.product) === "website",
+} as const;
+const QUOTE_TOOLS: readonly string[] = ["QUICKBOOKS_CREATE_ESTIMATE", "QUICKBOOKS_CREATE_INVOICE"];
+/** The doc approvals a doc preview shows, by app. */
+export const DOC_TOOLS = { notion: ["NOTION_CREATE_NOTION_PAGE", "NOTION_ADD_MULTIPLE_PAGE_CONTENT"], googledrive: ["GOOGLEDRIVE_CREATE_FILE_FROM_TEXT"] } as const;
 
 const fail = (content: string): ToolResult => ({ content, isError: true });
 const why = (e: unknown) => String((e as Error)?.message ?? e).slice(0, 300);
@@ -70,7 +105,7 @@ const sendAction = { type: "object", properties: { label: s("The button's words.
 export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
   name: "show_card",
   description:
-    "Show an interactive card under your answer. Kinds: choices (questions with options to tap; their picks come back as the person's next message), quick_replies (2 to 4 short replies to tap), table (a list of items, up to 50 rows, with optional buttons that send a message), chart (numbers over time as a line or bars), connect (a Connect button for an app that isn't connected), post_preview (social posts as the network shows them, linked to their approvals), email_preview (an email linked to its approval). Only fill the fields the kind uses. Text is plain words, no Markdown or HTML.",
+    "Show an interactive card under your answer. Kinds: choices (questions with options to tap; their picks come back as the person's next message), quick_replies (2 to 4 short replies to tap), table (a list of items, up to 50 rows, with optional buttons that send a message), chart (numbers over time as a line or bars), connect (a Connect button for an app that isn't connected), post_preview (social posts as the network shows them, linked to their approvals), email_preview (an email linked to its approval), lead_list (leads with why each fits and the next step), quote_preview (a QuickBooks quote or invoice linked to its approval), doc_preview (a Notion or Google Drive page linked to its approval), times (open times to tap), meeting_notes (a call's summary and to-dos), ad_results (ad campaigns' spend and results), visibility (AI visibility from your SEO data), page_preview (a live view of a page before it is published), summary (the morning summary, a row per item). Only fill the fields the kind uses. Text is plain words, no Markdown or HTML.",
   input_schema: {
     type: "object",
     properties: {
@@ -96,11 +131,28 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
       columns: strings("table: the column names, up to 8."),
       rows: {
         type: "array",
-        description: "table: up to 50 rows. Each has one cell per column. Numbers as numbers.",
+        description:
+          "table: up to 50 rows, each with cells (one per column, numbers as numbers) and an optional action. ad_results: up to 10 campaigns, each with campaign, network, spend, clicks, results, optional result_label, cost_per_result, trend, approval_id (a saved pause or budget change) and actions. summary: up to 8 rows, each with label, value, optional detail, and an action (sends a message) or a link (a page of the app).",
         items: {
           type: "object",
-          properties: { cells: { type: "array", items: { type: ["string", "number"] } }, action: { ...sendAction, description: "Optional. A button on the row that sends a message, like 'Draft email'." } },
-          required: ["cells"],
+          properties: {
+            cells: { type: "array", items: { type: ["string", "number"] } },
+            action: { ...sendAction, description: "table and summary: optional. A button on the row that sends a message, like 'Draft email'." },
+            campaign: s("ad_results: the campaign's name."),
+            network: { type: "string", enum: [...AD_NETWORKS], description: "ad_results: meta or google." },
+            spend: { type: "number", description: "ad_results: money spent in the period." },
+            clicks: { type: "integer" },
+            results: { type: "integer", description: "ad_results: leads, sales or other results." },
+            result_label: s("ad_results: optional, what a result is, like 'leads'."),
+            cost_per_result: { type: "number", description: "ad_results: optional. Worked out from spend and results when left out." },
+            trend: { type: "array", items: { type: "number" }, description: "ad_results: optional, results per day or week, oldest first." },
+            approval_id: { type: "integer", description: "ad_results: optional. The approval of a pause or budget change you saved for this campaign." },
+            actions: { type: "array", items: sendAction, description: "ad_results: optional, up to 2 buttons that send a message, like 'Pause it'." },
+            label: s("summary: the row's name, like 'Approvals waiting'."),
+            value: s("summary: the number or short answer, like '3'."),
+            detail: s("summary: optional, a few words more."),
+            link: { type: "string", enum: [...LINK_NAMES], description: "summary: optional, a page of the app to open." },
+          },
         },
       },
       actions: { type: "array", items: sendAction, description: "table: optional, up to 3 buttons under the table. Each sends a message." },
@@ -126,10 +178,58 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
           required: ["network", "text"],
         },
       },
-      approval_id: { type: "integer", description: "email_preview: the approval number the save returned." },
+      approval_id: { type: "integer", description: "email_preview, quote_preview, doc_preview, times (the invite) and page_preview: the approval number the save returned." },
       to: s("email_preview: who it goes to."),
       subject: s("email_preview: the subject line."),
-      body: s("email_preview: the email's words."),
+      body: s("email_preview: the email's words. doc_preview: the page's words, plain text."),
+      leads: {
+        type: "array",
+        description: "lead_list: up to 10 leads.",
+        items: {
+          type: "object",
+          properties: {
+            lead_id: s("Optional. The lead's id from save_lead or find_leads."),
+            name: s("The person's name."),
+            role: s("Optional. Their job, like 'Owner'."),
+            company: s("Optional. Their business."),
+            why: s("Why they fit, in one sentence."),
+            next: s("Optional. The next step, like 'Email Tuesday'."),
+            approval_id: { type: "integer", description: "Optional. The approval of the email to them you saved." },
+          },
+          required: ["name", "why"],
+        },
+      },
+      doc: { type: "string", enum: [...BILL_KINDS], description: "quote_preview: quote or invoice." },
+      customer: s("quote_preview: who it is for."),
+      lines: {
+        type: "array",
+        description: "quote_preview: up to 20 line items.",
+        items: { type: "object", properties: { item: s("What it is."), qty: { type: "number" }, price: { type: "number", description: "Price for one." }, amount: { type: "number", description: "Optional. qty times price." } }, required: ["item", "price"] },
+      },
+      total: { type: "number", description: "quote_preview: optional. Worked out from the lines when left out." },
+      currency: s("quote_preview and ad_results: optional, like USD."),
+      due: s("quote_preview: optional due or expiry date, YYYY-MM-DD."),
+      doc_title: s("doc_preview: the page's title."),
+      place: { type: "string", enum: [...DOC_PLACES], description: "doc_preview: where it goes, notion or googledrive." },
+      zone: s("times: the time zone the times are in, like 'America/Chicago' or 'Central Time'."),
+      slots: strings("times: 1 to 12 open times, like 'Tue Jan 12, 10:00 AM'. Tapping one sends 'Book <time>'."),
+      call_title: s("meeting_notes: the call's title."),
+      date: s("meeting_notes: the call's date, YYYY-MM-DD."),
+      summary: s("meeting_notes: a short summary, plain text."),
+      todos: {
+        type: "array",
+        description: "meeting_notes: up to 15 to-dos, only ones said on the call.",
+        items: { type: "object", properties: { text: s("The to-do."), who: s("Optional. Who does it."), due: s("Optional. YYYY-MM-DD.") }, required: ["text"] },
+      },
+      score: { type: "number", description: "visibility: the share of AI answers that name the business, 0 to 100. It is read again from your SEO data." },
+      change: { type: "number", description: "visibility: optional, points up or down since the last period." },
+      period: s("visibility: optional, like 'last 30 days'."),
+      trend: { type: "array", items: { type: "number" }, description: "visibility: optional, the score over time, oldest first." },
+      competitors: { type: "array", description: "visibility: optional, up to 5.", items: { type: "object", properties: { name: s("The competitor."), score: { type: "number" } }, required: ["name", "score"] } },
+      page_title: s("page_preview: the page's title."),
+      changed: s("page_preview: what changed, in a sentence or two."),
+      path: s("page_preview: for a site on our own site builder, the page's path, like / or /about."),
+      url: s("page_preview: for Framer, Webflow, Shopify or WordPress.com, the preview link the site builder returned."),
     },
     required: ["kind"],
   },
@@ -213,6 +313,55 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
   };
   const shown = (card: Card, extra = ""): ToolResult => ({ content: [CARD_RESULTS[card.kind], extra].filter(Boolean).join(" "), cards: [card] });
 
+  /** The approval, when it was saved in this chat and is the right kind; else why not. */
+  const own = async (id: number, c: ToolContext, path: string, fits: (ap: ApprovalFace) => boolean, what: string): Promise<ApprovalFace | string> => {
+    const ap = await deps.approval(c.workspace.id, id);
+    if (!ap || ap.thread_id !== c.threadId) return `${path}approval #${id} isn't one saved in this chat.`;
+    return fits(ap) ? ap : `${path}approval #${id} isn't ${what}.`;
+  };
+  /** Every approval in the list is one saved in this chat for this kind of work; else why not. */
+  const allOwn = async (ids: (number | null)[], c: ToolContext, fits: (ap: ApprovalFace) => boolean, what: string, at: (i: number) => string) => {
+    const found = await Promise.all(ids.map((id, i) => (id === null ? null : own(id, c, at(i), fits, what))));
+    return found.find((x): x is string => typeof x === "string") ?? null;
+  };
+  type Check<K extends Card["kind"]> = (card: Extract<Card, { kind: K }>, c: ToolContext) => Promise<Card | string>;
+  /**
+   * The work cards' approvals and numbers: each approval must be one saved in this chat for that kind of work, and a
+   * quote or doc shows the approval's own words, so Approve approves what is shown. AI visibility is read again from
+   * the SEO data. Each returns the card to show, or why it can't be shown.
+   */
+  const WORK_CHECKS: { [K in Card["kind"]]?: Check<K> } = {
+    lead_list: async (card, c) => (await allOwn(card.leads.map((l) => l.approval_id), c, FITS.email, "an email", (i) => `leads[${i}]: `)) ?? card,
+    ad_results: async (card, c) => (await allOwn(card.rows.map((r) => r.approval_id), c, FITS.ad, "a change to an ad campaign", (i) => `rows[${i}]: `)) ?? card,
+    times: async (card, c) => (await allOwn([card.approval_id], c, FITS.invite, "an invite", () => "")) ?? card,
+    page_preview: async (card, c) => (await allOwn([card.approval_id], c, FITS.page, "a change to the website", () => "")) ?? card,
+    quote_preview: async (card, c) => {
+      if (card.approval_id === null) return card;
+      const ap = await own(card.approval_id, c, "", FITS.quote, "a QuickBooks quote or invoice");
+      if (typeof ap === "string") return ap;
+      const doc = ap.tool === "QUICKBOOKS_CREATE_INVOICE" ? "invoice" : "quote";
+      const w = quoteWords(ap.input);
+      if (!w) return { ...card, doc };
+      return { ...card, doc, customer: w.customer ?? card.customer, lines: w.lines, total: w.total ?? w.lines.reduce((t, l) => t + l.amount, 0), due: w.due ?? card.due, currency: w.currency ?? card.currency };
+    },
+    doc_preview: async (card, c) => {
+      if (card.approval_id === null) return card;
+      const ap = await own(card.approval_id, c, "", FITS.doc, "a Notion or Google Drive page");
+      if (typeof ap === "string") return ap;
+      const w = docWords(ap.input);
+      return { ...card, place: ap.product as DocPlace, doc_title: w.title ?? card.doc_title, body: w.body ?? card.body };
+    },
+    visibility: async (card, c) => {
+      const read = await deps.reading(c.workspace.id, "ai_visibility").catch(() => null);
+      if (read === null) return "AI visibility couldn't be read from your SEO data right now. Answer in words, with only numbers your SEO tools gave.";
+      return { ...card, score: Math.round(Math.max(0, Math.min(PERCENT, read)) * TENTHS) / TENTHS };
+    },
+  };
+  const checkWork = (card: Card, c: ToolContext): Promise<Card | string> => {
+    const check = WORK_CHECKS[card.kind] as Check<Card["kind"]> | undefined;
+    return check ? check(card as never, c) : Promise.resolve(card);
+  };
+
   const tool = (definition: Anthropic.Beta.BetaTool, label: string, run: (input: Record<string, unknown>, c: ToolContext) => Promise<ToolResult>): AgentTool => ({ definition, label, quiet: true, run: guard(run) });
 
   return [
@@ -241,8 +390,10 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
         const w = emailWords(ap.input);
         Object.assign(card, { to: w.to ?? card.to, subject: w.subject ?? card.subject, body: w.body ?? card.body });
       }
+      const work = await checkWork(card, c);
+      if (typeof work === "string") return fail(`The card wasn't shown. ${work}`);
       // Checked again, so text taken from an approval keeps every rule a card's text follows.
-      const again = readCard(card, c.agent);
+      const again = readCard(work, c.agent);
       return again.ok ? shown(again.card) : fail(`The card wasn't shown. ${again.error}.`);
     }),
 
@@ -304,3 +455,25 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
   ];
 }
 
+
+/**
+ * The preview card for an app approval that has one: a QuickBooks quote or invoice, or a Notion or Google Drive page,
+ * built from the approval's own details, so app_action shows it right away with a real approval number. Null for any
+ * other action, or when the details don't read as one.
+ */
+export function approvalCard(ap: Pick<ApprovalFace, "id" | "product" | "tool" | "input">, agent: AgentKey): Card | null {
+  const face = { ...ap, thread_id: null, status: "pending" } as ApprovalFace;
+  if (FITS.quote(face)) {
+    const w = quoteWords(ap.input);
+    if (!w) return null;
+    const r = readCard({ kind: "quote_preview", approval_id: ap.id, doc: ap.tool === "QUICKBOOKS_CREATE_INVOICE" ? "invoice" : "quote", customer: w.customer ?? "Your customer", lines: w.lines, total: w.total ?? undefined, currency: w.currency ?? undefined, due: w.due ?? undefined }, agent);
+    return r.ok ? r.card : null;
+  }
+  if (FITS.doc(face)) {
+    const w = docWords(ap.input);
+    if (!w.title || !w.body) return null;
+    const r = readCard({ kind: "doc_preview", approval_id: ap.id, doc_title: w.title, place: ap.product, body: w.body }, agent);
+    return r.ok ? r.card : null;
+  }
+  return null;
+}

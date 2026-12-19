@@ -175,13 +175,15 @@ test("card text stays plain text: HTML is kept as words, control and direction c
 });
 
 test("the card screens never put text in as HTML, and approve buttons only go through the approvals route", () => {
-  const src = readFileSync(new URL("../src/components/Cards.tsx", import.meta.url), "utf8");
+  const src = ["Cards.tsx", "cardParts.tsx", "WorkCards.tsx"].map((f) => readFileSync(new URL(`../src/components/${f}`, import.meta.url), "utf8")).join("\n");
   assert.doesNotMatch(src, /dangerouslySetInnerHTML|innerHTML|insertAdjacentHTML|outerHTML/);
   assert.doesNotMatch(src, /\bfetch\(/, "no direct calls: callApi to our own routes only");
   assert.doesNotMatch(src, /capybaroar|create_posts|\/api\/mcp|composio\.dev/i, "a card never posts or sends by itself");
   assert.match(src, /approvalRequest\(/);
   const routes = [...src.matchAll(/callApi<[^>]*>\(\s*sb,\s*("[^"]+"|req\.path)/g)].map((m) => m[1]);
   assert.deepEqual([...new Set(routes)].sort(), ['"/api/apps/connect"', '"/api/apps/wordpress"', "req.path"].sort());
+  // req.path only ever comes from approvalRequest or campaignRequest.
+  for (const m of src.matchAll(/const req = (\w+)\(/g)) assert.ok(["approvalRequest", "campaignRequest"].includes(m[1]), m[1]);
   assert.deepEqual(approvalRequest("ws-1", 7, "approve", { posts: [{ text: "x" }] }), { path: "/api/approvals/7", body: { workspaceId: "ws-1", action: "approve", input: { posts: [{ text: "x" }] } } });
   assert.deepEqual(approvalRequest("ws-1", 7, "deny", { posts: [] }), { path: "/api/approvals/7", body: { workspaceId: "ws-1", action: "deny" } }, "a skip never sends details");
   assert.deepEqual(approvalRequest("ws-1", 7, "approve"), { path: "/api/approvals/7", body: { workspaceId: "ws-1", action: "approve" } });

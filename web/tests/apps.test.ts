@@ -995,6 +995,13 @@ test("more apps on the team: Leo's ad change and Midas's invoice wait for the ow
   const inv = await run(midas.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_INVOICE", arguments: { customer_id: "5", lines: [{ amount: "120.00" }] } }, ctx("sales"));
   assert.ok(inv.approval);
   assert.equal(s.approvals.at(-1)!.title, "Make an invoice in QuickBooks");
+  assert.equal(inv.cards, undefined, "no words for its lines: no preview card");
+  // A quote with its lines shows as a quote preview tied to its approval.
+  const quote = await run(midas.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_ESTIMATE", arguments: { customer_id: "5", lines: [{ Amount: 900, Description: "New roof", DetailType: "SalesItemLineDetail", SalesItemLineDetail: { Qty: 1, UnitPrice: 900 } }] } }, ctx("sales"));
+  const qc = quote.cards?.[0];
+  assert.equal(qc?.kind, "quote_preview");
+  if (qc?.kind === "quote_preview") assert.deepEqual([qc.approval_id, qc.customer, qc.total], [quote.approval!.id, "Your customer", 900]);
+  assert.match(quote.content, /quote preview is on screen/);
   // Cleo and Irene get their own apps; Theseus none.
   assert.deepEqual(enumOf((await s.source(ctx("forms"))).tools), ["asana", "trello", "linear"]);
   assert.deepEqual(enumOf((await s.source(ctx("support"))).tools), ["notion", "googledrive"]);

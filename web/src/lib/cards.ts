@@ -7,9 +7,11 @@
 // Every card is plain data. Text is kept as text: no HTML, no Markdown, control and direction characters removed,
 // and React escapes it on screen. Internal product names never reach the person (hideNames).
 //
-// Buttons on cards can only do two things: send a message as the person (choices, quick replies, row actions), or
-// decide an approval the tool call already saved (post and email previews), through POST /api/approvals/:id like the
-// Approvals page. Nothing on a card posts, sends or changes anything by itself.
+// Buttons on cards can only do three things: send a message as the person (choices, quick replies, row actions), open a
+// page of the app (CARD_LINKS), or decide something a tool already saved for the owner: an approval (post, email,
+// quote, doc, invite, ad change and page previews) through POST /api/approvals/:id like the Approvals page, or a
+// campaign draft through its Campaigns tab route (campaignRequest). Nothing on a card posts, sends or changes anything
+// by itself. A page preview frames only our own renderer's output or a site builder's preview host (previewUrl).
 // Pure and shared with the browser.
 
 import { setPath } from "./approvals.ts";
@@ -40,10 +42,15 @@ export const namesInternal = (text: string) => SWAP.some(([re]) => new RegExp(re
 
 // ─────────────── the cards ───────────────
 
-export const CARD_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "post_preview", "email_preview", "goal", "plan", "progress"] as const;
+/** Kinds that show one teammate's work: leads, a quote, a doc, open times, call notes, a campaign, ads, AI visibility, a page, the morning summary. */
+export const WORK_KINDS = ["lead_list", "quote_preview", "doc_preview", "times", "meeting_notes", "campaign_preview", "ad_results", "visibility", "page_preview", "summary"] as const;
+export const CARD_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "post_preview", "email_preview", "goal", "plan", "progress", ...WORK_KINDS] as const;
 export type CardKind = (typeof CARD_KINDS)[number];
-/** Kinds the show_card tool makes. Goal, plan and progress come from set_goal, set_plan and log_progress. */
-export const SHOW_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "post_preview", "email_preview"] as const;
+/**
+ * Kinds the show_card tool makes. Goal, plan and progress come from set_goal, set_plan and log_progress. A campaign
+ * preview comes only from save_campaign, so it always points at a real draft.
+ */
+export const SHOW_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "post_preview", "email_preview", ...WORK_KINDS.filter((k) => k !== "campaign_preview")] as const;
 export type ShowKind = (typeof SHOW_KINDS)[number];
 
 export const NETWORKS = ["linkedin", "instagram", "facebook", "x"] as const;
@@ -74,7 +81,51 @@ export type EmailPreviewCard = Base & { kind: "email_preview"; approval_id: numb
 export type GoalCard = Base & { kind: "goal"; metric: Metric; lead: string; target: number; unit: string; due: string; step: number };
 export type PlanCard = Base & { kind: "plan"; steps: PlanStep[]; go: string };
 export type ProgressCard = Base & { kind: "progress"; goal_id: string; lead: string; target: number; unit: string; due: string; start: string; current: number; points: Point[]; status: GoalStatus };
-export type Card = ChoicesCard | QuickRepliesCard | TableCard | ChartCard | ConnectCard | PostPreviewCard | EmailPreviewCard | GoalCard | PlanCard | ProgressCard;
+
+/** Pages of the app a card may link to, by name. Cards never link anywhere else. */
+export const CARD_LINKS = {
+  approvals: "/approvals",
+  meetings: "/meetings",
+  leads: "/team/sales",
+  campaigns: "/team/email",
+  pages: "/team/web",
+  visibility: "/team/seo",
+  posts: "/team/social",
+  calendar: "/team/forms",
+  inbox: "/team/support",
+  goals: "/team/chief",
+} as const;
+export type CardLink = keyof typeof CARD_LINKS;
+export const LINK_NAMES = Object.keys(CARD_LINKS) as CardLink[];
+
+export type LeadItem = { lead_id: string | null; name: string; role: string | null; company: string | null; why: string; next: string | null; approval_id: number | null };
+export type QuoteLine = { item: string; qty: number; price: number; amount: number };
+export type TodoItem = { text: string; who: string | null; due: string | null };
+export type AdRow = { campaign: string; network: AdNetwork; spend: number; clicks: number; results: number; result_label: string | null; cost_per_result: number | null; trend: number[]; approval_id: number | null; actions: SendAction[] };
+export type Competitor = { name: string; score: number };
+export type SummaryRow = { label: string; value: string; detail: string | null; action: SendAction | null; link: CardLink | null };
+
+export const AD_NETWORKS = ["meta", "google"] as const;
+export type AdNetwork = (typeof AD_NETWORKS)[number];
+export const AD_NETWORK_NAME: Record<AdNetwork, string> = { meta: "Meta Ads", google: "Google Ads" };
+export const DOC_PLACES = ["notion", "googledrive"] as const;
+export type DocPlace = (typeof DOC_PLACES)[number];
+export const DOC_PLACE_NAME: Record<DocPlace, string> = { notion: "Notion", googledrive: "Google Drive" };
+export const BILL_KINDS = ["quote", "invoice"] as const;
+export type BillKind = (typeof BILL_KINDS)[number];
+
+export type LeadListCard = Base & { kind: "lead_list"; leads: LeadItem[] };
+export type QuotePreviewCard = Base & { kind: "quote_preview"; approval_id: number | null; doc: BillKind; customer: string; lines: QuoteLine[]; total: number; currency: string; due: string | null };
+export type DocPreviewCard = Base & { kind: "doc_preview"; approval_id: number | null; doc_title: string; place: DocPlace; body: string };
+export type TimesCard = Base & { kind: "times"; zone: string; slots: string[]; approval_id: number | null };
+export type MeetingNotesCard = Base & { kind: "meeting_notes"; call_title: string; date: string; summary: string; todos: TodoItem[] };
+export type CampaignPreviewCard = Base & { kind: "campaign_preview"; campaign_id: string; subject: string; preview_text: string | null; body: string; list: string | null; people: number | null };
+export type AdResultsCard = Base & { kind: "ad_results"; currency: string; rows: AdRow[] };
+export type VisibilityCard = Base & { kind: "visibility"; score: number; change: number | null; period: string | null; trend: number[]; competitors: Competitor[] };
+export type PagePreviewCard = Base & { kind: "page_preview"; approval_id: number | null; page_title: string; changed: string; path: string | null; url: string | null };
+export type SummaryCard = Base & { kind: "summary"; rows: SummaryRow[] };
+export type WorkCard = LeadListCard | QuotePreviewCard | DocPreviewCard | TimesCard | MeetingNotesCard | CampaignPreviewCard | AdResultsCard | VisibilityCard | PagePreviewCard | SummaryCard;
+export type Card = ChoicesCard | QuickRepliesCard | TableCard | ChartCard | ConnectCard | PostPreviewCard | EmailPreviewCard | GoalCard | PlanCard | ProgressCard | WorkCard;
 
 export type GoalStatus = "on_track" | "needs_you" | "done";
 export const GOAL_STATUS_LABEL: Record<GoalStatus, string> = { on_track: "On track", needs_you: "Needs you", done: "Done" };
@@ -112,6 +163,36 @@ export const LIMITS = {
   lead: 60,
   unit: 30,
   maxTarget: 1_000_000_000,
+  leads: 10,
+  why: 240,
+  name: 120,
+  quoteLines: 20,
+  lineItem: 160,
+  maxMoney: 100_000_000,
+  maxQty: 1_000_000,
+  docTitle: 160,
+  docBody: 20_000,
+  slots: 12,
+  slot: 60,
+  zone: 60,
+  summary: 1500,
+  todos: 15,
+  todo: 200,
+  who: 60,
+  previewText: 160,
+  campaignBody: 20_000,
+  adRows: 10,
+  adActions: 2,
+  trend: 30,
+  maxCount: 1_000_000_000,
+  competitors: 5,
+  period: 40,
+  changed: 400,
+  path: 200,
+  url: 2000,
+  summaryRows: 8,
+  value: 40,
+  detail: 120,
 } as const;
 
 /** A card id: "c_" and 12 letters or digits. Goals and plans keep it (supabase/024_goals.sql). */
@@ -225,6 +306,82 @@ export const looksNumeric = (c: TableCell) => typeof c === "number" || /^[+-]?[$
 function sendAction(v: unknown, path: string): SendAction {
   const o = fields(v, path, ["label", "message"]);
   return { label: text(o.label, `${path}.label`, LIMITS.reply), message: text(o.message, `${path}.message`, LIMITS.message) };
+}
+
+
+// ─────────────── checks the work cards share ───────────────
+
+/** Percent scores run from 0 to 100. */
+const PERCENT = 100;
+/** Money to the cent. */
+const CENTS_PER_UNIT = 100;
+const cents = (n: number) => Math.round(n * CENTS_PER_UNIT) / CENTS_PER_UNIT;
+const money = (v: unknown, path: string) => num(v, path, { min: 0, max: LIMITS.maxMoney });
+const count = (v: unknown, path: string) => num(v, path, { min: 0, max: LIMITS.maxCount, int: true });
+const maybeNum = <T>(v: unknown, read: (x: unknown) => T): T | null => (v === undefined || v === null || v === "" ? null : read(v));
+const maybeList = (v: unknown, path: string, max: number) => (v === undefined || v === null ? [] : list(v, path, 0, max));
+
+// A currency code: three capital letters. Matches "USD" and "EUR"; not "us" or "USD1".
+// https://regex101.com/?flavor=javascript&flags=&regex=%5E%5BA-Z%5D%7B3%7D%24&testString=USD
+const CURRENCY = /^[A-Z]{3}$/;
+function currency(v: unknown, path: string): string {
+  if (v === undefined || v === null || v === "") return "USD";
+  const c = typeof v === "string" ? v.trim().toUpperCase() : "";
+  if (!CURRENCY.test(c)) bad(path, "must be a 3 letter currency code, like USD");
+  return c;
+}
+
+// A database id. Matches "0b8e5c3a-1f2d-4e5f-8a9b-0c1d2e3f4a5b"; not "42" or "0b8e5c3a1f2d".
+// https://regex101.com/?flavor=javascript&flags=i&regex=%5E%5B0-9a-f%5D%7B8%7D-%5B0-9a-f%5D%7B4%7D-%5B0-9a-f%5D%7B4%7D-%5B0-9a-f%5D%7B4%7D-%5B0-9a-f%5D%7B12%7D%24&testString=0b8e5c3a-1f2d-4e5f-8a9b-0c1d2e3f4a5b
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+function uuid(v: unknown, path: string): string {
+  const s = typeof v === "string" ? v.trim().toLowerCase() : "";
+  if (!UUID_RE.test(s)) bad(path, "must be the id the tool returned");
+  return s;
+}
+const maybeUuid = (v: unknown, path: string) => (v === undefined || v === null || v === "" ? null : uuid(v, path));
+
+/** Site builders' own preview hosts. A page preview frames only these, or our own site renderer. */
+export const PREVIEW_HOSTS = ["framer.app", "framer.website", "webflow.io", "myshopify.com", "wordpress.com"] as const;
+
+/** The address when it is a site builder's https preview page, else null. No other host, port or sign-in. */
+export function previewUrl(v: unknown): string | null {
+  if (typeof v !== "string" || v.length > LIMITS.url) return null;
+  let u: URL;
+  try {
+    u = new URL(v.trim());
+  } catch {
+    return null;
+  }
+  if (u.protocol !== "https:" || u.username || u.password || u.port) return null;
+  const host = u.hostname.toLowerCase();
+  return PREVIEW_HOSTS.some((h) => host.endsWith(`.${h}`)) ? u.toString() : null;
+}
+
+// A page's path on our own site builder. Matches "/", "/about" and "/teeth-whitening"; not "about" or "/About".
+// https://regex101.com/?flavor=javascript&flags=&regex=%5E%5C%2F%5Ba-z0-9%5C-%2F%5D%2A%24&testString=%2Fteeth-whitening
+const SITE_PATH = /^\/[a-z0-9\-/]*$/;
+function sitePath(v: unknown, path: string): string {
+  const s = typeof v === "string" ? v.trim().toLowerCase() : "";
+  if (!SITE_PATH.test(s) || s.length > LIMITS.path || s.includes("//")) bad(path, "must be a page's path on the site, like / or /about");
+  return s;
+}
+
+const link = (v: unknown, path: string): CardLink | null => (v === undefined || v === null || v === "" ? null : oneOf(v, path, LINK_NAMES));
+
+/** A short list of numbers for a small trend line. */
+const trend = (v: unknown, path: string) => maybeList(v, path, LIMITS.trend).map((x, i) => num(x, `${path}[${i}]`, { min: -LIMITS.maxMoney, max: LIMITS.maxMoney }));
+
+/** Cost per result: the one given, or spend over results when there are results. */
+export const costPer = (spend: number, results: number, given: number | null) => given ?? (results > 0 ? cents(spend / results) : null);
+
+/** A quote's line: amount is qty times price unless given. */
+function quoteLine(v: unknown, path: string): QuoteLine {
+  const f = fields(v, path, ["item", "qty", "price", "amount"]);
+  const qty = f.qty === undefined || f.qty === null ? 1 : num(f.qty, `${path}.qty`, { min: 0, max: LIMITS.maxQty });
+  const price = money(f.price ?? f.amount, `${path}.price`);
+  const amount = f.amount === undefined || f.amount === null ? cents(qty * price) : money(f.amount, `${path}.amount`);
+  return { item: text(f.item, `${path}.item`, LIMITS.lineItem), qty, price, amount };
 }
 
 // One reader per kind. Each gets the card's fields (without kind) and returns the card's own part.
@@ -360,6 +517,155 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
       status: o.status === undefined ? "on_track" : oneOf(o.status, "status", ["on_track", "needs_you", "done"] as const),
     }),
   },
+  lead_list: {
+    fields: ["leads"],
+    read: (o) => ({
+      kind: "lead_list",
+      leads: list(o.leads, "leads", 1, LIMITS.leads).map((x, i) => {
+        const p = `leads[${i}]`;
+        const f = fields(x, p, ["lead_id", "name", "role", "company", "why", "next", "approval_id"]);
+        return {
+          lead_id: maybeUuid(f.lead_id, `${p}.lead_id`),
+          name: text(f.name, `${p}.name`, LIMITS.name),
+          role: maybeText(f.role, `${p}.role`, LIMITS.name),
+          company: maybeText(f.company, `${p}.company`, LIMITS.name),
+          why: text(f.why, `${p}.why`, LIMITS.why),
+          next: maybeText(f.next, `${p}.next`, LIMITS.why),
+          approval_id: approvalRef(f.approval_id, `${p}.approval_id`),
+        };
+      }),
+    }),
+  },
+  quote_preview: {
+    fields: ["approval_id", "doc", "customer", "lines", "total", "currency", "due"],
+    read: (o) => {
+      const lines = list(o.lines, "lines", 1, LIMITS.quoteLines).map((x, i) => quoteLine(x, `lines[${i}]`));
+      const sum = cents(lines.reduce((t, l) => t + l.amount, 0));
+      return {
+        kind: "quote_preview",
+        approval_id: approvalRef(o.approval_id, "approval_id"),
+        doc: o.doc === undefined ? "quote" : oneOf(o.doc, "doc", BILL_KINDS),
+        customer: text(o.customer, "customer", LIMITS.name),
+        lines,
+        total: o.total === undefined || o.total === null ? sum : money(o.total, "total"),
+        currency: currency(o.currency, "currency"),
+        due: o.due === undefined || o.due === null || o.due === "" ? null : day(o.due, "due"),
+      };
+    },
+  },
+  doc_preview: {
+    fields: ["approval_id", "doc_title", "place", "body"],
+    read: (o) => ({
+      kind: "doc_preview",
+      approval_id: approvalRef(o.approval_id, "approval_id"),
+      doc_title: text(o.doc_title, "doc_title", LIMITS.docTitle),
+      place: oneOf(o.place, "place", DOC_PLACES),
+      body: text(o.body, "body", LIMITS.docBody, { lines: true }),
+    }),
+  },
+  times: {
+    fields: ["zone", "slots", "approval_id"],
+    read: (o) => ({
+      kind: "times",
+      zone: text(o.zone, "zone", LIMITS.zone),
+      slots: uniq(list(o.slots, "slots", 1, LIMITS.slots).map((x, i) => text(x, `slots[${i}]`, LIMITS.slot)), "slots"),
+      approval_id: approvalRef(o.approval_id, "approval_id"),
+    }),
+  },
+  meeting_notes: {
+    fields: ["call_title", "date", "summary", "todos"],
+    read: (o) => ({
+      kind: "meeting_notes",
+      call_title: text(o.call_title, "call_title", LIMITS.docTitle),
+      date: day(o.date, "date"),
+      summary: text(o.summary, "summary", LIMITS.summary, { lines: true }),
+      todos: maybeList(o.todos, "todos", LIMITS.todos).map((x, i) => {
+        const p = `todos[${i}]`;
+        const f = fields(x, p, ["text", "who", "due"]);
+        return { text: text(f.text, `${p}.text`, LIMITS.todo), who: maybeText(f.who, `${p}.who`, LIMITS.who), due: f.due === undefined || f.due === null || f.due === "" ? null : day(f.due, `${p}.due`) };
+      }),
+    }),
+  },
+  campaign_preview: {
+    fields: ["campaign_id", "subject", "preview_text", "body", "list", "people"],
+    read: (o) => ({
+      kind: "campaign_preview",
+      campaign_id: uuid(o.campaign_id, "campaign_id"),
+      subject: text(o.subject, "subject", LIMITS.subject),
+      preview_text: maybeText(o.preview_text, "preview_text", LIMITS.previewText),
+      body: text(o.body, "body", LIMITS.campaignBody, { lines: true }),
+      list: maybeText(o.list, "list", LIMITS.name),
+      people: maybeNum(o.people, (x) => count(x, "people")),
+    }),
+  },
+  ad_results: {
+    fields: ["currency", "rows"],
+    read: (o) => ({
+      kind: "ad_results",
+      currency: currency(o.currency, "currency"),
+      rows: list(o.rows, "rows", 1, LIMITS.adRows).map((x, i) => {
+        const p = `rows[${i}]`;
+        const f = fields(x, p, ["campaign", "network", "spend", "clicks", "results", "result_label", "cost_per_result", "trend", "approval_id", "actions"]);
+        const spend = money(f.spend, `${p}.spend`);
+        const results = count(f.results ?? 0, `${p}.results`);
+        return {
+          campaign: text(f.campaign, `${p}.campaign`, LIMITS.name),
+          network: oneOf(f.network, `${p}.network`, AD_NETWORKS),
+          spend,
+          clicks: count(f.clicks ?? 0, `${p}.clicks`),
+          results,
+          result_label: maybeText(f.result_label, `${p}.result_label`, LIMITS.unit),
+          cost_per_result: costPer(spend, results, maybeNum(f.cost_per_result, (v) => money(v, `${p}.cost_per_result`))),
+          trend: trend(f.trend, `${p}.trend`),
+          approval_id: approvalRef(f.approval_id, `${p}.approval_id`),
+          actions: maybeList(f.actions, `${p}.actions`, LIMITS.adActions).map((a, j) => sendAction(a, `${p}.actions[${j}]`)),
+        };
+      }),
+    }),
+  },
+  visibility: {
+    fields: ["score", "change", "period", "trend", "competitors"],
+    read: (o) => ({
+      kind: "visibility",
+      score: num(o.score, "score", { min: 0, max: PERCENT }),
+      change: maybeNum(o.change, (v) => num(v, "change", { min: -PERCENT, max: PERCENT })),
+      period: maybeText(o.period, "period", LIMITS.period),
+      trend: trend(o.trend, "trend").map((v) => Math.max(0, Math.min(PERCENT, v))),
+      competitors: maybeList(o.competitors, "competitors", LIMITS.competitors).map((x, i) => {
+        const f = fields(x, `competitors[${i}]`, ["name", "score"]);
+        return { name: text(f.name, `competitors[${i}].name`, LIMITS.name), score: num(f.score, `competitors[${i}].score`, { min: 0, max: PERCENT }) };
+      }),
+    }),
+  },
+  page_preview: {
+    fields: ["approval_id", "page_title", "changed", "path", "url"],
+    read: (o) => {
+      const path = o.path === undefined || o.path === null || o.path === "" ? null : sitePath(o.path, "path");
+      const given = o.url === undefined || o.url === null || o.url === "" ? null : o.url;
+      const url = given === null ? null : previewUrl(given);
+      if (given !== null && !url) bad("url", `must be an https preview link on ${PREVIEW_HOSTS.join(", ")}. For a page on our own site builder, give path instead`);
+      if (path === null && url === null) bad("page_preview", "needs path (a page on our own site builder) or url (the site builder's preview link)");
+      if (path !== null && url !== null) bad("page_preview", "give path or url, not both");
+      return { kind: "page_preview", approval_id: approvalRef(o.approval_id, "approval_id"), page_title: text(o.page_title, "page_title", LIMITS.title), changed: text(o.changed, "changed", LIMITS.changed, { lines: true }), path, url };
+    },
+  },
+  summary: {
+    fields: ["rows"],
+    read: (o) => ({
+      kind: "summary",
+      rows: list(o.rows, "rows", 1, LIMITS.summaryRows).map((x, i) => {
+        const p = `rows[${i}]`;
+        const f = fields(x, p, ["label", "value", "detail", "action", "link"]);
+        return {
+          label: text(f.label, `${p}.label`, LIMITS.option),
+          value: text(f.value, `${p}.value`, LIMITS.value),
+          detail: maybeText(f.detail, `${p}.detail`, LIMITS.detail),
+          action: f.action ? sendAction(f.action, `${p}.action`) : null,
+          link: link(f.link, `${p}.link`),
+        };
+      }),
+    }),
+  },
 };
 
 /** The fields a kind takes, besides kind, id, title and note. */
@@ -490,6 +796,97 @@ export function emailInputWith(input: Record<string, unknown>, e: { to: string; 
   return next;
 }
 
+
+// ─────────────── quotes and docs saved for approval ───────────────
+
+const pick = (o: Record<string, unknown> | null | undefined, keys: string[]): unknown => (o ? keys.map((k) => o[k]).find((v) => v !== undefined && v !== null && v !== "") : undefined);
+const asObj = (v: unknown): Record<string, unknown> | null => (isObj(v) ? v : null);
+const asNum = (v: unknown): number | null => {
+  const n = typeof v === "string" ? Number(v) : v;
+  return typeof n === "number" && Number.isFinite(n) ? n : null;
+};
+const asText = (v: unknown): string | null => {
+  if (typeof v === "number") return String(v);
+  return typeof v === "string" && v.trim() ? v.trim() : null;
+};
+
+/**
+ * A QuickBooks quote or invoice approval's customer, lines, total and due date, from QuickBooks's own fields
+ * (CustomerRef, Line with SalesItemLineDetail, DueDate) or plain ones (customer, line_items, due_date). Null without
+ * lines, so the card keeps what the teammate gave.
+ */
+export function quoteWords(input: Record<string, unknown> | null | undefined): { customer: string | null; lines: QuoteLine[]; total: number | null; due: string | null; currency: string | null } | null {
+  const raw = pick(input, ["Line", "line_items", "lines", "items"]);
+  if (!Array.isArray(raw)) return null;
+  const lines = raw.filter(isObj).flatMap((l): QuoteLine[] => {
+    const detail = asObj(pick(l, ["SalesItemLineDetail", "sales_item_line_detail"]));
+    const qty = asNum(pick(l, ["Qty", "qty", "quantity"])) ?? asNum(pick(detail, ["Qty", "qty"])) ?? 1;
+    const price = asNum(pick(l, ["UnitPrice", "unit_price", "price", "rate"])) ?? asNum(pick(detail, ["UnitPrice", "unit_price"]));
+    const amount = asNum(pick(l, ["Amount", "amount"])) ?? (price === null ? null : qty * price);
+    const item = asText(pick(l, ["Description", "description", "item", "name"])) ?? asText(pick(asObj(pick(detail, ["ItemRef", "item_ref"])), ["name", "value"]));
+    if (amount === null || !item) return [];
+    return [{ item, qty, price: price ?? (qty ? amount / qty : amount), amount: cents(amount) }];
+  });
+  if (!lines.length) return null;
+  const customerRef = asObj(pick(input, ["CustomerRef", "customer_ref"]));
+  const due = asText(pick(input, ["DueDate", "due_date", "ExpirationDate", "expiration_date"]));
+  return {
+    customer: asText(pick(customerRef, ["name"])) ?? asText(pick(input, ["customer_name", "customer", "CustomerName"])),
+    lines,
+    total: asNum(pick(input, ["TotalAmt", "total", "total_amount"])),
+    due: due && isDay(due.slice(0, DAY_CHARS)) ? due.slice(0, DAY_CHARS) : null,
+    currency: asText(pick(asObj(pick(input, ["CurrencyRef", "currency_ref"])), ["value"])) ?? asText(pick(input, ["currency"])),
+  };
+}
+/** "2027-01-31" out of a longer date and time. */
+const DAY_CHARS = 10;
+
+const DOC_TITLE_KEYS = ["title", "file_name", "name"];
+const DOC_BODY_KEYS = ["markdown", "content", "text_content", "text", "body"];
+
+/** The words of Notion's content blocks ({ content } or { text } each), one block a line, or null. */
+const blockWords = (v: unknown): string | null => {
+  if (!Array.isArray(v)) return null;
+  const lines = v.filter(isObj).map((b) => asText(pick(b, ["content", "text"]))).filter((x): x is string => x !== null);
+  return lines.length ? lines.join("\n") : null;
+};
+
+/**
+ * A Notion page's or Google Drive document's title and words, from wherever the app's action keeps them (Notion's
+ * content_blocks too). Missing ones are null.
+ */
+export function docWords(input: Record<string, unknown> | null | undefined): { title: string | null; body: string | null } {
+  const at = (keys: string[]) => {
+    const k = input ? keys.find((x) => typeof input[x] === "string" && (input[x] as string).trim()) : undefined;
+    return k ? (input![k] as string) : null;
+  };
+  return { title: at(DOC_TITLE_KEYS), body: at(DOC_BODY_KEYS) ?? blockWords(input?.content_blocks) };
+}
+
+// ─────────────── campaigns ───────────────
+
+/**
+ * The request a campaign card makes: the same as the Campaigns tab's buttons. schedule approves the draft and sends it
+ * now from the owner's inbox; test sends it only to the signed-in person.
+ */
+export function campaignRequest(workspaceId: string, campaignId: string, action: "schedule" | "test"): { path: string; body: Record<string, unknown> } {
+  return { path: "/api/work/email", body: { workspaceId, action, campaignId } };
+}
+
+// ─────────────── what work cards send ───────────────
+
+/** Tapping an open time. */
+// Dots and spaces at the end. Matches the ". " in "Tue 10 AM. "; not the dot in "10.30".
+// https://regex101.com/?flavor=javascript&flags=&regex=%5B.%5Cs%5D%2B%24&testString=Tue%2010%20AM.%20
+const END_DOTS = /[.\s]+$/;
+export const bookText = (slot: string, zone: string) => `Book ${slot.replace(END_DOTS, "")} (${zone}).`;
+/** A lead's Write button. */
+export const writeToText = (l: Pick<LeadItem, "name" | "company">) => `Write to ${l.name}${l.company ? ` at ${l.company}` : ""}.`;
+/** Meeting notes' follow-up button. */
+export const followUpText = (title: string) => `Draft the follow-up email for "${title}".`;
+/** A page preview's Edit button. */
+export const editPageText = (title: string) => `I want to change the ${title} page.`;
+
 // ─────────────── goals ───────────────
 
 /** A stepper's step for a target: about a sixth of it, on a round number (1, 5, 10, 25, 50, 100, 250, ...). */
@@ -617,6 +1014,26 @@ export function cardsNote(cards: Card[]): string {
         return `[Card: plan. ${c.steps.map((s, i) => `${i + 1}. ${s.title} (${AGENTS[s.agent].god})`).join(" ")} Waits for ${c.go}.]`;
       case "progress":
         return `[Card: progress. ${meterText(c.current, c.target, c.unit)}, ${GOAL_STATUS_LABEL[c.status]}.]`;
+      case "lead_list":
+        return `[Card: leads. ${c.leads.map((l) => `${l.name}${l.company ? ` (${l.company})` : ""}${l.approval_id ? ` email approval #${l.approval_id}` : ""}`).join(", ")}]`;
+      case "quote_preview":
+        return `[Card: ${c.doc} for ${c.customer}, ${c.currency} ${numLabel(c.total)}${c.approval_id ? ` (approval #${c.approval_id})` : ""}]`;
+      case "doc_preview":
+        return `[Card: ${DOC_PLACE_NAME[c.place]} page "${c.doc_title}"${c.approval_id ? ` (approval #${c.approval_id})` : ""}]`;
+      case "times":
+        return `[Card: open times (${c.zone}). ${c.slots.join(" | ")}]`;
+      case "meeting_notes":
+        return `[Card: notes for "${c.call_title}" on ${c.date}, ${c.todos.length} to-do${c.todos.length === 1 ? "" : "s"}]`;
+      case "campaign_preview":
+        return `[Card: campaign "${c.subject}" to ${c.list ?? "everyone"}${c.people !== null ? `, ${numLabel(c.people)} people` : ""} (campaign ${c.campaign_id})]`;
+      case "ad_results":
+        return `[Card: ad results. ${c.rows.map((r) => `${r.campaign} ${c.currency} ${numLabel(r.spend)} spent, ${numLabel(r.results)} results${r.approval_id ? ` (approval #${r.approval_id})` : ""}`).join("; ")}]`;
+      case "visibility":
+        return `[Card: AI visibility ${numLabel(c.score)}%${c.change !== null ? `, ${c.change >= 0 ? "+" : ""}${numLabel(c.change)} points` : ""}]`;
+      case "page_preview":
+        return `[Card: page preview "${c.page_title}"${c.approval_id ? ` (approval #${c.approval_id})` : ""}]`;
+      case "summary":
+        return `[Card: summary. ${c.rows.map((r) => `${r.label}: ${r.value}`).join("; ")}]`;
     }
   };
   return cards.map(one).join("\n");

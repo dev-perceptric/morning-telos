@@ -9,6 +9,7 @@
 // (approvals, activity, missing reasons). Pure: the database and Composio come in as deps, so tests use fakes.
 
 import type { ToolContext, ToolDef, ToolResult, Trust } from "../agentLoop.ts";
+import { approvalCard, CARD_RESULTS } from "../cardTools.ts";
 import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } from "../approvals.ts";
 import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
@@ -182,7 +183,9 @@ async function act(input: Record<string, unknown>, ctx: ToolContext, conns: Conn
   if (t.kind === "write" && !autopilot(ctx.trust)) {
     const ap = await deps.saveApproval({ workspace_id: ctx.workspace.id, thread_id: ctx.threadId, agent: ctx.agent, product: toolkit, tool: t.slug, input: runArgs, title, why: WHY(toolkit) });
     await deps.activity({ workspace_id: ctx.workspace.id, agent: ctx.agent, thread_id: ctx.threadId, approval_id: ap.id, text: `prepared "${title}" for your approval` }).catch((e) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
-    return { content: APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title } };
+    // A quote or a doc shows as a preview card the owner approves in the chat.
+    const card = approvalCard({ id: ap.id, product: toolkit, tool: t.slug, input: runArgs }, ctx.agent);
+    return card ? { content: `${APPROVAL_MESSAGES.saved(ap.id)} ${CARD_RESULTS[card.kind]}`, approval: { id: ap.id, title }, cards: [card] } : { content: APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title } };
   }
   try {
     const data = await runTool(conn, t.slug, runArgs, deps.net);

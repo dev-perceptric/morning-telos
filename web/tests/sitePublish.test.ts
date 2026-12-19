@@ -100,6 +100,10 @@ test("publish_site saves an approval, and the approval puts the site live", asyn
   const r = await run("publish_site");
   assert.equal(r.isError, undefined);
   has(String(r.content), "approval");
+  // The home page shows as a page preview, with Publish tied to the approval just saved.
+  const card = r.cards?.[0];
+  assert.equal(card?.kind, "page_preview");
+  if (card?.kind === "page_preview") assert.deepEqual([card.approval_id, card.path, card.url], [1, "/", null]);
   assert.equal(f.box.writes.length, 0, "nothing runs before the owner approves");
   const ap = f.box.approvals[0];
   assert.equal(ap.product, SITE_PRODUCT);
