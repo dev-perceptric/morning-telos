@@ -535,7 +535,7 @@ Pick a good mix and one idea can fill your whole week. 🎬
 
 **An AI content generator is a tool that creates posts, images, video, audio or documents from a short prompt, a link or an existing file.** You describe what you want or upload something you already have, like a product photo or a recorded webinar. The AI drafts the piece in seconds, often in several sizes or versions at once.
 
-Text tools write captions, emails and articles. Visual tools design graphics and clean up photos. Video tools clip, caption and edit recordings, and voice tools read a script aloud. A few mix formats, and a few go further and schedule or send the finished work. If writing is your main need, the list of [AI content writing tools](/blog/best-ai-content-writing-tools/) goes deeper on that side.
+Text tools write captions, emails and articles. Visual tools design graphics and clean up photos. Video tools clip, caption and edit recordings, and voice tools read a script aloud. A few mix formats, and a few go further and schedule or send the finished work. If writing is your main need, the list of AI content writing tools goes deeper on that side.
 
 Most tools include:
 

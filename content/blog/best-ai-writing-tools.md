@@ -466,7 +466,7 @@ Most owners don't need one tool for everything. They need the right tool for eac
 - **Client follow-ups:** Rytr remembers what you promised each person and drafts the nudge. In Morning Telos, Midas follows up every open quote.
 - **Newsletters and win-back emails:** Cyrus writes the campaign in your voice, and it goes out from your own Gmail or Outlook after you send a test and approve it.
 - **Product listings:** Hypotenuse AI writes them in bulk for online stores.
-- **Website and blog pages:** Surfer and Writesonic write pages aimed at Google and AI answers. For long posts built to rank, see the guide to [AI content writing tools](/blog/best-ai-content-writing-tools/).
+- **Website and blog pages:** Surfer and Writesonic write pages aimed at Google and AI answers. For long posts built to rank, see the guide to AI content writing tools.
 - **A last read:** Grammarly checks tone and typos on anything you wrote by hand.
 
 In Morning Telos you don't have to pick the writer for each job. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), hands each task to the teammate who does it.

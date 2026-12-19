@@ -540,7 +540,7 @@ Most entrepreneurs end up with four or five AI tools. They work best when each o
 - **Leads feed your AI team.** Morning Telos keeps a Leads list when you have no CRM yet, or keeps HubSpot, Pipedrive or Salesforce up to date when you do. Its sales rep drafts each reply for your OK.
 - **Zapier fills the gaps.** When two apps don't connect on their own, a Zap can move the data, like sending a new form entry to a spreadsheet.
 
-Keep the chain short. Every extra tool is one more bill and one more place where a lead can get lost. If you sell products online, the list of [AI tools for Shopify](/blog/best-ai-tools-for-shopify/) covers apps that plug right into your store.
+Keep the chain short. Every extra tool is one more bill and one more place where a lead can get lost. If you sell products online, the list of AI tools for Shopify covers apps that plug right into your store.
 
 [[OFFER]]
 

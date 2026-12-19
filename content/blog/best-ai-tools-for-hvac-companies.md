@@ -585,7 +585,7 @@ Each season brings a different problem. Here is where AI helps most through the 
 - **Spring tune-up season:** Send AC tune-up reminders to members and past customers before the first warm week. Morning Telos's Cyrus drafts those emails, and once you send yourself a test and approve, they go out from your own inbox a few at a time. Leo plans posts about getting the AC ready before the heat.
 - **Summer rush:** Call volume spikes and quotes pile up. AI answering tools like Avoca, Workiz Genius Answering, Podium's AI Employee or Housecall Pro's CSR AI catch the overflow. Midas follows up each replacement quote so it doesn't go cold while you're busy.
 - **Fall heating prep:** Remind members about furnace tune-ups and plan renewals. Ask summer customers for reviews with NiceJob or Podium while the job is fresh.
-- **Winter cold snaps and quiet weeks:** No-heat calls on the coldest nights need fast answers, so keep your AI answering on. In the quiet weeks between cold snaps, plan next year's marketing. Fresh service pages help too, and the guide to [website builders for HVAC companies](/blog/best-website-builder-for-hvac-companies/) shows how to add them.
+- **Winter cold snaps and quiet weeks:** No-heat calls on the coldest nights need fast answers, so keep your AI answering on. In the quiet weeks between cold snaps, plan next year's marketing. Fresh service pages help too, and the guide to website builders for HVAC companies shows how to add them.
 
 For more ways to fill the shoulder months, see the [marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/) guide. The [home services page](/solutions/home-services/) shows how Morning Telos fits an HVAC business.
 

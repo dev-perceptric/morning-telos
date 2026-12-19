@@ -477,7 +477,7 @@ Each tool on this list covers one step in turning a finished job into the next o
 - **Reach more people:** Mailchimp or Cyrus emails past clients, and Local Services Ads buy new leads where painting qualifies.
 - **Close the job:** Jobber or Housecall Pro send the estimate, and Midas follows it up from your own Gmail or Outlook.
 
-A solo painter can start with a Google profile, a sorted photo album, Canva Free and a short list of past clients, then add paid tools as the jobs grow. If your website needs work first, the [website builders for painters](/blog/best-website-builder-for-painters/) guide compares your options. Morning Telos doesn't answer phones or send texts, so keep your phone close for calls. The [home services page](/solutions/home-services/) shows how the team works with painters, roofers and cleaners.
+A solo painter can start with a Google profile, a sorted photo album, Canva Free and a short list of past clients, then add paid tools as the jobs grow. If your website needs work first, the website builders for painters guide compares your options. Morning Telos doesn't answer phones or send texts, so keep your phone close for calls. The [home services page](/solutions/home-services/) shows how the team works with painters, roofers and cleaners.
 
 [[OFFER]]
 

@@ -532,7 +532,7 @@ Morning Telos can run parts of this plan on a schedule. Its Routines let a teamm
 
 Most HVAC companies end up with a small stack of tools. Here is how the ones on this list fit together, from getting found to bringing customers back.
 
-- **Getting found:** Google Business Profile and Local Services Ads put you on the map. Semrush and BrightLocal show where you rank and what to fix. Your website matters just as much, and the [best website builders for HVAC companies](/blog/best-website-builder-for-hvac-companies/) cover that piece.
+- **Getting found:** Google Business Profile and Local Services Ads put you on the map. Semrush and BrightLocal show where you rank and what to fix. Your website matters just as much, and the best website builders for HVAC companies cover that piece.
 - **Earning trust:** NiceJob, Birdeye and Podium ask for reviews after each job. You can compare more options in the [best review tools for HVAC companies](/blog/best-review-management-for-hvac-companies/).
 - **Staying in touch:** Mailchimp sends campaigns to your list. Morning Telos's Cyrus writes tune-up and win-back emails and sends them from your own Gmail or Outlook after you send a test and approve.
 - **Showing up on social:** Canva makes the graphics, and Hootsuite or Morning Telos's Leo schedules the posts.

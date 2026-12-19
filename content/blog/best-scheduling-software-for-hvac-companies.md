@@ -571,7 +571,7 @@ HVAC companies book very different kinds of work. A tool that handles one kind w
 - **Replacement estimates:** A sales visit that needs a time when the homeowner can sit down and decide. Calendly's round-robin on the Teams plan spreads these across your sales staff. In Morning Telos, Midas replies to the lead and books the call, and Cleo makes sure it never lands on top of another meeting.
 - **Installs and changeouts:** Long jobs that tie up a crew for most of a day. Jobber offers crew scheduling. In any demo, ask how the tool shows a two-tech install that runs all day next to the day's service calls.
 
-Most estimate requests start on your website, so make the booking button easy to find. If your site makes booking hard, the [website builders for HVAC companies](/blog/best-website-builder-for-hvac-companies/) list shows better options. Morning Telos's [home services page](/solutions/home-services/) shows how its AI team helps heating and cooling companies.
+Most estimate requests start on your website, so make the booking button easy to find. If your site makes booking hard, the website builders for HVAC companies list shows better options. Morning Telos's [home services page](/solutions/home-services/) shows how its AI team helps heating and cooling companies.
 
 [[OFFER]]
 

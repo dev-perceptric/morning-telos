@@ -239,7 +239,7 @@ You don't have to fix every page at once. Start with the pages that bring in cus
 | 5 | Blog posts with traffic | Turn readers into customers |
 | 6 | Everything else | Fill in as you go |
 
-To see which pages already get the most search traffic, use Google Search Console or a keyword tool. This list of [Ahrefs alternatives](/blog/ahrefs-alternatives/) compares options. While you're working on your About page, these [about us page templates](/blog/about-us-page-templates/) can help with the page itself.
+To see which pages already get the most search traffic, use Google Search Console or a keyword tool. This list of [Ahrefs alternatives](/blog/ahrefs-alternatives/) compares options. While you're working on your About page, these about us page templates can help with the page itself.
 
 ## Mistakes to Avoid
 
