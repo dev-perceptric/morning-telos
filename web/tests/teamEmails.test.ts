@@ -5,7 +5,7 @@ import { existsSync } from "node:fs";
 import test from "node:test";
 import { askFromLink, ASK_MAX, withoutAsk } from "../src/lib/emailLinks.ts";
 import { esc, renderEmail, type Email } from "../src/lib/emailKit.ts";
-import { agentLine, trialDay7Email, weeklyDigestEmail } from "../src/lib/emails.ts";
+import { agentLine, aiAllowanceEmail, trialDay12Email, trialDay7Email, trialEndedEmail, trialLastDayEmail, weeklyDigestEmail } from "../src/lib/emails.ts";
 import { dueEmails, isOptional, needsUsage, nextTrialTip, TIP_DAYS, weeklyTopic, type LifecycleWorkspace } from "../src/lib/lifecycle.ts";
 import { byAgent } from "../src/lib/lifecycleDb.ts";
 import { AGENTS } from "../src/lib/team.ts";
@@ -53,6 +53,30 @@ test("every team email has the look, the owner's footer, escaped names and none 
     assert.doesNotMatch(m.html, /<Bakery>/, name);
     assert.doesNotMatch(m.subject + m.preview + m.text, BANNED, name);
     assert.ok(m.subject.length <= 70, `${name}: subject is long`);
+  }
+});
+
+// Short paragraphs read like a note from a friend. 130 characters is about two lines in the email's 520px column.
+const PARAGRAPH_MAX = 130;
+const ends = new Date("2026-11-30T21:30:00Z");
+const week = { from: new Date("2026-11-16T06:00:00Z"), to: new Date("2026-11-23T06:00:00Z") };
+const lifecycle: [string, Email][] = [
+  ["day7", trialDay7Email(owner, { chats: 3, approvals: 1, routines: 0 })],
+  ["day7 quiet", trialDay7Email(owner, { chats: 0, approvals: 0, routines: 0 })],
+  ["day12", trialDay12Email(owner, ends)],
+  ["last", trialLastDayEmail(owner, ends, ends)],
+  ["ended", trialEndedEmail(owner)],
+  ["ai trial", aiAllowanceEmail(owner, { percent: 81, trial: true, top: false })],
+  ["ai paid", aiAllowanceEmail(owner, { percent: 81, trial: false, top: false })],
+  ["digest", weeklyDigestEmail(owner, { chats: 0, approvals: 0, routines: 0 }, week, unsub)],
+];
+
+test("every paragraph is one or two lines, and no email runs long", () => {
+  for (const [name, m] of [...all, ...lifecycle]) {
+    const body = m.text.split("\n--\n")[0].split("\n\n").slice(2);
+    const paragraphs = body.filter((p) => !p.startsWith("- ") && !p.startsWith("From ") && !/https?:\/\//.test(p));
+    for (const p of paragraphs) assert.ok(p.length <= PARAGRAPH_MAX, `${name}: "${p}" is ${p.length} characters`);
+    assert.ok(paragraphs.length <= 9, `${name} has ${paragraphs.length} paragraphs`);
   }
 });
 
@@ -122,7 +146,6 @@ test("day 7 shows teammates the owner hasn't used yet, and the digest one line p
   const all7 = trialDay7Email(owner, { chats: 9, approvals: 3, routines: 1 }, ["support", "forms", "seo", "web", "social", "sales", "email"]);
   assert.match(all7.text, /A routine is a good next step/);
 
-  const week = { from: new Date("2026-11-16T06:00:00Z"), to: new Date("2026-11-23T06:00:00Z") };
   const d = weeklyDigestEmail(owner, { chats: 4, approvals: 2, routines: 0, byAgent: { social: { replies: 3, approvals: 2 }, support: { replies: 1, approvals: 0 }, seo: { replies: 0, approvals: 0 } } }, week, unsub);
   assert.match(d.text, /- Leo sent 3 replies and finished 2 approved jobs\./);
   assert.match(d.text, /- Irene sent 1 reply\./);

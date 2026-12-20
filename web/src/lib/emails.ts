@@ -196,19 +196,25 @@ const UNUSED_LINES: Partial<Record<AgentKey, string>> = {
 export function trialDay7Email(o: OwnerMail, stats: TeamStats, used: AgentKey[] = []): Email {
   const quiet = !stats.chats && !stats.approvals && !stats.routines;
   const unused = (Object.keys(UNUSED_LINES) as AgentKey[]).filter((k) => !used.includes(k)).slice(0, 4);
-  const intro = quiet
-    ? `Hi, it's Alexander. Your team at ${clip(o.workspace)} is all set up, but we haven't had a job yet. A small one today is a great way to start.`
-    : `Hi, it's Alexander. Here's what the team did for ${clip(o.workspace)} in the first week of your free trial:`;
+  const intro: Block[] = quiet
+    ? [
+        { t: "p", text: "Hi, it's Alexander. Can you believe it's been a week already?" },
+        { t: "p", text: "The team is still waiting for its first job. A small one today is a great way to start." },
+      ]
+    : [{ t: "p", text: `Hi, it's Alexander. One week in already! Here's what the team did for ${clip(o.workspace, 50)}:` }];
   const next: Block[] = unused.length
     ? [{ t: "p", text: quiet ? "Here's where we could help first:" : "A few of us haven't had a job yet. Here's where we could help next:" }, ...unused.map((k) => personBlock(o, k, UNUSED_LINES[k]!))]
-    : [{ t: "p", text: "You've already worked with most of the team, which is wonderful. A routine is a good next step, so the jobs you repeat happen on their own." }];
+    : [
+        { t: "p", text: "You've already worked with most of us. Wonderful!" },
+        { t: "p", text: "A routine is a good next step, so the jobs you repeat happen on their own." },
+      ];
   return renderEmail({
     subject: "Your first week with your AI team",
     preview: quiet ? "Your team is ready for its first job." : `${statLines(stats).join(", ")} so far.`,
     title: "One week in",
     blocks: [
       fromBlock(o, "chief"),
-      { t: "p", text: intro },
+      ...intro,
       ...(quiet ? [] : [{ t: "list" as const, items: statLines(stats) }]),
       ...next,
       { t: "p", text: "To give someone a job, tag a teammate with @ in a chat." },
@@ -228,8 +234,9 @@ export function trialDay12Email(o: OwnerMail, ends: Date, plans: string[] = PLAN
     title: "2 days left in your trial",
     blocks: [
       facesBlock(o),
-      { t: "p", text: `Your free trial for ${clip(o.workspace)} ends on ${dayOf(ends, o.timezone)} at ${timeOf(ends, o.timezone)}.` },
-      { t: "p", text: "If you pick a plan before then, the whole team keeps working without a break. Your chats, knowledge and routines stay right where they are." },
+      { t: "p", text: `Your free trial for ${clip(o.workspace, 50)} ends on ${dayOf(ends, o.timezone)} at ${timeOf(ends, o.timezone)}.` },
+      { t: "p", text: "Pick a plan before then, and the team keeps going without a break." },
+      { t: "p", text: "Your chats, knowledge and routines all stay right where they are." },
       { t: "list", items: plans },
     ],
     button: { label: "Pick a plan", url: billingUrl(o, "trial_day12") },
@@ -247,8 +254,9 @@ export function trialLastDayEmail(o: OwnerMail, ends: Date, now: Date): Email {
     title: "Last day of your trial",
     blocks: [
       facesBlock(o),
-      { t: "p", text: `Your free trial for ${clip(o.workspace)} ends ${when} at ${timeOf(ends, o.timezone)}.` },
-      { t: "p", text: "After that, the team takes a break until you pick a plan. It only takes a minute, and everything you've set up stays put." },
+      { t: "p", text: `Your free trial for ${clip(o.workspace, 50)} ends ${when} at ${timeOf(ends, o.timezone)}.` },
+      { t: "p", text: "After that, the team takes a break until you pick a plan." },
+      { t: "p", text: "It only takes a minute, and everything you've set up stays put." },
     ],
     button: { label: "Pick a plan", url: billingUrl(o, "trial_last_day") },
     footer: ownerFooter(o),
@@ -263,8 +271,9 @@ export function trialEndedEmail(o: OwnerMail): Email {
     title: "Your team is paused",
     blocks: [
       facesBlock(o, true),
-      { t: "p", text: `Your free trial for ${clip(o.workspace)} has ended, so the team can't chat or run routines for now.` },
-      { t: "p", text: "Your chats and knowledge are safe. Pick a plan to wake them up whenever you're ready, and everyone picks up right where they left off." },
+      { t: "p", text: `Your free trial for ${clip(o.workspace, 50)} has ended, so the team is taking a little nap.` },
+      { t: "p", text: "Your chats and knowledge are safe and sound." },
+      { t: "p", text: "Pick a plan whenever you're ready, and everyone picks up right where they left off." },
     ],
     button: { label: "Pick a plan", url: billingUrl(o, "trial_ended") },
     footer: ownerFooter(o),
@@ -275,16 +284,20 @@ export function trialEndedEmail(o: OwnerMail): Email {
 export function aiAllowanceEmail(o: OwnerMail, u: { percent: number; trial: boolean; top: boolean }): Email {
   const pct = Math.max(0, Math.min(100, Math.round(u.percent)));
   const what = u.trial ? "the AI credits for your free trial" : "this month's AI credits";
-  const paid = `When they run out, your team stops until they reset next month. You can buy more credits at any time. Those never expire.${u.top ? "" : " Upgrade your plan for more credits each month."}`;
-  const next = u.trial ? "When they run out, your team stops until you pick a plan." : paid;
+  const next = u.trial ? ["When they run out, the team pauses until you pick a plan."] : [
+    "When they run out, the team pauses until they reset next month.",
+    "You can buy more credits at any time. Those never expire.",
+    ...(u.top ? [] : ["Upgrade your plan for more credits each month."]),
+  ];
   return renderEmail({
     subject: `Your team used ${pct}% of its AI credits`,
-    preview: next,
+    preview: next[0],
     title: "Your AI credits are running low",
     blocks: [
       fromBlock(o, "chief"),
-      { t: "p", text: `Hi, it's Alexander, with a quick heads-up. Your team at ${clip(o.workspace)} has used ${pct}% of ${what}.` },
-      { t: "p", text: next },
+      { t: "p", text: "Hi, it's Alexander, with a quick heads-up." },
+      { t: "p", text: `Your team at ${clip(o.workspace, 50)} has used ${pct}% of ${what}.` },
+      ...next.map((text): Block => ({ t: "p", text })),
     ],
     button: { label: u.trial ? "Pick a plan" : "Buy more credits", url: billingUrl(o, "ai_80") },
     footer: ownerFooter(o),
@@ -312,10 +325,10 @@ export function weeklyDigestEmail(o: OwnerMail, stats: TeamStats, week: { from: 
     title: "Your team's week",
     blocks: [
       fromBlock(o, "chief"),
-      { t: "p", text: `Good morning! Here's what the team did from ${shortDay(week.from, o.timezone)} to ${shortDay(last, o.timezone)}.` },
+      { t: "p", text: `Good morning! Here's the team's week, from ${shortDay(week.from, o.timezone)} to ${shortDay(last, o.timezone)}.` },
       { t: "list", items: statLines(stats) },
       ...busy.map((k) => personBlock(o, k, agentLine(stats.byAgent![k]!))),
-      ...(quiet ? [{ t: "p" as const, text: "It was a quiet week, so we're ready for more. Tag a teammate with @ or set up a routine, and we'll get to work." }] : []),
+      ...(quiet ? [{ t: "p" as const, text: "A quiet one! We're ready whenever you are. Tag a teammate with @ to give us a job." }] : []),
     ],
     button: { label: "Open your team", url: appLink(o, "/", "weekly_digest") },
     footer: {
