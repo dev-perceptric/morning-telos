@@ -50,8 +50,8 @@ test("each trial email is due in its own window only, keyed by the trial's end",
   assert.deepEqual(kinds(trial, "2026-11-30T22:00:00Z"), []);
   assert.deepEqual(dueEmails(trial, { now: T("2026-12-01T15:00:00Z"), spentUsd: null }), [{ kind: "trial_ended", periodKey: "2026-11-30" }]);
   assert.deepEqual(kinds(trial, "2026-12-03T20:00:00Z", null), ["trial_ended"]);
-  // Too late: the worker was down for days, so it stays quiet.
-  assert.deepEqual(kinds(trial, "2026-12-05T15:00:00Z", null), []);
+  // Too late: the worker was down for days, so it stays quiet. By then it's the first win-back's turn instead.
+  assert.deepEqual(kinds(trial, "2026-12-05T15:00:00Z", null), ["winback_4"]);
 });
 
 test("no trial emails once a plan is paid for, and no paused email for a canceled plan or a payment going through", () => {
@@ -63,7 +63,8 @@ test("no trial emails once a plan is paid for, and no paused email for a cancele
 });
 
 test("a workspace made after day 7 skips the day 7 email", () => {
-  assert.deepEqual(kinds({ ...trial, created_at: "2026-11-25T00:00:00Z" }, "2026-11-26T15:00:00Z"), []);
+  // It's new, so it gets the welcome instead.
+  assert.deepEqual(kinds({ ...trial, created_at: "2026-11-25T00:00:00Z" }, "2026-11-26T15:00:00Z"), ["welcome"]);
 });
 
 test("ai_80 goes once per allowance period at 80% or more", () => {

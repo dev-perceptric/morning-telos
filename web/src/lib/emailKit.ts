@@ -19,7 +19,16 @@ export type Block =
   | { t: "code"; label: string; code: string }
   | { t: "list"; items: string[] }
   | { t: "md"; text: string }
-  | { t: "item"; text: string; links: Link[] };
+  | { t: "item"; text: string; links: Link[] }
+  // A teammate's picture, for the team emails (src/lib/teamEmails.ts). img is a full https address of a PNG, since
+  // many email clients show neither WebP nor pictures from a relative path.
+  | { t: "from"; name: string; role: string; img: string }
+  | { t: "faces"; people: Face[] }
+  | { t: "person"; name: string; img: string; text: string; link?: Link }
+  | { t: "team"; people: (Face & { role: string })[] };
+
+/** One teammate's name and picture. */
+export type Face = { name: string; img: string };
 
 export type EmailParts = {
   subject: string;
@@ -45,6 +54,10 @@ export const appUrl = () => (typeof process !== "undefined" ? process.env.APP_UR
 export const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const oneLine = (s: string) => s.replace(/[\r\n]+/g, " ").replace(/\s+/g, " ").trim();
 const safeUrl = (u: string) => (/^(https?:|mailto:)/i.test(u) ? u : "#");
+/** Pictures only from https addresses. Anything else shows nothing. */
+const safeImg = (u: string) => (/^https:\/\//i.test(u) ? u : "");
+const img = (src: string, alt: string, size: number) =>
+  safeImg(src) ? `<img src="${esc(safeImg(src))}" width="${size}" height="${size}" alt="${esc(alt)}" style="display:block;width:${size}px;height:${size}px;border:0;border-radius:50%">` : "";
 
 // The old app's colors (app/lib/email.js).
 const C = { page: "#faf9f5", ink: "#141413", body: "#3a3a37", quiet: "#65645f", faint: "#8c8b84", line: "#e8e6dc", box: "#ffffff" };
@@ -71,6 +84,21 @@ function blockHtml(b: Block): string {
       return `<tr><td style="padding:0 0 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:${C.box};border:1px solid ${C.line};border-radius:10px;padding:12px 14px">
 <div style="font-family:${SANS};font-size:15px;line-height:22px;color:${C.ink};padding-bottom:8px">${esc(b.text)}</div>
 <div style="font-family:${SANS};font-size:14px;line-height:20px">${b.links.map((l, i) => `<a href="${esc(safeUrl(l.url))}" style="${i === 0 ? `display:inline-block;background:${C.ink};color:#ffffff;border-radius:8px;padding:6px 14px;font-weight:600;` : `display:inline-block;color:${C.quiet};padding:6px 4px;`}text-decoration:none;margin-right:8px">${esc(l.label)}</a>`).join("")}</div></td></tr></table></td></tr>`;
+    case "from":
+      return `<tr><td style="padding:0 0 20px"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td valign="middle">${img(b.img, b.name, 44)}</td>
+<td valign="middle" style="padding-left:12px;font-family:${SANS};font-size:14px;line-height:19px"><b style="color:${C.ink}">${esc(b.name)}</b><br><span style="color:${C.quiet}">${esc(b.role)}</span></td></tr></table></td></tr>`;
+    case "faces":
+      return `<tr><td style="padding:2px 0 20px"><table role="presentation" cellpadding="0" cellspacing="0"><tr>${b.people.map((f) => `<td style="padding:0 6px 0 0">${img(f.img, f.name, 40)}</td>`).join("")}</tr></table></td></tr>`;
+    case "person":
+      return `<tr><td style="padding:0 0 10px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:${C.box};border:1px solid ${C.line};border-radius:10px;padding:10px 12px">
+<table role="presentation" cellpadding="0" cellspacing="0"><tr><td valign="top">${img(b.img, b.name, 40)}</td>
+<td style="padding-left:12px;font-family:${SANS};font-size:15px;line-height:21px;color:${C.body}"><b style="color:${C.ink}">${esc(b.name)}</b> ${esc(b.text)}${b.link ? `<br><a href="${esc(safeUrl(b.link.url))}" style="display:inline-block;color:${C.ink};font-weight:600;text-decoration:underline;padding-top:4px">${esc(b.link.label)}</a>` : ""}</td></tr></table></td></tr></table></td></tr>`;
+    case "team": {
+      const cells = b.people.map((f) => `<td width="50%" valign="top" style="padding:0 6px 12px 0"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td valign="top">${img(f.img, f.name, 44)}</td><td style="padding-left:10px;font-family:${SANS};font-size:14px;line-height:19px;color:${C.body}"><b style="color:${C.ink}">${esc(f.name)}</b><br><span style="color:${C.quiet}">${esc(f.role)}</span></td></tr></table></td>`);
+      const rows: string[] = [];
+      for (let i = 0; i < cells.length; i += 2) rows.push(`<tr>${cells[i]}${cells[i + 1] ?? "<td></td>"}</tr>`);
+      return `<tr><td style="padding:4px 0 10px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${rows.join("")}</table></td></tr>`;
+    }
   }
 }
 
@@ -87,6 +115,14 @@ function blockText(b: Block): string[] {
       return [markdownText(b.text), ""];
     case "item":
       return [`- ${b.text}`, ...b.links.map((l) => `  ${l.label}: ${l.url}`), ""];
+    case "from":
+      return [`From ${b.name}, ${b.role}`, ""];
+    case "faces":
+      return [];
+    case "person":
+      return [`- ${b.name} ${b.text}`, ...(b.link ? [`  ${b.link.label}: ${b.link.url}`] : []), ""];
+    case "team":
+      return [...b.people.map((f) => `- ${f.name}, ${f.role}`), ""];
   }
 }
 
