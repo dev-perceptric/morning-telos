@@ -2,7 +2,7 @@
 title: "16 Best SEO Tools for Landscapers in 2027"
 description: "The 16 best SEO tools for landscapers in 2027, compared: Morning Telos, Local Falcon, BrightLocal, Semrush and more, with pros, cons and real prices."
 category: best-tools
-date: 2027-03-01
+date: 2027-03-05
 image: /img/blog/best-seo-tools-for-landscapers.webp
 image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs and SE Ranking"
 team: [theseus, archon]

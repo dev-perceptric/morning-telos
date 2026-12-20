@@ -2,7 +2,7 @@
 title: "14 Best AI Marketing Agents in 2027"
 description: "Compare the 14 best AI marketing agents in 2027, from Morning Telos to Sintra AI and Relevance AI, with how each one takes a goal, features and current prices."
 category: best-tools
-date: 2027-03-01
+date: 2027-03-04
 image: /img/blog/best-ai-marketing-agents.webp
 image_alt: "Statue of Leo beside screenshots of Sintra AI, Relevance AI and Jasper"
 team: [leo, midas]

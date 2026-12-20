@@ -2,7 +2,7 @@
 title: "Podium Review (2027): Is It Worth It?"
 description: "Podium review for 2027: what its AI Employee, texting inbox, phones, reviews and payments do, what Core and Pro cost, and which local businesses it suits."
 category: reviews
-date: 2027-02-23
+date: 2027-02-24
 image: /img/blog/podium-review.webp
 image_alt: "Statue of Midas beside screenshots of Podium"
 team: [midas, irene]

@@ -2,7 +2,7 @@
 title: "16 Best AI Tools for Roofers in 2027"
 description: "Compare the 16 best AI tools for roofers in 2027, from Morning Telos to Roofr, Hover and CompanyCam, with what each AI does, pros, cons and real prices."
 category: best-tools
-date: 2027-03-09
+date: 2027-03-11
 image: /img/blog/best-ai-tools-for-roofers.webp
 image_alt: "Statue of Alexander beside screenshots of Roofr, Hover and CompanyCam"
 team: [alexander, midas]

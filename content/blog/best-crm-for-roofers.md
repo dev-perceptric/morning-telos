@@ -2,7 +2,7 @@
 title: "16 Best CRMs for Roofers in 2027"
 description: "Compare the 16 best CRMs for roofers in 2027, from Morning Telos to AccuLynx, JobNimbus and Roofr, for tracking storm leads, claims and open estimates."
 category: best-tools
-date: 2027-03-11
+date: 2027-03-13
 image: /img/blog/best-crm-for-roofers.webp
 image_alt: "Statue of Midas beside screenshots of AccuLynx, JobNimbus and Roofr"
 team: [midas, cleo]

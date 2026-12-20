@@ -2,7 +2,7 @@
 title: "Calendly vs Cal.com: Which Booking Tool Is Best? (2027)"
 description: "Calendly vs Cal.com in 2027: compare free plans, team prices, routing, reminders and AI to see which booking tool fits you, plus a third option for leads."
 category: comparisons
-date: 2027-02-26
+date: 2027-03-02
 image: /img/blog/calendly-vs-cal-com.webp
 image_alt: "Statue of Cleo beside screenshots of Calendly and Cal.com"
 team: [cleo, midas]

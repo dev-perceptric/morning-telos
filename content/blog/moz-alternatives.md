@@ -2,7 +2,7 @@
 title: "12 Best Moz Alternatives in 2027"
 description: "Compare the 12 best Moz alternatives in 2027, from Morning Telos to Ahrefs, SE Ranking and Mangools, with pros, cons, real prices and how to switch."
 category: alternatives
-date: 2027-02-26
+date: 2027-03-03
 image: /img/blog/moz-alternatives.webp
 image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs and SE Ranking"
 team: [theseus, archon]

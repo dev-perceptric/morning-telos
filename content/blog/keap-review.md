@@ -2,7 +2,7 @@
 title: "Keap Review (2027): Is It Worth It?"
 description: "Keap review for 2027: what the CRM and automation tool does, how its one plan and required setup package work, and which small businesses it suits best."
 category: reviews
-date: 2027-03-03
+date: 2027-03-06
 image: /img/blog/keap-review.webp
 image_alt: "Statue of Midas beside screenshots of Keap"
 team: [midas, cyrus]

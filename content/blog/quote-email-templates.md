@@ -2,7 +2,7 @@
 title: "50+ Quote Email Templates (Copy & Paste)"
 description: "Copy-and-paste quote email templates for sending a price to a customer: first quotes, revised quotes, options, rush jobs, business clients and trades."
 category: templates
-date: 2027-02-24
+date: 2027-02-26
 image: /img/blog/quote-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
