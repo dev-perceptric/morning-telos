@@ -2,7 +2,7 @@
 title: "12 Best Cal.com Alternatives in 2027"
 description: "Compare the 12 best Cal.com alternatives in 2027, from Morning Telos to Calendly, SavvyCal and Zcal, with free plans, booking features, pros, cons and prices."
 category: alternatives
-date: 2027-03-10
+date: 2027-03-12
 image: /img/blog/cal-com-alternatives.webp
 image_alt: "Statue of Cleo beside screenshots of Calendly, SavvyCal and TidyCal"
 team: [cleo, midas]

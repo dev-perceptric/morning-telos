@@ -2,7 +2,7 @@
 title: "15 Best Marketing Tools for Handymen in 2027"
 description: "Compare the 15 best marketing tools for handymen in 2027, from Morning Telos to Nextdoor, Thumbtack and Jobber, with pros, cons and checked prices."
 category: best-tools
-date: 2027-02-24
+date: 2027-02-25
 image: /img/blog/best-marketing-tools-for-handyman.webp
 image_alt: "Statue of Leo beside screenshots of Google Business Profile, Jobber and Housecall Pro"
 team: [leo, cyrus]

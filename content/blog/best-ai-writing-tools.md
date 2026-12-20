@@ -2,7 +2,7 @@
 title: "12 Best AI Writing Tools in 2027"
 description: "Compare the 12 best AI writing tools in 2027 for emails, customer replies, docs and editing, from Morning Telos to ChatGPT, Claude and Grammarly."
 category: best-tools
-date: 2027-03-10
+date: 2027-03-12
 image: /img/blog/best-ai-writing-tools.webp
 image_alt: "Statue of Cyrus beside screenshots of ChatGPT, Claude and Jasper"
 team: [cyrus, theseus]

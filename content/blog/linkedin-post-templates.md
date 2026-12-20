@@ -2,7 +2,7 @@
 title: "45+ LinkedIn Post Templates (Copy & Paste)"
 description: "Copy-and-paste LinkedIn post templates for small business owners: founder stories, tips, client wins, hiring, company news, polls and posts by industry."
 category: templates
-date: 2027-03-02
+date: 2027-03-06
 image: /img/blog/linkedin-post-templates.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]

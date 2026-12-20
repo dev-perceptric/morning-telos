@@ -2,7 +2,7 @@
 title: "Vendasta Review (2027): Is It Worth It?"
 description: "Vendasta review for 2027: the white-label platform agencies use to resell AI employees, a CRM and marketing tools to local businesses, and who it fits."
 category: reviews
-date: 2027-03-13
+date: 2027-03-14
 image: /img/blog/vendasta-review.webp
 image_alt: "Statue of Midas beside screenshots of Vendasta"
 team: [midas, leo]

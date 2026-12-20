@@ -2,7 +2,7 @@
 title: "15 Best Artisan Alternatives in 2027"
 description: "Compare the 15 best Artisan alternatives in 2027, from Morning Telos to 11x, Apollo and Reply.io, with prices checked on each vendor's site, pros and cons."
 category: alternatives
-date: 2027-02-25
+date: 2027-02-27
 image: /img/blog/artisan-alternatives.webp
 image_alt: "Statue of Alexander beside screenshots of 11x, Apollo.io and HubSpot Sales Hub"
 team: [alexander, midas]

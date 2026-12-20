@@ -2,7 +2,7 @@
 title: "30+ No-Show Follow-Up Email Templates (Copy & Paste)"
 description: "Copy-and-paste no-show follow-up emails for same day, a week later, repeat no-shows, fees, missed calls, in-home visits and replies, plus versions by industry."
 category: templates
-date: 2027-03-12
+date: 2027-03-14
 image: /img/blog/no-show-follow-up-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]

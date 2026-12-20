@@ -35,6 +35,26 @@ BASE = "https://morningtelos.com"
 # A post goes live on its `date` (UTC). Earlier, it isn't built and any old page for it is removed, so a daily run
 # (.github/workflows/publish-scheduled-posts.yml) publishes it on the day. BLOG_TODAY=YYYY-MM-DD overrides "today" for tests.
 TODAY = dt.date.fromisoformat(os.environ["BLOG_TODAY"]) if os.environ.get("BLOG_TODAY") else dt.datetime.now(dt.timezone.utc).date()
+# Posts go out gradually: at most MAX_PER_DAY go live on any day from PACE_FROM on. When more share a date, the extra
+# ones move to the next day with room, in slug order. A post whose page is already live never moves back to scheduled.
+MAX_PER_DAY = 2
+PACE_FROM = dt.date(2026, 12, 21)
+
+
+def pace(days, live=frozenset()):
+    """Go-live day for each post. days: {slug: date}. live: slugs already published, which keep their date."""
+    out, used = {}, {}
+    for slug in live:
+        if slug in days:
+            out[slug] = days[slug]
+            used[days[slug]] = used.get(days[slug], 0) + 1
+    for slug, d in sorted(((s, d) for s, d in days.items() if s not in out), key=lambda x: (x[1], x[0])):
+        if d >= PACE_FROM:
+            while used.get(d, 0) >= MAX_PER_DAY:
+                d += dt.timedelta(days=1)
+        used[d] = used.get(d, 0) + 1
+        out[slug] = d
+    return out
 
 CATEGORIES = {
     "how-to-automate": ("How to automate", "Step-by-step guides to automating the jobs that eat your week."),
@@ -95,14 +115,21 @@ def head(title, desc, canonical, extra=""):
 def load_posts():
     posts = []
     scheduled = set()
+    files = []
     for f in sorted(CONTENT.glob("*.md")):
         if f.name.startswith("_"):
             continue
         raw = f.read_text()
         m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
         meta, body = yaml.safe_load(m.group(1)), m.group(2)
+        meta["date"] = meta["date"] if isinstance(meta["date"], dt.date) else dt.date.fromisoformat(str(meta["date"]))
+        files.append((f, meta, body))
+    days = {meta.get("slug", f.stem): meta["date"] for f, meta, _ in files}
+    live = {s for s, d in days.items() if d <= TODAY and (SITE / "blog" / s).is_dir()}
+    go = pace(days, live)
+    for f, meta, body in files:
         meta["body"] = body
-        day = meta["date"] if isinstance(meta["date"], dt.date) else dt.date.fromisoformat(str(meta["date"]))
+        day = meta["date"] = go[meta.get("slug", f.stem)]
         if day > TODAY:
             slug = meta.get("slug", f.stem)
             page = SITE / "blog" / slug

@@ -2,7 +2,7 @@
 title: "Podium Pricing: Plans and Costs Explained (2027)"
 description: "Podium pricing for 2027: Core is $399/month and Pro is $599/month. See what each plan includes, what phones and texting add, and how the 12-month term works."
 category: reviews
-date: 2027-02-23
+date: 2027-02-24
 image: /img/blog/podium-pricing.webp
 image_alt: "Statue of Midas beside screenshots of Podium"
 team: [midas, alexander]
