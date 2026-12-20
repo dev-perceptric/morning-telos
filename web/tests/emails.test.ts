@@ -156,8 +156,9 @@ test("trial emails say when the trial ends in the workspace's time zone and link
 test("day 7 shows the stats, or a nudge when the team has done nothing yet", () => {
   const [, d7] = life[0];
   assert.match(d7.text, /- 1 chat\n- 2 approvals done\n- 0 routines run/);
-  assert.match(d7.text, /Tag a teammate with @/);
-  assert.match(life[1][1].text, /no work yet/);
+  assert.match(d7.text, /tag a teammate with @/);
+  assert.match(d7.text, /^From Alexander, Chief of Staff on your team$/m);
+  assert.match(life[1][1].text, /still waiting for its first job/);
   assert.doesNotMatch(life[1][1].text, /0 chats/);
 });
 

@@ -4,6 +4,7 @@
 // (app/public/index.html): a 252px sidebar with search, new chat, the pages with icons, recent chats and who is
 // signed in; on a phone a top bar and a bottom tab bar with More.
 
+import { askFromLink, withoutAsk } from "@/lib/emailLinks";
 import type { Session, SupabaseClient } from "@supabase/supabase-js";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import type { StoredFile } from "@/lib/attachments";
@@ -349,7 +350,8 @@ function Frame2({
   const [more, setMore] = useState(false);
   // What's typed on Home, the model picked there, the first message of a chat being started, and the chat this tab
   // started (its page keeps streaming while the address changes from /chat to /chat/<id>).
-  const [draft, setDraft] = useState("");
+  // A link from one of our emails with ask=<message> starts with that message typed in (src/lib/emailLinks.ts).
+  const [draft, setDraft] = useState(() => askFromLink(window.location.search) ?? "");
   const [model, setModel] = useState<ModelChoice>("auto");
   const [start, setStart] = useState<StartChat | null>(null);
   const [ownThread, setOwnThread] = useState<string | null>(null);
@@ -385,6 +387,13 @@ function Frame2({
   );
   const ask = useCallback((k: AgentKey, text = "") => {
     setDraft(`@${AGENTS[k].god} ${text}`);
+    navigate("/");
+    focusComposer();
+  }, []);
+  // Then the message is taken out of the address, so a reload doesn't type it in again, and Home opens with it.
+  useEffect(() => {
+    if (askFromLink(window.location.search) === null) return;
+    window.history.replaceState(null, "", withoutAsk(window.location.pathname, window.location.search));
     navigate("/");
     focusComposer();
   }, []);

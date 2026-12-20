@@ -10,15 +10,53 @@
 //   trial_ended     the morning after a trial ended with no plan: the team is paused.
 //   ai_80           80% of this period's AI allowance is used.
 //   weekly_digest   Monday morning: what the team did last week. People can turn this one off.
+//
+// The team emails (src/lib/teamEmails.ts), each from one teammate, to teach what the team can do:
+//   welcome           right after a workspace is made: meet the team.
+//   tip_<topic>       on most mornings of the trial, the next tip the workspace hasn't had and hasn't already done.
+//   nudge_first_chat  a day after signup with no chat yet.
+//   nudge_approvals   a morning when work has waited more than a day for the owner's OK.
+//   weekly_tip        Thursday morning on a paid plan: one thing the workspace hasn't tried yet.
+//   winback_<n>       n days after a trial ended with no plan (4, 7, 14 and 30). The 30th is the last.
+//   payment_failed    Stripe couldn't take a payment (past_due) and is trying again.
+//
+// Tips, nudges and win-backs can be turned off like the digest. At most one of those goes out in any 20 hours, so
+// the owner never gets a pile of email in one day.
 
 import { spendWindowStart, type MeterWorkspace } from "./meter.ts";
 import { effectivePlan, TRIAL_DAYS } from "./plans.ts";
+import { TOPICS, TRIAL_TOPICS, WINBACK_DAYS, type Usage } from "./teamEmails.ts";
 
-export const LIFECYCLE_KINDS = ["trial_day7", "trial_day12", "trial_last_day", "trial_ended", "ai_80", "weekly_digest"] as const;
-export type LifecycleKind = (typeof LIFECYCLE_KINDS)[number];
+export const LIFECYCLE_KINDS = [
+  "trial_day7",
+  "trial_day12",
+  "trial_last_day",
+  "trial_ended",
+  "ai_80",
+  "weekly_digest",
+  "welcome",
+  "nudge_first_chat",
+  "nudge_approvals",
+  "weekly_tip",
+  "winback_4",
+  "winback_7",
+  "winback_14",
+  "winback_30",
+  "payment_failed",
+] as const;
+export type LifecycleKind = (typeof LIFECYCLE_KINDS)[number] | `tip_${string}`;
 
 /** Emails a person can turn off in Settings or with the unsubscribe link. Trial and billing emails always go. */
-export const OPTIONAL_KINDS: ReadonlySet<LifecycleKind> = new Set<LifecycleKind>(["weekly_digest"]);
+export const OPTIONAL_KINDS: ReadonlySet<string> = new Set<string>(["weekly_digest", "nudge_first_chat", "nudge_approvals", "weekly_tip", "winback_4", "winback_7", "winback_14", "winback_30"]);
+export const isOptional = (kind: string) => OPTIONAL_KINDS.has(kind) || kind.startsWith("tip_");
+
+/**
+ * Days of the trial that get a tip, counted from 0, the day it started. 0 has the welcome, 6 is "day 7" with its own
+ * email (trialTimes), 12 is 2 days before the end and 14 is the last day.
+ */
+export const TIP_DAYS = [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13];
+/** At most one optional email in this long. */
+export const OPTIONAL_GAP_MS = 20 * 3_600_000;
 
 /** Morning emails go out from this hour, in the workspace's time zone. */
 export const SEND_HOUR = 9;
@@ -35,7 +73,7 @@ const DIGEST_MIN_AGE_MS = 3 * DAY_MS;
 export const DEFAULT_TZ = "America/Chicago";
 
 export type LifecycleWorkspace = MeterWorkspace & { id: string; timezone?: string | null; created_at?: string | null };
-export type DueEmail = { kind: LifecycleKind; periodKey: string };
+export type DueEmail = { kind: LifecycleKind; periodKey: string; topic?: string };
 
 // ─────────────── time zones ───────────────
 
@@ -139,12 +177,53 @@ export function digestWeek(now: number, tz: string): { from: string; to: string 
   return { from: new Date(zonedTime(addDays(monday, -7), 0, tz)).toISOString(), to: new Date(zonedTime(monday, 0, tz)).toISOString() };
 }
 
+/** The hour of the day it is at `at` in this time zone, 0 to 23. */
+export const localHour = (at: number, tz: string) => parts(at, tz).h;
+
+/** Whole days from one date (YYYY-MM-DD) to another. */
+const daysBetween = (from: string, to: string) => Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / DAY_MS);
+
+/** A workspace this young gets the welcome email. */
+const WELCOME_WINDOW_MS = 2 * DAY_MS;
+
+/**
+ * True when the team emails need to know what this workspace has done (Usage), so the job reads it only then: during
+ * the trial, in the first days, and in the morning hour when the daily nudges and weekly tips go.
+ */
+export function needsUsage(ws: LifecycleWorkspace, now: number): boolean {
+  const plan = effectivePlan(ws, now).plan;
+  if (plan === "expired") return false;
+  if (plan === "trial") return true;
+  const created = ws.created_at ? Date.parse(ws.created_at) : NaN;
+  if (Number.isFinite(created) && now - created < 3 * DAY_MS) return true;
+  return localHour(now, zoneOf(ws.timezone)) === SEND_HOUR;
+}
+
+/** The next trial tip for this workspace: the first it hasn't had and hasn't already done, or null. */
+export function nextTrialTip(u: Usage): string | null {
+  const had = new Set(u.sent.map((s) => s.kind));
+  for (const id of TRIAL_TOPICS) {
+    const t = TOPICS.find((x) => x.id === id)!;
+    if (!had.has(`tip_${id}`) && !t.done?.(u)) return id;
+  }
+  return null;
+}
+
+/** This week's tip for a paying workspace: one of the topics it hasn't done, a different one each week. */
+export function weeklyTopic(u: Usage, today: string): string | null {
+  const open = TOPICS.filter((t) => !t.done?.(u));
+  if (!open.length) return null;
+  const week = Math.floor(Date.parse(`${today}T00:00:00Z`) / (7 * DAY_MS));
+  return open[week % open.length].id;
+}
+
 /**
  * The emails this workspace is due right now, each with the key that makes it once only. Run it every hour: each
  * email has a window, and a run outside it (too early, or the next email's turn already) returns nothing for it.
- * `spentUsd` is this period's AI spend, or null when it wasn't read (see needsSpend).
+ * `spentUsd` is this period's AI spend, or null when it wasn't read (see needsSpend). `usage` is what the workspace
+ * has done, or null when it wasn't read (see needsUsage): then no tip or nudge is due.
  */
-export function dueEmails(ws: LifecycleWorkspace, o: { now: number; spentUsd: number | null }): DueEmail[] {
+export function dueEmails(ws: LifecycleWorkspace, o: { now: number; spentUsd: number | null; usage?: Usage | null }): DueEmail[] {
   const { now } = o;
   const tz = zoneOf(ws.timezone);
   const plan = effectivePlan(ws, now);
@@ -176,5 +255,40 @@ export function dueEmails(ws: LifecycleWorkspace, o: { now: number; spentUsd: nu
     const young = Number.isFinite(created) && now - created < DIGEST_MIN_AGE_MS;
     if (weekday(today) === 1 && zonedTime(today, SEND_HOUR, tz) <= now && !young) out.push({ kind: "weekly_digest", periodKey: today });
   }
-  return out;
+
+  // ─── the team emails ───
+  if (plan.plan !== "expired" && Number.isFinite(created) && created <= now && now - created < WELCOME_WINDOW_MS) out.push({ kind: "welcome", periodKey: "once" });
+
+  if (plan.paid && ws.status === "past_due") out.push({ kind: "payment_failed", periodKey: allowancePeriod(ws, now) });
+
+  // Win-backs: like trial_ended, only a trial that ended with no plan.
+  if (Number.isFinite(ends) && plan.plan === "expired" && ws.plan === "trial" && ws.status !== "incomplete") {
+    const end = localDate(ends, tz);
+    for (const d of WINBACK_DAYS) {
+      const at = zonedTime(addDays(end, d), SEND_HOUR, tz);
+      if (at <= now && now < at + ENDED_GRACE_MS) out.push({ kind: `winback_${d}`, periodKey: end });
+    }
+  }
+
+  const u = o.usage;
+  if (u && plan.plan !== "expired") {
+    const today = localDate(now, tz);
+    const morning = zonedTime(today, SEND_HOUR, tz);
+    if (Number.isFinite(created) && created + DAY_MS <= now && now < created + 3 * DAY_MS && u.chats === 0) out.push({ kind: "nudge_first_chat", periodKey: "once" });
+    if (u.waiting && now - Date.parse(u.waiting.at) >= DAY_MS && localHour(now, tz) === SEND_HOUR) out.push({ kind: "nudge_approvals", periodKey: `approval_${u.waiting.id}` });
+    if (plan.plan === "trial" && Number.isFinite(ends) && morning <= now && created < morning) {
+      const day = daysBetween(localDate(ends - TRIAL_DAYS * DAY_MS, tz), today);
+      const topic = TIP_DAYS.includes(day) ? nextTrialTip(u) : null;
+      if (topic) out.push({ kind: `tip_${topic}`, periodKey: new Date(ends).toISOString().slice(0, 10), topic });
+    }
+    if (plan.paid && weekday(today) === 4 && morning <= now) {
+      const topic = weeklyTopic(u, today);
+      if (topic) out.push({ kind: "weekly_tip", periodKey: today, topic });
+    }
+  }
+
+  // At most one optional email in OPTIONAL_GAP_MS, the first in this list. Trial and billing emails always go.
+  const recent = (u?.sent ?? []).some((s) => isOptional(s.kind) && now - Date.parse(s.at) < OPTIONAL_GAP_MS);
+  let room = recent ? 0 : 1;
+  return out.filter((e) => !isOptional(e.kind) || room-- > 0);
 }

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { RESEND_URL } from "../src/lib/email.ts";
 import { sendLifecycleEmails, type LifecycleDeps, type LifecycleStore, type LogRow, type StoredWorkspace } from "../src/lib/lifecycleSend.ts";
+import type { Usage } from "../src/lib/teamEmails.ts";
 
 const OWNER = { userId: "11111111-1111-4111-8111-111111111111", email: "ana@example.com" };
 const trial: StoredWorkspace = { id: "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa", name: "Ana's Bakery", plan: "trial", status: "trialing", trial_ends_at: "2026-11-30T21:30:00.000Z", timezone: "America/Chicago", created_at: "2026-11-16T21:30:00.000Z" };
@@ -10,7 +11,9 @@ const paid: StoredWorkspace = { id: "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb", name
 
 type Sent = { url: string; headers: Record<string, string>; body: Record<string, unknown> };
 
-function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean; status?: number; link?: string | null; failSpendFor?: string } = {}) {
+const USAGE: Usage = { chats: 2, agents: [], apps: 0, knowledge: 0, routines: 0, approvalsDone: 0, waiting: null, texting: false, social: false, sent: [] };
+
+function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean; status?: number; link?: string | null; failSpendFor?: string; usage?: Partial<Usage> } = {}) {
   const claims = new Set<string>();
   const unclaimed: LogRow[] = [];
   const statsAsked: [string, string, string][] = [];
@@ -26,6 +29,7 @@ function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean
     },
     owners: async () => [OWNER],
     digestOn: async () => o.digestOn ?? true,
+    usage: async () => ({ ...USAGE, ...o.usage }),
     stats: async (ws, from, to) => {
       statsAsked.push([ws, from, to]);
       return { chats: 3, approvals: 1, routines: 0 };
@@ -142,4 +146,45 @@ test("one workspace that fails never stops the rest", async () => {
   const run = await sendLifecycleEmails(s.deps);
   assert.deepEqual(run, { sent: 1, skipped: 0, failed: 1 });
   assert.match(s.logs[0], /database busy/);
+});
+
+test("a trial tip comes from its teammate with the unsubscribe link and headers", async () => {
+  const s = setup();
+  // Nov 19 is day 3: past the welcome's two days, and no tip has gone yet.
+  s.at("2026-11-19T15:00:00Z");
+  const run = await sendLifecycleEmails(s.deps);
+  assert.deepEqual(run, { sent: 1, skipped: 0, failed: 0 });
+  const [m] = s.sent;
+  assert.equal(m.body.subject, "Teach us your business in 5 minutes");
+  assert.equal(m.headers["Idempotency-Key"], `lifecycle/tip_knowledge/${trial.id}/${OWNER.userId}/2026-11-30`);
+  assert.match(String(m.body.text), /From Alexander, Chief of Staff on your team/);
+  assert.match(String(m.body.html), /img\/email\/chief\.png/);
+  const link = `https://chat.example.test/api/email/unsubscribe?t=${trial.id}.${OWNER.userId}`;
+  assert.deepEqual(m.body.headers, { "List-Unsubscribe": `<${link}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" });
+});
+
+test("tips follow the digest switch and need an unsubscribe link", async () => {
+  const off = setup({ digestOn: false });
+  off.at("2026-11-19T15:00:00Z");
+  assert.deepEqual(await sendLifecycleEmails(off.deps), { sent: 0, skipped: 1, failed: 0 });
+  const noLink = setup({ link: null });
+  noLink.at("2026-11-19T15:00:00Z");
+  assert.deepEqual(await sendLifecycleEmails(noLink.deps), { sent: 0, skipped: 1, failed: 0 });
+  assert.equal(noLink.claims.size, 0);
+});
+
+test("a new workspace gets the welcome, even with tips turned off", async () => {
+  const s = setup({ list: [{ ...trial, created_at: "2026-11-17T14:00:00Z" }], digestOn: false });
+  s.at("2026-11-17T15:30:00Z");
+  const run = await sendLifecycleEmails(s.deps);
+  assert.equal(run.sent, 1);
+  assert.equal(s.sent[0].body.subject, "Meet your team at Ana's Bakery");
+  assert.equal(s.sent[0].body.headers, undefined);
+});
+
+test("day 7 leaves out the teammates the owner already used", async () => {
+  const s = setup({ usage: { agents: ["support"] } });
+  await sendLifecycleEmails(s.deps);
+  assert.doesNotMatch(String(s.sent[0].body.text), /- Irene can answer/);
+  assert.match(String(s.sent[0].body.text), /- Cleo can book meetings/);
 });
