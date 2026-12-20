@@ -69,4 +69,5 @@ This covers articles, blog posts, landing pages, docs, help text, emails, social
 - Be fair to other companies and say what they do well.
 - Open with what the reader will gain. End with one helpful next step and a friendly closing line.
 - Avoid "not X, Y" and "X, not Y" patterns, groups of three used for rhythm, the word "quietly", hype words (delve, unlock, leverage, seamless, robust, game-changer, supercharge), chatbot lines ("Great question", "Let's dive in"), sarcasm, "obviously", "simply", ALL CAPS and stacked exclamation points.
+- The style skills in `.claude/skills/` (microsoft-style, orwells-rules, gov-uk-style, business-writing and the rest) are tools for this voice. Where one disagrees with this file, this file wins: no em dashes, teammates speak as "I" in emails and chat, and the Oxford comma is optional.
 - Before you finish, reread the piece as a new reader would. Rewrite any line that sounds cold, bossy or scolding, and check that every fact, number, link and heading is still there.
