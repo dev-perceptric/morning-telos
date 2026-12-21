@@ -37,7 +37,9 @@ export function StatusTag({ status }: { status: ApprovalStatus }) {
 const quiet = (e: { message: string }) => plainError(e, "We couldn't load approvals. Try again.");
 
 function useApprovals(sb: SupabaseClient, workspaceId: string, open: boolean, limit: number, version: number) {
-  const [rows, setRows] = useState<Row[] | null>(null);
+  // Each list is kept once loaded, so switching between Needs you and Handled shows the last copy at once while it refreshes.
+  const key = `${workspaceId}:${open ? "open" : "done"}`;
+  const [lists, setLists] = useState<Record<string, Row[]>>({});
   const [error, setError] = useState("");
   useEffect(() => {
     let live = true;
@@ -49,13 +51,46 @@ function useApprovals(sb: SupabaseClient, workspaceId: string, open: boolean, li
         if (!live) return;
         if (error) return setError(quiet(error));
         setError("");
-        setRows((data ?? []) as Row[]);
+        setLists((l) => ({ ...l, [key]: (data ?? []) as Row[] }));
       });
     return () => {
       live = false;
     };
-  }, [sb, workspaceId, open, limit, version]);
-  return { rows, error };
+  }, [sb, workspaceId, open, limit, version, key]);
+  return { rows: lists[key] ?? null, error };
+}
+
+/** Soft gray shapes in place of rows while a list loads, so the page keeps its shape. */
+function ListSkeleton() {
+  return (
+    <div aria-busy="true" aria-label="Loading approvals">
+      {[0, 1, 2].map((i) => (
+        <div key={i} className="row">
+          <span className="skel skel-face" />
+          <span className="main">
+            <span className="skel skel-line" />
+            <span className="skel skel-line short" />
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function ReviewSkeleton() {
+  return (
+    <div aria-busy="true" aria-label="Loading">
+      <div className="rv-top">
+        <span className="skel skel-face lg" />
+        <div className="min-w-0 flex-1">
+          <span className="skel skel-line short" />
+          <span className="skel skel-line title" />
+          <span className="skel skel-line short" />
+        </div>
+      </div>
+      <span className="skel skel-block" />
+    </div>
+  );
 }
 
 // ─────────────── the details, as fields ───────────────
@@ -288,7 +323,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
   const [version, setVersion] = useState(0);
   const list = useApprovals(sb, ws.id, tab === "open", 100, version);
   // An approval opened from a link may be in either list, so it is read on its own.
-  const [linked, setLinked] = useState<Row | null>(null);
+  const [linked, setLinked] = useState<{ id: number; row: Row | null } | null>(null);
   useEffect(() => {
     if (!id) return;
     let live = true;
@@ -297,7 +332,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
       .eq("workspace_id", ws.id)
       .eq("id", id)
       .maybeSingle()
-      .then(({ data }) => live && setLinked((data as Row | null) ?? null));
+      .then(({ data }) => live && setLinked({ id, row: (data as Row | null) ?? null }));
     return () => {
       live = false;
     };
@@ -305,7 +340,9 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
   const all = list.rows ?? [];
   const agents = [...new Set(all.map((r) => agentOf(r.agent)))];
   const rows = who === "all" ? all : all.filter((r) => agentOf(r.agent) === who);
-  const picked = (id ? (all.find((r) => r.id === id) ?? (linked?.id === id ? linked : null)) : rows[0]) ?? null;
+  const picked = (id ? (all.find((r) => r.id === id) ?? (linked?.id === id ? linked.row : null)) : rows[0]) ?? null;
+  // Still finding the approval: the list hasn't loaded, or a linked one isn't in it and hasn't arrived yet.
+  const finding = !picked && (list.rows === null || (!!id && linked?.id !== id));
   const refresh = useCallback(() => {
     setVersion((v) => v + 1);
     onDecided?.();
@@ -344,7 +381,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
         />
       </PageHead>
       {list.error ? <ErrorText>{list.error}</ErrorText> : null}
-      {list.rows !== null && !rows.length && !picked ? (
+      {list.rows !== null && !rows.length && !picked && !finding ? (
         // Nothing in the list: one empty card across the page, not an empty list beside an empty review pane.
         <div className="card">
           <Empty icon={tab === "open" ? "inbox" : "tick"} title={tab === "open" ? "All caught up" : "Nothing here yet"}>
@@ -354,7 +391,9 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
       ) : (
       <div className={`split${id ? " has-pick" : ""}`}>
         <div className="card list">
-          {list.rows === null ? null : rows.length ? (
+          {list.rows === null ? (
+            <ListSkeleton />
+          ) : rows.length ? (
             rows.map((r) => <ListRow key={r.id} ap={r} picked={picked?.id === r.id} onPick={() => navigate(`/approvals/${r.id}`)} />)
           ) : (
             <Empty title={tab === "open" ? "All caught up" : "Nothing here yet"}>{tab === "open" ? "When your team prepares a change, it shows up here." : "Approved and denied changes show up here."}</Empty>
@@ -372,7 +411,15 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
             <Icon name="back" small />
             Approvals
           </a>
-          {picked ? <Review key={`${picked.id}:${picked.status}`} sb={sb} ws={ws} ap={picked} onDecided={refresh} /> : <Empty title="Nothing to review">New changes will show up here.</Empty>}
+          {picked ? (
+            <div className="pane-in" key={picked.id}>
+              <Review key={`${picked.id}:${picked.status}`} sb={sb} ws={ws} ap={picked} onDecided={refresh} />
+            </div>
+          ) : finding ? (
+            <ReviewSkeleton />
+          ) : (
+            <Empty title="Nothing to review">New changes will show up here.</Empty>
+          )}
         </div>
       </div>
       )}

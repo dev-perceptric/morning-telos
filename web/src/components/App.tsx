@@ -490,7 +490,7 @@ function Frame2({
           </a>
         </header>
         <main className="mainp">
-          <div className={`view on${narrow ? " narrow" : ""}`} key={route.page === "thread" ? "thread" : route.page === "staff" ? "staff" : path}>
+          <div className={`view on${narrow ? " narrow" : ""}`} key={STAY.has(route.page) ? route.page : path}>
             {notice ? (
               <div className="note-box mb-4 flex items-start justify-between gap-3" role="status">
                 <span>{notice}</span>
@@ -606,6 +606,9 @@ function Frame2({
     </div>
   );
 }
+
+/** Pages that stay on screen when only the id in the address changes, so picking another item doesn't reload the page. */
+const STAY = new Set(["thread", "staff", "approvals"]);
 
 const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", thread: "Chat", team: "Team", knowledge: "Knowledge", routines: "Routines", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
 const pageTitle = (r: Route) => (r.page === "agent" ? AGENTS[r.key].god : TITLES[r.page]);
