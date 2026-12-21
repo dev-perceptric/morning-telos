@@ -10,7 +10,37 @@ import { useEffect, useState } from "react";
 import { checkSlug, cleanSender, teamAddress, TEAM_EMAIL_MESSAGES as M } from "@/lib/teamEmail";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
+import { ArtChat, ArtEmail, ArtHandoff, HowItWorks } from "./HowItWorks";
+import { Icon } from "./icons";
 import { Empty, ErrorText, input, label, Switch } from "./ui";
+
+/** How team email works, with this workspace's address in the picture when there is one. */
+function Flow({ address }: { address: string }) {
+  return (
+    <HowItWorks
+      steps={[
+        { title: "Email or forward it", text: "Send anything to your team's address, like a customer question or a quote request.", art: <ArtEmail to={address} subject="Fwd: Quote for a kitchen" /> },
+        {
+          title: "The right teammate picks it up",
+          text: "Your team reads it and hands it to whoever fits the job best.",
+          art: <ArtHandoff from="chief" to="sales" label="Alexander passes it to Midas" />,
+        },
+        {
+          title: "The reply lands in your inbox",
+          text: "You get the answer by email, and the whole chat shows up here too.",
+          art: (
+            <ArtChat
+              lines={[
+                { agent: "sales", text: "I drafted the quote. Want me to send it?" },
+                { me: true, text: "Yes, send it" },
+              ]}
+            />
+          ),
+        },
+      ]}
+    />
+  );
+}
 
 type Row = { slug: string; enabled: boolean; slug_changed_at: string | null };
 
@@ -51,9 +81,14 @@ export function TeamEmailSettings({ sb, ws, userId }: { sb: SupabaseClient; ws: 
 
   if (off)
     return (
-      <section className="card">
-        <Empty title="Not available yet">Team email isn&apos;t turned on for Morning Telos yet.</Empty>
-      </section>
+      <>
+        <Flow address="you@team.morningtelos.com" />
+        <section className="card">
+          <Empty icon="mail" title="Not available yet">
+            Team email isn&apos;t turned on for Morning Telos yet. You&apos;ll find your team&apos;s address here once it is.
+          </Empty>
+        </section>
+      </>
     );
   if (!domain || !row) return null;
   const address = teamAddress(row.slug, domain);
@@ -112,93 +147,99 @@ export function TeamEmailSettings({ sb, ws, userId }: { sb: SupabaseClient; ws: 
     });
 
   return (
-    <section className="card pad">
-      <div className="sh">
-        <h2>{M.title}</h2>
-        {owner ? <Switch on={row.enabled} label={M.on} disabled={busy} onChange={toggle} /> : null}
-      </div>
-      <p className="hint-s mb-3">{M.intro}</p>
-      <div className="flex flex-wrap items-center gap-2">
-        <b className="min-w-0 text-[14px] wrap">{address}</b>
-        <button
-          type="button"
-          className="btn sm"
-          onClick={() =>
-            navigator.clipboard?.writeText(address).then(() => {
-              setCopied(true);
-              setTimeout(() => setCopied(false), 2000);
-            })
-          }
-        >
-          {copied ? M.copied : M.copy}
-        </button>
-        {owner && !row.slug_changed_at && !editing ? (
-          <button
-            type="button"
-            className="btn sm ghost"
-            onClick={() => {
-              setSlug(row.slug);
-              setEditing(true);
-            }}
-          >
-            {M.change}
-          </button>
-        ) : null}
-      </div>
-      {!row.enabled ? <p className="hint-s mt-2">{M.offNote}</p> : null}
-      {owner && editing ? (
-        <form onSubmit={saveSlug} className="mt-3">
-          <div className="fld">
-            <label className={label} htmlFor="team-slug">
+    <>
+      <Flow address={address} />
+      <section className="card pad">
+        <div className="sh">
+          <h2>{M.title}</h2>
+          {owner ? <Switch on={row.enabled} label={M.on} disabled={busy} onChange={toggle} /> : null}
+        </div>
+        <p className="hint-s mb-3">{M.intro}</p>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="conn-addr min-w-0 flex-1">
+            <code>{address}</code>
+            <button
+              type="button"
+              className="btn sm primary"
+              onClick={() =>
+                navigator.clipboard?.writeText(address).then(() => {
+                  setCopied(true);
+                  setTimeout(() => setCopied(false), 2000);
+                })
+              }
+            >
+              <Icon name={copied ? "tick" : "copy"} small />
+              {copied ? M.copied : M.copy}
+            </button>
+          </div>
+          {owner && !row.slug_changed_at && !editing ? (
+            <button
+              type="button"
+              className="btn sm ghost"
+              onClick={() => {
+                setSlug(row.slug);
+                setEditing(true);
+              }}
+            >
               {M.change}
-            </label>
-            <div className="flex flex-wrap items-center gap-2">
-              <input id="team-slug" className={input} value={slug} onChange={(e) => setSlug(e.target.value.toLowerCase())} maxLength={40} autoCapitalize="none" spellCheck={false} />
-              <span className="text-[13px] text-ink-4">@{domain}</span>
+            </button>
+          ) : null}
+        </div>
+        {!row.enabled ? <p className="hint-s mt-2">{M.offNote}</p> : null}
+        {owner && editing ? (
+          <form onSubmit={saveSlug} className="mt-3">
+            <div className="fld">
+              <label className={label} htmlFor="team-slug">
+                {M.change}
+              </label>
+              <div className="flex flex-wrap items-center gap-2">
+                <input id="team-slug" className={input} value={slug} onChange={(e) => setSlug(e.target.value.toLowerCase())} maxLength={40} autoCapitalize="none" spellCheck={false} />
+                <span className="text-[13px] text-ink-4">@{domain}</span>
+              </div>
+              <small>{M.changeOnce}</small>
             </div>
-            <small>{M.changeOnce}</small>
-          </div>
-          <div className="flex items-center gap-2">
-            <button type="submit" className="btn primary sm" disabled={busy}>
-              {M.save}
-            </button>
-            <button type="button" className="btn sm" onClick={() => setEditing(false)}>
-              Cancel
-            </button>
-          </div>
-        </form>
-      ) : null}
-      {owner && row.slug_changed_at ? <p className="hint-s mt-2">{M.changedOnce}</p> : null}
+            <div className="flex items-center gap-2">
+              <button type="submit" className="btn primary sm" disabled={busy}>
+                {M.save}
+              </button>
+              <button type="button" className="btn sm" onClick={() => setEditing(false)}>
+                Cancel
+              </button>
+            </div>
+          </form>
+        ) : null}
+        {owner && row.slug_changed_at ? <p className="hint-s mt-2">{M.changedOnce}</p> : null}
 
-      <h3 className="mt-4 text-[13px] font-semibold">{M.extraTitle}</h3>
-      <p className="hint-s mb-2">{M.extraHint}</p>
-      {senders.length ? (
-        <ul className="flex flex-col gap-1">
-          {senders.map((s) => (
-            <li key={s} className="flex items-center justify-between gap-3">
-              <span className="min-w-0 text-[13.5px] wrap">{s}</span>
-              {owner ? (
-                <button type="button" className="btn sm ghost" disabled={busy} onClick={() => removeSender(s)}>
-                  {M.remove}
-                </button>
-              ) : null}
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p className="hint-s">{M.noExtra}</p>
-      )}
-      {owner ? (
-        <form onSubmit={addSender} className="mt-2 flex flex-wrap items-center gap-2">
-          <input className={input} type="email" placeholder="name@example.com" aria-label={M.extraTitle} value={extra} onChange={(e) => setExtra(e.target.value)} maxLength={200} />
-          <button type="submit" className="btn sm" disabled={busy || !extra.trim()}>
-            {M.add}
-          </button>
-        </form>
-      ) : (
-        <p className="hint-s mt-2">{M.ownerOnly}</p>
-      )}
-      {error ? <ErrorText>{error}</ErrorText> : null}
-    </section>
+        <h3 className="mt-4 text-[13px] font-semibold">{M.extraTitle}</h3>
+        <p className="hint-s mb-2">{M.extraHint}</p>
+        {senders.length ? (
+          <ul className="flex flex-col gap-1">
+            {senders.map((s) => (
+              <li key={s} className="flex items-center justify-between gap-3">
+                <span className="min-w-0 text-[13.5px] wrap">{s}</span>
+                {owner ? (
+                  <button type="button" className="btn sm ghost" disabled={busy} onClick={() => removeSender(s)}>
+                    {M.remove}
+                  </button>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="hint-s">{M.noExtra}</p>
+        )}
+        {owner ? (
+          <form onSubmit={addSender} className="mt-2 flex flex-wrap items-center gap-2">
+            <input className={input} type="email" placeholder="name@example.com" aria-label={M.extraTitle} value={extra} onChange={(e) => setExtra(e.target.value)} maxLength={200} />
+            <button type="submit" className="btn sm" disabled={busy || !extra.trim()}>
+              {M.add}
+            </button>
+          </form>
+        ) : (
+          <p className="hint-s mt-2">{M.ownerOnly}</p>
+        )}
+        {error ? <ErrorText>{error}</ErrorText> : null}
+      </section>
+    </>
   );
 }
