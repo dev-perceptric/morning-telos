@@ -9,6 +9,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { EXTENSION_MARK, handoverMessage, isConnected, type ConnectAnswer } from "@/lib/extensionConnect";
 import { callApi } from "./nav";
+import { ArtAsk, ArtButton, ArtSidePanel, ArtToolbar, HowItWorks } from "./HowItWorks";
+import { Icon } from "./icons";
 import { ErrorText, Notice } from "./ui";
 
 export function ExtensionSettings({ sb }: { sb: SupabaseClient }) {
@@ -60,26 +62,60 @@ export function ExtensionSettings({ sb }: { sb: SupabaseClient }) {
   }
 
   return (
-    <section className="card pad">
-      <div className="sh">
-        <h2>Chrome extension</h2>
-      </div>
-      <p className="hint-s">Chat with your team, attach the page you are on and approve work from a side panel in Chrome. It only reads a page when you click, and it never sends anything.</p>
-      {done ? (
-        <div className="mt-4">
-          <Notice>This browser is connected. You can close this tab and open Morning Telos from the toolbar.</Notice>
+    <>
+      <HowItWorks
+        steps={[
+          {
+            title: "Add the extension",
+            text: "Add Morning Telos to Chrome. Its button sits in your toolbar.",
+            art: <ArtToolbar />,
+          },
+          {
+            title: "Connect this browser",
+            text: "Click Connect on this page. You never type a password in the extension.",
+            art: <ArtButton label="Connect this browser" />,
+          },
+          {
+            title: "Chat from any page",
+            text: "Open the side panel and attach the page you're on, so your team sees what you see.",
+            art: <ArtSidePanel agents={["chief", "sales", "support"]} />,
+          },
+          {
+            title: "Approve without switching tabs",
+            text: "Say yes or no to your team's work right from the panel.",
+            art: <ArtAsk ask="Help me answer this review" agent="support" result="Reply ready" />,
+          },
+        ]}
+      />
+      <section className="card pad">
+        <div className="ext-status">
+          <span className={`ext-dot${done ? " on" : found ? " found" : ""}`} aria-hidden="true">
+            <Icon name={done ? "tick" : "puzzle"} small />
+          </span>
+          <span className="min-w-0 flex-1">
+            <b className="block text-[14px]">{done ? "This browser is connected" : found ? "We found the extension in this browser" : "We don't see the extension in this browser yet"}</b>
+            <small className="block text-[12.5px] text-ink-4">
+              {done
+                ? "You can close this tab and open Morning Telos from the toolbar."
+                : found
+                  ? "Connect it to sign the extension in as you. You can sign out in the extension at any time."
+                  : "Add the Morning Telos extension to Chrome, then open this page again."}
+            </small>
+          </span>
+          {found && !done ? (
+            <button type="button" className="btn primary" disabled={busy} onClick={connect}>
+              {busy ? "Connecting" : "Connect this browser"}
+            </button>
+          ) : null}
         </div>
-      ) : found ? (
-        <div className="mt-4 flex flex-wrap items-center gap-3">
-          <button type="button" className="btn primary" disabled={busy} onClick={connect}>
-            {busy ? "Connecting" : "Connect this browser"}
-          </button>
-          <small className="text-[12.5px] text-ink-4">Signs the extension in as you. Sign out in the extension at any time.</small>
-        </div>
-      ) : (
-        <p className="hint-s mt-4">Add the Morning Telos extension to Chrome, then open this page again.</p>
-      )}
-      {error ? <ErrorText>{error}</ErrorText> : null}
-    </section>
+        <p className="hint-s mt-3">It reads a page only when you click, and it never sends anything on its own.</p>
+        {done ? (
+          <div className="mt-3">
+            <Notice>All set. Your team is one click away on any page.</Notice>
+          </div>
+        ) : null}
+        {error ? <ErrorText>{error}</ErrorText> : null}
+      </section>
+    </>
   );
 }
