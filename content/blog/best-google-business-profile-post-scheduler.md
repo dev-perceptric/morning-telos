@@ -97,8 +97,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Single Business: [$39/month](https://localo.com/pricing) paid yearly, or $49 paid monthly
-      - Pro: for several profiles, with the price based on how many you manage
+      - Single Business: [$39/month](https://localo.com/pricing) paid monthly, or $32.42 paid yearly
+      - Pro 10: $69/month paid monthly for up to 10 profiles, and more profiles cost more
       - Enterprise: custom price
     best_for: "Hands-on owners with one location who want posts written for them and clear steps to rank better."
 

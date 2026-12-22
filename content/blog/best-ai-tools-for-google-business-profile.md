@@ -68,7 +68,7 @@ entries:
 
       - Free trial: 14 days, no card
       - Single Business: [$39/month billed monthly](https://localo.com/pricing), plus tax
-      - Pro: $149/month billed monthly, for agencies and freelancers
+      - Pro 10: $69/month billed monthly for up to 10 profiles, made for agencies and freelancers
       - Enterprise: Custom pricing, talk to sales
     best_for: "Owners of one location who want simple steps and AI help with posts and replies."
 

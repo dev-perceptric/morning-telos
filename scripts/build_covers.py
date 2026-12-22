@@ -121,8 +121,9 @@ def compose(slug, typ, fm, body):
         alt_tools = [p["name"] for p in pair]
         stage = (browser(pair[0]["shot"], pair[0]["url"], "vs l", "left:0;top:110px;transform:rotate(-3deg)") +
                  browser(pair[1]["shot"], pair[1]["url"], "vs r", "right:0;top:190px;transform:rotate(3deg)") +
-                 '<div class="vsb">VS</div>')
-        label = chips(alt_tools)
+                 '<div class="vsb">VS</div>') if len(pair) > 1 else \
+                browser(pair[0]["shot"], pair[0]["url"], "solo", "left:0;top:90px")  # one site blocks screenshots
+        label = chips(alt_tools if len(pair) > 1 else tn)
         kicker = KICKER[typ]
     elif typ in ("review", "pricing"):
         shots = body_shots(body, fm)
@@ -176,6 +177,9 @@ def compose(slug, typ, fm, body):
     who = NAMES.get(lead, lead.capitalize())
     if typ == "templates":
         alt = f"Statue of {who} beside sample templates from this post"
+    elif typ == "versus" and len(alt_tools) == 1:
+        other = next((n for n in title_names(fm) if n != alt_tools[0]), "other tool")
+        alt = f"Statue of {who} beside a {alt_tools[0]} screenshot and the {other} name"
     elif typ == "versus":
         alt = f"Statue of {who} beside screenshots of {alt_tools[0]} and {alt_tools[1]}"
     elif len(alt_tools) == 1:
