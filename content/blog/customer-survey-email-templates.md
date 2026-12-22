@@ -651,7 +651,7 @@ faqs:
   - q: "Can I offer a gift for filling in a survey?"
     a: "Yes, as long as everyone gets the same thing whatever they say. Keep it apart from public reviews, though. Google doesn't allow incentives for reviews, so a voucher for a private survey is fine and a voucher for a Google review isn't."
 ---
-> **Short answer:** A good customer survey email asks one clear question, says how long it takes and promises to do something with the answer. For example: "Hi Paul, Marcus fixed your boiler on Tuesday. Did he leave everything working and tidy? Reply with a yes or a no. If it's a no, I'll send someone back this week."
+> **Short answer:** A good customer survey email asks one clear question and says how long it takes. It also promises to do something with the answer. For example: "Hi Paul, Marcus fixed your boiler on Tuesday. Did he leave everything working and tidy? Reply with a yes or a no. If it's a no, I'll send someone back this week."
 
 If you've ever got a survey that began with "Your opinion matters to us" and then asked 38 questions, you know why people delete these.
 
@@ -754,7 +754,7 @@ It's surprisingly easy to write a question that only has one polite answer. Here
 | Would you use an app if we made one? | How did you book last time? |
 | Don't you agree that our prices are reasonable? | What did you think when you saw the price? |
 
-A good check is to imagine an unhappy customer reading it. If they'd have trouble answering honestly, reword it.
+A good check is to imagine an unhappy customer reading it. If they'd have trouble giving a straight answer, reword it.
 
 ## Where the Answers Should Go
 

@@ -557,7 +557,7 @@ faqs:
 
 You've put this off for a while, haven't you? Most owners do. Costs went up, the numbers stopped working, and the email still sat in drafts because you could picture exactly who'd be upset.
 
-The good news is that a clear, early notice tends to go better than you fear. People see prices rise everywhere, and what bothers them most is finding out from a bill.
+The good news is that a clear, early notice tends to go better than you fear. Most people know that costs rise, and what tends to bother them is finding out from a bill.
 
 Below are 42 templates to help you say it. The first ones are plain notices. Then there are versions with a reason, letters for loyal clients, memberships, contracts and products, ways to soften the change, and answers to the replies you're dreading.
 
@@ -566,7 +566,7 @@ Below are 42 templates to help you say it. The first ones are plain notices. The
 - **The number comes early.** Readers scan for it. If they have to dig through three paragraphs about your journey, they'll assume you're hiding something.
 - **It gives a date and says what the date means.** Does it count from the booking, the visit or the bill? A line on this will save you a dozen replies.
 - **It has one reason.** Choose the truest one and leave the others out.
-- **It says what stays the same.** Their Tuesday slot, their stylist and their warranty may matter more to them than the extra few dollars.
+- **It says what stays the same.** Their Tuesday slot and their usual stylist may matter more to them than the extra few dollars.
 - **It sounds settled.** Phrases such as "we're hoping to" or "unfortunately we may need to" suggest the price is open to debate. If it's decided, say so warmly.
 
 ## 42 Price Increase Email Templates

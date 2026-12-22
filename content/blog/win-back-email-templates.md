@@ -601,11 +601,11 @@ faqs:
   - q: "Do win-back emails need an unsubscribe link?"
     a: "Yes, if you're promoting your business. [US law](https://www.law.cornell.edu/uscode/text/15/7704) asks commercial emails to include a clear way to opt out and your postal address, and to honor opt-outs within 10 business days. Past customers get the same rights as everyone else on your list."
 ---
-> **Short answer:** A good win-back email mentions something real about the customer's last visit, asks one easy question and saves any discount for later. For example: "Hi Priya, we fixed your back gate last spring. How's it holding up? If it's sagging again, reply here and I'll come take a look."
+> **Short answer:** A good win-back email mentions something real about the customer's last visit and asks one easy question. Any discount can wait for a later note. For example: "Hi Priya, we fixed your back gate last spring. How's it holding up? If it's sagging again, reply here and I'll come take a look."
 
 Every business has a list like this, even if nobody has written it down. It's the couple who came in every Friday until last summer, and the client who loved the work and then went silent.
 
-Most of them didn't leave in anger. They moved, got busy or forgot the name of the place. A friendly note from someone who remembers them can be enough to bring a few back, and the ones who left unhappy will sometimes tell you why.
+Most of them didn't leave in anger. They moved, had a baby, got busy or forgot the name of the place. A friendly note from someone who remembers them can be enough to bring a few back, and the ones who left unhappy will sometimes tell you why.
 
 There are 47 emails here. They start with a hello that asks for nothing, then cover how long someone has been gone and the reason they stopped. After that you'll find offers, cancelled members, business accounts, what to say when people write back and a set for five kinds of business.
 

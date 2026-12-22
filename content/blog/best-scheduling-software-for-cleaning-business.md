@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-meetings.webp
-    shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (example data)"
+    shot_alt: "Morning Telos Meetings page showing booking links and a list of upcoming visits (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Turning inquiries into booked cleans"
     price_short: "From $49/month"
@@ -27,7 +27,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) replies to quote requests with your real prices
       - You approve each message before a client sees it
       - [Irene](/ai-employees/ai-customer-support/) answers questions about supplies, pets and parking
-      - Learns your services and service area from your website
+      - Reads your website to learn what you clean and where
 
       **Cons**
 
@@ -117,7 +117,7 @@ entries:
       - Booking from your website and Google
       - On-my-way texts for clients
       - Field app in English and Spanish
-      - Phone and chat support on every plan
+      - Phone and chat support, even on Basic
       - 14-day free trial of the Max plan
 
       **Cons**
@@ -149,7 +149,7 @@ entries:
       - Booking form and website included
       - Airbnb and VRBO link on Scale
       - Unlimited users on every plan
-      - Free plan for up to 10 jobs a month
+      - Free plan for your first few homes
 
       **Cons**
 
@@ -271,7 +271,7 @@ entries:
       - Job cards with notes and photos
       - Unlimited users on paid plans
       - Automatic booking confirmations
-      - Free plan for 30 jobs a month
+      - Free plan for one cleaner
 
       **Cons**
 
@@ -306,9 +306,9 @@ entries:
 
       **Cons**
 
-      - You'll need to ask for a price
+      - The price comes only after a request
       - Separate tools needed for email and social posts
-      - The trial is short for a full test
+      - The trial may feel short for a busy crew
 
       **Pricing**
 
@@ -491,17 +491,17 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best scheduling software for most cleaning businesses is Morning Telos, because its AI team answers quote requests, books the first visit in your own calendar and waits for your OK before anything is sent. For a maid service with dozens of weekly and biweekly homes to arrange, ZenMaid is a lovely fit.
+> **Short answer:** The best scheduling software for most cleaning businesses is Morning Telos, because its AI team answers quote requests, books the first visit in your own calendar and waits for your OK before anything is sent. For a maid service with dozens of weekly and biweekly homes to arrange, ZenMaid is a very good fit.
 
 A cleaning schedule rarely falls apart all at once. Mrs. Alvarez moves from Tuesday to Thursday, a cleaner's child is home sick, and a new client wants "sometime Friday, before my parents land." Each change is small. By noon, though, your phone is full of texts and nobody's quite sure who has the key to the blue house.
 
 Good scheduling software gives all of that one home. Repeating cleans fill themselves in, cleaners see their day on their phones, and clients get a reminder so somebody's there to let the team in. Some tools are made for maid services, some for office crews, and some use AI to win and book the work.
 
-Pick the right one and you'll get your evenings back. 🧽
+The right one should give you some of your evenings back. 🧽
 
 ## What Is Scheduling Software for a Cleaning Business?
 
-**Scheduling software for a cleaning business is an app that plans repeating and one-time cleans, assigns the right cleaner to each address, and keeps clients informed without a string of texts.** It takes the place of the wall calendar, the group chat and the notebook in your car.
+**Scheduling software for a cleaning business is an app that plans repeating and one-time cleans, assigns the right cleaner to each address, and keeps clients informed without a string of texts.** It takes the place of the wall calendar and the notebook in your car.
 
 You'll meet three kinds on this list. Maid service apps, such as ZenMaid and Maidily, think in homes and visits. Janitorial apps, such as Swept and CleanGuru, think in buildings and shifts. General booking tools, like Setmore, give clients a link and leave the rest to you. Newer AI tools work a step earlier, in your inbox, where a person who asked about a deep clean is still waiting to hear back.
 
@@ -512,7 +512,7 @@ Most tools include:
 - ✅ Reminders before each clean
 - ✅ Notes for keys, pets and alarms
 
-With those basics in place, a sick day becomes a five-minute fix.
+With those in place, covering a sick day takes a few minutes instead of a morning of phone calls.
 
 ## Why Do You Need Scheduling Software for Your Cleaning Business?
 
@@ -579,4 +579,4 @@ A calm cleaning schedule comes from small things going right, like real visit le
 
 It's worth asking for a bit more, too. Look for a tool that writes back to a new lead, finds a time, and checks with you before it hits send.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on next week's inquiries, and see how the week feels.
+That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. You can try it free on next week's inquiries. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

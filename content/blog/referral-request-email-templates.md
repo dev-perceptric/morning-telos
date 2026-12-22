@@ -598,7 +598,7 @@ faqs:
   - q: "How many times can I ask the same customer?"
     a: "Once per job or milestone, with one gentle reminder, is about right. After somebody has sent you a friend, let thanks be the only thing they hear from you for a while. People who feel appreciated often do it again without being asked."
 ---
-> **Short answer:** The best referral request emails go out soon after good work, describe the exact person you can help and let the customer say no easily. For example: "Hi Beth, I'm so glad you like the deck. We're back on Maple Street next week. Is there a neighbor who's mentioned wanting one? If not, no worries at all."
+> **Short answer:** The best referral request emails go out soon after good work and describe the exact person you can help. They also make it easy to say no. For example: "Hi Beth, I'm so glad you like the deck. We're back on Maple Street next week. Is there a neighbor who's mentioned wanting one? If not, no worries at all."
 
 Asking for referrals feels a little like asking to be liked. That's probably why so many good businesses never do it, even though their customers would happily help.
 

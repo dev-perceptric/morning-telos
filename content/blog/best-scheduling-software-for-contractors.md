@@ -231,7 +231,7 @@ entries:
     best_for_short: "Design-build firms"
     price_short: "$260/month"
     body: |
-      [Buildern](https://buildern.com/) is a construction platform with AI at the front door. Type "six-week kitchen renovation," and it drafts a schedule you can correct, which is far kinder than a blank screen. Numbers from the estimate carry into the timeline, the budget and the invoice. Only office users count toward the price, so subs, field workers and clients are free. It tends to suit design-build firms that create a new plan for every home and would welcome a first draft to react to.
+      [Buildern](https://buildern.com/) is a construction platform with AI built into the first step. Type "six-week kitchen renovation," and it drafts a schedule you can correct, which is far kinder than a blank screen. Numbers from the estimate carry into the timeline, the budget and the invoice. Only office users count toward the price, so subs, field workers and clients are free. It tends to suit design-build firms that create a new plan for every home and would welcome a first draft to react to.
 
       **Pros**
 
@@ -354,7 +354,7 @@ entries:
     best_for_short: "Tracking what got done"
     price_short: "$23/user/month"
     body: |
-      [Raken](https://www.rakenapp.com/) is a field reporting app that shows whether the schedule is telling the truth. The foreman fills in a daily report on a phone, adds photos and notes who was there, and the office has it before dinner. Time cards, safety talks and production tracking live there too, along with a view of which people and machines are booked where. It works best beside a planning tool, since its heart is in the daily record. If you ever have to explain a delay, you'll be glad to have it.
+      [Raken](https://www.rakenapp.com/) is a field reporting app that shows whether the schedule is telling the truth. The foreman fills in a daily report on a phone, adds photos and notes who was there, and the office has it before dinner. Time cards, safety talks and production tracking live there too, along with a view of which people and machines are booked where. It works best beside a planning tool. If you ever have to explain a delay, you'll be glad to have it.
 
       **Pros**
 
@@ -391,7 +391,7 @@ entries:
       - GPS time clock for hourly crews
       - Safety forms and checklists
       - Team chat in the same app
-      - Free for up to 10 users
+      - Free plan for companies of up to ten
 
       **Cons**
 
@@ -496,7 +496,7 @@ The cabinets are three weeks out, the plumber can only come Thursday, and the ho
 
 Contractor scheduling software lets you put that puzzle on a screen. You set the order of the work, see which crew or sub is due next, and find out early when a delay will reach the finish date. Some tools are built for skyscrapers, some for decks, and some help you book the next project while you finish this one.
 
-With a good one, you can answer the Easter question and feel sure about it. 🏗️
+With a good one, you can answer the Easter question and mean it. 🏗️
 
 ## What Is Contractor Scheduling Software?
 
@@ -546,7 +546,7 @@ It's tempting to buy the biggest tool and grow into it. In most cases you'll be 
 
 ## How to Build a Schedule Your Subs Will Trust
 
-Subs decide whose job comes first every single week. They tend to choose the contractor whose dates have been right before, so an accurate schedule is a kind of currency.
+Subs decide whose job comes first every single week. They tend to choose the contractor whose dates have been right before, so an accurate schedule makes it easier to get the good ones.
 
 - **Write the order before the dates.** List each task and what it's waiting on. Tile waits for waterproofing, waterproofing waits for the plumber, and so on. Dates are easier to pick, and to defend, once the order is clear.
 - **Find the chain that sets the finish.** Some tasks can slip a few days and nobody notices. Others push the final date every time. Builders call that second group the critical path, and it's where your attention is best spent.
@@ -578,8 +578,8 @@ If you'd like to go further, the guide to [CRMs for contractors](/blog/best-crm-
 
 ## Conclusion
 
-A good construction schedule is a promise you can keep. It shows what comes next, who's bringing it and what happens if the windows are late.
+A good construction schedule shows what comes next and who's bringing it. It also tells you early when late windows will move the finish date.
 
-When you test a tool, it's worth looking past the current job. Ask whether it would write back to the family planning an addition, find a time for you to visit, and let you check the message before they see it.
+When you test a tool, it's worth looking past the current job. Ask whether it would write back to the family planning an addition, and let you check the message first.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. You can try it free on a few open bids. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -440,7 +440,7 @@ faqs:
 ---
 > **Short answer:** A good new service announcement says what the service is, who it helps, the price and how to book, in words a customer would use. For example: "Hi Lena, we now clean dryer vents. If your clothes take two cycles to dry, that's often why. It's $120, takes an hour, and we can do it at your next visit on May 4."
 
-You've trained for it, bought the equipment and worked out the price. Now people have to find out that it exists, which can be harder than it sounds. Plenty of owners announce something once, hear nothing and decide nobody wanted it.
+You've done the training and worked out the price. Now people have to find out that it exists, which can be harder than it sounds. Plenty of owners announce something once, hear nothing and decide nobody wanted it.
 
 Usually, people did want it. They missed the email, or they didn't understand from the name what it would do for them.
 
@@ -451,7 +451,7 @@ So these 42 templates go well past the first email. You'll get waitlist notes, p
 - **It uses the customer's words.** You may call it "thermal envelope improvement." Your customer calls it "that cold bedroom." Use theirs in the first line and keep yours for the invoice.
 - **It names who it's for.** "For anyone whose basement smells musty" lets the right people lean in and everyone else move on.
 - **It has a price or a starting price.** Without one, people assume it's more than they can afford.
-- **It says how to get it.** Give a date, a link or a word to reply with.
+- **It says how to get it.** Give a date and a link, or a word they can reply with.
 - **It reassures people about what they already use.** Regulars can worry that something new means less attention for them, so one sentence saying their service isn't changing goes a long way.
 
 ## 42 New Service Announcement Templates
@@ -525,7 +525,7 @@ Notice that your customers hear the news four or five times, and each time they 
 
 ## Getting the Same News Onto Every Network
 
-Rewriting one announcement for Facebook, Instagram, LinkedIn and the rest is where launch day tends to vanish. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates), from the team behind Morning Telos, lets you write a post once and adjust it for each of 14 networks before scheduling the lot. You can also group the teaser, the launch and the follow-ups as one campaign, which makes it easy to see later which post people responded to. There's a 14-day trial without a card, and plans start at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates).
+Rewriting one announcement for Facebook, Instagram, LinkedIn and the rest is where launch day tends to vanish. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates), from the team behind Morning Telos, lets you write a post once, see how it fits each network and schedule it to as many as 14 of them. You can also group the teaser, the launch and the follow-ups as one campaign, which makes it easy to see later which post people responded to. There's a 14-day trial without a card, and plans start at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates).
 
 ![Capybaroar homepage, showing a calendar for posting to several social networks](/img/blog/shots/capybaroar.webp)
 
@@ -536,7 +536,7 @@ If social media is only one part of the job, Morning Telos may suit you better. 
 It happens, and it rarely means the idea was bad. Before you change anything big, it helps to look at where people stopped.
 
 - **They didn't open it.** The subject line may have been about you. Try leading with the problem, as in "For anyone with a cold bedroom."
-- **They opened it and didn't click.** They may not have seen themselves in it. Add a photo, a price or a sentence about who it's for.
+- **They opened it and didn't click.** They may not have seen themselves in it. Add a photo, or a sentence about who it's for.
 - **They clicked and didn't book.** Something on the booking page put them off. Ask a friend to go through it on a phone while you watch.
 - **They asked questions and then vanished.** They're interested and unsure. These [lead follow-up emails](/blog/lead-follow-up-email-templates/) can help you pick up the thread.
 

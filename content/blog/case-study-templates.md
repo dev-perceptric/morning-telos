@@ -517,7 +517,7 @@ sources:
 ---
 > **Short answer:** A good case study says who the customer is, what was going wrong, what you did about it and what changed, with one real quote. A short version could read: "[Customer] was losing [number] hours a week to [problem]. We [what you did]. By [month], it was down to [number], and [Name] says, '[quote].'"
 
-Someone's reading your website right now and wondering, "Have they done this for a business like mine?" A case study is how you answer them. It lets a stranger follow a real project from the first phone call to the finished result, and that tends to be more convincing than anything you could say about yourself.
+Before most people get in touch, they want to know one thing: "Have they done this for a business like mine?" A case study is how you answer them. It lets a stranger follow a real project from the first phone call to the finished result, and that tends to be more convincing than anything you could say about yourself.
 
 The hard part is usually the blank page, along with the slightly awkward email asking a customer to take part. So this collection begins there. You'll get the request, the interview questions and the approval note before you reach a single layout.
 
@@ -617,7 +617,7 @@ A PDF tucked away in a shared folder only helps the people you send it to. Give 
 
 **Link to it from the matching service page.** That's where a buyer is weighing you up, so a line like "See how this worked for a 12-person dental lab" gives them proof at the right moment.
 
-**Answer one real question in full.** AI tools such as ChatGPT often pull from pages that explain something clearly. A plain sentence with the cost range or the timeline gives them something to quote.
+**Answer one real question in full.** Pick the thing buyers always ask, like the cost range or how long it takes, and answer it in one plain sentence. It helps a busy reader, and it gives AI tools such as ChatGPT a clear line to quote.
 
 If you'd like to know which stories are worth telling, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates), from the team behind Morning Telos, shows the searches where your competitors appear and you don't yet. It also tracks whether AI answers mention your business, and which pages they cite when they do. There's a 7-day free trial with no card, and paid plans start at [$29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates).
 
@@ -650,4 +650,4 @@ You'll find more ideas for the page's search listing in these [meta description 
 
 Think of the customer you'd most like to have ten more of. Send them the first template on this page today, and put a 20-minute call on the calendar while they're feeling good about the work.
 
-Once the story is written, your AI team can help it travel. [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=case-study-templates), and [agencies](/solutions/agencies/) in particular may enjoy having the sharing taken care of. For short customer quotes to go alongside your case study, take a look at these [testimonial post templates](/blog/customer-testimonial-post-templates/). We hope your customer says yes!
+Once the story is written, your AI team can help it travel. [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=case-study-templates), and [agencies](/solutions/agencies/) in particular may enjoy having the sharing taken care of. For short customer quotes to go alongside your case study, take a look at these [testimonial post templates](/blog/customer-testimonial-post-templates/). We hope your customer says yes.

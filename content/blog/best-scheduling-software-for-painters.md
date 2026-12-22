@@ -300,7 +300,7 @@ entries:
       - Moves a full day of jobs together
       - Work orders with several stages
       - Change orders for added surfaces
-      - Email and text reminders
+      - Reminder messages before each visit
       - 14-day free trial, no card
 
       **Cons**
@@ -362,7 +362,7 @@ entries:
       - All painters can log in on paid plans
       - Quotes and deposits on site
       - Automatic updates to customers
-      - Free plan for 30 jobs a month
+      - Free plan for a painter working alone
 
       **Cons**
 
@@ -511,7 +511,7 @@ faqs:
   - q: "Can scheduling software help with weather delays?"
     a: "It can make them much gentler. When rain is coming, a good tool lets you slide a few exterior days forward, shows which interior job could move up, and tells customers about the change. Markate can move a whole day of jobs together. No app controls the clouds, so a friendly line about weather in your contract still helps a lot."
   - q: "Which scheduling software is best for most painters?"
-    a: "For most painters, Morning Telos is a wonderful place to start, because spring is won by answering first. It's an AI team that does the work for your business, with your OK before anything goes out. If you want labor hours worked out from your own painting rates and turned into a job calendar, PaintScout is built for that."
+    a: "For most painters, Morning Telos is a good place to start, because spring work often goes to the painter who answers first. It's an AI team that does the work for your business, with your OK before anything goes out. If you want labor hours worked out from your own painting rates and turned into a job calendar, PaintScout is built for that."
 offer:
   kicker: "Morning Telos"
   title: "Book your spring exteriors early"
@@ -544,7 +544,7 @@ Most tools include:
 - ✅ Crew assignments and job notes
 - ✅ Updates when a date changes
 
-The nicest part is that your customers stop having to ask when you're coming.
+A nice side effect is that your customers stop having to ask when you're coming.
 
 ## Why Do You Need Scheduling Software for Your Painting Business?
 
@@ -612,8 +612,8 @@ For more on how AI teammates support painters and other trades, take a look at t
 
 ## Conclusion
 
-A painting schedule has to leave room for weather, drying time and people making up their minds. Good software gives you that room and tells everyone when something moves.
+A painting schedule has to leave room for weather and drying time. Good software gives you that room and tells everyone when something moves.
 
 As you compare tools, picture a homeowner writing to three painters on a Sunday night. You'll want help that answers her quickly, offers a real opening and lets you read the message first.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. You can try it free on this week's estimate requests. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

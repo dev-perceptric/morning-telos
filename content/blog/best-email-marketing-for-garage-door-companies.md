@@ -436,7 +436,7 @@ faqs:
   - q: "What information should I save after each garage door job?"
     a: "Try to save the door's age, whether it's a single or a double, the opener brand and what you fixed. An email address matters most, so ask for it when you send the invoice. Those few details let you send a useful note later, such as a replacement idea to people whose doors are past fifteen years."
   - q: "What features should garage door companies look for?"
-    a: "Look for groups based on past jobs, yearly automatic emails and a way to keep up with quotes. A link to QuickBooks or your dispatch software saves typing. Morning Telos is strong on quotes, because Midas writes on day 3, 7 and 14, stops when the homeowner replies, and sends only what you've approved."
+    a: "Look for groups based on past jobs, yearly automatic emails and a way to keep up with quotes. A link to QuickBooks or your dispatch software saves typing. Morning Telos is strong on quotes, because Midas drafts a note on day 3, 7 and 14 when a homeowner hasn't answered, and sends only what you've approved."
   - q: "Which email marketing tool should a garage door company pick?"
     a: "Morning Telos is the best fit for most garage door companies. You get an AI team that does the work for your business, with your OK before anything goes out, from tune-up emails to follow-ups on new doors. If you mainly need dispatch and want marketing attached to it, Workiz knows this trade well."
 offer:

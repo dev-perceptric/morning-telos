@@ -430,7 +430,7 @@ entries:
       **Cons**
 
       - AI credits and added users raise the price
-      - No phone or live chat to replace Freshsales
+      - No built-in phone or live chat
       - Freedom to shape data can slow the first week
 
       **Pricing**

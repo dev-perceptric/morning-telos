@@ -598,7 +598,7 @@ faqs:
   - q: "Who should sign a customer thank you email?"
     a: "The person the customer dealt with, when you can. A note from the stylist or the lead carpenter carries more weight than one from \"The Team.\" The owner's name works well for large purchases, long-time customers and apologies that turned into thank-yous."
 ---
-> **Short answer:** The best customer thank you emails mention one thing that customer did, are signed by a real person and don't try to sell anything. For example: "Hi Dana, thank you for moving to Tuesday with almost no warning. The Ortiz family had no heat, and your yes meant we could get to them. Tom."
+> **Short answer:** The best customer thank you emails mention one thing that customer did and are signed by a real person. They leave the selling for another day. For example: "Hi Dana, thank you for moving to Tuesday with almost no warning. The Ortiz family had no heat, and your yes meant we could get to them. Tom."
 
 Think of the last thank-you you kept. It was probably short, and it probably mentioned something nobody else would have known.
 
@@ -611,7 +611,7 @@ You'll find notes for orders, jobs, first-timers, regulars, favors, business cli
 - **It could only have gone to one person.** Before you send it, imagine another customer opening it by mistake. If it would make sense to them, add a detail.
 - **It comes from someone.** "Sam, who fitted your blinds" beats a company name, because people like to picture who's writing.
 - **It ends when it's finished.** Four sentences feel sincere. By the third paragraph, the reader starts waiting for the pitch.
-- **It lets them do nothing.** A thank-you that asks for a review, a share and a survey is a to-do list. If you need something, send that request in another email later in the week.
+- **It lets them do nothing.** A thank-you that also asks for a review and a survey is a to-do list. If you need something, send that request in another email later in the week.
 - **It sounds like you talk.** If you've never said "we value your patronage" out loud, leave it out.
 
 ## 52 Customer Thank You Email Templates

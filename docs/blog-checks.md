@@ -720,3 +720,11 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Fin's site now says "from Salesforce" in its header. The post makes no claim about who owns it.
 - Kaizo was dropped (cookie pop-up covers the homepage). Guru took its place, with a cropped screenshot.
 - The "500 tickets a month" sums are our own example from the listed prices.
+
+## morning-telos-vs-thryv
+- thryv.com and learn.thryv.com returned 403, so no price was read on Thryv's own page. The post says "See its pricing page".
+- IMPORTANT for other Thryv posts: web search results for thryv.com/pricing now describe two public plans, Starter at $99/month and Signature at $399/month. The fact file, thryv-pricing, thryv-review, gohighlevel-vs-thryv and gohighlevel-pricing say prices aren't public. Someone should open the page in a normal browser and update them.
+- The same results mention a 6-month commitment and an onboarding fee on older offers. The post tells readers to ask about both.
+- thryv.webp is the investor relations site with a share price, so it isn't used. The post has two Morning Telos shots and no Thryv shot.
+- The 30-day trial and August 2026 relaunch come from thryv-review, not rechecked today.
+- The fence quote email is a made-up example.
