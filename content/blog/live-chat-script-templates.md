@@ -127,7 +127,7 @@ templates:
         Shall we carry on? I was about to check [next step].
     - title: "You gave a wrong answer"
       text: |
-        [Name], I need to correct something I said. I told you [wrong thing], and it's actually [right thing]. That was my mistake, and I'm sorry. Here's what it means for you: [effect].
+        [Name], I need to correct something I said. I told you [wrong thing], and it's [right thing]. That was my mistake, and I'm sorry. Here's what it means for you: [effect].
   move:
     - title: "Pass to a teammate"
       text: |
@@ -159,13 +159,13 @@ faqs:
   - q: "How many chats can one person handle at once?"
     a: "Two or three is comfortable for most people, and new staff do better with one. Go past that and answers get slower and easier to mix up. If you're often at four or more, it helps to shorten your chat hours or add a second person at peak times."
   - q: "How do I sound human when I'm using scripts?"
-    a: "Use the customer's name once, repeat a detail they told you and type the last line yourself. Shorter messages help too, because real people send two small notes where a script sends one big one. If you wouldn't say it out loud, change it."
+    a: "Use the customer's name once and repeat a detail they told you, then type the last line yourself. Shorter messages help too, because real people send two small notes where a script sends one big one. If you wouldn't say it out loud, change it."
   - q: "Does Morning Telos include live chat?"
     a: "It doesn't. Morning Telos is an AI team for the work around your chats: follow-up emails, calendar bookings, CRM updates and help desk replies, all with your OK first. If you need the chat window itself, MagpieReply comes from the same team and covers website chat, email and WhatsApp."
 ---
-> **Short answer:** Good live chat scripts are short, sound like a person typing and tell the customer what happens next. A strong opener: "Hi [Name], I'm [Your name], a real person at [Business]. I'm reading your message now." Follow it with one clear question, then an answer or an honest wait time.
+> **Short answer:** Good live chat scripts are one or two lines long and sound like a person typing. They also tell the customer what happens next. A strong opener: "Hi [Name], I'm [Your name], a real person at [Business]. I'm reading your message now." Follow it with one clear question, then an answer or an honest wait time.
 
-Live chat is the fastest way to help someone, and it's also the easiest place to freeze up. The customer is right there, the cursor is blinking and another window has started flashing. Having a few lines ready takes the pressure off, so you can think about the problem while your fingers handle the hello.
+Live chat is the fastest way to help someone, and it's also the easiest place to freeze up. The customer is right there waiting, and another chat has already started to flash. Having a few lines ready takes the pressure off, so you can think about the problem while your fingers handle the hello.
 
 These 34 scripts are for people who answer chats themselves. If you'd like software to send the first messages for you, our [chatbot script templates](/blog/chatbot-script-templates/) are written for that. Here you'll find openers, sales answers, hard moments and goodbyes, followed by one complete chat so you can see how the pieces fit together.
 
@@ -174,7 +174,7 @@ These 34 scripts are for people who answer chats themselves. If you'd like softw
 - **It's one or two lines long.** A chat window is narrow. Four sentences look like an essay, and the customer has to stop and read.
 - **It sounds like you.** Contractions and plain words help, because they're how people type when they aren't working from a script.
 - **It gives a time.** "Two minutes" is easy to wait for. "One moment" could mean anything, so people start to wonder if you've left.
-- **It leaves room for a detail.** Add the product, the day or the thing they said. That one edit is what makes a saved line feel personal.
+- **It leaves room for a detail.** Add the product or the thing they said. That one edit is what makes a saved line feel personal.
 
 ## 34 Live Chat Script Templates
 
@@ -279,7 +279,7 @@ If late chats are rare for you, a simple offline form works fine. Reply first th
 
 [[MANUAL]]
 
-![A follow-up email drafted by Midas, waiting for approval in Morning Telos (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![Midas's follow-up email on the Morning Telos Approvals page, ready for the owner to approve or edit (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 ## Lines That Tend to Backfire
 

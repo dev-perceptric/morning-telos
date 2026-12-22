@@ -151,7 +151,7 @@ faqs:
   - q: "Do I need to reply to every positive review?"
     a: "You don't have to. Google's own advice is to focus on replies where you can add something useful, and skip sending the same thank-you to everyone. A good plan is to answer every review that has words in it, and pick a handful of the star-only ones each month."
   - q: "What's a good short reply to a 5-star review?"
-    a: "Use their name, pick up one detail and stop there. Something like \"Thanks, Ana. Marco will be thrilled you liked the tiramisu\" says more than a full paragraph of thank-yous. If there's no detail to pick up, one friendly line is enough."
+    a: "Use their name and pick up one detail, then stop there. Something like \"Thanks, Ana. Marco will be thrilled you liked the tiramisu\" says more than a full paragraph of thank-yous. If there's no detail to pick up, one friendly line is enough."
   - q: "Should I add keywords or my city to review replies?"
     a: "Only when it fits the sentence naturally. A reply that lists your services and three nearby towns reads like an ad, and the customer you're thanking will notice. Write for the person first."
   - q: "Can I offer a discount to someone who left a good review?"
@@ -159,11 +159,11 @@ faqs:
   - q: "Is there an AI that can reply to good reviews for me?"
     a: "Irene, the AI customer support teammate in Morning Telos, can draft a thank-you for each review you paste in, in your voice and with different wording each time. You check them and post them yourself. Leo can then turn your favorites into social posts for your OK."
 ---
-> **Short answer:** The best reply to a positive review is short, uses the person's name and picks up one detail they mentioned. For example: "You spotted the handwritten note! Hardly anyone mentions those. Thank you, Dana. I'll tell Luis, who started it." One detail is enough to show a real person read it.
+> **Short answer:** The best reply to a positive review is a sentence or two with the person's name and one detail they mentioned. For example: "You spotted the handwritten note! Hardly anyone mentions those. Thank you, Dana. I'll tell Luis, who started it." One detail is enough to show a real person read it.
 
 Good reviews feel wonderful for about a minute, and then you have to think of something to say back. After the tenth "Thank you for your kind words!" it's easy to run dry, and that's usually when owners stop replying.
 
-This page gives you 32 thank-yous that don't sound alike. Some are for bare 5-star ratings, some answer long stories, and eight are written for particular kinds of business. At the end there are three for after the reply, because a great review can do more for you than sit on a profile.
+This page gives you 32 thank-yous that don't sound alike. Some are for bare 5-star ratings and others answer long stories, and eight are written for particular kinds of business. At the end there are three for after the reply, because a great review can do more for you than sit on a profile.
 
 ## The One-Detail Rule
 
@@ -182,12 +182,12 @@ When there's no detail at all, don't force one. A warm line and their name will 
 
 - **It's brief.** One to three sentences feels like a conversation. A paragraph feels like a press release.
 - **It gives credit.** Naming the person who did the work makes their day, and it shows customers who they'll meet.
-- **It adds something small.** A care tip, a quieter time to visit or a dish to try next gives readers a reason to keep going.
-- **It doesn't sell.** This person already bought from you. Google suggests keeping replies [conversational, not promotional](https://support.google.com/business/answer/3474122?hl=en), and that fits what most customers would say too.
+- **It adds something small.** A care tip or a quieter time to visit gives readers a reason to keep going.
+- **It doesn't sell.** This person already bought from you. Google suggests [keeping deals and promotions out of replies](https://support.google.com/business/answer/3474122?hl=en), and most customers would agree.
 
 ## 32 Positive Review Response Templates
 
-Copy one, drop in your detail and read it once before posting. If two replies in a row start the same way, change the second.
+Copy one and drop in your detail, then read it once before posting. If two replies in a row start the same way, change the second.
 
 ### Star ratings and one-liners
 
@@ -261,7 +261,7 @@ For ready-made captions, borrow from our [customer testimonial post templates](/
 
 - **Getting the name wrong.** Check the spelling twice. It's the first word they'll look for.
 - **Sharing more than they did.** If someone wrote "great visit," don't mention what they bought or why they came in.
-- **Turning it into an advert.** Leave the new menu, the sale and the booking link for another day.
+- **Turning it into an advert.** Leave the sale and the booking link for another day.
 - **Thanking people for "choosing us."** It's a phrase from a call-center recording. "Glad you came in" sounds like you.
 - **Only answering the bad ones.** When owners reply to complaints and skip the praise, the page starts to feel tense. If you have a few of those to answer as well, here are our [negative review response templates](/blog/negative-review-response-templates/).
 

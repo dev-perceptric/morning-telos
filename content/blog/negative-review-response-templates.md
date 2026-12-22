@@ -8,13 +8,13 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene]
 manual:
   title: "Is a bad review sitting there right now?"
-  text: "They're hard to answer when you're tired and a little hurt. Paste the review into your chat with Irene, tell her what really happened, and she'll write a calm first draft for you to edit and post."
+  text: "They're hard to answer when you're tired and a little hurt. Paste the review into your chat with Irene, tell her your side of it, and she'll write a calm first draft for you to edit and post."
   link_text: "See how Irene helps"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Catch the problem before it turns into a review"
-  text: "Many bad reviews start as an email nobody answered. Irene sorts your inbox every morning, drafts answers to the simple questions and brings unhappy customers to you first."
+  text: "Many bad reviews start as an email nobody answered. Irene sorts your inbox every morning and brings unhappy customers to you first. She drafts answers to the simple questions, too."
   points:
     - "Upset customers flagged for you"
     - "Calm drafts in your own voice"
@@ -137,7 +137,7 @@ templates:
         [Business]
     - title: "They raised their rating"
       text: |
-        [Name], you didn't have to come back and update this, and I noticed that you did. Thank you. Your first review is the reason we changed [process], so other people are better off for it too.
+        [Name], most people never return to a review once it's posted. You did, and I noticed. Thank you. Your first review is the reason we changed [process], so other people are better off for it too.
 faqs:
   - q: "Should I reply to every negative review?"
     a: "Reply to almost all of them, because future customers read your answers as closely as the complaints. The main exceptions are reviews with threats or demands for money, which you should report without replying. For a legal matter, check with your lawyer before you post anything."
@@ -146,19 +146,19 @@ faqs:
   - q: "Can I offer a refund if they delete the review?"
     a: "It's best not to link the two. Google bans offering money, discounts or free items in exchange for changing or removing a review. You can still refund someone because it's the right thing to do, as long as it doesn't depend on what they write."
   - q: "How long should a reply to a bad review be?"
-    a: "Two to five sentences is plenty. Say sorry, name the actual problem, mention what changed and give a way to reach you. Longer replies tend to sound defensive, and most people stop reading before the end."
+    a: "Two to five sentences is plenty. Say sorry and name the problem, then mention what changed and how to reach you. Longer replies tend to sound defensive, and most people stop reading before the end."
   - q: "Can AI answer negative reviews for me?"
     a: "It can write the first draft, which is often the hardest part. In Morning Telos, Irene drafts a reply from the review and your notes, then you edit it and post it yourself. A person should always read these before they go public, since a wrong detail can make things worse."
 ---
 > **Short answer:** A good reply to a negative review says sorry, names the exact problem, says what you've changed and gives a direct way to reach you. For example: "[Name], 40 minutes past your appointment time is too long. We were a person short and didn't tell people at the door. We do now. I'm sorry. You can reach me at [Email address]. [Your name], owner."
 
-A bad review can ruin your lunch. You worked hard, someone was unhappy, and now it's sitting on your profile where everyone can see it. If you're feeling a bit stung, that's normal, and it's a good reason to start from a template instead of a blank box.
+A bad review can ruin your lunch. You worked hard, and now someone's worst day with you is sitting on your profile where everyone can see it. If you're feeling a bit stung, that's normal, and it's a good reason to start from a template instead of a blank box.
 
-It may help to know who you're really writing for. The reviewer will see your reply, but so will every person who looks you up next month. They're trying to work out what happens at your business when something goes wrong, and a calm answer tells them.
+It may help to know who you're writing for. The reviewer will see your reply, but so will every person who looks you up next month. They're trying to work out what happens at your business when something goes wrong, and a calm answer tells them.
 
-Below are 29 replies you can copy, from fair complaints to fakes. You'll also find a table for deciding when to reply, when to report and when to leave it alone.
+Below are 29 replies you can copy, from fair complaints to fakes. You'll also find a table to help you decide when to reply and when to report it instead.
 
-## Reply, Report or Leave It?
+## Should You Reply or Report It?
 
 Before you write anything, take a minute to work out what kind of review you have.
 
@@ -197,7 +197,7 @@ These are the most useful reviews you'll get, even though they sting. Say what h
 
 [[TPL fair]]
 
-A quick note on that phone complaint, since it comes up so often for local businesses. If people keep telling you they can't get through, the reply only helps once. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=negative-review-response-templates), from the team behind Morning Telos, answers every call day or night in English or Spanish, books the customer and texts a confirmation, and you keep the number you already have. It has a 14-day free trial, so you can see how many calls you've been missing.
+A quick note on that phone complaint, since it comes up so often for local businesses. If people keep telling you they can't get through, the reply only helps once. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=negative-review-response-templates), from the team behind Morning Telos, picks up every call, including the ones that come in while you're with a customer. It speaks English and Spanish, books people in and texts them the details, all on your current number. You can test it free for 14 days and see how many calls you've been missing.
 
 ![RiseLocale homepage showing a 24/7 AI phone agent for service businesses](/img/blog/shots/riselocale.webp)
 
@@ -229,7 +229,7 @@ For all four of these, it's wise to slow down and have someone else read your re
 
 ### After you've made it right
 
-The public reply is only half the job. The private follow-up is where most people change their minds.
+The public reply is only half the job. A private follow-up is often what changes someone's mind.
 
 [[TPL after]]
 
@@ -260,14 +260,14 @@ Google asks businesses not to report a review only because they dislike it. A fa
 ## Things That Make It Worse
 
 - **Threatening the reviewer.** In the US, using false claims or groundless legal threats to get a review taken down [breaks a federal rule](https://www.law.cornell.edu/cfr/text/16/465.7).
-- **Offering a gift for a better rating.** It's against Google's policy, and the screenshot usually ends up online.
+- **Offering a gift for a better rating.** It's against Google's policy, and a screenshot of the offer can easily end up online.
 - **Asking friends to bury it.** Google can [block new reviews or show a warning](https://support.google.com/business/answer/14114287?hl=en) on a profile caught with fake ones, which hurts far more than a single bad rating.
 - **Pasting the same reply everywhere.** People scroll. When they see "We apologize for any inconvenience" six times in a row, the apology stops meaning anything.
-- **Replying again and again.** One public answer is enough. After that, talk in private.
+- **Replying again and again.** One public answer is enough, with a short update once it's fixed. Everything in between is better in private.
 
 [[MANUAL]]
 
-![Morning Telos Approvals page with drafts waiting for the owner to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![Drafts lined up on the Approvals page in Morning Telos for the owner to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[OFFER]]
 

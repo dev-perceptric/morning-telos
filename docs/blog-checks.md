@@ -1130,3 +1130,173 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Writesonic's plans are now Essentials, Pro and Scale ($79, $199 and $399 billed yearly). facts/writesonic.md, writesonic-pricing, writesonic-review and jasper-vs-writesonic may use older plan names or limits, so they need a refresh.
 - The new plans give no monthly article count. Search results disagreed on it, so the post suggests asking support.
 - writesonic-pricing.webp shows the old plan names. Use the new writesonic-plans.webp.
+
+## 11x-alternatives
+- The 11x platform publishes no price. The post says quotes come through a demo.
+- FCC and FTC pages returned 403 to page.js, so I didn't read them directly. The FCC line (AI voices count as "artificial" under robocall law, consent usually needed) rests on search results for the FCC's own February 2024 ruling. Please open the FCC link once before this goes live.
+- ElevenLabs had a "$1 first month" offer in its screenshot. The post uses regular monthly prices from https://elevenlabs.io/pricing/agents.
+- Artisan, Apollo.io, HubSpot, AiSDR, Amplemarket, Reply.io, Clay and Instantly prices come from the shared fact files.
+- Agentforce was planned and left out: salesforce.com was blocked (403) and its saved shot is a Trailhead page.
+- clay.webp and instantly.webp need the clean reshoots (cookie banners in the versions I saw).
+
+## ema-alternatives
+- Glean and Kore.ai publish no prices (kore.ai/pricing is a 404). Both are "Custom pricing".
+- UiPath Basic ("from $25/month") carries a note that an updated plan is coming soon. Recheck near the publish date.
+- Ema's integration count was 300+ when read. The older fact file says 250+.
+- Moveworks and Atomicwork were left off the list because their cookie banners can't be closed with shot.js. Moveworks is mentioned in text only. The ServiceNow purchase (December 2025) comes from search results for the ServiceNow press release.
+- leena.ai and aisera.com were blocked, so they aren't mentioned.
+
+## beam-ai-alternatives
+- The Zapier and Make figures in the task math section are estimates from how each tool counts steps, for a made-up 600-invoice example. The Beam figures use its listed $3,990/month.
+- Scale's monthly task limit isn't published, so the 6,000-invoice example assumes it fits "high-volume". Worth a check with Beam.
+- make.webp needs the clean reshoot.
+- UiPath Basic note as above.
+
+## motion-alternatives
+- monday.com showed special offers for 10 seats on 2026-12-22: Standard $12 (list $14) and Pro $19 (list $22) billed annually. The post lists Basic $9 and Standard only. Recheck before 2027-03-04.
+- Asana, SkedPal and FlowSavvy: only yearly-billed prices seen, no monthly ones.
+- Motion's individual prices ($29/month billed annually for Pro) come from the motion-review post.
+
+## manus-alternatives
+- ChatGPT and Genspark pricing pages were blocked (403), so their prices come from the shared fact files.
+- Canva Pro and Business prices weren't seen, so the post points to its pricing page.
+- Flowith had a Christmas sale (Pro $16.50/month billed yearly). The post uses the list prices of $25, $60 and $260. Recheck in January.
+- Lovable, Gamma and Replit were blocked, and skywork.ai/pricing was blank, so they were left out.
+- perplexity.webp and notebooklm.webp need the clean reshoots.
+
+## gorgias-alternatives
+- Gorgias plan prices didn't load on its pricing page for me on 2026-12-22. I used the fact file, which matches the saved screenshot site/img/blog/shots/gorgias-pricing.webp (Starter $40, Basic $90, Pro $550, billed monthly). That screenshot also shows an Advanced plan at $1,430.
+- Trengo prices were only shown in euros, so the post lists euros. No US dollar price seen. Free trial length not seen.
+- Richpanel: the per-conversation price for its AI agent wasn't clear, so the post leaves it out.
+- Shopify Inbox has one pricing line because it's free only.
+
+## tidio-alternatives
+- Add-on sums use Tidio's own monthly add-on prices (Flows $24, Help Center $10, No branding $20) read on 2026-12-22. The page didn't say if those change with yearly billing.
+- tawk.to has no classic pricing page. Prices come from https://www.tawk.to/add-ons/.
+- Chatbase had a Black Friday offer running. The post uses regular prices.
+
+## livechat-alternatives
+- LiveChat is sold as Text by LiveChat to new customers. The page for existing LiveChat customers' prices wasn't found (404 on the address I tried), so the post tells readers to check their billing page.
+- Olark: monthly billing price for the AI Website Agent not seen, only $400/month billed annually.
+
+## crisp-alternatives
+- HelpCrunch had a sale on the first payment. The post uses regular monthly prices. Free trial length not shown.
+- Helply (formerly Groove) says it opens to everyone in January 2027. Check that it's open before this post goes live on 2027-03-01.
+- Trengo prices in euros, as above.
+- Intercom startup discount: amount and rules not checked, so none given.
+
+## front-alternatives
+- Missive: only yearly prices seen, no monthly ones.
+- Hiver: prices are for Hiver Omni. Hiver in Gmail plan prices not seen.
+- Zoho TeamInbox left out because its screenshots keep a cookie bar. Fact file saved for other writers.
+- The shared front.webp shot has a cookie banner, so this post uses a new shot in the Crisp list, front-home.webp.
+
+## best-ai-chatbot-for-pool-service
+- Skimmer AI Phone at $99/month is described as a launch price, so recheck before go-live.
+- Chemical, drain cover and electrical safety lines are general advice, not from a cited source.
+
+## best-ai-chatbot-for-remodelers
+- Houzz Pro (429) and Jobber AI (403) blocked the page, so both were left out.
+- Lead paint line (homes before 1978): confirmed through EPA search results, and linked in the post.
+- Housecall Pro CSR AI: text answering is still marked as coming, and its price isn't public.
+
+## best-ai-chatbot-for-garage-door-companies
+- Workiz had a 90% off offer ending Dec 24, left out. Prices are by request. The 7-day trial comes from the fact file.
+- Broken spring safety script is general advice. Worth a read by someone in the trade.
+
+## best-ai-chatbot-for-dentists
+- No HIPAA statement seen on the pages read for Adit, Podium or Arini. Weave has the question in its FAQ, but the answer didn't show. The post tells readers to ask for the terms.
+- Jotform: HIPAA features are on Gold and Enterprise, but it isn't confirmed that they cover AI Agents. The post says to ask.
+- Emitrr pricing page is a 404. Adit, RevenueWell, Doctible, NexHealth, Arini and Birdeye are quote only.
+- Adit year-end offer (one AI agent free for 12 months) left out because it will have ended.
+- Emergency wording (swelling, knocked-out tooth) is general advice. A dentist should read it.
+
+## best-ai-chatbot-for-med-spas
+- Boulevard: med spa plan prices may differ from the general table. Premier and Prestige were on a limited offer ($234 and $328, normally $293 and $410), so the post gives no number for them.
+- Vagaro: site returned 403. Prices are from the fact file, and the Vera Receptionist price (about $10/month in older posts) was not rechecked, so no number is given.
+- GoHighLevel HIPAA and AI pages returned 403. No claim made.
+- Voiceflow no longer shows plan prices. HIPAA appears in its footer, and the plan it belongs to isn't stated.
+- Aesthetic Record was researched but left out, because no chatbot was confirmed. Its shot (aesthetic-record.webp) and fact file are unused.
+- Filler warning signs are general advice. A provider should read them.
+
+## best-ai-chatbot-for-therapists
+- Illinois law: confirmed through the Illinois regulator's press page (linked in the post) and law firm summaries.
+- APA testimonial rule (standard 5.05): wording confirmed only through a study summary. The ACA rule was not confirmed, so the post tells readers to check their own code.
+- 988 call and text: confirmed through SAMHSA and FCC results.
+- OpenAI's BAA help page returned 403, so the post makes no claim about which ChatGPT plans can get one.
+- Weave: same open HIPAA question as in the dentist post.
+- Crisis wording should be read by a licensed clinician before go-live.
+
+## sprout-social-pricing
+- Add-on prices for Premium Analytics, Listening, Employee Advocacy and Professional Services aren't public. The post says "Quote".
+- Saved replies: the pricing page table starts them on Professional, while sproutsocial.com/features/ says Advanced only. The post follows the pricing page.
+- The features page says the inbox is in "all plans", but it only knows Standard, Professional and Advanced. The pricing page table leaves the inbox out of Essentials, and the post follows that.
+- The fact file sprout-social.md leaves out Standard and Advanced (not edited).
+
+## sprout-social-review
+- Same two plan conflicts as above. No ratings used.
+
+## socialbee-pricing
+- Yearly totals: the homepage FAQ gives $292.32, $493.92 and $997.92. The plans table says $290, $490 and $990, which is what the post uses.
+- The fact file socialbee.md has older yearly prices of $348, $588 and $1,188 (not edited).
+- No prices seen for ConciergeBee.
+
+## socialbee-review
+- TikTok isn't on SocialBee's list of inbox networks. The post says it isn't part of the inbox.
+
+## semrush-review
+- Advanced showed as "Custom" on an older visit (semrush-pricing.webp and the fact file). It's $455.67 yearly or $549 monthly today, so the post uses semrush-plans.webp.
+- AI tracking on the SEO plan: the pricing page marks it as not included, while a help page suggests it is. The post follows the pricing page.
+- semrush-vs-ahrefs.md and semrush-vs-moz.md say the SEO plan includes AI search tracking and that Advanced has unlimited prompts. Both look out of date. Someone who owns those posts should recheck them.
+- Extra user price is "from $45". The exact price for each plan wasn't confirmed.
+
+## surfer-seo-pricing
+- Price for extra seats not seen, so it's left out.
+- surfer.webp has an old Cyber Week banner, so the posts use surfer-home.webp.
+- The fact file surfer.md leaves out AI Search Analytics and Peace of Mind (not edited).
+
+## surfer-seo-review
+- Surfer's rating is only shown on its own site, so it's left out.
+
+## chatbot-script-templates
+- California's official law site (leginfo.legislature.ca.gov) blocked automated reading. The post links to california.public.law for the bot disclosure law. California AB 410, which would amend that law, was found in search results, but its current status is unconfirmed, so it isn't in the post.
+- The "what your bot should handle" table is our own advice, with no outside source.
+
+## live-chat-script-templates
+- The timing table (1 minute to greet, 2 to 3 minutes between updates, close after about 10) is our own starting point. The post says so.
+- The bike shop chat is made up, and the post says so.
+
+## negative-review-response-templates
+- ftc.gov and hhs.gov blocked automated reading. The FTC rule is linked on law.cornell.edu (16 CFR 465.7). The $30,000 HIPAA settlement is linked through TechTarget.
+- The café example is made up, and the post says so.
+
+## positive-review-response-templates
+- 16 CFR 465.4 is linked on law.cornell.edu for the same reason.
+- The Leo screenshot (morning-telos-agent-social.webp) shows "Google" among his networks. Neither Leo nor Capybaroar posts to Google Business Profile, so that shot may need a retake.
+
+## support-ticket-response-templates
+- The reply-time table by priority is our own starting point for a small team. The post says so.
+- Help Scout's older saved-reply article (1261) is gone, so the variables come from docs.helpscout.com/article/468.
+
+## shipping-delay-email-templates
+- The US rule comes from law.cornell.edu (16 CFR 435.1 and 435.2), since ftc.gov blocked us. The post mentions exceptions without listing them. 435.3 leaves out later subscription shipments, seeds and growing plants, C.O.D. orders, and some negative option plans.
+- The delay-length table is our own advice.
+- UPS's alerts page wouldn't load for us, so only USPS is linked.
+
+## order-confirmation-email-templates
+- Shopify variables come from its help center. We couldn't test them in a live store.
+- "Within a minute" for sending is our own advice, with no outside source.
+- 16 CFR 316.3 (what counts as a marketing email) is linked on law.cornell.edu, since ftc.gov blocked us.
+
+## morning-telos-vs-podium
+- Podium prices, phone seats, the $500 network fee and the $5 texting fee were read on podium.com/pricing today. The AI Employee price isn't public.
+- The 12-month term, 30 days' notice and yearly billing in advance come from legal.podium.com (version 7.0). A signed order form can differ.
+- Podium lists a Business Associate Agreement in its legal center. The post doesn't compare HIPAA cover, it only tells clinics to ask Morning Telos first.
+- Review requests: the demo screenshot shows Irene asking for Google reviews, while web/src/lib/useCases.ts gives that job to the email agent (Cyrus). The post says "your AI team" to stay safe.
+
+## morning-telos-vs-birdeye
+- Birdeye's amounts are hidden behind a business email form, so the post lists custom pricing only.
+- The 90-day notice and 8% renewal fee come from birdeye.com/terms (effective May 13, 2026). A signed order form can differ.
+- "HIPAA-safe by default" is Myna's own wording on myna.ai, and the post says it's Birdeye's description.
+- The post names Irene for review request emails, to match the Routines screenshot. Same open question as above.
+- morning-telos-team.webp still shows Archon as "Website Builder" and morning-telos-agent-seo.webp shows published articles, so neither is used in this batch.

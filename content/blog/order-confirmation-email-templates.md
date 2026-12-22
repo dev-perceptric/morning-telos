@@ -18,10 +18,10 @@ offer:
   points:
     - "Order questions drafted from your policies"
     - "Follow-up campaigns written for you"
-    - "Archon links your store to your other apps"
+    - "Store and other apps linked by Archon"
     - "14 days to try it, no card"
   cta: "Start your free trial"
-promo: "Your shop system should send the confirmation itself, since buyers expect it within seconds. Morning Telos helps with what comes next: [Irene](/ai-employees/ai-customer-support/) drafts replies to order questions, and [Cyrus](/ai-employees/ai-email-marketing/) writes the thank-you and restock emails for you to approve."
+promo: "Your shop system should send the confirmation itself, since buyers expect it within seconds. Morning Telos helps with what comes next: [Irene](/ai-employees/ai-customer-support/) writes a first answer when buyers have a question, and [Cyrus](/ai-employees/ai-email-marketing/) prepares the thank-you and restock emails. You approve both."
 templates:
   store:
     - title: "The everyday order confirmation"
@@ -588,19 +588,19 @@ faqs:
   - q: "Can I add products or a discount to an order confirmation?"
     a: "You can add a little at the bottom, as long as the receipt comes first and the subject line is about the order. In the US, an email that leads with promotion can count as marketing, which brings extra rules like an unsubscribe link. When in doubt, send the offer as its own email."
   - q: "Does Morning Telos send order confirmations?"
-    a: "Your store or checkout is the right place for the automatic receipt. Morning Telos is an AI team that does the work around it, with your OK before anything goes out. Irene drafts replies to order questions, and Cyrus writes follow-ups. If you want automatic emails after a Shopify order, Claritia is built for that."
+    a: "Your store or checkout is the right place for the automatic receipt. Morning Telos looks after the inbox around it: Irene drafts answers when buyers write back, Cyrus writes the follow-up emails, and you approve both before they're sent. If you want emails that send themselves after a Shopify order, Claritia is built for that."
 ---
 > **Short answer:** An order confirmation email should show the order number, the items, the total, the address and the arrival date near the top, with one link to view the order and one way to get help. A simple subject line works best: "Order 1042 confirmed." Send it within a minute of checkout, so buyers know their payment went through.
 
 There's a small moment of doubt after every online purchase. Did it go through? Did I type the right address? Your confirmation email is what settles it, and unlike most emails from shops, it's one that buyers are glad to see.
 
-Most shops leave theirs exactly as the software wrote it. That's a missed chance, because a few warm, clear lines can cut down on questions and make a first-time buyer feel they chose well. Below are 34 you can copy, for online stores, trade orders and local shops like bakeries and florists.
+It's easy to leave it exactly as your software wrote it. A little editing pays off, though, because a few warm, clear lines can cut down on questions and make a first-time buyer feel they chose well. Below are 34 you can copy, for online stores, trade orders and local shops like bakeries and florists.
 
 If you take appointments rather than orders, you'll be better served by our [booking confirmation email templates](/blog/booking-confirmation-email-templates/).
 
 ## Where Each Detail Belongs
 
-People read these on a phone, usually for about five seconds. It helps to put things in the order they'll look for them:
+Many people will glance at this on a phone, often while doing something else. It helps to put things in the order they'll look for them:
 
 - **First screen:** "we've got your order," the order number, the arrival date and the total. If they stop reading here, they still have what they need.
 - **Middle:** the item list with sizes and colors, then the delivery address. This is where people catch their own mistakes, so give each one its own line.
@@ -610,7 +610,7 @@ People read these on a phone, usually for about five seconds. It helps to put th
 ## What Makes a Good Order Confirmation Email?
 
 - **It answers "when?" with a date.** "April 6 to April 8" is easier to plan around than "3 to 5 business days," because nobody has to count.
-- **It repeats what they typed.** Show the engraving, the gift message and the apartment number exactly as entered, so they can check them.
+- **It repeats what they typed.** Show the engraving and the gift message exactly as entered, so they can check them.
 - **It says what happens next.** One line such as "we'll email you when it ships" stops a lot of early "where is it?" messages.
 - **It sounds like your shop.** A toy store and a law bookseller shouldn't send the same email. Change the greeting and the sign-off first, since those carry most of the personality.
 
@@ -642,7 +642,7 @@ These orders come with a catch, like a long wait or a no-refund rule. It's kinde
 
 ### Wholesale and business orders
 
-Trade buyers file these emails, so keep the numbers tidy and use their PO number in the subject line.
+Trade buyers file these emails, so it helps to put their PO number in the subject line where they can search for it.
 
 [[TPL trade]]
 
@@ -669,7 +669,7 @@ In Shopify, you can edit your confirmation under Notifications in your settings.
 | Link to view the order | `{{ order_status_url }}` |
 | [Business] | `{{ shop.name }}` |
 
-There are many more in [Shopify's full list](https://help.shopify.com/en/manual/fulfillment/setup/notifications/email-variables), including tax lines and gift notes. Copy your current template into a document before you start changing it, so you can always go back. On another platform, search its help pages for "email variables" or "merge tags," and you'll find the same idea under a slightly different name.
+There are many more in [Shopify's full list](https://help.shopify.com/en/manual/fulfillment/setup/notifications/email-variables), including the subtotal, the shipping cost and the order note. Copy your current template into a document before you start changing it, so you can always go back. On another platform, search its help pages for "email variables" or "merge tags," and you'll find the same idea under a slightly different name.
 
 ## Keep It a Receipt First
 
@@ -677,7 +677,7 @@ It's tempting to fill this email with offers while you have someone's attention.
 
 So lead with the order, and keep any extras to a line or two at the bottom. A care guide or a "how to use it" video usually feels more helpful than a coupon anyway.
 
-If you'd like to send more after the purchase, give it a separate email. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), from the team behind Morning Telos, can start an email series when a Shopify order or Stripe payment comes in. You might send care tips on day three, then a check-in two weeks later. It drafts the emails for you to review, and there's a 30-day free trial with no card. After that, plans [start at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), or $39 when you pay yearly. If you only send receipts and the odd newsletter, your store's built-in emails will probably do the job.
+If you'd like to send more after the purchase, give it a separate email. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), from the team behind Morning Telos, can send a series of emails that begins with a Shopify order or a Stripe payment. You might send care tips on day three, then a check-in two weeks later. It drafts the emails for you to review, and the first 30 days are free without a card. After that, plans [start at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), or $39 when you pay yearly. If you only send receipts and the odd newsletter, your store's built-in emails will probably do the job.
 
 ![Claritia homepage, an agentic marketing platform for emails, forms and social posts](/img/blog/shots/claritia.webp)
 

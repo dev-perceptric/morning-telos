@@ -577,7 +577,7 @@ A case study does most of its work when you send it to the right person. The fir
 
 [[TPL share]]
 
-![The Approvals page in Morning Telos, with a sales follow-up from Midas and an article plan from Theseus waiting for the owner (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![The Approvals page in Morning Telos, with a sales follow-up from Midas and an content plan from Theseus waiting for the owner (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 

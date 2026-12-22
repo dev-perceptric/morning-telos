@@ -588,7 +588,7 @@ A single list of questions makes every homeowner sit through the wrong ones. Spl
 - **Bathrooms:** Is it the only bathroom in the house? If it is, timing matters a lot to them, and you'll want to plan around it. Ask about grab bars or a curbless shower as well.
 - **Basements:** Has it ever had water in it? How high is the ceiling? These two answers can decide whether the project works at all.
 - **Additions and whole-home projects:** Do they have drawings, and have they spoken with the city or an HOA? This tells you if you're the first call or the last one.
-- **Older homes:** Ask when the house was built. In the United States, homes from before 1978 may have lead paint, and federal rules ask contractors to follow lead-safe steps. Knowing the year early helps you plan for that.
+- **Older homes:** Ask when the house was built. In the United States, homes from before 1978 may have lead paint, and the [EPA's renovation rule](https://www.epa.gov/lead/renovation-repair-and-painting-program) requires certified, lead-safe work when a paid job disturbs that paint. Knowing the year early helps you plan for that.
 
 If you'd like a written version for your website, our [intake form templates](/blog/intake-form-templates/) are easy to adapt.
 

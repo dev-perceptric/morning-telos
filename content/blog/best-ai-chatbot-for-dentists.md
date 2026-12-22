@@ -55,7 +55,7 @@ entries:
       - Answers come from your own website
       - Every reply is checked against a source
       - Draft mode lets staff approve first
-      - Chat, email and WhatsApp in one inbox
+      - One inbox for chat, email and WhatsApp
       - Clear monthly plans
 
       **Cons**
@@ -164,7 +164,7 @@ entries:
     best_for_short: "Multilingual offices"
     price_short: "$349/month"
     body: |
-      [Viva AI](https://www.getviva.ai/) runs an AI dental receptionist across phone, text, email and web chat. It's a rare case of a health vendor that puts everything up front, from prices to its promise of a Business Associate Agreement for every practice. It speaks more than 100 languages and places visits straight into your practice system. The lowest plan covers after-hours and overflow calls, while Platinum adds chat and email.
+      [Viva AI](https://www.getviva.ai/) runs an AI dental receptionist across phone, text, email and web chat. It's refreshingly open, with public prices and a stated promise to sign a Business Associate Agreement with every practice. It speaks more than 100 languages and places visits straight into your practice system. The lowest plan covers after-hours and overflow calls, while Platinum adds chat and email.
 
       **Pros**
 
@@ -376,7 +376,7 @@ entries:
       - Reviews and listings for each office
       - Chatbot on your website
       - AI front desk can book visits
-      - AI drafts replies to reviews
+      - Suggests replies to new reviews
       - Has a HIPAA addendum
 
       **Cons**
@@ -399,7 +399,7 @@ entries:
     best_for_short: "Large support teams"
     price_short: "$29/seat/month"
     body: |
-      [Intercom](https://www.intercom.com/) is customer service software used well beyond health care, and its Fin agent is very good at answering from a help center. A dental group with a central support team could use it for billing questions, membership plans and new patient basics. HIPAA support comes with the Expert plan, which is the top tier. If you're on a lower plan, keep the topics general.
+      [Intercom](https://www.intercom.com/) is customer service software used well beyond health care, and its Fin agent answers from the articles in your help center. A dental group with a central support team could use it for billing questions, membership plans and new patient basics. HIPAA support comes with the Expert plan, which is the top tier. If you're on a lower plan, keep the topics general.
 
       **Pros**
 

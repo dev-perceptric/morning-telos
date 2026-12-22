@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus in Morning Telos with this week's keyword rankings, AI mentions and an article plan (example data)"
+    shot_alt: "Theseus in Morning Telos with this week's keyword rankings, AI mentions and an content plan (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Owners who run a route themselves"
     price_short: "From $49/month"

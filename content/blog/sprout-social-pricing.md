@@ -79,7 +79,7 @@ The jump from Essentials to Standard is $120 a seat each month, and nearly all o
 
 Standard also lets you answer reviews from Google, Facebook, Yelp, Trustpilot, Tripadvisor, Glassdoor and the app stores. You can watch 10 brand keywords on X, assign a message to a teammate as a case and look back over 90 days of conversation history.
 
-You're still limited to 5 profiles. Saved replies aren't included at this level either, and that surprises people who answer "Do you deliver?" twenty times a week.
+You're still limited to 5 profiles. Saved replies aren't included at this level either, which you may miss if you answer "Do you deliver?" twenty times a week.
 
 ## Sprout Social Professional: $299 per Seat
 
@@ -148,7 +148,7 @@ Comparing starting prices can be misleading here, since Sprout charges per perso
 |---|---|---|
 | Sprout Social | [$398/month](https://sproutsocial.com/pricing/) on Standard, billed yearly | Per seat |
 | Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-pricing) on Starter | Flat for the workspace, with monthly AI credits included |
-| Capybaroar | [$29/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=sprout-social-pricing) on Creator, or $23 billed yearly | Flat, up to 3 members and 10 channels |
+| Capybaroar, from the team behind Morning Telos | [$29/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=sprout-social-pricing) on Creator, or $23 billed yearly | Flat, up to 3 members and 10 channels |
 | Later | [$37.50/month](https://later.com/pricing/) on Growth, billed yearly | Flat, with 2 users included |
 | Agorapulse | [$158/month](https://www.agorapulse.com/pricing/) on Standard, billed yearly | Per user |
 | Hootsuite | [$198/month](https://www.hootsuite.com/plans) on Standard, billed yearly | Per user |
@@ -156,7 +156,7 @@ Comparing starting prices can be misleading here, since Sprout charges per perso
 These tools do different jobs, so the cheapest one won't always be right for you. Here's how to read the list:
 
 - **You want the posts written, too.** [Leo](/ai-employees/ai-social-media-manager/) is the social media manager on the Morning Telos team. He drafts a week of posts around your goal, and you approve each one before it's published. He doesn't offer social listening or answer reviews on Google and Yelp, so Sprout stays ahead there.
-- **You like running the calendar yourself.** Capybaroar, from the team behind Morning Telos, posts to 14 networks and gathers comments in one inbox. An AI agent can draft a week for you to check, and client approvals are built in.
+- **You like running the calendar yourself.** Capybaroar posts to 14 networks and gathers comments in one inbox. An AI agent can draft a week for you to check, and Pro at $49/month adds client approvals.
 - **You post mostly photos and short videos.** Later shows how your feed will look and includes approvals from Growth up.
 - **You report to a boss or a budget.** Agorapulse has reports you can brand and export on every plan, and its Advanced plan ($149 a user) adds ROI and competitor reports.
 - **You want the closest big-name rival.** The [Hootsuite pricing](/blog/hootsuite-pricing/) guide breaks that one down by team size.

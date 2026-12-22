@@ -170,7 +170,7 @@ Lite and SE Ranking's Core plan cost the same month to month, so try the SE Rank
 
 [Morning Telos](/) solves a different problem. Ahrefs hands you data, and someone on your side has to turn it into a plan. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does that step: he finds the searches your customers make, lists the pages to write in order of value and checks how AI tools answer questions about your field. You or your web person still write and publish the pages.
 
-![Theseus, the AI SEO specialist in Morning Telos, with an article plan waiting for review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
+![Theseus, the AI SEO specialist in Morning Telos, with an content plan waiting for review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 For the features behind these prices, read the [Ahrefs review](/blog/ahrefs-review/). The [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) guide compares the two big names head to head.
 

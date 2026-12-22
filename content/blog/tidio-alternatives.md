@@ -105,7 +105,7 @@ entries:
   - name: "tawk.to"
     url: "https://www.tawk.to/"
     shot: /img/blog/shots/tawk-to.webp
-    known_for: "Live chat that's actually free"
+    known_for: "Full live chat with no monthly fee"
     best_for_short: "Tight budgets"
     price_short: "Free"
     body: |
@@ -404,7 +404,7 @@ offer:
 
 You added a chat bubble to your site, and it worked. People wrote in. Then the conversation limit came up, or the bubble kept saying "we're away" because you were with a customer.
 
-Tidio gives small websites a lot for a fair price, so this isn't a case of a bad tool. It's more often a question of fit. Some businesses need more chats than their plan allows. Some want AI without buying three extras. And plenty of owners find out that live chat needs someone live, which is hard when you're the whole company.
+Tidio gives small websites a lot for a fair price, and when owners look past it, the reason is usually fit. Some businesses need more chats than their plan allows. Some want AI without buying three extras. And plenty of owners find out that live chat needs someone live, which is hard when you're the whole company.
 
 Below you'll find 12 options sorted by what they do well, along with a quick way to work out if you need a bubble at all. 💬
 

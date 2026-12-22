@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Morning Telos SEO specialist page with keyword positions, site visits and a monthly article plan to approve (example data)"
+    shot_alt: "Morning Telos SEO specialist page with keyword positions, site visits and a monthly content plan to approve (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Design-build owners short on time"
     price_short: "From $49/month"

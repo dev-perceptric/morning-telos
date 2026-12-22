@@ -364,7 +364,7 @@ faqs:
   - q: "How do you write a chatbot script?"
     a: "Start with the five questions customers ask you most, and write the answer you'd give out loud. Then add two to four buttons after each answer so people know what they can do next. Finish by writing the line your bot says when it's stuck, because every bot gets stuck sometimes."
   - q: "What should a chatbot say first?"
-    a: "It should say hello, tell people it's automated and offer a few things it can do. For example: \"Hi, I'm the [Business] bot. I can check prices, book a time or find you a person.\" That way visitors know what to expect from the first line."
+    a: "It should say hello and tell people it's automated, then offer a few things it can do. For example: \"Hi, I'm the [Business] bot. I can check prices, book a time or find you a person.\" That way visitors know what to expect from the first line."
   - q: "How long should each chatbot message be?"
     a: "Two short sentences is a good rule, since many people read chat on a phone. If an answer needs more room, split it into two messages or link to a page. Long blocks of text usually get skipped."
   - q: "Do I have to tell people they're talking to a bot?"
@@ -372,7 +372,7 @@ faqs:
   - q: "Can Morning Telos run my website chatbot?"
     a: "No, it doesn't have a chat window. Morning Telos is an AI team that works in your email, calendar, CRM and help desk, with your OK before anything goes out. Many owners pair a chat tool with it, so the bot takes the first question and Irene drafts the email reply that follows."
 ---
-> **Short answer:** A good chatbot script says it's a bot, asks one question at a time and always gives people a way to reach a person. For example: "Hi, I'm the [Business] bot. I can check prices, book a time or find you a person. What brings you here?" with a button for each choice.
+> **Short answer:** A good chatbot script says it's a bot in the first line and asks one question at a time. It also gives people a way to reach a person at every step. For example: "Hi, I'm the [Business] bot. I can check prices, book a time or find you a person. What brings you here?" with a button for each choice.
 
 If you've opened a chatbot builder and stared at an empty box, this page should save you an afternoon. You'll find 46 scripts you can paste in, and each one comes with the button labels and the follow-up lines, so you can build the whole path and see where it leads.
 
@@ -440,7 +440,7 @@ If you run a store, start with this group. For longer replies by email, our [cus
 
 ### When the bot gets stuck
 
-This is the group most people forget to write, and it's the one visitors remember.
+It's easy to forget this group, and it's often the one visitors remember.
 
 [[TPL stuck]]
 
@@ -477,7 +477,7 @@ It's tempting to let the bot try everything. In practice, a bot that knows its l
 
 A rule-based bot follows the exact script you write. It's predictable, and it works well when you have ten or fewer common questions. The catch is that you have to write every branch, and it can feel stiff when someone types something you didn't plan for.
 
-An AI bot reads your help pages and writes its own answers. You'll still want a greeting, a handoff line and a closing from the templates above, but you can skip most of the branches. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates), from the team behind Morning Telos, works this way. It learns from your help center and website, answers on website chat, email and WhatsApp, checks each answer against your sources before it goes out and passes the hard ones to your team with the full chat. Plans [start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates) with 300 AI conversations included.
+An AI bot reads your help pages and writes its own answers. You'll still want a greeting and a handoff line from the templates above, but you can skip most of the branches. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates), from the team behind Morning Telos, works this way. It learns from your help center and website, answers on website chat, email and WhatsApp, checks each answer against your sources before it goes out and passes the hard ones to your team with the full chat. Plans [start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates) with 300 AI conversations included.
 
 ![MagpieReply homepage, an AI helpdesk that answers website chat, email and WhatsApp](/img/blog/shots/magpiereply.webp)
 
@@ -485,7 +485,7 @@ If you only need a simple menu and a contact form, a rule-based bot is plenty. Y
 
 ## Type These 8 Messages Before You Go Live
 
-Open your site on your phone, start a chat and send these one at a time. It takes about ten minutes, and it nearly always turns up something you'd want to fix.
+Open your site on your phone and send these in the chat, one at a time. It takes about ten minutes, and it nearly always turns up something you'd want to fix.
 
 1. "hi" with nothing else, because lots of people start this way
 2. A question with a typo, like "wat time do u close"
@@ -502,7 +502,7 @@ If the bot gives a poor answer, note what you typed and add a line for it. Then 
 
 - **A long hello.** If the greeting fills the phone screen, the buttons slide out of view. Keep it to two lines so people can see what to tap.
 - **Asking for an email first.** It feels like a toll booth. Try giving one helpful answer before you ask.
-- **Dead ends.** Every message should lead to a button, a link or a person, so check the last line of each path.
+- **Dead ends.** Every message should lead to a button or a person, so check the last line of each path.
 - **Old details.** Holiday hours and prices drift out of date. A monthly look at your answers keeps the bot from promising last year's price.
 - **Popping up on every page at once.** Give people a few seconds to read before the chat opens, especially on checkout pages where they're trying to pay.
 
@@ -514,6 +514,6 @@ If the bot gives a poor answer, note what you typed and add a line for it. Then 
 
 ## Start With One Path
 
-You don't need all 46 to get going. Pick your most common question, build that one path and watch how people use it for a week. After that, you'll know what to write next, because your visitors will have told you.
+You don't need all 46 to get going. Pick your most common question and build that one path, then watch how people use it for a week. After that, you'll know what to write next, because your visitors will have told you.
 
-When the chat ends and the email side begins, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=chatbot-script-templates) and let Irene draft those replies for you. Running a store? Here's how the team fits [online shops](/solutions/ecommerce/). Have fun writing your bot's first hello.
+When the chat ends and the email side begins, Irene can draft those replies for you. [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=chatbot-script-templates), and you don't need a card. Running a store? Here's how the team fits [online shops](/solutions/ecommerce/). Have fun writing your bot's first hello.

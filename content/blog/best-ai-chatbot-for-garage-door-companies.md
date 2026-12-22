@@ -91,7 +91,7 @@ entries:
 
       - The entry price is high for a one-truck shop
       - New door quotes by email still need someone
-      - You'll need a demo to get started
+      - Getting started means booking a demo
 
       **Pricing**
 
@@ -135,7 +135,7 @@ entries:
     best_for_short: "Growing repair crews"
     price_short: "Custom"
     body: |
-      [Workiz](https://www.workiz.com/) is a field service app with a loyal following in the garage door trade. Genius Answering, its AI, replies to calls, texts, emails and web forms, then sends the tech whose skills match the job. It greets known customers by name and can see that you installed their opener two years ago. Inventory is part of the app too, so you can check for the right spring before the truck leaves.
+      [Workiz](https://www.workiz.com/) is a field service app that counts garage door companies among its customers. Genius Answering, its AI, replies to calls, texts, emails and web forms, then sends the tech whose skills match the job. It greets known customers by name and can see that you installed their opener two years ago. Inventory is part of the app too, so you can check for the right spring before the truck leaves.
 
       **Pros**
 

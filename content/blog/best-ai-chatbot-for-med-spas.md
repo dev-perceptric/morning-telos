@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free trial: [14 days](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-med-spas)
-      - Paid plans: Ask for current pricing
+      - Paid plans: Current pricing on request
     best_for: "Med spas that want general calls answered in the evening, when many people browse treatments."
 
   - name: "Boulevard"
@@ -225,7 +225,7 @@ entries:
     best_for_short: "Medical-style front desks"
     price_short: "From $199/month"
     body: |
-      [Weave](https://www.getweave.com/) began with phones for medical and dental offices, and it lists med spas among its customers. When a client calls, their details appear on the screen. The AI Receptionist can take over calls and texts, answer routine questions and collect requests for your team to schedule. Clinics inside a doctor's office tend to like it, since it feels closer to medical software than to a salon app.
+      [Weave](https://www.getweave.com/) began with phones for medical and dental offices, and it lists med spas among its customers. When a client calls, their details appear on the screen. The AI Receptionist can take over calls and texts, answer routine questions and collect requests for your team to schedule. It can suit clinics inside a doctor's office, since it's closer to medical software than to a salon app.
 
       **Pros**
 
@@ -269,7 +269,7 @@ entries:
 
       - You'll have to ask for the price
       - Doesn't cover social posts or SEO
-      - The screens feel more medical than spa-like
+      - Made for health practices more than spas
 
       **Pricing**
 
@@ -314,7 +314,7 @@ entries:
     best_for_short: "Spas with an agency"
     price_short: "$97/month"
     body: |
-      [GoHighLevel](https://www.gohighlevel.com/) is a marketing platform that many med spa agencies build on. It can send a new Facebook lead a text, place them in a follow-up series and show a calendar for consults. Chat, forms and landing pages all connect. The power comes with plenty of settings, so it's happiest when an agency or a tech-loving manager looks after it. Clear up HIPAA terms with the company before adding client records.
+      [GoHighLevel](https://www.gohighlevel.com/) is a marketing platform built mainly for agencies and their clients. It can send a new Facebook lead a text, place them in a follow-up series and show a calendar for consults. Chat, forms and landing pages all connect. The power comes with plenty of settings, so it's happiest when an agency or a tech-loving manager looks after it. Clear up HIPAA terms with the company before adding client records.
 
       **Pros**
 

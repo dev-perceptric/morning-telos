@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Open your help desk to drafts, ready to send"
-  text: "Irene reads each new ticket, looks up the answer in what you've taught her and writes the reply. If she can't find it, she asks you. Refunds, legal questions and upset customers come straight to you."
+  text: "Irene reads each new ticket, looks up the answer in what you've taught her and writes the reply. If she can't find it, she asks you. Anything about refunds or legal trouble goes to you, and so do upset customers."
   points:
     - "Drafts inside Zendesk and Help Scout"
     - "Answers only from your own knowledge"
@@ -503,7 +503,7 @@ templates:
 
         You're looking in the right place. [Feature] is part of the [Plan] plan, and you're on [Plan], which is why it's greyed out.
 
-        If you only need it once, I can switch it on for [number] days so you can finish. Would that help?
+        If this is a one-off, I can open it up until [Date] while you finish the job. Would that help?
 
         [Your name]
     - title: "In-house IT: new starter setup"
@@ -565,11 +565,11 @@ faqs:
   - q: "Can AI write support ticket replies?"
     a: "It can, and it works best when it has your real policies to draw on. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out. Irene drafts replies in Zendesk, Help Scout or your inbox, asks you when she isn't sure and sends refunds and complaints your way."
 ---
-> **Short answer:** A good support ticket response tells the customer three things: who has their ticket, what's happening now and when they'll hear from you next. For example: "Hi [Name], I'm Priya and your ticket is mine now. I've read everything you sent. I'll write to you by 3 p.m. with what I find."
+> **Short answer:** A good support ticket response says who has the ticket and what's happening now, then gives a time for the next update. For example: "Hi [Name], I'm Priya and your ticket is mine now. I've read everything you sent. I'll write to you by 3 p.m. with what I find."
 
-When people open a ticket, they're usually in the middle of something. They were trying to print a label, pay staff or open the shop, and now they can't. So every reply you send has two jobs. It moves the fix along, and it lets them get back to their day without wondering whether anyone's looking at it.
+When people open a ticket, they're usually in the middle of something. They were trying to pay staff or print a label, and now they can't. So every reply you send has two jobs. It moves the fix along, and it lets them get back to their day without wondering whether anyone's looking at it.
 
-These 55 templates follow a ticket from the moment it lands to the day it closes. There are replies for customers, notes for your own team and a set for outages. They leave out subject lines, because a ticket reply lands in the same email thread.
+These 55 templates follow a ticket from the moment it lands to the day it closes. Most are replies to customers, and there's a group of internal notes for your own team as well. They leave out subject lines, because a ticket reply lands in the same email thread.
 
 For quick answers to everyday questions, like password resets and invoice copies, see our [canned response templates](/blog/canned-response-templates/). This page is for the back-and-forth around a problem.
 
@@ -662,7 +662,7 @@ Once you've picked your favorites, save them as macros in Zendesk or saved repli
 | [Ticket number] | `{{ticket.id}}` | `{%conversation.number%}` |
 | [Your name] | `{{current_user.first_name}}` | `{%user.firstName%}` |
 
-The "fallback" part in the Help Scout code is handy. If you don't have someone's name on file, the greeting becomes "Hi there," in place of an awkward gap. Both companies keep full lists: here's [Zendesk's](https://support.zendesk.com/hc/en-us/articles/4408886858138-Zendesk-Support-placeholders-reference) and here's [Help Scout's](https://docs.helpscout.com/article/468-variables).
+The "fallback" part in the Help Scout code is handy. If you don't have someone's name on file, the greeting becomes "Hi there," so there's no awkward gap. Both companies keep full lists: here's [Zendesk's](https://support.zendesk.com/hc/en-us/articles/4408886858138-Zendesk-Support-placeholders-reference) and here's [Help Scout's](https://docs.helpscout.com/article/468-variables).
 
 It's worth sending yourself a test ticket for each one. A code with a missing bracket goes out to customers exactly as you typed it.
 
@@ -688,7 +688,7 @@ Try these for a month, then look at how often you hit them. If you're missing on
 Templates are great for the parts of support that repeat. A few tickets deserve a blank page:
 
 - The customer has written three times about the same thing
-- Someone lost money, data or an important day because of you
+- Someone lost money or an important day because of you
 - The message mentions a death, an illness or another hard event
 - You're about to say no to a loyal customer
 
@@ -702,6 +702,6 @@ For these, write as if you were talking to them across a counter. It'll take ten
 
 ## Tidy Up One Status This Week
 
-Rather than loading all 55 at once, pick the status where tickets tend to get stuck. For many teams that's pending, so the three nudges make a nice first batch. Add them, use them for a week and change any line that doesn't sound like you.
+Rather than loading all 55 at once, pick the status where tickets tend to get stuck. For many teams that's pending, so the three nudges make a nice first batch. Add them and use them for a week, then change any line that doesn't sound like you.
 
 If you'd like Irene to write the first drafts, [Morning Telos has a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=support-ticket-response-templates), and you can connect Zendesk or Help Scout to see how her drafts read. Managing support for clients as well as yourself? Here's how it works for [agencies](/solutions/agencies/). Wishing you a short queue and a kind Monday.

@@ -174,7 +174,7 @@ entries:
 
       **Pros**
 
-      - Ten people can share the login list
+      - Ten people can log in on one plan
       - Human-only plans cost less
       - See visitors type in real time on Growth
       - Free plan with ten seats too

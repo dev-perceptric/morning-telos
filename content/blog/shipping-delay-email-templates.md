@@ -753,17 +753,17 @@ templates:
         [Business]
 faqs:
   - q: "How do you tell a customer their order is delayed?"
-    a: "Write before they notice. Put the delay in the subject line, give the new date, explain the reason in one sentence and offer a way to cancel. Four or five lines is enough, because the date is the part they're looking for."
+    a: "Write before they notice, because a delay feels worse when people find it themselves. Put it in the subject line, give the new date and offer a way to cancel. Four or five lines is enough, because the date is the part they're looking for."
   - q: "Do I have to offer a refund if an order ships late?"
     a: "In the US, usually yes, if you can't ship by the date you promised, or within 30 days when you didn't give one. A federal rule says you have to let buyers choose between waiting and canceling for a prompt refund. Other countries have their own rules, so check yours."
   - q: "How often should I update customers during a long delay?"
     a: "Once a week is a good rhythm for most delays, and it helps to name the next update day each time. Send it even when nothing has changed. Silence is usually what turns a patient customer into an angry one."
   - q: "Should I give a discount for a late order?"
-    a: "It depends on how late and what they paid for. If someone bought fast shipping, refund that fee. For a few days on a standard order, a sincere apology is usually enough. Save bigger gestures for missed birthdays, second delays and very long waits."
+    a: "It depends on how late and what they paid for. If someone bought fast shipping, refund that fee. For a few days on a standard order, a sincere apology is usually enough. Save bigger gestures for missed birthdays and second delays."
   - q: "Can AI answer \"where is my order\" emails?"
     a: "Yes, for the everyday ones. In Morning Telos, Irene drafts replies from your shipping policy and the details you give her, and nothing is sent without your OK. She sends refund requests to you. For the notice to everyone at once, Cyrus writes the email."
 ---
-> **Short answer:** A good shipping delay email gives the new date in the first two lines, says why in one sentence and lets the customer cancel if they'd rather not wait. For example: "Hi [Name], your order will ship on March 28 instead of March 21 because our supplier is late. I'm sorry about the wait. If that doesn't work for you, reply and we'll refund you in full."
+> **Short answer:** A good shipping delay email puts the new date in the first two lines and gives the reason in one sentence. It also lets the customer cancel if they'd rather not wait. For example: "Hi [Name], your order will ship on March 28 instead of March 21 because our supplier is late. I'm sorry about the wait. If that doesn't work for you, reply and we'll refund you in full."
 
 Most people can live with a late package. What they can't stand is finding out by themselves, by refreshing a tracking page that hasn't moved since Tuesday. An email that arrives before they start to wonder can save the sale, and it saves you from answering the same worried question thirty times.
 
@@ -887,6 +887,6 @@ Those replies won't all arrive by email. Some people will message you on WhatsAp
 
 ## Send the First One Now
 
-If something's running late today, copy the standard notice at the top, fill in the new date and send it before you do anything else. You'll feel lighter once it's gone, and most of the replies will be kinder than you expect.
+If something's running late today, copy the standard notice at the top and fill in the new date, then send it before you do anything else. You'll feel lighter once it's gone, and most of the replies will be kinder than you expect.
 
-For the next time boxes fall behind, you can [set up Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=shipping-delay-email-templates) and have Cyrus and Irene ready to help. If you move freight for other companies, the [logistics page](/solutions/logistics/) shows how the team handles "where's my load?" emails. Hope your next truck is early.
+For the next time boxes fall behind, you can [try Morning Telos free for two weeks](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=shipping-delay-email-templates) and have Cyrus and Irene ready to help. If you move freight for other companies, the [logistics page](/solutions/logistics/) shows how the team handles "where's my load?" emails. Hope your next truck is early.
