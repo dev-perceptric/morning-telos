@@ -519,7 +519,7 @@ A beautiful site gets admired once. Someone looks through your portfolio, thinks
 
 ## 15 Best Email Marketing Tools for Squarespace Users in 2027!
 
-You'll find the built-in option near the top, then the outside tools, from the simplest connections to the more involved ones.
+You'll find the built-in option near the top, followed by the outside tools and how each one links to your site.
 
 [[ENTRIES]]
 

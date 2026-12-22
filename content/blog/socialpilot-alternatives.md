@@ -416,7 +416,7 @@ Keep your current plan in mind as you read, because the best swap for Essentials
 
 ## Where SocialPilot Shines
 
-There's a reason so many small agencies stay for years. It gets the practical things right.
+It's easy to see why small agencies like it. SocialPilot gets the practical things right.
 
 - **Cheap add-ons:** One more account is $4 a month and one more user is $5, so a small change doesn't force you onto a new plan.
 - **White label at $100:** Premium has branded reports and client approval, and not many rivals include both at that price.
@@ -442,18 +442,18 @@ Find your plan below. All of these prices are month to month unless we say other
 
 SocialPilot's add-ons make a nice little puzzle, and solving it could save you the whole move. Here's the math on monthly billing.
 
-1. **From Essentials to Standard.** Five extra accounts on Essentials cost $20, which brings you to $50. Standard is also $50 and has 15 accounts, three users and an inbox. So once you need a 12th account, upgrading is free.
+1. **From Essentials to Standard.** Five extra accounts on Essentials cost $20, which brings you to $50. Standard is also $50 and has 15 accounts, three users and an inbox. So once you need a 12th account, upgrading costs nothing extra.
 2. **From Standard to Premium.** Ten more accounts and two more users add $50 to Standard. That's the same $100 as Premium, which includes one more user along with bulk uploads and branded reports. Below that size, add-ons win.
 3. **From Premium to Ultimate.** You'd need 25 extra accounts before the prices meet. If you're only short a few users, add them at $5 each and stay where you are.
 
-Yearly billing takes 15% off every plan, which works out at $90 a year on Standard. Before you compare SocialPilot with anything else, work out what your best SocialPilot setup would cost. Quite a few people find they were one plan too high.
+Yearly billing takes 15% off every plan, which works out at $90 a year on Standard. Before you compare SocialPilot with anything else, work out what your best SocialPilot setup would cost. You may find you're one plan too high.
 
 ## How to Choose a SocialPilot Alternative
 
 1. **Name the one thing that's missing.** Write it in a single sentence, such as "I need reports my client can read." If the sentence keeps changing, wait a week.
 2. **Check which plan has it.** The lowest price often belongs to a plan without the feature you came for. That's as true of the tools here as it is of SocialPilot.
 3. **Upload a real spreadsheet.** If you batch your posts, try 20 rows during the trial. Dates and image links are where imports tend to trip.
-4. **Look at your last four weeks.** Count the empty days. More than half means the scheduler was never the problem.
+4. **Look at your last four weeks.** Count the empty days. If it's more than half, the scheduler probably isn't the problem.
 5. **Ask your team what they'd miss.** A small habit, like approving posts from a phone, can matter more than a long feature list.
 
 If the calendar itself is the hard part, these free [content calendar templates](/blog/social-media-content-calendar-templates/) can get you through the first month.

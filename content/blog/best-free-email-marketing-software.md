@@ -197,13 +197,13 @@ entries:
     best_for_short: "Small lists, frequent sends"
     price_short: "Free, then $12/month"
     body: |
-      [SendPulse](https://sendpulse.com/) is a marketing platform with a free email plan built for frequent sending. You get 500 subscribers and 15,000 emails a month, so you could write to each person every single day. Most of us shouldn't, though a daily lunch menu is a perfectly good reason. There's a taste of automation and a CRM, and chatbots have a free level of their own. Live chat support is included for your first 30 days, and then email support takes over.
+      [SendPulse](https://sendpulse.com/) is a marketing platform with a free email plan built for frequent sending. You get 500 subscribers and 15,000 emails a month, so you could write to each person every single day. Most of us shouldn't, though a daily lunch menu is a perfectly good reason. There's a taste of automation, and a CRM sits in the same account. Live chat support is included for your first 30 days, and then email support takes over.
 
       **Pros**
 
       - 15,000 free emails for a small list
       - Over 140 templates to start from
-      - Chatbots and CRM in the same account
+      - Room to add chatbots later on
       - Email support at any hour
       - Free plan for 500 subscribers
 
