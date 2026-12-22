@@ -37,7 +37,7 @@ BASE = "https://morningtelos.com"
 TODAY = dt.date.fromisoformat(os.environ["BLOG_TODAY"]) if os.environ.get("BLOG_TODAY") else dt.datetime.now(dt.timezone.utc).date()
 # Posts go out gradually: at most MAX_PER_DAY go live on any day from PACE_FROM on. When more share a date, the extra
 # ones move to the next day with room, in slug order. A post whose page is already live never moves back to scheduled.
-MAX_PER_DAY = 2
+MAX_PER_DAY = 5
 PACE_FROM = dt.date(2026, 12, 21)
 
 
