@@ -418,7 +418,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "CRM plus campaign automation"
     best_for_short: "Service firms with a sales process"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a small business CRM and marketing automation tool that helps service firms follow up with leads, send emails and texts and take payments. Keap is now owned by Thryv but still sold under its own name. Its AI Automation Assistant takes a proven campaign template, asks about your offer and writes every email in it. Every new customer gets a required setup package with a dedicated Customer Success Manager, so you don't build it alone.
 
@@ -439,8 +439,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, 25 email sends
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
-      - Setup: Required implementation package, listed at $1,500; extra users $39/month each
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Setup: Required implementation package, listed at $1,500 and marked down to $500 in December 2026; extra users $39/month each
       - 50,000+ contacts: Custom pricing, contact sales
     best_for: "Contracting firms with a set sales process who want a CRM and automated campaigns with guided setup."
 faqs:
