@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - 12-month plan: [$52/month](https://sintra.ai/pricing), paid upfront for the year
+      - 12-month plan: [$52/month](https://sintra.ai/pricing), paid upfront for the year (list price; $15.60 in a December 2026 sale)
       - 3-month plan: $59/month, paid upfront for 3 months
       - 1-month plan: $97/month billed monthly
     best_for: "Solo owners who want a social media helper plus other AI helpers for writing, SEO and support in one plan."
@@ -108,7 +108,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Wisdom AI plus social listening"
     best_for_short: "Social media teams"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a well-known social media suite that puts an AI teammate inside a full suite. Wisdom, included on every plan, drafts posts and images, spots trends and suggests what to try next based on your results. You schedule from one calendar with best times to post, then answer DMs and comments in one inbox. Social listening tracks competitors and the mood around your brand. You can even run Hootsuite from ChatGPT, Claude, Copilot or Gemini. It suits teams that want depth.
 
@@ -129,7 +129,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, with daily posting limits
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Social media teams that want AI drafts, listening and trend forecasts in one suite."
@@ -252,9 +253,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days with full Pro access
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Owners who want AI to build a posting plan and keep evergreen posts coming back around."
 
   - name: "Metricool"
@@ -479,7 +480,7 @@ faqs:
   - q: "Can an AI social media manager post without me?"
     a: "Many can, but you decide how much freedom to give. Sintra keeps drafts waiting for your OK by default, and Predis.ai can auto post from a calendar on Rise and up. Morning Telos asks for approval on every post until you put Leo on Autopilot. Most owners keep approvals on for the first few weeks."
   - q: "How much does an AI social media manager cost?"
-    a: "Prices range widely. Publer starts at $4/month for one account billed yearly, and Buffer has a free plan for 3 channels. Morning Telos costs $49/month for Starter. Sintra AI starts at $52/month on its 12-month plan. Team suites cost more, with Hootsuite at $99/month per user billed annually."
+    a: "Prices range widely. Publer starts at $4/month for one account billed yearly, and Buffer has a free plan for 3 channels. Morning Telos costs $49/month for Starter. Sintra AI starts at $52/month on its 12-month plan. Team suites cost more, with Hootsuite starting at $69/month for one user, billed annually."
   - q: "What features should an AI social media manager include?"
     a: "Look for AI that plans topics as well as captions, scheduling to every network you use, simple reports and a clear approval step. It should learn your business so posts sound like you. Morning Telos is strong here because Leo learns your business from your website, writes the week's posts and waits for your OK before anything goes out."
   - q: "Which AI social media manager is best for businesses that need more than scheduling?"

@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - Sintra X: [$52/month on the 12-month plan](https://sintra.ai/pricing), paid upfront
+      - Sintra X: [$52/month on the 12-month plan](https://sintra.ai/pricing), paid upfront (list price; $15.60 in a December 2026 sale)
       - Sintra X: $59/month on the 3-month plan, paid upfront
       - Sintra X: $97/month billed monthly
     best_for: "Solo owners and small teams who want help writing posts, emails and blog content from one chat."

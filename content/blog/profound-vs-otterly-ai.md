@@ -52,7 +52,7 @@ Below, you'll see where each one pulls ahead and what it costs. 🔎
 
 ![Profound homepage](/img/blog/shots/profound.webp)
 
-![Otterly.AI help center home page](/img/blog/shots/otterly-ai.webp)
+![Otterly.AI homepage](/img/blog/shots/otterly-ai.webp)
 
 ## Price and How You Buy
 

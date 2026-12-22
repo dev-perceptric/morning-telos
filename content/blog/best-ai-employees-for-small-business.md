@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - Yearly: [$52/month on the yearly plan](https://sintra.ai/pricing)
+      - Yearly: [$52/month on the yearly plan](https://sintra.ai/pricing) (list price; $15.60 in a December 2026 sale)
       - Quarterly: $59/month on the quarterly plan
       - Monthly: $97/month billed monthly
     best_for: "Solo owners and small teams who want content and social media help from one chat."

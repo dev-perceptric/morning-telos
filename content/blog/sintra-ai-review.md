@@ -101,7 +101,7 @@ Sintra sells one bundle called Sintra X. It used to sell single helpers on their
 
 ![Sintra AI plans page](/img/blog/shots/sintra-pricing.webp)
 
-The screenshot shows a limited-time offer that ends December 6, 2026. The crossed-out numbers are the regular prices, and those are the ones in the table.
+The table shows Sintra's list prices, the crossed-out numbers in the screenshot. Sintra's page had a sale on when we checked on December 22, 2026: $15.60/month on the 12-month plan, $23.60 on 3 months and $48.50 month to month. No end date was shown.
 
 A few things shape what you really pay:
 

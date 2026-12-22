@@ -145,7 +145,7 @@ Lindy charges per active user plus credits. Here is how that compares with other
 | Lindy | $49.99/month per active user | Free plan with $50 in credits for 7 days | Per active user, plus credits |
 | Fyxer AI | [$37/month per person billed annually](https://www.fyxer.com/pricing) or $49/month billed monthly | Free plan, plus a 14-day Team trial | Per person, with monthly credits |
 | Motion | [$19/month per seat billed annually](https://www.usemotion.com/pricing) or $29/month billed monthly | Free trial | Per seat, with AI credits |
-| Sintra AI | [$52/month on the 12-month plan](https://sintra.ai/pricing) or $97/month billed monthly | 14-day money-back guarantee | Per workspace, with 250 credits a month |
+| Sintra AI | [$52/month on the 12-month plan](https://sintra.ai/pricing) or $97/month billed monthly (list price) | 14-day money-back guarantee | Per workspace, with 250 credits a month |
 | Marblism | [$24/month billed yearly](https://www.marblism.com/pricing) or $44/month billed monthly | 7-day money-back guarantee | One plan with 50 hours of work a month |
 
 The biggest difference is how the price grows. Lindy, Fyxer AI and Motion all charge per person, so a team of four pays four times. Morning Telos, Sintra AI and Marblism charge one price for the workspace.

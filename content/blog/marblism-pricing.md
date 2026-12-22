@@ -147,7 +147,7 @@ Marblism is one of the cheapest AI teams on paper. Here is how its entry price l
 |---|---|---|---|
 | Marblism | $24/month billed yearly | 7-day money-back guarantee | Hours of AI work |
 | [Morning Telos](/) | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-pricing) (Pro $149/month) | 14-day free trial, no card | Flat monthly plan |
-| Sintra AI | [$52/month on the 12-month plan](https://sintra.ai/pricing) | 14-day money-back guarantee | Credits, 250 a month |
+| Sintra AI | [$52/month on the 12-month plan](https://sintra.ai/pricing) (list price) | 14-day money-back guarantee | Credits, 250 a month |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) | $50 in free credits for 7 days | Seats and credits |
 | Smith.ai | [$150/month for 75 AI calls](https://smith.ai/pricing/ai-receptionist) | Free plan with 25 calls a month | Calls answered |
 | Artisan | [$250/month billed annually](https://www.artisan.co/pricing) | Free plan with 300 credits a month | Credits |

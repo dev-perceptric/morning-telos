@@ -206,7 +206,7 @@ Manus charges by monthly credit level. Other AI tools charge per seat, per works
 | Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price, billed monthly |
 | Genspark | [$19.99/month billed annually](https://www.genspark.ai/business/pricing) or $24.99/month monthly | Free plan, 100 credits a day | Credits, with a weekly Free Quota on paid plans |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) | $50 in free credits for 7 days | Per active user, 5,000 credits each |
-| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly | No trial; 14-day money-back guarantee | Per workspace, 250 credits a month |
+| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly (list price) | No trial; 14-day money-back guarantee | Per workspace, 250 credits a month |
 | Relevance AI | [$19/month billed annually](https://relevanceai.com/pricing) or $29/month monthly | No free plan or trial | Per organization, Actions plus AI credits |
 
 What this means for a small business:

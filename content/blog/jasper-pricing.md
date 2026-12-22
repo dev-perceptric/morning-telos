@@ -160,7 +160,7 @@ Jasper charges by the seat, with credits on Business. Here's how that compares w
 | Copy.ai | [$29/month for 5 seats billed monthly](https://www.copy.ai/prices) | [See pricing](https://www.copy.ai/prices) | Flat price for 5 seats |
 | ChatGPT | [$20/month](https://chatgpt.com/pricing/) for Plus | Free plan | Per person |
 | Claude | [$17/month](https://claude.com/pricing) for Pro with an annual subscription, $20/month monthly | Free plan | Per person |
-| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly | No trial; 14-day money-back guarantee | Per workspace, with credits |
+| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly (list price) | No trial; 14-day money-back guarantee | Per workspace, with credits |
 
 What the numbers mean for you:
 

@@ -106,7 +106,7 @@ Sintra sells one plan with everything in it. Motion sells seats. That changes th
 
 Sintra's regular prices, each with 250 credits a month and unlimited team members:
 
-- **12-month plan:** [$52/month](https://sintra.ai/pricing), paid upfront for the year
+- **12-month plan:** [$52/month](https://sintra.ai/pricing), paid upfront for the year (list price; $15.60 in a December 2026 sale)
 - **3-month plan:** $59/month, paid upfront
 - **1-month plan:** $97/month
 

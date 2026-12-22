@@ -10,7 +10,7 @@ faqs:
   - q: "Is Sintra AI better than Manus?"
     a: "Sintra AI is better for the small jobs that come back every week, like posts, emails and inbox sorting. Manus is better for bigger one-time projects, such as a web app, a market study or a slide deck. A salon owner who needs steady marketing should try Sintra. A founder with an idea to build should try Manus."
   - q: "Which is cheaper, Sintra AI or Manus?"
-    a: "Manus is cheaper to start. It has a free plan, and Pro is $17/month billed yearly or $20/month billed monthly. Sintra lists $52/month on its 12-month plan and $97/month on its monthly plan. Keep an eye on credits with both, because a few large projects can use up a month's worth quickly."
+    a: "Manus is cheaper to start. It has a free plan, and Pro is $17/month billed yearly or $20/month billed monthly. Sintra lists $52/month on its 12-month plan and $97/month on its monthly plan, though a December 2026 sale cut those to $15.60 and $48.50. Keep an eye on credits with both, because a few large projects can use up a month's worth quickly."
   - q: "Can I switch from Sintra AI to Manus?"
     a: "Yes, though you'll be setting up routines again from scratch. It helps to download the files and brand notes you keep in Sintra first, so Manus has something to work from. After that, rebuild your most useful automation and watch it for two weeks. If you bought Sintra in the last 14 days, ask about its money-back guarantee."
   - q: "Do Sintra AI and Manus have free plans?"
@@ -117,6 +117,8 @@ Sintra's regular prices, with everything included:
 - **12 months:** [$52/month](https://sintra.ai/pricing), paid upfront
 - **3 months:** $59/month, paid upfront
 - **1 month:** $97/month
+
+Those are list prices. Sintra's page had a sale on when we checked on December 22, 2026: $15.60/month on the 12-month plan, $23.60 on 3 months and $48.50 month to month. No end date was shown.
 
 A steady month might be 40 social posts at about 1 credit each, one simple site at 30 and three short videos at 40. That adds up to 190 of your 250 credits. Discounts come and go, so look at the renewal price as well as the first one.
 

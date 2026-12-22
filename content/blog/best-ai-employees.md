@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Money-back guarantee: 14 days, with no free trial
-      - Yearly: [$52/month on the yearly plan](https://sintra.ai/pricing)
+      - Yearly: [$52/month on the yearly plan](https://sintra.ai/pricing) (list price; $15.60 in a December 2026 sale)
       - Quarterly: $59/month on the quarterly plan
       - Monthly: $97/month billed monthly
     best_for: "Solo owners who want one app with many content and admin helpers that share the same brand memory."

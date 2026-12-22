@@ -496,7 +496,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - 12-month plan: [$52/month, paid upfront](https://sintra.ai/pricing)
+      - 12-month plan: [$52/month, paid upfront](https://sintra.ai/pricing) (list price; $15.60 in a December 2026 sale)
       - 3-month plan: $59/month, paid upfront
       - 1-month plan: $97/month billed monthly
     best_for: "Solo owners who want content, social and SEO help from a set of named AI helpers."
