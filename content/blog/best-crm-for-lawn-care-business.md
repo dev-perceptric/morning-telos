@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who mow all day"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for lawn care businesses that want an AI team that does the work, with their OK first. Instead of only storing a yard size and a phone number, its AI employees answer "how much for my lawn?" emails, book the look-over and write to last year's customers before the grass wakes up, and nothing goes out until the owner approves it. That makes it a strong fit for owners who are on a mower from seven to four.
+      Morning Telos is one of the most relevant CRMs for lawn care businesses that want an AI team that does the work, with their OK first. Instead of only storing a yard size and a phone number, its AI employees answer "how much for my lawn?" emails, book the look-over and write to last year's customers in late winter, and nothing goes out until the owner approves it. That makes it a strong fit for owners who are on a mower from seven to four.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-lawn-care-business)**
 
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Weed and feed companies"
     price_short: "$49/month"
     body: |
-      [GorillaDesk](https://gorilladesk.com/) began with pest control and fits lawn treatment just as well. It logs which product went down, how much and where, and it can produce the usage reports your state may ask for. You see past quotes, visits, notes and unpaid invoices on one customer page. The price is per route, so adding an office helper or a trainee costs nothing. If you run two spray trucks and a mowing crew, count that as three routes when you compare.
+      [GorillaDesk](https://gorilladesk.com/) is best known for pest control and fits lawn treatment well too. It logs which product went down, how much and where, and it can produce the usage reports your state may ask for. You see past quotes, visits, notes and unpaid invoices on one customer page. The price is per route, so adding an office helper or a trainee costs nothing. If you run two spray trucks and a mowing crew, count that as three routes when you compare.
 
       **Pros**
 
@@ -266,7 +266,7 @@ entries:
       - Lawn and pest programs together
       - Customer payment portal
       - Postcards and email with an add-on
-      - Growth reports for managers
+      - Trend reports for managers
 
       **Cons**
 
@@ -528,7 +528,7 @@ You'll find tools for mowing, for treatments and for commercial contracts, plus 
 ## How to Choose a CRM for Your Lawn Care Business
 
 1. **Decide what you sell most.** Mowing needs repeating visits and fast invoices, so Jobber or Crew Control fits. Treatments need product records and rounds, so look at GorillaDesk, FieldRoutes or Arborgold. Commercial contracts need bids and renewals, and that's Aspire or HubSpot territory.
-2. **See how the price grows.** Tools here charge by user, by crew, by route, by customer or by search. Work out what you'd pay with twice as many yards, because that's the bill you're really signing up for.
+2. **See how the price grows.** Tools here charge by user, by crew, by route, by customer or by search. Work out what you'd pay with twice as many yards, because that's the bill you're growing into.
 3. **Give it the glove test.** Stand outside in the sun with your work gloves on and try to open a customer and add a note. If it takes more than a few taps, your crew won't do it in July.
 4. **Ask about winter.** Some plans are yearly and some are monthly. If you don't plow snow, a monthly plan you can lower in December is easier on your savings.
 5. **Move only this year's customers.** Old names slow everything down. Bring in active customers and last season's open quotes, then add others if they call.
@@ -551,7 +551,7 @@ Midas can help you draft the price letters, and you'll read each one before it's
 
 If you put down fertilizer or weed control, your notes protect you. A customer may ask in June why there's a yellow strip by the walk, and "I'll check my records" is a much calmer answer than a guess.
 
-It takes a minute per yard to save the product, the amount, the area treated, the date, the weather and who did the work. A photo of the lawn helps too. For restricted use pesticides, which only certified applicators may buy or supervise, [federal rules](https://www.law.cornell.edu/cfr/text/7/110.3) ask you to write down details such as the product name, its EPA number, the total amount, the place and the applicator's name within 14 days, and to keep those records for two years. Many states ask for more, so it's worth a quick look at your own state's rules.
+It takes a minute per yard to save the product, the amount, the area treated, the date, the weather and who did the work. A photo of the lawn helps too. For restricted use pesticides, which are products only certified applicators and people they supervise may use, [federal rules](https://www.law.cornell.edu/cfr/text/7/110.3) ask you to write down details such as the product name, its EPA number, the total amount, the place and the applicator's name within 14 days, and to keep those records for two years. Many states ask for more, so it's worth a quick look at your own state's rules.
 
 GorillaDesk, CLIP, Service Autopilot Pro, Homeworks and Arborgold Professional all have a place for this. If your CRM doesn't, a shared form on the crew's phone works fine as long as somebody checks it on Fridays.
 

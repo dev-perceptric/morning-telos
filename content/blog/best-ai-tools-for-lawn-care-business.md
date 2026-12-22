@@ -140,7 +140,7 @@ entries:
     best_for_short: "Lawn and pest under one roof"
     price_short: "$49/month"
     body: |
-      [GorillaDesk](https://gorilladesk.com/) is a field service app for lawn care and pest control that charges for each route, however many people log in. It has AI agents with animal and creature names. Maya answers calls and web leads and books them, and Mantis sorts the day's stops into a better order. Product records come built in, which matters once you spray for weeds or grubs. If you're coming from another system, the team moves your data over at no charge.
+      [GorillaDesk](https://gorilladesk.com/) is a field service app for lawn care and pest control that charges for each route, however many people log in. It also has AI agents with names of their own. Maya answers calls and web leads and books them, while Mantis sorts the day's stops into a better order. Product records come built in, which matters once you spray for weeds or grubs. If you're coming from another system, the team moves your data over at no charge.
 
       **Pros**
 
@@ -613,8 +613,8 @@ If you'd like more ideas for the marketing side, our guide to [lawn care marketi
 
 ## Conclusion
 
-AI can take the measuring, the answering and a good share of the writing off your plate. What's left is the work people see from the street.
+AI can take the measuring and a good share of the writing off your plate. What's left is the work people see from the street.
 
-As you compare, picture a warm evening in June. A helpful tool will have the messages ready for you to read. One that needs an hour of typing probably won't last the season.
+As you compare, picture a warm evening in June. A helpful tool will have the messages ready for you to read.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give it one seasonal email to write this week, and enjoy the smell of cut grass.
+That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with one seasonal email this week, and enjoy the smell of cut grass.

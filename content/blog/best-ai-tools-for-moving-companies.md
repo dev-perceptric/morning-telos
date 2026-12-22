@@ -113,7 +113,7 @@ entries:
 
       - AI receptionist quotes from your own rates
       - Inventories built from a call or photos
-      - Ed waits for your OK before he sends
+      - Ed waits for your OK before sending
       - Unlimited crew members on both plans
       - No setup fee and no contract
 
@@ -179,7 +179,7 @@ entries:
       **Cons**
 
       - You'll have to ask for pack prices
-      - Barcode inventories and warehouse maps cost extra
+      - QR code inventories and warehouse maps cost extra
       - Dark rooms and rushed videos can hurt accuracy
 
       **Pricing**
@@ -414,7 +414,7 @@ Most tools include:
 - ✅ Follow-up messages for open quotes
 - ✅ Schedules or reminders for crews
 
-AI here means software that can understand plain speech, pictures or writing, and then do something useful with them. It works best as a helper that prepares things for you. The final price, the hard phone call and the promise to a nervous customer are still yours.
+AI here means software that can understand plain speech, pictures or writing, and then do something useful with them. It works best as a helper that prepares things for you. The final price is still yours, and so is the promise you make to a nervous customer.
 
 ## Why Do You Need AI Tools for Your Moving Business?
 
@@ -422,7 +422,7 @@ Movers sell time on a truck, and that time can't be saved for later. An empty We
 
 - **Better details before the truck rolls:** When every caller gets the same questions, fewer jobs turn out twice as big as planned.
 - **Estimates without the drive:** A video survey can replace a forty-minute trip across town for a job you may not win.
-- **Smoother crew days:** Schedules, directions and training are ready before anyone turns the key.
+- **Smoother crew days:** Schedules and training are ready before anyone turns the key.
 - **Follow-up that gets done:** The most helpful tools write the check-in themselves and wait for your OK, so good leads aren't forgotten when it's busy.
 
 ## 12 Best AI Tools for Moving Companies in 2027!
@@ -439,7 +439,7 @@ Each one is here for a job that movers do every week, from the first call to the
 
 ## How to Choose an AI Tool for Your Moving Company
 
-You don't need to know much about AI to pick well. You do need to know where your jobs slip away, so try these steps with last month's calendar in front of you.
+Picking well has more to do with your calendar than with computers. Try these steps with last month's jobs in front of you, because they'll show you where work slips away.
 
 1. **Sort last month's lost leads into piles.** Some callers never reached you, some got a price and went silent, and some said no. Each pile points to a different tool, which is why it's worth the half hour.
 2. **Look inside your current software.** If you already pay for SmartMoving or MoveBoard, you may have AI you haven't switched on yet. Ask your rep to show you before you buy anything new.
@@ -476,8 +476,8 @@ Good records also make review requests easier, since you'll know which moves wen
 
 ## Conclusion
 
-AI can give a moving company cleaner details, faster estimates and fewer lost leads. Your crew still does the heavy part. They'll do it with better information in hand.
+AI can give a moving company cleaner details and fewer lost leads. Your crew still does the heavy part, with better information in hand.
 
-As you compare tools, look for one that finishes the task and lets you check it. A list of leads won't call anyone back, and a reminder only adds to your day.
+As you compare tools, look for one that finishes the task and lets you check it. A reminder on its own only adds to your day.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on this week's open estimates, and good luck with the busy season.
+That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on this week's open estimates, and have a great season.

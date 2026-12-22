@@ -17,7 +17,7 @@ entries:
     best_for_short: "Small and midsize managers"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant review tools for property managers that want an AI team that does the work, with their OK first. Instead of only tracking ratings, its AI employees draft review request emails after a repair is done, prepare fair and even-toned replies and follow up with owners who asked about your services, and nothing goes out until the owner approves it. That makes it a strong fit for companies where the person answering reviews is also the person chasing the plumber.
+      Morning Telos is one of the most relevant review tools for property managers that want an AI team that does the work, with their OK first. Instead of only tracking ratings, its AI employees draft review request emails after a repair is done, prepare fair and even-toned replies and follow up with owners who asked about your services, and nothing goes out until the owner approves it. That makes it a strong fit for companies where one person answers reviews and also chases the plumber.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-property-managers)**
 
@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - Replies are drafts that you paste into Google yourself
+      - You copy each approved reply into Google by hand
       - Requests go by email, so texting needs another tool
 
       **Pricing**
@@ -342,7 +342,7 @@ entries:
     best_for_short: "Managers with printed flyers"
     price_short: "$99/month"
     body: |
-      Picture a small sign by the mailboxes with a QR code on it. [Grade.us](https://www.grade.us/home/) makes the page behind that code, with links to the review sites you care about, and it can run email and text requests as well. It's an older style of tool. There's no AI to write for you, though some offices like it that way, since a person has to think about every answer. Read the terms before paying, because refunds aren't offered.
+      Picture a small sign by the mailboxes with a QR code on it. [Grade.us](https://www.grade.us/home/) makes the page behind that code, with links to whichever review sites matter to you, and it can run email and text requests as well. It's an older style of tool. There's no AI to write for you, though some offices like it that way, since a person has to think about every answer. Read the terms before paying, because refunds aren't offered.
 
       **Pros**
 
@@ -507,13 +507,13 @@ offer:
     - "14 days free, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best review management tool for property managers with a small or midsize portfolio, because its AI team drafts review requests, replies, resident emails and owner follow-ups for your approval. Large apartment operators should look at Respage or J Turner Research, which work only in multifamily and can handle responses for you.
+> **Short answer:** Morning Telos is the best review management tool for property managers with a small or midsize portfolio, because one AI team covers review requests, replies, resident emails and owner follow-ups, and each draft waits for your approval. Large apartment operators should look at Respage or J Turner Research, which work only in multifamily and can handle responses for you.
 
 You fixed the leak in two hours on a Sunday, and nobody said a word about it online. Then a former resident lost part of a deposit, and that review has been at the top of your profile since March.
 
 Property managers have it harder than most when it comes to reviews. People notice you when something breaks. They hand you their largest monthly bill, and they often leave at the most stressful point in the whole relationship.
 
-The good news is that quiet, satisfied residents will speak up when someone asks at a decent moment. Below are 16 tools that can help with the asking and the answering, sorted for companies with thirty doors as well as those with thirty thousand. 🏢
+The good news is that quiet, satisfied residents will speak up when someone asks at a decent moment. Below are 16 tools that make it easier to ask and to answer, sorted for companies with thirty doors as well as those with thirty thousand. 🏢
 
 ## What Is Review Management for Property Managers?
 

@@ -48,7 +48,7 @@ entries:
     best_for_short: "Individual agents"
     price_short: "$15/month, billed yearly"
     body: |
-      [RealSatisfied](https://www.realsatisfied.com/) was made for real estate from the start. After closing, your client gets a short survey, and the testimonial that comes back can appear on Realtor.com, your profile page and your social accounts. It also nudges people to post on Google, Zillow or Facebook. Ask your association or brokerage whether they're a partner, because a free version is offered through some of them. One feature lets you send a thank-you gift card, so keep that completely separate from any review.
+      [RealSatisfied](https://www.realsatisfied.com/) was made for real estate. After closing, your client gets a short survey, and their testimonial can appear on Realtor.com, your profile page and your social accounts. It also nudges people to post on Google, Zillow or Facebook. Ask your association or brokerage whether they're a partner, because some of them offer a free version. It can send thank-you gift cards too, so keep those separate from any review.
 
       **Pros**
 
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Agents with a strong track record"
     price_short: "Free to claim"
     body: |
-      Anyone can say they sold a house. On [RateMyAgent](https://www.ratemyagent.com/), each review is linked to a specific property transaction, so readers can see the sale behind the praise. Homeowners use the site to compare agents on sales, days on market and what past clients said. Claiming your profile is a good first step, and paid plans add more ways to promote it. It's a public directory as well as a tool, so your numbers sit beside your neighbors'.
+      Anyone can say they sold a house. On [RateMyAgent](https://www.ratemyagent.com/), each review is linked to a specific property transaction, so readers can see the sale behind the praise. Homeowners use the site to compare agents on sales, days on market and what past clients said. Claiming your profile is a good first step, and paid plans add more ways to promote it. It's a public directory as well as a tool, so your numbers sit beside your neighbors'. Check with your MLS too, since some include it with membership.
 
       **Pros**
 
@@ -197,7 +197,7 @@ entries:
     best_for_short: "Small teams on a budget"
     price_short: "$36/location/month"
     body: |
-      On a small team, everybody wants to know whose reviews are whose. [Cloutly](https://cloutly.com/) gives each agent a personal link and counts what comes through it. Requests go by text and email, and a client who bought and sold with you in the same summer is asked only once. Short video testimonials are a nice extra for listing presentations. The company also writes helpful guides on real estate reviews, including one about Zillow that we lean on further down.
+      On a small team, everybody wants to know whose reviews are whose. [Cloutly](https://cloutly.com/) gives each agent a personal link and counts what comes through it. It reaches clients by text and email, and someone who bought and sold with you in the same summer is asked only once. Short video testimonials are a nice extra for listing presentations. The company also writes helpful guides on real estate reviews, including one about Zillow that we lean on further down.
 
       **Pros**
 
@@ -502,7 +502,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Spend Saturday showing homes and let your AI team draft the rest"
-  text: "Cyrus writes the review request, Leo turns the answer into a post and Midas follows up with your next lead. You approve everything from your phone or laptop."
+  text: "Cyrus writes the review request, Leo makes a post from the answer and Midas keeps in touch with your next lead. You approve everything from your phone or laptop."
   points:
     - "A review request after each closing"
     - "Just-sold posts in your voice"

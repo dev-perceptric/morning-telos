@@ -48,7 +48,7 @@ entries:
     best_for_short: "Offices with busy phones"
     price_short: "$199/month"
     body: |
-      [Weave](https://www.getweave.com/) is one of the most widely used review tools for vision offices, and it starts from the phone. It can text patients when their eyewear arrives, answer a missed call with a message and send a review link after the visit. An AI assistant suggests replies, which your staff can edit before they post. Reviews come with the Attract bundle, so you'd add that to the base plan. If your optical staff spend their afternoons calling people about finished glasses, this one could hand them back some time.
+      [Weave](https://www.getweave.com/) is one of the most widely used review tools for vision offices, and it starts from the phone. It can text patients when their eyewear arrives, answer a missed call with a message and send a review link after the visit. An AI assistant suggests replies, which your staff can edit before they post. Reviews come with the Attract bundle, which is added to the base plan. If your optical staff spend afternoons calling about finished glasses, this could give them time back.
 
       **Pros**
 
@@ -482,7 +482,7 @@ People can buy glasses online, at a warehouse club or from a chain at the mall. 
 
 ## 14 Best Review Tools for Optometrists in 2027!
 
-Eye care and health tools come first, followed by general review tools and Google's free listing.
+Tools that fit a health practice come first. The last five work for any local business.
 
 [[ENTRIES]]
 
@@ -492,7 +492,7 @@ Eye care and health tools come first, followed by general review tools and Googl
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-optometrists)**
 
-## The Best Time to Ask Depends on What They Came In For
+## Time the Ask to What They Came In For
 
 One rule for every patient sounds tidy, but eye care visits end at different moments. Here's a schedule that follows how people actually feel.
 
@@ -510,7 +510,7 @@ If you're writing the message yourself, our [review request templates](/blog/rev
 
 Most unhappy eyewear reviews fall into a few familiar types. The replies below don't confirm that the writer is a patient, which keeps you on the safe side of HIPAA. You're welcome to change the wording so it sounds like you.
 
-- **"My glasses took three weeks."** Try: "Waiting is frustrating, and we understand why. We'd like to look into this. Please call our optical manager at the number on our profile."
+- **"My glasses took three weeks."** Try: "Waiting is frustrating, and we understand why. Please call our optical manager at the number on our profile, so we can find out what happened."
 - **"I can't see out of these."** Try: "We want everyone to leave seeing comfortably. If something feels off, please give us a call and we'll make time to check it."
 - **"They charged me for a contact lens fitting."** Try: "Thank you for raising this. Fees for contact lens services can be confusing, and we're happy to walk anyone through them by phone."
 - **"I found the same frames cheaper online."** Try: "There are lots of ways to buy glasses today. We're glad to explain what our price includes, such as fittings and adjustments."
@@ -522,7 +522,7 @@ It also helps to look for the cause. If late orders come up again and again, a t
 ## How to Choose Review Software for Your Eye Care Practice
 
 1. **Start with the system you already have.** Many EHRs and texting tools include reviews on a plan you may be paying for. A quick call to your account manager could save you a new subscription.
-2. **Ask about HIPAA in writing.** Any vendor that stores patient names and visit dates for you should be ready to sign a business associate agreement. That goes for every tool here, including Morning Telos.
+2. **Ask about HIPAA in writing.** Any vendor that stores patient names and visit dates for you needs to sign a business associate agreement with you. That goes for every tool here, including Morning Telos.
 3. **Check that pickup can trigger a request.** Some tools only see the exam. If yours can't tell when glasses go home, book the pickup as its own appointment so there's something to trigger the message.
 4. **Decide who reads the replies.** Pick one person and a set time, for example Tuesday and Friday after lunch. AI drafts are helpful, but someone should read each one before it's public.
 5. **Plan what happens to the good ones.** With written permission, a kind review makes a lovely post next to a photo of the frames. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-review-management-for-optometrists), from the team behind Morning Telos, can schedule those posts to 14 networks from one calendar, which is useful in a trunk show week.

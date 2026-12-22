@@ -169,7 +169,7 @@ entries:
     best_for_short: "Homes and small commercial roofs"
     price_short: "$199/month"
     body: |
-      [Arka360](https://arka360.com/) is solar design software that carries a job from lead to proposal. On the Premium plan, AI helps you build the 3D model of the building and suggests battery sizes. Each plan comes with shade reports, and those are worth showing to a homeowner who has a big oak on the south side. Its team can prepare permit drawings or arrange an engineer's stamp when a town asks for one. Monthly billing makes it easier to try than tools sold by the year.
+      [Arka360](https://arka360.com/) is solar design software that carries a job from lead to proposal. On the Premium plan, AI helps you build the 3D model of the building, and you can size batteries there too. Each plan comes with shade reports, and those are worth showing to a homeowner who has a big oak on the south side. Its team can prepare permit drawings or arrange an engineer's stamp when a town asks for one. The Basic plan includes one user, so it's a sensible size for someone starting out alone.
 
       **Pros**
 
@@ -488,7 +488,7 @@ Selling solar means explaining things. In one afternoon you might cover shade, b
 
 AI turns out to be a patient explainer, and it's handy with roofs too. Some tools draw the system from an aerial photo. Some answer the same twelve questions at midnight without getting tired of them. A few keep a quiet job moving while it waits on a permit.
 
-We've gathered 15 AI tools that cover the whole path from a curious visitor to a working system. You'll see what each one costs, what it does well and where you may want something else beside it. Your voice might even make it to Friday. ☀️
+We've gathered 15 AI tools that cover the whole path from a curious visitor to a working system. You'll see what each one costs, what it does well and where you may want something else beside it. Your voice deserves the rest. ☀️
 
 ## What Is an AI Tool for Solar Installers?
 
@@ -569,4 +569,4 @@ AI gives solar installers faster designs and a friendlier wait for customers. It
 
 When you weigh your options, ask whether the tool keeps the conversation going. A beautiful proposal can still go cold if nobody writes again.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick three proposals that have gone silent, try it on those, and see who writes back.
+That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick three proposals that have gone silent and see who writes back.

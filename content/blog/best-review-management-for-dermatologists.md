@@ -17,7 +17,7 @@ entries:
     best_for_short: "Private dermatology practices"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant review tools for dermatologists that want an AI team that does the work, with their OK first. Instead of only showing you a star count, its AI employees plan topics around what people search before a skin check, draft social posts for sun season and prepare reply wording with every personal detail left out, and nothing goes out until the owner approves it. That makes it a strong fit for practices that have good word of mouth and nobody to turn it into marketing.
+      Morning Telos is one of the most relevant review tools for dermatologists that want an AI team that does the work, with their OK first. Instead of only showing you a star count, its AI employees plan topics people search before a skin check, draft posts for sun season and prepare reply wording with personal details left out, and nothing goes out until the owner approves it. That makes it a strong fit for practices with good word of mouth and nobody to turn it into marketing.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-dermatologists)**
 
@@ -69,7 +69,7 @@ entries:
       - Monitoring: [Free](https://rater8.com/pricing/)
       - raVE Lite: $89/month per physician
       - raVE Pro: $109/month per physician
-      - Paid plans: $250/month minimum, plus setup
+      - Paid plans: $250/month minimum, with setup fees on top
     best_for: "Dermatology groups that keep adding providers and need each one to be findable."
 
   - name: "RepuGen"
@@ -199,7 +199,7 @@ entries:
       - AI-suggested replies
       - Online booking for new patients
       - No extra charge for staff accounts
-      - Billing help available
+      - Billing in the same system
 
       **Cons**
 
@@ -219,7 +219,7 @@ entries:
     best_for_short: "ModMed offices"
     price_short: "Custom"
     body: |
-      Many dermatologists chart in ModMed, and [Curogram](https://curogram.com/) offers a [review add-on for ModMed users](https://curogram.com/en-us/modmed-integration-curogram/reputation-management-modmed-users) that starts a request from the visit data. Around that sits its main product, secure two-way texting from your office number, plus forms and reminders. The company talks about steering unhappy feedback to staff first. It's safer to give every patient the public link too, because Google's rules don't allow asking only the happy ones.
+      Many dermatologists chart in ModMed, and [Curogram](https://curogram.com/) offers a [review add-on for ModMed users](https://curogram.com/en-us/modmed-integration-curogram/reputation-management-modmed-users) that starts a request from the visit data. Around that sits its main product, secure two-way texting from your office number, plus forms and reminders. The company talks about steering unhappy feedback to staff first. It's safer to give every patient the public link too, because Google bans requests that go only to happy customers.
 
       **Pros**
 
@@ -395,7 +395,7 @@ entries:
     best_for_short: "Cosmetic-only offices"
     price_short: "$99/month"
     body: |
-      Not every office needs hospital-grade software. [GatherUp](https://gatherup.com/) keeps to the basics: send a request by text or email, read what comes back and answer with a little AI help. Its short surveys are handy for finding out why a loyal facial client stopped coming. The product serves every kind of local business, so it won't know what's sensitive in a skin clinic. Keep treatment names out of your lists and check its privacy terms before you start.
+      Not every office needs hospital-grade software. [GatherUp](https://gatherup.com/) keeps to the basics: send a request by text or email, read what comes back and answer with a little AI help. Its short surveys are handy for finding out why a loyal facial client stopped coming. It's sold to local businesses of all sorts, so it won't know what's sensitive in a skin clinic. Keep treatment names out of your lists and check its privacy terms before you start.
 
       **Pros**
 
@@ -432,7 +432,7 @@ entries:
       - Free for the practice and its doctors
       - Services and conditions you can list
       - Free review link and QR code
-      - Shows questions people ask by searching
+      - Shows which searches led people to you
       - Photos of your office and team
 
       **Cons**
@@ -548,7 +548,7 @@ Read twenty critical reviews of skin clinics and you'll notice the medicine rare
 - **"I got a second bill from a lab."** Ask your assistant to say, before the sample is taken, that the lab sends its own invoice. A small printed card helps people remember.
 - **"They tried to sell me cream."** Offer the drugstore option first. It builds trust, and people who'd like something from your shelf will still ask.
 
-When you do need to respond, keep it short and take it offline. Our [negative review response templates](/blog/negative-review-response-templates/) are a good starting point once you remove anything that hints the person was a patient. You can also have Morning Telos draft a small set in your own tone. The [clinics page](/solutions/clinics/) explains how it handles public-facing work, and which patient tasks should stay in your health software.
+When you do need to respond, keep it short and take it offline. You can borrow wording from these [negative review response templates](/blog/negative-review-response-templates/), as long as you remove anything that hints the person was a patient. You can also have Morning Telos draft a small set in your own tone. The [clinics page](/solutions/clinics/) explains how it handles public-facing work, and which patient tasks should stay in your health software.
 
 ## Share What Patients Appreciate, Season by Season
 

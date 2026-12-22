@@ -17,7 +17,7 @@ entries:
     best_for_short: "Solo and small firms"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant review tools for lawyers that want an AI team that does the work, with their OK first. Instead of only collecting stars, its AI employees draft a review request for a client whose matter has wrapped up, prepare a careful reply that says nothing about the case and plan topics people search before they hire counsel, and nothing goes out until the owner approves it. That makes it a strong fit for firms where a lawyer must read every public word anyway.
+      Morning Telos is one of the most relevant review tools for lawyers that want an AI team that does the work, with their OK first. Instead of only collecting stars, its AI employees draft a review request once a matter wraps up, prepare a careful reply that says nothing about the case and plan topics people search before hiring counsel, and nothing goes out until the owner approves it. That makes it a strong fit for firms where a lawyer must read every public word anyway.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-lawyers)**
 
@@ -90,7 +90,7 @@ entries:
 
       - You build the review workflow yourself
       - Quotes only, with no listed price
-      - Doesn't gather reviews from other sites into one feed
+      - You'd still read and answer reviews on each site
 
       **Pricing**
 
@@ -147,7 +147,7 @@ entries:
 
       **Cons**
 
-      - No direct legal software link that we found listed
+      - Legal case software connects through an extra step
       - SMS credits run down each month
       - Leaderboards may not suit every firm's culture
 
@@ -256,7 +256,7 @@ entries:
     best_for_short: "Firms fixing their local listings"
     price_short: "$79/location/month"
     body: |
-      Law is one of the most crowded searches in any city. [Whitespark](https://whitespark.ca/) has specialized in local rankings for years, and its [Reputation Builder](https://whitespark.ca/reputation-builder/) sends branded requests by email or text and watches more than 100 sites. You only buy the pieces you need. Its process can steer low ratings to private feedback, so set it to show every client the public link. The free review link generator is worth a visit even if you buy nothing.
+      Law is one of the most crowded searches in any city. [Whitespark](https://whitespark.ca/) has specialized in local rankings for years, and its [Reputation Builder](https://whitespark.ca/reputation-builder/) sends branded requests over email or SMS and keeps tabs on 100+ sites. You only buy the pieces you need. Its process can steer low ratings to private feedback, so set it to show every client the public link. The free review link generator is worth a visit even if you buy nothing.
 
       **Pros**
 
@@ -382,15 +382,15 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Marketing help that waits for a lawyer's approval"
-  text: "Your AI team drafts review requests, public replies and follow-ups after consultations. You read them, change what you like and approve."
+  text: "Your AI team drafts review requests, public replies and follow-ups after consultations. Each one waits until you've read it and made your edits."
   points:
     - "Requests when a matter wraps up"
     - "Replies that mention no case facts"
     - "Topics for each practice area"
-    - "Try it for 14 days without a card"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best review management tool for lawyers in small firms, because its AI team drafts the requests, replies and follow-ups, and a lawyer approves every word before it goes out. Firms with hundreds of open cases should look at Case Status, and Clio users can have Reviewflowz send a request when a matter closes.
+> **Short answer:** Morning Telos is the best review management tool for lawyers in small firms, since requests, replies and follow-ups arrive as drafts from its AI team and a lawyer approves every word before it goes out. Firms with hundreds of open cases should look at Case Status, and Clio users can have Reviewflowz send a request when a matter closes.
 
 Few people enjoy hiring a lawyer. They're worried, they don't know what things should cost, and they can't easily tell a careful attorney from a careless one. So they read what other clients have to say, looking for clues such as "she called me back" and "he explained it in plain English."
 
@@ -456,7 +456,7 @@ In [Formal Opinion 496](https://abajournal.com/news/article/lawyers-must-use-cau
 
 A reply along these lines usually works: "Our professional duties limit what we can say here. We take concerns seriously, and we'd welcome a call to our office to talk." It's plain, and future clients will notice that you protect people's privacy even when you're being criticized.
 
-Sometimes the reviewer was never your client. It could be the other side in a custody case or someone you turned down. Report it to the site, note the date and avoid saying "you were never our client" until you've checked every spelling of the name. Our [negative review response templates](/blog/negative-review-response-templates/) can give you a starting point, once you've trimmed them to fit your bar's rules.
+Sometimes the reviewer was never your client. It could be the other side in a custody case or someone you turned down. Report it to the site, note the date and avoid saying "you were never our client" until you've checked every spelling of the name. Our [negative review response templates](/blog/negative-review-response-templates/) are a handy base, once you've trimmed them to fit your bar's rules.
 
 ## Practice Areas Where a Public Review Is a Big Favor
 

@@ -216,7 +216,7 @@ entries:
     best_for_short: "Clinics with an online pharmacy"
     price_short: "Custom"
     body: |
-      [Vetsource](https://vetsource.com/) is best known for home delivery of pet prescriptions, and it also owns the Vet2Pet client app. You can email every client, including the ones who never downloaded the app, and mail a printed postcard when a health reminder goes unread. A loyalty program gives owners a reason to keep the app around. Practices that use its prescription service get these client tools at no added cost.
+      [Vetsource](https://vetsource.com/) is best known for home delivery of pet prescriptions, and it also owns the Vet2Pet client app. You can email every client, including the ones who never downloaded the app, and send health reminders as printed postcards for people who like something on the fridge. A loyalty program gives owners a reason to keep the app around. Practices that use its prescription service get these client tools at no added cost.
 
       **Pros**
 
@@ -257,7 +257,7 @@ entries:
       **Cons**
 
       - Costs more than an email tool if messages are all you need
-      - Handles reminders well, but won't write a newsletter
+      - Focused on reminders, so newsletters may need another tool
       - Changing practice systems is a big project
 
       **Pricing**
@@ -337,14 +337,14 @@ entries:
 
       - Priced by emails sent each month
       - Texts and WhatsApp from the same account
-      - Automations for new sign-ups
+      - Sign-up forms for your website
       - AI drafts for subject lines
       - Free plan with a daily sending limit
 
       **Cons**
 
       - Removing the Brevo logo costs extra on the lowest plan
-      - No link to vet records that we'd count on, so ask first
+      - May not connect to your vet records, so ask first
       - Text credits are bought separately
 
       **Pricing**
@@ -365,7 +365,7 @@ entries:
 
       **Pros**
 
-      - Sign-up pages included on each plan
+      - Sign-up pages and pop-ups built in
       - Automations that run a tip series
       - Click maps show what readers tapped
       - AI writing help
@@ -550,8 +550,8 @@ If calls start coming in while everyone's in an exam room, [RiseLocale](https://
 
 ## Conclusion
 
-A good email reaches an owner on an ordinary evening and gets a pet in the door before something small turns serious. PetDesk, AllyDVM and Otto are all dependable at reminding people, and your practice system may already do part of it.
+A good email reaches an owner on an ordinary evening and gets a pet in the door before something small turns serious. PetDesk and AllyDVM are both dependable at reminding people, and your practice system may already do part of it.
 
-The harder part is the monthly note that keeps your clinic in people's minds, because somebody has to write it.
+The monthly note is harder, because somebody has to write it.
 
 That is why [Morning Telos](/) stands out. You get an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Biscuit would love to see you soon.

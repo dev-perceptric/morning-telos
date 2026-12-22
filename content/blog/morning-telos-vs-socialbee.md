@@ -113,7 +113,7 @@ One tip for anyone in a trade that handles money or paperwork: people will send 
 
 SocialBee has something most schedulers don't. Its services arm, [ConciergeBee](https://socialbee.com/services/), pairs you with a human specialist who creates posts, videos or articles for you. If you like SocialBee and never want to write again, ask them for a quote.
 
-[Perceptric](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-socialbee), from the team behind Morning Telos, is another option on the human side. It's a marketing agency that writes and publishes LinkedIn and X posts for you, from [$1,200 a month](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-socialbee), and can add SEO and paid ads. That's a budget for a growing firm more than a solo bookkeeper.
+[Perceptric](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-socialbee), from the team behind Morning Telos, is another option on the human side. It's a marketing agency that writes and publishes LinkedIn and X posts for you, and it can add SEO and paid ads. An agency costs more than any app here, so it usually suits a growing firm better than a solo bookkeeper.
 
 A person brings taste and can ask questions no AI would think of. They also cost more and usually work on a weekly or monthly rhythm. An AI team lands somewhere between a scheduler and an agency. It costs far less than hiring people, and you're the one who gives the final yes.
 

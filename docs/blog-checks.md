@@ -2137,3 +2137,126 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Mailmodo: not confirmed whether free emails carry its logo, so the post doesn't say.
 - Seventh Sense: $180/month (billed annually) is the "from" price, shown at 25,000 HubSpot marketing contacts. Smaller tiers weren't seen.
 - HubSpot's lead-nurturing agent and some Mailchimp AI features are in beta or limited by country, so they may change before the publish date.
+
+## best-ai-tools-for-moving-companies
+- No public prices for SmartMoving, Supermove, Yembo or Movegistics. Supermove and Yembo pricing pages return 404.
+- Movegistics: Move-Day Audit was due to launch at the end of December 2026. It's left out of the post, so add it once it's live.
+- Elromco has a "pay for 1 month, get 2" offer for new sign-ups. Left out because it may end.
+- Survey rule: 49 CFR 375.401 and 375.103 (read at law.cornell.edu). The post says states may have their own rules and names none.
+- Left out: OnCue (site didn't connect) and QuickBooks (screenshot blocked, and the existing quickbooks.webp has a cookie bar).
+- RiseLocale: price isn't public, so the post says to ask.
+
+## best-ai-tools-for-remodelers
+- Bolster: the Solo card names AI estimating, while the comparison table gives it to Pro and up. The post says Pro. Worth asking Bolster.
+- Bolster: the optional $2,000 setup fee is in the fact file and not in the post.
+- Houzz Pro (429) and Buildxact (403) blocked us, so they're left out.
+- Hover price per exterior depends on the project ($59, $99 or $139).
+
+## best-ai-tools-for-solar-installers
+- OpenSolar: the only AI seen on the pages we read is a chat helper ("Chat with OpenSolar AI"), so the post calls its AI light. It may offer more inside the app.
+- Arka360: the pricing page doesn't say if $199 is monthly or yearly billing.
+- Enerflo, Solo and Zuper give no public prices.
+- HubSpot Starter at $20/seat is from the shared fact file. Check for a sale price before publishing.
+- Federal residential credit wording comes from the IRS page. PVWatts didn't connect, so the post says "another calculator" with no link.
+- Scoop was read and has a fact file. It's left out because its pages describe automation more than AI. CallRail was swapped for Aurora Solar once a clean shot was ready.
+
+## best-ai-tools-for-garage-door-companies
+- Housecall Pro shows no prices for garage door companies. The post uses the standard trade prices (same as the other garage door posts).
+- Jobber AI page returned 403, so its AI claims come from the shared fact file.
+- Workiz inventory is tied to Ultimate per the shared fact file.
+
+## best-ai-tools-for-lawn-care-business
+- RealGreen: Decision Intelligence (WAIve) looks like an add-on below Platinum. The post says "may be an extra".
+- PictureThis: premium price isn't on its website.
+- GorillaDesk: not confirmed which plans include the AI agents.
+- Yardbook (403) and LMN (no AI named) are left out.
+- Pesticide wording comes from EPA's certification page. State rules vary.
+
+## best-ai-tools-for-dentists
+- No public prices for Pearl, Overjet, Videa or Arini.
+- FDA clearance is stated for Pearl, Overjet and Denti.AI only. Videa's pages we read don't mention it, so the post doesn't either.
+- Dentina and BastionGPT HIPAA/BAA statements are the companies' own. Get the signed agreement.
+- Archy: Verify and Connect agents are marked coming soon and left out.
+- Bola AI left out: its homepage renders blank in our browser (fact file saved).
+
+## best-crm-for-moving-companies
+- No public prices: SmartMoving, Supermove, MoversSuite, Movegistics CRM. Shown as custom.
+- Supermove's pricing page is a 404. OnCue was unreachable and Vonigo's moving page is a 404, so neither is listed.
+- MoveHQ showed a waitlist for new customers, so it isn't listed.
+- The FMCSA site was blocked (403). The federal moving rule (49 CFR 375.401) was read on Cornell's Legal Information Institute and linked there.
+
+## best-crm-for-remodelers
+- No public prices: Buildertrend, BuildBook, improveit 360. Shown as custom.
+- Houzz Pro's site returned 429, so its details come from the shared fact file or it's left out. Recheck its price if it's added.
+- BuildBook: the cons and the "schedules" pro in my fact file are partly my own judgment from its public pages.
+
+## best-crm-for-solar-installers
+- No public prices: Enerflo, Solo, SPOTIO, Shape, JobNimbus. Shown as custom.
+- LeadSquared was blocked (403) and Commusoft's pricing page is a 404, so neither is listed.
+- FTC and FCC pages about calls and texts were blocked (403). The rule (47 CFR 64.1200) was read on Cornell's Legal Information Institute.
+- The IRS tax credit link was reused from the sibling solar post and not opened again by me. Please open it once before this goes live, since solar credit rules change.
+
+## best-crm-for-garage-door-companies
+- No public prices: Workiz, ServiceTitan, FieldPulse, Service Fusion.
+- The 10,000-cycle spring figure is only a worked example. I found no official source for a standard rating, and the post tells readers to use the rating of the spring they install.
+- The yearly fire door drop test comes from DASMA Technical Data Sheet 271, which I read. NFPA 80 itself wasn't read. garagedoors.org was down (502).
+- RazorSync's "twenty hours a week" is a customer quote on its homepage (Overhead Door of Ottumwa).
+
+## best-crm-for-lawn-care-business
+- No public prices: CLIP, FieldRoutes, Aspire. Arborgold's user license price and Service Autopilot's sign-up fee aren't public either.
+- RealGreen is left out because both of its saved shots are covered by a cookie panel. Yardbook was blocked (403), lawnpro.com belongs to a different company, and SingleOps now serves tree care only.
+- Homeworks is the new name of CoPilot CRM. The site was still at copilotcrm.com on 2026-12-22.
+- clip-software-home.webp shows a Black Friday banner, and gorilladesk.webp shows a pest control headline.
+- Federal pesticide record rule (7 CFR 110.3) was read on Cornell's Legal Information Institute. State rules weren't checked.
+- The $50 and $60 yards in the price check are made-up examples.
+
+## best-crm-for-dentists
+- We haven't confirmed that Morning Telos signs a HIPAA business associate agreement. The post keeps it to the public side and says to ask.
+- HIPAA and BAA notes for other tools are the vendors' own statements. No BAA statement was found for Weave, RevenueWell, Adit, Lighthouse 360+, Yapi, CareStack, Curve Dental or DenGro, so the post says nothing about theirs.
+- HHS pages were blocked (403). The contract rule (45 CFR 164.504) was read on Cornell's Legal Information Institute.
+- No public prices: NexHealth, RevenueWell, Dental Intelligence, Adit, Lighthouse 360+, Swell, Yapi, Doctible, CareStack, Curve Dental, Emitrr.
+- Solutionreach was left out because each shot has a cookie box. Practice by Numbers was left out for the same reason. Legwork was unreachable.
+- adit.webp shows a year-end offer banner.
+- DenGro is priced in pounds and serves the UK and Ireland.
+
+## best-review-management-for-optometrists
+- Solutionreach was left out: its cookie box stayed on the homepage shot twice. BrightLocal took the spot.
+- No optometry page was found for Podium, GatherUp or BrightLocal. The post treats them as general tools.
+- Reviewflowz prices ($45 and $70) are the yearly-billing prices. The monthly-billing prices weren't checked.
+- Morning Telos, Capybaroar: no confirmed HIPAA agreement. The post says to ask first.
+
+## best-review-management-for-dermatologists
+- RepuGen's pricing page shows a security check, so the post says "See its pricing page".
+- Curogram, Nextech, PatientNow, Tebra, NexHealth and Swell show no public prices.
+- Healthgrades: free claiming was confirmed through web search, and the claim page didn't load.
+- Nextech CRM lists "Reputation & online review management" as a feature. The page gives no detail on how it works.
+- RepuGen, Curogram and PatientNow describe catching unhappy patients first. The post reminds readers to send the public link to everyone.
+- Birdeye, Podium: whether they sign a HIPAA agreement for each plan wasn't confirmed.
+
+## best-review-management-for-plastic-surgeons
+- The HHS page (Complete P.T., $25,000) and the FTC page (Consumer Review Fairness Act) block our tools. Both were confirmed through web search only, so please open the links once.
+- RealSelf blocks our tools. Its rule on paid or provider-written reviews comes from a web search of its community guidelines.
+- Aesthetic Record: which plan includes Survey & Review Tools isn't stated. LeadAR ($97) covers automatic Google requests.
+- Pabau: one of its articles says the Google review link needs the Marketing Plus add-on, and another says it's on every plan. The post doesn't say which.
+- AestheticsPro and Symplast were left out: cookie bars on their homepage shots.
+
+## best-review-management-for-property-managers
+- Opiniion is mentioned in the body only: its cookie box stayed on the homepage shot twice.
+- No public prices for Respage, J Turner, RealPage, SOCi, ReviewTrackers or Birdeye.
+- FTC link: confirmed through web search only (same as above).
+- RiseLocale: prices aren't public, so the post doesn't give one.
+- Fair housing advice is general. It might be worth a quick look by someone with legal knowledge.
+
+## best-review-management-for-realtors
+- Zillow blocks our tools. The Zillow points come from Cloutly's guide (linked), which cites Zillow's own policy pages.
+- RateMyAgent: free claiming confirmed through web search only. Its paid plan pages didn't load, so no paid price is given.
+- Experience.com has no pricing page. "Free sign-up" comes from its homepage.
+- RealSatisfied Agent Pro: $15/month is the yearly plan ($179). The month-to-month price wasn't seen.
+- FastExpert, HomeLight and Zillow aren't entries (blocked, or a referral network).
+
+## best-review-management-for-lawyers
+- Clio, Avvo, Justia and Martindale block our tools, so none is an entry. Clio's review request feature comes from a web search of its help center (linked).
+- Case Status and Lawmatics: custom pricing. A third-party site lists Case Status from $699/month, which the post leaves out.
+- Lawmatics: no review monitoring feature seen on its site, so the con says you'd read reviews on each site.
+- Lawmatics, Case Status and Whitespark have default flows that favor happy clients. The post tells readers to send the link to everyone.
+- Bar rules: ABA Opinion 496, NC 2020 FEO 1 and NY Opinion 834 links load. Other state rules weren't checked, and the post tells readers to look up their own.

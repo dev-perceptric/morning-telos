@@ -169,13 +169,13 @@ entries:
     best_for_short: "Busy repair shops with a dispatcher"
     price_short: "Custom"
     body: |
-      [Workiz](https://www.workiz.com/) is a field service app that has garage door companies in mind. Its Genius tools can answer calls and messages, fit jobs into the week and bring back past customers with campaigns. The part that owners in this trade tend to care about is inventory. If a truck is down to its last pair of springs, someone can see it before the next job is booked. Leads from Thumbtack, Yelp and Google bookings arrive on the same board your dispatcher watches.
+      [Workiz](https://www.workiz.com/) is a field service app that has garage door companies in mind. Its Genius tools can answer calls and messages, fit jobs into the week and bring back past customers with campaigns. The top plan adds inventory, which matters a lot in this trade. If a truck is down to its last pair of springs, someone can see it before the next job is booked. Leads from Thumbtack, Yelp and Google bookings arrive on the same board your dispatcher watches.
 
       **Pros**
 
       - Genius Answering covers calls and messages
       - Smart scheduling on Pro and higher
-      - Parts and inventory tracking
+      - Parts and inventory tracking on Ultimate
       - Leads from several sites on one board
       - 7-day free trial, no card
 
@@ -522,7 +522,7 @@ offer:
 
 AI can help with it. An AI phone agent can ask better questions before you leave. A photo tool can remember what's hanging in that garage for next time. And while you're winding springs, an AI team can write to the family that asked about replacing both doors last week and hasn't heard from you since.
 
-This list has 16 AI tools for garage door companies, whether you work alone or run nine trucks. You'll find prices, the good parts and a few honest limits. Here's to fewer white openers. 🔧
+This list has 16 AI tools for garage door companies, whether you work alone or run nine trucks. You'll find what each one costs, where it shines and where it may fall behind. Here's to fewer white openers. 🔧
 
 ## What Is an AI Tool for Garage Door Companies?
 
@@ -604,8 +604,8 @@ Those notes also feed your marketing. If you know that thirty customers had tire
 
 ## Conclusion
 
-AI won't lift a door for you. What it can do is catch the call, remember the opener and keep a big quote alive while you're busy with small ones.
+AI can catch a call and remember an opener while you're busy under a door. It can also keep a big quote alive in a week full of small repairs.
 
-When you compare options, ask who does the last step. Some tools hand you a report, and some hand you a finished message that only needs a yes.
+When you compare options, ask who does the last step. A finished message that only needs a yes beats a report.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the oldest door quote in your inbox. It may not be as lost as it looks.
+That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the oldest door quote in your inbox. It may still be waiting for you.
