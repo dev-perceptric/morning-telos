@@ -380,7 +380,7 @@ It's easy to go silent after the summer rush. These keep you visible in the mont
 
 ### Prevention Tips Anyone Can Use
 
-Giving away free advice may feel like it costs you work. In practice, people save these, and yours is the name on the post.
+Giving away free advice may feel like it costs you work. But people tend to save these for later, and yours is the name on the post.
 
 [[TPL prevention]]
 

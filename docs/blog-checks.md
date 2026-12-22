@@ -175,3 +175,113 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## claude-vs-gemini
 - Google Workspace has a half-price intro offer for 3 months. The post uses the regular $14.
 - Daily Brief and AI Inbox are U.S. only today. Recheck before publishing.
+
+## best-seo-tools
+- Sitebulb: prices rendered blank, so the post says "See its pricing page".
+- Similarweb: site blocked today (403). Prices come from the shared fact file.
+- SpyFu: pricing link returns 403 to scripts. Open it once in a browser.
+
+## best-seo-tools-for-small-business
+- Mangools: prices did not render today. Fact file values used.
+- RiseLocale is mentioned without a price, as the guide asks.
+
+## best-free-seo-tools
+- Morning Telos has no free plan. The post says so and calls it a 14-day trial. Google Search Console is named as the free pick.
+
+## best-ai-seo-tools
+- Peec AI and OtterlyAI: free trial offered, length not seen, so the post gives none.
+- Profound: custom pricing only now. Older posts may still show its former Starter and Growth plans.
+- NEURONwriter: the line on smaller languages comes from customer reviews on its own site.
+- Hypotenuse AI was left out: it now presents itself as an ecommerce product data tool.
+
+## best-ai-seo-agent
+- AirOps: Pro price not public, so the post says "See its pricing page".
+- Nightwatch: prices shown in euros only. No dollar price seen.
+- Outrank: "Get started for free" is shown, trial terms unclear, so the post doesn't mention a trial.
+- Sintra AI: a holiday sale was running. The post uses regular prices.
+- Letaido: prices are on the homepage (#pricing), there is no separate pricing page.
+
+## best-keyword-research-tools
+- LowFruits and AlsoAsked: month-to-month prices not seen. Yearly-billed prices used.
+- Mangools: fact file prices used, as above.
+
+## meeting-request-email-templates
+- Nothing open.
+
+## intake-form-templates
+- Couldn't confirm whether Claritia signs HIPAA business associate agreements. The post suggests it for non-health forms and tells clinics to ask any form company first.
+- HHS doesn't name intake forms; the HIPAA line rests on its cloud services guidance.
+
+## contact-form-templates
+- Nothing open. Text consent wording follows 47 CFR 64.1200(f)(9) (read on law.cornell.edu).
+
+## cancellation-policy-templates
+- The California 17602 link (leginfo.legislature.ca.gov) refuses scripted visits (403). The rule text came from search results; open it once in a browser.
+- consumer.ftc.gov also blocks scripts. The $25 / third business day facts were read in 16 CFR 429.0 and 429.1 on law.cornell.edu.
+- Medicaid no-show fees: not confirmed on an official page, so the post says to check with the state program.
+- Medicare source is MLN MM5613 plus the Claims Processing Manual, ch. 1, 30.3.13 (last revision seen: 2016).
+- Policy templates are general examples. A lawyer hasn't reviewed them.
+
+## client-onboarding-form-templates
+- Nothing open.
+
+## booking-policy-templates
+- Google Calendar setting names were read on support.google.com. Buffer and limit settings in Calendly and Cal.com are from general knowledge, with no numbers stated.
+
+## google-business-profile-post-templates
+- Button names (Book, Order online, Buy, Learn more, Sign up, Call now) come from general knowledge. Google's help page describes the buttons and names Call now, but doesn't list them all.
+
+## tiktok-script-templates
+- ads.tiktok.com help pages returned 403, so TikTok's own hook-timing advice isn't quoted. The 2.5 words a second figure is a rule of thumb and is labeled as a rough guide.
+- Capybaroar's inbox doesn't cover TikTok comments, so the post says to answer those in TikTok.
+- The shared capcut.webp shot has a small sign-up card in the bottom right corner. A retake would help.
+
+## social-media-post-templates-for-roofers
+- Capybaroar: "14 networks" and prices seen on capybaroar.com today. The page didn't show the full network list, so the post doesn't say which ones (Google Business Profile and Nextdoor unknown).
+- OSHA page wouldn't load. The fall protection link goes to the same rule on law.cornell.edu.
+
+## follow-up-email-templates-for-roofers
+- Texas Department of Insurance pages returned an error, so the deductible line links to Texas Insurance Code 707.002 (texas.public.law). It only says the insured must pay the deductible. The rule on contractors who waive it wasn't confirmed on an official page, so one template says "in some states" with no state named.
+- consumer.ftc.gov refused the page (403). The three-day cancel rule links to 16 CFR 429.1 on law.cornell.edu.
+
+## review-response-templates-for-landscapers
+- Irene emailing review requests after each job comes from the Routines demo screen, not the public Irene page.
+
+## email-templates-for-cleaning-business
+- Nothing open.
+
+## social-media-post-templates-for-pest-control
+- 40 CFR 156.10 covers pesticide labels. State rules for ads weren't checked, so the post says "may".
+- General bug facts (ants, termites, fleas, wasps) are common trade knowledge. Mosquito timing and tick dryer advice were checked on cdc.gov.
+
+## follow-up-email-templates-for-pest-control
+- The "Is this normal?" table is general guidance. Only the bed bug egg line is sourced (epa.gov). A licensed tech should glance over it.
+
+## sintra-ai-vs-motion
+- Sintra's pricing page shows a sale today ($15.60, $23.60, $48.50 a month, 60 to 70% off for the longer terms). The post uses the crossed-out regular prices ($52, $59, $97). The sintra-plans.webp shot shows both.
+- Motion doesn't say how long its free trial is, so the post doesn't either.
+
+## chatgpt-vs-microsoft-copilot
+- chatgpt.com/pricing answers with a 403 bot wall. ChatGPT prices come from facts/chatgpt.md and chatgpt-vs-gemini.md. Recheck before publishing.
+- No ChatGPT pricing shot is used: chatgpt-pricing.webp has blank prices and an expired promo popup.
+- Copilot Business is $18 today (list $21), and Microsoft 365 Personal is $6.99 for the first month (list $9.99). The post uses the list prices.
+- Microsoft's free Copilot Credit offer showed $20 in one place and $50 in another, so the post leaves it out.
+
+## zapier-vs-gumloop
+- gumloop.com/pricing shows only Enterprise today. Pro at $37 with 20,000 credits is confirmed in docs.gumloop.com/core-concepts/credits, so the price links there. gumloop-pricing.webp is an older shot that still shows Pro.
+- The 12-credit example is worked out from the credit rules in those docs (6 for a $0.03 model call, 2 tool calls, 3 for 40 seconds, plus 8%).
+- Zapier's 14-day Professional trial comes from zapier-vs-n8n.md, not from today's pricing page.
+
+## gohighlevel-vs-vendasta
+- gohighlevel.com answers with a 403 bot wall. Prices, usage fees and AI plans come from facts/gohighlevel.md and gohighlevel-pricing.md. Recheck before publishing.
+- Vendasta now shows public prices ($99, $499, $999 monthly minimums). vendasta-pricing.md and vendasta-review.md still describe the older plans and need an update.
+- vendasta.webp is a docs page. vendasta-home.webp and vendasta-plans.webp are clean replacements.
+
+## jasper-vs-rytr
+- Rytr has changed into a relationship and follow-up assistant. Older posts that call it a budget AI writer (facts/rytr.md: Lite at $7.50, 10,000 free characters) may be out of date: Lite isn't on today's plan cards.
+- Whether Rytr's Create writing tool has its own limits on the new plans isn't clear.
+- Jasper's FAQ mentions a free trial, but the plan cards have no trial button. facts/jasper.md says 7 days with a card.
+
+## sintra-ai-vs-manus
+- How many credits a typical Manus task uses isn't published, so the post suggests testing on the free plan.
+- Morning Telos plans include monthly AI credits (web/src/lib/plans.ts: 2,400 on Starter, 10,000 on Pro, top-ups from $10). docs/blog-guide.md and many older posts don't mention this, and some call the price "flat".

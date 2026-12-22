@@ -128,7 +128,7 @@ templates:
         Thank you for coming back to update this, [Name]. You gave us a second chance to fix the [problem], and we didn't take that lightly. Enjoy the yard this summer.
     - title: "Old review you never answered"
       text: |
-        [Name], this reply is long overdue, and I'm sorry for that. Since your visit we've [change you made, like added a second mowing crew]. If you'd ever like to give us another try, I'd be glad to meet you myself: [Phone]. [Owner name]
+        [Name], this reply is long overdue, and I'm sorry for that. Since your visit we've [change you made, like added a second mowing crew]. If you're ever open to having us back, I'll come and walk the yard with you myself: [Phone]. [Owner name]
 faqs:
   - q: "How should a landscaper respond to a review about dead plants?"
     a: "Say you're sorry, offer to come look and move the talk to a phone call. Hold off on blaming watering in public, even if you suspect it. Check your plant warranty, planting date and photos before the visit, so you can offer a fair fix when you see the plants in person."
