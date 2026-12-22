@@ -82,7 +82,7 @@ This table assumes 5 keywords on a 7x7 grid, scanned once a week, with both tool
 | 10 | About 10,600 | Basic, $49.99/month | $62/month |
 | 20 | About 21,200 | Pro, $99.99/month | $78/month |
 
-Small setups cost less with Local Falcon. By 20 locations, BrightLocal's flat price pulls ahead, and it's also covering audits and citation tracking for that money.
+Up to 10 locations, Local Falcon costs less in this example. By 20, BrightLocal's flat price pulls ahead, and it's also covering audits and citation tracking for that money.
 
 It helps to know which habits use up credits. Scanning ChatGPT as well as Google Maps doubles the total, and moving from a 7x7 grid to a 9x9 adds about 65%. Weekly or every-other-week scans are usually plenty, because map rankings take a while to settle after you change something.
 

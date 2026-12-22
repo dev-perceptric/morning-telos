@@ -456,6 +456,6 @@ Once a month, look at the clicks and move the winner up a spot. A dog groomer mi
 
 A good link in bio page is a small kindness to the people who are already interested in you. It saves them a search, and it gives you a clear picture of what they came for.
 
-The page can only help people who arrive, though. So it's worth asking who'll write the posts, answer the questions and follow up with someone who nearly booked.
+The page can only help people who arrive, though. So it's worth asking who'll write the posts that send them there.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with a free page today, put your best link at the top, and then let Leo help you fill the week that leads people to it. We're cheering for you.
+That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try setting up a free page today with your best link at the top, and then let Leo help with the posts that lead people to it. We're cheering for you.

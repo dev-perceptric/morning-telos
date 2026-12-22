@@ -133,7 +133,7 @@ A document is one page you write or improve. On a yearly Surfer plan your credit
 
 ## Do You Need Both?
 
-Plenty of content teams pay for both. Semrush SEO plus Surfer Standard comes to $216.33 a month on yearly billing, or $258 month to month. That's reasonable if you publish every week, and it's hard to justify for one article a month.
+They do work well together. Semrush SEO plus Surfer Standard comes to $216.33 a month on yearly billing, or $258 month to month. That's reasonable if you publish every week, and it's hard to justify for one article a month.
 
 Before you spend it, try this small test. Find a page of yours that sits between 8th and 20th in Google Search Console, which is free. Improve it with only one of the tools, then give it about six weeks before you look again. If it moved up, you've found your tool, and you can add the other later if you feel a gap.
 

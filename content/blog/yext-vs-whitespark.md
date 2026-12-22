@@ -155,6 +155,6 @@ Not sure either one fits? [BrightLocal vs Yext](/blog/brightlocal-vs-yext/) look
 
 Yext suits a brand that's always changing something. Whitespark suits a business that wants its details put right once and then left alone. Both do careful work, so your decision comes down to how you'd like to pay and who should hold the keys.
 
-Whatever you choose, search for your own phone number tonight. The first wrong listing you find is a good place to begin, and fixing it is free.
+Whatever you choose, search for your own phone number tonight. The first wrong listing you find is a good place to begin, and fixing it yourself is usually free.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is a helpful next step once those listings are in order.

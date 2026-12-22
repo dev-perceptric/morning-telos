@@ -90,7 +90,7 @@ Both can follow 11 engines, and most of the big ones overlap: ChatGPT, Perplexit
 
 The rest of the list is where they part ways. AthenaHQ adds Microsoft Copilot, Meta AI and Mistral. Profound adds Exa Search, Muse Spark and Qwen. If your buyers sit at work computers all day, Copilot may matter to you more than the others, so AthenaHQ has a small edge there.
 
-Try asking five recent customers which AI tool they use. Their answers will tell you whether you need 11 engines or just the three or four people really open.
+Try asking five recent customers which AI tool they use. Their answers will tell you whether you need 11 engines or only the three or four that people really open.
 
 ## From Finding a Gap to Fixing It
 

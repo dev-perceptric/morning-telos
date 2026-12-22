@@ -169,7 +169,7 @@ entries:
     best_for_short: "Non-designers"
     price_short: "See its pricing page"
     body: |
-      **The job: design.** Some posts need words on a picture, such as a price list, a five-step guide or a "closed on Monday" notice. Canva makes those without any design training. You pick a template in the right shape, swap in your photo and change the text. A Brand Kit remembers your colors and fonts, and Magic Resize turns a square post into a tall Story. If you like, you can place the finished piece on a calendar too.
+      **The job: design.** Some posts need words on a picture, such as a price list or a "closed on Monday" notice. Canva makes those without any design training. You pick a template in the right shape, swap in your photo and change the text. A Brand Kit remembers your colors and fonts, and Magic Resize turns a square post into a tall Story. If you like, you can place the finished piece on a calendar too.
 
       **Pros**
 
@@ -545,8 +545,8 @@ Try it on one post a week at first. If every caption asks for a comment, people 
 
 ## Conclusion
 
-The best social media tools for Instagram take one job away from you and do it well. A free kit can carry you a surprisingly long way, and there's no shame in staying with it.
+The best social media tools for Instagram take one job away from you and do it well. A free kit can carry you a long way, and it's fine to stay with it.
 
-When the account starts to matter, look for help with the parts that need a person every week: deciding what to say, writing it, and getting back to people who are interested.
+When the account starts to matter, look for help with the parts that come around every week, such as deciding what to say and getting back to people who are interested.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're not sure where to begin, open your last nine posts tonight and pick one thing to fix. You've already done the hard bit by showing up.
+That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're not sure where to begin, open your last nine posts tonight and pick one thing to improve. Showing up was the hard part, and you've done it.

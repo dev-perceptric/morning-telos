@@ -231,7 +231,7 @@ entries:
     best_for_short: "Cost-aware teams"
     price_short: "$7/user/month"
     body: |
-      [Zoho Desk](https://www.zoho.com/desk/) is help desk software that gives budget-minded teams the tools larger ones pay much more for. Email, web forms and social messages turn into tickets, and workflows move them along. Zia, Zoho's AI, suggests replies and flags problems early. Customers can look things up in articles or ask in a community forum. It suits teams watching their costs, and even more so if they already use other Zoho apps.
+      [Zoho Desk](https://www.zoho.com/desk/) is help desk software that gives budget-minded teams the tools larger ones pay much more for. Email, web forms and social messages turn into tickets, and workflows move them along. On Professional, Zoho's AI, Zia, suggests replies and flags problems early. Customers can look things up in articles or ask in a community forum. It suits teams watching their costs, and even more so if they already use other Zoho apps.
 
       **Pros**
 
@@ -252,6 +252,7 @@ entries:
       - Free: [$0](https://www.zoho.com/desk/pricing.html), 3 users
       - Express: $7/month per user billed annually or $9/month per user billed monthly
       - Standard: $14/month per user billed annually or $20/month per user billed monthly
+      - Professional: $23/month per user billed annually
       - Enterprise: $40/month per user billed annually or $50/month per user billed monthly
     best_for: "Teams that want workflows, articles and AI suggestions on a careful budget."
 

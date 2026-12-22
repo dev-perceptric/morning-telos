@@ -184,14 +184,14 @@ entries:
 
       - You need a paid plan before the AI answers anyone
       - Leads who leave the chat won't get a reminder on their own
-      - Ticketing waits on one of the higher plans
+      - Ticketing comes only with the Plus plan
 
       **Pricing**
 
       - Free: [$0](https://crisp.chat/en/pricing/), 2 seats, no AI credits
       - Mini: $45/month per workspace, 4 seats
       - Essentials: $95/month per workspace, 10 seats
-      - Enterprise: Custom pricing, contact sales
+      - Plus: $295/month per workspace, 20 or more seats
     best_for: "Startups that want chat, inbox and help articles for a price that doesn't change with each hire."
 
   - name: "HubSpot"

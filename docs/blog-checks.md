@@ -1300,3 +1300,36 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - "HIPAA-safe by default" is Myna's own wording on myna.ai, and the post says it's Birdeye's description.
 - The post names Irene for review request emails, to match the Routines screenshot. Same open question as above.
 - morning-telos-team.webp still shows Archon as "Website Builder" and morning-telos-agent-seo.webp shows published articles, so neither is used in this batch.
+
+## semrush-vs-se-ranking
+- Semrush's SEO plan shows an X beside AI search tracking and AI sentiment today. Older posts (semrush-vs-ahrefs, semrush-vs-moz) say AI tracking is in the SEO plan and that Advanced is custom priced. Advanced is now $455.67/month yearly or $549 monthly. Those posts need an update.
+- The old shot semrush-pricing.webp shows the old Advanced price. semrush-pricing-2027.webp is the current one.
+- SE Ranking's local page marks its Google post scheduler "Coming soon" in one place and says it works in another. The post doesn't mention it.
+- Couldn't tell whether the 7-day Semrush trial needs a card, or whether Semrush Local can be bought without another Semrush plan. The post says only that it's priced separately.
+- se-ranking-pricing.webp is cropped at the bottom to leave out the cookie bar (1200x608).
+
+## profound-vs-athenahq
+- Bloomreach's own press page returned 403. The post links AthenaHQ's announcement and CMSWire.
+- AthenaHQ: not clear whether the free plan's $25 in credits is one time or monthly. The post says "comes with $25 in credits".
+- Credit totals are our own math from AthenaHQ's calculator formula (prompts x engines x days a week x 4.33).
+- The Bloomreach deal may change prices or plans in early 2027. Re-check before Jan 27.
+
+## brightlocal-vs-local-falcon
+- Older posts (brightlocal-vs-yext) say BrightLocal's geo-grid covers up to 100 keywords. The plan page says 100 tracked keywords and a geo-grid for up to 5.
+- Monthly scan costs are our own math (points x keywords x locations x 4.33 weeks).
+- Local Falcon's Falcon Agent has a message limit on the free and monthly Starter plans, and the exact number isn't public.
+
+## semrush-vs-surfer-seo
+- Surfer: what a free account includes isn't spelled out, so the post says to check before adding a card.
+- Surfer: not clear whether 120 or 360 documents is per month or per year. The FAQ says yearly plans reset their credits yearly, and the post repeats only that.
+- Semrush: couldn't confirm whether every Content Studio feature is in the SEO plan. The plan does tick "Content creation and optimization".
+
+## profound-vs-scrunch-ai
+- "Agent Pages isn't cloaking" is Scrunch's own view and the post says so.
+- Prompt counts (62 and 125) are our own math from 15,000 answers a month.
+- Scrunch's agency price ($500/month) comes from its FAQ page.
+
+## yext-vs-whitespark
+- Yext prices aren't public. The post says to ask for a quote.
+- Whitespark gives two numbers for listings after leaving Yext: about 30% lost, and about 60% lost or changed back. The post uses 30% and says others go back to older details, and credits Whitespark.
+- The three-location cost is our own math from Whitespark's public prices and 5% discount.
