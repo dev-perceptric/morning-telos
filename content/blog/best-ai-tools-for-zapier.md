@@ -592,7 +592,7 @@ Knowing this early saves a lot of planning time. These lists reflect Zapier's ap
 
 Airtable, Notion and Apollo.io can do both, which makes them handy in the middle of longer workflows.
 
-There's one more source worth knowing if you care about search. [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-zapier), from the team behind Morning Telos, tracks how your business shows up on Google and in AI answers, and it can send that data to Zapier. You could log it in a sheet each week and spot a drop early.
+There's one more source worth knowing if you care about search. [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-zapier), from the team behind Morning Telos, tracks how your business shows up on Google and in AI answers, and its Pro plan can send that data to Zapier. You could log it in a sheet each week and spot a drop early.
 
 A good first project joins one tool from each list. Try a Tally form, a Claude step that writes a reply and a Gmail draft at the end. You'll learn how all three parts behave, and nothing reaches a customer by accident.
 
