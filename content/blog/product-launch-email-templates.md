@@ -417,9 +417,9 @@ faqs:
 
 After months of making something, writing about it can feel oddly hard. You know every screw and stitch of it. Your customers know nothing yet, and they'll give your email a few seconds between other things.
 
-What helps is to stop thinking of a launch as one big announcement. It's a short run of small emails to different people: those who asked for it, those who've bought from you before, and the rest of your list, who may be hearing about it for the first time.
+It helps to think of a launch as a short run of small emails to different people: those who asked for it, those who've bought from you before, and the rest of your list, who may be hearing about it for the first time.
 
-You'll find 27 of those emails below, in the order you'd send them. There's a calendar as well, a way to write the main one in about half an hour, and a few emails for the day something goes wrong.
+You'll find 26 of those emails below, in the order you'd send them. There's a calendar as well, a way to write the main one in about half an hour, and a few emails for the day something goes wrong.
 
 ## What Makes a Good Product Launch Email?
 
@@ -429,7 +429,7 @@ You'll find 27 of those emails below, in the order you'd send them. There's a ca
 - **It shows the thing in use.** A photo of your lunch bag on a truck seat tells more than one on a white background.
 - **A person signed it.** People like to buy new things from someone they can write back to.
 
-## 27 Product Launch Email Templates
+## 26 Product Launch Email Templates
 
 You won't need all of these. Five or six will carry most launches, and the calendar further down suggests which.
 
@@ -530,4 +530,4 @@ If you're opening a new service instead of selling a product, these [new service
 
 Take a photo of the product as it is today, even if it's half finished, and send "Behind the scenes" to your list this week. You'll find out who's curious, and you'll have your early list started.
 
-When you're ready for the rest, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=product-launch-email-templates) and let Cyrus draft the run. Online shops can see how the team fits together on the [ecommerce page](/solutions/ecommerce/). Good luck with it. We hope you sell out for all the right reasons.
+When you're ready for the rest, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=product-launch-email-templates) and let Cyrus draft the run. Online shops can see how the team fits together on the [ecommerce page](/solutions/ecommerce/). Good luck with it. We hope you run out of boxes.

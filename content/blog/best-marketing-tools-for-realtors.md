@@ -110,7 +110,7 @@ entries:
     best_for_short: "Agents building a personal brand"
     price_short: "Custom"
     body: |
-      [Luxury Presence](https://www.luxurypresence.com/) designs websites that look as good as the homes on them. MLS search is built in, along with alerts for saved listings and home values. Its AI CRM goes through your contacts for likely movers and drafts a message for you to send. The higher plans add neighborhood articles, managed ads and help with social media. Don't let the name put you off, since plenty of its customers sell ordinary homes in nice markets. It's still a step up in cost, so it suits an agent with steady closings.
+      [Luxury Presence](https://www.luxurypresence.com/) designs websites that look as good as the homes on them. MLS search is built in, along with alerts for saved listings and home values. Its AI CRM goes through your contacts for likely movers and drafts a message for you to send. The higher plans add neighborhood articles, managed ads and help with social media. Don't let the name put you off if you sell ordinary homes, because the first plan is made for one agent. Expect to invest a fair amount, though, so it suits someone with steady closings.
 
       **Pros**
 
@@ -169,7 +169,7 @@ entries:
     best_for_short: "Agents who get clients on Instagram"
     price_short: "See its pricing page"
     body: |
-      [Coffee & Contracts](https://www.coffeecontracts.com/) is a membership that hands you real estate content every week. There are more than a thousand Canva templates, fresh posts each month and captions you can rewrite in your own voice. Its assistant, Beans, works by text message. Ask for a local date night guide and he'll build one, then schedule it to Instagram once you say yes. The part we like most is the follow-through, because the tools for guides and quizzes help turn a follower into a name on your list.
+      [Coffee & Contracts](https://www.coffeecontracts.com/) is a membership that hands you real estate content every week. There are more than a thousand Canva templates, fresh posts each month and captions you can rewrite in your own voice. Its assistant, Beans, works by text message. Ask for a local date night guide and he'll build one, then schedule it to Instagram once you say yes. We like its follow-through most, because the guides and quizzes help turn a follower into a name on your list.
 
       **Pros**
 
@@ -287,7 +287,7 @@ entries:
     best_for_short: "Empty rooms and gray skies"
     price_short: "From $1.60/photo"
     body: |
-      [BoxBrownie](https://www.boxbrownie.com/) edits listing photos with human editors, and you pay for each picture. Brighten a dark kitchen, turn a noon exterior into a warm evening one or place furniture in a vacant living room so buyers can judge the size. For a $24 staged photo, that's a small bet on an empty condo. Be open about it, though. Label staged pictures as virtual, follow your MLS rules and never edit out a power line or a crack, because the buyer will see it at the showing.
+      [BoxBrownie](https://www.boxbrownie.com/) edits listing photos with human editors, and you pay for each picture. Brighten a dark kitchen, turn a noon exterior into a warm evening one or place furniture in a vacant living room so buyers can judge the size. For a $24 staged photo, that's a small bet on an empty condo. Be open about it, though. Label staged pictures as virtual, since many MLS rules ask for it, and never edit out a power line or a crack. The buyer will see it at the showing.
 
       **Pros**
 
@@ -350,7 +350,7 @@ faqs:
   - q: "Are online real estate leads worth buying?"
     a: "They can be, if you're able to answer within minutes and keep following up for months. Most of these people are early in their search and have contacted other agents. Track what you spend for every closing, and give it a fair test of six months or so. Without a follow-up system, that money usually leaks away."
   - q: "What should realtors post besides listings?"
-    a: "Share what it's like to live there and what it's like to work with you. Try the best Saturday bakery, what $450,000 buys in three towns, a lesson from an inspection or a thank-you to a local contractor. A good balance is one listing for every three or four posts that help or entertain."
+    a: "Share what it's like to live there and what it's like to work with you. Try the best Saturday bakery, or show what $450,000 buys in two nearby towns. A lesson from an inspection works well too. A good balance is one listing for every three or four posts that help or entertain."
   - q: "Which marketing tool should a solo realtor pick?"
     a: "Morning Telos gives a solo agent the most backup. It's an AI team that does the work for your business, with your OK before anything goes out, so replies, posts and client emails move along while you're at a showing. If you mainly want a place to organize hundreds of leads, try Follow Up Boss or Wise Agent."
 offer:
@@ -423,7 +423,7 @@ A new listing gets the most attention in its first few days, and sellers watch c
 
 - **Monday:** Order any photo edits. Write down three things the owners will miss about the house, because those details make the best captions.
 - **Tuesday:** Draft the listing description, an email to your contacts and two or three social posts. Leo and Cyrus can handle the first versions.
-- **Wednesday:** Film a one-minute tour, starting with the best room rather than the front door.
+- **Wednesday:** Film a one-minute tour, and start in the best room instead of at the front door.
 - **Thursday:** Go live. Send the email the same morning and share the listing page with agents in your office.
 - **Friday:** Post the open house time. If you have 25 door hangers or a stack of flyers, invite the neighbors, who often know somebody hoping to move onto the street.
 - **Weekend:** Hold the open house and take a few photos while it's bright.
@@ -460,7 +460,7 @@ Put the dates into your calendar on closing day, while you're still glowing from
 
 ## Conclusion
 
-A good year in real estate rests on small things done on time. Answer the new lead, launch the listing well and call the couple who bought from you in 2023.
+A good year in real estate rests on small things done on time. Answer the new lead before dinner, and call the couple who bought from you in 2023.
 
 Choose tools for the parts you tend to skip. If photos are your strength and follow-up isn't, spend on follow-up.
 

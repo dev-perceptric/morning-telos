@@ -108,7 +108,7 @@ entries:
     best_for_short: "Established practices replacing an EHR"
     price_short: "Custom"
     body: |
-      [ModMed](https://www.modmed.com/dermatology/) makes EMA, a charting system built by dermatologists for dermatologists. Two parts of it touch marketing. Patient Engagement lets people book visits, fill in forms and pay from a phone, and an AI assistant answers basic scheduling questions and pushes messages that look urgent to the top. There's also a marketing service, where ModMed's team promotes the practice for you. It's a good fit when you're ready to change your record system anyway, because the marketing side comes along with it.
+      [ModMed](https://www.modmed.com/dermatology/) makes EMA, a charting system built by dermatologists for dermatologists. Two parts of it touch marketing. Patient Engagement lets people book visits, fill in forms and pay from a phone, and an AI assistant sorts incoming messages by priority and shares booking links. There's also a marketing service, where ModMed's team promotes the practice for you. It's a good fit when you're ready to change your record system anyway, because the marketing side comes along with it.
 
       **Pros**
 
@@ -136,7 +136,7 @@ entries:
     best_for_short: "New and independent practices"
     price_short: "Custom"
     body: |
-      [Ezderm](https://www.ezderm.com/) works with one specialty, and it was created by a practicing dermatologist. Its 3D body map tracks lesions over time, and there's a separate module for cosmetic treatments. For patient outreach, Ezengage covers messages from the first reminder to the follow-up visit, while Ezportal handles access for patients. New owners may like the free startup hub, which walks through business planning on the way to the first patient. It's a smaller company than ModMed, and that can mean closer support.
+      [Ezderm](https://www.ezderm.com/) works with one specialty, and it was created by a practicing dermatologist. Its 3D body map tracks lesions over time, and there's a separate module for cosmetic treatments. For patient outreach, Ezengage covers messages from the first reminder to the follow-up visit, while Ezportal handles access for patients. New owners may like the free startup hub, which walks through business planning on the way to the first patient. If your practice is mostly skin checks with a cosmetic day or two each week, it'll feel familiar right away.
 
       **Pros**
 
@@ -164,7 +164,7 @@ entries:
     best_for_short: "Doctors with an outdated listing"
     price_short: "Free profile"
     body: |
-      [Healthgrades](https://www.healthgrades.com/) says it has a profile for every doctor in America, so one with your name on it probably exists already. Patients can search it by doctor, condition or procedure, and they read the ratings there before they call. Claim yours and fix the basics first: your current office, the insurance plans you take and a recent photo. Then add the conditions you like treating. Large groups can pay for sponsored spots, although most small practices will do fine with a complete free profile.
+      [Healthgrades](https://www.healthgrades.com/) says it has a profile for every doctor in America, so one with your name on it probably exists already. Patients can search it by doctor, condition or procedure, and they read the ratings there before they call. Claim yours and fix the basics first, which are usually an old office address and insurance plans you've stopped taking. Then add the conditions you like treating. Large groups can pay for sponsored spots, although most small practices will do fine with a complete free profile.
 
       **Pros**
 
@@ -365,7 +365,7 @@ entries:
     best_for: "Whoever plans the posts and wants them to land a few weeks before the questions do."
 faqs:
   - q: "How can a new dermatologist build a patient list?"
-    a: "Your open schedule is a real selling point, because so many skin practices are booked far ahead. Tell nearby family doctors, pediatricians and urgent care clinics how soon you can see someone, and give them a direct line for worrying spots. Put your next available week on your Google profile too, and ask each happy patient for a review."
+    a: "Your open schedule is a real selling point, because so many skin practices are booked far ahead. Tell nearby family doctors and urgent care clinics how soon you can see someone, and give them a direct line for worrying spots. Put your next available week on your Google profile too, and ask each happy patient for a review."
   - q: "Should dermatologists post on TikTok and Instagram?"
     a: "It can help, especially for cosmetic care and acne, since many people already get their skincare advice there. You don't have to dance or follow trends. A calm answer to one question, filmed in your office, is plenty. If you don't enjoy video, put that time into search topics and reviews, and you'll still reach patients."
   - q: "What should a skin practice share during Skin Cancer Awareness Month?"
@@ -389,7 +389,7 @@ offer:
 
 You trained for more than a decade to read skin. Meanwhile, someone with a ring light and a bathroom mirror is telling your future patients to put lemon juice on their dark spots, and it's going well for them.
 
-That's the odd spot dermatologists are in. People have never been more curious about their skin, yet the advice they see rarely comes from a person who treats it. Your knowledge is the most helpful thing in that feed. It just needs a way to get there without eating your lunch hour.
+That's the odd spot dermatologists are in. People are eager to learn about their skin, yet the advice they see rarely comes from a person who treats it. Your knowledge is the most helpful thing in that feed. It just needs a way to get there without eating your lunch hour.
 
 The 12 tools below help with that, from free listings to full dermatology systems. We've also included advice on two things your colleagues will nod at: long waitlists and rash photos in your messages. 🧴
 
@@ -412,8 +412,8 @@ A full schedule can hide a lopsided one. You might be booked solid with skin che
 
 - **Fill the right openings:** You can promote the service or the provider that has room, rather than adding to a waitlist.
 - **Correct bad advice early:** A short, friendly answer from a real doctor can save someone from a burn or a scam cream.
-- **Reach people who don't know you can help:** Hair loss, sweating and nail changes often go untreated because nobody thinks of a dermatologist.
-- **Keep going in the hectic weeks:** AI employees can prepare the posts, so all you're asked for is a quick medical read and a yes.
+- **Reach people who don't know you can help:** Hair loss and heavy sweating often go untreated because nobody thinks of a dermatologist.
+- **Keep going in the hectic weeks:** AI employees can prepare the posts, so all that's left for you is a quick medical read and a yes.
 
 ## 12 Best Marketing Tools for Dermatologists in 2027!
 
@@ -434,7 +434,7 @@ You probably won't need more than three of these. Here's a way to find your thre
 1. **Look at next month's schedule by visit type.** Count the open slots for medical, surgical and cosmetic care separately. The emptiest column tells you what to promote.
 2. **Fix the free pages first.** An hour on your Google and Healthgrades profiles helps every other tool, because that's where people land after they see a post.
 3. **Pick one way to teach.** Choose articles if you like writing, YouTube if you like talking or graphics if you'd rather stay off camera. One habit you keep is worth more than four you drop by June.
-4. **Ask about the privacy agreement early.** If a tool will hold names, visit dates or photos, get a business associate agreement signed before the first upload.
+4. **Ask about the privacy agreement early.** If a tool will hold names or photos, get a business associate agreement signed before the first upload.
 5. **Decide who gives the medical OK.** It could be you, a partner or a physician assistant. Drafts pile up when nobody knows whose job it is.
 
 Would you rather hand the whole thing to people? [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-dermatologists), a sister company, is a marketing agency that works on search, ads and social for clinics.
@@ -447,13 +447,13 @@ It feels strange to promote a practice that can't see anyone until August. The t
 
 **Give the cosmetic side its own door.** Someone booking a peel shouldn't have to sit in the same phone queue as someone with a changing mole. A separate booking link, mentioned in your posts, eases both lines.
 
-**Tell people what shouldn't wait.** A pinned post about spots that bleed, grow or change color, with the number for urgent visits, is a kindness. It may also bring the right people forward.
+**Tell people what shouldn't wait.** A pinned post about spots that bleed or change color, with the number for urgent visits, is a kindness. It may also bring the right people forward.
 
 **Help the ones who are waiting.** A short page on how to get ready for a first visit, including which creams to bring along, makes the wait feel shorter. It saves your medical assistant a few questions too.
 
 ## What to Say When Someone Sends You a Photo of Their Rash
 
-Every dermatologist with an Instagram account gets these. The person is worried, and it's natural to want to help. Still, a diagnosis in a message thread can create a duty to a stranger you've never examined, and the photo itself is private health information sitting in an app that wasn't built for it.
+Every dermatologist with an Instagram account gets these. The person is worried, and it's natural to want to help. Still, a diagnosis in a message thread can create a duty to a stranger you've never examined, and the photo itself is sensitive health information sitting in an app that wasn't built for it.
 
 Try a saved reply that is warm and firm at once:
 

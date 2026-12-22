@@ -1,6 +1,6 @@
 ---
 title: "30+ Review Response Templates for Solar Installers (Copy & Paste)"
-description: "Copy-and-paste review replies for solar installers: smooth installs, utility delays, high bills, low production, roof leaks, sales promises and tax credit upsets."
+description: "Copy-and-paste review replies for solar installers: smooth installs, utility delays, high bills, low production, roof leaks, sales promises and tax credits."
 category: templates
 date: 2027-04-26
 image: /img/blog/review-response-templates-for-solar-installers.webp
@@ -231,7 +231,7 @@ A copy of this by the phone will help a new hire sound like they've been with yo
 
 ## Reviews About the Tax Credit
 
-You may see more of these than you'd like. The federal credit for home solar [isn't available for systems placed in service after December 31, 2025](https://www.irs.gov/credits-deductions/residential-clean-energy-credit). Some homeowners signed a contract before that date and were switched on after it, and others heard about "30% back" from an old ad.
+You may see more of these than you'd like. The federal credit for home solar [isn't available for systems placed in service after December 31, 2025](https://www.irs.gov/credits-deductions/residential-clean-energy-credit). Some homeowners signed or paid before that date and had the work finished after it, and others heard about "30% back" from an old ad.
 
 If one of them writes a review, check what your proposal said and the date it was sent before you reply. Say you're sorry, because it's a real loss for them. Then suggest a tax professional for the question of what they can claim, since that isn't yours to answer. It's also a good week to look through your old web pages, brochures and saved emails for any mention of the credit, so it doesn't happen to the next family.
 

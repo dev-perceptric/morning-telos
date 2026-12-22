@@ -48,7 +48,7 @@ We've gone through what each team can do, and we've also priced the same month o
 | Trying it out | 14-day money-back guarantee | 7-day money-back guarantee |
 | Team size | 12, plus custom helpers | 7 |
 | Answers your phone | No | Yes, day and night |
-| Finds new leads | Milli helps with sales copy and outreach | Stan searches 700M+ contacts |
+| Finds new leads | Milli is its sales helper | Stan searches 700M+ contacts |
 | Contracts | No legal helper on the team | Linda drafts and reviews |
 | AI that does the work | Drafts, designs and posts after your OK | Calls, posts, outreach and a website |
 
@@ -141,7 +141,7 @@ Sintra keeps drafts waiting for your approval as well. It even tells shoppers th
 
 While you're researching, you'll probably come across the "AI Employee Index" on [Marblism's website](https://www.marblism.com/). It grades nine AI products on 27 jobs, and it puts Marblism first with 95.4 and Sintra third with 63.0.
 
-It's a useful list of jobs, and the grades come with sources. It's also written by the company that came first, and it gives phone work as much space as Marblism's strengths deserve. If you never miss a call, that part of the score doesn't matter to you. Read down the list, cross out what you don't need and see who's still ahead.
+It's a useful list of jobs, and the grades come with sources. It's also written by the company that came first, so take it as one view. Three of the 27 jobs are front-desk work, where Sintra scores zero because it doesn't offer phone answering. If you never miss a call, that part of the gap doesn't matter to you. Try reading down the list and crossing out what you don't need, then see who's still ahead.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-vs-marblism)**
 

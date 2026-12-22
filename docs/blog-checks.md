@@ -2260,3 +2260,39 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Lawmatics: no review monitoring feature seen on its site, so the con says you'd read reviews on each site.
 - Lawmatics, Case Status and Whitespark have default flows that favor happy clients. The post tells readers to send the link to everyone.
 - Bar rules: ABA Opinion 496, NC 2020 FEO 1 and NY Opinion 834 links load. Other state rules weren't checked, and the post tells readers to look up their own.
+
+## follow-up-email-templates-for-handyman
+- License limits vary by state. Only California's $1,000 rule was checked (cslb.ca.gov).
+
+## review-response-templates-for-pool-service
+- Pool pH and chlorine ranges were read on cdc.gov on 2026-12-22.
+- Irene emailing review requests after each job comes from the Routines demo screen, not the public Irene page.
+
+## email-templates-for-moving-companies
+- fmcsa.dot.gov refused the page (403), so the interstate rules were read and linked on law.cornell.edu (49 CFR parts 370 and 375). A mover or attorney should glance over the deadline table.
+- Rules for moves inside one state weren't checked. The post says those moves follow that state's rules.
+
+## social-media-post-templates-for-remodelers
+- The photo permission wording is a plain example. An attorney should look at it before anyone treats it as a contract.
+- Countertop and material notes are general trade knowledge.
+
+## follow-up-email-templates-for-remodelers
+- The "What silence means" table is general guidance, with no source behind it.
+
+## review-response-templates-for-solar-installers
+- The tax credit end date was checked on irs.gov. The reasons for low production or a blank app are general trade knowledge.
+- The glossary terms in the table (PTO, net metering, true-up, escalator, flashing) are plain-word explanations, not sourced.
+
+## email-templates-for-garage-door-companies
+- The 2x4 test, the 30-day check and the 1991 and 1993 opener rules come from CPSC Pub. 523 (PDF). The CPSC web page itself wouldn't load.
+- The "What to tell people until you get there" table and the spring advice are general trade knowledge. A garage door tech should glance over them.
+
+## social-media-post-templates-for-lawn-care-business
+- Cool-season aeration timing is from University of Missouri Extension. No official page was confirmed for warm-season timing, so the post hedges and points to the local extension office.
+- "Most states want a license before you apply weed killer for pay" wasn't checked state by state.
+- Mushroom, watering and fertilizer number tips are general lawn knowledge.
+- Capybaroar's own site lists its networks, and Nextdoor isn't among them, so the post says to paste those in by hand.
+
+## follow-up-email-templates-for-lawn-care-business
+- "Many states have rules about automatic renewals" wasn't checked state by state.
+- Renewal timing (8 weeks before the first mow) is general guidance.

@@ -256,7 +256,7 @@ entries:
   - name: "Nimble"
     url: "https://www.nimble.com/"
     shot: /img/blog/shots/nimble-home.webp
-    known_for: "One plan for Google and Microsoft"
+    known_for: "One add-on for Gmail and Outlook"
     best_for_short: "Mixed-inbox offices"
     price_short: "$29.90/seat/month"
     body: |
@@ -317,7 +317,7 @@ entries:
     url: "https://mondaycrm.ai/"
     shot: /img/blog/shots/monday-crm.webp
     known_for: "Quotes, clients and projects on boards"
-    best_for_short: "Teams with their own process"
+    best_for_short: "Teams that build their own flow"
     price_short: "$12/seat/month"
     body: |
       [monday CRM](https://mondaycrm.ai/) is a board-based CRM for teams that keep wishing they could change how Copper works. You choose the columns and stages, then add rules such as "when a deal is won, create the kickoff tasks". Quotes and invoices can go out from the deal too. Do check two numbers first. Plans start at three seats, and Basic covers 1,000 active contacts and deals, which is fewer than Copper Basic. Most growing agencies will want to price Standard or Pro.
@@ -402,7 +402,7 @@ Copper feels lovely in the first month. You open an email, the client's record i
 
 This guide is for agencies, consultants and other service firms that run on Google Workspace and have reached that point. Some of these tools stay in your sidebar. Others move the work to their own app, and a few take over some of the writing and chasing for you.
 
-By the end, you should have two or three names worth a free trial. ☕
+A short list of two or three is all you need to take away. ☕
 
 ## What Is a Copper Alternative?
 
@@ -442,7 +442,7 @@ Tools that work beside your inbox come early in the list. If contracts and proje
 
 ## Which Copper Limit Did You Hit?
 
-People rarely wake up wanting a new CRM. Something stops them first. Find yours in this list, because the best replacement is different for each one.
+People rarely wake up wanting a new CRM. Something stops them first. Find yours in this list, because each one points to a different tool.
 
 - **"I'm at 2,500 contacts."** Try a tidy-up before you move. A lot of accounts fill up with old newsletter names and one-time senders. If you're still over the line afterward, Capsule CRM is the inexpensive fix.
 - **"I can't email all my clients at once."** NetHunt CRM Basic Plus and folk Standard both cover this. If you write to clients only four times a year, HubSpot's free tools may be enough.

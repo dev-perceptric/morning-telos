@@ -139,7 +139,7 @@ entries:
     best_for_short: "Firms that rely on owner searches"
     price_short: "From $145/month"
     body: |
-      [Property Manager Websites](https://www.propertymanagerwebsites.com/), or PMW, is a design and marketing company that serves only your industry. Its best idea is the instant rental analysis. An owner types in an address, sees what the home might rent for and leaves you their contact details in the process. PMW can also mail that person a branded postcard, track calls and manage your search work or ads. PMW belongs to Rentvine, a property management system, and the packages on its price page need a Rentvine subscription.
+      [Property Manager Websites](https://www.propertymanagerwebsites.com/), or PMW, is a design and marketing company that serves only your industry. Its best idea is the instant rental analysis. An owner types in an address to see what the home might rent for, and you get their contact details in the process. PMW can also mail that person a branded postcard, track calls and manage your search work or ads. PMW belongs to Rentvine, a property management system, and the packages on its price page need a Rentvine subscription.
 
       **Pros**
 
@@ -410,7 +410,7 @@ Watch the pricing model as you read. Some tools charge by door, others by active
 These are two separate problems, and mixing them up is a common way to waste a budget. A few questions will sort it out.
 
 1. **How long do your units sit?** If it's longer than similar homes nearby, start with a renter tool. Zumper is free for a few listings, and ShowMojo or Rently suit bigger numbers.
-2. **How many owners contacted you last month?** If you can count them on one hand, put your effort into Google, your website and local relationships.
+2. **How many owners contacted you last month?** If you can count them on one hand, put your effort into your Google profile and local relationships.
 3. **How many of those owners signed?** Good inquiries that go nowhere mean the follow-up needs work. That's a job for LeadSimple or Midas.
 4. **What does the price look like at your size?** Work it out for today's door count and again for the count you want in two years. A few cents per unit adds up.
 5. **Will it connect to your current system?** Vacancies should flow over by themselves, since retyping them is how a rented unit stays online for a week.
@@ -435,7 +435,7 @@ Owners rarely wake up wanting a property manager. Something pushes them, and you
 
 **The accidental landlord.** They moved for a job or inherited a house. They're nervous and new to all this. A plain guide called "Your first 30 days as a landlord" is a gentle way to start, and it makes a fine series of posts too.
 
-**The worn-out landlord.** Their tenant called on Thanksgiving. Agents, plumbers and eviction attorneys hear these stories all week, so take a few of them to coffee. A referral from the plumber who just fixed the toilet carries real weight.
+**The worn-out landlord.** Their tenant called on Thanksgiving. Plumbers and eviction attorneys hear these stories all week, so take a few of them to coffee. A referral from the plumber who just fixed the toilet carries real weight.
 
 **The unhappy client of another manager.** They usually leave over silence. Show them a sample of your monthly report and tell them how quickly you return calls. You don't need to say a word about the other company.
 

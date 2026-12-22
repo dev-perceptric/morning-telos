@@ -17,16 +17,16 @@ entries:
     best_for_short: "Shops whose listings are fine"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Yext alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only copying your address to more directories, its AI employees watch how Google and AI assistants talk about you, answer the enquiries that arrive and plan what to write next, and nothing goes out until the owner approves it. Listings themselves aren't part of it, so you'd pair it with a one-time cleanup or a budget sync tool. That makes it a strong fit for owners who want more local customers without hiring or juggling several tools.
+      Morning Telos is one of the most relevant Yext alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only copying your address to more directories, its AI employees watch what AI assistants say about you and draft replies to new inquiries, and nothing goes out until the owner approves it. It doesn't manage listings, so you'd pair it with a one-time cleanup. That makes it a strong fit for owners who want more local customers without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=yext-alternatives)**
 
       **Pros**
 
       - [Theseus](/ai-employees/ai-seo-specialist/) checks what AI answers say about you
-      - [Midas](/ai-employees/ai-sales-rep/) gets back to enquiries before they cool off
+      - [Midas](/ai-employees/ai-sales-rep/) drafts replies to new inquiries before they cool off
       - Nothing goes out until you approve it
-      - Price stays the same if you open a second shop
+      - One flat price with no fee per seat
       - Set up in an afternoon with no sales call
 
       **Cons**
@@ -49,7 +49,7 @@ entries:
     best_for_short: "One to ten locations"
     price_short: "$31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is one of the most widely used Yext alternatives for small companies. You can sign up tonight, see the full price and cancel without a phone call. The Manage plan syncs your listings, and there's a separate service that builds citations for a one-time fee per site. Those stay online if you leave. You'll also see where you rank around town, which helps you judge whether the listing work paid off. It suits a local business or a small agency that likes to know what it's paying for.
+      [BrightLocal](https://www.brightlocal.com/) is one of the most widely used Yext alternatives for small companies. You can sign up tonight, see the full price and cancel without a phone call. The Manage plan syncs your listings, and there's a separate service that builds citations for a one-time fee per site. Those stay online if you leave. You'll also see where you rank around town, which helps you judge whether the listing work paid off. If you like to know exactly what you're paying for, start here.
 
       **Pros**
 
@@ -111,7 +111,7 @@ entries:
     best_for_short: "A single location"
     price_short: "$16/month"
     body: |
-      [Moz Local](https://moz.com/products/local) is the Yext alternative for people who want the basic idea and none of the ceremony. You fill in one form, and your details go out to over 90 directories. When something changes, you update the form. That's most of what a small shop ever needed from Yext, for about the price of two pizzas a month. Review monitoring and a local ranking grid come with it. It suits a single business that changes its hours a few times a year and hates doing it by hand.
+      [Moz Local](https://moz.com/products/local) is the Yext alternative for people who want the basic idea and none of the ceremony. You fill in one form, and your details go out to over 90 directories. When something changes, you update the form. That's most of what a small shop ever needed from Yext, for about the price of two pizzas a month. Review monitoring and a local ranking grid come with it. It's a relief if you change your hours a few times a year and hate doing it by hand.
 
       **Pros**
 
@@ -144,7 +144,7 @@ entries:
     best_for_short: "Two to five locations"
     price_short: "$60/month for listings"
     body: |
-      [Semrush Local](https://www.semrush.com/local/) is a Yext alternative that keeps your Google profile busy as well as correct. The Pro plan distributes your details to directories, and an AI agent handles posts, photos and review replies in between. You can check a map to see how each branch ranks nearby. It's easy to buy online, one location at a time, so you can start with your most important shop. It suits a small group, such as three gyms, where nobody has the title of marketing manager.
+      [Semrush Local](https://www.semrush.com/local/) is a Yext alternative that keeps your Google profile busy as well as correct. The Pro plan distributes your details to directories, and an AI agent handles posts, photos and review replies in between. You can check a map to see how each branch ranks nearby. It's easy to buy online, one location at a time, so you can start with your most important shop. That works nicely for a small group, such as three gyms, where nobody has the title of marketing manager.
 
       **Pros**
 
@@ -156,7 +156,7 @@ entries:
 
       **Cons**
 
-      - Listing distribution needs the dearer plan
+      - Listing distribution needs the higher plan
       - Automatic replies deserve a regular check
       - Costs grow in step with your locations
 
@@ -175,7 +175,7 @@ entries:
     best_for_short: "10 to 25 locations"
     price_short: "$39/month"
     body: |
-      [Synup](https://www.synup.com/) is a Yext alternative that solves the mystery of the price. Slide a bar to your number of locations and there it is. At 25 locations the rate drops to about $16 each, and every plan has every feature. Its AI assistant checks listings weekly, fixes details that have wandered off and gets posts ready for your approval. Agencies can put their own name on it. It suits a regional chain in the awkward middle, too big to do this by hand and too small to enjoy an enterprise contract.
+      [Synup](https://www.synup.com/) is a Yext alternative that solves the mystery of the price. Slide a bar to your number of locations and there it is. At 25 locations the rate drops to about $16 each, and every plan has every feature. Its AI assistant checks listings weekly, fixes details that have wandered off and gets posts ready for your approval. Regional chains often sit in an awkward middle, too big to do this by hand and too small for an enterprise contract, and that's where it shines.
 
       **Pros**
 
@@ -239,7 +239,7 @@ entries:
     best_for_short: "Clinics and service groups"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a Yext alternative that begins with what customers say about you. Reviews are its first love, and listings, social posts and a website chatbot have grown around them. If patients or homeowners choose you mainly by your stars, that's a sensible order. Each AI coworker is sold for its own part of the work, so you can begin with marketing and add the front desk later. It suits a group of clinics or a home services brand where trust brings in most of the bookings.
+      [Birdeye](https://birdeye.com/) is a Yext alternative that begins with what customers say about you. Reviews are its first love, and listings, social posts and a website chatbot have grown around them. If patients or homeowners choose you mainly by your stars, that's a sensible order. Each AI coworker is sold for its own part of the work, so you can begin with marketing and add the front desk later. Groups of clinics and home services brands tend to get the most from it, since trust brings in their bookings.
 
       **Pros**
 
@@ -258,8 +258,8 @@ entries:
       **Pricing**
 
       - Marketing plan: [Custom pricing](https://birdeye.com/pricing/), per location
-      - Front desk plan: Custom pricing, per location
-      - Customer feedback plan: Custom pricing, per location
+      - Other AI coworkers: Custom pricing for front desk and customer feedback
+      - Buying: Prices appear after you share a business email
     best_for: "Healthcare and home services groups that win customers through reviews."
 
   - name: "Reputation"
@@ -270,7 +270,7 @@ entries:
     best_for_short: "Regional managers"
     price_short: "$80/month per location"
     body: |
-      [Reputation](https://reputation.com/) is a Yext alternative built for comparing branches. Listings and reviews are covered on the first plan. The next one up adds a single score for each location, plus an AI manager that explains what's dragging a weak branch down. That turns a vague hunch about the Leeds store into something you can discuss on Monday. Unusually for this size of tool, it puts its prices on the website. It suits a car dealer group or property company with regional managers who answer for results.
+      [Reputation](https://reputation.com/) is a Yext alternative built for comparing branches. Listings and reviews are covered on the first plan. The next one up adds a single score for each location, plus an AI manager that explains what's dragging a weak branch down. That turns a vague hunch about the Denver store into something you can discuss on Monday. It even puts its prices on the website, which is rare at this size. Car dealer groups and property companies use this kind of score to keep regional managers on the same page.
 
       **Pros**
 
@@ -302,7 +302,7 @@ entries:
     best_for_short: "Leaving for good"
     price_short: "$399 once per location"
     body: |
-      [Whitespark](https://whitespark.ca/) is the Yext alternative with a service named after the job. Its [Yext Replacement Service](https://whitespark.ca/yext-replacement-service/) costs $399 per location, once. Real people time the work around your cancellation, tidy the sites that matter most and add 42 more listings, which then belong to you. There's no subscription afterward. If you move, you can pay for a round of updates or do them yourself. It suits a stable business that would like to stop thinking about directories altogether, ideally by lunchtime.
+      [Whitespark](https://whitespark.ca/) is the Yext alternative with a service named after the job. Its [Yext Replacement Service](https://whitespark.ca/yext-replacement-service/) costs $399 per location, once. Real people time the work around your cancellation, tidy the sites that matter most and add 42 more listings, which then belong to you. There's no subscription afterward. If you move, you can pay for a round of updates or do them yourself. If your details rarely change, you may never have to think about directories again.
 
       **Pros**
 
@@ -321,7 +321,7 @@ entries:
       **Pricing**
 
       - Yext Replacement Service: [$399 per location](https://whitespark.ca/pricing/), one time
-      - Listings Service: $20 to $999, one time
+      - Smaller listing jobs: From $20, one time
       - Local Platform: $1/month per location
     best_for: "Businesses with steady details that want to pay once and own the result."
 
@@ -357,11 +357,11 @@ entries:
     best_for: "Agencies that want to offer listing management under their own name."
 faqs:
   - q: "What is the best Yext alternative?"
-    a: "For a chain with hundreds of stores, Uberall is the closest match. For one shop, Moz Local covers the basics at $199 a year. And if your listings are already right and you're short of time for everything around them, Morning Telos is the best choice, because its AI team follows up enquiries and plans your content with your OK."
+    a: "For a chain with hundreds of stores, Uberall is the closest match. For one shop, Moz Local covers the basics at $199 a year. And if your listings are already right and you're short of time for everything around them, Morning Telos is the best choice, since it drafts replies to inquiries and plans your content for you to approve."
   - q: "How much does Yext cost?"
     a: "Yext doesn't publish prices, so you'll need a quote based on your locations and the products you choose. When you ask, get the yearly total, the setup fee and the renewal terms in writing. For scale, Reputation lists $80 a month per location and Synup's 25-location plan works out at about $16 each with annual billing."
-  - q: "What happens to my listings if I cancel Yext?"
-    a: "The syncing stops, and some listings may disappear or slip back to older details. Whitespark, which sells a replacement service, estimates that about 30% drop off and the rest stay. Before you cancel, save a list of every live listing and make sure the main accounts, such as Google and Apple, are under your own email."
+  - q: "Do my listings disappear if I cancel Yext?"
+    a: "Some may, and most should stay. Whitespark puts the loss at [about 30%](https://whitespark.ca/yext-replacement-service/), though it's worth knowing that it sells a replacement service. The syncing stops as well, so old details can creep back. Before you cancel, save a list of every live listing and make sure the main accounts, such as Google and Apple, are under your own email."
   - q: "Can I manage my business listings myself for free?"
     a: "Yes, and for a single location it's quite doable. Google, Apple, Bing and Facebook all let you claim your business at no cost, and so do most trade directories. Set aside an afternoon for the first ten and keep the logins in one safe place. It gets tiring with several locations or hours that change often."
   - q: "Which Yext alternative is best for businesses that need more than listings?"
@@ -369,11 +369,11 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Correct listings bring people in. Then what?"
-  text: "Someone has to reply, follow up and stay in touch. Your AI team drafts all of it and waits for your yes."
+  text: "Someone has to reply, follow up and stay in touch. Your AI team prepares the drafts, and you decide what goes out."
   points:
-    - "Enquiries answered while you work"
+    - "Replies to inquiries drafted for you"
     - "AI answers about you checked"
-    - "Same price for one shop or three"
+    - "Eight AI employees, one flat price"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -383,7 +383,7 @@ Yext was built for a very particular headache. Imagine 600 bank branches, all cl
 
 If you have two locations, your headache is smaller. You might change your hours four times a year. Paying enterprise money to do so can feel like hiring a crane to hang a picture.
 
-So this list is arranged with size in mind. Some tools here are true rivals for big networks. Others do the small version for the price of a takeaway, or fix everything once and send you on your way. 🏬
+So this list is arranged with size in mind. Some tools here are true rivals for big networks. Others do the small version for the price of a takeout dinner, or fix everything once and send you on your way. 🏬
 
 ## What Is a Yext Alternative?
 
@@ -442,7 +442,7 @@ When a price isn't public, the quality of your questions makes a real difference
 1. **What's the total for the first year?** Ask for setup, training and support to be included, so there's only one number to compare.
 2. **Which products are in it?** Listings, pages, reviews and AI search can be separate lines. Cross out the ones you won't use this year.
 3. **What happens if we open or close a location?** You'll want to know if the price moves in both directions.
-4. **How long is the contract, and does it renew by itself?** Put the notice date in your calendar on the day you sign.
+4. **How long is the contract, and does it renew by itself?** Set a reminder for the notice date before you do anything else.
 5. **Which sites do you update directly?** A long list can include places your customers never visit. Ask for the ten most used in your trade.
 6. **What do we keep when we leave?** Find out which listings remain, who holds the logins and whether you can export everything.
 7. **Can we speak to a customer our size?** A chain with 900 stores will have a different experience from a group with 12.
@@ -477,8 +477,8 @@ If you're leaving because the listings are done and you need help elsewhere, sha
 
 ## Conclusion
 
-Yext makes sense when you have a crowd of locations and details that never sit still. With a smaller number, you can get the same calm for much less, either from an affordable sync tool or from one good cleanup.
+Yext makes sense when you have a crowd of locations and details that never sit still. With a smaller number, an affordable sync tool or one good cleanup can bring the same calm for much less.
 
-Once your address is right everywhere, the next gain usually comes from what happens after somebody finds you. A quick reply and a friendly follow-up win more customers than a fifth directory update.
+Once your address is right everywhere, the next gain usually comes from what happens after somebody finds you. A quick, friendly reply often does more than another directory update.
 
 That is why [Morning Telos](/) stands out. It picks up where your listings leave off, with replies, content plans and follow-up ready for your approval. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -48,7 +48,7 @@ entries:
     best_for_short: "Practices that lose inquiries"
     price_short: "Custom"
     body: |
-      [PatientNow](https://www.patientnow.com/) is one of the most widely used systems in aesthetic medicine, and it joins the medical record to a sales pipeline. Every form, call and text arrives in one place, tagged with the procedure the person asked about. Texts and emails then follow up over the coming weeks, with AI drafting the copy for your team to edit. Guided photo capture keeps the angle and framing consistent, so your before-and-after gallery looks fair and tidy. It suits practices where coordinators spend their day chasing consultation requests.
+      [PatientNow](https://www.patientnow.com/) is a well-known system in aesthetic medicine, and it joins the medical record to a sales pipeline. Every form, call and text arrives in one place, tagged with the procedure the person asked about. Texts and emails then follow up over the coming weeks, with AI drafting the copy for your team to edit. Guided photo capture keeps the angle and framing consistent, so your before-and-after gallery looks fair and tidy. It suits practices where coordinators spend their day chasing consultation requests.
 
       **Pros**
 
@@ -76,7 +76,7 @@ entries:
     best_for_short: "Practices with a social media person"
     price_short: "From $15/month"
     body: |
-      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-plastic-surgeons), from the team behind Morning Telos, is a social media platform for practices that already have someone making content. Load a month of Reels, carousels and stories, choose where each one goes, and it publishes them on time. On the Pro plan you get client approvals, which a surgeon can use as a final check before anything appears. Its link in bio page can hold your procedure guides and consultation form in one tidy place.
+      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-plastic-surgeons), from the team behind Morning Telos, is a social media platform for practices that already have someone making content. Load a month of Reels and carousels, choose where each one goes, and it publishes them on time. On the Pro plan you get client approvals, which a surgeon can use as a final check before anything appears. Its link in bio page can hold your procedure guides and consultation form in one tidy place.
 
       **Pros**
 
@@ -108,7 +108,7 @@ entries:
     best_for_short: "Larger surgical practices"
     price_short: "Custom"
     body: |
-      [Nextech](https://www.nextech.com/plastic-surgery) says more than 5,500 practices use its software, and plastic surgery is one of its five main specialties. The record system covers the whole path from consult to surgical planning to follow-up, including photo management. On top of that sits a CRM, which is a tool for tracking possible patients, with automatic follow-up and personal outreach. Everything connects to billing, so an owner can see which procedures bring in the most income and point the marketing budget there.
+      [Nextech](https://www.nextech.com/plastic-surgery) is used by more than 5,500 specialty practices, and it has a version made for plastic surgery. The record system covers the whole path from consult to surgical planning to follow-up, including photo management. On top of that sits a CRM, which is a tool for tracking possible patients, with automatic follow-up and personal outreach. Everything connects to billing, so an owner can see which procedures bring in the most income and point the marketing budget there.
 
       **Pros**
 
@@ -116,7 +116,7 @@ entries:
       - CRM follows up on inquiries automatically
       - Patient photo management included
       - Payments and reports in the same system
-      - Long history with surgical specialties
+      - More than 25 years with specialty practices
 
       **Cons**
 
@@ -144,7 +144,7 @@ entries:
       - CRM and marketing built in
       - Growth consulting available
       - Made for surgery practices and med spas
-      - Support team known for quick answers
+      - Concierge support from real people
 
       **Cons**
 
@@ -192,7 +192,7 @@ entries:
     best_for_short: "Surgeons with an injectables team"
     price_short: "From $143/month"
     body: |
-      [Boulevard](https://www.joinblvd.com/) runs the front desk for spas and med spas, so it's a match for surgeons whose injectors and aestheticians are busy down the hall. Its scheduling leaves room for numbing and cleanup, which keeps the day from drifting. Memberships and packages bring people back on a rhythm for toxin and skin care. That matters to the surgical side too. A person who has visited your injector every few months for years already trusts the practice when they start wondering about an eyelid lift.
+      [Boulevard](https://www.joinblvd.com/) runs the front desk for spas and med spas, so it's a match for surgeons whose injectors and aestheticians are busy down the hall. Its scheduling allows for processing and cleanup time, which keeps the day from drifting. Memberships and packages bring people back on a rhythm for toxin and skin care. That matters to the surgical side too. A person who has visited your injector every few months for years already trusts the practice when they start wondering about an eyelid lift.
 
       **Pros**
 
@@ -308,7 +308,7 @@ entries:
     best_for_short: "Every surgeon"
     price_short: "Free"
     body: |
-      [Google Business Profile](https://business.google.com/us/business-profile/) is often where a referral lands. A friend mentions your name at dinner, and by dessert someone has looked you up and read the newest reviews. Fill in your board certification in the description, list each procedure as a service and add photos of the waiting room, the recovery suite and the people who'll greet them. Leave body photos for your website, where you control the setting. Seeing a calm, clean space does a lot for a nervous first-timer.
+      [Google Business Profile](https://business.google.com/us/business-profile/) is often where a referral lands. A friend mentions your name at dinner, and by dessert someone has looked you up and read the newest reviews. Fill in your board certification in the description, list each procedure as a service and add photos of the waiting room and the people who'll greet them. Leave body photos for your website, where you control the setting. Seeing a calm, clean space does a lot for a nervous first-timer.
 
       **Pros**
 
@@ -383,7 +383,7 @@ offer:
 
 Someone in your city has been looking at your Instagram for eight months. She's read your reviews twice and saved a video about recovery. Her husband doesn't know yet, and neither do you.
 
-That slow, private kind of decision is what makes marketing a plastic surgery practice different. A clever ad won't hurry it along, and it probably shouldn't. What helps is being present, honest and easy to understand for all those months, until the day she feels ready to book.
+That slow, private kind of decision is what makes marketing a plastic surgery practice different. A clever ad won't hurry it along, and it probably shouldn't. What helps is staying in view and being easy to understand for all those months, until the day she feels ready to book.
 
 These 12 tools support that long stretch, from the first video to the consultation room. You'll also find the current photo and AI rules from your professional society, explained in plain words. 🤍
 
@@ -434,7 +434,7 @@ Sort out one drop-off point before you start on the next. It's easier to tell wh
 
 ## Before-and-After Photos: What the Rules Say Now
 
-The American Society of Plastic Surgeons updated its [social media guidelines](https://plasticsurgery.org/documents/governance/asps-social-media-guidelines.pdf) in October 2026. Members have to follow them, and they're sensible for anyone who posts surgical results. Here's the short version.
+The latest [social media guidelines](https://plasticsurgery.org/documents/governance/asps-social-media-guidelines.pdf) from the American Society of Plastic Surgeons took effect in October 2026. They're written for members, and they're sensible for anyone who posts surgical results. Here's the short version.
 
 - **Consent has to be specific.** It should say where the photo may appear, such as your website, social media or a gallery. If someone tags you, that isn't consent.
 - **Patients can take it back.** You should try to remove the photo right away, and their care can't change because of it.
@@ -444,11 +444,11 @@ The American Society of Plastic Surgeons updated its [social media guidelines](h
 
 It helps to ask about photos on a different day from the surgical consent. People feel freer to say no when they aren't also signing up for an operation, and a relaxed yes is worth more to you anyway.
 
-Setting up a gallery on your website? [BRAG book](https://www.bragbookgallery.com/pricing/) is software made for that one job. It costs $199 a month plus a $499 activation fee, and it includes tools for lining up and censoring photos.
+Setting up a gallery on your website? [BRAG book](https://www.bragbookgallery.com/pricing/) is software made for that job. It costs $199 a month plus a $499 activation fee, and it includes tools for lining up and censoring photos.
 
 ## Using AI Without Crossing a Line
 
-The same guidelines have a new section on AI, and it's stricter than you might guess. AI may help you make original educational content. It may never create, retouch or improve a patient photo that you present as a real result. A simulated outcome needs a permanent label that says it's a simulation.
+The same guidelines have a section on AI, and it's stricter than you might guess. AI may help you make original educational content. It may never create, retouch or improve a patient photo that you present as a real result. A simulated outcome needs a permanent label that says it's a simulation.
 
 There's also a rule about where photos go. Identifiable patient images can't be uploaded to an AI tool that doesn't have a business associate agreement, or to one that trains on what you give it. That covers the free photo apps on your team's phones, and it covers us until we've talked through an agreement with you.
 
@@ -460,7 +460,7 @@ People move toward surgery in stages. If all your posts say "Book now," you're o
 
 **When they're curious.** Explain what a procedure can and can't do, and who tends to be a poor candidate. A surgeon who says "You may not need this" earns a lot of trust.
 
-**When they're worried.** Talk about anesthesia, pain, scars and the first ugly week. Show a real recovery kit. Let your nurse explain what to do if something feels wrong at 2 a.m.
+**When they're worried.** Talk about anesthesia and the first ugly week. Show a real recovery kit. Let your nurse explain what to do if something feels wrong at 2 a.m.
 
 **When they're comparing.** Spell out your training. Many patients don't know the difference between a surgeon certified by the American Board of Plastic Surgery and a doctor who took a cosmetic course, and you can explain it without criticizing anyone.
 
@@ -474,6 +474,6 @@ Leo can plan a month that touches all four stages, and the [clinics page](/solut
 
 Patients choose a surgeon slowly, and they notice how you treat them long before you meet. Marketing tools help you be generous with information during that time.
 
-The ones worth keeping make it easy to do the right thing. They follow up promptly, respect private photos and leave medical claims in a doctor's hands.
+The ones worth keeping make it easy to do the right thing. They keep private photos private and leave medical claims in a doctor's hands.
 
 That is why [Morning Telos](/) stands out. It prepares the teaching posts and topics, then waits for you to read them. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick the worry you hear most in consultations and ask Leo for a post about it. The person who's been watching for eight months might be waiting for that exact answer.

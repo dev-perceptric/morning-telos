@@ -528,7 +528,7 @@ If you're short on time, save "Car trapped inside," "What we fixed today" and "T
 
 ### Repairs and Repair Quotes
 
-Here's where trust is won. Many people have heard a story about being sold a door they didn't need, so show both prices and explain your thinking.
+Many people have heard a story about being sold a door they didn't need, so it helps to show both prices and explain your thinking.
 
 [[TPL repair]]
 

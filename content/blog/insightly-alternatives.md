@@ -263,12 +263,12 @@ entries:
     best_for_short: "Google-first consultancies"
     price_short: "$23/seat/month"
     body: |
-      [Copper](https://www.copper.com/) is a CRM for consultancies that do most of their work in Gmail and Google Docs. It covers the same path as Insightly, from first email to finished project, but you walk it from inside your inbox. Win a deal and Copper can set up the project with the client's emails and Drive files already attached. That's a real time-saver when the person selling is also the person delivering. Check your contact list first, though, since Basic holds 2,500 people.
+      [Copper](https://www.copper.com/) is a CRM for consultancies that do most of their work in Gmail and Google Docs. It covers the same path as Insightly, from first email to finished project, but you walk it from inside your inbox. Win a deal and Copper can set up the project for you, with the client's emails and Drive files close by. That's a real time-saver when the person selling is also the person delivering. Check your contact list first, though, since Basic holds 2,500 people.
 
       **Pros**
 
       - Turns a won deal into a project
-      - Client emails and Drive files stay attached
+      - Client emails and Drive files stay close by
       - Meetings appear without any logging
       - Project stages you can rename
       - Two weeks free, no card
@@ -437,7 +437,7 @@ entries:
       - Free: [$0](https://www.eway-crm.com/pricing/), unlimited users
       - Lite: $18/month per user billed annually or $20/month billed monthly
       - Standard: $24/month per user billed annually or $27/month billed monthly
-      - Projects or Sales module: From $9/month per user on top
+      - Projects or Sales module: Free tier, then from $9/month per user on top
     best_for: "Engineering and legal offices that keep Outlook open all day."
 
   - name: "SuiteDash"
@@ -473,7 +473,7 @@ faqs:
   - q: "What is the best Insightly alternative?"
     a: "Morning Telos is the best choice for most small firms, because it answers inquiries and chases quotes while you're out doing the work, and you approve each message. If you want deals and projects in a single app, look at Bitrix24 for a larger crew or monday CRM for a smaller one that likes to design its own boards."
   - q: "Is there a free Insightly alternative?"
-    a: "There are several. Bitrix24 and eWay-CRM both have free versions that a whole office can join. Zoho CRM is free for three users, while HubSpot and Capsule CRM are free for two. EngageBay's free plan holds 250 contacts. Insightly itself offers a 14-day trial with no card, and after that you'll need a paid plan."
+    a: "There are several. eWay-CRM has a free version for any number of users, and Bitrix24 has a free plan too. Zoho CRM is free for three users, while HubSpot and Capsule CRM are free for two. EngageBay's free plan holds 250 contacts. Insightly itself offers a 14-day trial with no card, and after that you'll need a paid plan."
   - q: "Why do businesses look beyond Insightly?"
     a: "Price per seat is a common reason, since plans begin at $29 per user a month on yearly billing and marketing or service tools are bought separately. Some firms find that they only use the sales half, or only the projects half. Others have tidy records but still lose jobs to whoever replied first, which a CRM can't fix alone."
   - q: "Which Insightly alternatives include project management?"
@@ -485,7 +485,7 @@ offer:
   title: "Keep selling while you're busy delivering"
   text: "Midas answers new inquiries and follows up on your quotes, and Cleo books the kickoff. You approve it all from your phone between jobs."
   points:
-    - "New leads answered the same day"
+    - "Replies to new leads, ready for your OK"
     - "Quote reminders on a schedule you set"
     - "Works alongside your project tool"
     - "Free for 14 days, no card"
@@ -493,7 +493,7 @@ offer:
 ---
 > **Short answer:** Morning Telos is the best Insightly alternative for most small firms that sell a job and then deliver it. It answers inquiries and follows up on quotes while you work, and you approve each message. If you need deals and projects in one app for a whole crew, Bitrix24 does that for one flat price.
 
-Insightly makes sense on paper. You win the job on one tab and run it on the next, and nobody has to retype the client's address. In real life, one half often gets ignored. The sales team lives in the pipeline while the crew keeps its own spreadsheet, and you're paying for seats on both sides.
+Insightly has a sensible idea behind it. You win the job on one tab and run it on the next, and nobody has to retype the client's address. In real life, one half often gets ignored. The sales team lives in the pipeline while the crew keeps its own spreadsheet, and you're paying for seats on both sides.
 
 If that sounds familiar, this guide is for you. It's written for installers, consultants, agencies and other firms that sell work and then have to do it. We'll look at tools that join the two halves, tools that do one half especially well, and one that keeps your clients answered while you're busy.
 
