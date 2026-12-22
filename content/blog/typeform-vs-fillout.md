@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "A thoughtful reply to every new inquiry"
-  text: "When a form entry reaches your inbox, Midas drafts an answer that fits it and Cleo offers a time. You read it, tweak it and approve it."
+  text: "When a form entry reaches your inbox, Midas drafts an answer that fits it and Cleo offers a time. You can tweak anything before you approve it."
   points:
     - "Replies that pick up on the details"
     - "Tours and calls placed on your calendar"
@@ -99,7 +99,7 @@ For the first three jobs, the venue could run everything on Fillout Starter for 
 
 Suppose a local blog features you and 60 people fill in your form on a Tuesday.
 
-On Typeform, every reply counts toward a monthly total shared by all your forms. You get an email at 90 percent and again when it's full. At that point your forms go private until the next month or until you upgrade. You can switch on automatic upgrades to avoid that, and it's wise to do so before a campaign.
+On Typeform, every reply counts toward a monthly total shared by all your forms. You get an email at 90 percent and again when it's full. At that point your forms close to new people until the month ends or you move up a plan. You can switch on automatic upgrades to avoid that, and it's wise to do so before a campaign.
 
 Fillout keeps the form open even after you pass your limit. You can then move up a plan or wait for the count to start over on the first of the month. For a business that lives on inquiries, that's a comforting safety net.
 

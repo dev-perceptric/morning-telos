@@ -60,7 +60,7 @@ entries:
 
       **Cons**
 
-      - Phone answering and marketing add-ons can triple a small bill
+      - The marketing and phone add-ons each cost more than the Core plan
       - Listed prices cover one user, so teams need a second look
       - Marketing emails are still yours to plan
 
@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Quotes are custom, and smaller shops may find the cost hard to justify
-      - Rollout can take months of training and planning
+      - Setup and training may take a while for a busy shop
       - No AI team for your social posts
 
       **Pricing**
@@ -291,7 +291,7 @@ entries:
     best_for_short: "Owners who watch every margin"
     price_short: "Custom"
     body: |
-      [Successware](https://www.successware.com/) is a business management system for trade companies that would rather keep the books and the jobs together. Each price book item is tied to a type of income and expense, so you can see whether water heaters earn more than drain cleaning. The call screen helps the office gather details and pick a tech with the right license. Invoices go out from the mobile app with one tap. It asks for more setup than a lighter app, and the online courses help your staff get there.
+      [Successware](https://www.successware.com/) is a business management system for trade companies that would rather keep the books and the jobs together. Each price book item is tied to a type of income and expense, so you can see whether water heaters earn more than drain cleaning. The call screen helps the office gather details and pick a tech with the right skills. Invoices go out from the mobile app with one tap. It asks for more setup than a lighter app, and the online courses help your staff get there.
 
       **Pros**
 
@@ -353,7 +353,7 @@ faqs:
   - q: "Can I export my customers from Housecall Pro?"
     a: "Yes. An admin on the account can export the customer list and the job list as files that open in Excel or Google Sheets. Other employees won't see that option, so check who has admin access before you begin. Photos, notes and saved cards may need extra care, so ask both companies how each one moves."
   - q: "Do I need a new job app, or just help with the office work?"
-    a: "If jobs get lost or techs get sent to the wrong house, look at the job apps first, and FieldEdge is a good one for shops on QuickBooks. If the field runs well and the inbox doesn't, try Morning Telos, an AI team that does the work for your business, with your OK before anything goes out."
+    a: "If the field runs well and the inbox doesn't, try Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so quotes and inquiries get answered while you're on a job. If techs keep getting sent to the wrong house, start with a job app, and FieldEdge is a good one for shops on QuickBooks."
 offer:
   kicker: "Morning Telos"
   title: "Stop losing jobs to the quote you forgot to chase"
@@ -466,7 +466,7 @@ Still torn between two big names? The [Housecall Pro vs Jobber](/blog/housecall-
 
 Spring and fall are kinder for this than the first heat wave or cold snap, because your phones are calmer and techs have time to learn.
 
-1. **Log in as an admin and export both lists.** Housecall Pro lets [admins export customers and jobs](https://help.housecallpro.com/) to a file for Excel or Google Sheets. Save a copy somewhere safe before you change anything.
+1. **Log in as an admin and export both lists.** Housecall Pro lets [admins export customers and jobs](https://help.housecallpro.com/en/articles/6797101-how-to-import-export-jobs-and-customers) to a file for Excel or Google Sheets. Save a copy somewhere safe before you change anything.
 2. **Rebuild the price book by hand if it's old.** It's slow, and it's worth it. You'll catch the parts that went up last year and never got updated.
 3. **Move agreements with their next visit date.** A customer who paid for two tune-ups needs to show up in the new calendar, or you'll hear about it in July.
 4. **Finish open jobs where they started.** Close out jobs already in progress in Housecall Pro, and put new calls in the new app from a set Monday onward.

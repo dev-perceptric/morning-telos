@@ -106,7 +106,7 @@ entries:
     best_for_short: "Remodelers who dread blank timelines"
     price_short: "$260/month"
     body: |
-      [Buildern](https://buildern.com/) is construction management software with a clever start: you describe the job, and AI drafts a schedule for you to correct. For a hall bath, that means demo, rough plumbing, drywall and tile arrive in order, ready for real dates. The estimate feeds the schedule and the budget, so you type the scope once. Subs, vendors and field workers join for free. It suits firms that plan carefully and want a head start.
+      [Buildern](https://buildern.com/) is construction management software with a clever start: you describe the job, and AI drafts a schedule for you to correct. For a hall bath, that means demo, rough plumbing, drywall and tile arrive in order, ready for real dates. The estimate feeds the schedule and the budget, so you type the scope once. Subs, vendors and field workers join for free. If you plan carefully but hate starting from a blank page, you'll enjoy this one.
 
       **Pros**
 
@@ -257,7 +257,7 @@ entries:
     best_for_short: "Larger sales teams and call centers"
     price_short: "Custom"
     body: |
-      [improveit 360](https://www.improveit360.com/) is a remodeling CRM for companies with a call center and a room full of reps. Block scheduling sets aside groups of appointment slots for the sales team, so the person on the phone can see what's left to offer. Leads are checked for duplicates, which stops two reps from visiting the same house. Projects, costs and payments follow after the sale. It suits bigger replacement and remodeling companies, including franchises.
+      [improveit 360](https://www.improveit360.com/) is a remodeling CRM for companies with a call center and a room full of reps. Block scheduling sets aside groups of appointment slots for the sales team, so the person on the phone can see what's left to offer. Leads are checked for duplicates, which stops two reps from visiting the same house. Projects, costs and payments follow after the sale. Bigger replacement companies and franchises are its natural customers.
 
       **Pros**
 
@@ -286,7 +286,7 @@ entries:
     best_for_short: "Remodelers who bill in stages"
     price_short: "$99/month"
     body: |
-      [Knowify](https://knowify.com/) is job management software for contractors who mix long contracts with small service visits. A remodeler might have three kitchens under way and still owe someone a cabinet door adjustment, and both sit on one schedule here. Hours, change orders and progress bills tie back to the job and sync both ways with QuickBooks. It suits firms where the bookkeeper cares about the calendar as much as the crew does.
+      [Knowify](https://knowify.com/) is job management software for contractors who mix long contracts with small service visits. A remodeler might have three kitchens under way and still owe someone a cabinet door adjustment, and both sit on one schedule here. Hours, change orders and progress bills tie back to the job and sync both ways with QuickBooks. Your bookkeeper may end up liking the calendar as much as your crew does.
 
       **Pros**
 
@@ -436,7 +436,7 @@ Remodeling sales take patience. A couple may ask for a price in January, go sile
 
 That's the gap where a project timeline can't help much. Midas can send a kind check-in on days 3, 7 and 14 after your quote, and Cleo can offer times to talk through the numbers. You see each draft first, so it still sounds like you. Our [follow-up emails for remodelers guide](/blog/best-email-marketing-for-remodelers/) has more on staying in touch with people who aren't ready yet.
 
-Phone calls are a different story, since they come while you're holding a level. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-remodelers), from the team behind Morning Telos, is an AI phone agent that answers day and night, books the caller and texts a confirmation. And if visitors ask questions on your website at 10 p.m., you may like our list of the [best AI chatbots for remodelers](/blog/best-ai-chatbot-for-remodelers/).
+Phone calls are a different story, since they come while you're holding a level. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-remodelers), from the team behind Morning Telos, can take those for you. Its AI phone agent talks with the caller at any hour, books a time and texts them the details. And if visitors ask questions on your website at 10 p.m., you may like our list of the [best AI chatbots for remodelers](/blog/best-ai-chatbot-for-remodelers/).
 
 To see how the AI employees would share the office work in a trade business, the [home services page](/solutions/home-services/) walks through a normal week.
 
@@ -448,4 +448,4 @@ A remodel will always have a surprise or two behind the drywall. Scheduling soft
 
 A timeline can show that the tile starts on the 14th. The strongest setup also makes sure there's another signed project waiting when that tile is done.
 
-That is why [Morning Telos](/) stands out. It books the visit, checks in on the quote and keeps clients posted from your own inbox. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give it one open estimate to follow up this week, and enjoy a quiet dinner at home.
+That is why [Morning Telos](/) stands out. It books the visit, checks in on the quote and keeps clients posted from your own inbox. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give it one open estimate this week, and enjoy dinner at home.

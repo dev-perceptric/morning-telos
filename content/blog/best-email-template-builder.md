@@ -170,7 +170,7 @@ entries:
     best_for_short: "Solo marketers on a budget"
     price_short: "$10/month"
     body: |
-      [Topol](https://topol.io/) is a lightweight email and landing page editor for people who want good templates at a small price. It's built on MJML, a code format made for email that helps designs hold together in fussy programs like Outlook. More than 400 templates give you a starting point, and a spelling check catches slips before your readers do. When you're done, you export the design to the platform you send from. One person can do a lot here for the cost of a couple of coffees.
+      [Topol](https://topol.io/) is a lightweight email and landing page editor for people who want good templates at a small price. It's built on MJML, a code format made for email that helps designs hold together in fussy programs like Outlook. More than 400 templates give you a starting point, and a spelling check catches slips before your readers do. When you're done, you export the design to your sending platform. One person can do a lot here for the cost of a couple of coffees.
 
       **Pros**
 
@@ -262,7 +262,7 @@ entries:
     best_for_short: "Software companies"
     price_short: "Free, then $250/month"
     body: |
-      [Unlayer](https://unlayer.com/) is a builder made for software companies that want an email editor inside their own product. A developer adds it to the app, and your customers can then design emails, web pages, popups and documents without leaving. The look can be matched to your brand on paid plans, and an AI assistant is there for people who get stuck. For a single shop sending a newsletter it's more than you'd need. For a startup, it can save a lot of time compared with building an editor from nothing.
+      [Unlayer](https://unlayer.com/) is a builder made for software companies that want an email editor inside their own product. A developer adds it to the app, and your customers can then design emails, web pages, popups and documents without leaving. Paid plans carry your own branding and an AI assistant. For a single shop sending a newsletter it's more than you'd need. For a startup, it can save a lot of time compared with building an editor from nothing.
 
       **Pros**
 

@@ -1811,3 +1811,64 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - americanbar.org couldn't be read, so the post cites Minnesota Rule 7.1 and Massachusetts Rule 7.2 instead of the ABA model rules.
 - Three general statements have no source link: that a website usually counts as lawyer advertising, that confidentiality usually applies to review replies, and that several bars have published AI guidance. A lawyer should look at that section before it goes live.
 - LawLytics Pro ($499/month) is for existing members only, so it was left out.
+
+## best-scheduling-software-for-moving-companies
+- Arrivy Premium: $50/user, 3 users minimum. The page has a Monthly/Annual switch and doesn't say which one the price belongs to. The post says "$50/user/month" with no billing period.
+- Supermove and Movegistics have no public plan prices (the Supermove pricing page is a 404). Both are "Custom" in the post.
+- MoveitPro+ had a year-end offer (more users for the same price) until Dec 31, 2026. The post uses the regular prices only.
+- Chariot: "from $293/month", paid quarterly or yearly. The final price depends on company size.
+- Left out: Oncue (site unreachable).
+
+## best-scheduling-software-for-remodelers
+- BuildBook: its pricing page shows no price right now, so the post says "See its pricing page". Trial terms not confirmed.
+- improveit 360: Pro and Enterprise plans, no public price.
+- Left out because the sites blocked the check: Buildxact (403) and Houzz Pro (429).
+
+## best-scheduling-software-for-solar-installers
+- Arrivy: same billing question as in the moving post. The solar page mentions online booking, but the pricing page has it as an add-on. The post says it "may" be an add-on.
+- Simpro: its solar page was blocked (403), so the post makes no solar-specific claim about it.
+- SiteCapture uses its pricing page as the picture, because the home page shows a black video box.
+- Enerflo and Zuper: no public price.
+
+## best-scheduling-software-for-garage-door-companies
+- Sameday, Avoca, ServiceM8, Kickserv, Markate and FieldEdge facts come from the shared fact files (checked Dec 22, 2026).
+- Workiz had a "90% off 3 months" offer until Dec 24. It isn't in the post.
+- Housecall Pro: used the standard-trade prices, since garage doors aren't in its HVAC, plumbing and electrical price group. Worth a quick look.
+
+## best-scheduling-software-for-lawn-care-business
+- LawnPro: $39, $129 and $249 a month. The page has an Annual (save 20%) and Monthly switch, and it isn't clear which one these belong to. The post gives no billing period.
+- LMN: the onboarding fee amount isn't public. A year-end promo isn't in the post.
+- CLIP: no public price. Its picture shows a Black Friday banner, and a thin cookie strip was cropped off the top.
+- RealGreen left out: a cookie panel covers every picture of its site. Yardbook left out: the site blocked the check (403).
+
+## calendly-vs-square-appointments
+- Square lists "Cancellation policy and no-show fees" under Plus. Its other pages don't say which plan has cards on file or prepayment, so the post only ties no-show fees to Plus.
+- Card fee sums use 2.6% + 15c, 2.5% + 15c and 2.4% + 15c in person, and 3.3% + 30c or 2.9% + 30c online.
+- Square says it syncs with Google Calendar, but not on which plans.
+
+## vagaro-vs-boulevard
+- Boulevard Premier uses the "normally $293" price. New customers saw $234 (and $328 for Prestige) as a limited offer. Boulevard's own Vagaro comparison page shows $176 for Essentials, which looks like an older price. The post uses $143 billed annually from the pricing page.
+- Boulevard's aesthetics plans have separate prices that we didn't read, so none is given. No HIPAA statement found for Vagaro (site blocked), so the post tells med spas to ask.
+- The $48 kept from a $120 visit is a sample figure for the sum, and the post says to use your own numbers.
+
+## typeform-vs-fillout
+- Fillout's month-to-month prices ($19, $49, $89) come from the yearly totals struck through on its page ($228, $588, $1,068).
+- Fillout doesn't say if responses past the monthly limit can be read before you upgrade. The post only says forms keep collecting.
+- Fillout's Typeform page offers 30% off 3 months with a code. Left out because offers change. Its table of Typeform prices is out of date, so Typeform facts come from Typeform's own page.
+- No HIPAA statement found for Fillout, so the post says nothing about it.
+
+## calendly-vs-setmore
+- Setmore's month-to-month Pro price doesn't show. Only $5 on yearly billing is given.
+- Live Receptionist price isn't public.
+
+## vagaro-vs-mindbody
+- facts/mindbody.md says a new client from the app costs about $6. Mindbody's pricing FAQ now says 20% of the first purchase, capped at $30, so the post uses that. The fact file needs an update.
+- Accelerate and Ultimate prices are by quote.
+- Vagaro: not clear if each class instructor counts as a bookable calendar. The post tells readers to ask.
+- mindbody-pricing.webp and mindbody-pricing-plans.webp both show a cookie notice, so neither is used in the post. Please don't use them elsewhere. A clean pricing shot is still missing.
+
+## jotform-vs-tally
+- Tally's payment help page and homepage say it adds no fee on any plan. Its Jotform comparison page lists "no commission" as a Pro feature. The post follows the payment help page.
+- Jotform's pages give 30+ and 40+ payment gateways. The post says 30+.
+- No HIPAA statement found for Tally, so the table says to ask its team.
+- It isn't clear if a signature field on a normal Jotform form counts toward the "signed documents" limit, so the camp example relies on the payment limit only.

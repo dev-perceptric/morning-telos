@@ -111,7 +111,7 @@ Tally's editor is a blank page. Type a question, press the slash key to add a fi
 
 It's friendlier to small teams as well. Jotform's Starter, Bronze, Silver and Gold plans are each for one user, so a second person means asking for an Enterprise quote. Tally Pro lets in everyone you work with for one price. Pro takes the badge off too, and it adds your own web address, reports on where people give up and entries that were never finished.
 
-Some of the design choices will suit certain brands better than others. Tally's forms look clean and modern with almost no effort. Jotform can look every bit as good, and it usually takes more fiddling to get there.
+Looks count too. Tally's forms look clean and modern with almost no effort. Jotform can look every bit as good, and it usually takes more fiddling to get there.
 
 **Leaning:** Tally for quick forms and shared accounts.
 
@@ -150,7 +150,7 @@ Jotform has AI Agents for that, with a small monthly allowance on every plan. An
 
 ## Getting Entries Out of the Form and Into Your Day
 
-A form entry often needs three small chores: copy it somewhere, tell someone and write back. None of them is hard. They're just easy to put off until Friday.
+Most form entries need two small chores: somebody copies the details into another app, and somebody writes back. Both take a minute, which is exactly why they get put off until Friday.
 
 [Archon](/ai-employees/ai-automation-builder/), who builds automations at Morning Telos, can connect your form to your CRM or a Google Sheet so the copying stops. [Midas](/ai-employees/ai-sales-rep/) drafts a reply to each new lead in your inbox. If the person wants to talk, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), offers times from your calendar and books the call.
 
@@ -173,4 +173,4 @@ Tally makes everyday forms feel easy and keeps them free for longer. Jotform doe
 
 Try this today: count the forms you have now, then the entries you got last month. If either number is close to a Jotform limit, build your next form in Tally and see how it feels.
 
-When the entries start rolling in, Morning Telos is an AI team that does the work of sorting and answering them, with your OK first. We hope sign-up season is your best one yet.
+Once entries start rolling in, you can hand the sorting and answering to Morning Telos, where an AI team does the work and waits for your OK. We hope sign-up season is your best one yet.

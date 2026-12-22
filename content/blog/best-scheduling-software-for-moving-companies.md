@@ -48,7 +48,7 @@ entries:
     best_for_short: "Residential movers with several trucks"
     price_short: "Custom"
     body: |
-      [SmartMoving](https://www.smartmoving.com/) is one of the most widely used scheduling systems made for movers. You plan crews, trucks and equipment a week at a time, and it warns you before the same truck gets promised twice. Move coordination tasks set themselves up after a booking, which helps with jobs that pack on Thursday and load on Friday. Crews see it all in an app on their own phones. It suits residential movers who want sales, dispatch and payments on one record.
+      [SmartMoving](https://www.smartmoving.com/) is a scheduling and dispatch system made for movers, and more than 2,200 moving operations use it. You plan crews, trucks and equipment a week at a time, and it warns you before the same truck gets promised twice. Move coordination tasks set themselves up after a booking, which helps with jobs that pack on Thursday and load on Friday. Crews see it all in an app on their own phones. Residential movers who'd like the sale and the move on one record will feel at home here.
 
       **Pros**
 
@@ -106,7 +106,7 @@ entries:
     best_for_short: "Dispatchers who want it all visible"
     price_short: "$289/month"
     body: |
-      [MoveBoard by Elromco](https://elromco.com/features/dispatch) is moving software with a dispatch board that many dispatchers will understand at first glance. Each truck gets its own row, and booked jobs sit across the hours they'll run. You drag a crew onto a job, press one button, and each mover gets a text with the report time. Names turn green or red as people confirm or decline. Customers confirm the day before too. It suits local and long-distance movers who like clear pricing.
+      [MoveBoard by Elromco](https://elromco.com/features/dispatch) is moving software with a dispatch board that many dispatchers will understand at first glance. Each truck gets its own row, and booked jobs sit across the hours they'll run. You drag a crew onto a job, press one button, and each mover gets a text with the report time. Names turn green or red as people confirm or decline. Customers confirm the day before too. If you like to know the price before you talk to anyone, that's another point in its favor.
 
       **Pros**
 
@@ -136,7 +136,7 @@ entries:
     best_for_short: "Large movers with a call center"
     price_short: "Custom"
     body: |
-      [Supermove](https://www.supermove.com/) is a scheduling and operations platform built for moving companies that are getting big. One calendar shows what's booked and how much room is left, so a sales rep can see whether next Friday is still sellable. AI voice agents answer calls around the clock and turn late-night leads into jobs. Separate apps cover the office, crews, estimators and storage. It suits movers with a sales team and enough volume to feed it.
+      [Supermove](https://www.supermove.com/) is a scheduling and operations platform built for moving companies that are getting big. One calendar shows what's booked and how much room is left, so a sales rep can see whether next Friday is still sellable. AI voice agents answer calls around the clock and turn late-night leads into jobs. Separate apps cover the office, crews, estimators and storage. You'll get the most from it once you have a sales team and plenty of leads to feed them.
 
       **Pros**
 
@@ -162,7 +162,7 @@ entries:
     shot: /img/blog/shots/moveitpro.webp
     known_for: "Scheduling with a phone system inside"
     best_for_short: "Movers replacing several bills"
-    price_short: "$310/month"
+    price_short: "From $310/month"
     body: |
       [MoveitPro+](https://www.moveitpro.com/) is moving company software where dispatch and the phone system live together. You drag jobs onto crews and trucks and see the whole day's capacity before anyone gets behind the wheel. Its Smart Dispatch feature uses AI to help with routes and timing. Calls land on the right customer record with a written summary, so the dispatcher can check what was promised. View-only crew logins are free, which is handy when helpers come and go.
 
@@ -192,7 +192,7 @@ entries:
     shot: /img/blog/shots/chariot.webp
     known_for: "Capacity tracking with Google Calendar sync"
     best_for_short: "Teams adding office staff"
-    price_short: "$293/month"
+    price_short: "From $293/month"
     body: |
       [Chariot](https://www.chariotmove.com/) is a moving CRM with scheduling, capacity tracking and dispatch built in. You can tell at a glance if a date is close to full, then assign movers and trucks. Google Calendar sync helps owners who still live in that calendar. Its AI Voice Assistant picks up when the office can't, and customers can film their rooms to build the inventory. The price covers unlimited users, so a new coordinator won't raise the bill.
 
@@ -223,7 +223,7 @@ entries:
     best_for_short: "Movers with storage or military work"
     price_short: "Custom"
     body: |
-      [Movegistics](https://www.movegistics.com/) is a moving platform that starts with a better guess at how big the job is. A customer walks through the house filming on a phone, and AI turns the video into an inventory for your estimator to review. That makes the schedule more honest, because a three-hour job stops turning into six. Drag-and-drop dispatch and a crew app take over from there. It suits movers who also handle storage, commercial or military moves.
+      [Movegistics](https://www.movegistics.com/) is a moving platform that starts with a better guess at how big the job is. A customer walks through the house filming on a phone, and AI turns the video into an inventory for your estimator to review. That makes the schedule more honest, because a three-hour job stops turning into six. Drag-and-drop dispatch and a crew app take over from there. Movers who also handle storage or military work will find tools for those too.
 
       **Pros**
 
@@ -254,7 +254,7 @@ entries:
     best_for_short: "New and seasonal movers"
     price_short: "$29/month"
     body: |
-      [Moverbase](https://www.moverbase.com/) is a scheduling and CRM app for movers that charges by how many quotes and jobs you run. That's kind to a newer company, since January costs less than July. You get several schedule views, markers that show which jobs are ready to roll, and separate lists for staff and trucks. A quote form for your website brings in leads, and Google Calendar stays in step. It suits one or two trucks on a careful budget.
+      [Moverbase](https://www.moverbase.com/) is a scheduling and CRM app for movers that charges by how many quotes and jobs you run. That's kind to a newer company, since January costs less than July. You get several schedule views, markers that show which jobs are ready to roll, and separate lists for staff and trucks. A quote form for your website brings in leads, and Google Calendar stays in step. For one or two trucks on a careful budget, it's hard to beat.
 
       **Pros**
 
@@ -285,7 +285,7 @@ entries:
     best_for_short: "Movers keeping their current CRM"
     price_short: "$50/user/month"
     body: |
-      [Arrivy](https://www.arrivy.com/) is a field scheduling tool that sits next to the CRM you already use. It connects to HubSpot, Salesforce and MoversSuite, then takes over crew assignments, live location and status updates. Linked tasks tie a packing day to its loading day, so moving one reminds you about the other. Text alerts are included for US and Canadian accounts. It suits movers who like their sales system and only need better control of the field.
+      [Arrivy](https://www.arrivy.com/) is a field scheduling tool that sits next to the CRM you already use. It connects to HubSpot, Salesforce and MoversSuite, then takes over crew assignments, live location and status updates. Linked tasks tie a packing day to its loading day, so moving one reminds you about the other. Text alerts are included for US and Canadian accounts. Choose it when your sales system is fine and the field is where things slip.
 
       **Pros**
 
@@ -315,7 +315,7 @@ entries:
     best_for_short: "Movers who also haul"
     price_short: "Custom"
     body: |
-      [Workiz](https://www.workiz.com/industries/) is a home service scheduling app that counts moving and junk removal among its trades. The board lets you drag jobs between crews, and online booking can bring in people straight from Google. That's a nice match for quick work such as a sofa pickup or a two-hour unload. Genius Scheduling, on the middle plan and up, helps fit those small jobs around the big ones. It suits companies that sell both services from one phone line.
+      [Workiz](https://www.workiz.com/industries/) is a home service scheduling app that counts moving and junk removal among its trades. The board lets you drag jobs between crews, and online booking can bring in people straight from Google. That's a nice match for quick work such as a sofa pickup or a two-hour unload. Genius Scheduling, on the middle plan and up, helps fit those small jobs around the big ones. Companies that sell both services from one phone line will get good use out of it.
 
       **Pros**
 
@@ -346,7 +346,7 @@ entries:
     best_for_short: "Two-person labor crews"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is a friendly job calendar for small home service companies, and labor-only movers can get a lot from it. You turn a request into a quote, then a visit, then an invoice, with very little to learn. Client reminders switch on with the Connect plan. You won't find cubic feet or tariffs here, which is fine when you sell two movers for three hours. It suits small crews who load, unload and rearrange.
+      [Jobber](https://www.getjobber.com/) is a friendly job calendar for small home service companies, and labor-only movers can get a lot from it. You turn a request into a quote, then a visit, then an invoice, with very little to learn. Client reminders switch on with the Connect plan. You won't find cubic feet or tariffs here, which is fine when you sell two movers for three hours. Small crews who load, unload and rearrange can be up and running in a weekend.
 
       **Pros**
 
@@ -406,7 +406,7 @@ entries:
     best_for_short: "Virtual surveys on a budget"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a booking link that lets a customer choose their own time for a survey call. Put it under your quote form and people can grab a 20-minute video walkthrough while they're still thinking about boxes. A few questions up front, such as move date and number of bedrooms, help your estimator prepare. It suits movers who already have a dispatch system and just want fewer emails before the estimate.
+      [Calendly](https://calendly.com/) is a booking link that lets a customer choose their own time for a survey call. Put it under your quote form and people can grab a 20-minute video walkthrough while they're still thinking about boxes. A few questions up front, such as move date and number of bedrooms, help your estimator prepare. It works nicely beside a dispatch system, and it cuts the emails you'd send before an estimate.
 
       **Pros**
 
@@ -456,7 +456,7 @@ It's the last Friday in June, and everyone's lease ends today. Two trucks are ou
 
 Scheduling software for movers fixes that kind of guessing. It keeps surveys, crews, trucks and arrival windows in one place, so whoever answers the customer can see the real answer. Some tools run the whole move, and a few take care of one slice of it, such as the phone or the estimate call.
 
-We've gone through 14 of them below, for companies with one truck up to several branches. With the right one, "let me check and call you back" turns into "yes, you're booked." 🚚
+We've gone through 14 of them below, for companies with one truck up to several branches. With the right one, "let me check and call you back" becomes "yes, you're booked." 🚚
 
 ## What Is Scheduling Software for Moving Companies?
 

@@ -133,7 +133,7 @@ entries:
 
   - name: "Reviewflowz"
     url: "https://www.reviewflowz.com/"
-    shot: /img/blog/shots/reviewflowz.webp
+    shot: /img/blog/shots/reviewflowz-home.webp
     known_for: "Exam and eyewear reviews, sorted"
     best_for_short: "Offices with a big optical"
     price_short: "$45/location/month"
@@ -161,36 +161,6 @@ entries:
       - Sending: $5 per 100 texts or 1,000 emails
       - Enterprise: Custom pricing, contact sales
     best_for: "Practices that sell a lot of eyewear and want to see where complaints really come from."
-
-  - name: "Solutionreach"
-    url: "https://www.solutionreach.com/"
-    shot: /img/blog/shots/solutionreach.webp
-    known_for: "Recall and review invites together"
-    best_for_short: "Offices with overdue patients"
-    price_short: "From $199"
-    body: |
-      [Solutionreach](https://www.solutionreach.com/) is a dedicated patient messaging tool designed to bring people back when their next exam is due. Eye care is one of its main markets, next to dental and medical. Along with recall, it can text a Google or Facebook review link after a visit, either on its own or when a staff member presses send. Newsletters and surveys are part of the packages too. You keep your current phone system, and training is usually a short project.
-
-      **Pros**
-
-      - Review texts, automatic or by hand
-      - Strong recall for yearly exams
-      - Patient surveys and newsletters
-      - Works with your practice system
-      - No need to replace your phones
-
-      **Cons**
-
-      - Yearly contracts
-      - You'll need a quote for your exact price
-      - Each package has a monthly text limit
-
-      **Pricing**
-
-      - Packages: [Pricing starts at $199](https://www.solutionreach.com/pricing)
-      - Patient Connect, Practice Efficiency and Practice Growth: Request a quote
-      - Enterprise: Custom pricing for 6 or more locations
-    best_for: "Offices whose bigger problem is patients who haven't been in for two years, with reviews as a bonus."
 
   - name: "Adit"
     url: "https://adit.com/"
@@ -366,6 +336,36 @@ entries:
       - Pro: $599/month
       - Signature: Custom pricing, contact sales
     best_for: "Fashion-led optical shops with walk-in traffic and plenty of product questions."
+
+  - name: "BrightLocal"
+    url: "https://www.brightlocal.com/"
+    shot: /img/blog/shots/brightlocal.webp
+    known_for: "Your spot on the local map"
+    best_for_short: "Offices near big chains"
+    price_short: "$49/month with reviews"
+    body: |
+      When there's a chain optical at the mall and a warehouse club down the road, it helps to know where you show up between them. [BrightLocal](https://www.brightlocal.com/) draws a grid of your town and shows how you rank for a search such as "kids eye exam" on each block. Move up to the Grow plan and it can request, watch and answer reviews too. It's a marketing tool with no link to patient records, so it suits offices that keep their list small and their messages general.
+
+      **Pros**
+
+      - Map grid of your ranking by neighborhood
+      - Reviews and local search in one place
+      - Checks your Google profile for gaps
+      - Schedules posts to your Google profile
+      - 14-day free trial, no card
+
+      **Cons**
+
+      - The two cheaper plans leave out reviews
+      - You'd write the request emails yourself
+      - Takes an afternoon to learn the search reports
+
+      **Pricing**
+
+      - Grow, with reviews: [$49/month billed annually](https://www.brightlocal.com/pricing/) or $65 month to month
+      - Manage: $40/month billed annually or $54 month to month
+      - Track: $31/month billed annually or $41 month to month
+    best_for: "Independent opticals that compete with chains and want to see how reviews move them up the map."
 
   - name: "GatherUp"
     url: "https://gatherup.com/"

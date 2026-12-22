@@ -82,7 +82,7 @@ Calendly counts people and Square counts locations, so the gap changes with ever
 
 ![Square Appointments pricing page](/img/blog/shots/square-appointments-pricing.webp)
 
-Five people is roughly where Calendly Standard and Square Plus meet. If you open a second shop, though, Square charges for that one as well, and Calendly doesn't mind where anybody sits.
+If one kind of call is all you offer, Calendly Free costs a solo owner nothing too. Five people is roughly where Calendly Standard and Square Plus meet. If you open a second shop, though, Square charges for that one as well, and Calendly doesn't mind where anybody sits.
 
 A few other prices are handy to know. Month to month, Calendly Standard is $12 a person. Teams, which shares leads around, is $16 billed yearly or $20 monthly. The numbers in the picture above are higher because they include Notetaker. Square Premium is $149 a month per location, and it adds things like resource booking and a report on upcoming bookings for larger salons.
 
@@ -107,7 +107,7 @@ With Calendly, the card fee comes from Stripe or PayPal at whatever rate your ac
 
 An empty hour hurts in both worlds, and the two tools protect you in different ways.
 
-Square Plus lets you set a cancellation policy and charge a fee when someone misses their slot. That fits a salon well, because the client feels no friction when they book and only pays if they let you down. On the free plan you still get reminders, which prevent a good share of the honest mistakes.
+Square Plus lets you set a cancellation policy and charge a fee when someone misses their slot. That fits a salon well, because good clients never notice it and only a missed visit costs anything. On the free plan you still get reminders, which prevent a good share of the honest mistakes.
 
 Calendly leans on payment up front. Guests can pay in full as they book, or you can send a payment link for a deposit. Its paid plans send text reminders too, but only to people who agree to get them, and you can't read any replies. A client who texts back "running late!" won't reach you, so give them your number in the confirmation.
 

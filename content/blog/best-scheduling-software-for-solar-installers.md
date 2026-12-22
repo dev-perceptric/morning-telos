@@ -1,6 +1,6 @@
 ---
 title: "15 Best Scheduling Software for Solar Installers (2027)"
-description: "Compare the 15 best scheduling software for solar installers in 2027, from Morning Telos to Scoop Solar and Arrivy, for site surveys, install crews and inspections."
+description: "Compare the 15 best scheduling software for solar installers in 2027, from Morning Telos to Scoop Solar and Arrivy, for surveys, crews and inspections."
 category: best-tools
 date: 2027-04-21
 image: /img/blog/best-scheduling-software-for-solar-installers.webp
@@ -46,9 +46,9 @@ entries:
     shot: /img/blog/shots/scoop-solar.webp
     known_for: "Stages that can't be skipped"
     best_for_short: "Installers with many active projects"
-    price_short: "$1,158/month"
+    price_short: "From $1,158/month"
     body: |
-      [Scoop Solar](https://www.scoop.solar/) is an operations platform built for solar, battery and EV charging companies. A project can't move from survey to design until the checklist is finished, and the next crew gets assigned when a phase closes. That stops the classic mistake of sending installers to a roof whose permit is still pending. The app works offline, which helps on rural sites. It suits companies with enough projects that no single person can remember them all.
+      [Scoop Solar](https://www.scoop.solar/) is an operations platform built for solar, battery and EV charging companies. A project can't move from survey to design until the checklist is finished, and the next crew gets assigned when a phase closes. That stops the classic mistake of sending installers to a roof whose permit is still pending. The app works offline, which helps on rural sites. It earns its price once you have more projects than one person can remember.
 
       **Pros**
 
@@ -107,7 +107,7 @@ entries:
     best_for_short: "Teams on HubSpot or Salesforce"
     price_short: "$50/user/month"
     body: |
-      [Arrivy](https://www.arrivy.com/industries/solar-business-software/) is field scheduling software with a clear path for solar jobs. When a deal closes in HubSpot or Salesforce, it becomes a site survey here, then an install, then an inspection. You can filter crews by the type of work they do, so the electrician isn't sent to carry rails. Homeowners follow along through a live tracking page. It suits installers who love their CRM and need the field side to match it.
+      [Arrivy](https://www.arrivy.com/industries/solar-business-software/) is field scheduling software with a clear path for solar jobs. When a deal closes in HubSpot or Salesforce, it becomes a site survey here, then an install, then an inspection. You can filter crews by the type of work they do, so the electrician isn't sent to carry rails. Homeowners follow along through a live tracking page. If you love your CRM and want the field side to match it, start here.
 
       **Pros**
 
@@ -162,10 +162,10 @@ entries:
 
   - name: "Sunbase"
     url: "https://www.sunbasedata.com/"
-    shot: /img/blog/shots/sunbase.webp
+    shot: /img/blog/shots/sunbase-home.webp
     known_for: "Door knocking through interconnection"
     best_for_short: "Companies with canvassing teams"
-    price_short: "$59/user/month"
+    price_short: "From $59/user/month"
     body: |
       [Sunbase](https://www.sunbasedata.com/) is contractor software that follows a solar customer from the first knock to the utility paperwork. Reps log visits and set appointments in the field, then design, proposals and financing happen in the same system. After the sale, project modules handle permits, crews and closeout. You choose the modules you want, so a smaller company can start with a few. It fits installers who sell door to door and want fewer handoffs.
 
@@ -196,7 +196,7 @@ entries:
     best_for_short: "Residential dealers and installers"
     price_short: "Custom"
     body: |
-      [Enerflo](https://www.enerflo.com/) is a residential solar platform that connects the tools you already own. Reps schedule appointments in the deal pipeline, then pull in your design tool and lender without a second login. Once a deal is signed, Install Tracker follows the milestones up to PTO, short for permission to operate, which is when the utility lets the system switch on. A flat fee covers unlimited users. It suits US residential companies with a sales team.
+      [Enerflo](https://www.enerflo.com/) is a residential solar platform that connects the tools you already own. Reps schedule appointments in the deal pipeline, then pull in your design tool and lender without a second login. Once a deal is signed, Install Tracker follows the milestones up to PTO, short for permission to operate, which is when the utility lets the system switch on. A flat fee covers unlimited users. Residential companies with a busy sales team tend to get the most from it.
 
       **Pros**
 
@@ -285,7 +285,7 @@ entries:
     best_for_short: "Crews that keep going back for photos"
     price_short: "$320/month"
     body: |
-      [SiteCapture](https://www.sitecapture.com/) is a field app that makes sure a survey is complete before anyone drives away. The form asks for the main panel, the attic, the roof and the meter, one photo at a time. An AI add-on checks the pictures while the crew is still there. It isn't a full calendar, though it protects yours, since a return trip for a blurry panel label can cost half a day. It suits installers with several survey techs.
+      [SiteCapture](https://www.sitecapture.com/) is a field app that makes sure a survey is complete before anyone drives away. The form asks for the main panel, the attic, the roof and the meter, one photo at a time. An AI add-on checks the pictures while the crew is still there. It isn't a full calendar, though it protects yours, since a return trip for a blurry panel label can cost half a day. The more survey techs you have, the more trips it can save.
 
       **Pros**
 
@@ -344,7 +344,7 @@ entries:
     best_for_short: "Installers with steady web traffic"
     price_short: "$495/month"
     body: |
-      [Demand IQ](https://www.demand-iq.com/) is a lead tool that lets homeowners type an address on your website, see an estimate and pick an appointment. People research solar at night, so catching them at that moment matters. The booking lands in your CRM along with what they told you. Canvassers can use the same estimate at the door. It suits companies that already spend on ads and want more of that traffic to end on the sales calendar.
+      [Demand IQ](https://www.demand-iq.com/) is a lead tool that lets homeowners type an address on your website, see an estimate and pick an appointment. People research solar at night, so catching them at that moment matters. The booking lands in your CRM along with what they told you. Canvassers can use the same estimate at the door. If you already spend on ads, this can put more of that traffic on the sales calendar.
 
       **Pros**
 
@@ -373,7 +373,7 @@ entries:
     best_for_short: "Commercial and maintenance work"
     price_short: "Custom"
     body: |
-      [Simpro](https://www.simprogroup.com/) is field service software for trade companies that run large projects and maintenance side by side. You can schedule your own electricians and outside subcontractors from the same screen, which matters when a commercial roof needs both. Pulse, its AI receptionist, takes requests around the clock and holds the time for you to confirm. It suits electrical contractors with about five staff or more who've grown into solar.
+      [Simpro](https://www.simprogroup.com/) runs large projects and maintenance side by side for trade companies. You can schedule your own electricians and outside subcontractors from the same screen, which matters when a commercial roof needs both. Pulse, its AI receptionist, takes requests around the clock and holds the time for you to confirm. It suits electrical contractors with about five staff or more who've grown into solar.
 
       **Pros**
 
@@ -403,7 +403,7 @@ entries:
     best_for_short: "Wide service areas"
     price_short: "$35.10/driver/month"
     body: |
-      [OptimoRoute](https://optimoroute.com/) is a route planner that helps when your survey tech covers three counties. You add the visits, the time windows and the skills each one needs, and it builds a sensible order for the day. Homeowners can get live arrival times. It doesn't know about permits or panels, and that's fine, because it does its one job well. It suits companies with lots of short visits, such as surveys, inspections and monitoring checks.
+      [OptimoRoute](https://optimoroute.com/) is a route planner that helps when your survey tech covers three counties. You add the visits, the time windows and the skills each one needs, and it builds a sensible order for the day. Homeowners can get live arrival times. It doesn't know about permits or panels, and that's fine, because it does its one job well. Use it for the short visits, such as surveys and inspections, and leave the big installs elsewhere.
 
       **Pros**
 
@@ -536,7 +536,7 @@ And please test with one live project. A demo account never has a missing permit
 
 ## What to Tell Homeowners at Every Stage
 
-Homeowners rarely cancel because a permit is slow. They cancel because nobody told them it would be. A simple message plan can sit on top of any tool above.
+When a homeowner cancels, it's often because nobody told them how long the wait could be. A simple message plan can sit on top of any tool above.
 
 **After they sign.** Send a one-page timeline in plain words. Mention that the longest waits happen at the permit office and the utility, and that they may not hear hammers for a while.
 

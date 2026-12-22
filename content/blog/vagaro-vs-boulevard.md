@@ -67,7 +67,7 @@ The plan price is only the start with either app. Here's a salon with six provid
 | AI helper | $10 (chat) | $149 (phone, 100 minutes) |
 | **Monthly total** | **$120** | **$507**, plus extra texts |
 
-![Vagaro pricing page with its new-customer rate](/img/blog/shots/vagaro-pricing.webp)
+![Vagaro pricing page for one location, with a welcome discount showing](/img/blog/shots/vagaro-pricing.webp)
 
 ![Boulevard pricing page](/img/blog/shots/boulevard-pricing.webp)
 
@@ -143,7 +143,7 @@ Moving to Vagaro is lighter. It transfers your data at no charge, and the 30-day
 
 ## The Marketing Neither App Finishes for You
 
-Both apps can send a promotion once you've written it. Someone still has to think of the idea, pick the photo and find the words, and that person is usually you at 10 p.m.
+Both apps can send a promotion once you've written it. Someone still has to choose the photo and find the words, and that person is usually you at 10 p.m.
 
 Morning Telos takes on that part. [Leo](/ai-employees/ai-social-media-manager/) plans and drafts posts from the work you're proud of. [Cyrus](/ai-employees/ai-email-marketing/) writes a warm note to clients who haven't been in for a while. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), sets up the other meetings in your week, such as a product rep's visit or an interview with a new assistant.
 
@@ -166,4 +166,4 @@ Vagaro gives you a lot of salon for the money, and it helps new people find you.
 
 Before you book the demo or start the trial, spend a week writing down two numbers: the gaps you couldn't fill, and the calls you couldn't take. They'll tell you more than any feature list, and they give you something real to ask about on the demo.
 
-For the posts and emails that keep those chairs full, Morning Telos is an AI team that does the work, with your OK first. Wishing you a smooth spring and a very full book.
+Whichever app you choose, your chairs fill faster when people hear from you. Morning Telos gives you an AI team that does the work on posts and emails, with your OK first. Wishing you a smooth spring and a very full book.

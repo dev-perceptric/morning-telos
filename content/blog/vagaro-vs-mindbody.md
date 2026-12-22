@@ -115,7 +115,7 @@ This is where Mindbody takes some careful reading. Good tools are spread over th
 | Have AI answer clients | $10/month, for messages | Add-on, or included in Ultimate |
 | Offer your own branded app | $100/month plus a setup fee | Add-on from Accelerate |
 
-Vagaro lets you add one thing at a time, which keeps the bill honest when you're small. The flip side is that five small extras can turn a $50 plan into a $120 one before you notice.
+Vagaro lets you add one thing at a time, which keeps the bill low when you're small. The flip side is that five small extras can turn a $50 plan into a $120 one before you notice.
 
 Mindbody bundles more, and its AI Concierge can respond to missed calls as well as messages. If you'd use most of what's in Ultimate, a single price for everything may work out better than buying pieces.
 
@@ -141,7 +141,7 @@ Think two years ahead for a moment, because moving a whole client list twice is 
 
 A salon that plans to stay in one building can live happily on Vagaro for as long as it likes. The price stops at $90 and there's no annual contract to worry about. If you'd rather compare it with apps made only for beauty, have a look at [Vagaro vs Fresha](/blog/vagaro-vs-fresha/) or [Vagaro vs Booksy](/blog/vagaro-vs-booksy/).
 
-A studio that dreams of a second and third location may find Mindbody saves a move later. It works with ClassPass, it has reporting across locations, and it's used by plenty of franchises. And if you rent a room on your own a few days a week, even Mindbody says its software may be more than you need. In that case, Vagaro's one-calendar plan will do nicely.
+A studio that dreams of a second and third location may find Mindbody saves a move later. It works with ClassPass, it can report on all your locations in one place, and it makes custom plans for franchises. And if you rent a room on your own a few days a week, even Mindbody says its software may be more than you need. In that case, Vagaro's one-calendar plan will do nicely.
 
 **Goes to:** Vagaro for one good shop, Mindbody for a growing chain of studios.
 
