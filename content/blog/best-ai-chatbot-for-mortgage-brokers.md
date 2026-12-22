@@ -257,7 +257,7 @@ entries:
       - Alerts when a past client may be shopping
       - AI assistant trained for mortgage calls
       - Shared marketing with agent partners
-      - Approved content for loan officers
+      - Ready-made content for loan officers
       - Strong controls for compliance teams
 
       **Cons**
@@ -444,7 +444,7 @@ The fix is easy. Let the bot ask about the goal, the timeline, the price range a
 A few questions come up in nearly every chat, and each one has a tempting wrong answer. Writing the safe version ahead of time spares you a lot of worry.
 
 - **"What's your rate today?"** Try: "Rates move daily and depend on your details. I can set up a 10-minute call for a real quote." It's true, and it moves things forward.
-- **"Will I be approved?"** Try: "I can't promise that, but a loan officer can walk you through your options." Even a cheerful "you should be fine!" can cause trouble later.
+- **"Will I be approved?"** Try: "I can't promise that, but a loan officer can walk you through your options." Even a cheerful "you should be fine" can cause trouble later.
 - **"My credit is bad. Should I even bother?"** Answer everyone the same warm way and invite them to talk. Lending laws protect people from being turned away unfairly, and that includes being discouraged from applying.
 - **"Can you text me?"** Yes, once they've agreed to it. Keep the consent wording and the date, since the TCPA lets people take unwanted texts to court.
 

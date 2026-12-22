@@ -1,6 +1,6 @@
 ---
 title: "15 Best AI Chatbots for Medical Practices in 2027"
-description: "The 15 best AI chatbots for medical practices in 2027, with which makers offer a BAA, what each tool takes off your front desk, honest pros and cons, and prices."
+description: "The 15 best AI chatbots for medical practices in 2027, with which makers offer a BAA, how each one helps your front desk, honest pros and cons, and prices."
 category: best-tools
 date: 2027-04-15
 image: /img/blog/best-ai-chatbot-for-medical-practices.webp
@@ -136,7 +136,7 @@ entries:
     best_for_short: "Patients on the go"
     price_short: "Custom"
     body: |
-      People often start a chat at their desk and then get pulled into a meeting. With [Emitrr](https://emitrr.com/), that chat can carry on by text, so the thread isn't lost. Its AI answers common questions, screens new requests and books visits over chat, text or voice. For private details, it can send the patient to a page protected by a one-time code. The company says a BAA is available and that it writes back to many practice systems.
+      People often start a chat at their desk and then get pulled into a meeting. With [Emitrr](https://emitrr.com/), that chat can carry on by text, so the thread isn't lost. Its AI answers common questions, screens new requests and books visits over chat, text or voice. For private details, it can send the patient to a secure page that opens with a one-time code. The company says a BAA is available and that it writes back to many practice systems.
 
       **Pros**
 
@@ -388,7 +388,7 @@ entries:
   - name: "Chatbase"
     url: "https://www.chatbase.co/"
     shot: /img/blog/shots/chatbase.webp
-    known_for: "Build your own AI agent"
+    known_for: "A blank bot you teach"
     best_for_short: "Practices with a tech person"
     price_short: "$32/month"
     body: |

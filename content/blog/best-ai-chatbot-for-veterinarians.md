@@ -248,7 +248,7 @@ entries:
     best_for_short: "Replacing the phone system"
     price_short: "From $199/month"
     body: |
-      [Weave](https://www.getweave.com/) starts with your phones. When a client calls, their details pop up on screen, so your receptionist can say hello to Mrs. Alvarez and ask about Biscuit. Missed calls get a text, bills can be paid from a link, and reviews go out after visits if you add that bundle. Its AI Receptionist can take calls and texts for you, and it's sold as an extra through their sales team.
+      [Weave](https://www.getweave.com/) starts with your phones. When a client calls, their details pop up on screen, so your receptionist can say hello to Mrs. Alvarez and ask about Biscuit. Missed calls get a text, bills can be paid from a link, and review requests go out after visits if you add that bundle. Its AI Receptionist can take calls and texts for you, and it's sold as an extra through their sales team.
 
       **Pros**
 
@@ -389,7 +389,7 @@ It's 8:05 on a Monday. Two dogs are arguing in the lobby, a cat carrier has come
 
 An AI chatbot can take that question for you. It answers from the facts you give it, by chat, text or phone, so your team can look after the people and pets standing in front of them.
 
-Below you'll find twelve tools, what each one does well and what it costs. We've also added a few pages of vet-specific advice, because an anxious owner at midnight needs more care than a shopper asking about sizes. By the end, you'll know which one or two to try first. 🐾
+Below you'll find twelve tools, what each one does well and what it costs. We've also added some advice made for vet clinics, because an anxious owner at midnight needs more care than a shopper asking about sizes. By the end, you'll know which one or two to try first. 🐾
 
 ## What Is an AI Chatbot for Veterinarians?
 
@@ -466,7 +466,7 @@ The same list makes a year of client emails. Give Cyrus the topic and he'll draf
 
 ## Conclusion
 
-An AI chatbot won't replace the person who remembers every pet's name. It gives that person more time to be kind, because fewer calls are about parking and opening hours.
+Every clinic has someone who remembers each pet's name. A good AI chatbot gives that person more time to be kind, because fewer calls are about parking and opening hours.
 
 Try writing your emergency reply this week, even if you haven't chosen a tool. It's useful on your voicemail too, and it'll make every demo easier to judge.
 

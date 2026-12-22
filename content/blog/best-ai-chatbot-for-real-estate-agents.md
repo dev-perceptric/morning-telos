@@ -422,8 +422,8 @@ entries:
   - name: "Crisp"
     url: "https://crisp.chat/en/"
     shot: /img/blog/shots/crisp.webp
-    known_for: "One price for the whole team"
-    best_for_short: "Small teams on a budget"
+    known_for: "Shared chat for small teams"
+    best_for_short: "Two to four agents"
     price_short: "$45/month"
     body: |
       For a simple chat box that several people can answer, [Crisp](https://crisp.chat/en/) is easy to like. You pay for the workspace, so your partner and your assistant can log in without another fee. The AI agent studies your website and PDFs, such as a neighborhood guide or a seller checklist, and replies when nobody's free. It won't know today's listings unless you add them, so point listing questions to your search page.
@@ -579,7 +579,7 @@ Most online leads aren't ready today, and that's fine. What they'll remember is 
 2. **Day three:** Send a similar listing with one line on why you picked it. It shows you were listening.
 3. **Week two:** Share something that helps, such as what closing costs usually look like in your county.
 4. **Once a month:** A short market note with a real opinion in it. People can get averages anywhere, and your view is the part they can't.
-5. **When they go quiet:** Ask if plans have changed and tell them it's no trouble either way. You'd be surprised how many reply to that one.
+5. **When they go quiet:** Ask if plans have changed and tell them it's no trouble either way. It's an easy note to answer, so it often brings a reply.
 
 You'll find ready-to-edit wording in our [lead follow-up email templates](/blog/lead-follow-up-email-templates/).
 

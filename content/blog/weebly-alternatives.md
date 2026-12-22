@@ -565,7 +565,7 @@ We start with the work around the site, then the big all-round builders, then to
 
 In the United States, no date has been announced. Weebly's support page has said there are "no plans to discontinue the Weebly site builder at this time," and in the same breath it [encourages new sites to start on Square Online](https://www.websitebuilderexpert.com/news/is-weebly-shutting-down/). The same report covers the end of the phone app on December 1, 2025. You can still edit from a computer.
 
-Outside the US, it depends on the country. In 2026, Weebly [closed in 67 countries](https://www.khaleejtimes.com/business/tech/weebly-websites-shut-down-uae-66-more-countries-september), including the UAE, Singapore, Chile and Nigeria. Sites there went offline on September 27, and accounts were due to close in late December.
+Outside the US, it depends on the country. In 2026, Weebly announced it was [closing in 67 countries](https://www.khaleejtimes.com/business/tech/weebly-websites-shut-down-uae-66-more-countries-september), including the UAE, Singapore, Chile and Nigeria. Sites there were due to go offline on September 27, and accounts in late December.
 
 You may also get emails from companies that claim your site is about to vanish. A reply on [Square's community forum](https://community.squareup.com/t5/Online-Store/Is-weebly-closing-down-Why-haven-t-we-been-advised/td-p/789464) warns about that kind of pressure. If a message worries you, contact Square before you pay anyone.
 
