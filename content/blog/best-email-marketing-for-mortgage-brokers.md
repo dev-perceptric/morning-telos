@@ -47,7 +47,7 @@ entries:
     best_for_short: "Brokers who want it all built in"
     price_short: "$165/month"
     body: |
-      [BNTouch](https://bntouch.com/) has made CRM software for the mortgage trade since 2004. More than 400 campaigns are waiting when you log in, along with a weekly rate update and a monthly newsletter that go out on schedule. It talks to the major loan origination systems, the software where you process a file, so status emails can follow the loan. Alerts tell you when a past borrower might gain from refinancing. It suits brokers who want one mortgage-only system.
+      [BNTouch](https://bntouch.com/) has made CRM software for the mortgage trade since 2004. More than 400 campaigns are waiting when you log in, along with a weekly rate update and a monthly newsletter that go out on schedule. It talks to the major loan origination systems, the software where you process a file, so status emails can follow the loan. Alerts tell you when a past borrower might gain from refinancing. For a broker who wants one mortgage-only system, it covers nearly everything.
 
       **Pros**
 
@@ -136,7 +136,7 @@ entries:
     best_for_short: "Lenders with many loan officers"
     price_short: "Custom"
     body: |
-      [ICE Surefire](https://mortgagetech.ice.com/products/surefire), known for years as Surefire CRM by Top of Mind, now belongs to the company behind Encompass. It holds more than 1,000 pieces of mortgage content, from short videos to postcards, and sends them as a loan moves along. After closing, borrowers keep hearing from you for years. Reports are ready for an audit if one comes. It suits a lender or large broker shop with someone in charge of marketing.
+      [ICE Surefire](https://mortgagetech.ice.com/products/surefire), known for years as Surefire CRM by Top of Mind, now belongs to the company behind Encompass. It holds more than 1,000 pieces of mortgage content, from short videos to postcards, and sends them as a loan moves along. After closing, borrowers keep hearing from you for years. Reports are ready for an audit if one comes. It makes the most sense for a lender or large broker shop with someone in charge of marketing.
 
       **Pros**
 
@@ -163,7 +163,7 @@ entries:
     best_for_short: "Past borrowers"
     price_short: "$125/month"
     body: |
-      [Homebot](https://homebot.ai/) sends each of your past borrowers a monthly look at their own home: its estimated value, their equity and whether a refinance could help. You set it up once with their loan and address. You can also sponsor a real estate agent's account, which is a friendly way to begin a partnership. It suits brokers with a few hundred closed loans who rarely hear from those people again.
+      [Homebot](https://homebot.ai/) sends each of your past borrowers a monthly look at their own home: its estimated value, their equity and whether a refinance could help. You set it up once with their loan and address. You can also sponsor a real estate agent's account, which is a friendly way to begin a partnership. If you've closed a few hundred loans and rarely hear from those people again, start here.
 
       **Pros**
 
@@ -182,7 +182,7 @@ entries:
       **Pricing**
 
       - Loan officers: [From $125/month](https://homebot.ai/pricing), plus a $100 setup fee
-      - Teams and enterprise: Custom pricing
+      - Teams and enterprise: Larger plans available
     best_for: "Brokers who want past borrowers to call them first about the next loan."
   - name: "Shape"
     url: "https://setshape.com/"
@@ -191,7 +191,7 @@ entries:
     best_for_short: "High lead volume"
     price_short: "Custom"
     body: |
-      [Shape](https://setshape.com/) is a sales CRM with a version set up for mortgage teams. It's built for speed, so a new web lead can be called, texted and emailed from the same screen within minutes. Longer drip campaigns pick up anyone who doesn't answer, and its AI can place calls as well. It suits brokers who buy leads and measure how fast each one gets a reply.
+      [Shape](https://setshape.com/) is a sales CRM with a version set up for mortgage teams. It's built for speed, so a new web lead can be called, texted and emailed from the same screen within minutes. Longer drip campaigns pick up anyone who doesn't answer, and its AI can place calls as well. Brokers who buy leads and measure reply times will feel at home.
 
       **Pros**
 
@@ -247,7 +247,7 @@ entries:
     best_for_short: "Banks and large lenders"
     price_short: "Custom"
     body: |
-      [Total Expert](https://totalexpert.com/) serves more than 200 financial institutions, by its own count, so think of it as the big-company choice. Marketing teams design journeys that mix email with texts, and loan officers pull from a shared set of ready-made content. Customer IQ watches for signs that a borrower is shopping again. An AI assistant can phone those people. It suits lenders with branches, a brand team and rules about who may send what.
+      [Total Expert](https://totalexpert.com/) serves more than 200 financial institutions, by its own count, so think of it as the big-company choice. Marketing teams design journeys that mix email with texts, and loan officers pull from a shared set of ready-made content. Customer IQ watches for signs that a borrower is shopping again. An AI assistant can phone those people. Lenders with branches and a brand team are the ones it's designed for.
 
       **Pros**
 
@@ -304,7 +304,7 @@ entries:
     best_for_short: "New brokers on a budget"
     price_short: "$8.08/month"
     body: |
-      [Brevo](https://www.brevo.com/) is a sensible first step for someone who just got licensed. Its sales CRM costs nothing, so you can set up stages like "application sent" and "shopping for a home" and drag people along. Email plans are priced by how much you send, which stays small in your first year. When you outgrow it, your contacts export easily. It suits new independents who are watching each dollar.
+      [Brevo](https://www.brevo.com/) is a sensible first step for someone who just got licensed. Its sales CRM costs nothing, so you can set up stages like "application sent" and "shopping for a home" and drag people along. Email plans are priced by how much you send, which stays small in your first year. When you outgrow it, your contacts export easily. That's a comfortable setup while you're watching each dollar.
 
       **Pros**
 

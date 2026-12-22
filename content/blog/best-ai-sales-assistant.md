@@ -232,7 +232,7 @@ entries:
     best_for_short: "Teams that like to customize"
     price_short: "$40/month"
     body: |
-      [Attio](https://attio.com/) is a flexible CRM designed to answer questions about your deals in plain English. Connect your email and calendar, and the companies you talk to appear as records on their own. Then Ask Attio can prepare you for a meeting, sum up your last call or suggest how to win a deal back. Agents look into new leads, score them and pass each one to the right person. It suits growing teams that want to shape the CRM around how they work.
+      [Attio](https://attio.com/) is a flexible CRM designed to answer questions about your deals in plain English. Connect your email and calendar, and the companies you talk to appear as records on their own. Then Ask Attio can prepare you for a meeting, sum up your last call or suggest how to win a deal. Agents look into new leads, score them and pass each one to the right person. It suits growing teams that want to shape the CRM around how they work.
 
       **Pros**
 
@@ -417,7 +417,7 @@ entries:
     best_for_short: "B2B sellers on LinkedIn"
     price_short: "See pricing"
     body: |
-      [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) is LinkedIn's own research helper for people who sell to businesses. Filters narrow millions of profiles to the few that match, and AI then sums up the company or the person so you walk in prepared. Alerts tell you when a saved lead changes jobs or shows interest. Because LinkedIn makes it, you stay inside the site's rules. It suits sellers with a short list of accounts they care about.
+      [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) is LinkedIn's own research helper for people who sell to businesses. Filters narrow the network to the few people who match, and AI then sums up the company or the person so you walk in prepared. Alerts tell you when a saved lead changes jobs or shows interest. Because LinkedIn makes it, you stay inside the site's rules. It suits sellers with a short list of accounts they care about.
 
       **Pros**
 
@@ -553,8 +553,8 @@ It's also polite to tell people when a call is being recorded. Some places requi
 
 ## Conclusion
 
-A sales assistant won't make you a different kind of seller. It gives the seller you already are fewer things to remember, and it means customers hear back while they're still excited.
+A good sales assistant leaves you with fewer things to remember, so customers hear back while they're still excited.
 
-The best one should do more than remind you. It should write the message in your voice, book the time, know your real prices and wait for a yes before anyone hears from it.
+The best one should do more than remind you. It should write in your voice, book the time, know your real prices and wait for a yes before anyone hears from it.
 
 That is why [Morning Telos](/) stands out. It answers leads with [Midas](/ai-employees/ai-sales-rep/) and fills your calendar with Cleo in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try handing it one old quote today and see what comes back. We're cheering for you.

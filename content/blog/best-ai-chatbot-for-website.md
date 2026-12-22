@@ -78,7 +78,7 @@ entries:
     best_for_short: "Businesses with rules and prices to get right"
     price_short: "$49/month"
     body: |
-      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-website), from the team behind Morning Telos, is an AI chatbot and shared inbox built for careful answers. Magpie, its AI, reads your website and help articles, writes a reply, then compares each claim with those sources. If something doesn't match, your team sees the draft first. You can keep it in Draft mode for a while and switch to Auto when you trust it. It suits businesses where a wrong price or policy would cost real money.
+      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-website), from the team behind Morning Telos, is an AI chatbot and shared inbox built for careful answers. Magpie, its AI, reads your website and help articles, writes a reply, then compares each claim with those sources. If something doesn't match, your team sees the draft first, and you can keep every reply in Draft mode until you trust it. It suits businesses where a wrong price or policy would cost real money.
 
       **Pros**
 
@@ -139,7 +139,7 @@ entries:
     best_for_short: "Small shops new to AI"
     price_short: "$24/month"
     body: |
-      [Tidio](https://www.tidio.com/) is a friendly chat platform that helps small shops answer visitors with Lyro, its AI agent. Lyro replies on chat and email, suggests products and brings in your team when it's stuck. The AI and your staff draw on one monthly conversation allowance, which makes the plans easy to read. You also get a list of who's on your site right now. The first 50 Lyro conversations are free, so you can judge it on real visitors.
+      [Tidio](https://www.tidio.com/) is a friendly chat platform that helps small shops answer visitors with Lyro, its AI agent. Lyro replies on chat and email, suggests products and brings in your team when it's stuck. The AI and your staff draw on one monthly conversation allowance, which makes the plans easy to read. The first 50 Lyro conversations are free, so you can judge it on real visitors.
 
       **Pros**
 
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Businesses already on HubSpot"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a customer database with chat, email and sales tools attached, and its Customer Agent is the AI chatbot. It learns from your pages and articles, and everything a visitor tells it lands on their contact record. That's handy when the same person fills in a form next week. Free accounts get a basic chat window, and the AI needs a paid seat. It suits businesses that already keep their customers in HubSpot.
+      [HubSpot](https://www.hubspot.com/) is a customer database with chat, email and sales tools attached, and its Customer Agent is the AI chatbot. It learns from your pages and articles, and everything a visitor tells it lands on their contact record. Free accounts get a basic chat window, and the AI needs a paid seat. It suits businesses that already keep their customers in HubSpot.
 
       **Pros**
 
@@ -263,7 +263,7 @@ entries:
     best_for_short: "Small online stores"
     price_short: "$17/month"
     body: |
-      [Smartsupp](https://www.smartsupp.com/) is a chat tool made for online stores, with an AI assistant named Mira. Mira reads your product feed as well as your FAQ, so it can point a shopper to the right pair of boots. Your messages from WhatsApp, Messenger and Instagram sit next to the website chat. The base plans are for people answering, and you add the AI when you're ready. It's a sensible fit for small shops watching each dollar.
+      [Smartsupp](https://www.smartsupp.com/) is a chat tool made for online stores, with an AI assistant named Mira. Mira reads your product feed as well as your FAQ, so it can point a shopper to the right pair of boots. The base plans are for people answering website chat and social messages, and you add the AI when you're ready. It's a sensible fit for small shops watching each dollar.
 
       **Pros**
 
@@ -294,7 +294,7 @@ entries:
     best_for_short: "Busy Shopify stores"
     price_short: "$40/month"
     body: |
-      [Gorgias](https://www.gorgias.com/) is a help desk for online stores whose AI Agent doubles as the chatbot on your product pages. It can see what a shopper ordered, so "where's my parcel?" gets an actual answer. You set the rules for returns and discounts, and it works within them. Plans go by the number of tickets each month, with no charge per person. It suits stores where most chats are about an order.
+      [Gorgias](https://www.gorgias.com/) is a help desk for online stores whose AI Agent doubles as the chatbot on your product pages. It can see what a shopper ordered, so "where's my parcel?" gets an actual answer. You set the rules for returns and discounts, and plans go by the number of tickets each month, with no charge per person. It suits stores where most chats are about an order.
 
       **Pros**
 
@@ -325,7 +325,7 @@ entries:
     best_for_short: "Sites that sell through chat"
     price_short: "$19/user/month"
     body: |
-      [ChatBot](https://www.chatbot.com/) is a well-known website bot from Text, Inc., the company behind LiveChat, and today it runs on Text's AI Agent. It learns from your site, talks to visitors and lets a person step in at any point. You can also set up campaigns, such as a message for people who linger on the pricing page. WhatsApp and Messenger are included from the first plan. It suits teams that see chat as a sales channel.
+      [ChatBot](https://www.chatbot.com/) is a well-known website bot from Text, Inc., the company behind LiveChat, and today it runs on Text's AI Agent. It learns from your site, talks to visitors and lets a person step in at any point. You can also set up campaigns, such as a message for people who linger on the pricing page. It suits teams that see chat as a sales channel.
 
       **Pros**
 
@@ -355,7 +355,7 @@ entries:
     best_for_short: "Teams adding AI to a help desk"
     price_short: "$199/month"
     body: |
-      [My AskAI](https://myaskai.com/) is an AI agent designed to slot into a help desk you like and want to keep. It connects to Zendesk, Intercom, Freshdesk, Gorgias and HubSpot, and answers in their chat windows. It learns from past tickets as well as articles, which helps if most of your know-how sits in old replies. You pay for a set number of tickets each month, whatever share of them the AI solves. The long trial lets you test it on real questions.
+      [My AskAI](https://myaskai.com/) is an AI agent designed to slot into a help desk you like and want to keep. It connects to Zendesk, Intercom, Freshdesk, Gorgias and HubSpot, and learns from past tickets as well as articles, which helps if most of your know-how sits in old replies. You pay for a set number of tickets each month, whatever share of them the AI solves. The long trial lets you test it on real questions.
 
       **Pros**
 
@@ -386,7 +386,7 @@ entries:
     best_for_short: "Teams with someone technical"
     price_short: "$150/month"
     body: |
-      [Botpress](https://botpress.com/) is a strong AI chatbot platform for companies that want one bot on the website, in social messages and by email. You describe the job in plain words, then fine-tune the steps in a visual studio. It notices the questions your people had to answer and drafts the missing knowledge for you to approve. The cost of the AI itself is folded in up to a monthly amount. It suits teams with a patient builder on hand.
+      [Botpress](https://botpress.com/) is a strong AI chatbot platform for companies that want one bot on the website, in social messages and by email. You describe the job in plain words, then fine-tune the steps in a visual studio. It notices the questions your people had to answer and drafts the missing knowledge for you to approve. It suits teams with a patient builder on hand.
 
       **Pros**
 
@@ -447,7 +447,7 @@ entries:
     best_for_short: "Sites where people prefer to speak"
     price_short: "$6/month"
     body: |
-      [ElevenAgents](https://elevenlabs.io/) is the AI agent builder from ElevenLabs, a company known for lifelike voices. The widget lets a visitor type or press a button and speak, which helps people on phones and anyone who finds typing slow. It works in more than 90 languages. You can write guardrails for what it mustn't say and run practice calls first. It suits businesses that explain things better by voice, such as tour guides or language schools.
+      [ElevenAgents](https://elevenlabs.io/) is the AI agent builder from ElevenLabs, a company known for lifelike voices. The widget lets a visitor type or press a button and speak, which helps people on phones and anyone who finds typing slow. You can write guardrails for what it mustn't say and run practice calls first. It suits businesses that explain things better by voice, such as tour guides or language schools.
 
       **Pros**
 
@@ -478,7 +478,7 @@ entries:
     best_for_short: "WordPress owners who do it themselves"
     price_short: "$59/year"
     body: |
-      [AI Engine](https://meowapps.com/ai-engine/) is a WordPress plugin that adds an AI chatbot to your own site. You connect an account with an AI company such as OpenAI, Anthropic or Google and pay that company for what the bot uses. There's no middleman adding a fee. The free version can chat, and the Pro version answers from your posts and PDFs. It suits owners who are at home in the WordPress dashboard and like to keep things in one place.
+      [AI Engine](https://meowapps.com/ai-engine/) is a WordPress plugin that adds an AI chatbot to your own site. You connect an account with an AI company such as OpenAI, Anthropic or Google and pay that company directly for what the bot uses. The free version can chat, and the Pro version answers from your posts and PDFs. It suits owners who are at home in the WordPress dashboard and like to keep things in one place.
 
       **Pros**
 
@@ -496,8 +496,9 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://meowapps.com/ai-engine/), plus AI usage paid to your provider
-      - Pro: from $59/year, plus AI usage paid to your provider
+      - Free: [$0](https://meowapps.com/ai-engine/) for the plugin
+      - Pro: from $59/year
+      - AI usage: paid straight to your provider, at its own rates
     best_for: "Confident WordPress users with light traffic and a small budget."
 faqs:
   - q: "What is an AI chatbot for a website?"
@@ -525,7 +526,7 @@ offer:
 
 Adding a chatbot used to mean a weekend of drawing boxes and arrows. Now you paste in your web address, and by lunchtime it's chatting with visitors in full sentences. That's lovely, and a bit nerve-racking too, because it will repeat whatever your website says. That includes last spring's prices.
 
-So the best AI chatbot for your website is one that answers well from your content and knows when to stop. It should also come with a bill you can predict. The sixteen below each do this in their own way, and they charge in very different ways too.
+So the best AI chatbot for your website is one that answers well from your content and knows when to stop. It should also come with a bill you can predict. The sixteen below each do this in their own way, and no two charge quite alike.
 
 We've worked out what a busy month costs on seven of them, and listed the questions that tend to trip a bot up. 🧪
 
@@ -621,8 +622,8 @@ Still torn between building your own and paying per result? Our [Fin and Chatbas
 
 ## Conclusion
 
-An AI chatbot can turn the pages you've already written into answers, at any hour and in the visitor's own words. The good ones know their limits, and their price holds up in a busy month.
+An AI chatbot can turn the pages you've already written into answers, at any hour and in the visitor's own words. The good ones know their limits.
 
 Your website also brings in emails, forms and quote requests, though, and those deserve the same care. The strongest choice looks after them and lets you read each reply first.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you'd like to start today, spend that hour tidying your pages. Any tool you pick will be better for it.
+That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. For a good start today, spend that hour tidying your pages.

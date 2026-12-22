@@ -1,6 +1,6 @@
 ---
 title: "50+ Invoice Email Templates (Copy & Paste)"
-description: "Invoice email templates for first bills, deposits, retainers, purchase orders, corrections and receipts, with subject lines and file names that are easy to find."
+description: "Invoice email templates for first bills, deposits, retainers, purchase orders, corrections and receipts, with subject lines and file names people can find."
 category: templates
 date: 2027-04-29
 image: /img/blog/invoice-email-templates.webp
@@ -172,7 +172,7 @@ templates:
 
         Hi [Name],
 
-        You started with us on [Date], so this first bill covers [number] days and not the whole month. It comes to [Amount].
+        You started with us on [Date], so this first bill covers [number] days instead of the whole month. It comes to [Amount].
 
         From [next month], it'll be the full [Amount] on the [day].
 
@@ -237,11 +237,23 @@ templates:
 
         Hi [Name],
 
-        This month's invoice is [Amount] and not the usual [Amount], and I didn't want you to wonder why.
+        This month's invoice is [Amount]. It's usually [Amount], and I didn't want you to wonder why it changed.
 
         The difference is [reason], which we talked about on [Date]. Next month, it goes back to normal.
 
         [Your name]
+    - title: "Once a year"
+      text: |
+        Subject: Your yearly [Service] bill
+
+        Hi [Name],
+
+        It's been a year already. The invoice for [Year]'s [Service] is attached, at [Amount], due on [Date].
+
+        Over the last twelve months, we [short list of what was done]. If you'd rather pay in quarters this time, I can set that up.
+
+        [Your name]
+        [Business]
   company:
     - title: "To an accounts department"
       text: |
@@ -312,6 +324,18 @@ templates:
         Together they make [Amount]. Each one has its own number, so please use yours when you pay.
 
         [Your name]
+    - title: "The purchase order is nearly used up"
+      text: |
+        Subject: PO [Number] has [Amount] left
+
+        Hi [Name],
+
+        Invoice [Number] is attached at [Amount]. Once it's paid, purchase order [Number] will have [Amount] left on it.
+
+        That won't stretch to next month's bill. Could you raise a new one, or add to this one, before [Date]?
+
+        Thanks,
+        [Your name]
   tricky:
     - title: "You forgot to bill them"
       text: |
@@ -343,7 +367,7 @@ templates:
 
         Hi [Name],
 
-        The job went faster than I thought, so your invoice is [Amount] and not the [Amount] I quoted.
+        The job went faster than I thought, so your invoice is [Amount] instead of the [Amount] I quoted.
 
         It's attached, and it's due on [Date].
 

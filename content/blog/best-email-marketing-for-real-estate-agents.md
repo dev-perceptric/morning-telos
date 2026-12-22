@@ -106,7 +106,7 @@ entries:
     best_for_short: "Past client care"
     price_short: "$46.75/month"
     body: |
-      [IXACT Contact](https://www.ixactcontact.com/) is a CRM made for keeping in touch with people you've already helped. Every month it has a real estate newsletter ready, which you can edit or send as it is. It remembers move-in anniversaries and birthdays, and it stocks more than 125 written emails for sellers, buyers and expired listings. An agent website comes with it. It suits an agent whose business runs on repeat clients and their friends.
+      [IXACT Contact](https://www.ixactcontact.com/) is a CRM made for keeping in touch with people you've already helped. Every month it has a real estate newsletter ready, which you can edit or send as it is. It remembers move-in anniversaries and birthdays, and it stocks more than 125 written emails for sellers, buyers and expired listings. An agent website comes with it. If your business runs on repeat clients and their friends, it's an easy one to like.
 
       **Pros**
 
@@ -134,7 +134,7 @@ entries:
     best_for_short: "Partners and small teams"
     price_short: "$49/month"
     body: |
-      [Wise Agent](https://wiseagent.com/) lets up to five people share one account for a single monthly price, which is rare among real estate CRMs. You get drip campaigns, a ready-made monthly newsletter, landing pages and checklists that carry a deal from contract to closing. An AI assistant helps when the words won't come. Support is open around the clock. It suits two or three agents who work together and don't want to pay for each seat.
+      [Wise Agent](https://wiseagent.com/) lets up to five people share one account for a single monthly price, which keeps costs down for a small team. You get drip campaigns, a ready-made monthly newsletter, landing pages and checklists that carry a deal from contract to closing. An AI assistant helps when the words won't come. Support is open around the clock. It suits two or three agents who work together and don't want to pay for each seat.
 
       **Pros**
 
@@ -163,7 +163,7 @@ entries:
     best_for_short: "Data-loving sellers"
     price_short: "$179/user/month"
     body: |
-      [Top Producer](https://www.topproducer.com/) connects to more than 320 MLS boards, and that gives its emails something others can't match. Market Snapshot sends homeowners a branded report on what's listed, pending and sold near them. New leads get an automatic text or email, then a drip takes over. It suits agents in competitive areas whose clients want numbers before they'll talk about listing.
+      [Top Producer](https://www.topproducer.com/) connects to more than 320 MLS boards, and that puts real local numbers in its emails. Market Snapshot sends homeowners a branded report on what's listed, pending and sold near them. New leads get an automatic text or email, then a drip takes over. Agents in competitive areas often need numbers before a seller will talk, and this brings them.
 
       **Pros**
 
@@ -193,7 +193,7 @@ entries:
     best_for_short: "Growing teams"
     price_short: "Custom"
     body: |
-      [Lofty](https://lofty.com/) gives you a home search website and a CRM that watches how people use it. If a buyer looks at the same ranch house three nights in a row, a Smart Plan can send an email or text while the interest is fresh. AI agents for sales, social media and past homeowners are sold as extras. It suits a team or brokerage that wants to stop stitching separate tools together.
+      [Lofty](https://lofty.com/) gives you a home search website with a CRM behind it. Smart Plans send emails and texts on their own, so a buyer who signed up on Sunday night hears from you before Monday's coffee. AI agents for sales, social media and past homeowners are sold as extras. It suits a team or brokerage that wants to stop stitching separate tools together.
 
       **Pros**
 
@@ -220,7 +220,7 @@ entries:
     best_for_short: "Homeowners not ready to move"
     price_short: "$25/month"
     body: |
-      [Homebot](https://homebot.ai/) does one thing, and homeowners tend to like it. Each month they get an email about their own house: what it may be worth, how much equity they have and what selling could look like. Your name and photo sit at the top. If a loan officer you trust co-sponsors your account, the price drops. It suits agents with years of past clients who aren't going anywhere soon.
+      [Homebot](https://homebot.ai/) does one thing, and homeowners tend to like it. Each month they get an email about their own house: what it may be worth, how much equity they have and what selling could look like. Most of us would open that one. If a loan officer you trust co-sponsors your account, the price drops. It's a good fit when you have years of past clients who aren't going anywhere soon.
 
       **Pros**
 
@@ -249,7 +249,7 @@ entries:
     best_for_short: "Pairing with a CRM"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) knows nothing about real estate, and for some agents that's fine. Follow Up Boss connects to it, so you can keep leads in the CRM and design prettier newsletters over here. Tag people by neighborhood or by price range, and a condo buyer won't get news about horse farms. It suits agents who enjoy design and already have somewhere else to track deals.
+      [Mailchimp](https://mailchimp.com/) knows nothing about real estate, and for some agents that's fine. Follow Up Boss connects to it, so you can keep leads in the CRM and design prettier newsletters over here. Tag people by neighborhood or by price range, and a condo buyer won't get news about horse farms. That pairing works well for agents who enjoy design and already have a home for their deals.
 
       **Pros**
 
@@ -308,7 +308,7 @@ entries:
     best_for_short: "Local writers"
     price_short: "$49/month"
     body: |
-      [beehiiv](https://www.beehiiv.com/) is a publishing tool for newsletters, and some agents use one in a clever way. They write about the town itself, with new restaurants, road work and one house of the week, and become the person everybody reads on Friday. Each issue also lives on a simple site that comes with your account. It suits agents who like to write and are happy to build an audience for a year before asking for anything.
+      [beehiiv](https://www.beehiiv.com/) is a publishing tool for newsletters, and some agents use one in a clever way. They write about the town itself, with new restaurants, road work and one house of the week, and become the person everybody reads on Friday. Each issue also lives on a simple site that comes with your account. You'll need to like writing, and be happy to build an audience for a year before you ask for anything.
 
       **Pros**
 

@@ -79,7 +79,7 @@ entries:
     best_for_short: "People who want one simple tool"
     price_short: "$20/month"
     body: |
-      [ChatGPT](https://chatgpt.com/) is one of the most widely used Genspark alternatives because it folds research, writing, images and voice into a single chat window. There's no menu of agents to pick from. You ask, and it works out how to help. Plus adds projects, which keep related chats and files together, and scheduled tasks that run a request on a timer. The free plan has unlimited text chats, so it's an easy one to test. It suits people who found Genspark's long list of tools a bit much.
+      [ChatGPT](https://chatgpt.com/) is one of the most widely used Genspark alternatives because it folds research, writing, images and voice into a single chat window. There's no menu of agents to pick from. You ask, and it works out how to help. Plus adds projects, which keep related chats and files together, and scheduled tasks that run a request on a timer. The free plan has unlimited text chats, so it's an easy one to test. If Genspark's long list of tools felt like a bit much, this is a restful change.
 
       **Pros**
 
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Researchers and buyers"
     price_short: "$17/month"
     body: |
-      [Perplexity](https://www.perplexity.ai/) is a dedicated Genspark alternative designed for research you have to stand behind. Each answer arrives with links to where the facts came from, so you can open the source before you repeat the number to a client. Deep Research goes further and puts together a longer report. Pro includes business data from PitchBook and S&P Capital IQ. The Comet browser assistant can also carry out small tasks on web pages. It suits people who used Genspark mostly to look things up.
+      [Perplexity](https://www.perplexity.ai/) is a dedicated Genspark alternative designed for research you have to stand behind. Each answer arrives with links to where the facts came from, so you can open the source before you repeat the number to a client. Deep Research goes further and puts together a longer report. Pro includes business data from PitchBook and S&P Capital IQ. The Comet browser assistant can also carry out small tasks on web pages. If looking things up was most of what you did in Genspark, start here.
 
       **Pros**
 
@@ -234,7 +234,7 @@ entries:
     best_for_short: "People who present a lot"
     price_short: "Free plan"
     body: |
-      [Gamma](https://gamma.app/) is a presentation maker and the most natural swap for people who opened Genspark only for AI Slides. You talk through the story you want to tell, and it lays out the full deck. You can also paste in rough notes or import an old file and let Gamma restyle it. Decks can live online as web pages, and small sites can sit on your own domain. It suits coaches, consultants and salespeople who present every week and don't want to fuss with text boxes.
+      [Gamma](https://gamma.app/) is a presentation maker and the most natural swap for people who opened Genspark only for AI Slides. You talk through the story you want to tell, and it lays out the full deck. You can also paste in rough notes or import an old file and let Gamma restyle it. Decks can live online as web pages, and small sites can sit on your own domain. Coaches and consultants who present every week tend to love it, since nobody has to nudge text boxes around.
 
       **Pros**
 
@@ -296,7 +296,7 @@ entries:
     best_for_short: "Teams that liked GenTeam"
     price_short: "$6/month"
     body: |
-      [Taskade](https://www.taskade.com/) is a shared AI workspace and a good stand-in for GenTeam, the part of Genspark where several agents work as a group. You give each agent a role and some files to learn from, then put it to work beside your tasks and notes. Taskade Genesis builds small tools from a sentence, such as a client portal or a simple CRM, and hosts them. One price covers several people, which is kind to a small team. It suits groups that enjoy setting things up together.
+      [Taskade](https://www.taskade.com/) is a shared AI workspace and a good stand-in for GenTeam, the part of Genspark where several agents work as a group. You give each agent a role and some files to learn from, then put it to work beside your tasks and notes. Taskade Genesis builds small tools from a sentence, such as a client portal or a simple CRM, and hosts them. One price covers several people, which is kind to a small team. You'll enjoy it most as a group that likes setting things up together.
 
       **Pros**
 
@@ -357,7 +357,7 @@ entries:
     best_for_short: "Non-coders with an app idea"
     price_short: "$21/month"
     body: |
-      [Lovable](https://lovable.dev/) is a dedicated app builder that covers the ground of Genspark Code in more depth. You explain the app in ordinary words, look over the plan it suggests, and watch it take shape. Hosting and a database come with it, so a sign-up form can save real answers from the first day. Paid plans let you use your own web address, and the code can sync to Git if a developer joins later. It suits founders and tinkerers who want something people can click.
+      [Lovable](https://lovable.dev/) is a dedicated app builder that covers the ground of Genspark Code in more depth. You explain the app in ordinary words, look over the plan it suggests, and watch it take shape. Hosting and a database come with it, so a sign-up form can save real answers from the first day. Paid plans let you use your own web address, and the code can sync to Git if a developer joins later. Pick it when you want something people can click, even if you've never written code.
 
       **Pros**
 
@@ -450,7 +450,7 @@ entries:
     best_for_short: "Busy professionals"
     price_short: "$49.99/user/month"
     body: |
-      [Lindy](https://www.lindy.ai/) is an AI assistant for people who came to Genspark for GenMail and Call For Me. It drafts replies in your voice, sorts meetings and can take on phone work, such as finding a time with a caller. You reach it through Slack, email or iMessage, so there's no new app to keep open. At first it checks with you before contacting anyone else. Once a job goes well a few times, you can let it run alone. It suits one busy person more than a whole shop.
+      [Lindy](https://www.lindy.ai/) is an AI assistant for people who came to Genspark for GenMail and Call For Me. It drafts replies in your voice, sorts meetings and can take on phone work, such as finding a time with a caller. You reach it through Slack, email or iMessage, so there's no new app to keep open. At first it checks with you before contacting anyone else. Once a job goes well a few times, you can let it run alone. Think of it as help for one busy person more than for a whole shop.
 
       **Pros**
 
@@ -542,7 +542,7 @@ Broad assistants come first, then the specialists that replace one Genspark agen
 
 Start with the agent you'd miss most, then find its closest match below.
 
-**Super Agent.** Manus works in the same spirit, with a cloud computer and a long leash. ChatGPT and Claude are calmer choices when most of your requests are short.
+**Super Agent.** Manus works in the same spirit, with its own cloud computer and room for long jobs. ChatGPT and Claude are calmer choices when most of your requests are short.
 
 **AI Slides.** Try Gamma for speed and Canva for brand control. If your clients ask for a PowerPoint file, Copilot saves you a step.
 

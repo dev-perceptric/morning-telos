@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page showing the AI teammates who answer, book and follow up (example data)"
+    shot_alt: "Morning Telos Team page with the AI teammates and what each one does (example data)"
     known_for: "AI teammates who book by email, with your OK"
     best_for_short: "Services sold after a question"
     price_short: "From $49/month"
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Growing salons and gyms"
     price_short: "$30/month"
     body: |
-      [Vagaro](https://www.vagaro.com/) is a strong match for a salon or gym that wants marketplace visitors but would rather not share the takings. In the US, bookings from its public listing don't carry a fee. You pay by calendar instead, starting with one and leveling off at seven. Clients can also reach you through Apple Maps. It covers payroll-size jobs like stock and memberships too, so expect to spend a weekend learning your way around.
+      [Vagaro](https://www.vagaro.com/) is a strong match for a salon or gym that wants marketplace visitors but would rather not share the takings. In the US, bookings from its public listing don't carry a fee. You pay by calendar instead, starting with one and leveling off at seven. Clients can also reach you through Apple Maps. It looks after stock and memberships too, so expect to spend a weekend learning your way around.
 
       **Pros**
 
@@ -323,7 +323,7 @@ entries:
     best_for_short: "Kayaks, bikes, boats and cabins"
     price_short: "$99/month plus 3%"
     body: |
-      [Checkfront](https://www.checkfront.com/) is a dedicated booking platform designed to stop you from renting the same kayak twice. It tracks guides, boats and helmets as a shared pool, so when one trip takes six paddles, the next trip knows about it. Bookings can last an hour, a weekend or two weeks. Guests sign waivers before they arrive. There's one plan and one fee of 3% on online bookings, which you can cover yourself or pass to the guest.
+      [Checkfront](https://www.checkfront.com/) is a dedicated booking platform designed to stop you from renting the same kayak twice. It tracks guides, boats and helmets as a shared pool, so when one trip takes six paddles, the next trip knows about it. Bookings can last an hour or a whole week, and waivers are built in. There's one plan and one fee of 3% on online bookings, which you can cover yourself or pass to the guest.
 
       **Pros**
 
@@ -414,7 +414,7 @@ entries:
     best_for_short: "WordPress website owners"
     price_short: "$49/year"
     body: |
-      [Amelia](https://wpamelia.com/) is a WordPress plugin for people who want to own their booking system the way they own their website. It adds a step-by-step booking form to your page, and it can sell event tickets as well as appointments. You pay by the year, and the entry price is lower than most tools here charge for two months. In return, you look after updates and backups yourself. It helps to have someone handy with WordPress nearby on day one.
+      [Amelia](https://wpamelia.com/) is a WordPress plugin for people who want to own their booking system the way they own their website. It adds a step-by-step booking form to your page, and it can sell event tickets as well as appointments. You pay by the year, and the entry license works out to about $4 a month. In return, you look after updates and backups yourself. It helps to have someone handy with WordPress nearby on day one.
 
       **Pros**
 

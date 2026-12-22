@@ -2423,3 +2423,65 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Not confirmed: how much document writing each new Rytr plan allows. The post tells readers to ask support.
 - Rytr doesn't say its plans are per person. The team table counts one plan each and says that's our assumption.
 - The old $7.50 plan and 10,000 free characters come from the fact file and older pages.
+
+## genspark-alternatives
+- genspark.ai blocked page.js (403) on Dec 22, 2026. Plan prices, credits, download rules, storage, refund window and Super Agent limits come from facts/genspark.md and our earlier genspark-review and genspark-pricing posts. Recheck before April 7, 2027. New AI Chat and Image rules start Jan 1, 2027.
+- chatgpt.com/pricing and gamma.app also returned 403. Prices come from the fact files.
+- gamma.webp shows the Help Center and lovable.webp shows a docs page, because homepage shots were blocked (403). canva-home was blocked too, so canva.webp is reused.
+- Canva Pro and Business and Gamma Plus prices weren't readable, so they say "See pricing".
+- Flowith prices are list prices. A holiday sale was running on Dec 22, 2026.
+
+## zapier-agents-alternatives
+- Zapier had not set a date to turn Agents off as of Dec 22, 2026. Recheck the announcement and migration guide before April 21, 2027 (end date, supported knowledge sources, chat agents needing a webhook, approval off by default, 75-task pause).
+- Gumloop Pro ($37) is only in its docs. The pricing page showed Enterprise only.
+- Relevance AI: pricing page shows Enterprise only. Pro and Team come from https://relevanceai.com/docs/get-started/pricing.
+- pabbly.webp shows a Black Friday banner and a chat bubble. A fresh shot would look better.
+- make.com/en/ai-agents returned 403. Make facts come from the fact file.
+
+## gumloop-alternatives
+- Same Gumloop Pro note as above. The existing gumloop-pricing.webp still shows Pro and is out of date (not used here, but other posts may use it).
+- AirOps Pro price isn't public.
+- PhantomBuster pricing page showed only a cookie notice today. Prices come from the fact file.
+- Browse AI monthly-billing prices weren't read. The post quotes yearly billing only.
+- The cost examples (264 page checks, 900 Bardeen credits, 1,200 Make credits) are our own sums from public rates.
+
+## dust-alternatives
+- Langdock prices are in euros, before VAT. Its Work plan governance tools start Jan 1, 2027.
+- Onyx announced on Oct 21, 2026 that it's joining Zoom. Recheck whether it's still sold on its own.
+- Cassidy AI, Glean and Guru have no public prices.
+- Notion Enterprise Search was in beta. Slack syncing in Dust wasn't on every workspace yet.
+- The 25-person sums use yearly billing at Dec 22, 2026 prices. Recheck if any seat price changes.
+
+## best-email-marketing-for-veterinarians
+- No public price: PetDesk, Otto, IDEXX Vello, Vetsource.
+- AllyDVM prices come from its homepage ($325, $425 and $525, billed monthly).
+- Brevo, Mailchimp, Constant Contact: no proof found either way of a link to vet practice software, so the cons are hedged.
+- Newsletter and puppy series timing is general advice without a source. The post says the clinic's vets set medical timing.
+- Digitail and Demandforce blocked or failed to load, so not listed.
+
+## best-email-marketing-for-medical-practices
+- Morning Telos and Claritia: HIPAA agreement not confirmed. Both carry the con, and neither is said to handle patient messages.
+- HHS pages block direct reading, so the post cites 45 CFR 164.501 and 164.508 at Cornell, which were opened and read.
+- Weave and NexHealth BAA terms weren't seen. Weave's con says to ask. NexHealth makes no BAA claim in the post.
+- Constant Contact, Mailchimp, MailerLite: HIPAA position not found, so each con says to ask.
+- HubSpot: storing health data needs Enterprise and its Sensitive Data settings (knowledge base page updated Nov 24, 2026). HubSpot also had a $7 Starter promo for new customers, left out.
+- Luma Health and Tebra: quote only.
+
+## best-email-marketing-for-real-estate-agents
+- Follow Up Boss: only yearly prices seen. IXACT Contact: only the yearly price seen.
+- Lofty: price by request.
+- Homebot's 75% open rate is its own claim, left out.
+- Contact timing (first ten days, monthly notes) is general advice without a source.
+
+## best-email-marketing-for-mortgage-brokers
+- No public price: ICE Surefire, Shape, Usherpa, Total Expert.
+- Surefire: topofmind.com pages now lead to ICE Mortgage Technology, so the entry uses the ICE name and link.
+- BNTouch, Jungo: no free trial seen.
+- Regulation N (12 CFR 1014.3 and 1014.5) and the CFPB closing scam page were opened and read. Regulation Z and RESPA are only mentioned in general words, with advice to ask compliance.
+- Sample email uses NMLS #000000 as a placeholder.
+
+## best-email-marketing-for-law-firms
+- No public price: Lawmatics, Law Ruler. Constant Contact and Campaign Monitor: "See pricing".
+- ABA pages blocked (403), so the post cites New York's Rule 7.1 at Cornell, opened and read, as its one state example.
+- Clio and InterAction blocked. MyCase, Smokeball and PracticePanther have no confirmed email marketing feature, so they aren't listed.
+- "Bar ethics hotline, often free" is general knowledge without a source.

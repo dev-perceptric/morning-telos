@@ -92,7 +92,7 @@ Here's where a small business can save money, because you probably don't need a 
 
 Both tools cover the big names: ChatGPT, Google's AI Overviews and AI Mode, Gemini, Perplexity, Meta AI and Bing. Otterly.AI also lets you add Claude, Grok, DeepSeek or Meta Muse on any plan. On Peec AI, those wait for Enterprise. Peec AI has Qwen and ERNIE instead, which matter if you sell in China.
 
-There's a quieter difference in how answers are gathered. Peec AI [reads the same web pages a visitor would see](https://docs.peec.ai/intro-to-peec-ai). Otterly.AI [uses a developer connection](https://help.otterly.ai/which-ai-searches-does-otterlyai-support) for Claude, Grok, DeepSeek and Meta Muse, so those answers can differ a little from what someone sees in the app.
+The two also gather answers in different ways. Peec AI [reads the same web pages a visitor would see](https://docs.peec.ai/intro-to-peec-ai). Otterly.AI [uses a developer connection](https://help.otterly.ai/which-ai-searches-does-otterlyai-support) for Claude, Grok, DeepSeek and Meta Muse, so those answers can differ a little from what someone sees in the app.
 
 If you're not sure where to begin, ask your next ten customers how they found you. You might hear "ChatGPT" twice, "Google" seven times and "my sister" once, and that's your engine list.
 
@@ -109,13 +109,13 @@ Tracking is included everywhere. The extras are where you can end up a plan high
 | A second brand | Pro, $245 | Every plan |
 | Weekly checks to save credits | Enterprise | Premium, $489 |
 
-You'll notice that Otterly.AI puts nearly everything on Standard. Lite is a tracker and little more. Peec AI spreads its extras out, and its first plan is surprisingly full.
+You'll notice that Otterly.AI saves most of these for Standard, so Lite is best seen as a tracker with a few tips. Peec AI spreads its extras out, and its first plan already has a lot in it.
 
 ## From a Bad Answer to a Better Page
 
 Let's say the bike shop finds that AI keeps sending people to a rival for "e-bike repair."
 
-In Peec AI, the shop opens the answers and sees which pages the AI read. Peec suggests a job, such as improving the repair page, and opens that page in an editor with proposed changes beside it. The owner accepts the good ones, adds details only she would know and copies the result to her website. Peec can also check up to five answers for wrong facts on Starter, like an old price.
+In Peec AI, the shop opens the answers and sees which pages the AI read. Peec suggests a job, such as improving the repair page, and opens that page in an editor with proposed changes beside it. The owner accepts the good ones, adds details only she would know and copies the result to her website. On Starter, Peec can also check five of her questions for wrong facts, like an old price.
 
 In Otterly.AI, she'd get a written recommendation and could run its GEO audit on the repair page. The audit scores one page at a time for how easily AI can reach and understand it, then lists what to improve. She'd make the changes herself.
 

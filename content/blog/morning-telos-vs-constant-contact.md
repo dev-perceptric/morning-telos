@@ -56,7 +56,7 @@ We'll use a neighborhood wine shop that hosts Thursday tastings, because it need
 
 ## Three Kinds of Help, and What Each One Costs
 
-This is the comparison we'd make first, before any list of features. Constant Contact offers help at several levels, and Morning Telos adds another.
+We'd compare the help before the features, since it's what you're really paying for. Constant Contact offers it at several levels, and Morning Telos adds another.
 
 | Kind of help | Cost | What you get | Who writes the email |
 |---|---|---|---|
@@ -109,7 +109,7 @@ Small rules decide how a tool feels in daily life. Constant Contact's [plan comp
 
 ## Getting a Real Price Before You Commit
 
-Constant Contact's cost depends on your list, and two shops on one street can pay quite different amounts. Five answers will get you a firm number in one sitting.
+We can't give you a single starting price for Constant Contact, because yours depends on your list and the plan you need. Five answers will get you a firm number in one sitting.
 
 1. **How many contacts will you upload?** Count after you've removed old and bounced addresses. Your bill follows the [highest number of active contacts](https://community.constantcontact.com/faqs/post/billing-faq-dhC9WdWOtCTI0bc) you've had, so tidying up later won't bring it down by itself.
 2. **Who needs a login?** Two people already rules out Lite.
@@ -125,7 +125,7 @@ Look up the price for your tier and for the next one up, since a good year could
 
 Some readers here won't be shop owners. You might be the volunteer who does email for a choir, a museum or a neighborhood association, where six people have opinions and one of them always spots the typo.
 
-Constant Contact suits that setting well when events and donations are the heart of things, and the nonprofit discount helps. Check that Standard's three logins are enough before you promise anybody access.
+Constant Contact suits that setting well when events are the heart of things, and the nonprofit discount helps. Check that Standard's three logins are enough before you promise anybody access.
 
 If your group plans whole campaigns together, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-constant-contact), from the team behind Morning Telos, is worth a look. You give it a goal, such as "sell out the spring concert," and it drafts the emails, social posts and sign-up form as one set. Every plan includes unlimited teammates, so the whole committee can see the drafts. Plans start at [$49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-constant-contact) after a 30-day free trial. It doesn't sell tickets, so you'd link to wherever yours live.
 

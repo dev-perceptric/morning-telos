@@ -77,7 +77,7 @@ entries:
     best_for_short: "New doctors and locations"
     price_short: "$49/month"
     body: |
-      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-medical-practices), from the team behind Morning Telos, is a marketing platform for getting the word out about one thing at a time. Say you're opening a second office in June. You type that goal, and it drafts the emails, the social posts and an interest form for you to edit. Keep the form to a name and an email, so nobody shares health details by accident. It suits practices with a launch on the calendar.
+      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-medical-practices), from the team behind Morning Telos, is a marketing platform for getting the word out about one thing at a time. Say you're opening a second office in June. You type that goal, and it drafts the emails, the social posts and an interest form for you to edit. Keep the form to a name and an email, so nobody shares health details by accident. If there's a launch on your calendar, this is a good time to try it.
 
       **Pros**
 
@@ -107,7 +107,7 @@ entries:
     best_for_short: "Filling open appointments"
     price_short: "Custom"
     body: |
-      [NexHealth](https://www.nexhealth.com/) is patient experience software for medical and dental offices, and its campaigns lead straight to a booked visit. You filter patients by provider, visit type or the date they were last seen, pick a template and send. Each message has a link to open times, so nobody has to call. Forms, payments and reminders live in the same system. It suits a practice whose schedule has gaps on certain days or for certain doctors.
+      [NexHealth](https://www.nexhealth.com/) is patient experience software for medical and dental offices, and its campaigns lead straight to a booked visit. You filter patients by provider, visit type or the date they were last seen, pick a template and send. Each message has a link to open times, so nobody has to call. Forms, payments and reminders live in the same system. Practices with gaps on certain days, or for certain doctors, tend to get the most from it.
 
       **Pros**
 
@@ -162,7 +162,7 @@ entries:
     best_for_short: "Offices buried in calls"
     price_short: "$199/month"
     body: |
-      [Weave](https://www.getweave.com/) is a communication system for medical, dental and eye care offices, and the phone is at the center of it. Texts, payments and voicemail follow each patient around on one screen. The Attract bundle brings email marketing, bulk texts and review invites, while the Coordinate bundle covers reminders and online scheduling. It suits an office where three people answer phones all day and email has never had an owner.
+      [Weave](https://www.getweave.com/) is a communication system for medical, dental and eye care offices, and the phone is at the center of it. Texts, payments and voicemail follow each patient around on one screen. The Attract bundle brings email marketing, bulk texts and review invites, while the Coordinate bundle covers reminders and online scheduling. If three people answer phones all day and email has never had an owner, this can help with both.
 
       **Pros**
 
@@ -192,7 +192,7 @@ entries:
     best_for_short: "Compliance-minded groups"
     price_short: "$129/month"
     body: |
-      [LuxSci](https://luxsci.com/) sends healthcare email for organizations that take security very seriously. Its Secure Marketing product encrypts the full message, comes with a BAA and lets you group patients using health information, which most general tools don't allow. You still get a template library and a drag-and-drop builder, so staff don't need to be technical. It suits practices with a compliance officer who has a long checklist.
+      [LuxSci](https://luxsci.com/) sends healthcare email for organizations that take security very seriously. Its Secure Marketing product encrypts the full message, comes with a BAA and lets you group patients using health information, which general tools usually aren't set up for. You still get a template library and a drag-and-drop builder, so staff don't need to be technical. A compliance officer with a long checklist will probably like it.
 
       **Pros**
 
@@ -221,7 +221,7 @@ entries:
     best_for_short: "Multi-site groups"
     price_short: "Custom"
     body: |
-      [Luma Health](https://www.lumahealth.io/) connects to your EHR in both directions and finds patients who are due for care, such as a colonoscopy that was ordered and never booked. It can send one message to a single person or a broadcast to thousands, in several languages. Its AI agents also handle scheduling talk and pass clinical questions to staff. More than 1,300 healthcare organizations use it, by the company's count. It suits groups with several sites and a central call team.
+      [Luma Health](https://www.lumahealth.io/) connects to your EHR in both directions and finds patients who are due for care, such as a colonoscopy that was ordered and never booked. It can send one message to a single person or a broadcast to thousands, in several languages. Its AI agents also handle scheduling talk and pass clinical questions to staff. More than 1,300 healthcare organizations use it, by the company's count. Groups with several sites and a central call team are its natural home.
 
       **Pros**
 
@@ -248,7 +248,7 @@ entries:
     best_for_short: "Groups with a marketing team"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a CRM with email, forms, ads and reports around it, and it can show which campaign led someone to contact you. For health data there's a clear line. You need an Enterprise subscription, you [switch on its Sensitive Data settings](https://knowledge.hubspot.com/properties/store-sensitive-data) and you accept the BAA there. Lower plans can still work for a public list. It suits elective and specialty groups with a marketer on staff.
+      [HubSpot](https://www.hubspot.com/) is a CRM with email, forms, ads and reports around it, and it can show which campaign led someone to contact you. For health data there's a clear line. You need an Enterprise subscription, you [switch on its Sensitive Data settings](https://knowledge.hubspot.com/properties/store-sensitive-data) and you accept its data terms, including the BAA. Lower plans can still work for a public list. It suits elective and specialty groups with a marketer on staff.
 
       **Pros**
 
@@ -307,7 +307,7 @@ entries:
     best_for_short: "Community education"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) is the newsletter tool your new hire has probably used before, which saves on training. You can offer sign-ups for separate interests, like parenting tips or healthy aging, and send each group its own issue. Reports show what people read, so next month's topic is easier to choose. As with any general tool, use it for the public. It suits practices that run classes, talks or support groups in the community.
+      [Mailchimp](https://mailchimp.com/) is the newsletter tool your new hire has probably used before, which saves on training. You can offer sign-ups for separate interests, like parenting tips or healthy aging, and send each group its own issue. Reports show what people read, so next month's topic is easier to choose. As with any general tool, use it for the public. It works nicely for practices that run classes, talks or support groups.
 
       **Pros**
 
