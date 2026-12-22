@@ -68,7 +68,7 @@ Morning Telos starts with a team. Midas is the sales rep, Irene handles customer
 
 Zapier's reach is hard to match. Its agents can act in any of the 10,000+ apps connected to Zapier, so even an unusual industry tool is likely on the list. A Chrome extension lets you work with an agent on any web page. If your business already runs dozens of Zaps, your agents can use the same app connections.
 
-Morning Telos works with a focused set of apps a small business is likely to use. For email and calendars, it covers Gmail or Outlook plus Google Calendar or Calendly. For customers, it covers HubSpot, Pipedrive, Salesforce, Zendesk and Help Scout. Slack works too. Website pages go to Framer, Webflow, WordPress, WordPress.com or Shopify, and posts go to eight social networks. Each link takes one click, with no API keys to copy. Morning Telos has its own Chrome extension too, which passes any web page to the team, and a team email address you can forward messages to.
+Morning Telos works with a focused set of apps a small business is likely to use. For email and calendars, it covers Gmail or Outlook plus Google Calendar or Calendly. For customers, it covers HubSpot, Pipedrive, Salesforce, Zendesk and Help Scout. Slack works too. It also connects to Framer, Webflow, WordPress, WordPress.com and Shopify for automations, and posts go to eight social networks. Each link takes one click, with no API keys to copy. Morning Telos has its own Chrome extension too, which passes any web page to the team, and a team email address you can forward messages to.
 
 **Best fit:** Zapier Agents, if you depend on apps outside the common ones. Morning Telos, if your everyday apps are already on its list.
 

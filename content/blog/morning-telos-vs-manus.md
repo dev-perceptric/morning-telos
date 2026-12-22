@@ -46,7 +46,7 @@ By the end, you'll know which one fits the way your week really runs. ⚖️
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-manus) for the workspace | [$17/month billed yearly](https://manus.im/pricing) or $20/month billed monthly |
 | Free plan or trial | 14-day free trial, no card | Free plan with 300 credits a day |
 | Ready-made roles | 8 AI employees, from sales rep to website builder | One general agent you direct with prompts |
-| Websites and apps | Writes and builds pages on Framer, Webflow, WordPress, WordPress.com or Shopify | Builds and hosts full-stack web apps, with custom domains on Pro |
+| Websites and apps | Doesn't build websites, builds automations between your apps | Builds and hosts full-stack web apps, with custom domains on Pro |
 | Video and slides | No | Slide decks, short videos and a Video Editor |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, it runs whole jobs from start to finish |
 

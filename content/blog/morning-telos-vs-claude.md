@@ -45,7 +45,7 @@ The answer depends on the kind of work you want off your plate. ⚖️
 | Best for | Owners who want customer and marketing jobs handled every week | People who write, research, code and build documents |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-claude), whole workspace | [$17/month](https://claude.com/pricing) with an annual subscription, or $20/month billed monthly |
 | Free plan or trial | 14-day trial with no card | Free plan, with limits every 5 hours and every week |
-| Builds files | Website pages on Framer, Webflow, WordPress, WordPress.com or Shopify | Documents, slides, spreadsheets, Artifacts and code |
+| What it builds | Automations that link your apps | Documents, slides, spreadsheets, Artifacts and code |
 | Works inside | Your inbox, calendar, CRM, help desk and social accounts | Chrome, Microsoft 365, Outlook and Google Workspace (paid plans) |
 | Learns about you | Reads your website at sign-up, plus Knowledge and Memory | Memory across conversations and connectors to your tools |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with tasks you hand off or schedule on paid plans |

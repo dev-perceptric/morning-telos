@@ -104,7 +104,7 @@ A few jobs sit on one side only.
 
 Breeze has a Revenue Agent that automates invoice follow-ups and payment reminders. Its Customer Agent covers calls and website chat. Agent Builder lets you make custom agents for jobs HubSpot doesn't cover out of the box.
 
-Morning Telos has no invoicing or payments, and it isn't a builder for custom agents. On its side, it covers help desks like Zendesk and Help Scout, and it builds pages on your own website. It also works with Pipedrive or Salesforce if HubSpot isn't your CRM. You can reach the team through its own email address, a Chrome extension that sends any web page to the team, or Slack.
+Morning Telos has no invoicing or payments, and it isn't a builder for custom agents. On its side, it covers help desks like Zendesk and Help Scout, and it builds automations that link your apps. It also works with Pipedrive or Salesforce if HubSpot isn't your CRM. You can reach the team through its own email address, a Chrome extension that sends any web page to the team, or Slack.
 
 **Bottom line:** Breeze, for invoice chasing and calls. Morning Telos, for help desk replies and pages on the site you already have.
 

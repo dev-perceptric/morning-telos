@@ -47,7 +47,7 @@ By the end, you'll know whether you want a toolkit or a team. ⚖️
 | Free plan or trial | 14-day free trial, no card | Free forever plan for 2 users |
 | How the AI is set up | 8 AI employees with set jobs | You build agents and teams of agents yourself |
 | Projects and tasks | Cleo moves tasks along in Asana, Trello or Linear | Built in, with list, board, table, calendar and Gantt views |
-| Apps you can build | Website pages on your own site | Hosted AI apps from one prompt with Taskade Genesis |
+| What you can build | Automations that link the apps you already use | Hosted AI apps from one prompt with Taskade Genesis |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, once you build the agent and its automations |
 
 ![Morning Telos Team page with its 8 AI employees (Example data)](/img/blog/shots/morning-telos-team.webp)

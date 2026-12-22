@@ -48,7 +48,7 @@ By the end, you'll know which team fits the way your business runs. ⚖️
 | Phone answering | No | Yes, Rachel answers calls 24/7 |
 | Finding new leads | Works the leads you already have | Stan searches 700M+ contacts |
 | Customer support desk | Irene works in Gmail, Outlook, Zendesk or Help Scout | Eva handles the inbox |
-| Website | Builds pages on Framer, Webflow, WordPress or Shopify | Walter builds and hosts a site from a prompt |
+| Website | Doesn't build or host websites | Walter builds and hosts a site from a prompt |
 | Approvals | Nothing goes out without your OK, Autopilot per teammate | Sending, posting, contracts and outbound calls wait for your OK |
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
