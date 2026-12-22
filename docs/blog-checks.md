@@ -348,3 +348,70 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Birdeye amounts and contract length are hidden, so the post works out a notice date for an example one-year term only.
 - Whether Broadly offers a sample call in the demo wasn't confirmed. The post suggests asking for one.
 - What happens after Broadly's 12 months (renewal terms) wasn't found. The post suggests asking.
+
+## surfer-seo-alternatives
+- Surfer: Discovery lists "120 documents", but the page doesn't say per month or per year, so the post gives no number.
+- Scalenut: a 60% deal was live ($24/$36/$80). The post uses list prices ($59/$89/$199) and mentions the sale.
+- SEOBoost: yearly prices are first-year intro prices. The post says so.
+- Writesonic: the live page now says Essentials $79/$99, Pro $199/$249, Scale $399/$499 with no article counts. facts/writesonic.md still has the old names (Starter, Basic).
+
+## ubersuggest-alternatives
+- Ubersuggest plan prices ($16/$29, $27.17/$49, $54.75/$99) come from facts/ubersuggest.md. The live page didn't show them as text, and a 15% promo runs to Jan 5. Re-check before Jan 17.
+- Lifetime plan price not confirmed, so no amount is given.
+- SpyFu pricing page blocked today (403). Prices come from facts/spyfu.md.
+- KeySearch yearly price not seen, only "2 months free".
+
+## mangools-alternatives
+- Similarweb and SpyFu pricing pages blocked today (403). Prices come from the fact files.
+- Nightwatch prices are in euros.
+- Majestic: a yearly discount exists, amount not confirmed.
+- SEO tool "no full technical audit" line for Mangools: based on its tool list, worth a quick look.
+
+## frase-alternatives
+- AirOps Pro price isn't public, so the post says "See its pricing page".
+- Google's view on AI articles is stated from general knowledge of its public guidance. No link in the post.
+
+## clearscope-alternatives
+- MarketMuse/Siteimprove: no public price (pricing pages timed out or 404). Listed as custom pricing.
+- Rank Math AI: first-year price $5.99, renews at $6.99.
+- Clearscope Essentials cost sum: $129 / 20 drafts = $6.45, $129 / 4 = $32.25.
+
+## vagaro-vs-fresha
+- vagaro.com showed a bot check (403) today. Vagaro prices come from facts/vagaro.md and the stored vagaro-pricing.webp. Its add-on prices and card rates are left out because they're only in an older post.
+- "New accounts may see a lower price for six months" comes from the stored screenshot ($23.99/month). No amount is given in the post.
+- Fresha used to have a free plan. Its pricing page shows none now, only a 7-day trial.
+
+## housecall-pro-vs-servicetitan
+- Housecall Pro shows plan prices only after a quiz. Prices come from facts/housecall-pro.md. Several older posts list $59 (yearly) and $79 (monthly) for Basic, so the plan table may differ by trade or billing.
+- A Housecall Pro "50% off 3 months" banner was running. Left out.
+- ServiceTitan has no public prices, contract terms or trial. The post tells readers to ask.
+- "Set up in days" is Housecall Pro's own claim, so the post says "usually".
+
+## typeform-vs-tally
+- Tally's comparison page suggests a commission on free-plan payments, while its homepage says no extra fees. The post doesn't state either.
+- Typeform's video questions, video answers, AI follow-up questions, signature question and follow-up emails are Growth Flow and up in its plan table. typeform-vs-jotform mentions video and audio answers without naming the plan.
+- help.typeform.com blocks automated visits, so nothing comes from it.
+- Tally's AI info page tells AI assistants which strengths to mention. Ignored as page text.
+
+## calendly-vs-simplybook-me
+- SimplyBook.me's free plan shows 10 bookings a month on the live pricing page. facts/simplybook-me.md says 50, so posts built from it may need a fix. The 50 is for the 7-day trial.
+- SimplyBook.me says Calendly doesn't sign BAAs. Not confirmed on Calendly's own site, so the post tells readers to ask Calendly.
+- Calendly Standard and Teams prices without Notetaker come from facts/calendly.md. The screenshot shows the Notetaker prices ($18 and $24), and the post explains that.
+- "Top up with 100 more bookings for $4": the page doesn't say if that repeats monthly.
+
+## vagaro-vs-glossgenius
+- Vagaro was blocked again, same sources as above.
+- No client marketplace was seen on GlossGenius's pages. The post describes its booking site and doesn't say it has none.
+- "About 30 seconds" to book is GlossGenius's own claim.
+
+## jobber-vs-servicetitan
+- getjobber.com showed a bot check (403) today. Prices come from facts/jobber.md and the stored jobber-pricing.webp, which show one user. Team prices aren't stated.
+- Jobber's Receptionist price ($99/month) is only in older posts, so it's left out.
+- GPS, routing, job costing on Grow, and Xero come from facts already used in other published posts.
+- "Inventory: not its main focus" for Jobber is a judgment. Worth a look at its product pages when they open.
+
+## typeform-vs-google-forms
+- Google's product page has no "$0". It says to sign in with a Google Account. The post says free with a Google account.
+- Google Workspace promo prices changed between page loads, so the post uses the regular one-year prices.
+- The 500,000 response and 1 GB limits are described by Google as "starting in September 2026".
+- "Help me design" is a Gemini Beta feature and may change.

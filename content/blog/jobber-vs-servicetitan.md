@@ -34,7 +34,7 @@ Most people don't pick between Jobber and ServiceTitan on day one. They start sm
 
 If that's you, or if you're choosing your very first system, this guide should make the decision feel lighter. Jobber is field service software (an app for quoting, scheduling and billing jobs) used across more than 50 trades, from lawn care to painting. ServiceTitan is a larger platform built for trade contractors with several trucks, and it reaches into payroll, inventory and management reports.
 
-You'll find what each costs, how a normal day looks in both, and a few honest signs that point one way or the other. 🚚
+You'll find what each costs, how a normal day looks in both, and a few clear signs that point one way or the other. 🚚
 
 **Jobber is a field service app that helps solo pros and small crews quote, schedule and get paid from $29 a month, while ServiceTitan is a full business platform for larger contractors that adds advanced dispatching, inventory and payroll at a custom price.**
 

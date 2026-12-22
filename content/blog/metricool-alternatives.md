@@ -392,8 +392,8 @@ entries:
       **Pros**
 
       - No fee for adding teammates or clients
-      - Emailed reports on a schedule
-      - Client dashboards for approvals
+      - Emailed reports on a schedule from Premium
+      - Client dashboards on every plan
       - No limit on AI Assist credits
       - 14-day trial without a card
 

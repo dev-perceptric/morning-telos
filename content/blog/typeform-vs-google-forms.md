@@ -12,7 +12,7 @@ faqs:
   - q: "Can Google Forms take payments?"
     a: "It has no payment question of its own, so people usually put a payment link in the confirmation message or connect an add-on. Typeform can collect a card payment inside the form on any paid plan. If you sell tickets or take deposits often, having it in one step means fewer people wander off before they pay."
   - q: "How do I move a form from Google Forms to Typeform?"
-    a: "The simplest way is to rebuild it, and most small forms take under half an hour. Copy your questions across, then use the chance to cut any you never read the answers to. Keep your old Google Sheet, and connect the new form to a fresh sheet so your columns don't get mixed up."
+    a: "Rebuilding it is a safe way to go, and a small form usually takes under half an hour. You can give your questions to Typeform's AI to draft the new one, then cut any you never read the answers to. Keep your old Google Sheet, and connect the new form to a fresh sheet so your columns don't get mixed up."
   - q: "What are the limits on the free versions?"
     a: "Typeform's free plan stops at 10 responses a month across all your forms. Google Forms is far more generous. Since September 2026, a single form can hold up to 500,000 responses and 1 GB of storage, and it can have up to 300 questions and other items. Very few small businesses will ever reach that."
   - q: "What's the best way to handle form replies that need a personal answer?"
@@ -69,7 +69,7 @@ If you only read one part of this guide, make it this one. Find your form on the
 | Client feedback after a job | Either | Google for a quick score, Typeform for longer thoughts |
 | Job application with a resume | Typeform | Applicants don't need a Google account to upload |
 
-The pattern is simple enough to remember. When the people answering already know you, plain is fine. When they're still deciding about you, a bit of polish helps.
+The pattern is easy to remember. When the people answering already know you, plain is fine. When they're still deciding about you, a bit of polish helps.
 
 ## Where Google Forms Gets Stuck
 
@@ -113,7 +113,7 @@ If your business is already on Workspace, you've paid for a form builder. It mak
 
 Both companies can draft a form from a sentence like "Ask new clients about their kitchen remodel, budget and timeline."
 
-Typeform includes AI form building on every plan, even the free one. You can keep chatting with it to change the wording, and it can read answers back to you in plain language.
+Typeform includes AI form building on every plan, even the free one. You describe what you want, and it writes the questions for you to edit. Later, you can ask it for a report on the answers.
 
 Google's version, Help me create a form, comes with certain Workspace and Google AI plans. For now it works on a computer, makes a single-section form, and can't edit one you've already built. It's handy for a first draft, and you'll likely finish the rest by hand.
 
@@ -139,7 +139,7 @@ Morning Telos is built for that gap. [Archon](/ai-employees/ai-automation-builde
 
 ![Morning Telos Reports page showing new leads by week (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-What it doesn't do is make the form. It has no form builder and no web pages, and it won't text people. Plans start at $49/month, with 14 days free to see if it helps. If you get two inquiries a month, a sticky note on your monitor may honestly be enough.
+What it doesn't do is make the form. It has no form builder and no web pages, and it won't text people. Plans start at $49/month, with 14 days free to see if it helps. If you get two inquiries a month, a sticky note on your monitor may be enough.
 
 ## Which Should You Pick?
 

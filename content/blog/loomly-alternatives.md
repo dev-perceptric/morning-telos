@@ -221,7 +221,7 @@ entries:
       **Pricing**
 
       - Core: [$30/month billed yearly](https://www.sendible.com/pricing) or $35/month billed monthly, 1 workspace
-      - Plus: $99/month billed monthly, 3 workspaces with approvals
+      - Plus: $84/month billed yearly or $99/month billed monthly, 3 workspaces with approvals
       - Premium: $169/month billed yearly or $199/month billed monthly, 7 workspaces
       - Enterprise: $638/month billed yearly or $750/month billed monthly, 50 workspaces
     best_for: "Agencies whose headcount changes often and who'd rather pay by client than by person."

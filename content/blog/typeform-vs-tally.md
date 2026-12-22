@@ -1,6 +1,6 @@
 ---
 title: "Typeform vs Tally: Which Form Builder Is Best? (2027)"
-description: "Typeform vs Tally for 2027: see what each free plan really gives you, what 500 replies a month would cost, and how to move your forms over if you want to switch."
+description: "Typeform vs Tally for 2027: see what each free plan gives you, what 500 replies a month would cost, and how to move your forms over if you want to switch."
 category: comparisons
 date: 2027-01-01
 image: /img/blog/typeform-vs-tally.webp
@@ -47,7 +47,7 @@ Below, you'll see what each one gives you for free, what growing costs, and when
 | First paid plan | [$28/month billed yearly](https://www.typeform.com/pricing) for 100 responses | [$24/month billed yearly](https://tally.so/pricing) with no response count |
 | Remove branding | Plus, $56/month billed yearly | Pro, $24/month billed yearly |
 | Team seats | 1 to 5, depending on the plan | Unlimited on Pro |
-| Payments | On paid plans | Free, through Stripe |
+| Payments | On paid plans | On every plan, through Stripe |
 | Look and feel | One question at a time | A clean page, or several pages |
 | Data location | US or EU choice on Enterprise | Hosted in the EU |
 
@@ -61,7 +61,7 @@ Free plans are where these two part ways the most, so let's put a real form on e
 
 Say you run a small photo studio and add an inquiry form to your website. On Typeform, the first 10 people each month get through. That count covers every form you own, and your own test entries use it up too. Once you reach the limit, your forms go private until the next month or until you upgrade. For a studio, that could mean a bride finds a closed form on a Sunday night.
 
-On Tally, the same form can keep collecting. Conditional logic (showing a question only when it applies), Stripe payments, signatures and file uploads up to 10 MB each are free as well. Signatures are a good example of the gap, because Typeform saves that question type for Growth Flow, its $266/month plan. Tally also gives you free links to Google Sheets, Notion, Airtable, Zapier and Make.
+On Tally, the same form can keep collecting. Conditional logic (showing a question only when it applies), Stripe payments, signatures and file uploads up to 10 MB each come with the free plan as well. Signatures are a good example of the gap, because Typeform saves that question type for Growth Flow, its $266/month plan. Tally also gives you free links to Google Sheets, Notion, Airtable, Zapier and Make.
 
 Typeform's free plan has its strengths, and it's fair to say so. You can build as many forms as you like with logic and AI, so it's a good way to test the style before you spend anything.
 
@@ -107,7 +107,7 @@ Typeform has you work question by question, which makes it easy to picture the c
 
 Both tools also connect to Claude and ChatGPT, so you can ask your AI chat to make a form for you.
 
-A few honest limits: Tally has no mobile app, and two people can't edit the same form at the same moment. Typeform's lower plans include few seats, so a team of four would need Business.
+A few limits to know about: Tally has no mobile app, and two people can't edit the same form at the same moment. Typeform's lower plans include few seats, so a team of four would need Business.
 
 **My pick for building:** Tally if you think in documents, Typeform if you think in slides.
 
