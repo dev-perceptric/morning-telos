@@ -428,7 +428,7 @@ entries:
       - Myna covers the front desk at any hour
       - Review requests and management
       - Listings and AI search tools
-      - Social publishing on Dominate
+      - Social publishing across locations
 
       **Cons**
 
@@ -438,9 +438,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing, request a quote](https://birdeye.com/pricing/), per location
-      - Growth: Custom pricing, per location
-      - Dominate: Custom pricing, per location, adds social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Landscaping brands with several branches that want reviews, listings and website chat by location."
 
   - name: "Zendesk"

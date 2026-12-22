@@ -435,9 +435,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Price on request](https://birdeye.com/pricing/), per location per month
-      - Growth: Price on request, per location per month
-      - Dominate: Price on request, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing brands with several offices that want reviews, listings and messaging run by AI coworkers."
 
   - name: "Smith.ai"

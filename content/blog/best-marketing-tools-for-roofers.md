@@ -362,7 +362,7 @@ entries:
       - Website chatbot and messaging
       - AI coworkers for marketing and the front desk
       - Referral and survey add-ons
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
 
       **Cons**
 
@@ -372,9 +372,9 @@ entries:
 
       **Pricing**
 
-      - Starter: Reviews, listings, messaging and chatbot, [see pricing](https://birdeye.com/pricing/)
-      - Growth: Custom pricing per location
-      - Dominate: Adds social, custom pricing per location
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing companies with several offices that want reviews, listings and chat priced per location."
 
   - name: "NiceJob"

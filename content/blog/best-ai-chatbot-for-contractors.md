@@ -403,9 +403,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/), per location each month
-      - Growth: Custom pricing, per location each month
-      - Dominate: Custom pricing, adds social posting
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Contractors with several offices who want a chatbot, reviews and listings managed per location."
 
   - name: "Fin"

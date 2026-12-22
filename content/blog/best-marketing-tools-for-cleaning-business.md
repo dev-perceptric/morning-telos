@@ -201,7 +201,7 @@ entries:
     best_for_short: "Cleaning brands in many cities"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform built mainly for brands with many locations. It handles review requests, business listings, messaging and a website chatbot from one place, and the Dominate plan adds social publishing across locations. AI coworkers named Jay, Myna and Robin take on marketing, front desk and customer experience jobs. Pricing is per location, through a quote. It suits cleaning franchises and companies with offices in several cities that want every branch to look the same online.
+      [Birdeye](https://birdeye.com/) is a reputation platform built mainly for brands with many locations. It handles review requests, business listings, messaging and a website chatbot from one place, and it handles social publishing across locations too. AI coworkers named Jay, Myna and Robin take on marketing, front desk and customer experience jobs. Pricing is per location, through a quote. It suits cleaning franchises and companies with offices in several cities that want every branch to look the same online.
 
       **Pros**
 
@@ -209,7 +209,7 @@ entries:
       - Listings kept current across locations
       - AI coworkers for marketing and front desk
       - Website chatbot and messaging included
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
 
       **Cons**
 
@@ -219,9 +219,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/) per location each month
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Cleaning franchises and multi-city companies that need reviews and listings managed for every location."
 
   - name: "Podium"

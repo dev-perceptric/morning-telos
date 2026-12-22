@@ -109,14 +109,14 @@ entries:
     best_for_short: "Roofers in several markets"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation management platform built for brands that run many locations. Review generation and management come on every plan, along with listings and messaging. Its AI coworkers take on different jobs: Jay runs marketing, Myna answers as a 24/7 front desk and Robin handles customer experience. The Dominate plan adds social publishing across locations. It suits roofing companies with offices in several markets that want one place for reviews.
+      [Birdeye](https://birdeye.com/) is a reputation management platform built for brands that run many locations. Review generation and management come on every plan, along with listings and messaging. Its AI coworkers take on different jobs: Jay runs marketing, Myna answers as a 24/7 front desk and Robin handles customer experience. It also covers social publishing across locations. It suits roofing companies with offices in several markets that want one place for reviews.
 
       **Pros**
 
       - Review generation on every plan
       - Listings and AI search optimization
       - Jay, Myna and Robin AI coworkers
-      - Social publishing on Dominate
+      - Social publishing across locations
       - Add-ons for referrals and surveys
 
       **Cons**
@@ -127,9 +127,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing per location](https://birdeye.com/pricing/)
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, with social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing companies with offices in several markets that want reviews and listings managed per location."
 
   - name: "Broadly"

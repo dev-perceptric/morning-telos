@@ -189,9 +189,9 @@ entries:
 
       **Pricing**
 
-      - Starter: Reviews, listings, messaging and chatbot, [see pricing](https://birdeye.com/pricing/)
-      - Growth: Custom pricing per location, contact sales
-      - Dominate: Adds social publishing, custom pricing per location
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Plumbing brands with several locations that want chat, reviews and listings in one dashboard."
 
   - name: "Text by LiveChat"

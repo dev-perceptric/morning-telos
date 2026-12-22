@@ -202,7 +202,7 @@ entries:
     best_for_short: "Multi-branch contractors"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform with a website chatbot and messaging, made mainly for brands with many locations. AI coworkers take on set jobs. Myna acts as a 24/7 front desk, Jay runs marketing tasks like review requests and listings updates, and Robin handles customer experience. The Dominate plan adds social publishing. It suits electrical franchises and multi-branch contractors that want chat, reviews and listings priced per location.
+      [Birdeye](https://birdeye.com/) is a reputation platform with a website chatbot and messaging, made mainly for brands with many locations. AI coworkers take on set jobs. Myna acts as a 24/7 front desk, Jay runs marketing tasks like review requests and listings updates, and Robin handles customer experience. It covers social publishing too. It suits electrical franchises and multi-branch contractors that want chat, reviews and listings priced per location.
 
       **Pros**
 
@@ -210,7 +210,7 @@ entries:
       - Myna works as a 24/7 front desk
       - Reviews and listings managed together
       - AI search optimization for each location
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
 
       **Cons**
 
@@ -220,9 +220,9 @@ entries:
 
       **Pricing**
 
-      - Starter: Reviews, listings, messaging and chatbot, [see pricing](https://birdeye.com/pricing/)
-      - Growth: Same core tools, custom pricing per location
-      - Dominate: Adds social, custom pricing per location
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Electrical franchises and contractors with several branches that want chat and reviews priced per location."
 
   - name: "Botpress"

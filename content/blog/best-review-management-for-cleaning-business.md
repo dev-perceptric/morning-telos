@@ -48,7 +48,7 @@ entries:
     best_for_short: "Cleaning franchises"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is one of the most widely used reputation platforms, and it's built for brands that run many locations. For a cleaning franchise or a company with crews in several metro areas, it gathers review requests, listings and customer messages under one login. AI coworkers take set jobs: Jay handles marketing, Myna works as a 24/7 front desk and Robin looks after customer experience. Social publishing joins on the Dominate plan, and every plan is priced per location.
+      [Birdeye](https://birdeye.com/) is one of the most widely used reputation platforms, and it's built for brands that run many locations. For a cleaning franchise or a company with crews in several metro areas, it gathers review requests, listings and customer messages under one login. AI coworkers take set jobs: Jay handles marketing, Myna works as a 24/7 front desk and Robin looks after customer experience. It handles social publishing too, and every plan is priced per location.
 
       **Pros**
 
@@ -66,9 +66,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/) per location each month
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Multi-city cleaning companies and franchises that need every location's reviews and listings handled one way."
 
   - name: "Podium"

@@ -326,7 +326,7 @@ entries:
     best_for_short: "Multi-branch landscapers"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform with AI coworkers, priced per location and built mainly for brands with many locations. Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Review tools, listings, messaging and a website chatbot come with every plan, and Dominate adds social publishing. It suits landscaping companies with several branches that want reviews and listings managed from one screen.
+      [Birdeye](https://birdeye.com/) is a reputation platform with AI coworkers, priced per location and built mainly for brands with many locations. Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Review tools, listings, messaging and a website chatbot sit in one platform, and it handles social publishing too. It suits landscaping companies with several branches that want reviews and listings managed from one screen.
 
       **Pros**
 
@@ -334,7 +334,7 @@ entries:
       - Asks for reviews and helps answer them
       - Listings and AI search tools
       - Website chatbot on every plan
-      - Social publishing on Dominate
+      - Social publishing across locations
 
       **Cons**
 
@@ -344,9 +344,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Get a quote](https://birdeye.com/pricing/), priced per location each month
-      - Growth: Get a quote, per location
-      - Dominate: Get a quote, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Landscaping companies with several branches that want AI help with reviews, listings and messages."
 
   - name: "Smith.ai"

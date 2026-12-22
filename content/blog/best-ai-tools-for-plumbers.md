@@ -251,9 +251,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [See pricing](https://birdeye.com/pricing/), priced per location
-      - Growth: Quote on request, priced per location
-      - Dominate: Quote on request, adds social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Plumbing brands with several locations that want reviews and listings managed in one place."
 
   - name: "NiceJob"

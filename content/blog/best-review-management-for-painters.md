@@ -66,9 +66,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/), per location each month
-      - Growth: Custom pricing, per location each month
-      - Dominate: Custom pricing, adds social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Painting companies with several branches or franchise territories that want reviews and listings managed together."
 
   - name: "Podium"

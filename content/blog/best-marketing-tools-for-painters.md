@@ -170,7 +170,7 @@ entries:
     best_for_short: "Multi-branch painting firms"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform made mainly for multi-location brands, so it fits a painting franchise or a company with branches in several cities. You manage review requests, listings, messages and a website chatbot from one login, and the top plan, Dominate, brings social publishing to every branch. AI coworkers split the work, with Jay on marketing, Myna at the front desk and Robin on customer experience. You get a price per location after you ask for a quote.
+      [Birdeye](https://birdeye.com/) is a reputation platform made mainly for multi-location brands, so it fits a painting franchise or a company with branches in several cities. You manage review requests, listings, messages and a website chatbot from one login, and it brings social publishing to every branch. AI coworkers split the work, with Jay on marketing, Myna at the front desk and Robin on customer experience. You get a price per location after you ask for a quote.
 
       **Pros**
 
@@ -178,7 +178,7 @@ entries:
       - Listings kept current, with AI search optimization
       - A chatbot for your website plus messaging
       - Jay, Myna and Robin take on set AI jobs
-      - Dominate posts to social for every branch
+      - Posts to social for every branch
 
       **Cons**
 
@@ -188,9 +188,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/) per location each month
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Painting franchises and multi-branch companies that want reviews and listings run the same way in every city."
 
   - name: "Hootsuite"

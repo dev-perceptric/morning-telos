@@ -293,14 +293,14 @@ entries:
     best_for_short: "HVAC brands with branches"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a widely used reputation platform that helps brands with many locations manage reviews and listings. Its AI coworkers split the work: Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Search AI helps you show up in AI answers, and the Dominate plan adds social publishing across locations. Pricing is set per location. It suits HVAC companies with several branches that want every location managed the same way.
+      [Birdeye](https://birdeye.com/) is a widely used reputation platform that helps brands with many locations manage reviews and listings. Its AI coworkers split the work: Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Search AI helps you show up in AI answers, and it handles social publishing across locations too. Pricing is set per location. It suits HVAC companies with several branches that want every location managed the same way.
 
       **Pros**
 
       - AI coworkers for marketing and customer care
       - Search AI for visibility in AI answers
       - Review requests and listings in one place
-      - Social publishing on Dominate
+      - Social publishing across locations
       - Website chatbot included
 
       **Cons**
@@ -311,9 +311,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [See pricing](https://birdeye.com/pricing/), per location
-      - Growth: Quote by request, per location
-      - Dominate: Quote by request, adds social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "HVAC companies with several branches that want reviews and listings run the same way everywhere."
 
   - name: "CallRail"

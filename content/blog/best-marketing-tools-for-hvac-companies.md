@@ -294,14 +294,14 @@ entries:
     best_for_short: "Multi-location HVAC brands"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a review and listings platform with AI coworkers, made mainly for brands with many locations. It asks customers for reviews, keeps your listings correct and helps you show up in AI search. Jay, its AI marketing coworker, handles jobs like review requests and listings updates, while Myna covers the front desk. The Dominate plan adds social publishing across locations. It suits HVAC companies with several branches that want reviews and listings priced per location.
+      [Birdeye](https://birdeye.com/) is a review and listings platform with AI coworkers, made mainly for brands with many locations. It asks customers for reviews, keeps your listings correct and helps you show up in AI search. Jay, its AI marketing coworker, handles jobs like review requests and listings updates, while Myna covers the front desk. It also covers social publishing across locations. It suits HVAC companies with several branches that want reviews and listings priced per location.
 
       **Pros**
 
       - Review requests and replies in one place
       - Listings and AI search optimization
       - Jay runs marketing tasks for you
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
       - Add-ons for referrals, surveys and mass texting
 
       **Cons**
@@ -312,9 +312,9 @@ entries:
 
       **Pricing**
 
-      - Starter: Reviews, listings, messaging and chatbot, [see pricing](https://birdeye.com/pricing/)
-      - Growth: Same core tools, custom pricing per location
-      - Dominate: Adds social publishing, custom pricing per location
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "HVAC companies with several branches that want reviews, listings and social posts managed per location."
 
   - name: "Podium"

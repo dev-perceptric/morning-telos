@@ -148,7 +148,7 @@ sources:
 ---
 > **Short answer:** A good landscaping review reply names something from that yard, thanks the crew, and takes any problem to a phone call. For a happy customer: "Thank you, [Name]! That patio was a fun one, especially working around the old maple. We hope it's full of friends all summer."
 
-Landscaping reviews are different from most trades, because the work keeps changing after you leave. A hedge fills out, a new shrub struggles through July, a lawn thins in the shade. So a customer may love the job in May and have a question by August, and your reply is where the next customer sees how you handle both.
+Landscaping reviews work a little differently from reviews in other trades, because the job keeps changing after you leave. A hedge fills out, a new shrub struggles through July, a lawn thins in the shade. So a customer may love the job in May and have a question by August, and your reply is where the next customer sees how you handle both.
 
 Below are 33 replies you can copy, for owners and office managers at landscaping, lawn care and design companies. They cover patios and plantings, weekly mowing, seasonal cleanups, named crew members, mixed reviews and the tough ones, like dead plants or a gate left open.
 

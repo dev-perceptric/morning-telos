@@ -483,7 +483,7 @@ entries:
     best_for_short: "Multi-location brands"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a dedicated reputation platform designed for brands with many locations. It asks customers for reviews, manages your replies and keeps your listings correct across the web. Messaging and a website chatbot catch new leads, and the Dominate plan adds social publishing across locations. Its AI coworkers, Jay for marketing, Myna for the front desk and Robin for customer experience, take on daily jobs. It suits dental groups, auto shops and other multi-location brands.
+      [Birdeye](https://birdeye.com/) is a dedicated reputation platform designed for brands with many locations. It asks customers for reviews, manages your replies and keeps your listings correct across the web. Messaging and a website chatbot catch new leads, and it handles social publishing across locations too. Its AI coworkers, Jay for marketing, Myna for the front desk and Robin for customer experience, take on daily jobs. It suits dental groups, auto shops and other multi-location brands.
 
       **Pros**
 
@@ -501,9 +501,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/) per location, with reviews and listings
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Brands with many locations that want reviews, listings and messaging managed in one place."
 faqs:
   - q: "What is an all-in-one marketing platform?"
