@@ -73,7 +73,7 @@ templates:
         Offer title: [Service] for [Price], weekdays only
         Dates: [Start date] to [End date]
 
-        Our weekdays are open this month, so book any Monday to Thursday slot and pay [Price] instead of [Usual price]. Same team, same work, quieter schedule.
+        Our weekdays are open this month, so book any Monday to Thursday slot and pay [Price] instead of [Usual price]. You'll get the same team, and usually a shorter wait.
 
         Terms: Monday to Thursday appointments finished by [End date].
     - title: "Two services in one visit"
@@ -199,7 +199,7 @@ templates:
       text: |
         "[Exact line from a review]"
 
-        Thank you, [First name]. It was a good day for [Staff name], who did the work. If you've been putting off your own [Service], we'd love to help.
+        Thank you, [First name]. We read this one out to [Staff name], who did the work. If you've been putting off your own [Service], we'd love to help.
 
         Button: Book
     - title: "Meet who shows up"
@@ -268,7 +268,7 @@ faqs:
 
 Someone searching "furnace repair near me" is already looking for help. If your profile shows a post from this week with open times, you've answered them before they've even clicked. A post from two summers ago leaves them guessing.
 
-These 29 templates are written for that moment. They're short, they name the place you serve, and each one tells you which button to pick. You'll find updates, offers, events, service posts, answers, proof of recent work and a set for five common trades.
+These 29 templates are written for that moment. They're short and local, and each one tells you which button to pick. You'll find updates, offers, events, service posts, answers, proof of recent work and a set for five common trades.
 
 You can fill one in during a coffee break. The only thing it needs from you is a real detail and, if you have one, a photo you took yourself.
 

@@ -34,7 +34,7 @@ templates:
     - title: "One job from start to finish (25 seconds)"
       text: |
         HOOK (say it over the "before" shot): "This took us [time]. Watch."
-        SHOW: 5 clips, about 4 seconds each: arriving, the problem, halfway, the fiddly bit, done.
+        SHOW: 5 clips, about 4 seconds each: arriving, the problem, halfway, the tricky part, done.
         SAY: "The customer called because [problem]. We found [cause]. So first we [step], then we [step]. And here it is."
         END: "If yours looks like that first clip, you know where we are."
     - title: "Look what we found (20 seconds)"
@@ -158,7 +158,7 @@ templates:
         SET UP: Reply to a comment that asks about your area.
         HOOK: "Do we come to [Town]? Let me show you the map."
         SHOW: Your phone's map or a wall map. Draw a circle with your finger.
-        SAY: "If you're inside this, yes. We're in [Town] on [days]. If you're just outside, message me, because we can often group a few visits together."
+        SAY: "If you're inside this, yes. We're in [Town] on [days]. If you're a little outside, message me, because we can often group a few visits together."
         END: "Drop your town below."
     - title: "How much for mine?"
       text: |
@@ -190,15 +190,15 @@ templates:
       text: |
         HOOK: "If you [very specific habit], I made this for you."
         SHOW: The habit first, then the product solving it.
-        SAY: "I kept [annoying thing that happened to you]. Nothing in the shops fixed it. So this has [feature], which means you can [result]."
-        END: "Send it to the friend you just thought of."
+        SAY: "I kept [annoying thing that happened to you]. Nothing I could buy fixed it. So this has [feature], which means you can [result]."
+        END: "Send it to whoever came to mind."
   trades:
     - title: "Plumber: what not to flush"
       text: |
         HOOK: "The packet says flushable. My drain camera says otherwise."
         SHOW: Camera footage, or a clean diagram if the real thing is too much.
-        SAY: "This is what we pulled out of a line in [City] on [day]. Wipes don't break up like paper. They catch on roots and joints and build a wall. A bin by the toilet costs a few dollars."
-        END: "Clear-out like this is about [price range]. The bin is cheaper."
+        SAY: "This is what we pulled out of a line in [City] on [day]. Wipes don't break up like paper. They catch on roots and joints and build a wall. A trash can by the toilet costs a few dollars."
+        END: "Clearing a line like this runs about [price range]. The trash can is cheaper."
     - title: "Dental hygienist: brush check"
       text: |
         HOOK: "Show me your toothbrush and I'll tell you how you brush."
@@ -214,7 +214,7 @@ templates:
     - title: "Real estate agent: one-minute street tour"
       text: |
         HOOK: "You can't see this in the listing photos."
-        SHOW: Walk the street, not the house. The coffee shop, the hill, the train line.
+        SHOW: Walk the street and skip the house. Get the coffee shop, the hill and the train line.
         SAY: "It's a [number]-minute walk to [place]. Traffic on this corner gets busy around [time]. Parking is [honest answer]. I'd want to know that before I drove across town."
         END: "Which street should I walk next?"
     - title: "Personal trainer: fix one movement"
@@ -239,7 +239,7 @@ faqs:
 
 You already have plenty to film. The hard bit is standing in front of the phone and not knowing what your first sentence is.
 
-That's what these 31 scripts are for. Each one gives you the opening line, the shots, the words and the text to put on screen, with blanks for your own details. They're written for people with a trade, a shop or a practice to run, so nearly all of them can be filmed at work in one or two takes.
+These 31 scripts take care of that. Each one gives you the opening line, the shots, the words and the text to put on screen, with blanks for your own details. They're written for people with a trade, a shop or a practice to run, so nearly all of them can be filmed at work in one or two takes.
 
 If you're new to video, begin with a script that doesn't need your face, like "The satisfying close-up." Talking to the camera gets easier after you've posted a few.
 
@@ -339,7 +339,7 @@ If you use realistic AI-made footage or voices, that [needs a label too](https:/
 
 ## Getting From Script to Schedule
 
-Once you have four or five clips saved, it helps to line them up so you aren't uploading from the parking lot at lunch. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=tiktok-script-templates), from the team behind Morning Telos, schedules TikTok videos on the same calendar as your other networks and gathers the comments in one inbox. That second part is useful here, because the comments are where your next scripts come from. It starts at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=tiktok-script-templates) after a 14-day trial.
+Once you have four or five clips saved, it helps to line them up so you aren't uploading from the parking lot at lunch. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=tiktok-script-templates), from the team behind Morning Telos, schedules TikTok videos on the same calendar as your other networks, so a clip you filmed on Monday can go out on Thursday evening while you're having dinner. You'll still want to open TikTok to answer comments, since that's where your next scripts come from. It starts at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=tiktok-script-templates) after a 14-day trial.
 
 ![Capybaroar homepage showing a social calendar for 14 networks](/img/blog/shots/capybaroar.webp)
 
