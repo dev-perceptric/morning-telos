@@ -98,7 +98,7 @@ The writing that Morning Telos does is closer to the counter than to the blog. W
 
 There's a part of search marketing that rarely gets talked about. Being recommended by ChatGPT only helps if the person hears back from you.
 
-Think about the last few people who found you online. How long did they wait for an answer? If it was a day or more, faster replies will probably bring in more work this month than a better spot in AI answers. They're also cheaper to fix, since those people have already found you.
+Think about the last few people who found you online. How long did they wait for an answer? If it was a day or more, faster replies will probably bring in more work this month than a better spot in AI answers. It's a cheaper problem to fix too, since those people have already found you.
 
 If your replies are quick and the inbox is still quiet, that's a different story. You need more people to discover you, and money spent on visibility makes sense.
 

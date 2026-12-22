@@ -1105,3 +1105,28 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Publer totals for 3, 5, 10 and 20 accounts use the per-account rates in the plans page's own code ($4 Professional and $7 Business from 3 accounts, every 10th free). That gives $36 and $63 for 10 accounts. publer-alternatives.md says $40 and $70, which looks like the crossed-out price before the free account. One of the two posts may need a fix.
 - Extra member prices ($2 Professional, $3 Business) come from the same code and Publer's blog.
 - Daily post caps (20 Instagram, 10 Google on Professional) were read from the plans page.
+
+## morning-telos-vs-keap
+- Keap's live pricing (Dec 22, 2026) starts at $299/month for 2 users and 1,500 contacts. facts/keap.md and older posts (keap-pricing, keap-review, gohighlevel-vs-keap, salesforce-alternatives) say $320. The post uses $299, shown in the new shot keap-plans.webp.
+- The setup package shows $1,500 struck through and $500 as the current price. It may be a promotion, so check it again before Jan 21. If it changes, update the short answer, glance table, cost table and the "Which is cheaper" FAQ.
+- $335 for 2,500 contacts comes from adding the +$36 contact step in the page's own price data. Confirm with the live slider.
+- Unclear whether Archon can connect to Keap. The post tells readers to ask during the trial.
+
+## morning-telos-vs-vendasta
+- Prices of extra AI Credit packs aren't public, so the post doesn't give one.
+- The AI Data Analyst, Support Agent and Inside Salesperson are treated as templates that need Professional or higher, based on the existing Vendasta review post.
+- AI Credits start applying on Jan 1, 2027. Check the monthly amounts again after that date.
+
+## morning-telos-vs-jasper
+- The card requirement for the 7-day trial comes from the fact file. The pricing page doesn't state it either way.
+- The browser extension working in Gmail and Google Docs comes from the existing Jasper review post.
+
+## morning-telos-vs-copy-ai
+- Enterprise prices and credit amounts for new customers aren't clear from public pages, so the post says "custom".
+- The price of adding seats to the Chat plan is unknown and isn't mentioned.
+- The changelog's newest entry was June 16, 2025 when checked on Dec 22, 2026. Look again before Feb 3.
+
+## morning-telos-vs-writesonic
+- Writesonic's plans are now Essentials, Pro and Scale ($79, $199 and $399 billed yearly). facts/writesonic.md, writesonic-pricing, writesonic-review and jasper-vs-writesonic may use older plan names or limits, so they need a refresh.
+- The new plans give no monthly article count. Search results disagreed on it, so the post suggests asking support.
+- writesonic-pricing.webp shows the old plan names. Use the new writesonic-plans.webp.
