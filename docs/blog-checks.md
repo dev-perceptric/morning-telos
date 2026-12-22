@@ -285,3 +285,23 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## sintra-ai-vs-manus
 - How many credits a typical Manus task uses isn't published, so the post suggests testing on the free plan.
 - Morning Telos plans include monthly AI credits (web/src/lib/plans.ts: 2,400 on Starter, 10,000 on Pro, top-ups from $10). docs/blog-guide.md and many older posts don't mention this, and some call the price "flat".
+
+## best-social-media-tools-for-cleaning-business
+- Nextdoor's own pages differ on whether local deals are free. The post only calls the Business Page free.
+
+## best-social-media-tools-for-pest-control
+- State rules on pest control advertising vary and weren't checked state by state. The post tells readers to ask their state agency.
+
+## best-social-media-tools-for-painters
+- Nothing open.
+
+## best-social-media-tools-for-contractors
+- SocialPilot sells review management as a separate plan, so the post doesn't list reviews as part of its social plans. The shared fact file (socialpilot.md) says "review management built in", which other posts may repeat.
+- License number rules were only checked for California (CSLB).
+
+## best-social-media-tools-for-handyman
+- The $1,000 rule was only checked for California (CSLB press release on AB 2622).
+
+## best-social-media-tools-for-pool-service
+- Part 107 wording comes from the FAA's Part 107 summary page. The post says business flights "generally" fall under it.
+- TikTok's music rule comes from its business help page, which sometimes blocks automated reading. Recheck the link before it goes live.

@@ -62,7 +62,7 @@ entries:
 
       - Smart Reputation costs extra on every plan
       - Changing your whole system takes planning
-      - Prices only come after a demo
+      - You'll sit through a demo to see a price
 
       **Pricing**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Local and long-distance movers"
     price_short: "$289/month"
     body: |
-      [MoveBoard by Elromco](https://elromco.com/) includes reviews in the same plan that runs your moves. When the last box is in, the foreman opens the crew app and shows a QR code that leads to your Google page. New reviews attach to the right job, and AI can leave them alone, draft an answer for you to approve or post one for the star ratings you choose. A low rating always waits for a person, which is a sensible setting for a trade where one scratched table can sour a good day.
+      [MoveBoard by Elromco](https://elromco.com/) includes reviews in the same plan that runs your moves. When the last box is in, the foreman opens the crew app and shows a QR code that leads to your Google page. New reviews attach to the right job, and AI can leave them alone, draft an answer for you to approve or post one for the star ratings you choose. A low rating always waits for a person, which is sensible when one scratched table can sour a good day.
 
       **Pros**
 
@@ -138,7 +138,7 @@ entries:
     best_for_short: "Movers who grow by referral"
     price_short: "$95/month"
     body: |
-      People who've just moved know other people who are about to. [NiceJob](https://get.nicejob.com/) works with that by asking for the review first and, on its Pro plan, asking happy customers for a referral next. Requests go by text and email with follow-ups included. A page of your reviews is built for you, and good ones can be shared to Facebook. Check that your moving software can pass finished moves to it, since that link is what makes it run without you.
+      People who recently moved often know other people who are about to. [NiceJob](https://get.nicejob.com/) works with that by asking for the review first and, on its Pro plan, asking happy customers for a referral next. Requests go by text and email with follow-ups included. A page of your reviews is built for you, and good ones can be shared to Facebook. Check that your moving software can pass finished moves to it, since that link is what makes it run without you.
 
       **Pros**
 
@@ -289,7 +289,7 @@ entries:
     best_for_short: "Movers reviewed everywhere"
     price_short: "Custom"
     body: |
-      Movers collect reviews in more places than most trades, because people check Google, Yelp, Facebook and complaint sites before they trust anyone with their belongings. [ReviewTrackers](https://www.reviewtrackers.com/) brings more than 100 sites into one screen and alerts you to new ones. Everyone in the office can have a login on the Starter plan. The Essential plan sorts comments by topic, which helps you see whether people complain most about timing, damage or the final bill.
+      People check Google, Yelp, Facebook and complaint sites before they trust anyone with their belongings, so a mover's reviews can end up scattered. [ReviewTrackers](https://www.reviewtrackers.com/) brings more than 100 sites into one screen and alerts you to new ones. Everyone in the office can have a login on the Starter plan. The Essential plan sorts comments by topic, which helps you see whether people complain most about timing, damage or the final bill.
 
       **Pros**
 
@@ -420,13 +420,13 @@ entries:
       - QR code and link for reviews
       - Public replies from the owner
       - Room for truck and crew photos
-      - Free
+      - Costs nothing to run
 
       **Cons**
 
       - You do all the asking by hand
       - Doesn't connect a review to a move
-      - Covers Google reviews and nothing else
+      - Leaves out Yelp, Facebook and other sites
 
       **Pricing**
 

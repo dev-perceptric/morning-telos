@@ -8,7 +8,7 @@ image_alt: "Statue of Cleo beside screenshots of Typeform and Tally"
 team: [cleo, midas]
 faqs:
   - q: "Is Tally as good as Typeform?"
-    a: "For contact forms, signups, orders and simple surveys, Tally does the job very well and costs little or nothing. Typeform still leads on presentation. It guides people through one question at a time, supports video questions and answers, and can send follow-up texts and emails on its Growth Flow plan. Your visitors may notice the difference on a quiz or a high-value lead form."
+    a: "For contact forms, signups, orders and simple surveys, Tally does the job very well and costs little or nothing. Typeform still leads on presentation. It guides people through one question at a time, and its Growth Flow plan adds video questions, video answers and follow-up texts. Your visitors may notice the difference on a quiz or a high-value lead form."
   - q: "Why is Tally so much cheaper than Typeform?"
     a: "The two companies charge for different things. Typeform's plans are built around how many responses you collect each month. Tally gives away the collecting part and charges for extras such as removing its branding, custom domains and drop-off reports. So the more replies you get, the wider the price gap grows, and a form with 1,000 replies can still cost $0 on Tally."
   - q: "Can I move my Typeform forms to Tally?"
@@ -61,7 +61,7 @@ Free plans are where these two part ways the most, so let's put a real form on e
 
 Say you run a small photo studio and add an inquiry form to your website. On Typeform, the first 10 people each month get through. That count covers every form you own, and your own test entries use it up too. Once you reach the limit, your forms go private until the next month or until you upgrade. For a studio, that could mean a bride finds a closed form on a Sunday night.
 
-On Tally, the same form can keep collecting. Conditional logic (showing a question only when it applies), Stripe payments, signatures and file uploads up to 10 MB each are free as well. So are links to Google Sheets, Notion, Airtable, Zapier and Make.
+On Tally, the same form can keep collecting. Conditional logic (showing a question only when it applies), Stripe payments, signatures and file uploads up to 10 MB each are free as well. Signatures are a good example of the gap, because Typeform saves that question type for Growth Flow, its $266/month plan. Tally also gives you free links to Google Sheets, Notion, Airtable, Zapier and Make.
 
 Typeform's free plan has its strengths, and it's fair to say so. You can build as many forms as you like with logic and AI, so it's a good way to test the style before you spend anything.
 
@@ -91,7 +91,7 @@ There's one more plan on each side to know about. Tally's Business plan is $74/m
 
 Price isn't everything, because a form only works if people finish it.
 
-Typeform shows a single question, waits for the answer, then slides to the next. It can ask a follow-up based on what someone typed, and you can record yourself asking a question on video. For a skincare quiz or a "tell us about your kitchen" form, that personal feel suits the moment, and people tend to give fuller answers when they feel listened to.
+Typeform shows a single question, waits for the answer, then slides to the next. On Growth Flow it goes further: the AI can ask a follow-up about what someone typed, and you can record yourself asking a question on video. For a skincare quiz or a "tell us about your kitchen" form, that personal feel suits the moment, and people tend to give fuller answers when they feel listened to.
 
 Tally looks more like a tidy web page. You can break it into steps, set fonts and colors, add a cover image, and have the AI match your brand from your website. If you want full control over the design, custom CSS comes with Pro.
 
@@ -101,9 +101,9 @@ Think about who's on the other end. A repeat customer reordering supplies will l
 
 ## How It Feels to Build One
 
-Tally may surprise you here. You type a line, press the slash key for a new block, and keep going, much like writing in Notion. You can start without even making an account, and you can paste in a PDF, a photo or a spreadsheet and let it turn that into a form.
+Tally may surprise you here. You type a line, press the slash key for a new block, and keep going, much like writing in Notion. You can start without even making an account, and if your questions already live in a PDF, an image or a CSV file, Tally can import them.
 
-Typeform uses a more traditional editor, with a list of questions on one side and the live design in the middle. That can be easier if you like to see each screen as your visitor will. Its AI writes the questions from a short description.
+Typeform has you work question by question, which makes it easy to picture the conversation a visitor will have. If you're starting from nothing, its AI can write the first set of questions from a short description.
 
 Both tools also connect to Claude and ChatGPT, so you can ask your AI chat to make a form for you.
 

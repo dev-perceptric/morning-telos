@@ -90,7 +90,7 @@ entries:
 
       **Cons**
 
-      - No free plan with AI after the trial
+      - AI drafting stops after the trial unless you pick a plan
       - Won't book visits or email your customers
       - Your Google listing needs its own posts
 
@@ -473,7 +473,7 @@ Most schedulers can't post to groups, so plan on doing this part by hand from yo
 
 This one is easy to miss, and it can be costly. Many states limit what a handyman can do without a contractor's license, and those limits can cover your posts as well as your work.
 
-California is a clear example. Since January 2025, an unlicensed person can take on jobs [up to $1,000, counting labor and materials](https://www.cslb.ca.gov/Resources/PressReleases/2024/AB2622.FINAL.pdf), as long as no permit is needed and no workers are hired. Any ad for that work has to say the person isn't licensed. A Facebook post offering your services could count, so it's wise to put that line in your bio and captions.
+California is a clear example. Since January 2025, an unlicensed person can take on jobs [under $1,000, counting labor and materials](https://www.cslb.ca.gov/Resources/PressReleases/2024/AB2622.FINAL.pdf), as long as no permit is needed and no workers are hired. Any ad for that work has to say the person isn't licensed. A Facebook post offering your services could count, so it's wise to put that line in your bio and captions.
 
 Your state may set a different limit or none at all, and some cities have their own rules. A quick look at your state's contractor board will tell you. It also helps to leave out words like "electrician" or "plumber" unless you hold that license, even when the job was a simple light fixture.
 

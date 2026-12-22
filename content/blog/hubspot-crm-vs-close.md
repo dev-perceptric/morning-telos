@@ -77,7 +77,7 @@ HubSpot has calling too, from Starter up. It lists 500 minutes on Starter, 3,000
 
 ## Texts, Emails and Sequences
 
-Close puts emails, calls and texts from one person in a single thread, so a rep can see that the prospect ignored two emails and answered a text in four minutes. On Growth you can string these together into automatic follow-ups that stop when the person replies.
+Close puts emails, calls and texts from one person in a single thread, so a rep can see that the prospect ignored two emails and answered a text in four minutes. On Growth you can string these together, so an email on Monday leads to a text on Wednesday without anyone setting a reminder.
 
 HubSpot's sequences do the same job for email and tasks, starting on Sales Hub Professional. You also get playbooks, which are scripts that appear on screen during a call. For wording, these [lead follow-up email templates](/blog/lead-follow-up-email-templates/) will work in either tool.
 
@@ -87,9 +87,9 @@ HubSpot's sequences do the same job for email and tasks, starting on Sales Hub P
 
 Close has an assistant named Chloe who answers questions about your pipeline and can do small jobs when asked. Its AI Agents go further. They can call a new lead, ask your qualifying questions and book a meeting. Every plan includes some AI credits, from 500 a month on Solo to 2,000 per user on Scale, and an agent's calls use up both credits and calling charges.
 
-HubSpot's Prospecting Agent researches companies and drafts outreach, and Notetaker writes up your meetings. Both run on HubSpot Credits.
+HubSpot's Prospecting Agent researches companies and drafts outreach, and Notetaker writes up your meetings. Agent work is paid for with HubSpot Credits, and each paid plan includes some.
 
-Please be careful with AI voices. In the US, the [FCC treats AI-generated voices](https://docs.fcc.gov/public/attachments/DOC-400393A1.pdf) as artificial voices under its robocall rules, and telemarketing calls of that kind need written consent first. Calling someone who filled in your form and agreed to be called is a much safer start than a cold list. A short talk with a lawyer before you switch it on is money well spent.
+Please be careful with AI voices. In the US, the [FCC treats AI-generated voices](https://docs.fcc.gov/public/attachments/DOC-400393A1.txt) as artificial voices under its robocall rules, and telemarketing calls of that kind need written consent first. Calling someone who filled in your form and agreed to be called is a much safer start than a cold list. A short talk with a lawyer before you switch it on is money well spent.
 
 **Who wins:** Close for AI that talks to leads. HubSpot for research before a person does.
 
@@ -120,7 +120,7 @@ The full Close price list, for smaller and larger teams:
 
 Written call summaries are an add-on to Close at $50/month plus 2 cents a recorded minute.
 
-**Who wins:** It's close to a tie at this size. The time a power dialer saves should decide it.
+**Who wins:** Nearly a tie at this size. The time a power dialer saves should decide it.
 
 ## What Close Leaves to Other Tools
 

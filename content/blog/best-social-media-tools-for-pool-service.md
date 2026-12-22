@@ -48,14 +48,14 @@ entries:
     best_for_short: "Planners who write in winter"
     price_short: "$5/channel/month"
     body: |
-      [Buffer](https://buffer.com/) is one of the most widely used schedulers, and it rewards a pool owner who has time in January. Paid plans don't cap your queue at ten posts per channel the way the free one does, so you can write the whole spring in the off-season and let it run. Keep half-formed ideas in the Create space as they come to you at a customer's pump pad. When May arrives, all you need to add is a fresh photo here and there.
+      [Buffer](https://buffer.com/) is one of the most widely used schedulers, and it rewards a pool owner who has time in January. Paid plans lift the free plan's limit of ten waiting posts per channel, so you can write the whole spring in the off-season and let it run. Keep half-formed ideas in the Create space as they come to you at a customer's pump pad. When May arrives, all you need to add is a fresh photo here and there.
 
       **Pros**
 
       - Spring posts can be written in January
       - Idea space for thoughts from the route
       - Google Business Profile is a supported channel
-      - Reads clearly on a phone in the sun
+      - Pulls photos from Google Drive or Dropbox
       - Free for up to three channels
 
       **Cons**
@@ -78,12 +78,12 @@ entries:
     best_for_short: "Techs with full camera rolls"
     price_short: "$12/month"
     body: |
-      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-pool-service), from the team behind Morning Telos, handles the pile of pool photos most companies already have. Drop in a folder, and each picture becomes its own post on the calendar, ready for a caption. The agent can write those captions, make a graphic about pH or cut a short clip. Your best performers can be recycled, which suits this trade, since the advice on June algae is the same every June. Suggested replies in the inbox help you keep up with "how much for weekly?" comments.
+      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-pool-service), from the team behind Morning Telos, handles the pile of pool photos most companies already have. Drop in a folder, and each picture becomes its own post on the calendar, ready for a caption. The agent can write those captions, make a graphic about pH or create a short video. Your top posts can go out again every few weeks, which suits this trade, since a tip about running the pump longer stays true all summer. Suggested replies in the inbox help you keep up with "how much for weekly?" comments.
 
       **Pros**
 
       - A folder of photos becomes a row of posts
-      - Brings back last June's best post this June
+      - Repeats your best tips through the summer
       - Suggested replies for price questions
       - Posts one clip to TikTok, Reels and Shorts
       - 14 days of Pro to try, card-free
@@ -259,7 +259,7 @@ entries:
     url: "https://www.canva.com/"
     shot: /img/blog/shots/canva.webp
     known_for: "Water care charts people save"
-    best_for_short: "Explaining chemistry simply"
+    best_for_short: "Making chemistry easy"
     price_short: "Free"
     body: |
       [Canva](https://www.canva.com/) is a design tool that can make pool chemistry look friendly. Homeowners save a good chart. Try "What your test strip is telling you" or "How long to wait before you swim," with your number in the corner. The same art can go on a card you leave by the skimmer after each visit. Start with one simple layout and reuse it all season, so people begin to recognize your posts before they've read a word.
@@ -275,7 +275,7 @@ entries:
       **Cons**
 
       - Chemistry facts need checking before you post
-      - Charts won't publish on a full weekly plan by themselves
+      - Planning which chart goes out when is up to you
       - Better photos and brand tools cost extra
 
       **Pricing**
@@ -353,12 +353,12 @@ entries:
     best_for_short: "Adding stops on the same street"
     price_short: "Free page, paid ads"
     body: |
-      [Nextdoor](https://business.nextdoor.com/) is a neighborhood network, and for a route business, the neighborhood is everything. A new customer next door to one you already have costs you almost no driving. Share a post that says which day you're in the area and how many weekly spots are open. Then ask your two happiest customers there for a recommendation. A Business Page doesn't cost anything, and ads can be aimed at the zip codes where your trucks already go.
+      [Nextdoor](https://business.nextdoor.com/) is a neighborhood network, and for a route business, the neighborhood is everything. A new customer next door to one you already have costs you almost no driving. Share a post that says which day you're in the area and how many weekly spots are open. Then ask your two happiest customers there for a recommendation. A Business Page doesn't cost anything, and ads can focus on the area where your trucks already go.
 
       **Pros**
 
       - Reaches the streets your trucks already visit
-      - Ads can be aimed by zip code
+      - Ads can focus on the area you serve
       - Recommendations from real pool owners nearby
       - Share water alerts and storm tips
       - Free Business Page
@@ -418,7 +418,7 @@ entries:
       - Saved answers for the questions you hear daily
       - Stories can be scheduled too
       - One phone app for both networks
-      - Suggests times when followers are active
+      - Drafts you can finish between stops
       - No monthly fee
 
       **Cons**
@@ -549,7 +549,7 @@ Demand in this trade comes in waves, and the best time to be visible is just bef
 
 ## 16 Best Social Media Tools for Pool Service Companies in 2027!
 
-They're grouped loosely, with full schedulers first, creative tools in the middle and free local pages after that.
+They're grouped loosely, with full schedulers first, creative tools in the middle and free local pages after that. Two low-cost schedulers round it off.
 
 [[ENTRIES]]
 

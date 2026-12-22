@@ -12,7 +12,7 @@ faqs:
   - q: "Which is cheaper, HubSpot CRM or Zoho CRM?"
     a: "Zoho CRM is cheaper for most paid teams. Its Standard plan is $14/user/month billed annually, against a regular price of $20/month per seat for HubSpot Starter. The gap grows one step up, where Zoho Professional is $23/user/month and HubSpot Sales Hub Professional is $90/month per seat, plus a $1,500 onboarding fee."
   - q: "Can I switch from HubSpot CRM to Zoho CRM?"
-    a: "Yes. Zoho has a migration tool called Zwitch, and it can bring in records from other CRMs or from spreadsheets. Clean up duplicates in HubSpot first, then move contacts, companies and deals. Rebuild forms and email templates by hand, and keep HubSpot open for a couple of weeks in case something was missed."
+    a: "Yes. Zoho has a migration tool called Zwitch, and it can bring in records from other CRMs or from spreadsheets. Try clearing out duplicates in HubSpot first, so the mess doesn't follow you. Forms and email templates usually need rebuilding by hand, and it's wise to keep HubSpot open for a couple of weeks in case something was missed."
   - q: "Does HubSpot CRM or Zoho CRM have a free plan?"
     a: "Both do, and neither expires. HubSpot's free tools cover 2 users and lean toward marketing, with forms, live chat and 2,000 marketing emails a month. Zoho's free edition covers 3 users and leans toward sales admin, with follow-up reminders, workflow automation and custom email templates. Neither asks for a credit card."
   - q: "Which is best for small businesses that want the follow-up done too?"
@@ -47,7 +47,6 @@ We'll use real team sizes and real plan prices, so you can picture your own bill
 | Free plan | 2 users | 3 users |
 | Sales forecasting | Sales Hub Professional and up | Standard and up |
 | Custom record types | Enterprise plans | Standard and up |
-| Quotes and price rules | Extra tools for complex quoting | Built in from Professional |
 | Marketing emails and forms | Included, even on Free | Mass email and web forms from Standard |
 | AI agents | On paid plans, run on credits | On Professional and up |
 
@@ -129,7 +128,7 @@ HubSpot's AI is called Breeze. Its assistant sums up records and helps with emai
 
 Zoho's AI is called Zia. It rewrites emails, points out odd changes in your numbers and predicts which deals are likely to close. The predictions and Zia Agents come with Professional, so a small team can use them for $23 a person.
 
-Give either one a fair test. Load twenty real deals that you've already won or lost and see whether its guesses match what happened.
+A fair way to test either one is to load twenty real deals that you've already won or lost, then see whether its guesses match what happened.
 
 **Who wins:** Zoho for deal predictions on a small budget. HubSpot for AI that also covers marketing and customer questions.
 
