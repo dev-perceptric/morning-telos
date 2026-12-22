@@ -24,7 +24,7 @@ offer:
   points:
     - "Describe it in plain English"
     - "Links hundreds of apps"
-    - "Nothing turns on until you approve it"
+    - "New automations wait for your yes"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -48,7 +48,7 @@ That one difference shapes nearly everything else, from the bill to what happens
 | Trial | 14 days, 1,000 runs, no card | 14 days of Pro, card needed |
 | How you build | Draw the steps on a canvas | Describe the job in plain words |
 | What you pay for | Each full run, however many steps it has | AI use, app calls and working time |
-| Runs on your own server | Yes, on every size of business | Private cloud on Enterprise |
+| Runs on your own server | Yes, free with the Community Edition | Private cloud on Enterprise |
 | AI that does the work | AI Agent step inside a workflow | Agents are the whole product |
 
 ![n8n homepage showing a workflow on its canvas](/img/blog/shots/n8n-home.webp)
@@ -101,7 +101,7 @@ Gumloop is a hosted service. It has the certificates bigger companies ask for, i
 
 The two bills are built so differently that it helps to follow one job through both. These sums are our own, using each company's published rates.
 
-Say an agent reads an incoming email, checks two things and files it. Each run uses about 4 cents of AI, makes 3 calls to your apps and takes a minute.
+Say an agent reads an incoming email, looks up the customer and files the message. Each run uses about 4 cents of AI, makes 3 calls to your apps and takes a minute.
 
 In Gumloop, a credit is worth half a cent. That run costs 8 credits for the AI, 3 for the app calls and 5 for the minute, plus an 8% fee, so about 18 credits. In n8n, it's one run, and you pay the AI company for its 4 cents separately.
 
@@ -110,9 +110,9 @@ In Gumloop, a credit is worth half a cent. That run costs 8 credits for the AI, 
 | 1,000 | $20 for Starter + $40 of AI = **$60** | 18,000 credits, inside the plan = **$37** |
 | 5,000 | $50 for Pro + $200 of AI = **$250** | 90,000 credits, 70,000 of them extra = **$387** |
 
-That might surprise you. At low volume Gumloop comes out cheaper, because Pro includes more AI than its price would normally buy. Once you pass the 20,000 credits, n8n pulls ahead and stays there.
+That might surprise you. At low volume Gumloop comes out cheaper, because Pro includes more AI than its price would normally buy. By our math, n8n pulls ahead at around 1,700 runs a month and stays there.
 
-Take the AI out and n8n wins at any size. A plain workflow that moves a row from one app to another costs nothing beyond the plan, whether it has three steps or thirty.
+Take the AI out and n8n wins at nearly any size. A plain workflow that moves a row from one app to another costs nothing beyond the plan, whether it has three steps or thirty.
 
 **Stronger here:** Gumloop for a small amount of AI-heavy work. n8n for nearly everything else.
 
@@ -122,7 +122,7 @@ Take the AI out and n8n wins at any size. A plain workflow that moves a row from
 
 [n8n](https://n8n.io/pricing/) charges for runs, and every plan includes unlimited users and workflows:
 
-- **Community Edition:** Free, on your own server
+- **Community Edition:** Free to download and run on a server you look after
 - **Starter:** $20/month billed yearly or $24/month billed monthly, with 2,500 runs
 - **Pro:** $50/month billed yearly or $60/month billed monthly, with 10,000 runs
 - **Business:** $800/month billed yearly, self-hosted, with 40,000 runs and company sign-in

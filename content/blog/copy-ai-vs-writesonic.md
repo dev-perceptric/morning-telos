@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "For the drafts that never get sent"
-  text: "Cyrus writes your email campaigns, Leo fills the social calendar and Midas follows up on quotes. You read each one, and nothing goes out without your OK."
+  text: "Cyrus writes your email campaigns, Leo fills the social calendar and Midas follows up on quotes. Everything waits in one place for you to read, and nothing goes out without your OK."
   points:
     - "Campaigns sent from your own Gmail or Outlook"
     - "Posts scheduled to 8 social networks"
@@ -99,7 +99,7 @@ If articles are your whole reason for looking, have a peek at [Arrowsterr](https
 
 **Who wins:** Writesonic, for getting work off your desk and onto your website.
 
-## What a Year Really Costs
+## What a Year of Each Costs
 
 Monthly prices hide the gap here, so let's look at twelve months.
 
@@ -131,7 +131,7 @@ Demos always look good, so it's worth trying your own work instead. This takes a
 
 1. **Pick two real jobs.** Take one short piece you owe someone this week and one article idea your customers ask about. Real jobs are best, because you'll know right away if the answer is wrong.
 2. **Give both tools the same facts.** Paste in your prices, your area and two examples of your own writing, so neither gets a head start.
-3. **Time the fixing.** Count the minutes from first draft to something you'd put your name on. That number tells you more than any feature list.
+3. **Time the fixing.** Count the minutes from first draft to something you'd put your name on. The one that needs less fixing is the one you'll keep using.
 4. **Check three facts in the article.** AI writers can sound sure about things that aren't true, and it's kinder to find that out before your readers do.
 
 If one tool wins the short piece and the other wins the article, go with whichever job comes up more often. You can always do the rare one by hand.
@@ -152,7 +152,7 @@ Plans start at $49/month for the whole workspace, and AI credits are included ea
 
 - **Pick Copy.ai if** two to five of you write short copy every day and you'd like one tidy place to do it. It's the gentler price, too.
 - **Pick Writesonic if** your website brings in business and you want researched articles, plus a daily look at what AI chatbots say about you.
-- **Pick Morning Telos if** writing isn't really the hard part, and what you need is for emails, posts and follow-ups to go out.
+- **Pick Morning Telos if** the writing part goes fine, and you need the emails, posts and follow-ups to go out.
 - **Stay with a general chatbot if** you write something once a week. You can learn a lot from a free plan before you pay for anything.
 
 You can read more in our [Copy.ai review](/blog/copy-ai-review/) and [Writesonic review](/blog/writesonic-review/). If Jasper is also on your list, [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) and [Jasper vs Writesonic](/blog/jasper-vs-writesonic/) cover it. There's also a wider list of [the best AI writing tools](/blog/best-ai-writing-tools/).
@@ -163,6 +163,6 @@ You can read more in our [Copy.ai review](/blog/copy-ai-review/) and [Writesonic
 
 Copy.ai and Writesonic have stopped being rivals in the way they once were. Copy.ai is the easy yes for a small team with lots of short writing. Writesonic earns its higher price when articles and search bring you customers.
 
-If you're still torn, think back over the last five things you wrote for work. If four of them would fit on a phone screen, you already know which one to try first.
+If you're still torn, think back over the last five things you wrote. If four of them would fit on a phone screen, try Copy.ai first.
 
 And if the folder that worries you is the one called drafts, Morning Telos is the strongest option of the three, because its AI team gets the work approved and out the door. Happy writing, and good luck with that first test.

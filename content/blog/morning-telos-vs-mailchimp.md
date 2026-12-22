@@ -93,7 +93,7 @@ Go back over the last few emails you sent, or meant to send. If most of them sit
 
 This is where the two drift furthest apart. Say 40 people do something with the diploma email.
 
-Mailchimp shows you who opened it and what they clicked. On Standard, you can build custom reports and send a second message to people who clicked on frame styles without buying. If you like learning from numbers, you'll enjoy this part, and Mailchimp is the stronger choice for it.
+Mailchimp shows you who opened it and what they clicked. On Standard, you can build custom reports and you can write again to everyone who clicked on frame styles. If you like learning from numbers, you'll enjoy this part, and Mailchimp is the stronger choice for it.
 
 With Morning Telos, much of the action happens in your inbox. People hit reply, because the email came from you. Then the rest of the team steps in:
 
@@ -107,7 +107,7 @@ You could do all of this with Mailchimp too. The replies would land with you, an
 
 ## Jobs That Only Mailchimp Does
 
-It would be easy to skip this part, so here it is in plain sight. If two or more of these matter to you, Mailchimp should probably be your main email tool.
+A good chunk of email marketing sits outside what Morning Telos covers. If two or more of these matter to you, Mailchimp should probably be your main email tool.
 
 - **Growing a list.** Pop-ups, sign-up forms and landing pages collect new names while you work. Morning Telos starts with people you already have.
 - **Emails on a timer.** A new subscriber can get a welcome today and a tip on Thursday. Cyrus will write you a welcome series, and you'd send the later ones yourself.

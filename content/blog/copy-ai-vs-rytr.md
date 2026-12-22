@@ -10,7 +10,7 @@ faqs:
   - q: "Is Copy.ai better than Rytr?"
     a: "As a writing tool, yes. Copy.ai gives you unlimited words, a choice of AI models and room for 5 people, so it handles blog drafts, ads and captions with ease. Rytr is better at a different job. It reads your inbox and calendar, reminds you who's waiting and drafts the reply, which Copy.ai's Chat plan doesn't do."
   - q: "Which is cheaper, Copy.ai or Rytr?"
-    a: "For one person, Rytr. It has a free plan and Personal is $19/month. For two or more people, Copy.ai usually costs less, because $29/month covers up to 5 seats. Paying yearly brings Copy.ai down to $24/month and takes 20% off Rytr. Start by counting who'll really use it each week."
+    a: "For one person, Rytr. It has a free plan and Personal is $19/month. For two or more people, Copy.ai usually costs less, because $29/month covers up to 5 seats. Paying yearly brings Copy.ai down to $24/month and takes 20% off Rytr. Start by counting who'll use it every week."
   - q: "Can I switch from Rytr to Copy.ai?"
     a: "Yes, and it's simple if you used Rytr for writing. Copy your best pieces and tone notes into Copy.ai's Brand Voice, then save your business facts in Infobase. Rytr's memory of your contacts won't come along, so note down any promises it's tracking for you before you disconnect your inbox."
   - q: "Do Copy.ai and Rytr have free plans?"
@@ -24,7 +24,7 @@ offer:
   points:
     - "Uses your own Gmail or Outlook"
     - "Keeps a Leads list if you don't have a CRM"
-    - "Picks up your tone from your website"
+    - "Reads your website to learn how you talk"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---

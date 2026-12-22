@@ -495,7 +495,7 @@ offer:
 
 Insightly has a sensible idea behind it. You win the job on one tab and run it on the next, and nobody has to retype the client's address. In real life, one half often gets ignored. The sales team lives in the pipeline while the crew keeps its own spreadsheet, and you're paying for seats on both sides.
 
-If that sounds familiar, this guide is for you. It's written for installers, consultants, agencies and other firms that sell work and then have to do it. We'll look at tools that join the two halves, tools that do one half especially well, and one that keeps your clients answered while you're busy.
+If that sounds familiar, this guide is for you. It's written for installers, consultants, agencies and other firms that sell work and then have to do it. Some of these tools join the two halves, and others do one half especially well. One keeps your clients answered while you're out on the job.
 
 Knowing which half you really need makes the choice a lot easier. 🧰
 
@@ -518,7 +518,7 @@ Project plans, invoices and AI that writes to clients vary a lot, so we point th
 
 Insightly works well when one team sells, another delivers and both log in every day. Smaller firms often can't work that way, because the same three people do everything. An Insightly alternative solves this by matching the tool to how your days really go.
 
-- **A fairer price for a crew:** Bitrix24 and SuiteDash charge per company, so adding a foreman or a part-timer doesn't raise the bill.
+- **A fairer price for a crew:** SuiteDash charges per company, and so does Bitrix24 up to a generous user limit, so adding a foreman rarely raises the bill.
 - **Marketing that's already included:** HubSpot and EngageBay come with newsletters and support tools beside the contacts.
 - **Money that matches the job:** Method CRM carries an estimate through to the invoice in QuickBooks.
 - **Answers while you're on a job:** Morning Telos replies to new leads and chases quotes, and asks you before each message goes.
@@ -537,7 +537,7 @@ As you read, notice whether each tool covers the sale, the project or both. We s
 
 ## Do You Need One App or Two?
 
-This is the question behind most Insightly searches, and either answer can be right.
+It helps to settle this before you compare features, and either answer can be right.
 
 **One app** tends to work when the same people sell and deliver. Nothing gets lost between systems, and there's a single place to look when a client calls. Your job types should be fairly alike, because one tool has to suit them all. monday CRM, Copper and eWay-CRM are good places to start.
 

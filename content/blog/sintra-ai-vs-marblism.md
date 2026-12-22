@@ -68,7 +68,7 @@ A nice way to compare them is to write down the last ten things you put off. Put
 
 This is the clearest gap between them, so it's worth settling early.
 
-Rachel answers calls around the clock. She works on a number Marblism gives you or on your own line if you forward it, and she can answer questions, book people into your calendar and pass urgent calls to you. Afterward you get a short summary. Each call takes 10 minutes from your monthly hours, and spam calls are free.
+Rachel answers calls around the clock. She works on a US number Marblism gives you or on your own line if you forward it, and she can answer questions, book people into your calendar and pass urgent calls to you. Afterward you get a short summary. Each call takes 10 minutes from your monthly hours, and spam calls are free.
 
 Sintra has no helper for that. Its team works in chat, email and content, so callers would still reach you or your voicemail.
 
@@ -97,9 +97,9 @@ These are our sums, using the rates each company publishes for [Sintra credits](
 | One 15-second video | 40 credits | 4 hours |
 | 60 phone calls | Not offered | 10 hours |
 | **Used so far** | **About 60 credits, plus the blog posts** | **23 hours 20 minutes** |
-| **Left on the starting plan** | **Close to 190 credits** | **26 hours 40 minutes** |
+| **Left on the starting plan** | **Close to 190 credits, less the blog posts** | **26 hours 40 minutes** |
 
-The groomer fits inside both starting plans with room to spare. So the plan size isn't the deciding factor for a business like this. What decides it is that row about phone calls, and whether anyone would use the spare 190 credits.
+The groomer fits inside both starting plans with room to spare. So the plan size isn't the deciding factor for a business like this. What decides it is that row about phone calls, and whether anyone would use all those spare credits.
 
 Your own month may look different, so it's worth doing the same sum with your numbers. Two things push the total up quickly. On Marblism it's email drafting, at 5 minutes a reply. On Sintra it's websites, which can take 15 to 40 credits for a simple one and 300 or more for an online store.
 
@@ -123,7 +123,7 @@ Marblism also keeps things simple. You choose how many hours you want and how of
 - **70 hours:** $60 monthly or $33/month yearly
 - **100 hours:** $82 monthly or $45/month yearly
 
-There are no one-off top-ups. If you run out, you move up a size or wait for the reset, and Rachel's line pauses until then. That last part is important if you count on her, so leave some slack in your plan.
+There are no one-off top-ups. If you run out, you move up a size or wait for the reset, and Rachel stops taking calls until then. She can pass callers straight to you if you've set up call transfer. It's still a good idea to leave some slack in your plan if you count on her.
 
 **Better on price:** Marblism at regular prices. A Sintra sale can turn that around for the first term.
 

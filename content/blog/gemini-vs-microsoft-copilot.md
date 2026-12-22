@@ -130,7 +130,7 @@ Two small things can catch you out. Microsoft's yearly plans renew on their own,
 
 Working solo changes the math, because you can use the personal plans.
 
-[Google AI Plus](https://gemini.google/subscriptions/) is $4.99/month and puts Gemini in Gmail. Google AI Pro is $19.99/month and adds Docs, Sheets and Drive, along with much higher limits. On the other side, [Microsoft 365 Personal](https://www.microsoft.com/en-us/copilot/solutions/individuals) is $9.99/month with Word, Excel and Copilot together, and Premium is $19.99/month for heavier AI use.
+[Google AI Plus](https://gemini.google/subscriptions/) is $4.99/month and puts Gemini in Gmail. Google AI Pro is $19.99/month and adds Docs, Sheets and Drive, along with higher limits. On the other side, [Microsoft 365 Personal](https://www.microsoft.com/en-us/copilot/solutions/individuals) is $9.99/month with Word, Excel and Copilot together, and Premium is $19.99/month for heavier AI use.
 
 If you don't own Office and need it, Personal is good value. If you're happy in Gmail and mostly want help with replies, $4.99 is a very gentle way to begin.
 
@@ -162,7 +162,7 @@ You'll notice it most with work that has several parts. Say you're planning a sp
 
 ![A report in Morning Telos showing new leads and why the number moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-You approve each message before it goes out. Starter is $49/month for the whole workspace, with monthly AI credits included. It won't edit your spreadsheet or build your slides, so many owners will want to keep Gemini or Copilot for that and let Morning Telos look after the follow-up.
+Nothing is sent until you've said yes to it. Starter is $49/month for the whole workspace, with monthly AI credits included. It won't edit your spreadsheet or build your slides, so many owners will want to keep Gemini or Copilot for that and let Morning Telos look after the follow-up.
 
 ## Which Should You Pick?
 
@@ -181,4 +181,4 @@ Your email decides this one more often than the AI does. Gemini is the natural f
 
 Try starting small. Turn on the one that matches your inbox for one or two people, and let them tell the rest of you what's good about it.
 
-If what you'd really like is an inbox that's half answered by the time you sit down, Morning Telos is the strongest option here, because its team drafts the replies and you give the OK. Enjoy the quieter mornings.
+If you'd like an inbox that's half answered by the time you sit down, Morning Telos is the strongest option here, because its team drafts the replies and you give the OK. Enjoy the quieter mornings.

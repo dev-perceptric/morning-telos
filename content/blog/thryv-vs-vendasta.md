@@ -8,7 +8,7 @@ image_alt: "Statue of Midas beside screenshots of Thryv and Vendasta"
 team: [midas, irene, alexander]
 faqs:
   - q: "Is Thryv better than Vendasta?"
-    a: "For a single local business, yes, because you can sign up, log in and get help from Thryv yourself. Vendasta is better for agencies, since it lets you sell marketing products and AI workers under your own name. The two rarely compete for the same buyer, so the honest answer depends on whether you're the shop or the person marketing it."
+    a: "For a single local business, yes, because you can sign up, log in and get help from Thryv yourself. Vendasta is better for agencies, since it lets you sell marketing products and AI workers under your own name. The two rarely compete for the same buyer, so it depends on whether you're the shop or the person marketing it."
   - q: "Which is cheaper, Thryv or Vendasta?"
     a: "They start at nearly the same number. Thryv Starter is $99/month, or $85/month billed yearly, and that's the price a shop pays. Vendasta Starter is a $99/month minimum paid by an agency, which then adds its own markup for clients. So a shop buying Vendasta products through an agency will see whatever price that agency sets."
   - q: "Can a local business buy Vendasta directly?"
@@ -45,7 +45,7 @@ So before we get to features, we'll help you find your side of the counter. Then
 | Best for | Owners of local service businesses | Agencies, franchises and software companies |
 | Who holds the account | You | Your agency or partner |
 | Starting price | [$99/month, or $85/month billed yearly](https://www.thryv.com/pricing/) | [$99/month minimum](https://www.vendasta.com/pricing/), before any markup |
-| Free trial | 30 days, no card | 14 days, no card |
+| Free trial | 30 days, with no card needed | 14 days, with no card needed |
 | Commitment | Terms can start at six months, so check your order form | None on Starter, one year on Professional and Premium |
 | Local listings | 60+ directories | Sold as a product to clients |
 | Phone | Trackable numbers | AI Receptionist, with voice on its Premium edition |
@@ -122,7 +122,7 @@ Thryv also has a set of office tools called Business Center, for customer record
 - **Premium:** $999/month, 10 seats, tools for many locations, one-year contract
 - **Custom:** For large partners
 
-You pay the first month when you sign. After that, what you spend on qualifying products counts toward the minimum, so a busy agency may never feel it. A slow start is where it stings, since you'd pay the full amount anyway.
+The first month is due at signing. After that, what you spend on qualifying products counts toward the minimum, so a busy agency may never feel it. A slow start is where it stings, since you'd pay the full amount anyway.
 
 **Better value for one shop:** Thryv Starter, if listings and reviews are the main gap.
 
@@ -168,7 +168,7 @@ You read and approve what goes out. The price is $49/month for the whole workspa
 - **Pick Thryv if** you own the business, you want to run things yourself, and being found nearby is the problem.
 - **Pick Vendasta if** you sell marketing to local businesses and want your own brand, products and prices.
 - **Pick a Vendasta partner if** you own the shop and would happily pay someone to take it all on.
-- **Pick Morning Telos if** people find you just fine, and it's the replies, bookings and quotes that slip.
+- **Pick Morning Telos if** people find you without trouble, and it's the replies and quotes that slip.
 
 If you're leaning one way, our [Thryv review](/blog/thryv-review/) and [Vendasta review](/blog/vendasta-review/) go into more depth, and there's a guide to [Thryv pricing](/blog/thryv-pricing/) and [Vendasta pricing](/blog/vendasta-pricing/). Agencies may also like [GoHighLevel vs Vendasta](/blog/gohighlevel-vs-vendasta/), and owners often compare [Thryv vs Keap](/blog/thryv-vs-keap/).
 

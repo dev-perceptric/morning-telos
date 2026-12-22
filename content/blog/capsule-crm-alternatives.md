@@ -396,9 +396,9 @@ offer:
 ---
 > **Short answer:** For most small practices, the best Capsule CRM alternative is Morning Telos, because it writes the check-ins and replies that a tidy contact list can only remind you about. You approve each one before it's sent. If your main goal is to pay less for pipelines and group email, take a look at Bigin.
 
-Capsule is an easy CRM to like. It's calm, it's quick to learn, and a client's whole story sits on one page. The trouble shows up on a busy Thursday, when you open a record and your last three emails aren't there. Nobody stored them. And the check-in you meant to send last month is still only a task with a red date.
+Capsule is an easy CRM to like. It's calm and quick to learn, and a client's whole story sits on one page. The trouble shows up on a busy Thursday, when you open a record and your last three emails aren't there. Nobody stored them. And the check-in you meant to send last month is still only a task with a red date.
 
-You've probably wondered whether to upgrade, switch or be a bit more disciplined. This guide is for accountants, designers, consultants and other small practices weighing that up. We'll cover tools that log for you, tools that cost less, and tools that help with the writing.
+You've probably wondered whether to upgrade, switch or be a bit more disciplined. This guide is for accountants, designers, consultants and other small practices weighing that up. Some of the tools below do the logging for you or cost less, and a few help with the writing as well.
 
 A gentler week is a perfectly good reason to change software. 🌿
 
@@ -448,7 +448,7 @@ It helps to know which chores belong to your plan and which belong to Capsule it
 
 **On Growth,** that job goes away. Email sync becomes automatic, simple workflows can hand out tasks, and you get five pipelines plus five project boards. AI can also sum up a long client history. If logging was your only complaint, try Growth for a month before you look anywhere else.
 
-**On every plan,** somebody still writes the emails. Capsule can suggest wording when you're composing, though it won't notice a silent client and draft a note for you. That's the part Midas handles in Morning Telos, and it's the main reason we put an AI team at the top of this list.
+**On every plan,** somebody still writes the emails. Capsule can suggest wording when you're composing, though spotting a silent client and starting the note is still up to you. That's the part Midas handles in Morning Telos, and it's the main reason we put an AI team at the top of this list.
 
 ## If Your Books Live in Xero or QuickBooks
 

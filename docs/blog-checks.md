@@ -2366,3 +2366,60 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Lawmatics publishes no prices.
 - Google Local Services Ads: lawyer categories come from Google's US list. google-lsa.webp shows a dental example.
 - RiseLocale: ask about call recording and storage before promoting it to law firms.
+
+## copper-alternatives
+- Copper's plan card puts "Integrations" on Professional. The post says Slack and QuickBooks links start there; the per-app rows in the compare table use icons that our tool can't read.
+- Copper's activity export (one-time, through support) comes from its help article, read 2026-12-22.
+- Nimble's month-to-month price wasn't readable, so the post says "more if billed monthly".
+- Insightly prices come from the shared fact file (see below).
+
+## insightly-alternatives
+- insightly.com and its help center return a Cloudflare check (403) to our tools, so prices ($29, $49, $99 yearly) come from the shared fact file. CSV export details come from search results for Insightly's own help article 1195. Please open both links once by hand.
+- Pipedrive blocks our tools (403), so its price stays "See pricing".
+- Bitrix24 now shows its Vibe+ plans by default ($69, $144, $289 yearly). The post uses the base plans ($49, $99, $199) from the shared fact file.
+- EngageBay prices are for the two-year term, as shown on its page.
+- Method CRM shows a 25% off promo for 3 or more users. The post uses the regular prices.
+
+## capsule-crm-alternatives
+- The number of sales pipelines on Capsule Starter isn't stated on its pricing page. The post only says that five pipelines come with Growth.
+- Transpond's price is separate and showed in pounds, so the post gives no figure.
+- OnePageCRM's month-to-month prices weren't readable, so only yearly prices are given.
+- Dubsado's trial length isn't shown on its site. The post says "free to start".
+
+## attio-alternatives
+- Twenty's and Day AI's prices are yearly rates. Month-to-month prices weren't captured.
+- Attio's blank cells for enriched data are documented for list and view exports. Its full workspace backup page doesn't say either way.
+- HubSpot's $20 is the regular Starter price. A new-customer offer ($7) was showing on 2026-12-22.
+- Breakcold (animated prices) and Lightfield (no public prices) were left out.
+
+## copy-ai-vs-writesonic
+- Writesonic's plan table gives no monthly article count. The post tells readers to ask support.
+- Yearly totals ($288 and $948) are our sums from the published yearly rates.
+- The one-hour test is a suggestion for readers. Nobody ran it, and the post doesn't say so.
+
+## sintra-ai-vs-marblism
+- The dog grooming month is a made-up example. The math uses Sintra's pricing FAQ and help page, and Marblism's hours article (both read Dec 22, 2026).
+- Sintra's help page says social posts have no fixed price, while its pricing FAQ says about 1 credit each. The post says "about".
+- Sintra had a sale on Dec 22 with no end date ($15.60, $23.60 and $48.50). The post leads with regular prices and dates the sale. Recheck before May 5, 2027.
+- Marblism's AI Employee Index scores (95.4 and 63.0) are its own and may change.
+
+## gemini-vs-microsoft-copilot
+- Copilot Business was $18 on sale on Dec 22 (list price $21). Google Workspace also showed a 3-month half-price offer, which you can see in google-workspace-pricing.webp. The post uses regular prices.
+- The 5-person table is our sum from the regular one-year prices.
+- Copilot's $20 credit offer ends March 31, 2027, before this post goes live, so it's left out.
+
+## n8n-vs-gumloop
+- gumloop.com/pricing showed only Enterprise on Dec 22. Pro at $37 comes from docs.gumloop.com. The post tells readers to check that Pro is open. Recheck before May 8, 2027.
+- The 18-credit run and the 1,000 and 5,000 run table are made-up examples using published rates. The 4 cents of AI per run is an assumption. The 1,700-run crossover comes from the same math with n8n Starter billed yearly.
+
+## thryv-vs-vendasta
+- thryv.com blocks our tools (403), so prices, trial and features come from the fact file and search results that quote thryv.com. There is no Thryv plans screenshot. thryv.webp shows its investor relations site.
+- Not confirmed: whether Business Center comes with a plan, the onboarding fee, users per plan, and whether the six-month term covers Starter and Signature. The post tells readers to ask.
+- The "up to 30%" partner commission comes from a search result quoting thryv.com/partners. We couldn't open the page.
+- What Thryv offers franchises today isn't confirmed. The post tells readers to ask sales.
+- What happens to a client's data when a Vendasta partner leaves isn't confirmed, so the post doesn't say.
+
+## copy-ai-vs-rytr
+- Not confirmed: how much document writing each new Rytr plan allows. The post tells readers to ask support.
+- Rytr doesn't say its plans are per person. The team table counts one plan each and says that's our assumption.
+- The old $7.50 plan and 10,000 free characters come from the fact file and older pages.
