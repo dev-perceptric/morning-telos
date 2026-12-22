@@ -213,6 +213,8 @@ Starter puts Thryv close to GoHighLevel on price, though the two do very differe
 | Housecall Pro | [$79/month for 1 user](https://www.housecallpro.com/pricing/) (Basic), or $59/month billed annually in many trades | 14-day free trial, no card | No long-term contract |
 | Podium | [$399/month](https://www.podium.com/pricing) (Core) | Talk to sales | Billing not stated |
 
+![GoHighLevel homepage](/img/blog/shots/gohighlevel.webp)
+
 What stands out:
 
 - **For an owner who wants the follow-up done,** Morning Telos starts at about half the price of Thryv Starter and bills monthly. Its AI team replies to leads, follows up quotes, writes emails and plans posts, with your OK before anything goes out. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. It doesn't take payments, send invoices, manage listings, text or take calls, so it won't replace Business Center.
