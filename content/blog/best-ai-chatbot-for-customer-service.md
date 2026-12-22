@@ -48,7 +48,7 @@ entries:
     best_for_short: "Chat and WhatsApp support"
     price_short: "$49/month"
     body: |
-      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-customer-service), from the team behind Morning Telos, puts an AI chatbot called Magpie on your website, in your email and on WhatsApp. It studies your help articles, files and up to five websites. When it can't find support for an answer, it hands the chat to your team in place of a guess. On the Growth plan you can replay old conversations to see how it would've handled them, and let it look up details without giving it the power to change anything. It suits small teams that care about getting it right.
+      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-customer-service), from the team behind Morning Telos, puts an AI chatbot called Magpie on your website, in your email and on WhatsApp. It studies your help articles, files and up to five websites. When it can't find support for an answer, it hands the chat to your team. On the Growth plan you can replay old conversations to see how it would've handled them, and let it look up details without changing anything. It suits small teams that care about getting it right.
 
       **Pros**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Busy online companies"
     price_short: "$0.99/outcome"
     body: |
-      [Fin](https://fin.ai/) is one of the most widely used AI chatbots for customer service, and it became part of Salesforce in 2026. It answers in chat, email, social messages, Slack and on the phone from one set of help content. If someone sounds fed up or asks for a person, it brings your team in, and you don't pay for that conversation. You can also give it steps to follow for things like a plan change. It suits online companies with hundreds of similar chats a week and staff ready to take the hard ones.
+      [Fin](https://fin.ai/) is one of the most widely used AI chatbots for customer service, and it became part of Salesforce in 2026. It answers in chat, email, social messages, Slack and on the phone from one set of help content. If someone sounds fed up or asks for a person, it brings your team in, and you don't pay for that conversation. It suits online companies with hundreds of similar chats a week and staff ready to take the hard ones.
 
       **Pros**
 
@@ -376,7 +376,7 @@ offer:
 
 You've probably met a bad one. You explain the problem, it sends you a link you've already read, and by the third try you're typing "let me talk to a person" with some force. It's a small thing, but you remember the company that did it.
 
-The good news is that customer service chatbots have changed a lot. The better ones read your question properly and step aside when they should. The gap between a good one and a poor one is still wide, though, and it's hard to see from a website.
+The good news is that customer service chatbots have come a long way. Today, a good one reads your question properly and steps aside when it should. Poor ones are still around, though, and it's hard to tell which is which from a website.
 
 So this guide spends extra time on the parts customers feel: the wording of a reply, the handoff to a human and what happens at 2 in the morning. 💬
 
@@ -493,7 +493,7 @@ Most chat tools let you set business hours, so look for that in the settings on 
 
 ## Conclusion
 
-A good customer service chatbot is quick with simple facts and quick to fetch a person for everything else. People forgive a bot for not knowing. They're slower to forgive one that won't let go.
+A good customer service chatbot is quick with simple facts and quick to fetch a person for everything else. People forgive a bot for not knowing, as long as it lets them go.
 
 So choose the tool that fits where your customers already write, and judge it on the replies you'd be happy to sign.
 

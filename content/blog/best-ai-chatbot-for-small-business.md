@@ -1,6 +1,6 @@
 ---
 title: "15 Best AI Chatbots for Small Business in 2027"
-description: "The 15 best AI chatbots for small business in 2027, from free website chat to assistants like ChatGPT, with prices, honest pros and cons and a fact sheet to copy."
+description: "The 15 best AI chatbots for small business in 2027, from free website chat to assistants like ChatGPT, with prices, pros and cons, and a fact sheet to copy."
 category: best-tools
 date: 2027-05-13
 image: /img/blog/best-ai-chatbot-for-small-business.webp
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Your own everyday questions"
     price_short: "$20/month"
     body: |
-      [ChatGPT](https://chatgpt.com/) is the chatbot most people picture when they hear the word. It works for you, behind the scenes. Paste in a tricky email and ask for a kinder reply, or give it a messy list and get back a tidy table. On the Plus plan, projects hold your brand notes and files so you don't have to explain your business each time. It can make images as well. It suits owners who want a clever helper on call and don't mind doing the copying and pasting.
+      [ChatGPT](https://chatgpt.com/) is the chatbot many people picture when they hear the word. It works for you, behind the scenes. Paste in a tricky email and ask for a kinder reply, or give it a messy list and get back a tidy table. On the Plus plan, projects hold your brand notes and files so you don't have to explain your business each time. It can make images as well. It suits owners who want a clever helper on call and don't mind doing the copying and pasting.
 
       **Pros**
 
@@ -355,7 +355,7 @@ entries:
     best_for_short: "Simple one-page websites"
     price_short: "$6/month"
     body: |
-      [Elfsight](https://elfsight.com/) makes small add-ons for websites, and one of them is an AI chatbot. You choose the colors, tell it about your business and paste a line of code into Wix, Squarespace or WordPress. From then on it answers the basics, such as parking, prices and opening hours. There's no dashboard to check all day. It suits a café, a salon or a holiday rental with a simple site that gets the same few questions over and over.
+      [Elfsight](https://elfsight.com/) makes small add-ons for websites, and one of them is an AI chatbot. You choose the colors and describe your business, then add one line of code to your Wix, Squarespace or WordPress site. From then on it answers the basics, such as parking, prices and opening hours. There's no dashboard to check all day. It suits a café, a salon or a holiday rental with a simple site that gets the same few questions over and over.
 
       **Pros**
 
@@ -474,7 +474,7 @@ faqs:
   - q: "Can I put ChatGPT on my website to answer customers?"
     a: "The regular ChatGPT app is made for you and your team, so it doesn't come with a chat window for your site. For that you'd use a website chatbot such as Tidio, Elfsight or MagpieReply. Many of them run on similar AI models underneath, and they add the useful parts, like your own answers and a way to reach you."
   - q: "How much should a small business spend on a chatbot?"
-    a: "Try free first, then expect to pay somewhere between $20 and $50 a month for a website chatbot with AI. A simple test is to think about what one extra customer is worth. If a chatbot brings in one a month, or gives you back two evenings, most of the tools here would pay for themselves."
+    a: "Try free first, then expect to pay around $20 to $50 a month for most website chatbots with AI, though a simple one can cost less. A simple test is to think about what one extra customer is worth. If a chatbot brings in one a month, or gives you back two evenings, many of the tools here would pay for themselves."
   - q: "Is it safe to share business information with an AI chatbot?"
     a: "Public facts such as prices, hours and policies are fine, since you'd tell any customer the same. Be more careful with customer names, health details and card numbers. Before you paste private information into an assistant, check its settings to see whether your chats can be used to train its AI, and switch that off if you'd like to."
   - q: "Which AI chatbot is best if I don't have time to learn prompts?"
@@ -603,8 +603,8 @@ Sometimes the kindest advice is to hold off. A chatbot may not be what you need 
 
 ## Conclusion
 
-The right AI chatbot for your small business depends on who needs the help most this month, your customers or you. Start there, pick one tool and give it one job.
+The right AI chatbot for your small business depends on who needs the help most this month, your customers or you. Start there, with one tool and one job.
 
-Free tools can take you a surprisingly long way. When you're ready for more, look for something that finishes tasks as well as chatting about them.
+Free tools can take you a long way. When you're ready for more, look for something that finishes tasks as well as chatting about them.
 
 That is why [Morning Telos](/) stands out. It handles the emails, bookings and follow-ups that fill a small business owner's evenings. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Fill in your fact sheet tonight, and tomorrow you'll have a head start with whichever tool you choose.

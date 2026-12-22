@@ -17,7 +17,7 @@ entries:
     best_for_short: "Sites with more emails than chats"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI chatbot options for small businesses that want an AI team that does the work, with their OK first. Instead of only talking in a chat window, its AI employees reply to the emails and form messages your website brings in and get stalled quotes moving again, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want each web enquiry looked after without hiring or juggling several tools.
+      Morning Telos is one of the most relevant AI chatbot options for small businesses that want an AI team that does the work, with their OK first. Instead of only talking in a chat window, its AI employees reply to the emails and form messages your website brings in and get stalled quotes moving again, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want each web message looked after without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-website)**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Businesses with rules and prices to get right"
     price_short: "$49/month"
     body: |
-      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-website), from the team behind Morning Telos, is an AI chatbot and shared inbox built for careful answers. Magpie, its AI, reads your website and help articles, writes a reply, then compares each claim with those sources. If something doesn't match, your team sees the draft first, and you can keep every reply in Draft mode until you trust it. It suits businesses where a wrong price or policy would cost real money.
+      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-website), from the team behind Morning Telos, is an AI chatbot and shared inbox built for careful answers. Magpie, its AI, reads your website and help articles, writes a reply, then compares each claim with those sources. If something doesn't match, your team sees the draft first, and you can keep every reply in Draft mode until you trust it. If a wrong price or policy could cost you a customer, that extra check is worth having.
 
       **Pros**
 
@@ -108,7 +108,7 @@ entries:
     best_for_short: "Owners who like to tinker"
     price_short: "$32/month"
     body: |
-      [Chatbase](https://www.chatbase.co/) is a strong AI chatbot builder for owners who want to shape how their bot thinks and talks. You feed it pages, files and written rules, choose which AI model answers, then run made-up conversations to see how it copes. Procedures walk it through longer tasks in everyday language. From the Basic plan up, it also gets a help desk inbox and a phone line, so it can grow with you.
+      [Chatbase](https://www.chatbase.co/) is a strong AI chatbot builder for owners who want to shape how their bot thinks and talks. You feed it pages and files, choose which AI model answers, then run made-up conversations to see how it copes. Procedures walk it through longer tasks in everyday language. From the Basic plan up, it also gets a help desk inbox and a phone line, so it can grow with you.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Support teams with steady volume"
     price_short: "$19/agent/month"
     body: |
-      [Zendesk](https://www.zendesk.com/) is a full customer service platform with an AI chatbot built in. Its AI agents come with the Suite plans, read your help center and reply in the website messenger, then open a ticket when a person is needed. Because the ticket carries the whole chat, your staff can pick up mid-story. It suits companies with a support team and enough questions to justify the setup.
+      [Zendesk](https://www.zendesk.com/) is a full customer service platform with an AI chatbot built in. Its AI agents come with the Suite plans, read your help center and reply in the website messenger, then open a ticket when a person is needed. Because the ticket carries the whole chat, your staff can pick up mid-story. You'll get the most from it with a support team and enough questions to justify the setup.
 
       **Pros**
 
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Businesses already on HubSpot"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a customer database with chat, email and sales tools attached, and its Customer Agent is the AI chatbot. It learns from your pages and articles, and everything a visitor tells it lands on their contact record. Free accounts get a basic chat window, and the AI needs a paid seat. It suits businesses that already keep their customers in HubSpot.
+      [HubSpot](https://www.hubspot.com/) is a customer database with chat, email and sales tools attached, and its Customer Agent is the AI chatbot. It learns from your pages and articles, and everything a visitor tells it lands on their contact record. Free accounts get a basic chat window, and the AI needs a paid seat. It makes the most sense if your customers already live in HubSpot.
 
       **Pros**
 
@@ -245,7 +245,7 @@ entries:
       **Cons**
 
       - The cross-channel AI needs a higher plan
-      - It answers people but won't chase them later
+      - Answers questions and leaves later follow-up to you
       - Tickets are kept for the top tier
 
       **Pricing**
@@ -294,7 +294,7 @@ entries:
     best_for_short: "Busy Shopify stores"
     price_short: "$40/month"
     body: |
-      [Gorgias](https://www.gorgias.com/) is a help desk for online stores whose AI Agent doubles as the chatbot on your product pages. It can see what a shopper ordered, so "where's my parcel?" gets an actual answer. You set the rules for returns and discounts, and plans go by the number of tickets each month, with no charge per person. It suits stores where most chats are about an order.
+      [Gorgias](https://www.gorgias.com/) is a help desk for online stores whose AI Agent doubles as the chatbot on your product pages. It can see what a shopper ordered, so "where's my package?" gets an actual answer. You set the rules for returns and discounts, and plans go by the number of tickets each month, with no charge per person. It suits stores where most chats are about an order.
 
       **Pros**
 
@@ -325,7 +325,7 @@ entries:
     best_for_short: "Sites that sell through chat"
     price_short: "$19/user/month"
     body: |
-      [ChatBot](https://www.chatbot.com/) is a well-known website bot from Text, Inc., the company behind LiveChat, and today it runs on Text's AI Agent. It learns from your site, talks to visitors and lets a person step in at any point. You can also set up campaigns, such as a message for people who linger on the pricing page. It suits teams that see chat as a sales channel.
+      [ChatBot](https://www.chatbot.com/) is a well-known website bot from Text, Inc., the company behind LiveChat, and today it runs on Text's AI Agent. It learns from your site, talks to visitors and lets a person step in at any point. You can also set up campaigns, such as a message for people who linger on the pricing page. Teams that see chat as a way to sell will feel at home here.
 
       **Pros**
 
@@ -359,7 +359,7 @@ entries:
 
       **Pros**
 
-      - Keeps your current help desk in place
+      - Fits around the help desk you like
       - Learns from old replies and articles
       - Predictable monthly bill
       - Speaks 95+ languages
@@ -386,7 +386,7 @@ entries:
     best_for_short: "Teams with someone technical"
     price_short: "$150/month"
     body: |
-      [Botpress](https://botpress.com/) is a strong AI chatbot platform for companies that want one bot on the website, in social messages and by email. You describe the job in plain words, then fine-tune the steps in a visual studio. It notices the questions your people had to answer and drafts the missing knowledge for you to approve. It suits teams with a patient builder on hand.
+      [Botpress](https://botpress.com/) is a strong AI chatbot platform for companies that want one bot on the website, in social messages and by email. You describe the job in plain words, then fine-tune the steps in a visual studio. It notices the questions your people had to answer and drafts the missing knowledge for you to approve. It helps to have a patient builder on hand, because the studio goes deep.
 
       **Pros**
 
@@ -478,7 +478,7 @@ entries:
     best_for_short: "WordPress owners who do it themselves"
     price_short: "$59/year"
     body: |
-      [AI Engine](https://meowapps.com/ai-engine/) is a WordPress plugin that adds an AI chatbot to your own site. You connect an account with an AI company such as OpenAI, Anthropic or Google and pay that company directly for what the bot uses. The free version can chat, and the Pro version answers from your posts and PDFs. It suits owners who are at home in the WordPress dashboard and like to keep things in one place.
+      [AI Engine](https://meowapps.com/ai-engine/) is a WordPress plugin that adds an AI chatbot to your own site. You connect an account with an AI company such as OpenAI, Anthropic or Google and pay that company directly for what the bot uses. The free version can chat, and the Pro version answers from your posts and PDFs. If you're comfortable in the WordPress dashboard, it's nice to have everything in one place.
 
       **Pros**
 
@@ -506,11 +506,11 @@ faqs:
   - q: "How much does an AI chatbot for a website cost?"
     a: "Entry plans in this guide mostly sit between $17 and $199 a month, and a few tools charge only for chats they solve. Your real cost depends on volume. At 1,000 chats a month, the seven tools we priced range from about $119 to $670, so it's worth doing the math with your own numbers before you sign up."
   - q: "Can an AI chatbot give customers wrong answers?"
-    a: "Yes, it can, and you're likely to be held to what it says. Most mistakes trace back to old or missing pages, so tidy those first. Then test it with awkward questions, choose a tool that shows its sources, and read the chats during the first few weeks. Keep refunds and legal questions with a person."
+    a: "Yes, it can, and customers will often expect you to honor what it said. Most mistakes trace back to old or missing pages, so tidy those first. Then test it with awkward questions, choose a tool that shows its sources, and read the chats during the first few weeks. Keep refunds and legal questions with a person."
   - q: "Can I add an AI chatbot to my website for free?"
     a: "You can start for free. Botpress includes 100 conversations a month, Tidio gives you 50 Lyro conversations to try, and ElevenAgents has 15 free minutes of voice. On WordPress, the free version of AI Engine works if you pay an AI provider for usage. These are good for testing, though a busy site will usually outgrow them."
   - q: "Which AI chatbot is best if I want emails and quotes handled too?"
-    a: "Morning Telos is the best fit here. It's an AI team that does the work for your business, with your OK before anything goes out. Irene answers customer emails, Midas follows up on quotes and Cleo offers meeting times. It has no chat window, so if that's what you need on the page, MagpieReply is a good choice."
+    a: "Choose Morning Telos for that. It's an AI team that does the work for your business, with your OK before anything goes out. Irene answers customer emails, Midas follows up on quotes and Cleo offers meeting times. It has no chat window, so if that's what you need on the page, MagpieReply is a good choice."
 offer:
   kicker: "Morning Telos"
   title: "The questions your website brings in, answered"
@@ -522,7 +522,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI chatbot for a website is Fin if you already have a help desk, MagpieReply if every answer has to be right, and Chatbase if you'd like to build your own. If most of your visitors send an email or fill in a form, choose Morning Telos. It has no chat window, and its AI team answers those messages with your OK.
+> **Short answer:** The best AI chatbot for a website is Fin if you already have a help desk, MagpieReply (from the team behind Morning Telos) if accuracy comes first, and Chatbase if you'd like to build your own. If most of your visitors send an email or fill in a form, choose Morning Telos. It has no chat window, and its AI team answers those messages with your OK.
 
 Adding a chatbot used to mean a weekend of drawing boxes and arrows. Now you paste in your web address, and by lunchtime it's chatting with visitors in full sentences. That's lovely, and a bit nerve-racking too, because it will repeat whatever your website says. That includes last spring's prices.
 
@@ -586,15 +586,15 @@ A chatbot can only be as right as your website. An hour of tidying before you sw
 
 - **Hunt for old offers.** Search your site for "sale", "until" and last year's date. A bot has no idea that a banner from March is stale, so it may promise the discount.
 - **Settle on one price.** It's easy to update the pricing page and forget the blog post that mentions the old number. When two pages disagree, the bot has to pick one, and you won't know which.
-- **Open every PDF.** Old menus, brochures and price lists often stay online after you've taken the link away. Delete the files you don't use, so nothing can read them.
+- **Open every PDF.** Old menus and price lists often stay online after you've taken the link away. Delete the files you don't use, so nothing can read them.
 - **Swap vague words for facts.** "Fast delivery" gives a vague answer. "3 to 5 working days" gives a useful one.
-- **Write down the exceptions.** Say who you can't help, which areas you don't cover and what isn't refundable. These are the answers a bot is most likely to get wrong when your site stays silent.
+- **Write down the exceptions.** Say which areas you don't cover and what isn't refundable. These are the answers a bot is most likely to get wrong when your site stays silent.
 
 When you change a page later, check how often your chatbot rereads the site. Some do it every day, and others wait for you to press a button.
 
 ## Try to Break It Before a Customer Does
 
-There's a well-known case that shows why this matters. A man asked Air Canada's chatbot about reduced fares after his grandmother died, and it told him he could claim the discount after buying his ticket. The airline's policy said otherwise, and it refused the refund. In February 2024, a Canadian tribunal [ordered the airline to pay him](https://www.ctvnews.ca/vancouver/article/air-canadas-chatbot-gave-a-bc-man-the-wrong-information-now-the-airline-has-to-pay-for-the-mistake/) $650.88 in damages. It said a company is responsible for all the information on its website, whether it comes from a page or a chatbot.
+A case from Canada shows what can go wrong. A man asked Air Canada's chatbot about reduced fares after his grandmother died, and it told him he could claim the discount after buying his ticket. The airline's policy said otherwise, and it refused the refund. In February 2024, a Canadian tribunal [ordered the airline to pay him](https://www.ctvnews.ca/vancouver/article/air-canadas-chatbot-gave-a-bc-man-the-wrong-information-now-the-airline-has-to-pay-for-the-mistake/) $650.88 in damages. It said the airline is responsible for all the information on its website, whether it comes from a page or a chatbot.
 
 So before launch, set aside twenty minutes and be a difficult visitor. These tend to be revealing:
 
@@ -624,6 +624,6 @@ Still torn between building your own and paying per result? Our [Fin and Chatbas
 
 An AI chatbot can turn the pages you've already written into answers, at any hour and in the visitor's own words. The good ones know their limits.
 
-Your website also brings in emails, forms and quote requests, though, and those deserve the same care. The strongest choice looks after them and lets you read each reply first.
+Your website also brings in emails and quote requests, though, and those deserve the same care. The strongest choice looks after them and lets you read each reply first.
 
 That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. For a good start today, spend that hour tidying your pages.

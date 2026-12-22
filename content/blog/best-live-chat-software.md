@@ -27,7 +27,7 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) turns "can we talk?" into a booked time
       - No shifts to cover, since replies wait for your OK
       - [Alexander](/ai-employees/ai-chief-of-staff/) sends a short briefing each morning
-      - Try it for 14 days without a card
+      - Free to try for two weeks, no card needed
 
       **Cons**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Small teams away from the desk"
     price_short: "$49/month"
     body: |
-      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-live-chat-software), from the team behind Morning Telos, is live chat software with an AI agent on the front desk. Magpie greets the visitor, answers from your help content and tells your team when a person is needed. Conversations your staff handle alone don't count toward the plan, so you're free to chat as much as you like yourselves. It suits small teams who are often in the middle of something else.
+      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-live-chat-software), from the team behind Morning Telos, is live chat software with an AI agent on the front desk. Magpie greets the visitor, answers from your help content and tells your team when a person is needed. Conversations your staff handle alone don't count toward the plan, so you're free to chat as much as you like yourselves. That's a comfort for small teams who are often in the middle of something else.
 
       **Pros**
 
@@ -108,7 +108,7 @@ entries:
     best_for_short: "Software companies"
     price_short: "$29/seat/month"
     body: |
-      [Intercom](https://www.intercom.com/) is a chat and help desk platform built for software companies, and it's part of Salesforce these days. Its Messenger works on your website and inside your product, so a customer can ask for help on the exact screen that puzzles them. Tickets and a shared inbox come with the first plan, and the Fin AI agent can take the opening questions for a fee per result. It suits companies whose customers log in and stay for years.
+      [Intercom](https://www.intercom.com/) is a chat and help desk platform built for software companies, and it's part of Salesforce these days. Its Messenger works on your website and inside your product, so a customer can ask for help on the exact screen that puzzles them. Tickets and a shared inbox come with the first plan, and the Fin AI agent can take the opening questions for a fee per result. It's a natural match for companies whose customers log in and stay for years.
 
       **Pros**
 
@@ -139,7 +139,7 @@ entries:
     best_for_short: "Businesses already using Zoho"
     price_short: "$7/operator/month"
     body: |
-      [Zoho SalesIQ](https://www.zoho.com/salesiq/) is live chat software that gives each visitor a score. Someone who reads your pricing page or comes back twice earns points, so you know who's worth a personal hello. You can also start a voice call or share a screen from the chat, which is a relief when words aren't enough. It suits businesses that sell something people think over for a while.
+      [Zoho SalesIQ](https://www.zoho.com/salesiq/) is live chat software that gives each visitor a score. Someone who reads your pricing page or comes back twice earns points, so you know who's worth a personal hello. You can also start a voice call or share a screen from the chat, which is a relief when words aren't enough. That kind of detail pays off when you sell something people think over for a while.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Shops with a few helpers"
     price_short: "$24/month"
     body: |
-      [Tidio](https://www.tidio.com/) is a live chat tool for small shops where everyone pitches in. Its self-serve plans come with ten seats, so the owner, the packer and the Saturday helper can all sign in. If you only want people answering, there's a cheaper set of plans with the AI left out. It suits shops that want something cheerful and quick to learn.
+      [Tidio](https://www.tidio.com/) is a live chat tool for small shops where everyone pitches in. Its self-serve plans come with ten seats, so even the Saturday helper can have their own login. If you only want people answering, there's a cheaper set of plans with the AI left out. The app itself is cheerful and quick to learn, which helps when half the team is part-time.
 
       **Pros**
 
@@ -231,7 +231,7 @@ entries:
     best_for_short: "Tight budgets and nonprofits"
     price_short: "Free"
     body: |
-      [tawk.to](https://www.tawk.to/) is free live chat software with no limit on how many people can answer. You also get tickets, a contact list and a help center at no cost. The company makes its money from extras, such as removing its badge or adding phone numbers, and most users never buy one. It suits charities, clubs and new businesses that can offer time more easily than cash.
+      [tawk.to](https://www.tawk.to/) is free live chat software with no limit on how many people can answer. You also get tickets, a contact list and a help center at no cost. The company makes its money from extras, such as removing its badge or adding phone numbers, and most users never buy one. Charities and new businesses often do well with it, since they can offer time more easily than cash.
 
       **Pros**
 
@@ -299,7 +299,7 @@ entries:
 
       - Popups for offers and sign-ups
       - Help articles on every plan
-      - Free move from your old tool
+      - Chat data moved over for free
       - Chat, WhatsApp and Instagram together
       - Free trial, no card
 
@@ -323,7 +323,7 @@ entries:
     best_for_short: "New Shopify stores"
     price_short: "Free"
     body: |
-      [Shopify Inbox](https://apps.shopify.com/inbox) is Shopify's own chat app, made for stores on its platform. It already knows your products, stock and policies, so setup is short. An AI sales associate can answer for you, and you can switch it off if you'd rather talk to shoppers yourself. It suits new stores that want chat running today.
+      [Shopify Inbox](https://apps.shopify.com/inbox) is Shopify's own chat app, made for stores on its platform. It already knows your products, stock and policies, so setup is short. An AI sales associate can answer for you, and you can switch it off if you'd rather talk to shoppers yourself. A new store can have chat running the same day.
 
       **Pros**
 
@@ -367,11 +367,11 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best live chat software for selling online is Text by LiveChat. MagpieReply is a good pick if you'd like AI to answer first, and tawk.to is the one to try for free. If nobody can keep an eye on a chat window, skip it and choose Morning Telos. It has no live chat, but its AI team drafts your customer emails for a quick OK.
+> **Short answer:** The best live chat software for selling online is Text by LiveChat. MagpieReply, from the team behind Morning Telos, is a good pick if you'd like AI to answer first, and tawk.to is the one to try for free. If nobody can keep an eye on a chat window, skip it and choose Morning Telos. It has no live chat, but its AI team drafts your customer emails for a quick OK.
 
 A chat button makes a small promise: somebody's here. Plenty of websites put one up with good intentions, then greet every visitor with "We're away right now, please leave a message." The visitor sighs, and the button has done more harm than good.
 
-Good live chat software makes the promise easier to keep. It tells your phone when someone is waiting, fills in for you when you're busy and hides itself when you close. These eleven suit all sorts of teams, from a store with a sales desk to a club run by volunteers.
+Good live chat software makes the promise easier to keep. It pings your phone when someone is waiting, and it can hide itself when you close for the day. These eleven suit all sorts of teams, from a store with a sales desk to a club run by volunteers.
 
 You'll also find a plan for running chat with only two people, which is where most small businesses start. 🙋
 
@@ -443,7 +443,7 @@ Most chat tools will show you dozens of charts. In the beginning, these five tel
 - **Time to first reply.** Under a minute is a good goal. If it creeps up at certain times, that's when you need the second person.
 - **The question you hear most.** Put the answer on the page where people ask it, and watch whether the chats about it drop.
 - **Chats that end in a sale or a booking.** Your tool may track this for you. If it doesn't, a tally on paper for one month works fine.
-- **Your own mood.** Truly. If chat leaves the two of you frazzled by three o'clock, the plan needs changing, even if the numbers look good.
+- **Your own mood.** If chat leaves the two of you frazzled by three o'clock, the plan needs changing, even if the numbers look good.
 
 At the end of the month, you'll know whether to add hours, bring in AI or stop. Any of those is a fair result, and you've only spent a few weeks finding out.
 

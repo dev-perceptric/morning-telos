@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who answer support themselves"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI customer support agents for small businesses that want an AI team that does the work, with their OK first. Instead of only closing tickets, its AI employees answer customer email from your own policies and pick up the jobs that follow, like moving an appointment or sending the quote someone asked about, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want support off their plate without hiring or juggling several tools.
+      Morning Telos is one of the most relevant AI customer support agents for small businesses that want an AI team that does the work, with their OK first. Instead of only closing tickets, its AI employees answer customer email from your own policies and pick up what follows, like moving an appointment, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want support off their plate without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-customer-support-agent)**
 
@@ -129,7 +129,7 @@ entries:
 
       - Suite Team: [$55/agent/month billed annually](https://www.zendesk.com/pricing/)
       - Suite Professional: $115/agent/month billed annually
-      - AI agents: billed per verified resolution beyond your allowance
+      - AI agents: $1.50 to $2.00 per extra verified resolution
       - Suite Enterprise + Copilot: Custom pricing, contact sales
     best_for: "Growing support teams that want AI and people working from one Zendesk account."
 
@@ -227,7 +227,7 @@ entries:
     best_for_short: "Support teams counting pennies"
     price_short: "$199/month"
     body: |
-      [My AskAI](https://myaskai.com/) is an AI support agent that plugs into Intercom, Zendesk, Freshdesk, Gorgias or HubSpot. It learns from old tickets, and if you have no help center it can draft one from them. When it passes a case to your staff, it studies how they answered, so the same question shouldn't stump it twice. One credit covers two AI replies, which is about an average ticket. It suits teams with a thousand or more tickets a month and a close eye on cost.
+      [My AskAI](https://myaskai.com/) is an AI support agent that plugs into Intercom, Zendesk, Freshdesk, Gorgias or HubSpot. It learns from old tickets, and if you have no help center it can draft one from them. When it passes a case to your staff, it studies how they answered and uses that the next time someone asks. One credit covers two AI replies, which is about an average ticket. It suits teams with a thousand or more tickets a month and a close eye on cost.
 
       **Pros**
 
@@ -258,7 +258,7 @@ entries:
     best_for_short: "Careful teams moving in stages"
     price_short: "$299/month"
     body: |
-      [eesel AI](https://www.eesel.ai/) is an AI support agent you train by talking to it. Tell it to leave billing questions alone, for example, and it will. It works in your help desk, in Slack or as a chat bubble, and it can look up an order or update a connected tool while it answers. One ticket is one credit, no matter how many replies it takes or what the agent does along the way. It suits growing teams that want to see it practice on real tickets before it writes to anyone.
+      [eesel AI](https://www.eesel.ai/) is an AI support agent you train by talking to it. Tell it to leave billing questions alone, for example, and it will. It works in your help desk, in Slack or as a chat bubble, and it can look up an order while it answers. One ticket is one credit, no matter how many replies it takes. It suits growing teams that want to see it practice on real tickets before it writes to anyone.
 
       **Pros**
 
@@ -406,7 +406,7 @@ By the end, you'll know who to interview. 📋
 
 ## What Is an AI Customer Support Agent?
 
-**An AI customer support agent is software that reads a customer's request, decides what to do and answers or acts on it, using your policies and staying inside limits you set.** The word "agent" matters because the software chooses its own steps. If someone asks where an order is, it can find the order, read the tracking and write back.
+**An AI customer support agent is software that reads a customer's request, decides what to do and answers or acts on it, using your policies and staying inside limits you set.** The software chooses its own steps, which is where the word "agent" comes from. If someone asks where an order is, it can find the order, read the tracking and write back.
 
 It gets what it knows from you. That might be a help center, a folder of policies, old tickets or a chat where you explain how you do things. Some agents sit inside a help desk. Others work in your email, on your website or on the phone line.
 
@@ -506,8 +506,8 @@ With Morning Telos, week 1 is how it works from the start, and Autopilot can be 
 
 ## Conclusion
 
-A good AI support agent gives you back the hours that disappear into two-minute replies. It answers what it knows and speaks up when it doesn't.
+A good AI support agent gives you back the hours that disappear into two-minute replies.
 
-The size of the resolution number matters less than whether you'd be happy to sign each message. The best agent works from your own policies, knows its limits and lets you check the work.
+The size of the resolution number matters less than whether you'd be happy to sign each message. So look for one that works from your own policies and tells you when it's out of its depth.
 
 That is why [Morning Telos](/) stands out. It answers your customers and handles the booking or follow-up that comes next. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the job description above, and your new hire will have a good first week.

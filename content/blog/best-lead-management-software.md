@@ -169,7 +169,7 @@ entries:
     best_for_short: "Rule makers"
     price_short: "$14/user/month"
     body: |
-      [Zoho CRM](https://www.zoho.com/crm/) gives you the machinery of a big lead system for the price of a couple of lunches. You can set rules such as "anyone from Dallas goes to Priya, and she gets a task for tomorrow." Leads and deals are kept apart until you convert them, which stops your forecast from filling up with maybes. Multiple pipelines come with Standard, so you can treat repairs and new installs differently. Expect to spend a Saturday in the settings to get it feeling like yours.
+      [Zoho CRM](https://www.zoho.com/crm/) gives you the machinery of a big lead system at a small-team price. You can set rules such as "anyone from Dallas goes to Priya, and she gets a task for tomorrow." Leads and deals are kept apart until you convert them, which stops your forecast from filling up with maybes. Multiple pipelines come with Standard, so you can treat repairs and new installs differently. Expect to spend a Saturday in the settings to get it feeling like yours.
 
       **Pros**
 
@@ -489,7 +489,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best lead management software for most small businesses is Morning Telos, because it answers new leads, sets the next step and follows up, and you approve each message. If you need fresh B2B leads as well, choose Omniscient. For a clear visual pipeline that your sales team runs, go with Pipedrive.
+> **Short answer:** If you run a small business, the best lead management software to try first is Morning Telos, because it answers new leads, sets the next step and follows up, and you approve each message. If you need fresh B2B leads as well, choose Omniscient. For a clear visual pipeline that your sales team runs, go with Pipedrive.
 
 It's a good feeling when someone asks for a price. It's a bad one when you find the same message eight days later, under a delivery notice, and they've already hired somebody else. You were busy doing good work for other people. It happens to nearly everyone.
 

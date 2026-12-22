@@ -183,7 +183,7 @@ entries:
 
       - Solved AI chats are billed on top of seats
       - Built around support, so sales mail feels out of place
-      - The free plan limits how many people you can help
+      - The free plan is small once you get busy
 
       **Pricing**
 
@@ -355,7 +355,7 @@ entries:
     best_for_short: "Offices on Outlook"
     price_short: "$7/user/month"
     body: |
-      [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook) includes shared mailboxes, which open right beside your own mail in Outlook. Your admin creates one, picks who can use it, and replies go out as support@ or whatever you call it. The mailbox [doesn't need its own license](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes) up to 50 GB. There's no built-in way to say who has which email, so it works best for two or three people who sit together.
+      [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook) includes shared mailboxes, which open right beside your own mail in Outlook. Your admin creates one, picks who can use it, and replies go out as support@ or whatever you call it. The mailbox [doesn't need its own license](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes) up to 50 GB. It's a plain mailbox, so you agree among yourselves who answers what, and that works best with two or three people who sit together.
 
       **Pros**
 
@@ -394,7 +394,7 @@ offer:
   text: "Irene goes through the new emails, writes a reply for each one and puts the tricky ones in front of you. Your team checks them, makes a change here and there, and clicks approve."
   points:
     - "Keep your Gmail or Outlook"
-    - "One price for the whole team"
+    - "No extra charge when you add a teammate"
     - "Refund requests always reach you"
     - "14-day free trial, no card"
   cta: "Start your free trial"

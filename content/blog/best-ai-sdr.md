@@ -55,14 +55,14 @@ entries:
       - Handles research, writing, replies and booking
       - Reopens deals that went nowhere before
       - Backs up emails with matching ads
-      - Onboarding help on every plan
+      - Comes with its own lead data and dialer
       - Free plan with 300 credits a month
 
       **Cons**
 
       - The step from free to paid is a large one
       - A buyer's everyday support questions go elsewhere
-      - You commit to a year when you choose a paid plan
+      - Paid plans are billed for a full year
 
       **Pricing**
 
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Companies with an SDR team"
     price_short: "Custom"
     body: |
-      [11x](https://www.11x.ai/) is a dedicated AI SDR platform designed to work alongside a human sales floor. Its outbound agent looks for a reason to write, such as a new funding round or a fresh hire, and builds a personal message on it. Its voice agent rings people who've filled in a form and sets up the meeting. Operations teams can run several campaigns at once across regions. It suits companies that already have SDRs and want each of them to cover far more ground.
+      [11x](https://www.11x.ai/) is a dedicated AI SDR platform designed to work alongside a human sales floor. Its outbound agent looks for a reason to write, such as a new funding round or a change of job, and builds a personal message on it. Its voice agent rings people who've filled in a form and sets up the meeting. Operations teams can run several campaigns at once across regions. It suits companies that already have SDRs and want each of them to cover far more ground.
 
       **Pros**
 
@@ -268,7 +268,7 @@ entries:
       - An AI agent that starts from your website
       - A second agent for replies
       - Connect as many email accounts as you need
-      - Tracks deals and revenue by campaign
+      - A small CRM sits next to the sending tools
       - Free to start
 
       **Cons**
@@ -321,7 +321,7 @@ entries:
     best_for_short: "A first outbound setup"
     price_short: "$49/seat/month"
     body: |
-      [Apollo.io](https://www.apollo.io/) is a popular starting point for companies building outbound from nothing. You filter its database by job title, industry or size, save the people who fit and drop them into a sequence. AI reads up on each company and helps with the wording, and the assistant can line up tasks for you. It leaves more in your hands than a full AI SDR does, which some people prefer. It suits a first sales hire who needs a list by Thursday.
+      [Apollo.io](https://www.apollo.io/) is a popular starting point for companies building outbound from nothing. You filter its database by job title, industry or size, save the people who fit and drop them into a sequence. AI reads up on each company, helps with the wording and suggests who to contact first. It leaves more in your hands than a full AI SDR does, which some people prefer. It suits a first sales hire who needs a list by Thursday.
 
       **Pros**
 
@@ -611,7 +611,7 @@ At the end, count conversations. Opens and sends can look wonderful while nobody
 
 ## A Few Rules That Keep You in Good Standing
 
-People are usually fine with a polite note from a stranger. They mind being tricked or chased. In the US, [federal law on commercial email](https://www.law.cornell.edu/uscode/text/15/7704) asks for an honest subject line, a real postal address and a working way to opt out. Once someone opts out, you have 10 business days to stop, and stopping the same day is kinder. Canada, the UK and the EU are stricter, so check the rules where your buyers live.
+People are usually fine with a polite note from a stranger. They mind being tricked or chased. In the US, [federal law on commercial email](https://www.law.cornell.edu/uscode/text/15/7704) asks for an honest subject line, a real postal address and a working way to opt out. Once someone opts out, you have 10 business days to stop, and stopping the same day is kinder. Rules in Canada, the UK and the EU are often stricter, so check the ones where your buyers live.
 
 LinkedIn has its own rules. It [doesn't permit unauthorized tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that automate activity on its site, and it may restrict accounts that use them. If LinkedIn matters to your business, send those messages by hand.
 

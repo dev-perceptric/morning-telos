@@ -27,7 +27,7 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) settles appointment times by email
       - Common questions turn into a ready-made FAQ
       - Marketing and [sales follow-up](/ai-employees/ai-sales-rep/) in the same team
-      - Two weeks free, with no card needed
+      - 14 days to try it, no card
 
       **Cons**
 
@@ -263,7 +263,7 @@ entries:
     best_for_short: "Online stores on Shopify"
     price_short: "$40/month"
     body: |
-      [Gorgias](https://www.gorgias.com/) is customer service software built for online shops. A message from a shopper opens with their orders beside it, and your team can cancel one or offer a discount right there. Since you pay by ticket, extra helpers in December cost nothing. It suits stores whose customers mostly ask about sizes and returns.
+      [Gorgias](https://www.gorgias.com/) is customer service software built for online shops. A message from a shopper opens with their orders beside it, and your team can cancel one or offer a discount right there. Since you pay by ticket, extra helpers in December cost nothing to add. It suits stores whose customers mostly ask about deliveries and returns.
 
       **Pros**
 
@@ -477,7 +477,7 @@ entries:
     best_for_short: "Local shops that miss calls"
     price_short: "14-day free trial"
     body: |
-      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-customer-service-software) comes from the same people as Morning Telos and MagpieReply, and it covers the part of service they don't: the ringing phone. Its AI picks up day or night in English or Spanish, books the customer in and sends a text to confirm. You keep the number that's painted on your truck. Think of a salon or a busy kitchen, where the person who should answer usually has their hands full.
+      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-customer-service-software) comes from the same people as Morning Telos and MagpieReply, and it covers the ringing phone, which the other two leave alone. Its AI picks up day or night in English or Spanish, books the customer in and sends a text to confirm. You keep the number that's painted on your truck. Think of a salon or a busy kitchen, where the person who should answer usually has their hands full.
 
       **Pros**
 
@@ -508,7 +508,7 @@ faqs:
   - q: "Do I need customer service software if I only get a few messages a day?"
     a: "Maybe not yet. If you answer ten or fewer a day from one inbox and nothing gets missed, a few saved replies may be all you need. It's worth a look once a second person helps out, once customers use more than one channel, or once you notice you're answering at ten at night."
   - q: "What's the best customer service software for a small business without a support team?"
-    a: "Morning Telos is the one we'd start with. It works as an AI team that does the work for your business, with your OK before anything goes out. That covers replies, booking times, review requests and quote follow-ups. It doesn't answer the phone, so if calls are how most customers reach you, try RiseLocale."
+    a: "Start with Morning Telos. It works as an AI team that does the work for your business, with your OK before anything goes out. That covers replies, booking times, review requests and quote follow-ups. It doesn't answer the phone, so if calls are how most customers reach you, try RiseLocale."
 offer:
   kicker: "Morning Telos"
   title: "A service team for the business that doesn't have one"
@@ -520,11 +520,11 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best customer service software depends on how customers reach you. For email, and for owners with no support team, it's Morning Telos, because its AI team writes the replies and you approve them. For a full service department, choose Zendesk. For missed phone calls, look at RiseLocale, and for a Shopify store, Gorgias.
+> **Short answer:** The best customer service software depends on how customers reach you. For email, and for owners with no support team, it's Morning Telos, because its AI team writes the replies and you approve them. For a full service department, choose Zendesk. For missed phone calls, look at RiseLocale, which is from the team behind Morning Telos. Shopify stores will do well with Gorgias.
 
 A customer emails on Monday about a broken zipper. On Wednesday she sends you a message on Instagram, and on Friday she calls the shop. To her, that's one conversation. To you, it looks like three strangers with bad luck.
 
-Customer service software joins those up. It gathers messages from the places your customers use, shows who's dealing with each one and, more and more, helps you write the answer. Some tools cover every channel, and others do one of them really well.
+Customer service software joins those up. It gathers messages from the places your customers use, shows who's dealing with each one and, more and more, helps you write the answer. Some tools cover every channel, and others do one of them with great care.
 
 This guide starts with your customers' habits, because that's what should decide it. You'll also get four sample setups with prices and a translation of the jargon. 🧭
 

@@ -201,7 +201,7 @@ entries:
     best_for_short: "People who dislike monthly bills"
     price_short: "Free, or $29 one-time"
     body: |
-      [TidyCal](https://tidycal.com/) is a lightweight booking app that helps you sell sessions without a subscription. The free plan accepts any number of bookings, including paid ones, packages and repeat visits, and it keeps 1% of what you collect. That's a small cut next to most. The catch is polish. You connect one calendar, and Zoom or Google Meet links aren't added for you, so online meetings need an extra step. When you outgrow it, one payment of $29 lets you connect up to ten calendars.
+      [TidyCal](https://tidycal.com/) is a lightweight booking app that helps you sell sessions without a subscription. The free plan accepts any number of bookings, including paid ones, packages and repeat visits, and it keeps 1% of what you collect. The catch is polish. You connect one calendar, and Zoom or Google Meet links aren't added for you, so online meetings need an extra step. When you outgrow it, one payment of $29 lets you connect up to ten calendars.
 
       **Pros**
 
@@ -262,7 +262,7 @@ entries:
     best_for_short: "Gmail users who book lightly"
     price_short: "Free, or $14/user/month"
     body: |
-      [Google Calendar](https://workspace.google.com/resources/appointment-scheduling/) is easy to overlook, since most people never notice that it can take bookings. Any Google account can open one booking page with set hours, gaps between visits and a limit for each day. There's no new password and nothing to connect. It's also quite bare. Free accounts don't send reminders or collect money, and you can only offer one kind of appointment. For office hours or the odd consultation, that may be all you need.
+      [Google Calendar](https://workspace.google.com/resources/appointment-scheduling/) is easy to overlook, since most people never notice that it can take bookings. Any Google account can open one booking page with set hours, gaps between visits and a limit for each day. There's no new password and nothing to connect. It's also quite bare, since free accounts don't send reminders or collect money, and you can only offer one kind of appointment. For office hours or the odd consultation, that may be all you need.
 
       **Pros**
 

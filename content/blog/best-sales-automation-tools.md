@@ -295,7 +295,7 @@ entries:
     best_for_short: "Businesses that send proposals"
     price_short: "$19/seat/month"
     body: |
-      [PandaDoc](https://www.pandadoc.com/) is a document tool that automates the stretch between "send me a quote" and the signature. You build a proposal from a template, send it as a link and see when the customer opens it. Reminders nudge them before it expires. They can sign and pay in the same place, so nothing has to be printed. The Business plan brings your own branding and approval steps for discounts. It suits contractors, agencies and firms that write a few proposals each week.
+      [PandaDoc](https://www.pandadoc.com/) is a document tool that automates the stretch between "send me a quote" and the signature. You build a proposal from a template, send it as a link and see when the customer opens it. Reminders nudge them before it expires. They can sign and pay in the same place, so nothing has to be printed. The Business plan adds your own branding and an approval step before a quote goes out. It suits contractors, agencies and firms that write a few proposals each week.
 
       **Pros**
 

@@ -48,7 +48,7 @@ entries:
     best_for_short: "Businesses planning to grow"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is one of the most widely used CRMs, and it now has AI in almost every corner. Breeze, its assistant, answers questions about your records and helps you get ready for a meeting. Around it are agents with set jobs, such as replying to customers or looking for buying signals. Those agents draw on HubSpot Credits, so the cost follows how much you ask of them. If you already keep your contacts here, it's the easiest place to try AI because there's nothing to move.
+      [HubSpot](https://www.hubspot.com/) is a popular all-round CRM, and it now has AI in almost every corner. Breeze, its assistant, answers questions about your records and helps you get ready for a meeting. Around it are agents with set jobs, such as replying to customers or looking for buying signals. Those agents draw on HubSpot Credits, so the cost follows how much you ask of them. If you already keep your contacts here, it's the easiest place to try AI because there's nothing to move.
 
       **Pros**
 
@@ -264,7 +264,7 @@ entries:
     best_for_short: "Teams that share one account"
     price_short: "$40/month"
     body: |
-      [Clarify](https://www.clarify.ai/) turns the usual pricing around. Seats are free on every plan, and you buy a bundle of AI credits that the whole team shares. In return it prepares you for meetings, writes them up, moves deals along and drafts the follow-up. You can switch off the features that eat the most credits and set a spending cap, which takes the worry out of it. It's a young company, and the gap between its small and large plans is wide.
+      [Clarify](https://www.clarify.ai/) turns the usual pricing around. Seats are free on every plan, and you buy a bundle of AI credits that the whole team shares. In return it prepares you for meetings, writes them up, moves deals along and drafts the follow-up. You can switch off the features that eat the most credits, and nothing runs past your allowance unless you turn that on, which takes the worry out of it. It's a young company, and the gap between its small and large plans is wide.
 
       **Pros**
 
@@ -615,7 +615,7 @@ If you changed fewer than a third of the words and nothing made you wince, you'v
 
 ## Conclusion
 
-AI has made the CRM worth another look, even if the last one you tried ended up empty. It can now keep its own records and tell you who's waiting.
+AI has made the CRM worth another look, even if the last one you tried ended up empty. The new ones keep their own records and tell you who's waiting.
 
 Ask for a little more than that. The right one should write in your voice, stick to facts you've given it and pause before a customer sees anything. It should also cover the rest of your week, since sales is only part of it.
 

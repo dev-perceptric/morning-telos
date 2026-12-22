@@ -48,7 +48,7 @@ entries:
     best_for_short: "Teams with too many meetings"
     price_short: "Free, or $10/seat/month"
     body: |
-      [Reclaim.ai](https://reclaim.ai/) is one of the most widely used AI schedulers for people whose own work keeps losing to meetings. You tell it you need two hours for writing and a lunch break that nobody touches. It finds the space, defends it and shuffles things around when a new call lands. Weekly team calls can move themselves to a better slot too. You can also chat with it to settle a clash. It looks after your side of the calendar, and clients only see a booking link.
+      [Reclaim.ai](https://reclaim.ai/) is one of the most widely used AI schedulers for people whose own work keeps losing to meetings. You tell it you need two hours for writing and a lunch break that nobody touches. It finds the space, defends it and shuffles things around when a new call lands. Weekly team calls can move themselves to a better slot, and you can chat with it to settle a clash. It looks after your side of the calendar, and clients only see a booking link.
 
       **Pros**
 
@@ -260,11 +260,11 @@ entries:
   - name: "Martin"
     url: "https://www.trymartin.com/"
     shot: /img/blog/shots/martin.webp
-    known_for: "An assistant you can ring up"
+    known_for: "An assistant you can call up"
     best_for_short: "People who are always on the move"
     price_short: "$21/month"
     body: |
-      [Martin](https://www.trymartin.com/) is a personal assistant that helps people who'd rather talk than type. Call it on the drive home and say "book the dentist for next week and remind me about Mom's birthday." Copy it on an email and it puts the meeting on your calendar. It keeps a to-do list, sorts the inbox and can even ring to wake you up. It's one of the more personal choices here, and a business with staff will want something they can share.
+      [Martin](https://www.trymartin.com/) is a personal assistant that helps people who'd rather talk than type. Call it on the drive home and say "book the dentist for next week and remind me about Mom's birthday." Copy it on an email and it puts the meeting on your calendar. It keeps a to-do list, sorts the inbox and can even call to wake you up. It's one of the more personal choices here, and a business with staff will want something they can share.
 
       **Pros**
 
@@ -377,7 +377,7 @@ entries:
 
       - Free: [$0](https://workspace.google.com/pricing) for the calendar itself
       - Business Standard: $14/user/month billed yearly or $16.80/user/month on the flexible plan
-      - Free trial: 14 days of Google Workspace
+      - Free trial: 14 days on Workspace plans
     best_for: "Teams that work from Gmail all day and want scheduling to take fewer clicks."
 
   - name: "Microsoft Outlook"
@@ -549,7 +549,7 @@ Nearly every tool above belongs to one of three groups. Once you know yours, the
 
 **The go-between.** Howie, Skej, Lindy and Martin write to other people for you. Cleo in Morning Telos belongs here too, with the added help of teammates who bring her the leads. Choose this group if your meetings are mostly with clients, partners or candidates.
 
-**The receptionist.** RiseLocale and OnceHub can pick up the phone and book the caller. Cal.com works in the other direction, by calling guests to check they're still coming. Choose this group if people ring you more than they write.
+**The receptionist.** RiseLocale and OnceHub can pick up the phone and book the caller. Cal.com works in the other direction, by calling guests to check they're still coming. Choose this group if people call you more than they write.
 
 **The bodyguard.** Reclaim.ai and Motion protect and rearrange your own time, and Copilot in Outlook does some of that for one-on-ones. Your guests may never know they exist. Choose this group if your calendar is full and your real work still isn't getting done.
 
@@ -595,7 +595,7 @@ And if something goes wrong, a short apology works wonders. Most people are kind
 
 ## Conclusion
 
-The best assistant is the one that takes away the part you like least. Howie and Skej are lovely on an email thread, RiseLocale is ready when the phone rings, and Reclaim.ai will fight for your lunch break.
+The best assistant is the one that takes away the part you like least. Howie and Skej are lovely on an email thread, RiseLocale is ready when a customer calls, and Reclaim.ai will fight for your lunch break.
 
 Send your pick those three test messages, stay close for a week or two, and then enjoy the empty space in your inbox.
 

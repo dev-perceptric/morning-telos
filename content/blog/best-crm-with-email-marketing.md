@@ -78,7 +78,7 @@ entries:
     best_for_short: "Selling to companies"
     price_short: "$39/seat/month"
     body: |
-      [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-with-email-marketing), from the team behind Morning Telos, covers the sales side of email marketing. It's an AI CRM for teams that sell to other businesses and need to reach people who don't know them yet. You describe the buyer, it finds the right names, and a series of short emails goes out from each rep's own mailbox. As soon as someone answers, the series stops and the deal updates, once you've said yes. For a monthly newsletter to existing customers, you'd pair it with something else on this list.
+      [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-with-email-marketing), from the team behind Morning Telos, covers the sales side of email marketing. It's an AI CRM for sellers who need to reach companies that don't know them yet. You describe the buyer, it finds the right names, and a series of short emails goes out from each rep's own mailbox. As soon as someone answers, the series stops and the deal updates, once you've said yes. For a monthly newsletter to existing customers, you'd pair it with something else on this list.
 
       **Pros**
 

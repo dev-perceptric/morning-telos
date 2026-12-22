@@ -264,7 +264,7 @@ entries:
     best_for_short: "Beauty teams of up to nine"
     price_short: "$24/month"
     body: |
-      [GlossGenius](https://glossgenius.com/) is a stylish booking and payment app for beauty and wellness businesses. The booking site looks finished on the first day, and clients can book without making an account. Working alone, you'd use Standard. Once you hire, Gold covers up to nine people for one price, which is kind to a salon of five. It charges the same card rate on every plan too. There's no public marketplace, so you'll bring in your own clients.
+      [GlossGenius](https://glossgenius.com/) is a stylish booking and payment app for beauty and wellness businesses. The booking site looks finished on the first day, and clients can book without making an account. Standard suits one person, and once you hire, Gold covers up to nine people for one price. It charges the same card rate on every plan too. There's no public marketplace, so you'll bring in your own clients.
 
       **Pros**
 
@@ -346,7 +346,7 @@ entries:
 
       - Free: [$0](https://workspace.google.com/pricing), 1 booking page
       - Business Standard: $14/user/month billed yearly or $16.80/user/month on the flexible plan
-      - Free trial: 14 days of Google Workspace
+      - Free trial: Two weeks of Google Workspace
     best_for: "Consultants, nonprofits and small offices that already run on Gmail and Google Drive."
 
   - name: "HubSpot"

@@ -79,7 +79,7 @@ entries:
     best_for_short: "Teams of three to ten"
     price_short: "$49/month"
     body: |
-      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-help-desk), from the team behind Morning Telos, is an AI help desk where chat, email and WhatsApp land in one inbox and an agent called Magpie takes the first turn. You choose per channel whether it sends or drafts, so WhatsApp can run by itself while email still goes through a person. Reports show how many drafts went out unchanged, which is a handy sign that it's ready for more freedom. It suits small teams who want modern AI and a bill they can work out in their head.
+      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-help-desk), from the team behind Morning Telos, is an AI help desk where chat, email and WhatsApp land in one inbox and an agent called Magpie takes the first turn. You choose per channel whether it sends or drafts, so WhatsApp can run by itself while email still goes through a person. Reports show how many drafts went out unchanged, a handy sign that it's ready for more freedom. It suits small teams who want a bill they can work out in their head.
 
       **Pros**
 
@@ -141,7 +141,7 @@ entries:
     best_for_short: "Friendly, email-first support"
     price_short: "$25/user/month"
     body: |
-      [Help Scout](https://www.helpscout.com/) is a help desk that feels a lot like email, with two kinds of AI on top. AI Drafts writes a reply for your team to check, based on your past answers and help docs. Envoy answers customers directly, and you set the most you're willing to spend on it each month. When it reaches that number, it stops and people take over. New customers get three months of Envoy resolutions at no charge. It suits teams who want AI's help and still care how each message sounds.
+      [Help Scout](https://www.helpscout.com/) is a help desk that feels a lot like email, with two kinds of AI on top. AI Drafts writes a reply for your team to check, based on your past answers and help docs. Envoy answers customers directly, and you set the most you're willing to spend on it each month. At that number, it stops and people take over. The first three months of Envoy are free. It suits teams who want AI's help and still care how each message sounds.
 
       **Pros**
 
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Google Workspace offices"
     price_short: "$25/user/month"
     body: |
-      [Hiver](https://hiverhq.com/) is a help desk you can run inside Gmail or as its own app. Its two AI helpers have clear jobs. Frontline Agent talks to customers, and Assist Agent sits with your staff, looks things up and drafts. You can teach both a Skill, which is a step-by-step recipe such as "check the invoice, then offer a new date." Every plan comes with $500 in AI credits, so you can test it well before it costs extra. It suits offices where email is the main way customers get in touch.
+      [Hiver](https://hiverhq.com/) is a help desk you can run inside Gmail or as its own app. Its two AI helpers have clear jobs. Frontline Agent talks to customers, and Assist Agent sits with your staff, looks things up and drafts. You can teach both a Skill, which is a step-by-step recipe such as "check the invoice, then offer a new date." Every plan comes with $500 in AI credits for testing. It suits offices where most customers write by email.
 
       **Pros**
 
@@ -532,11 +532,11 @@ Here's an example to make the prices real. Say three people do support, 500 cust
 - **Freshdesk:** Three Growth seats plus five packs of sessions comes to **$302**.
 - **Hiver:** Three Growth users plus 300 resolutions comes to **$315**, and some handoffs would add a little.
 - **Intercom:** Three Essential seats plus 300 outcomes comes to **$384**.
-- **Zendesk:** Three Suite Team seats include 15 resolutions. The other 285 at the pay-as-you-go rate of $2 bring it to **$735**, and it's less if you commit to a volume up front.
+- **Zendesk:** Three Suite Team seats include 15 resolutions. The other 285 at the [pay-as-you-go rate of $2.00](https://www.zendesk.com/pricing/) bring it to **$735**. If you commit to a volume up front, the rate drops to $1.50 and the total to about $593.
 
 Morning Telos works differently, so it doesn't fit neatly in the list. You pay $49 or $149 for the whole workspace, and the work uses monthly AI credits that come with the plan.
 
-A cheaper total doesn't always mean a better buy. If the $384 tool solves 50 more tickets than the $300 one, it may have earned its keep. Try the same sum with your own numbers, and ask the vendor to confirm it in writing.
+A cheaper total doesn't always mean a better buy. If the $384 tool solves 50 more tickets than the $300 one, it may have earned its keep. Swap in your own numbers, then ask the vendor to confirm the total in writing.
 
 ## How to Choose an AI Help Desk
 
@@ -565,7 +565,7 @@ Two bits of preparation make a morning like this more likely. Hide any article t
 
 ## Conclusion
 
-The right AI help desk depends on who you want the AI to talk to and how you'd like to pay for it. Once those two things are clear, the list gets short.
+The right AI help desk depends on who you want the AI to talk to and how you'd like to pay for it.
 
 A good one answers in your own words and says so when it's unsure. It should also leave you in charge of what customers read, and of the bill.
 
