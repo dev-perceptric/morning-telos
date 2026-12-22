@@ -201,14 +201,14 @@ entries:
     best_for_short: "Teams on Google Workspace"
     price_short: "$4.99/month"
     body: |
-      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant and a strong fit for marketers who already live in Google's apps. On paid plans it drafts inside Gmail, Docs and Sheets, so a brief in a Doc can turn into copy on the same page. Deep Research digs into a market question, and it turns a prompt into images or short video. Gemini Notebook keeps your research and writing together. It suits small teams that run their day on Google Workspace.
+      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant and a strong fit for marketers who already live in Google's apps. On paid plans it drafts inside Gmail, Docs and Sheets, so a brief in a Doc can turn into copy on the same page. Deep Research digs into a market question, and it turns a prompt into images or short video. Gemini Notebook, formerly NotebookLM, keeps your research and writing together. It suits small teams that run their day on Google Workspace.
 
       **Pros**
 
       - Drafts inside Gmail and Docs on paid plans
       - Deep Research for market questions
       - Images and video from a prompt
-      - Notebook keeps research in one spot
+      - Gemini Notebook keeps research in one spot
       - Free plan with any Google Account
 
       **Cons**

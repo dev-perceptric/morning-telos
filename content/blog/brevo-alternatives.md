@@ -79,7 +79,7 @@ entries:
     best_for_short: "Budget-minded small teams"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is one of the most widely used Brevo alternatives for small businesses and creators who want automation without moving up a tier. Its Free plan includes 3 automations and Comfort includes 50, while Brevo keeps workflows for Standard and up. HeyLite AI writes copy, builds landing pages and suggests A/B tests, and an MCP link lets Claude or ChatGPT draft emails inside your account. Every paid plan carries the full feature set, so a bigger bill only comes from a bigger list.
+      [MailerLite](https://www.mailerlite.com/) is one of the most widely used Brevo alternatives for small businesses and creators who want automation without moving up a tier. Its Free plan includes 3 automations and Comfort includes 50, while Brevo keeps workflows for Standard and up. HeyLite AI writes copy, builds landing pages and suggests A/B tests, and an MCP link lets Claude or ChatGPT draft emails inside your account. Comfort already has most of the tools, and Power is there if you want unlimited sends, automations and seats.
 
       **Pros**
 

@@ -82,7 +82,7 @@ The Gemini with Google Workspace plan includes booking pages, which let people p
 
 ## Daily Brief vs a Chief of Staff
 
-Gemini has a Daily Brief, and for bigger projects there's Gemini Notebook, which helps you research and write. Both help you get your head around what's in front of you.
+Gemini has a Daily Brief, and for bigger projects there's Gemini Notebook (formerly NotebookLM), which helps you research and write. Both help you get your head around what's in front of you.
 
 Morning Telos has a teammate for this. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from every connected service, like how many leads came in this week or which quotes are still open. He plans the week with you and hands each task to the right teammate. His access is read-only, so nothing in your apps changes because of him. With Routines, you can put a job like a Monday report or a weekly post plan on a timer for whichever teammate owns it.
 

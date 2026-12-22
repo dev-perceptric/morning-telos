@@ -26,7 +26,7 @@ entries:
       - [Theseus](/ai-employees/ai-seo-specialist/) checks five AI answer tools for your name
       - Weekly Google rankings sit beside the AI results
       - New topics and questions wait for your approval
-      - [Leo](/ai-employees/ai-social-media-manager/) turns the same topics into social posts
+      - [Leo](/ai-employees/ai-social-media-manager/) can turn the same topics into social posts
       - Learns your business from your website
 
       **Cons**
@@ -203,12 +203,12 @@ entries:
     best_for_short: "Consultants who test many engines"
     price_short: "$99/month"
     body: |
-      [Rankscale](https://rankscale.ai/) is an AI search rank tracker for people who don't want to choose between engines. All 17+ of them come with every plan, including DeepSeek, Mistral and Meta alongside the big names. You spend credits when a prompt runs, and you set the timing yourself, from hourly to every other month. It also scores a page on how ready it is to be cited, and shows the extra searches an AI makes behind the scenes. Consultants who study AI search for clients tend to get the most from it.
+      [Rankscale](https://rankscale.ai/) is an AI search rank tracker for people who don't want to choose between engines. All 17+ of them come with every plan, including DeepSeek, Mistral and Meta alongside the big names. You spend credits when a prompt runs, and you set the timing yourself, as often as every hour if you like. It also scores a page on how ready it is to be cited, and shows the extra searches an AI makes behind the scenes. Consultants who study AI search for clients tend to get the most from it.
 
       **Pros**
 
       - Every AI engine without a surcharge
-      - Schedules from hourly to every two months
+      - Flexible schedules, as often as hourly
       - Page audits for citation readiness
       - Shows the searches behind an answer
       - 7-day free trial
@@ -278,7 +278,7 @@ entries:
 
       - AI credits can go faster than you expect
       - Shows results, while the strategy stays with you
-      - Results below the top 30 aren't tracked
+      - Deeper Google results may not be tracked
 
       **Pricing**
 

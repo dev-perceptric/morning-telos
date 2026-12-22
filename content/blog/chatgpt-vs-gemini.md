@@ -108,7 +108,7 @@ Where the assistant lives matters as much as how smart it is. You'll use the one
 
 ChatGPT reaches into Microsoft's world. Its extensions put it inside Excel, Word and PowerPoint, and also Google Sheets. It also links up with Google Drive, Slack and Microsoft Teams. So a team that builds quotes in Excel and pitches in PowerPoint can ask ChatGPT for help without leaving the file.
 
-Gemini lives inside Google's own apps. On paid plans, it drafts and analyzes right inside Gmail, Docs, Sheets and Slides. So you can ask for help on a customer email or a price sheet without copying it anywhere. Gemini in Chrome works alongside your browsing, and there's a Daily Brief too. Gemini Notebook acts as a research and writing assistant for longer projects.
+Gemini lives inside Google's own apps. On paid plans, it drafts and analyzes right inside Gmail, Docs, Sheets and Slides. So you can ask for help on a customer email or a price sheet without copying it anywhere. Gemini in Chrome works alongside your browsing, and there's a Daily Brief too. Gemini Notebook, formerly NotebookLM, acts as a research and writing assistant for longer projects.
 
 **Who wins:** ChatGPT for Microsoft Office teams. Gemini for Gmail and Google Docs teams.
 

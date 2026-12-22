@@ -417,7 +417,7 @@ entries:
     best_for_short: "Barbers and stylists"
     price_short: "$34.99/month"
     body: |
-      [Booksy](https://booksy.com/en-us/) is a booking app built for barbers, hair stylists, nail techs and lash artists, including solo pros and booth renters. Clients find you on the Booksy Marketplace or book from Instagram, Facebook, Reserve with Google or a QR code. One plan includes every feature, from deposits and waivers to 2,000 free SMS marketing messages a month. An AI Receptionist, still in beta, answers calls and books appointments in English or Spanish.
+      [Booksy](https://booksy.com/en-us/) is a booking app built for barbers, hair stylists, nail techs and lash artists, including solo pros and booth renters. Clients find you on the Booksy Marketplace or book from Instagram, Facebook, Reserve with Google or a QR code. One plan includes every feature, from deposits and waivers to 2,000 free SMS marketing messages a month. An AI Receptionist that answers calls in English or Spanish is marked as coming soon, and current customers can ask for early access to the beta.
 
       **Pros**
 

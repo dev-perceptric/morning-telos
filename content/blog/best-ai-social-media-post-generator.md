@@ -246,13 +246,13 @@ entries:
 
       - Costs more than most post tools here
       - May not schedule social posts for you
-      - Each plan limits how many people log in
+      - No article count given for each plan
 
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 15 AI articles
-      - Basic: $199/month billed yearly or $249/month billed monthly, 25 AI articles
+      - Essentials: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 1 project
+      - Pro: $199/month billed yearly or $249/month billed monthly, 2 projects
       - Enterprise: Custom pricing, contact sales
     best_for: "Marketing teams that write SEO articles first and want posts that point back to them."
 

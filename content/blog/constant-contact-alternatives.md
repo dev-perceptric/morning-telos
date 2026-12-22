@@ -110,7 +110,7 @@ entries:
     best_for_short: "Low-cost newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a strong pick for owners who send a regular newsletter and want a tidy editor with a smaller bill. Paid plans share one feature set, so moving up is only about list size and sending. You get automations, landing pages, a website builder and sign-up forms, plus click maps and A/B tests in your reports. Its HeyLite AI can draft copy, suggest A/B tests and put together a landing page. It suits owners who mostly send newsletters and a welcome series.
+      [MailerLite](https://www.mailerlite.com/) is a strong pick for owners who send a regular newsletter and want a tidy editor with a smaller bill. Comfort suits most small lists, with room for 50 automations and 10 forms, and Power lifts those limits. You get automations, landing pages, a website builder and sign-up forms, plus click maps and A/B tests in your reports. Its HeyLite AI can draft copy, suggest A/B tests and put together a landing page. It suits owners who mostly send newsletters and a welcome series.
 
       **Pros**
 

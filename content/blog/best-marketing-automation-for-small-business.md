@@ -322,16 +322,16 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every paid plan"
+    known_for: "Low-cost email automations"
     best_for_short: "Budget-minded creators"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses and creators who want simple automations at a low price. You design emails in a drag-and-drop editor and set up automations in the same account. No feature is held back for a pricier tier; the price moves only with list size and sending. HeyLite, its AI helper, writes copy and builds landing pages and A/B tests. It suits owners who want automation without a steep bill.
+      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses and creators who want simple automations at a low price. You design emails in a drag-and-drop editor and set up automations in the same account. Comfort runs up to 50 automations, while Power removes that cap and lets one automation start from several triggers. HeyLite, its AI helper, writes copy and builds landing pages and A/B tests. It suits owners who want automation without a steep bill.
 
       **Pros**
 
       - Automations on every plan, 3 on Free
-      - Full feature set on paid plans
+      - Up to 50 automations on Comfort, no cap on Power
       - AI writing help and an A/B test generator
       - Sell digital products through Stripe
       - Free plan and a 14-day trial
@@ -348,7 +348,7 @@ entries:
       - Comfort: $10.80/month billed yearly or $12/month billed monthly for 500 subscribers
       - Power: $22.50/month billed yearly or $25/month billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Creators and small businesses that want low-cost email automation with every feature included."
+    best_for: "Creators and small businesses that want low-cost email automation in an easy editor."
 
   - name: "Moosend"
     url: "https://moosend.com/"

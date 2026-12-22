@@ -137,11 +137,11 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every paid plan"
+    known_for: "A gentle start with email"
     best_for_short: "Simple project newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for owners who want to learn it in an evening. Paid plans don't lock features behind tiers; the price moves only with list size and sending. A contractor might set up a landing page for a "remodel planning guide" offer and send new sign-ups an automated welcome. Click maps show which finished-project photos people tap the most.
+      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for owners who want to learn it in an evening. The Comfort plan comes with three logins and up to 50 automations, so your office manager can help, and Power adds live chat and unlimited sending. A contractor might set up a landing page for a "remodel planning guide" offer and send new sign-ups an automated welcome. Click maps show which finished-project photos people tap the most.
 
       **Pros**
 
@@ -278,7 +278,7 @@ entries:
       **Cons**
 
       - Free plan emails show Sender branding
-      - No built-in AI writer for your emails
+      - AI drafts on Free stop at 100 credits a month
       - Sending stops when you hit the monthly cap
 
       **Pricing**

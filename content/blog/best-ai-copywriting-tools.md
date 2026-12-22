@@ -122,13 +122,13 @@ entries:
 
       - Plans start high for copy work alone
       - Short ad copy is no longer its main job
-      - Each plan caps users and projects
+      - Each plan caps prompts and projects
 
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 1 user
-      - Growth: $399/month billed yearly or $499/month billed monthly, 3 users
+      - Essentials: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, unlimited teammates
+      - Scale: $399/month billed yearly or $499/month billed monthly, adds shopping and ads tracking
       - Enterprise: Custom pricing, contact sales
     best_for: "Brands that want their product and service pages to show up when buyers ask AI chatbots."
 

@@ -137,15 +137,15 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every plan"
+    known_for: "A tidy editor with landing pages"
     best_for_short: "Low-cost email and pages"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses that want clean emails without a lot of setup. All paid plans share one feature set, automations and A/B tests included. HeyLite, its AI, writes emails and builds landing pages, and an MCP connection lets Claude or ChatGPT draft emails in your account. You could build a landing page just for EV charger installs and send people there from each email. It suits electricians who want simple tools at a low price.
+      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses that want clean emails without a lot of setup. Comfort, the lower paid plan, includes A/B tests and up to 50 automations, which is plenty for most electrical shops. HeyLite, its AI, writes emails and builds landing pages, and an MCP connection lets Claude or ChatGPT draft emails in your account. You could build a landing page just for EV charger installs and send people there from each email. It suits electricians who want simple tools at a low price.
 
       **Pros**
 
-      - Every feature on every paid plan
+      - A/B tests on the lower paid plan
       - AI writing assistant and landing page builder
       - Click maps show what people tap
       - Works with Claude and ChatGPT
@@ -371,7 +371,7 @@ entries:
       **Cons**
 
       - Yearly savings apply only to the first year
-      - You may still write each email yourself
+      - AI drafts still need your prompt and a careful read
       - Sending pauses when you hit the monthly limit
 
       **Pricing**

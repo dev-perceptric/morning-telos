@@ -151,15 +151,16 @@ entries:
 
       **Cons**
 
-      - No free plan, and extra seats cost more
+      - No free plan, and extra prompts cost $85/month
       - Centered on articles, so social posts need another tool
-      - Tracking reports take time to read well
+      - Doesn't publish how many articles each plan covers
 
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 15 AI articles a month
-      - Growth: $399/month billed yearly or $499/month billed monthly, 50 AI articles a month
+      - Essentials: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 50 prompts tracked
+      - Pro: $199/month billed yearly or $249/month billed monthly, 150 prompts
+      - Scale: $399/month billed yearly or $499/month billed monthly, 350 prompts
       - Enterprise: Custom pricing, contact sales
     best_for: "Teams that mostly publish long search articles and want to see how AI chatbots mention them."
 

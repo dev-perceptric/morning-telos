@@ -212,15 +212,15 @@ entries:
 
       **Cons**
 
-      - Starter is pricey if you only need writing
+      - Essentials is pricey if you only need writing
       - No help with emails or customer replies
-      - Each plan limits how many people can log in
+      - You'll need to ask how many articles you get
 
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly
-      - Basic: $199/month billed yearly or $249/month billed monthly
+      - Essentials: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly
+      - Pro: $199/month billed yearly or $249/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Marketing teams whose main writing job is web articles that should show up in Google and AI answers."
 
@@ -324,13 +324,13 @@ entries:
     best_for_short: "Google Workspace users"
     price_short: "$4.99/month"
     body: |
-      [Google Gemini](https://gemini.google.com/app) is a widely used AI writing tool from Google for anyone whose workday runs through Gmail and Google Docs. On paid plans it drafts and rewrites inside Gmail, Docs, Sheets and Slides, so a reply or a memo starts on the page where it will live. Canvas gives you room to shape longer drafts, and Gemini Notebook keeps research and writing together. It suits small businesses that already run on Google Workspace.
+      [Google Gemini](https://gemini.google.com/app) is a widely used AI writing tool from Google for anyone whose workday runs through Gmail and Google Docs. On paid plans it drafts and rewrites inside Gmail, Docs, Sheets and Slides, so a reply or a memo starts on the page where it will live. Canvas gives you room to shape longer drafts, and Gemini Notebook (formerly NotebookLM) keeps research and writing together. It suits small businesses that already run on Google Workspace.
 
       **Pros**
 
       - Writes inside Gmail and Docs on paid plans
       - Canvas for shaping longer drafts
-      - Notebook keeps notes and drafts together
+      - Gemini Notebook keeps notes and drafts together
       - Also works in Chrome
       - Free plan with any Google Account
 

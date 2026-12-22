@@ -137,11 +137,11 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Every feature on every paid plan"
+    known_for: "Easy newsletters and seasonal pages"
     best_for_short: "Simple seasonal newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a budget-friendly newsletter tool, and none of its features are locked behind a pricier tier. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. You pay more only when your list or sending grows, which keeps the bill easy to plan for a small landscaping company.
+      [MailerLite](https://www.mailerlite.com/) is a budget-friendly newsletter tool with two main paid plans, Comfort and Power. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. Comfort allows ten emails a month for each subscriber you pay for, which is more than most landscaping companies need, so you can usually skip Power until you want unlimited sends or live chat.
 
       **Pros**
 

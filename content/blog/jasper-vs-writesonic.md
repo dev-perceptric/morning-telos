@@ -10,9 +10,9 @@ faqs:
   - q: "Is Jasper better than Writesonic?"
     a: "They now do different jobs. Jasper is better if you need a steady flow of on-brand marketing content, from ads and emails to images. Writesonic is better if your main goal is showing up when people ask ChatGPT, Gemini or Google AI Overviews about your field, with SEO articles and site audits built in. Pick by the problem you need solved."
   - q: "Which is cheaper, Jasper or Writesonic?"
-    a: "Jasper costs less to start. Jasper Pro is $59/month per seat billed yearly or $69/month billed monthly. Writesonic Starter is $79/month billed yearly or $99/month billed monthly. Writesonic's price includes AI chatbot tracking and site audits, while Jasper's AI search tracking sits on its Business plan, which has custom pricing."
+    a: "Jasper costs less to start. Jasper Pro is $59/month per seat billed yearly or $69/month billed monthly. Writesonic Essentials is $79/month billed yearly or $99/month billed monthly. Writesonic's price includes AI chatbot tracking and site audits, while Jasper's AI search tracking sits on its Business plan, which has custom pricing."
   - q: "Can I switch from Jasper to Writesonic?"
-    a: "Yes. Copy your tone rules, sample posts and product facts out of Jasper first. Set them up as a brand voice writing style in Writesonic, then connect Google Search Console, GA4 and WordPress. Write one article in each tool on the same topic before you cancel, and remember Writesonic counts articles per month."
+    a: "Yes. Copy your tone rules, sample posts and product facts out of Jasper first. Set them up as a brand voice writing style in Writesonic, then connect Google Search Console, GA4 and WordPress. Write one article in each tool on the same topic before you cancel, and ask Writesonic how many articles your plan covers each month."
   - q: "Does Jasper or Writesonic have a free plan?"
     a: "Neither has a free plan. Both give you a 7-day free trial, and both ask for a card. Writesonic may show a temporary $1 hold on your card. Each also offers a refund in the first 7 days. For Jasper, you email support to ask for it after you set your account to cancel."
   - q: "Which is best for small businesses that need more than an AI writer?"
@@ -46,7 +46,7 @@ Here's how they differ, and who each one fits. 🔍
 | Starting price | [$59/month per seat billed yearly](https://www.jasper.ai/pricing) or $69 billed monthly | [$79/month billed yearly](https://writesonic.com/pricing) or $99 billed monthly |
 | Free plan or trial | 7-day free trial, card required | 7-day free trial, card required |
 | Main job | On-brand marketing content | Tracking and improving how AI chatbots mention you |
-| Writing | 100+ marketing agents, Canvas and a marketing editor | AI Article Writer, 15 to 50 articles a month by plan |
+| Writing | 100+ marketing agents, Canvas and a marketing editor | AI Article Writer for long SEO articles |
 | AI search tracking | GEO Hub on Business, with credits | On every plan, checked every day |
 | Images | AI Image Suite | Centers on text and search |
 | AI that does the work | Writes drafts; you publish them | Writes articles and can publish to WordPress |
@@ -71,7 +71,7 @@ So ask yourself one question. Is your problem "we need more good content" or "AI
 
 Jasper covers the wide range of daily marketing writing. You get 100+ ready-made marketing agents, a Canvas workspace and a marketing editor with one-click rephrase, tone and length changes. It can remix one piece into others, like turning a blog post into social posts. A Chrome and Edge extension brings Jasper into Gmail, Google Docs, WordPress, HubSpot and LinkedIn tabs. A fair use policy applies if you use it very heavily.
 
-Writesonic's writing centers on long SEO articles. Its AI Article Writer runs a 100+ step process for each one, with search results research, citations and E-E-A-T checks. Its agents can also rewrite existing articles for Google and AI search and draft outreach to earn citations. Articles are counted: 15 a month on Starter, 25 on Basic and 50 on Growth. Growth users can add 20 more for $100/month.
+Writesonic's writing centers on long SEO articles. Its AI Article Writer runs a 100+ step process for each one, with search results research, citations and E-E-A-T checks. Its agents can also rewrite existing articles for Google and AI search and draft outreach to earn citations. The current plan table doesn't give a monthly article count, so ask support for the number before you buy if articles are your main reason.
 
 **Who wins:** Jasper, if you write many kinds of marketing every week. Writesonic, if you want fewer, deeply researched articles built to rank.
 
@@ -79,7 +79,7 @@ Writesonic's writing centers on long SEO articles. Its AI Article Writer runs a 
 
 Both tools now track AI search, but in very different places on the price list.
 
-Writesonic puts tracking on every plan. Starter tracks 50 prompts, Basic 100 and Growth 200. Paid plans watch ChatGPT, Gemini and Google AI Overviews, and Enterprise covers 10 platforms, including Perplexity, Claude, Grok, Bing and Meta AI. From Growth up, sentiment analysis shows how AI talks about you, and Growth includes a trial of the Action Center.
+Writesonic puts tracking on every plan. Essentials tracks 50 prompts, Pro 150 and Scale 350. Each of those plans watches any 3 platforms you choose, such as ChatGPT, Gemini, Perplexity or Google AI Overviews, and Enterprise covers all 13, with Claude as an add-on. Every plan also shows how AI talks about you and gives you a ranked list of fixes in the Action Center.
 
 Jasper's version is GEO Hub, launched in June 2026, plus a GEO Agent that suggests content fixes. GEO Hub reports a visibility score, citation rate, share of voice and sentiment across ChatGPT, Gemini, Claude and Perplexity. It is a Business plan feature and runs on credits, 10 per query run. Jasper doesn't publish the dollar price of a credit, so you'll need to talk to sales.
 
@@ -95,7 +95,7 @@ Writesonic offers brand voice writing styles for its articles, which keep your t
 
 ## Site Health and SEO Data
 
-Writesonic treats your website as part of the job. Site audits find technical problems that hurt Google and AI search, covering 100 to 2,500 pages each. It pulls data from Google Search Console, GA4 and Google Keyword Planner, and connects to Ahrefs and Looker Studio. Starter includes 10 site audits and Basic includes 20.
+Writesonic treats your website as part of the job. Site audits find technical problems that hurt Google and AI search. It pulls data from Google Search Console, GA4 and Google Keyword Planner, and connects to Ahrefs, plus Looker Studio from the Scale plan up. Essentials includes 5 site audits, Pro includes 10 and Scale includes 15.
 
 Jasper stays focused on creating content. It connects to Semrush, Google Docs, Google Drive and Webflow, so your writing can move into the tools where SEO work happens.
 
@@ -128,16 +128,16 @@ Jasper works with Google Docs, Microsoft Word, SharePoint, Slack, Webflow, Asana
 
 Pro is a single-user plan. More users means moving to Business. Nonprofits can get 20% off.
 
-![Writesonic plans page](/img/blog/shots/writesonic-pricing.webp)
+![Writesonic plans page with the Essentials, Pro and Scale prices](/img/blog/shots/writesonic-plans.webp)
 
 **Writesonic** has four plans:
 
-- **Starter:** $79/month billed yearly or $99/month billed monthly, for 1 user, 1 project, 50 prompts tracked, 15 AI articles a month and 10 site audits.
-- **Basic:** $199/month billed yearly or $249/month billed monthly, for 2 users, 100 prompts, 25 articles and 20 site audits.
-- **Growth:** $399/month billed yearly or $499/month billed monthly, for 3 users, 2 projects, 200 prompts, 50 articles and sentiment analysis.
-- **Enterprise:** Custom pricing, contact sales, with all 10 AI platforms, the full Action Center, an Outreach Agent and SSO.
+- **Essentials:** $79/month billed yearly or $99/month billed monthly, for 50 prompts, 1 project, 1 country and 5 site audits.
+- **Pro:** $199/month billed yearly or $249/month billed monthly, for 150 prompts, 2 projects, 3 countries and 10 site audits.
+- **Scale:** $399/month billed yearly or $499/month billed monthly, for 350 prompts, 5 projects, unlimited countries, and shopping and ads tracking.
+- **Enterprise:** Custom pricing, contact sales, with all 13 AI platforms, every ranked fix, an Outreach Agent and SSO.
 
-On Basic and Growth, extra users cost $50/user/month, up to 5 users in all. Paying yearly saves 20%.
+Every Writesonic plan includes unlimited team members, which is a real difference from Jasper Pro's single seat. An extra 50 prompts cost $85/month. Paying yearly saves 20%.
 
 Both trials last 7 days and need a card. Both offer a 7-day refund window after you're charged.
 

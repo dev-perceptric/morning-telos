@@ -137,11 +137,11 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every paid plan"
+    known_for: "Clean editor and offer pages"
     best_for_short: "Simple monthly newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is an email marketing tool built for small businesses that want a clean editor and fair prices. Every paid plan gets the full feature set, so you pay more only when your list grows. You can build a landing page for a free termite inspection offer, add a sign-up form and watch click maps to see what people tap. Its HeyLite AI helps write emails and build landing pages.
+      [MailerLite](https://www.mailerlite.com/) is an email marketing tool built for small businesses that want a clean editor and fair prices. The Comfort plan holds up to 10 landing pages, which is enough to give each pest season its own. You can build a landing page for a free termite inspection offer, add a sign-up form and watch click maps to see what people tap. Its HeyLite AI helps write emails and build landing pages.
 
       **Pros**
 
@@ -278,7 +278,7 @@ entries:
       **Cons**
 
       - The yearly discount only covers the first year
-      - Writing each campaign is still up to you
+      - Its AI drafts an email only when you ask
       - Sending stops once you hit the monthly limit
 
       **Pricing**

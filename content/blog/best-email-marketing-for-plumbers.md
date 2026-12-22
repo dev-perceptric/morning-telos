@@ -137,18 +137,18 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Simple editor, full features"
+    known_for: "Simple editor with automations"
     best_for_short: "Simple monthly newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for small businesses and creators who want something simple. Its drag-and-drop editor and newsletter templates make a clean monthly email easy to put together, and automations handle the follow-ups. You can also build landing pages and pop-ups. Every paid plan gets the full feature set, so you only pay more for a bigger list or more sending. It suits plumbers who want a tidy newsletter without a steep learning curve.
+      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for small businesses and creators who want something simple. Its drag-and-drop editor and newsletter templates make a clean monthly email easy to put together, and automations handle the follow-ups. You can also build landing pages and pop-ups. Comfort handles a monthly newsletter and up to 50 automations, and you'd only need Power for unlimited sending or live chat. It suits plumbers who want a tidy newsletter without a steep learning curve.
 
       **Pros**
 
       - Drag-and-drop editor with newsletter templates
       - Automations for follow-up emails
       - Landing pages and signup forms
-      - Full features on every paid plan
+      - No MailerLite logo on paid plans
       - Free plan for 250 subscribers
 
       **Cons**
@@ -371,7 +371,7 @@ entries:
       **Cons**
 
       - The yearly discount only lasts the first year
-      - May not write your emails or follow up quotes
+      - Following up on open quotes is still your job
       - Free plan shows Sender branding
 
       **Pricing**

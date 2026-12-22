@@ -16,7 +16,7 @@ faqs:
   - q: "Does Vagaro or Booksy have a free plan?"
     a: "Neither has a free plan. Vagaro offers a 30-day free trial with no credit card, though email marketing, text marketing and the branded app aren't part of it. Booksy offers a 14-day free trial with no credit card or commitment. Both list you on their client marketplace with no booking fees (in the US, for Vagaro)."
   - q: "Which is best for salons that also need help with email and social posts?"
-    a: "Keep Vagaro or Booksy for the chair calendar, and add Morning Telos for the work around it. It gives you an AI team that does the work for your business, with your OK before anything goes out, from client emails to Instagram posts. If you only want an AI receptionist on the phone, Booksy's AI Receptionist beta is the narrower fit."
+    a: "Keep Vagaro or Booksy for the chair calendar, and add Morning Telos for the work around it. It gives you an AI team that does the work for your business, with your OK before anything goes out, from client emails to Instagram posts. If you only want an AI receptionist on the phone, Booksy has one on the way, and its current customers can ask to join the beta."
 offer:
   kicker: "Morning Telos"
   title: "Client emails and posts handled for your salon"
@@ -49,7 +49,7 @@ By the end, you'll know which one fits your chair count, your budget and how you
 | Client marketplace | Free listing, no booking fees in the US | Free listing, no booking fees |
 | Forms and text marketing | Paid add-ons | Included |
 | Card processing | 2.6% + 10 cents per tap or dip under $4,000/month | 2.49% + $0.10 with the Booksy Card Reader |
-| AI help | Vera Receptionist chatbot, $10/month add-on | AI Receptionist (beta) answers phone calls |
+| AI help | Vera Receptionist chatbot, $10/month add-on | AI Receptionist for phone calls, coming soon (beta by request) |
 
 ![Vagaro homepage](/img/blog/shots/vagaro.webp)
 
@@ -133,13 +133,13 @@ Booksy focuses on what a chair-based pro needs every day: booking, payments, mar
 
 ## AI Help
 
-Both apps now offer an AI receptionist, and they work in different places.
+Vagaro's AI receptionist is out now, and Booksy's is still on its way. They also work in different places.
 
 Vagaro's Vera Receptionist launched on August 24, 2026 and costs $10/month in the US. It's an AI chatbot that answers client messages from your listing page and text number, checks availability, sends booking links and hands off to staff when needed. Vagaro also offers AI tools for form import, service descriptions and marketing content.
 
-Booksy's AI Receptionist is still in beta. It picks up phone calls, books appointments onto your calendar in English or Spanish, recognizes returning clients, filters spam calls and sends you a summary when a person needs to step in. It's free for at least 12 months for the first 500 providers who sign up.
+Booksy marks its [AI Receptionist](https://biz.booksy.com/features/ai-receptionist) as "Coming soon" and says current customers can request access to the beta. It's built to pick up phone calls, book appointments onto your calendar in English or Spanish, recognize returning clients, filter spam calls and send you a summary when a person needs to step in. Booksy hasn't posted a price for it, so ask what it'll cost once the beta ends.
 
-**Who wins:** Booksy, if most of your clients call. Vagaro, if they message you, and you want a set price today.
+**Who wins:** Vagaro, since its assistant is ready today at a set price. If most of your clients call, keep an eye on Booksy's.
 
 ## Support and Switching
 

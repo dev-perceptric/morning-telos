@@ -137,17 +137,17 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every paid plan"
+    known_for: "Clean editor with a website builder"
     best_for_short: "Small businesses and creators"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is an email marketing tool built for small businesses and creators who want a clean editor at a fair price. You design newsletters in a drag-and-drop editor, then add automations, landing pages, pop-ups and even a full website. Paid plans differ only by list size and sending, since each one comes with every feature. You can sell digital products and paid newsletters through Stripe. Its HeyLite AI helps write copy and build landing pages.
+      [MailerLite](https://www.mailerlite.com/) is an email marketing tool built for small businesses and creators who want a clean editor at a fair price. You design newsletters in a drag-and-drop editor, then add automations, landing pages, pop-ups and even a full website. Comfort and Power share the same editor and AI helper, and Power adds live chat plus unlimited sends, seats and automations. You can sell digital products and paid newsletters through Stripe. Its HeyLite AI helps write copy and build landing pages.
 
       **Pros**
 
       - Clean drag-and-drop newsletter editor
       - Landing pages, websites and pop-ups included
-      - Full feature set on every paid plan
+      - AI writing help on both paid plans
       - Built-in importer for Mailchimp lists
       - Free plan plus a 14-day trial
 
