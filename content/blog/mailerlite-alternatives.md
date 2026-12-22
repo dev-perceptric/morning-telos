@@ -167,7 +167,7 @@ entries:
   - name: "Sender"
     url: "https://www.sender.net/"
     shot: /img/blog/shots/sender.webp
-    known_for: "Automation on a big free plan"
+    known_for: "Automations before you pay"
     best_for_short: "Growing lists on a tight budget"
     price_short: "$9/month"
     body: |
@@ -207,8 +207,8 @@ entries:
       **Pros**
 
       - Unlimited emails on every paid plan
-      - Webinars and courses on the Creator plan
-      - AI drafts emails and landing pages
+      - The Creator plan adds webinars and courses
+      - AI writes first drafts of emails and pages
       - Half-price monthly plans for nonprofits
       - 14-day free trial with no card
 
@@ -319,7 +319,7 @@ entries:
   - name: "beehiiv"
     url: "https://www.beehiiv.com/"
     shot: /img/blog/shots/beehiiv.webp
-    known_for: "Newsletters that earn money"
+    known_for: "Audience growth and sponsor ads"
     best_for_short: "Writers and local publishers"
     price_short: "$59/month"
     body: |
