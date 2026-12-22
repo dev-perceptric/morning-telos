@@ -138,8 +138,9 @@ export function routePath(r: Route): string {
 }
 
 // The site's "Start free trial" button links to https://chat.morningtelos.com/#signup, as the old app did.
+// The articles add tracking tags after it: #signup?utm_source=blog.
 // /signup works too. Signed out, either opens the sign-up form. Signed in, it opens home.
-const SIGNUP_HASH = /^#\/?signup\/?$/i;
+const SIGNUP_HASH = /^#\/?signup\/?(\?.*)?$/i;
 const SIGNUP_PATH = /^\/signup\/?$/i;
 
 /** True when the address asks for the sign-up form: #signup, or the /signup page. */
