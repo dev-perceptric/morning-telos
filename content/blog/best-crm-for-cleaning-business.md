@@ -117,7 +117,7 @@ entries:
       - One inbox for Google, Angi and Thumbtack leads
       - Entry notes and preferences on each profile
       - Online booking around the clock
-      - Good-better-best estimates on Essentials
+      - Good-better-best estimates on Max
       - 14-day free trial, no card
 
       **Cons**

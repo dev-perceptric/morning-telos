@@ -170,7 +170,7 @@ entries:
     best_for_short: "Painters who offer upgrades"
     price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is a home service platform that gives painters a tidy way to offer choices. On Essentials, a homeowner can compare one coat of a standard paint, two coats of a better line, or the full package with trim and ceilings. Financing is available on each plan, which softens the shock of a whole-house exterior. Reviews are requested after the job, and live chat and phone support come with all plans. It suits painters who'd like bigger tickets without a pushy pitch.
+      [Housecall Pro](https://www.housecallpro.com/) is a home service platform that gives painters a tidy way to offer choices. On Max, a homeowner can compare one coat of a standard paint, two coats of a better line, or the full package with trim and ceilings. Financing is available on each plan, which softens the shock of a whole-house exterior. Reviews are requested after the job, and live chat and phone support come with all plans. It suits painters who'd like bigger tickets without a pushy pitch.
 
       **Pros**
 
@@ -393,7 +393,7 @@ offer:
   text: "An AI team that does the work for your business, with your OK before anything goes out. You paint, and each open estimate still gets a thoughtful check-in."
   points:
     - "Midas writes to new leads and follows up open estimates"
-    - "Cleo books estimate visits around your jobs"
+    - "Cleo fits estimate visits in between the houses you're painting"
     - "Leo turns finished rooms into posts you can approve"
     - "You see each message before anyone else does"
   cta: "Start your free trial"

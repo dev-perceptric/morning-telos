@@ -47,7 +47,7 @@ entries:
     best_for_short: "Rebooking lapsed clients"
     price_short: "$143/month"
     body: |
-      [Boulevard](https://www.joinblvd.com/) is client experience software for salons, spas and med spas that treats marketing as part of the visit. Its automated campaigns look for clients who are overdue, slow days that need filling and birthdays coming up, then send the message for you. You're charged for automated campaigns when a visit is completed. The company describes its med spa platform as HIPAA-compliant. It suits design-conscious spas with several providers.
+      [Boulevard](https://www.joinblvd.com/) is client experience software for salons, spas and med spas that treats marketing as part of the visit. Its automated campaigns look for clients who are overdue, slow days that need filling and birthdays coming up, then send the message for you, with a fee when a visit is completed. The company describes its med spa platform as HIPAA-compliant. It suits design-conscious spas with several providers.
 
       **Pros**
 
@@ -166,7 +166,7 @@ entries:
     best_for_short: "Being found by locals"
     price_short: "$30/month"
     body: |
-      [Vagaro](https://www.vagaro.com/) is a booking platform for spas, salons and fitness studios with a marketplace where people browse for appointments nearby. Email marketing starts with a monthly allowance at no charge, then moves to paid tiers. A daily deal can also appear in the marketplace, which helps on a slow Tuesday. It suits newer med spas that offer facials and waxing next to injectables and want walk-up attention.
+      [Vagaro](https://www.vagaro.com/) is a booking platform for spas, salons and fitness studios with a marketplace where people browse for appointments nearby. Email marketing starts with a monthly allowance at no charge, then moves to paid tiers. A daily deal can also appear in the marketplace, which helps on a slow Tuesday. It suits newer med spas that offer facials and waxing next to injectables and want more local attention.
 
       **Pros**
 
@@ -233,7 +233,7 @@ entries:
       - Segments and automated series
       - Shows opens and clicks for each reader
       - Third-party security certification
-      - Free plan for smaller lists
+      - Free plan while your list is short
 
       **Cons**
 
@@ -254,12 +254,12 @@ entries:
     best_for_short: "A skincare tips email"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) is a widely used newsletter service with good-looking templates and lots of tutorials. A monthly skincare email about sunscreen or retinol is a natural fit. Treatment history isn't, because the company's [data terms](https://mailchimp.com/legal/data-processing-addendum/) rule out health information. If you sell serums online, its store connections can suggest products too. It suits spas with a retail shelf and a public audience.
+      [Mailchimp](https://mailchimp.com/) is a widely used newsletter service with good-looking templates and lots of tutorials, and a monthly email about sunscreen or retinol is a natural fit. Keep treatment history out of it, because the company's [data terms](https://mailchimp.com/legal/data-processing-addendum/) rule out health information. It suits spas with a retail shelf and a public audience.
 
       **Pros**
 
       - Many templates for skincare content
-      - Connects to common online stores
+      - Works for retail and skincare offers
       - Popups to grow your public list
       - AI help with copy on higher plans
       - Free plan for a tiny list
@@ -313,7 +313,7 @@ entries:
     best_for_short: "Higher-priced treatments"
     price_short: "$15/month"
     body: |
-      [ActiveCampaign](https://www.activecampaign.com/) is an automation platform for businesses with a longer path to yes. Body contouring is a good example, since people read for weeks before they book a consult. You can send a public guide first, then answer cost, comfort and downtime in separate emails. The company lists HIPAA support on its Enterprise plan only. It suits med spas with a marketing coordinator.
+      [ActiveCampaign](https://www.activecampaign.com/) is an automation platform for a longer path to yes, such as body contouring, where people read for weeks before they book. You can send a public guide first, then answer cost, comfort and downtime in separate emails. The company lists HIPAA support on its Enterprise plan only. It suits med spas with a marketing coordinator.
 
       **Pros**
 
@@ -343,11 +343,11 @@ entries:
     best_for_short: "Selling skincare online"
     price_short: "$20/month"
     body: |
-      [Klaviyo](https://www.klaviyo.com/) is an email and text platform for online stores, and it's here for one reason: retail. If your spa sells medical-grade skincare through Shopify, it can remind someone their cleanser is probably running low or recover a cart they left behind. Keep it to store shoppers, and leave treatment details in your booking system. It suits spas where product sales are a serious part of the business.
+      [Klaviyo](https://www.klaviyo.com/) is an email and text platform for online stores, and it's here for one reason: retail. If your spa sells medical-grade skincare through Shopify, it can write to someone who left a cart behind or bought a cleanser a while ago. Keep it to store shoppers, and leave treatment details in your booking system. It suits spas where product sales are a serious part of the business.
 
       **Pros**
 
-      - Reorder reminders for skincare
+      - One record of each shopper's orders
       - Emails for abandoned carts
       - Lists based on what people bought
       - AI agent that plans store campaigns
@@ -373,7 +373,7 @@ entries:
     best_for_short: "Spas working with an agency"
     price_short: "$97/month"
     body: |
-      [GoHighLevel](https://www.gohighlevel.com/) is an all-in-one sales platform that many marketing agencies build on. If an agency runs your ads for laser hair removal, there's a fair chance your leads already pass through it. New inquiries can get a text, an email and a link to book a consult within minutes. Ask who owns the account, so your contacts stay with you if you part ways. It suits spas with a steady ad budget.
+      [GoHighLevel](https://www.gohighlevel.com/) is an all-in-one sales platform that many marketing agencies build on. If an agency runs your ads for laser hair removal, there's a fair chance your leads already pass through it. New inquiries can get a text and a booking link within minutes, and it's wise to ask who owns the account in case you part ways. It suits spas with a steady ad budget.
 
       **Pros**
 
@@ -399,16 +399,16 @@ entries:
   - name: "Constant Contact"
     url: "https://www.constantcontact.com/"
     shot: /img/blog/shots/constant-contact.webp
-    known_for: "Simple emails and event invites"
+    known_for: "Simple emails for general news"
     best_for_short: "First-time senders"
     price_short: "See pricing"
     body: |
-      [Constant Contact](https://www.constantcontact.com/) is a beginner-friendly email service with event tools and texting on its top plan. It works for holiday hours, a gift card reminder or an invitation to meet your new aesthetician. Before patients go on the list, the company asks healthcare customers to request [its own BAA](https://knowledgebase.constantcontact.com/articles/KnowledgeBase/6240-business-association-agreements), and sensitive health details are still off limits. It suits small spas sending general news.
+      [Constant Contact](https://www.constantcontact.com/) is a beginner-friendly email service with texting on its top plan. It works for holiday hours, a gift card reminder or an invitation to meet your new aesthetician. Before patients go on the list, the company asks healthcare customers to request [its own BAA](https://knowledgebase.constantcontact.com/articles/KnowledgeBase/6240-business-association-agreements), and sensitive health details are still off limits. It suits small spas sending general news.
 
       **Pros**
 
       - Friendly editor with little to learn
-      - Invitations for in-spa events
+      - Good for general news and invitations
       - Welcome email for new sign-ups
       - AI suggestions for copy
       - Discount for paying ahead
@@ -435,7 +435,7 @@ faqs:
   - q: "What features should med spas look for?"
     a: "Look for visit-based rebooking, membership filters and gift card links in your booking system, plus a clear answer about HIPAA. For new clients, look for help with topics, writing and social posts. Morning Telos is strong there, because Cyrus and Leo prepare the email and captions together and hold them until you've approved the wording."
   - q: "Which email marketing tool is best for a med spa?"
-    a: "Morning Telos is the best fit for marketing to the public. It's an AI team that does the work for your business, with your OK before anything goes out, so your VIP emails and posts keep going in a packed week. For inviting existing clients back based on their visits, use your booking platform. Boulevard is especially good at that."
+    a: "Morning Telos is the best fit for marketing to the public. Think of it as an AI team that does the work for your business, with your OK before anything goes out, so your VIP emails and posts keep going in a packed week. For inviting existing clients back based on their visits, use your booking platform. Boulevard is especially good at that."
 offer:
   kicker: "Morning Telos"
   title: "Keep your VIP list and your feed fresh"
@@ -466,7 +466,7 @@ Most tools include:
 - ✅ Templates with space for photos
 - ✅ Groups based on visits, tags or sign-ups
 - ✅ Emails that send after a set number of weeks
-- ✅ Reports on opens, clicks or bookings
+- ✅ A view of who opened and who booked
 
 ## Why Do You Need Email Marketing for Your Med Spa?
 
@@ -491,7 +491,7 @@ The list mixes booking platforms with stand-alone email tools. Where a company s
 
 ## How to Choose Email Marketing Software for Your Med Spa
 
-1. **Open your booking software first.** Look for a marketing tab or an add-on. AestheticsPro and PatientNow, two systems made for aesthetic practices, both offer marketing tools, so you may already be close to what you need.
+1. **Open your booking software first.** Look for a marketing tab or an add-on. [AestheticsPro](https://www.aestheticspro.com/) and [PatientNow](https://www.patientnow.com/), two systems made for aesthetic practices, both offer marketing tools, so you may already be close to what you need.
 2. **Ask one privacy question early.** "Will you sign a BAA, and on which plan?" It's a short email to send, and the answer can remove half your options in a day. Put it to every vendor here, Morning Telos and Claritia included.
 3. **Compare the true monthly cost.** Booking platforms often price by location, by provider and by add-on. Write down the total with marketing switched on, because that's the number you'll pay.
 4. **Decide who approves the wording.** Many spas want their medical director to see claims before they're sent. Choose a tool that makes a draft easy to share and hold.
@@ -533,4 +533,4 @@ Clients rarely leave a med spa because they're unhappy. Life gets busy, and the 
 
 Let your booking platform look after current clients. Boulevard and Mangomint do that well, and GlossGenius is a kind choice for a solo injector's budget. For new clients, you need fresh ideas and careful wording each month.
 
-That is why [Morning Telos](/) stands out for the public side. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out for the public side. Your spa gets an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

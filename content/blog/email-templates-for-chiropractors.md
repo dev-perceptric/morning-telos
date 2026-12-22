@@ -734,7 +734,7 @@ The words are the easy part to copy. Choosing the right system takes a bit more 
 | Workshop invitations to the public | A general email marketing tool | People signed up for news, with no health details involved |
 | Gyms, employers, other doctors | Your own inbox | It's a personal note between neighbors |
 
-It's worth asking any company that stores patient information for a business associate agreement, or BAA, which is the contract HIPAA calls for. For the newsletter row, [Paubox](https://www.paubox.com/) is worth a look. Its marketing product includes a BAA on every plan. The [free plan](https://www.paubox.com/pricing) covers up to 500 contacts and 1,000 emails a month, and the next step up is $99 a month billed yearly.
+Before a company stores patient information for you, ask it to sign a business associate agreement, or BAA, which is the contract HIPAA calls for. For the newsletter row, [Paubox](https://www.paubox.com/) is worth a look. Its email marketing product includes a BAA on every plan. The [free plan](https://www.paubox.com/pricing) covers up to 500 contacts and 1,000 emails a month, and the next step up is $99 a month billed yearly.
 
 ![Paubox homepage](/img/blog/shots/paubox.webp)
 

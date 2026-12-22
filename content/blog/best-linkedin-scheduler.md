@@ -25,7 +25,7 @@ entries:
 
       - [Leo](/ai-employees/ai-social-media-manager/) writes drafts you can edit before they're booked
       - Posts wait in one place for your approval
-      - [Midas](/ai-employees/ai-sales-rep/) follows up on new leads
+      - [Midas](/ai-employees/ai-sales-rep/) writes to people who get in touch
       - [Alexander](/ai-employees/ai-chief-of-staff/) sums up your day in a morning briefing
       - One plan covers LinkedIn and seven more networks
 
@@ -421,7 +421,7 @@ You can narrow this down in a few minutes. Grab your last five LinkedIn posts an
 4. **Look at the sign-in.** You'll want to be sent to LinkedIn's own page to log in. That's the safest kind of connection, and you can undo it later.
 5. **Be honest about the blank page.** If your last post was four months ago, a nicer calendar may not change much. A tool that drafts for you gives you something to react to, and that's often far easier than starting.
 
-Would you like help with research or design as well? Our guide to the [best AI tools for LinkedIn](/blog/best-ai-tools-for-linkedin/) covers those too.
+Would you like help with research or design as well? You'll find both in our list of the [best AI tools for LinkedIn](/blog/best-ai-tools-for-linkedin/).
 
 ## What LinkedIn's Free Scheduler Can and Can't Do
 

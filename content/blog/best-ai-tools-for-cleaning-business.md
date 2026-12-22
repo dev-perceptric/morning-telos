@@ -140,7 +140,7 @@ entries:
     best_for_short: "Cleaning teams with an office lead"
     price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) puts AI team members inside the same app that books and bills your cleanings. The CSR AI add-on takes calls and chats at any hour, so a new mom looking for help at 11 p.m. still gets an answer. On Essentials you can send three versions of a proposal, such as standard, deep and deep plus windows, and let the client choose. Review requests go out after the visit.
+      [Housecall Pro](https://www.housecallpro.com/) puts AI team members inside the same app that books and bills your cleanings. The CSR AI add-on takes calls and chats at any hour, so a new mom looking for help at 11 p.m. still gets an answer. On the Max plan you can send three versions of a proposal, such as standard, deep and deep plus windows, and let the client choose. Review requests go out after the visit.
 
       **Pros**
 

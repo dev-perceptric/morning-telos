@@ -149,7 +149,7 @@ Some businesses outgrow Later. Others find that a pretty calendar with nothing i
 1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Leo](/ai-employees/ai-social-media-manager/) suggests what to post, writes it in your voice and schedules it once you approve. Plans start at $49/month after a 14-day free trial with no card. It suits owners who'd rather check a week of posts than create one. For fine-tuning a grid by eye, Later has the better tools.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=later-review)**: A social calendar from the team behind Morning Telos. It posts to 14 networks, including X and Bluesky, and has a link in bio page on every plan. Solo is $15/month for 5 channels.
 3. **[Buffer](https://buffer.com/)**: Easy to learn, with a free plan for 3 channels and posting to Google Business Profile. Paid plans start at [$6/month per channel](https://buffer.com/pricing).
-4. **[Planoly](https://www.planoly.com/)**: Another grid-first planner, with plans from [$29/month](https://www.planoly.com/pricing) and a free mobile plan.
+4. **[Planoly](https://www.planoly.com/)**: Another grid-first planner, with plans from [$29/month](https://www.planoly.com/pricing) and a free plan with 10 posts a month.
 
 ![Leo's page in Morning Telos with next week's posts waiting for a review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

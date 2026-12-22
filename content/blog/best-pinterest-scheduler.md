@@ -110,7 +110,7 @@ entries:
     best_for_short: "Style-led brands"
     price_short: "$18.75/month"
     body: |
-      [Later](https://later.com/) is for people who plan with their eyes. You drag photos onto a calendar, shuffle them around and see how the week looks before a single Pin goes out. You can crop and tidy a picture without leaving the page. As a Pinterest Marketing Partner, it publishes photo and video Pins by itself. Short links show which Pins send people to your shop, and that's the number many small brands care about most.
+      [Later](https://later.com/) is for people who plan with their eyes. You drag photos onto a calendar, shuffle them around and see how the week looks before a single Pin goes out. You can crop and tidy a picture without leaving the page. As a Pinterest Marketing Partner, it publishes photo and video Pins by itself. Short links show which Pins send people to your shop, so you know what to make more of.
 
       **Pros**
 
@@ -451,7 +451,7 @@ entries:
     best_for_short: "Brands that boost Pins"
     price_short: "$80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) lets you click any past Pin on the calendar and see its saves and clicks right there. If one is doing well, you can put some ad money behind it without opening another site. A month of Pins can go in at once, with pictures made in Canva or stored in the media library. It covers many networks and costs more than a simple scheduler, so it fits a brand that treats Pinterest as a sales channel.
+      [Vista Social](https://vistasocial.com/) lets you click any past Pin on the calendar and see its saves and clicks right there. When one is doing well, you can promote it as an ad without opening another site. A month of Pins can go in at once, with pictures made in Canva or stored in the media library. It covers many networks and costs more than a simple scheduler, so it fits a brand that treats Pinterest as a sales channel.
 
       **Pros**
 
@@ -507,9 +507,9 @@ faqs:
   - q: "Does Pinterest have a free scheduler?"
     a: "Yes. With a free business account, you can schedule Pins up to 30 days ahead and have ten waiting at once. It's a good way to begin. If you'd like more room at no cost, Buffer, Metricool, Publer, Post Planner and Pallyy have free plans that include Pinterest, each with its own small limit."
   - q: "How many Pins should I schedule each week?"
-    a: "Start with a number you can keep up for three months, such as three to five a week. Pinterest works slowly, so steady pinning tends to beat one huge burst. Once you know which boards bring people to your website, add another Pin or two there and leave the others at a gentle pace."
+    a: "Choose a pace you could hold for three months, such as three to five a week. Pinterest works slowly, so steady pinning tends to beat one huge burst. Once you know which boards bring people to your website, add another Pin or two there and leave the others at a gentle pace."
   - q: "Will scheduled Pins do worse than Pins I post by hand?"
-    a: "There's no good reason they should. Pinterest has its own scheduler and works with approved partners such as Later and Planoly, so booking ahead is a normal way to use it. The picture, the title and the page behind the link matter far more than whose finger pressed the button."
+    a: "There's no good reason they should. Pinterest has its own scheduler and works with approved partners such as Later and Planoly, so there's nothing odd about booking ahead. The picture, the title and the page behind the link matter far more than whose finger pressed the button."
   - q: "Can I schedule the same Pin to several boards?"
     a: "Yes, in many tools. Hootsuite, SocialPilot and ContentStudio can all send one Pin to more than one board. It's kinder to your followers to leave some days between them. If you can, change the picture or title for the second board, because a fresh version gives people a new reason to stop."
   - q: "What is the best Pinterest scheduler for a small business?"

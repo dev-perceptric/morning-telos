@@ -10,7 +10,7 @@ faqs:
   - q: "Is Housecall Pro better than ServiceTitan?"
     a: "For most shops with one to eight people, yes. You can see the prices, try the top plan for 14 days and get going without a big rollout. ServiceTitan is the stronger system once you have a dispatcher, a warehouse and several crews, because it tracks capacity, stock and job costs in much more detail."
   - q: "How much does ServiceTitan cost compared with Housecall Pro?"
-    a: "ServiceTitan doesn't publish its prices, so you'll need a demo to get a quote. Housecall Pro starts at $79 a month for one user, and a five-person team pays $299 a month on Essentials. When you ask ServiceTitan for a quote, try to get the setup cost and contract length in writing too, so you're comparing the full first year."
+    a: "ServiceTitan doesn't publish its prices, so you'll need a demo to get a quote. Housecall Pro starts at $79 a month for one user, and a five-person HVAC, plumbing or electrical team pays $299 a month on Essentials. Some other trades pay less. When you ask ServiceTitan for a quote, try to get the setup cost and contract length in writing too, so you're comparing the full first year."
   - q: "Can I move from ServiceTitan to Housecall Pro?"
     a: "Yes. Housecall Pro helps bring over customers, jobs and settings from ServiceTitan, and some plans come with a dedicated onboarding person. Check your ServiceTitan contract for its end date first. Then pick a slower month for the move, and export your equipment records and maintenance agreements early so you have time to spot gaps."
   - q: "Do either of them offer a free trial?"
@@ -43,7 +43,7 @@ So the real question is where your business is today, and where you'd like it to
 | | Housecall Pro | ServiceTitan |
 |---|---|---|
 | Best for | Owner-operators and teams up to about eight | Shops with four or more trucks and office staff |
-| Starting price | [$79/month for one user](https://www.housecallpro.com/pricing/) | [Quote only](https://www.servicetitan.com/pricing) |
+| Starting price | [$79/month for one user](https://www.housecallpro.com/pricing/), less in some trades | [Quote only](https://www.servicetitan.com/pricing) |
 | Try before you buy | 14 days on the Max plan, no card | Guided demo |
 | Contract | No long-term contract | Ask during your demo |
 | Dispatching | Dispatch view, with route tools on Max | Full board with capacity planning and mass texts to techs |
@@ -67,7 +67,9 @@ There's a second test that can be even more useful than counting trucks. Ask who
 
 ## What You Can Find Out About Price
 
-With Housecall Pro you can work out your bill tonight. Basic is $79/month for one user. Essentials is $229/month on your own, or $299/month with five users, which comes to about $60 a person. Max is $349/month solo, or $649/month with eight users. You answer a short quiz to see the plans, and your quote can vary a little by trade.
+With Housecall Pro you can work out your bill tonight. For an HVAC, plumbing or electrical shop, Basic is $79/month for one user. Essentials is $229/month on your own, or $299/month with five users, which comes to about $60 a person. Max is $349/month solo, or $649/month with eight users.
+
+Other trades can pay a good deal less. A cleaning or lawn care company pays $149/month billed annually for Essentials with five users, and $299/month for Max with eight. You answer a short quiz to see the plans for your trade.
 
 ![Housecall Pro plans page](/img/blog/shots/housecall-pricing.webp)
 

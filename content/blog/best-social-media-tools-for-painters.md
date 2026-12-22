@@ -116,18 +116,18 @@ entries:
       - Builds a month of ideas from your uploads
       - Sends a link when someone comments your keyword
       - Auto-posts to eight networks
-      - Phone app is free for 10 uploads a month
+      - Free for up to 10 posts a month
 
       **Cons**
 
       - Each extra user or profile set costs more
       - Made for creators, so estimates aren't part of it
-      - The free version works only on a phone
+      - The free version may feel tight in peak season
 
       **Pricing**
 
-      - Free: [$0](https://www.planoly.com/pricing) in the mobile app
-      - Starter: $24/month billed yearly or $29/month billed monthly, 1 user
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 1 user, 10 posts a month
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly, 1 user
       - Growth: $38/month billed yearly or $48/month billed monthly, 2 users
       - Pro: $64/month billed yearly or $79/month billed monthly, 6 users
     best_for: "Painters and color consultants who care how the whole Instagram page looks together."

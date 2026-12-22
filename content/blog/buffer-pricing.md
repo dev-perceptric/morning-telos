@@ -133,7 +133,7 @@ Not much, which is one of the best things about Buffer. There's no fee for extra
 | Metricool | [$25/month](https://metricool.com/pricing/), or $20 billed yearly | Free for 1 brand | Detailed stats |
 | Later | [$25/month](https://later.com/pricing/), or $18.75 billed yearly | 14-day free trial | Instagram-led brands |
 | SocialBee | [$29/month](https://socialbee.com/pricing/) | 14-day free trial, no card | Recycling evergreen posts |
-| Hootsuite | [$99/month per user](https://www.hootsuite.com/plans), billed annually | 14-day free trial | Larger social teams |
+| Hootsuite | [$69/month](https://www.hootsuite.com/plans) for 1 user, billed annually | 14-day free trial | Larger social teams |
 
 For one to three channels, Buffer is very hard to beat on price. Things get closer at five. Essentials would be $30/month there, or $25 paid yearly.
 

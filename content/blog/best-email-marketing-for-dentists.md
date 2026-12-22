@@ -276,7 +276,7 @@ entries:
   - name: "Constant Contact"
     url: "https://www.constantcontact.com/"
     shot: /img/blog/shots/constant-contact.webp
-    known_for: "Simple newsletters and events"
+    known_for: "Simple community newsletters"
     best_for_short: "Community news"
     price_short: "See pricing"
     body: |
@@ -285,7 +285,7 @@ entries:
       **Pros**
 
       - Easy for front office staff
-      - Good for events and local news
+      - A good match for local news
       - Welcome emails for new sign-ups
       - AI helps you find the words
       - Will sign its own BAA on request
@@ -431,7 +431,7 @@ faqs:
   - q: "What features should dentists look for?"
     a: "For patients, look for a link to your practice management system, recall by due date, online booking and a signed BAA. For the public, look for easy writing help, a sign-up form and social posts. Morning Telos is strong on the public side, because Cyrus and Leo turn one topic into a newsletter and posts, and you approve both."
   - q: "Which email marketing tool is best for a dental practice?"
-    a: "For newsletters and marketing to the public, Morning Telos is the best fit for most practices. It's an AI team that does the work for your business, with your OK before anything goes out. For recall and anything sent to your patient list, use a dental platform. RevenueWell is a strong one, since it ties each campaign to booked visits."
+    a: "For newsletters and marketing to the public, Morning Telos is the best fit for most practices. It brings you an AI team that does the work for your business, with your OK before anything goes out. For recall and anything sent to your patient list, use a dental platform. RevenueWell is a strong one, since it ties each campaign to booked visits."
 offer:
   kicker: "Morning Telos"
   title: "A practice newsletter that gets written every month"
@@ -532,4 +532,4 @@ Good dental email comes down to sending each message from the right place. Patie
 
 RevenueWell, Weave and NexHealth are all fine homes for recall. Paubox is a smart pick if you want to send patients something prettier with a BAA in place. For the public side, the hard part is usually finding time to write.
 
-That is why [Morning Telos](/) stands out there. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out there. Your office gets an AI team that does the work for your business, with your OK before anything goes out, and a first newsletter draft is an easy thing to try. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

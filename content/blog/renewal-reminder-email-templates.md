@@ -476,14 +476,14 @@ faqs:
   - q: "Do I have to send a reminder before an automatic renewal?"
     a: "In some places, yes. California, for example, requires a notice 15 to 45 days before many yearly consumer plans renew on their own. Other states and countries have different rules, so check the ones where your customers live or ask a lawyer who knows this area."
   - q: "What should the subject line of a renewal email say?"
-    a: "The plan and the date, like \"Your membership is up on March 31.\" People often search for these emails later, so clear words beat clever ones. If the plan renews on its own, say so in the subject to avoid an angry surprise on their bank statement."
+    a: "The plan and the date, like \"Your membership is up on March 31.\" Use the words a customer would type if they went looking for it later. If the plan renews on its own, say so in the subject to avoid an angry surprise on their bank statement."
   - q: "What if a customer doesn't answer any of the reminders?"
     a: "Try a phone call for your bigger accounts, since the email may have gone to someone who's left. For everyone else, send a short note after the end date with two or three choices they can answer in one word. Then close the account politely and let them be."
 ---
 
 > **Short answer:** A good renewal reminder email gives the end date, the price, how to renew and what happens if they don't. For example: "Hi [Name], your [plan] ends on [Date]. To keep it going, renew here for [Amount]: [Link]. If you'd rather stop, reply and tell me, and I'll cancel the reminders."
 
-Most people who let a plan lapse didn't decide to leave. The date slipped past them during a busy month, and by the time they noticed, starting again felt like a chore. A well-timed email prevents that, and customers are often thankful for it.
+Often, people who let a plan lapse never decided to leave. The date slipped past them during a busy month, and by the time they noticed, starting again felt like a chore. A well-timed email prevents that, and customers are often thankful for it.
 
 This page has 30 renewal reminder email templates, from the first gentle notice to the thank-you once they've renewed. There are versions for plans that renew on their own, failed payments and contracts between businesses, plus six written for gyms, insurance agencies, landlords and other trades that deal with end dates all year.
 
@@ -560,7 +560,7 @@ Several places have laws about automatic renewals, and they usually protect cust
 - When a plan's first term is a year or longer, you need to send a notice 15 to 45 days before it renews. It has to cover the length of the new term, the charges, how often they're billed and how to cancel.
 - For free or discounted trials that last more than 31 days, the notice goes out 3 to 21 days before the trial ends.
 - If the price is changing, customers need to hear about it 7 to 30 days ahead, along with how to cancel.
-- Everyone on a renewing plan should get a yearly reminder of what they're paying for.
+- Everyone on a renewing plan has to get a yearly reminder of what they're paying for and how to stop.
 
 The four templates under "Plans That Renew on Their Own" have places for those details. Laws differ and they do change, so please have a lawyer look over your wording if a lot of your income depends on renewals.
 

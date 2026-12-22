@@ -796,3 +796,88 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## birthday-email-templates
 - We couldn't confirm a built-in birthday trigger in Morning Telos or Claritia. The post describes giving Cyrus the month's names and approving his drafts.
 - RiseLocale's page mentions rules for special cases. The deposit for big groups is our example of one.
+
+## best-tiktok-scheduler
+- TikTok Studio window: the post says 15 minutes to 30 days, any account, photo posts allowed (Buffer's guide, reviewed November 2026). Metricool's guide still says 10 days, videos only, Creator or Business accounts only. TikTok's own help page redirects to a general page, so its wording is unconfirmed.
+- TikTok Studio screenshot is the App Store page, because the web app opens on a login screen. It shows an App Store rating.
+- Vista Social and Metricool trending audio: taken from their own pages. Not tested in the apps.
+- OpusClip: the scheduler on Pro only comes from the shared fact file.
+
+## best-facebook-post-scheduler
+- Group posting: Meta ended automatic posting by outside tools in April 2024 (source: RecurPost's guide). Buffer, Vista Social and MeetEdgar pages still mention Groups, so the post makes no automatic Group claim for them.
+- Meta Business Suite "20 minutes to 29 days ahead" comes from RecurPost's guide. Meta's help page doesn't give a window.
+- SocialPilot's Facebook page exists, but it isn't in this list.
+
+## best-linkedin-scheduler
+- Taplio: carousels weren't confirmed, so the post doesn't mention them.
+- AuthoredUp runs partly as a browser extension. LinkedIn's rules don't permit unapproved extensions that change how its pages look. The post lists the extension as a con and doesn't say it is approved.
+- Supergrow calls itself a "LinkedIn Verified Partner". Left out of the post because LinkedIn's side wasn't checked.
+- Supergrow yearly prices: up to 20% off, exact figures not shown. The post uses monthly prices.
+
+## best-linkedin-automation-tools
+- LinkedIn's rules come from its help page on prohibited software and extensions (updated about two weeks before 2026-12-22).
+- Omniscient's browser extension saves details from LinkedIn profiles. The post says so in the cons. Please confirm the wording is fine for the product.
+- Waalaxy: US visitors see $19, $39 and $69 monthly, or $16, $32 and $55 on longer terms. European visitors see euros.
+- La Growth Machine: dollar prices used. The page opens in euros (50, 100 and 150 on yearly billing).
+- Octopus CRM: prices are on the homepage with no billing term. Its /pricing/ page was missing, so the price links to the homepage.
+- Linked Helper: the $8.25 figure is the 12-month license ($99 for the year). The Pro tier price wasn't recorded, so the post leaves it out.
+- Meet Alfred: a 30-day trial was running as a December offer. The normal length wasn't shown, so the post says "Free trial, no card".
+- Skylead's $999 agency price is labelled a first-year promotion.
+- Expandi: extra-cost image personalization comes from its pricing page.
+
+## best-pinterest-scheduler
+- Canva was planned and then swapped for Vista Social. Its site blocked the check (403), so Pinterest scheduling and prices couldn't be confirmed.
+- Metricool: Pinterest is in its network list. No Pinterest-only features were claimed.
+- "Six to eight weeks" for seasonal Pins is worded as a starting point to try. Pinterest says to publish early and gives no number.
+- The 40-character title note comes from Pinterest's page for ads. Its specs page also says 20 to 25 characters may show on some devices.
+
+## best-crm-for-cleaning-business
+- ZenMaid prices are "from" prices. A slider raises them by team size (5 members: $23/$53/$73, 10 members: $27/$67/$97).
+- Service Autopilot now shows $49/$199/$499 a month plus a sign-up fee, billed annually. An older fact file says it only has a calculator.
+- Launch27: the site footer is dated 2023. The pages and prices load, but it's worth checking the product is still being updated.
+- BookingKoala blocked the page (403), so it was skipped.
+
+## best-crm-for-pest-control
+- PestPac, FieldRoutes, Briostack and ServiceTitan only give prices by quote.
+- pestpac.webp shows WorkWave's pest control page, because pestpac.com opened with a cookie panel.
+- ServicePro returned a 502 error, so it was skipped.
+- ProValet doesn't state its price for extra technicians.
+- Pipedrive prices didn't show, so the post says "See its pricing page".
+
+## best-crm-for-painters
+- Pipedrive prices didn't show, so the post says "See its pricing page".
+- Housecall Pro's good-better-best proposals are on Max for most trades, according to the refreshed fact file. I didn't see that stated for painters.
+
+## best-crm-for-contractors
+- Buildertrend, JobNimbus, improveit 360 and ServiceTitan only give prices by quote.
+- Followup CRM's page shows $1,000 a month for 10 users and a 5-user minimum on Professional.
+- Leap: the regular $79 Crew Members price is used, since the $0 price is a promo.
+- Houzz Pro returned a 429 error, so it was skipped.
+
+## best-crm-for-handyman
+- Workiz only gives prices on request.
+- ServiceM8 charges for texts separately (10 cents each on Free).
+
+## best-crm-for-pool-service
+- ProValet doesn't state its price for extra technicians, and its pricing page offers a demo with no trial.
+- Pooltrackr's US price says "TBA", so it was skipped.
+- Skimmer's free first month on Scaling Up is marked as a limited-time offer, so it was left out. Its 30-day refund is mentioned.
+- The 120-pool cost example is my own sum from the listed prices: Skimmer Scaling Up $240, Pool Brain $180, Paythepoolman $80 a month, with two techs and no extras.
+- "May lack" lines for GorillaDesk (water balance) and Fieldwork (dosing) mean I didn't see those features on their pages. Neither company says they're missing.
+
+## case-study-templates
+- The bakery example and the "You might end up with" column are made up, and the post says so.
+- morning-telos-approvals.webp shows an "article plan" from Theseus. The post says the owner or their writer writes the case study, in line with the brief.
+
+## review-response-templates-for-dentists
+- hhs.gov refused our reader (403), so the $50,000 penalty is sourced from ADA News (May 2022) and the ADA toolkit. Someone may want to open the HHS notice in a browser.
+- RiseLocale and Morning Telos: no HIPAA agreement confirmed. The post tells readers to ask before sharing patient details or taking patient calls.
+- /solutions/clinics/ says the team answers patient emails and sends reminders. That goes further than the brief and this post, so the page may need a review.
+- Worth a quick read by someone who knows dental compliance before it goes live.
+
+## email-templates-for-chiropractors
+- HHS's own page on emailing patients was blocked (403). The FAQ relies on the ADA's explanation of the same HIPAA rule, listed under sources.
+- We didn't confirm on their sites that SKED and ChiroTouch sign a BAA. The post tells readers to ask for one.
+- Florida Statutes 456.062 was read on 2026-12-22 (2026 edition). It covers chapter 460, chiropractic. Other states weren't checked.
+- Claritia: no HIPAA agreement confirmed. The post says to keep patient lists out until the reader has asked.
+- Seasonal tips (shoveling, backpacks, gardening, travel) are general. The post asks a doctor to check them before sending.

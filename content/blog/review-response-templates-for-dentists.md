@@ -89,7 +89,7 @@ templates:
         Thank you for telling us, and we're sorry for the frustration. Our lines are busiest on [Monday mornings]. The request form at [Link] reaches us at any hour, and we're working on answering more calls.
     - title: "Someone at the desk seemed rude"
       text: |
-        This isn't how we want anyone to feel when they speak with us. We'll go over how we greet people at our next team meeting. If you're open to it, [Staff name], our office manager, would like to listen. The direct number is [Phone].
+        We'd never want anyone to come away feeling that way. We'll go over how we greet people at our next team meeting. If you're open to it, [Staff name], our office manager, would like to listen. The direct number is [Phone].
     - title: "Upset about a cancellation fee"
       text: |
         We understand that nobody enjoys a fee. Our policy asks for [number] hours' notice so we can offer the time to someone who's waiting, and it's posted at [Link]. Life does get in the way sometimes, so anyone with a question about a charge can call [Phone].
@@ -142,7 +142,7 @@ faqs:
   - q: "Do I have to answer every review?"
     a: "There's no rule that says so. Many offices answer all the critical ones and a good share of the positive ones. If you have a big backlog, begin with the most recent complaints, because that's what a new visitor to your profile is likely to read first."
   - q: "Can AI write review replies for a dental practice?"
-    a: "It can help with wording, as long as a person checks each reply. An AI draft that says \"So glad the crown feels better\" would confirm someone is a patient. In Morning Telos, describe the review without names or treatment, approve the draft and post it yourself. Ask about a HIPAA agreement before you share any patient details."
+    a: "It can help with wording, as long as a person checks each reply. An AI draft that says \"So glad the crown feels better\" would confirm someone is a patient. In Morning Telos, describe the review without names or treatment, then approve the draft and post it yourself. Ask about a HIPAA agreement first if you plan to share anything about a patient."
 sources:
   - title: "American Dental Association: managing online reviews"
     url: "https://www.ada.org/resources/practice/legal-and-regulatory/managing-dental-practice-online-reviews"
@@ -157,9 +157,9 @@ sources:
 
 Dentists get a harder version of this job than almost anyone else on Google. A roofer can write, "So glad the new gutters worked out!" If you write the same thing about a crown, you've told the whole internet who your patient is.
 
-That worry keeps a lot of caring offices silent. In an [American Dental Association survey](https://adanews.ada.org/ada-news/2025/march/5-best-practices-for-responding-to-online-reviews/), 39% of dentists said they felt unable to respond to a review because of HIPAA, the US health privacy law. You can respond, though. It takes a slightly different way of writing, which starts to feel natural after the first few.
+That worry keeps a lot of caring offices silent. In an [American Dental Association survey](https://adanews.ada.org/ada-news/2025/march/5-best-practices-for-responding-to-online-reviews/), 39% of dentists who get reviews said they couldn't answer them because of HIPAA, the US health privacy law. The good news is that you can. It takes a slightly different way of writing, which starts to feel natural after the first few.
 
-All 33 replies here are written that way, so none of them confirms a visit, a treatment or a relationship. They cover happy reviews, families, long waits, bills and the ones that make your stomach drop. Further down there's a list of innocent-sounding phrases to watch for, along with a short routine your front desk can follow.
+All 33 replies here are written that way, so none of them confirms that someone has ever been in your chair. They cover happy reviews, families, long waits, bills and the ones that make your stomach drop. Further down there's a list of innocent-sounding phrases to watch for, along with a short routine your front desk can follow.
 
 ## What Makes a Good Dental Review Reply?
 
@@ -262,7 +262,7 @@ Some reviews call for something other than a template.
 
 Read your last thirty reviews in one sitting and tally the complaints. In many offices one theme comes up again and again, and it may have little to do with dentistry.
 
-If the theme is "I couldn't get through," the phone is worth a look. The front desk can't check someone out and pick up line two at once. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-dentists), from the team behind Morning Telos, is an AI phone agent that answers day and night in English or Spanish, and it comes with a 14-day free trial. It could take general calls about hours, directions and which plans you accept. Because callers may mention their health, ask RiseLocale about a HIPAA agreement before you let it handle patient calls.
+If the theme is "I couldn't get through," the phone is worth a look. The front desk can't check someone out and pick up line two at once. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-dentists), from the team behind Morning Telos, has an AI agent that picks up when your team can't, at any hour and in English or Spanish. It suits general calls, such as "Are you open Saturday?" or "Do you take my plan?" Callers may mention their health, though, so ask RiseLocale about a HIPAA agreement before you let it handle patient calls. The trial is free for 14 days.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
@@ -270,7 +270,7 @@ If the theme is "I didn't know what to expect," your social pages can help. Leo,
 
 ![Leo, the social media teammate in Morning Telos, with a week of posts waiting for approval (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-One thing to sort out first: ask about a HIPAA agreement before you share patient details with Morning Telos. Until then, it's best kept to the public side of your practice, like posts, search and general questions.
+Before you share any patient details with Morning Telos, ask about a HIPAA agreement. Until that's settled, it's best kept to the public side of your practice, like social posts and everyday questions.
 
 To bring in more reviews, you can adapt these [review request templates](/blog/review-request-templates/) and take out any mention of the treatment. For fewer empty chairs, there are [dental appointment reminder templates](/blog/dental-appointment-reminder-templates/) too.
 
@@ -278,6 +278,6 @@ To bring in more reviews, you can adapt these [review request templates](/blog/r
 
 ## Begin With the Kindest One
 
-Find the nicest unanswered review on your profile and reply with a plain "Thank you so much." It takes a few seconds, it's safe, and it gets you past the hardest part, which is starting.
+Find the nicest unanswered review on your profile and reply with a plain "Thank you so much." It takes a few seconds, and it gets you past the hardest part, which is starting.
 
 When you'd like a hand with posts and everyday questions, [Morning Telos has a free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-dentists), and the [clinics page](/solutions/clinics/) shows the teammates you'd meet. You look after people all day, and it's nice when your reviews get to say so.

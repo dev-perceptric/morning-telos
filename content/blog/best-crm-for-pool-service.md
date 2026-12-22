@@ -54,9 +54,9 @@ entries:
 
       - Service emails with photos and readings
       - Readings and gate codes at each stop
-      - Dosing advice on Scaling Up
       - Unlimited techs and office users
-      - Billing pauses for pools you don't visit
+      - No charge for pools you skip that month
+      - 30-day money-back guarantee
 
       **Cons**
 
@@ -230,7 +230,7 @@ entries:
     best_for_short: "High-end residential routes"
     price_short: "$149/month"
     body: |
-      [ProValet](https://www.provalet.io/) is a route platform for pools, lawns and home watch, a handy mix if you look after second homes. When a tech closes a stop, the owner sees the photos and notes in an app and gets the invoice at the same moment. That's a comfort to someone checking on a beach house from 1,000 miles away. You can take a deposit on a repair estimate and it carries through to the last bill. Admin logins are unlimited, and techs are added as you grow.
+      [ProValet](https://www.provalet.io/) is a route platform for pools, lawns and home watch, a handy mix if you look after second homes. The homeowner sees photos and notes in an app as soon as a visit ends, and the invoice arrives at the same moment. That's a comfort to someone checking on a beach house from 1,000 miles away. You can take a deposit on a repair estimate and it carries through to the last bill. Admin logins are unlimited, and techs are added as you grow.
 
       **Pros**
 
@@ -249,7 +249,7 @@ entries:
       **Pricing**
 
       - All-inclusive: [$149/month](https://www.provalet.io/pricing), 1 technician
-      - Extra technicians: Added to the base price
+      - Extra technicians: Priced on top
       - Annual billing: Two months free
     best_for: "Pool companies serving vacation homes and owners who like to see what they're paying for."
 
@@ -268,7 +268,7 @@ entries:
       - Stock counts across trucks and shelves
       - Accounting built into the system
       - Licenses you can raise or lower by season
-      - Links to PoolCorp and Heritage
+      - Connects with PoolCorp and Heritage
 
       **Cons**
 
@@ -325,9 +325,9 @@ entries:
 
       **Pros**
 
-      - Contracts and invoices in a client portal
+      - Invoices and history behind your own logo
+      - Contracts and agreements on Pro
       - Notes and ratios that work offline
-      - Appointment reminders for customers
       - Free login for office staff
       - 2-week free trial, no card
 
@@ -351,7 +351,7 @@ entries:
     best_for_short: "Pool pros who want more local jobs"
     price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is an all-round home service app with a page of features for pool companies. It leans toward growth: customers book from Google, reviews are requested after each visit, and postcards or emails can remind people about a filter clean. Saved cards are charged when recurring service is due. Owners with a dozen repair calls a day will like how fast the calendar moves. Chemistry isn't its focus, so keep a pool log on the side if you do weekly water care.
+      [Housecall Pro](https://www.housecallpro.com/) is an all-round home service app with a page of features for pool companies. It leans toward growth: customers book from Google, reviews are requested after each visit, and postcards or emails can remind people about a filter clean. Saved cards are charged when recurring service is due. You can drag visits around the calendar when a storm changes the day. Chemistry isn't its focus, so keep a pool log on the side if you do weekly water care.
 
       **Pros**
 
@@ -381,7 +381,7 @@ entries:
     best_for_short: "Solo repair techs"
     price_short: "Free"
     body: |
-      [ServiceM8](https://www.servicem8.com/) is a job app for small contractors that includes pool service among its industries. Its asset records are the reason to look: keep the model and install date of each pump and heater, and you'll know what's at an address before you load the van. Forms cover a start-up check or a safety visit. Because plans are based on jobs per month, a solo repair tech fits nicely, while 80 weekly pools would use up the allowance in days.
+      [ServiceM8](https://www.servicem8.com/) keeps job records for small contractors, and pool service is among its industries. Its asset records are the reason to look: keep the model and install date of each pump and heater, and you'll know what's at an address before you load the van. Forms cover a start-up check or a safety visit. Because plans are based on jobs per month, a solo repair tech fits nicely, while 80 weekly pools would use up the allowance in days.
 
       **Pros**
 
@@ -473,7 +473,7 @@ entries:
     best_for_short: "Winning hotels and HOAs"
     price_short: "Free"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a sales CRM that can help you win the accounts everyone wants. HOA boards vote once a year, and hotel managers change jobs. HubSpot remembers who said what, when the current contract runs out and which proposal you sent last March. Set a task for two months before the vote and you'll be the company that called at the right time. It has nothing for routes or readings, so treat it as the front office and let your pool app run the water.
+      [HubSpot](https://www.hubspot.com/) won't clean a pool, but it can help you win the accounts everyone wants. An HOA board may only vote once a year, and hotel managers change jobs. HubSpot remembers who said what, when the current contract runs out and which proposal you sent last March. Set a task for two months before the vote and you'll be the company that called at the right time. It has nothing for routes or readings, so treat it as the front office and let your pool app run the water.
 
       **Pros**
 
@@ -549,7 +549,7 @@ A route sheet tells a tech where to go next. It doesn't say that the Parkers ask
 - **Customers can see the visit happened:** A photo and a reading after each stop answers the question before they think to ask it.
 - **Old equipment becomes planned work:** If you know which heaters are ten years old, you can offer a replacement in fall instead of rushing one in June.
 - **New inquiries get a fair chance:** People often call three pool companies when the water turns green, and a prompt, friendly answer stands out.
-- **Repair quotes keep moving:** An AI team can write the follow-up while you're vacuuming a deep end, and you can approve it before you start the next stop.
+- **Repair quotes keep moving:** The follow-up can be drafted for you while the vacuum runs, so all that's left is a quick yes before the next stop.
 
 ## 16 Best CRMs for Pool Service Companies in 2027!
 
@@ -598,7 +598,7 @@ If you'd also like more neighbors to find you before the season starts, see the 
 
 ## Conclusion
 
-Clear water keeps customers, and so does a clear answer. A good CRM helps with both, by holding the history of each pool and the promises you've made to the people who swim in it.
+People stay with a pool company they can count on. A good CRM makes that easier, because it holds the history of each pool and the promises you've made to the family that swims in it.
 
 As you decide, look past the route map for a moment. Who writes back to the new neighbor? Who asks about the heater quote? The right helper does those things and checks with you first.
 

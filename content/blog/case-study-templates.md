@@ -519,7 +519,7 @@ sources:
 
 Before most people get in touch, they want to know one thing: "Have they done this for a business like mine?" A case study is how you answer them. It lets a stranger follow a real project from the first phone call to the finished result, and that tends to be more convincing than anything you could say about yourself.
 
-The hard part is usually the blank page, along with the slightly awkward email asking a customer to take part. So this collection begins there. You'll get the request, the interview questions and the approval note before you reach a single layout.
+The hard part is usually the blank page, along with the slightly awkward email asking a customer to take part. So this collection begins there. You'll get the request and the interview questions before you reach a single layout, plus a note for the final sign-off.
 
 After that come full-length formats, short ones for slides and PDFs, six industry versions and some help for stories with no numbers. Pick one, fill in the brackets and you'll have a draft to show your customer this week.
 
@@ -533,11 +533,11 @@ After that come full-length formats, short ones for slides and PDFs, six industr
 
 ## 34 Case Study Templates
 
-Everything in [brackets] is yours to fill in. If a line doesn't fit your project, feel free to drop it, since a shorter case study with true details beats a complete one with filler.
+Swap the [brackets] for details from your own project. If a line doesn't fit, feel free to drop it, since a shorter case study with true details beats a complete one with filler.
 
 ### Getting the Customer On Board
 
-The best time to ask is soon after a win, while your customer still remembers how things used to be. These cover the request, the call and the sign-off.
+The best time to ask is soon after a win, while your customer still remembers how things used to be. These take you from that first request to a signed-off draft.
 
 [[TPL ask]]
 
@@ -607,7 +607,7 @@ Here's the 100-word version filled in for a made-up company, so you can hear how
 >
 > Now the order list is ready at 6 PM. Wrong orders are down to about one a month. Priya, who owns the bakery, told us, "I ate dinner with my kids on a Tuesday. I'd forgotten we could do that."
 
-It has two figures in it, and the dinner is probably what you'll remember. When you're choosing between a second statistic and a small human moment, the moment is often the better pick.
+The numbers do their job here, and the dinner is probably what you'll remember. When you're choosing between a second statistic and a small human moment, the moment is often the better pick.
 
 ## How to Help People Find Your Case Study
 
@@ -619,7 +619,7 @@ A PDF tucked away in a shared folder only helps the people you send it to. Give 
 
 **Answer one real question in full.** Pick the thing buyers always ask, like the cost range or how long it takes, and answer it in one plain sentence. It helps a busy reader, and it gives AI tools such as ChatGPT a clear line to quote.
 
-If you'd like to know which stories are worth telling, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates), from the team behind Morning Telos, shows the searches where your competitors appear and you don't yet. It also tracks whether AI answers mention your business, and which pages they cite when they do. There's a 7-day free trial with no card, and paid plans start at [$29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates).
+Choosing which story to write first can be a guess, and [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates), from the team behind Morning Telos, gives you something to go on. It finds searches where your competitors appear and you don't yet, and it tracks whether AI answers mention your business and which pages they cite. You can try it for 7 days without a card. After that, it's [from $29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates).
 
 ![Arrowsterr homepage](/img/blog/shots/arrowsterr.webp)
 
