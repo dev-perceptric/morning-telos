@@ -152,8 +152,8 @@ For more choices, see the [Help Scout alternatives](/blog/help-scout-alternative
 
 ## Conclusion
 
-Help Scout keeps support close to the email you already know, and it costs less once you add chat and a help center. Zendesk takes more setup and gives you phones, forums and finer control in return.
+Help Scout keeps support close to the email you already know, and it costs less once you add chat and a help center. Zendesk takes more setup and gives you phones and finer control in return.
 
-Ask one more thing of any help desk: does it make the next reply easier to write? The best setup drafts an answer from your own knowledge and leaves the final word to you.
+Ask one more thing of any help desk: does it make the next reply easier to write? The best setup drafts an answer and leaves the final word to you.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option, and it fits inside both of these. Try Help Scout's free plan with one inbox this week, and you'll soon know if it's enough.

@@ -131,7 +131,7 @@ Let's say your list was mostly articles, and what you want is to be found on Goo
 
 Jasper Pro is for a single user, and adding a colleague means a call with sales. Monthly billing costs a little more, but you can cancel at any time or pause for 30 days, so it's a sensible way to begin. Nonprofits can ask for 20% off.
 
-It's also worth knowing where Jasper is headed. Its headline today is "Applied AI for Enterprise Marketing," and recent additions such as custom agents, bulk content runs and AI search tracking sit on Business. Pro remains a good product for one marketer. The newest things may just take a bigger budget to reach.
+It's also worth knowing where Jasper is headed. Its headline today is "Applied AI for Enterprise Marketing," and recent additions such as custom agents, bulk content runs and AI search tracking sit on Business. Pro remains a good product for one marketer. The newest features may take a bigger budget to reach, though.
 
 With Morning Telos, you can invite staff to the same workspace, and they can chat with the AI team and approve work too. Starter comes with 2,400 AI credits each month and Pro with 10,000. If you run short, a top-up costs from $10.
 
@@ -164,4 +164,4 @@ Jasper makes better published content than Morning Telos, and it isn't close, be
 
 A useful measure is how many finished drafts are sitting unsent in your tabs and folders. If there are plenty, a better writer won't fix that. You need the last step taken care of as well.
 
-For a small business that wants an AI team that does the work, with the owner's OK before anything goes out, [Morning Telos](/) is the strongest option. Make that list of last month's writing before you try either one. Whichever pile is taller will tell you where to start.
+When you'd like an AI team that does the work and waits for your OK before anything goes out, [Morning Telos](/) is the strongest option. Make that list of last month's writing before you try either one. Whichever pile is taller will tell you where to start.

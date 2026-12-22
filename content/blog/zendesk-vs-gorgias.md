@@ -12,7 +12,7 @@ faqs:
   - q: "Which is cheaper, Zendesk or Gorgias?"
     a: "Count your people and your tickets. Gorgias Basic is $90/month for 300 tickets, however many teammates log in. Zendesk Suite Team is $55/agent/month billed yearly, with no ticket count. A large team with few tickets saves on Gorgias. Two or three people clearing 2,000 tickets a month will usually pay less on Zendesk."
   - q: "Can I switch from Zendesk to Gorgias?"
-    a: "Yes, and the quiet weeks after a sale are the best time for it. Connect your store to Gorgias first, so orders show up beside each message. Then copy your most used replies and add order details to them, such as the tracking link. Move one channel at a time, starting with email, and leave social messages for the second week."
+    a: "Yes, and the quiet weeks after a sale are the best time for it. Connect your store to Gorgias first, so orders show up beside each message. Then copy over your most used replies and check that each one still matches your policies. Move one channel at a time, starting with email, and leave social messages for the second week."
   - q: "Does Zendesk or Gorgias have a free plan?"
     a: "Both offer free trials. Gorgias gives you seven days with no payment details, and its smallest plan with AI Agent is $40/month for 50 tickets. Zendesk gives you 14 days of Suite Professional with no card. If your store gets only a handful of questions a week, a regular inbox with good saved replies may be plenty for now."
   - q: "Which is best for small businesses that need more than a store help desk?"
@@ -32,7 +32,7 @@ offer:
 
 "Where's my order?" If you sell online, you've read that sentence more times than your own product pages. The right help desk turns it into a ten-second job. The wrong one has you copying order numbers between tabs all afternoon.
 
-[Gorgias](https://www.gorgias.com/) is built for stores and very little else, and that's its charm. [Zendesk](https://www.zendesk.com/) serves every kind of company, from software firms to airlines, and can be set up for retail too. They also charge in opposite ways, so the cheaper one for your friend's shop may be the pricier one for yours.
+[Gorgias](https://www.gorgias.com/) is built for stores and very little else, and that's its charm. [Zendesk](https://www.zendesk.com/) serves every kind of company, and it can be set up for retail too. They also charge in opposite ways, so the cheaper one for your friend's shop may be the pricier one for yours.
 
 Below, you'll find the sums for quiet months and busy ones, plus what each tool can do with a live order. 📦
 
@@ -58,9 +58,9 @@ Below, you'll find the sums for quiet months and busy ones, plus what each tool 
 
 Follow a single message through each tool and the difference gets clear quickly. A shopper writes, "I ordered the blue mug, but I meant green. Can you change it?"
 
-**In Gorgias,** the order is already on screen. You can see what she bought, what she's bought before and whether the parcel has left. You cancel the order, send a small discount for the new one and answer, all from the ticket. Replies can fill in order details for you, so a tracking question might take a single click.
+**In Gorgias,** the order is already on screen. You can see what she bought, what she's bought before and whether the parcel has left. You cancel the order, send a small discount for the new one and answer, all from the ticket. The whole exchange can be done before you'd have found that order in another tab.
 
-**In Zendesk,** you connect your store through an app from the marketplace. The customer's details appear in a side panel, and what you can do from there depends on the app you install. It works, and larger shops use it every day. You'll spend some time choosing and setting it up, though.
+**In Zendesk,** you connect your store through an app from the marketplace. The customer's details appear in a side panel, and what you can do from there depends on the app you install. Set aside some time to choose one and set it up, since that choice shapes your whole day.
 
 If you sell on Shopify, Gorgias has the deepest link of the two. It also connects to WooCommerce, BigCommerce and Magento, and to store favorites such as Klaviyo for email and Recharge for subscriptions.
 
@@ -104,7 +104,7 @@ So if the AI fully handles 100 of your 300 tickets on Basic, you'd pay for about
 
 Zendesk's AI agents answer questions on several channels and can take steps in systems you've connected. Each plan has a few resolutions included, and further ones are $1.50 when you commit in advance. With five agents on Suite Team, 100 solved questions would add $112.50 to the $275 for seats.
 
-You don't have to take the AI on Gorgias. Helpdesk-only plans are cheaper, at $60 a month for 300 tickets. That's a sensible first step if you want to clean up your macros and policies before a bot starts quoting them.
+You don't have to take the AI on Gorgias. Helpdesk-only plans are cheaper, at $60 a month for 300 tickets. That's a sensible first step if you want to clean up your saved replies and policies before a bot starts quoting them.
 
 **Better AI for a shop:** Gorgias, because it knows about products and orders from the start.
 

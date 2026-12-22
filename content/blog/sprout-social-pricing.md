@@ -77,7 +77,7 @@ If your week is "write posts, schedule posts, see how they did," that may be fin
 
 The jump from Essentials to Standard is $120 a seat each month, and nearly all of it pays for conversations. Comments, direct messages and ad comments arrive in one inbox. When a coworker is already typing a reply, you'll see that too, which saves a customer from getting two different answers.
 
-Standard also lets you answer reviews from Google, Facebook, Yelp, Trustpilot, Tripadvisor, Glassdoor and the app stores. You can watch 10 brand keywords, assign a message to a teammate as a case and look back over 90 days of conversation history.
+Standard also lets you answer reviews from Google, Facebook, Yelp, Trustpilot, Tripadvisor, Glassdoor and the app stores. You can watch 10 brand keywords on X, assign a message to a teammate as a case and look back over 90 days of conversation history.
 
 You're still limited to 5 profiles. Saved replies aren't included at this level either, and that surprises people who answer "Do you deliver?" twenty times a week.
 

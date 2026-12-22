@@ -148,7 +148,7 @@ Comparing more bots? See how [Fin stacks up against Chatbase](/blog/fin-vs-chatb
 
 ## Conclusion
 
-Fin gives you a trained support agent and charges when it solves something. Botpress gives you the workshop, a free plan to practice on and a bill based on conversations. Your help desk and your free hours should decide it.
+Fin gives you a trained support agent and charges when it solves something. Botpress gives you the workshop and a free plan to practice on. Your help desk and your free hours should decide it.
 
 Whichever you choose, ask someone to read the bot's chats for the first few weeks. It's the surest way to catch a wrong answer while it's still a small one.
 

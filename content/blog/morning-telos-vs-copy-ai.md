@@ -46,7 +46,7 @@ If you always paste it right away, you'll probably be happy with Copy.ai and the
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-copy-ai) | [$29/month for 5 seats](https://www.copy.ai/prices), or $24/month billed yearly |
 | Ways to try it | 14-day free trial, no card | Full refund if you cancel within 5 days |
 | Usage | Monthly AI credits, with top-ups if you want them | Unlimited words in Chat |
-| Choice of AI models | A short model menu in chat | OpenAI, Anthropic and Gemini models |
+| Choice of AI models | Claude models, from a short menu | OpenAI, Anthropic and Gemini models |
 | Connects to your inbox and calendar | Yes, on both plans | Integrations come with Enterprise |
 | Repeating jobs | Routines on a schedule | Workflows, on Enterprise |
 | Blog posts | No | Yes, as drafts |

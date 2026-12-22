@@ -32,7 +32,7 @@ offer:
 
 If you remember Writesonic as the tool that wrote blog posts from a headline, there's news. It still writes, but writing is now one part of a bigger job: helping brands get mentioned when people ask an AI for advice.
 
-[Writesonic](https://writesonic.com/) made that turn in April 2025, and it now describes "AI writing tool" as out of date. Morning Telos has never been an AI writer in the classic sense either. It's a team of 8 AI employees who handle sales, support, scheduling, email, social posts and SEO planning for a small business.
+[Writesonic](https://writesonic.com/) made that turn in April 2025, and it now describes "AI writing tool" as out of date. Morning Telos has never been an AI writer in the classic sense either. It gives a small business 8 AI employees, who share out the sales, support, scheduling, email, social posts and SEO planning.
 
 So the fairest comparison is about how customers find you and what happens once they do. You'll also get a free 20-minute check to run before you pay for anything. 🔎
 
@@ -44,12 +44,12 @@ So the fairest comparison is about how customers find you and what happens once 
 |---|---|---|
 | Best for | Small businesses that need several jobs done | Marketing teams focused on AI search |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-writesonic) | [$79/month billed yearly](https://writesonic.com/pricing), or $99 billed monthly |
-| Free trial | 14 days, no card | 7 days, card needed |
+| Try before you pay | Free for 14 days without a card | Free for 7 days, with a card on file |
 | AI questions tracked | 15 on Starter, 40 on Pro | 50 on Essentials, 150 on Pro, 350 on Scale |
 | Google rankings | Checked weekly | Connects Search Console and Analytics |
 | Writes articles | No, plans the topics | Yes, and publishes to WordPress and others |
 | Checks your site for technical problems | No | Yes, 5 or more audits by plan |
-| Answers leads and customers | Yes, as drafts for your OK | No |
+| Replies to leads and customers | Drafts them for you to approve | No |
 
 ![Writesonic homepage](/img/blog/shots/writesonic.webp)
 
@@ -152,4 +152,4 @@ Writesonic has grown from an AI writer into a serious tool for AI search, and it
 
 Whichever you're leaning toward, do the 20-minute check first. It's free, and it'll tell you whether your problem is being found or answering in time.
 
-For a small business that wants an AI team that does the work, with the owner's OK before anything goes out, [Morning Telos](/) is the strongest option. Start with your five questions this week, keep the sheet, and compare it again next month. It's a lovely feeling when your own name turns up.
+And if being found is only one item on a long list, [Morning Telos](/) is the strongest option, because its AI team does the work across the business with your OK before anything goes out. Start with your five questions this week, keep the sheet, and compare it again next month. It's a lovely feeling when your own name turns up.
