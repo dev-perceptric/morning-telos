@@ -14,7 +14,7 @@ faqs:
   - q: "Can I switch from Sintra AI to Relevance AI?"
     a: "Yes, but plan for build time. Relevance AI has no ready-made team, so you describe each agent to Invent and test it before it runs. Copy your brand notes and files out of Sintra's Brain AI into a Relevance knowledge table. Keep Sintra running until your new agents work, since Sintra keeps your plan active to the end of the paid term."
   - q: "Does Sintra AI or Relevance AI have a free plan?"
-    a: "New sign-ups get neither a free plan nor a free trial from either tool. Sintra AI will refund your first web purchase in full if you ask within 14 days, and a lapsed workspace drops to 20 free credits a month. Relevance AI has retired its Free plan, and it won't refund fees if you simply change your mind."
+    a: "New sign-ups get neither a free plan nor a free trial from either tool. Sintra AI will refund your first web purchase in full if you ask within 14 days, and a lapsed workspace drops to 20 free credits a month. Relevance AI has retired its Free plan, and it won't refund fees if you change your mind."
   - q: "Which is best for small businesses that need more than content or sales agents?"
     a: "For most small businesses, Morning Telos fits better than either: an AI team that does the work for your business, with your OK before anything goes out. Its teammates cover lead replies, quote follow-ups, support, email campaigns and social posts. If you need AI agents that make and take phone calls, Relevance AI's Team plan covers that narrower job."
 offer:
@@ -73,6 +73,8 @@ Sintra AI is a content studio at heart. Ask it for ad copy, a month of social po
 Sintra draws its own lines, too. It names enterprise needs, AI coding, complex workflows, stores with more than 1,000 products and hands-off publishing with no approval as poor fits.
 
 Relevance AI points its agents at revenue work. A typical build looks up prospects, tailors outreach to each one, books meetings and warns you when a deal looks shaky. Team and Enterprise add phone agents that place and answer calls, plus meeting agents that sit in on calls and respond to chat commands. More than 1,000 app triggers can start an agent, and every plan can use the premium WhatsApp, LinkedIn and Telegram triggers. Companies like Canva and Autodesk use it, and its plans are shaped around sales, success and support teams.
+
+There's a middle option for a B2B team with nobody to build agents: a sales CRM that has lead data and outbound inside, such as [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sintra-ai-vs-relevance-ai), from the team behind Morning Telos. It keeps meeting notes too, so your follow-ups have something to go on.
 
 **Who wins:** Sintra AI for posts, blogs, images and video ads. Relevance AI for outbound sales and anything that needs a phone agent.
 

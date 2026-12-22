@@ -552,7 +552,7 @@ Use these steps to find a tool that fits the time and money you really have.
 3. **Count everyone who needs to log in.** One owner fits almost any plan. A team of three points you to Loomly, Vista Social or Buffer's Team plan.
 4. **Check how you'll answer people.** Comments and DMs need an inbox. Leads that arrive by email need someone to reply fast.
 5. **Price a full year with your real numbers.** Add channels, users, brands and add-ons like X profiles or extra AI credits.
-6. **Test with one real week.** Use the free trial to plan, write and schedule a full week of posts. If that took longer than doing it by hand, try the next tool. If you're leaving Buffer over price or features, the [Buffer alternatives](/blog/buffer-alternatives/) list compares what owners switch to.
+6. **Test with one real week.** Use the free trial to plan, write and schedule a full week of posts. If that took longer than doing it by hand, try the next tool. An easy one to try this on is [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-management-for-small-business), from the team behind Morning Telos, since its 14-day trial needs no card. Its agent drafts a week of posts for you to check, so you'll see fast whether the words sound like you. If you're leaving Buffer over price or features, the [Buffer alternatives](/blog/buffer-alternatives/) list compares what owners switch to.
 
 [[OFFER]]
 

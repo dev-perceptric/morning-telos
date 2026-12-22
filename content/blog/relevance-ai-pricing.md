@@ -22,7 +22,7 @@ offer:
   title: "Sales help at one flat monthly price"
   text: "Midas replies to new leads, books the call and follows up every quote from your own inbox. Nothing goes out until you approve it."
   points:
-    - "No Actions or credits to track"
+    - "One price for the whole team"
     - "8 ready-made AI employees"
     - "You approve before anything sends"
     - "14-day free trial, no card"
@@ -136,6 +136,8 @@ The plan price is only the starting point. Here is what can add to your bill.
 
 Here is a simple example. Say your Pro agents use 3,500 Actions in a busy month. The first 2,500 are included. The other 1,000 cost $80. That extra charge is more than the Pro plan itself, so a growing sales process can double your bill without any change in plan.
 
+Before you move up to Team for calling agents, think about which calls you mean. When it's mostly customers ringing to book, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=relevance-ai-pricing), from the team behind Morning Telos, can answer them on the number you already have. It comes with a 14-day free trial, so you can hear it handle real calls first.
+
 ## Trials, Refunds and Canceling
 
 Read these rules before you choose annual billing.
@@ -169,7 +171,7 @@ How does Relevance AI compare with other AI agent and AI employee tools? Each on
 | Zapier Agents | [From $19.99/month billed yearly](https://zapier.com/pricing) | Free plan | Tasks and activities |
 | Artisan | [$250/month billed annually](https://www.artisan.co/pricing) (Intern) | Free plan with 300 credits a month | Credits for leads contacted |
 
-**Morning Telos** charges a flat $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card needed. There are no Actions or credits to count. Its 8 AI employees come ready-made, so you skip the building. [Midas](/ai-employees/ai-sales-rep/), the sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook, and keeps HubSpot, Pipedrive or Salesforce up to date. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from your connected apps. Nothing goes out until you approve it. It is a poor fit if you want to design your own custom agents, and it does not make or answer phone calls, which Relevance AI's calling agents on Team can do. For a closer look at the two side by side, see [Morning Telos vs Relevance AI](/blog/morning-telos-vs-relevance-ai/).
+**Morning Telos** charges a flat $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card needed. Monthly AI credits come with each plan (2,400 on Starter, 10,000 on Pro), so there are no Actions to count. Its 8 AI employees come ready-made, so you skip the building. [Midas](/ai-employees/ai-sales-rep/), the sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook, and keeps HubSpot, Pipedrive or Salesforce up to date. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from your connected apps. Nothing goes out until you approve it. It is a poor fit if you want to design your own custom agents, and it does not make or answer phone calls, which Relevance AI's calling agents on Team can do. For a closer look at the two side by side, see [Morning Telos vs Relevance AI](/blog/morning-telos-vs-relevance-ai/).
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 

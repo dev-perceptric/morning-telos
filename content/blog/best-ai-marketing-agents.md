@@ -519,7 +519,7 @@ These three words get mixed up. The difference matters when you pick a tool.
 - **An assistant** waits for you to ask, then does one task well, like writing a caption or a subject line. If that is the help you want, the guide to the [best AI marketing assistants](/blog/best-ai-marketing-assistant/) covers how to brief one.
 - **An agent** takes a goal and chooses the steps. It may write, schedule, look up data and ask you for approval, all as part of one job.
 
-Many tools mix all three. Zapier Agents sits on top of Zap automations, and Lindy works as an assistant until you let it run a job alone. If you only need a strong tool for one job, like video or design, the list of [AI marketing tools](/blog/best-ai-marketing-tools/) sorts specialists by job.
+Many tools mix all three. Zapier Agents sits on top of Zap automations, and Lindy works as an assistant until you let it run a job alone. If you only need a strong tool for one job, like video or design, the list of [AI marketing tools](/blog/best-ai-marketing-tools/) sorts specialists by job. Social posts are a good example: [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-marketing-agents), from the team behind Morning Telos, has an agent that drafts a week of them for you to check, then schedules them to 14 networks from one calendar.
 
 ## One Goal, Handed to an Agent Team
 

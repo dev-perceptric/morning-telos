@@ -528,7 +528,7 @@ Once you've had the call and sent a price, switch to these [sales follow-up emai
 - **Replying the next day.** By then, many leads have already booked with someone faster.
 - **Sending a wall of text.** Your first reply should fit on one phone screen.
 - **Asking for too much up front.** Get the call booked first. Save the long form for later.
-- **Losing track of who's next.** Keep every lead in a CRM or a simple list with the next follow-up date.
+- **Losing track of who's next.** Keep every lead in a CRM or a simple list with the next follow-up date. A B2B sales team can hand that job to [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=lead-follow-up-email-templates), from the team behind Morning Telos, because its CRM updates itself from email and calls.
 - **Following up forever.** After the closing email, stop. Check back in a few months with a real reason.
 - **Guilt trips.** Never write "I've emailed you three times." It makes people less likely to reply.
 

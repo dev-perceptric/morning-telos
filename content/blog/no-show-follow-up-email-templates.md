@@ -616,6 +616,8 @@ When the client writes back with a reason or a question about a fee, [Irene](/ai
 
 The best follow-up is the one you never have to send. Clear reminders a few days before and the day before catch most forgotten visits. These [appointment reminder email templates](/blog/appointment-reminder-email-templates/) are a good place to start. If you book through Cal.com and want a booking tool with more follow-up help, see these [Cal.com alternatives](/blog/cal-com-alternatives/).
 
+Voicemail can turn a small change of plans into a no-show. Salons and home service companies can have an AI agent answer calls around the clock with [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=no-show-follow-up-email-templates), from the team behind Morning Telos, so a client who rings at 9 p.m. to change plans can still book a new time.
+
 ## Mistakes to Avoid
 
 - **Sounding annoyed.** Even if you're frustrated, a cold email makes it less likely they'll come back.

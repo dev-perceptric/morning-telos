@@ -171,7 +171,7 @@ entries:
     best_for_short: "Shops that watch their site"
     price_short: "$19/user/month"
     body: |
-      [Text by LiveChat](https://www.livechat.com/) is a live chat tool built for teams that want to see and greet website visitors in real time. The product used to be sold simply as LiveChat. A visitor list shows which page each person is on, so you can reach out to someone reading about panel upgrades. The AI Agent answers around the clock, and AI Copilot suggests replies for your staff. It suits electrical shops with someone free to watch chat during the day.
+      [Text by LiveChat](https://www.livechat.com/) is a live chat tool built for teams that want to see and greet website visitors in real time. The product used to be sold under the name LiveChat. A visitor list shows which page each person is on, so you can reach out to someone reading about panel upgrades. The AI Agent answers around the clock, and AI Copilot suggests replies for your staff. It suits electrical shops with someone free to watch chat during the day.
 
       **Pros**
 
@@ -447,7 +447,7 @@ The tools on this list split into four camps. Your choice decides how much time 
 - **Messaging suites:** Podium and Birdeye mix chat with texting and reviews. They suit bigger shops with a front desk or several branches.
 - **Ready-made team:** Morning Telos skips the chat window and works where most estimate requests already land, in your email and help desk. Irene answers customer emails in Gmail or Outlook and tickets in Zendesk or Help Scout. Midas replies to new leads, books the call through Google Calendar or Calendly, follows up every quote and keeps HubSpot, Pipedrive or Salesforce up to date. You approve each message before it goes out.
 
-Many electricians pair a website chat tool with Morning Telos. The chat catches visitors at night, and the team answers the emails and chases the quotes. You can see how it fits a trade business on the Morning Telos [home services page](/solutions/home-services/).
+Many electricians pair a website chat tool with Morning Telos. The chat catches visitors at night, and the team answers the emails and chases the quotes. You can see how it fits a trade business on the Morning Telos [home services page](/solutions/home-services/). For the chat half, one option is [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-electricians), from the team behind Morning Telos. It answers website chat from your own help content and hands the hard questions to you, which matters when someone asks about wiring.
 
 [[OFFER]]
 

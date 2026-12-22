@@ -452,6 +452,8 @@ A report only helps if it changes what you post. Here are simple moves that work
 - **Follow the clicks.** Agorapulse ties posts to site visits and leads, and Later's Link in Bio shows which links get tapped.
 - **Put the plan on a schedule.** In Morning Telos, a Routine can have [Leo](/ai-employees/ai-social-media-manager/) send a post plan every week, so the next posts build on what worked. You approve the plan before anything goes out.
 
+It's easy to read a report on Monday and forget it by Thursday. One fix is to keep the numbers close to next week's drafts. In [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-analytics-tools), from the team behind Morning Telos, the analytics share a home with an agent that drafts a week of posts for you to check.
+
 If you are torn between Hootsuite's listening tools and Later's simpler timing view, the [Hootsuite vs Later](/blog/hootsuite-vs-later/) comparison goes deeper. Agencies that build reports for many clients should also look at the [social media tools for agencies](/blog/best-social-media-tools-for-agencies/) list.
 
 [[OFFER]]

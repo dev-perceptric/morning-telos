@@ -387,14 +387,14 @@ entries:
     best_for_short: "Bookings from Google"
     price_short: "$11.9/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is an online booking system for service businesses, priced by plan instead of by user. Clients can book from a website widget or from Facebook, Instagram and your Google Business Profile. Reminders go out by email, SMS or WhatsApp. Ask Simply, a built-in AI chat, helps set up services and schedules, and AI Voice Booking takes bookings by voice on credits. It suits landscapers who get a lot of booking requests from Google and social pages.
+      [SimplyBook.me](https://simplybook.me/en/) is an online booking system for service businesses, priced by plan instead of by user. Clients can book from a website widget or from Facebook, Instagram and your Google Business Profile. Reminders go out by email, SMS or WhatsApp. A built-in AI chat helps set up services and schedules, and AI Voice Booking takes bookings by voice on credits. It suits landscapers who get a lot of booking requests from Google and social pages.
 
       **Pros**
 
       - One flat price for the whole team
       - Reminders by email, SMS and WhatsApp
       - Bookings from Google, Facebook and Instagram
-      - Ask Simply AI helps with setup
+      - Built-in AI chat helps with setup
       - Free plan for a first test
 
       **Cons**
@@ -557,6 +557,8 @@ Most landscaping companies do best with two calendars that each do one job well.
 **The owner's calendar** holds estimate walk-throughs, design consults and commercial bid meetings. Booking tools like Calendly, Acuity Scheduling, Setmore, Square Appointments, SimplyBook.me and TidyCal give clients a link to pick a time on it. They work well when clients are happy to click a link.
 
 Many homeowners don't click links. They email a question and expect a reply. That's where an AI scheduler fits. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) writes back to the homeowner from your own Gmail or Outlook. Then [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for a free slot, sends the invite and reminder, and picks up form replies that arrive in your inbox. She never books over another meeting, and nothing goes out until you approve it. Morning Telos never touches the crew calendar, so most landscapers pair it with one of the field service apps above. The [home services page](/solutions/home-services/) shows how the team works for landscapers and other trades.
+
+Then there are the homeowners who'd rather call, and in May they tend to call while the mowers are running. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-landscapers), from the team behind Morning Telos, answers them in English or Spanish and books the visit. You can finish the day with a walk-through on the calendar instead of a voicemail to chase.
 
 If you run roofing crews too, the list of [scheduling software for roofers](/blog/best-scheduling-software-for-roofers/) compares tools built around inspections and weather delays.
 

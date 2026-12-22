@@ -565,7 +565,7 @@ If you do want a new CRM, the rest of this guide will help you pick and move. If
 
 1. **Count the features you used last quarter.** Open your Salesforce setup and list what the team really touched. Most small teams use contacts, a pipeline, email sync and reminders.
 2. **Price it at your real team size.** Nearly every tool on this list bills by the person. monday CRM starts at 3 seats, Attio prices by workspace and Keap bundles 2 users. Morning Telos is one monthly price for the whole team.
-3. **Match the CRM to how you sell.** Phone-heavy teams should look at Close or Freshsales. Google Workspace firms may like Copper. Teams that deliver projects after the sale can try Insightly or Capsule CRM.
+3. **Match the CRM to how you sell.** Phone-heavy teams should look at Close or Freshsales. Google Workspace firms may like Copper. Teams that deliver projects after the sale can try Insightly or Capsule CRM. For B2B teams that live in email and calls, [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=salesforce-alternatives), from the team behind Morning Telos, is a CRM that updates itself from both, so nobody spends the evening typing up notes.
 4. **Check the AI for real work.** Many tools score leads or summarize calls. Fewer write the reply and send it. Decide which one saves you more time.
 5. **Look at contracts and refunds.** Pipedrive's annual plans can't be refunded. Zoho CRM has no contracts. Close offers a 30-day money-back guarantee.
 6. **Run a real week in the trial.** Put ten live leads through the new tool and see which ones got a reply on time. Zoho CRM fans can compare more options in the [Zoho CRM alternatives](/blog/zoho-crm-alternatives/) list.

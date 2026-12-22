@@ -83,7 +83,7 @@ Podium puts texts, calls, email, web chat and social messages in one inbox. Podi
 
 Birdeye includes messaging and a website chatbot on its plans. Myna, one of its AI coworkers, works as a 24/7 front desk and can book appointments. Mass texting is an add-on.
 
-If a chat bubble on your website is the main thing you want, standalone chatbots are worth a look too. The [best AI chatbots for landscapers](/blog/best-ai-chatbot-for-landscapers/) list shows how those tools compare for a local service business.
+If a chat bubble on your website is the main thing you want, standalone chatbots are worth a look too. The [best AI chatbots for landscapers](/blog/best-ai-chatbot-for-landscapers/) list shows how those tools compare for a local service business. A shop that wants chat without a full review platform could start with [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=podium-vs-birdeye), from the team behind Morning Telos, because it answers visitors from your own help content and hands the hard questions to your staff.
 
 **Who wins:** Podium if phone calls and texting run your business. Birdeye if you want a website chatbot and a front desk agent across locations.
 

@@ -113,6 +113,8 @@ Housecall Pro includes AI team members in every plan. You can add CSR AI, which 
 
 Jobber AI helps price jobs, flags upsells, drafts quotes and adds line items. The Receptionist add-on costs $99/month and answers questions, takes requests and books jobs. Jobber also lists Jobber AI Voice and Jobber AI Chat.
 
+Both of these come as add-ons to the app you pick, which doesn't help if calls are slipping by while you decide. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=housecall-pro-vs-jobber), from the team behind Morning Telos, answers every call on your current number and books the customer. That way you can stop the missed calls first and take your time choosing the job software.
+
 **Who wins:** A close call. Housecall Pro lets you try its phone AI free for 4 weeks, and Jobber gives you a clear price up front.
 
 ## Integrations and Support

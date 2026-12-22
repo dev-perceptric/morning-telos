@@ -83,7 +83,7 @@ This is where Sintra AI shines. It writes copy, makes images and builds slide de
 
 Morning Telos focuses on the writing and the schedule. Leo plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. Cyrus writes campaigns, welcome emails and win-back emails in your voice and sends them from your own inbox after you send a test and approve. Archon links the apps you already use into automations, with nothing turned on until you approve. Theseus does keyword research, plans content and checks how your business shows up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews week after week.
 
-Morning Telos is not a video or image studio. If short video ads are a big part of your marketing, Sintra does more of that job.
+Morning Telos is not a video or image studio. If short video ads are a big part of your marketing, Sintra does more of that job. Morning Telos doesn't write blog posts either. For those, there's [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-sintra-ai), from the team behind Morning Telos, which finds searches you're missing and writes articles in your brand's voice.
 
 **Who wins:** Sintra AI for images, video ads and slide decks. Morning Telos for a steady post plan, email campaigns and search work tied to your own site.
 
@@ -99,7 +99,7 @@ Morning Telos makes approval the center of the product. Nothing goes out until y
 
 Sintra AI keeps one shared memory called Brain AI. It holds a Brand Kit, a knowledge base of uploaded files (PDF, TXT, CSV and 20 other formats) and notes saved from chats. Every helper uses it, and each workspace has its own. That helps if you run more than one business, since Sintra includes unlimited workspaces.
 
-Morning Telos reads your website at sign-up to learn your services, area, prices and tone. Everything it knows sits in Knowledge, which you can edit. It also keeps Memory, which holds facts it learned in chats that you can see and delete. Skills are playbooks for each job that you can copy and change. You can also send work to the team by email, from a Chrome extension or from Slack.
+Morning Telos reads your website at sign-up to learn your services, area, prices and tone. Everything it knows sits in Knowledge, which you can edit. It also keeps Memory, which holds facts it learned in chats that you can see and delete. Skills are playbooks for each job that you can copy and change. You can also send work to the team by email or from a Chrome extension.
 
 **Who wins:** Morning Telos if you want a fast start with no setup. Sintra AI if you want to upload a lot of brand files or manage several businesses.
 

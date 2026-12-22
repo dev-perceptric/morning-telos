@@ -84,6 +84,8 @@ Ahrefs includes 150 AI prompt checks a month on Lite. Following one question on 
 
 **Who wins:** Semrush, if AI answers matter enough to pay for Starter, because 50 daily prompts give you a much fuller picture. If you only want a small taste, Ahrefs Lite includes one for less money. Brand Radar goes deep too, but the full version costs extra.
 
+Is AI tracking the main reason you're shopping? [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-ahrefs), from the team behind Morning Telos, shows what ChatGPT, Claude, Gemini, Perplexity and Google's AI say about your brand, and plans start at $29/month. That's a gentler first step if you don't need a full SEO suite yet.
+
 ## Pricing
 
 Here are the plans side by side. Semrush saves up to 17% if you pay yearly. Ahrefs never runs discounts, and its prices exclude tax.

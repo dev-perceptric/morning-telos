@@ -543,7 +543,7 @@ SimplyBook.me does a lot for its price. Check this list against your week before
 - **Booking from many places:** Clients book from your booking website or widget, and also from Facebook, Instagram and Google.
 - **Reminders on more channels:** Clients can get a nudge by email, SMS or WhatsApp. Text and WhatsApp credits cost $8 per 100.
 - **Payments at the counter and online:** It takes online payments, deposits and tips, and it has a point of sale for the front counter.
-- **Built-in AI:** Ask Simply is an AI chat that sets up services, schedules and bookings for you. AI Voice Booking takes bookings by voice using credits, and you can connect Claude or ChatGPT.
+- **Built-in AI:** An AI chat sets up services, schedules and bookings for you. AI Voice Booking takes bookings by voice using credits, and you can connect Claude or ChatGPT.
 - **A real free plan:** Free covers 10 bookings a month for 1 provider, which is enough to test it. The 7-day trial of premium features includes 50 bookings and needs no card.
 
 Keep an eye on the extras. More bookings cost $4 per 100 once you pass your plan's limit, the Social Media & Ads feature is $11/month, and a full setup service starts at $499. If those costs fit your month, SimplyBook.me may still be the right home.
@@ -577,6 +577,8 @@ SimplyBook.me charges one price per account with a booking limit. The alternativ
 3. **Set up the new tool.** Add services and staff calendars, link your payment processor and switch on reminders. Book yourself a test visit and read every message a client would get.
 4. **Swap your booking links.** Replace the widget on your website and the booking buttons on Facebook, Instagram and Google. Update your email signature too.
 5. **Overlap for two weeks.** Leave SimplyBook.me running for visits clients have already booked. Cancel it once those dates pass and before the plan renews.
+
+New links won't reach the clients who always call to book. A salon or studio can send those calls to [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=simplybook-me-alternatives), from the team behind Morning Telos, which keeps your number and books the caller for you, so nobody at the front desk has to step away from the person in the chair.
 
 If Acuity Scheduling is also on your shortlist, the list of [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/) looks at the same tools from Acuity's side.
 

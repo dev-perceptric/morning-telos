@@ -132,7 +132,7 @@ Vendasta holds a SOC 2 Type 2 report, shared under NDA, and publishes a SOC 3 re
 - **Agencies that want to build their own AI:** Custom AI Employees and MCP connections come with Professional and higher.
 - **Local businesses served by a reseller:** Trades, law firms, salons, home services, retail and restaurants get the products through their agency.
 
-It's a weaker fit for a single business buying software for itself. Vendasta is built and priced around resellers, and much of its value sits in wholesale margins and client billing that a lone owner won't use.
+It's a weaker fit for a single business buying software for itself. Vendasta is built and priced around resellers, and much of its value sits in wholesale margins and client billing that a lone owner won't use. If an agency pitched you a bundle because you'd like someone else to run your marketing, it helps to talk to a second one before you sign. [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=vendasta-review), from the team behind Morning Telos, is an AI marketing agency that can take on your SEO and paid ads, so the work doesn't land back on your desk.
 
 ## When Businesses Look Beyond Vendasta
 

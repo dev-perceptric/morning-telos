@@ -542,6 +542,8 @@ Artisan does several things very well, and it's fair to say so before you switch
 
 If your main problem is not having enough people to talk to, Artisan is still worth a look. For a side-by-side view, read [Morning Telos vs Artisan](/blog/morning-telos-vs-artisan/).
 
+Another place to find new buyers is [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=artisan-alternatives), from the team behind Morning Telos, which keeps lead data and outbound inside a B2B sales CRM. You won't have to copy each new contact from one tool to another.
+
 ## How to Choose an Artisan Alternative
 
 1. **Find your real leak.** Count last month's inquiries and open quotes. If many never got a second reply, you need follow-up more than new leads.

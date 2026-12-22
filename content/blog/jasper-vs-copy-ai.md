@@ -134,7 +134,7 @@ You don't need to know which teammate to ask. Tell [Alexander, the AI chief of s
 
 Be clear on the limits. Morning Telos is a team with set jobs, so it isn't a blank AI editor for any kind of writing, and it has no image tools like Jasper's. Cyrus sends from your own inbox a few at a time, so it suits small lists better than very large ones. Plans cost $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card.
 
-If a page on your own site needs new words, these about us page templates show what good copy looks like. And if search traffic is the goal, compare the Ahrefs alternatives before you write a word.
+If a page on your own site needs new words, these about us page templates show what good copy looks like. And if search traffic is the goal, compare the Ahrefs alternatives before you write a word. You could also hand the whole article to [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-vs-copy-ai), from the team behind Morning Telos. It finds the searches your site is missing, then writes and publishes the post, so the draft never sits in a folder waiting for you.
 
 ## Which Should You Pick?
 

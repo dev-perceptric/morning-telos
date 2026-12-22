@@ -573,6 +573,8 @@ This choice matters more than any feature list. It decides what your customers s
 
 **AI that drafts for you** works best when each answer carries weight. A homeowner asking about a warranty or a client upset about a bill deserves a careful reply. Help Scout's AI Drafts and Front's Copilot help a person write faster. Morning Telos goes further: Irene writes the full reply from your business knowledge, hands refunds and legal questions to you, and sends only once you approve.
 
+**A middle path** works too. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=intercom-alternatives), from the team behind Morning Telos, answers on chat, email and WhatsApp from your own help content, checks each answer and hands the hard ones to your team. It's worth a look if you want AI on live chat, which Morning Telos doesn't offer, with a person still close by.
+
 Many owners start with drafts, then let the AI reply alone on the simplest questions once they trust it. Morning Telos allows that too, since you can put one teammate on Autopilot.
 
 ## How to Choose an Intercom Alternative

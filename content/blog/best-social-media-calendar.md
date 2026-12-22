@@ -507,7 +507,7 @@ These are the calendar tools worth comparing, from AI that fills the month to vi
 ## How to Choose a Social Media Calendar Tool
 
 1. **Map how your team works today.** Write down who comes up with ideas, who writes, who designs and who gives the final OK. The tool should match that path.
-2. **Decide if the calendar should post for you.** Most tools here publish on the date. Notion and ClickUp hold the plan only, which works if someone posts by hand or you pair them with a scheduler.
+2. **Decide if the calendar should post for you.** Most tools here publish on the date. Notion and ClickUp hold the plan only, which works if someone posts by hand or you pair them with a scheduler. For that pairing, [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-calendar), from the team behind Morning Telos, schedules to 14 networks from one calendar, so the plan you agreed on in Notion doesn't depend on someone remembering to post it.
 3. **Pick the view your team will open.** A grid suits Instagram-first shops. A board or Gantt chart suits teams running campaigns. A simple month view suits most owners.
 4. **Check which plan includes approvals.** On many tools, sign-off sits on a higher plan. Compare the price of that plan, since it may be a step above the cheapest one.
 5. **Count your people and brands.** Loomly includes 3 users on Starter, Buffer Team has unlimited members and Planoly Growth has 2. ClickUp and Notion charge per user or seat.

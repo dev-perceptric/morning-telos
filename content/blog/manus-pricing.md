@@ -198,6 +198,8 @@ When Manus returned to running as an independent company in 2026, some users had
 - **Students:** A Campus pass is open to students with a verified school email.
 - **Grow Team past 30 seats:** SSO becomes free.
 
+It's also worth checking what eats your credits. If it's mostly blog articles, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=manus-pricing), from the team behind Morning Telos, can write and publish them in your brand's voice, which leaves your Manus credits for the big projects.
+
 ## Manus Pricing vs Other Tools
 
 Manus charges by monthly credit level. Other AI tools charge per seat, per workspace or a flat fee. Here's how they compare.

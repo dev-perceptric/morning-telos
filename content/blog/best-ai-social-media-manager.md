@@ -553,7 +553,7 @@ If you want a separate AI tool for each piece of the job, like captions or video
 
 ## How to Choose an AI Social Media Manager
 
-1. **Decide who picks the topics.** If you already know what to say and only need help with wording, a scheduler with AI writing is enough. If topics are the part that stalls you, choose a tool that plans the week.
+1. **Decide who picks the topics.** If you already know what to say and only need help with wording, a scheduler with AI writing is enough. If topics are the part that stalls you, choose a tool that plans the week. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-social-media-manager), from the team behind Morning Telos, works that way too. Its agent drafts a week of posts, and your part is to check them before they go out.
 2. **List your networks.** Write down every account you post to, including LinkedIn pages, Pinterest or Google Business Profile. Some tools leave out X or LinkedIn on cheaper plans, and some don't reach Google Business Profile.
 3. **Count the people who log in.** Hootsuite and Sprout Social charge per person. If two or three people share the work, that adds up fast. For a full look at lower-cost options, see these [Sprout Social alternatives](/blog/sprout-social-alternatives/).
 4. **Check how it learns your business.** Look for a place to store your services, tone and offers, like Sintra's Brain AI or Morning Telos's Knowledge. Posts written without this sound generic.

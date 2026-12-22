@@ -530,6 +530,8 @@ A weekly client and a move-out client are very different people to ask. Match th
 
 For wording that fits each moment, the [review request templates](/blog/review-request-templates/) give you emails to copy and change. In Morning Telos, Cyrus drafts each request in your voice. You send yourself a test, approve it, and he mails the batch from your Gmail or Outlook in small groups. Set it up as a weekly Routine, and each Monday brings a list of last week's clients ready for your OK. Cyrus writes only to people who already know your business. Morning Telos doesn't send texts or post on Google itself. Cleaning companies and other trades can see how the team fits their work on the [home services page](/solutions/home-services/).
 
+A kind review can work for you twice. Share it as a post, with the client's OK, and [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-review-management-for-cleaning-business), from the team behind Morning Telos, can schedule it to Facebook and Instagram next to your before-and-after photos, so your pages stay active in busy weeks.
+
 ## How to Reply When a Client Says You Missed Something
 
 Every cleaning company gets a review about a dusty shelf or a skipped bathroom sooner or later. How you answer matters more than the review itself, because the next client reads both.

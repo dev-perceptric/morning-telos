@@ -84,6 +84,8 @@ Klaviyo leans further into AI agents. Composer is an AI marketing agent that spo
 
 **Who wins:** Klaviyo, if you run a store and want an agent that plans campaigns from your data. Mailchimp gives you useful writing help at no extra cost on its middle and top plans.
 
+You don't need a store to get an agent that plans for you. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailchimp-vs-klaviyo), from the team behind Morning Telos, maps out the campaign and drafts its emails for your review, and the 30-day free trial is long enough to send one and see how people respond.
+
 ## Channels Beyond Email
 
 Mailchimp is mostly about email. SMS and MMS marketing are a paid add-on in select countries.

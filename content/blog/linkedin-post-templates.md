@@ -556,7 +556,7 @@ Nobody uses all nine groups in a single week. For two or three posts a week, a r
 | Polls and Questions | Every other week | Slow weeks, or when you want to learn something |
 | Networking and Thank-You | After events and referrals | Conferences, introductions, partner wins |
 
-Post on weekdays, when your clients are at work. Then test a few days and times and keep what gets the most replies.
+Post on weekdays, when your clients are at work. Then test a few days and times and keep what gets the most replies. You could write on a quiet Sunday and let a scheduler post midweek. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=linkedin-post-templates), from the team behind Morning Telos, does that for LinkedIn and 13 other networks, and its analytics show how each post did.
 
 ## Personal Profile or Company Page?
 

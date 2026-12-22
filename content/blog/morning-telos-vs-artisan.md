@@ -121,6 +121,8 @@ Morning Telos has two plans, billed monthly. Starter costs $49/month. Pro costs 
 
 The gap is large. Artisan's Intern plan costs about five times as much as Morning Telos Starter, and it covers one job in more depth. Morning Telos covers many jobs for a small team at a lower price.
 
+Your budget may land between those two numbers. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-artisan), from the team behind Morning Telos, gives B2B sales teams lead data and outbound from $47 per seat a month. That can suit one or two reps who need new buyers but aren't ready for a bigger spend.
+
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-artisan)**
 
 ## Which Should You Pick?

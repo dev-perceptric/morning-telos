@@ -20,11 +20,11 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Show up in Google and AI answers"
-  text: "Theseus checks what AI chatbots say about your field every day and plans the content to fix it. Nothing goes out until you approve."
+  text: "Theseus checks what AI tools say about your field, most of them every day, and plans the content to fix it. Nothing goes out until you approve."
   points:
-    - "AI answers checked every day"
+    - "AI answers checked for you"
     - "Keyword research and a content plan"
-    - "Pages built on your own site"
+    - "Emails sent from your own inbox"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -130,7 +130,7 @@ Support grows with the plan. Essentials, Pro and Scale all get email and chat. N
 - **PR and brand teams:** Sentiment and Fact Check show what AI says about you and where wrong claims come from.
 - **Sites on WordPress or a headless CMS:** Articles and page fixes can land in your CMS directly.
 
-Writesonic is a weaker fit for a solo owner on a tight budget. Essentials covers one project in one country, and shopping, ads and Fact Check start on Scale at $399/month billed yearly.
+Writesonic is a weaker fit for a solo owner on a tight budget. Essentials covers one project in one country, and shopping, ads and Fact Check start on Scale at $399/month billed yearly. In that spot, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=writesonic-review), from the team behind Morning Telos, is a gentler start at $29 a month. It shows how AI answers describe your brand and writes articles to fill the gaps, so you can test the idea before you spend more.
 
 ## When Businesses Look Beyond Writesonic
 

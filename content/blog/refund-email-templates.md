@@ -607,7 +607,7 @@ Once you've decided, ask Irene to draft the reply. It lands on the Approvals pag
 | A few days after the expected date | A check that the refund arrived | After the Refund |
 | Two to four weeks later | One friendly invite back | After the Refund |
 
-If you answer the same refund questions every week, save your best replies as [canned responses](/blog/canned-response-templates/) so anyone on the team can send them.
+If you answer the same refund questions every week, save your best replies as [canned responses](/blog/canned-response-templates/) so anyone on the team can send them. Common ones, such as how long a refund takes, can also go to [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=refund-email-templates), from the team behind Morning Telos. It replies on chat, email and WhatsApp from your own help content and hands harder cases to your team, so the refund decision stays with a person.
 
 ## Mistakes to Avoid
 

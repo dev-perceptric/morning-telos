@@ -446,7 +446,7 @@ If you are weighing other big help desks too, the [Zendesk alternatives](/blog/z
 
 1. **Look at last month's tickets.** Count how many came by email, chat, social apps and phone. Start with tools built for your biggest channel.
 2. **Count who really answers.** If one or two people handle support, per-agent pricing matters less than ease of use. If ten people do, per-agent costs add up fast and workspace pricing may win.
-3. **Choose how far you trust AI.** Freshdesk's Freddy answers on its own. Some alternatives draft a reply for a person, and some do both. Pick what matches your comfort with AI talking to customers.
+3. **Choose how far you trust AI.** Freshdesk's Freddy answers on its own. Some alternatives draft a reply for a person, and some do both. Pick what matches your comfort with AI talking to customers. There's a middle ground as well. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=freshdesk-alternatives), from the team behind Morning Telos, lets AI reply to customers but checks each answer and sends the tricky ones to a person, which can feel safer in the first few weeks.
 4. **Price your AI use.** Tools here bill AI by session, resolution, conversation, credit or flat plan. Guess how many questions AI would handle in a busy month, then compare totals.
 5. **Check the hard-case handoff.** When someone wants money back or is upset, a person should see it right away, with the full history. For help with the wording, these [complaint response templates](/blog/complaint-response-templates/) give you calm replies to start from.
 6. **Run real tickets through the trial.** Paste in last week's questions. If you still rewrite most answers, move on to the next one.

@@ -129,7 +129,7 @@ Taskade costs less on every plan. A team of 10 can run on Pro for $120 a year. T
 
 Taskade connects to 100+ apps, plus webhooks, HTTP requests and MCP tools. Its list includes Slack, Stripe, GitHub, Google Sheets, Google Drive, Airtable and Dropbox. That gives a builder a lot of room.
 
-Morning Telos works through a focused set of apps: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Notion, Google Drive, QuickBooks, Asana, Trello, Linear, Framer, Webflow, WordPress, WordPress.com and Shopify. Each teammate knows which of them it needs for its job.
+Morning Telos works through a focused set of apps: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Notion, Google Drive, QuickBooks, Asana, Trello and Linear. Each teammate knows which of them it needs for its job.
 
 **Who wins:** Taskade, if you depend on less common apps or want to call your own APIs. Morning Telos, if your tools are on its list.
 
@@ -137,7 +137,7 @@ Morning Telos works through a focused set of apps: Gmail, Outlook, Google Calend
 
 ## What Neither Tool Covers
 
-Morning Telos has no phone answering and no texting. If missed calls are your biggest problem, look at a different kind of tool.
+Morning Telos has no phone answering and no texting. If missed calls are your biggest problem, look at a different kind of tool. One to try is [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-taskade), from the team behind Morning Telos, an AI phone agent that answers at any hour and keeps your existing number. It books customers too, so there's often no call to return.
 
 Taskade covers a wide range, but it leaves the shape of the work to you. If nobody on your team wants to build agents, the workspace can sit half set up.
 

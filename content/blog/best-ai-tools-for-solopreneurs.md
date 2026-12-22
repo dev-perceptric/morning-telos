@@ -431,7 +431,7 @@ A team can spread new tools across several people. You can't. These steps help y
 Here is how one person can split a week using the tools on this list. Swap in your own jobs and days.
 
 - **Monday: plan.** Ask Morning Telos's chief of staff, [Alexander](/ai-employees/ai-chief-of-staff/), what happened last week and what needs doing. He answers with real numbers from your connected apps and hands tasks to the right teammate. Make it a Routine, and the Monday report shows up on its own.
-- **Tuesday: make.** Record one long video. Edit it in Descript, then send it to OpusClip for short clips with captions. Make the thumbnail and post graphics in Canva.
+- **Tuesday: make.** Record one long video. Edit it in Descript, then send it to OpusClip for short clips with captions. Make the thumbnail and post graphics in Canva. Once the clips are ready, [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-solopreneurs), from the team behind Morning Telos, can queue them for 14 networks from one calendar, which saves you logging in to each app.
 - **Wednesday: inbox.** Clear email with help. Fyxer AI drafts replies in your tone, or Irene in Morning Telos answers customers from your own knowledge. You edit or approve each one.
 - **Thursday: sell.** Have Cyrus write this month's email to past customers. You send yourself a test and approve it. Then it goes out from your own Gmail or Outlook a few at a time. If you run a workshop, build the deck in Gamma.
 - **Friday: tidy up.** Update your notes in Notion and fix any Zap that failed. Then look at what worked. Leo can report which social posts did best.

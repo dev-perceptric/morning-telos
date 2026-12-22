@@ -552,6 +552,8 @@ Contractors send two kinds of email, and mixing them up causes trouble.
 
 Keep the two apart. A client in the middle of a messy remodel doesn't want a cheerful promo email the same week as a change order. Most tools let you tag active jobs and leave them out of campaigns until the work is done. In Morning Telos, client questions about a job in progress can go to [Irene](/ai-employees/ai-customer-support/), who answers from what the team knows about your business once you OK the draft, while Cyrus keeps the marketing side moving.
 
+A finished project can carry more than one email, too. Tell [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-contractors), from the team behind Morning Telos, about the kitchen you just wrapped up, and it plans a small campaign around that job, then drafts the email and matching social posts for you to review. That way a single kitchen reaches past clients and new neighbors with the same story.
+
 If you are weighing a budget email tool that also sends texts, the guide to [Brevo alternatives](/blog/brevo-alternatives/) compares several options side by side. Pest control owners face a different rhythm with recurring visits, and the [email marketing tools for pest control](/blog/best-email-marketing-for-pest-control/) post covers that case. For the bigger picture, see how Morning Telos works across [home services](/solutions/home-services/).
 
 [[OFFER]]

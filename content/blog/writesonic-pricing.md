@@ -20,11 +20,11 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "AI search and SEO at one flat price"
-  text: "Theseus checks AI answers about your field every day and plans the content to win them. Nothing goes out until you approve."
+  text: "Theseus checks what AI tools say about your field, most of them every day, and plans the content to win them. Nothing goes out until you approve."
   points:
     - "Starter $49/month, Pro $149/month"
-    - "AI answers checked every day"
-    - "Pages built on your own site"
+    - "AI answers checked for you"
+    - "Keyword research and a content plan"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -66,6 +66,8 @@ There is no free plan. What you get is a 7-day free trial on Essentials, Pro or 
 - **Cancel in time:** Cancel before day 7 and you pay nothing.
 
 Seven days is enough to load your real prompts and see a week of tracking. Set up your competitors on day one, so the data has time to build.
+
+You can also run a test like this without a card. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=writesonic-pricing), from the team behind Morning Telos, has a 7-day free trial that doesn't ask for one, and it covers both AI answers and article writing. Ask both tools about the same topics, and you'll soon know which reports you'd really use.
 
 ## Writesonic Essentials
 

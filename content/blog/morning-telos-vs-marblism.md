@@ -63,6 +63,8 @@ Morning Telos does not answer phone calls, and it does not send texts. Its team 
 
 Each call uses 10 minutes of Marblism's monthly hours. Spam and test calls are free. On the base plan's 50 hours, that is about 300 calls if Rachel did nothing else, so a busy phone line can eat into the time left for the other workers.
 
+The phone doesn't have to settle the whole choice, though. Owners who prefer Morning Telos for the written work can add [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-marblism), from the team behind Morning Telos, as a separate AI phone agent. It answers around the clock and books the caller, so a lead who rings while you're busy still ends up on your schedule.
+
 ## Who Is on Each Team
 
 Both products give you named AI employees with set jobs. The rosters overlap in some places and differ in others.

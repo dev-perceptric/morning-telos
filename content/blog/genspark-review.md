@@ -68,6 +68,8 @@ In September 2026, Genspark added Gen-1 Slides, its own AI model made just for s
 
 Media Studio makes images, video, music and narration with many outside models, such as Veo, Kling, Runway, Seedance, ElevenLabs and Lyria. Genspark relaunched it in October 2026 as one AI studio for any video. Every plan pays for media with credits. On Free, images carry a watermark and you can't download video or audio on the web.
 
+Once you've made a clip for social media, you still have to get it in front of people. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=genspark-review), from the team behind Morning Telos, schedules posts to 14 networks from one calendar, which saves you from logging in to each app to upload the same video.
+
 ### AI Meeting Notes and Call For Me
 
 AI Meeting Notes records your meetings, or takes an upload, and gives you a transcript and an AI summary. It can also send a bot to join the meeting. Plus, Pro, Team and Enterprise get up to 24 hours of meeting audio a day at no credit cost. Free gets 60 minutes, one time.

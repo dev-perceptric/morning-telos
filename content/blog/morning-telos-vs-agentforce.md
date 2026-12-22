@@ -60,7 +60,7 @@ Start here, because it decides most of the rest.
 
 Agentforce is made for companies that use Salesforce, mostly mid-size and large businesses. Its agents run on the customer data you already keep in Salesforce CRM, and they work alongside Slack. Pricing reflects that kind of buyer. You pay per user, per conversation or per action, and the top plan is a Max Edition priced per user. A company with a Salesforce admin and a few departments can get a lot out of it.
 
-Morning Telos is made for the owner who answers the leads, writes the posts and books the jobs. At sign-up, it reads the business's website to learn its services, area, prices and tone. Then the team gets to work in the apps a small business already has: Gmail or Outlook, Google Calendar or Calendly, a CRM, a help desk, social accounts and a website builder. There is no admin role to fill and no agents to plan out first.
+Morning Telos is made for the owner who answers the leads, writes the posts and books the jobs. At sign-up, it reads the business's website to learn its services, area, prices and tone. Then the team gets to work in the apps a small business already has: Gmail or Outlook, Google Calendar or Calendly, a CRM, a help desk and social accounts. There is no admin role to fill and no agents to plan out first.
 
 **The edge:** Agentforce, if Salesforce is the center of a larger company. Morning Telos, if you and a handful of people run the whole show.
 
@@ -74,7 +74,7 @@ Morning Telos skips the build. Its 8 AI employees each own a job. Midas is the s
 
 ## Customer Service: Phone, Web and Email
 
-This is where Agentforce does things Morning Telos simply doesn't.
+This is where Agentforce does things Morning Telos doesn't.
 
 Agentforce service agents answer customers 24/7 on the web, by phone and in apps. Agentforce Voice handles phone calls. The agents answer questions, resolve cases, update records and schedule appointments, then hand off to a person when needed. For a company with a busy support line, that can take real load off the team.
 
@@ -142,6 +142,8 @@ Morning Telos bills monthly for the whole workspace, and both plans include all 
 No tool fits everyone, so here is what each one won't do for you.
 
 Agentforce asks for Salesforce. Its agents run on Salesforce CRM data, so a business that keeps its customers in another CRM would need Salesforce as well. Metered pricing also takes some planning, since conversations, actions and Voice actions each draw from your budget in their own way.
+
+Switching CRMs is a big move when your B2B sales team mainly wants less typing. With [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-agentforce), from the team behind Morning Telos, the CRM updates itself from email and calls, and lead data comes in the same tool.
 
 Morning Telos has firm scope limits:
 

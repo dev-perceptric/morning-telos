@@ -464,7 +464,7 @@ Every tool on the list publishes posts. The other three jobs are where they spli
 - **Approvals:** Buffer's Team plan, Later's Growth plan, SocialBee's Accelerate plan, Metricool's Advanced plan and Zoho Social's Premium plan all add approvals. ContentStudio and Sendible add client approvals for agencies. In Morning Telos, every post waits for the owner's OK unless Leo is set to Autopilot.
 - **Reports:** Agorapulse ties posts to revenue through Google Analytics. Metricool sends PDF and PPT reports on its own. Sendible and ContentStudio brand reports for clients, and Sprout Social compares you with competitors. Leo reports which posts worked so the next plan builds on them.
 
-If one job matters far more than the rest, choose the tool that leads there and accept a simpler version of the others.
+If one job matters far more than the rest, choose the tool that leads there and accept a simpler version of the others. When all four matter about the same, [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-management-tools), from the team behind Morning Telos, covers each one: a shared calendar, a comment inbox, client approvals and analytics. A small team then has one tool to learn and one bill to pay.
 
 ## How to Set Up Approvals That Don't Slow You Down
 

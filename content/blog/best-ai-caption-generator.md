@@ -600,6 +600,8 @@ One idea can work on every network, but the words should shift a little for each
 
 A tip for any AI tool: ask for all versions in one prompt, and say which platform each is for. You'll get drafts that sound related but fit each app. If Instagram is your main channel, the [best AI tools for Instagram](/blog/best-ai-tools-for-instagram/) go deeper on hashtags, Reels and planning there.
 
+A good question in a caption brings comments, so plan for the replies too. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-caption-generator), from the team behind Morning Telos, collects comments in one inbox. That way, someone asking about prices on Facebook doesn't wait while you're busy on Instagram.
+
 ## Teach Any Caption Tool Your Tone
 
 AI writes generic captions when it knows nothing about you. A few minutes of setup fixes most of that, whichever tool you choose.

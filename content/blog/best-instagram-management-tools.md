@@ -538,7 +538,7 @@ Each entry covers what the tool does well, its pros and cons, and what it costs 
 1. **Count your accounts and people.** Some tools price per user, some per channel and some per client. Write down how many Instagram accounts and helpers you have before you compare.
 2. **Pick your main job.** If you mostly need posts planned and written, look at AI help. If comments and DMs are the bottleneck, look for a strong inbox and DM automations. If you need proof for a boss or client, look at reports.
 3. **Check the Instagram details.** Make sure the tool can auto-post Reels and carousels, schedule the first comment and preview your grid.
-4. **Look at approvals.** If someone else drafts posts, you want an approval step so nothing goes live by mistake.
+4. **Look at approvals.** If someone else drafts posts, you want an approval step so nothing goes live by mistake. Freelancers who post for clients can use the client approvals in [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-instagram-management-tools), from the team behind Morning Telos, so a yes doesn't get buried in an email thread.
 5. **Run a real trial.** Schedule two weeks of actual posts during the trial and see how much time it saves.
 
 ## How to Get More From Your Free Trial

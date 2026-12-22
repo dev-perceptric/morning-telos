@@ -467,6 +467,8 @@ Each tool on this list works on a different part of a booking. Sorting them by s
 
 Most owners need two of these at most. A common pair is one notetaker plus one tool that answers leads before they book.
 
+Selling to other businesses adds one more step, because every call should end up in the CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-calendly), from the team behind Morning Telos, keeps the meeting notes and updates the deal from your calls and email, which saves a round of typing after each booking.
+
 ## How to Choose AI Tools for Calendly Users
 
 1. **Find where bookings stall.** Look back at last month. Did leads go quiet before booking? Did calls end with no recap? Did your own work time disappear? Each answer calls for its own kind of tool.

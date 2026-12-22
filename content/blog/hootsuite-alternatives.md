@@ -594,7 +594,7 @@ Free plans work well for testing. Once you post every day, the limits tend to bi
 
 1. **List the networks you post on.** Write down every account you run today. Then check that each tool covers them. Some leave out X on the free plan or charge extra for it.
 2. **Count the people who post.** A per-user price looks small for one person and big for five. If several people share the work, a flat plan or a per-channel price may cost less.
-3. **Decide who writes the posts.** If you still write every caption yourself, a plain scheduler is fine. If writing is the part that slips, choose a tool with AI that drafts the week for you.
+3. **Decide who writes the posts.** If you still write every caption yourself, a plain scheduler is fine. If writing is the part that slips, choose a tool with AI that drafts the week for you. Both jobs fit in [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-alternatives), from the team behind Morning Telos. Its agent drafts a week of posts for you to check, then one calendar sends them to 14 networks for $15 a month on the Solo plan.
 4. **Check what you need besides posting.** Reviews, DMs, ads and reports are extras in some tools and built in for others. Only pay for the ones you will use.
 5. **Add up a real month.** Include extra channels, extra users, AI credits and add-ons like X. Compare that total, not the headline price.
 6. **Test with real posts.** Use the trial to schedule an actual week of content. If it still takes as long as before, keep looking.

@@ -774,6 +774,8 @@ Here's a simple plan for the busiest stretch of the year. Pick the rows that fit
 
 Hanukkah moves each year, so check the dates before you plan that email. Mother's Day falls on the second Sunday in May and Father's Day on the third Sunday in June in the US.
 
+Your social posts should carry the same dates as these emails. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=holiday-sale-email-templates), from the team behind Morning Telos, can draft both from one campaign plan. When you review them together, a wrong date is easier to catch.
+
 ## How Many Emails Is Too Many?
 
 For most small businesses, one sale with four or five emails is plenty: a preview, a launch, one or two reminders and a thank-you. If you run a Black Friday sale and a December sale, leave a few days between them.

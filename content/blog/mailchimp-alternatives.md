@@ -478,7 +478,7 @@ faqs:
   - q: "Is there a free Mailchimp alternative?"
     a: "Yes. Brevo, MailerLite, Klaviyo, Omnisend, AWeber, Sender, beehiiv and HubSpot all have free plans. Sender's Free Forever plan covers up to 2,500 subscribers and still includes automation, and beehiiv's free plan includes unlimited sends. Flodesk has a free plan too, but it doesn't send email. GetResponse keeps a free version after its trial."
   - q: "Why do businesses look beyond Mailchimp?"
-    a: "Most want something more specific. Online stores want flows built on order data. Owners with big lists may want pricing based on emails sent or a flat price. Creators want paid newsletters or courses. Many small businesses simply want help writing the emails, since a good editor still leaves the writing and the follow-up to them."
+    a: "Most want something more specific. Online stores want flows built on order data. Owners with big lists may want pricing based on emails sent or a flat price. Creators want paid newsletters or courses. Many small businesses just want help writing the emails, since a good editor still leaves the writing and the follow-up to them."
   - q: "What should a good Mailchimp alternative include?"
     a: "Look for an easy editor, automated welcome and win-back emails, simple segments and clear reports. Check how price grows with your list and whether a free plan or trial lets you test it. The best option also writes the emails for you. Morning Telos does that, and nothing goes out until you approve it."
   - q: "Which Mailchimp alternative is best for businesses that need more than an email editor?"
@@ -560,11 +560,13 @@ If your list is small and these features cover what you send, staying may be the
 5. **Check how you send.** Bulk tools send from their own servers to big lists. Morning Telos sends from your own Gmail or Outlook a few at a time, which suits smaller lists of people who know you.
 6. **Test with a real campaign.** Use the free plan or trial to send one real email to a small group. Look at how long it took and how it looked on a phone.
 
+A campaign usually needs more than the email, like a form to collect sign-ups and a few social posts to spread the word. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailchimp-alternatives), from the team behind Morning Telos, plans the whole campaign and drafts all of those for you to review. Plans start at $49 a month after a 30-day free trial.
+
 ## How to Move from Mailchimp
 
 1. **Export your contacts from Mailchimp.** Keep each person's tags and whether they opted in. Leave out anyone who unsubscribed or bounced, so you don't email them again.
 2. **Import them into the new tool.** MailerLite has a Mailchimp importer. ActiveCampaign and AWeber offer free migration, and Omnisend moves you for free in up to 5 days. GetResponse may even buy out the rest of a contract for businesses that qualify.
-3. **Rebuild your signup forms and automations.** Start with your welcome email, then any win-back or abandoned cart emails. A welcome email can point new subscribers to a short story about you, and these About Us page templates help if that page needs work.
+3. **Rebuild your signup forms and automations.** Start with your welcome email, then any win-back or abandoned cart emails. A welcome email can point new subscribers to a short story about you, so check that your About page is up to date.
 4. **Test with one real email.** Send a campaign to a small group, then check that links, images and the unsubscribe link all work.
 5. **Switch over and cancel.** Point your website forms to the new tool, send your next campaign from it, then close your Mailchimp plan once nothing still runs there.
 

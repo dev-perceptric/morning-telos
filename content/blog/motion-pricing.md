@@ -128,7 +128,7 @@ Motion's plan price covers most of what you need. These are the costs that can g
 - **AI model costs:** None. The cost of the AI models is included in your subscription, so you are not billed for model use on top.
 - **Enterprise:** Required once you need more than 50 seats.
 
-To put the credit prices in context, 1,000 extra credits cost about two and a half dollars on Pro AI for teams and almost four dollars on Pro AI for individuals. Light users may never buy extras. Heavy users of the notetaker, docs and AI Chat should keep an eye on their balance.
+To put the credit prices in context, 1,000 extra credits cost about two and a half dollars on Pro AI for teams and almost four dollars on Pro AI for individuals. Light users may never buy extras. Heavy users of the notetaker, docs and AI Chat should keep an eye on their balance. If most of your meetings are B2B sales calls, the notes may do more good inside a CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=motion-pricing), from the team behind Morning Telos, keeps them there and updates itself from your email and calls, which saves you typing after each one.
 
 ## Trials, Refunds and Canceling
 

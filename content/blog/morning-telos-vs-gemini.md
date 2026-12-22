@@ -58,7 +58,7 @@ Let's sort out which one belongs in your toolkit. ⚖️
 
 Gemini's biggest advantage is where it sits. Pay for a plan and it shows up in Gmail, Docs, Sheets, Slides and more of Google's tools, ready to draft a reply, sum up a long thread or make sense of a price list. Gemini in Chrome works next to your browsing. You don't need to learn a new app, because the AI comes to the ones you already use.
 
-Morning Telos takes a different route. It's a separate workspace where 8 AI employees each own one job. You talk to the team in chat, @ mention whoever should take a job, and sign off on the result. The work then happens in the tools you've connected, which can include your inbox, your calendar, a CRM like HubSpot, a help desk like Zendesk, Slack, your social accounts and your website builder.
+Morning Telos takes a different route. It's a separate workspace where 8 AI employees each own one job. You talk to the team in chat, @ mention whoever should take a job, and sign off on the result. The work then happens in the tools you've connected, which can include your inbox, your calendar, a CRM like HubSpot, a help desk like Zendesk, Slack and your social accounts.
 
 **Bottom line:** Gemini, if you want AI help without leaving Google's apps. Morning Telos, if you want jobs done in those apps by someone else.
 
@@ -108,7 +108,7 @@ Morning Telos is not an office suite. It doesn't host email, store files, take m
 
 Here's a twist. Gemini is also a place where your customers look for help. When someone asks an AI assistant for a good local plumber or bookkeeper, the businesses it names get the call.
 
-[Theseus](/ai-employees/ai-seo-specialist/), the Morning Telos SEO specialist, tracks this every day. He checks the questions people ask Gemini, ChatGPT, Perplexity, Claude and Google AI Overviews and shows you whether your business comes up. He also does keyword research, builds a content plan and tracks your Google rankings. Starter tracks 15 AI questions, and Pro tracks 40.
+[Theseus](/ai-employees/ai-seo-specialist/), the Morning Telos SEO specialist, tracks this for you. He checks the questions people ask Gemini, ChatGPT and Google AI Overviews every day, and Claude and Perplexity every week, and shows you whether your business comes up. He also does keyword research, builds a content plan and tracks your Google rankings. Starter tracks 15 AI questions, and Pro tracks 40.
 
 **Bottom line:** Morning Telos, for any owner who wants to know whether Gemini recommends them.
 
@@ -151,6 +151,8 @@ Morning Telos has limits worth knowing:
 - It doesn't post to Google Business Profile or reply to Google reviews, though it can draft review request emails and replies for you to post
 - Big email blasts aren't its strength, since campaigns leave your own inbox in small batches
 - You pay to keep using it once the 14-day trial ends
+
+The missing website chat has an easy fix. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-gemini), from the team behind Morning Telos, answers visitors from your own help content and hands the harder questions to a person. That frees you from sitting by the chat all day.
 
 ## Using Gemini and Morning Telos Together
 

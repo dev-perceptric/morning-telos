@@ -465,6 +465,8 @@ It helps to know which kind of tool you are looking at before you compare featur
 
 A common setup pairs one tool that sorts with one that writes. For example, SaneBox clears the noise while an AI team answers the customer email that is left.
 
+Some teams outgrow one shared Gmail login. At that point, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-gmail), from the team behind Morning Telos, gives everyone a shared inbox where AI answers the routine questions and a person takes the tricky ones.
+
 ## How to Try a Gmail AI Tool Safely
 
 Your inbox holds years of customer details, so it is worth testing a new tool with care. These steps keep you in control.

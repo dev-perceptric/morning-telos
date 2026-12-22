@@ -139,6 +139,8 @@ GoHighLevel gives you the parts and expects you or your agency to put them toget
 
 Keap makes setup part of the purchase. The implementation package includes a business mapping session, a basic data import and up to 15 hours of migration help. You also get U.S.-based phone support on weekdays, 24/7 chat and your Customer Success Manager. To cancel, you call support at least 10 days before your next invoice. Annual contracts carry a $299 early termination fee.
 
+Setup help from either company mostly covers the software, so someone still has to bring in the leads. Owners who want to hire that part out can talk to [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gohighlevel-vs-keap), from the team behind Morning Telos, an AI marketing agency that handles social media and paid ads along with SEO.
+
 Keap is now owned by Thryv. Keap says its products, logins, subscriptions and billing stay the same for now. If you want to see how GoHighLevel compares with Keap's parent company, read [GoHighLevel vs Thryv](/blog/gohighlevel-vs-thryv/).
 
 **Who wins:** Keap, for owners who want a person guiding setup. GoHighLevel, for month-to-month freedom and canceling without a phone call.

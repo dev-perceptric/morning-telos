@@ -127,6 +127,8 @@ GoHighLevel gives you a big box of parts. You or your agency put them together: 
 
 If you'd rather not build it yourself, GoHighLevel sells an Advanced Account Setup for $1,000 one time. Another route is to hire an agency that already runs GoHighLevel, since the product is designed around agencies.
 
+Some owners realize at this point that they want the marketing done and have no wish to run the software. An AI marketing agency such as [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gohighlevel-review), from the team behind Morning Telos, may suit them better. It covers SEO, social posts and paid ads, so there's no system for you to build.
+
 ## Who GoHighLevel Is For
 
 - **Marketing agencies:** Sub-accounts, the white-label app and rebilling let you run and charge for many clients from one place.

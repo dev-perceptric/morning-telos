@@ -33,6 +33,8 @@ AI answer checks: Arrowsterr and Theseus ask ChatGPT, Gemini, Google AI Overview
 
 Slack: Morning Telos can read Slack channels and post updates the owner approves. Nobody can hand it work from Slack or tag a teammate there, so never say that. Work starts in the app.
 
+Websites: the app no longer builds pages or connects to Framer, Webflow, WordPress or Shopify, so never list them as Morning Telos connections or call Archon a website builder. It connects to Gmail, Outlook, Google Calendar, Calendly, Google Meet, Zoom, HubSpot, Pipedrive, Salesforce, Slack, Zendesk, Help Scout, Notion, Google Drive, Google Sheets, Asana, Trello, Linear, QuickBooks, Meta Ads, Google Ads and the social networks (see `web/src/lib/composio/catalog.ts`).
+
 ## 1. Titles
 
 From October 1, titles use the next year. Every post published from December 2026 says **2027**.

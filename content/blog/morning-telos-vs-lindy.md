@@ -45,7 +45,7 @@ By the end, you'll know which one earns its monthly fee for you. ⚖️
 | Best for | Small businesses that want a full AI team for leads, support, email and social posts | Busy people and agencies who live in their inbox, meetings and Slack |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy) for the workspace | [$49.99/month per active user](https://www.lindy.ai/pricing) with 5,000 credits |
 | Free plan or trial | 14-day free trial, no card | Free plan with $50 in credits that last 7 days, no card |
-| Ready-made roles | 8 AI employees, from sales rep to website builder | One assistant you teach with routines and skills |
+| Ready-made roles | 8 AI employees, from sales rep to automation builder | One assistant you teach with routines and skills |
 | Meetings and calls | Books meetings and sends invites; no phone or texting | Joins calls, takes notes and has its own phone number |
 | Marketing work | Social posts, email campaigns and SEO | Reports, decks, dashboards and shareable pages |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with your OK until you trust it on a job |
@@ -88,7 +88,9 @@ Lindy can do a lot of this kind of work too, though you shape it yourself. It wr
 
 Lindy can take the phone off your hands. It gets its own US or Canadian number, calls businesses for you to reschedule or chase a vendor, and answers as your receptionist, booking callers onto your calendar. You can also text Lindy over iMessage and SMS, or reach it in Slack threads, by email and in a Chrome extension.
 
-Morning Telos does none of that. It has no phone answering and no texting, and it has no chat bubble for your website. You reach the team in the app, by forwarding mail to the team's own email address, through a Chrome extension that sends any web page to the team, or in Slack.
+Morning Telos does none of that. It has no phone answering and no texting, and it has no chat bubble for your website. You reach the team in the app, by forwarding mail to the team's own email address or through a Chrome extension that sends any web page to the team.
+
+The chat bubble is a piece you can add separately. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-lindy), from the team behind Morning Telos, answers website visitors from your own help content and brings in your team when a question gets tricky.
 
 **Who wins:** Lindy, by a wide margin. If missed calls are your biggest problem, Morning Telos isn't the tool for that job.
 
@@ -130,7 +132,7 @@ Morning Telos bills monthly and charges for the workspace, so adding a business 
 
 Lindy connects to 3,000+ apps plus any MCP server. That list includes Gmail, Outlook, Google Drive, Slack, HubSpot, Salesforce, Notion, Stripe, QuickBooks, Xero, Shopify and WordPress. Its browser tasks can also open websites, click through steps and fill in forms. You can even start Lindy tasks from Claude, Codex and other MCP apps.
 
-Morning Telos connects to a shorter, focused list: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Framer, Webflow, WordPress, WordPress.com and Shopify, plus the social networks Leo posts to. You connect each app in one click, and nobody pastes a key. Midas keeps your CRM up to date, and if you have no CRM, he keeps a Leads list for you.
+Morning Telos connects to a shorter, focused list: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Notion, Google Drive and QuickBooks, plus the social networks Leo posts to. You connect each app in one click, and nobody pastes a key. Midas keeps your CRM up to date, and if you have no CRM, he keeps a Leads list for you.
 
 **Who wins:** Lindy, if you depend on less common apps. Morning Telos, if your tools are on its list and you want setup to take minutes.
 

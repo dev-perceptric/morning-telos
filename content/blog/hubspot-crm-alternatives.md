@@ -561,6 +561,8 @@ At its regular price, Starter costs $20/month per seat and includes Starter edit
 
 If you run a trade business, the [best CRM for HVAC companies](/blog/best-crm-for-hvac-companies/) and the [best CRM for plumbers](/blog/best-crm-for-plumbers/) cover tools built for jobs and service calls.
 
+Small teams that sell to other businesses can put [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-alternatives), from the team behind Morning Telos, on the test list too. It takes meeting notes and updates records from your email and calls, which helps when nobody on the team enjoys data entry. Growth costs $47 a month per seat.
+
 ## How to Move from HubSpot
 
 1. **Export your data from HubSpot.** Export contacts, companies and deals, along with notes if you can. Keep each contact's email opt-in status.

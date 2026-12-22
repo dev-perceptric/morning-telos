@@ -122,6 +122,8 @@ Whitespark's SEO Services run from $499/month to $1,999/month, with add-ons and 
 
 **Bottom line:** Both start at the same monthly price. Whitespark offers more room to grow, with higher service tiers and franchise work.
 
+Local search may be only one piece of what you'd like to hand over. [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=brightlocal-vs-whitespark), from the team behind Morning Telos, is an AI marketing agency that handles SEO, social and paid ads together, which gives you one team to talk to about all of it.
+
 ## Pricing
 
 BrightLocal and Whitespark both show prices up front. All Whitespark prices are in USD.
@@ -156,7 +158,7 @@ Every plan starts with a 14-day free trial, no card needed, and prices rise as y
 
 BrightLocal and Whitespark keep your listings right, track your map rank and help with reviews. Neither one writes the pages on your own website that explain each service and town you cover, which is often what search engines and AI tools pull from.
 
-[Morning Telos](/) can fill that gap as an add-on. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and keeps checking what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
+[Morning Telos](/) can help with the planning side of that. You'd still write the pages, and you'd know which ones to write first. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and keeps checking what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

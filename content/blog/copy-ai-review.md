@@ -129,6 +129,8 @@ Copy.ai gives a team plenty of words. For many small businesses, the harder part
 
 If Jasper is the one you're weighing, the [Jasper vs Copy.ai comparison](/blog/jasper-vs-copy-ai/) puts the two side by side.
 
+For B2B teams drawn to Copy.ai's account research, there's also [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=copy-ai-review), from the team behind Morning Telos. It pairs lead data with a CRM that updates itself from email and calls. Growth is $47 per seat a month, so you can compare costs without booking a sales call.
+
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=copy-ai-review)**
 
 [[OFFER]]

@@ -93,6 +93,8 @@ These middle plans are for owners who run out of hours on the base plan. The fea
 
 A busy phone line is the most common reason to move up. Each call uses 10 minutes of hours, so 100 calls take about 17 hours on their own.
 
+When calls are the only thing using up your hours, it helps to compare a tool made for the phone first. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=marblism-pricing), from the team behind Morning Telos, answers every call 24/7 and has a 14-day free trial, so you can test it on your real callers before you pay for a bigger Marblism plan.
+
 ## Marblism 300 Hour Plan and Up
 
 Plans from 300 hours to 10,000 hours suit agencies and teams that run many businesses from one account. The 300-hour plan costs $127/month billed yearly, and the 500-hour plan costs $198/month billed yearly. At the top, 10,000 hours cost $3,300/month billed yearly. If you need more than that, Marblism asks you to contact sales.

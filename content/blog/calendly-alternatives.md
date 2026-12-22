@@ -355,7 +355,7 @@ entries:
     best_for_short: "Service businesses with staff"
     price_short: "$11.9/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is a dedicated online booking system designed for salons, clinics, gyms and tutors. Clients book from a booking website, a widget, Facebook, Instagram or Google. Reminders go out by email, SMS and WhatsApp, and you can sell classes, memberships, packages and gift cards. Ask Simply, its AI chat, helps set up services and schedules. Plans have a flat price instead of a per-user fee, which helps businesses with several staff.
+      [SimplyBook.me](https://simplybook.me/en/) is a dedicated online booking system designed for salons, clinics, gyms and tutors. Clients book from a booking website, a widget, Facebook, Instagram or Google. Reminders go out by email, SMS and WhatsApp, and you can sell classes, memberships, packages and gift cards. Its AI chat helps set up services and schedules. Plans have a flat price instead of a per-user fee, which helps businesses with several staff.
 
       **Pros**
 
@@ -464,6 +464,8 @@ These tools look alike at first. They differ a lot once real customers start boo
 4. **Decide what happens before the link.** A link only helps once someone clicks it. If leads go cold before they book, look for a tool that replies and follows up. Morning Telos handles that part, with your OK on every message.
 5. **Check the reminders.** Email reminders are common. Text reminders often need a higher plan, so check the tier you would buy.
 6. **Test with a real week.** Send your new booking link to real customers during the trial. Watch for no-shows, double-bookings and confused clients.
+
+A booking page can't help the customer who'd rather pick up the phone. For those callers, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=calendly-alternatives), from the team behind Morning Telos, answers day and night in English or Spanish and books them in, so they get the same quick booking as everyone who clicks your link.
 
 ## How to Move from Calendly
 

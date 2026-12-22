@@ -551,7 +551,7 @@ Most HubSpot teams end up with Breeze plus one or two outside tools. Here is a s
 5. **Insist on approvals for outbound email.** Anything sent in your name should show up as a draft first. Look for a way to relax this for one job once you trust it.
 6. **Test with last week's leads.** Run real leads and calls through each finalist. Keep the tool whose work you change the least.
 
-Still weighing whether HubSpot is the right CRM at all? The [HubSpot CRM vs Pipedrive](/blog/hubspot-crm-vs-pipedrive/) comparison covers that choice, and the [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) list shows what other teams move to when HubSpot isn't the right fit.
+Still weighing whether HubSpot is the right CRM at all? The [HubSpot CRM vs Pipedrive](/blog/hubspot-crm-vs-pipedrive/) comparison covers that choice, and the [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) list shows what other teams move to when HubSpot isn't the right fit. One more option for B2B sales teams is [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-hubspot), from the team behind Morning Telos, a CRM that updates itself from email and calls. That helps if your reps never get around to typing in their notes.
 
 [[OFFER]]
 

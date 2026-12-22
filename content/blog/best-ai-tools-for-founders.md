@@ -527,7 +527,7 @@ These are the four jobs that eat a founder's week. Here is how the tools on this
 
 **Hiring.** Ask Claude or ChatGPT to turn your notes into a clear job post and a set of interview questions. Keep the hiring plan and candidate notes in Notion. Motion can block focus time around interviews, so the rest of your week doesn't fall apart. Make the final call yourself.
 
-**Sales.** Clay builds a target list for outbound. When leads reply or come in from your website, Morning Telos's sales rep, Midas, answers them and follows up every quote from your own inbox, with your OK on each message. He also keeps HubSpot, Pipedrive or Salesforce up to date, so your pipeline reflects what really happened.
+**Sales.** Clay builds a target list for outbound. When leads reply or come in from your website, Morning Telos's sales rep, Midas, answers them and follows up every quote from your own inbox, with your OK on each message. He also keeps HubSpot, Pipedrive or Salesforce up to date, so your pipeline reflects what really happened. B2B founders who want lead data and the CRM in one place can try [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-founders), from the team behind Morning Telos, which updates deals from your emails and calls so there's less to type after a meeting.
 
 **Updates.** Monthly investor and team updates can eat a whole afternoon. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from every connected service. You start the update with facts instead of guesses, then Claude or ChatGPT can help you shape the story.
 

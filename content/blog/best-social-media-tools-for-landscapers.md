@@ -560,6 +560,8 @@ No tool can fix a blurry photo of a half-finished bed. A few habits on the job s
 
 With good photos coming in, planning becomes the easy part. The [social media content calendar templates](/blog/social-media-content-calendar-templates/) give you a month of post ideas to fill in.
 
+A blank month is still hard to face after ten hours in the sun, so it helps when something else goes first. The agent in [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-landscapers), from the team behind Morning Telos, drafts a week of posts, and all you have to do is check them.
+
 ## Which Networks Matter for Landscapers
 
 Each network reaches a slightly different client. Spreading yourself thin across all of them rarely pays off, so start with two and add more once posting feels routine.

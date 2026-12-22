@@ -12,6 +12,12 @@ SISTERS = {"arrowsterr.com", "capybaroar.com", "tryclaritia.com", "tryomniscient
 BANNED = r"\b(quietly|delve|unlock\w*|leverag\w+|seamless\w*|robust|game-chang\w+|supercharg\w+|revolutionary|cutting-edge|elevate\w*|obviously|simply|furthermore|moreover|interestingly|thankfully|notably|importantly|essentially|ultimately)\b"
 SOURCEY = r"homepage (says|opens)|pricing page (lists|shows|says)|according to its|didn't load|we didn't see|we couldn't|not listed on|falls short|we build|we built|\bour product|as an ai (language )?model|\[(tool|category|slug|n|x|y)\]"
 NO_CREDITS = r"\b(no|without|zero) ((seats|limits|caps) or )?(AI |usage )?(credits?|limits?|caps?)\b|unlimited (AI|work|tasks|use)\b"
+# Things Morning Telos doesn't do, wherever a post says them (see section 9 of docs/blog-guide.md).
+FALSE_ANYWHERE = [
+    (r"Pages built on your own site|sales rep to website builder|\d site builders|Help Scout, Slack, Framer", "says Morning Telos builds or connects to websites"),
+    (r"(no|No) (seats or |Actions or )?credits (or agents )?to (track|count|manage)|Flat monthly price, no credits", "says Morning Telos has no credits"),
+    (r"(reach|message|tag|send work to) the team[^.\n]{0,90}(in|or|from|and) Slack|and Slack give you more ways", "says you can hand Morning Telos work from Slack"),
+]
 FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts (your |a )?(web)?site)"
 N_OK = {11, 12, 14, 15, 16}
 
@@ -44,6 +50,14 @@ def check(slug, typ):
     for s in re.split(r"(?<=[.!?])\s+|\n|\|", raw):
         if "Morning Telos" in s and re.search(NO_CREDITS, s, re.I): out.append("says Morning Telos has no credits or limits")
         if re.search(r"Theseus|Arrowsterr", s) and re.search(r"Claude|Perplexity", s) and re.search(r"\b(daily|every day|each day)\b", s, re.I) and not re.search(r"week|most of them", s): out.append("says Claude or Perplexity answers are checked daily (it's weekly)")
+    # The same claim can sit in the sentence after the one that names Theseus.
+    for line in raw.split("\n"):
+        if not re.search(r"Theseus|Arrowsterr", line): continue
+        parts = re.split(r"(?<=[.!?]) ", line)
+        for k, x in enumerate(parts):
+            near = " ".join(parts[max(0, k - 1):k + 1])
+            if re.search(r"Claude|Perplexity", x) and re.search(r"\b(daily|every day|each day|every morning)\b", near, re.I) and not re.search(r"week|most of them", near):
+                out.append("may say Claude or Perplexity answers are checked daily (it's weekly)"); break
     if "**Short answer:**" not in body: out.append("no short answer")
     if len(fm.get("faqs") or []) != 5: out.append(f"{len(fm.get('faqs') or [])} FAQs, needs 5")
     if not fm.get("team"): out.append("no team")
@@ -61,6 +75,8 @@ def check(slug, typ):
     if linked and f"utm_campaign={slug}" not in raw: out.append("sister link without utm_campaign")
     for e in entries:
         if e.get("name") == "Morning Telos" and re.search(FALSE_MT, str(e.get("body", "")), re.I): out.append("says Morning Telos makes website pages")
+    for pat, why in FALSE_ANYWHERE:
+        if re.search(pat, raw): out.append(why)
     if typ in ("best-of", "alternatives"):
         n = len(entries)
         nums = set(map(int, re.findall(r"^(\d+) ", title))) | set(map(int, re.findall(r"^(\d+) Best", str(fm.get("list_heading", ""))))) | set(map(int, re.findall(r"^## (\d+) Best", body, re.M)))

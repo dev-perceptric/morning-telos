@@ -481,7 +481,7 @@ entries:
     best_for_short: "Starting free"
     price_short: "$9/month"
     body: |
-      [Sender](https://www.sender.net/) is a dedicated email and SMS marketing tool built for small and growing businesses that want automation without paying on day one. On the Free Forever plan you get room for 2,500 subscribers, 15,000 monthly emails and ready-made workflows. Paid tiers add text messages, with SMS automation on Professional. Sending simply pauses when you hit your monthly cap, so surprise overage bills never arrive. It suits new businesses building their first list.
+      [Sender](https://www.sender.net/) is a dedicated email and SMS marketing tool built for small and growing businesses that want automation without paying on day one. On the Free Forever plan you get room for 2,500 subscribers, 15,000 monthly emails and ready-made workflows. Paid tiers add text messages, with SMS automation on Professional. Sending pauses when you hit your monthly cap, so surprise overage bills never arrive. It suits new businesses building their first list.
 
       **Pros**
 
@@ -593,6 +593,8 @@ You don't need fifty flows. These six cover most of the money a small business l
 4. **Review request after a job.** Trigger: a job is marked done. Keap sends automatic Google review requests. Morning Telos can write review request emails for you to approve.
 5. **Win-back for quiet customers.** Trigger: no purchase or booking in a set time. Mailchimp's Intuit Intelligence can point out these customers, and Cyrus in Morning Telos writes win-back emails in your voice.
 6. **Abandoned cart, for stores.** Trigger: a shopper leaves items in the cart. Klaviyo, Omnisend and GetResponse all ship this flow ready to use.
+
+Building all six from a blank page takes a while. You'll get there faster by editing drafts, and [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-automation-for-small-business), from the team behind Morning Telos, writes those for you: it plans the campaign, then drafts the emails and the sign-up form for your review.
 
 ## Triggers, Schedules and Approvals
 

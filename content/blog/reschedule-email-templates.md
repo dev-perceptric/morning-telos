@@ -506,11 +506,13 @@ A clear confirmation stops people from showing up at the old time.
 
 Keep these short. People read them on the go.
 
+Plenty of same-day changes come in by phone, often while you're busy with someone else. For a salon or a repair crew, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=reschedule-email-templates), from the team behind Morning Telos, picks up day and night. It can book the caller and text a confirmation, so a missed call doesn't turn into an empty slot.
+
 [[TPL same_day]]
 
 ### Clients Who Reschedule Again and Again
 
-Most repeat reschedules come from busy weeks. Stay kind, and ask for a time they can commit to. If a client simply doesn't show up, these [no-show follow-up email templates](/blog/no-show-follow-up-email-templates/) fit better.
+Most repeat reschedules come from busy weeks. Stay kind, and ask for a time they can commit to. If a client never shows up, these [no-show follow-up email templates](/blog/no-show-follow-up-email-templates/) fit better.
 
 [[TPL repeat]]
 

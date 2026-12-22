@@ -672,7 +672,7 @@ Send one of these right away, even if the full answer will take longer.
 
 ### Answering Common Questions
 
-Most customer emails are the same handful of questions. Save these and fill in the details once.
+Most customer emails are the same handful of questions. Save these and fill in the details once. The same questions tend to turn up on WhatsApp and website chat too, and [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-service-email-templates), from the team behind Morning Telos, can answer them there from your own help content. That saves you pasting one reply into three places.
 
 [[TPL questions]]
 

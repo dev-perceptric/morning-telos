@@ -167,6 +167,8 @@ Morning Telos is a team of 8 AI employees for small businesses. Its [AI social m
 
 Be clear about the limits. Leo's job is planning, writing, scheduling and reporting. If you need social listening, a Link in Bio page, Snapchat posting or creator campaigns, Hootsuite or Later is the better fit for those jobs. Morning Telos starts at $49/month on Starter or $149/month on Pro, after a 14-day free trial with no card. The same team includes Theseus for SEO and other teammates for email and lead replies.
 
+There's also a middle path if you like Later's bio link and still want help filling the week. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-vs-later), from the team behind Morning Telos, has a link in bio and an agent that drafts a week of posts for you to check. You can try it for 14 days without a card.
+
 ## Which Should You Pick?
 
 - **Pick Hootsuite if:** several people share your social work, you answer a lot of DMs and comments, or you need listening, sentiment, trend forecasts and custom reports. It also suits agencies and larger companies.

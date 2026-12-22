@@ -331,7 +331,7 @@ entries:
       **Pros**
 
       - Your logo, colors and wording throughout
-      - Confirmation messages you can fully rewrite
+      - Confirmation messages in your own words
       - Works with Google, Microsoft and Apple calendars
       - Card payments through Stripe
       - Free plan, plus a 14-day trial

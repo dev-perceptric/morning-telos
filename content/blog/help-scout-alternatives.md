@@ -589,6 +589,8 @@ The right alternative often depends on how many messages you get and who answers
 - **Lots of repeat questions:** Fin, Chatbase and Botpress answer simple questions alone, priced by outcome, credits or conversations. The [Intercom alternatives](/blog/intercom-alternatives/) guide goes deeper on chat-first tools with AI agents.
 - **Support and sales in one place:** HubSpot puts tickets on the same CRM as deals. In Morning Telos, Irene handles support while Midas answers new leads and chases quotes in the same workspace.
 
+Some teams sit between these groups, with too much mail for one owner and no wish to hire yet. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=help-scout-alternatives), from the team behind Morning Telos, suits that stage: it answers chat, email and WhatsApp from your help content, checks each answer and passes the hard ones to your team. Starter is $49/month with 3 seats and 300 AI conversations, so you can compare it with your own monthly count.
+
 ## How to Choose a Help Scout Alternative
 
 1. **Count where messages come from.** Look at last month's inbox. If most messages are email, an email-first tool fits. If most are chat or order questions, look at chat or store tools.

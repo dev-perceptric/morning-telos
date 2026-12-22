@@ -69,6 +69,8 @@ This is Sintra's home ground. It writes copy, plans and publishes social posts, 
 
 Lindy can make content too, though it isn't the focus. It builds dashboards, reports, decks and simple web pages hosted on a link, and public links only go live after you approve them. Recent updates added talking-head videos and new video ad styles. For most owners, though, Lindy's strength is the work around clients, more than the posts that attract them.
 
+Leaning toward Lindy but still need a steady social feed? You could pair it with [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sintra-ai-vs-lindy), from the team behind Morning Telos. It schedules to 14 networks from one calendar and gathers your comments in one inbox, so your posts keep moving while Lindy looks after your email.
+
 **Who wins:** Sintra AI, clearly, for social posts, images, video ads and blog content.
 
 ## Email, Meetings and Phone Calls

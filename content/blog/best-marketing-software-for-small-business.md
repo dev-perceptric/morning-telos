@@ -607,6 +607,8 @@ Owners often start with the fun part, like a new logo or an Instagram account, a
 
 If budget is the main worry, the guide to [AI marketing tools for small business](/blog/best-ai-marketing-tools-for-small-business/) shows how far free plans can take you.
 
+Some owners read a list like this and decide they'd rather hire help. In that case, talk to [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-software-for-small-business), from the team behind Morning Telos. It's an AI marketing agency that can take on your SEO, social posts and paid ads, so you don't have to run the stack yourself.
+
 [[OFFER]]
 
 ## Conclusion

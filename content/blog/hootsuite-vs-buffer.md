@@ -97,6 +97,8 @@ Buffer's AI Assistant brainstorms ideas, rewrites posts and tailors each one to 
 
 **Who wins:** Hootsuite has the broader AI, since it also spots trends and reads results. Buffer's AI is simpler and comes on the free plan. In both tools, you still decide what to post each week and put it on the calendar yourself.
 
+An empty calendar is the hard part for many owners, and it's worth seeing how [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-vs-buffer), from the team behind Morning Telos, handles it. An agent drafts the week first. You check each post, and then it goes on one calendar for up to 14 networks.
+
 ## Teams and Approvals
 
 If more than one person touches your posts, look closely here.

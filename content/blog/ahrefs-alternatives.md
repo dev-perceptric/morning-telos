@@ -529,6 +529,8 @@ Ahrefs paid plans have no free trial. If you want to test before you pay, these 
 
 Mangools also offers a free plan and a 48-hour money-back guarantee, and SpyFu gives 30 days to ask for your money back.
 
+You can also try [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=ahrefs-alternatives), from the team behind Morning Telos, for 7 days with no card. It's worth having it write one article in your brand's voice during that week, because reading a finished draft tells you more about the fit than another chart would.
+
 ## How to Choose an Ahrefs Alternative
 
 Every tool on this list can do some SEO. These steps help you find the one that fits your business.

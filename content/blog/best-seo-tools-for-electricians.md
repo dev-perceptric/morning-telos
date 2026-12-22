@@ -598,7 +598,7 @@ You don't need sixteen tools. Most electrical contractors do well with a small s
 - **The free base:** Google Business Profile runs your Maps listing, and Google Search Console shows how your website does in search. Set up both first.
 - **On your site:** If you use WordPress, add Rank Math or Yoast SEO for page titles and schema, plus a check on every page you write.
 - **Tracking:** Pick one local tracker, like BrightLocal, Local Falcon, Whitespark or Localo. If you have a marketer, a full suite like Semrush, Ahrefs, SE Ranking or Moz adds deeper research.
-- **The writing:** Someone still has to plan and write the pages. Search Atlas can write content, and Morning Telos plans the pages with your OK.
+- **The writing:** Someone still has to plan and write the pages. Search Atlas can write content, and Morning Telos plans the pages with your OK. Blog articles can go to [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-electricians), from the team behind Morning Telos. It spots searches you're missing and writes the post in your shop's voice, which helps if that panel upgrade guide never gets written.
 - **Beyond search:** Past customers are the easiest jobs to win back. The guide to [email marketing tools for electricians](/blog/best-email-marketing-for-electricians/) covers that. Morning Telos has no chat bubble for your website, so if you want one, see the [best AI chatbots for electricians](/blog/best-ai-chatbot-for-electricians/).
 
 [[OFFER]]

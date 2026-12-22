@@ -624,6 +624,8 @@ In Morning Telos, the content plan belongs to [Theseus](/ai-employees/ai-seo-spe
 
 You or your writer then write each post from the outline. Once a post is live, [Leo](/ai-employees/ai-social-media-manager/) can share it on social and [Cyrus](/ai-employees/ai-email-marketing/) can send it to your list, both after your OK.
 
+No writer on the team? You can take the topic to [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=blog-post-outline-templates), from the team behind Morning Telos, which writes the article in your brand's voice and can publish it for you. Read it over first and add an example from a real job, because that's the part only you know.
+
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 [[MANUAL]]

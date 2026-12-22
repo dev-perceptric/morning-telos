@@ -197,7 +197,7 @@ For your own clients, you can refund payments up to $1,000 from Commerce > Payme
 - **Add CRM users freely:** CRM AI has unlimited seats per organization.
 - **Use Vibe's free Ask allowance:** daily questions and troubleshooting don't use build credits.
 
-Starter, Professional and Premium are billed monthly, with no yearly discount to choose. It's still worth asking about startup or nonprofit rates.
+Starter, Professional and Premium are billed monthly, with no yearly discount to choose. It's still worth asking about startup or nonprofit rates. Look at how much of the catalog your clients really buy, too. An agency that only manages social accounts could run that service on [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=vendasta-pricing), from the team behind Morning Telos, which has client approvals and costs $99 a month on its Agency plan.
 
 ## Questions to Ask Vendasta Sales
 

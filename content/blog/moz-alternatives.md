@@ -467,6 +467,8 @@ Price often decides the switch. Here is how the tools on this list line up by th
 
 Semrush and Ahrefs sit at the top of this range. If either one is on your short list, the guides to [Semrush alternatives](/blog/semrush-alternatives/) and [Ahrefs alternatives](/blog/ahrefs-alternatives/) show what owners compare them with.
 
+[Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=moz-alternatives), from the team behind Morning Telos, is worth pricing too if you want the articles written. Its Starter plan is $29/month with a 7-day free trial and no card, and it publishes posts in your brand's voice about searches you're missing.
+
 ## How to Choose a Moz Alternative
 
 Every tool here can show you keywords. These steps help you pick the one that changes your results.

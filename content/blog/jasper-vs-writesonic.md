@@ -22,8 +22,8 @@ offer:
   title: "Get found in AI answers, then get the work sent"
   text: "Theseus tracks how AI chatbots answer questions about your field and plans the content, and Cyrus sends the emails. Nothing goes out without your OK."
   points:
-    - "AI answers checked every day"
-    - "Pages built on your own site"
+    - "AI answers checked for you"
+    - "A content plan for search"
     - "Emails sent from your own inbox"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -156,6 +156,8 @@ Morning Telos gives a small business a team of 8 AI employees. [Theseus](/ai-emp
 You don't have to know which teammate to ask. Tell [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), what you need this week, and he hands each task to the right one. At sign-up, Morning Telos reads your website to learn your services, prices and tone.
 
 Know the limits. Theseus tracks 15 AI questions on Starter and 40 on Pro, so Writesonic tracks far more prompts for a team that lives in this data. Morning Telos has no image tools like Jasper's, and it doesn't write or publish pages on your site. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card.
+
+To get articles written as well, you could pair your AI team with [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-vs-writesonic), from the team behind Morning Telos. It writes and publishes them in your brand's voice and shows what AI assistants say about you, from $29 a month.
 
 ## Which Should You Pick?
 

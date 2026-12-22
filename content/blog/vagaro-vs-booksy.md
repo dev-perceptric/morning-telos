@@ -139,6 +139,8 @@ Vagaro's Vera Receptionist launched on August 24, 2026 and costs $10/month in th
 
 Booksy marks its [AI Receptionist](https://biz.booksy.com/features/ai-receptionist) as "Coming soon" and says current customers can request access to the beta. It's built to pick up phone calls, book appointments onto your calendar in English or Spanish, recognize returning clients, filter spam calls and send you a summary when a person needs to step in. Booksy hasn't posted a price for it, so ask what it'll cost once the beta ends.
 
+Booksy's beta isn't your only option if the phone rings while your hands are in someone's hair. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=vagaro-vs-booksy), from the team behind Morning Telos, already answers calls in English or Spanish, books the client and texts a confirmation. During the trial, ask how its bookings would reach your Vagaro or Booksy calendar, so nobody gets double-booked.
+
 **Who wins:** Vagaro, since its assistant is ready today at a set price. If most of your clients call, keep an eye on Booksy's.
 
 ## Support and Switching

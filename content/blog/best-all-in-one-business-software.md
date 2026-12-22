@@ -437,7 +437,7 @@ It helps to stop thinking in apps and start thinking in jobs. Almost every small
 3. **Money.** Quotes, invoices, payments and books. QuickBooks keeps the books. Jobber, Thryv and Keap handle quotes, invoices and payments. GoHighLevel handles payments and invoicing too. Morning Telos stays out of this job, so pair it with one of these.
 4. **Team and planning.** Who does what this week, and how the business is doing. Project tools cover the first part. For the second, Morning Telos's chief of staff, Alexander, answers questions with real numbers from every connected app and hands each task to the right teammate.
 
-Marketing is a fifth job for many owners. If getting new customers worries you more than running jobs, the [16 best all-in-one marketing platforms](/blog/best-all-in-one-marketing-platform/) cover email, social posts, reviews and SEO in more depth.
+Marketing is a fifth job for many owners. If getting new customers worries you more than running jobs, the [16 best all-in-one marketing platforms](/blog/best-all-in-one-marketing-platform/) cover email, social posts, reviews and SEO in more depth. Owners who'd rather hire that job out can talk to [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-all-in-one-business-software), from the team behind Morning Telos. It's an AI marketing agency, so the search, social and ad work gets done without one more app for you to learn.
 
 ## One Platform or a Small Stack?
 

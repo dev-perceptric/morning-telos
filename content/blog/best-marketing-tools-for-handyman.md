@@ -550,6 +550,8 @@ What you need now:
 - **Photos of every job:** Take a before and an after every time. CompanyCam keeps them sorted by address.
 - **A way to stay in touch:** A short email to past customers each season and a few posts a week keep you top of mind. [Morning Telos](/ai-employees/ai-social-media-manager/) can draft both for your OK.
 
+Good marketing makes the phone ring, often while you've got a drill in your hand. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-handyman), from the team behind Morning Telos, can pick up and book the visit, then text the customer a confirmation, so a neighbor's referral doesn't end in voicemail.
+
 What can wait:
 
 - **Paid leads:** Thumbtack and Local Services Ads are great for slow stretches. Track the cost of each job you win.

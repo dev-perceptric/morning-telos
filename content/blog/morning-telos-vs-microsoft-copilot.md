@@ -58,7 +58,7 @@ Let's see which one earns its place in your week. ⚖️
 
 Copilot works where you already work. It sits inside Word, Excel, PowerPoint, Outlook and Teams, and it uses your work files and email to answer questions and draft content. You can pick from a choice of AI models in chat. Microsoft's site now calls it Microsoft Copilot, while the business plans still use the Microsoft 365 Copilot name. Either way, you open an app, ask for help and get a draft, a summary or an answer.
 
-Morning Telos works more like staff. Each of its 8 AI employees owns a job, from sales rep to website builder. You chat with the team, tag one with @ to hand over a task, and approve what comes back. At sign-up, Morning Telos reads your website to learn your services, area, prices and tone. Knowledge holds what it knows, and Memory holds facts from your chats. You can see and edit both.
+Morning Telos works more like staff. Each of its 8 AI employees owns a job, from sales rep to automation builder. You chat with the team, tag one with @ to hand over a task, and approve what comes back. At sign-up, Morning Telos reads your website to learn your services, area, prices and tone. Knowledge holds what it knows, and Memory holds facts from your chats. You can see and edit both.
 
 **Who it suits:** Copilot, if you want a smart helper while you do the work yourself. Morning Telos, if you want to hand the work to someone else and check it at the end.
 
@@ -142,6 +142,8 @@ Morning Telos has firm limits too:
 - No phone answering, no texting and no chat bubble for your website
 - Bulk email goes out from your own inbox a few at a time, which suits small lists better than very large ones
 - No free plan after the 14-day trial
+
+For local businesses, the phone is often the gap that matters most. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-microsoft-copilot), from the team behind Morning Telos, was made for it. Its AI phone agent picks up around the clock, books the customer and texts a confirmation, so a call during a busy hour can still turn into a booking.
 
 ## Can You Use Both?
 

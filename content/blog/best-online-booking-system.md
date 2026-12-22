@@ -106,7 +106,7 @@ entries:
   - name: "Square Appointments"
     url: "https://squareup.com/us/en/appointments"
     shot: /img/blog/shots/square-appointments.webp
-    known_for: "Bookings and sales in one till"
+    known_for: "Bookings and sales in one register"
     best_for_short: "Services plus retail"
     price_short: "Free, or $49/location/month"
     body: |
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Growing salons and gyms"
     price_short: "$30/month"
     body: |
-      [Vagaro](https://www.vagaro.com/) is a strong match for a salon or gym that wants marketplace visitors but would rather not share the takings. In the US, bookings from its public listing don't carry a fee. You pay by calendar instead, starting with one and leveling off at seven. Clients can also reach you through Apple Maps. It looks after stock and memberships too, so expect to spend a weekend learning your way around.
+      [Vagaro](https://www.vagaro.com/) is a strong match for a salon or gym that wants marketplace visitors but would rather not share the sale. In the US, bookings from its public listing don't carry a fee. You pay by calendar instead, starting with one and leveling off at seven. Clients can also reach you through Apple Maps. It looks after stock and memberships too, so expect to spend a weekend learning your way around.
 
       **Pros**
 
@@ -353,7 +353,7 @@ entries:
     best_for_short: "Tours and attractions"
     price_short: "Contact sales"
     body: |
-      [FareHarbor](https://fareharbor.com/) is a booking system for tours, activities and attractions, and it's known for doing the setup with you. The team builds your dashboard and moves over the reservations you've already taken, which is a relief in the middle of a season. Someone answers the phone at any hour, too. Guests can book online or buy at the dock from the same system. You'll need a call to learn the cost, so ask who pays the booking fee and how it's shown to guests.
+      [FareHarbor](https://fareharbor.com/) is a booking system for tours, activities and attractions, and it's known for doing the setup with you. The team builds your dashboard and moves over the reservations you've already taken, which is a relief in the middle of a season. Someone answers the phone at any hour, too. Guests can book online or buy at the dock from the same system. You'll need a call to learn the cost, so ask if there's a booking fee and who pays it.
 
       **Pros**
 
@@ -445,7 +445,7 @@ entries:
     best_for_short: "Courts, rooms and shared items"
     price_short: "$9/month"
     body: |
-      [SuperSaaS](https://www.supersaas.com/) is a practical system for the bookings nobody makes a special app for, like a village hall, a driving simulator or a shared darkroom. You describe how the thing gets booked, and it builds a schedule around that. The page can be shown in more than 30 languages, which is handy for a visitor town. Prices follow the number of bookings waiting in the calendar. A small club that books a week ahead can stay on the cheapest plan for a long time.
+      [SuperSaaS](https://www.supersaas.com/) is a practical system for the bookings nobody makes a special app for, like a community hall, a driving simulator or a shared darkroom. You describe how the thing gets booked, and it builds a schedule around that. The page can be shown in more than 30 languages, which is handy in a tourist town. Prices follow the number of bookings waiting in the calendar. A small club that books a week ahead can stay on the cheapest plan for a long time.
 
       **Pros**
 
@@ -537,13 +537,13 @@ The first few suit most services, and the later ones are made for one kind of bo
 2. **Work out your busiest month.** Several systems limit bookings or charge a percentage. The price in your best month is the one that matters, because that's when you'd least like a surprise.
 3. **Decide who finds the customer.** If you need new people, a marketplace such as Fresha or Booksy is worth paying for. If you already have a waiting list, you'd be paying for something you don't need.
 4. **Ask where payments go.** Some systems use their own card service, and others let you bring Stripe or PayPal. It's kinder to your bookkeeper to keep things in one place.
-5. **Test it on a slow phone.** Many of your customers will book from a car park with one bar of signal. If the page struggles there, keep looking.
+5. **Test it on a slow phone.** Many of your customers will book from a parking lot with one bar of signal. If the page struggles there, keep looking.
 
 ## What Commissions Really Cost You
 
 Percentages are hard to picture, so let's put them into an ordinary month.
 
-Imagine a new salon where ten first-time clients come from Fresha's marketplace, each paying $70. At 20%, that's $14 a client, or $140 for the month. It sounds like a lot until you think about how many come back, since return visits are free of the fee. If half of them become regulars, it was money well spent. If nobody returns, the problem probably isn't the software.
+Imagine a new salon where ten first-time clients come from Fresha's marketplace, each paying $70. At 20%, that's $14 a client, or $140 for the month. It sounds like a lot until you think about how many come back, since return visits are free of the fee. If half of them become regulars, it was money well spent. Mindbody does something similar for new clients who find you in its app, with a one-time fee of 20% that never goes above $30.
 
 Now take a kayak rental with 80 online bookings at $60. Sales come to $4,800, and Checkfront's 3% is $144 on top of the $99 plan. You could pass that $1.80 to each guest, and many tour companies do. A flat-price system such as Bookeo would cost less in that same month, though it isn't built to track a shared pool of boats as closely.
 

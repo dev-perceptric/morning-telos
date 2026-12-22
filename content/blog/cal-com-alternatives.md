@@ -325,7 +325,7 @@ entries:
     best_for_short: "Classes and memberships"
     price_short: "$11.9/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is an online booking system built for salons, clinics, gyms and tutors. You pay one price per plan instead of per user, which helps when several providers share the account. Clients can book from your booking site, Facebook, Instagram or Google, and get reminders by email, SMS or WhatsApp. It also sells classes, memberships, packages and gift cards, and its Ask Simply AI helps set up services and schedules.
+      [SimplyBook.me](https://simplybook.me/en/) is an online booking system built for salons, clinics, gyms and tutors. You pay one price per plan instead of per user, which helps when several providers share the account. Clients can book from your booking site, Facebook, Instagram or Google, and get reminders by email, SMS or WhatsApp. It also sells classes, memberships, packages and gift cards, and its built-in AI helps set up services and schedules.
 
       **Pros**
 
@@ -493,6 +493,8 @@ Acuity Scheduling has no free plan, and Microsoft Bookings comes with paid Micro
 5. **Keep Cal.com open until booked meetings pass.** Then close the account.
 
 If you move to Morning Telos, note that Cleo works with Google Calendar or Calendly. Connect one of those, and she books from there. If you are leaving Calendly too, the [Calendly alternatives](/blog/calendly-alternatives/) list covers that switch, and service businesses comparing booking apps can read the [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/). Still deciding between the two big names? The [Calendly vs Acuity Scheduling](/blog/calendly-vs-acuity-scheduling/) comparison lays out who each one suits.
+
+It's easy to forget the link in your Instagram or TikTok bio. A link in bio page helps here, and [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=cal-com-alternatives), from the team behind Morning Telos, includes one alongside its post scheduler. Point it at your booking page, and you'll only have one link to change the next time you switch.
 
 [[OFFER]]
 

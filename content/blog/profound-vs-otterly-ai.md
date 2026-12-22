@@ -121,6 +121,8 @@ Otterly.AI writes recommendations to help you get cited more: 3 a week on Lite a
 
 **Edge:** Profound, for teams that want the first draft written for them. Otterly.AI, for teams with their own writers who need a clear list of what to fix.
 
+A smaller budget doesn't have to mean writing every fix yourself. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-vs-otterly-ai), from the team behind Morning Telos, shows what AI answers say about your brand and writes the missing articles too. Its Starter plan is $29 a month, the same as Otterly.AI's Lite plan.
+
 ## Reporting, Teams and Integrations
 
 Otterly.AI is built to share. Every plan includes unlimited team members and brands. It has a Google Looker Studio connector, a public API, CSV export, a ChatGPT plugin and an MCP server, so an AI assistant can answer questions about your AI search visibility. Agencies can join its Agency Partner program for pitch workspaces, branded Looker Studio reports and one invoice.

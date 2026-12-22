@@ -82,6 +82,8 @@ Peec AI recommends actions ranked by impact, so your team knows what to do first
 
 **Who wins:** Profound, if you want help writing the pages. Peec AI, if you already have writers and want a clear to-do list.
 
+Smaller teams have a middle path. With [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-vs-peec-ai), from the team behind Morning Telos, the tool that checks your AI answers also writes and publishes articles. A gap you spot today doesn't have to wait until a writer is free.
+
 ## Pricing
 
 This is the biggest practical difference between the two.

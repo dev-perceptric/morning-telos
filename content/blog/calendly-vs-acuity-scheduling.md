@@ -145,6 +145,8 @@ Calendly connects to Google Calendar, Google Meet, Outlook, Microsoft Teams, Zoo
 
 Acuity connects to Stripe, Square, PayPal and Venmo for payments, and to Google Meet, Zoom and GoToMeeting for video sessions. Premium adds a custom API and CSS for businesses that want a deeper fit.
 
+A demo also has to end up in the CRM, and sales reps often skip that part on a full day. If you sell to other businesses, [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=calendly-vs-acuity-scheduling), from the team behind Morning Telos, takes meeting notes and updates its CRM from your email and calls. The record is there even when nobody had time to type it.
+
 **Who wins:** Calendly, for businesses that want bookings to flow into a CRM or marketing tool. Acuity covers the payment and video tools most service businesses need.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=calendly-vs-acuity-scheduling)**

@@ -585,7 +585,7 @@ Storms bring the most leads and the most competition. A plan made ahead of time 
 3. **During the rush:** Photograph every roof before, during and after the work. Send homeowners updates so they aren't left wondering. Help with insurance paperwork, and never promise a claim will be approved.
 4. **When the work slows down:** Ask every happy homeowner for a review and a referral. Send a thank-you email and set a reminder to check in before next season.
 
-Morning Telos fits the before and after steps best. Leo can plan storm-season posts and Cyrus can write the past-customer emails, and each piece waits for your OK. It doesn't answer the phone, so pair it with a plan for calls during the rush.
+Morning Telos fits the before and after steps best. Leo can plan storm-season posts and Cyrus can write the past-customer emails, and each piece waits for your OK. It doesn't answer the phone, so pair it with a plan for calls during the rush. That plan could be [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-roofers), from the team behind Morning Telos, which answers day or night and texts the homeowner a confirmation once the inspection is booked. That way, fewer of them keep dialing down the list of roofers.
 
 ## What a Small Roofing Company Needs and What It Can Skip
 

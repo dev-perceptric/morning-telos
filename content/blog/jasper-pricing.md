@@ -125,6 +125,8 @@ Here's the [credits rate card](https://www.jasper.ai/credits-rate-card), last up
 
 A quick way to plan: a Grid run with 50 rows uses 500 credits. Ten research runs use 400 credits. A month of GEO Hub tracking depends on how many query runs you set up, at 10 credits each.
 
+Is AI search tracking the main reason you're looking at Business? Try [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-pricing), from the team behind Morning Telos, before you book the sales call. It shows what ChatGPT, Gemini and other AI assistants say about your brand, and Starter is $29 a month after a 7-day free trial.
+
 When the base credits run out, you buy more through your Jasper account team. You can pick prepaid packs, which are usually discounted and expire at renewal, or pay-as-you-go, billed monthly with an optional cap. Ask your account team for the credit price when you get your Business quote, so you can plan a busy month.
 
 ## What Costs Extra

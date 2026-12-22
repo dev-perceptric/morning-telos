@@ -74,6 +74,8 @@ n8n counts executions. One execution is one full run of a workflow, however many
 
 So the longer your workflows get, the further n8n's count tends to stretch. If your automations are short, two-step jobs, the gap matters less.
 
+A few jobs can skip both counts. Passing a new form entry to an email tool is a common first Zap, for example. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zapier-vs-n8n), from the team behind Morning Telos, has forms and email workflows in one place, so that handoff doesn't use up a task or a run.
+
 **Who wins:** n8n for long, many-step workflows. Zapier for simple jobs where its counting is easy to follow.
 
 ## Pricing

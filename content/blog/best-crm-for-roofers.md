@@ -553,7 +553,7 @@ A spreadsheet can list homeowners. It can't tell you which claims are stuck wait
 
 ## 16 Best CRMs for Roofers in 2027!
 
-Each entry covers how the tool tracks roofing leads and jobs, where it falls short and what it costs.
+Each entry covers how the tool tracks roofing leads and jobs, what its limits are and what it costs.
 
 [[ENTRIES]]
 
@@ -597,6 +597,8 @@ A retail job and a claim job move through very different steps. Most roofers do 
 7. **Built and final payment:** Close it out once the last check clears.
 
 Two steps cause the most lost jobs. One is the estimate that nobody follows up. The other is the inspection request that waits overnight for a reply. Those are the steps an AI team covers. Midas answers each new request and keeps after quiet estimates, and Cleo books inspections and adjuster meetings in Google Calendar or Calendly after you approve. For the crew side of the calendar, the guide to [scheduling software for roofers](/blog/best-scheduling-software-for-roofers/) goes deeper. When the job closes, the [best review tools for roofers](/blog/best-review-management-for-roofers/) help you turn it into a review.
+
+Storm leads call, too, often while you're up on a roof or asleep. An AI phone agent such as [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-roofers), from the team behind Morning Telos, can book the inspection and text the homeowner a confirmation, so nobody waits until morning for an answer.
 
 ## Roofing CRM, Field Service App or Sales CRM?
 

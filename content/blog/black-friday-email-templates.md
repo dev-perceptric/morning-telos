@@ -691,6 +691,8 @@ Here's one way to space out the week. Pick the rows that fit your deal and skip 
 
 You don't need every row. A teaser, a launch, one reminder and a last call cover most small businesses.
 
+Want social posts to match the emails? [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=black-friday-email-templates), from the team behind Morning Telos, plans the whole campaign and drafts both for you to review. The 30-day free trial needs no card, and it's long enough to cover this schedule from the first teaser to the December thank-you.
+
 ## Black Friday Email or Holiday Sale Email?
 
 Black Friday is one short week with a hard end. A holiday sale often runs for most of December, with gift guides and shipping cutoffs. If you're planning the whole season, these [holiday sale email templates](/blog/holiday-sale-email-templates/) cover gift cards, December sales and after-Christmas deals. For offers the rest of the year, like a spring special or a launch, use these [promotional email templates](/blog/promotional-email-templates/).

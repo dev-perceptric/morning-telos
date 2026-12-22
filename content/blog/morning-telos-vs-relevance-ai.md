@@ -68,7 +68,7 @@ Relevance AI gives you the parts to build your own team. Its builder, Invent, cr
 
 Relevance AI is made for sales, marketing, customer success and revenue teams. Its Pro plan is aimed at solo go-to-market operators and engineers. Large companies such as Canva, Autodesk, Databricks and Rakuten Advertising use it. The Team plan has room for 5 build users and 45 end users, which tells you the kind of company it expects.
 
-Morning Telos is made for small businesses where the owner does a bit of everything. The team works in the apps a small business already has: Gmail or Outlook, Google Calendar or Calendly, a CRM like HubSpot, Pipedrive or Salesforce, and a website on Framer, Webflow, WordPress, WordPress.com or Shopify. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from your connected apps, plans the week with you and hands each task to the right teammate.
+Morning Telos is made for small businesses where the owner does a bit of everything. The team works in the apps a small business already has: Gmail or Outlook, Google Calendar or Calendly, and a CRM like HubSpot, Pipedrive or Salesforce. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from your connected apps, plans the week with you and hands each task to the right teammate.
 
 **Who wins:** Morning Telos for owner-run businesses. Relevance AI for companies with a sales team and a process to automate.
 
@@ -79,6 +79,8 @@ Sales is where the two tools overlap most.
 Relevance AI agents research prospects and accounts, qualify and score leads, write personalized outreach, book meetings and flag deals at risk. On Team and Enterprise, calling agents make and take phone calls, and meeting agents join meetings and take chat commands live. It suits outbound selling, where you go find new buyers. Through sales, Relevance AI also offers curated multi-agent systems, such as its BDR agent.
 
 [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, works on inbound leads. He replies to new leads, books the call and follows up every quote from your Gmail or Outlook. He keeps your HubSpot, Pipedrive or Salesforce up to date, and if you have no CRM, he keeps a Leads list for you. [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times, books meetings and sends invites and reminders, and she never books over another meeting. Morning Telos has no phone answering or texting.
+
+There's also a middle path for teams that want outbound without building agents. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-relevance-ai), from the team behind Morning Telos, pairs a B2B sales CRM with lead data and outbound tools, which leaves less to set up before your reps reach out.
 
 **Who wins:** Relevance AI for outbound prospecting and phone agents. Morning Telos for answering the leads that already come to you, fast.
 
@@ -120,7 +122,7 @@ Morning Telos's plans:
 - **Starter:** $49/month
 - **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
 
-Morning Telos bills monthly, and every plan includes all 8 teammates. There are no Actions or credits to track.
+Morning Telos bills monthly, and every plan includes all 8 teammates. Each plan comes with monthly AI credits for the work the team does (2,400 on Starter, 10,000 on Pro), and a top-up is always your choice.
 
 **Who wins:** Relevance AI Pro is cheaper on paper for one builder. Morning Telos is easier to predict, and you can try it before you pay.
 
@@ -128,7 +130,7 @@ Morning Telos bills monthly, and every plan includes all 8 teammates. There are 
 
 Relevance AI connects to 2,000+ apps and offers 1,000+ app triggers. Those include Salesforce, HubSpot, Gong, Slack, Gmail, Microsoft Teams and WhatsApp. Premium triggers for WhatsApp, LinkedIn and Telegram work on every plan, and Enterprise adds Salesforce, Snowflake and Zendesk triggers. You pick where your data lives at signup, in the US, the EU (London) or Australia, and it's fixed after that. Support runs 9am to 5pm Sydney time on weekdays, with a first reply in 3 business days on Pro, 2 on Team and 1 on Enterprise.
 
-Morning Telos connects to a focused list: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Framer, Webflow, WordPress, WordPress.com and Shopify, plus the social networks Leo posts to. You connect each one in one click, and nobody pastes a key. You can also reach the team through its own email address, a Chrome extension or Slack.
+Morning Telos connects to a focused list: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Notion, Google Drive and QuickBooks, plus the social networks Leo posts to. You connect each one in one click, and nobody pastes a key. You can also reach the team through its own email address or a Chrome extension.
 
 **Who wins:** Relevance AI for wide integrations and data region choice. Morning Telos for quick setup with the tools a small business already uses.
 

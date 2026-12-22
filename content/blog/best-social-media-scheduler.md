@@ -526,6 +526,8 @@ Every tool here lets you pick a date and time. Beyond that, they help with timin
 - **Spacing:** Tailwind's SmartSchedule spreads Pins across the day with gaps between them, so you never flood your followers.
 - **A teammate plans the week:** In Morning Telos, Leo plans the posts and the times, then waits for your OK. A Routine can repeat that weekly plan, so a fresh week shows up for review on its own.
 
+Timing matters after a post goes live too, because people tend to comment while it's fresh. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-scheduler), from the team behind Morning Telos, keeps one inbox for comments next to the posting calendar, which saves you from opening each app to reply.
+
 ## Posting Limits to Check Before You Pay
 
 A cheap plan stops being cheap if it runs out of posts by the 10th of the month. Here is what the plans on this list allow.

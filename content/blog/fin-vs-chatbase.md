@@ -83,6 +83,8 @@ Fin keeps your help desk in charge. It works natively in Intercom and on top of 
 
 Chatbase brings its own. Basic and higher plans include a helpdesk inbox where your team picks up handed-off chats, with the full conversation and the customer's details. It also connects to Zendesk, Salesforce and HubSpot. For a small team with no help desk at all, that inbox may be all you need.
 
+Between those two approaches sits [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=fin-vs-chatbase), from the team behind Morning Telos. It's a helpdesk with AI built in, so you get the shared inbox along with answers from your own help content on chat, email and WhatsApp.
+
 **Who wins:** Fin, if you already run a help desk and don't want to move. Chatbase, if you don't have one yet and want the bot and the inbox in one place.
 
 ## The AI Under the Hood

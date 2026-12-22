@@ -570,6 +570,8 @@ You can test almost every tool on this list before you pay. Here is how the free
 - **Standard trials:** Later, Buffer, Hootsuite, Planoly and Pallyy offer 14 days, and Zoho Social offers 15.
 - **AI that writes for you:** Morning Telos gives you 14 days with no card, so you can see a full week of Instagram posts planned by Leo before you pay.
 
+It's worth adding [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-instagram-scheduler), from the team behind Morning Telos, to your test list. The trial runs 14 days with no card, which is long enough for its agent to draft a week of posts and for you to see how many you'd keep.
+
 [[OFFER]]
 
 ## Conclusion

@@ -111,6 +111,8 @@ Claude offers web search, file creation and code running in chat. It creates doc
 
 For small business writing, either one can draft an email, a blog post or a page. If you are writing your website copy, for example, start from proven About Us page templates and ask either assistant to fit them to your business. The same goes for scripts, like an after-hours voicemail greeting.
 
+Blog posts ask a bit more of you, because you also need to know what people are searching for. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatgpt-vs-claude), from the team behind Morning Telos, works from both ChatGPT and Claude, which means you can stay in the chat you like. It finds searches you're missing and writes the article in your brand's voice.
+
 **Who wins:** ChatGPT, if images and voice matter to you. Claude, if you mostly turn ideas into finished documents, slides and spreadsheets.
 
 ## Longer Tasks, Coding and Your Work Apps

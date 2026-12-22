@@ -114,6 +114,8 @@ The plan price covers the helpers and the seats. Credits are what you spend as y
 
 With 250 credits a month, you could make up to about 250 social posts. You could also use most of the month on five 15-second videos and a simple website. Your mix of jobs decides how far the credits go.
 
+If that mix turns out to be nearly all social posts, a tool made for them may cost you less. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sintra-ai-pricing), from the team behind Morning Telos, starts at $15 a month, and its agent drafts a week of posts for you to check.
+
 Other things that change your bill:
 
 - **Thinking levels:** You choose Spark, Smart, Pro or Max mode for each message, plus Light, Standard or Deep thinking. Higher settings use more credits.

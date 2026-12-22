@@ -128,6 +128,8 @@ Smartlead leans hard toward agencies. Client workspaces with white label cost $2
 
 Instantly fits a single company or a small agency running its own campaigns. It connects to ChatGPT. If you rely on a particular CRM, confirm that Instantly links to it before you commit.
 
+A sales team that hasn't settled on a CRM has one more choice. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=instantly-vs-smartlead), from the team behind Morning Telos, puts lead data and outbound in the same place as the CRM, and reps have less to log because the records update themselves from email and calls.
+
 **Edge:** Smartlead, clearly, for agencies with many clients.
 
 Comparing Instantly with a tool that adds LinkedIn and calls to email? The [Instantly vs lemlist](/blog/instantly-vs-lemlist/) comparison covers that choice.

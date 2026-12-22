@@ -433,7 +433,7 @@ Here are five starter automations that need no code, with the tool on this list 
 4. **Invoice reminders.** QuickBooks can draft invoices in chat and send reminders after you approve. Late payers hear from you without an awkward call.
 5. **A Monday report.** In Morning Telos, a Routine has a teammate do the same job on a schedule, like a Monday report. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about the business with real numbers from your connected apps and plans the week with you.
 
-Once these run on their own, look at bigger jobs. The [11 best AI employees for small business](/blog/best-ai-employees-for-small-business/) covers tools that take on whole roles, like sales or support.
+Once these run on their own, look at bigger jobs. The [11 best AI employees for small business](/blog/best-ai-employees-for-small-business/) covers tools that take on whole roles, like sales or support. A newsletter is a good sixth job. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-small-business-automation-software), from the team behind Morning Telos, drafts the campaign for you to review, so you start from a finished email and only have to edit.
 
 ## What a Small Business Needs, and What It Can Skip
 

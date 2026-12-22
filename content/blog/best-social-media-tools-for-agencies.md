@@ -541,7 +541,7 @@ A smooth first week sets the tone for the whole retainer. Here is a simple order
 
 1. **Create the client's space.** Set up a workspace, brand or social set and give it the client's name, logo and colors.
 2. **Connect accounts the safe way.** Use a client-side connection link where the tool offers one, so no passwords change hands.
-3. **Agree on the approval path.** Decide who signs off on the client's side and how fast they reply. Put it in writing.
+3. **Agree on the approval path.** Decide who signs off on the client's side and how fast they reply. Put it in writing. A tool can hold those sign-offs for you. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-agencies), from the team behind Morning Telos, has client approvals on its $99/month Agency plan, which beats digging through email for a yes.
 4. **Load the first two weeks of posts.** Start with a short runway so you can adjust after the first round of feedback.
 5. **Schedule the first report.** Pick a send date and a format. If the client cares about reach and engagement, the list of [social media analytics tools](/blog/best-social-media-analytics-tools/) shows which tools go deepest on reports.
 6. **Hand the repeat work to AI.** If the writing load is heavy, let [Leo in Morning Telos](/ai-employees/ai-social-media-manager/) draft the week's posts on a Routine, then review and approve them in one sitting.

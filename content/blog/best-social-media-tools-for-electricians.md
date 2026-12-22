@@ -571,7 +571,7 @@ You don't need a new idea every day. One good job can fill a week if you capture
 3. **Write one short story per photo.** Say what was wrong, what you did and what it means for the homeowner. Skip the jargon.
 4. **Spread them out.** Post the before on Monday, the rough-in on Wednesday and the finished job on Friday. Save the review for the next week.
 5. **Hand off the writing.** In Morning Telos, drop your job notes in chat or forward them to the team email address, and Leo drafts the week for your OK. A Routine can repeat the plan every week. Found a utility's EV charger rebate? The Chrome extension sends that page to the team, and Leo can turn it into a post.
-6. **Answer comments within a day.** A question under a post is often a lead. Reply fast, or move it to email or a call.
+6. **Answer comments within a day.** A question under a post is often a lead. Reply fast, or move it to email or a call. With accounts on several networks, that's hard to do by hand. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-electricians), from the team behind Morning Telos, gathers the comments in one inbox, so a homeowner asking about a charger on Instagram doesn't get missed because you only checked Facebook.
 
 AI can help with much more than posts, from quotes to follow-ups. The list of [AI tools for electricians](/blog/best-ai-tools-for-electricians/) covers the rest of the office, and the Morning Telos page for [home services](/solutions/home-services/) shows how the full AI team supports a trade business.
 

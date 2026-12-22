@@ -614,6 +614,8 @@ Still weighing the biggest name on the list? The [Mailchimp alternatives](/blog/
 6. **Run a small test send.** Mail ten friendly contacts. Tap each link, look at the pictures and try the unsubscribe button on both a phone and a laptop.
 7. **Cancel once nothing runs in Brevo.** Use up any credits you bought first, then close the plan.
 
+Step 5 can be the slow one, since your forms and the emails behind them all have to be made again. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=brevo-alternatives), from the team behind Morning Telos, helps with both: you start from 1,000 form templates, and it drafts the form and the campaign emails together for you to review.
+
 Switching to Morning Telos takes less rebuilding. At sign-up the team studies your website for your services, prices and voice, so Cyrus can hand you a first campaign and a test copy on day one. He writes only to people who already know you and never to a bought list.
 
 [[OFFER]]

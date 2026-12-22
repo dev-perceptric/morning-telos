@@ -94,6 +94,8 @@ Constant Contact's AI Content Generator sits inside the email and SMS editors an
 
 **Who wins:** Mailchimp, by a little, since its AI also spots chances to win back quiet customers. With either tool, you still decide what to send and when.
 
+Deciding what to send is often the hardest part, and some tools start there. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailchimp-vs-constant-contact), from the team behind Morning Telos, plans the campaign first, then drafts the emails and sign-up form for you to look over, so you're editing instead of starting cold.
+
 ## Building and Designing Emails
 
 Mailchimp gives you pre-built templates, scheduling and popup forms to grow your list. Its 300+ integrations reach store builders like Shopify and Wix, plus QuickBooks Online, Canva and Calendly, so your list can fill up from the tools you already use.

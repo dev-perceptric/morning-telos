@@ -145,6 +145,8 @@ Thryv covers a lot of ground. Some owners want one set price that covers everyth
 
 ![Morning Telos Reports page with new leads and what moved them (sample data)](/img/blog/shots/morning-telos-reports.webp)
 
+Missed calls are a separate problem, and a common one when you're with a customer. With [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=thryv-review), from the team behind Morning Telos, every call gets answered in English or Spanish and the caller gets booked, so you don't have to choose between the person in front of you and the one on the line.
+
 To see Thryv against its best-known rival, read [GoHighLevel vs Thryv](/blog/gohighlevel-vs-thryv/).
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=thryv-review)**

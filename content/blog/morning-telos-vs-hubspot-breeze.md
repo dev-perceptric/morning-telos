@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and HubSpot 
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than HubSpot Breeze?"
-    a: "It depends on where you want your AI to live. HubSpot Breeze suits businesses that run marketing, sales and service inside HubSpot and want agents built into it. Morning Telos suits small businesses that want 8 ready-made AI employees working across their email, calendar, CRM, help desk, social accounts and website, with every draft waiting for the owner's OK."
+    a: "It depends on where you want your AI to live. HubSpot Breeze suits businesses that run marketing, sales and service inside HubSpot and want agents built into it. Morning Telos suits small businesses that want 8 ready-made AI employees working across their email, calendar, CRM, help desk and social accounts, with every draft waiting for the owner's OK."
   - q: "Which is cheaper, Morning Telos or HubSpot Breeze?"
     a: "HubSpot has free tools for up to 2 users, and Starter Customer Platform lists at $20/month per seat. Professional costs $1,300/month billed annually for 6 seats. Many agents also use HubSpot Credits. Morning Telos costs $49/month on Starter or $149/month on Pro for the whole workspace, billed monthly, with monthly AI credits included (2,400 on Starter, 10,000 on Pro)."
   - q: "Can I use Morning Telos with HubSpot?"
@@ -23,12 +23,12 @@ offer:
   text: "Eight AI employees reply to leads, keep your CRM current, answer customers and plan your posts. Nothing goes out until you approve it."
   points:
     - "Connects to HubSpot in one click"
-    - "No seats or credits to count"
+    - "One price for the whole team"
     - "You approve before anything sends"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick HubSpot Breeze if your business already lives in HubSpot and you want AI agents built right into your CRM, including a customer agent for chat and calls. Pick Morning Telos if you want 8 ready-made AI employees who work across your inbox, calendar, CRM, help desk, social accounts and website for one flat monthly price. For most small businesses that want finished work to approve, Morning Telos is the stronger pick.
+> **Short answer:** Pick HubSpot Breeze if your business already lives in HubSpot and you want AI agents built right into your CRM, including a customer agent for chat and calls. Pick Morning Telos if you want 8 ready-made AI employees who work across your inbox, calendar, CRM, help desk and social accounts for one flat monthly price. For most small businesses that want finished work to approve, Morning Telos is the stronger pick.
 
 If you use HubSpot, you've seen the AI features show up all over your account. The question is whether they cover the work you need done, or whether you need a team that does more.
 
@@ -45,9 +45,9 @@ Spoiler: you might not have to pick only one. ⚖️
 | Best for | Small businesses that want AI employees across all their apps | Small and mid-size businesses that run on HubSpot |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-hubspot-breeze) for the workspace | Free tools at $0; [Starter Customer Platform lists at $20/month per seat](https://www.hubspot.com/pricing/suite) |
 | Free plan or trial | 14-day free trial, no card | Free tools for up to 2 users, no card |
-| Where it works | Gmail or Outlook, calendars, 3 CRMs, 2 help desks, Slack, 5 site builders, 8 social networks | Inside the HubSpot CRM |
+| Where it works | Gmail or Outlook, calendars, 3 CRMs, 2 help desks, Slack, 8 social networks | Inside the HubSpot CRM |
 | Customer questions | Email and help desk replies; no phone, texting or website chat | Customer Agent on chat, email, forms and calls |
-| Billing for AI work | Flat monthly price, no credits | HubSpot Credits used when agents do work |
+| Billing for AI work | Flat monthly price with AI credits included | HubSpot Credits used when agents do work |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with handoffs to your team |
 
 ![Morning Telos Contacts page with leads and their next steps (sample data)](/img/blog/shots/morning-telos-contacts.webp)
@@ -60,9 +60,9 @@ The biggest difference is where each tool does its work.
 
 HubSpot Breeze lives inside HubSpot. Its agents use the customer data already in your CRM, so they know each contact's history without any setup. HubSpot now groups its AI agents under the name Agent Hub, and the Breeze name stays on Breeze Assistant. Agent Hub comes with every Starter, Professional and Enterprise edition. If your marketing emails, deals and support tickets all sit in HubSpot, that's a real plus.
 
-Morning Telos sits on top of the apps you already use. At sign-up, it reads your website to learn your services, area, prices and tone. Then you connect your apps in one click: Gmail or Outlook, Google Calendar or Calendly, HubSpot, Pipedrive or Salesforce, Zendesk or Help Scout, Slack, your website builder and your social accounts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from every connected service and hands each task to the right teammate.
+Morning Telos sits on top of the apps you already use. At sign-up, it reads your website to learn your services, area, prices and tone. Then you connect your apps in one click: Gmail or Outlook, Google Calendar or Calendly, HubSpot, Pipedrive or Salesforce, Zendesk or Help Scout, Slack and your social accounts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from every connected service and hands each task to the right teammate.
 
-**Bottom line:** Breeze, if HubSpot holds your whole business. Morning Telos, if your work is spread across email, a calendar, a help desk and a website as well.
+**Bottom line:** Breeze, if HubSpot holds your whole business. Morning Telos, if your work is spread across email, a calendar and a help desk as well.
 
 ## One Assistant and Many Agents vs Named Teammates
 
@@ -86,7 +86,7 @@ The Breeze Prospecting Agent watches for buying signals and sends personal outre
 
 HubSpot's Customer Agent answers customer questions 24/7 across chat, email, forms and calls, and hands off to your team when needed. For a business that gets a lot of questions through its website chat or phone, that covers ground Morning Telos doesn't.
 
-[Irene](/ai-employees/ai-customer-support/), the Morning Telos support teammate, answers customers by email. She works in Gmail, Outlook, Zendesk or Help Scout and writes from your own business knowledge. Every reply waits for your OK. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. Morning Telos has no phone answering, no texting and no chat bubble for your website.
+[Irene](/ai-employees/ai-customer-support/), the Morning Telos support teammate, answers customers by email. She works in Gmail, Outlook, Zendesk or Help Scout and writes from your own business knowledge. Every reply waits for your OK. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. Morning Telos has no phone answering, no texting and no chat bubble for your website. You can fill the chat gap without moving your support into HubSpot. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-hubspot-breeze), from the team behind Morning Telos, is an AI help desk that answers chats from your own help content, and Starter is $49 a month with 3 seats.
 
 **Bottom line:** Breeze, if customers reach you by chat and phone. Morning Telos, if they mostly email you or use a help desk.
 
@@ -96,7 +96,7 @@ The Breeze Content Agent writes blog posts, social posts and landing pages in yo
 
 Morning Telos splits this work across four teammates. [Leo](/ai-employees/ai-social-media-manager/) builds a post plan, writes each post and schedules it across eight networks, from Facebook and Instagram to TikTok and YouTube. He also reports which posts work. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, and sends them from your own Gmail or Outlook, a few at a time, after you send a test and approve. [Theseus](/ai-employees/ai-seo-specialist/) picks keywords, maps out content and tracks rankings. He also checks whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you, daily for most of them and weekly for Claude and Perplexity. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations, with your OK first.
 
-**Bottom line:** Breeze, if your marketing already runs on HubSpot. Morning Telos, if your site sits on another builder and you want daily tracking of AI answers.
+**Bottom line:** Breeze, if your marketing already runs on HubSpot. Morning Telos, if your site sits on another builder and you want your AI answers tracked wherever it lives.
 
 ## Jobs Only One of Them Does
 
@@ -104,9 +104,9 @@ A few jobs sit on one side only.
 
 Breeze has a Revenue Agent that automates invoice follow-ups and payment reminders. Its Customer Agent covers calls and website chat. Agent Builder lets you make custom agents for jobs HubSpot doesn't cover out of the box.
 
-Morning Telos has no invoicing or payments, and it isn't a builder for custom agents. On its side, it covers help desks like Zendesk and Help Scout, and it builds automations that link your apps. It also works with Pipedrive or Salesforce if HubSpot isn't your CRM. You can reach the team through its own email address, a Chrome extension that sends any web page to the team, or Slack.
+Morning Telos has no invoicing or payments, and it isn't a builder for custom agents. On its side, it covers help desks like Zendesk and Help Scout, and it builds automations that link your apps. It also works with Pipedrive or Salesforce if HubSpot isn't your CRM. You can reach the team in the app, through its own email address or with a Chrome extension that sends any web page to the team.
 
-**Bottom line:** Breeze, for invoice chasing and calls. Morning Telos, for help desk replies and pages on the site you already have.
+**Bottom line:** Breeze, for invoice chasing and calls. Morning Telos, for help desk replies and automations between the apps you already have.
 
 ## Approvals and Control
 
@@ -139,7 +139,7 @@ Morning Telos's plans:
 - **Starter:** $49/month
 - **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
 
-Morning Telos bills monthly for the whole workspace. Every plan includes all 8 AI employees, and there are no seats or credits to track.
+Morning Telos bills monthly for the whole workspace. Every plan includes all 8 AI employees, with no charge per seat, and comes with monthly AI credits for the work they do (2,400 on Starter, 10,000 on Pro).
 
 **Bottom line:** HubSpot is cheaper to start for one or two people, thanks to its free tools. Morning Telos is easier to predict as your team grows.
 
@@ -163,7 +163,7 @@ If you want more add-ons for your account, the guide to the [best AI tools for H
 
 ## Conclusion
 
-HubSpot Breeze puts AI agents inside the CRM that many small businesses already use. Morning Telos puts a full AI team to work across your inbox, calendar, help desk, social accounts and website.
+HubSpot Breeze puts AI agents inside the CRM that many small businesses already use. Morning Telos puts a full AI team to work across your inbox, calendar, help desk and social accounts.
 
 A good AI tool for a small business should know your business from day one and cover more than one corner of it. It should also show you every draft before it reaches a customer.
 

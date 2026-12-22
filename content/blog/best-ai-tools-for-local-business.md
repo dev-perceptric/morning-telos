@@ -450,7 +450,7 @@ A bakery, a dental office and a lawn care company all count as local businesses,
 
 1. **Ask how customers find you.** Check your last 20 new customers. If most came from Google Maps, start with local SEO and reviews. If most came from referrals or Instagram, start with posts and email.
 2. **Fix the leak closest to the money.** A slow reply to a customer email can lose a sale today. Rankings take months to move. Start with the gap that costs you work this week.
-3. **Match the channel your customers use.** If they text and call, look at Podium or NiceJob, which work by text. If they email or book online, an AI team that works in Gmail or Outlook covers more of the work.
+3. **Match the channel your customers use.** If they text and call, look at Podium or NiceJob, which work by text. If they email or book online, an AI team that works in Gmail or Outlook covers more of the work. When the phone rings during the lunch rush, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-local-business), from the team behind Morning Telos, can take the order or book the customer, so your staff can stay with the people in front of them.
 4. **Count locations, seats and contacts.** Local tools charge in different ways. Price out your real setup, including every location and staff member, before you compare.
 5. **Check what goes out in your name.** Posts, review replies and emails reach your neighbors. Pick a tool that shows you a draft first, at least until you trust it.
 6. **Ask what you keep if you leave.** Before you sign, ask whether your customer list and website stay yours if you cancel.

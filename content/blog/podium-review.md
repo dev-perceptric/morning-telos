@@ -14,7 +14,7 @@ faqs:
   - q: "What is Podium best for?"
     a: "Podium is best for turning calls, texts and web chats into booked jobs fast. Its AI Employee answers leads around the clock and books them on your calendar. It also asks for reviews by text, writes review replies with AI and lets customers pay from a text link."
   - q: "What are the best Podium alternatives?"
-    a: "Morning Telos suits owners who want lead replies, quote follow-ups and review request emails written for them, with an OK step first. NiceJob is a lower-cost review tool with no contract. GatherUp suits owners who want reviews and feedback without phones. Birdeye suits brands with many locations. The Podium vs Birdeye guide compares those two in depth."
+    a: "Morning Telos suits owners who want lead replies, quote follow-ups and review request emails written for them, with an OK step first. NiceJob is a lower-cost review tool with no contract. GatherUp suits owners who want reviews and feedback without phones. Birdeye suits brands with many locations. The [Podium vs Birdeye](/blog/podium-vs-birdeye/) guide compares those two in depth."
   - q: "What is the best option for small businesses that need more than lead texting?"
     a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns and posts. It doesn't text or answer calls, so if a texting inbox matters most, Podium fits better."
 offer:
@@ -152,6 +152,8 @@ The [Podium pricing guide](/blog/podium-pricing/) walks through every fee and ho
 - **Busy front desks:** Teams that juggle calls, texts and chats and want them all in one place.
 
 It's a weaker fit for solo owners who get a few leads a week, and for businesses that mostly sell by email. If you want to try a tool month to month before committing, Podium's 12-month default term makes that harder.
+
+Teams that mostly answer questions from existing customers may want a help desk, because Podium is built around new leads. In [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=podium-review), from the team behind Morning Telos, AI replies on chat, email and WhatsApp from your help content, while the hard ones land in a shared inbox for your team.
 
 ## When Businesses Look Beyond Podium
 

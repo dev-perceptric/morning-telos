@@ -296,7 +296,7 @@ entries:
     best_for_short: "Big lists, small budgets"
     price_short: "$9/month"
     body: |
-      [Sender](https://www.sender.net/) gives small businesses room to grow for free: 2,500 subscribers, 15,000 monthly emails and working automations on the no-cost tier. Pre-built workflows handle welcome emails, and forms and popups grow your list from your website. Standard adds SMS campaigns. There are no overage charges, since sending simply stops at your monthly limit. It suits landscapers with a big list of past clients and a small budget.
+      [Sender](https://www.sender.net/) gives small businesses room to grow for free: 2,500 subscribers, 15,000 monthly emails and working automations on the no-cost tier. Pre-built workflows handle welcome emails, and forms and popups grow your list from your website. Standard adds SMS campaigns. There are no overage charges, since sending just stops at your monthly limit. It suits landscapers with a big list of past clients and a small budget.
 
       **Pros**
 
@@ -561,7 +561,7 @@ You don't need a weekly newsletter. A handful of well-timed emails covers most o
 - **Early fall:** Open snow removal sign-ups and book fall cleanups. Email mowing clients first, since they already know your crew.
 - **Winter:** Send storm updates to snow clients. Close the year with a thank-you and a peek at next spring's renewal.
 
-If you want ready wording for offers, these [promotional email templates](/blog/promotional-email-templates/) are easy to adapt for a cleanup or aeration push.
+If you want ready wording for offers, these [promotional email templates](/blog/promotional-email-templates/) are easy to adapt for a cleanup or aeration push. A bigger effort, like fall snow sign-ups, works better as a set, and [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-landscapers), from the team behind Morning Telos, can plan the campaign and draft the emails plus a sign-up form for you to review. That way, every piece gives the same deadline.
 
 ## Emails That Keep Maintenance Contracts Renewing
 

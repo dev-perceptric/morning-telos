@@ -77,6 +77,8 @@ GoHighLevel is built around marketing. It includes a website, funnel and landing
 
 Thryv's Marketing Center covers listings, review management, social posting and lead tracking. It also includes email marketing, automated campaigns and a mobile-friendly website. The current plans are called Starter and Signature. Starter covers listings, AI review management and trackable phone numbers, and Signature adds social media management, a custom website and AI Lead Insights. Thryv CaptionAI helps write social captions.
 
+Either way, someone still has to plan the campaigns and keep them running. You might decide to hire that out, and [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gohighlevel-vs-thryv), from the team behind Morning Telos, is an AI marketing agency that can take on your SEO and paid ads. That way, you don't have to learn a new platform first.
+
 **Who wins:** GoHighLevel, for funnels and automated campaigns. Thryv, for local visibility through listings, reviews and your Google Business Profile.
 
 ## Booking, Invoices and Payments

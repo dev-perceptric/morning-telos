@@ -140,6 +140,8 @@ Sintra does content well. Some owners find their biggest gap is somewhere else: 
 
 For a side-by-side look at the first option, read [Morning Telos vs Sintra AI](/blog/morning-telos-vs-sintra-ai/).
 
+A support inbox that keeps growing may only need a smaller fix. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sintra-ai-review), from the team behind Morning Telos, answers chat and email questions from your own help content, then passes the hard ones to your team.
+
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-review)**
 
 [[OFFER]]

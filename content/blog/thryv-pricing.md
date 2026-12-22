@@ -188,7 +188,7 @@ Once you add quoted extras to a public plan, the total can be hard to judge. The
 2. **Get the rest itemized.** Ask for each center, service and fee on its own line, so you can drop the ones you don't need.
 3. **Work out the 6-month total.** Multiply the monthly price by six and add any onboarding fee. If the minimum term applies to your plan, that's the least you'll pay.
 4. **Add card fees.** Apply the ThryvPay rate for your tier to a normal month of card payments. If you already use Square, Stripe or PayPal, compare their fees too, since Business Center works with them.
-5. **Price the parts separately.** Look up what you'd pay for a CRM, a booking tool, a review tool and a website builder on their own. Bundling can save money, or it can mean paying for tools you won't use.
+5. **Price the parts separately.** Look up what you'd pay for a CRM, a booking tool, a review tool and a website builder on their own. Bundling can save money, or it can mean paying for tools you won't use. For managed ads or SEO, you could also ask [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=thryv-pricing), from the team behind Morning Telos, for a quote. It's an AI marketing agency that handles both, so you'd have a fair number to hold next to Thryv's.
 6. **Check the renewal date.** Put a reminder in your calendar well before the term renews.
 
 ## How to Pay Less

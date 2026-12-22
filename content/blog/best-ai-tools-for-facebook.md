@@ -599,7 +599,7 @@ AI tools work best when you give them good material. These habits help any tool 
 2. **Give it facts.** Share your prices, hours, service area and current offers. The AI can only write what it knows.
 3. **Post on a rhythm.** Three or four good posts a week is enough for most local Pages. A steady pace beats a burst of posts followed by silence.
 4. **Read before you publish.** Check names, dates and prices in every draft. A wrong price in a post can cost you a sale or a review.
-5. **Answer within a day.** People who comment or message hope for a quick answer. Use saved replies or AI drafts for common questions.
+5. **Answer within a day.** People who comment or message hope for a quick answer. Use saved replies or AI drafts for common questions. It also helps to see comments in one place, and [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-facebook), from the team behind Morning Telos, gathers them in a single inbox. A question under last week's post is easy to miss when you check each app by hand.
 6. **Check what worked each month.** Note your best post type, then ask your tool for more like it.
 
 [[OFFER]]

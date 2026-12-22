@@ -155,6 +155,8 @@ Premium actions cost $0.01 per run. Workflow Pro tiers bundle runs: Starter is $
 | Premium support | $500/month |
 | Advanced Account Setup | $1,000 one time |
 
+The $79 SEO add-on is worth comparing with a standalone tool if you run just one business. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gohighlevel-pricing), from the team behind Morning Telos, starts at $29/month, writes articles for your site and shows what ChatGPT and Gemini say about you. The trade-off is one more login next to GoHighLevel.
+
 ## How to Add Up Your Real Monthly Cost
 
 Your bill has two parts: the plan and the wallet. Use this worksheet to estimate yours.

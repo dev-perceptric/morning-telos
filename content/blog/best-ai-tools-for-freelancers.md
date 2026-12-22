@@ -436,6 +436,8 @@ You don't need all eleven tools. Pick the kit that matches what clients pay you 
 - **Consultants and coaches:** Gamma for proposals, Fathom for call notes and Motion to keep many client projects on schedule.
 - **Developers:** Claude, whose paid plans include Claude Code, or ChatGPT, whose Codex takes on longer coding jobs.
 
+Do you run social accounts for clients? [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-freelancers), from the team behind Morning Telos, puts their posts on one calendar and lets clients approve them, so you're not chasing sign-off by email.
+
 **Every kit needs a pipeline.** Work dries up when follow-ups slip during a busy project. Morning Telos has [Midas](/ai-employees/ai-sales-rep/) reply to leads and follow up quotes, while Cleo books the calls. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate.
 
 **Add the rest later.** Zapier earns its place once you catch yourself doing the same copy and paste every week. Top plans like ChatGPT Pro or Claude Max make sense only when you hit usage limits often. Notion AI is a great fit if you already run your work in Notion, and one more system to learn if you don't.

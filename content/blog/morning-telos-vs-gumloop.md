@@ -16,14 +16,14 @@ faqs:
   - q: "Does Morning Telos or Gumloop have a free plan?"
     a: "Morning Telos skips the free plan. You get 14 days free with no card, and after that Starter is $49/month. Gumloop's listed plans are Pro at $37/month and a custom Enterprise plan. Ask Gumloop about a trial before you sign up, so you can test one agent on real work first."
   - q: "Which is best for small businesses that need more than an automation builder?"
-    a: "For most small businesses, Morning Telos fits better. You get an AI team that does the work for your business, with your OK before anything goes out, and there are no agents to build or credits to track. If you run a larger company that wants every team building its own agents and tracking AI spend, Gumloop is the better fit."
+    a: "For most small businesses, Morning Telos fits better. You get an AI team that does the work for your business, with your OK before anything goes out, and there are no agents to build. If you run a larger company that wants every team building its own agents and tracking AI spend, Gumloop is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that's ready on day one"
   text: "Midas answers new leads and Alexander plans your week with real numbers. Every teammate learns your business from your website, and nothing goes out without your OK."
   points:
     - "8 ready-made AI employees"
-    - "No credits or agents to manage"
+    - "No agents to build"
     - "You approve before anything sends"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -115,7 +115,7 @@ Morning Telos keeps it to two plans after a free trial of 14 days that needs no 
 
 **The verdict:** Gumloop Pro has the lower sticker price and unlimited seats, which helps a big team. Morning Telos keeps one monthly price for the whole workspace. It has monthly AI credits too, and a top-up is always your choice, so the bill is easy to predict.
 
-## Where Each One Falls Short
+## Where Each One Has Limits
 
 Every tool has limits. Here are the honest ones.
 
@@ -128,6 +128,8 @@ Morning Telos has clear scope limits:
 - It isn't a builder for custom AI agents. The 8 teammates are ready-made, and they work with a set list of apps.
 - It isn't a field service app, so there is no dispatch board, job tracking, invoicing or payments.
 - Cyrus sends bulk email from your own inbox a few at a time, so it suits small lists better than very large ones.
+
+You can fill the chat gap with [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-gumloop), from the team behind Morning Telos. It answers website visitors from your own help content and passes hard questions to your team, so there's no chat agent for you to build.
 
 If you need a custom agent for a job none of the 8 teammates cover, Gumloop gives you room to build it. If you're shopping for an agent builder and nobody on your team writes code, the [12 best no-code AI agent builders](/blog/best-no-code-ai-agent-builder/) cover more options.
 

@@ -490,6 +490,8 @@ This is the question that sorts the list fastest. Klaviyo's strength is store da
 
 Many small businesses sit in the second group. A cleaning company or a law office may have a few hundred past customers. For them, a warm note from the owner's own inbox can beat a polished store template. That is the gap Morning Telos fills, since Cyrus writes and sends from your Gmail or Outlook and emails only people who know your business.
 
+To bring new people onto that list, you'll need a signup form as well. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=klaviyo-alternatives), from the team behind Morning Telos, has 1,000 form templates next to its email workflows, so you can start from one that's close and adjust it.
+
 ## How to Move from Klaviyo
 
 1. **Export your profiles from Klaviyo.** Keep each person's consent status and any lists or segments that matter. Leave out anyone who unsubscribed or bounced.

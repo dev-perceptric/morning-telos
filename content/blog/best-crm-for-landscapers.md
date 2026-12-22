@@ -451,6 +451,8 @@ The quiet weeks between snow events are the best time to switch. Here is a simpl
 6. **Import ten clients first.** Check that fields landed in the right places, then import the rest.
 7. **Connect your inbox and calendar.** Emails and visits then log on their own instead of being typed in by hand.
 
+The tags from step 4 also make a spring campaign easier to plan. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-landscapers), from the team behind Morning Telos, drafts the emails and a sign-up form for you to review, so you can invite cleanup-only clients onto weekly mowing before the season starts.
+
 With clean records in place, AI has good facts to work from. The list of [AI tools for landscapers](/blog/best-ai-tools-for-landscapers/) shows what else can run on top of them. The [home services page](/solutions/home-services/) explains how the Morning Telos team works for landscapers and other trades.
 
 [[OFFER]]

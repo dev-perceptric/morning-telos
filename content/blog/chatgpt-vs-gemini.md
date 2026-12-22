@@ -120,7 +120,7 @@ ChatGPT can run deep research, read the files you upload and analyze data. You c
 
 Gemini offers Deep Research, Canvas and Gemini Live for spoken conversations. It makes images and also generates video, which helps if you post short clips on social media. Gemini Notebook keeps your sources and notes together while you write.
 
-For content work, either assistant can draft a blog post or a product page. If writing is your main job, a dedicated tool may fit better, and this list of [AI writing tools](/blog/best-ai-writing-tools/) covers those.
+For content work, either assistant can draft a blog post or a product page. If writing is your main job, a dedicated tool may fit better, and this list of [AI writing tools](/blog/best-ai-writing-tools/) covers those. ChatGPT users have another choice in [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatgpt-vs-gemini), from the team behind Morning Telos, because this SEO tool works right from ChatGPT. You can ask it which searches your site is missing and have it write the article, all without leaving the chat.
 
 **Who wins:** Gemini if you want video in the same plan. ChatGPT if you want saved custom GPTs for jobs you repeat.
 

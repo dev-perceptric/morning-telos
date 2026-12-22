@@ -416,7 +416,7 @@ Use these sparingly. If every post is a sale, followers start to scroll past.
 
 ### Questions and Polls for Your Followers
 
-These posts invite comments. Reply to every comment in the first hour or two so the conversation keeps going.
+These posts invite comments. Reply to every comment in the first hour or two so the conversation keeps going. That's easier with [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=instagram-caption-templates), from the team behind Morning Telos, because it gathers comments in one inbox and you can answer them between jobs.
 
 [[TPL engagement]]
 

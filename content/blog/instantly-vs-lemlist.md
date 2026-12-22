@@ -139,6 +139,8 @@ lemlist connects to the CRMs many teams already use, including HubSpot, Salesfor
 
 **Who wins:** lemlist for teams that already run a CRM. Instantly for teams that want a simple CRM inside the same tool.
 
+Keeping any CRM current takes time, though. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=instantly-vs-lemlist), from the team behind Morning Telos, is a CRM for B2B sales teams with outbound built in, and it updates itself from your email and calls. Your reps get that time back for talking to buyers.
+
 ## A Third Option for Small Businesses: Morning Telos
 
 Instantly and lemlist are built for sending outreach at scale. Many small businesses don't need that. They need every lead that comes in answered fast and every quote followed up.

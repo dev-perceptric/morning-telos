@@ -529,6 +529,8 @@ Buffer already reaches 12 networks. If you need one it doesn't cover, these tool
 
 Before you switch for one network, count how often you would post there. A channel you use once a month may not be worth a new tool. Also check what each tool leaves out. Typefully, for example, focuses on text networks and skips Instagram and TikTok.
 
+More channels usually means more posts to write. That's where [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=buffer-alternatives), from the team behind Morning Telos, can help: it schedules to 14 networks from one calendar, and its agent drafts a week of posts for you to check.
+
 ## How to Choose a Buffer Alternative
 
 1. **Name the feature you are missing.** Write down the one thing Buffer doesn't do for you today. It might be review alerts, listening, ad reports, client approvals or post writing. Start your search there.

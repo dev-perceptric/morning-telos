@@ -545,7 +545,7 @@ Pick your tool in the shoulder season, when you have time to test it. A schedule
 1. **Count your trucks and dispatchers.** One or two trucks can run on Jobber, Housecall Pro, ServiceM8 or Kickserv. Four or more often call for a full dispatch board like ServiceTitan or FieldEdge.
 2. **Check how it handles maintenance plans.** Look for agreement tracking and visit reminders. ServiceTitan has custom memberships, FieldEdge has service agreements with automated reminders and FieldPulse includes maintenance agreements. Service Fusion adds agreements on Plus, and Workiz adds service plans on Ultimate.
 3. **Plan for peak-season staff.** Service Fusion includes unlimited users, and Kickserv plans include 5, 10 or 20 users. Per-seat tools like Calendly and per-user tools like Setmore cost more with each hire.
-4. **Cover the overflow calls.** When the first heat wave hits, calls stack up fast. Workiz's Genius Answering, FieldPulse's Operator AI, Zuper's CSR Agent, Simpro's Pulse and Housecall Pro's CSR AI all help with calls. Morning Telos has no phone answering. It covers leads that arrive by email and web form, and it books their visits in your calendar.
+4. **Cover the overflow calls.** When the first heat wave hits, calls stack up fast. Workiz's Genius Answering, FieldPulse's Operator AI, Zuper's CSR Agent, Simpro's Pulse and Housecall Pro's CSR AI all help with calls. Morning Telos has no phone answering. It covers leads that arrive by email and web form, and it books their visits in your calendar. You could cover those calls with [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-hvac-companies), from the team behind Morning Telos. It answers around the clock in English or Spanish, so nobody with a hot house gets stuck in voicemail.
 5. **Look at booking and reminders.** Many homeowners like to book a tune-up at night. Make sure reminders go out by text as well as email. Setmore and Acuity Scheduling save text reminders for paid plans.
 6. **Run the trial before the season turns.** Book a week of real tune-ups through the tool and dispatch a pretend emergency. If your office still keeps a backup whiteboard by the end, keep looking.
 
@@ -571,7 +571,7 @@ HVAC companies book very different kinds of work. A tool that handles one kind w
 - **Replacement estimates:** A sales visit that needs a time when the homeowner can sit down and decide. Calendly's round-robin on the Teams plan spreads these across your sales staff. In Morning Telos, Midas replies to the lead and books the call, and Cleo makes sure it never lands on top of another meeting.
 - **Installs and changeouts:** Long jobs that tie up a crew for most of a day. Jobber offers crew scheduling. In any demo, ask how the tool shows a two-tech install that runs all day next to the day's service calls.
 
-Most estimate requests start on your website, so make the booking button easy to find. If your site makes booking hard, the website builders for HVAC companies list shows better options. Morning Telos's [home services page](/solutions/home-services/) shows how its AI team helps heating and cooling companies.
+Most estimate requests start on your website, so make the booking button easy to find. Morning Telos's [home services page](/solutions/home-services/) shows how its AI team helps heating and cooling companies.
 
 [[OFFER]]
 

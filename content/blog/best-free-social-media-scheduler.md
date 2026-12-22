@@ -483,6 +483,8 @@ Most owners hit one of these signs within a few months.
 - **You want replies, reports and an inbox together.** At that point you need a fuller suite, and the guide to [social media management for small business](/blog/best-social-media-management-for-small-business/) covers that step.
 - **Writing is the real bottleneck.** No free scheduler writes your week for you. That is the job of an [AI social media manager](/ai-employees/ai-social-media-manager/), and it is worth paying for once your time costs more than the plan.
 
+Once comments on three networks start slipping past you, it may be time to pay a little. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-social-media-scheduler), from the team behind Morning Telos, has no free plan to keep, but its 14-day trial needs no card. That gives you two weeks to see if one calendar and one comment inbox are worth $15/month to you.
+
 Buffer users who hit its free limits often look around before they upgrade, and the [Buffer alternatives](/blog/buffer-alternatives/) roundup shows where they tend to land.
 
 [[OFFER]]

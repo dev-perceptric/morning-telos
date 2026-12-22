@@ -209,6 +209,8 @@ Genspark sits among general AI agents and AI assistants. Here is how its entry p
 
 **Lindy** charges $49.99/month for each active user, so it costs more as your team grows.
 
+General agents charge credits for whatever you ask. When blog articles are most of what you'd ask for, a tool built for that one job may be easier to budget. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=genspark-pricing), from the team behind Morning Telos, finds the searches you're missing and writes the articles in your brand's voice, from $29/month after a 7-day free trial.
+
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=genspark-pricing)**
 
 [[OFFER]]

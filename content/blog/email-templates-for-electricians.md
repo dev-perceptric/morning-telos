@@ -502,6 +502,8 @@ Fill in every [bracket] before sending. Use [Price] for your own figure and [Lin
 
 Most service calls end with a quick fix. A recap and a check-in a few days later turn them into repeat customers.
 
+The first contact is often a phone call, though, and it's hard to answer with your hands in a panel. With [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-electricians), from the team behind Morning Telos, you keep your number while an AI agent takes the call and books the visit. That puts a job on the calendar for these emails to follow.
+
 [[TPL service_calls]]
 
 ### Estimates and Quotes

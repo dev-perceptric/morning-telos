@@ -432,7 +432,7 @@ The morning after a big storm, the inbox and the phone both fill up. The roofer 
 4. **Book the adjuster meeting next.** If the homeowner files a claim, schedule the meeting with the adjuster so you can walk the roof together.
 5. **Send the photos and the estimate.** Follow up within a day or two while the storm is still fresh in their mind.
 
-Steps 2 and 3 are where an AI team helps most. Midas answers each new request from your Gmail or Outlook, and [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for a free slot, then emails the invite and a reminder once you approve. Phone calls still need a person or a phone service, since Morning Telos works in email and calendars only. To keep each claim on track after the visit, the guide to the [best CRMs for roofers](/blog/best-crm-for-roofers/) covers the tools built for that.
+Steps 2 and 3 are where an AI team helps most. Midas answers each new request from your Gmail or Outlook, and [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for a free slot, then emails the invite and a reminder once you approve. Phone calls still need a person or a phone service, since Morning Telos works in email and calendars only. Hand the calls to [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-roofers), from the team behind Morning Telos, if your office can't keep up. It answers day or night on the number you already have and books the inspection while the homeowner is still on the line. To keep each claim on track after the visit, the guide to the [best CRMs for roofers](/blog/best-crm-for-roofers/) covers the tools built for that.
 
 ## Scheduling Crews Around Weather and Materials
 

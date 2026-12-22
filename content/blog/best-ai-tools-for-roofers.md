@@ -597,6 +597,8 @@ The right mix depends on how many crews you run and who sells the jobs.
 
 Whatever the size, someone has to keep track of the big picture. In Morning Telos, [Alexander](/ai-employees/ai-chief-of-staff/) answers questions like "how many estimates are still open this month?" with real numbers from your connected apps, plans the week with you and hands each task to the right teammate. When it's time to market between storms, Leo plans the posts and Cyrus writes the past-customer emails, and the [best marketing tools for roofers](/blog/best-marketing-tools-for-roofers/) cover the rest of that job. The [home services page](/solutions/home-services/) shows how the team works for roofers and other trades. If you also run an electrical crew, the list of [AI tools for electricians](/blog/best-ai-tools-for-electricians/) covers that trade.
 
+After a hailstorm, a homeowner may ask ChatGPT who to call. To find out what it says about your company, try [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-roofers), from the team behind Morning Telos. It checks Gemini and Google's AI as well, and it finds searches you're missing, so you know what to write about next.
+
 [[OFFER]]
 
 ## Conclusion

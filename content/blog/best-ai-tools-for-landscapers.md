@@ -586,7 +586,7 @@ The tools on this list do very different jobs. Grouping them by where they work 
 - **On the phone:** Smith.ai, Avoca, CallRail and the phone add-ons from Jobber, Housecall Pro and Workiz answer or track calls. If missed calls are your biggest leak, this is the group to look at first.
 - **On your public profile:** Google Business Profile, NiceJob, Podium and Birdeye shape what homeowners see before they call. Canva helps the photos you post there look their best.
 
-A common setup for a small crew is one app from the truck group, one from the office group and a free Google Business Profile. Add a phone tool only if you know calls slip through.
+A common setup for a small crew is one app from the truck group, one from the office group and a free Google Business Profile. Add a phone tool only if you know calls slip through. If they do, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-landscapers), from the team behind Morning Telos, keeps your current number and answers while the mowers are running. It can book the spring cleanup on the call and text the client a confirmation.
 
 ## Landscaping Jobs to Hand to AI, and Jobs to Keep
 

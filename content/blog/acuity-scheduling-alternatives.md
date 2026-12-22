@@ -263,7 +263,7 @@ entries:
     best_for_short: "Classes and multi-staff shops"
     price_short: "$11.9/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is an online booking system for salons, clinics, gyms and tutors that want one price for the whole team. Each plan covers a set number of providers and bookings, so adding a staff member doesn't raise your bill the way per-calendar pricing can. Clients book from a widget, Facebook, Instagram or Google, and reminders go by email, SMS or WhatsApp. AI Voice Booking takes bookings by voice, and Ask Simply helps you set up services.
+      [SimplyBook.me](https://simplybook.me/en/) is an online booking system for salons, clinics, gyms and tutors that want one price for the whole team. Each plan covers a set number of providers and bookings, so adding a staff member doesn't raise your bill the way per-calendar pricing can. Clients book from a widget, Facebook, Instagram or Google, and reminders go by email, SMS or WhatsApp. AI Voice Booking takes bookings by voice, and a built-in AI chat helps you set up services.
 
       **Pros**
 
@@ -547,7 +547,7 @@ Switching takes a few hours of setup and a week of overlap. Plan it for a quiet 
 1. **Save your client list and service menu.** Save a copy of your client list and write down each appointment type with its length, price, buffers and intake questions. Vagaro offers free data transfer from other software, which can save time.
 2. **Note what clients already paid for.** List open packages, memberships and gift certificates, so you can honor every prepaid session in the new tool.
 3. **Rebuild and connect.** Set up your services, staff and calendars, then connect your payment processor. Turn on reminders and test the confirmation email a client receives.
-4. **Swap your links.** Update the booking link on your website, social profiles, Google listing and email signature.
+4. **Swap your links.** Update the booking link on your website, social profiles, Google listing and email signature. Regulars who saved the old link need a heads-up too. For a studio or coaching business, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=acuity-scheduling-alternatives), from the team behind Morning Telos, can draft that announcement as an email and as social posts, so you check the wording instead of writing it twice.
 5. **Run both for a week or two.** Keep Acuity open until the appointments already booked there have passed, then cancel before your next renewal.
 
 If you're leaving Calendly at the same time, the list of [Calendly alternatives](/blog/calendly-alternatives/) covers more meeting tools for client calls.

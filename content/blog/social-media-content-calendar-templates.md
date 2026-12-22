@@ -551,7 +551,7 @@ You don't need to plan everything a year out. Plan the big picture early and the
 | Week | Friday or the weekend before | Finished captions, scheduled posts |
 | Day | Each morning | Replies to comments and messages, plus any same-day news |
 
-If you'd rather use an app than a spreadsheet, this list of the [best social media calendar tools](/blog/best-social-media-calendar/) compares the main options. When it's time to write the actual posts, start from these [Facebook post templates](/blog/facebook-post-templates/) for your Page, or these [LinkedIn post templates](/blog/linkedin-post-templates/) for a firm or an owner's profile.
+If you'd rather use an app than a spreadsheet, this list of the [best social media calendar tools](/blog/best-social-media-calendar/) compares the main options. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-content-calendar-templates), from the team behind Morning Telos, belongs on that shortlist too. It puts 14 networks on one calendar, and its agent can draft a week of posts when your idea bank runs dry. When it's time to write the actual posts, start from these [Facebook post templates](/blog/facebook-post-templates/) for your Page, or these [LinkedIn post templates](/blog/linkedin-post-templates/) for a firm or an owner's profile.
 
 ## Mistakes to Avoid
 

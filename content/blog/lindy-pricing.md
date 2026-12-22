@@ -123,6 +123,8 @@ The Team price is only the start. These are the costs that can grow your bill:
 
 There is some good news here. If your credits run out, Lindy pauses the work that uses credits. You won't get a surprise overage bill. You'll need to top up or move to a bigger pack to keep things running.
 
+Phone time deserves its own estimate, because Lindy bills by the minute and charges for the number too. Businesses that mostly need calls answered can compare it with [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=lindy-pricing), from the team behind Morning Telos. It's an AI phone agent that keeps your current number, so your customers won't have a new one to learn.
+
 For a look at the features behind these prices, read the full [Lindy review](/blog/lindy-review/).
 
 ## How to Pay Less

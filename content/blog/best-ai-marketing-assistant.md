@@ -549,6 +549,8 @@ Most weak AI output comes from a weak brief. A good brief takes two minutes and 
 
 Here is a short brief you can copy: "Write four Facebook posts for our spring tune-up offer. Readers are past customers. Use the price on our website and say the offer ends April 30. Friendly and short, no jokes. End each post with the booking link."
 
+For a push that's bigger than four posts, try briefing the whole campaign at once in [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-marketing-assistant), from the team behind Morning Telos. It works out the plan first, then drafts the emails, social posts and form from it, so you only explain the offer one time.
+
 You don't always need to pick the right helper yourself. In Morning Telos you can give the brief to [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), and he hands it to Leo for posts or Theseus for search.
 
 ## How to Check Your AI Assistant's Work

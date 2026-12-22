@@ -648,7 +648,7 @@ These go to people who joined your email list. If your sign-up form promised a f
 
 ### A 5-email welcome series
 
-A series spreads your welcome over two weeks, so the first email can stay short. Stop the series when someone books, buys or replies.
+A series spreads your welcome over two weeks, so the first email can stay short. Stop the series when someone books, buys or replies. Sending all five on the right day gets hard once sign-ups pick up, so it helps to let software handle the timing. With [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=welcome-email-templates), from the team behind Morning Telos, you can build the series as an email workflow and use one of its form templates to collect the sign-ups.
 
 [[TPL series]]
 

@@ -147,7 +147,7 @@ Calendly and Cal.com both wait for the guest to click the link. Before that, som
 
 Morning Telos gives a small business a team of 8 AI employees. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), finds open times in Google Calendar or Calendly, books the meeting and sends invites and reminders from your Gmail or Outlook. She never books over another meeting, and she drafts the follow-up email after each call. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads, books the call and follows up every quote. Nothing goes out until you approve it.
 
-It works with your Calendly account, so you keep your booking link. It doesn't connect to Cal.com. It also doesn't take payments, send texts or answer the phone. If you need a booking page on its own, pick one of the two tools above.
+It works with your Calendly account, so you keep your booking link. It doesn't connect to Cal.com. It also doesn't take payments, send texts or answer the phone. If you need a booking page on its own, pick one of the two tools above. Clients who'd rather call than click can be looked after by [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=calendly-vs-cal-com), from the team behind Morning Telos. Its AI phone agent picks up 24/7 in English or Spanish and books them, so a ringing phone doesn't interrupt the meeting you're in.
 
 ## Which Should You Pick?
 

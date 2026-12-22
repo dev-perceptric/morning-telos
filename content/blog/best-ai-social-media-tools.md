@@ -548,7 +548,7 @@ Follow a single post from idea to results and you can see which tool fits each s
 3. **The image:** Canva AI drafts a design from a prompt, and Background Remover cleans up a cluttered counter behind the cake. Publer and Predis.ai can also make images for a post.
 4. **The video:** If you filmed the decorating, CapCut adds auto captions and a voiceover. If you recorded a long baking class, OpusClip or Descript cuts it into short clips.
 5. **The timing:** Hootsuite and Later show best times to post on the calendar. Publer adds best times on its Business plan.
-6. **The replies:** Buffer, Publer and Loomly draft answers to comments. Sprout Social's Trellis and Vista Social's agents sum up a busy inbox.
+6. **The replies:** Buffer, Publer and Loomly draft answers to comments. Sprout Social's Trellis and Vista Social's agents sum up a busy inbox. With [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-social-media-tools), from the team behind Morning Telos, comments land in one inbox, so a question about cake sizes doesn't get lost on a page you rarely open.
 7. **The results:** Metricool adds AI analysis to its reports, Buffer's Takeaways explain what worked, and Leo reports which posts did best so next week's plan can build on them.
 
 You don't need a tool for every step. Most small businesses do well with one tool that plans and posts, plus one creative tool for the piece they find hardest. If you'd rather hand the whole job to one helper, the list of [AI social media managers](/blog/best-ai-social-media-manager/) compares tools built for that.

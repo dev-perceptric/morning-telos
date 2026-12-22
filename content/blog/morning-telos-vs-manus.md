@@ -45,7 +45,7 @@ By the end, you'll know which one fits the way your week really runs. ⚖️
 | Best for | Small businesses that want leads, customers and posts handled every week | Individuals and teams who want big projects done from one request |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-manus) for the workspace | [$17/month billed yearly](https://manus.im/pricing) or $20/month billed monthly |
 | Free plan or trial | 14-day free trial, no card | Free plan with 300 credits a day |
-| Ready-made roles | 8 AI employees, from sales rep to website builder | One general agent you direct with prompts |
+| Ready-made roles | 8 AI employees, from sales rep to automation builder | One general agent you direct with prompts |
 | Websites and apps | Doesn't build websites, builds automations between your apps | Builds and hosts full-stack web apps, with custom domains on Pro |
 | Video and slides | No | Slide decks, short videos and a Video Editor |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, it runs whole jobs from start to finish |
@@ -89,6 +89,8 @@ Morning Telos has a narrower lane here. Morning Telos doesn't build or host webs
 Most small businesses need a steady drumbeat of marketing more than one big launch.
 
 Morning Telos has a teammate for each piece. [Leo](/ai-employees/ai-social-media-manager/) plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, and he sends them from your own Gmail or Outlook, a few at a time, after you send a test and approve. He emails only people who know your business. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, most of them daily. Routines let any teammate repeat a job on a schedule, like a weekly post plan or a Monday report.
+
+Theseus stops at the plan, so someone still has to write each article. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-manus), from the team behind Morning Telos, can take it from there. It writes and publishes articles in your brand's voice, which keeps a blog going when nobody on staff likes to write.
 
 Manus can produce marketing assets on request: images, video ads, landing pages and research on competitors, with Similarweb traffic data built in. Scheduled Tasks and Automations can repeat a job. You'd still write each request and decide where the result goes.
 
@@ -142,7 +144,7 @@ Morning Telos bills monthly for the whole workspace and includes all 8 AI employ
 
 Manus works on the web, on desktop through Manus Studio and on mobile. It connects to Slack, Zapier, Gmail, Google Calendar, Google Drive, Notion, HubSpot, Stripe, GitHub and Hugging Face, plus custom MCP servers and its own API. Cloud Computer keeps bots and scripts running around the clock. Cue, a separate app, gives personal agents their own phone number and can take calls.
 
-Morning Telos connects to Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Framer, Webflow, WordPress, WordPress.com and Shopify, plus the social networks Leo posts to. You connect each app in one click, and nobody pastes a key. You can also forward mail to the team's own email address, or send any web page to the team with the Chrome extension. Morning Telos has no phone answering, no texting and no chat bubble for your website.
+Morning Telos connects to Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Notion, Google Drive and QuickBooks, plus the social networks Leo posts to. You connect each app in one click, and nobody pastes a key. You can also forward mail to the team's own email address, or send any web page to the team with the Chrome extension. Morning Telos has no phone answering, no texting and no chat bubble for your website.
 
 **Who wins:** Manus, for reach and developer options. Morning Telos, if your apps are on its list and you want setup in minutes.
 

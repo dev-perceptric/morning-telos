@@ -566,7 +566,7 @@ Morning Telos shows up first on this list, so it's worth being clear about what 
 - It never texts clients and never answers phone calls.
 - It isn't a route planner or invoicing tool, so your field service app still runs the crews.
 
-Many landscapers pair it with one other tool. Crisp or Tidio covers website chat, and Smith.ai or Broadly covers the phone. The [home services page](/solutions/home-services/) shows how the full Morning Telos team fits a service business.
+Many landscapers pair it with one other tool. Crisp or Tidio covers website chat, and Smith.ai or Broadly covers the phone. To get chat and a help center in one tool, look at [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-landscapers), from the team behind Morning Telos, which can answer from pages you write, such as your rain-day policy. A damage claim still goes to a person. The [home services page](/solutions/home-services/) shows how the full Morning Telos team fits a service business.
 
 ## Questions Landscaping Clients Ask Most, and How a Bot Should Answer
 

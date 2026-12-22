@@ -98,7 +98,7 @@ Two users come with the plan. Each extra user adds $39/month. At 1,500 contacts,
 | 5 | $416/month |
 | 10 | $611/month |
 
-Keap also offers custom user roles and permissions, so you can give a part-time assistant a seat with limited access. You still pay for that seat.
+Keap also offers custom user roles and permissions, so you can give a part-time assistant a seat with limited access. You still pay for that seat. For teams that mostly need newsletters and forms, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=keap-pricing), from the team behind Morning Telos, comes with unlimited teammates, so a part-time assistant's login doesn't add to the bill.
 
 ## The Required Implementation Package
 

@@ -387,7 +387,7 @@ faqs:
   - q: "Is there a free Later alternative?"
     a: "Yes. Buffer is free for up to 3 channels, Publer is free for 3 social accounts and Metricool is free for one brand. Pallyy's free plan covers one social set with 15 image posts a month. Planoly has a free plan with 10 posts a month. The rest offer free trials instead."
   - q: "Why do businesses look beyond Later?"
-    a: "Some want to post to networks Later doesn't list, like Google Business Profile, X or Bluesky. Others hit the Starter plan's post cap or its small AI allowance. Teams may want an inbox or approvals on a cheaper plan. Many owners simply want help writing posts, since filling a calendar each week takes time."
+    a: "Some want to post to networks Later doesn't list, like Google Business Profile, X or Bluesky. Others hit the Starter plan's post cap or its small AI allowance. Teams may want an inbox or approvals on a cheaper plan. Many owners just want help writing posts, since filling a calendar each week takes time."
   - q: "What should a good Later alternative include?"
     a: "Look for the networks you post on, a calendar you like using, a link-in-bio page if you rely on one, and analytics with enough history. Check how the tool counts accounts and posts. AI that writes the posts saves the most time. Morning Telos does that, and nothing goes out until you approve it."
   - q: "Which Later alternative is best for businesses that need more than a visual planner?"
@@ -484,7 +484,7 @@ Later's Link in Bio page is a big reason people stay. Several alternatives give 
 - **Vista Social:** Vista Page, included with its publishing tools.
 - **Pallyy:** A link-in-bio page on paid plans.
 
-If your link in bio mostly sends people to your website, any of these will do. If you sell from it, Planoly is the strongest fit.
+If your link in bio mostly sends people to your website, any of these will do. If you sell from it, Planoly is the strongest fit. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=later-alternatives), from the team behind Morning Telos, has a link in bio as well, and it posts to 14 networks from one calendar. That helps if you're active somewhere Later doesn't reach.
 
 ## How to Choose a Later Alternative
 

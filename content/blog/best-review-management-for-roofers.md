@@ -536,7 +536,7 @@ A big storm can bring a month of work in a week. It can also bring delays and in
 2. **Answer insurance complaints with care.** Some bad reviews are really about a claim payout. Thank the customer, explain what you can control and offer to help with the paperwork.
 3. **Keep an eye out for fake reviews.** A run of strange reviews from people you never worked for may show up after a busy season. GatherUp's Review Defense checks for policy-breaking reviews and can dispute supported cases.
 4. **Show storm work on your website.** Put recent reviews and photos on your storm damage and roof replacement pages. The guide to website builders for roofers covers sites that make this easy.
-5. **Keep marketing going between storms.** Good reviews make your ads, posts and emails work harder in slow months. See the [best marketing tools for roofers](/blog/best-marketing-tools-for-roofers/) for ways to stay busy.
+5. **Keep marketing going between storms.** Good reviews make your ads, posts and emails work harder in slow months. See the [best marketing tools for roofers](/blog/best-marketing-tools-for-roofers/) for ways to stay busy. If you'd rather hire someone for that part, [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-review-management-for-roofers), from the team behind Morning Telos, is an AI marketing agency that can run your ads and SEO while you're up on a roof.
 
 [[OFFER]]
 

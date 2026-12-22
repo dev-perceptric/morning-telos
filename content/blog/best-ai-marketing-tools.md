@@ -596,7 +596,7 @@ Most marketers buy one tool, then another, then a third, and end up paying for o
 You rarely need more than two or four of these tools. Here are combinations that cover the field without much overlap.
 
 - **The one-team setup:** Morning Telos handles social posts, email campaigns, SEO plans and app automations. Add Canva if you want to design your own graphics. You don't have to work out which teammate takes each task; [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), passes each job to the right one.
-- **The content-heavy setup:** Jasper or Claude for long pieces, Surfer to tune them for search, and Grammarly for a final pass. You still post and send each piece yourself.
+- **The content-heavy setup:** Jasper or Claude for long pieces, Surfer to tune them for search, and Grammarly for a final pass. You still post and send each piece yourself. If publishing is the step that stalls, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-marketing-tools), from the team behind Morning Telos, can write an article in your brand's voice and publish it, starting from searches your site is missing.
 - **The video-first setup:** Descript to edit the full recording, then OpusClip to cut it into short clips for TikTok, Reels and Shorts.
 - **The ecommerce setup:** Hypotenuse AI for product pages, Predis.ai for ads and a scheduling tool for posts.
 

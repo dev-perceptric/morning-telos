@@ -563,6 +563,8 @@ A single sale works best as a short series. Here's a simple plan for a one- or t
 | Final day | Ends tonight | Last-Chance Reminders |
 | A week after | Win-back for people who didn't book | Win-Back Promotions |
 
+People often see a sale on social media too, so it helps to plan both at once. That's the idea behind [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=promotional-email-templates), from the team behind Morning Telos: it plans the campaign, then drafts the emails and social posts as one set, so the offer and end date match wherever people see them.
+
 Keep the rest of the month for emails that aren't selling. These [newsletter templates](/blog/newsletter-templates/) give you monthly updates and tips to send between promos. New subscribers should hear a hello before they hear a pitch, so start them with one of these [welcome email templates](/blog/welcome-email-templates/). And if you're sending promos from Klaviyo and want to compare other email tools, see this list of [Klaviyo alternatives](/blog/klaviyo-alternatives/).
 
 ## Mistakes to Avoid

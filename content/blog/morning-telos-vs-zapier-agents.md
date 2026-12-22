@@ -46,7 +46,7 @@ Here is how the two compare, side by side. ⚖️
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-zapier-agents) billed monthly | Free, then [from $19.99/month billed yearly](https://zapier.com/pricing) or from $29.99/month billed monthly (Professional) |
 | Free plan or trial | No free plan; free for 14 days without a card | Free plan; 14-day Professional trial for new accounts |
 | How you start | @-mention a teammate and describe the job | Build an agent with Zapier Copilot |
-| Apps | Gmail, Outlook, calendars, 3 CRMs, 2 help desks, Slack, 5 site builders, 8 social networks | 10,000+ apps through Zapier |
+| Apps | Gmail, Outlook, calendars, 3 CRMs, 2 help desks, Slack, 8 social networks | 10,000+ apps through Zapier |
 | Approvals | On for every teammate until you choose Autopilot | Approval steps you can add |
 | AI that does the work | Yes, with each draft held for your OK | Yes, once you build and test the agent |
 
@@ -68,7 +68,7 @@ Morning Telos starts with a team. Midas is the sales rep, Irene handles customer
 
 Zapier's reach is hard to match. Its agents can act in any of the 10,000+ apps connected to Zapier, so even an unusual industry tool is likely on the list. A Chrome extension lets you work with an agent on any web page. If your business already runs dozens of Zaps, your agents can use the same app connections.
 
-Morning Telos works with a focused set of apps a small business is likely to use. For email and calendars, it covers Gmail or Outlook plus Google Calendar or Calendly. For customers, it covers HubSpot, Pipedrive, Salesforce, Zendesk and Help Scout. Slack works too. It also connects to Framer, Webflow, WordPress, WordPress.com and Shopify for automations, and posts go to eight social networks. Each link takes one click, with no API keys to copy. Morning Telos has its own Chrome extension too, which passes any web page to the team, and a team email address you can forward messages to.
+Morning Telos works with a focused set of apps a small business is likely to use. For email and calendars, it covers Gmail or Outlook plus Google Calendar or Calendly. For customers, it covers HubSpot, Pipedrive, Salesforce, Zendesk and Help Scout. Slack works too. It can also use Notion, Google Drive and QuickBooks, and posts go to eight social networks. Each link takes one click, with no API keys to copy. Morning Telos has its own Chrome extension too, which passes any web page to the team, and a team email address you can forward messages to.
 
 **Best fit:** Zapier Agents, if you depend on apps outside the common ones. Morning Telos, if your everyday apps are already on its list.
 
@@ -121,7 +121,7 @@ Morning Telos has two plans after a 14-day free trial with no card. Starter is $
 
 **Best fit:** Zapier, if your needs are light enough for the Free plan or a small task tier. Morning Telos, if you want one flat price you can plan around.
 
-## Where Each One Falls Short
+## Where Each One Has Limits
 
 No tool fits everyone. Here are the honest limits of each.
 
@@ -134,6 +134,8 @@ Morning Telos has firm scope limits too:
 - It isn't a builder for custom AI agents. The 8 teammates are ready-made, and they work only with the apps on its list.
 - Cyrus sends bulk email from your own Gmail or Outlook a few at a time, so it suits small lists better than very large ones.
 - There is no free plan after the 14-day trial.
+
+The missing chat widget matters most when customers have a question while they're still on your site. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-zapier-agents), from the team behind Morning Telos, fills that gap with an AI helpdesk that replies on chat, email and WhatsApp and passes anything tricky to a person.
 
 If you need an agent for a niche app or an unusual process, Zapier Agents can do things Morning Telos can't. Owners who want a ready-made option beyond Zapier can browse the [best Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/).
 

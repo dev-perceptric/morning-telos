@@ -526,6 +526,8 @@ Most of these tools can show you keywords. The real difference is what happens a
 5. **Look at who approves changes.** Some tools change your site on their own. Others draft pages and wait for your OK. Choose the level of control you are comfortable with.
 6. **Use the free trial with real work.** Track your own top keywords and run an audit on your own site. Compare the results with what Semrush showed you.
 
+Steps 3 and 4 are where a small team can get stuck: you can see the gap, and nobody has time to fill it. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-alternatives), from the team behind Morning Telos, was made for that spot. It shows what ChatGPT and Google's AI say about your brand, then writes and publishes articles for the searches you're missing. The free trial lasts 7 days, with no card.
+
 ## How to Move from Semrush
 
 Switching SEO tools is easier than it sounds, because most of your history lives in Google. Here is a simple order.
@@ -533,7 +535,7 @@ Switching SEO tools is easier than it sounds, because most of your history lives
 1. **Export your data from Semrush.** Download your tracked keyword list, your top competitor domains and your latest Site Audit issues as spreadsheets.
 2. **Connect Google Search Console to the new tool.** Most SEO tools pull your real search data from it, so you keep your history even after Semrush ends. SE Ranking also offers free assisted migration with annual plans.
 3. **Import your keyword list.** Add the same keywords and competitors, then let the new tool run for two weeks while Semrush is still active. Compare the ranks side by side.
-4. **Test it with one real job.** Pick one page that needs work and use the new tool to plan and fix it. If you use Morning Telos, ask Theseus for a content plan and use it to rewrite the page. Need an easy first page? The About Us page templates are a good starting point.
+4. **Test it with one real job.** Pick one page that needs work and use the new tool to plan and fix it. If you use Morning Telos, ask Theseus for a content plan and use it to rewrite the page.
 5. **Switch over.** Semrush lets you cancel, upgrade or downgrade at any time unless you are on custom terms. Cancel before your next billing date.
 
 [[OFFER]]

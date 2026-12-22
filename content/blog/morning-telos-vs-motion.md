@@ -89,7 +89,7 @@ Motion connects to HubSpot and Salesforce, and its meeting notes can draft a fol
 
 These jobs are where Morning Telos spends most of its time. Midas keeps a Leads list and keeps HubSpot, Pipedrive or Salesforce up to date. Irene answers customers in Gmail, Outlook, Zendesk or Help Scout, hands refunds and upset customers to you, and turns repeat questions into an FAQ. Leo posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube and reports what works.
 
-Morning Telos has limits worth knowing. It does not answer phone calls or send texts. It has no live chat widget for your website. It does not post to Google Business Profile or reply on review sites, though it can draft review replies for you to post.
+Morning Telos has limits worth knowing. It does not answer phone calls or send texts. It has no live chat widget for your website. It does not post to Google Business Profile or reply on review sites, though it can draft review replies for you to post. If visitors expect a chat box on your site, you can add [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-motion), from the team behind Morning Telos. It answers common questions from your own help content, so people get help while they're still on the page.
 
 **Who wins:** Morning Telos, for any business where leads, customers and marketing take up the day.
 
@@ -123,7 +123,7 @@ For one person who only needs planning, Motion's Pro AI plan at $29/month billed
 
 Motion asks you to bring your tasks, projects and deadlines into the app so the AI can plan around them. It has iOS, Android and desktop apps, plus a help center with tutorials. Business AI includes white glove onboarding. Motion has a lot of features, so give yourself time to learn them.
 
-Morning Telos starts by reading your website to learn your services, area, prices and tone. Everything it learns sits in Knowledge, which you can edit. You connect Gmail, Outlook, Google Calendar, Calendly, your CRM or your social accounts in one click, with no keys to paste. A team email address, a Chrome extension and Slack give you more ways to hand over work. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate.
+Morning Telos starts by reading your website to learn your services, area, prices and tone. Everything it learns sits in Knowledge, which you can edit. You connect Gmail, Outlook, Google Calendar, Calendly, your CRM or your social accounts in one click, with no keys to paste. A team email address and a Chrome extension give you more ways to hand over work. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate.
 
 **Who wins:** Morning Telos is quicker to get value from if your website already says what you do. Motion pays off once your whole task list lives inside it.
 
