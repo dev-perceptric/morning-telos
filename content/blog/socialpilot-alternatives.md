@@ -27,7 +27,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes newsletters and win-back emails
       - One flat price for all eight AI employees
       - Works toward a goal you set
-      - Approve, edit or skip each draft
+      - Say yes, edit or skip each draft
 
       **Cons**
 
@@ -118,7 +118,7 @@ entries:
       - Comments in one place, even for free
       - Very quick to learn
       - Unlimited people on Team
-      - Works with Google Business Profile
+      - Local shops can post to Google
 
       **Cons**
 
@@ -294,7 +294,7 @@ entries:
     best_for_short: "Pages that run out of ideas"
     price_short: "Free, then $9/month"
     body: |
-      [Post Planner](https://www.postplanner.com/) helps with the moment before scheduling, when you don't know what to share. It finds popular posts from Facebook Pages, Reddit or a feed you choose, and gives each one a star rating so you can see what people responded to. Then it writes captions with AI on every plan. Bulk uploads work from a spreadsheet, a folder of images or a blog feed. It suits community pages and local businesses that mix their own posts with good finds.
+      [Post Planner](https://www.postplanner.com/) helps with the moment before scheduling, when you don't know what to share. It finds popular posts from Facebook Pages, Reddit or a feed you choose, and gives each one a star rating so you can see what people responded to. Then it writes captions with AI on every plan. Bulk uploads work from a spreadsheet, a folder of images or a blog feed. Community pages and local businesses that mix their own posts with good finds tend to love it.
 
       **Pros**
 
@@ -372,7 +372,7 @@ offer:
 ---
 > **Short answer:** The best SocialPilot alternative for most small businesses is Morning Telos, because its AI employees write the posts that a scheduler can only publish, and you approve each one. If you're happy writing your own, Capybaroar Pro has 30 channels and unlimited members for $49 a month, about the same as SocialPilot Standard.
 
-SocialPilot is one of the fairest deals in social media. For [$50 a month](https://www.socialpilot.co/plans), three people share 15 accounts, an inbox and real analytics. If you came here hoping to hear it's terrible, we can't help you there.
+SocialPilot is one of the fairest deals in social media. For [$50 a month](https://www.socialpilot.co/plans), three people share 15 accounts, an inbox and real analytics. If you came here hoping to hear bad things about it, we don't have many.
 
 Still, plans don't always match people. Maybe you're on Essentials and miss the reports. Maybe you want to upload a month of posts from a spreadsheet, and that's two plans away. Or the tool is fine and the calendar in it has been blank since March.
 
@@ -388,7 +388,7 @@ Most tools include:
 
 - ✅ A queue that posts at set times
 - ✅ A calendar you can rearrange
-- ✅ AI help with captions
+- ✅ Caption ideas from AI
 - ✅ Results for each account
 
 What differs is where each company draws the line between its plans, and that's what we looked at most closely.

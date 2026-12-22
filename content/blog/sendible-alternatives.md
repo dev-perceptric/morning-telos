@@ -25,7 +25,7 @@ entries:
 
       - [Leo](/ai-employees/ai-social-media-manager/) drafts a week of posts at a time
       - [Alexander](/ai-employees/ai-chief-of-staff/) keeps track of the week's work
-      - Learns your tone from your website and edits
+      - Learns your tone from your website
       - Eight AI employees under one flat price
       - Each draft waits on a single Approvals page
 
@@ -325,7 +325,7 @@ entries:
     best_for_short: "Multi-location brands"
     price_short: "From $80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) covers more ground than Sendible in a few places, reviews being the main one. It watches Google, Yelp and Facebook reviews next to your comments, and it can answer common DMs on its own. Advanced brings approvals and ads management for 30 profiles. White label and client connect come with Scale, so agencies that need those should price that plan. It suits brands with several branches that hear from customers in reviews every day.
+      [Vista Social](https://vistasocial.com/) covers more ground than Sendible in a few places, reviews being the main one. It watches Google, Yelp and Facebook reviews next to your comments, and it can answer common DMs on its own. Advanced brings approvals and ads management for 30 profiles. White label and client connect come with Scale, so agencies that need those should price that plan. If your branches hear from customers in reviews every day, it's a strong fit.
 
       **Pros**
 
@@ -387,7 +387,7 @@ entries:
     best_for_short: "Agencies adding new services"
     price_short: "From $99/month"
     body: |
-      [Vendasta](https://www.vendasta.com/) is a bigger idea than a social scheduler. Agencies use it to sell social, reviews, SEO and other services under their own brand, then set their own prices on top of wholesale ones. Clients see everything in one portal, and a done-for-you team can handle work you don't have the staff for. You pay a monthly minimum that counts toward what you buy. It suits agencies ready to grow well past posting for clients.
+      [Vendasta](https://www.vendasta.com/) is a bigger idea than a social scheduler. Agencies use it to sell social, reviews, SEO and other services under their own brand, then set their own prices on top of wholesale ones. Clients see everything in one portal, and a done-for-you team can handle work you don't have the staff for. You pay a monthly minimum that counts toward what you buy. It makes most sense once posting is only one of the services you sell.
 
       **Pros**
 
@@ -454,7 +454,7 @@ entries:
       **Pros**
 
       - A separate workspace for each client
-      - White label reports on Agency
+      - Reports with your branding on Agency
       - No passwords change hands
       - Libraries repeat your best posts
       - Money-back guarantee after you pay
@@ -592,7 +592,7 @@ Our guide to [social media tools for agencies](/blog/best-social-media-tools-for
 ## How to Move Clients from Sendible
 
 1. **Tell clients before you touch anything.** A short note works well: what's changing, when, and that their posts will keep going out. Surprises are what make people nervous.
-2. **Save reports and content libraries.** Export the last 12 months for each client, then download the images and hashtags you reuse. You'll want them the first time somebody asks about last spring.
+2. **Save reports and content libraries.** Export the last 12 months for each client, then download the images and hashtags you reuse. You'll be glad of them the first time somebody asks about last spring.
 3. **Move the friendliest client first.** Pick someone patient with a small account. You'll find the odd missing permission, and it won't be a crisis.
 4. **Have clients reconnect their own accounts.** Use a connection link where the tool has one. It's safer than a password in an email, and it keeps ownership clear if you ever part ways.
 5. **Move two clients a week after that.** Check that the old queue is empty for each one before you go on, because a post sent twice is the most common slip.
