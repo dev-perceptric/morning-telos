@@ -728,3 +728,71 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - thryv.webp is the investor relations site with a share price, so it isn't used. The post has two Morning Telos shots and no Thryv shot.
 - The 30-day trial and August 2026 relaunch come from thryv-review, not rechecked today.
 - The fence quote email is a made-up example.
+
+## best-scheduling-software-for-cleaning-business
+- Jobber's site answered 403 this session, so its prices and features come from the shared fact file, not from its live page. Jobber is in all six posts, so this applies to each one.
+- Housecall Pro, Workiz, ServiceM8, Setmore and Square Appointments prices come from the shared fact files plus the vendor pages saved this session.
+- ZenMaid: the $19, $39 and $49 prices rise with the number of cleaners and managers. The calculator's own numbers weren't recorded.
+- MaidCentral: $450/month is a starting price for 1 location. The final price depends on completed jobs.
+- Maidily: the yearly prices (17% off) weren't recorded, so the post gives the monthly ones.
+- Left out because the site or price page couldn't be opened: BookingKoala (403), Turno (403), Service Autopilot (price page renders blank). Janitorial Manager left out because it starts at $1,000/month.
+
+## best-scheduling-software-for-pest-control
+- FieldRoutes, PestPac, Briostack and ServiceTitan have no public prices.
+- PestPac's four packages and five-user minimum come from the shared fact file (pestpac.com/pricing, batch 039). The screenshot is WorkWave's own PestPac page.
+- GorillaDesk prices are for the first route. Extra routes cost more, on a scale the post doesn't spell out.
+- "Bed bug follow-up around two weeks later" and the prep tips are general trade practice with a "check your label" note. No source is linked.
+- ServSuite (502) left out.
+
+## best-scheduling-software-for-painters
+- Estimate Rocket's 50% offer ends 12/31/2026, so it isn't in the post.
+- Kickserv: its pricing page says a 30-day trial, its industry page says 14. The post uses 30 (in handyman too).
+- Contractor Foreman's monthly-billing prices come from the shared fact file (batch 039).
+- The post's view that Knowify may feel heavy for small residential painters is our own reading of its features.
+
+## best-scheduling-software-for-contractors
+- Buildertrend, Procore, Simpro and Zuper have no public prices.
+- Projul: Core+ and Pro are shown with annual prices only. The monthly ones weren't recorded.
+- Buildern: the size of the monthly AI credits per plan isn't in the post.
+- Left out: Buildxact (403) and Houzz Pro (429 twice).
+
+## best-scheduling-software-for-handyman
+- Joist: Run is $100/month, with a $70 introductory price, and Basics, Pro and Elite had a holiday discount. The post gives only the regular prices.
+- SimplyBook.me free plan: 10 bookings a month (another writer checked this on Dec 22). Older posts may still say 50.
+- RiseLocale's prices aren't public, so the post says only that it's priced per location.
+- Yardbook (403) and mHelpDesk (price page 404) left out.
+
+## best-scheduling-software-for-pool-service
+- Pool Brain: the screenshot and price are from its site. "One of the most widely used" is our wording for entry 3, with no figure behind it. The same goes for entries 2 and 3 in the other posts.
+- ProValet: extra technicians at $59/month come from the price calculator at 2 technicians. The rate may change for bigger teams.
+- Calendly's daily booking limits and Google sync may need a paid plan. The post doesn't say which.
+- Left out: Pooltrackr (US price "TBA") and HydroScribe (its domain now shows gambling content).
+
+## win-back-email-templates
+- The table of "how long is gone" by type of business is our rule of thumb. It has no outside source, and the post presents it that way.
+
+## re-engagement-email-templates
+- Nothing open.
+
+## customer-thank-you-email-templates
+- Nothing open.
+
+## price-increase-email-templates
+- The California notice window for fee changes (7 to 30 days) comes from the California Attorney General's press release. The statute page itself blocked us, so check the current text before the post goes live.
+
+## new-service-announcement-templates
+- Nothing open.
+
+## event-invitation-email-templates
+- The show-up advice for free and paid events is general guidance with no outside source, so the post gives no percentages.
+
+## referral-request-email-templates
+- The American Bar Association's page on lawyer referrals blocked us. The post tells lawyers, insurers and healthcare readers to check with their licensing board and doesn't quote a rule.
+
+## customer-survey-email-templates
+- We couldn't confirm that Claritia forms can hide questions based on earlier answers, so the post doesn't say it.
+- Prize draw rules differ by state. The post tells readers to check and names no law.
+
+## birthday-email-templates
+- We couldn't confirm a built-in birthday trigger in Morning Telos or Claritia. The post describes giving Cyrus the month's names and approving his drafts.
+- RiseLocale's page mentions rules for special cases. The deposit for big groups is our example of one.

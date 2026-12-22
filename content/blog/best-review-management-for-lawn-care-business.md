@@ -166,7 +166,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Payment, then review request"
     best_for_short: "Owners tired of late checks"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       Getting paid and getting reviewed happen back to back in [Housecall Pro](https://www.housecallpro.com/). When a customer pays by card, the app can thank them and ask for a review in the same evening, with a follow-up later. You can answer Google and Facebook reviews from the same place. It's made for many trades, so you won't find turf-specific features like treatment programs, but owners who mostly mow and trim may not miss them.
 
@@ -187,9 +187,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Mowing and cleanup businesses that want card payments and review requests in one step."
 
   - name: "Cloutly"

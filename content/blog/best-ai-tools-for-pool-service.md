@@ -258,7 +258,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Financing for big repairs"
     best_for_short: "Equipment installs"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is strong at selling a bigger job. When a heater dies in October, you can offer the repair, a new standard unit or a heat pump side by side, and let people pay over time. AI team members are part of each plan, and the paid call agent can pick up while you're elbow-deep in a filter. As with other general apps, water chemistry isn't its thing, so many pool companies would pair it with a separate log.
 
@@ -278,9 +278,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for one user
-      - Essentials: $229/month for one user or $299/month for five
-      - Max: $349/month for one user or $649/month for eight
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for one user
+      - Essentials: $149/month billed annually or $189/month billed monthly, five users
+      - Max: $299/month billed annually or $329/month billed monthly, eight users
     best_for: "Pool companies that install heaters, pumps and automation, and want to offer payment plans."
 
   - name: "JobTread"

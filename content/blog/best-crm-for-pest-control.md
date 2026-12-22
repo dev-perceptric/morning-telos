@@ -260,7 +260,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Easy recurring treatment plans"
     best_for_short: "Home pest services with a few techs"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is a strong home service CRM for pest companies that mostly treat houses. You set up monthly, quarterly or seasonal visits once, and the calendar fills itself. Address notes hold gate codes and pet warnings, and techs can add photos of entry points or droppings to the job. When someone sits on a treatment estimate, a reminder goes out without you. The app works in English and Spanish, which makes training a mixed crew a little easier.
 
@@ -280,9 +280,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Residential pest companies that want recurring visits, reminders and payments in one friendly app."
 
   - name: "Jobber"

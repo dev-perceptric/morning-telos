@@ -258,7 +258,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "All-round app with an AI team"
     best_for_short: "One-time jobs and small crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) isn't pest software, and for some owners that's fine. If you mostly do wasp nests, bed bug jobs and wildlife work, a general app with good estimates may suit you more than a route planner. AI team members come with each plan, and one of them can take calls when you're in an attic. Homeowners can choose from up to three proposal options and pay over time, which softens the price of a full exclusion job.
 
@@ -278,9 +278,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user, $299/month for 5 users
-      - Max: $349/month for 1 user, $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Small pest and wildlife companies that sell more one-time jobs than recurring routes."
 
   - name: "SignpostAI"

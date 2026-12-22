@@ -758,7 +758,7 @@ A good check is to imagine an unhappy customer reading it. If they'd have troubl
 
 ## Where the Answers Should Go
 
-For one-question emails, your inbox is fine until the volume gets silly. For anything longer, use a form. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), from the team behind Morning Telos, has [160 feedback and survey templates](https://tryclaritia.com/templates/group/feedback?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), including NPS, exit surveys and patient feedback. You can hide questions that don't apply to someone, which keeps a long survey feeling short.
+For one-question emails, your inbox is fine until the volume gets silly. For anything longer, use a form. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), from the team behind Morning Telos, has [160 feedback and survey templates](https://tryclaritia.com/templates/group/feedback?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), including NPS, exit surveys and patient feedback. A thank-you email can go out by itself when somebody finishes one, so people know their answers arrived.
 
 ![Claritia homepage, where you can create survey forms and the emails that carry them](/img/blog/shots/claritia.webp)
 

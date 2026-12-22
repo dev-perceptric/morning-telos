@@ -107,7 +107,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Painting estimates plus card payments"
     best_for_short: "Painters who also do repairs"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is a home service app with a set of tools for painters, including estimates that price labor and materials for you. One project can hold several appointments, so prep day, paint days and the final walkthrough stay linked. Homeowners can approve the proposal on their phones, and financing helps when an exterior costs more than they'd planned. It's a sound option for painters who also hang drywall, fix trim or wash siding, since those jobs fit right in.
 
@@ -128,9 +128,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, on the Max plan
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Painters who mix paint work with drywall, trim or power washing and want payments built in."
 
   - name: "DripJobs"

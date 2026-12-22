@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/hootsuite-home.webp
     known_for: "Running many accounts at once"
     best_for_short: "Contractors with several divisions"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media platforms, and it makes the most sense once a construction company has grown past one page. Think of a firm with a residential arm, a commercial arm and a careers page, each on LinkedIn, Facebook and Instagram. Standard holds up to ten accounts, and Professional removes that cap. Listening tools let your marketer see how local talk about your projects is trending, good or bad. Message routing on Advanced sends a job applicant to HR and a homeowner to sales.
 
@@ -66,7 +66,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Advanced: $399/month per user billed annually
       - Enterprise: Custom pricing, request a demo

@@ -164,7 +164,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Job management with mailed postcards"
     best_for_short: "Neighborhood campaigns"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is job management software that lists garage doors among the trades it serves. The Campaigns add-on covers email, text and postcards, which is useful when a whole subdivision was built the same year and the original doors are wearing out together. The proposal tool lets you show three door choices side by side. It suits shops that book, quote and collect payment from a phone.
 
@@ -184,9 +184,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user, $299/month for 5 users
-      - Max: $349/month for 1 user, $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
       - Campaigns: Paid add-on
     best_for: "Shops that want to reach whole neighborhoods by email and mail."
   - name: "Jobber"

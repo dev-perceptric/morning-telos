@@ -690,7 +690,7 @@ A quick look through the month's list before anything's sent will catch nearly a
 
 A birthday email a week ahead does something the others don't. It starts people planning, and for a big group they'll often call, usually at the busiest moment of your Friday night.
 
-If you run a restaurant, a salon or a play center, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=birthday-email-templates), from the team behind Morning Telos, can pick up those calls. It's an AI phone agent that knows your hours and group rules, takes the booking and texts the guest a confirmation, in English or Spanish. You can teach it that parties over 12 need a deposit, and it'll tell callers so.
+If you run a restaurant, a salon or a play center, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=birthday-email-templates), from the team behind Morning Telos, can pick up those calls. It's an AI phone agent that learns your hours and policies, takes the booking and texts the guest a confirmation, in English or Spanish. You can give it rules for special cases as well, such as asking big groups for a deposit.
 
 ![RiseLocale homepage, an AI phone agent that takes bookings around the clock](/img/blog/shots/riselocale.webp)
 

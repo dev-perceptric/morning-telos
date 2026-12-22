@@ -533,7 +533,7 @@ Switching sounds like a big project. It can be a quiet Saturday morning if you o
 
 **Bring the open ones.** Import active bids, the last two years of clients and your referral partners. Leave the rest in the old file in case you need it.
 
-**Set one next step for each.** A CRM full of names with no dates is only a prettier spreadsheet. Give every open bid a day and an action, even if it's just "check in."
+**Set one next step for each.** Give every open bid a day and an action, even if it's just "check in." The date is what brings the name back in front of you when it counts.
 
 **Send the first five follow-ups that day.** It feels good, and you'll often get a reply by Monday. The [quote email templates](/blog/quote-email-templates/) can help with wording, or you can let Midas draft them from your inbox and approve what you like.
 

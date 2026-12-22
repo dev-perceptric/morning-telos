@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Booking straight from Google"
     best_for_short: "Handymen with steady demand"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used home service apps, and it has a version of its page just for handyman work. Homeowners can book from Google or your website at midnight, and the job lands on your calendar with their notes. A saved price book gives you a flat rate for common tasks like hanging a TV, which means less guessing in the doorway. After the job, it asks for a review. You'll get the most from it once your weeks are fairly full.
 
@@ -96,9 +96,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Full-time handymen who'd like customers to book common jobs without a back-and-forth."
 
   - name: "Workiz"
@@ -322,7 +322,7 @@ entries:
     best_for_short: "Relationship-first handymen"
     price_short: "$15/user/month"
     body: |
-      [Less Annoying CRM](https://www.lessannoyingcrm.com/) is a plain contact manager, and that simplicity is the point. Keep a page for each customer with the paint brand in the hall, the age of the water heater and their preference for morning visits. Set a reminder for next spring, and an email arrives when it's time. Everything costs the same, with real people on the support line. It won't send a bill, so you'd pair it with an invoicing app you already know.
+      [Less Annoying CRM](https://www.lessannoyingcrm.com/) is a plain contact manager with very little to learn. Keep a page for each customer with the paint brand in the hall, the age of the water heater and their preference for morning visits. Set a reminder for next spring, and an email arrives when it's time. Everything costs the same, with real people on the support line. It won't send a bill, so you'd pair it with an invoicing app you already know.
 
       **Pros**
 
@@ -429,7 +429,7 @@ Start by asking for the whole list. When someone writes about a dripping tap, re
 
 Next, share your minimum charge early. Something like "my visits start at two hours, so let's make the most of it" feels fair, and it saves an awkward talk at the door. Midas can work a line like that into the reply once you've told him how you price.
 
-Then plan by neighborhood. If two customers live near each other, offer both the same day. Finally, when you're on site and spot something, add a note with a photo. It isn't pushy to mention a loose handrail. It's the kind of care that brings people back, and it gives you a good reason to write next month.
+Then plan by neighborhood. If two customers live near each other, offer both the same day. Finally, when you're on site and spot something, add a note with a photo. Mentioning a loose handrail is a kindness, and it gives you a good reason to write next month.
 
 ## Four Groups Worth Keeping in Touch With
 

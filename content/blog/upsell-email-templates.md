@@ -564,7 +564,7 @@ faqs:
 
 Suggesting something extra to a customer can feel a bit uncomfortable. You've earned their trust, and you don't want to spend it on a sales pitch. But think of the last time a mechanic told you your brakes would need doing by winter. If the advice was honest, you were probably glad to hear it.
 
-That's the spirit of the 37 upsell email templates below. They're grouped by moment, such as before a visit, after a purchase or when someone is outgrowing their plan. A set by industry covers salons, gyms, caterers and a few others. The last group helps with the replies, including one that offers a customer a *smaller* plan, which may be the most useful email on the page.
+That's the spirit of the 38 upsell email templates below. They're grouped by moment, such as before a visit, after a purchase or when someone is outgrowing their plan. A set by industry covers salons, gyms, caterers and a few others. The last group helps with the replies, including one that offers a customer a *smaller* plan, which may be the most useful email on the page.
 
 ## How to Tell When Someone Is Ready for More
 
@@ -588,7 +588,7 @@ A spreadsheet with a "might want" column is enough to track this. Add a note whe
 - **It says who shouldn't buy.** A line like "If you're selling soon, I'd stick with what you have" can feel like giving away a sale. In return, the customer has a reason to believe the rest.
 - **Yes takes one reply.** Existing customers already know you, so there's no need for a form or a call unless the change is large.
 
-## 37 Upsell Email Templates
+## 38 Upsell Email Templates
 
 Trade the brackets for your own details. It's fine to delete a line that doesn't apply, and you should always use your real prices and true reasons.
 

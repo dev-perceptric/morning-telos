@@ -138,7 +138,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "AI team members in a job app"
     best_for_short: "Cleaning teams with an office lead"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) puts AI team members inside the same app that books and bills your cleanings. The CSR AI add-on takes calls and chats at any hour, so a new mom looking for help at 11 p.m. still gets an answer. On Essentials you can send three versions of a proposal, such as standard, deep and deep plus windows, and let the client choose. Review requests go out after the visit.
 
@@ -158,9 +158,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5
-      - Max: $349/month for 1 user or $649/month for 8
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Cleaning teams with someone in the office who want calls, proposals and payments in a single system."
 
   - name: "ZenMaid"

@@ -255,7 +255,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Job software with campaigns"
     best_for_short: "Email plus postcards"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is a home service platform whose Campaigns add-on sends emails, texts and even postcards from one screen. Postcards are worth a thought in this trade, because you can often see which backyards in a neighborhood have a pool. AI helps write the message and suggests campaigns to try. It suits companies that also do other home services and want booking, payment and marketing under one roof.
 
@@ -275,9 +275,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5
-      - Max: $349/month for 1 user or $649/month for 8
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
       - Campaigns add-on: Priced separately
     best_for: "Home service companies with a pool division that want email and direct mail together."
   - name: "Moosend"

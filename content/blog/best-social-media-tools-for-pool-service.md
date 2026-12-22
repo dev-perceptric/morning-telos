@@ -127,9 +127,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Owners who like a system and want tips to outnumber sales posts."
 
   - name: "Later"
@@ -198,7 +198,7 @@ entries:
     shot: /img/blog/shots/hootsuite-home.webp
     known_for: "Trend forecasts and big calendars"
     best_for_short: "Multi-branch pool companies"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a large platform for pool companies that have several branches, a retail store or a building arm next to service. All of those pages share one calendar. The Professional plan forecasts trends for up to 90 days ahead, and that gives a marketing manager time to order test strips and plan the matching posts. Wisdom AI drafts text and images. It's a lot of tool for a two-truck route, so a smaller plan elsewhere is kinder to your budget.
 
@@ -218,7 +218,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Advanced: $399/month per user billed annually, with content approvals
       - Enterprise: Custom pricing, request a demo

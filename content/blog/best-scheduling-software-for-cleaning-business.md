@@ -108,7 +108,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Online booking plus live support"
     best_for_short: "Cleaners who want phone help"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is a job management app built for home service companies, with cleaning high on its list of trades. Clients can book from your site or from Google, and they get a text when the cleaner is on the way. Repeat visits can be set once and left to run. The field app works in English and Spanish, which helps many cleaning crews feel at home on day one. It's a good match for owners who want a real person on the phone when something breaks.
 
@@ -129,9 +129,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, on the Max plan
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "House cleaners who want online booking, card payments and a support line they can call."
 
   - name: "Maidily"

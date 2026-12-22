@@ -108,7 +108,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Online booking and past-client campaigns"
     best_for_short: "Cleaners with leads from many places"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is a home service app with a cleaning CRM inside it. Leads from Google, Angi and Thumbtack land in one job inbox, and each client profile keeps entry instructions, cleaning preferences and past visits together. Customers can book from Google through Reserve with Google, day or night. You can also show basic, deep and premium clean prices side by side, which helps people choose a bigger package. It works well for companies that pay for leads and want to see each one through.
 
@@ -128,9 +128,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Growing home cleaning companies that buy leads online and want to track each one to a booked clean."
 
   - name: "MaidCentral"

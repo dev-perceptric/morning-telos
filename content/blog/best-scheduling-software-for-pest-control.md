@@ -56,7 +56,7 @@ entries:
       - Field app for notes and treatments
       - Sentricon connection for termite stations
       - Automated reminders to customers
-      - Free demo with your own questions
+      - Free demo before you commit
 
       **Cons**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Urgent calls after hours"
     price_short: "14-day free trial"
     body: |
-      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-pest-control), from the team behind Morning Telos, handles the part of scheduling that starts with a ringing phone. Its AI agent picks up on the first ring at any hour, asks what the caller has seen, and books a visit while they're still standing on the kitchen chair. A text confirms the time. Your team gets a recap, and a caller who needs a person can be passed along. It works well next to a route tool, because it fills the slots that the route tool arranges.
+      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-pest-control), from the team behind Morning Telos, handles the part of scheduling that starts with a ringing phone. Its AI agent picks up on the first ring at any hour, answers questions about your services, and books a visit while the caller is still standing on the kitchen chair. A text confirms the time. Your team gets a recap, and a caller who needs a person can be passed along. It works well next to a route tool, because it fills the slots that the route tool arranges.
 
       **Pros**
 
@@ -116,7 +116,7 @@ entries:
       - Termite inspection forms and mobile sketches
       - Material tracking on every visit
       - AI chat about your own numbers
-      - Demo with a pest control specialist
+      - Personal demo before you buy
 
       **Cons**
 
@@ -200,13 +200,13 @@ entries:
     best_for_short: "Door-to-door sales teams"
     price_short: "$109/month"
     body: |
-      [Pocomos](https://www.pocomos.com/) is a pest control platform built for growing companies that sell in the field. Its routes are drawn from real drive time, and each customer can have a preferred tech, which people love when a stranger is about to walk through their bedroom. Summer sales reps get lead maps and e-contracts for the doorstep. The bill follows your number of active customers, with no fee per user. There's no annual contract either, so a smaller company can try it for a season and see how it goes.
+      [Pocomos](https://www.pocomos.com/) is a pest control platform built for growing companies that sell in the field. Its routes are drawn from real drive time, and each customer can have a preferred tech, which people love when a stranger is about to walk through their bedroom. Summer sales reps get door-to-door tools and e-contracts for the doorstep. The bill follows your number of active customers, with no fee per user. There's no annual contract either, so a smaller company can try it for a season and see how it goes.
 
       **Pros**
 
       - Routes based on real drive time
       - Preferred tech for each customer
-      - Lead maps and e-contracts for sales reps
+      - Door-to-door tools and e-contracts for reps
       - No charge per user
       - Month-to-month billing
 
@@ -290,7 +290,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Easy app for repeat treatments"
     best_for_short: "Pest teams new to software"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is a field service app designed to be easy for people who'd rather be out in the truck. Monthly, quarterly and seasonal treatments repeat on their own, and gate codes and pet notes stay with the address. Techs can fill in an inspection checklist, add photos of entry points and text "on my way" from the same phone. Service plans let customers view and renew online. It isn't pest-only software, which helps if you also do wildlife exclusion or insulation.
 
@@ -311,9 +311,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, on the Max plan
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Small pest companies that also sell exclusion, insulation or other home services."
 
   - name: "Jobber"
@@ -327,7 +327,7 @@ entries:
 
       **Pros**
 
-      - Quotes become jobs with one tap
+      - Approved quotes turn into jobs
       - Follow-ups on quotes from Connect up
       - Reminders before each visit on Connect
       - AI help drafting quotes

@@ -186,9 +186,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$348/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
-      - Accelerate: $588/year billed annually or $49/month billed monthly
-      - Pro: $1,188/year billed annually or $99/month billed monthly
+      - Bootstrap: [$290/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
+      - Accelerate: $490/year billed annually or $49/month billed monthly
+      - Pro: $990/year billed annually or $99/month billed monthly
     best_for: "Owners with a pile of good cleaning tips who want them to keep working."
 
   - name: "Later"

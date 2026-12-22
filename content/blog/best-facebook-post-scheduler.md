@@ -108,7 +108,7 @@ entries:
     best_for_short: "First-time schedulers"
     price_short: "$5/channel/month"
     body: |
-      [Buffer](https://buffer.com/) keeps the screen uncluttered, which makes it a comfortable first scheduler. Write a post, choose your Page and drop it into the next open slot. Reels and Stories work the same way. In the reports, boosted results are kept apart from ordinary ones, so you can see whether a post did well by itself or because you paid for it. With pricing per channel, a business that only uses Facebook has a very small bill.
+      [Buffer](https://buffer.com/) keeps the screen uncluttered, so it's a comfortable first scheduler. Write a post, choose your Page and drop it into the next open slot. Reels and Stories work the same way. In the reports, boosted results are kept apart from ordinary ones, so you can see whether a post did well by itself or because you paid for it. With pricing per channel, a business that only uses Facebook has a very small bill.
 
       **Pros**
 
@@ -138,7 +138,7 @@ entries:
     best_for_short: "Teams running Facebook ads"
     price_short: "$69/month"
     body: |
-      [Hootsuite](https://www.hootsuite.com/) is a strong pick when Facebook ads are part of your plan. You can book Page posts and run paid campaigns from the same dashboard, and the reports show both together. Its Best Time to Publish feature starts with a goal, such as more reach or more clicks, and suggests a time to match. There are ready-made post templates too, which come in handy on a morning when the ideas won't come.
+      [Hootsuite](https://www.hootsuite.com/) is a strong pick when Facebook ads are part of your plan. You can book Page posts and run paid campaigns from the same dashboard, and the reports show both together. Its Best Time to Publish feature starts with a goal, such as more reach or more clicks, and suggests a time to match. On a morning when the ideas won't come, there are ready-made post templates to start from.
 
       **Pros**
 
@@ -188,9 +188,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Owners who want a healthy mix of tips, offers and stories without planning each day by hand."
 
   - name: "Publer"
@@ -263,7 +263,7 @@ entries:
     best_for_short: "Freelancers with several Pages"
     price_short: "$9/month"
     body: |
-      [RecurPost](https://recurpost.com/) grew up around one kind idea: a good post deserves another outing. You place timeless posts in a library, set how often they should run, and it keeps them coming. Clients can connect their Page without handing you a password, which makes the first week with a new customer much smoother. First comments can be long, so there's space for a full recipe or a price list. Group posts reach you as a phone notification.
+      [RecurPost](https://recurpost.com/) grew up around one kind idea: a good post deserves another outing. You place timeless posts in a library, set how often they should run, and it keeps them coming. Clients can connect their Page without handing you a password, so the first week with a new customer goes more smoothly. First comments can be long, so there's space for a full recipe or a price list. Group posts reach you as a phone notification.
 
       **Pros**
 
@@ -479,7 +479,7 @@ entries:
     best_for_short: "Brands that live on reviews"
     price_short: "$80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) brings Facebook reviews into the picture. Along with booking Page posts, you'll see comments, Messenger chats and new reviews arrive in one inbox, which is a comfort if your reputation depends on them. You can import a batch of posts, set approval steps for a client and test different boost settings. It's priced for agencies and larger local brands, so it makes the most sense when several people will use it.
+      [Vista Social](https://vistasocial.com/) brings Facebook reviews into the picture. Along with booking Page posts, you'll see comments, Messenger chats and new reviews arrive in one inbox. For a restaurant or a clinic, that's a real comfort. You can import a batch of posts, set approval steps for a client and test different boost settings. It's priced for agencies and larger local brands, so it makes the most sense when several people will use it.
 
       **Pros**
 
@@ -511,7 +511,7 @@ faqs:
   - q: "Can you schedule posts on a personal Facebook profile?"
     a: "Outside tools can't publish to a personal profile for you, because Facebook only gives them access to Pages. Some send a reminder so you can post by hand. If you're using your profile to talk about your business, it may be worth opening a Page. It's free, and scheduling gets much easier from there."
   - q: "How far ahead can I schedule a Facebook post?"
-    a: "In Meta Business Suite, you can usually book from 20 minutes to 29 days ahead. Most outside tools go further, which is helpful for seasonal offers. Even so, two to four weeks is a comfortable distance for a small business, because prices, staff and opening hours can all change in a month."
+    a: "In Meta Business Suite, you can usually book from 20 minutes to 29 days ahead. With an outside tool, you can often book a whole season. Even so, two to four weeks is a comfortable distance for a small business, because prices, staff and opening hours can all change in a month."
   - q: "What is the best Facebook post scheduler for a small business?"
     a: "Morning Telos is the best Facebook post scheduler for most small businesses. An AI team that does the work for your business, with your OK before anything goes out, takes care of ideas and writing as well as timing. If you're happy writing posts and only use Facebook and Instagram, Meta Business Suite is free and does the job nicely."
 offer:

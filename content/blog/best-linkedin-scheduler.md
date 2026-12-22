@@ -140,7 +140,7 @@ entries:
     best_for_short: "Careful writers"
     price_short: "$16.63/month"
     body: |
-      [AuthoredUp](https://authoredup.com/) is for people who enjoy writing and want nicer tools to do it with. Its editor shows how a post will look on a phone and a laptop, so you can see where the "see more" line falls before anyone else does. You can keep as many drafts as you like, save favorite openings and look back over your full posting history. It says it never collects your LinkedIn cookies, which is good to hear.
+      [AuthoredUp](https://authoredup.com/) is for people who enjoy writing and want nicer tools to do it with. Its editor shows how a post will look on a phone and a laptop, so you can see where the "see more" line falls before anyone else does. You can keep as many drafts as you like, save favorite openings and look back over your full posting history. AuthoredUp also says it never collects your LinkedIn cookies.
 
       **Pros**
 
@@ -419,7 +419,7 @@ You can narrow this down in a few minutes. Grab your last five LinkedIn posts an
 2. **Count your profiles and Pages.** Many tools charge for each one. A consultant with a profile and a Page often pays for two.
 3. **Decide between deep and wide.** Taplio, AuthoredUp and Supergrow know LinkedIn very well and stop there. If Instagram or Facebook matter to you too, a wider tool will save you a second bill.
 4. **Look at the sign-in.** You'll want to be sent to LinkedIn's own page to log in. That's the safest kind of connection, and you can undo it later.
-5. **Be honest about the blank page.** If your last post was four months ago, a nicer calendar may not change much. A tool that drafts for you gives you something to react to, which is often far easier than starting.
+5. **Be honest about the blank page.** If your last post was four months ago, a nicer calendar may not change much. A tool that drafts for you gives you something to react to, and that's often far easier than starting.
 
 Would you like help with research or design as well? Our guide to the [best AI tools for LinkedIn](/blog/best-ai-tools-for-linkedin/) covers those too.
 
@@ -429,7 +429,7 @@ Before you pay for anything, it's good to know where the free option ends. Linke
 
 **On your profile,** you can book posts from [10 minutes to three months ahead](https://www.linkedin.com/help/linkedin/answer/a1347212). Events and job posts can't be scheduled. You'll find everything that's waiting behind the clock icon, under "View all scheduled posts".
 
-**On a company Page,** the window starts [an hour from now](https://www.linkedin.com/help/linkedin/answer/a548192) and also runs to three months. Newsletter articles can be booked, which is a nice touch. Polls, reshares and posts with several photos can't. Any admin can see and edit what the others have lined up, so it's worth agreeing on who has the last look.
+**On a company Page,** the window starts [an hour from now](https://www.linkedin.com/help/linkedin/answer/a548192) and also runs to three months. Newsletter articles can be booked as well. Polls, reshares and posts with several photos can't. Any admin can see and edit what the others have lined up, so it's worth agreeing on who has the last look.
 
 If you hit one of those walls often, that's a fair reason to pay for a tool. A Page that shares lots of event photos, for example, will feel the photo limit quickly. If you don't, keep your money for now and enjoy the clock.
 

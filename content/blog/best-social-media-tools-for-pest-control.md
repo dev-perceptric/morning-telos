@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/hootsuite-home.webp
     known_for: "Hearing what locals complain about"
     best_for_short: "Bigger firms with a marketer"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media platforms, and its listening tools are the reason a larger pest control firm might choose it. You can follow what people say about your company and your competitors, along with the mood behind it. Saved replies help an office answer "How soon can you come?" in the shared inbox without typing it forty times. Trend forecasts on Professional look up to 90 days out, which gives a marketer time to get mosquito posts ready.
 
@@ -66,7 +66,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Advanced: $399/month per user billed annually, with content approvals
       - Enterprise: Custom pricing, request a demo

@@ -373,7 +373,7 @@ entries:
     best_for: "Owners who'd like to show off their cleanups in short videos without hiring an editor."
 faqs:
   - q: "How do I get my first 20 lawn care customers?"
-    a: "Pick one neighborhood and stay there. Put out a Google listing, tell everyone you know, and mail or hang cards on a few streets near your first yard. A marketplace like GreenPal can fill the gaps. Then ask every customer if a neighbor needs help. Twenty yards close together will earn you more than thirty spread across the county."
+    a: "Pick one neighborhood and stay there. Put out a Google listing, tell everyone you know, and mail or hang cards on a few streets near your first yard. A marketplace like GreenPal can fill the gaps. Then ask every customer if a neighbor needs help. Twenty yards close together can earn you more than thirty spread across the county."
   - q: "When should a lawn care business start advertising?"
     a: "Late winter works well in most of the country, because people pick a mowing service before the grass takes off. Reach past customers first with a renewal offer, then send mail and ads a few weeks later. In warm states the season starts sooner, so watch your own first-mow date and work back about six weeks."
   - q: "Do postcards still work for lawn care?"
@@ -470,7 +470,7 @@ Start by marking your current customers on a map and looking for clusters. Pick 
 3. Mail the rest of the street with a photo from a yard they walk past.
 4. Quote those homes first and quote them quickly. You can afford to charge a little less where the trailer is already parked.
 
-Calls often come while you're wearing ear protection. If you miss a lot of them, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawn-care-business) can answer the phone and book the estimate, and it's made by the same team too. You can also see how the AI employees help outdoor trades on the [home services page](/solutions/home-services/), or read our list of [CRMs for landscapers](/blog/best-crm-for-landscapers/) if your customer list still lives in a notebook.
+Calls often come while you're wearing ear protection. If you miss a lot of them, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawn-care-business) can answer the phone and book the estimate, and it's made by the same team too. You can also see how the AI employees help outdoor trades on the [home services page](/solutions/home-services/), or borrow a line or two from our [review response templates for landscapers](/blog/review-response-templates-for-landscapers/) when a customer leaves feedback.
 
 [[OFFER]]
 

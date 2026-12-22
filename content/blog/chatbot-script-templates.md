@@ -368,7 +368,7 @@ faqs:
   - q: "How long should each chatbot message be?"
     a: "Two short sentences is a good rule, since many people read chat on a phone. If an answer needs more room, split it into two messages or link to a page. Long blocks of text usually get skipped."
   - q: "Do I have to tell people they're talking to a bot?"
-    a: "It's the kind thing to do, and some places have rules about it. California, for example, bars using a bot to mislead people about what they're talking to in order to sell something. A short line in the greeting covers it, and it also makes visitors more patient with odd answers."
+    a: "It's the kind thing to do, and some places have rules about it. California, for example, [bars using a bot to mislead people](https://california.public.law/codes/business_and_professions_code_section_17941) about what they're talking to in order to sell something. A short line in the greeting covers it, and it also makes visitors more patient with odd answers."
   - q: "Can Morning Telos run my website chatbot?"
     a: "No, it doesn't have a chat window. Morning Telos is an AI team that works in your email, calendar, CRM and help desk, with your OK before anything goes out. Many owners pair a chat tool with it, so the bot takes the first question and Irene drafts the email reply that follows."
 ---

@@ -140,7 +140,7 @@ entries:
     best_for_short: "First-time outreach teams"
     price_short: "$59/user/month"
     body: |
-      [Dripify](https://dripify.com/) lays a campaign out like a flowchart, which makes it easier to picture what each person will receive. You add LinkedIn and email steps, put a pause between them and decide what happens if someone doesn't answer. It can look up a work email and check that it's real before you send. Managers get a tidy view of how each teammate is doing. If you're building your first outreach plan, it's a clear place to learn.
+      [Dripify](https://dripify.com/) lays a campaign out like a flowchart, so you can picture what each person will receive. You add LinkedIn and email steps, put a pause between them and decide what happens if someone doesn't answer. It can look up a work email and check that it's real before you send. Managers get a tidy view of how each teammate is doing. If you're building your first outreach plan, it's a clear place to learn.
 
       **Pros**
 
@@ -171,7 +171,7 @@ entries:
     best_for_short: "Solo sellers"
     price_short: "$19/user/month"
     body: |
-      [Waalaxy](https://www.waalaxy.com/) began as a friendly starter tool and now has an AI that does the homework. Give it your website, and it works out who might need you. Then it reads each person's profile and writes one opening line for them alone. Plans are measured by how many invitations you send in a month, which makes the bill easy to understand. Ready-made sequences help if you'd like to begin without designing your own.
+      [Waalaxy](https://www.waalaxy.com/) began as a friendly starter tool and now has an AI that does the homework. Give it your website, and it works out who might need you. Then it reads each person's profile and writes one opening line for them alone. Plans are measured by how many invitations you send in a month, so the bill is easy to understand. Ready-made sequences help if you'd like to begin without designing your own.
 
       **Pros**
 
@@ -324,7 +324,7 @@ entries:
     best_for_short: "People new to AI outreach"
     price_short: "$39/seat/month"
     body: |
-      [Meet Alfred](https://meetalfred.com/) has good manners. When you ask your AI assistant to build a campaign through it, the messages are drafted and saved on pause, and nothing launches until you say so. Lead Finder turns an everyday sentence into search filters. You can choose a plan that covers LinkedIn alone, or one that adds email. Agencies can put their own name on it, which looks nice when clients log in to see results.
+      [Meet Alfred](https://meetalfred.com/) has good manners. When you ask your AI assistant to build a campaign through it, the messages are drafted and saved on pause, and nothing launches until you say so. Lead Finder turns an everyday sentence into search filters. You can choose a plan that covers LinkedIn alone, or one that adds email. Agencies can put their own name on it for when clients log in to see results.
 
       **Pros**
 
@@ -384,7 +384,7 @@ entries:
     best_for_short: "The tightest budgets"
     price_short: "$6.99/month"
     body: |
-      [Octopus CRM](https://octopuscrm.io/) covers the basics for about the price of a sandwich. It sends connection requests with a personal note, thanks people who accept and can endorse a few of their skills. You can chain those steps into a small funnel and pass new contacts to HubSpot or through Zapier. It'll warn you when your activity climbs too high, which is a caring touch. There's no email outreach here, so it's best for keeping things small.
+      [Octopus CRM](https://octopuscrm.io/) covers the basics for about the price of a sandwich. It sends connection requests with a personal note, thanks people who accept and can endorse a few of their skills. You can chain those steps into a small funnel and pass new contacts to HubSpot or through Zapier. It'll also warn you when your activity climbs too high. There's no email outreach here, so it's best for keeping things small.
 
       **Pros**
 
@@ -597,7 +597,7 @@ None of this makes the red tools bad products. Several are well made, and plenty
 You can get most of the benefit of automation by splitting the work. Let software do the preparing and remembering, and do the talking yourself. Here's how a small IT support company might share it out:
 
 1. **Monday, let the posts run.** Two posts are already scheduled for the week. One answers a question a client asked, and the other shares a small win.
-2. **Tuesday to Thursday, spend ten minutes on people.** Look at who reacted or visited your profile, and invite two or three you'd truly like to know. That's about eight a week, which is a number you can keep up with.
+2. **Tuesday to Thursday, spend ten minutes on people.** Look at who reacted or visited your profile, and invite two or three you'd truly like to know. That's about eight a week, and it's a number you can keep up with.
 3. **Write the note yourself.** "Hi Dana, I saw you've opened a second office. We helped a dental practice through that last spring, and I'm happy to share our checklist" will do better than any template, because it could only be for Dana.
 4. **When someone's interested, move to email.** Ask if you may send the checklist over. Now the follow-up can be automated without touching LinkedIn.
 5. **Friday, clear the loose ends.** Look at who hasn't answered your email and approve a short, kind nudge.

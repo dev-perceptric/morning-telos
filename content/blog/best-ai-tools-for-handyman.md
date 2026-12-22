@@ -168,7 +168,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Growing into a handyman company"
     best_for_short: "Two to five handymen"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is for the stage when you've stopped being "a handyman" and become a company with a few people in matching shirts. AI team members come with every plan, and a paid one can answer calls and chats when nobody's at a desk. You can assign jobs, collect payment at the door and ask for a review afterward. Working alone, you'd be paying for room you don't need yet, so it's fine to come back to this one later.
 
@@ -188,9 +188,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), one user
-      - Essentials: $229/month for one user, $299/month for five
-      - Max: $349/month for one user, $649/month for eight
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, one user
+      - Essentials: $149/month billed annually or $189/month billed monthly, five users
+      - Max: $299/month billed annually or $329/month billed monthly, eight users
     best_for: "Handyman companies with a small team and a steady flow of jobs."
 
   - name: "Workiz"

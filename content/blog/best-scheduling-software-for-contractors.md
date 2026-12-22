@@ -539,7 +539,7 @@ You'll see construction platforms first, then field and crew tools, and a couple
 It's tempting to buy the biggest tool and grow into it. In most cases you'll be happier with the one that fits this year's jobs, because people will use it.
 
 1. **Measure your typical job.** If it lasts less than a week, a service app like Jobber will do. If it runs for one to six months with several trades, look at JobTread, Projul or Buildertrend. For commercial work with architects and formal paperwork, Procore is the usual conversation.
-2. **Decide who needs to see it.** Subs, clients and field workers log in free on JobTread and Buildern, and Buildertrend has no user limit. Fieldwire and Raken charge per person, which can still be a good deal for a small site team.
+2. **Decide who needs to see it.** Subs and clients log in free on JobTread and Buildern, and Buildertrend has no user limit. Fieldwire and Raken charge per person, which can still be a good deal for a small site team.
 3. **Pull up an old project.** Try entering a job you finished last year, with its real delays. You'll learn more from an hour of that than from three demos, since you already know how the story ends.
 4. **Ask how long setup takes.** Some systems need templates, cost codes and a few training sessions before they help. That's normal, so it's best to start between projects if you can.
 5. **Check the front of the pipeline.** A perfect timeline won't tell you where August's work is coming from. If bids go out and nobody follows up, pairing your job tool with Morning Telos can fill that gap.
