@@ -492,7 +492,7 @@ offer:
 
 If you run a business alone, your evenings probably look familiar. The work is done by five, then come the quotes, the invoices and the website you promised to update in March. Jimdo helps with a good part of that. Maybe you've reached its page limit, need a second language or would like more say in the design.
 
-There are plenty of good places to go. Some of these tools are calmer than Jimdo and some are much bigger, and two of them come from Europe as well. We wrote this for freelancers, trades, small shops and anyone who is their own office.
+There are plenty of good places to go. Some of these tools are calmer than Jimdo and some are much bigger, and several come from Europe as well. We wrote this for freelancers, trades, small shops and anyone who is their own office.
 
 Pour a coffee and skim the table first, then read about the two or three that sound like you. ☕
 
@@ -537,7 +537,7 @@ This catches a lot of people out, so it helps to check before you plan a move. J
 - **Website Builder:** The newer one, with the guided AI setup. The editor address contains "builder" and free sites end in jimdosite.com. It has no custom code, so there's less to untangle.
 - **Creator:** The older one, where the editor address contains "cms" and free sites end in jimdofree.com. It may hold custom HTML, a blog and form entries you'll want to save.
 
-If your site is a Creator site, set aside more time for the move. Look through it for widgets someone added years ago, like a map or a review badge, because those won't travel with the text. Form entries deserve a look as well. Jimdo deletes archived ones after six months, so download them now if they matter to you.
+If your site is a Creator site, set aside more time for the move. Look through it for widgets someone added years ago, like a map or a review badge, because those won't travel with the text. Form entries deserve a look as well. The same guide says Jimdo deletes archived ones after six months, so it's wise to download them now if they matter to you.
 
 ## Do Privacy Rules Follow You to a New Builder?
 
@@ -554,7 +554,7 @@ Ask a new provider three questions before you pay. Where is the data stored? Is 
 - **No cut of your sales:** The shop plans don't take commission.
 - **Gentle setup:** You can go from nothing to a clean site in one sitting.
 
-If those cover your week, keep Jimdo. You can add help for emails and follow-ups without touching your site.
+If those cover your week, there's no reason to leave. You can add help for emails and follow-ups without touching your site.
 
 ## How to Choose a Jimdo Alternative
 
@@ -569,9 +569,9 @@ For the office side, our list of [automation software for small businesses](/blo
 
 ## How to Move from Jimdo
 
-Most solo sites have fewer than 15 pages, so two evenings is a fair guess.
+If your site has a dozen pages, two evenings is a fair guess. It can feel slow at first, and it goes faster once the text is gathered.
 
-1. **Collect everything in one folder.** Copy the text of each page into a document and save your photos at full size. It's dull work, and it doubles as a chance to drop what's out of date.
+1. **Collect everything in one folder.** Copy the text of each page into a document and save your photos at full size, so you have it all in one place when you rebuild. It's dull work, and it doubles as a chance to drop what's out of date.
 2. **Download what lives in the back.** Contacts, invoices, bookings and orders matter more than the pages, and your tax records depend on some of them.
 3. **Let AI do the first pass.** Webnode's AI Migration can bring content over from your current site. Check prices and phone numbers afterward, since that's where a small mistake hurts.
 4. **Rebuild the booking form early.** Then book yourself in as a pretend customer. You'll see right away if the confirmation is missing.

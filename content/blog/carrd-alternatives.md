@@ -406,7 +406,7 @@ You might even finish this page and decide to stay put, and that's a good result
 
 ## What Is a Carrd Alternative?
 
-**A Carrd alternative is a simple site builder that helps you publish a landing page, bio page or small website quickly, with something Carrd doesn't include, such as extra pages, a store or built-in email sign-ups.** You pick a layout, change the words and pictures, and connect a web address if you have one.
+**A Carrd alternative is a simple site builder that helps you publish a landing page, bio page or small website quickly, with something Carrd doesn't include, such as extra pages, a store or a built-in email list.** You pick a layout, change the words and pictures, and connect a web address if you have one.
 
 Most tools include:
 
@@ -415,7 +415,7 @@ Most tools include:
 - ✅ Buttons, links and embeds
 - ✅ Basic visitor stats
 
-A landing page, by the way, is a page with one goal, such as getting an email address or a booking. That's the job most Carrd sites do. The tools below stretch it in different directions, and Morning Telos covers the part after the click.
+A landing page, by the way, is a page with one goal, such as getting an email address or a booking. That's the job many Carrd sites do. The tools below stretch it in different directions, and Morning Telos covers the part after the click.
 
 ## Why Do You Need a Carrd Alternative?
 
@@ -424,7 +424,7 @@ For a personal profile or a "coming soon" page, Carrd is still hard to beat on p
 - **Pages of their own:** Google tends to rank a page for one topic. A dog groomer with separate pages for baths, nail trims and puppies has more chances to be found than one with a single long page.
 - **Selling without a patchwork:** Carrd can embed a Stripe or PayPal button, while tools like Strikingly keep products, coupons and orders together.
 - **Editing with others:** Once a partner or helper joins in, invites and unlimited teammates save you from sharing a password.
-- **A reply for each sign-up:** People are most curious in the first hour. An AI team can have a warm welcome drafted before you've seen the notification.
+- **A reply for each sign-up:** People are usually most curious right after they sign up. An AI team can have a warm welcome drafted before you've seen the notification.
 
 ## 12 Best Carrd Alternatives in 2027!
 
@@ -457,14 +457,14 @@ So a move costs somewhere between $65 and $330 more each year. One new client or
 
 ## Four Signs You've Outgrown One Page
 
-You don't need to guess. These tend to show up a few months before people switch.
+It's hard to tell from the inside when a page has become too small. These four are the ones to watch for.
 
 1. **Visitors ask questions the page already answers.** The page has grown so long that nobody scrolls to the end, and splitting it up would help them.
 2. **You keep duplicating the site.** Three Carrd pages for three services can work, but each one starts from zero with Google, and you'll update prices in three places.
 3. **You've typed "see my other site" in an email.** Your blog, shop and booking page live apart, so people get lost on the way.
 4. **The sign-ups are piling up unread.** This one is about time. You need help with the follow-up, and a bigger site would only add to the pile.
 
-If only the fourth sounds familiar, leave your page alone and fix the follow-up.
+If only the fourth sounds familiar, you can leave your page as it is and put your energy into the follow-up.
 
 ## Where Carrd Shines
 
@@ -480,7 +480,7 @@ For a wedding page, a resume or an idea you're testing this month, we'd still su
 
 1. **Write the page's one job at the top of a note.** "Get bookings" and "show my art" lead to different tools, and the note stops you from buying features you won't touch.
 2. **Count the pages you'd publish this month.** Go by what's written already, because plans for a future blog have a way of staying plans.
-3. **Decide where the money changes hands.** If people pay on the page, look at sales fees first. If they pay by invoice later, a store adds cost for nothing.
+3. **Decide where the money changes hands.** If people pay on the page, sales fees matter most. If they pay by invoice later, you can skip the store and keep the savings.
 4. **Check who will edit it.** A phone-only owner will be happier with Milkshake than with a beautiful editor that needs a laptop.
 5. **Rebuild your current page as a test.** You know the content by heart, so any trouble you hit comes from the tool.
 6. **Plan the hello before the launch.** Work out what a new subscriber gets in the first ten minutes. If the answer is "nothing yet," ask [Archon, the AI automation builder](/ai-employees/ai-automation-builder/), to link your form to your email list, and let Cyrus draft the welcome.
@@ -491,9 +491,9 @@ If your page is mostly a profile link, our roundup of [link in bio tools](/blog/
 
 One-page sites are the easiest kind to move, so this can fit into a single evening.
 
-1. **Keep a copy.** On Pro Plus you can [download the site's files](https://carrd.co/docs/sites). On other plans, take full-page screenshots and paste the text into a document.
+1. **Keep a copy.** On Pro Plus you can [download the site's files](https://carrd.co/docs/sites). On other plans, take full-page screenshots and paste the text into a document. That way you can look back if something seems to be missing.
 2. **Find out where your sign-ups live.** If your form feeds Mailchimp or Kit, your list is already safe there. If entries only came by email, gather them into a spreadsheet now, before old messages get buried.
-3. **Build the new page, then add the extras.** Get the main page right first. Second and third pages are more fun to write once the front door looks good.
+3. **Build the new page, then add the extras.** It helps to get the main page right first, since the second and third pages are more fun to write once the front door looks good.
 4. **Connect the same form to the same list.** That way people who join after the switch land next to everyone else. Send yourself a test entry to be sure.
 5. **Point your domain at the new tool.** Carrd uses domains you bought elsewhere, so you'll log in where you purchased the name and change its settings there. It can take a few hours to update everywhere.
 6. **Swap the link in every profile.** Instagram, TikTok, your email signature and that old flyer with the QR code all count. If the domain stays the same, most of these keep working on their own.

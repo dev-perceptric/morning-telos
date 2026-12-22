@@ -376,7 +376,7 @@ entries:
     best_for: "One-person businesses that would like the booking and the bill in the same tool."
 faqs:
   - q: "What is the best Strikingly alternative?"
-    a: "For the page itself, choose Squarespace if you plan to grow, Carrd if you want a tiny bill, or Framer if design matters most. We put Morning Telos first because most one-page sites lose people after the sign-up. It isn't a page builder. It answers those people with your approval, and it works alongside whichever builder you pick."
+    a: "For the page itself, choose Squarespace if you plan to grow, Carrd if you want a tiny bill, or Framer if design matters most. We put Morning Telos first because it's easy for a one-page site to lose people after the sign-up. It isn't a page builder. It answers those people with your approval, and it works alongside whichever builder you pick."
   - q: "Is there a free Strikingly alternative?"
     a: "Yes. Carrd, Framer, Tilda, Webflow, Jimdo and systeme.io all have free plans. For selling, systeme.io stands out, because its free plan takes no fee and includes email. For a plain page, Carrd is hard to beat. Most of the others show a badge or use their own web address until you pay."
   - q: "Is Strikingly only for one-page websites?"
@@ -440,7 +440,7 @@ We begin with the follow-up, then move from the closest page builders to the too
 
 ## What Do You Pay on $1,000 of Sales a Month?
 
-Plan prices only tell half the story when you sell online. Here's the monthly plan cost plus the platform's own cut if you sell $1,000 a month. We used yearly billing where it exists. Card processing is extra everywhere, so we left it out.
+Plan prices only tell half the story when you sell online. Here's the monthly plan cost plus the platform's own cut if you sell $1,000 a month. We used the yearly rate for each, except systeme.io, where $17 is the monthly rate. Card processing is extra everywhere, so we left it out.
 
 - **systeme.io Free:** $0, until you reach its lifetime sales cap. Startup is $17 with no cut.
 - **Jimdo Grow:** $17, with no commission.
@@ -455,7 +455,7 @@ If you'd like to stay on Strikingly, there's a handy tipping point. VIP costs $3
 
 ## What to Send After Someone Signs Up
 
-A one-page site has one job, and the job isn't finished when the form is filled in. You don't need a long series. Three short emails in the first week do most of the good.
+A one-page site has one job, and the job isn't finished when the form is filled in. You don't need a long series, because three short emails in the first week can carry most of the conversation.
 
 1. **Within the hour, say hello.** Thank them, give them what you promised and tell them what comes next. People still remember your page at this point, so they're likely to open it.
 2. **On day two or three, be useful.** Answer the question you hear most from customers. A wedding florist might explain which flowers last in August heat.
@@ -475,10 +475,10 @@ For a band, a pop-up shop or a first product, it's still a good pick. If it's wo
 ## How to Choose a Strikingly Alternative
 
 1. **Start with last month's sales.** Under $200, fees barely matter and you can choose on looks. Above $1,000, put the no-fee tools at the top of your list.
-2. **Decide if you want one page or a site.** If you can name five pages you need this spring, skip the one-page tools, since you'd be moving again by autumn.
+2. **Decide if you want one page or a site.** If you can already name five pages you need, a one-page tool will probably feel tight again by autumn.
 3. **Ask what you're selling.** Physical goods point to Squarespace, Hostinger or Jimdo. Lessons and downloads point to Podia or systeme.io.
 4. **Look for the word "contacts."** Some plans limit how many people you can keep on your list. It's an easy detail to miss, and it can push you up a plan.
-5. **Try the form before the font.** A form that reaches you every time is worth more than a pretty headline.
+5. **Try the form before the font.** Send yourself a test message during the trial, because a form that reaches you every time is worth more than a pretty headline.
 6. **Give the follow-up a name.** Someone has to own it. That can be you, a colleague or [Archon, the AI automation builder](/ai-employees/ai-automation-builder/), who passes each entry to your CRM and lets you know it's there.
 
 If price is your main reason to move, our list of [Carrd alternatives](/blog/carrd-alternatives/) compares more tools for single pages.
@@ -489,7 +489,7 @@ Strikingly doesn't advertise a way to export a finished site, so treat this as a
 
 1. **Print the page to PDF.** You'll have the words, the order and the look in one file. Save each image separately, since a PDF shrinks them.
 2. **Save your people first.** Copy your form entries, members and orders into a spreadsheet. You can remake a page in an afternoon, but you can't remake a customer list.
-3. **Trim while you rebuild.** Read the old page out loud. If you skip a paragraph because it bores you, your visitors were skipping it too.
+3. **Trim while you rebuild.** Read the old page out loud. If a paragraph bores you, your visitors were probably skipping it too, so you can let it go.
 4. **Set up payments and buy something.** Place a real order for your cheapest item and refund it. This is the only sure way to know that receipts and emails work.
 5. **Recreate your members area carefully.** Passwords usually can't be moved, so members will need a fresh invite. Give them a few days' notice, because surprise log-in emails look like spam.
 6. **Switch the domain on a slow day.** If you bought it through Strikingly, ask support how to transfer it or point it elsewhere. Then visit the site from your phone on mobile data to check that the new page shows up.

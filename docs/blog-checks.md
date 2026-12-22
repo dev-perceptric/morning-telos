@@ -2818,3 +2818,36 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - YouCanBookMe's page showed lower prices ($7.20, $10.40, $14.40), which look like two-year billing. The post uses the yearly and monthly prices from the fact file.
 - Emitrr's pricing page is a 404, so it's "Custom pricing".
 - FCC pages on texting returned 403. The consent advice is general and has no link.
+
+## weebly-alternatives
+- weebly.com blocks our reader (403), so no Weebly price is given anywhere in the post.
+- "Is Weebly shutting down" comes from second-hand sources: Website Builder Expert (Oct 30, 2025), Khaleej Times (July 5, 2026) and a reply on the Square community forum. Recheck before 2027-04-12, since the status could change. The support page quote is as reported by Website Builder Expert.
+- The 67-country closing dates (Sept 27 and Dec 26, 2026) were announced dates. We didn't see a later report that confirms they happened.
+- ZIP archive steps come from Liquid Web's guide. Sources disagree on whether blog posts are in the archive, so the post says to check.
+- IONOS moving service: listed on its site, price not confirmed.
+- First-term prices to recheck before publishing: WordPress.com, IONOS (the $1 first-year Plus offer is left out on purpose), Hostinger.
+- SITE123 Premium $12.80/month: billing term not clear on the page.
+- squareup.com rate-limited us after the first read. Prices were read once on 2026-12-22.
+
+## carrd-alternatives
+- Umso Basic $7 and Pro $20: the page has a monthly/yearly switch and the default view wasn't clear. The "$84 a year" line is 12 x $7.
+- Leadpages prices are the regular yearly-billing rates. A holiday sale was live on 2026-12-22 and is left out.
+- Capybaroar: own domain for the bio page not confirmed, so the post doesn't mention it.
+- Linktree, Milkshake and Bio Sites reuse the shared fact files.
+- We don't claim Carrd can export on plans below Pro Plus.
+
+## jimdo-alternatives
+- help.jimdo.com is blocked. "No full backup" and the Creator / Website Builder details (editor addresses, six-month form archive) come from ClonePartner's guide, linked in the post. Confirm with Jimdo's help center if possible.
+- Transfer code: that Jimdo gives it on request comes from third-party guides.
+- IONOS Plus: exact first-year offer ($1/month) left out because it's a promotion.
+- Webador: 50% first-year promo (ends 2026-12-31) left out. Standard yearly rates are used.
+- Mobirise kits ($149, $199, $249): the page doesn't say clearly if this is one payment or yearly, so the post gives the number only.
+- RiseLocale has no public prices, so none is given.
+- "WordPress.com can add languages with a plugin" is general knowledge (plugins come with all paid plans). No plugin is named.
+
+## strikingly-alternatives
+- support.strikingly.com is blocked. No export feature is listed on the public site, so the post says it "doesn't advertise" one. Domain transfer steps not confirmed, so the post sends readers to support.
+- Fee math uses yearly-billing rates (systeme.io is monthly) and leaves out card processing. VIP tipping point: ($49 - $16) / 2% = $1,650.
+- systeme.io lifetime sales cap ($10,000) is in the fact file. The post mentions the cap without the number.
+- Claritia: forms on your own domain need Scale. Own domain for landing pages not confirmed, so not mentioned.
+- Dorik, Tilda and Hostinger prices are yearly or multi-year rates read on 2026-12-22.

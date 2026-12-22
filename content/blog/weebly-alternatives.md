@@ -593,22 +593,22 @@ A site that gets ten visits a month and lists your address can happily stay wher
 
 ## How to Choose a Weebly Alternative
 
-1. **Open your stats and find your top five pages.** Those are the ones to rebuild with care. The rest can often be trimmed or merged, which cuts the work in half for many small sites.
-2. **Check who owns your domain name.** If you bought it through Weebly, you'll need to move it or point it at the new builder. It's good to know that before you fall for a template.
+1. **Open your stats and find your top five pages.** Those are the ones to rebuild with care. The rest can often be trimmed or merged, and that saves you a good bit of work.
+2. **Check who owns your domain name.** If you bought it through Weebly, you'll need to move it or point it at the new builder. It's easy to miss this until launch day, so a quick look now saves some stress later.
 3. **Look at the second-year price.** Several builders start low and renew higher. Put the renewal number in your budget, so next April doesn't sting.
 4. **Build one real page in the trial.** Use your busiest page with your own photos, since every demo looks lovely with stock pictures.
-5. **Test the form with a friend.** Ask them to fill it in from a phone, then time how long it takes for the message to reach you and get an answer.
+5. **Test the form with a friend.** Ask them to fill it in from a phone, then time how long it takes for the message to reach you and get an answer. That wait is what your customers feel.
 6. **Decide who handles what comes in.** If replies are slow today, a new design won't change that. Archon, the [AI automation builder](/ai-employees/ai-automation-builder/) in Morning Telos, can send each form entry to your CRM and your inbox so it doesn't get missed.
 
 ## How to Move from Weebly
 
-This part can feel slow, and most of it is copy and paste. Take it in order and your site won't go dark.
+This part can feel slow, and most of it is copy and paste. If you take it in order, your old site stays up the whole time.
 
-1. **Save two backups.** In your account settings, open My Data and download it. Then open your site's settings, look for the archive option and [have the ZIP file emailed to you](https://www.liquidweb.com/blog/transfer-weebly-site-to-another-host/). Keep both somewhere other than your laptop.
+1. **Save two backups.** In your account settings, open My Data and download it. Then open your site's settings, look for the archive option and [have the ZIP file emailed to you](https://www.liquidweb.com/blog/transfer-weebly-site-to-another-host/). It helps to keep both somewhere other than your laptop, so one lost computer can't take everything with it.
 2. **Copy blog posts and product details by hand.** The archive may not hold everything in a form you can reuse, so check it before you count on it. Store owners should export products and orders as well.
 3. **Build the new site on its temporary address.** Leave the old one live while you work, so customers never see a gap.
 4. **List your old page addresses.** Weebly pages usually end in .html, such as /about.html, and most new builders drop that ending. Set up redirects from each old address to its new page, because that's how Google and your old links find the right place.
-5. **Move the domain last.** Turn off the domain lock in Weebly, copy the authorization code and give it to the new company. A domain can be locked for 60 days after you buy it or change its contact details, so don't edit your contact info right before the switch.
+5. **Move the domain last.** Turn off the domain lock in Weebly, copy the authorization code and give it to the new company. A domain can be locked for 60 days after you buy it or change its contact details, so it's best to leave your contact info alone right before the switch.
 6. **Watch your rankings for two months.** A small dip is common, and it usually settles. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=weebly-alternatives), from the team behind Morning Telos, tracks where you stand on Google and what AI answers say about you, so you'd spot a page that dropped out. It has a 7-day free trial with no card.
 
 Once the new site is up, your email list deserves a hello too. If you landed on Wix, our guide to [email marketing tools for Wix](/blog/best-email-marketing-for-wix/) can help you pick one, and WordPress owners may like the list of [CRMs that work with WordPress](/blog/best-crm-for-wordpress/).
