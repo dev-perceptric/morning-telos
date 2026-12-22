@@ -141,14 +141,14 @@ entries:
     best_for_short: "Growing agencies"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media tool built for agencies that want client features at a modest price. Premium brings client approval, bulk scheduling and white label reports, and Ultimate opens 50 accounts with unlimited users. Extra accounts cost [$4/month](https://www.socialpilot.co/plans) and extra users $5/month, so one new client rarely forces a bigger plan. Review management sits in the same app. It suits growing agencies that sign new clients often.
+      [SocialPilot](https://www.socialpilot.co/) is a social media tool built for agencies that want client features at a modest price. Premium brings client approval, bulk scheduling and white label reports, and Ultimate opens 50 accounts with unlimited users. Extra accounts cost [$4/month](https://www.socialpilot.co/plans) and extra users $5/month, so one new client rarely forces a bigger plan. Review management is sold as a separate plan. It suits growing agencies that sign new clients often.
 
       **Pros**
 
       - Client approvals and white label reports
       - Cheap add-on accounts and users
       - Bulk scheduling of 500+ posts at once
-      - Review management for local clients
+      - Review management offered as a separate plan
       - Free trial with no card
 
       **Cons**

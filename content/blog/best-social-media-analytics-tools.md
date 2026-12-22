@@ -326,13 +326,13 @@ entries:
     best_for_short: "Agencies on a budget"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a budget-friendly posting and reporting tool for small businesses and agencies that send reports to someone else. Analytics come with PDF reports, and higher plans add white label reports in your own branding. It also handles review management and client approvals in the same place. Extra social accounts and users are cheap to add, so the bill grows slowly. It suits agencies and multi-location brands that want shareable reports at a lower price.
+      [SocialPilot](https://www.socialpilot.co/) is a budget-friendly posting and reporting tool for small businesses and agencies that send reports to someone else. Analytics come with PDF reports, and higher plans add white label reports in your own branding. Client approvals are included too, and review management is sold as a separate plan. Extra social accounts and users are cheap to add, so the bill grows slowly. It suits agencies and multi-location brands that want shareable reports at a lower price.
 
       **Pros**
 
       - PDF and white label reports
       - Inbox for comments, messages and stories
-      - Review management built in
+      - Review management offered as a separate plan
       - Low cost for extra accounts
       - Trial needs no card
 

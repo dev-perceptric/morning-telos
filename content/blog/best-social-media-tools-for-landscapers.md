@@ -354,13 +354,13 @@ entries:
     best_for_short: "Owners who plan ahead"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler that also handles reviews, sold to small businesses, agencies and brands with several locations. Its big draw for planners is bulk scheduling. On Premium and Ultimate, one spreadsheet upload can hold hundreds of posts, so a January planning session can cover April through October. AI Pilot writes captions from monthly credits, and Standard adds an inbox for comments and DMs. It suits landscapers who would rather plan the year once than every Sunday night.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses, agencies and brands with several locations. Its big draw for planners is bulk scheduling. On Premium and Ultimate, one spreadsheet upload can hold hundreds of posts, so a January planning session can cover April through October. AI Pilot writes captions from monthly credits, and Standard adds an inbox for comments and DMs. It suits landscapers who would rather plan the year once than every Sunday night.
 
       **Pros**
 
       - Hundreds of posts from one CSV upload
       - AI Pilot drafts captions
-      - Reviews handled in the same tool
+      - Review management offered as a separate plan
       - Comment and DM inbox on Standard
       - Trial without a card
 

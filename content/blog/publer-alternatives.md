@@ -122,7 +122,7 @@ entries:
       **Cons**
 
       - Costs far more than a basic scheduler
-      - The work of writing stays with your team
+      - Email and lead follow-up stay with your team
       - Approvals sit on one of the top plans
 
       **Pricing**

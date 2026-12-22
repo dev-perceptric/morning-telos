@@ -325,13 +325,13 @@ entries:
     best_for_short: "Growing plumbing shops"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for small businesses and multi-location brands. It posts to Facebook, Instagram, TikTok, LinkedIn, YouTube and more, and higher plans can bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly credits, and review management and approval flows help teams. Extra social accounts cost $4 a month each, so the bill grows slowly as a plumbing company adds locations.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for small businesses and multi-location brands. It posts to Facebook, Instagram, TikTok, LinkedIn, YouTube and more, and higher plans can bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly credits, and approval flows help teams. Extra social accounts cost $4 a month each, so the bill grows slowly as a plumbing company adds locations.
 
       **Pros**
 
       - Bulk schedule 500+ posts from a CSV
       - AI Pilot drafts posts with monthly credits
-      - Review management and approval flows
+      - Approval flows, with review management as a separate plan
       - Works with Canva, Google Drive, Dropbox and Zapier
       - Free trial, no card needed
 

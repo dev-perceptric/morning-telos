@@ -325,13 +325,13 @@ entries:
     best_for_short: "Owners who batch posts"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses and agencies that post in volume. Premium and Ultimate let you bulk schedule 500+ posts at once from a CSV file, and AI Pilot writes post content with monthly credits. Standard adds a social inbox, analytics and approvals, and review management sits alongside your posts. Extra social accounts are $4 a month each, which keeps growth affordable. It suits businesses that plan a month of posts in one sitting.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses and agencies that post in volume. Premium and Ultimate let you bulk schedule 500+ posts at once from a CSV file, and AI Pilot writes post content with monthly credits. Standard adds a social inbox, analytics and approvals. Review management is sold as a separate plan. Extra social accounts are $4 a month each, which keeps growth affordable. It suits businesses that plan a month of posts in one sitting.
 
       **Pros**
 
       - Schedule 500+ posts in one CSV upload
       - AI Pilot writes post content
-      - Review management next to your posts
+      - Review management offered as a separate plan
       - Low-cost extra accounts
       - Free trial, no card needed
 
@@ -347,7 +347,7 @@ entries:
       - Essentials: [$30/month list price](https://www.socialpilot.co/plans), 7 social accounts and 1 user
       - Standard: $50/month list price, 15 accounts, 3 users and the inbox
       - Premium: $100/month list price, 25 accounts and bulk scheduling
-    best_for: "Businesses that batch a month of posts at once and want review management in the same tool."
+    best_for: "Businesses that batch a month of posts at once and want the option to add review management later."
 
   - name: "Planoly"
     url: "https://www.planoly.com/"

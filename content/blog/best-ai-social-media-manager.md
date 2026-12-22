@@ -357,14 +357,14 @@ entries:
     best_for_short: "Agencies posting in volume"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated posting tool designed for agencies and brands with many accounts. AI Pilot writes post content with monthly AI credits, from 500 on Essentials up to unlimited on Ultimate. Premium and Ultimate let you load a CSV file with 500+ posts in one go. Clients can sign off on posts, and reviews are managed in the same tool. It suits agencies that post in volume.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated posting tool designed for agencies and brands with many accounts. AI Pilot writes post content with monthly AI credits, from 500 on Essentials up to unlimited on Ultimate. Premium and Ultimate let you load a CSV file with 500+ posts in one go. Clients can sign off on posts, and review management is sold as a separate plan. It suits agencies that post in volume.
 
       **Pros**
 
       - AI Pilot writes posts with monthly credits
       - Bulk scheduling of 500+ posts at once
       - Clients can sign off on posts
-      - Review management built in
+      - Review management offered as a separate plan
       - Free trial, no card needed
 
       **Cons**

@@ -295,13 +295,13 @@ entries:
     best_for_short: "Agencies and busy teams"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated posting tool designed for small businesses, agencies and multi-location brands. Premium and higher plans let you bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly AI credits, and the social inbox handles comments, messages and stories on Standard and up. Client approval workflows, review management and white label reports help agencies. It suits teams that post a lot for many accounts.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated posting tool designed for small businesses, agencies and multi-location brands. Premium and higher plans let you bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly AI credits, and the social inbox handles comments, messages and stories on Standard and up. Client approval workflows and white label reports help agencies. It suits teams that post a lot for many accounts.
 
       **Pros**
 
       - Upload 500+ posts at once from a spreadsheet
       - Client approvals and white label reports
-      - Review management built in
+      - Review management offered as a separate plan
       - Extra social accounts are cheap to add
       - Free trial, no card needed
 

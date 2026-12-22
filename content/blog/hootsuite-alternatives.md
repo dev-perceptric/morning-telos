@@ -262,13 +262,13 @@ entries:
     best_for_short: "Agencies and multi-location brands"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated Hootsuite alternative designed for agencies and brands with several locations. You can load 500 or more posts at once from a CSV file on the Premium and Ultimate plans. Clients approve posts before they go out, and review management sits in the same tool. AI Pilot writes post content with monthly AI credits. Extra social accounts cost $4 a month each, which keeps growth cheap. It suits agencies that post for many clients.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated Hootsuite alternative designed for agencies and brands with several locations. You can load 500 or more posts at once from a CSV file on the Premium and Ultimate plans. Clients approve posts before they go out, and review management is sold as a separate plan. AI Pilot writes post content with monthly AI credits. Extra social accounts cost $4 a month each, which keeps growth cheap. It suits agencies that post for many clients.
 
       **Pros**
 
       - Schedules to Facebook, Instagram, TikTok and Bluesky
       - Bulk schedule 500+ posts from a CSV
-      - Client approvals and review management
+      - Client approvals, with review management as a separate plan
       - Extra accounts cost $4 a month each
       - Free trial, no card needed
 

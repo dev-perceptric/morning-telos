@@ -79,7 +79,7 @@ entries:
     best_for_short: "Asking clients before you post"
     price_short: "$12/month"
     body: |
-      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-contractors), from the team behind Morning Telos, is a social media platform with a feature remodelers will appreciate. On Pro, you can send a post to someone outside your company as a link, and they approve or reject it without making an account. Agencies use it for clients. You can use it for the homeowner whose kitchen is in the photo. It also publishes PDF carousels to LinkedIn, a tidy way to show an architect one project from plans to finish, and its agent can draft a week at a time.
+      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-contractors), from the team behind Morning Telos, is a social media platform with a feature remodelers will appreciate. On Pro, you can share a review link, and someone outside your company can say yes or no to a post without making an account. Agencies use it for clients. You could use it with the homeowner whose kitchen is in the photo, at a time when theirs is the only post waiting. It also publishes PDF carousels to LinkedIn, a tidy way to show an architect one project from plans to finish, and its agent can draft a week at a time.
 
       **Pros**
 
@@ -91,7 +91,7 @@ entries:
 
       **Cons**
 
-      - Approval links aren't part of Solo or Creator
+      - The review link shows every waiting post and needs Pro or Agency
       - Stops at social, with no bids or email
       - Doesn't reach Google Business Profile
 
@@ -101,7 +101,7 @@ entries:
       - Creator: $23/month billed yearly or $29/month billed monthly
       - Pro: $39/month billed yearly or $49/month billed monthly, with approval links
       - Agency: $79/month billed yearly or $99/month billed monthly
-    best_for: "Remodelers who want a client's clear yes on record before a photo goes public."
+    best_for: "Remodelers who want a client's clear yes before a photo goes public."
 
   - name: "Buffer"
     url: "https://buffer.com/"
@@ -263,13 +263,13 @@ entries:
     best_for_short: "Posting for sister companies"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a lower-cost scheduler for owners who run more than one trade name. If you have a roofing company, a gutter company and a remodeling company under one roof, 25 accounts on Premium leaves plenty of room. Premium also accepts a spreadsheet of 500 or more posts, so an assistant can prepare a whole quarter at once. Reviews are handled in the same place. AI Pilot can write the text when you feed it the project details.
+      [SocialPilot](https://www.socialpilot.co/) is a lower-cost scheduler for owners who run more than one trade name. If you have a roofing company, a gutter company and a remodeling company under one roof, 25 accounts on Premium leaves plenty of room. Premium also accepts a spreadsheet of 500 or more posts, so an assistant can prepare a whole quarter at once. Comments and direct messages come into one inbox. AI Pilot can write the text when you feed it the project details.
 
       **Pros**
 
       - Room for several trade names under one login
       - Loads a quarter of posts from a CSV
-      - Watch and answer reviews beside your posts
+      - Comments and messages from every brand in one inbox
       - AI Pilot drafts text from project details
       - Trial starts without a card
 
@@ -355,13 +355,13 @@ entries:
     best_for_short: "Learning what your market likes"
     price_short: "$20/month"
     body: |
-      [Metricool](https://metricool.com/) is a scheduler you can learn a lot from before you pay for it. Add five other builders in your area on the free plan and see how often they post and what gets a response. It also covers YouTube, which is useful if you film walk-throughs, and it can publish to your Google listing. Reports come out as PDF or PowerPoint files, so the numbers are easy to bring to a Monday meeting.
+      [Metricool](https://metricool.com/) is a scheduler you can learn a lot from before you pay for it. Add five other builders in your area on the free plan and see how often they post and what gets a response. It also covers YouTube, which is useful if you film walk-throughs, and it can publish to your Google listing. On paid plans, reports come out as PDF or PowerPoint files, so the numbers are easy to bring to a Monday meeting.
 
       **Pros**
 
       - Compare yourself with five local builders for free
       - YouTube and Google Business Profile included
-      - Reports ready to drop into a meeting
+      - PDF and slide reports on paid plans
       - AI notes explain what the numbers mean
       - Free for one brand and 20 posts a month
 
@@ -448,12 +448,12 @@ entries:
     best_for_short: "Residential work in one town"
     price_short: "Free"
     body: |
-      [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is Meta's own tool for Facebook Pages and Instagram, and a small residential contractor can go a long way with it. Store project photos in the media library, schedule a few weeks of them and answer messages from the phone app at lunch. Insights break down who follows you by city, which tells you whether you're reaching the suburbs you build in. It's a sensible first step before you pay for anything with more networks.
+      [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) is Meta's own tool for Facebook Pages and Instagram, and a small residential contractor can go a long way with it. Store project photos in the media library, schedule a few weeks of them and answer messages from the phone app at lunch. Insights show how each post did and a little about who's following you, so you can tell which projects people like to see. It's a sensible first step before you pay for anything with more networks.
 
       **Pros**
 
       - Media library for project photos
-      - Follower breakdown by city
+      - Insights on your posts and followers
       - One inbox for messages from both apps
       - Several people can help run the Page
       - Free, with ads as an option
@@ -522,7 +522,7 @@ offer:
 ---
 > **Short answer:** The best social media tool for most contractors is Morning Telos, because Leo keeps posts going through a months-long project while the rest of the AI team follows up bids and books site visits, with your OK on everything. If your biggest gap is jobsite photos, CompanyCam is a good pick.
 
-A kitchen takes eight weeks. An addition takes six months. If you only post when a project is done, your page can sit still for most of the year, even though you've been busy the whole time.
+A kitchen can take eight weeks, and an addition can take six months. If you only post when a project is done, your page can sit still for most of the year, even though you've been busy the whole time.
 
 The companies that look active online tend to post the middle: demo day, framing, the inspection that passed on the first try. The right tool makes that easy enough to keep doing. This guide covers sixteen of them for general contractors, remodelers and builders, from free apps to platforms made for a full marketing department.
 
@@ -532,7 +532,7 @@ You'll also find a simple way to turn one project into months of posts. 🏗️
 
 **A social media tool for contractors is software that turns jobsite photos, videos and updates into planned posts on networks like Facebook, LinkedIn and Instagram.** The best ones suit the way construction runs, with several people adding photos and one person giving the final yes.
 
-Contractors usually speak to two groups. Homeowners are on Facebook and Instagram, and they want to know what it's like to have you in the house. Architects, developers and future employees are more likely to be on LinkedIn, where they look for proof that you run a tight job. A good tool lets you write for both without doing the work twice.
+Contractors usually speak to two groups. Homeowners are on Facebook and Instagram, and they're trying to picture your crew in their home for three months. Architects, developers and future employees are more likely to be on LinkedIn, where they look for proof that you run a tight job. A good tool lets you write for both without doing the work twice.
 
 Most tools include:
 

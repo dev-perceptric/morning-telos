@@ -356,14 +356,14 @@ entries:
     best_for_short: "Batch planners"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses, agencies and multi-location brands. Premium and Ultimate plans can bulk-schedule 500+ posts from a CSV file, so you can load a full year of safety tips in one go. Posts can be drafted by AI Pilot, which uses a monthly credit pool, and a shared inbox starts on Standard. Review management and approval workflows help when a second office or a family member handles posts.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses, agencies and multi-location brands. Premium and Ultimate plans can bulk-schedule 500+ posts from a CSV file, so you can load a full year of safety tips in one go. Posts can be drafted by AI Pilot, which uses a monthly credit pool, and a shared inbox starts on Standard. Approval workflows help when a second office or a family member handles posts.
 
       **Pros**
 
       - Bulk scheduling of 500+ posts by CSV
       - AI Pilot writes posts with monthly credits
       - Inbox for comments and DMs on Standard
-      - Review management and approvals
+      - Approvals, with review management as a separate plan
       - Free trial, no card needed
 
       **Cons**

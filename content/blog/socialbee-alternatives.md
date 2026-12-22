@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - The bill grows with each channel you add
-      - Someone still has to write every post
+      - Planning the week is still up to you
       - No automatic recycling of older posts
 
       **Pricing**

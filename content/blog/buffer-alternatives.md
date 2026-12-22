@@ -263,13 +263,13 @@ entries:
     best_for_short: "Agencies with many clients"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for agencies and multi-location brands that need volume. On Premium and Ultimate you can upload 500 or more posts at once from a CSV file, and clients can approve posts before they go out. Review management and white label reports sit in the same tool. AI Pilot writes posts with monthly AI credits, and Ultimate has no credit cap. It suits agencies that post for many clients at once.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for agencies and multi-location brands that need volume. On Premium and Ultimate you can upload 500 or more posts at once from a CSV file, and clients can approve posts before they go out. White label reports are part of the higher plans, and review management is sold as a separate plan. AI Pilot writes posts with monthly AI credits, and Ultimate has no credit cap. It suits agencies that post for many clients at once.
 
       **Pros**
 
       - Bulk upload 500+ posts from a CSV
       - Client approval workflows
-      - Review management in the same tool
+      - Review management offered as a separate plan
       - White label reports for agencies
       - Free trial, no card needed
 

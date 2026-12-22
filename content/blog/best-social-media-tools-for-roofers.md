@@ -354,13 +354,13 @@ entries:
     best_for_short: "Season-ahead planners"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler with review management, aimed at small businesses, agencies and brands with many locations. On Premium and Ultimate you can schedule 500+ posts at once from a CSV file, so a whole spring of roofing tips can go in with one upload. AI Pilot writes post copy using monthly credits. Client approvals and white label reports serve agencies well. It suits roofers who like to plan a season ahead.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler aimed at small businesses, agencies and brands with many locations. On Premium and Ultimate you can schedule 500+ posts at once from a CSV file, so a whole spring of roofing tips can go in with one upload. AI Pilot writes post copy using monthly credits. Client approvals and white label reports serve agencies well. It suits roofers who like to plan a season ahead.
 
       **Pros**
 
       - Load hundreds of posts from a spreadsheet
       - AI Pilot writes post copy
-      - Review management included
+      - Review management offered as a separate plan
       - Comment and DM inbox from Standard
       - Free trial, no card required
 
@@ -376,7 +376,7 @@ entries:
       - Standard: $50/month list price, 15 accounts and 3 users
       - Premium: $100/month list price, 25 accounts and bulk scheduling
       - Ultimate: $200/month list price, 50 accounts and unlimited users
-    best_for: "Roofers who like to load a whole season of posts at once and want review management on the side."
+    best_for: "Roofers who like to load a whole season of posts at once and may want to add review management later."
 
   - name: "Predis.ai"
     url: "https://predis.ai/"

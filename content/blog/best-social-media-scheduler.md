@@ -263,7 +263,7 @@ entries:
     best_for_short: "Agencies that batch posts"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler for agencies and brands that load lots of posts at once. The Premium and Ultimate plans take a CSV file with 500 or more posts and schedule them in one go. It schedules to eight networks, including Bluesky, Threads and YouTube. Its AI Pilot drafts posts from a monthly pool of AI credits, and clients can approve posts before they publish. Review management sits in the same tool. It suits agencies and franchises that plan in big batches.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler for agencies and brands that load lots of posts at once. The Premium and Ultimate plans take a CSV file with 500 or more posts and schedule them in one go. It schedules to eight networks, including Bluesky, Threads and YouTube. Its AI Pilot drafts posts from a monthly pool of AI credits, and clients can approve posts before they publish. Review management is sold as a separate plan. It suits agencies and franchises that plan in big batches.
 
       **Pros**
 
