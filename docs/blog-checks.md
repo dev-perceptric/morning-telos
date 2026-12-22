@@ -1739,3 +1739,23 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Google Alerts: quotes and minus signs are documented for Google Search (https://support.google.com/websearch/answer/2466433). Google's Alerts help page doesn't list them, though several guides say they work.
 - Brandwatch: the post mentions looking back at older conversations. Its pages describe a large archive, with different start years on different pages, so no year or total is given.
 - The post says plainly that Morning Telos doesn't scan news or all social media.
+
+## Price refresh across older posts
+
+- Thryv: thryv.com returned 403 to page.js. The $99/$85 and $399/$340 prices and the 30-day trial come from web search results quoting thryv.com/pricing, its AI info page and its trial page.
+- Thryv: onboarding fee, users per plan, and which plan includes the CRM, booking, estimates and invoices. Posts tell readers to ask.
+- Thryv: the 6-month term was kept from the older posts. Whether it applies to Starter and Signature on monthly billing is unclear, so posts tell readers to check the order form.
+- Housecall Pro: solo Max for HVAC and electrical is $349 in its price table and $399 in its FAQ text. Posts keep $349.
+- Housecall Pro: handyman, painting, pool, roofing, general contractor and garage door pages show no prices. Posts use the standard prices (Basic $59/$79, Essentials $149/$189, Max $299/$329).
+- Planoly: its pricing page FAQ still says the free plan is in the mobile app with 10 uploads. Two newer help pages say 10 posts a month, so posts follow those.
+- Writesonic: monthly AI article limits on Essentials, Pro and Scale. The plan table gives none, so posts tell readers to ask support.
+- Writesonic: how many pages each site audit covers on the brand plans. Only the agency plans give a number.
+- Writesonic: its Fact Check feature page says Enterprise only, while the pricing page and the official info page include it from Scale. Posts follow the pricing page.
+- Writesonic: the exact date the plans changed. Posts say "late 2026" (the new names are on an info page updated Dec 10, 2026).
+- Booksy: the same page says "Coming soon" at the top and "in beta, current providers can request access" in the FAQ. Posts state both. The older line about it being free for 12 months for the first 500 providers is no longer on the page, so it was removed from vagaro-vs-booksy.
+- Service Autopilot: the sign-up fee amount isn't public.
+- MailerLite's own pricing page still says "Every paid plan gets our full feature set", but its table and FAQ give Comfort caps and keep multiple automation triggers and live chat for Power. Posts describe those differences.
+- Sender's page shows a holiday promo (30% off annual, 40% off 24 months) until Dec 31. mailchimp-alternatives uses the promo prices ($6.30 and $10.50), while mailerlite-alternatives, moosend-alternatives and omnisend-alternatives use $7.20 and $12. Worth a re-check in January.
+- Semrush MCP: the plan cards list MCP access from Starter up. Whether the SEO plan has any MCP access isn't clear. ahrefs-alternatives, best-ai-marketing-assistant, best-seo-tools-for-med-spas and semrush-alternatives mention MCP without naming a plan, and I left them alone.
+- Yext: www.yext.com/pricing is a 404 and no price is public. The other Yext facts in brightlocal-vs-yext matched its Listings and Scout pages, so nothing changed there.
+- Profound "Agency Enterprise": the pricing page has a "For agencies" tab, which I didn't open. Those lines are unchanged.
