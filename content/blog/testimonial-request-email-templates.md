@@ -691,7 +691,7 @@ faqs:
 
 So the kindest thing you can do is give them the beginning. Ask what they'd tell a friend, or what nearly put them off, and most people can answer without sitting down.
 
-There are 51 emails here. Some ask a question, others get permission to use something a customer has already said, and the rest cover video, company sign-off, thank-yous and a handful of trades.
+There are 53 emails here. Some ask a question, others get permission to use something a customer has already said, and the rest cover video, company sign-off, thank-yous and a handful of trades.
 
 ## What Makes a Good Testimonial Request?
 
@@ -701,7 +701,7 @@ There are 51 emails here. Some ask a question, others get permission to use some
 - **It explains where the words will go.** Someone may be happy on your website and uneasy about being in an ad.
 - **It leaves a way out.** A gentle "no is fine" keeps things friendly for the next time you meet.
 
-## 51 Testimonial Request Email Templates
+## 53 Testimonial Request Email Templates
 
 If you'd like a quick win, begin with the second group. Those customers have already written the hard part.
 
