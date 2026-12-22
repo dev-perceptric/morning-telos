@@ -132,36 +132,36 @@ entries:
       - Enterprise: Custom pricing, contact sales
     best_for: "Brands that want their product and service pages to show up when buyers ask AI chatbots."
 
-  - name: "Rytr"
-    url: "https://rytr.me/"
-    shot: /img/blog/shots/rytr.webp
-    known_for: "Low-cost Create tool with 22 tones"
-    best_for_short: "Solo sellers on a budget"
-    price_short: "$7.50/month"
+  - name: "Anyword"
+    url: "https://www.anyword.com/"
+    shot: /img/blog/shots/anyword.webp
+    known_for: "Predicts which copy will do better"
+    best_for_short: "Marketers who pay for clicks"
+    price_short: "$39/month"
     body: |
-      [Rytr](https://rytr.me/) is a low-cost AI writer that has grown into something new. Today it bills itself as an AI relationship manager and follow-up assistant, and the copy tool you may know sits under Create. Create still writes emails, posts and pages across 40+ use cases and 22 tones, and the browser extension works in any text box. The newer side remembers each client and drafts follow-ups for your approval. It suits solo sellers who want low-cost short copy plus help closing the loop with buyers.
+      [Anyword](https://www.anyword.com/) is an AI copywriting tool that takes some of the guesswork out of choosing a headline. It writes ads, landing pages, emails and social posts from 100+ templates and prompts, then uses A/B test data to predict how each version will do before you spend on it. You can save a brand voice, your target audiences and a bank of key messages, so drafts start from your facts. It suits marketers who run paid ads and want to begin with the stronger version.
 
       **Pros**
 
-      - Create covers 40+ use cases
-      - 22 tones to match the offer
-      - Extension works in any text box
-      - Follow-up drafts wait for your approval
-      - Free forever plan
+      - Predicts how copy may perform before launch
+      - Templates for ads, landing pages and emails
+      - Saves your brand voice, audiences and messages
+      - Unlimited copy on every paid plan
+      - 7-day free trial
 
       **Cons**
 
-      - Unlimited writing needs a paid plan
-      - Pages and posts still need a home elsewhere
-      - The new relationship focus takes getting used to
+      - Each plan caps monthly performance predictions
+      - Sending or posting the copy takes another tool
+      - Extra brand voices need a higher plan
 
       **Pricing**
 
-      - Free: [$0](https://rytr.me/pricing), with 10,000 characters a month
-      - Lite: $7.50/month billed yearly or $9/month billed monthly, unlimited characters
-      - Personal: $15/month billed yearly or $19/month billed monthly, 2 connected sources
-      - Pro: $39/month billed yearly or $49/month billed monthly, custom use cases
-    best_for: "Solo sellers who want low-cost short copy and reminders to follow up with buyers."
+      - Free trial: 7 days, up to 2,500 words
+      - Starter: [$39/month billed yearly](https://www.anyword.com/pricing) or $49/month billed monthly, 1 seat
+      - Data-Driven: $79/month billed yearly or $99/month billed monthly, 3 seats
+      - Business: Custom pricing, contact sales
+    best_for: "Marketers who run paid ads and want a prediction before they put money behind a headline."
 
   - name: "ChatGPT"
     url: "https://chatgpt.com/"

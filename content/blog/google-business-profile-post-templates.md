@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Your weekly local post, already drafted"
-  text: "Leo writes posts from the work you did this week and lines them up on a calendar. You read each one, change what you like and approve it before it goes live."
+  text: "Leo writes posts from the work you did this week and lines them up on a calendar. You read each one, change what you like and approve it. For Google, you paste the approved text into your profile."
   points:
     - "Posts drawn from real jobs and offers"
     - "Written the way you talk"
@@ -379,9 +379,9 @@ Reviews help here too, because they sit right beside your posts. Our [review req
 
 ## How Leo Handles Local Posts in Morning Telos
 
-Leo is the AI social media manager on the Morning Telos team. He drafts a batch of posts each week, using what's going on in your business, and puts them in an approvals list. You can fix a price, swap a photo or skip one you don't like. Theseus, the AI SEO specialist, looks up the phrases people type into Google, which is handy for service posts that name a trade and a town.
+Leo is the AI social media manager on the Morning Telos team. He drafts a batch of posts each week, using what's going on in your business, and puts them in an approvals list. You can fix a price, swap a photo or skip one you don't like. Leo doesn't publish to Google Business Profile himself, so once you're happy with a Google post, you copy the text and paste it into your profile. Theseus, the AI SEO specialist, looks up the phrases people type into Google, which is handy for service posts that name a trade and a town.
 
-![Leo's page in Morning Telos with next week's Facebook, Instagram and Google posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
+![The Routines page in Morning Telos, with a week of planned posts and Leo's Monday planning job switched on (example data)](/img/blog/shots/morning-telos-routines.webp)
 
 [[OFFER]]
 

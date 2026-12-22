@@ -229,30 +229,30 @@ entries:
     shot: /img/blog/shots/rytr.webp
     known_for: "Follow-ups that remember each client"
     best_for_short: "Client follow-up emails"
-    price_short: "$7.50/month"
+    price_short: "$19/month"
     body: |
-      [Rytr](https://rytr.me/) started as a low-cost AI writer and now calls itself an AI relationship manager and follow-up assistant. It reads Gmail, Outlook, Slack, Google Calendar and meeting notes to remember what you promised each person, then drafts follow-up emails that wait for your approval. The old writer lives on as Create, with 40+ use cases and 22 tones. A daily brief shows who is waiting on you. It suits founders and client-facing staff who juggle many conversations.
+      [Rytr](https://rytr.me/) started as a low-cost AI writer and now calls itself an AI relationship manager and follow-up assistant. It reads Gmail, Outlook, Slack, Google Calendar and meeting notes to remember what you promised each person, then drafts follow-up emails that wait for your approval. The old writer lives on as Create, where you can still draft short pieces in 20+ tones. A daily brief shows who is waiting on you. It suits founders and client-facing staff who juggle many conversations.
 
       **Pros**
 
       - Remembers promises from email and meetings
       - Follow-up drafts wait for your OK
-      - Create covers 40+ writing use cases
+      - Create still writes short pieces in 20+ tones
       - Extension works in Gmail, Slack and LinkedIn
       - Free forever plan
 
       **Cons**
 
-      - The free character limit can run out fast
+      - The free plan covers a small circle of contacts
       - Built for one-to-one follow-ups more than campaigns
       - Works best with access to your inbox and Slack
 
       **Pricing**
 
-      - Free: [$0](https://rytr.me/pricing), with 10,000 characters a month and 1 connected source
-      - Lite: $7.50/month billed yearly or $9/month billed monthly
-      - Personal: $15/month billed yearly or $19/month billed monthly
-      - Pro: $39/month billed yearly or $49/month billed monthly
+      - Free: [$0](https://rytr.me/pricing), with 1 connected source and 25 relationships
+      - Personal: $19/month billed monthly, with 2 sources and 250 relationships
+      - Pro: $49/month billed monthly, with every source and 1,000 relationships
+      - Yearly billing takes 20% off both paid plans
     best_for: "Founders and client-facing staff who want help remembering and writing every follow-up."
 
   - name: "Surfer"

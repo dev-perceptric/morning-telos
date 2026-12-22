@@ -25,6 +25,8 @@ Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, T
 
 Health practices (dentists, doctors, therapists, chiropractors, physical therapists, optometrists, med spas): we haven't confirmed that Morning Telos or its sister products sign a HIPAA business associate agreement. So pitch them for topics, social posts, general questions (hours, location, plans accepted) and marketing to the public. Don't say they handle patient emails, records, reminders or medical messages. List "Ask us about a HIPAA agreement before you share patient details" as a con for Morning Telos, and say the same for a sister product if patients would type or speak to it.
 
+Networks: Leo publishes through Capybaroar, so both post to the same places: Instagram, Facebook Pages, LinkedIn profiles and Pages, X, TikTok, YouTube, Threads and Pinterest for Leo, and Capybaroar adds Bluesky, Mastodon, Discord, Telegram and WordPress. Neither one posts to Google Business Profile. When a post is about Google posts, say that Leo drafts the text and the owner pastes it in.
+
 ## 1. Titles
 
 From October 1, titles use the next year. Every post published from December 2026 says **2027**.

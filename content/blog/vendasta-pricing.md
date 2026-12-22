@@ -1,6 +1,6 @@
 ---
 title: "Vendasta Pricing: Plans and Costs Explained (2027)"
-description: "Vendasta pricing for 2027: plan prices aren't in its docs, so here's what is confirmed, from wholesale costs and AI Credits to Snapshot and Payments fees."
+description: "Vendasta pricing for 2027: monthly minimums of $99, $499 and $999, what counts toward them, and the cost of seats, Snapshot Reports and AI Credits."
 category: reviews
 date: 2027-03-15
 image: /img/blog/vendasta-pricing.webp
@@ -8,13 +8,13 @@ image_alt: "Statue of Midas beside screenshots of Vendasta"
 team: [midas, alexander]
 faqs:
   - q: "How much does Vendasta cost?"
-    a: "Vendasta's docs don't print the prices of its Starter, Professional and Premium partner plans, so check Vendasta's pricing page or ask a rep. The Free partner tier costs $0. On top of any plan, you pay wholesale for each product you resell, per client account, plus extra seats and usage fees such as $2 per Snapshot Report."
+    a: "Vendasta has a Free partner tier at $0 and three paid plans with monthly minimums: $99 on Starter, $499 on Professional and $999 on Premium. You pay the first month's minimum when you sign. From month two, what you spend on most Vendasta products counts toward it, and you only pay the gap if you fall short. Custom Enterprise is quoted by sales."
   - q: "Is Vendasta free?"
-    a: "There's a Free partner tier at $0 for exploring and reselling, with more limited wholesale costs and products. A trial of higher tiers can start from Partner Center with no credit card, and a rep sets its length. On a trial you can't use Vendasta Payments, publish email campaigns or sell third-party Marketplace products."
+    a: "There's a Free partner tier at $0 for exploring and reselling, with more limited wholesale costs and products. You can also try the platform free for 14 days with no credit card. On a trial you can't use Vendasta Payments, publish email campaigns or sell third-party Marketplace products."
   - q: "Which Vendasta plan is best?"
-    a: "Starter fits a new agency, billed month to month, with the AI Chat Receptionist for its own business. Professional fits agencies that want the Voice Receptionist, social channels, a custom Business App domain and Custom AI Employees. Premium adds Multi-Location Business App for franchise and chain work. Large partners sign Custom contracts."
+    a: "Starter fits a new agency with one or two clients, thanks to its $99/month minimum and no contract. Professional has a $499/month minimum and fits agencies with three or more clients that want a white-label portal, the Voice Receptionist and Custom AI Employees. Premium has a $999/month minimum and adds Multi-Location Business App for franchise and chain work."
   - q: "How can I pay less for Vendasta?"
-    a: "Ask about seat-based wholesale discounts and volume commitments, which show under My billing. Partners with very high volume can get Stairstep billing, which lowers the wholesale cost per unit. vCash credits and credit memos apply to later purchases on their own. CRM AI has unlimited seats, and Vibe's daily Ask allowance doesn't use build credits."
+    a: "Pick a plan whose minimum your client orders will cover. Ask about seat-based wholesale discounts and volume commitments, which show under My billing. Partners with very high volume can get Stairstep billing, which lowers the wholesale cost per unit. vCash credits and credit memos apply to later purchases on their own. CRM AI has unlimited seats."
   - q: "What is a good option for small businesses that need more than a reseller platform?"
     a: "Morning Telos is a strong option for a business buying for itself. It is an AI team that does the work for your business, with your OK before anything goes out, from lead replies to posts and weekly numbers. Starter is $49/month and Pro is $149/month after a 14-day free trial. For agency website work only, look at Duda."
 offer:
@@ -28,11 +28,11 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Vendasta's docs don't print the prices of its paid partner plans (Starter, Professional and Premium), so you get them from [Vendasta's pricing page](https://www.vendasta.com/pricing/) or a rep. The Free partner tier costs $0, and Custom plans are contracted. What is confirmed: you pay wholesale for every product you resell, per client account, Conversations AI moves to AI Credits on January 1, 2027, Snapshot Reports cost $2 each, and Vendasta Payments charges a fee on each card and direct debit payment.
+> **Short answer:** Vendasta's paid plans are [monthly minimums](https://www.vendasta.com/pricing/): $99 on Starter, $499 on Professional and $999 on Premium. There's also a Free partner tier at $0, and Custom Enterprise is quoted by sales. You pay the first month's minimum when you sign. From month two, what you spend on most Vendasta products for your clients counts toward it. Extra seats, extra Snapshot Reports at $2 each and payment fees can add to the bill, and Conversations AI moves to AI Credits on January 1, 2027.
 
 Vendasta is a white-label platform that agencies, media companies and telcos use to resell AI tools, software and services to local businesses under their own brand. If you own a local business, you'd usually buy through one of those resellers, and the reseller sets your price.
 
-This post covers what each partner plan includes, how wholesale and retail pricing work, the new AI Credits, every add-on price that is public, the cancellation terms and what to ask on a sales call.
+This post covers what each partner plan includes, how the monthly minimum and wholesale prices work, the new AI Credits, every add-on price that is public, the cancellation terms and what to ask on a sales call.
 
 If you run an agency and need a real budget for Vendasta, here's what you can count on. 💵
 
@@ -40,19 +40,27 @@ If you run an agency and need a real budget for Vendasta, here's what you can co
 
 | Plan | Price | Billing | Best for |
 |---|---|---|---|
-| Free | [$0](https://www.vendasta.com/pricing/) | No charge | Looking around and small-scale reselling |
-| Starter | [See pricing](https://www.vendasta.com/pricing/) | Month to month | New agencies that are fine with co-branding |
-| Professional | [See pricing](https://www.vendasta.com/pricing/) | Ask your rep | Agencies selling voice AI and Custom AI Employees |
-| Premium | [See pricing](https://www.vendasta.com/pricing/) | Ask your rep | Agencies serving brands with many locations |
-| Custom | Custom pricing, contact sales | Contracted term | Large partners with volume commitments |
+| Free | $0 | No charge | Looking around and small-scale reselling |
+| Starter | [$99/month minimum](https://www.vendasta.com/pricing/) | Monthly, no contract | New agencies that are fine with co-branding |
+| Professional | $499/month minimum | Monthly, 1-year contract | Agencies selling voice AI and Custom AI Employees |
+| Premium | $999/month minimum | Monthly, 1-year contract | Agencies serving brands with many locations |
+| Custom Enterprise | Custom pricing, contact sales | Monthly or yearly, 1-year contract | Large partners with volume commitments |
 
-Every plan is priced per partner organization. The products you sell to each client are billed on top.
+Every plan is priced per partner organization, and paid plans come with unlimited client accounts and client users. Most of what you spend on Vendasta products for those clients counts toward your minimum.
 
-![Vendasta documentation home page](/img/blog/shots/vendasta.webp)
+![Vendasta homepage](/img/blog/shots/vendasta-home.webp)
 
 ## How Vendasta Pricing Works
 
-Your Vendasta bill has two layers. The first is your partner plan. The second is wholesale: what Vendasta charges you for each product you turn on for each client account.
+Your Vendasta plan sets a monthly minimum, which is the least you'll pay each month. The first month's minimum is due when you sign. From month two, Vendasta adds up what you spent on qualifying products over the past 30 days. If that covers your minimum, you owe nothing extra. If it doesn't, you pay the difference.
+
+![Vendasta plans page](/img/blog/shots/vendasta-plans.webp)
+
+Say you're on Professional and you order $350 of qualifying products for clients in a month. You'd pay for those orders plus the $149 gap, so $499 in total. In a month with $650 of orders, you'd pay $650 and no gap. Extra spend doesn't carry over, so a slow month after a busy one still costs the full minimum.
+
+Most products made by Vendasta count, including Conversations AI, Reputation AI, SEO AI, Campaigns Pro and WordPress Hosting. Third-party Marketplace products and MatchCraft managed services don't count, so you pay for those on top.
+
+The orders themselves are billed at wholesale: what Vendasta charges you for each product you turn on for each client account. Higher plans get better wholesale prices, so the same product can cost you less on Premium than on Starter.
 
 Wholesale prices sit inside Partner Center under Administration > Pricing, as monthly, yearly or one-time prices, or free with a setup fee. Most partners use Standard billing. Partners with very large activation volume can get Stairstep billing, where the cost per unit drops as volume grows.
 
@@ -64,7 +72,7 @@ Say you add Conversations AI Pro for a roofing client. Vendasta bills you the wh
 
 The Free tier costs $0. It gives you limited access to Partner Center and Business App for exploring and reselling. Wholesale costs and the products you can sell may be more restricted than on paid plans. It's also where your account lands if a trial ends without a contract.
 
-You can start a trial of higher-tier features from Partner Center with no credit card, or a Vendasta rep can set one up. The rep decides how long it lasts. While you're on a trial, you can't:
+You can also try Vendasta free for 14 days with no credit card. If you'd like to see everything, including the AI Employees and Marketplace tools, ask for a demo as well. While you're on a trial, you can't:
 
 - Use Vendasta Payments
 - Publish email campaigns or send test emails
@@ -74,10 +82,12 @@ You can start a trial of higher-tier features from Partner Center with no credit
 
 ## Vendasta Starter
 
-**Price:** [See pricing](https://www.vendasta.com/pricing/), billed month to month.
+**Price:** [$99/month minimum](https://www.vendasta.com/pricing/), billed monthly with no contract.
 
-Starter is the entry paid plan. It includes:
+Starter is the entry paid plan. One or two active clients are usually enough to cover the minimum. It includes:
 
+- 1 team seat, with extra seats at $30/month each
+- 10 Snapshot Reports a month
 - Marketplace, CRM and AI access
 - The AI Chat Receptionist for your own business
 - Field Change History in the CRM
@@ -88,34 +98,40 @@ If a card payment keeps failing for 14 days, a Starter account moves to the Free
 
 ## Vendasta Professional
 
-**Price:** [See pricing](https://www.vendasta.com/pricing/)
+**Price:** [$499/month minimum](https://www.vendasta.com/pricing/), billed monthly on a 1-year contract.
 
-Professional adds:
+A year on Professional commits you to at least $5,988, so it helps to have about three clients ready to buy before you sign. Professional adds:
 
+- 5 team seats, with extra seats at $35/month each
+- 25 Snapshot Reports a month
+- A white-label client portal with your own logo
+- Chat and phone support
 - The AI Chat Receptionist and AI Voice Receptionist for your own business
 - Facebook, Instagram and WhatsApp channels
 - A custom domain for Business App
 - Custom AI Employees
 - Premium Reports, including the AI Credits portfolio report
 
-Vendasta's Partner Center overview lists up to five users on Professional. Multi-Location Business App isn't included.
+Multi-Location Business App isn't included. That starts on Premium.
 
 ## Vendasta Premium
 
-**Price:** [See pricing](https://www.vendasta.com/pricing/)
+**Price:** [$999/month minimum](https://www.vendasta.com/pricing/), billed monthly on a 1-year contract.
 
 Premium includes everything in Professional, plus:
 
+- 10 team seats, with extra seats at $65/month each
+- 50 Snapshot Reports a month
 - Multi-Location Business App, for brands that run many locations
 - CRM Goals
 
-Seat counts for Premium aren't spelled out in the docs, so ask how many users come with it.
+A year on Premium comes to at least $11,988. Vendasta suggests Premium for agencies with six or more clients, because that's roughly what it takes to cover the minimum.
 
 ## Vendasta Custom (Enterprise)
 
-**Price:** Custom pricing, contact sales.
+**Price:** Custom pricing, contact sales. Billed monthly or yearly on a 1-year contract.
 
-Custom plans include everything in Premium, with Multi-Location Business App and Premium Reports. They're contracted. You pay for active products and subscriptions for the full committed term, and you can cancel or downgrade only through your account manager or a support request. Some contracts include volume commitments, and any shortfall is billed at the end of the month.
+Custom plans include everything in Premium, with Multi-Location Business App and Premium Reports. You also get volume pricing on products and seats, priority support and invoiced billing. They're contracted. You pay for active products and subscriptions for the full committed term, and you can cancel or downgrade only through your account manager or a support request. Some contracts include volume commitments, and any shortfall is billed at the end of the month.
 
 ## AI Credits From January 1, 2027
 
@@ -135,7 +151,8 @@ Some older help pages still describe Premium voice as a set number of minutes a 
 
 | Item | Price |
 |---|---|
-| Snapshot Reports | $2 per new report and $2 per refresh, beyond any free reports in your plan |
+| Extra team seats | $30/month per seat on Starter, $35 on Professional, $65 on Premium |
+| Snapshot Reports | $2 per new report and $2 per refresh, beyond the 10, 25 or 50 a month in your plan |
 | CRM AI Pro meeting recording | 750 minutes a month included, then about $0.04 per minute |
 | Vendasta Payments, cards | 2.9% + $0.30 per payment in the Payments guide |
 | Vendasta Payments, direct debit | 1% per payment |
@@ -149,8 +166,8 @@ Two notes on payments. Payments in GBP and CZK carry extra fees. Vendasta's own 
 
 Other costs exist, but their prices show only inside Partner Center or haven't been announced:
 
-- **Extra team seats:** a monthly price for each seat beyond your plan's count, shown in a banner on the My team page
 - **Wholesale products:** every product you resell, per client account
+- **Setup as a Service:** an optional one-time fee to have Vendasta's team set up an AI Employee for you
 - **AI Credit packs:** sizes and prices to be announced
 - **Vibe top-up credits:** one-time packs of 10,000, 25,000, 50,000 or 100,000 credits, good for 12 months. Credits from monthly add-on packs roll over for 2 months.
 - **Management fees:** some products add a management fee as its own invoice line
@@ -160,7 +177,7 @@ Other costs exist, but their prices show only inside Partner Center or haven't b
 There's no cancel or downgrade button in Partner Center.
 
 - **Starter:** send the cancellation form at least 48 hours before renewal. Vendasta processes it within 2 business days.
-- **Contracted plans:** contact your account manager or support. You're charged for the full committed term.
+- **Professional, Premium and Custom:** contact your account manager or support. You're charged for the full committed term.
 - **After you cancel:** paid apps, billing automations and extra seats keep billing until you turn them off or delete them.
 - **Your partner account:** you can't delete it yourself.
 
@@ -173,35 +190,35 @@ For your own clients, you can refund payments up to $1,000 from Commerce > Payme
 ## How to Pay Less
 
 - **Start on Free:** try the platform at $0 before you commit.
+- **Match your plan to your client list:** one or two clients can cover Starter, about three cover Professional and about six cover Premium. If you move up too early, you'll pay for a gap each month.
 - **Ask about wholesale discounts:** seat-based discounts and volume commitments show under My billing > Discounts. Discount seats go first come, first served each month.
 - **Grow into Stairstep billing:** at very high volume, the wholesale cost per unit drops.
 - **Use your credits:** vCash credits and credit memos from canceled services apply on their own to later purchases, including plan renewals.
 - **Add CRM users freely:** CRM AI has unlimited seats per organization.
 - **Use Vibe's free Ask allowance:** daily questions and troubleshooting don't use build credits.
 
-The docs don't describe a yearly discount or a startup or nonprofit program, so ask.
+Starter, Professional and Premium are billed monthly, with no yearly discount to choose. It's still worth asking about startup or nonprofit rates.
 
 ## Questions to Ask Vendasta Sales
 
 Get these answers in writing:
 
-1. What does each plan cost, billed monthly and billed yearly?
-2. How many users come with my plan, and what does each extra seat cost?
+1. Which of the products I plan to sell count toward my monthly minimum?
+2. How much do wholesale prices drop between Starter, Professional and Premium?
 3. What are the wholesale price and suggested retail price for each product I plan to sell, starting with the Conversations AI, SEO AI and Social AI editions?
 4. What will AI Credit packs cost, and do unused credits roll over?
 5. Which card rate applies to Vendasta Payments, 2.9% or 2.99% plus $0.30?
-6. How long is my trial, and what happens to client setups if I don't sign?
+6. What happens to client setups if I don't sign after the trial?
 7. Do any products I want carry management fees or volume commitments?
-8. How many free Snapshot Reports does my plan include?
-9. If I sign a contract, how long is the term, and what does leaving early cost?
+8. If I sign the 1-year contract, does it renew on its own, and what does leaving early cost?
 
 ## Vendasta Pricing vs Other Tools
 
-Vendasta charges a plan fee plus wholesale per client. Other tools charge by agency account, by location or a flat monthly fee.
+Vendasta sets a monthly minimum that your client orders count toward. Other tools charge by agency account, by location or a flat monthly fee.
 
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
-| Vendasta | Free tier $0; paid plans [see pricing](https://www.vendasta.com/pricing/) | Free partner tier; trial with no card | Plan per partner, plus wholesale per client account |
+| Vendasta | [$99/month minimum](https://www.vendasta.com/pricing/) billed monthly | Free partner tier; 14-day free trial, no card | Monthly minimum per partner, met by wholesale orders per client account |
 | Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price for one business |
 | GoHighLevel | [$97/month](https://www.gohighlevel.com/pricing) billed monthly | 14-day free trial | Per agency account, plus wallet usage |
 | Duda | [$19/month billed annually](https://www.duda.co/pricing) ($25/month billed monthly) | 14-day free trial, no card | Per account, by sites and seats |
@@ -210,8 +227,8 @@ Vendasta charges a plan fee plus wholesale per client. Other tools charge by age
 
 What stands out:
 
-- **For agencies that want a full catalog to resell,** Vendasta is the broadest of these, though you'll need a sales call to see real numbers.
-- **For agencies that want published prices,** GoHighLevel lists Starter at $97/month, Unlimited at $297/month and Founder at $497/month. The [GoHighLevel pricing guide](/blog/gohighlevel-pricing/) breaks down its usage charges.
+- **For agencies that want a full catalog to resell,** Vendasta is the broadest of these. Plan prices are public, and you'll see each product's wholesale price inside Partner Center.
+- **For agencies that don't want a yearly contract,** GoHighLevel runs month to month, with Starter at $97/month, Unlimited at $297/month and Founder at $497/month. The [GoHighLevel pricing guide](/blog/gohighlevel-pricing/) breaks down its usage charges.
 - **For agencies that mainly build client sites,** Duda's White Label plan is $149/month billed annually.
 - **For a single business buying for itself,** Morning Telos skips the reseller layer. Its AI employees reply to leads, follow up quotes, write emails and plan posts, with your OK before anything goes out. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about the business with real numbers from your connected apps. It doesn't take phone calls or send texts, and it can't be resold.
 
@@ -225,8 +242,8 @@ For features beyond price, read the [Vendasta review](/blog/vendasta-review/), o
 
 ## Conclusion
 
-Vendasta's paid plan prices come from its pricing page or a rep. The Free tier is $0 and Custom plans run on contracts. Your real cost depends on the wholesale prices of the products you resell and how many clients use them.
+Vendasta's paid plans start at a $99/month minimum on Starter. Professional is $499 and Premium is $999, both on a 1-year contract, and the Free tier is $0. Your real cost depends on the wholesale prices of the products you resell and how many clients use them.
 
-Plan for the change on January 1, 2027, when Conversations AI moves to AI Credits. Then ask for every wholesale price, seat price and card rate in writing.
+Plan for the change on January 1, 2027, when Conversations AI moves to AI Credits. Then ask for every wholesale price and card rate in writing.
 
 If you'd rather pay one flat price for an AI team that works for your own business, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.

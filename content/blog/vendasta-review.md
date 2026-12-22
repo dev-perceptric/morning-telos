@@ -10,7 +10,7 @@ faqs:
   - q: "Is Vendasta worth it?"
     a: "Vendasta is worth it for agencies, media companies and telcos that want to resell AI tools and marketing software to local businesses under their own brand. Its marketplace, wholesale pricing and client billing are built for that job. A single local business that only wants help with its own marketing will usually find a tool it can sign up for directly simpler."
   - q: "Is Vendasta free?"
-    a: "Vendasta has a Free partner tier at $0 with limited access, and wholesale costs and products can be more restricted on it. You can also start a trial of higher tiers from Partner Center with no credit card. A Vendasta rep sets the trial length. If the trial ends without a contract, the account drops back to Free."
+    a: "Vendasta has a Free partner tier at $0 with limited access, and wholesale costs and products can be more restricted on it. You can also try the platform free for 14 days with no credit card. Paid plans start at a $99/month minimum on Starter. If the trial ends without a contract, the account drops back to Free."
   - q: "What is Vendasta best for?"
     a: "Vendasta is best for agencies that want to sell a full bundle to local clients, such as AI receptionists, review replies, social posts, SEO, websites and a CRM, all under the agency's brand. Partners buy products at wholesale, set their own retail prices and bill clients through the platform. Franchises also use its Multi-Location Business App."
   - q: "What are the best Vendasta alternatives?"
@@ -38,7 +38,7 @@ If an agency pitched you a Vendasta bundle, or you run an agency and are weighin
 
 **Vendasta is a white-label AI and marketing platform that lets agencies, media companies and telcos buy software at wholesale and resell it to local businesses under their own brand.**
 
-![Vendasta documentation home page](/img/blog/shots/vendasta.webp)
+![Vendasta homepage](/img/blog/shots/vendasta-home.webp)
 
 ## What Vendasta Is Best At
 
@@ -84,7 +84,7 @@ Vendasta also has a CRM connector in Claude's connector directory, so a partner 
 
 To sell a product, you click Start Selling to add it to your branded store, then set a retail price and setup fee for each market. Free partners and Starter partners on a trial can't sell third-party Marketplace products, so check your plan before you promise clients a full catalog.
 
-Business App works on every plan. A custom domain for it needs Professional or Premium. Brands with many locations can use Multi-Location Business App on Premium and Custom plans. Vendasta Payments, which runs on Stripe, handles card and direct debit payments from your clients.
+Business App works on every plan. White labeling and a custom domain for it start on Professional, while Starter is co-branded with Vendasta. Brands with many locations can use Multi-Location Business App on Premium and Custom plans. Vendasta Payments, which runs on Stripe, handles card and direct debit payments from your clients.
 
 ### Blueprints, Vibe and Snapshot Reports
 
@@ -96,29 +96,31 @@ Snapshot Report builds an automated report on a prospect's online presence, cove
 
 ## Vendasta Pricing
 
-Vendasta's help docs don't print the prices of its paid partner plans, so plan prices come from Vendasta's pricing page or a sales rep. Here's how the plans line up.
+Vendasta's paid plans are monthly minimums, so think of the price as the least you'll spend each month. Here's how the plans line up.
 
 | Plan | Price | What it adds |
 |---|---|---|
-| Free | [$0](https://www.vendasta.com/pricing/) | Limited access for exploring and reselling, with more restricted wholesale costs and products |
-| Starter | [See pricing](https://www.vendasta.com/pricing/) | Billed month to month. Marketplace, CRM, AI access and the AI Chat Receptionist for your own business. Co-branded |
-| Professional | [See pricing](https://www.vendasta.com/pricing/) | Voice Receptionist, Facebook, Instagram and WhatsApp channels, a custom Business App domain, Custom AI Employees and Premium Reports |
-| Premium | [See pricing](https://www.vendasta.com/pricing/) | Everything in Professional, plus Multi-Location Business App and CRM Goals |
-| Custom | Custom pricing, contact sales | Contracted plans for large partners |
+| Free | $0 | Limited access for exploring and reselling, with more restricted wholesale costs and products |
+| Starter | [$99/month minimum](https://www.vendasta.com/pricing/) | No contract. 1 team seat and 10 Snapshot Reports a month. Marketplace, CRM, AI access and the AI Chat Receptionist for your own business. Co-branded |
+| Professional | $499/month minimum | 1-year contract. 5 seats, 25 Snapshot Reports, a white-label client portal, Voice Receptionist, Facebook, Instagram and WhatsApp channels, a custom Business App domain, Custom AI Employees and Premium Reports |
+| Premium | $999/month minimum | 1-year contract. Everything in Professional, plus 10 seats, 50 Snapshot Reports, Multi-Location Business App and CRM Goals |
+| Custom Enterprise | Custom pricing, contact sales | 1-year contract for large partners, with volume pricing and priority support |
 
-The plan is only one layer of the bill. Products you resell are billed to you at wholesale, per client account, on top of your plan, and those wholesale prices show only inside Partner Center. Extra team seats beyond your plan's count cost more each month.
+![Vendasta plans page](/img/blog/shots/vendasta-plans.webp)
 
-AI usage is changing too. From January 1, 2027, Conversations AI runs on AI Credits, with 4,350 included each month on Standard, 5,850 on Pro and 23,000 on Premium. Some fees are public already. Snapshot Reports are $2 per new report beyond any free allotment in your plan. The [Vendasta pricing guide](/blog/vendasta-pricing/) walks through every confirmed fee and the questions to ask before you sign.
+You pay the first month's minimum when you sign. From month two, what you spend on most Vendasta products counts toward it, and you pay the difference if you fall short. Those products are billed to you at wholesale, per client account, and the wholesale prices show only inside Partner Center. Third-party Marketplace products don't count toward the minimum, so they're billed on top. Extra team seats cost $30, $35 or $65 a month each, depending on your plan.
+
+AI usage is changing too. From January 1, 2027, Conversations AI runs on AI Credits, with 4,350 included each month on Standard, 5,850 on Pro and 23,000 on Premium. Other fees are public too. Snapshot Reports are $2 per new report beyond the monthly number in your plan. The [Vendasta pricing guide](/blog/vendasta-pricing/) walks through every confirmed fee and the questions to ask before you sign.
 
 ### Trial, Cancellation and Refunds
 
-You can start a trial of higher-tier features from Partner Center with no credit card, or a Vendasta rep can set one up. The rep sets the length. Trials hold back some features, such as Vendasta Payments, publishing email campaigns and selling third-party products. If a trial ends without a contract, the account drops to Free.
+You can try Vendasta free for 14 days with no credit card, and you can book a demo to see the full platform. Trials hold back some features, such as Vendasta Payments, publishing email campaigns and selling third-party products. If a trial ends without a contract, the account drops to Free.
 
-There's no cancel button in Partner Center. Starter partners send a cancellation form at least 48 hours before renewal. Contracted plans go through an account manager or support, and you pay for the full committed term. Refund requests go to Vendasta's Finance team, which decides case by case.
+There's no cancel button in Partner Center. Starter partners send a cancellation form at least 48 hours before renewal. Professional, Premium and Custom plans go through an account manager or support, and you pay for the full committed term. Refund requests go to Vendasta's Finance team, which decides case by case.
 
 ## Support and Security
 
-Partners can chat with Vendasta AI from the help icon in Partner Center and type "Speak with support" to reach a person. Since November 2, 2026, tickets open only through My tickets in Partner Center, and emails to support no longer start one. Some subscription tiers include phone support. Every paid partner gets a free onboarding session with a Customer Success Manager.
+Partners can chat with Vendasta AI from the help icon in Partner Center and type "Speak with support" to reach a person. Since November 2, 2026, tickets open only through My tickets in Partner Center, and emails to support no longer start one. Phone support starts on Professional. Every paid partner gets a free onboarding session with a Customer Success Manager.
 
 Vendasta holds a SOC 2 Type 2 report, shared under NDA, and publishes a SOC 3 report. It runs a GDPR program and joined the EU-U.S. Data Privacy Framework in October 2026. It isn't HIPAA compliant and doesn't sign BAAs, so health businesses shouldn't store patient information in it.
 
@@ -134,7 +136,7 @@ It's a weaker fit for a single business buying software for itself. Vendasta is 
 
 ## When Businesses Look Beyond Vendasta
 
-Vendasta gives a reseller a full catalog. Some readers come at it from a different side. A local owner may want software they sign up for and run themselves, with prices they can see first. A small agency may only need one piece, such as client websites or review tools. These are the options they often compare.
+Vendasta gives a reseller a full catalog. Some readers come at it from a different side. A local owner may want software they sign up for and run themselves, with no reseller in between. A small agency may only need one piece, such as client websites or review tools. These are the options they often compare.
 
 1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't take phone calls, send texts or add a chat bubble to your site, and it isn't built for reselling.
 2. **[GoHighLevel](https://www.gohighlevel.com/)**: An all-in-one marketing and CRM platform built mainly for agencies, with client sub-accounts, a white-label app on Unlimited and reselling on Founder. It starts at [$97/month](https://www.gohighlevel.com/pricing) billed monthly. The [GoHighLevel review](/blog/gohighlevel-review/) covers it in depth.
@@ -153,6 +155,6 @@ For a wider field of tools that bundle marketing into one login, see the [best a
 
 Vendasta is a strong choice for agencies, media companies and telcos that want to resell AI and marketing software to local businesses. The marketplace, wholesale pricing, branded Business App and built-in billing let a reseller run a software line without building the software themselves.
 
-Go in with clear questions. Plan prices come from Vendasta's pricing page or a rep, wholesale costs show only inside Partner Center, and AI Credits start on January 1, 2027. Get your full cost per client in writing.
+Go in with clear questions. Paid plans start at a $99/month minimum, and Professional and Premium need a 1-year contract. Wholesale costs show only inside Partner Center, and AI Credits start on January 1, 2027. Get your full cost per client in writing.
 
 If you run one local business and want the work done for you, Morning Telos may fit better. It is an AI team that does the work for your business, with your OK before anything goes out.
