@@ -398,7 +398,7 @@ offer:
 ---
 > **Short answer:** The best AI customer support agent for most small businesses is Morning Telos, because it writes each reply from your policies and waits for your OK. Fin is a strong choice if you have a busy help desk and want to pay per solved conversation. For a national brand, look at Sierra or Decagon.
 
-Nearly every company selling an AI support agent has a big number on its website. 70% resolved. 80% resolved. It's hard to know what to do with a number like that when you're looking at 40 unread emails and one of them is from a customer whose package went to the wrong state.
+AI support agents are often sold on one big number, the share of tickets they can solve alone. It's hard to know what to do with a number like that when you're looking at 40 unread emails and one of them is from a customer whose package went to the wrong state.
 
 A better question is what the agent may do in your name, and who notices if it gets something wrong. An AI support agent reads a message, picks the steps and carries them out, a bit like a new hire on the front desk. So this guide treats it like one. You'll see what each agent can handle, how it bills and what to write in its job description.
 
@@ -450,7 +450,7 @@ Two agents can both claim to solve 70% of tickets and mean different things. The
 - **Yuma AI** charges only when [no person was involved at all](https://yuma.ai/pricing). One human reply and the ticket is free.
 - **MagpieReply and eesel AI** skip the question. MagpieReply counts any conversation where the AI sends a reply, and eesel counts any ticket the agent works on.
 
-You may have spotted the weak point. In most of these systems, silence counts as success. A happy customer goes quiet, and so does one who gave up and called a competitor.
+You may have spotted the weak point. In several of these systems, silence counts as success. A happy customer goes quiet, and so does one who gave up and called a competitor.
 
 There's an easy way to keep the number honest. Once a week, open ten conversations marked as resolved and read them from the customer's side. If you'd have written back to say "that didn't help," move it to the other pile. After a month you'll have a resolution rate you can believe, and you'll know which topics to fix first.
 
