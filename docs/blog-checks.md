@@ -1699,3 +1699,43 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - The Christmas sale (ends December 26, 2026) is visible in the predis-pricing screenshot. The post uses regular monthly prices and says so. A retake after the sale would look cleaner.
 - Core says "No Auto Posting" and also "Publish to 10 channels". The post says you'd send each post out yourself on Core.
 - Predis lists different auto-post networks on two pages (one adds Pinterest and X), so the post names none.
+
+## best-ai-search-rank-tracker
+- Rankscale: the page title says €99 while the plan cards show dollars. The post uses the plan cards.
+- LLMrefs: the $79 price is marked "limited time" on its site. Recheck before publishing.
+- Keyword.com sells credits for AI checks. How far they go depends on engines and frequency, so the post stays general.
+- Arrowsterr wording follows the brief: ChatGPT, Gemini, AI Overviews and AI Mode daily, Claude and Perplexity weekly.
+
+## best-chatgpt-rank-tracker
+- Surfer: only the annual price of its AI search plan was visible, so no monthly price is given. The post uses surfer-home.webp because surfer.webp carries a Cyber Week sale banner.
+- Writesonic: plan names are now Essentials, Pro and Scale. The older fact file still says Starter and Basic.
+- Profound and AirOps hide some prices, so those lines say custom pricing.
+- OpenAI help pages returned 403, so nothing is quoted from them.
+- Moz: the free trial button appears on the Medium plan card.
+
+## best-llm-visibility-tools
+- Goodie: $295 is shown without a clear monthly or annual label.
+- Evertune: an older fact file says custom only, but https://www.evertune.ai/pricing shows Starter $60, Pro $800 billed annually and Enterprise from $3,000.
+- Similarweb: its pricing page returned 403, so prices come from the shared fact file.
+- AthenaHQ joining Bloomreach comes from the shared fact file. I didn't confirm it separately.
+- Profound's shot was switched to profound.webp because profound-home.webp is mostly black.
+
+## best-ai-overview-tracking-tools
+- Nozzle: prices come from its calculator with the annual term chosen. The Business Pro figure was read from the same page.
+- ZipTie: the pricing page is ziptie.ai/pricing. ziptie.dev is the older product and still runs separately.
+- Semrush: the SEO plan has no AI prompt tracking. The post says it covers AI Overviews as a results page feature, which its help page confirms (https://www.semrush.com/kb/1435-ai-overview). I didn't see plan limits for that filter spelled out.
+- Moz: "AI Overviews by Keyword" is on the Standard plan card. Its help page for the feature is a 404.
+- seoClarity: the Rankings package is priced on request. Research & Content and Enterprise show starting prices.
+- Google's generative AI report: the August 31, 2026 rollout date comes from https://support.google.com/webmasters/answer/16984139.
+- SEO PowerSuite was left out. Its current Rank Tracker page doesn't mention AI Overviews, and only the older fact file does. Nightwatch took its place.
+- STAT was left out because its price and AI Overview details were too thin.
+- The "40 of your 200 keywords" line is a made-up example, not a statistic.
+
+## best-brand-monitoring-tools
+- Mention, Brandwatch and Meltwater publish no prices. All three say custom pricing.
+- Brand24: only annual billing prices were visible.
+- YouScan: logo and photo recognition is on the Unlimited plan. The entry plan is text search only, and the post says so.
+- Awario: the leads view is described on its features page. Some of its guides are a few years old.
+- Google Alerts: quotes and minus signs are documented for Google Search (https://support.google.com/websearch/answer/2466433). Google's Alerts help page doesn't list them, though several guides say they work.
+- Brandwatch: the post mentions looking back at older conversations. Its pages describe a large archive, with different start years on different pages, so no year or total is given.
+- The post says plainly that Morning Telos doesn't scan news or all social media.

@@ -450,7 +450,7 @@ entries:
     best_for_short: "Every website owner"
     price_short: "Free"
     body: |
-      [Google Search Console](https://search.google.com/search-console/about) is Google's own free tool, and it's the only one here that knows how many people truly clicked. Its generative AI report covers AI Overviews and AI Mode, and since August 31, 2026 it has been open to all sites. You get clicks, impressions and click rate, sorted by page, country, device or date. It can't show you a rival or the wording of an answer, so it works best next to one of the tools above.
+      [Google Search Console](https://search.google.com/search-console/about) is Google's own free tool, and it's where the real click numbers come from. Its generative AI report covers AI Overviews and AI Mode, and since August 31, 2026 it has been open to all sites. You get clicks, impressions and click rate, sorted by page, country, device or date. It can't show you a rival or the wording of an answer, so it works best next to one of the tools above.
 
       **Pros**
 
@@ -478,7 +478,7 @@ faqs:
   - q: "Why does my AI Overview tracker show something different from my phone?"
     a: "Google may show different answers by town, device and time of day, and some searches show no AI Overview on the next try. Check that the tool is set to your city and to mobile if that's how you looked. When they still differ, trust the pattern over several weeks more than one glance."
   - q: "Can I stop Google from using my site in AI Overviews?"
-    a: "You can. Search Console has a control that removes your links and content from Google's AI features, and Google says it isn't used as a ranking signal elsewhere in Search. It usually takes a day or two to apply. Think it over first, because opting out also means no visits from those answers."
+    a: "You can. Search Console has a control that removes your links and content from Google's AI features, and Google says it isn't used as a ranking signal elsewhere in Search. It generally takes a few days to apply. Think it over first, because opting out also means no visits from those answers."
   - q: "Which AI Overview tracking tool is best for a small business?"
     a: "Morning Telos is the best pick for most small businesses. It's an AI team that does the work for your business, with your OK before anything goes out, so someone notices a lost mention and plans a response. If you only want a simple result for each keyword, Keyword.com is a good low-cost option."
 offer:
@@ -520,7 +520,7 @@ With all of that on one screen, a traffic dip stops being a mystery.
 A normal rank tracker says you're third and leaves it there. It can miss the fact that a summary now fills the screen above you. An AI Overview tracking tool solves this.
 
 - **An honest reason for lost clicks:** When a page loses visits but keeps its rank, you can check whether an AI Overview arrived the same week.
-- **A shortlist worth your time:** Out of 200 keywords, maybe 40 show a summary, and those are the pages to improve first.
+- **A shortlist worth your time:** If 40 of your 200 keywords show a summary, you know which pages to improve first.
 - **A look at the winners:** Seeing which page Google cited gives you a real example to learn from.
 - **A plan without the homework:** Morning Telos turns what it finds into topics you can approve, so tracking doesn't become another report you feel guilty about.
 
@@ -538,7 +538,7 @@ Each tool below is judged on how it handles Google's AI Overviews, along with it
 
 ## Start With the Free Report in Search Console
 
-Before you pay for anything, it's worth spending 15 minutes with Google's own numbers. The [generative AI performance report](https://support.google.com/webmasters/answer/16984139) opened to every site on August 31, 2026, and plenty of owners haven't noticed it yet.
+Before you pay for anything, it's worth spending 15 minutes with Google's own numbers. The [generative AI performance report](https://support.google.com/webmasters/answer/16984139) opened to every site on August 31, 2026, so it's easy to have missed it.
 
 1. **Open Search Console and look under Performance** for the generative AI report. If it's missing, your site probably hasn't had enough impressions yet, which is useful to know in itself.
 2. **Sort your pages by impressions.** These are the pages Google already trusts enough to link from an AI answer.

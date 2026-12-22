@@ -48,11 +48,11 @@ entries:
     best_for_short: "Brands that publish every week"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-search-rank-tracker), from the team behind Morning Telos, is an AI search rank tracker built for brands that also write. Your prompts run every day in ChatGPT, Claude, Gemini, Perplexity, Google AI Overviews and AI Mode, and each full answer is saved so you can read why a rival came first. When a gap shows up, its writer drafts an article with sources and publishes it to WordPress, Shopify or Webflow. It suits small marketing teams that want the score and the fix in one login.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-search-rank-tracker), from the team behind Morning Telos, is an AI search rank tracker built for brands that also write. Your prompts run every day in ChatGPT, Gemini, Google AI Overviews and AI Mode, and every week in Claude and Perplexity. Each full answer is saved, so you can read why a rival came first. When a gap shows up, its writer drafts an article with sources and publishes it to WordPress, Shopify or Webflow. It suits small marketing teams that want the score and the fix in one login.
 
       **Pros**
 
-      - Six AI answer tools checked daily
+      - Covers six AI answer tools
       - Saves the full text of each answer
       - Lists the pages AI quotes
       - Drafts and publishes articles in your voice

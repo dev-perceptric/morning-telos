@@ -32,7 +32,7 @@ offer:
 
 Most businesses start with one contact form. Then somebody asks for a booking page, and somebody else needs a signature, and before long you're paying for a small pile of tools. That's the point where Typeform vs Fillout becomes an interesting question.
 
-Typeform asks one question at a time and puts its energy into the conversation. Fillout, made by a company called Zite, tries to cover the whole errand: the form, the meeting, the payment and the PDF at the end. They look alike on the surface, so this guide goes by the jobs you need done.
+Typeform asks one question at a time and puts its energy into the conversation. Fillout, sold under the name Fillout by Zite, tries to cover the whole errand: the form, the meeting, the payment and the PDF at the end. They look alike on the surface, so this guide goes by the jobs you need done.
 
 You'll see where each feature starts, what four common forms would cost, and how both tools behave on a very busy day. 📋
 
@@ -61,14 +61,13 @@ This is the table we'd want before signing up for anything. A feature you need c
 | What you need | Typeform | Fillout |
 |---|---|---|
 | Take a payment | Basic, $28 | Free |
-| Turn answers into a PDF | Not a listed feature | Free |
+| Turn answers into a PDF | Through a connected app | Free |
 | Collect a signature | Growth Flow, $266 | Starter, $15 |
-| Email the person who replied | Growth Flow, $266 | Starter, $15 |
+| Email the person who replied | Plus with a $25 add-on, $81 | Starter, $15 |
 | Remove the maker's branding | Plus, $56 | Pro, $40 |
 | See unfinished entries | Basic, $28 | Business, $75 |
 | See where people give up | Business, $91 | Business, $75 |
 | Use your own web address | Enterprise | Business, $75 |
-| Ask or answer on video | Growth Flow, $266 | Not a listed feature |
 
 ![Typeform plans page](/img/blog/shots/typeform-pricing.webp)
 
@@ -90,7 +89,7 @@ Let's put this to work. Picture a wedding venue with four people in the office. 
 
 **The agreement and deposit.** On Fillout Starter, a couple can sign and pay through Stripe in one sitting, and Fillout adds no fee of its own. Typeform takes payments on Basic, and its signature question comes with Growth Flow.
 
-**The survey.** Here's where Typeform earns its reputation. A gentle, one-question-at-a-time survey invites people to tell you how the day felt. Growth Flow can even ask "What made the evening special?" when someone leaves a short answer.
+**The survey.** Here's where Typeform earns its reputation. A gentle, one-question-at-a-time survey invites people to tell you how the day felt. Growth Flow can even ask for a little more when someone leaves a short answer, and couples can reply on video if they'd rather talk than type.
 
 For the first three jobs, the venue could run everything on Fillout Starter for $15 a month. The same office on Typeform would need Business at $91, because that's the first plan with room for four people, and it would still sign agreements somewhere else.
 
@@ -157,7 +156,7 @@ Everything waits for your approval. It won't build the form, collect the deposit
 
 ## Conclusion
 
-Fillout packs a surprising amount into a small bill, and teams will love not counting seats. Typeform is still a pleasure to answer, and for research it gives you things Fillout doesn't try to do.
+Fillout packs a surprising amount into a small bill, and teams will love not counting seats. Typeform is still a pleasure to answer, and for research it goes deeper than most form builders.
 
 Write down the next two forms you'll need after this one. If they're a booking and a contract, start with Fillout. If they're a survey and a quiz, give Typeform a go.
 
