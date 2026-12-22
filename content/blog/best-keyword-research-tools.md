@@ -198,11 +198,11 @@ entries:
   - name: "Moz Keyword Explorer"
     url: "https://moz.com/explorer"
     shot: /img/blog/shots/moz.webp
-    known_for: "A Priority score for each keyword"
+    known_for: "Saved lists you can compare"
     best_for_short: "Choosing between ideas"
     price_short: "$49/month"
     body: |
-      [Moz Keyword Explorer](https://moz.com/explorer) is a keyword research tool built for people who struggle to pick one idea from fifty. It draws on more than 1.25 billion keywords and shows volume next to a difficulty score. You can build lists, compare them and save the winners. A limited version is free to try in your browser. The full tool comes with Moz Pro, which also tracks how you rank once the page is live.
+      [Moz Keyword Explorer](https://moz.com/explorer) is a keyword research tool built for people who struggle to pick one idea from fifty. It draws on more than 1.25 billion keywords and shows volume next to a difficulty score. You can save lists, compare them and add your own relevance score to each phrase. A limited version is free to try in your browser. The full tool comes with Moz Pro, which also tracks how you rank once the page is live.
 
       **Pros**
 
@@ -314,9 +314,9 @@ entries:
       **Pricing**
 
       - Free: [Suggestions without numbers](https://keywordtool.io/pro)
-      - Starter: $68/month
-      - Growth: $148/month
-      - Scale: $308/month
+      - Starter: [$68/month billed annually](https://keywordtool.io/pro) or $88/month billed monthly
+      - Growth: $148/month billed annually or $188/month billed monthly
+      - Scale: $308/month billed annually or $388/month billed monthly
     best_for: "Shops and creators whose audience searches well beyond Google."
 
   - name: "LowFruits"
@@ -494,17 +494,17 @@ offer:
 ---
 > **Short answer:** The best keyword research tool for most small businesses is Morning Telos, because its AI team finds your keywords, ranks them by value and turns them into a content plan, with your OK before anything goes out. If you'd rather hunt for easy phrases yourself on a new site, LowFruits is a clever choice.
 
-You write a page you're proud of, wait two months and nobody comes. The writing was fine. The trouble is that people search for "couch cleaning near me", and your page says "upholstery care solutions".
+You write a page you're proud of, and two months later nobody has come. The writing was fine. The trouble is that people search for "couch cleaning near me", and your page says "upholstery care solutions".
 
 Keyword research tools close that gap by showing you the words people really use, how many of them search each month and how strong the competition is. Some hand you thousands of ideas, while others go further and help you pick. We've gathered 15, from free Google tools to large databases, and added a worked example so you can see the steps in action.
 
-Spend an hour here before you write, and your next page has a far better chance of being read. 🔑
+Spend an hour on this before you write, and your next page has a far better chance of being read. 🔑
 
 ## What Is a Keyword Research Tool?
 
 **A keyword research tool is software that shows you what people type into search engines, how often they do it and how hard it would be to rank for each phrase.** A keyword can be one word or a whole question. Most of the useful ones are three words or longer, because they tell you what the person wants.
 
-You usually begin with a "seed", which is a plain word for what you do, such as "tutoring". The tool returns related phrases with a few numbers beside each. Your job is to find the ones where demand is decent, the competition is beatable and the searcher could become a customer.
+You usually begin with a "seed", which is a plain word for what you do, such as "tutoring". The tool returns related phrases with a few numbers beside each. Your job is to find beatable ones where the searcher could become a customer.
 
 Most tools include:
 
@@ -568,7 +568,7 @@ Keyword tools throw a lot of figures at you. Four of them do most of the work.
 
 ## Where Keyword Tools Get Their Data
 
-Have you ever checked a phrase in two tools and found two very different numbers? Neither one is broken. They're listening in different places.
+Have you ever checked a phrase in two tools and found two very different numbers? Both can be fair, because they listen in different places.
 
 Google Keyword Planner uses Google's own ads data and rounds it, often into wide ranges. Search Console shows your real impressions, but only for searches where you already appeared. Keyword Tool and LowFruits collect what search boxes suggest as you type. AlsoAsked reads the question box in live results. Semrush, Ahrefs, Moz and Arrowsterr keep large databases of their own, and each builds its estimates in its own way.
 
@@ -590,6 +590,6 @@ Choosing between the two giants? Our [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs
 
 Good keyword research is a form of listening. It tells you what people need in their own words, before you spend a day writing for them.
 
-Any tool here can give you a list. The better test is what you have at the end of the week. Look for one that helps you decide, keeps the plan moving and lets you change your mind.
+Any tool here can give you a list, so judge it by what you have at the end of the week. Look for one that helps you decide and keeps the plan moving.
 
-That is why [Morning Telos](/) stands out. Theseus listens to what people search, picks the best openings and brings you a plan to say yes to. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick one phrase today, and enjoy watching where it leads.
+That is why [Morning Telos](/) stands out. Theseus listens to what people search and brings you a plan to say yes to. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick one phrase today, and enjoy watching where it leads.

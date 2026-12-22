@@ -495,4 +495,4 @@ The right SocialBee alternative keeps your feed varied without asking you to ref
 
 Think about what happens when the good posts run out, though. A stronger tool writes new ones in your voice, checks with you first and helps with the leads those posts bring in.
 
-That is why [Morning Telos](/) stands out. Leo keeps the week full while the rest of the team looks after email, support and search. If you want an AI team that does the work, with your OK first, start with the free trial and see what your first week of drafts looks like.
+That is why [Morning Telos](/) stands out. Leo keeps the week full while his teammates look after email, support and search. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the free trial and see how your first week of drafts reads.

@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - Won't publish to your site without a writer's draft
+      - Plans articles without drafting or publishing them
       - Doesn't answer phones or send texts
 
       **Pricing**
@@ -56,7 +56,7 @@ entries:
       - Agent-built content calendar
       - Publishes to most popular website builders
       - Autopilot is optional
-      - 7-day free trial, no card needed
+      - A free week to try it, no card
 
       **Cons**
 
@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Costs can climb with projects and seats
-      - No help with email or customer replies
+      - Leaves your inbox and customers to you
       - Live-site edits may need close watching at first
 
       **Pricing**
@@ -128,7 +128,7 @@ entries:
 
       **Pricing**
 
-      - All-in plan: [$99/month](https://letaido.com/pricing), AI credits included
+      - All-in plan: [$99/month](https://letaido.com/#pricing), AI credits included
       - Free month: Offered to some invited Ahrefs users
       - Seats: Unlimited
     best_for: "Teams already paying for Ahrefs that want agents to turn its data into finished reports and briefs."
@@ -415,7 +415,7 @@ entries:
     best_for_short: "Marketing generalists"
     price_short: "$99/user/month"
     body: |
-      [NoimosAI](https://noimosai.com/) is an all-in-one AI marketing agent that includes SEO and AI search alongside social media and competitor research. You connect your website and apps, and it suggests work based on what it finds. Each suggestion shows up as a card that you can approve with a click. A workspace editor lets you build your own dashboards too. It will appeal to one-person marketing departments that switch hats all day.
+      [NoimosAI](https://noimosai.com/) is an all-in-one AI marketing agent that includes SEO and AI search alongside social media and competitor research. You connect your website and apps, and it suggests work based on what it finds. Results wait for you to approve them with a click. A workspace editor lets you build your own dashboards too. It will appeal to one-person marketing departments that switch hats all day.
 
       **Pros**
 
@@ -427,7 +427,7 @@ entries:
 
       **Cons**
 
-      - Per-user pricing can add up for teams
+      - Every extra teammate may need a paid seat
       - Broad focus may mean lighter SEO detail
       - All tasks draw on the same credits
 
@@ -446,7 +446,7 @@ entries:
     best_for_short: "Technical tinkerers"
     price_short: "$37/month"
     body: |
-      [Gumloop](https://www.gumloop.com/) is an AI agent builder designed for companies that want to shape an agent around their own process. You might create one that reads a sheet of keywords, visits the top pages and writes a brief for each. It connects to common work apps and offers a choice of AI models. There's no ready-made SEO plan waiting for you, and that's the point: people who enjoy building will love the freedom.
+      [Gumloop](https://www.gumloop.com/) is an AI agent builder designed for companies that want to shape an agent around their own process. You might create one that reads a sheet of keywords, visits the top pages and writes a brief for each. It connects to common work apps and offers a choice of AI models. There's no ready-made SEO plan waiting for you, though people who enjoy building will love the freedom.
 
       **Pros**
 
@@ -503,13 +503,13 @@ faqs:
   - q: "What is an AI SEO agent?"
     a: "An AI SEO agent is software that carries out search tasks by itself after you give it a goal. It can look up data, decide on a next step and do it, such as drafting a page or fixing a title. A regular SEO tool waits for you to click. An agent keeps going on a schedule and comes back with results."
   - q: "Is it safe to let an AI agent change my website?"
-    a: "It can be, as long as you keep a review step in the beginning. Start with read-only access, then allow small edits you can undo. Ask the agent to keep a log and make sure your site has a recent backup. Pages that take payments or explain legal terms deserve a human check every time, whatever tool you use."
+    a: "It can be, as long as you keep a review step in the beginning. Start with read-only access, then allow small edits you can undo. Ask the agent to keep a log and make sure your site has a recent backup. Pages that take payments or explain legal terms deserve a human check every time."
   - q: "How is an AI SEO agent different from ChatGPT?"
     a: "ChatGPT answers questions and can help you write, though it doesn't know your rankings unless you connect them. An SEO agent starts with that data already in place. It remembers your site, follows a routine and records what it did. You could build something similar with a general assistant and connectors if you enjoy the setup."
   - q: "How much does an AI SEO agent cost?"
     a: "Most agents for small businesses fall between $24 and $99 a month. Marblism and Arrowsterr sit at the lower end, while Search Atlas, Letaido and Outrank start at $99. Alli AI begins at $299 because it's designed for bigger sites. Look closely at what's metered, since articles, credits, tasks and prompts are all counted in different ways."
   - q: "What is the best AI SEO agent for a small business?"
-    a: "Morning Telos is the best AI SEO agent for most small businesses. You get an AI team that does the work for your business, with your OK before anything goes out, so you gain the speed of an agent without giving up control. If you only want blog articles written and posted for you every week, SEObot is a focused option."
+    a: "For most small businesses it's Morning Telos. You get an AI team that does the work for your business, with your OK before anything goes out, so you gain the speed of an agent without giving up control. If you only want blog articles written and posted for you every week, SEObot is a focused option."
 offer:
   kicker: "Morning Telos"
   title: "An SEO agent that asks first"
@@ -523,9 +523,9 @@ offer:
 ---
 > **Short answer:** The best AI SEO agent for most small businesses is Morning Telos, because its AI team follows a daily search routine and asks for your OK before anything goes out. If you want blog articles written and posted with very little input, SEObot is a focused alternative.
 
-The promise is lovely: hand your SEO to an agent, go to bed and wake up to more visitors. Then the worry arrives. What if it publishes something wrong, breaks a page or spends the night writing articles nobody asked for?
+The promise is lovely: hand your SEO to an agent, go to bed and wake up to more visitors. Then the worry arrives. What if it breaks a page, or spends the night writing articles nobody asked for?
 
-AI SEO agents really can take on hours of work. They study your data, choose a task and carry it out on a schedule. The differences lie in what each one is allowed to touch and when it checks with you, so we've paid special attention to that in this list of 16.
+AI SEO agents really can take on hours of work. They study your data, then choose a task and carry it out. The differences lie in what each one is allowed to touch and when it checks with you, so we've paid special attention to that in this list of 16.
 
 Get the balance right, and you'll have a hardworking helper who never surprises you. 🧭
 
@@ -577,7 +577,7 @@ It helps to picture four levels. You can begin at the first and move up once an 
 
 **Level four: it runs alone.** Articles are published without anyone reading them first. SEObot, Outrank and Arrowsterr's Autopilot can all do this. It can suit a side project, though we'd think carefully before using it on a site your income depends on.
 
-Moving up isn't a goal in itself. Plenty of successful companies stay at level two for good, because ten minutes of review costs so little.
+There's no prize for moving up. Plenty of companies can stay at level two for good, because ten minutes of review costs so little.
 
 ## Jobs to Hand Over First, and Jobs to Guard
 
@@ -616,8 +616,8 @@ Four weeks is enough to know if an agent suits you. This gentle schedule keeps t
 
 ## Conclusion
 
-An AI SEO agent can give a small business the steady attention that search rewards. The best ones feel less like a machine left running and more like a reliable colleague.
+An AI SEO agent can give a small business the steady attention that search rewards. The best ones feel like a reliable colleague.
 
-So look past the word "autopilot" and ask how an agent behaves when it isn't sure. Does it explain its thinking? Can you stop it easily? Will it wait for you?
+So look past the word "autopilot" and ask how an agent behaves when it isn't sure. Does it explain its thinking? Will it wait for you?
 
-That is why [Morning Telos](/) stands out. Theseus keeps his routine every day and leaves the decisions with you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give him a small job this week and see how it feels to have some help.
+That is why [Morning Telos](/) stands out. Theseus keeps his routine and leaves the decisions with you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give him a small job this week and see how it feels to have some help.

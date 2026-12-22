@@ -74,7 +74,7 @@ templates:
       text: |
         First warm week, first ant trail across the counter. It happens every year.
 
-        Before you spray, follow the line back to where they come in. Killing the ones you see doesn't reach the nest, and some sprays make the colony split up. Wipe the trail with soapy water and call us about bait.
+        Before you spray, follow the line back to where they come in. Killing the ones you see doesn't reach the nest, and with some ants, a spray can make the colony split into several. Wipe the trail with soapy water and call us about bait.
     - title: "Termite swarm season"
       text: |
         If you find a pile of tiny wings on a windowsill this month, don't vacuum them up yet.
@@ -106,7 +106,7 @@ templates:
   summer:
     - title: "Dump the water"
       text: |
-        Mosquitoes can go from egg to biting adult in about a week, and a bottle cap of water is enough for them.
+        Many mosquitoes go from egg to adult in 7 to 10 days, and it only takes a little standing water.
 
         So pick a day, like trash day, and tip out the plant saucers, buckets, toys and the birdbath. Do it every week and you'll notice.
     - title: "Backyard party coming up?"
@@ -175,7 +175,7 @@ templates:
       text: |
         If you only change one habit this week, dry out the kitchen sink before bed.
 
-        Roaches can go a long time without food, and only days without water. A dry sink sends them looking elsewhere.
+        Roaches can last weeks without food, but they need water much more often. A dry sink sends them looking elsewhere.
     - title: "Door sweep"
       text: |
         Turn off the lights, close the front door and look at the bottom edge from inside.
@@ -293,7 +293,7 @@ templates:
       text: |
         Like solving puzzles and working outside? We're hiring pest control techs in [City].
 
-        We'll pay for your training and license. [Pay range], company truck, home for dinner most nights. Apply: [Link]
+        We'll pay for your training and license. [Pay range], company truck and a route close to home. Apply: [Link]
   trust:
     - title: "A review worth sharing"
       text: |
@@ -331,6 +331,8 @@ faqs:
   - q: "Can AI create posts for a pest control business?"
     a: "Yes. Leo from Morning Telos plans a week of posts around the season, your services and photos from your techs. You can tell him which words you never use, and he remembers. Each post sits in your approvals until you say yes, so nothing goes live by surprise."
 sources:
+  - title: "CDC: life cycle of Aedes mosquitoes"
+    url: "https://www.cdc.gov/mosquitoes/about/life-cycle-of-aedes-mosquitoes.html"
   - title: "Labeling requirements for pesticides, 40 CFR 156.10"
     url: "https://www.law.cornell.edu/cfr/text/40/156.10"
 ---

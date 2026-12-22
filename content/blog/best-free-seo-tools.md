@@ -17,7 +17,7 @@ entries:
     best_for_short: "Trying hands-off SEO"
     price_short: "14-day free trial"
     body: |
-      Morning Telos is one of the most relevant free-to-try SEO tools for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you numbers to read, its AI employees turn them into a list of what to publish and check each day if AI chat apps bring you up, and nothing goes out until the owner approves it. There's no free-forever plan, so treat it as two free weeks of help. That makes it a strong fit for owners who have run out of evenings to do this alone.
+      Morning Telos is one of the most relevant free-to-try SEO tools for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you numbers to read, its AI employees turn them into a list of what to publish, and nothing goes out until the owner approves it. There's no free-forever plan, so treat it as two free weeks of help. That makes it a strong fit for owners who have run out of evenings to do this alone.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-seo-tools)**
 
@@ -27,7 +27,7 @@ entries:
       - Tracks your place on Google week to week
       - Every action waits for your yes
       - [Archon](/ai-employees/ai-automation-builder/) connects the apps you already use
-      - 14 days free with no card
+      - Free for two weeks, no card
 
       **Cons**
 
@@ -200,7 +200,7 @@ entries:
     best_for_short: "A second opinion"
     price_short: "Free"
     body: |
-      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is a free SEO toolkit built for website owners who'd like to be found on Microsoft's search engine too. It packs in more than you might expect: keyword research with search volumes, a backlink report and a site scan for technical issues. A WordPress plugin tells Bing about new pages on its own. Few of your competitors will have bothered with it, which is a good reason to spend twenty minutes here.
+      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is a free SEO toolkit built for website owners who'd like to be found on Microsoft's search engine too. It packs in more than you might expect, with real search volumes and a backlink report as well as a scan for technical issues. A WordPress plugin tells Bing about new pages on its own. Few of your competitors will have bothered with it, which is a good reason to spend twenty minutes here.
 
       **Pros**
 
@@ -367,9 +367,9 @@ offer:
 ---
 > **Short answer:** The best free tool to set up first is Google Search Console, since it shows your real Google clicks and never asks you to pay. If you'd rather have the SEO work done for you, Morning Telos gives you its AI team free for 14 days with no card, then costs $49 a month and up.
 
-You'd like more visitors, and you'd rather not add another monthly bill to get them. Then every "free" tool you open shows three results, blurs the rest and asks for a card. After an hour of that, it's tempting to close the laptop and forget the whole idea.
+You'd like more visitors, and you'd rather not add another monthly bill to get them. Then every "free" tool you open shows a few results and blurs the rest. After an hour of that, it's tempting to close the laptop and forget the whole idea.
 
-Good news: truly free SEO tools do exist, and a few of the best come from Google and Microsoft themselves. We've picked 11 that give you something useful at no cost, and we've been clear about where each one stops being free.
+Truly free SEO tools do exist, and a few of the best come from Google and Microsoft themselves. We've picked 11 that give you something useful at no cost, and we've been clear about where each one stops being free.
 
 By the end you'll have a set that costs nothing and still tells you what to do next. 🌱
 
@@ -457,8 +457,8 @@ If that sounds familiar, our list of the [best SEO tools](/blog/best-seo-tools/)
 
 ## Conclusion
 
-You can get a long way in search without spending anything. Search Console, one keyword tool and an occasional health check will teach you more about your website than most paid reports.
+You can get a long way in search without spending anything. Search Console and one keyword tool will teach you more about your website than most paid reports.
 
-When you're ready for more, look for help that does something with all that data. A good next tool should pick the priorities, keep going without reminders and still ask before it acts.
+When you're ready for more, look for help that does something with all that data. A good next tool should keep going without reminders and still ask before it acts.
 
-That is why [Morning Telos](/) stands out once free tools have shown you the way. For businesses that want an AI team that does the work, with their OK first, it is the strongest option, and the first 14 days are on the house. Whichever path you take, enjoy that first afternoon.
+That is why [Morning Telos](/) stands out once free tools have shown you the way. For businesses that want an AI team that does the work, with their OK first, it is the strongest option, and the first 14 days are on the house. Enjoy that first afternoon.

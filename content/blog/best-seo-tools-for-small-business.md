@@ -27,7 +27,7 @@ entries:
       - Reports written in plain English
       - You approve before anything leaves your account
       - [Irene](/ai-employees/ai-customer-support/) and [Cleo](/ai-employees/ai-scheduling-assistant/) handle the inquiries that follow
-      - Gets to know your business from your website
+      - Studies your website before it starts
 
       **Cons**
 
@@ -87,7 +87,7 @@ entries:
       - Turns site problems into a to-do list
       - Up to 150 keyword reports a day
       - One-time lifetime plans on offer
-      - Free account and a 7-day trial
+      - Free account, plus a week of the paid plan
 
       **Cons**
 
@@ -240,7 +240,7 @@ entries:
       - Keeps your listings matching across the web
       - Review requests by email and text
       - Pay-as-you-go listing service
-      - 14 days free without a card
+      - No card needed for the 14-day trial
 
       **Cons**
 
@@ -372,15 +372,15 @@ offer:
 ---
 > **Short answer:** The best SEO tool for most small businesses is Morning Telos, because an AI team handles the research, planning and tracking while you run the shop, with your OK before anything goes out. For climbing Google Maps with a single location, Localo is a lovely, simple choice.
 
-Most advice about SEO is written for people who have a marketing department. You have a van to load, a supplier to call back and maybe one free hour on Sunday night. So the website stays as it was, and the competitor down the road keeps getting the calls.
+Most advice about SEO is written for people who have a marketing department. You have a van to load and maybe one free hour on Sunday night. So the website stays as it was, and the competitor down the road keeps getting the calls.
 
-SEO tools for small business are made for that hour. They tell you which searches matter near you, what to fix first and whether it's working. A few will even do the tasks for you, so your part is a quick review with your morning coffee.
+SEO tools for small business are made for that hour. They tell you which searches matter near you and what to fix first. A few will even do the tasks for you, so your part is a quick review with your morning coffee.
 
 Pick one that matches the time you truly have, and new customers can start finding you while you're busy with the current ones. ☕
 
 ## What Is an SEO Tool for Small Business?
 
-**An SEO tool for small business is software that helps a small company get found on Google, Google Maps and AI chat apps without a full-time marketer.** It should be affordable for one site, clear to someone who's new to the subject, and useful in short sittings.
+**An SEO tool for small business is software that helps a small company get found on Google, Google Maps and AI chat apps without a full-time marketer.** It should be affordable for one site and useful in short sittings.
 
 That last part matters more than any feature list. Big suites are wonderful for agencies, yet they assume someone opens them every day. A good small business tool respects your calendar. It narrows hundreds of possible fixes down to the handful that could bring in a sale this season.
 
@@ -464,8 +464,8 @@ If you work in a trade, our lists for [plumbers](/blog/best-seo-tools-for-plumbe
 
 ## Conclusion
 
-A small business can do well in search with modest tools and a steady habit. Claim your Google profile, watch Search Console once a month and keep adding honest answers to your site.
+A small business can do well in search with modest tools and a steady habit. Claim your Google profile, and keep adding honest answers to your site.
 
-The harder part is finding time, so judge a tool by how much it takes off your hands. Does it need you every day? Does it explain itself clearly? Will it check with you first?
+The harder part is finding time, so judge a tool by how much it takes off your hands. Does it explain itself clearly? Will it check with you before it acts?
 
-That is why [Morning Telos](/) stands out for smaller teams. Theseus keeps search moving, and his seven colleagues help with everything that comes after the click. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. We hope your next new customer finds you soon.
+That is why [Morning Telos](/) stands out for smaller teams. Theseus keeps search moving, and his seven colleagues help with what comes after the click. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. We hope your next new customer finds you soon.
