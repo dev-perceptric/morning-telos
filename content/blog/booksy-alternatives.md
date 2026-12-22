@@ -566,18 +566,18 @@ You can do most of this from the chair on a quiet afternoon.
 1. **Find out where your last 20 new clients came from.** If most came from Booksy's app, choose another marketplace so you don't lose that stream. If they came from Instagram or a friend, a simple booking page is enough.
 2. **Price it for next year's shop.** Use the number of chairs you expect to fill, because a cheap solo plan can become expensive once two barbers join.
 3. **Test it on a Saturday.** A tool can seem fine on Monday and feel slow when four people are waiting. Try a walk-in, a late arrival and a split payment.
-4. **Read the no-show settings.** Check if you can keep a card on file, and how much notice a client has to give. This one setting often saves more than the subscription costs.
+4. **Read the no-show settings.** Check if you can keep a card on file, and how much notice a client has to give. A good no-show rule can be worth as much to you as the subscription.
 5. **Decide who'll do the marketing.** A calendar holds bookings, but someone still has to post the fresh cut and write to the client who vanished in November. If that's always you at midnight, let an AI team take a turn.
 
 ## How to Move from Booksy
 
 Your regulars are the ones to protect here. This order keeps them in the loop from the first day.
 
-1. **Save your client list while you're still paying.** Names, phone numbers and birthdays matter most. Check that the file opens before you go further.
+1. **Save your client list while you're still paying.** Names, phone numbers and birthdays matter most. It helps to open the file and look through it now, because it's much harder to fix once your account is closed.
 2. **Set the new app up in one sitting.** Add your services, photos and hours. Goldie, Vagaro and DaySmart Salon offer free help bringing your data in.
-3. **Tell people in the chair first.** A quick "here's my new link" while they're looking in the mirror works better than any mass text. Let them scan a code and book the next cut on the spot.
+3. **Tell people in the chair first.** A quick "here's my new link" while they're looking in the mirror usually works better than a mass text. Let them scan a code and book the next cut on the spot.
 4. **Honor what's already booked.** Keep both calendars open until the last Booksy appointment is done, and check them together each morning so you don't double-book.
-5. **Update the link in your bio.** Instagram usually sends the most traffic, so do that one first, then your Google profile and printed cards.
+5. **Update the link in your bio.** For many shops, Instagram is where people tap to book, so do that one first, then your Google profile and printed cards.
 6. **Look at the numbers after a month.** Count bookings, no-shows and new faces. If something slipped, you'll still have time to fix it.
 
 If you're weighing up the two biggest salon systems here, this [Vagaro vs Fresha guide](/blog/vagaro-vs-fresha/) compares them side by side.

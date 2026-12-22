@@ -546,7 +546,7 @@ Setmore is a great fit for a team of up to four that wants free, unlimited appoi
 - **Room for a bigger team:** The free plan holds four users. After that, each person on Pro adds to the monthly bill, and a flat plan can be gentler on your budget.
 - **Reminders by text:** Setmore keeps texts for Pro. A few alternatives include them sooner, or let you buy them only when you need them.
 - **A calendar that updates both ways:** Two-way sync also sits on Pro. It matters if you block time in Google or Outlook, because a change you make there should reach your booking page too.
-- **Help with the talking:** A booking page can't explain which service someone needs. An AI team can write that reply, offer a time and wait for your approval.
+- **Help with the talking:** A booking page can't explain which service someone needs. An AI team can write that reply with an open time in it, then wait for your approval.
 
 ## 16 Best Setmore Alternatives in 2027!
 
@@ -622,7 +622,7 @@ For meeting-heavy teams, our list of [Calendly alternatives](/blog/calendly-alte
 You can do this over a weekend and keep every appointment. The trickiest part is repeat bookings, so we'll start there.
 
 1. **List your recurring clients first.** Write down who comes weekly or monthly, on which day and at what time. These don't always carry over in an export, and they're the people you'd least like to surprise.
-2. **Export your customers.** Save the file somewhere safe, even if the new tool promises to import it.
+2. **Export your customers.** Save the file somewhere safe even if the new tool promises to import it, because a note or phone number can slip through.
 3. **Set up services and hours.** Copy your names, lengths and prices, then block your days off before you share anything. That way nobody books you on your holiday.
 4. **Book yourself.** Use your own phone, pay with your own card and wait for the reminder. If anything confuses you, it'll confuse a client too.
 5. **Swap the buttons.** Setmore can sit on your website, your Facebook and Instagram pages and your Google profile. Check all of them, because an old button will keep taking bookings.

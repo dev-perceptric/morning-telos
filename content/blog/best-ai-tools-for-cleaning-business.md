@@ -484,8 +484,8 @@ When the messages are sorted, reviews and marketing are a natural next step. The
 
 ## Conclusion
 
-A cleaning business grows on small kindnesses: a fast answer, a reminder the day before, a note to ask how the new puppy is doing. AI tools give you time for more of them, even in a week when two cleaners call in sick.
+A cleaning business grows on small kindnesses, like a fast answer or a note to ask how the new puppy is doing. AI tools give you time for more of them, even in a week when two cleaners call in sick.
 
 Start with the one task that bothers you most, and give your new helper good notes to work from.
 
-That is why [Morning Telos](/) stands out. Its AI employees share your notes, write to your clients and wait for your yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its AI employees write to your clients from your own notes, then wait for your yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

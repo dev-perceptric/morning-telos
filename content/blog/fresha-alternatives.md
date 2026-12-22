@@ -541,7 +541,7 @@ You'll likely know the answer after the first two steps. The others help you fee
 1. **Decide if you want a marketplace at all.** If more than a third of your new clients come from browsing an app, keep one in the plan. If not, you can drop the commission and look at tools such as Timely or GlossGenius.
 2. **Compare one full month.** Add Fresha's subscription, commission, text charges and any add-ons, then do the same for your top two. A single all-in figure is much easier to judge than five small ones.
 3. **Look for the treatments you do.** Patch tests, consent forms and before-and-after photos matter a lot for lashes, brows and skin. Ask to see them working, since a feature list can hide how clunky they are.
-4. **Ask your clients how they book.** Five quick chats at the basin will tell you more than a survey. If they all say "I just message you," then replies matter more than a new app.
+4. **Ask your clients how they book.** A few quick chats at the basin can tell you more than a survey. If they all say "I just message you," then replies matter more than a new app.
 5. **Plan where new clients will come from.** Leaving a marketplace leaves a gap. Have your Google profile, your social posts and a follow-up habit ready, or let an AI team run those with your approval.
 
 ## How to Move from Fresha
@@ -563,6 +563,6 @@ Our [Vagaro vs Fresha comparison](/blog/vagaro-vs-fresha/) is a good next read i
 
 Leaving Fresha makes sense when your own name brings people in, and staying makes sense when its marketplace still does. A look at who came back in the last three months will usually tell you which one you are.
 
-Either way, the healthiest salons have a stream of clients they found themselves. That takes steady posts and fast replies, which is a lot to ask of someone who's on their feet all day.
+Either way, it helps to have a steady stream of clients you found yourself. That takes steady posts and fast replies, which is a lot to ask of someone who's on their feet all day.
 
 That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

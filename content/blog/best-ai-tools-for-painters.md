@@ -544,8 +544,8 @@ The free [quote follow-up templates](/blog/quote-follow-up-templates/) show what
 
 ## Conclusion
 
-You already have the hard part, which is work people like to look at. AI helps with what surrounds it: a faster price, a clearer picture of the color and a friendly note when a homeowner goes silent.
+You already have the hard part, which is work people like to look at. AI helps with what surrounds it, from a faster price to a friendly note when a homeowner goes silent.
 
 Choose one tool for the spot where jobs get stuck. Give it a month, compare your signed estimates with last year's and then decide if you need another.
 
-That is why [Morning Telos](/) stands out. It stays in touch with every homeowner, shares your best rooms and lets you check each message. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It stays in touch with every homeowner and shares your best rooms, and you check each message first. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

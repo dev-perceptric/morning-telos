@@ -405,7 +405,7 @@ By the end, you should know if it's time to move or time to stay. 💆
 
 ## What Is a Vagaro Alternative?
 
-**A Vagaro alternative is business software for salons, spas and studios that handles bookings, checkout and client records, or an AI team that takes over the messages and marketing around them.** Most run in the cloud, so your front desk, your phone and your providers all see the same calendar. The larger ones also cover payroll, stock and several locations.
+**A Vagaro alternative is business software for salons, spas and studios that handles bookings, checkout and client records, or an AI team that takes over the messages and marketing around them.** Most run in the cloud, so the front desk and your phone always show the same calendar. The larger ones also cover payroll, stock and several locations.
 
 Most tools include:
 
@@ -506,6 +506,6 @@ Give yourself about a month. A salon with memberships has more moving parts, and
 
 Vagaro is a solid system, and for a large team with few extras it may still be the best deal around. The case for moving gets stronger when your add-ons cost more than your calendar.
 
-Before you decide, look at your evenings as well as your statement. A new system can tidy up the desk, yet the newsletter, the reviews and the replies will still be waiting for somebody.
+Before you decide, look at your evenings as well as your statement. A new system can tidy up the desk, yet the newsletter and the unanswered emails will still be waiting for somebody.
 
 That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

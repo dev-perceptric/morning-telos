@@ -546,7 +546,7 @@ When you're ready to look for more customers, the guide to [marketing tools for 
 
 ## Conclusion
 
-A handyman's reputation comes from showing up, fixing the thing and being pleasant about it. AI can look after some of what surrounds that, so you have more patience left for the "one more thing."
+A handyman's reputation comes from showing up on time and being pleasant about whatever turns out to be broken. AI can look after some of what surrounds that, so you have more patience left for the "one more thing."
 
 Try one tool this week, ideally a free one, on a real request from a real customer. If it saves you an evening, you'll know what to do next.
 

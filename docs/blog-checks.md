@@ -594,3 +594,71 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## constant-contact-review
 - Trial length was not confirmed, and an old community reply says trial sends are capped at 100. The post tells readers to check the current length.
 - Campaign Builder on Standard and Premium comes from the plan comparison article and the community announcement.
+
+## square-appointments-alternatives
+- Square's own card rate isn't stated, because the page was blocked.
+- RiseLocale: which calendars it books into isn't stated on its site. The post only says it sends orders to Square.
+- Jobber quote and invoice features come from facts/jobber.md.
+
+## setmore-alternatives
+- Setmore's month-to-month Pro price didn't show. Only $5 on annual billing is given.
+- Setmore Live Receptionist price isn't public.
+- Zoho Bookings: a booking cap on the free plan couldn't be confirmed, so it's left out of the free plan table.
+- Calendly's page didn't show numbers when rendered. Prices come from facts/calendly.md.
+- Picktime has Starter for 3 users and Pro from 10. What a team of 4 to 9 pays isn't clear.
+
+## booksy-alternatives
+- Squire: its page doesn't say if Pro ($50) changes with the number of barbers. The table uses $50 for 3 and 6 chairs, because the plan is sold per single-location shop. Worth a quick check.
+- theCut has a separate tab for shop owners whose price didn't show. Only the barber plans are listed.
+- StyleSeat's pricing page rendered blank. The $19 and "$0 per additional team member" come from https://www.styleseat.com/pro.
+
+## vagaro-alternatives
+- Vagaro add-on prices (Forms $10, text marketing from $20, MySite $20, Vera Receptionist $10, Branded App $100, Payroll $34 + $5) come from vagaro-vs-booksy.md.
+- Mindbody Accelerate and Ultimate, Zenoti and Phorest prices are by quote.
+- Stored cards and reviews usually not moving between systems is general advice, hedged in the post.
+
+## fresha-alternatives
+- Treatwell gives two partner counts (95,000+ and 150,000), so none is used.
+- Ovatu, Setmore and SimplyBook.me don't say outright that they take no new-client commission, so the post only describes how they price.
+- Kitomba prices are in A$ with Kitomba Pay, before GST. New Zealand prices not captured.
+
+## best-ai-tools-for-cleaning-business
+- RiseLocale: prices aren't public ("Prices to be confirmed"), so the post says it is priced per location.
+- ZenMaid: no AI feature seen on its home or pricing page. The post says it leans on automation.
+- Jobber: site returned 403 today. Prices come from the existing fact file.
+- Housecall Pro, NiceJob, QuickBooks, ChatGPT, Canva: prices come from existing fact files, not rechecked today.
+- Canva Pro and Business prices were not seen, so the post says "See pricing" (same in the painters and handyman posts).
+- BookingKoala and Turno returned 403, so they were left out.
+
+## best-ai-tools-for-pest-control
+- FieldRoutes: no named AI feature found. The post describes its Intelligent Routing and says there is less chat-style AI.
+- PestPac, Briostack, FieldRoutes, Applause, Voice for Pest, SignpostAI: no public prices, shown as Custom.
+- GorillaDesk: could not confirm whether the four AI agents come with every plan or cost extra.
+- Briostack: price of the ZyraTalk answering service not seen.
+
+## best-ai-tools-for-painters
+- PaintScout: no AI feature found. The post says its strength is production rates.
+- DripJobs: Jobi AI is an add-on, and its price was not seen.
+- Handoff: could not confirm which plans include AI renderings.
+- Joist: a holiday offer (25% off for 3 months) was running. The post uses the regular prices ($10, $17, $32, $100). Recheck before Jan 27.
+- Google Gemini photo recoloring: based on its image generation, not tested today.
+
+## best-ai-tools-for-contractors
+- Procore, Buildertrend, OpenSpace, ServiceTitan: custom prices only.
+- Contractor Foreman: AI Estimator is a preview on lower plans. The post doesn't give the plan split. Its AI page timed out.
+- Contractor Foreman Pro plan ($221 annual, $279 monthly) left out of the bullets to keep to 4.
+- BuildOps was dropped because its cookie box stayed in the screenshot. STACK timed out. Houzz Pro returned 429.
+- Fireflies.ai and Hover prices come from existing fact files.
+
+## best-ai-tools-for-handyman
+- Joist: same holiday offer as above.
+- Workiz: no public prices. AI details come from existing posts and the fact file.
+- Durable, Perplexity, Smith.ai: prices come from existing fact files.
+- Invoice Simple returned 403, so it was left out.
+- State license limits are described in general terms only, with a pointer to the state board.
+
+## best-ai-tools-for-pool-service
+- Pool Brain and Paythepoolman: no AI feature found. The post says so.
+- Route cost example (100 pools, 2 techs) is worked out from listed prices: Skimmer $98 + 51 x $2 = $200, Pool Brain $50 + 2 x $65 = $180, Paythepoolman $50 + 2 x $15 = $80, before add-ons.
+- WaterGuru was dropped because a signup popup covered the screenshot. ProValet and Pool Studio were dropped because no AI was found.
+- GorillaDesk: depth of pool chemistry tools not confirmed in detail. The post suggests checking this.
