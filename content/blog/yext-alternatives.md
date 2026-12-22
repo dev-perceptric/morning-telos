@@ -49,7 +49,7 @@ entries:
     best_for_short: "One to ten locations"
     price_short: "$31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is one of the most widely used Yext alternatives for small companies. You can sign up tonight, see the full price and cancel without a phone call. The Manage plan syncs your listings, and there's a separate service that builds citations for a one-time fee per site. Those stay online if you leave. You'll also see where you rank around town, which helps you judge whether the listing work paid off. If you like to know exactly what you're paying for, start here.
+      [BrightLocal](https://www.brightlocal.com/) is one of the most widely used Yext alternatives for small companies. You can see the full price tonight and start a trial without talking to anybody. The Manage plan syncs your listings, and there's a separate service that builds citations for a one-time fee per site. Those stay online if you leave. You'll also see where you rank around town, which helps you judge whether the listing work paid off. If you like to know exactly what you're paying for, start here.
 
       **Pros**
 
@@ -80,7 +80,7 @@ entries:
     best_for_short: "Retail and franchise chains"
     price_short: "Custom"
     body: |
-      [Uberall](https://uberall.com/en-us) is the Yext alternative that feels most familiar if you already run a big network. It feeds more than 200 directories, maps and voice assistants from one record, and adds a store finder, local pages and reviews. It has deep roots in Europe, which can matter when your shops cross borders and languages. Head office keeps control of the facts while branch managers look after photos and replies. It suits a retailer or franchise that wants Yext's reach and would like a second quote on the table.
+      [Uberall](https://uberall.com/en-us) is the Yext alternative that feels most familiar if you already run a big network. It feeds more than 200 directories, maps and voice assistants from one record, and adds a store finder, local pages and reviews. Many of its customers have shops in more than one country, so borders and languages are familiar ground. Head office keeps control of the facts while branch managers look after photos and replies. It suits a retailer or franchise that wants Yext's reach and would like a second quote on the table.
 
       **Pros**
 
@@ -302,7 +302,7 @@ entries:
     best_for_short: "Leaving for good"
     price_short: "$399 once per location"
     body: |
-      [Whitespark](https://whitespark.ca/) is the Yext alternative with a service named after the job. Its [Yext Replacement Service](https://whitespark.ca/yext-replacement-service/) costs $399 per location, once. Real people time the work around your cancellation, tidy the sites that matter most and add 42 more listings, which then belong to you. There's no subscription afterward. If you move, you can pay for a round of updates or do them yourself. If your details rarely change, you may never have to think about directories again.
+      [Whitespark](https://whitespark.ca/) is the Yext alternative with a service named after the job. Its [Yext Replacement Service](https://whitespark.ca/yext-replacement-service/) costs $399 per location, once, and it's aimed at US businesses. Real people time the work around your cancellation, tidy the sites that matter most and add 42 more listings, which then belong to you. There's no subscription afterward. If your details rarely change, you may not think about directories again for years.
 
       **Pros**
 

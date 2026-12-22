@@ -2296,3 +2296,73 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## follow-up-email-templates-for-lawn-care-business
 - "Many states have rules about automatic renewals" wasn't checked state by state.
 - Renewal timing (8 weeks before the first mow) is general guidance.
+
+## marketmuse-alternatives
+- MarketMuse is part of Siteimprove.ai and has no public price. The post says it's sold by demo.
+- Writesonic now sells Essentials, Pro and Scale (read live today). facts/writesonic.md still has the old names, so the post uses the live page.
+- AirOps Pro price isn't public, so it links to the pricing page.
+- Scalenut shows a temporary 60% off deal. The post uses its list prices.
+- "Siteimprove finished buying MarketMuse in late 2024" comes from their announcement. Worth a quick look if the wording matters.
+- thruuu, Clearscope, Surfer Standard/Pro and Keyword Insights: only the billing terms we saw are given.
+
+## serpstat-alternatives
+- The sums (300 keywords a day = 9,000 checks, 20 AI questions x 3 models x 22 weekdays = 1,320) assume one check per keyword per region and one per answer.
+- Serpstat's plan limits (100/500/5,000 searches a day, $20 API and MCP pack) were read on its pricing page.
+
+## spyfu-alternatives
+- SpyFu and Similarweb pricing pages returned 403 to our reader. Prices come from the fact files. The post doesn't quote SpyFu's own price.
+- Which Semrush plan opens Advertising Research wasn't confirmed, so the con is hedged ("Some ad tools may sit outside the plan you pick").
+- Competitors App shows a December half-price offer. The post uses list prices ($29.80 and $39.80).
+- iSpionage closed in July 2025, from its own closing notice. Older lists still name it.
+- Google's trademark policy and Auction insights rules were read on Google's help pages.
+
+## brightlocal-alternatives
+- GatherUp's pricing page returned 403. Prices come from the fact file.
+- Birdeye and Yext have no public prices.
+- Local Viking's pricing page now carries the name "Local Optics". Check the brand name before publishing.
+- Kit totals: Moz Local Lite $16.58 + Whitespark $1; Local Falcon $24.99 + $1; Morning Telos $49 + $16.58.
+- The GatherUp, Grid My Business and LeadSnap shots have small popups or holiday lights. Usable, and worth retaking in 2027.
+
+## yext-alternatives
+- Yext, Uberall, SOCi, Birdeye and Advice Local have no public prices.
+- The 30% figure for listings lost after cancelling Yext is Whitespark's estimate, and the post says it sells a replacement service.
+- Yearly totals assume Moz Local Lite at $199 per location, BrightLocal Manage at about $57/month for 2 to 5 locations, Semrush Local Pro at $60, Synup Pro at $399/month and Reputation at $80.
+
+## best-marketing-tools-for-dermatologists
+- Zocdoc returned 403, so it isn't on the list.
+- ModMed and Ezderm publish no prices. Both are "custom".
+- Healthgrades: the free claim comes from its own login page ("Join for free", "Claim Your Profile"). I didn't sign in to see each field a doctor can edit.
+- The rash photo reply is general advice. A dermatologist or lawyer may want to read it once.
+- ezderm.webp has a small cookie button in a corner.
+
+## best-marketing-tools-for-plastic-surgeons
+- RealSelf showed a bot check and CareCredit returned 403, so both were left out.
+- PatientNow, Nextech, Symplast, TouchMD and Swell publish no prices.
+- Cherry's merchant fee isn't published.
+- Boulevard: Premier ($293) and Prestige ($410) are its normal prices. A fall offer showed lower ones.
+- BRAG book is in the text only, because its homepage shows small nude torsos. Crisalix was dropped for the same reason.
+- The ASPS guideline points come from the PDF, effective Oct. 14, 2026.
+
+## best-marketing-tools-for-property-managers
+- Zillow Rental Manager and Apartments.com returned 403. Neither is on the list.
+- ShowMojo: the pricing addresses I tried returned 404, so the post says to see its site.
+- AppFolio is in the text only, because its cookie panel stayed on the homepage in both shots.
+- Property Manager Websites: the plan table's check marks don't come through as text, so the post doesn't say which plan holds each feature. The page says a Rentvine subscription is required. Worth asking if that covers all three packages.
+- RiseLocale: no public price, and its site doesn't list property management as a trade it was made for.
+- Greystar ($24 million) and the rental fee rule come from the Arnold & Porter advisory, because the FTC press release returned 403. Check if the FTC has moved further before April 26, 2027.
+- The $1,865 rent layout and the "duplex on Elm" intro are made-up examples.
+
+## best-marketing-tools-for-realtors
+- Coffee & Contracts: its pricing page never loaded the plan prices, so the post links to the page.
+- Curb Hero: no team price found (its /pricing address is a 404).
+- Luxury Presence publishes no prices.
+- BombBomb shows a free trial button. I didn't confirm how long the trial is.
+- prospectsplus.webp shows a holiday banner and could use a fresh shot in spring.
+- MLS "coming soon" rules are described in general terms only.
+
+## best-marketing-tools-for-lawyers
+- Clio, Avvo, Justia and FindLaw returned 403, so they aren't on the list.
+- The ABA's Rule 7.2 page returned 403. The lead payment section uses the Illinois State Bar Association article instead, which describes Illinois rules.
+- Lawmatics publishes no prices.
+- Google Local Services Ads: lawyer categories come from Google's US list. google-lsa.webp shows a dental example.
+- RiseLocale: ask about call recording and storage before promoting it to law firms.

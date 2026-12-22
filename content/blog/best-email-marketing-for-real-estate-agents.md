@@ -431,7 +431,7 @@ New leads cool off fast, though that's no reason to pester anyone. This pace giv
 - **Day six:** Share something helpful with no request in it, such as what closing costs look like in your county.
 - **Day ten:** Ask if you should check back next month or next season. People often reply to this one, because it lets them say "not yet" without feeling bad.
 
-After that, move them to your monthly note. Our [lead follow-up email templates](/blog/lead-follow-up-email-templates/) have wording you can borrow for each step. If you use Morning Telos, Midas drafts these for you and stops when the person writes back.
+After that, move them to your monthly note. Our [lead follow-up email templates](/blog/lead-follow-up-email-templates/) have wording you can borrow for each step. If you use Morning Telos, Midas drafts each of these for you, and you decide which ones go.
 
 ## A Just Sold Email the Neighbors Will Read
 

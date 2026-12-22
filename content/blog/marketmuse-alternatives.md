@@ -273,7 +273,7 @@ entries:
     best_for_short: "Agencies and freelancers"
     price_short: "$99 for 12 workflows"
     body: |
-      [Content Harmony](https://www.contentharmony.com/) is a MarketMuse alternative that does briefs with real care. One workflow covers one page: a keyword report explains what searchers want, a brief sets out the outline and sources, and a grader compares the finished draft with a topic model. Its founders used to run a content agency, and it shows in how easily you can share a brief with a client. You pay by the number of pages you plan. If you send work to outside writers, they'll thank you for it.
+      [Content Harmony](https://www.contentharmony.com/) is a MarketMuse alternative that does briefs with real care. One workflow covers one page: a keyword report explains what searchers want, a brief sets out the outline and sources, and a grader compares the finished draft with a topic model. It was built by a former content agency, and it shows in how easily you can share a brief with a client. You pay by the number of pages you plan. If you send work to outside writers, they'll thank you for it.
 
       **Pros**
 
@@ -356,8 +356,8 @@ entries:
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly
-      - Basic: $199/month billed yearly or $249/month billed monthly
+      - Essentials: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 3 AI platforms
+      - Pro: $199/month billed yearly or $249/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Marketing teams that plan content around how AI assistants describe them."
 

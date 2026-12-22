@@ -484,4 +484,4 @@ Serpstat is a solid tool, and there's a fair chance a change of plan or tracking
 
 It's also worth asking what happened to last month's findings. If they're still sitting in an export folder, a bit of help acting on them will do more than extra searches.
 
-That is why [Morning Telos](/) stands out. It reads the numbers, tells you what they mean and brings you the next step along with help on leads, email and social posts. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It reads the numbers, tells you what they mean and brings you the next step. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -786,9 +786,9 @@ Take one group and make it yours before you look at the others. For a client bus
 
 | When | Software user | Client | New employee |
 |---|---|---|---|
-| Straight away | The first step | What happens next | We're so pleased |
-| Days 2 to 3 | Help if they've stalled | The list of what you need | The week-before email |
-| First week | Bring your data over | Kickoff call and notes | Day one plan, then a Friday check-in |
+| Straight away | The first step | What happens next | The first-day schedule |
+| Days 2 to 3 | Help if they've stalled | The list of what you need | Watching someone else do the job |
+| End of week one | Bring your data over | Kickoff call and notes | A Friday check-in |
 | Second week | One shortcut | First draft, and a short update | First task done alone |
 | Day 30 | Ask how it's going | Ask what to change | Sit down together for half an hour |
 

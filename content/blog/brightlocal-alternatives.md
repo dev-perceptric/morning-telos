@@ -242,7 +242,7 @@ entries:
     best_for_short: "Mixed client lists"
     price_short: "$103.20/month"
     body: |
-      [SE Ranking](https://seranking.com/) is a BrightLocal alternative for when local search is only half the job. You get map rankings, listings and reviews, and then the things BrightLocal leaves out: keyword research, backlinks and full website audits. One Core plan covers 10 projects. That's a lot of tool for a single bakery. It makes far more sense for a freelancer whose clients include a dentist, an online shop and a software company, all wanting a report by the first of the month.
+      [SE Ranking](https://seranking.com/) is a BrightLocal alternative for when local search is only half the job. You get map rankings, listings and reviews, and it goes much further into keyword research, backlinks and website audits. One Core plan covers 10 projects. That's a lot of tool for a single bakery. It makes far more sense for a freelancer whose clients include a dentist, an online shop and a software company, all wanting a report by the first of the month.
 
       **Pros**
 
