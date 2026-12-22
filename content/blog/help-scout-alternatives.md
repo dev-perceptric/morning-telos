@@ -354,7 +354,7 @@ entries:
     best_for_short: "High-volume repeat questions"
     price_short: "$0.99 per outcome"
     body: |
-      [Fin](https://fin.ai/) is an AI agent from Intercom that answers support chats, emails and calls and passes hard cases to a person. It can run inside Intercom or on top of Zendesk, Salesforce, HubSpot or Freshdesk, which stay your system of record. Procedures let it handle multi-step jobs like refunds and account updates through your other tools. You pay per outcome, and nothing if it hands off or fails. It replies in more than 60 languages. It suits teams with many repeat questions.
+      [Fin](https://fin.ai/) is an AI agent from the makers of the Intercom help desk, now part of Salesforce, that answers support chats, emails and calls and passes hard cases to a person. It can run inside Intercom or on top of Zendesk, Salesforce, HubSpot or Freshdesk, which stay your system of record. Procedures let it handle multi-step jobs like refunds and account updates through your other tools. You pay per outcome, and nothing if it hands off or fails. It replies in more than 60 languages. It suits teams with many repeat questions.
 
       **Pros**
 

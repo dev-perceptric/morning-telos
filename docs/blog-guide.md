@@ -27,6 +27,8 @@ Health practices (dentists, doctors, therapists, chiropractors, physical therapi
 
 Networks: Leo publishes through Capybaroar, so both post to the same places: Instagram, Facebook Pages, LinkedIn profiles and Pages, X, TikTok, YouTube, Threads and Pinterest for Leo, and Capybaroar adds Bluesky, Mastodon, Discord, Telegram and WordPress. Neither one posts to Google Business Profile. When a post is about Google posts, say that Leo drafts the text and the owner pastes it in.
 
+Fin and Intercom: the company behind both is called Fin, and Salesforce finished buying it on September 10, 2026. Call it "part of Salesforce" and avoid "from Intercom".
+
 ## 1. Titles
 
 From October 1, titles use the next year. Every post published from December 2026 says **2027**.

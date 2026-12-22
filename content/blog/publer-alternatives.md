@@ -470,7 +470,7 @@ faqs:
   - q: "What is the best Publer alternative?"
     a: "Morning Telos is the best option for owners who are short on time, because Leo writes the posts as well as scheduling them, and you approve each one. If you enjoy writing your own posts and want a similar tool with analytics and reposting on the lowest plan, Capybaroar is the closest match to Publer."
   - q: "Is there a cheaper tool than Publer?"
-    a: "For one to three accounts, few paid tools beat Publer's price. The picture changes as you grow. At ten accounts billed monthly, Publer Professional is $40 and Capybaroar Creator is $29. Zoho Social Standard is $15 for one brand with up to 14 channels, and Meta Business Suite costs nothing for Facebook and Instagram."
+    a: "For one to three accounts, few paid tools beat Publer's price. The picture changes as you grow. At ten accounts billed monthly, Publer Professional is $36 (the tenth is free) and Capybaroar Creator is $29. Zoho Social Standard is $15 for one brand with up to 14 channels, and Meta Business Suite costs nothing for Facebook and Instagram."
   - q: "Which Publer alternatives have a free plan?"
     a: "Buffer, Metricool, Pallyy, Typefully and Zoho Social all have free plans, and Meta Business Suite is free in full. Publer's own free plan covers three accounts with ten scheduled posts on each, which is more generous than several of these. The gaps to watch are X, which it leaves out, and analytics."
   - q: "Does Publer include analytics on Professional?"
@@ -550,7 +550,7 @@ Per-account pricing is tricky to compare in your head, so here are the monthly t
 
 - **3 accounts:** Publer Professional is $12 and Business is $21. Buffer Essentials is $18. Zoho Social Standard is $15, provided they all belong to one brand.
 - **5 accounts:** Publer is $20, or $35 with analytics. Capybaroar Solo is $15, SocialBee Bootstrap is $29, and Buffer Essentials reaches $30.
-- **10 accounts:** Publer is $40, or $70 with analytics. Capybaroar Creator is $29, SocialBee Accelerate is $49, and Buffer Essentials is $60. SocialPilot Standard is $50 and leaves room for five more.
+- **10 accounts:** Publer is $36, or $63 with analytics, because every tenth account is free. Capybaroar Creator is $29, SocialBee Accelerate is $49, and Buffer Essentials is $60. SocialPilot Standard is $50 and leaves room for five more.
 
 Two things stand out. Publer wins at the small end unless you need analytics. Past five accounts, bundled plans tend to come out lower, and the gap grows with each page you open.
 

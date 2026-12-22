@@ -33,7 +33,7 @@ offer:
 
 Your inbox is full of the same five questions, and a few urgent ones are hiding underneath. You need a help desk, and two names keep coming up. Both have AI now, both have live chat, and both charge per person. So where's the real difference?
 
-Zendesk is a customer service platform built around tickets, with chat, phone and AI agents in its Suite plans. Intercom is a help desk built around Fin, an AI agent that answers customers first. This post is for owners and support leads choosing between them.
+Zendesk is a customer service platform built around tickets, with chat, phone and AI agents in its Suite plans. Intercom is a help desk built around Fin, an AI agent that answers customers first. The company behind it took the name Fin, and [Salesforce bought it in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/). This post is for owners and support leads choosing between them.
 
 Here is how they compare, one difference at a time. ⚖️
 

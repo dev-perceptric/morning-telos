@@ -32,11 +32,11 @@ offer:
 
 Customers ask the same questions at 9 p.m. and on Sundays. An AI chatbot can answer them while you sleep, and Fin and Chatbase are two names you will see on every shortlist. They look alike from the outside. Underneath, they are built and billed in very different ways.
 
-Fin is the AI agent from Intercom, made only for customer service. Chatbase is a no-code builder for AI agents you train on your own content. This post is for owners and support leads who want a bot that answers well without a surprise bill.
+Fin is an AI agent made only for customer service. It comes from the makers of the Intercom help desk, which [Salesforce bought in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/). Chatbase is a no-code builder for AI agents you train on your own content. This post is for owners and support leads who want a bot that answers well without a surprise bill.
 
 Here is how they compare, one real difference at a time. 🤖
 
-**Fin is an AI customer service agent from Intercom that plugs into your help desk and charges per solved conversation, while Chatbase is a no-code AI agent builder that you train on your own content and pay for with a flat monthly plan and message credits.**
+**Fin is an AI customer service agent that plugs into your help desk and charges per solved conversation, while Chatbase is a no-code AI agent builder that you train on your own content and pay for with a flat monthly plan and message credits.**
 
 ## Fin vs Chatbase at a Glance
 

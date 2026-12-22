@@ -415,7 +415,7 @@ entries:
     best_for_short: "Firms with a help desk"
     price_short: "$0.99/outcome"
     body: |
-      [Fin](https://fin.ai/) is an AI customer service agent from Intercom that answers chats, emails and calls and passes hard cases to a person. It works inside Intercom or on top of Zendesk, HubSpot, Salesforce and Freshdesk, so you keep the help desk you already use. You pay $0.99 per outcome, only when Fin solves a conversation. Procedures let it handle multi-step tasks by connecting to your other tools.
+      [Fin](https://fin.ai/) is an AI customer service agent from the makers of the Intercom help desk, now part of Salesforce, that answers chats, emails and calls and passes hard cases to a person. It works inside Intercom or on top of Zendesk, HubSpot, Salesforce and Freshdesk, so you keep the help desk you already use. You pay $0.99 per outcome, only when Fin solves a conversation. Procedures let it handle multi-step tasks by connecting to your other tools.
 
       **Pros**
 

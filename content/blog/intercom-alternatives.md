@@ -520,7 +520,7 @@ The right pick depends on where your customers write and how much you trust AI t
 
 ## Why Do You Need an Intercom Alternative?
 
-Intercom is a great fit for startups and support teams that want Fin answering on chat, email and phone at once. Some small businesses want a tool sized to a team of two, or a different balance between AI and people. An Intercom alternative solves this.
+Intercom is a great fit for startups and support teams that want Fin answering on chat, email and phone at once. [Salesforce bought the company in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/), so if you use a different CRM, it helps to ask about its plans for your other tools. Some small businesses want a tool sized to a team of two, or a different balance between AI and people. An Intercom alternative solves this.
 
 - **Costs you can forecast:** Flat workspace prices, included AI sessions or a free plan can be easier to budget than seats plus outcomes.
 - **An email-first inbox:** If customers mostly email you, a help desk built around email may suit you better than a chat tool.
