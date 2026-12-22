@@ -662,3 +662,30 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Route cost example (100 pools, 2 techs) is worked out from listed prices: Skimmer $98 + 51 x $2 = $200, Pool Brain $50 + 2 x $65 = $180, Paythepoolman $50 + 2 x $15 = $80, before add-ons.
 - WaterGuru was dropped because a signup popup covered the screenshot. ProValet and Pool Studio were dropped because no AI was found.
 - GorillaDesk: depth of pool chemistry tools not confirmed in detail. The post suggests checking this.
+
+## mailerlite-alternatives
+- AWeber: the Free plan's 500 subscribers and 3,000 emails come from its free plan page; the main pricing page only shows Lite, Plus and Done For You.
+- The Sender fact file says "No built-in AI writer". Its pricing page now lists AI credits, so that con is out of date. Not used in these posts.
+- Older posts say MailerLite's paid plans all share one feature set. Since June 16, 2026 its plans are Comfort and Power with different limits.
+
+## kit-alternatives
+- kit.com and help.kit.com block automated visits (403), so no Kit price or subscriber limit is stated. The post links to https://kit.com/pricing instead. A third-party page (Dec 12, 2026) gives free to 10,000 subscribers, Creator $39 and Pro $79 at 1,000 subscribers. Please confirm by hand before adding.
+- Kit features named in the post (tags, visual automations, digital products, paid subscriptions, recommendations, plan names Newsletter, Creator and Creator Pro, formerly ConvertKit) come from third-party pages. Worth one look by hand.
+- Buttondown: the price above 100 subscribers sits behind a slider that wasn't read, so the post says "Priced by active subscribers".
+
+## activecampaign-alternatives
+- ActiveCampaign prices ($15, $49, $79, $145) come from this month's fact file. Its pricing page loads prices live and showed "--" today.
+- Keap: its page showed "Starting at $299/mo (billed monthly)" today. The fact file and other posts say $320/month for 2 users and 1,500 contacts, with a $1,500 setup package. This post uses $299 and doesn't state the setup price. Other posts may need an update.
+- GoHighLevel: site blocked today (403), so prices come from this month's fact file.
+- EngageBay: only the two-year prices were read. The page title gives $119.99 as the top monthly price.
+- HubSpot Starter: the post uses the regular $20 per seat. A new-customer promo ($7) was showing.
+
+## moosend-alternatives
+- Constant Contact: site blocked today (403), so the post says "See its pricing page".
+- Campaign Monitor: prices read from the annual view for up to 500 contacts (Lite $11.61, Premier $153.83). A holiday promo on Essentials runs to Jan 3, 2027, so no Essentials price is stated.
+- Sender's 5,000-email credit pack at $29 and the 5,000-contact prices for every tool should be rechecked before the publish date.
+
+## omnisend-alternatives
+- Postscript was dropped: its homepage never finished rendering, so there's no screenshot. Its place went to Moosend.
+- Omnisend's text rate of $0.0085 is the rate shown for a $50 pack. Rates vary by country.
+- Shopify's page names welcome, win-back and upsell automations. It doesn't name cart emails there, so the post doesn't claim them.

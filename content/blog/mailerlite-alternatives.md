@@ -426,7 +426,7 @@ If you're under 250 subscribers and you enjoy writing the emails, you can stay r
 
 ## What a 2,500-Subscriber List Costs
 
-Starting prices are a bit misleading, because nearly all of them assume 500 contacts. Lists grow, so it helps to look one step ahead. Here's what each tool charges for 2,500 subscribers when you pay monthly.
+Starting prices are a bit misleading, because nearly all of them assume 500 contacts. Lists grow, so it helps to look one step ahead. Here's what the simplest picks charge for 2,500 subscribers when you pay monthly.
 
 - **Free:** EmailOctopus, Sender and beehiiv all fit 2,500 people on their free plans. Each one shows its own branding at that price, so your readers will see a small logo.
 - **Around $20:** EmailOctopus Pro costs $20/month and removes the branding.

@@ -141,14 +141,14 @@ entries:
     best_for_short: "Online stores"
     price_short: "$20/month"
     body: |
-      [Klaviyo](https://www.klaviyo.com/) is a store marketing platform that matches ActiveCampaign on depth and beats it on shopping data. A flow can react to what someone browsed, bought or left in a cart, so the timing feels natural. Composer, its AI helper, spots chances in your numbers and lines up campaigns for you to approve. If most of your sales come through a checkout page, this is the natural place to look first.
+      [Klaviyo](https://www.klaviyo.com/) is a store marketing platform with deep automation of its own, all of it built around shopping data. A flow can react to what someone browsed, bought or left in a cart, so the timing feels natural. Composer, its AI helper, spots chances in your numbers and lines up campaigns for you to approve. If most of your sales come through a checkout page, this is the natural place to look first.
 
       **Pros**
 
       - Flows that react to browsing and orders
       - AI that suggests your next campaign
       - Email, texts and push from one profile
-      - 400+ connections, including every major store
+      - 400+ connections to stores and apps
       - Free plan for 250 active profiles
 
       **Cons**
@@ -429,7 +429,7 @@ If you have someone who enjoys this and uses it every week, staying put makes se
 
 ## How Many Logins Do You Need?
 
-Seats are the part of the price that surprises people, so count yours before you compare plans. ActiveCampaign's Starter and Plus plans come with one user. Pro has three, and Enterprise has five. Here's how the others handle it.
+Seats are the part of the price that surprises people, so count yours before you compare plans. ActiveCampaign's Starter and Plus plans come with one user. Pro has three, and Enterprise has five. Here's how some of the others handle it.
 
 - **No charge per person:** Morning Telos has one flat price for the workspace. Claritia, GoHighLevel and Customer.io's Flex plan let you add teammates freely.
 - **A set number:** Mailchimp gives you three seats on Essentials and five on Standard. HubSpot Professional includes three.

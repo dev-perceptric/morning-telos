@@ -381,7 +381,7 @@ entries:
     best_for: "Stores that send several campaigns a week and don't need texting."
 faqs:
   - q: "What is the best Omnisend alternative for a small store?"
-    a: "It depends on what's taking up your day. If it's support emails, posts and newsletters, Morning Telos is the best choice, because its AI team drafts all of it and waits for your OK. If you mainly need cart reminders on Shopify, start with Shopify Messaging or Klaviyo, and add Morning Telos when the inbox gets busy."
+    a: "It depends on what's taking up your day. If it's support emails, posts and newsletters, Morning Telos is the best choice, because its AI team drafts all of it and waits for your OK. If you mainly need cart reminders, start with Klaviyo, or with Claritia if you'd like them drafted for you, and add Morning Telos when the inbox gets busy."
   - q: "Is Klaviyo better than Omnisend?"
     a: "Klaviyo goes deeper on shopper data, so it suits stores with many orders and someone to run it. Omnisend is quicker to set up, and its Standard plan costs $16 a month against Klaviyo's $20 at 500 contacts. If you're under a few hundred orders a month, you may not notice what the extra depth gives you."
   - q: "Can I use Shopify's own email tool in place of Omnisend?"

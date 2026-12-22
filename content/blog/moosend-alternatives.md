@@ -402,7 +402,7 @@ offer:
 
 Moosend does a lot for nine dollars. You get unlimited emails, automations and landing pages on one simple plan, and that's hard to argue with. Still, the trial ends after 30 days with no free plan to land on, and the price moves up each time your list does.
 
-If you're watching the budget, you deserve to see the numbers side by side. We've priced each tool at the size you're heading for, which is often where the surprises are. You'll also find a couple of picks that cost more and give you hours back, in case time is the thing you're short of.
+If you're watching the budget, you deserve to see the numbers side by side. We've priced the closest matches at the size you're heading for, which is often where the surprises are. You'll also find a couple of picks that cost more and give you hours back, in case time is the thing you're short of.
 
 Let's find you a good deal that still feels good a year from now. 💸
 
@@ -454,9 +454,9 @@ There's a good reason people recommend Moosend to friends on a budget.
 
 If you email every week and your list is under a thousand people, Moosend remains one of the best deals out there. There's no need to switch for the sake of it.
 
-## What 5,000 Contacts Cost on Each Tool
+## What 5,000 Contacts Cost
 
-A price that looks tiny at 500 contacts can look quite different at 5,000. These are the monthly prices at that size, on month-to-month billing.
+A price that looks tiny at 500 contacts can look quite different at 5,000. These are the month-to-month prices at that size for the picks that charge by list size and show a clear price for it.
 
 - **Zoho Campaigns Standard:** $31
 - **EmailOctopus Pro:** $31.50
