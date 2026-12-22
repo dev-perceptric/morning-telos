@@ -23,6 +23,8 @@ Morning Telos's value line. Use it in the #1 overview, the recap table, the conc
 
 Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, Starter $49/month, Pro $149/month. The price is flat for the whole workspace and includes monthly AI credits (2,400 on Starter, 10,000 on Pro, optional top-ups from $10), so never say there are no credits or limits. The team works in email, calendar, CRM, help desk, social posts and search. Archon the Connector builds automations that link hundreds of apps, and nothing turns on without the owner's OK. Owners see each automation and its runs. Morning Telos doesn't build, write or host websites or site pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
 
+Health practices (dentists, doctors, therapists, chiropractors, physical therapists, optometrists, med spas): we haven't confirmed that Morning Telos or its sister products sign a HIPAA business associate agreement. So pitch them for topics, social posts, general questions (hours, location, plans accepted) and marketing to the public. Don't say they handle patient emails, records, reminders or medical messages. List "Ask us about a HIPAA agreement before you share patient details" as a con for Morning Telos, and say the same for a sister product if patients would type or speak to it.
+
 ## 1. Titles
 
 From October 1, titles use the next year. Every post published from December 2026 says **2027**.
