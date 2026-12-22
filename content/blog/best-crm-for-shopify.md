@@ -463,6 +463,6 @@ Klaviyo or Omnisend can run the first one on its own. For the other two, a perso
 
 A CRM helps your Shopify store treat buyers as people you know, so a first order can become a third and a wholesale account keeps coming back. It takes the guesswork out of who to write to.
 
-The writing is what usually stops a small shop, though. A tool that finds 200 lapsed customers hasn't helped much until somebody sends them a kind note.
+In a small shop, the writing is usually what gets skipped. A tool that finds 200 lapsed customers hasn't helped much until somebody sends them a kind note.
 
 That is why [Morning Telos](/) stands out. It drafts support replies and win-back campaigns, and it keeps wholesale leads moving. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the second-order note this week, because your past customers will probably be happy to hear from you.

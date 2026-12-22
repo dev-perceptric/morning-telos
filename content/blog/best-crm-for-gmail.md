@@ -573,6 +573,6 @@ You can find more inbox helpers in our list of [AI tools for Gmail](/blog/best-a
 
 A good CRM turns Gmail from a pile of threads into a clear list of people and promises. You'll know who's waiting, what you quoted and what comes next.
 
-Knowing is only half of it, though, because someone still has to write those emails. The best pick for a busy owner should help with that part too.
+Someone still has to write those emails, of course. The best pick for a busy owner should help with that part too.
 
 That is why [Morning Telos](/) stands out. It drafts replies to new leads and follows up quotes from your own Gmail. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it with this week's open quotes and see how your inbox feels by Friday.

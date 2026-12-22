@@ -110,7 +110,7 @@ entries:
     body: |
       **Rating:** ⭐ 3.7/5 on [the HubSpot Marketplace](https://ecosystem.hubspot.com/marketplace/apps/slack)
 
-      [HubSpot](https://www.hubspot.com/) lets you do a surprising amount from Slack. You can look up a contact with a slash command, turn a message into a task and link a channel to a deal, so its discussion stays in one spot. New form entries can post to a channel, which helps if marketing brings in the leads. HubSpot's assistant, Breeze, answers in threads too, though that part is still in beta. The app's rating is fair, so try the features you care about first.
+      [HubSpot](https://www.hubspot.com/) lets you do a surprising amount from Slack. You can look up a contact with a slash command, turn a message into a task and link a channel to a deal, so its discussion stays in one spot. New form entries can post to a channel, which helps if marketing brings in the leads. HubSpot's assistant, Breeze, answers in threads too, though that part is still in beta. Reviews of the app are mixed, so try the features you care about first.
 
       **Pros**
 

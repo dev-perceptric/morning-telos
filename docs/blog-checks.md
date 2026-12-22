@@ -1667,3 +1667,35 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## morning-telos-vs-ocoya
 - A 25% festive offer was live ($29, $79, $199). The post shows regular prices ($39, $105, $265) next to it. Yearly totals on the page seem tied to the sale price, so the post only says "two months free".
 - The 126-credit example is our own math: 21 images at 5 credits plus 21 posts at 1 credit.
+
+## best-crm-for-gmail
+- Zoho CRM's Gmail add-on and Nutshell's Chrome panel facts come from the Google Workspace Marketplace listing and Nutshell's help center, through web search.
+- NetHunt has no public annual price for Business, so only the monthly price is given.
+
+## best-crm-for-outlook
+- Avidian's own pages disagree: the About page says Avid CRM is for the new Outlook and Prophet for classic Outlook. An older help article says Avid doesn't work in the new Outlook. The post follows the About page and tells readers to confirm in the demo.
+- Act! was left out because its homepage shot always shows a cookie banner.
+- Morning Telos connects to Google Calendar and Calendly only (web/src/lib/composio/catalog.ts), so the post lists that as a con. Update it if Outlook Calendar is added.
+- monday CRM's Outlook link comes from the fact file. Its own integration page returned 404/403.
+
+## best-crm-for-shopify
+- Zoho's Shopify extension page includes a message that it needs the Enterprise edition or higher, but it may be standard pop-up text. The post says to confirm your edition.
+- App store scores seen Dec 22: Klaviyo 4.7 (3,539), Omnisend 4.7 (3,270), ActiveCampaign 4.4 (254), Gorgias 4.3 (709). HubSpot 1.0 (8), Kommo 1.6 (7) and RevLogic 2.0 (1) have too few reviews for a star line, so the text says so in words.
+- Drip was left out because its site blocks our tools. Shopify's detailed help pages are blocked too.
+- Morning Telos has no direct Shopify connection now, so the post only says Archon can build an automation from a store event. Please confirm that works.
+
+## best-crm-for-wordpress
+- WordPress.org scores seen Dec 22, 2026. Bit CRM (4 reviews) and Pipedrive's plugin (3 reviews) have no star line.
+- December sale prices for WP ERP, FunnelKit and Bit CRM sit next to the list prices. They may have ended by February 20.
+- WP ERP's homepage renders blank in screenshots, so the post uses its WordPress.org page (wp-erp-org.webp).
+- Several WordPress vendor homepages show a Christmas sale banner in their screenshots (FluentCRM, Bit CRM).
+
+## best-crm-for-slack
+- Morning Telos in Slack: the app code says it reads channels and posts updates you approve, and lists a morning brief with Slack. An older post (best-ai-tools-for-slack) says you can hand work to the team from Slack. I couldn't confirm that, so this post doesn't say it.
+- Insightly's Slack link runs through AppConnect. I couldn't confirm which plan includes it.
+- Slack showed 50% off for 3 months on Pro and Business+ on Dec 22. The post uses the regular prices.
+
+## morning-telos-vs-predis-ai
+- The Christmas sale (ends December 26, 2026) is visible in the predis-pricing screenshot. The post uses regular monthly prices and says so. A retake after the sale would look cleaner.
+- Core says "No Auto Posting" and also "Publish to 10 channels". The post says you'd send each post out yourself on Core.
+- Predis lists different auto-post networks on two pages (one adds Pinterest and X), so the post names none.

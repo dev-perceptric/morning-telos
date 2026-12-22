@@ -113,9 +113,9 @@ One tip for anyone in a trade that handles money or paperwork: people will send 
 
 SocialBee has something most schedulers don't. Its services arm, [ConciergeBee](https://socialbee.com/services/), pairs you with a human specialist who creates posts, videos or articles for you. If you like SocialBee and never want to write again, ask them for a quote.
 
-[Perceptric](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-socialbee), from the team behind Morning Telos, is another option on the human side. It's a marketing agency that handles social along with SEO and paid ads, so it suits a business that wants one group of people to run the lot.
+[Perceptric](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-socialbee), from the team behind Morning Telos, is another option on the human side. It's a marketing agency that writes and publishes LinkedIn and X posts for you, from [$1,200 a month](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-socialbee), and can add SEO and paid ads. That's a budget for a growing firm more than a solo bookkeeper.
 
-A person brings taste and can ask questions no AI would think of. They also cost more and usually work on a weekly or monthly rhythm. An AI team sits between the two: quicker and cheaper than an agency, with you as the one who gives the final yes.
+A person brings taste and can ask questions no AI would think of. They also cost more and usually work on a weekly or monthly rhythm. An AI team lands somewhere between a scheduler and an agency. It costs far less than hiring people, and you're the one who gives the final yes.
 
 ## Pricing Side by Side
 
@@ -161,6 +161,6 @@ For more tools that repeat evergreen posts, see our list of [SocialBee alternati
 
 SocialBee respects the work you've already done. A tip that took you an hour to write deserves to be seen more than once, and it makes sure that happens for a fair price.
 
-New work is the harder half for most owners, though. The real test of a social tool is whether your page still sounds like you in a month when you had no time to think about it.
+New posts are the harder half for most owners, though, especially in a month when there's no time to think about them.
 
 If that's the help you're missing, [Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. Do the twelve-post count tonight. It only takes a few minutes, and it'll point you to the right one.

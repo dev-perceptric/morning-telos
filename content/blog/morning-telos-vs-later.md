@@ -164,6 +164,6 @@ You can read more about the planner in our [Later review](/blog/later-review/), 
 
 Later is a pleasure to use when the arranging is the fun part. It gives a visual brand real control over that first impression, at a fair price.
 
-A strong social tool also has to cope with the Saturday when four people are waiting for a fitting room. On that day, you need something that can take a photo and six words and carry it through.
+A strong social tool also has to cope with the Saturday when four people are waiting for a fitting room. On that day, you need something that can run with a photo and six words.
 
-[Morning Telos](/) does that, and then helps with what comes next. It's an AI team that does the work for your business, with your OK before anything goes out. So choose one photo from your camera roll tonight, write down what made that moment special, and you've already started your next post.
+[Morning Telos](/) does that, and then helps with what comes next. It's an AI team that does the work for your business, with your OK before anything goes out. So choose one photo from your camera roll tonight and write down what made that moment special. That's your next post, already started.

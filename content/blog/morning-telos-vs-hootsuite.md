@@ -177,7 +177,7 @@ Still weighing up the big suite against simpler ones? Our list of [Hootsuite alt
 
 ## Conclusion
 
-Hootsuite is excellent equipment for a person who already has the time and the job. If you have that person, give them the trial and ask what they think after two weeks.
+Hootsuite is excellent equipment for a person who already has the time and the job. If you have that person, give them the trial first.
 
 If you don't, a better dashboard will probably go as empty as the feed. You'd be better served by help that shows up with the posts already written, and then looks after the customers who email you because of them.
 

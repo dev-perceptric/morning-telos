@@ -157,8 +157,8 @@ Somewhere in between? These [Sprout Social alternatives](/blog/sprout-social-alt
 
 ## Conclusion
 
-Sprout Social earns its good name with teams that have a lot of conversations to manage and people to report to. If that's where you work, it's money well spent.
+Sprout Social earns its good name with teams that have a lot of conversations to manage and people to report to. If that's where you work, you'll be glad you have it.
 
 Most small businesses need something humbler first. They need the posts to happen even in a busy week, and they need the inquiries answered before those people book somewhere else.
 
-[Morning Telos](/) covers that ground as an AI team that does the work for your business, with your OK before anything goes out. For your next step, try the tally mark behind the counter for a week. Whatever you end up buying, you'll know how many people your posts really bring through the door.
+[Morning Telos](/) covers that ground as an AI team that does the work for your business, with your OK before anything goes out. For your next step, try the tally mark behind the counter for a week. You'll learn how many people your posts bring through the door.

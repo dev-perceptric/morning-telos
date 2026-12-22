@@ -68,7 +68,7 @@ Here are five things the escape room learned from its stats last month. For each
 | A rival's puzzle teaser took off | Write your own version of a teaser | Write one if you mention it to him, since he doesn't watch rivals |
 | Traffic from posts to the booking page doubled | Enjoy it, and look for the reason | Not see this one, because it's about your website |
 
-The middle column has better information, and the last two rows show it. The right-hand column has fewer jobs left over for you. That's the whole comparison, and it's why neither tool makes the other one pointless.
+The middle column has better information, and the last two rows show it. The right-hand column has fewer jobs left over for you. That's why some shops end up keeping both, which we'll come back to below.
 
 ## What Metricool Sees That Morning Telos Doesn't
 
@@ -164,6 +164,6 @@ There are more tools to consider in our list of [Metricool alternatives](/blog/m
 
 Metricool gives small businesses a clear view of what's working at a price that's hard to argue with. If you're curious by nature and quick to act on what you learn, it may be all you need.
 
-If the acting is where you stall, look for a tool that closes the gap between the chart and the next post, and then answers the person who saw it.
+If the acting is where you stall, look for a tool that can carry a chart through to the next post.
 
 [Morning Telos](/) is that kind of help: an AI team that does the work for your business, with your OK before anything goes out. For a good first step, add "How did you hear about us?" to your booking form today. In a month, you'll have the one number that matters most.

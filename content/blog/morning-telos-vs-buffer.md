@@ -169,6 +169,6 @@ If neither feels quite right, have a look at these [Buffer alternatives](/blog/b
 
 Buffer and Morning Telos can both keep a feed alive. With Buffer, the posts come from you, and it takes care of the timing for a few dollars a channel. With Morning Telos, the posts come to you, and so do the replies to the people who write in.
 
-A good test for any social tool is what happens in your worst week. The best one keeps going when you can't.
+A good test for any social tool is what happens in your worst week.
 
-If yours tends to stop, [Morning Telos](/) gives you an AI team that does the work for your business, with your OK before anything goes out. Start by jotting down five things that happened at work this week. You've got more to post about than you think.
+If everything tends to stop, [Morning Telos](/) gives you an AI team that does the work for your business, with your OK before anything goes out. Start by jotting down five things that happened at work this week. You've got more to post about than you think.
