@@ -79,7 +79,7 @@ entries:
     best_for_short: "Marketing teams"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/position-tracking/) is one of the most widely used rank tracking tools, and its Position Tracking report sits next to everything else a marketing team uses. It checks your keywords and your rivals' every day, for the location, device and search engine you pick. You'll also see share of voice, which is your slice of all the visibility available for your keywords. Alerts tell you when something important drops. It makes the most sense if you'll use the research and audit tools as well.
+      [Semrush](https://www.semrush.com/position-tracking/) is one of the most widely used rank tracking tools, and its Position Tracking report sits next to everything else a marketing team uses. It checks your keywords and your rivals' every day, for the location, device and search engine you pick. The Advanced plan also shows share of voice, which is your slice of all the visibility available for your keywords. Alerts tell you when something important drops. It makes the most sense if you'll use the research and audit tools as well.
 
       **Pros**
 
@@ -100,7 +100,7 @@ entries:
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project
       - SEO: $117.33/month billed yearly or $139/month billed monthly, 500 keywords
       - Pro+: $248.17/month billed yearly or $299/month billed monthly
-      - Advanced and Enterprise: Custom pricing, contact sales
+      - Advanced: $455.67/month billed yearly or $549/month billed monthly
     best_for: "Marketing teams that want daily rankings in the same place as research, audits and ads data."
 
   - name: "Ahrefs"

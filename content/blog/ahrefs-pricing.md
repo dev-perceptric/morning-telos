@@ -157,7 +157,7 @@ Starter is one of the cheaper ways into SEO data, while Lite costs about the sam
 | Ahrefs | [$29/month](https://ahrefs.com/pricing) Starter, $129/month Lite | Free for your own sites | Backlink and competitor research |
 | Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ahrefs-pricing) Starter, $149/month Pro | 14-day free trial, no card | Owners who want an AI team to do the work |
 | Arrowsterr | [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=ahrefs-pricing) Starter, $89/month Pro | 7-day free trial, no card | AI answer tracking and written articles |
-| Semrush | [$139/month](https://www.semrush.com/pricing/seo-ai-search/), or $117.33/month billed yearly | Free plan with 10 reports a day | SEO and AI search in one plan |
+| Semrush | [$139/month](https://www.semrush.com/pricing/seo-ai-search/), or $117.33/month billed yearly | Free plan with 10 reports a day | Daily rank checks, with AI search from $199/month |
 | SE Ranking | [$129/month](https://seranking.com/subscription.html), or $103.20/month billed annually | 14-day free trial, no card | Agencies with local clients |
 | Mangools | [$61/month](https://mangools.com/plans-and-pricing), or $37.70/month billed annually | Free plan, no card | Simple keyword research |
 | Ubersuggest | [$29/month](https://ubersuggest.com/en/pricing), or $16/month billed annually | Free account | Owners on a tight budget |

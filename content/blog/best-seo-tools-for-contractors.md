@@ -48,14 +48,14 @@ entries:
     best_for_short: "Firms with an in-house marketer"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is one of the most widely used SEO tools for companies that have someone in the office running marketing. Type in "home addition" and it shows related searches, how many people make them each month and who ranks now. The SEO plan follows 500 keywords a day across 5 websites, which helps if you run a remodeling arm and a roofing arm under separate names. It also watches what AI chatbots say about your brand.
+      [Semrush](https://www.semrush.com/) is one of the most widely used SEO tools for companies that have someone in the office running marketing. Type in "home addition" and it shows related searches, how many people make them each month and who ranks now. The SEO plan follows 500 keywords a day across 5 websites, which helps if you run a remodeling arm and a roofing arm under separate names. From the Starter plan up, it also watches what AI chatbots say about your brand.
 
       **Pros**
 
       - Keyword ideas with monthly search counts
       - Daily tracking for 500 keywords
       - Site Audit lists technical problems
-      - Follows brand mentions in AI answers
+      - Follows AI answers from the Starter plan up
       - Free plan to look around first
 
       **Cons**
@@ -68,8 +68,8 @@ entries:
 
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
-      - Advanced and Enterprise: Custom pricing, contact sales
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Contracting companies with a marketing person who will open a full SEO suite every week."
 
   - name: "Arrowsterr"

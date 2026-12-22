@@ -100,7 +100,7 @@ entries:
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 10 reports a day
       - SEO: $117.33/month billed yearly or $139/month billed monthly
       - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
-      - Advanced and Enterprise: Custom pricing, contact sales
+      - Advanced: $455.67/month billed yearly or $549/month billed monthly
     best_for: "Med spa groups weighing new treatments, devices or cities with real search numbers."
 
   - name: "Google Business Profile"

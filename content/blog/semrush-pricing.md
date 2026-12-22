@@ -42,7 +42,7 @@ Below, you'll see what each plan includes, the costs that sit outside it and a f
 
 | Plan | Pay monthly | Pay yearly | Websites | Tracked keywords | AI prompts a day |
 |---|---|---|---|---|---|
-| Free | $0 | $0 | 1 demo project | 10 | Limited |
+| Free | $0 | $0 | 1 demo project | 10 | None |
 | SEO | [$139](https://www.semrush.com/pricing/seo-ai-search/) | $117.33/month | 5 | 500 | None |
 | Starter | $199 | $165.17/month | 5 | 500 | 50 |
 | Pro+ | $299 | $248.17/month | 15 | 1,500 | 100 |

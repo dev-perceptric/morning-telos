@@ -110,14 +110,14 @@ entries:
     best_for_short: "Remodelers with a marketing hire"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a widely used SEO platform that suits remodeling companies with someone in charge of marketing. It labels keywords by intent, so "small bathroom ideas" lands in one pile and "bathroom remodeler near me" in another. That split is useful in a trade where most searchers are only dreaming. It can follow both groups at once, run a health check on your site and keep an eye on what AI answers say about you.
+      [Semrush](https://www.semrush.com/) is a widely used SEO platform that suits remodeling companies with someone in charge of marketing. It labels keywords by intent, so "small bathroom ideas" lands in one pile and "bathroom remodeler near me" in another. That split is useful in a trade where most searchers are only dreaming. It can follow both groups at once and run a health check on your site. If you go for Starter or higher, it also keeps an eye on what AI answers say about you.
 
       **Pros**
 
       - Labels dreamers and buyers separately
       - Follows five websites on the SEO plan
       - Regular site health checks
-      - Reads sentiment in AI answers
+      - Reads AI sentiment from the Starter plan up
       - 7-day trial, then a free plan
 
       **Cons**
@@ -130,7 +130,7 @@ entries:
 
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
       - Enterprise: Custom pricing, request a demo
     best_for: "Growing remodeling firms with a marketer who wants research and reporting in the same account."
 

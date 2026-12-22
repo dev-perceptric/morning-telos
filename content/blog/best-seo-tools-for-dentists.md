@@ -49,14 +49,14 @@ entries:
     best_for_short: "Practices with a marketing manager"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is one of the most widely used SEO tools, and its size helps in dentistry, where one treatment goes by many names. Patients may search "tooth implant," "fake tooth" or "All-on-4," and Semrush shows how often each comes up and how hard it is to rank for. You can study the practice across the street in the same way. It also reports how AI answers describe you, which is useful now that patients ask chatbots for a dentist.
+      [Semrush](https://www.semrush.com/) is one of the most widely used SEO tools, and its size helps in dentistry, where one treatment goes by many names. Patients may search "tooth implant," "fake tooth" or "All-on-4," and Semrush shows how often each comes up and how hard it is to rank for. You can study the practice across the street in the same way. The Starter plan and up also report how AI answers describe you, which is useful now that patients ask chatbots for a dentist.
 
       **Pros**
 
       - Finds the many names for one treatment
       - Shows how hard each term is to win
       - Site Audit covers technical health
-      - Follows sentiment in AI answers
+      - Follows AI sentiment from the Starter plan up
       - Free plan with 1 demo project
 
       **Cons**
@@ -69,7 +69,7 @@ entries:
 
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Practices and small groups with a marketing manager who will use the research every week."
 
