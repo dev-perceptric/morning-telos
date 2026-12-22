@@ -142,7 +142,7 @@ ChatGPT and Gemini are both great at helping you think and draft. For a small bu
 
 Morning Telos hands that part to a team of 8 AI employees working inside your own apps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), pulls real numbers from every connected service to answer questions about the business. He plans the week with you and passes each job to the teammate who handles it, though he only reads and never changes anything himself. [Cleo](/ai-employees/ai-scheduling-assistant/) looks for open slots in Google Calendar or Calendly, books the meeting, and sends the invite and reminders from Gmail or Outlook. She won't book over another meeting. [Midas](/ai-employees/ai-sales-rep/) answers new leads, sets up the call and chases every open quote. You approve each piece before it goes out.
 
-There's a second link to these assistants. More customers now ask ChatGPT and Gemini which local business to call. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, checks every day which businesses ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews name when someone asks for a business like yours.
+There's a second link to these assistants. More customers now ask ChatGPT and Gemini which local business to call. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, keeps track of which businesses ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews name when someone asks for a business like yours.
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 

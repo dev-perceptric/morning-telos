@@ -48,7 +48,7 @@ entries:
     best_for_short: "Closing AI answer gaps"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-seo-tools), from the team behind Morning Telos, is an AI SEO tool built for brands that want to be named by chatbots as well as ranked by Google. It asks buyer questions in ChatGPT, Claude, Gemini, Perplexity, AI Overviews and AI Mode every day. When you're left out of an answer, its writing agent researches the topic and drafts an article with sources to fill the hole. You can also run it from inside Claude, ChatGPT or Cursor.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-seo-tools), from the team behind Morning Telos, is an AI SEO tool built for brands that want to be named by chatbots as well as ranked by Google. It asks buyer questions in ChatGPT, Gemini, AI Overviews and AI Mode every day, and in Claude and Perplexity every week. When you're left out of an answer, its writing agent researches the topic and drafts an article with sources to fill the hole. You can also run it from inside Claude, ChatGPT or Cursor.
 
       **Pros**
 

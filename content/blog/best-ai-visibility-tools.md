@@ -17,7 +17,7 @@ entries:
     best_for_short: "Small businesses"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI visibility tools for small businesses that want an AI team that does the work, with their OK first. Instead of only drawing a chart, its AI employees explain it and act on it: Theseus asks ChatGPT, Perplexity and Gemini your customers' questions every day, shows who they name and suggests what to do about it, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want the answer in plain words without hiring or juggling several tools.
+      Morning Telos is one of the most relevant AI visibility tools for small businesses that want an AI team that does the work, with their OK first. Instead of only drawing a chart, its AI employees explain it and act on it: Theseus asks ChatGPT, Gemini and Google AI Overviews your customers' questions every day, shows who they name and suggests what to do about it, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want the answer in plain words without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-visibility-tools)**
 
@@ -442,7 +442,7 @@ faqs:
   - q: "Can I trust AI visibility numbers?"
     a: "Trust the direction more than the exact figure. Every tracker uses its own questions, locations and number of tries, so two tools can report different scores for the same brand. Choose one, keep your question list steady and watch how the trend moves. It's also wise to read a few full answers each month, since a number can't show the wording."
   - q: "What is the best AI visibility tool for a small business?"
-    a: "Morning Telos is the best fit for most small businesses. Theseus checks ChatGPT, Perplexity and Gemini every day, and he belongs to an AI team that does the work for your business, with your OK before anything goes out. If you'd like tracking on its own at the lowest cost, OtterlyAI is a friendly place to start."
+    a: "Morning Telos is the best fit for most small businesses. Theseus checks ChatGPT, Gemini and Google AI Overviews every day, and he belongs to an AI team that does the work for your business, with your OK before anything goes out. If you'd like tracking on its own at the lowest cost, OtterlyAI is a friendly place to start."
 offer:
   kicker: "Morning Telos"
   title: "Find out what ChatGPT says about you"
@@ -454,7 +454,7 @@ offer:
     - "14-day trial with no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI visibility tool for most small businesses is Morning Telos, because Theseus checks ChatGPT, Perplexity and Gemini daily and helps you act on what he finds, with your OK. OtterlyAI is a good low-cost tracker, Peec AI suits marketing teams and Profound fits large brands. Google Search Console is free, so start there today.
+> **Short answer:** The best AI visibility tool for most small businesses is Morning Telos, because Theseus checks ChatGPT, Gemini and Google AI Overviews daily and helps you act on what he finds, with your OK. OtterlyAI is a good low-cost tracker, Peec AI suits marketing teams and Profound fits large brands. Google Search Console is free, so start there today.
 
 Try something for a moment. Open ChatGPT and ask it to recommend a business like yours in your town. Did it name you, or did it send that customer to someone down the road?
 

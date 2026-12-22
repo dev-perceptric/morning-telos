@@ -48,11 +48,11 @@ entries:
     best_for_short: "Tracking ChatGPT and Google AI"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-rank-tracker), from the team behind Morning Telos, is a rank tracker built for the newer kind of ranking, which is your place inside an AI answer. Every day it puts your chosen questions to ChatGPT, Claude, Gemini, Perplexity and Google's two AI features, then records whether you were named, how high and which pages were cited. For Google itself, it reads your Search Console data. There's also a free checker that shows any site's spot in the top 100. It suits brands whose buyers now ask a chatbot first.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-rank-tracker), from the team behind Morning Telos, is a rank tracker built for the newer kind of ranking, which is your place inside an AI answer. It puts your chosen questions to ChatGPT, Gemini and Google's two AI features every day, and to Claude and Perplexity every week, then records whether you were named, how high and which pages were cited. For Google itself, it reads your Search Console data. There's also a free checker that shows any site's spot in the top 100. It suits brands whose buyers now ask a chatbot first.
 
       **Pros**
 
-      - Asks six AI answer tools every day
+      - Covers six AI answer tools
       - Shows your position when AI names you
       - Lists the pages AI cites
       - Free rank checker, five checks a day

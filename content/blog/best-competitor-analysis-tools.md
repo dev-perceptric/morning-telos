@@ -48,7 +48,7 @@ entries:
     best_for_short: "Beating rivals in search"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-competitor-analysis-tools), from the team behind Morning Telos, is one of the most relevant competitor analysis tools for companies that compete through search and content. Type in a rival's domain and you'll see its estimated traffic, best pages and the keywords it ranks for. A gap report then lists the searches they win and you don't. It also asks ChatGPT, Gemini and four other AI engines your customers' questions every day, so you can see which brands get recommended.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-competitor-analysis-tools), from the team behind Morning Telos, is one of the most relevant competitor analysis tools for companies that compete through search and content. Type in a rival's domain and you'll see its estimated traffic, best pages and the keywords it ranks for. A gap report then lists the searches they win and you don't. It also asks ChatGPT, Gemini and four other AI engines your customers' questions on a daily or weekly schedule, so you can see which brands get recommended.
 
       **Pros**
 

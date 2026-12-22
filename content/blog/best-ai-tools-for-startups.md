@@ -568,7 +568,7 @@ Each lane needs an owner, even when AI does most of the work. For a closer look 
 Buyers can now ask ChatGPT or Perplexity which product to use. If those answers never name you, you miss deals you never knew about. Here is how a small team can start.
 
 1. **List the questions buyers ask.** Write down what a buyer would type before they find you, like "best tool for X" or "how do I fix Y". Pull real wording from your Granola notes or CRM.
-2. **Check where you show up today.** Ask those questions in Perplexity and ChatGPT, and note who gets named. Morning Telos's SEO specialist, Theseus, checks your questions every day across ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Starter tracks 15 questions and Pro tracks 40. HubSpot's AEO add-on also shows how your brand appears in AI answers.
+2. **Check where you show up today.** Ask those questions in Perplexity and ChatGPT, and note who gets named. Morning Telos's SEO specialist, Theseus, checks your questions regularly across ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Starter tracks 15 questions and Pro tracks 40. HubSpot's AEO add-on also shows how your brand appears in AI answers.
 3. **Write pages that answer them.** A clear page that answers one question is easier for people and AI to quote. In Morning Telos, Theseus finds the questions worth a page and puts them in a content plan.
 4. **Keep score every month.** Watch which questions start naming you and which pages bring in leads. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions like these with real numbers from your connected apps.
 

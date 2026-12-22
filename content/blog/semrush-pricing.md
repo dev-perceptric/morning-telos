@@ -147,7 +147,7 @@ Semrush has the widest set of tools here, and its keyword and backlink databases
 
 ![Arrowsterr plans and prices](/img/blog/shots/arrowsterr-pricing.webp)
 
-[Morning Telos](/) is for the owner who doesn't want another dashboard to learn. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, picks the searches worth going after, puts them into a content plan and asks 15 questions a day across five AI tools on the $49 plan. You'd still need someone to write and publish the pages, and it has no backlink database.
+[Morning Telos](/) is for the owner who doesn't want another dashboard to learn. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, picks the searches worth going after, puts them into a content plan and asks 15 questions across five AI tools on the $49 plan, most of them daily. You'd still need someone to write and publish the pages, and it has no backlink database.
 
 ![A weekly report in Morning Telos that explains why numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 

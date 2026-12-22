@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Know what AI says about you"
-  text: "Theseus asks ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews your customers' questions each day, then plans what to fix. You give the final OK."
+  text: "Theseus asks ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews your customers' questions, then plans what to fix. You give the final OK."
   points:
     - "5 AI answer tools checked daily"
     - "Gaps turned into a content plan"
@@ -137,7 +137,7 @@ Sales calls feel easier when you've got a list in front of you. These work for e
 
 If you own a shop or a local service company, $295 a month is a lot to spend on finding out what AI says about you. You might also not have a marketing team to act on the results.
 
-[Morning Telos](/) covers this as part of a wider job. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, puts your customers' questions to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. When a competitor shows up and you don't, the gap goes into a content plan for you to approve.
+[Morning Telos](/) covers this as part of a wider job. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, puts your customers' questions to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. When a competitor shows up and you don't, the gap goes into a content plan for you to approve.
 
 ![Theseus reviewing SEO topics in Morning Telos before the owner approves them (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

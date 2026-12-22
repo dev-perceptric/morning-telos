@@ -156,7 +156,7 @@ Every plan starts with a 14-day free trial, no card needed, and prices rise as y
 
 BrightLocal and Whitespark keep your listings right, track your map rank and help with reviews. Neither one writes the pages on your own website that explain each service and town you cover, which is often what search engines and AI tools pull from.
 
-[Morning Telos](/) can fill that gap as an add-on. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and checks every day what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
+[Morning Telos](/) can fill that gap as an add-on. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and keeps checking what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

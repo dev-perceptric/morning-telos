@@ -48,7 +48,7 @@ entries:
     best_for_short: "Teams that publish often"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools), from the team behind Morning Telos, is an SEO tool built for businesses that want to be found on Google and in AI answers. You can look up any keyword or rival, turn the gaps into a content calendar, and have its writer draft articles in your voice. Drafts publish straight to WordPress, Shopify, Webflow and other site builders. It also asks six AI engines your buyers' questions each day, so you can see who gets named.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools), from the team behind Morning Telos, is an SEO tool built for businesses that want to be found on Google and in AI answers. You can look up any keyword or rival, turn the gaps into a content calendar, and have its writer draft articles in your voice. Drafts publish straight to WordPress, Shopify, Webflow and other site builders. It also asks six AI engines your buyers' questions regularly, so you can see who gets named.
 
       **Pros**
 

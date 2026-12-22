@@ -43,6 +43,7 @@ def check(slug, typ):
     # Our plans include a set number of AI credits a month, so we can't say there are none.
     for s in re.split(r"(?<=[.!?])\s+|\n|\|", raw):
         if "Morning Telos" in s and re.search(NO_CREDITS, s, re.I): out.append("says Morning Telos has no credits or limits")
+        if re.search(r"Theseus|Arrowsterr", s) and re.search(r"Claude|Perplexity", s) and re.search(r"\b(daily|every day|each day)\b", s, re.I) and not re.search(r"week|most of them", s): out.append("says Claude or Perplexity answers are checked daily (it's weekly)")
     if "**Short answer:**" not in body: out.append("no short answer")
     if len(fm.get("faqs") or []) != 5: out.append(f"{len(fm.get('faqs') or [])} FAQs, needs 5")
     if not fm.get("team"): out.append("no team")

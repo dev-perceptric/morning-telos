@@ -145,7 +145,7 @@ Moz leans on its own tools. MozBar shows key metrics as you browse any page, and
 
 Semrush and Moz both tell you what to fix and what to write. Neither one writes the finished page and builds it on your website. For many small businesses, that's the step that never happens.
 
-[Morning Telos](/) is a third option for owners who want the work done. Its SEO specialist, [Theseus](/ai-employees/ai-seo-specialist/), researches keywords, turns them into a content plan and follows your rankings. Each day he also checks the questions your customers ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. You approve every plan before it's used.
+[Morning Telos](/) is a third option for owners who want the work done. Its SEO specialist, [Theseus](/ai-employees/ai-seo-specialist/), researches keywords, turns them into a content plan and follows your rankings. He also checks the questions your customers ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. You approve every plan before it's used.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

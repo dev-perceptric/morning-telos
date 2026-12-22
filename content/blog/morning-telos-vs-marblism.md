@@ -120,7 +120,7 @@ Ask Alexander "how many quotes are still open?" and he answers with real numbers
 
 Walter, Marblism's website builder, builds a site from a prompt, connects your domain and keeps editing it by chat. Your first site build is free. Penny writes SEO articles, tracks rankings, audits site health and publishes to your site. Sonny makes photos and videos, with your first two videos free.
 
-Morning Telos does not build or host websites. Archon links the apps you already use instead, like sending each new form lead to your CRM and inbox, and nothing turns on until you approve it. Theseus checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day and tells you whether your business shows up.
+Morning Telos does not build or host websites. Archon links the apps you already use instead, like sending each new form lead to your CRM and inbox, and nothing turns on until you approve it. Theseus checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews on a regular schedule and tells you whether your business shows up.
 
 If you have no website yet, Walter gets you one fast. If you already have a site you like, Morning Telos works around it without moving you.
 

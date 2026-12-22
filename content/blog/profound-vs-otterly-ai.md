@@ -135,7 +135,7 @@ If you're also weighing Profound against another tracker with public prices, the
 
 Both tools assume someone on staff will read the reports and act on them. Many small businesses have no such person. The owner wants the gap found and a clear next step, without learning a new dashboard.
 
-[Morning Telos](/) is a set of 8 AI employees for small businesses. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, runs your customers' likely questions through ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews each day and notes who gets named. He also does keyword research, tracks rankings and builds a content plan from what he finds. Nothing goes out until you approve it.
+[Morning Telos](/) is a set of 8 AI employees for small businesses. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, runs your customers' likely questions through ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews and notes who gets named. Claude and Perplexity get a weekly check, and the rest are daily. He also does keyword research, tracks rankings and builds a content plan from what he finds. Nothing goes out until you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

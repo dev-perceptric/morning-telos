@@ -94,7 +94,7 @@ Morning Telos has no phone answering and no texting. Its team works in email, ca
 
 Ask Genspark Code for a website or app and it builds one, and on Plus or higher Genspark Hosting keeps it online. Paid plans can also publish public forms made in AgentBase.
 
-Morning Telos doesn't build or host websites. [Archon](/ai-employees/ai-automation-builder/) builds automations that link the apps you already use, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks every day how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+Morning Telos doesn't build or host websites. [Archon](/ai-employees/ai-automation-builder/) builds automations that link the apps you already use, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks regularly how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
 
 **Who wins:** Genspark for a fresh site or app from scratch. Morning Telos if you already have a site and want it to bring in more searches and bookings.
 

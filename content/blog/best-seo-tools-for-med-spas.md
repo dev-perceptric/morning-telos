@@ -48,7 +48,7 @@ entries:
     best_for_short: "Med spas with young clients"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-med-spas), from the team behind Morning Telos, is an SEO and AI search platform that counts clinics among the businesses it serves. Clients now ask a chatbot things like "is microneedling worth it for acne scars?" before they ask you. Arrowsterr checks those questions daily in six AI tools and shows whose website got quoted. When there's a gap, it drafts an article in your brand voice, with sources, and publishes it once you're happy.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-med-spas), from the team behind Morning Telos, is an SEO and AI search platform that counts clinics among the businesses it serves. Clients now ask a chatbot things like "is microneedling worth it for acne scars?" before they ask you. Arrowsterr checks those questions regularly in six AI tools and shows whose website got quoted. When there's a gap, it drafts an article in your brand voice, with sources, and publishes it once you're happy.
 
       **Pros**
 

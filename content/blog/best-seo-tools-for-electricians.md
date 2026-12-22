@@ -589,7 +589,7 @@ Not every search is worth a page. These groups tend to bring the work electricia
 - **Trust searches:** Licensed electrician near me is a common search. Showing your license number and real reviews helps you win it, and so does a complete Google profile.
 - **Commercial work:** Tenant build-outs, lighting retrofits, new office wiring and service calls. A separate commercial page keeps these buyers from landing on a page about home EV chargers.
 
-Planning and writing all of these pages is the part most contractors put off. In Morning Telos, Theseus runs the keyword research, builds a content plan and tracks your rankings. He also checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day, with 15 questions on Starter and 40 on Pro. You then write the pages from his plan. The [home services page](/solutions/home-services/) shows how the team works for trades.
+Planning and writing all of these pages is the part most contractors put off. In Morning Telos, Theseus runs the keyword research, builds a content plan and tracks your rankings. He also checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews regularly, with 15 questions on Starter and 40 on Pro. You then write the pages from his plan. The [home services page](/solutions/home-services/) shows how the team works for trades.
 
 ## How These Tools Work Together
 

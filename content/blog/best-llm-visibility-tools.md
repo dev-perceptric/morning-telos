@@ -48,7 +48,7 @@ entries:
     best_for_short: "Small brands that publish often"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-llm-visibility-tools), from the team behind Morning Telos, is an LLM visibility tool built for brands that treat their blog as the fix. It asks six AI answer tools your prompts each day and shows where you're missing. Then its content plan turns those gaps into article ideas, and the writer drafts them with sources, FAQs and links to your other pages. An assistant called Zippie reads your Search Console data and suggests page fixes, which go live only after you approve them.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-llm-visibility-tools), from the team behind Morning Telos, is an LLM visibility tool built for brands that treat their blog as the fix. It asks six AI answer tools your prompts, four of them daily and two weekly, and shows where you're missing. Then its content plan turns those gaps into article ideas, and the writer drafts them with sources, FAQs and links to your other pages. An assistant called Zippie reads your Search Console data and suggests page fixes, which go live only after you approve them.
 
       **Pros**
 

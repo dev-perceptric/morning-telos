@@ -131,7 +131,7 @@ Buying piece by piece keeps the bill small at first. It can also creep up on you
 
 Once your details are right everywhere, the next jobs look different. You need fresh reviews, and something useful to say about each area you serve.
 
-That's where [Morning Telos](/) comes in. Cyrus drafts review request emails, Irene helps with customer questions, and [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, plans local topics and checks daily what five AI tools say about businesses like yours. Each draft waits for your approval.
+That's where [Morning Telos](/) comes in. Cyrus drafts review request emails, Irene helps with customer questions, and [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, plans local topics and keeps checking what five AI tools say about businesses like yours. Each draft waits for your approval.
 
 ![Theseus with a local content plan in Morning Telos (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

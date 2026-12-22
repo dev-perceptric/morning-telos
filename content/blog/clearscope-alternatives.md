@@ -79,7 +79,7 @@ entries:
     best_for_short: "Clearscope's full cycle on a budget"
     price_short: "From $29/month"
     body: |
-      Clearscope covers a page's whole life, from the first question to the refresh a year later. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=clearscope-alternatives), from the team behind Morning Telos, follows a similar cycle at a lower starting price. The content optimization tool scores drafts for terms, questions and sources, then watches Search Console for pages that dip. It checks six AI answer sources daily. Editors may like the claim check most, since it flags any line without a source before they've read a word.
+      Clearscope covers a page's whole life, from the first question to the refresh a year later. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=clearscope-alternatives), from the team behind Morning Telos, follows a similar cycle at a lower starting price. The content optimization tool scores drafts for terms, questions and sources, then watches Search Console for pages that dip. It checks six AI answer sources, most of them daily. Editors may like the claim check most, since it flags any line without a source before they've read a word.
 
       **Pros**
 

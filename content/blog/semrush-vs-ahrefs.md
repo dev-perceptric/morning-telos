@@ -144,7 +144,7 @@ Ahrefs connects to Google Search Console and Data Studio. It also has two beta f
 
 Semrush and Ahrefs both show you what to do. Neither one builds the finished page on your website for you. For many small businesses, that last step is where SEO stalls.
 
-[Morning Telos](/) works as a third option for owners who want the work done. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions your customers ask. Nothing goes out until you approve it.
+[Morning Telos](/) works as a third option for owners who want the work done. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions your customers ask. Claude and Perplexity get a weekly check, and the rest are daily. Nothing goes out until you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

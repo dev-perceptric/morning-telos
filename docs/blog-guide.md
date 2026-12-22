@@ -29,6 +29,8 @@ Networks: Leo publishes through Capybaroar, so both post to the same places: Ins
 
 Fin and Intercom: the company behind both is called Fin, and Salesforce finished buying it on September 10, 2026. Call it "part of Salesforce" and avoid "from Intercom".
 
+AI answer checks: Arrowsterr and Theseus ask ChatGPT, Gemini, Google AI Overviews and AI Mode every day, and Claude and Perplexity every week. "Checks AI answers daily" is fine on its own, but never say Claude or Perplexity are checked daily.
+
 ## 1. Titles
 
 From October 1, titles use the next year. Every post published from December 2026 says **2027**.

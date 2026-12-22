@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Show up in AI answers"
-  text: "Theseus checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about you every day. He plans the pages that fill the gaps, and nothing goes out without your OK."
+  text: "Theseus checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about you. He plans the pages that fill the gaps, and nothing goes out without your OK."
   points:
     - "Daily AI answer checks"
     - "A content plan from real gaps"
@@ -120,7 +120,7 @@ Profound offers exports, an API and SSO for larger teams. It connects to Google 
 
 Profound and Peec AI are built for marketing teams that track many prompts across one or more brands. Many small businesses want something simpler. They want to know what AI says about them, and they want someone to fix it.
 
-[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. Nothing goes out until you approve it. Clear pages about who you are help, too, and the About Us page templates are an easy place to start.
+[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. Nothing goes out until you approve it. Clear pages about who you are help, too, and the About Us page templates are an easy place to start.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

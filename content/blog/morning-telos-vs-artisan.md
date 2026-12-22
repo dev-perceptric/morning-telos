@@ -86,7 +86,7 @@ Morning Telos covers those jobs with the same team:
 
 - **[Irene](/ai-employees/ai-customer-support/)** answers customers from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you.
 - **[Leo](/ai-employees/ai-social-media-manager/)** plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube.
-- **[Theseus](/ai-employees/ai-seo-specialist/)** does keyword research, tracks rankings and checks every day whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. If SEO tools are your main gap, the list of Ahrefs alternatives is worth a look too.
+- **[Theseus](/ai-employees/ai-seo-specialist/)** does keyword research, tracks rankings and keeps checking whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. If SEO tools are your main gap, the list of Ahrefs alternatives is worth a look too.
 - **[Archon](/ai-employees/ai-automation-builder/)** builds automations that link your apps, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it.
 
 [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, ties it together. He answers questions about the business with real numbers from your connected apps, plans the week with you and hands each task to the right teammate.

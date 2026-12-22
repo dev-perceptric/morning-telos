@@ -48,7 +48,7 @@ entries:
     best_for_short: "Practices building a library of articles"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-therapists), from the team behind Morning Telos, is a dedicated SEO and AI search platform for people who'd like to publish more than they have time to write. Give it a topic such as "what happens in EMDR" and it drafts an article in your voice, with links to the sources it used so you can check each clinical claim. Once you're happy, it publishes to WordPress, Wix, Webflow and other site builders. It also asks six AI answer tools about your topics every day and saves what they said.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-therapists), from the team behind Morning Telos, is a dedicated SEO and AI search platform for people who'd like to publish more than they have time to write. Give it a topic such as "what happens in EMDR" and it drafts an article in your voice, with links to the sources it used so you can check each clinical claim. Once you're happy, it publishes to WordPress, Wix, Webflow and other site builders. It also asks six AI answer tools about your topics each week, most of them daily, and saves what they said.
 
       **Pros**
 

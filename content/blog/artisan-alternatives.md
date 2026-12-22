@@ -134,6 +134,7 @@ entries:
   - name: "Salesforce Agentforce"
     url: "https://www.salesforce.com/agentforce/"
     shot: /img/blog/shots/agentforce.webp
+    shot_alt: "Salesforce Trailhead home page"
     known_for: "AI agents across the Salesforce CRM"
     best_for_short: "Companies on Salesforce"
     price_short: "From $500 in credits"

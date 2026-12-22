@@ -124,7 +124,7 @@ Prices go up as you add locations. Every plan starts with a 14-day free trial, a
 
 BrightLocal and Yext keep your listings right and track where you rank. BrightLocal doesn't write the service pages on your website that give Google and AI tools something to quote, and Yext's page and content tools are built for large brands with a team to run them.
 
-[Morning Telos](/) can fill that gap for a small business. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. Nothing goes out until you approve it.
+[Morning Telos](/) can fill that gap for a small business. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does keyword research, builds a content plan, tracks rankings and keeps checking how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. Nothing goes out until you approve it.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

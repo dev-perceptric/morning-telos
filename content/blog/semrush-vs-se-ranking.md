@@ -151,7 +151,7 @@ Semrush takes up to 17% off when you pay yearly, and SE Ranking takes 20% off.
 
 Both of these tools give you good numbers. You still have to decide what matters, then find the time to act on it. That's fine if you enjoy SEO, and it's a lot to ask if you're also running the shop.
 
-[Morning Telos](/) gives you an AI teammate for that part. [Theseus](/ai-employees/ai-seo-specialist/) researches keywords, turns them into a content plan and keeps an eye on your rankings. Each day he also checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. You approve the plan before anything moves.
+[Morning Telos](/) gives you an AI teammate for that part. [Theseus](/ai-employees/ai-seo-specialist/) researches keywords, turns them into a content plan and keeps an eye on your rankings. He also checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. Claude and Perplexity get a weekly check, and the rest are daily. You approve the plan before anything moves.
 
 ![Theseus in Morning Telos with a content plan ready to approve (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

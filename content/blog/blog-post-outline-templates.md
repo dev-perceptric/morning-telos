@@ -620,7 +620,7 @@ Ready-made outlines for a few common trades, clinics and shops.
 
 ## Who Plans Blog Posts in Morning Telos
 
-In Morning Telos, the content plan belongs to [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist. He does keyword research, turns it into a list of post ideas and tracks your rankings. He also checks every day how your business shows up in AI answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, which helps you see which questions are worth a post. His content plan waits for your OK before anyone writes a word.
+In Morning Telos, the content plan belongs to [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist. He does keyword research, turns it into a list of post ideas and tracks your rankings. He also checks regularly how your business shows up in AI answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, which helps you see which questions are worth a post. His content plan waits for your OK before anyone writes a word.
 
 You or your writer then write each post from the outline. Once a post is live, [Leo](/ai-employees/ai-social-media-manager/) can share it on social and [Cyrus](/ai-employees/ai-email-marketing/) can send it to your list, both after your OK.
 

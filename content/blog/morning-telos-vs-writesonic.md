@@ -59,7 +59,7 @@ The older version was simple to explain. You gave it a topic, and it gave you an
 
 Today's version works in a loop:
 
-- **It asks.** Every day it puts your chosen questions to AI tools such as ChatGPT, Gemini and Perplexity, and notes which brands come up.
+- **It asks.** Every day it puts your chosen questions to AI tools such as ChatGPT, Gemini and Google AI Overviews, and notes which brands come up.
 - **It ranks.** The Action Center turns the gaps into a list, with the most useful fix at the top. You might see a page to update, a topic to cover or a website worth asking for a mention.
 - **It drafts.** The AI writer now lives here. It can prepare the article, the page update or the outreach email, and somebody on your side approves it.
 - **It checks back.** You can see what changed around two weeks and four weeks after an action.
@@ -131,7 +131,7 @@ Morning Telos is priced for the whole team of eight, and tracking is one small p
 
 Some readers will be stuck in the middle here. You'd like articles written and AI answers tracked, but $99 a month feels like a lot for one shop.
 
-[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-writesonic), from the team behind Morning Telos, is a closer match for Writesonic than Morning Telos itself. It checks six AI tools every day, plans topics, writes the articles and publishes them to your site. The Starter plan is [$29/month](https://arrowsterr.com/pricing) with 25 tracked prompts and enough tasks for roughly six articles, and there's a 7-day trial with no card.
+[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-writesonic), from the team behind Morning Telos, is a closer match for Writesonic than Morning Telos itself. It checks six AI tools, most of them daily, plans topics, writes the articles and publishes them to your site. The Starter plan is [$29/month](https://arrowsterr.com/pricing) with 25 tracked prompts and enough tasks for roughly six articles, and there's a 7-day trial with no card.
 
 Writesonic still has the edge for larger teams. It tracks more questions on every plan, runs technical audits and lets you add everybody at no extra cost.
 

@@ -128,7 +128,7 @@ If you're weighing the two at the Enterprise level, ask both for a price on the 
 
 A local business with a simple website rarely needs a second version of its pages. It usually needs clear answers on the site it has, and someone who remembers to check how AI is treating it.
 
-[Morning Telos](/) is sized for that. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, keeps a daily watch on ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews using questions your customers would ask. He turns what he learns into a list of topics, and you say yes or no to each one.
+[Morning Telos](/) is sized for that. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, keeps watch on ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews using questions your customers would ask. Claude and Perplexity get a weekly check, and the rest are daily. He turns what he learns into a list of topics, and you say yes or no to each one.
 
 ![Theseus showing planned SEO topics for approval in Morning Telos (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

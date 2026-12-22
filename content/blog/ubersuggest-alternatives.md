@@ -79,7 +79,7 @@ entries:
     best_for_short: "Research and writing together"
     price_short: "From $29/month"
     body: |
-      At a price close to Ubersuggest's monthly plan, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=ubersuggest-alternatives), from the team behind Morning Telos, pairs keyword research with an AI writer. You can search 8.4 billion keywords by volume, difficulty and intent, then add the good ones to a content plan with a click. From there it drafts articles in your brand voice. Every day it also checks what ChatGPT, Claude and Perplexity say about you, while Ubersuggest's entry plan updates monthly.
+      At a price close to Ubersuggest's monthly plan, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=ubersuggest-alternatives), from the team behind Morning Telos, pairs keyword research with an AI writer. You can search 8.4 billion keywords by volume, difficulty and intent, then add the good ones to a content plan with a click. From there it drafts articles in your brand voice. It also checks what ChatGPT and Gemini say about you every day, and Claude and Perplexity every week, while Ubersuggest's entry plan updates monthly.
 
       **Pros**
 

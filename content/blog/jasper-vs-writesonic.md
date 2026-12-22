@@ -151,7 +151,7 @@ Jasper writes your content, and Writesonic tells you how AI chatbots see you. Ei
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos gives a small business a team of 8 AI employees. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, does keyword research, plans content, tracks rankings and checks every day how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions people ask about your field. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and follow-ups and sends them from your own Gmail or Outlook after you approve a test.
+Morning Telos gives a small business a team of 8 AI employees. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, does keyword research, plans content, tracks rankings and checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions people ask about your field. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and follow-ups and sends them from your own Gmail or Outlook after you approve a test.
 
 You don't have to know which teammate to ask. Tell [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), what you need this week, and he hands each task to the right one. At sign-up, Morning Telos reads your website to learn your services, prices and tone.
 
