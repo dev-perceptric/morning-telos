@@ -54,7 +54,7 @@ entries:
 
       - Three people covered by one price
       - Choose draft or automatic for each inbox
-      - Shows who is already on a message
+      - Shows who each message is assigned to
       - Simple rules for refunds and wholesale requests
       - Help articles included
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "First-time help desk users"
     price_short: "$25/user/month"
     body: |
-      [Help Scout](https://www.helpscout.com/) is one of the most widely used help desk software tools among small companies leaving a shared Gmail or Outlook account. It keeps the shape of an inbox, so new staff tend to feel at home quickly. You can assign a message, leave a note for a coworker and answer with a saved reply. The free plan gives five people one inbox and one help site, although it's meant for a small number of contacts. It suits small teams that want order without a big change.
+      [Help Scout](https://www.helpscout.com/) is one of the most widely used help desk software tools among small companies leaving a shared Gmail or Outlook account. It keeps the shape of an inbox, so new staff tend to feel at home quickly. You can assign a message, leave a note for a coworker or use a saved reply. The free plan gives five people one inbox and one help site, although it's meant for a small number of contacts. It suits teams that want order without a big change.
 
       **Pros**
 
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Repair, warranty and rental firms"
     price_short: "$19/agent/month"
     body: |
-      [Freshdesk](https://www.freshworks.com/freshdesk/) is one of the most widely used help desk software tools, and its Growth plan is within reach of a small office. Each email becomes a numbered ticket that stays open until somebody closes it. That's handy when a repair or a warranty claim runs for weeks. Customers can check progress in a portal, and the Freddy AI agent can answer the easy ones. A seasonal helper can use a day pass for a couple of dollars. It suits businesses whose requests take several steps.
+      [Freshdesk](https://www.freshworks.com/freshdesk/) is one of the most widely used help desk software tools, and its Growth plan is within reach of a small office. Each email becomes a numbered ticket that stays open until somebody closes it. That's handy when a repair runs for weeks. Customers can check progress in a portal, and the Freddy AI agent can answer the easy ones. A seasonal helper can use a day pass for a couple of dollars. It suits businesses whose requests take several steps.
 
       **Pros**
 
@@ -147,7 +147,7 @@ entries:
       - Social messages and web forms on Express
       - Ratings and help articles on Standard
       - Connects to Zoho's other business apps
-      - A guided move from another help desk
+      - Free help bringing your old tickets over
 
       **Cons**
 
@@ -200,7 +200,7 @@ entries:
     best_for_short: "Small offices that run on email"
     price_short: "$14/user/month"
     body: |
-      [Missive](https://missiveapp.com/) is a team email app that does the work of help desk software for many small offices. Your personal mail and the shared info@ address sit in one window. When you're unsure how to answer, you can ask a coworker in a chat right beside the email, or write the reply together. An email can also become a task with a due date. It connects to Gmail, Outlook and most other mail. It suits firms like architects, travel agents and small accountants who write longer messages.
+      [Missive](https://missiveapp.com/) is a team email app that does the work of help desk software for many small offices. Your personal mail and the shared info@ address sit in one window. When you're unsure how to answer, you can ask a coworker in a chat right beside the email, or write the reply together. An email can also become a task with a due date. It connects to Gmail, Outlook and most other mail. It suits firms like architects and travel agents who write longer messages.
 
       **Pros**
 
@@ -559,6 +559,6 @@ If calls are half of your support, an inbox won't cover them. [RiseLocale](https
 
 A small help desk gives your team one honest list of who needs an answer. That alone can end the late-night scrolling.
 
-The next step up is having fewer replies to write. Look for something that already knows your prices and policies, writes the way you do and checks with you before it sends.
+The next step up is having fewer replies to write. Look for something that knows your prices and policies, and checks with you before it sends.
 
 That is why [Morning Telos](/) stands out. It handles customer emails, appointments and quote follow-ups in one place, for one price. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try your favorite on one inbox for two weeks, and see how your evenings feel. We hope they get quieter.

@@ -48,7 +48,7 @@ entries:
     best_for_short: "Two people, many contacts"
     price_short: "Free for 2 users"
     body: |
-      [HubSpot](https://www.hubspot.com/) is one of the most widely used free help desk software options, largely because the ticketing sits on top of a free CRM. Two people can log tickets, share an inbox and see each customer's history. The same account has free forms, live chat and a meeting link, so a new business can run a good part of its front office on it. Expect HubSpot's name on the chat window until you pay. It suits pairs who are building a contact list as well as answering questions.
+      [HubSpot](https://www.hubspot.com/) is one of the most widely used free help desk software options, largely because the ticketing sits on top of a free CRM. Two people can log tickets, share an inbox and see each customer's history. The same account has free forms, live chat and a meeting link, so a new business can run much of its front office on it. Expect HubSpot's name on the chat until you pay. It suits pairs who are building a contact list as well as answering questions.
 
       **Pros**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Small email support teams"
     price_short: "Free for 3 users"
     body: |
-      [Zoho Desk](https://www.zoho.com/desk/) is one of the most widely used help desk software names with a free edition, and that edition covers three people. It turns incoming email into tickets you can assign and close. There's no server to look after and no end date. If you outgrow it, the next plan is only a few dollars a person, which makes this one of the softest landings when free runs out. It suits teams of up to three who answer by email and don't need much else yet.
+      [Zoho Desk](https://www.zoho.com/desk/) is one of the most widely used help desk software names with a free edition, and that edition covers three people. It turns incoming email into tickets you can assign and close. There's no server to look after and no end date. If you outgrow it, the next plan is only a few dollars a person, which makes this one of the softest landings when free runs out. It suits tiny teams who answer by email and don't need much else yet.
 
       **Pros**
 
@@ -138,7 +138,7 @@ entries:
     best_for_short: "Volunteer teams and clubs"
     price_short: "Free"
     body: |
-      [tawk.to](https://www.tawk.to/) is free help desk software in the fullest sense, since the chat, tickets, help center and CRM all cost nothing for any number of people. The business behind it sells a few add-ons, and most users never buy one. You can answer chats live, turn a longer problem into a ticket and publish articles for the common questions. A free helping of its AI Assist is included for low volumes. It suits volunteer groups and larger teams with no software budget at all.
+      [tawk.to](https://www.tawk.to/) is free help desk software in the fullest sense, since the chat, tickets, help center and CRM all cost nothing for any number of people. The company makes its money from a few optional add-ons. You can answer chats live, turn a longer problem into a ticket and publish articles for the common questions. A free helping of its AI Assist is included for low volumes. It suits volunteer groups and larger teams with no software budget at all.
 
       **Pros**
 
@@ -199,7 +199,7 @@ entries:
     best_for_short: "School and office IT"
     price_short: "Free for 5 seats"
     body: |
-      [Spiceworks](https://www.spiceworks.com/free-help-desk-software/) Cloud Help Desk is free help desk software that IT people have used since 2006. Up to five technicians can track tickets, set alerts and run reports for an unlimited number of coworkers. It's hosted for you, so there's nothing to back up. The Core plan is paid for by advertising, which you'll see around the screen. When a printer problem has you beat, the Spiceworks community is a big, friendly place to ask. It suits schools and small offices with an IT person or two.
+      [Spiceworks](https://www.spiceworks.com/free-help-desk-software/) Cloud Help Desk is free help desk software that IT people have used since 2006. Up to five technicians can track tickets, set alerts and run reports for an unlimited number of coworkers. It's hosted for you, so there's nothing to back up. The Core plan is paid for by advertising, which you'll see around the screen. When a printer has you beat, the Spiceworks community is a friendly place to ask. It suits schools and small offices with an IT person or two.
 
       **Pros**
 
@@ -228,7 +228,7 @@ entries:
     best_for_short: "Startups with a developer"
     price_short: "Free for 2 agents, or self-hosted"
     body: |
-      [Chatwoot](https://www.chatwoot.com/) is open source help desk software you can use for free in two ways. The hosted Hacker plan gives two agents a website chat with up to 500 conversations a month, and it remembers them for 30 days. The Community Edition is the other route. You run it on your own server, and it stays free for as many agents as you need. It looks as current as the paid tools it competes with. It suits startups with a developer who's happy to look after it.
+      [Chatwoot](https://www.chatwoot.com/) is open source help desk software you can use for free in two ways. The hosted Hacker plan gives two agents a website chat with up to 500 conversations a month, and it remembers them for 30 days. With the Community Edition, you run it on your own server, and it stays free for as many agents as you need. It looks as current as the paid tools it competes with. It suits startups with a developer who's happy to look after it.
 
       **Pros**
 
@@ -350,7 +350,7 @@ entries:
     best_for_short: "Schools and maintenance teams"
     price_short: "Free, self-hosted"
     body: |
-      [Hesk](https://www.hesk.com/) is free help desk software that has kept things small on purpose for more than twenty years. People submit a ticket through a web page, it lands in a category, and someone picks it up. There's a built-in knowledge base, canned replies and automatic assignment, and not a great deal more. That makes it quick to teach to a caretaker or a school secretary. A small "Powered by Hesk" line stays on the page unless you buy a license. It suits teams that want tickets and nothing fancy.
+      [Hesk](https://www.hesk.com/) is free help desk software that has kept things small on purpose for more than twenty years. People submit a ticket through a web page, it lands in a category, and someone picks it up. There's a built-in knowledge base, canned replies and automatic assignment. The short list makes it quick to teach to a caretaker or a school secretary. A small "Powered by Hesk" line stays on the page unless you buy a license. It suits teams that want tickets and nothing fancy.
 
       **Pros**
 
@@ -381,7 +381,7 @@ entries:
     best_for_short: "New websites and side projects"
     price_short: "Free for 2 seats"
     body: |
-      [Crisp](https://crisp.chat/en/) is help desk software with a free plan aimed at people starting something on their own. You get a chat box and contact form for your website, a shared inbox for two and phone apps, so you can answer from the bus. It connects to online stores as well. Your support email isn't part of the free plan, and neither is AI, so think of it as a first step. It suits founders and side projects with a new website and a handful of visitors.
+      [Crisp](https://crisp.chat/en/) is help desk software with a free plan aimed at people starting something on their own. You get a chat box and contact form for your website, a shared inbox for two and phone apps, so you can answer from the bus. It connects to online stores as well. Your support email isn't part of the free plan, and neither is AI, so think of it as a first step. It suits founders with a new website and a handful of visitors.
 
       **Pros**
 
@@ -543,7 +543,7 @@ A free trial is a fifth thing altogether, and it's meant for deciding. Morning T
 
 ## What "Free" Costs When You Host It Yourself
 
-Open source help desks are a gift, and plenty of teams run them happily for a decade. It's kinder to know the chores before you start. Here's what falls to you.
+Open source help desks are a gift, and plenty of teams run them happily for years. It's kinder to know the chores before you start. Here's what falls to you.
 
 - **A place to run it.** FreeScout and Hesk can live on ordinary web hosting. Chatwoot and Zammad want a server of their own, so ask your host what that adds each month.
 - **Email that arrives.** Your replies need to reach inboxes and stay out of spam folders. Setting up the sending records for your domain is the fiddliest part, and it's where many people ask for help.
@@ -578,6 +578,6 @@ Good saved replies stretch any free plan further, so it's worth copying a few fr
 
 Free help desk software can carry a small team a long way. Once you know which kind of free you're choosing, there are few nasty surprises.
 
-When you compare it with paid options, count your hours as well as your dollars. The tool that writes a good reply, asks for your OK and then moves on to the next job may be the cheaper one by Friday.
+When you compare it with paid options, count your hours as well as your dollars. A tool that writes good replies may turn out cheaper by Friday.
 
-That is why [Morning Telos](/) stands out. It answers the emails, connects your apps and follows up with customers in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with one free plan and one free trial this week, side by side. Whichever wins, your customers will notice the difference.
+That is why [Morning Telos](/) stands out. It answers the emails, asks for your OK and follows up with customers. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start one free plan and one free trial this week, side by side. Your customers will notice the difference.

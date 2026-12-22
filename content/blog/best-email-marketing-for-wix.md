@@ -213,7 +213,7 @@ entries:
 
       - The bill may follow your highest contact count
       - No help writing back to interested leads
-      - A few Wix reviewers mention setup trouble
+      - Sorting contacts into groups takes some setup
 
       **Pricing**
 
@@ -470,11 +470,11 @@ faqs:
   - q: "Can I use Mailchimp with Wix?"
     a: "You can. Mailchimp has an official app in the Wix App Market, and you add it from your site dashboard. After you connect your account, new sign-ups from your site can go into your Mailchimp audience. It's a good idea to test it with your own email address first, so you know people are landing on the right list."
   - q: "What is the best free email marketing tool for a Wix site?"
-    a: "It depends on your list. For fewer than 50 people and a monthly newsletter, the free Wix tool is easiest. For a longer list, Sender and EmailOctopus both have free plans for 2,500 subscribers, though you'll paste in a form or use Zapier. Free plans usually add a small logo, which most readers won't mind."
+    a: "It depends on your list. For fewer than 200 people and one newsletter a month, the free Wix tool is easiest. For a longer list, Sender and EmailOctopus both have free plans for 2,500 subscribers, though you'll paste in a form or use Zapier. Free plans usually add a small logo, which most readers won't mind."
   - q: "How do I add an email sign-up form to Wix?"
     a: "There are two common ways. If your email tool has a Wix app, install it and place the form it gives you. If it doesn't, copy the form code from your email tool, then add an embed element in the Wix editor and paste it there. Check the form on your phone too, since that's where many visitors will see it."
   - q: "Which tool should I pick if I don't have time to write emails?"
-    a: "Morning Telos is made for that. It's an AI team that does the work for your business, with your OK before anything goes out. You upload your Wix contacts, Cyrus writes the campaign, and it's sent from your own inbox once you approve. If you run a Wix store and mainly need cart reminders, Omnisend is a better match."
+    a: "Morning Telos is made for that. Think of it as an AI team that does the work for your business, with your OK before anything goes out. You upload your Wix contacts, Cyrus writes the campaign, and it's sent from your own inbox once you approve. If you run a Wix store and mainly need cart reminders, Omnisend is a better match."
 offer:
   kicker: "Morning Telos"
   title: "Your Wix contacts would love to hear from you"
@@ -577,4 +577,4 @@ Your Wix site brings people in once. Email is how you stay in touch, and it work
 
 A good tool should do more than hold a list. It should help with the writing, chase the inquiries your form collects and leave the final word with you.
 
-That is why [Morning Telos](/) stands out. It writes your campaigns and follows up with leads in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. A nice first step is to export your contacts today and see who's been waiting to hear from you.
+That is why [Morning Telos](/) stands out. It writes your campaigns and follows up with leads in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. A nice first step is to export your contacts and see who's in there.

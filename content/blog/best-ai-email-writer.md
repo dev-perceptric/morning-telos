@@ -182,7 +182,7 @@ entries:
       **Cons**
 
       - Extra AI features may need a paid Google plan
-      - Writes one email at a time, with no campaigns
+      - Handles single emails, so campaigns are up to you
       - Only helps with mail inside Google's apps
 
       **Pricing**
@@ -235,7 +235,7 @@ entries:
       **Pros**
 
       - Offers a choice of drafts
-      - Works in Outlook and Gmail
+      - Sits inside Outlook and Gmail
       - Replies ready before you open them on Pro
       - Doesn't train AI on your mail
       - Free plan, plus 14 days of Pro

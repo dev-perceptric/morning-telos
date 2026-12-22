@@ -57,9 +57,9 @@ So the useful question is what someone your size can get. This comparison answer
 
 ## If You're One Person: Jasper Has the Edge
 
-Jasper Pro is made for a single user, and it feels that way. You open Canvas, which is a wide workspace where the brief, the draft and the images sit together. Then you pick from more than 100 ready-made marketing agents. One writes product descriptions, another turns a webinar into emails, and so on.
+Jasper Pro is made for a single user, and it feels that way. You open Canvas, which is a wide workspace where the brief, the draft and the images sit together. Then you pick from more than 100 ready-made marketing agents, which are small helpers that each know one kind of marketing job.
 
-The picture tools are a real plus when there's no designer to call. You can create an image, change its background, sharpen it, or set an item on a clean surface for a shop listing. It writes in over 30 languages as well, and a browser extension brings it into Chrome or Edge.
+The picture tools help a lot when there's no designer to call. You can create an image, change its background, sharpen it, or set an item on a clean surface for a shop listing. It writes in over 30 languages as well, and a browser extension brings it into Chrome or Edge.
 
 Writer will work for one person, but you'd be paying for things that shine with a group. Its saved workflows are most useful when somebody else will run them.
 
@@ -69,7 +69,7 @@ Writer will work for one person, but you'd be paying for things that shine with 
 
 Here the seats change everything. Jasper Pro stops at one user, so a second teammate means a sales call about Business. Writer Starter takes up to 5 people.
 
-What the team shares is also more interesting. In Writer, you describe how your best person does a job in plain language, and it becomes a Playbook. Say your office manager writes a lovely welcome pack for each new client. Save her steps once, and anyone can produce the same pack by filling in a name and a date. Starter holds 5 of those Playbooks and 3 routines that run on a schedule.
+What the team shares is also more interesting. In Writer, you describe how your best person does a job in plain language, and it becomes a Playbook. Say your office manager writes a great welcome pack for each new client. Save her steps once, and anyone can produce the same pack by filling in a name and a date. Starter holds 5 of those Playbooks and 3 routines that run on a schedule.
 
 It's worth choosing those five slots with care. Good candidates are jobs that happen every week, have a clear finished shape and currently depend on one person's memory.
 
@@ -152,6 +152,6 @@ You can read more on the first one in the [Jasper review](/blog/jasper-review/),
 
 Jasper and Writer have both grown toward big companies, so your team's size is the best guide. One marketer will be happier in Jasper. A handful of people who share documents should start with Writer's free trial.
 
-During the trial, bring one real job from this week and finish it, right up to the moment it's published. That shows you far more than a clever sample paragraph.
+During the trial, bring one real job from this week and take it all the way to published. That shows you far more than a clever sample paragraph.
 
 And if finishing is the hard part, Morning Telos is the strongest option of the three for a small business. It's an AI team that does the sending and scheduling once you've had your say. Happy writing, and be kind to your first drafts.

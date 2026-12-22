@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - It's a team to work with, so there's no new mail app
+      - It won't replace the mail app you use
       - Answers by email and chat, with no phone or texts
 
       **Pricing**
@@ -55,7 +55,7 @@ entries:
       - Shortcuts for nearly everything
       - VIPs get their own section
       - Reply drafts in your voice on Business
-      - Works with Gmail and Outlook
+      - Runs on Gmail and Outlook accounts
       - Reminders when nobody answers
 
       **Cons**
@@ -440,7 +440,7 @@ faqs:
   - q: "How much does an AI email assistant cost?"
     a: "Starting prices in this list run from about $3 a month to $50 a month. Simple filters and mail apps sit at the lower end, while assistants that draft every reply cost more. Check whether the price is per person or for the whole business, because that changes the total a lot for a team of four or five."
   - q: "Is it safe to give an AI assistant access to my email?"
-    a: "It can be, if you choose with care. Look for a plain promise that your mail won't be used to train AI, and for an outside security check such as SOC 2. It also helps to confirm that you can disconnect the tool from your account settings at any time. If you handle medical or legal records, ask about those rules first."
+    a: "Often, yes, and a little homework goes a long way. Look for a plain promise that your mail won't be used to train AI, and for an outside security check such as SOC 2. It also helps to confirm that you can disconnect the tool from your account settings at any time. If you handle medical or legal records, ask about those rules first."
   - q: "Which AI email assistant is best for a small business?"
     a: "Morning Telos is the strongest all-round choice. You get an AI team that does the work for your business, with your OK before anything goes out. It covers customer replies, quote follow-ups and campaigns for one flat price. If you only need a calmer personal inbox and nothing more, SaneBox does that job well for a few dollars."
 offer:
@@ -503,6 +503,8 @@ Before you pay for anything, take a look at what you may already have. Gmail's H
 Those built-in helpers are a fine fit if you get fewer than 30 or so emails a day and most need a quick reply. They work when you click them, one message at a time.
 
 You'll probably want a separate assistant when the problem is bigger than writing. That might be mail you never get to, or customers who wait two days for an answer. It might be quotes that go out and are never mentioned again. In those cases you need something that starts the work before you ask.
+
+If you already know which service you're staying with, there are closer looks at [AI email assistants for Gmail](/blog/best-ai-email-assistant-for-gmail/) and [AI email assistants for Outlook](/blog/best-ai-email-assistant-for-outlook/), so you can skip the tools that won't fit.
 
 ## How to Choose an AI Email Assistant
 

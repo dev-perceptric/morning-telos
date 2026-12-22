@@ -448,7 +448,7 @@ faqs:
   - q: "Can a website chatbot hurt my search rankings?"
     a: "A chatbot won't hurt rankings by being there, though a heavy one can slow your pages, and Google does look at page experience. Test your speed before and after you add it. It also helps to keep the bubble small on phones, so it never covers your text or your main button."
   - q: "Which tool is best if I want more than a chat bubble?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. The team answers emails and forms from your site, books meetings and follows up on quotes. It has no chat bubble, so if you want one on the page itself, pick MagpieReply or Tidio."
+    a: "Go with Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out. The team answers emails and forms from your site, books meetings and follows up on quotes. It has no chat bubble, so if you want one on the page itself, pick MagpieReply or Tidio."
 offer:
   kicker: "Morning Telos"
   title: "Answer everyone who contacts your website"
@@ -547,6 +547,6 @@ You can also keep the bot off pages where nobody uses it, such as your privacy p
 
 A website chatbot catches the small questions that used to end in a closed tab. It answers at any hour and shows you what your pages leave out.
 
-The bubble is only the first half, though. The best setup also looks after the people who email, fill in a form or go silent after a quote, and it lets you check each message before it leaves.
+The bubble is only the first half, though. The best setup also looks after people who email or fill in a form, and it lets you check each message first.
 
-That is why [Morning Telos](/) stands out. It answers the messages your site brings in and follows up on them, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start by collecting those ten real questions this week. You'll choose faster, and your website will be better for it.
+That is why [Morning Telos](/) stands out. It answers the messages your site brings in and follows up on them. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Collect those ten real questions this week, and you'll choose much faster.

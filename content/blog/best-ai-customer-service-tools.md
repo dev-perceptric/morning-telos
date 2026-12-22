@@ -83,7 +83,7 @@ entries:
       **Pros**
 
       - A fact check on every AI answer
-      - Sources you can click and read
+      - Sources shown with each answer
       - Private data stays hidden from the AI
       - Automatic in one inbox, drafts in another
       - Chat, email and WhatsApp together
@@ -151,7 +151,7 @@ entries:
 
       **Cons**
 
-      - Sessions count even when a person takes over later
+      - Once the included sessions run out, AI is billed in packs
       - Leads and campaigns need other software
       - Your articles have to be written before Freddy can help
 
@@ -609,8 +609,8 @@ If you'd like to plan the wider change, our guide on [how to automate customer s
 
 ## Conclusion
 
-AI can take a real load off your support, as long as it knows your business and knows when to stop. Test it with your own questions, set a few limits, and let it earn more freedom over time.
+AI can take a real load off your support, as long as it knows your business and knows when to stop. Set a few limits, and let it earn more freedom over time.
 
-The tools that last tend to be the ones people trust. That comes from seeing the work before a customer does.
+The tools that last tend to be the ones people trust, and trust comes from seeing the work first.
 
-That is why [Morning Telos](/) stands out. It writes the replies, keeps up with the follow-ups and waits for your word. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pull together your twenty questions this week, and try them on two tools. You'll know a lot more by Friday, and we're cheering for you.
+That is why [Morning Telos](/) stands out. It writes the replies, keeps up with the follow-ups and waits for your word. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try your twenty questions on two tools this week. We're cheering for you.

@@ -34,7 +34,7 @@ Open Make and n8n side by side and you could easily mix them up. Each one gives 
 
 The differences show up later. You'll meet them on your first proper bill, and again on the night a workflow stops halfway through. [Make](https://www.make.com/) keeps things easy to see and easy to run. [n8n](https://n8n.io/) hands you more control and expects you to know what to do with it.
 
-So this guide starts with those later moments, using real numbers, to save you finding out the slow way. 🧩
+So this guide starts with those later moments and puts real numbers on them, to save you finding out the slow way. 🧩
 
 **Make is a hosted visual automation platform that charges for each step, while n8n is a more technical workflow tool that charges for each full run and can also live on your own server for free.**
 
@@ -115,7 +115,7 @@ n8n can run in n8n's cloud or on a server you control. That second option matter
 
 ![Make plans at 10,000 credits a month](/img/blog/shots/make-pricing.webp)
 
-Make's prices below are for 10,000 credits a month, and a slider raises both together:
+Here's what Make costs with 10,000 credits a month. If you need more, you choose a bigger bundle and the price goes up with it:
 
 - **Free:** [$0](https://www.make.com/pricing) for 1,000 credits, 2 active scenarios and at least 15 minutes between runs
 - **Core:** $12/month billed annually or $16/month billed monthly, with unlimited active scenarios that can run every minute
@@ -130,7 +130,7 @@ n8n includes unlimited users and workflows on all of these:
 - **Community Edition:** [$0](https://n8n.io/pricing/), on your own server
 - **Starter:** $20/month billed annually or $24/month billed monthly, with 2,500 executions
 - **Pro:** $50/month billed annually or $60/month billed monthly, with 10,000 executions
-- **Business:** A big step up in price, for companies under 100 people that host it themselves
+- **Business:** For self-hosting companies with fewer than 100 people, and priced well above Pro
 - **Enterprise:** Custom pricing
 
 Before you choose either, look at what you plan to build first. For a lot of owners it's "post this to all my social accounts," and a scheduler does that without any wiring. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n), from the team behind Morning Telos, plans and publishes to 14 networks from one calendar. It starts at [$12/month billed yearly](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n), and you can save your workflow credits for something it can't do.
@@ -174,6 +174,6 @@ Still deciding between more than two? [Zapier vs Make](/blog/zapier-vs-make/) ad
 
 Make suits the owner who wants short workflows, a clear picture and a small bill. n8n suits the team with technical help, where long workflows or strict data rules make the extra effort pay off.
 
-Whichever way you lean, try it on one real job before you commit. Count its steps, run it for a week and see how you feel when it breaks. You'll learn more from that than from any feature list.
+Whichever way you lean, try it on one real job first. Count its steps, run it for a week and see how you feel when it breaks.
 
 If you'd like the finished result without the building, Morning Telos is the strongest option. It's an AI team that does the work and waits for your OK before anything goes out. Good luck with that first workflow, whoever ends up building it.

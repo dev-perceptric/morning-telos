@@ -157,8 +157,8 @@ It's [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_me
 
 ## Conclusion
 
-GoHighLevel gives an agency or a busy local business a lot of tools for one flat price, and it asks for some patience while you set it up. HubSpot CRM is friendlier on the first day and free for two people, with a steep step later if you need heavy automation.
+GoHighLevel gives an agency or a busy local business a lot of tools for one flat price, and asks for some patience in return. HubSpot CRM is friendlier on the first day and free for two people, with a steep step up later.
 
-A kind way to decide is to try your most common customer request in both. Enter one real lead and see which tool gets you to a booked job with less fuss.
+To decide, enter one real lead in both and see which gets you to a booked job with less fuss.
 
 And when the follow-up itself is the job you'd love to hand over, Morning Telos is the strongest option here. It writes the messages, you say yes, and no lead waits until Friday. Wishing you a full calendar.

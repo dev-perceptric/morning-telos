@@ -1494,3 +1494,176 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - The 30 to 40% figure comes from the GEO paper (arXiv 2311.09735, section 4) and is a relative gain on its Position-Adjusted Word Count measure.
 - Goodie, Scrunch, Gauge and AthenaHQ prices were read on Dec 22, 2026. Schema App has no public prices.
 - Schema App, Profound and Goodie features come from vendor pages and weren't tested.
+
+## best-website-chatbot
+- morning-telos-approvals and the other Morning Telos shots use example data. The alt text says so.
+- The page-speed section links to Chrome's page on third-party tools. Check the link once before the post goes live.
+
+## best-help-desk-software
+- Salesforce Service Cloud was planned and left out: its page returned 403. The saved agentforce.webp shows a Trailhead page and needs a retake.
+- HappyFox: only "from" prices are public. Exact plan tiers and a free trial aren't confirmed.
+- Jira Service Management: $21.50 and $55.28 are monthly prices for the team size the page showed. The price per agent may change with more agents.
+- HubSpot: $20/seat is the regular Starter price. A $7 promo for new customers was showing on 2026-12-22.
+- Trengo prices come from the shared fact file.
+- The ten-agent table is my own math from list prices, before tax and AI fees. Recheck it if any price changes.
+
+## best-help-desk-software-for-small-business
+- The three-person costs are my own math from the smallest paid plan. Recheck them if any price changes.
+- Morning Telos and Helpwise, Drag, Gmelius, HelpCrunch, LiveAgent, Re:amaze, Missive and Tidio prices come from the shared fact files read on 2026-12-22.
+- RiseLocale is mentioned in the body only, with no price, because its prices aren't public.
+
+## best-free-help-desk-software
+- Morning Telos has no free plan. The post says it is a 14-day trial in the short answer, the entry and the list line.
+- Freshdesk's pricing page showed only paid plans with a trial on 2026-12-22, so it isn't listed. Recheck near the publish date.
+- Bitrix24 was planned and swapped for Hesk, because the limits of its free plan weren't on the page.
+- Hesk Cloud prices: hesk.cloud didn't load, so the entry says "Flat price by plan".
+- GLPI was read but not used. Its page shows a 45-day trial, and glpi.webp has a cookie banner.
+- uvdesk.webp has a chat popup open and isn't used in any post here.
+- "A day to install, an hour or two a month" for self-hosting is my own rough estimate, with no source. The post words it as a rough guide.
+- osTicket 2.0 was announced as coming. Recheck near the publish date.
+
+## best-ai-customer-service-tools
+- Ada was planned and left out: ada.cx returned 403.
+- Decagon has no public prices, so it says "Custom pricing".
+- RiseLocale has no public prices. The entry gives the 14-day trial and "Contact sales".
+- Freddy AI: the freshworks.com Freddy page returned 403. The $49 per 100 sessions and the first 500 included come from the pricing page. What counts as one session wasn't confirmed, so the post doesn't say.
+- The disclosure section says AI laws differ by place and names none. A lawyer's look is worth it if it gets more specific.
+
+## best-ai-email-writer
+- Lavender is left out: it said its email coach would retire on December 31, 2026, after joining ZoomInfo.
+- QuillBot is left out: its site blocked us (403).
+- Mailmeteor: the prices may be the yearly or the monthly view. The page's billing switch wasn't confirmed.
+- Wordtune: $4.89 and $6.99 (Advanced) are the prices shown on its plans page. It may run regional prices.
+- Gemini: Google's help pages list Help me write as free for personal Gmail worldwide, but one older help page says US only.
+
+## best-email-marketing-for-wix
+- Wix email plan prices (Essentials, Core, Advanced) only show inside the Wix dashboard, and other sites disagree on them, so no price is given.
+- Constant Contact blocks our reader (403), so the price is "See pricing". Its existing screenshot is the help center page; a homepage retake was also blocked. The 30-day trial comes from its Wix App Market listing.
+- Kit is left out: its pages blocked us (403).
+- Wix App Market scores (Mailchimp 4.7 from 291, Omnisend 3.6 from 147) are from December 22, 2026. Recheck before the post goes live.
+- Wix's cart data end date (February 1, 2027) and the October 2024 cutoff come from Flodesk's help page. Recheck close to the publish date.
+- Omnisend's Wix limits (paid Wix plan, own domain, no order history sync) come from its help center.
+- Claritia: Wix isn't in its list of connections, so the post says to upload contacts and link to a Claritia page. Embedding its form in Wix wasn't tested.
+- Morning Telos has no direct Wix connection that we could find in the code, so the post says contacts come in as a CSV file.
+
+## best-ai-email-assistant
+- Shortwave and Outlook: its docs say Outlook isn't supported, but a November 20, 2026 changelog entry says it is. The post only says it's most at home with Gmail.
+- Cora's monthly billing prices weren't visible, so only the yearly ones are listed.
+- Notion Mail's closing date (September 22, 2026) came from a web search.
+- Clean Email is left out: its prices didn't show in our reader.
+- Fyxer AI: its pricing page says a 7-day trial, but its homepage (and our screenshot) says 14 days with a work email. The posts give no trial length.
+
+## best-ai-email-assistant-for-gmail
+- Gemini: AI Inbox is US and English only for now, and the wider Workspace rollout started November 10, 2026. Recheck before publishing.
+- Gmelius and Drag: phone support wasn't checked, so the post tells readers to ask.
+- Rytr is listed as a follow-up assistant, since it's no longer a budget AI writer.
+
+## best-ai-email-assistant-for-outlook
+- New Outlook: March 2027 for the next stage at larger companies comes from message MC949965 (read through other sites). Recheck, since the post goes live that same month.
+- Boomerang for Outlook: its site looks older (2020 copyright). Prices are from its subscriptions page.
+- MailMaestro shows 4.8 from 940+ ratings on Microsoft Marketplace on its own page. Left out because we didn't open the Marketplace listing.
+- Claude for Outlook has an open issue on Windows with missing chat history after fall 2026 updates. Not in the post.
+- eM Client, Wordtune and Flodesk screenshots were cropped to remove a cookie bar.
+
+## best-competitor-analysis-tools
+
+- Competitors App showed a 50% offer ($14.90 and $19.90) next to its regular price. Re-check which price is live.
+- Meta Ad Library and Google Ads Transparency Center blocked direct page fetches. They are described from Meta and Google help pages found through search.
+- Klue shows no public price, so it says custom pricing.
+- Swapped out: BuzzSumo (cookie box over the page) became Local Falcon, and Crayon (popup over the page) became Prisync.
+
+## best-backlink-checker
+
+- SE Ranking gives two different domain counts on its own pages (428M and 411M). The post doesn't depend on either.
+- Semrush: the number of rivals you can compare in one link gap report depends on the page you read. Re-check.
+- SEO PowerSuite now shows a Max plan at $899 a year on its order page. The post lists the older two paid plans.
+
+## best-seo-tools-for-agencies
+
+- AgencyAnalytics shows $20 per client a month on annual billing. The month-to-month price wasn't visible, so the post says "billed annually".
+- SE Ranking Agency Pack: client seats are 30 on the subscription page and 10 on the Agency Pack page. The post gives no number.
+- Nightwatch had a Black Friday banner. Re-check the regular prices (EUR 79, 159 and 399, billed yearly).
+- Cost per client sums use Dec 2026 prices: Arrowsterr $249/25, SE Ranking $129/10 and ($103.20 + $69)/10, Ahrefs $249/20 and $129/5, Semrush $139/5. Redo them if a price changes.
+- The FAQ range of $350 to $550 for a dozen retainers is a sum from prices in the post ($20 x 12 plus one research plan at about $129 to $299).
+- Links to best-social-media-tools-for-agencies, which is dated later (2027-04-24). The builder removes links to posts that aren't out yet.
+
+## best-seo-tools-for-wordpress
+
+- Yoast's pricing page redirects, so the first price links to yoast.com. Prices are before VAT.
+- Yoast: one subscription covers one site, confirmed on its Premium product page.
+- Link Whisper's site shows its WordPress.org rating as both 4.5 and 4.1. The post quotes neither.
+- Rank Math had a "Sale" label on its Pricing link on Dec 22. Re-check that $8.99, $27.99 and $64.99 are still right.
+- AIOSEO first-year prices are intro offers. Re-check both the first-year and renewal prices.
+- Perfmatters renewal of about $21 is worked out from its 15% renewal discount on $24.95.
+- Screaming Frog was left out because its site blocked the visit with a bot check.
+- WP Rocket was swapped for Perfmatters (cookie popup over the page).
+- Redirection links to its WordPress.org page, because redirection.me kept redirecting.
+
+## best-seo-tools-for-shopify
+
+- Prices and plan limits come from the Shopify App Store listings. Re-check them before April, above all TinySEO, StoreSEO, Plug In SEO and Booster SEO, because "Do the Math on Plan Limits" uses them.
+- Recent renames: TinyIMG is now TinySEO, and SEOAnt is now SEOWILL.
+- Shopify help pages refused a direct fetch (403). The facts on sitemap, robots.txt, canonical tags and redirects come from help.shopify.com text found through search.
+- No App Store ratings are quoted, since they move often.
+- Avada SEO was swapped for Booster SEO (seasonal ad banners in the screenshot).
+- check_blog.py flags "your product" because its "our product" rule has no word boundary. The post was reworded to avoid it.
+
+## make-vs-n8n
+- make.com/pricing returned a bot check (403) on Dec 22, so Make prices come from the fact file and make-pricing.webp. Credit rules come from help.make.com (updated 16 Dec 2026).
+- n8n.io shows euros from this machine. Dollar prices for Starter and Pro come from the fact file. The Business price is left out because the dollar amount isn't confirmed.
+- The candle shop table is a made-up example. The math uses Make's credit rules and n8n's one-run rule.
+
+## gohighlevel-vs-hubspot-crm
+- gohighlevel.com/pricing returned a 403. Plan and usage prices come from the fact file and gohighlevel-pricing.
+- HubSpot Starter had a new-customer price from $7/seat on Dec 22. The post uses the regular $20 and tells readers to check the renewal price.
+- Not confirmed: what one-to-one texting costs on each HubSpot plan. The post tells readers to ask.
+- HubSpot Professional for 10 people is our sum: $1,300 plus 4 extra seats at $45.
+
+## jasper-vs-writer
+- Writer's Starter price isn't shown on writer.com/plans. Third-party pages say $29 yearly or $39 monthly, not confirmed. The post says "See its plans page".
+- Jasper's 7-day trial with a card comes from the fact file.
+
+## sintra-ai-vs-genspark
+- genspark.ai returned a 403. Prices, refund rules and credits come from the fact file and genspark-pricing. Its AI Chat and Image credit rules change on Jan 1, 2027, so recheck before the post goes live.
+- Sintra had a sale on Dec 22 with no end date. The post gives the regular prices first and dates the sale.
+- genspark.webp has a Black Friday price in its top bar. A newer shot would be nicer.
+- The three requests describe what each tool offers. Nobody ran them in the apps, and the post doesn't say so.
+
+## claude-vs-microsoft-copilot
+- Copilot Business was $18 on sale on Dec 22 (list price $21). The $20 credit offer ends March 31, 2027, before this post goes live, so it's left out.
+- "No Teams recaps" for Claude means its Microsoft 365 page names only Word, Excel, PowerPoint and Outlook.
+
+## make-vs-gumloop
+- gumloop.com/pricing showed only Enterprise on Dec 22. Pro at $37 comes from docs.gumloop.com and an older screenshot (gumloop-pricing.webp). The post tells readers to confirm Pro is still open.
+- The 37-credit run is a made-up example using Gumloop's published rates.
+
+## thryv-vs-keap
+- thryv.com returned a 403. Prices come from the fact file (search results quoting thryv.com/pricing).
+- Not confirmed: whether Business Center comes with a public plan, any onboarding fee, and if the six-month term applies to Starter and Signature. The post tells readers to ask.
+- thryv.webp is Thryv's investor relations site, since the main site is blocked. Swap it if someone can take a homepage shot.
+
+## morning-telos-vs-hootsuite
+- "Social ads on every plan", Wisdom AI credits and the look-back period for brand monitoring come from the plans page and our earlier Hootsuite posts.
+
+## morning-telos-vs-buffer
+- The time math (12 posts, 15 minutes each) is an example and is worded as one.
+
+## morning-telos-vs-later
+- Later's homepage now leads with influencer marketing. The planner is called Later Social.
+
+## morning-telos-vs-sprout-social
+- Trellis credits (100 per seat) and the paid upgrade can change, so recheck them. Alexander's answers in the table assume email, calendar and CRM are connected.
+
+## morning-telos-vs-socialbee
+- Perceptric's homepage shows LinkedIn and X posting from $1,200/month. The guide lists no Perceptric price, so confirm you're happy to show it. Its page is aimed at founder-led brands, and the post says it suits a growing firm more than a solo bookkeeper.
+
+## morning-telos-vs-metricool
+- Leo not seeing website traffic or competitors is inferred from his page, which doesn't mention either.
+
+## morning-telos-vs-publer
+- Totals for several accounts come from Publer's calculator as logged in checks/083.md. publer-alternatives.md says $40 and $70 for 10 accounts, while this post and publer-pricing.md use the calculator's $36 and $63.
+- License and brokerage name rules for real estate ads vary by state, so the post says "many states and brokerages".
+
+## morning-telos-vs-ocoya
+- A 25% festive offer was live ($29, $79, $199). The post shows regular prices ($39, $105, $265) next to it. Yearly totals on the page seem tied to the sale price, so the post only says "two months free".
+- The 126-credit example is our own math: 21 images at 5 credits plus 21 posts at 1 credit.

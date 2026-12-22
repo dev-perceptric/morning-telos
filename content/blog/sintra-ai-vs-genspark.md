@@ -32,7 +32,7 @@ offer:
 
 "Which AI tool should I get?" is much easier to answer once you swap the feature lists for real requests. So this article takes three ordinary messages a small business owner might type, and walks through what each app can do with them.
 
-[Sintra AI](https://sintra.ai/) greets you with 12 cartoon helpers, each with a name and a job. [Genspark](https://www.genspark.ai/) greets you with one empty box and asks what you need. Both can write, both can research, and both charge in credits, which is why they end up on the same shortlist.
+[Sintra AI](https://sintra.ai/) greets you with 12 cartoon helpers, each with a name and a job. [Genspark](https://www.genspark.ai/) greets you with one empty box and asks what you need. Both can write, both can research, and both charge in credits, so it's natural to weigh one against the other.
 
 By the end you'll know which of them matches the kind of help you're missing, and what it'll cost you. ☕
 
@@ -47,7 +47,7 @@ By the end you'll know which of them matches the kind of help you're missing, an
 | Free option | None, with a 14-day money-back guarantee | Yes, with 100 credits a day up to a limit |
 | Credits each month | 250 | From 10,000 on Plus |
 | Teammates | Unlimited on one plan | One person on Plus, 2 to 150 on Team |
-| Posts to social media for you | Yes, on 5 networks | It makes the content; you'd post it |
+| Posts to social media for you | Yes, on 5 networks | It makes the content, and you'd usually post it |
 | Slides and spreadsheets | Slide decks | Slides, sheets and docs with PowerPoint export |
 | Makes phone calls | No | Yes, on Plus and Pro |
 
