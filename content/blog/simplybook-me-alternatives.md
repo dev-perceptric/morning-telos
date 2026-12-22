@@ -200,7 +200,7 @@ entries:
     shot: /img/blog/shots/booksy.webp
     known_for: "One plan with every feature"
     best_for_short: "Barbers and beauty pros"
-    price_short: "$29.99/month"
+    price_short: "$34.99/month"
     body: |
       [Booksy](https://booksy.com/en-us/) is a booking app made for barbers, stylists, nail techs and other beauty pros who want one plan with every feature. New clients can discover you in the Booksy Marketplace, while regulars book from your social pages, Google or a QR code at the chair. Email and text blasts come with 2,000 free SMS marketing messages a month. The AI Receptionist, still in beta, picks up calls and books in English or Spanish. Solo pros and booth renters like the simple bill.
 
@@ -221,7 +221,7 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no credit card
-      - Booksy (all features): [$29.99/month plus tax](https://biz.booksy.com/pricing), billed monthly, 1 user
+      - Booksy (all features): [$34.99/month plus tax](https://biz.booksy.com/pricing), billed monthly, 1 user
       - Extra users: $20/month each
     best_for: "Barbers, stylists and beauty pros who want marketplace bookings and marketing on one flat plan."
 
@@ -544,7 +544,7 @@ SimplyBook.me does a lot for its price. Check this list against your week before
 - **Reminders on more channels:** Clients can get a nudge by email, SMS or WhatsApp. Text and WhatsApp credits cost $8 per 100.
 - **Payments at the counter and online:** It takes online payments, deposits and tips, and it has a point of sale for the front counter.
 - **Built-in AI:** Ask Simply is an AI chat that sets up services, schedules and bookings for you. AI Voice Booking takes bookings by voice using credits, and you can connect Claude or ChatGPT.
-- **A real free plan:** Free covers 50 bookings a month for 1 provider, and a 7-day trial of premium features needs no card.
+- **A real free plan:** Free covers 10 bookings a month for 1 provider, which is enough to test it. The 7-day trial of premium features includes 50 bookings and needs no card.
 
 Keep an eye on the extras. More bookings cost $4 per 100 once you pass your plan's limit, the Social Media & Ads feature is $11/month, and a full setup service starts at $499. If those costs fit your month, SimplyBook.me may still be the right home.
 
