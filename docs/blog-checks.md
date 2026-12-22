@@ -104,3 +104,61 @@ Checked 2026-12-19 on each vendor's own pricing page.
 ## Website builder posts removed
 
 Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: every website builder list, builder alternatives, reviews, pricing and "vs" post, the site page copy templates, the AI blog writer and content writing lists, and the AI tools for WordPress, Wix, Shopify, Squarespace, Webflow and Framer posts. Their queue rows are gone too. The 8 that were live redirect to /blog/ in deploy/nginx.conf.
+
+## ahrefs-pricing
+- Ahrefs Free page says 170+ issues for Site Audit, while the Site Audit page says 180+. Each post uses the number from the page it links to.
+- Refunds: Ahrefs says it generally doesn't give them. The post says "doesn't usually".
+
+## ahrefs-review
+- Daily tracking for Semrush and SE Ranking comes from the shared fact files, not rechecked on their sites today.
+
+## birdeye-pricing
+- The pricing page changed. It now shows Jay, Myna and Robin, each priced per location per month after a business email. The shared fact file, podium-vs-birdeye and birdeye-pricing.webp still use Starter, Growth and Dominate.
+- Prices are hidden for all three coworkers. Myna's own site says "flat, per-call pricing" while Birdeye's page shows a per-location rate. The post tells readers to ask sales.
+- The 90-day notice and 8% Innovation Fee come from https://birdeye.com/terms/ (effective May 13, 2026). An order form or an older agreement can differ.
+- The $300 per location figure in the renewal example is made up and labeled that way in the post.
+
+## birdeye-review
+- Birdeye's own result stats (for example +61% AI visibility) are left out because they are vendor-reported averages.
+- "Following One Bad Review" is an invented example and labeled as made up.
+- No birdeye-alternatives post exists yet, so FAQ 4 names tools without a link.
+
+## brevo-review
+- Brevo's automation feature page says free automation for up to 2,000 contacts. The pricing page starts automation at Standard. The post says unlimited workflows come with Standard and doesn't claim anything about automation on Free.
+- Extra seats: the machine-readable pricing lists $12/month per extra marketing seat on Starter, but its seat table caps Starter at 1. The post only says one seat is included.
+- Brevo's help center blocked automated visits (403), so nothing comes from it.
+- 100,000 contacts on Free comes from https://www.brevo.com/pricing.md.
+- Monthly totals above the entry tier were checked in the plan calculator for 20k and 50k on Starter and 10k, 20k and 50k on Standard. The rest come from the tier tables in pricing.md.
+
+## brightlocal-pricing
+- Per-text price for SMS bundles isn't public, so the post gives only the credit rules.
+- "About 9 months to break even" is our math: yearly price divided by monthly price.
+
+## brightlocal-review
+- The map grid pattern table and the 14-day plan are general local SEO advice, not BrightLocal claims.
+- No brightlocal-alternatives post exists yet, so FAQ 4 names tools without a link.
+- The two consumer stats (58% and 74%) are from BrightLocal's 2026 surveys, as quoted on its product pages. The full survey was not opened.
+
+## buffer-pricing
+- The FAQ says yearly billing is 20% off, while plan cards say "save 2 months" (about 17%). The post says two months.
+- "Notes" is listed as included on Free on the web page and as not included in pricing.md. Left out of the post.
+- Trials for Later, SocialBee and Hootsuite come from the shared fact files.
+
+## holiday-social-media-post-templates
+- Eid al-Fitr 2027 is given as "around March 9 or 10". Sources differ by a day and it depends on the moon sighting.
+
+## hiring-post-templates
+- The pay transparency count (17 states plus D.C., August 2026) is from Paychex, not a government list. Recheck before the post goes live.
+
+## customer-testimonial-post-templates
+- ftc.gov and hhs.gov blocked automated reading. The rules are linked to the federal regulations on law.cornell.edu instead.
+
+## before-and-after-post-templates
+- Same HIPAA and FTC sources as the testimonial post (law.cornell.edu).
+
+## instagram-bio-templates
+- Instagram's help center confirms the 150-character bio. The five-link limit is linked to TechCrunch (2023), because no Instagram page we could read states it.
+- The name field's character limit wasn't confirmed, so the post doesn't give one.
+
+## grand-opening-post-templates
+- Nothing open.
