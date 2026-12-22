@@ -382,7 +382,7 @@ entries:
     best_for_short: "Tracking many service towns"
     price_short: "€79/month"
     body: |
-      [Nightwatch](https://nightwatch.io/) is a rank tracker for companies that care about zip codes. It checks Google, Bing and Google Maps every day in 107,000+ locations, so a business covering twelve suburbs can watch each one by itself. An SEO agent reviews the changes, explains what likely caused them and drafts a fix for you to look over. Everyone in the office can log in at no extra charge. Prices are in euros, so your card statement will vary slightly.
+      [Nightwatch](https://nightwatch.io/) is a rank tracker for companies that care about zip codes. It checks Google, Bing and Google Maps every day in 107,000+ locations, so a business covering twelve suburbs can watch each one by itself. An SEO agent reviews the changes, explains what likely caused them and drafts a fix that waits for your review. Everyone in the office can log in at no extra charge. Prices are in euros, so your card statement will vary slightly.
 
       **Pros**
 
@@ -568,7 +568,7 @@ Spend an evening with your last month of invoices before you compare plans. They
 
 1. **Split your sales into repairs and new doors.** If repairs pay the bills, put your money into map tools first. If you want more installs, spend on keyword research and content.
 2. **Search for yourself from three places.** Ask a friend across town to look up "garage door repair near me" and send a screenshot. It costs nothing, and it shows you whether you have a map problem.
-3. **Protect what already works.** Your Google listing may be your biggest source of calls. Whitespark, Localo and Local Falcon can all warn you about changes, and Whitespark starts at a dollar.
+3. **Protect what already works.** Your Google listing may be your biggest source of calls. Whitespark and Localo can both guard it against outside edits, and Whitespark's version starts at a dollar a month.
 4. **Track calls before you raise spending.** CallRail often shows that one source is doing far better than you guessed.
 5. **Match the tool to who will use it.** Localo suits an owner with ten spare minutes. Semrush needs a marketer. Morning Telos works for someone who'd rather approve finished drafts than learn software. If a big suite is tempting but the price isn't, see these [Semrush alternatives](/blog/semrush-alternatives/).
 

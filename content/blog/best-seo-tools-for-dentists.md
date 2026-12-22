@@ -110,7 +110,7 @@ entries:
     best_for_short: "Single-location practices"
     price_short: "$31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is a local SEO platform that fits the way people pick a dentist, which usually comes down to who's close and well reviewed. Its map shows how you rank for "dentist near me" from different parts of town, including the school and the office park where your patients spend their days. It checks health and local directories for old addresses, and the Grow plan adds review requests. Weekly use takes only a few minutes.
+      [BrightLocal](https://www.brightlocal.com/) is a local SEO platform that fits the way people pick a dentist, which usually comes down to who's close and well reviewed. Its map shows how you rank for "dentist near me" from different parts of town, including the school and the office park where your patients spend their days. It checks health and local directories for old addresses, and the Grow plan adds review requests. Once it's set up, a short look each week is usually enough.
 
       **Pros**
 
@@ -141,11 +141,11 @@ entries:
     best_for_short: "Keeping directory details right"
     price_short: "$16/month"
     body: |
-      [Moz](https://moz.com/) is a long-running SEO company with two products a dentist might use. Moz Local sends your name, address, phone and hours to more than 90 directories and watches for new reviews. It's a low-cost fix if a patient has ever turned up at your old building. Moz Pro is the research side, with keyword ideas and rank tracking. The two are sold separately, so you can take the listings help and skip the rest.
+      [Moz](https://moz.com/) is a long-running SEO company with two products a dentist might use. Moz Local sends your name, address, phone and hours to a long list of directories and watches for new reviews. It's a low-cost fix if a patient has ever turned up at your old building. Moz Pro is the research side, with keyword ideas and rank tracking. The two are sold separately, so you can take the listings help and skip the rest.
 
       **Pros**
 
-      - Updates over 90 directories from one place
+      - Updates many directories from one place
       - Alerts for new patient reviews
       - Checks your spot in the local map results
       - Research tools available in Moz Pro
@@ -201,13 +201,13 @@ entries:
     best_for_short: "Offices replacing their phones"
     price_short: "$199/month"
     body: |
-      [Weave](https://www.getweave.com/) is a phone and patient messaging platform for dental and medical offices, and it earns a place here for its review tools. Once it knows an appointment is over, it can invite the patient to leave a review by text. More recent reviews can help a practice stand out on the map. The same system handles missed call texts, reminders and online scheduling. It's a big change to how the front desk works, so it makes most sense if you also need new phones.
+      [Weave](https://www.getweave.com/) is a phone and patient messaging platform for dental and medical offices, and it earns a place here for its review tools. Once it knows an appointment is over, it can invite the patient to leave a review by text. More recent reviews can help a practice stand out on the map. The same system texts back missed callers, and an add-on covers reminders and online scheduling. It's a big change to how the front desk works, so it makes most sense if you also need new phones.
 
       **Pros**
 
       - Review invites after each appointment
       - Texts back patients whose calls you missed
-      - Online scheduling and recall reminders
+      - Scheduling and reminders with the Coordinate bundle
       - Email marketing in the same bundle as reviews
       - Built with dental offices in mind
 
@@ -232,15 +232,15 @@ entries:
     best_for_short: "Dental groups"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform with a version aimed at [dental practices](https://www.birdeye.com/dental). It gathers reviews, updates your listings across many directories and helps you answer patients with AI drafts. Where it shines is with groups. A manager can see that the downtown office gets glowing comments about its hygienists while the one by the mall hears about wait times, then act on it. There's also a website chatbot on every plan.
+      [Birdeye](https://birdeye.com/) is a reputation platform with a version aimed at [dental practices](https://www.birdeye.com/dental). It gathers reviews, updates your listings across many directories and helps you answer patients with AI drafts. Where it shines is with groups. A manager can see that the downtown office gets glowing comments about its hygienists while the one by the mall hears about wait times, then act on it. Birdeye sells its AI coworkers one by one, with Jay for marketing and Myna for the front desk.
 
       **Pros**
 
       - Compares reviews across offices
       - Updates listings in many directories
       - AI drafts for review replies
-      - Website chatbot included
-      - Has a version made for dentists
+      - Website chatbot in the marketing plan
+      - Myna books straight into patient records software
 
       **Cons**
 
@@ -250,9 +250,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/), per location
-      - Growth: Custom pricing, per location
-      - Dominate: Custom pricing, per location
+      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/), per location each month
+      - Myna (front desk): Custom pricing, per location each month
+      - Robin (patient feedback): Custom pricing, per location each month
     best_for: "Dental groups that need one view of reviews and listings for every office."
 
   - name: "Yext"
@@ -444,21 +444,21 @@ entries:
     best_for_short: "New practices watching costs"
     price_short: "$16/month"
     body: |
-      [Ubersuggest](https://ubersuggest.com/en) is a low-cost SEO tool that works well in the first year of a new practice, when every dollar already has a job. It gives you keyword ideas for your town, checks your site for errors and shows where you rank each week. You can ask its AI Chat plain questions, like why your whitening page isn't showing up. When you grow, you may want something deeper, but it's a comfortable place to learn.
+      [Ubersuggest](https://ubersuggest.com/en) is a low-cost SEO tool that works well in the first year of a new practice, when every dollar already has a job. It gives you keyword ideas for your town, checks your site for errors and shows where you rank. Paid plans add an AI Chat, so you can ask plain questions about your keywords. When you grow, you may want something deeper, but it's a comfortable place to learn.
 
       **Pros**
 
       - Small monthly price for a new practice
       - Keyword ideas for your own town
-      - AI Chat explains what to fix first
-      - Site audit in everyday language
+      - AI Chat to ask questions on paid plans
+      - Site audit with a to-do list
       - Free account before you commit
 
       **Cons**
 
       - Extra searches or sites can cost more
       - Doesn't manage reviews or listings
-      - Less data than the larger suites
+      - May feel limiting once you add offices
 
       **Pricing**
 

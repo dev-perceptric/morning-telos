@@ -11,8 +11,8 @@ entry_label: "Tool"
 entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
-    shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos team page showing the AI employees and what each one is working on (example data)"
+    shot: /img/blog/shots/morning-telos-meetings.webp
+    shot_alt: "Morning Telos meetings page with booking links and visits Cleo has set up (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Cleaning owners who run the office at night"
     price_short: "From $49/month"

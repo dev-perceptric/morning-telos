@@ -48,7 +48,7 @@ entries:
     best_for_short: "Med spas with young clients"
     price_short: "$29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-med-spas), from the team behind Morning Telos, is an SEO and AI search platform with beauty and wellness among the fields it serves. Clients now ask a chatbot things like "is microneedling worth it for acne scars?" before they ask you. Arrowsterr checks those questions daily in six AI tools and shows whose website got quoted. When there's a gap, it drafts an article in your brand voice, with sources, and publishes it once you're happy.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-med-spas), from the team behind Morning Telos, is an SEO and AI search platform that counts clinics among the businesses it serves. Clients now ask a chatbot things like "is microneedling worth it for acne scars?" before they ask you. Arrowsterr checks those questions daily in six AI tools and shows whose website got quoted. When there's a gap, it drafts an article in your brand voice, with sources, and publishes it once you're happy.
 
       **Pros**
 
@@ -229,7 +229,7 @@ entries:
     best_for_short: "Competitive markets"
     price_short: "$29/month"
     body: |
-      [Ahrefs](https://ahrefs.com/) is a research tool that opens up a competitor's website and shows what's working. In a market with a well-known med spa at the top, look at their best pages first. You might learn that most visitors arrive on a page about under-eye filler and hardly any on the homepage. Their links can be just as useful. Many come from bridal blogs, local magazines and charity events, which are all doors you can knock on too.
+      [Ahrefs](https://ahrefs.com/) is a research tool that opens up a competitor's website and shows what's working. In a market with a well-known med spa at the top, look at their best pages first. You might learn that most visitors arrive on a page about under-eye filler and hardly any on the homepage. Their links are worth a look as well. You may spot bridal blogs, local magazines or charity events, and you can reach out to those too.
 
       **Pros**
 

@@ -57,13 +57,13 @@ We'll skip the feature race and look at what each one asks of you after launch d
 
 ## Start With Who Will Run It
 
-Ask this before anything else. When a new rep joins or a sales stage changes, who fixes the CRM?
+One question is worth asking before anything else. When a new rep joins or a sales stage changes, who fixes the CRM?
 
 In HubSpot, that's usually whoever is least busy. Adding a field or changing a pipeline stage takes a few clicks, and the wording on screen is plain. Setup guides walk you through the first week.
 
 In Salesforce, many companies have an admin, meaning a person who builds the screens, rules and reports. The two small business suites are much simpler than the full product, so a careful owner can manage them alone at first. As you add custom objects and automations, the need for an admin tends to creep in. Some firms hire a part-time consultant for a few hours a month, and that cost belongs in your comparison.
 
-Salesforce does make learning pleasant. [Trailhead](https://trailhead.salesforce.com/), its free training site, has short lessons with quizzes, and the one on the small business suites takes about 20 minutes. Have your future system owner do it before you buy. If they enjoy it, that's a good sign.
+Salesforce does make learning pleasant. [Trailhead](https://trailhead.salesforce.com/), its free training site, has short lessons with quizzes, and the one on the small business suites takes about 20 minutes. It helps to have your future system owner try it before you buy, because you'll soon see whether they enjoy this kind of work.
 
 **Who wins:** HubSpot, if nobody's name comes to mind when you ask who will run it.
 
@@ -80,7 +80,7 @@ Half the confusion in demos comes from vocabulary. Here's a quick translation, s
 | A customer problem | Ticket | Case |
 | An automatic step | Workflow | Flow |
 
-The one that trips people up is the lead. Salesforce keeps leads in their own list until you convert them, and then they become a contact, an account and an opportunity. It keeps junk out of your customer records. Teams coming from a spreadsheet can find it fussy, so ask to see that step live in both demos.
+The word to watch is lead. Salesforce keeps leads in their own list until you convert them, and then they become a contact, an account and an opportunity. It keeps junk out of your customer records. Teams coming from a spreadsheet can find it fussy, so ask to see that step live in both demos.
 
 ## What a Small Sales Team Gets
 
@@ -143,7 +143,7 @@ Agentforce goes deeper, with teams of agents and tools to check their work. It a
 
 ## If the CRM Is Fine and the Data Isn't
 
-Here's a common story. A company moves from one CRM to the other, spends months on it, and the new one is just as empty by summer. The reps were busy, so nobody typed anything in.
+Picture a company that spends the winter moving from one CRM to the other. By summer the new one is just as empty as the old one, because the reps were busy and nobody typed anything in.
 
 ![Morning Telos weekly report with new leads and a plain note on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 

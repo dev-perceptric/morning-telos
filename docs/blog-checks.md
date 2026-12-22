@@ -305,3 +305,46 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## best-social-media-tools-for-pool-service
 - Part 107 wording comes from the FAA's Part 107 summary page. The post says business flights "generally" fall under it.
 - TikTok's music rule comes from its business help page, which sometimes blocks automated reading. Recheck the link before it goes live.
+
+## hubspot-crm-vs-zoho-crm
+- HubSpot Starter: the pricing page showed a new-customer deal from $7/month per seat. The post uses the regular $20 and mentions a lower first offer.
+- Zoho: which plan includes email cadences wasn't confirmed, so the post leaves cadences out.
+- HubSpot quoting tools and their price weren't confirmed, so the post doesn't compare quoting.
+- HubSpot's free contact limits weren't checked and aren't mentioned.
+
+## podium-vs-nicejob
+- podium.com/pricing timed out on 2026-12-22. Prices ($399, $599, phone seats, $500 network fee) come from the Podium fact file and podium-pricing.md. Podium's price for the AI Employee isn't published.
+- podium-pricing.webp is an older shot with a cookie bar and chat popup. Retake it when the page opens.
+- NiceJob AI Leads at $99/month is early access pricing and may change.
+
+## hubspot-crm-vs-salesforce
+- www.salesforce.com returns 403 to our tools (homepage and pricing). The post says "See its pricing page". Web search snippets said Free Suite $0 for 2 users, Starter Suite $25 and Pro Suite $100, but these weren't seen on the vendor's page, so they aren't in the post.
+- No Salesforce homepage or pricing screenshot was possible. The post uses salesforce-trailhead.webp (Trailhead, their free training site). The existing salesforce-crm.webp shows an "Access Denied" page and shouldn't be used in any post.
+- The marketing email cap for Starter Suite conflicts between sources (100 a month on Trailhead, 2,000 in search snippets), so it's left out.
+- Agentforce prices come from the salesforce-agentforce fact file.
+- The link https://www.salesforce.com/sales/pricing/ couldn't be opened with our tools. Please click it once.
+
+## podium-vs-broadly
+- Podium prices: same note as podium-vs-nicejob. HVAC and some other trades get a custom Podium quote.
+- Broadly: cancellation terms inside the 12 months and what "Get started for free" includes weren't confirmed. The post tells readers the plans are paid with a 12-month agreement.
+- Broadly text payments: not seen on its plan list. The table says "Not on its plan list".
+
+## hubspot-crm-vs-close
+- HubSpot calling minutes (500, 3,000, 12,000): the page doesn't make clear whether they're per seat or shared by the account. The post tells readers to ask.
+- HubSpot one-to-one texting and power dialer: not seen on the Sales Hub plan list. The table says so.
+- Close marks its AI Agents as beta.
+- Robocall advice rests on the FCC's February 2024 ruling. Worth a fresh look before the post goes live.
+
+## birdeye-vs-nicejob
+- Birdeye shows prices only after a business email. Today's page sells three AI coworkers (Jay, Myna, Robin). birdeye-pricing.webp and podium-vs-birdeye.md still show the older Starter, Growth and Dominate plans, so that post may need an update.
+- Birdeye's 90-day notice and 8% renewal fee come from its standard terms. A signed order form can differ.
+
+## hubspot-crm-vs-freshsales
+- WhatsApp, Apple messages and SMS are described under "Freshsales Suite" on the features page, so the post tells readers to ask which plan covers them.
+- How many HubSpot Credits one Customer Agent conversation uses wasn't confirmed. The post tells readers to ask.
+- Freddy AI Agent: the 500 free sessions are once per account on paid plans.
+
+## birdeye-vs-broadly
+- Birdeye amounts and contract length are hidden, so the post works out a notice date for an example one-year term only.
+- Whether Broadly offers a sample call in the demo wasn't confirmed. The post suggests asking for one.
+- What happens after Broadly's 12 months (renewal terms) wasn't found. The post suggests asking.

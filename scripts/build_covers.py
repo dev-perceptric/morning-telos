@@ -108,7 +108,8 @@ def compose(slug, typ, fm, body):
         kicker = f'{KICKER[typ]} · {len(entries)} tools'
     elif typ == "versus":
         shots = body_shots(body, fm)
-        homes = [s for s in shots if not is_plans(s["shot"])]
+        # Homepages first. A tool with only a plans page still gets its window.
+        homes = sorted(shots, key=lambda s: is_plans(s["shot"]))
         seen, pair = set(), []
         for s in homes:
             if s["name"] not in seen:

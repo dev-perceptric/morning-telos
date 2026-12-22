@@ -12,7 +12,7 @@ faqs:
   - q: "Which is cheaper, Podium or NiceJob?"
     a: "NiceJob is much cheaper. Starter costs $95/month and Pro costs $135/month, with no contract. Podium Core is $399/month and Pro is $599/month, and phone seats and texting fees come on top. Over a full year, NiceJob Starter adds up to $1,140 and Podium Core to $4,788 before extras."
   - q: "Can I switch from Podium to NiceJob?"
-    a: "Yes, and your public reviews stay where customers left them. Find your Podium renewal date first, because the standard term is 12 months and it renews unless you give 30 days' notice. Export your customer list while the account is still open. Then connect your job software to NiceJob and send a few test requests to yourself."
+    a: "Yes, and your public reviews stay where customers left them. Find your Podium renewal date first, because the standard term is 12 months and it renews unless you give 30 days' notice. It's safest to export your customer list while the account is still open. After that, connect your job software to NiceJob and send yourself a test request."
   - q: "Does Podium or NiceJob have a free plan?"
     a: "Neither has a free plan. NiceJob gives you a 14-day free trial with no credit card, which is long enough to send requests for two weeks of finished jobs. Podium starts with a demo and a sales call, so ask during that call whether a short pilot is possible before the yearly term begins."
   - q: "Which is best for small businesses that want more than review requests?"
@@ -131,7 +131,7 @@ Some owners read all this and realize reviews are only one of five things slippi
 
 Morning Telos gives you AI employees who handle the office side by email. Irene can write to each customer after a finished job and ask for a review. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers new inquiries and follows up quotes until you get a yes or a no. You see every message first and can change a word before it goes. Starter is $49/month.
 
-Please weigh the limits. It sends email only, so there are no text requests and no phone answering. It can draft a reply to a review, and you'd paste it into Google yourself. Text requests from NiceJob will suit you better if your customers rarely open email.
+There are limits to know about. It sends email only, so there are no text requests and no phone answering. It can draft a reply to a review, and you'd paste it into Google yourself. Text requests from NiceJob will suit you better if your customers rarely open email.
 
 ## Which Should You Pick?
 
@@ -147,7 +147,7 @@ Comparing Podium with a tool for bigger brands? Read [Podium vs Birdeye](/blog/p
 
 ## Conclusion
 
-NiceJob is the easy choice for a service business that wants a steady flow of reviews for about a hundred dollars a month. Podium costs four times as much at the entry plan, and it makes sense when your whole team lives in text messages.
+NiceJob is the easy choice for a service business that wants a steady flow of reviews for about a hundred dollars a month. Podium costs about four times as much at the entry plan, and it makes sense when your whole team lives in text messages.
 
 Before you sign up for either, count last month's finished jobs and last month's new reviews. The gap between those two numbers is what you're paying to close.
 

@@ -61,7 +61,7 @@ Read this part before you look at any price, because it's where people get surpr
 
 Broadly's entry plan, AI Voice, is a phone answering plan. It takes calls around the clock, collects the caller's details and drops the conversation into the built-in CRM. Asking customers for reviews begins one step up. On AI Front Desk, every customer is asked for a review by text or email, and every review gets an answer in your voice. If reviews brought you here, $299/month is the real starting point.
 
-Podium includes reviews on every plan. Core sends requests by text for Google, Facebook and trade review sites, and AI suggests the replies. On Pro, the AI Reputation Specialist writes the requests and the replies for you.
+Podium includes reviews on every plan. Core sends requests by text for sites such as Google and Facebook, and AI suggests the replies. On Pro, the AI Reputation Specialist writes the requests and the replies for you.
 
 **Who wins:** Broadly on price for reviews plus calls. Podium if you'd like your staff to guide each reply.
 
@@ -95,7 +95,7 @@ Broadly does the setup for you, which is a gift if you hate software. It still n
 - Your EIN, the federal tax ID used to register business texting
 - One person who'll answer the leads it sends over
 
-With that in hand, the receptionist is live within 48 hours and the full setup takes about 14 days. The Google login is the one that tends to cause delays, since a former employee or an old marketing company may still own it. Check that today, even if you haven't decided yet.
+With that in hand, the receptionist is live within 48 hours and the full setup takes about 14 days. The Google login is the one that tends to cause delays, since a former employee or an old marketing company may still own it. It's worth checking that today, even if you haven't decided yet.
 
 Podium gives you a success manager and one-on-one onboarding. Your team then has to learn the inbox, so plan an hour with everyone who'll touch it. Tools like this work best when the whole office agrees to stop texting customers from personal phones.
 

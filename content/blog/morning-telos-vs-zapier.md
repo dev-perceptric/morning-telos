@@ -117,7 +117,7 @@ A task is [any successful action in a Zap](https://help.zapier.com/hc/en-us/arti
 
 Take the lead from earlier. Adding the contact, sending the email and posting to Slack makes 3 tasks. At that rate, 750 tasks cover 250 leads a month. An AI by Zapier step adds more, and how much depends on the model you choose.
 
-There's one setting to check early. On paid plans, [pay-per-task billing is on by default](https://help.zapier.com/hc/en-us/articles/15279018245901-How-pay-per-task-billing-works-in-Zapier) for accounts opened since January 2024. When you pass your limit, your Zaps keep running and the extra tasks are added to your bill, up to 3 times your plan's limit. That's handy if a missed order would hurt you. If you'd prefer a hard stop, the account owner can switch it off under Billing settings.
+There's one setting to check early. On paid plans, [pay-per-task billing is on by default](https://help.zapier.com/hc/en-us/articles/15279018245901-How-pay-per-task-billing-works-in-Zapier) for accounts opened after January 2024. When you pass your limit, your Zaps keep running and the extra tasks are added to your bill, up to 3 times your plan's limit. That's handy if a missed order would hurt you. If you'd prefer a hard stop, the account owner can switch it off under Billing settings.
 
 **Better fit:** Zapier for light use. Morning Telos if you're also paying, in money or evenings, for the writing and the follow-up.
 
