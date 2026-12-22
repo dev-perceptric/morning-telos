@@ -63,7 +63,7 @@ A free CRM can carry a small business for a long time, so start here before you 
 
 [Zoho's free edition](https://www.zoho.com/crm/free-crm.html) gives 3 people contacts, deals, tasks, standard reports and mobile apps. It includes workflow automation and custom email templates, which many free CRMs hold back. So a lead from your website can trigger a task without anyone paying for a plan.
 
-That third seat is a bigger deal than it looks. Two owners plus an office manager fit on Zoho for nothing. On HubSpot, the same trio needs Starter.
+The third seat changes the math for a lot of small firms. Two owners plus an office manager fit on Zoho for nothing. On HubSpot, the same trio needs Starter.
 
 **Who wins:** Zoho for a three-person sales setup. HubSpot for a pair who want forms, chat and newsletters without paying.
 
@@ -173,6 +173,6 @@ Still torn? Look at [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) 
 
 Zoho CRM gives a growing sales team more features for less money, as long as someone is happy to set it up. HubSpot costs more past the entry plan, and it repays that with marketing and support tools that are easy to pick up.
 
-Whichever you choose, judge it a month from now by one thing: did every new lead get an answer?
+Whichever you choose, check in after a month and see whether every new lead got an answer. That tells you more than any feature list.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to add. Try it with this week's leads and see how your evenings feel.

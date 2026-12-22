@@ -162,3 +162,16 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 
 ## grand-opening-post-templates
 - Nothing open.
+
+## review-response-templates-for-painters
+- Nothing open.
+
+## email-templates-for-contractors
+- Perceptric's site leans toward founder-led and B2B brands. The guide lists it for trades, so the post describes its services only.
+
+## social-media-post-templates-for-handyman
+- License limits vary by state and weren't checked one by one. The post tells readers to check their board.
+
+## claude-vs-gemini
+- Google Workspace has a half-price intro offer for 3 months. The post uses the regular $14.
+- Daily Brief and AI Inbox are U.S. only today. Recheck before publishing.

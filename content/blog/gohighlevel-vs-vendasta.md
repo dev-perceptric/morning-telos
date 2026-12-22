@@ -14,7 +14,7 @@ faqs:
   - q: "Can I switch from GoHighLevel to Vendasta?"
     a: "Yes, and it's best done client by client. Export contacts from each sub-account, then set up that client in Vendasta and check that forms, numbers and review links still work. Your funnels and workflows will need rebuilding. Tell clients about the new login a week ahead, so nobody is surprised by it."
   - q: "Do GoHighLevel and Vendasta have free plans?"
-    a: "GoHighLevel has no free plan, but every plan comes with a 14-day free trial. Vendasta lets you sign up free with no credit card, so you can look around and run your own agency through it first. Some parts stay locked until you pay, including payments, email campaigns and outside Marketplace products."
+    a: "GoHighLevel has no free plan, but every plan comes with a 14-day free trial. Vendasta lets you sign up free with no credit card, so you can look around before you choose a plan. Some parts stay locked until you pay, including payments, email campaigns and outside Marketplace products."
   - q: "Which is best for small businesses that need more than agency software?"
     a: "Morning Telos is the better fit for an owner who isn't reselling anything. It's an AI team that does the work for your business, with your OK before anything goes out, and one $49/month plan covers the workspace. If you run an agency and want client sub-accounts to resell, choose GoHighLevel."
 offer:

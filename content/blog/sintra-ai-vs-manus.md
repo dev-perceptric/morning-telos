@@ -12,7 +12,7 @@ faqs:
   - q: "Which is cheaper, Sintra AI or Manus?"
     a: "Manus is cheaper to start. It has a free plan, and Pro is $17/month billed yearly or $20/month billed monthly. Sintra lists $52/month on its 12-month plan and $97/month on its monthly plan. Keep an eye on credits with both, because a few large projects can use up a month's worth quickly."
   - q: "Can I switch from Sintra AI to Manus?"
-    a: "Yes, though you'll be setting up routines again from scratch. Download the files and brand notes you keep in Sintra, then paste the important parts into a Manus project. Recreate your most useful automation first and watch it for two weeks. If you bought Sintra in the last 14 days, ask about its money-back guarantee."
+    a: "Yes, though you'll be setting up routines again from scratch. It helps to download the files and brand notes you keep in Sintra first, so Manus has something to work from. After that, rebuild your most useful automation and watch it for two weeks. If you bought Sintra in the last 14 days, ask about its money-back guarantee."
   - q: "Do Sintra AI and Manus have free plans?"
     a: "Manus does. You get 1,000 credits at sign-up and 300 credits a day for its lighter model, up to 1,500 daily credits a month. Sintra has no free plan or trial, but it offers a 14-day money-back guarantee. If you'd like to try before you spend anything, start with Manus."
   - q: "Which is best for small businesses that need more than content or projects?"
@@ -130,7 +130,7 @@ Manus plans:
 - **Team:** From $20/seat/month or $200/seat/year
 - **Enterprise:** Custom pricing
 
-Manus doesn't set a fixed price per task, because a long job uses more than a short one. Run one typical project on the free plan and note how many credits it took. Multiply that by the number you'd do in a month, and you'll know whether Pro is enough. Pro can't buy extra credits on its own; you'd move up a level. The [Manus pricing guide](/blog/manus-pricing/) explains the levels.
+Manus doesn't set a fixed price per task, because a long job uses more than a short one. A good way to find out is to run one typical project on the free plan and note how many credits it took. From there, you can work out a normal month and see whether Pro is enough. Pro can't buy extra credits on its own; you'd move up a level. The [Manus pricing guide](/blog/manus-pricing/) explains the levels.
 
 **Who wins:** Manus, for the free plan and the lower entry price. Sintra's flat price for unlimited team members can work out better for a busy office.
 

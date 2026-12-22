@@ -12,7 +12,7 @@ faqs:
   - q: "Which is cheaper, Zapier or Gumloop?"
     a: "Zapier costs less to start. It has a free plan with 100 tasks a month, and Professional starts at $19.99/month billed yearly. Gumloop Pro is $37/month with 20,000 credits. Your real cost depends on the job, because Zapier charges per action and Gumloop charges for the AI model, the tools and the minutes used."
   - q: "Can I switch from Zapier to Gumloop?"
-    a: "You can, but plan on rebuilding each workflow by hand. Start with one Zap that keeps needing human judgment and describe that job to a Gumloop agent in plain English. Run both side by side for two weeks and compare the results. Leave your simple Zaps where they are, since they'll usually be cheaper there."
+    a: "You can, but plan on rebuilding each workflow by hand. A gentle way in is to take one Zap that keeps needing human judgment and describe that job to a Gumloop agent. Run both side by side for two weeks, so you can compare the results. Your simple Zaps can stay put, since they'll usually be cheaper there."
   - q: "Do Zapier and Gumloop have free plans?"
     a: "Zapier does. Its free plan covers 100 tasks a month and two-step Zaps, with no end date. Gumloop has a 14-day free trial of Pro, which needs a card and turns into a paid plan unless you cancel. If you only want to test an idea this weekend, Zapier is the easier place to begin."
   - q: "Which is best for small businesses that need more than automations?"
@@ -133,7 +133,7 @@ Gumloop plans:
 
 A credit is worth half a cent. Each run adds up the AI model's cost, 1 credit per tool call, 5 credits per minute of work and an 8% fee on top. So a short lead check with a 3-cent model call, two tool calls and 40 seconds of work comes to about 12 credits. At that size, Pro covers roughly 1,600 checks a month. A deep research job can use 200 credits, which brings the number down to about 100.
 
-If you go over, Gumloop charges the same half cent per credit up to a limit you can lower. It helps to set that limit on day one, while you're still learning what your agents use.
+If you run out, you can turn on extra credits at the same half cent each and set a cap. A low cap is a good idea at first, while you're still learning what your agents use.
 
 **Who wins:** Zapier for light use and simple Zaps. Gumloop can be better value for a team, since seats are free.
 

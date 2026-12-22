@@ -71,7 +71,7 @@ If your business runs on Google Drive and Slack, that changes the answer. Copilo
 
 Copilot is already inside the apps you have open. It drafts in Word, builds slides in PowerPoint, explains a messy sheet in Excel and shortens long threads in Outlook. In Teams, it catches you up on a meeting you missed, so you don't have to ask a coworker what was decided.
 
-ChatGPT has narrowed the gap. It now offers extensions for Excel, Word, PowerPoint and Google Sheets, so you can work on an open file without switching windows. Many people still prefer the main ChatGPT screen for a first draft, because a blank chat invites more back-and-forth than a sidebar does.
+ChatGPT has narrowed the gap. It now offers extensions for Excel, Word, PowerPoint and Google Sheets, so you can work on an open file without switching windows. You may still prefer the main ChatGPT screen for a first draft, because a full chat leaves more room for back-and-forth than a sidebar does.
 
 A useful test is to take one real document you wrote last week and ask each tool to make a second version for a different client. You'll see within ten minutes which one understands how you work.
 
@@ -143,7 +143,7 @@ Microsoft runs discounts at times, so you may see a lower number at checkout. Bu
 
 An assistant makes you faster at your work. You still open the email, ask for a draft, fix it and press send. On a day with 40 emails, that's still 40 stops.
 
-![Morning Telos chat where a teammate has customer replies ready to approve (Example data)](/img/blog/shots/morning-telos-agent-email.webp)
+![Morning Telos Contacts page with a lead's history and a follow-up ready to approve (Example data)](/img/blog/shots/morning-telos-contacts.webp)
 
 Morning Telos works more like hiring help. Midas writes back to new leads from your Outlook or Gmail and keeps following up on quotes. [Irene](/ai-employees/ai-customer-support/) answers customer questions from what she knows about your business and passes refunds and upset customers to you. [Alexander](/ai-employees/ai-chief-of-staff/) is the one you ask, "How did we do this week?" He reads your connected apps, gives you real numbers and assigns the next jobs to the team. You read the drafts and approve them in one place.
 
@@ -166,4 +166,4 @@ Microsoft Copilot wins for teams that already pay for Microsoft 365, since it kn
 
 A one-month test tells you more than any table can. Give each tool to two people, ask them to keep a note of the time they saved, and compare at the end.
 
-If what you want back is the time spent answering people, Morning Telos is the strongest option. It's an AI team that does the work and checks with you first. Good luck with the test. You'll know sooner than you think.
+If what you want back is the time spent answering people, Morning Telos is the strongest option, because its AI team writes the replies and waits for your OK before they go. Good luck with the test. You'll know sooner than you think.

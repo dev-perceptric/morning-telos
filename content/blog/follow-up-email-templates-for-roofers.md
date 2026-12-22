@@ -518,7 +518,8 @@ templates:
         Would you like me to take a fresh look before winter? If there's still life in it, I'll say so. If not, you'll have months to plan instead of days.
 
         [Your name]
-        [Phone]
+        [Business], [mailing address]
+        No more roof emails? Reply "stop" and that's the last one.
     - title: "Selling the house"
       text: |
         Subject: Moving? Your roof papers can help
@@ -530,17 +531,21 @@ templates:
         Some warranties can be passed to the new owner within a set time, so I'll check yours too. Want me to put it together?
 
         [Your name]
+        [Business], [mailing address]
+        Reply "stop" if you'd rather not get emails from us.
     - title: "Ask for a referral"
       text: |
         Subject: Know anyone with a bucket in the attic?
 
         Hi [Name],
 
-        A lot of our work comes from people like you telling a friend. If someone you know is fighting a leak or planning a new roof, would you pass along my number? [Phone]
+        Neighbors telling neighbors is how we find a lot of our jobs. If anyone near you is fighting a leak or planning a new roof, would you pass along my number? [Phone]
 
         You can also forward this email. I'll look after them the same way we looked after you.
 
         [Your name]
+        [Business], [mailing address]
+        Reply "stop" to leave our list.
   commercial:
     - title: "Property manager, after a walk-through"
       text: |
@@ -702,7 +707,7 @@ Two topics can get a roofer into real trouble, and both come up in follow-up ema
 
 ## Calls Need a Follow-Up Too
 
-Emails only help once you have someone's address. After hail, plenty of homeowners pick up the phone first, and a full voicemail box sends them to the next name on the list. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-roofers), from the team behind Morning Telos, is an AI phone agent that answers every call in English or Spanish, books the inspection and texts a confirmation. You keep your number, and there's a 14-day free trial.
+Emails only help once you have someone's address. After hail, plenty of homeowners pick up the phone first, and a full voicemail box can send them straight to another roofer. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-roofers), from the team behind Morning Telos, is an AI phone agent that answers every call in English or Spanish, books the inspection and texts a confirmation. You keep your number, and there's a 14-day free trial.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 

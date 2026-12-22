@@ -32,9 +32,9 @@ offer:
 
 If you last looked at these two a year or so ago, one of them has changed. Rytr used to be the budget version of Jasper. You'd pick a tone, type a few words and get a caption for a few dollars a month.
 
-You can still write in [Rytr](https://rytr.me/), but its main job is now looking after your work relationships. [Jasper](https://www.jasper.ai/) went the other way and grew into a content platform for marketing teams. So this is less about which one writes a nicer paragraph and more about what kind of writing fills your week.
+You can still write in [Rytr](https://rytr.me/), but its main job is now looking after your work relationships. [Jasper](https://www.jasper.ai/) went the other way and grew into a content platform for marketing teams. So the most helpful question is what kind of writing fills your week.
 
-Let's match the tool to the writing you do most. ✍️
+Once you've answered that, the choice gets a lot easier. We'll go through it together. ✍️
 
 **Jasper is an AI marketing platform that creates on-brand content for teams, while Rytr is an AI assistant that keeps track of your clients and conversations and drafts follow-ups, with a simple writing tool alongside.**
 
@@ -92,7 +92,7 @@ A small habit helps with both. Save three or four pieces you're proud of in one 
 
 ## Teams and Bigger Companies
 
-Jasper Pro covers one user. For more people, you'll talk to sales about Business, which adds custom agents, a no-code builder, admin controls, API access and priority support. Its newest features, like Jasper Grid for making content at scale, are aimed at larger marketing departments.
+Jasper Pro covers one user. For more people, you'll talk to sales about Business, which adds custom agents, a no-code builder, admin controls, API access and priority support. That's also where you'll find Jasper Grid, which helps bigger marketing departments make content in bulk.
 
 Rytr is priced for individuals. Its plans grow by how many contacts, sources and actions you need. If five people in your office share the same clients, a CRM will probably do a better job of keeping everyone in step.
 
@@ -119,7 +119,7 @@ Rytr plans, billed monthly:
 
 Yearly billing takes 20% off Rytr's paid plans.
 
-Over a year, Jasper Pro comes to $708 on the yearly plan, and Rytr Personal comes to $228 paid month by month. If Jasper saves you from paying a writer for two articles, it has probably covered itself. If you'd use it twice a month, that's an expensive habit, and Rytr's free plan or a general assistant would do.
+Over a year, Jasper Pro comes to $708 on the yearly plan, and Rytr Personal comes to $228 paid month by month. If Jasper replaces a few freelance articles each year, it may well pay for itself. If you'd open it twice a month, that's a pricey habit, and Rytr's free plan or a general assistant would do.
 
 **Who wins:** Rytr on price. Jasper can still be the better value for someone who publishes every week.
 
@@ -129,7 +129,7 @@ Over a year, Jasper Pro comes to $708 on the yearly plan, and Rytr Personal come
 
 A draft still leaves you with chores. You paste it somewhere, choose a time, press send and remember to check for a reply. Owners often tell themselves they need help writing when they're really short on time for the rest.
 
-![Morning Telos chat with a social post ready to approve and schedule (Example data)](/img/blog/shots/morning-telos-agent-social.webp)
+![Morning Telos Social Media page with Leo's posts for the week (Example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
 Morning Telos finishes those chores. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and sends them from your own inbox after you've seen a test. [Midas](/ai-employees/ai-sales-rep/) writes back to new leads and follows up on quotes until he gets an answer. [Leo](/ai-employees/ai-social-media-manager/) writes posts and schedules them on eight networks. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week and passes out the work. All of it waits for your OK.
 

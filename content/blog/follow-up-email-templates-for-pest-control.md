@@ -432,6 +432,8 @@ templates:
         And if you've seen even one, reply here first. We'll come back.
 
         [Your name]
+        [Business], [mailing address]
+        Reply "stop" for no more emails like this.
     - title: "New homeowner"
       text: |
         Subject: Congratulations on the new house
