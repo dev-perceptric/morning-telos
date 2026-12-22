@@ -17,7 +17,7 @@ entries:
     best_for_short: "Small businesses with warm leads"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI sales agents for small businesses that want an AI team that does the work, with their OK first. Instead of only chatting with visitors or blasting cold email, its sales agent Midas picks up each inquiry, writes the answer and comes back to every quote on the days you set. Nothing goes out until the owner approves it, and you can loosen that later. That makes it a strong fit for owners who want an agent they can keep an eye on.
+      Morning Telos is one of the most relevant AI sales agents for small businesses that want an AI team that does the work, with their OK first. Instead of only chatting with visitors or blasting cold email, its sales agent Midas answers each inquiry and comes back to every quote on the days you set. Nothing goes out until the owner approves it, and you can loosen that later. That makes it a strong fit for owners who like to keep an eye on things.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-agent)**
 
@@ -570,4 +570,4 @@ A sales agent earns its place when people hear from you while they still care ab
 
 For a small business, the right agent answers in your voice, remembers every open quote and asks before it speaks for you.
 
-That is why [Morning Telos](/) stands out. It works your leads with Midas and connects the rest of your apps with Archon in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're unsure, start with the ten test messages above. We hope they make you smile.
+That is why [Morning Telos](/) stands out. It works your leads with Midas and connects the rest of your apps with Archon in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're unsure, start with the ten test messages above.

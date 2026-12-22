@@ -2783,3 +2783,38 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - FlowSavvy: monthly price for Pro wasn't confirmed, only $10 on yearly billing.
 - Fantastical: no Android app was named on its site, so the con is hedged.
 - akiflow.webp shows a Black Friday banner. Retake it.
+
+## best-free-form-builder
+- forms.app: the pricing page showed euros from our server (€12.50 and €16, sale prices). Its AI info page gives $15 and $24. The post uses the euro prices from the pricing page. The free cap of 5 forms and the small free file storage come from its help center and pricing table through search results. Two of its template pages give a larger storage figure.
+- WPForms Lite: the vendor's AI info page says Lite adds a 3% platform fee on payments and that entries show in WordPress on paid plans. The post says "a small fee".
+- Zoho Forms: monthly billing prices weren't captured, so only yearly ones are used.
+- HubSpot forms: no limit on forms or submissions was seen, so none is stated.
+- Title promises free tools. Morning Telos is a trial, and the post says so in the short answer, the entry and the list intro.
+
+## best-ai-form-builder
+- Microsoft Forms: support.microsoft.com says Copilot in Forms needs a Copilot license. It doesn't say which license, so the post links the $21 business price as one way to get it.
+- Google Forms: Gemini drafts need an "eligible" Workspace or Google AI plan. The exact plans weren't confirmed.
+- Youform: AI drafting on the free plan wasn't confirmed, so it isn't in the FAQ about free AI.
+- Jotform AI Agents: 100 conversations on Free. Whether that resets monthly wasn't confirmed, so the post doesn't say.
+- Paperform: monthly billing prices weren't captured.
+
+## best-lead-capture-form
+- The title "15 Best Lead Capture Forms Tools" is used as given. "15 Best Lead Capture Form Tools" would read better.
+- Leadpages showed holiday first-year prices. OptinMonster and Thrive Leads also show first-year prices. Recheck all three before 2027-04-17.
+- Growth of Poptin above $19 depends on contacts and visitors. The steps weren't captured.
+- Unbounce and Heyflow blocked our reader (403), so they were left out.
+
+## best-intake-form-software
+- Clio blocked our reader (403), so it was left out. Lawmatics, Law Ruler and FormDoctor don't publish prices.
+- PracticeQ and IntakeQ list the same company's plans on two sites. Forms-only prices come from intakeq.com/pricing.
+- HHS pages on business associate agreements returned 403, so the HIPAA lines are general, hedged and have no link. A lawyer should confirm them.
+- Dubsado: the trial length isn't shown.
+
+## best-appointment-reminder-software
+- Jobber's site returned 403. Its prices and the Connect plan detail come from the fact file.
+- Vagaro's reminder page returned 403. That texts and emails are included comes from its own pages in search results.
+- Apptoto: 23% off yearly is shown, but the yearly price isn't. Larger plan prices aren't stated.
+- GoReminders was showing half price for the first year. The post uses the regular prices.
+- YouCanBookMe's page showed lower prices ($7.20, $10.40, $14.40), which look like two-year billing. The post uses the yearly and monthly prices from the fact file.
+- Emitrr's pricing page is a 404, so it's "Custom pricing".
+- FCC pages on texting returned 403. The consent advice is general and has no link.

@@ -48,7 +48,7 @@ entries:
     best_for_short: "Launches, events and offers"
     price_short: "$39/month"
     body: |
-      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-form-builder), from the team behind Morning Telos, is an AI form builder for people who'd rather describe the goal than the fields. Type something like "fill 20 seats at my spring workshop," and it plans the campaign, then drafts the sign-up form, the emails and the social posts as one set. You review it all before anything is sent. Once people sign up, a workflow can thank them, wait two days and send the next note.
+      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-form-builder), from the team behind Morning Telos, is an AI form builder for people who'd rather describe the goal than the fields. Type something like "fill 20 seats at my spring workshop," and it plans the campaign, then drafts the sign-up form, the emails and the social posts as one set. You review it all before anything is sent. Once people sign up, a workflow can thank them and send the next note two days later.
 
       **Pros**
 
@@ -85,7 +85,7 @@ entries:
 
       - Writes the form, page and report from a prompt
       - Asks for detail when an answer is thin
-      - Lovely one-question layout on phones
+      - One-question layout that's easy on phones
       - Can be run from Claude or ChatGPT
       - Free plan for a small test
 
@@ -111,7 +111,7 @@ entries:
     best_for_short: "Forms with lots of parts"
     price_short: "Free, or $34/month"
     body: |
-      [Jotform](https://www.jotform.com/) is one of the most widely used AI form builders for forms with real substance, such as applications, waivers and order sheets. You can type or speak your request, watch the form appear, and keep talking to change it. The other half of its AI is the agent: a chat helper that asks your form's questions in conversation, so a visitor who hates forms can type naturally. The free plan covers five agents and 100 conversations.
+      [Jotform](https://www.jotform.com/) is one of the most widely used AI form builders for forms with real substance, such as applications and waivers. You can type or speak your request, watch the form appear, and keep talking to change it. Its AI agents are chat helpers that ask your form's questions in conversation, so a visitor who hates forms can type naturally. The free plan covers five agents and 100 conversations.
 
       **Pros**
 
@@ -173,7 +173,7 @@ entries:
     best_for_short: "Teams with a shared calendar"
     price_short: "Free, or $15/month"
     body: |
-      [Fillout](https://www.fillout.com/) is an AI form builder built for forms that need to do something at the end. Describe a consultation request, and you'll get a draft you can finish with a calendar, a payment step or a PDF copy. The AI does the first pass, and a tidy drag-and-drop editor handles the rest. If you're leaving Typeform, you can bring a form across in a couple of clicks, which saves you from rewriting it by prompt.
+      [Fillout](https://www.fillout.com/) is an AI form builder built for forms that need to do something at the end. Describe a consultation request, and you'll get a draft you can finish with a calendar or a payment step. The AI does the first pass, and a tidy drag-and-drop editor handles the rest. If you're leaving Typeform, you can bring a form across in a couple of clicks, which saves you from rewriting it by prompt.
 
       **Pros**
 
@@ -235,7 +235,7 @@ entries:
     best_for_short: "Field crews and front desks"
     price_short: "Free, or $10/month"
     body: |
-      [Zoho Forms](https://www.zoho.com/forms/) is a widely used form tool whose AI, called Zia, has good eyes. It can build a form from a prompt, a PDF or a picture. Later, its Smart Scan can fill in the fields when someone uploads a card or document, so a customer types less. Zia also drafts the thank-you page and the email people get after they submit. Crews who work without signal can still collect answers on a phone and send them later.
+      [Zoho Forms](https://www.zoho.com/forms/) is a widely used form tool whose AI, called Zia, has good eyes. It can build a form from a written request or from a picture of your old one. Later, its Smart Scan can fill in the fields when someone uploads a card or document, so a customer types less. Zia also drafts the thank-you page and the email people get after they submit. Crews who work without signal can still collect answers on a phone and send them later.
 
       **Pros**
 
@@ -267,7 +267,7 @@ entries:
     best_for_short: "Quote and score funnels"
     price_short: "Free, or $29/month"
     body: |
-      [involve.me](https://www.involve.me/) is a dedicated funnel builder designed to turn a form into something people enjoy, like a price calculator or a "which package suits you?" quiz. You chat with its AI agent about your offer, and it lays out the screens, the questions and the result pages. Contacts land in a simple CRM that comes with every plan. It asks for more thought than a contact form, so save it for a page that gets steady traffic.
+      [involve.me](https://www.involve.me/) is a dedicated funnel builder designed to turn a form into something people enjoy, like a price calculator or a "which package suits you?" quiz. You chat with its AI agent about your offer, and it lays out the questions and the result pages. Contacts land in a simple CRM that comes with every plan. It asks for more thought than a contact form, so save it for a page that gets steady traffic.
 
       **Pros**
 
@@ -499,7 +499,7 @@ offer:
 
 Writing a form sounds quick until you sit down to do it. You type "Name" and "Email," and then you wonder whether to ask for a budget, how to phrase it, and whether anyone will stay past question six. An hour later you have four boxes and a cold coffee.
 
-An AI form builder takes that first hour off your plate. You explain what you need in a sentence or two, and it hands you a draft with the questions, the answer choices and often the logic. You're still the editor, which is a much nicer job than facing a blank page.
+An AI form builder takes that first hour off your plate. You explain what you need in a sentence or two, and it hands you a draft with questions and answer choices already filled in. You're still the editor, which is a much nicer job than facing a blank page.
 
 This guide covers what the AI in each of 15 tools can do, and what it costs to use. You should be able to have a good form live before your next appointment 🪄
 
@@ -520,7 +520,7 @@ You'll save the most time on forms you've never made before, since the AI has a 
 
 Templates help, but they're written for everyone. A generic "event registration" form doesn't know that your pottery class is limited to eight people and that two of the wheels are left-handed. An AI form builder solves this.
 
-- **It starts from your situation:** You describe your class, clinic or crew, and the questions reflect it.
+- **It starts from your situation:** You describe your class or your crew, and the questions reflect it.
 - **It lowers the bar for trying:** When a form takes ten minutes, you'll make one for a waitlist or a quick poll you'd have skipped before.
 - **It catches awkward wording:** A second pair of eyes helps when a question reads as blunt or could mean two things.
 - **It can lead straight to a reply:** With Morning Telos on the other side, the answers turn into drafted emails and booked times that you approve, so the time you saved on the form isn't lost on the follow-up.

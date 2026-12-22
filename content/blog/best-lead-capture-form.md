@@ -141,7 +141,7 @@ entries:
     best_for_short: "Services with prices that vary"
     price_short: "Free, or $29/month"
     body: |
-      [involve.me](https://www.involve.me/) is a strong lead capture tool for businesses that hear "how much does it cost?" all day. You set up a calculator, the visitor picks the size, the finish and the date, and they leave an email to see the number. That's a fair trade, because they get something useful first. Quizzes and scorecards work the same way. Each person lands in a built-in contact list with their answers, so you already know the job before you say hello.
+      [involve.me](https://www.involve.me/) is a strong lead capture tool for businesses that hear "how much does it cost?" all day. You set up a calculator, the visitor picks the size and the date, and they leave an email to see the number. It's a fair trade, because they get something useful back right away. Quizzes and scorecards work the same way. Each person lands in a built-in contact list with their answers, so you already know the job before you say hello.
 
       **Pros**
 
@@ -329,7 +329,7 @@ entries:
     best_for_short: "Stores with a busy site"
     price_short: "Free, or $25/month"
     body: |
-      [ConvertFlow](https://www.convertflow.com/) is a widely used funnel tool that helps online stores and software companies ask better questions. A shopper can take a product quiz, see matching items, and leave an email along the way. It also handles popups, sticky bars and landing pages, and changes what it shows based on who's visiting. Everyone on your team can log in at no extra cost. The price follows how many people see your funnels in a month.
+      [ConvertFlow](https://www.convertflow.com/) is a widely used funnel tool that helps online stores and software companies ask better questions. A shopper can take a product quiz and leave an email on the way to the matching items. It also handles popups, sticky bars and landing pages, and changes what it shows based on who's visiting. Everyone on your team can log in at no extra cost. The price follows how many people see your funnels in a month.
 
       **Pros**
 
@@ -496,7 +496,7 @@ offer:
 ---
 > **Short answer:** The best lead capture form is the one that matches your traffic, backed by a quick reply. Morning Telos handles the reply: it's an AI team that does the work for your business, with your OK before anything goes out. It doesn't make forms, so pair it with Claritia to grow an email list, OptinMonster for blog popups, or Growform if you pay for ads.
 
-You can lose a lead in two places. The first is the form, when it asks too much or shows up at the wrong moment. The second is the silence afterward, when the form worked perfectly and nobody wrote back until Thursday.
+You can lose a lead in two places. The first is the form itself, if it asks too much or shows up at the wrong moment. The second is the silence afterward, when the form did its job and nobody wrote back until Thursday.
 
 Lead capture tools fix the first problem. They give you popups, quizzes, calculators and landing pages that ask for an email or phone number and pass it to you. Each type suits a different visitor, so a tool that's wonderful for a skincare store may do very little for a roofer.
 
@@ -557,7 +557,7 @@ A lead is warmest right after they press the button, since they're still sitting
 3. Offer two times. A choice between Tuesday at 10 and Wednesday at 3 is easier to answer than "When works for you?"
 4. Put a reminder on your calendar for two days later. Busy people forget to write back, and a kind nudge is usually welcome.
 
-Morning Telos follows the same pattern. Midas drafts the reply, and [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), checks your calendar so the times on offer are truly free. If you'd rather write them yourself, start from these [lead follow-up email templates](/blog/lead-follow-up-email-templates/). For leads that need months instead of days, our guide to [lead nurturing software](/blog/best-lead-nurturing-software/) will help.
+Morning Telos follows the same pattern. Midas drafts the reply, and [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), checks your calendar so the times on offer are open. If you'd rather write them yourself, start from these [lead follow-up email templates](/blog/lead-follow-up-email-templates/). For leads that need months instead of days, our guide to [lead nurturing software](/blog/best-lead-nurturing-software/) will help.
 
 Some people will always prefer to call. If the phone is where you lose them, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-lead-capture-form) answers around the clock in English and Spanish and can book the visit.
 
@@ -568,7 +568,7 @@ Some people will always prefer to call. If the phone is where you lose them, [Ri
 3. Compare the full-year cost. Several tools here have a friendly first-year price that goes up at renewal, so it helps to budget for year two now.
 4. Check what gets counted. Some plans count views, others count leads or contacts, and the wrong one can make a cheap plan expensive for your type of site.
 5. Try the form on your own phone, on a slow connection. If a popup covers the whole screen and the close button is tiny, visitors may leave before they read a word.
-6. Decide who answers new leads on a busy day. The tool matters less than that answer.
+6. Decide who answers new leads on a busy day, because a slow reply can undo the work of even the best form.
 
 [[OFFER]]
 

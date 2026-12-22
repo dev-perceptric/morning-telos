@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners whose deals stall"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant picks in sales pipeline software for small businesses that want an AI team that does the work, with their OK first. Instead of only showing you which deals are stuck, its AI employees write the next message for each one and keep the lead list and your CRM current. Nothing goes out until the owner approves it. That makes it a strong fit for owners who know a quote is getting old and never find the ten minutes to do something about it.
+      Morning Telos is one of the most relevant picks in sales pipeline software for small businesses that want an AI team that does the work, with their OK first. Instead of only showing you which deals are stuck, its AI employees write the next message for each one and keep the lead list and your CRM current. Nothing goes out until the owner approves it. That makes it a strong fit for owners who know a quote is getting old and can't find ten minutes for it.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-sales-pipeline-software)**
 
@@ -233,7 +233,7 @@ entries:
     best_for_short: "Google Workspace firms"
     price_short: "$23/seat/month"
     body: |
-      [Copper](https://www.copper.com/) is pipeline software designed for service firms that run on Google Workspace. It sits beside your Gmail, so you can move a deal while reading the client's email. When you win, the deal turns into a project with its own stages, and nobody has to write a handover note. AI flags mark the opportunities that are slipping. Moving a card can also send an email or set a reminder on the higher plan. It suits agencies, consultants and builders with a steady flow of client work.
+      [Copper](https://www.copper.com/) is pipeline software designed for service firms that run on Google Workspace. It sits beside your Gmail, so you can move a deal while reading the client's email. When you win, the deal turns into a project, so nobody has to write a handover note. AI flags mark the opportunities that are slipping. Moving a card can also send an email or set a reminder on the higher plan. It suits agencies, consultants and builders with a steady flow of client work.
 
       **Pros**
 
@@ -553,4 +553,4 @@ A pipeline shows you what's coming, and it reminds you who's still waiting to he
 
 A tidy board is a fine start. It's even better when the tool knows the next step for each deal and helps you take it, with your approval before a customer hears anything.
 
-That is why [Morning Telos](/) stands out. It tracks your leads and follows them up with Midas, and sums up the week with Alexander, in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Whichever you pick, start with your ten open quotes. That's a good hour's work, and we hope a few of them turn into a yes.
+That is why [Morning Telos](/) stands out. It tracks your leads and follows them up with Midas, and sums up the week with Alexander, in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Whichever you pick, start with your ten oldest quotes. We hope a few of them turn into a yes.

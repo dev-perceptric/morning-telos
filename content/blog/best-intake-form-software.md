@@ -292,7 +292,7 @@ entries:
     best_for_short: "Practices keeping their calendar"
     price_short: "$29.90/month"
     body: |
-      [PracticeQ](https://www.practiceq.com/), whose forms side is called IntakeQ, is a dedicated intake tool designed for health and wellness practices. The nice part is that you can buy only the forms. If you're happy with your calendar and charts, the Forms Only plan covers templates, signatures, form reminders and treatment notes, with a HIPAA agreement included. If you'd rather have it all, the full plan adds booking, reminders and telehealth. New practices can start on a smaller plan with a monthly cap.
+      [PracticeQ](https://www.practiceq.com/), whose forms side is called IntakeQ, is a dedicated intake tool designed for health and wellness practices. You can buy only the forms if that's all you need. If you're happy with your calendar and charts, the Forms Only plan covers templates, signatures, form reminders and treatment notes, with a HIPAA agreement included. The full plan adds booking and telehealth for those who'd rather have it all. New practices can start on a smaller plan with a monthly cap.
 
       **Pros**
 
@@ -353,7 +353,7 @@ entries:
     best_for_short: "Accountants and agencies"
     price_short: "$43/month"
     body: |
-      [Content Snare](https://contentsnare.com/) is a client intake tool for work that can't start until the documents arrive. You list what you need, such as bank statements, a logo or last year's return, and the client works through it in a portal at their own pace. It keeps sending polite reminders until everything is in. If someone uploads the wrong year, you can send back that one item with a note. It's focused on collecting, so you'd pair it with a calendar tool for the meetings.
+      [Content Snare](https://contentsnare.com/) is a client intake tool for work that can't start until the documents arrive. You list what you need, such as bank statements or last year's return, and the client works through it in a portal at their own pace. It keeps sending polite reminders until everything is in. If someone uploads the wrong year, you can send back that one item with a note. It's focused on collecting, so you'd pair it with a calendar tool for the meetings.
 
       **Pros**
 
@@ -480,7 +480,7 @@ Most tools include:
 - ✅ Reminders for unfinished forms
 - ✅ A record for each client
 
-Good intake is a kindness to both sides. The client only explains things once, and you stop guessing.
+Good intake helps you both. The client only explains things once, and you stop guessing.
 
 ## Why Do You Need Intake Form Software for New Clients?
 

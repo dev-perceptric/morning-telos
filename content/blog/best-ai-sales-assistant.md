@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who also do the selling"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI sales assistants for small businesses that want an AI team that does the work, with their OK first. Instead of only reminding you to write back, its AI employees draft the reply to a new lead and the nudge on an old quote, then put the call on your calendar. Nothing goes out until the owner approves it. That makes it a strong fit for owners who sell between other jobs and would like someone to keep every conversation moving.
+      Morning Telos is one of the most relevant AI sales assistants for small businesses that want an AI team that does the work, with their OK first. Instead of only reminding you to write back, its AI employees draft the reply to a new lead and the nudge on an old quote, then put the call on your calendar. Nothing goes out until the owner approves it. That makes it a strong fit for owners who sell between other jobs and want every conversation to keep moving.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-assistant)**
 

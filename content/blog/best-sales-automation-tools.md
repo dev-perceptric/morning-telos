@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who'd rather not build"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant sales automation tools for small businesses that want an AI team that does the work, with their OK first. Instead of only moving a lead from one app to the next, its AI employees write the reply, plan the quote follow-ups and connect your apps for you when you describe what you need. Nothing goes out, and no automation turns on, until the owner approves it. That makes it a strong fit for owners who want the results of automation without drawing the flowchart.
+      Morning Telos is one of the most relevant sales automation tools for small businesses that want an AI team that does the work, with their OK first. Instead of only moving a lead from one app to the next, its AI employees write the reply, plan the quote follow-ups and connect your apps when you ask. Nothing goes out, and no automation turns on, until the owner approves it. That makes it a strong fit for owners who want the results of automation without drawing the flowchart.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-sales-automation-tools)**
 
@@ -48,7 +48,7 @@ entries:
     best_for_short: "Growing sales teams"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is one of the most widely used sales automation tools, partly because the CRM underneath it is free to start. A rep can share a booking link, get the next task created for them and, on the Professional plan, place a lead in an email sequence. Every reply and call is saved with the contact. Marketing and service tools plug into the same records as you grow. It suits teams of a few reps who want one system that can last for years.
+      [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is one of the most widely used sales automation tools, partly because the CRM underneath it is free to start. A rep can share a booking link, get the next task created for them and, on the Professional plan, place a lead in an email sequence. Every reply and call is saved with the contact. Marketing and service tools plug into the same records as you grow. It suits small teams who want one system that can last.
 
       **Pros**
 
@@ -202,7 +202,7 @@ entries:
     best_for_short: "Connecting what you have"
     price_short: "$19.99/month"
     body: |
-      [Zapier](https://zapier.com/) is a widely used automation tool that carries information between apps that don't know each other. Your website form can add a row to a sheet, create the contact in your CRM and ping you, all from one entry. Each of these chains is called a Zap. AI steps can sort a message or shorten it along the way, and you can now describe a Zap to Claude or ChatGPT and have it built. It suits owners who like their current tools and want them to talk.
+      [Zapier](https://zapier.com/) is a widely used automation tool that carries information between apps that don't know each other. Your website form can add a row to a sheet, create the contact in your CRM and ping you, all from one entry. Each of these chains is called a Zap. AI steps can sort a message along the way, and you can describe a Zap to Claude or ChatGPT and have it built. It suits owners who like their current tools and want them to talk.
 
       **Pros**
 
@@ -295,7 +295,7 @@ entries:
     best_for_short: "Businesses that send proposals"
     price_short: "$19/seat/month"
     body: |
-      [PandaDoc](https://www.pandadoc.com/) is a document tool that automates the stretch between "send me a quote" and the signature. You build a proposal from a template, send it as a link and see when the customer opens it. Reminders nudge them before it expires. They can sign and pay in the same place, so nothing has to be printed. The Business plan adds your own branding and an approval step before a quote goes out. It suits contractors, agencies and firms that write a few proposals each week.
+      [PandaDoc](https://www.pandadoc.com/) is a document tool that automates the stretch between "send me a quote" and the signature. You build a proposal from a template, send it as a link and see when the customer opens it. Reminders nudge them before it expires. They can sign and pay in the same place. The Business plan adds your own branding and an approval step before a quote goes out. It suits contractors, agencies and firms that write a few proposals each week.
 
       **Pros**
 

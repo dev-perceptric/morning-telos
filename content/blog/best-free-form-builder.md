@@ -78,7 +78,7 @@ entries:
     best_for_short: "Surveys, sign-ups and team polls"
     price_short: "Free"
     body: |
-      [Google Forms](https://workspace.google.com/products/forms/) is one of the most widely used form makers in the world, mostly because anyone with a Google Account already has it. Answers drop into a Google Sheet or show up as charts, and several people can edit the form at once. The room is generous too, at up to 500,000 responses per form. Where it stays plain is the look. You can pick a color, a font and a header picture, and that's about it.
+      [Google Forms](https://workspace.google.com/products/forms/) is one of the most widely used form makers in the world, mostly because anyone with a Google Account already has it. Answers drop into a Google Sheet or show up as charts, and several people can edit the form at once. The room is generous too, at up to 500,000 responses per form. Where it stays plain is the look. You can pick a color and a font, add a header picture, and that's about it.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Unusual or detailed forms"
     price_short: "Free, or $34/month"
     body: |
-      [Jotform](https://www.jotform.com/) is a widely used form builder that helps you skip the blank page. With more than 20,000 templates, there's a good chance someone has already made the form you have in mind, from a pet sitting agreement to a vendor application. The free plan lets you try almost every feature, including approvals and signed PDFs. The catch is volume, because 100 submissions a month goes quickly once a form is on a busy page.
+      [Jotform](https://www.jotform.com/) is a widely used form builder that helps you skip the blank page. With more than 20,000 templates, there's a good chance someone has already made the form you have in mind, from a pet sitting agreement to a vendor application. The free plan lets you try almost every feature, including approvals and signed PDFs. Volume is where it gets tight, because 100 submissions a month goes quickly once a form is on a busy page.
 
       **Pros**
 
@@ -230,7 +230,7 @@ entries:
     best_for_short: "Quotes, orders and registrations"
     price_short: "Free, or $19/month"
     body: |
-      [Cognito Forms](https://www.cognitoforms.com/) is a dedicated form builder designed for anything with a total at the bottom. It can add up quantities, apply a deposit, or repeat a section for each child, pet or room, and then take the payment. You can build any number of forms for free. The limit is 100 entries a month for one user, which suits a camp sign-up or a small catering menu better than a busy contact page.
+      [Cognito Forms](https://www.cognitoforms.com/) is a dedicated form builder designed for anything with a total at the bottom. It can add up quantities and apply a deposit, repeat a section for each child or pet, and then take the payment. You can build any number of forms for free. The limit is 100 entries a month for one user, which suits a camp sign-up or a small catering menu better than a busy contact page.
 
       **Pros**
 
@@ -372,9 +372,9 @@ offer:
 
 A free form is a small joy until the week it stops working. You share the link, people start filling it in, and then a notice says you've used this month's replies. Nobody tells you which limit is coming until you've hit it.
 
-A free form builder lets you make a form, share it and collect answers without paying or touching code. The good ones feel generous for years. The tricky bit is that each company holds back something different, so the right pick depends on how you'll use it.
+A free form builder lets you make a form, share it and collect answers without paying or touching code. The good ones feel generous for years. Each company holds back something different, though, so the right pick depends on how you'll use it.
 
-Below you'll find 11 tools, what you truly get for nothing, and the first wall you're likely to meet in each one. That way, you can choose once and get on with your week 🙂
+Below you'll find 11 tools, what you truly get for nothing, and the first wall you're likely to meet in each one. That way, you can choose once and get back to your customers 🙂
 
 ## What Is a Free Form Builder?
 
@@ -419,7 +419,7 @@ It helps to add up a normal month before you choose. Say your contact form gets 
 - **The maker's badge:** Nearly every free form carries a small logo. Most customers won't mind it on a survey, though it can look out of place on a contract or a high-priced quote.
 - **Features you'll miss later:** Signatures, saved drafts and file space are often held back. If you ask for photos of a leak or a tattoo idea, check the storage limit first, because phone pictures are big.
 
-One name is missing on purpose. Typeform makes lovely forms, but its free plan allows 10 responses a month, which is really a test drive. If that style is what you're after, [Typeform vs Tally](/blog/typeform-vs-tally/) shows how close a free version can get.
+One name is missing on purpose. Typeform makes beautiful forms, but its free plan allows 10 responses a month, so it works more like a test drive. If that style is what you're after, [Typeform vs Tally](/blog/typeform-vs-tally/) shows how close a free version can get.
 
 ## How to Choose a Free Form Builder
 
@@ -439,7 +439,7 @@ Plenty of businesses never have to. A paid plan starts to make sense when a limi
 - **The form is part of your brand.** Your own logo and web address can be worth it when the form is the first thing a client sees.
 - **People quit halfway.** Paid plans can save unfinished answers, so you can follow up with someone who got as far as their email address.
 
-You might also find that the form was never the slow part. When replies pile up unanswered, a nicer form just collects them faster. In that case, it may help to put the money toward follow-up. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-form-builder), from the team behind Morning Telos, is one way to do it for newsletters and campaigns: it comes with 1,000 form templates and emails that start when someone fills one in. It has a 30-day trial and no free plan after that, which is why it's down here instead of in the list. For one-to-one replies, [lead follow-up email templates](/blog/lead-follow-up-email-templates/) are a free place to begin.
+You might also find that the form was never the slow part. When replies pile up unanswered, a nicer form will only collect them faster. In that case, it may help to put the money toward follow-up. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-form-builder), from the team behind Morning Telos, is one way to do it for newsletters and campaigns: it comes with 1,000 form templates and emails that start when someone fills one in. It has a 30-day trial and no free plan after that, which is why it's down here instead of in the list. For one-to-one replies, [lead follow-up email templates](/blog/lead-follow-up-email-templates/) are a free place to begin.
 
 [[OFFER]]
 
