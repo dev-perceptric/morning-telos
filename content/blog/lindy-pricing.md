@@ -36,6 +36,8 @@ This post covers each plan, the credit packs, what costs extra, how to pay less 
 
 Know these numbers and your first bill won't surprise you. 💵
 
+![Lindy homepage](/img/blog/shots/lindy.webp)
+
 ## Lindy Plans at a Glance
 
 | Plan | Price billed annually | Price billed monthly | Best for |

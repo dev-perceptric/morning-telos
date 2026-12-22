@@ -36,6 +36,8 @@ This post covers each plan, every common usage charge, how to add up your real m
 
 If you want to know what will really hit your card each month, start here. 💵
 
+![GoHighLevel homepage](/img/blog/shots/gohighlevel-home.webp)
+
 ## GoHighLevel Plans at a Glance
 
 | Plan | Price billed monthly | Sub-accounts | Best for |

@@ -36,6 +36,8 @@ This post walks through every Manus plan and every credit level, what the add-on
 
 If you want to know what lands on your card each month, read this first. 💵
 
+![Manus homepage](/img/blog/shots/manus.webp)
+
 ## Manus Plans at a Glance
 
 Manus sells four plans you can buy online and an Enterprise plan through sales. Pro, Max and Team each come in credit levels: you choose how many credits you want each month, and the price rises with them. The table shows each plan at its base level.

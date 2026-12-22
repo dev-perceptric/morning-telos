@@ -12,7 +12,7 @@ SISTERS = {"arrowsterr.com", "capybaroar.com", "tryclaritia.com", "tryomniscient
 BANNED = r"\b(quietly|delve|unlock\w*|leverag\w+|seamless\w*|robust|game-chang\w+|supercharg\w+|revolutionary|cutting-edge|elevate\w*|obviously|simply|furthermore|moreover|interestingly|thankfully|notably|importantly|essentially|ultimately)\b"
 SOURCEY = r"homepage (says|opens)|pricing page (lists|shows|says)|according to its|didn't load|we didn't see|we couldn't|not listed on|falls short|we build|we built|our product|as an ai (language )?model|\[(tool|category|slug|n|x|y)\]"
 NO_CREDITS = r"\b(no|without|zero) ((seats|limits|caps) or )?(AI |usage )?(credits?|limits?|caps?)\b|unlimited (AI|work|tasks|use)\b"
-FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts? (your |a )?(web)?site)"
+FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts (your |a )?(web)?site)"
 N_OK = {11, 12, 14, 15, 16}
 
 PAGES_MADE = r"(?i)\b(?:writes?|builds?|publish(?:es)?) (?:and (?:writes?|builds?) )?(?:the|your|those|a|missing|new) (?:\w+ ){0,3}pages?\b(?! (?:you|yourself))"

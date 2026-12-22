@@ -38,6 +38,8 @@ Know your real number before you enter a card. 💵
 
 **Genspark charges a monthly or yearly fee that comes with a set number of credits, adds a weekly Free Quota on Plus and Pro, and charges more for bigger credit tiers and extra packs.**
 
+![Genspark homepage](/img/blog/shots/genspark.webp)
+
 ## Genspark Plans at a Glance
 
 | Plan | Price billed annually | Price billed monthly | Credits | Best for |

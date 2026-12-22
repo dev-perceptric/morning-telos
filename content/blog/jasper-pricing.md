@@ -36,6 +36,8 @@ This post walks through both Jasper plans, the free trial, how the credits rate 
 
 If you want to know what Jasper will cost you before you enter a card, start here. 💵
 
+![Jasper homepage](/img/blog/shots/jasper-home.webp)
+
 ## Jasper Plans at a Glance
 
 Jasper keeps its lineup short. There's one self-serve plan for a single user and one sales-led plan for teams.

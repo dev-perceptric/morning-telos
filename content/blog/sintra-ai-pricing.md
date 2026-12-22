@@ -36,6 +36,8 @@ This post covers every Sintra plan, what credits are and how fast they go, what 
 
 If you want to know the real number on your card each month, this is the place to start. 💵
 
+![Sintra AI homepage](/img/blog/shots/sintra-home.webp)
+
 ## Sintra AI Plans at a Glance
 
 Sintra sells one bundle, called Sintra X, in three billing terms. All three include the same features. The only difference is how long you commit and how much you pay per month.

@@ -36,6 +36,8 @@ This guide covers every Marblism plan, how hours turn into real tasks, what cost
 
 Here is what you'll actually pay. 💵
 
+![Marblism homepage](/img/blog/shots/marblism.webp)
+
 ## Marblism Plans at a Glance
 
 Marblism sells one product at different hour levels. Every plan includes all seven AI employees, unlimited team members and unlimited businesses. What changes is how many hours of AI work you get each month.
