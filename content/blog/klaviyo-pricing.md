@@ -24,7 +24,7 @@ offer:
   points:
     - "Campaigns, welcome and win-back emails"
     - "A test email before every send"
-    - "The price stays the same as your list grows"
+    - "One price per workspace, AI credits included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -67,7 +67,7 @@ Find the row closest to your list. The last column shows what the Email plan wor
 | 25,000 | $400/month | $16.00 |
 | 50,000 | $720/month | $14.40 |
 
-For most of the way, the cost per person drops as you grow. Then something odd happens just after 10,000.
+For most of the way, the cost per person drops as you grow. Then the pattern flips just after 10,000.
 
 ### The Steep Stretch Between 10,000 and 15,000
 
@@ -157,7 +157,7 @@ Klaviyo costs a little more than general email tools at small sizes, and its sto
 | Tool | Starting price | Free plan or trial | Good fit for |
 |---|---|---|---|
 | Klaviyo | [$20/month](https://www.klaviyo.com/pricing) | Free up to 250 profiles | Online stores |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=klaviyo-pricing) | 14-day trial, no card | Service businesses that want the emails written |
+| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=klaviyo-pricing) | 14-day trial, no card | Service businesses that want the emails written, with 2,400 AI credits a month |
 | Claritia, from the team behind Morning Telos | [$49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=klaviyo-pricing) | 30-day trial, no card | Teams that plan email, forms and social together |
 | Omnisend | [$16/month](https://www.omnisend.com/pricing/) | Free up to 250 contacts | Stores that want a lower price |
 | Mailchimp | [$13/month](https://mailchimp.com/pricing/marketing/) | Free under 250 contacts | General newsletters |

@@ -111,6 +111,18 @@ It's worth checking your own networks here before you sign up. Buffer publishes 
 
 Two of these deserve a second look. If your Instagram is still a personal account, switch it to a free business or creator account first, because otherwise you'll be posting by hand. And if Google Business Profile matters to you, remember that Buffer can post there but you'll check the numbers in Google itself.
 
+## How to Set Buffer Up in One Evening
+
+Part of Buffer's charm is that you can finish the setup before bedtime. Here's an order that works well.
+
+1. **Connect your three busiest accounts.** Leave the others for later, so you stay inside the free plan while you're learning.
+2. **Set two or three posting times a week.** Pick times you could keep up all year. A steady pace is easier on you than a strong first week followed by silence.
+3. **Empty your phone into the ideas board.** Add the photos you've been meaning to post, with a few words on each. You'll have something to start from next time.
+4. **Write four posts and queue them.** Try one tip, one finished job, one customer thank-you and one answer to a question you hear a lot.
+5. **Turn on phone notifications.** Some Instagram and TikTok formats need you to tap publish yourself, and the reminder is how you'll know.
+
+Then check back in two weeks. If the queue is still full and you've had a comment or two to answer, the habit is taking hold.
+
 ## What Buffer Costs
 
 You pay for each channel you connect. Here's how the plans line up:

@@ -30,11 +30,11 @@ offer:
 ---
 > **Short answer:** Klaviyo is worth it if you run an online store, because it turns orders, carts and browsing into emails and texts that send themselves. You can start free with 250 profiles, and paid plans begin at [$20/month](https://www.klaviyo.com/pricing). If you book jobs or appointments instead of selling products, you'd be paying for store features you can't use.
 
-Every online shop has the same slow leak. People find a product, put it in the cart, get distracted by dinner and never come back. Klaviyo exists largely to fix that, and it's become one of the names store owners hear most often when they ask how.
+If you run an online shop, you've probably watched this happen. Someone finds a product, puts it in the cart, gets called to dinner and never comes back. Klaviyo is built to help with moments like that, and it's a name you'll hear often when you ask other store owners how they do it.
 
-So does it live up to its reputation for a small shop with a small team? This review covers what it does well, what the new AI can take off your plate and how to spend your first month so you see results early. It's also honest about who should pick something else.
+So is it a good match for a small shop with a small team? This review covers what it does well, what the new AI can take off your plate and how to spend your first month so you see results early. It also points out who would be better off with something else.
 
-Let's find out whether it belongs next to your store. 🛍️
+By the last section, you'll know whether it belongs next to your store. 🛍️
 
 **Klaviyo is an email, text message and customer service platform for online stores that sends messages based on what each shopper looks at, buys and does.**
 
@@ -42,7 +42,7 @@ Let's find out whether it belongs next to your store. 🛍️
 
 ## What Klaviyo Is Best At
 
-Klaviyo's real strength is memory. Connect it to your store and it keeps track of each person's orders, views and clicks for as long as they're a customer. A regular newsletter tool knows that Maria is a subscriber. Klaviyo knows Maria has bought two bags of dark roast, usually reorders after five weeks and looked at a grinder last night.
+Klaviyo's real strength is memory. Connect it to your store and it keeps track of each person's orders, views and clicks for as long as they're a customer. A basic newsletter tool can tell you that Maria is a subscriber. Klaviyo can tell you she has bought two bags of dark roast, usually reorders after five weeks and looked at a grinder last night.
 
 That lets you send emails that feel considerate. Maria gets a note about the grinder, and the person who only drinks decaf doesn't. Over time, those small matches are what keep people opening your emails.
 
@@ -104,12 +104,26 @@ You pay for active profiles, which means everyone Klaviyo could email for you. T
 
 Shoppers who give their email at checkout count toward your total even if they skip the newsletter box, so your bill may grow faster than your subscriber list. The full [Klaviyo pricing guide](/blog/klaviyo-pricing/) has a cost for every list size and explains how to bring it down.
 
+## How to Tell If Klaviyo Is Paying for Itself
+
+A quick bit of math will tell you more than an open rate. Work out what you keep from an average order after the cost of the product, then see how many extra orders cover the bill.
+
+Say your average order is $40 and you keep $16 of it. On the $60/month plan, you'd need 4 extra orders a month to break even. If your cart emails alone bring back 10 people, you're comfortably ahead. If they bring back 2, it's worth fixing those emails before you grow the list any further.
+
+Klaviyo shows you the results for each flow, so you can check this once a month. Try to be a little strict with yourself. Some of those shoppers would've come back anyway, so a result that's just above break-even may not be a win yet.
+
+There are a few other things to plan around:
+
+- **It needs orders to learn from.** The predictions get useful once you have a good amount of sales history, so a brand-new shop won't see much there at first.
+- **The menu is long.** Reviews, support, texts and social all live in one place now. You can ignore most of it until you're ready.
+- **Extras are billed separately.** A tool you try once and forget about can stay on your invoice, so take a look at your plan every few months.
+
 ## Who Klaviyo Is For
 
 - **Shops with repeat buyers:** Coffee, skincare, pet food and anything else people run out of. Timed reminders feel helpful here, and they're where flows do their best work.
 - **Stores with a wide range:** The more products you sell, the more it helps to show each person the right ones.
 - **Growing brands with a marketing person:** Someone who enjoys testing subject lines and reading reports will get far more from it.
-- **Restaurants, hotels and wellness brands with online orders or bookings:** Klaviyo has been adding tools for them too.
+- **Restaurants, hotels and wellness brands with online orders or bookings:** Klaviyo has been adding tools for them too, so it's worth a look if guests book or order through your site.
 
 It's a harder sell for plumbers, accountants, consultants and local studios. If you've got 400 past clients and no online store, there's no cart to rescue and no browsing to follow. What you need is a friendly note at the right time of year, and you don't need a data platform to send that.
 

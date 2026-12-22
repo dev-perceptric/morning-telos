@@ -116,6 +116,23 @@ Here's the part to check before you choose, because the plan names don't give mu
 
 Prices are for annual billing and leave out tax. For yearly totals by team size and ways to trim the bill, see the [Hootsuite pricing guide](/blog/hootsuite-pricing/).
 
+## The Good Parts and the Trade-Offs
+
+After looking at each piece, here's how it balances out for a small business.
+
+**What you'll likely enjoy:**
+
+- One calendar for paid and regular posts, so nothing clashes
+- Unlimited scheduling on every plan
+- Clear comparisons with competitors, even on Essentials
+- A connector for ChatGPT, Claude and Gemini if you already use one of them
+
+**What to plan around:**
+
+- The inbox and extra logins begin at $99/month per user, so a team of two pays for two full seats
+- Approvals come only with Advanced and Enterprise, which is a big step up for a simple "Is this okay to post?"
+- There's a lot to learn at first. Starting with the calendar and adding one part each week makes it easier to settle in.
+
 ## Who Hootsuite Is For
 
 - **Marketing teams with several brands or locations:** One calendar keeps everyone from posting over each other.
@@ -154,7 +171,7 @@ Sometimes you outgrow a tool. With Hootsuite, you may find the reverse and notic
 
 ## Conclusion
 
-Hootsuite earns its price when social media is busy work with real customers on the other end. The inbox and reports are excellent, and Essentials makes it easier for one person to get started. Check the plan table before you buy, because the feature you want may be one level up.
+Hootsuite earns its price when social media is busy work with real customers on the other end. The inbox and reports can save you hours, and Essentials makes it easier for one person to get started. Check the plan table before you buy, because the feature you want may be one level up.
 
 If your calendar stays empty because nobody has time to fill it, look for help with the writing. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
 

@@ -98,6 +98,18 @@ Here's what one month could look like for a small animal shelter with 1,800 supp
 
 That's a full month of steady contact, and each piece leads to the next. The shelter still has to write it all, of course. Someone needs a few free hours to sit down and do it.
 
+## What to Try During the Trial
+
+A free trial goes by fast, so it helps to know what you're testing. These five things will show you whether Constant Contact suits the way you work.
+
+1. **Import a small group first.** Add 20 or 30 friendly contacts, such as staff and regulars. You'll get honest feedback, and your main list stays tidy while you learn.
+2. **Build one email from a template.** Notice how long it takes and whether you like the result. You'll be doing this every month.
+3. **Finish the welcome email that's waiting for you.** It's half done already, and it'll greet every new sign-up from then on.
+4. **Join one trainer session.** Bring a real question. The help is a big part of what you'd be paying for, so see if you enjoy it.
+5. **Set up a pretend event.** Go through it as a guest would, on your phone. If it feels easy to you, it'll feel easy to them.
+
+If you get stuck on any of these, that's useful to know as well. A call to support will show you how quickly you'd get an answer on a normal Tuesday.
+
 ## Limits Worth Knowing First
 
 None of these are reasons to walk away, but they're nicer to learn now than after you've paid.

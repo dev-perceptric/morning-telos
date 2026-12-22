@@ -532,3 +532,65 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - gohighlevel.com returned a bot check (403). Plan prices come from the fact file and the screenshot. Usage rates aren't repeated; the post links to gohighlevel-pricing.
 - gohighlevel-plans.webp is a crop of gohighlevel-pricing.webp that leaves out the chat popup.
 - Not confirmed: whether Archon can link to GoHighLevel. The post tells readers to ask during the trial.
+
+## best-twitter-scheduler
+- X's own help pages (help.x.com, business.x.com) returned 403. Facts on X's free scheduler come from Buffer's guide, updated Dec 16, 2026, which the post links.
+- Hypefury's /pricing/ page shows a bot check. Prices come from hypefury.com/features-pricing/ and the homepage.
+- The post says Morning Telos, Capybaroar, Hootsuite and Sprout Social treat X as a regular network. I saw no X add-on on their pages, but none of them states it outright.
+- The post doesn't say whether Leo can schedule X threads or polls, because I couldn't confirm it.
+- facts/hootsuite.md leaves out the Essentials plan ($69/month billed yearly, 1 user, 5 accounts), which is live on hootsuite.com/plans.
+- Prices were read on Dec 22, 2026. The post goes live on Jan 4, 2027, so a quick price check that week would help.
+
+## best-threads-scheduler
+- How far ahead Threads' own scheduler can book isn't confirmed (some sites say 75 days), so the post leaves it out.
+- The Yahoo/TechCrunch link on Threads scheduling opened during research and returned 429 (too many requests) on the last check.
+- facts/socialbee.md has older yearly prices. Live prices are $29, $49 and $99 a month, or $290, $490 and $990 a year, and the posts use those.
+- Zoho Social's free plan has 6 channels, but I couldn't confirm Threads is one of them, so the FAQ on free tools leaves it out.
+
+## best-youtube-shorts-scheduler
+- The site lists YouTube as one of Leo's networks but says nothing about Shorts uploads. Please confirm that Leo can publish a vertical video to YouTube before Jan 7.
+- Repurpose.io returned 403, so it isn't in the list. Vizard's paid prices showed as $0, so it isn't in either.
+- ContentStudio was left out because its homepage showed a Christmas sale and a cookie bar in every shot.
+- YouTube Studio's own address opens a sign-in page, so its shot is youtube.com/creators, YouTube's page for creators.
+
+## best-google-business-profile-post-scheduler
+- Morning Telos doesn't publish to Google Business Profile, yet the checker needs it at #1. The short answer, the overview, the cons, an FAQ and the conclusion all say so plainly. Please decide if that's fine for this keyword.
+- "Leo can draft a Google post in chat" is based on him being a chat teammate who writes posts. No page names Google posts as a feature.
+- The live demo shot morning-telos-agent-social.webp says "Weekly batch for Facebook, Instagram, Google", and google-business-profile-post-templates describes Google posts in it. Neither matches the network list in the app. This post uses morning-telos-reports.webp.
+- facts/localo.md is out of date: Single Business is $39/month paid yearly or $49 monthly, and the trial is 14 days. The Pro price changes with the number of profiles, so the post gives no figure.
+- The five-location costs assume each location counts as one Buffer channel. Pallyy's use its monthly price plus $10 for each extra set.
+- paige.webp was already in the shots folder when I took mine, so my new shot replaced another writer's from the same day. Both are meant to be the Merchynt homepage. I viewed the current one and it's clean, but I didn't see the earlier one.
+
+## hootsuite-pricing
+- Month-to-month prices are not displayed on hootsuite.com/plans (only "billed annually" rates). The post says monthly billing costs more and gives no figure.
+- What one AI credit buys is not stated. The post gives only the 100 credits a month.
+- Hootsuite now starts at $69/month (new Essentials plan). The fact file and older posts say $99, including hootsuite-alternatives and hootsuite-vs-buffer. Those need a refresh. I did not edit them.
+- The older screenshots hootsuite.webp and hootsuite-pricing.webp show a cookie banner, and hootsuite-pricing.webp lacks Essentials. This batch uses hootsuite-home.webp and hootsuite-plans.webp.
+
+## hootsuite-review
+- Wisdom's link with the inbox was marked "coming soon" on 2026-12-22. Re-check before the post goes live.
+- "Six networks" for the inbox comes from the Nest page (Facebook, Instagram, WhatsApp, LinkedIn, X, TikTok).
+
+## buffer-review
+- Buffer's pages never say whether Community handles private messages. The post says it is built around comments and X mentions, and that DMs mean opening each app. Confirm with Buffer.
+- The network table comes from the supported channels table in buffer.com/pricing.md.
+
+## klaviyo-pricing
+- Email plan prices and add-on ladders were read from the price selector on klaviyo.com/pricing. Marketing plan prices were confirmed at 500, 1,000, 2,500, 5,000, 10,000 and 25,000 profiles only.
+- A "first month for $1" offer on Marketing was live on 2026-12-22 with no end date found. Left out of the post.
+- Helpdesk "from $40/month" and Composer top-ups "from $20/month" come from the page's selector. Re-check before the post goes live.
+- The skincare store example uses the toll-free text rate ($0.011) and ignores any minimum text plan size.
+
+## klaviyo-review
+- "Predictions need a good amount of sales history" is general guidance. Klaviyo's exact minimum order count was not checked.
+- The break-even example ($40 order, $16 kept) is a made-up illustration and reads as one.
+
+## constant-contact-pricing
+- constantcontact.com/pricing is behind a bot check (403), so there are no dollar prices for Lite, Standard or Premium. The post says "See its pricing page". Someone should open the page in a browser and add them.
+- The 10x, 12x and 24x send limits are in the official FAQ. Which plan gets which limit comes from a Constant Contact staff reply in the community.
+- Text message tier prices and the Inbox Preview price were not found.
+- A separate "Starter Email" account type exists, with prices unknown. Left out of the post.
+
+## constant-contact-review
+- Trial length was not confirmed, and an old community reply says trial sends are capped at 100. The post tells readers to check the current length.
+- Campaign Builder on Standard and Premium comes from the plan comparison article and the community announcement.

@@ -30,9 +30,9 @@ offer:
 ---
 > **Short answer:** Hootsuite costs [$69/month](https://www.hootsuite.com/plans) for Essentials, which gives one person 5 social accounts. Standard is $99/month per user, Professional is $199 and Advanced is $399, all on annual billing. Enterprise is a custom quote. Most small businesses end up choosing between Essentials and Standard, and wanting a shared inbox is usually what settles it.
 
-The price on a Hootsuite plan tells you half the story. The other half is how many people need to log in, because every plan above Essentials is sold by the seat.
+Working out what you'd pay for Hootsuite takes a little multiplication. Every plan above Essentials is sold by the seat, so the number of people who need to log in matters as much as the plan you choose.
 
-So this guide does the multiplying for you. You'll see what each plan includes, what a team of two, three or five would pay in a year, and which features sit on a pricier plan than you might guess. There's also a side-by-side with other social tools in case the total comes out higher than you'd hoped.
+This guide does the math for you. You'll see what each plan includes, what a team of two, three or five would pay in a year, and which features sit on a pricier plan than you might guess. There's also a side-by-side with other social tools in case the total comes out higher than you'd hoped.
 
 A few minutes here could save you a few hundred dollars a year. 💵
 
@@ -67,7 +67,7 @@ This is the table to look at before you start a trial. It multiplies the annual 
 
 Two things jump out. Going from one person to two means leaving Essentials, so a business that pays $828 a year would move to $2,376. And if your reason for adding a second person is so they can approve posts, you'd need Advanced, which comes to $9,576 for the pair of you.
 
-That second jump catches people by surprise. Many small teams picture a simple setup where one person drafts and the owner says yes, and it's easy to assume the cheaper plans cover it.
+That second jump is easy to miss. You might picture a simple setup where one person drafts and the owner says yes, and it's natural to assume a cheaper plan would cover it.
 
 ## Hootsuite Essentials: $69/month
 
@@ -146,7 +146,7 @@ Hootsuite sits toward the upper end for social tools, partly because it folds li
 | Tool | Starting price | How you pay | What that price covers |
 |---|---|---|---|
 | Hootsuite | [$69/month](https://www.hootsuite.com/plans) billed yearly | Per user above Essentials | 1 user and 5 accounts |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-pricing) | Flat plan | 8 AI employees, with an approval step on every plan |
+| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-pricing) | Flat price per workspace | 8 AI employees and 2,400 AI credits a month, with approvals built in |
 | Capybaroar, from the team behind Morning Telos | [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-pricing), or $12 billed yearly | Flat plan by size | 1 member and 5 channels |
 | Buffer | [$6/month per channel](https://buffer.com/pricing), or $5 billed yearly | Per channel | 1 user, with approvals from $12/month per channel |
 | Later | [$25/month](https://later.com/pricing/), or $18.75 billed yearly | Flat plan by size | 1 user, with approvals from $50/month |
@@ -154,7 +154,7 @@ Hootsuite sits toward the upper end for social tools, partly because it folds li
 
 A few of these are worth a closer look:
 
-- **To have the posts written for you:** [Leo](/ai-employees/ai-social-media-manager/), the social media manager on the Morning Telos team, plans the week and drafts every caption. You approve or skip each one. He won't do social listening or manage ads, so Hootsuite is still the stronger tool for that.
+- **To have the posts written for you:** [Leo](/ai-employees/ai-social-media-manager/), the social media manager on the Morning Telos team, plans the week and drafts every caption. You approve or skip each one. Starter's monthly AI credits cover the work, and you can top up from $10 if you run low. He won't do social listening or manage ads, so Hootsuite is still the stronger tool for that.
 - **To run lots of networks from one calendar:** [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-pricing) schedules to 14 networks and has an inbox for comments. Its agent can draft a week of posts for you to check.
 - **To keep costs tiny:** Buffer has a free plan for 3 channels. The [Hootsuite vs Buffer](/blog/hootsuite-vs-buffer/) comparison goes through the trade-offs.
 - **To report to a boss or a client:** Sprout Social is known for polished reports, though a second seat adds up there as well.

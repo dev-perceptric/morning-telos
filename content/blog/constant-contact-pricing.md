@@ -19,8 +19,8 @@ faqs:
     a: "Have a look at Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes your campaigns, and other AI employees answer leads, book meetings and plan your social posts. If a simple newsletter is all you need, MailerLite is a low-cost pick with a free plan."
 offer:
   kicker: "Morning Telos"
-  title: "A price that doesn't change with your list"
-  text: "Cyrus writes the email and you check a test copy. Once you approve, it goes out in small batches from your own Gmail or Outlook, for one flat monthly price."
+  title: "One monthly price for your whole workspace"
+  text: "Cyrus writes the email and you check a test copy. Once you approve, it goes out in small batches from your own Gmail or Outlook. Monthly AI credits are included."
   points:
     - "Starter is $49/month, Pro is $149/month"
     - "The writing is part of the job"
@@ -32,7 +32,7 @@ offer:
 
 Two bakeries on the same street could both use Constant Contact and pay very different amounts. One has 450 people on her list and the other has 4,500, and that alone changes the bill.
 
-That's why a single "starts at" price won't help you plan very well. This guide shows you how the bill is put together, what each plan includes and which small habits keep the cost down. It also covers the fine print on refunds, pausing and prepaying, which is good to know before you hand over a card.
+So a single "starts at" price won't help you plan very well. This guide shows you how the bill is put together, what each plan includes and which small habits keep the cost down. It also covers the fine print on refunds, pausing and prepaying, which is good to know before you hand over a card.
 
 You'll be able to read your own invoice like a pro by the end. 🧾
 
@@ -103,7 +103,7 @@ If you'd only use the texts, compare the price of Standard plus the texting add-
 
 These show how the limits play out in real life. Add the price for your tier from the pricing page and you'll have your number.
 
-**A solo massage therapist with 320 contacts.** She sends one email a month and has the smallest tier, which allows 5,000 emails on Lite. She'd use about 320. Lite is plenty, and she won't come near an extra fee.
+**A solo dog trainer with 320 contacts.** She sends one email a month and has the smallest tier, which allows 5,000 emails on Lite. She'd use about 320. Lite is plenty, and she won't come near an extra fee.
 
 **A salon with 850 contacts and 2 people sending.** Lite only has one login, so they need Standard. Their tier covers 501 to 1,000 contacts and allows 12,000 emails a month. A weekly newsletter uses around 3,400, which leaves plenty of room for a busy December.
 
@@ -124,7 +124,7 @@ Most email tools charge by contact, and a few do it differently. Here's how the 
 | Tool | Starting price | Free option | How the bill grows |
 |---|---|---|---|
 | Constant Contact | [See its pricing page](https://www.constantcontact.com/pricing) | Free trial | By plan and contact tier |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=constant-contact-pricing) | 14-day trial, no card | Flat monthly plan |
+| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=constant-contact-pricing) | 14-day trial, no card | Flat plan with monthly AI credits, and top-ups from $10 |
 | Claritia, from the team behind Morning Telos | [$49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=constant-contact-pricing) | 30-day trial, no card | By emails sent, with free teammates |
 | Mailchimp | [$13/month](https://mailchimp.com/pricing/marketing/) | Under 250 contacts | By contacts |
 | MailerLite | [$12/month](https://www.mailerlite.com/pricing), or $10.80 billed yearly | 250 subscribers | By subscribers |

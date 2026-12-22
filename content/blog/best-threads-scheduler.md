@@ -66,8 +66,8 @@ entries:
 
       **Pricing**
 
-      - Free: $0, with 10 scheduled posts per channel
-      - Essentials: [$5/month per channel](https://buffer.com/pricing) on yearly billing, $6 on monthly
+      - Free: [$0](https://buffer.com/pricing), with 10 scheduled posts per channel
+      - Essentials: $5/month per channel on yearly billing, $6 on monthly
       - Team: $10/month per channel on yearly billing, $12 on monthly
     best_for: "New Threads users who want a free start and a little help spotting what people are talking about."
 
@@ -158,8 +158,8 @@ entries:
 
       **Pricing**
 
-      - Free: $0 for 1 brand, 20 scheduled posts a month
-      - Starter: [from $20/month](https://metricool.com/pricing/) on yearly billing, $25 on monthly
+      - Free: [$0](https://metricool.com/pricing/) for 1 brand, 20 scheduled posts a month
+      - Starter: from $20/month on yearly billing, $25 on monthly
       - Advanced: from $53/month on yearly billing, $67 on monthly
     best_for: "Anyone who writes longer thoughts and wants to learn from the numbers without paying at first."
 
@@ -218,8 +218,8 @@ entries:
 
       **Pricing**
 
-      - Free: $0 for 3 accounts, 10 scheduled posts each
-      - Professional: [$4/month per account](https://publer.com/plans) on yearly billing, $5 on monthly
+      - Free: [$0](https://publer.com/plans) for 3 accounts, 10 scheduled posts each
+      - Professional: $4/month per account on yearly billing, $5 on monthly
       - Business: $8/month per account on yearly billing, $10 on monthly
     best_for: "Side businesses and small shops that want strong Threads features at a low price."
 
@@ -341,8 +341,8 @@ entries:
 
       **Pricing**
 
-      - Free: $0 for 1 social set and 15 posts
-      - Pro: [$20/month](https://pallyy.com/pricing) on yearly billing, $25 on monthly, plus $10 for each extra set
+      - Free: [$0](https://pallyy.com/pricing) for 1 social set and 15 posts
+      - Pro: $20/month on yearly billing, $25 on monthly, plus $10 for each extra set
       - Agency: $79/month on yearly billing, $99 on monthly
     best_for: "Freelancers who want a clean calendar for Threads and a simple way to get a client's yes."
 
@@ -383,7 +383,7 @@ entries:
     best_for_short: "Businesses already on Zoho"
     price_short: "$10/month per brand"
     body: |
-      [Zoho Social](https://www.zoho.com/social/) shows you something many tools skip: how each part of a chain performed. That tells you exactly where readers stopped. You can add free photos and GIFs without leaving the page, and Zia, its AI helper, suggests words and hashtags. If your customer list already lives in Zoho CRM, a Threads scheduler from the same family will feel familiar from day one.
+      [Zoho Social](https://www.zoho.com/social/) shows how each part of a chain performed, which many tools skip. That gives you a good idea of where readers stopped. You can add free photos and GIFs without leaving the page, and Zia, its AI helper, suggests words and hashtags. If your customer list already lives in Zoho CRM, a Threads scheduler from the same family will feel familiar from day one.
 
       **Pros**
 
@@ -401,8 +401,8 @@ entries:
 
       **Pricing**
 
-      - Free: $0 for 1 brand and 1 team member
-      - Standard: [$10/month per brand](https://www.zoho.com/social/pricing.html) on yearly billing, $15 on monthly
+      - Free: [$0](https://www.zoho.com/social/pricing.html) for 1 brand and 1 team member
+      - Standard: $10/month per brand on yearly billing, $15 on monthly
       - Professional: $30/month per brand on yearly billing, $40 on monthly
       - Premium: $40/month per brand on yearly billing, $65 on monthly
     best_for: "Zoho customers who'd like their Threads posts and their customer records in the same family of apps."
@@ -493,8 +493,8 @@ entries:
 
       **Pricing**
 
-      - Free: $0 for up to 10 scheduled posts
-      - Publish: [$10/month](https://fedica.com/pricing) on yearly billing, $15 on monthly
+      - Free: [$0](https://fedica.com/pricing) for up to 10 scheduled posts
+      - Publish: $10/month on yearly billing, $15 on monthly
       - Grow: $19/month on yearly billing, $29 on monthly
     best_for: "Writers and communities who share the same ideas across Threads, X, Bluesky and Mastodon."
 
@@ -614,6 +614,6 @@ Try to spend five minutes answering replies after each one. At the end of the mo
 
 Threads is at its best when you turn up often and sound like yourself. A scheduler takes care of the first part. The built-in one is fine for a light start, while Capybaroar and Publer give you more room for chains.
 
-Sounding like yourself every week takes more energy, and many owners would love to share that job.
+The second part takes more energy, and many owners would love to share it.
 
-That is why [Morning Telos](/) stands out. Leo writes in your voice, learns from your edits and always waits for your yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try starting with one question for your customers this week. You may be surprised who answers.
+That is why [Morning Telos](/) stands out. Leo writes in your voice, learns from your edits and always waits for your yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try asking your customers one question this week. You may be surprised who answers.

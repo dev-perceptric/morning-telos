@@ -575,8 +575,8 @@ Once your calendar runs well, you may want to fill it with better clients. The g
 
 ## Conclusion
 
-A calm cleaning schedule comes from small things going right, like real visit lengths and a reminder the day before. The right software looks after those for you.
+A calm cleaning schedule comes from small things going right, like real visit lengths and timely reminders. The right software looks after those for you.
 
-It's worth asking for a bit more, too. Look for a tool that writes back to the person who wants a quote, finds them a time, and checks with you before it hits send.
+It's worth asking for a bit more, too. Look for a tool that writes back to a new lead, finds a time, and checks with you before it hits send.
 
 That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on next week's inquiries, and see how the week feels.
