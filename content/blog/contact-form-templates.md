@@ -515,7 +515,7 @@ These 42 contact form templates are ready to paste into your website builder or 
 
 A contact form has one job, which is to start a conversation. That's a helpful test when you're deciding what to put in it.
 
-- **It fits on one phone screen.** If people have to scroll to find the button, try cutting a field or two.
+- **It fits on one phone screen.** When the button sits below the fold, try cutting a field or two so it's in view right away.
 - **The button says what happens.** "Get my price" or "Call me back" feels better to press than "Submit," because the person knows what they'll get.
 - **It sets a time.** "By tomorrow at noon" is a promise people can plan around. "We'll be in touch soon" leaves them wondering whether to try someone else.
 - **It offers another way in.** Keep your phone number and hours beside the form, since plenty of people would rather talk.
@@ -523,7 +523,7 @@ A contact form has one job, which is to start a conversation. That's a helpful t
 
 ## 42 Contact Form Templates
 
-Change the words in [brackets] to match your business. Text inside (parentheses) shows the choices for a menu, or a hint to put under the field.
+Change the words in [brackets] to match your business. Text inside (parentheses) shows the choices for a menu, or a hint to put under the field. The bracketed line at the bottom of each form is the wording for the button.
 
 ### Simple Forms for Any Website
 
@@ -591,7 +591,7 @@ Your website builder most likely has a form block already, and for a three-field
 
 [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=contact-form-templates), from the team behind Morning Telos, suits people who want the form and the follow-up in one place. It has ready contact forms, including one that sends each message to the right person, and it can email someone automatically the moment they press the button.
 
-Whichever you choose, there's one habit worth starting: fill out your own form on the first of every month. Forms break without telling anyone, often after a website update or a full inbox, and you'd rather find out from a test than from a customer who gave up.
+Whichever you choose, there's one habit worth starting: fill out your own form on the first of every month. Forms can break without telling anyone, for example after a website update, and you'd rather find out from a test than from a customer who gave up.
 
 ## What to Do When a Message Comes In
 
@@ -618,7 +618,7 @@ You can see the whole story for each person in one place, starting with the form
 
 Even a lovely form won't suit a person standing in an inch of water. They'll tap the phone number, and if nobody picks up, your form can't help.
 
-Morning Telos doesn't answer phones. If calls slip by while you're working, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=contact-form-templates), made by the same team, is an AI phone agent that answers day and night in English or Spanish, books the customer and texts a confirmation. You keep your number. If you'd rather start with something free, set up a [missed call text back](/blog/missed-call-text-back-templates/) that includes a link to your form.
+Morning Telos doesn't answer phones. If calls slip by while you're working, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=contact-form-templates), made by the same team, covers that side. Its AI agent takes the call at any hour, in English or Spanish, and can book the customer and text them a confirmation. Your phone number stays the same. If you'd rather start with something free, set up a [missed call text back](/blog/missed-call-text-back-templates/) that includes a link to your form.
 
 ## Common Slips, and How to Fix Them
 
@@ -632,6 +632,6 @@ Morning Telos doesn't answer phones. If calls slip by while you're working, [Ris
 
 ## Make It Easy to Reach You
 
-Try the three-field version if you're starting fresh, or pick the form for your trade and trim it until it fits on your own phone. Then send yourself a message and see how it feels from the other side.
+The three-field version is a good start if you have nothing yet. If you'd rather use the form for your trade, trim it until it fits on your own phone. Then send yourself a message and see how it feels from the other side.
 
 When you'd like help with what comes next, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=contact-form-templates). Online shops can see how the team handles order questions on the [ecommerce page](/solutions/ecommerce/). Here's to more hellos in your inbox.

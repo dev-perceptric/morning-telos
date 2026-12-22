@@ -472,7 +472,7 @@ sources:
 
 People let a cleaner into their home when they're at work, asleep upstairs or on the other side of the country. So your emails do more than pass along details. They help a client feel sure about who has their key.
 
-The 34 templates below follow a cleaning client from the first quote request to the price increase two years later. There are emails for houses, offices, move-outs and vacation rentals, plus a few you hope you'll never need, like the one for a broken vase.
+The 33 templates below follow a cleaning client from the first quote request to the price increase two years later. There are emails for houses, offices, move-outs and vacation rentals, plus a few you hope you'll never need, like the one for a broken vase.
 
 They suit solo cleaners as well as companies with several teams. Change the details in brackets, read it once out loud, and send.
 
@@ -484,7 +484,7 @@ They suit solo cleaners as well as companies with several teams. Change the deta
 - **It keeps codes and keys out.** More on that below, since it's an easy one to slip on.
 - **It fits on a phone screen.** Most clients will read it between two other things.
 
-## 34 Email Templates for Cleaning Businesses
+## 33 Email Templates for Cleaning Businesses
 
 You can use these as they are, or save your favorites as drafts in Gmail or Outlook so they're one click away.
 

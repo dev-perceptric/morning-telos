@@ -83,7 +83,7 @@ entries:
 
       **Pros**
 
-      - Queue is ready within minutes of signing up
+      - Queue fills your saved posting times in order
       - Tags group posts by topic or campaign
       - AI Assistant with no credit limit
       - Unlimited teammates on the Team plan
@@ -405,7 +405,7 @@ SocialBee has a clever idea at its heart. You sort posts into categories, give e
 
 A good SocialBee alternative takes some of that work off you. A few on this list repeat your best posts by themselves. Others include several users from the start, and a couple use AI to write the week.
 
-Choose well and your feed stays fresh, even in the weeks you forget about it. 🐝
+Choose well and your feed stays fresh, even in the weeks you're too busy to think about it. 🐝
 
 ## What Is a SocialBee Alternative?
 
@@ -457,7 +457,7 @@ If you work alone, enjoy writing and have plenty of evergreen tips to share, sta
 
 ## Which SocialBee Alternatives Reuse Evergreen Posts?
 
-Reposting is the feature people miss most after a switch, so it helps to check how each tool handles it before you pay. The differences are bigger than they look.
+Reposting is the feature people miss most after a switch, so it helps to check how each tool handles it before you pay.
 
 - **Repeats on a timer:** In Capybaroar you choose a gap of 1 to 26 weeks for each post. SocialPilot also has a repeat option on every plan.
 - **Repeats from a list:** Metricool's Autolists hold a group of posts and loop through them. This is the nearest thing to a category if you think in lists.

@@ -302,7 +302,7 @@ Here are 28 booking policy templates to work from. The first few are complete po
 
 ## Booking Policy, Cancellation Policy or Terms of Service?
 
-These three overlap, so it's easy to mix them up. Here's how to tell which one you need to write.
+These three overlap, so mixing them up is common. This table should help you tell which one you need to write.
 
 | Document | The question it answers | How long it runs |
 |---|---|---|
@@ -342,7 +342,7 @@ People forgive a lot when the rule goes both ways, so try to include the clause 
 
 ### Who Can Book and Who Can Come Along
 
-If you welcome the public, keep service dogs out of any "no pets" rule. Under the ADA, staff [may ask only two questions](https://www.ada.gov/resources/service-animals-faqs/) about a service dog, and they can't ask for paperwork.
+A "no pets" rule is fine, as long as it doesn't apply to service dogs. Under the ADA, staff [may ask only two questions](https://www.ada.gov/resources/service-animals-faqs/) about a service dog, and they can't ask for paperwork.
 
 [[TPL people]]
 
@@ -389,13 +389,13 @@ You'll fill in the brackets faster if you settle these before you start. A chat 
 
 Plenty of clients will skip your lovely booking page and pick up the phone. They won't have read a word of your policy, so the person who answers needs to share the key points in a friendly way. The phone script above takes about 20 seconds.
 
-If nobody's free to answer, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=booking-policy-templates), from the team behind Morning Telos, can take the call. It's an AI phone agent that learns your hours, prices and policies from your website, books the visit and texts the client a confirmation. It speaks English and Spanish, and there's a free 14-day trial. Morning Telos itself doesn't answer calls, so the two cover different sides of your front desk.
+If nobody's free to answer, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=booking-policy-templates), from the team behind Morning Telos, can take the call. It reads your website to learn your hours and policies, so callers hear the same rules your booking page shows. Then it books the visit by voice, in English or Spanish, and texts the client a confirmation. The first 14 days are free. Morning Telos itself doesn't answer calls, so the two cover different sides of your front desk.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
 ## How Cleo Keeps Bookings in Line
 
-Morning Telos has a scheduling teammate named Cleo. When you ask her to set up a visit, or a client replies to a form in your inbox, she checks your calendar, picks times that are open and drafts the email. She won't book over something that's already there.
+Morning Telos has a scheduling teammate named Cleo. When you ask her to set up a visit, or a client replies to a form in your inbox, she checks your calendar first and drafts an email with times that are open. She won't book over something that's already there.
 
 You can also set up different kinds of visits, each with its own length and hours. In the sample below, quick calls run Monday to Saturday, while install consults are only offered on Tuesdays and Thursdays. That's a booking policy at work, without anyone having to explain it.
 
@@ -417,4 +417,4 @@ You can also set up different kinds of visits, each with its own length and hour
 
 Start with the short version at the top and live with it for a month. Each time someone asks a question it doesn't answer, add one clause from this page. Before long you'll have a policy that fits your business, because your own clients helped write it.
 
-When you're ready for help with the calendar side, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booking-policy-templates). If your bookings happen at people's homes, the [home services page](/solutions/home-services/) shows how the team works with crews on the road. Happy booking, and may everyone arrive on time.
+When you're ready for help with the calendar side, you can [start with 14 free days of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booking-policy-templates). If your bookings happen at people's homes, have a look at how it fits crews on the road on the [home services page](/solutions/home-services/). Happy booking, and may everyone arrive on time.

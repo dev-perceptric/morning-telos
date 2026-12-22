@@ -21,7 +21,7 @@ offer:
     - "Prep notes for the week ahead"
     - "Works beside the form tool you have"
   cta: "Start your free trial"
-promo: "A finished form only helps if someone acts on it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) picks up form replies from your inbox, offers the person a time that's open and waits for your OK before she sends it."
+promo: "A finished form only helps if someone acts on it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) spots the form reply in your inbox and drafts a message offering a time that's open. It goes out once you say OK."
 templates:
   short:
     - title: "Two-minute intake (any business)"
@@ -255,7 +255,7 @@ templates:
 
         1. Business name and your role *
         2. Type of business * (Sole owner / LLC / S corp / C corp / Partnership)
-        3. What do you use now? (QuickBooks / Xero / Spreadsheet / A shoebox, honestly)
+        3. What do you use now? (QuickBooks / Xero / Spreadsheet / A shoebox)
         4. When were the books last caught up? *
         5. Bank and card accounts to track: how many of each?
         6. About how many transactions a month? (Under 50 / 50 to 200 / Over 200)
@@ -500,7 +500,7 @@ faqs:
 
 > **Short answer:** A good intake form asks for a name, contact details, the reason for the visit and the handful of facts that change how you prepare, such as allergies or deadlines. For most businesses that's 8 to 10 questions. A simple one looks like this: "Name. Best phone or email. What can we help you with? When do you need it? Anything we should know before we meet?"
 
-The first ten minutes with a new client often go to things they could have told you from their couch. An intake form moves those questions to before the visit, so you walk in knowing about the bad knee, the court date or the dog that hates strangers.
+The first ten minutes with a new client often go to things they could have told you from their couch. An intake form moves those questions to before the visit, so you walk in already knowing about the bad knee, or the dog that hates strangers.
 
 Below are 32 intake form templates you can copy into any form tool, a document or a printed sheet. They're grouped by type of business, and each question is there because someone in that line of work acts on the answer. The last group has the messages that get people to fill the form out.
 
@@ -608,7 +608,7 @@ You can add the link to any of these [booking confirmation email templates](/blo
 
 ## What Happens After They Hit Send
 
-This is where forms often stall. The answers arrive, the day gets busy, and nobody replies until the appointment.
+This is where forms often stall. The answers arrive on a busy day, and nobody replies until the appointment.
 
 Cleo, the scheduling teammate in Morning Telos, watches your inbox for form replies and drafts the next step, such as "Thanks for the photos. I can come Tuesday at 10 or Thursday at 2." She checks your calendar first so the times are real. Each Monday she also gives you a look at the week ahead with what to prepare. She doesn't replace your form tool, and she doesn't send anything you haven't approved.
 
@@ -629,4 +629,4 @@ Cleo, the scheduling teammate in Morning Telos, watches your inbox for form repl
 
 If you don't have a form today, begin with the two-minute version and use it for a week or two. You'll soon know which question is missing, because you'll keep asking it out loud.
 
-When you'd like help with the replies, you can [start a free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=intake-form-templates). Clinics can see how scheduling and follow-ups fit together on the [clinics page](/solutions/clinics/), and there's a [law firm page](/solutions/law-firms/) too. We hope your next first visit starts with "I've read your form, let's get to it."
+When you'd like help with the replies, you can [give Morning Telos a try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=intake-form-templates). Clinics can see how scheduling and follow-ups fit together on the [clinics page](/solutions/clinics/), and there's a [law firm page](/solutions/law-firms/) too. We hope your next first visit starts with "I've read your form, let's get to it."

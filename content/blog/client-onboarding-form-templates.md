@@ -579,12 +579,12 @@ faqs:
   - q: "How do I collect passwords from a new client?"
     a: "It's safer not to collect them at all. Most business tools let the owner invite you as a user with your own login, and they can remove you later. When a tool has no such option, use a password manager that can share a login securely."
   - q: "Can onboarding be automated for a small business?"
-    a: "Much of the routine can. In Morning Telos, Cleo follows up on form replies and books the kickoff, and Archon can build an automation that passes answers to your other apps. You approve what gets sent and what gets switched on, which keeps the personal touch in your hands."
+    a: "Much of the routine can. In Morning Telos, Cleo handles the form follow-ups and the kickoff invite, and Archon can build an automation that passes answers to your other apps. You approve what gets sent and what gets switched on, which keeps the personal touch in your hands."
 ---
 
 > **Short answer:** A client onboarding form collects what you need to start work after someone signs: contacts, billing details, goals, files, access and who approves things. For a small job, six questions will do: "Name for invoices. Main contact. What does success look like in 90 days? Any date we must hit? Who else gets updates? How do you like to work?"
 
-The days after a client says yes are a funny mix of excitement and doubt. They've spent the money, nothing has happened yet, and they're watching to see if you're as organized as you seemed. A tidy onboarding form answers that question for them while it gathers what you need.
+The days after a client says yes are a funny mix of excitement and doubt. They've spent the money and nothing has happened yet, so they're watching to see if you're as organized as you seemed. A tidy onboarding form answers that question for them while it gathers what you need.
 
 This page has 43 client onboarding form templates. Some are complete forms for a certain line of work. Others are short sections, like billing or approvals, that you can snap together to make your own. You'll also find the forms your own team fills in, plus three emails that keep things moving when a client gets busy.
 
@@ -690,7 +690,7 @@ It also helps to decide who on your team can open the form answers. A shared inb
 
 A shared document works fine for your first few clients. Once you're onboarding every month, a form tool saves retyping. If you're weighing two popular ones, our comparison of [Typeform vs Jotform](/blog/typeform-vs-jotform/) goes through the differences.
 
-Another option is [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates), from the team behind Morning Telos. It includes ready-made onboarding forms, with one that covers access and billing for consultants, and people can upload files as they go. Multi-page forms have a progress bar, which is a comfort on longer ones. Paid plans [from $49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates) add e-signatures, and you can try it free for 30 days without a card.
+Another option is [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates), from the team behind Morning Telos. It includes ready-made onboarding forms, with one that covers access and billing for consultants, and people can upload files as they go. Multi-page forms have a progress bar, which is a comfort on longer ones. Paid plans [from $49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates) add e-signatures, and the 30-day trial doesn't ask for a card.
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
@@ -698,7 +698,7 @@ Another option is [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm
 
 A form can't notice that a client went on vacation halfway through. That's where a helper is useful.
 
-In Morning Telos, Cleo picks up form replies from your inbox, drafts a friendly follow-up and finds a kickoff time on your calendar. [Archon](/ai-employees/ai-automation-builder/) builds automations between your apps, so for example a finished form could add the client to your CRM and let the project lead know. He shows you the automation first and it stays off until you say yes. Morning Telos doesn't host the form itself, so you'd keep using the form tool you like.
+Cleo is the Morning Telos teammate for scheduling. When a client's answers land in your inbox, she drafts a friendly follow-up and suggests a kickoff time from your calendar. [Archon](/ai-employees/ai-automation-builder/) builds automations between your apps, so for example a finished form could add the client to your CRM and let the project lead know. He shows you the automation first and it stays off until you say yes. Morning Telos doesn't host the form itself, so you'd keep using the form tool you like.
 
 Follow-ups that repeat can run on a schedule, and you can see all of them on one page.
 
@@ -719,6 +719,6 @@ It happens to everyone, and it's rarely a sign of trouble. Usually one question 
 
 ## Try It With Your Next Client
 
-Choose one form, fill in what you already know and send it within a day of the signature. After they finish, ask which question was the most annoying. Fix that one, and your next client gets a better start.
+Choose one form and fill in what you already know, then send it within a day of the signature. After they finish, ask which question was the most annoying. Fix that one, and your next client gets a better start.
 
-If you'd like some help with the follow-ups, [start your free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=client-onboarding-form-templates) and try it with one new client. Accounting firms can see an example of how the team fits on the [accounting page](/solutions/accounting/). Congratulations on the new business, and enjoy the kickoff!
+If you'd like some help with the follow-ups, [start your free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=client-onboarding-form-templates) and try it with one new client. Accounting firms can see an example of how the team fits on the [accounting page](/solutions/accounting/). Congratulations on the new business, and enjoy the kickoff.

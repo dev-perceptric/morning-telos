@@ -317,7 +317,7 @@ faqs:
   - q: "What should a cancellation policy include?"
     a: "Cover how much notice you need, what happens after that and how to cancel. Then add what counts as an exception and what the client gets if you're the one who cancels. If someone can find all of that in under a minute, your policy is in good shape."
   - q: "How much should I charge for a late cancellation?"
-    a: "Pick an amount that covers a fair share of what the empty slot costs you. A flat fee or half the service price is easy to explain and easy to remember. A fee that's far above your real loss can be hard to defend, so ask a local lawyer if yours is large."
+    a: "Pick an amount that covers a fair share of what the empty slot costs you. A flat fee, or half the service price, keeps things simple for clients to remember. A fee that's far above your real loss can be hard to defend, so ask a local lawyer if yours is large."
   - q: "Is a 24-hour cancellation policy enough?"
     a: "It's enough when you can refill a spot in a day, as many salons and clinics can. Long or custom bookings usually need more, since a six-hour color session or a catered dinner is hard to replace overnight. Match the window to how long refilling takes you."
   - q: "Can I charge a client's card for a missed appointment?"
@@ -434,7 +434,7 @@ That last part matters a lot. If your window is 24 hours and your reminder goes 
 
 Voicemail creates awkward cases. A client calls at 8 PM, nobody picks up, and the next morning you're both unsure whether they gave notice. That's why the 24-hour template says "we go by the time of your message."
 
-If you get a lot of calls like that, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=cancellation-policy-templates), from the team behind Morning Telos, is an AI phone agent that picks up around the clock in English or Spanish. You teach it your policies and it shares them with callers word for word, then sends your team a recap. There's a 14-day free trial, and you keep your phone number.
+If you get a lot of calls like that, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=cancellation-policy-templates), from the team behind Morning Telos, can take those calls for you. It's an AI agent that answers around the clock in English or Spanish. You teach it your policies and it repeats them to callers word for word, then sends your team a recap. There's a 14-day free trial, and you keep your phone number.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
@@ -459,6 +459,6 @@ Every draft waits for you. If Mrs. Alvarez has come in every month for nine year
 
 ## Put Yours in Writing This Week
 
-Choose the template closest to your business, fill in the numbers from the table and read it aloud. If it sounds like something you'd say to a client you like, it's ready.
+Choose the template closest to your business and fill in the numbers, using the table as a guide. Then read it aloud. If it sounds like something you'd say to a client you like, it's ready.
 
 If you'd like help with the emails that follow, [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=cancellation-policy-templates), no card needed. Studios and gyms can take a look at the [fitness page](/solutions/fitness/) to see how the team fits in. We hope your calendar stays full and your cancellations stay rare.
