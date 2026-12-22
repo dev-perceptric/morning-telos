@@ -45,7 +45,7 @@ We'll be upfront about those gaps, so you can choose with a clear picture. 🧭
 | Best for | One small business and its owner | Agencies, and businesses that sell by text and phone |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gohighlevel) | [$97/month](https://www.gohighlevel.com/pricing) |
 | Free trial | 14 days, no card | 14 days on any plan |
-| How the bill works | One flat price a month | Plan price, with phone, texts, email and AI on top |
+| How the bill works | One price with AI credits included, plus optional top-ups | Plan price, with phone, texts, email and AI on top |
 | Texting and calls | No | Yes, in one inbox with email |
 | Landing pages and funnels | No | Yes |
 | Who writes the messages | Your AI team drafts them for approval | You do, with AI writing help |
@@ -108,12 +108,12 @@ Both mornings are productive. In the first, you're running a system. In the seco
 | GoHighLevel Starter | [$97](https://www.gohighlevel.com/pricing) | One business or a few clients, with 3 sub-accounts |
 | GoHighLevel Unlimited | $297 | Agencies with many clients |
 | GoHighLevel Founder | $497 | Agencies that resell the software |
-| Morning Telos Starter | $49 | One business that wants the whole AI team |
-| Morning Telos Pro | $149 | Busier teams that need a larger AI allowance |
+| Morning Telos Starter | $49 | One business that wants the whole AI team, with 2,400 AI credits |
+| Morning Telos Pro | $149 | Busier teams that need 10,000 AI credits |
 
 GoHighLevel's plans include unlimited contacts and users, which is generous. What moves is usage. Phone numbers, texts, calls, emails and AI replies are charged separately, so a busy month costs more than a slow one. It helps to work out a normal month before you sign up, and the [GoHighLevel pricing guide](/blog/gohighlevel-pricing/) has the rates and a worksheet for that.
 
-Morning Telos charges one flat price a month. Emails go out from your own Gmail or Outlook, so there's no fee per message. That also means campaigns are sent a few at a time, which suits a customer list better than a very large mailing.
+Morning Telos charges one flat price for the whole workspace, with AI credits included each month. A top-up starts at $10 if you need more, and it's optional. Emails go out from your own Gmail or Outlook, so there's no fee per message. That also means campaigns are sent a few at a time, which suits a customer list better than a very large mailing.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gohighlevel)**
 
@@ -142,7 +142,7 @@ For more on the platform by itself, the [GoHighLevel review](/blog/gohighlevel-r
 - **Pick GoHighLevel if:** you manage marketing for other businesses, or you plan to sell software under your own brand.
 - **Pick GoHighLevel if:** a fast text back wins you jobs, and you or someone you pay will enjoy building the workflows.
 - **Pick Morning Telos if:** you own one business, your leads arrive in writing and the replies wait until after dinner.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, at a price that stays the same each month.
+- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, at a price that's easy to plan around.
 
 [[OFFER]]
 
@@ -152,4 +152,4 @@ GoHighLevel is a deep platform that shines in the hands of an agency or a keen m
 
 A long feature list only helps if somebody has time to use it. For a single business, a better measure is how much of this week's follow-up will go out, in your voice, without you writing it from scratch.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option. A good place to start is those last 20 leads, because they'll tell you more about what you need than any demo can.
+When you own one business and want an AI team that does the work, with your OK before anything goes out, [Morning Telos](/) is the strongest option. A good place to start is those last 20 leads, because they'll tell you more about what you need than any demo can.

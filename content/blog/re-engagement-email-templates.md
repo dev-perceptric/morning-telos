@@ -462,7 +462,7 @@ faqs:
 
 An email list gets a little stale every month. People change jobs, lose interest or set up a filter one tired evening and forget it's there.
 
-You could keep sending to all of them, and the total at the top of your dashboard would look nice. The trouble is that inbox providers notice when lots of people ignore or report you, so the readers who do love your emails can start missing them as well.
+You could keep sending to all of them, and the total at the top of your dashboard would look nice. The trouble is that some of them will hit the spam button instead of unsubscribing. Inbox providers keep score of that, so the readers who do love your emails can start missing them as well.
 
 These 33 templates help you find out who's still listening. They're for subscribers and users more than for lost buyers. If somebody used to spend money with you and stopped, our [win-back email templates](/blog/win-back-email-templates/) are a closer fit.
 

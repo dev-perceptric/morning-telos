@@ -17,7 +17,7 @@ entries:
     best_for_short: "Private practices with a busy front desk"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant SEO tools for dental practices that want an AI team that does the work, with their OK first. Instead of only reporting rankings, its AI employees find what people near you search before choosing a dentist, plan the treatment pages to write and draft answers to the everyday emails new patients send. Medical or urgent messages go straight to your staff. Nothing is sent until someone at the practice approves it, which suits offices where the front desk is already stretched.
+      Morning Telos is one of the most relevant SEO tools for dental practices that want an AI team that does the work, with their OK first. Instead of only reporting rankings, its AI employees find what people near you search before choosing a dentist, plan the treatment pages to write and draft answers to general questions, such as your hours, parking and the plans you accept. Nothing is sent until someone at the practice approves it, which suits offices where the front desk is already stretched.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-dentists)**
 
@@ -33,6 +33,7 @@ entries:
 
       - Plans treatment pages, and your team writes them
       - No phone answering or texting for patients
+      - Ask us about a HIPAA agreement before you share patient details
 
       **Pricing**
 
@@ -475,9 +476,9 @@ faqs:
   - q: "Can a dentist reply to Google reviews under HIPAA?"
     a: "Yes, as long as the reply shares nothing about the person's care, including the fact that they're a patient. Thank them in general terms and invite them to call the office. Even if a reviewer describes their own treatment, you can't confirm it in public. When a review worries you, ask your compliance advisor before you answer."
   - q: "What features should SEO tools for dentists include?"
-    a: "Look for local rank tracking, directory updates, review requests and research on treatment keywords. If a tool will touch patient details, ask about a business associate agreement first. Morning Telos is strongest on planning and everyday replies, since Theseus picks the topics and Irene drafts the emails, with your team approving each one."
+    a: "Look for local rank tracking, directory updates, review requests and research on treatment keywords. If a tool will touch patient details, ask about a business associate agreement first, and that includes us. Morning Telos is strongest on planning and general replies, since Theseus picks the topics and Irene drafts the emails, with your team approving each one."
   - q: "Which tool is best for a practice that needs more than SEO reports?"
-    a: "Morning Telos suits most independent practices, as an AI team that does the work for your business, with your OK before anything goes out. It plans treatment topics, checks what AI tools say and drafts replies to new patient emails. If your main need is review invites tied to your phone system, take a look at Weave."
+    a: "Morning Telos suits most independent practices, as an AI team that does the work for your business, with your OK before anything goes out. It plans treatment topics, checks what AI tools say and drafts replies to general questions. If your main need is review invites tied to your phone system, take a look at Weave."
 offer:
   kicker: "Morning Telos"
   title: "Help the right patients find your chair"
@@ -485,11 +486,11 @@ offer:
   points:
     - "Treatment topics by local demand"
     - "Drafted replies to common questions"
-    - "Urgent messages passed to staff"
+    - "Nothing sent without approval"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best SEO tool for most dentists is Morning Telos, because it plans the treatment pages local patients search for and drafts replies to their questions, with your OK first. If you want review invites sent after each appointment from your phone system, Weave is a good pick.
+> **Short answer:** The best SEO tool for most dentists is Morning Telos, because it plans the treatment pages local patients search for and drafts replies to general questions, with your OK first. If you want review invites sent after each appointment from your phone system, Weave is a good pick.
 
 Choosing a dentist is a slightly nervous business. A new patient opens Google with a sore tooth or a child due for a first visit, and looks for signs that you're kind, close by and covered by their plan. They may decide in a few minutes, long before anyone at your front desk says hello.
 

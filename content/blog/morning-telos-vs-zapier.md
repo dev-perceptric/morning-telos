@@ -47,7 +47,7 @@ We'll follow that one lead through both tools, so you can picture your own week 
 | Free plan or trial | 14-day free trial, no card | Free plan with 100 tasks a month |
 | App reach | Hundreds of apps through Archon | 10,000+ apps |
 | Who builds the automation | Archon, from your description | You, or an AI assistant you connect |
-| What the bill follows | A flat monthly plan with an AI allowance | The number of tasks you run |
+| What the bill follows | One flat plan price with monthly AI credits included | The number of tasks you run |
 | Checking work before it goes out | On from the start | You decide where to add a check |
 | AI that does the work | 8 AI employees with set jobs | AI steps you place inside a Zap |
 
@@ -108,8 +108,10 @@ Archon links hundreds of apps, including common forms, CRMs, calendars, spreadsh
 **Morning Telos plans**
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance
+- **Starter:** $49/month with 2,400 AI credits a month
+- **Pro:** $149/month with 10,000 AI credits a month
+
+One price covers the whole workspace. If you run through your credits in a busy month, you can top up from $10.
 
 ### How to Estimate Your Tasks
 

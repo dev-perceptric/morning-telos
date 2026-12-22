@@ -475,3 +475,60 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Podium: AI employee price isn't public. "HIPAA compliant" is Podium's own claim on its med spa page, and the post attributes it to them.
 - OtterlyAI has two good shots, otterly.webp (used here) and otterlyai.webp. The older otterly-ai.webp shows a help page.
 - State rules on advertising Botox and before and after photos vary. The post points readers to their medical director.
+
+## best-review-management-for-handyman
+- Housecall Pro: its reviews page describes automated review requests, but I couldn't confirm which plan includes them. The post doesn't name a plan.
+- Yelp's "don't ask for reviews" page returned an error when opened directly. The rule and link were confirmed through web search.
+- NiceJob: its fact file lists no free plan. The post says 14-day trial.
+
+## best-review-management-for-moving-companies
+- SmartMoving: no public prices, and the cost of Smart Reputation isn't shown.
+- NiceJob: no direct link to moving software confirmed. The post tells readers to check.
+- FMCSA (fmcsa.dot.gov) blocked direct reading. The complaint history link was confirmed through web search.
+- MoveBoard promotes a crew bonus for 5-star reviews. Google discourages review targets for staff, so the post leaves the bonus out and adds a caution in the FAQ.
+
+## best-review-management-for-solar-installers
+- SolarReviews: the "$18 to $98 per lead" figure is on its FAQ page, which has no date. Whether a company profile costs anything wasn't confirmed (its registration page showed a bot check).
+- EnergySage: installer fees aren't public.
+- CompanyCam: the page shows "79" and "Talk to Sales" for Marketing Suite, so the post says to ask sales. Crew and Scale show yearly prices only.
+- GuildQuality: price on request. "No AI reply drafts" wasn't confirmed, so it's only in the fact file.
+
+## best-review-management-for-lawn-care-business
+- Jobber: its pricing and reviews pages were blocked today (Cloudflare). Prices and features come from the fact file, and any built-in review requests weren't confirmed.
+- Service Autopilot: the price calculator showed no figures, so the post says "See its pricing page".
+- Podium: AI Employee price isn't public.
+
+## best-review-management-for-chiropractors
+- Morning Telos: does it sign a HIPAA business associate agreement (BAA)? I found nothing on the site. The post tells offices to ask before adding patient details. Owner to confirm.
+- BAA not confirmed for Podium, GatherUp, BrightLocal, SKED, Aloha or Weave. The post tells readers to ask every vendor.
+- Aloha: "formerly Review Wave" rests on reviewwave.com redirecting to getaloha.com. Its middle plan is called "Elevate", a banned word in the checker, so the post says "Middle plan".
+- Doctible's page says negative reviews go to the practice. Google bans asking only happy patients, so the post adds a tip about it.
+- HHS blocked direct reading. The $30,000 Manasa settlement and link were confirmed through web search.
+- State board advertising rules are mentioned in general terms only.
+
+## best-review-management-for-physical-therapists
+- WebPT: which plan or add-on includes reviews wasn't confirmed.
+- Prompt: no public price (its pricing page returns 404).
+- rater8 prices are per physician. How it counts therapists wasn't confirmed.
+- Direct access and the year-end deductible rush are stated from general knowledge, with no link.
+- Same Morning Telos BAA question as the chiropractor post.
+
+## morning-telos-vs-zapier
+- Plan prices were read on zapier.com/pricing today (yearly) and in the fact file (monthly). Task and pay-per-task rules come from two help.zapier.com articles, linked in the post.
+- We don't know how many AI credits an Archon automation run uses. The post gives only the monthly credit totals from the brief (2,400 and 10,000, top-ups from $10).
+- morning-telos-team.webp still shows Archon as "Website Builder", so it isn't used in this batch. The demo app needs updating.
+
+## morning-telos-vs-make
+- make.com returned a bot check (403), so prices come from the fact file and make-pricing.webp. Teams monthly price is left out.
+- make.webp has a cookie banner over a dimmed page and couldn't be retaken, so the post has no Make homepage shot. It uses make-pricing.webp.
+- Credit rules come from help.make.com/how-features-use-credits (updated 16 Dec 2026).
+- The heating company email is a made-up example.
+
+## morning-telos-vs-n8n
+- n8n.io shows prices in euros from this machine (20, 50 and 667 euros). Dollar prices for Starter and Pro come from the fact file. The Business price is left out: zapier-vs-n8n says $800, while the page today and n8n-pricing.webp show 667 euros.
+- n8n-pricing.webp shows Starter and Pro in dollars but Business in euros. n8n-plans.webp (new, unused) is all in euros.
+
+## morning-telos-vs-gohighlevel
+- gohighlevel.com returned a bot check (403). Plan prices come from the fact file and the screenshot. Usage rates aren't repeated; the post links to gohighlevel-pricing.
+- gohighlevel-plans.webp is a crop of gohighlevel-pricing.webp that leaves out the chat popup.
+- Not confirmed: whether Archon can link to GoHighLevel. The post tells readers to ask during the trial.

@@ -23,10 +23,10 @@ entries:
 
       **Pros**
 
-      - [Cyrus](/ai-employees/ai-email-marketing/) emails review requests from your own inbox
+      - [Cyrus](/ai-employees/ai-email-marketing/) sends review emails from your Gmail or Outlook
       - [Midas](/ai-employees/ai-sales-rep/) follows up the quotes you sent
       - Drafts a reply for any review you paste in
-      - Nothing goes out until you approve it
+      - Each email waits for your yes
       - 14-day free trial, no card
 
       **Cons**
@@ -154,7 +154,7 @@ entries:
 
       - Free, though all the asking takes your time
       - Won't remind you or the customer
-      - Only covers reviews left on Google
+      - Nextdoor and Thumbtack reviews live elsewhere
 
       **Pricing**
 

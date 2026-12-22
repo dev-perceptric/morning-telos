@@ -121,7 +121,7 @@ n8n counts executions. One execution is one run of a workflow from start to fini
 
 Users and workflows are unlimited on every plan, which is lovely for a growing team. Scheduling is the thing to plan for. A workflow set to run every 5 minutes starts about 8,640 times in a 30-day month, which is well past Starter's limit and close to Pro's. Run it once an hour and you're down to 720. Where you can, start a workflow from an event, so it only runs when there's something to do.
 
-Morning Telos has two plans after the 14-day trial: Starter at $49/month and Pro at $149/month. Pro comes with a larger monthly AI allowance.
+Morning Telos has two plans after the 14-day trial. Starter is $49/month with 2,400 AI credits, and Pro is $149/month with 10,000. Each is one price for the whole workspace, and you can top up from $10 if a month runs heavy.
 
 **Good match:** n8n on price, if the building time is already covered. Morning Telos if you'd have to hire someone to get n8n going.
 

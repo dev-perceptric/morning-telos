@@ -507,7 +507,7 @@ Think about how clients come to you today, and where you lose them. That usually
 1. **Ask your last twenty new clients how they found you.** Add the question to your intake form if it isn't there. If most say Instagram, search may be where you have the most room to grow.
 2. **Follow one booking from start to finish.** Search for a treatment on your phone, open your site and try to book. If the page is slow or the button is hidden, begin with PageSpeed Insights and a quick fix.
 3. **Decide who checks the medical facts.** Any tool that writes, including Arrowsterr and Frase, needs a licensed person to review the draft. Agree on this before the first page, so it doesn't sit in someone's inbox for a month.
-4. **Ask about privacy.** If a tool will hold client names, photos or messages, find out how it protects them and whether it signs a HIPAA agreement. Podium, for example, says its aesthetics product is HIPAA compliant.
+4. **Ask about privacy.** If a tool will hold client names, photos or messages, find out how it protects them and whether it signs a HIPAA agreement. That question goes for every tool here, Morning Telos included. Podium, for example, says its aesthetics product is HIPAA compliant.
 5. **Leave room in the budget for photos.** A set of real pictures of your rooms and team will improve every page you publish, whichever tool you choose.
 
 ## Brand Names, Medical Names and the Words Clients Type
