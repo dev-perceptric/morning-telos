@@ -172,12 +172,12 @@ entries:
     best_for_short: "Meetings with busy people"
     price_short: "$10/user/month"
     body: |
-      [SavvyCal](https://savvycal.com/) is a dedicated meeting scheduler designed to make the guest's side easier. When someone opens your page, they can lay their own calendar on top of it, so the shared gaps stand out right away. You can also rank your hours, which nudges people toward the times you like best. Polls and team bookings come with every plan. It works well for founders, recruiters and advisors who meet people with crowded weeks.
+      [SavvyCal](https://savvycal.com/) is a dedicated meeting scheduler designed to make the guest's side easier. When someone opens your page, they can lay their own calendar on top of it, so the shared gaps stand out right away. You can also mark preferred times, which nudges people toward the hours that suit you. Polls and team bookings come with every plan. It works well for founders, recruiters and advisors who meet people with crowded weeks.
 
       **Pros**
 
       - Calendar overlay for the person booking
-      - Preferred times shown first
+      - Preferred times steer guests to good hours
       - Polls included on both paid plans
       - Buffers and daily caps protect your week
       - 30-day money-back guarantee

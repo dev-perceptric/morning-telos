@@ -163,6 +163,6 @@ You can read more in our [Copy.ai review](/blog/copy-ai-review/) and [Writesonic
 
 Copy.ai and Writesonic have stopped being rivals in the way they once were. Copy.ai is the easy yes for a small team with lots of short writing. Writesonic earns its higher price when articles and search bring you customers.
 
-If you're still torn, look through your sent folder from last month. It shows what you really write, and that's usually the answer.
+If you're still torn, think back over the last five things you wrote for work. If four of them would fit on a phone screen, you already know which one to try first.
 
 And if the folder that worries you is the one called drafts, Morning Telos is the strongest option of the three, because its AI team gets the work approved and out the door. Happy writing, and good luck with that first test.

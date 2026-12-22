@@ -247,13 +247,13 @@ entries:
     best_for_short: "Banks and large lenders"
     price_short: "Custom"
     body: |
-      [Total Expert](https://totalexpert.com/) serves more than 200 financial institutions, by its own count, so think of it as the big-company choice. Marketing teams design journeys that mix email with texts, and loan officers send approved pieces under their own name. Customer IQ watches for signs that a borrower is shopping again. An AI assistant can phone those people. It suits lenders with branches, a brand team and rules about who may send what.
+      [Total Expert](https://totalexpert.com/) serves more than 200 financial institutions, by its own count, so think of it as the big-company choice. Marketing teams design journeys that mix email with texts, and loan officers pull from a shared set of ready-made content. Customer IQ watches for signs that a borrower is shopping again. An AI assistant can phone those people. It suits lenders with branches, a brand team and rules about who may send what.
 
       **Pros**
 
       - Journeys across email and text
       - Alerts when a borrower may be shopping
-      - Approved content for each loan officer
+      - Ready-made content and design templates
       - AI assistant that calls prospects
       - Onboarding team included in the process
 
@@ -458,7 +458,7 @@ This is when borrowers worry most, so a little news goes a long way. A mortgage 
 - **Documents needed:** Send a link to your secure portal. Ask people never to attach pay stubs or bank statements to an email.
 - **Appraisal ordered, then received:** Two short lines each time are plenty.
 - **Clear to close:** Celebrate a little, then give a warning. Scammers sometimes pretend to be part of the deal and email fake wiring details. The CFPB's advice is to [confirm wire instructions in person or by phone](https://www.consumerfinance.gov/about-us/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/), using a number you already trust.
-- **One week after closing:** Ask how the move went. Don't sell anything.
+- **One week after closing:** Ask how the move went, and leave it at that. People remember a note that wanted nothing from them.
 
 Copy the buyer's agent on the milestones if the borrower says that's fine. One caution on partners: if you and an agent plan to split the cost of marketing, talk with your compliance contact first, because a law called RESPA limits what each side can pay for.
 
@@ -470,6 +470,6 @@ If borrowers call while you're at a closing table, [RiseLocale](https://riseloca
 
 A loan takes a few weeks, and the relationship can last for decades if you keep it warm. Email makes that possible without another late night at your desk.
 
-BNTouch and Jungo are both solid if you want marketing tied to the loan file. For everyone else, the real hurdle is finding time to write carefully.
+BNTouch and Jungo are both solid if you want marketing tied to the loan file. For everyone else, the hurdle is finding time to write carefully.
 
 That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. One checkup email this week would be a lovely start.
