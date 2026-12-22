@@ -147,7 +147,7 @@ entries:
       - Social messages and web forms on Express
       - Ratings and help articles on Standard
       - Connects to Zoho's other business apps
-      - Free help with moving in
+      - A guided move from another help desk
 
       **Cons**
 
@@ -177,7 +177,7 @@ entries:
       - Website chat, email and Instagram in one list
       - Lyro covers you while you pack orders
       - Ten logins on the main plans
-      - Phone app for replies at the counter
+      - Ready-made chat flows for busy moments
       - Free plan and a one-week trial
 
       **Cons**
@@ -213,7 +213,7 @@ entries:
       **Cons**
 
       - Automatic rules need the middle plan
-      - No help articles or AI that answers customers for you
+      - Chasing leads and unpaid quotes is left to you
       - Growing past five people means changing plans
 
       **Pricing**
@@ -356,7 +356,7 @@ entries:
       **Pros**
 
       - Newsletters and support share one contact list
-      - Popups to collect email addresses
+      - Website popups on the same account
       - Help site on the first plan
       - Chatbots and AI on Pro
       - Free trial and free data move
@@ -443,7 +443,7 @@ faqs:
   - q: "How do I get my staff to use it?"
     a: "Start with one shared address and one simple rule, such as assigning each message before replying to it. Do it together for the first week. People usually come around when they notice they've stopped getting asked about old emails. It also helps to close the old shared login, so there's only one place to work."
   - q: "Which one is best if there's no support person at all?"
-    a: "Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, so customer emails get written while you run the shop. If you have two or three people who'd like to share an inbox by hand, Help Scout is an easy place to begin."
+    a: "Morning Telos suits this best. You get an AI team that does the work for your business, with your OK before anything goes out, so customer emails get written while you run the shop. If you have two or three people who'd like to share an inbox by hand, Help Scout is an easy place to begin."
 offer:
   kicker: "Morning Telos"
   title: "Your customer emails, written before lunch"
@@ -455,7 +455,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best help desk software for a small business with no support person is Morning Telos, because it writes your customer replies and waits for your OK. If two or three people share the inbox, MagpieReply covers three seats for one price, and Help Scout is the gentlest move from Gmail.
+> **Short answer:** The best help desk software for a small business with no support person is Morning Telos, because it drafts your customer emails and waits for your OK. If two or three people share the inbox, MagpieReply covers three seats for one price, and Help Scout is the gentlest move from Gmail.
 
 It's 9:40 at night, and you're scrolling back through a shared Gmail account to see if anyone told Mrs. Alvarez her bike was ready. There's a star on her email. Nobody remembers what the star means.
 

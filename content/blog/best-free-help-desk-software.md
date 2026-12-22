@@ -250,7 +250,7 @@ entries:
       - Community Edition (your server): [$0](https://www.chatwoot.com/pricing/self-hosted-plans)
       - Startups: $19/agent/month
       - Business: $39/agent/month
-    best_for: "Startups with technical help that want a modern inbox and control of their own data."
+    best_for: "Startups with a developer on hand that want a modern inbox and control of their own data."
 
   - name: "osTicket"
     url: "https://osticket.com/"
@@ -333,7 +333,7 @@ entries:
       **Cons**
 
       - Paid help for your own server is priced for companies
-      - Using its AI adds a small fee each time
+      - Its AI can add a small fee for each use
       - Installation is a job for someone technical
 
       **Pricing**
@@ -415,7 +415,7 @@ entries:
 
       **Pros**
 
-      - Tickets and live chat at no cost
+      - Tickets and live chat cost nothing
       - Newsletters to the same contact list
       - A sales pipeline included
       - They'll move your data for free
@@ -488,7 +488,7 @@ offer:
 ---
 > **Short answer:** The best free help desk software for a small email team is Zoho Desk, which covers three people with no end date, and tawk.to is the pick if you need many logins. Our top choice overall is Morning Telos. It's free for 14 days instead of forever, but it writes the replies for you.
 
-Free software is a sensible place to start, and there's more of it in this category than almost any other. There's also more small print. One tool gives you unlimited people and charges to hide its badge. Another gives you every feature and expects you to run a server. A third is generous right up to your twenty-sixth customer.
+Starting free makes good sense, and there's more to choose from in this category than in almost any other. There's also more small print. One tool gives you unlimited people and charges to hide its badge. Another gives you every feature and expects you to run a server. A third is generous right up to your twenty-sixth customer.
 
 This guide spells out what "free" means for each one: how many people, how many conversations, and what it asks of you in return. It's written for new businesses, nonprofits, schools and small IT teams that need order in the inbox before they have a budget.
 

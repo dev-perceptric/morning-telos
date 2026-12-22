@@ -367,7 +367,7 @@ offer:
     - "Try everything free for 14 days"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best starting point for most small businesses, because its AI team shows which topics are worth your time and helps promote the result, with your OK. It doesn't score or rewrite pages. For that job, Surfer has the most popular live editor, Clearscope is lovely for teams, and NEURONwriter costs the least.
+> **Short answer:** Morning Telos is the best starting point for most small businesses, because its AI team shows which topics are worth your time and helps promote the result, with your OK. It doesn't score or rewrite pages. For that job, Surfer has a well-loved live editor, Clearscope is lovely for teams, and NEURONwriter is easiest on the budget.
 
 Somewhere on your website there's a page that nearly works. It sits near the bottom of Google's first page or the top of the second, close enough to be seen by a few people and just far enough away to be ignored by the rest.
 
@@ -448,7 +448,7 @@ A good rule is to stop at "strong" and leave "perfect" alone. If your score is c
 
 ## How to Tell If Your Changes Worked
 
-Give it time first. Google has to visit the page again and weigh it against the others, which may take a few days or several weeks. Checking every morning will only make you anxious.
+Give it time first. Google has to visit the page again and weigh it against the others, which may take a few days or several weeks. Checking every morning tends to bring more worry than insight, so try to leave it for a while.
 
 After about six weeks, compare two periods of equal length: the 28 days before your edit and the most recent 28. Look at clicks first, since those are people who came to your site. Position is a helpful clue, but it wobbles from day to day.
 

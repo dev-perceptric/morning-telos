@@ -1456,3 +1456,41 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - "About 5 credits per email" and "about 25 per phone number" in lemlist are our math from its own line, 2,000 credits = 400 emails or 80 phones.
 - The team cost table adds one $20 lemlist credit pack per account, whatever the team size.
 - How much of Apollo.io's LinkedIn step runs by itself wasn't confirmed, so the post says "steps for networking sites inside a sequence".
+
+## best-seo-audit-tools
+- Screaming Frog and SEOptimer: both sites showed a bot check, so neither is in the list. Screaming Frog is a well-known crawler, so consider adding it by hand after reading its pricing page in a browser.
+- WooRank: pricing pages returned 404 and 500 on Dec 22, 2026. Left out.
+- Sitebulb: Lite showed $18/month today, though an earlier visit rendered it blank. It isn't clear if $18 is the monthly or yearly toggle. Pro price still rendered blank ("See its pricing page").
+- Sitechecker: screenshot has a cookie bar, so it's left out. Fact file is ready.
+- Moz Pro: the page has a "Start my free trial" button, but the length wasn't shown.
+- Morning Telos has no site crawl or audit in the app. The post says so.
+
+## best-technical-seo-tools
+- Lumar, Oncrawl and Botify: no public prices (Oncrawl's pricing address returned 404). Listed as custom pricing.
+- GTmetrix and DebugBear Startup prices are per month, billed yearly. Monthly billing prices weren't confirmed.
+- Morning Telos has no crawler, speed test or log reader. The post says so.
+
+## best-content-optimization-tools
+- MarketMuse is now sold as part of Siteimprove.ai. The pricing page timed out or returned 404, so it says custom pricing.
+- Frase, Surfer, Clearscope, NEURONwriter, Dashword, Content Harmony, PageOptimizer Pro and SEOBoost facts come from this month's fact files.
+
+## best-seo-content-writing-tools
+- Scalenut: $59, $89 and $199 are list prices. A 60% off deal was showing on Dec 22, 2026.
+- Arrowsterr article counts (about 6 and about 20 a month) are estimates from its pricing page.
+- Cost per article uses month-to-month prices divided by the included articles. Recheck if any price changes.
+- AirOps Pro price isn't public.
+- Morning Telos doesn't write blog articles. The post says so.
+
+## best-ai-visibility-tools
+- Arrowsterr: its pricing page says ChatGPT, Gemini, AI Overviews and AI Mode are checked daily, and Claude and Perplexity weekly. The shared fact file says all six are daily. The post doesn't state a frequency.
+- Google's help page says the generative AI report shows clicks and impressions. Some news articles say impressions only. The post follows Google.
+- SE Ranking: AI tracking runs through SE Visible. It wasn't confirmed which SE Visible limits come with the Core plan.
+- LLMrefs: $79/month is marked as a limited-time price.
+- Hall closed to new users (joined Tracksuit), so it's left out. Conductor's screenshot has a cookie bar, so it's left out too.
+- Tracked questions on Morning Telos (15 on Starter, 40 on Pro) come from earlier posts.
+- Evertune has no public prices, so it says custom pricing.
+
+## best-generative-engine-optimization-tools
+- The 30 to 40% figure comes from the GEO paper (arXiv 2311.09735, section 4) and is a relative gain on its Position-Adjusted Word Count measure.
+- Goodie, Scrunch, Gauge and AthenaHQ prices were read on Dec 22, 2026. Schema App has no public prices.
+- Schema App, Profound and Goodie features come from vendor pages and weren't tested.

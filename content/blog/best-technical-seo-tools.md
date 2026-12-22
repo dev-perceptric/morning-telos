@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-reports.webp
-    shot_alt: "Reports in Morning Telos showing what the AI team finished this week (example data)"
+    shot_alt: "A weekly report in Morning Telos with new leads and the reasons the numbers moved (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Everything around the code"
     price_short: "From $49/month"
@@ -454,7 +454,7 @@ So here's a useful filter when you're comparing prices. If your site has 80 page
 
 ## Can AI Assistants Read Your Website?
 
-This is the newest part of technical SEO, and it's a bit different from Google. ChatGPT and Perplexity send their own bots to look at websites, and two small settings can shut them out by accident.
+This is the newest part of technical SEO, and it's a bit different from Google. ChatGPT and Perplexity send their own bots to look at websites, and two small things can shut them out by accident.
 
 **Check your robots.txt file.** This is a short text file that tells bots where they may go. OpenAI uses a bot called [OAI-SearchBot for ChatGPT search](https://platform.openai.com/docs/bots) and a separate one, GPTBot, for training its models. You can block one and allow the other. If you turned everything away in 2023, it's worth another look, since blocking the search bot means your site won't appear in ChatGPT's search answers.
 

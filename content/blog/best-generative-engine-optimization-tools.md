@@ -446,7 +446,7 @@ entries:
     best_for_short: "Editors"
     price_short: "$129/month"
     body: |
-      [Clearscope](https://www.clearscope.io/) comes at GEO from the editor's chair. It shows you the questions buyers ask, checks whether Google, ChatGPT, Gemini and Claude mention you, and then helps a writer cover the subject thoroughly. Afterward it keeps an eye on the page. There's no automatic publishing and no bulk production, which some teams will miss and others will be glad about, because quality stays in human hands.
+      [Clearscope](https://www.clearscope.io/) comes at GEO from the editor's chair. It shows you the questions buyers ask, checks whether Google, ChatGPT, Gemini and Claude mention you, and then helps a writer cover the subject thoroughly. Afterward it keeps an eye on the page. The whole process is built around a human writer, so expect to put in some hours and get an article you're proud of in return.
 
       **Pros**
 
@@ -597,7 +597,7 @@ The research here is still growing, and nobody can promise you a spot. A few ide
 
 **Keep your details correct everywhere.** Local answers can draw on your Google Business Profile, so fill it in and update your hours at holidays. Matching details across directories help too, since conflicting ones leave an AI unsure which to believe.
 
-**Earn real mentions.** Look at which sites get cited for your questions. A local paper, a supplier's "find a stockist" page or a trade body may be happy to include you if you ask nicely.
+**Earn real mentions.** Look at which sites get cited for your questions. A local paper, a supplier's "find a store" page or a trade body may be happy to include you if you ask nicely.
 
 ## A 30-Day GEO Plan for a Small Business
 

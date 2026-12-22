@@ -518,7 +518,7 @@ Writing the bot's lines can take longer than installing it, so our [chatbot scri
 
 ## Where to Put the Bubble, and What It Should Say First
 
-It's tempting to switch the bot on everywhere with "Hi! How can I help?" It works, but a greeting that fits the page tends to feel more like help and less like a popup. Here are some openers you can borrow.
+It's tempting to switch the bot on everywhere with "Hi, how can I help?" It works, but a greeting that fits the page tends to feel more like help and less like a popup. Here are some openers you can borrow.
 
 - **Pricing page:** "Want a quick idea of what this would cost for you? Tell me a little about the job." People here are comparing, so a short question moves things along.
 - **Product page:** "Not sure about the size? Tell me what you usually wear." It answers the doubt that stops a sale.

@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus in Morning Telos, showing how many AI answers mention the business this month (example data)"
+    shot_alt: "Theseus in Morning Telos, with this week's AI mentions and top 10 keywords (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Small businesses"
     price_short: "From $49/month"
@@ -536,9 +536,9 @@ If you show up nowhere, don't be discouraged. That's a common starting point, an
 
 Your results are only as good as the questions you track. A list full of your own brand name will make you look wonderful and teach you nothing. This mix works well for a small business:
 
-1. **Five "best" questions.** For example, "Who is the best family dentist in Leeds?" These are close to a buying decision.
+1. **Five "best" questions.** For example, "Who is the best family dentist in Denver?" These are close to a buying decision.
 2. **Four problem questions.** Think about what people type before they know what they need, such as "Why does my tooth hurt when I drink cold water?"
-3. **Three comparison questions.** "Is it better to repair or replace a boiler?" lets you see whose advice AI repeats.
+3. **Three comparison questions.** "Is it better to repair or replace a water heater?" lets you see whose advice AI repeats.
 4. **Two price questions.** These show whether AI has the right idea about costs in your trade.
 5. **One question with your name in it.** It's a good way to catch wrong details, like old opening hours.
 

@@ -48,7 +48,7 @@ entries:
     best_for_short: "Growing online companies"
     price_short: "$0.99/outcome"
     body: |
-      [Fin](https://fin.ai/) is one of the most widely used AI customer service tools, made by the team at Intercom. It answers chats, emails, texts and calls, then passes the hard ones to a person. You can add it to Zendesk, HubSpot, Salesforce or Freshdesk and leave the rest of your setup alone. You're charged when it settles a conversation, so a confused answer that ends with a human doesn't cost the same way. It suits online companies whose help articles are already in good shape.
+      [Fin](https://fin.ai/) is one of the most widely used AI customer service tools, made by the team at Intercom. It answers chats, emails, texts and calls, then passes the hard ones to a person. You can add it to Zendesk, HubSpot, Salesforce or Freshdesk and leave the rest of your setup alone. You're charged when it settles a conversation, so the bill follows the results. It suits online companies whose help articles are already in good shape.
 
       **Pros**
 
@@ -200,7 +200,7 @@ entries:
     best_for_short: "Shopify brands"
     price_short: "$40/month"
     body: |
-      [Gorgias](https://www.gorgias.com/) is an AI customer service tool with a shopkeeper's instincts. Its AI Agent tells people where their parcel is, walks them through a return and suggests a size or a matching item, all within limits you set. Your staff see the same order details when a question needs a human touch. The smallest plan now includes the AI Agent, so a young store can try it before the holiday rush. It suits Shopify brands where support and selling happen in the same chat.
+      [Gorgias](https://www.gorgias.com/) is an AI customer service tool with a shopkeeper's instincts. Its AI Agent tells people where their parcel is, walks them through a return and suggests something to go with it, all within limits you set. Your staff see the same order details when a question needs a human touch. The smallest plan now includes the AI Agent, so a young store can try it before the holiday rush. It suits Shopify brands where support and selling happen in the same chat.
 
       **Pros**
 
@@ -401,7 +401,7 @@ entries:
       - Starter: $6/month, 75 minutes
       - Creator: $22/month, 275 minutes
       - Pro: $99/month, 1,238 minutes
-    best_for: "Agencies and hands-on owners who want to build a voice agent themselves."
+    best_for: "Agencies and tinkerers who'd enjoy building a voice agent themselves."
 
   - name: "Decagon"
     url: "https://decagon.ai/"
@@ -410,7 +410,7 @@ entries:
     best_for_short: "Large consumer companies"
     price_short: "Custom pricing"
     body: |
-      [Decagon](https://decagon.ai/) builds AI customer service tools for very large companies, with American Airlines among its customers. It calls the product an AI concierge, and it works over chat, voice and email. Managers write procedures in everyday language, then test changes on part of their traffic before a full launch. Reports show what customers keep asking about. There's a sales process and a project team, as you'd expect at this size. It suits airlines, banks and retailers with millions of customers.
+      [Decagon](https://decagon.ai/) builds AI customer service tools for very large companies, with American Airlines among its customers. It calls the product an AI concierge, and it works over chat, voice and email. Managers write procedures in everyday language, then test changes on part of their traffic before a full launch. Reports show what customers keep asking about. You begin with a demo and a sales talk, as you'd expect at this size. It suits airlines, banks and retailers with millions of customers.
 
       **Pros**
 
@@ -495,7 +495,7 @@ faqs:
   - q: "What are AI customer service tools?"
     a: "They're programs that use AI to help you look after customers. Some answer people directly by email, chat or phone. Others stay in the background, where they draft replies, sum up calls or plan shifts. Most learn from your website, help articles and past conversations, so their answers are about your business in particular."
   - q: "How much do AI customer service tools cost?"
-    a: "Small businesses usually pay between $40 and $300 a month. The way you're charged matters as much as the amount. Morning Telos and MagpieReply have flat monthly plans with a set allowance, Fin charges $0.99 when it solves something, and Yuma AI sells yearly plans. Work out your monthly message count first, then compare."
+    a: "Most plans on this list that suit a small business run from about $40 to $300 a month. The way you're charged matters as much as the amount. Morning Telos and MagpieReply have flat monthly plans with a set allowance, Fin charges $0.99 when it solves something, and Yuma AI sells yearly plans. Work out your monthly message count first, then compare."
   - q: "Can AI handle an angry customer?"
     a: "It's better at spotting one than calming one. Good tools notice words like \"refund\" or \"third time\" and pass the message to a person with a short summary. Set that rule before you go live. People who are upset usually want to feel heard, and a quick, personal reply from you is hard to beat."
   - q: "Will AI replace my support staff?"
@@ -599,7 +599,7 @@ A draft that you read and approve is a different case, because the message is yo
 
 1. **List your top ten questions.** If seven of them have a fixed answer, AI can help you soon. If most depend on judgment, start with a tool that drafts and lets you decide.
 2. **Decide what it may never do alone.** Refunds, legal matters and medical questions are common choices. Then check that the tool lets you set that limit.
-3. **Do the math on a busy month.** Take December's message count, not the average, and price each plan with it. Per-result pricing can be a bargain in March and a shock at the holidays.
+3. **Do the math on a busy month.** Price each plan with December's message count, since an average hides the rush. Per-result pricing can be a bargain in March and a shock at the holidays.
 4. **Check how it learns.** Ask what happens when you correct an answer. The best sign is that the fix sticks, and you don't have to make it twice.
 5. **Start with one channel.** Run it on email or chat for two weeks before adding another. You'll learn what your content is missing while the stakes are low.
 
