@@ -31,6 +31,8 @@ Fin and Intercom: the company behind both is called Fin, and Salesforce finished
 
 AI answer checks: Arrowsterr and Theseus ask ChatGPT, Gemini, Google AI Overviews and AI Mode every day, and Claude and Perplexity every week. "Checks AI answers daily" is fine on its own, but never say Claude or Perplexity are checked daily.
 
+Slack: Morning Telos can read Slack channels and post updates the owner approves. Nobody can hand it work from Slack or tag a teammate there, so never say that. Work starts in the app.
+
 ## 1. Titles
 
 From October 1, titles use the next year. Every post published from December 2026 says **2027**.
