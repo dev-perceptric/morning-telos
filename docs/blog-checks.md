@@ -881,3 +881,227 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Florida Statutes 456.062 was read on 2026-12-22 (2026 edition). It covers chapter 460, chiropractic. Other states weren't checked.
 - Claritia: no HIPAA agreement confirmed. The post says to keep patient lists out until the reader has asked.
 - Seasonal tips (shoveling, backpacks, gardening, travel) are general. The post asks a doctor to check them before sending.
+
+## close-alternatives
+- JustCall and OnePageCRM: month-to-month prices weren't shown, so only yearly prices are given.
+- PhoneBurner: the length of its free trial wasn't stated.
+- RiseLocale: its price isn't public, so none is given.
+
+## freshsales-alternatives
+- The export steps come from Freshworks' help page for the older "Classic" portal (last changed March 2023). Menu names may differ now. Worth a look inside a live account.
+- Brevo Professional's price didn't show, so that plan is left out of the pricing lines.
+
+## nutshell-alternatives
+- Nutshell Business: only the yearly price ($59) was shown.
+- Keap showed $299 a month today. An older copy of facts/keap.md said $320. The post says "From $299". Its setup package is listed at $1,500, with a December 2026 discount that the post leaves out.
+- EngageBay: facts/engagebay.md has the two-year prices. The posts use the yearly and monthly prices from the same page.
+
+## less-annoying-crm-alternatives
+- Bigin's month-to-month price wasn't seen. Only $7 a user on yearly billing is given.
+- HIPAA: we haven't confirmed that Morning Telos signs a HIPAA agreement. The post tells readers to ask first.
+- Morning Telos has no direct link to Less Annoying CRM. The post says so.
+
+## monday-crm-alternatives
+- support.monday.com blocked us, so the export details (one board to Excel, a whole-account export by an admin, archived boards and email history possibly missing) come from search results only. Worth a check in a live account before March 16.
+- monday CRM's contact, automation and quote limits come from its pricing page today. They may change before the post goes live.
+
+## best-email-marketing-for-pool-service
+- Skimmer: "first month free" on Scaling Up and other offers left out, since they may end.
+- Claritia: no proof found either way of a link to pool route software, so the con is hedged.
+- Constant Contact: no fixed prices shown, so "See pricing" (all six posts).
+- Seasonal timing (8 to 10 weeks before swimming, 30 days' notice on price changes) is general advice without a source.
+
+## best-email-marketing-for-remodelers
+- Buildertrend: quote only. No free trial seen.
+- MarketSharp: couldn't tell which plan includes email automation (the table's check marks weren't readable).
+- Houzz Pro blocked (429), so it isn't listed.
+
+## best-email-marketing-for-garage-door-companies
+- Zonda 2025 Cost vs. Value: 267.7% for garage door replacement. No 2026 edition found; swap it in if one exists by February 2027.
+- Workiz and ServiceTitan: prices by request only.
+- NiceJob, Workiz and Housecall Pro holiday sale prices not used.
+
+## best-email-marketing-for-dentists
+- Morning Telos and Claritia: HIPAA agreement not confirmed. Both have it as a con, and neither is said to handle patient lists, recall, reminders or records.
+- No public prices: RevenueWell, NexHealth, Lighthouse 360+, Dental Intelligence, Doctible.
+- HHS links: hhs.gov blocked direct reading, so the wording comes from search results. Please open both links once.
+- MailerLite and Flodesk: no HIPAA statement found, so the con says to ask.
+- Weave: HIPAA statement not seen, so none is made.
+- Demandforce (403) and Solutionreach (502) blocked, so not listed.
+
+## best-email-marketing-for-med-spas
+- Boulevard: normal prices used. Promo prices ($234 and $328) left out, and the Med Spa price tab wasn't checked.
+- Vagaro, Mangomint, GoHighLevel, Klaviyo: HIPAA position not confirmed. Only GoHighLevel has an "ask" con. The other three make no HIPAA claim.
+- Vagaro email allowance and paid tiers come from search results of its own pages (site returned 403).
+- Treatment timing ranges are common starting points without a source, and the post says the provider's own protocol wins.
+
+## best-email-marketing-for-therapists
+- Squarespace Email Campaigns: $5/month comes from Squarespace's own extension page. Higher plan prices weren't readable, so they're left out.
+- Kit blocked (403), so not listed. Substack left out because of the screenshot.
+- HIPAA position not found for MailerLite, Flodesk, Squarespace, Wix, AWeber, GetResponse (con says to ask), nor for beehiiv, Buttondown, EmailOctopus and Ghost (no claim made).
+- NASW wording on testimonials not confirmed, so only the APA is cited.
+- January and early fall inquiry peaks are hedged and have no source.
+
+## best-marketing-tools-for-moving-companies
+- HireAHelper: the mover sign-up page showed a bot check (403), so mover fees weren't seen. The post says to ask.
+- SmartMoving: prices aren't public.
+- Canva Pro and Business: the pricing page returned a bot check (403), so the post sends readers there.
+- RiseLocale: no public price, so none is stated.
+
+## best-marketing-tools-for-solar-installers
+- EnergySage: installer fees aren't public.
+- SolarReviews: $18 to $98 per lead comes from its FAQ.
+- OpenSolar: prices for bespoke proposals weren't seen.
+- Aurora Solar left out: its screenshot shows a cookie banner (tried twice). site/img/blog/shots/aurora-solar.webp isn't used.
+- Tax credit line comes from the IRS page. It covers homeowners only. Leased and commercial systems aren't discussed.
+
+## best-marketing-tools-for-lawn-care-business
+- Service Autopilot: price comes only through its calculator.
+- Deep Lawn: "trees and shade can throw off a measurement" is general advice, worth a second look.
+- Capybaroar plan prices come from the blog guide.
+
+## best-marketing-tools-for-chiropractors
+- Morning Telos and Capybaroar: HIPAA agreement not confirmed, so both list it as a con and are pitched for public marketing only.
+- The Smart Chiropractor: price is CarePlan Pro Growth, shown as $199 (down from $299). Might be a promotion.
+- Aloha's $499 plan is called "Middle plan" because its real name is on the banned word list.
+- State board rules on ads are mentioned in general terms only.
+- Zocdoc (403) and Solutionreach (502) didn't load, so they were left out.
+
+## best-marketing-tools-for-physical-therapists
+- Morning Telos: HIPAA agreement not confirmed. Same con as above.
+- WebPT: which plan includes the marketing tools wasn't clear. The post tells readers to ask.
+- Breakthrough: only the $399 starting price is public.
+- State limits on direct access vary. The post links to APTA and says to check.
+
+## best-marketing-tools-for-optometrists
+- Morning Telos and Capybaroar: HIPAA agreement not confirmed. Same con as above.
+- NexHealth left out: its site only names dental and medical practices.
+- RevolutionEHR: "starting at $319" has no billing period on the page, so none is stated.
+- Birdeye and Fittingbox: prices by quote only.
+- Photo note: revolutionehr.webp has a moving graphic mid-frame. Usable, could be retaken.
+
+## later-review
+- The size of Later's free plan isn't stated anywhere we could open, and the pricing page doesn't show the plan. The help center says it exists with limited scheduling, so the post only calls it limited.
+- hootsuite-vs-later says Later has no free plan. The help center (articles/14681473) describes one. Worth aligning.
+- shots/later.webp still shows an old Black Friday banner, so this post uses later-home.webp.
+
+## later-pricing
+- Monthly prices ($25, $50, $110) come from the shared fact file. The live page opens on yearly prices, and both sets fit its 25% yearly discount.
+- Trial card: Later's feature pages say no card is needed, while the help center tells you to enter card details and says the plan starts by itself. The post follows the help center and doesn't mention a card.
+- Extra AI credits on Starter: help and pricing pages differ, so the post offers them for Growth and Scale only.
+- One help article says yearly billing gives 4 months free. The pricing page says 25% off, which is 3 months. The post uses 25%.
+- Vista Social's trial wasn't checked, so the table says "See its pricing page".
+
+## metricool-pricing
+- AI credits on Free: help pages say 5, without saying clearly if that's per brand (Free only has one brand).
+- Publer at 7 accounts is shown as about $35 before discounts. Publer's own total for 7 accounts wasn't checked.
+- X add-on is $10 per account, and older customers may still pay $5. The post gives the current price only.
+
+## metricool-review
+- It isn't clear which plans include Autolists, so the post doesn't say.
+- The website tracking claim comes from Metricool's analytics page. Setup steps weren't checked.
+
+## mailchimp-pricing
+- Automations on Free: the plans table says not included, and the automation page's FAQ says one is allowed. The post says Free can't build longer automations.
+- Pay As You Go block prices only show inside an account, so the post gives the 5,000 credit minimum with no price.
+- Add-on contact block prices also show only when signed in.
+
+## mailchimp-review
+- Template count: the homepage says 300+, and the email templates page says over 130. The post uses the homepage figure.
+- MCP server is described as free on every plan, while the ChatGPT and Claude connectors are listed for Standard and Premium. The post only claims the MCP server.
+- Meta Lead Ads and QuickBooks Online are confirmed as integrations. What each one syncs wasn't checked, so the table only suggests email ideas.
+
+## mailerlite-review
+- Approval time: MailerLite's blog says usually under 15 minutes, the help center gives no fixed time. The post says it's often quick.
+- The new mailerlite-home.webp catches the rotating headline word mid-change. It's readable. The older mailerlite.webp shows a Black Friday code.
+
+## proposal-email-templates
+- Nothing open. Wait times between emails are rules of thumb and are worded as starting points.
+
+## sales-pitch-email-templates
+- ftc.gov returned 403, so the CAN-SPAM rules link to 15 U.S.C. 7704 on law.cornell.edu.
+- "When Buyers Have Time to Read" is general knowledge about each trade's calendar, worded as "general patterns". No source linked.
+
+## introduction-email-templates
+- Nothing open.
+
+## upsell-email-templates
+- The "about 80% of a limit" timing is a rule of thumb, not a sourced figure.
+- Asking Midas who booked three or more times depends on the customer data he can see (contacts list or a connected CRM).
+
+## renewal-reminder-email-templates
+- leginfo.legislature.ca.gov and law.justia.com blocked automated reading. California's rules link to the Attorney General's consumer alert (Sept 4, 2025). Recheck before the post goes live.
+- Other states' renewal laws aren't listed; the post tells readers to check their own.
+
+## linkedin-connection-message-templates
+- LinkedIn's help pages disagree on free personalized notes: 3 a month (answer a563153, updated about 8 months ago) and 5 a month (billing answer a550555, updated about a year ago). The post uses 3, from the newer page.
+- LinkedIn's page gives 200 characters and doesn't mention a longer note for Premium. Some third-party sites report 300 for Premium. Not in the post.
+- All 43 connection notes are 165 characters or fewer with the brackets in place.
+
+## partnership-email-templates
+- Referral fee limits are linked to 12 U.S.C. 2607, 16 CFR 255.5 (law.cornell.edu) and HHS OIG. Rules for law, insurance and finance are mentioned in general terms with no source.
+
+## zendesk-vs-freshdesk
+- Zendesk now also sells outcome-based plans with unlimited seats. Its Freshdesk comparison page mentions an Essentials plan with a $600/year minimum and a Business plan with an $18,000/year platform fee. The pricing page still lists seat plans ($19, $55, $115). The post uses seat prices and mentions the new plans in one line.
+- Freshdesk's 500 free AI sessions are one time per account (support article, updated Aug 4, 2026). After that, 100 sessions cost $49. The chat AI agent needs Freshdesk Omni.
+- Whether Freshdesk's 14-day trial asks for a card wasn't confirmed, so the post says nothing about it.
+- The AI cost table assumes yearly billing, four agents on Suite Team and committed resolutions at $1.50.
+
+## fin-vs-botpress
+- Fin is now "Fin from Salesforce" on fin.ai. The closing date of the deal (September 10, 2026) came from search results only, since Salesforce's own page was blocked, so the post gives no date.
+- Existing posts and fact files may still call Fin Intercom's product, for example fin-vs-chatbase, zendesk-vs-intercom, facts/fin.md and facts/intercom.md. I didn't change them.
+- Intercom shows a new-customer price of $19 a seat for Essential. The post uses the regular $29.
+- Botpress says 3 to 5 days to go live. That's its own claim, and it's linked.
+- What Botpress charges for its expert build service wasn't seen.
+
+## zendesk-vs-help-scout
+- Help Scout's Scout agent: app connections and actions are marked as coming soon, so the post says Zendesk's agents take actions and doesn't say Scout does.
+- "43 checks" is Help Scout's own claim, and it's linked.
+- Extra charges for Zendesk phone numbers and minutes weren't priced.
+
+## fin-vs-voiceflow
+- Voiceflow publishes no plan prices. They appear inside the account after sign-up, so the table sends readers to its pricing page.
+- The usage rates ($0.005 per chat message, $0.05 per phone minute) come from Voiceflow's billing docs, self-serve table. Recheck before publishing.
+- The integrations count (140) will change.
+- RiseLocale's price isn't public, so only its 14-day trial is mentioned.
+
+## zendesk-vs-gorgias
+- Gorgias prices are for monthly billing. It has an annual option, and I didn't see those prices.
+- The seven-day trial with no card comes from facts/gorgias.md (another batch). I didn't see it again today.
+- $0.90 per automated interaction on Basic is used for interactions past the 30 included. A Gorgias help article gives a different example ($60 for 300 tickets, then $0.40 each), which matches the plan without AI Agent.
+- Voice and SMS prices weren't shown.
+
+## fin-vs-manychat
+- manychat.com and help.manychat.com show a bot check, so I stopped there. No ManyChat screenshot was taken, and the price says "See its pricing page".
+- ManyChat facts in the post come from its own Google Play listing (updated Dec 7, 2026) and its Zapier page. Both are linked.
+- Search results say paid plans bill by monthly active contacts, that this changed on March 2, 2026, and that the free plan has a small contact limit. None of that was confirmed, so it isn't in the post.
+- The Instagram private reply rules come from Meta's developer docs (updated June 30, 2026).
+
+## zendesk-vs-tidio
+- The $24/month people-only Starter price comes from facts/tidio.md and search. The page opened on the AI plans today.
+- Tidio add-on prices were read with yearly billing selected. Monthly prices may be higher.
+- Lyro Connect: the Lyro page says "Plus and Premium" in one place and "Premium" in another. The post says Plus and Premium.
+
+## fin-vs-tidio
+- The 76% (Fin) and 75% (Lyro) success rates are each company's own averages. The post says so and links both.
+- Tidio prices between 100 and 1,000 conversations weren't seen, so the cost table stops at 100.
+- Fin's volume discounts weren't confirmed. The post only suggests asking.
+
+## hootsuite-vs-sprout-social
+- Sprout Social support pages returned 403 and were left alone. The plan for approvals (Professional) and the review sites come from sproutsocial.com/features and its plan-chooser article.
+- facts/sprout-social.md lacks the Standard ($199 yearly, $249 monthly) and Advanced ($399 yearly, $499 monthly) plans. Both are on the pricing page.
+- Listening and Premium Analytics prices aren't published, so the post says the price comes from Sprout's sales team.
+
+## hootsuite-vs-socialbee
+- facts/socialbee.md yearly totals ($348, $588, $1,188) are out of date. The pricing page now shows $290, $490 and $990 a year.
+- Whether SocialBee's inbox answers Google reviews isn't confirmed, so the post only says Google reviews arrive in Hootsuite.
+- The before-you-cancel steps suggest how to switch; they are advice and weren't tested in live accounts.
+
+## hootsuite-vs-metricool
+- Some metricool.com pages show older prices and limits. The main pricing page was used.
+- Metricool "from" prices depend on the number of brands: Starter $20 for up to 5 and $36 for up to 10, Advanced $53 for up to 15 (yearly billing).
+
+## hootsuite-vs-publer
+- Publer totals for 3, 5, 10 and 20 accounts use the per-account rates in the plans page's own code ($4 Professional and $7 Business from 3 accounts, every 10th free). That gives $36 and $63 for 10 accounts. publer-alternatives.md says $40 and $70, which looks like the crossed-out price before the free account. One of the two posts may need a fix.
+- Extra member prices ($2 Professional, $3 Business) come from the same code and Publer's blog.
+- Daily post caps (20 Instagram, 10 Google on Professional) were read from the plans page.
