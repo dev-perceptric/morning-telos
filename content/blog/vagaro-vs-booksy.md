@@ -10,7 +10,7 @@ faqs:
   - q: "Is Vagaro better than Booksy?"
     a: "It depends on the size and type of your business. Vagaro is better for salons, spas and gyms with several staff, since its price stops rising after seven calendars and it adds inventory, payroll and class tools. Booksy is better for solo barbers, stylists and booth renters who want one flat plan with forms and text marketing included."
   - q: "Which is cheaper, Vagaro or Booksy?"
-    a: "For one person they cost about the same: Vagaro is $30/month for one calendar and Booksy is $29.99/month plus tax. Booksy stays cheaper if you need forms and text marketing, since both are included. Vagaro gets cheaper as you add staff, because Booksy charges $20/month per extra user and Vagaro stops at $90/month."
+    a: "For one person, Vagaro has the lower base price, at $30/month for one calendar against $34.99/month plus tax for Booksy. Booksy works out cheaper if you need forms and text marketing, since both are included. Vagaro gets cheaper as you add staff, because Booksy charges $20/month per extra user and Vagaro stops at $90/month."
   - q: "Can I switch from Booksy to Vagaro?"
     a: "Yes. Vagaro offers free data transfer from other software, so ask its team to move your client list and services. Then set up your staff calendars, connect payments and update your booking links on Instagram, Facebook and Google. Use the 30-day trial to test it, and keep Booksy until your booked appointments have passed."
   - q: "Does Vagaro or Booksy have a free plan?"
@@ -43,7 +43,7 @@ By the end, you'll know which one fits your chair count, your budget and how you
 | | Vagaro | Booksy |
 |---|---|---|
 | Best for | Salons, spas, barbers and fitness studios with staff | Solo barbers, stylists, nail and lash pros, booth renters |
-| Starting price | [$30/month for one calendar](https://www.vagaro.com/pro/pricing) | [$29.99/month plus tax](https://biz.booksy.com/pricing) |
+| Starting price | [$30/month for one calendar](https://www.vagaro.com/pro/pricing) | [$34.99/month plus tax](https://biz.booksy.com/pricing) |
 | Free plan or trial | No free plan; 30-day free trial, no card | No free plan; 14-day free trial, no card |
 | How the price grows | $10/month per extra calendar, capped at $90/month | $20/month per extra user, no cap |
 | Client marketplace | Free listing, no booking fees in the US | Free listing, no booking fees |
@@ -61,16 +61,16 @@ The two apps charge in opposite ways, and that decides the answer for most shops
 
 Vagaro charges by bookable calendar at one location. One calendar is $30/month. Each extra calendar adds $10/month, and the price stops rising once you reach seven, at $90/month. Staff you add after seven cost nothing more. Prices are monthly, and you can cancel anytime with no cancellation fee. New accounts may see a lower price for the first six months, such as $23.99/month for one calendar, but that is a limited-time offer. Plan on the regular price.
 
-Booksy has one plan with every feature for $29.99/month plus tax, which includes one user. Each extra team member is $20/month, with no cap. It's billed monthly with no commitment.
+Booksy has one plan with every feature for $34.99/month plus tax, which includes one user. Each extra team member is $20/month, with no cap. The price went up from $29.99 in December 2026, so older guides may still show the lower figure. It's billed monthly with no commitment.
 
 ![Vagaro plans page](/img/blog/shots/vagaro-pricing.webp)
 
-![Booksy plans page](/img/blog/shots/booksy-pricing.webp)
+![Booksy plans page](/img/blog/shots/booksy-pricing-2027.webp)
 
 Three quick examples:
 
-- **A solo pro:** Vagaro is $30/month and Booksy is $29.99/month plus tax. That's a tie on the base price.
-- **A shop with three chairs:** Vagaro is $50/month. Booksy is $29.99 plus $20 for each of the two extra users.
+- **A solo pro:** Vagaro is $30/month and Booksy is $34.99/month plus tax, so Vagaro is about $5 less on the base price.
+- **A shop with three chairs:** Vagaro is $50/month. Booksy is $34.99 plus $20 for each of the two extra users, or $74.99 plus tax.
 - **A salon with seven or more staff:** Vagaro tops out at $90/month. Booksy keeps adding $20 for every person past the first, so it costs far more.
 
 **Who wins:** Booksy for solo pros once you count what's included (see the next section). Vagaro for any shop with three or more people, and by a wide margin for big teams.
@@ -91,7 +91,7 @@ Vagaro includes a lot in the base price too: a calendar, waitlist, unlimited app
 - Branded App: $100/month (a limited-time price) plus a $100 one-time development fee
 - Vagaro Payroll: $34/month plus $5/month per employee
 
-So a solo stylist on Vagaro who wants forms and text marketing pays $30 plus $10 plus $20, or $60 a month. The same stylist pays $29.99 plus tax on Booksy.
+So a solo stylist on Vagaro who wants forms and text marketing pays $30 plus $10 plus $20, or $60 a month. The same stylist pays $34.99 plus tax on Booksy.
 
 Both apps send reminders, but the wording is up to you. These [appointment reminder email templates](/blog/appointment-reminder-email-templates/) give you friendly versions to paste in.
 

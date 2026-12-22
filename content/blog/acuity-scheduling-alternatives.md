@@ -415,7 +415,7 @@ entries:
     shot: /img/blog/shots/booksy.webp
     known_for: "One flat plan for beauty pros"
     best_for_short: "Barbers and stylists"
-    price_short: "$29.99/month"
+    price_short: "$34.99/month"
     body: |
       [Booksy](https://booksy.com/en-us/) is a booking app built for barbers, hair stylists, nail techs and lash artists, including solo pros and booth renters. Clients find you on the Booksy Marketplace or book from Instagram, Facebook, Reserve with Google or a QR code. One plan includes every feature, from deposits and waivers to 2,000 free SMS marketing messages a month. An AI Receptionist, still in beta, answers calls and books appointments in English or Spanish.
 
@@ -436,7 +436,7 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Booksy: [$29.99/month plus tax](https://biz.booksy.com/pricing), billed monthly
+      - Booksy: [$34.99/month plus tax](https://biz.booksy.com/pricing), billed monthly
       - Extra users: $20/month each
       - Boost (optional): one-time 30% fee on a new Boost client's first visit, capped at $100
     best_for: "Barbers, stylists and other beauty pros who want one simple price and new clients from a marketplace."
