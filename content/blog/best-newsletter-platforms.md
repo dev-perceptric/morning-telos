@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - It keeps a share of what paid readers give you
-      - Every publication looks a little alike
+      - Less room for your own look and branding
       - A business offer can feel out of place there
 
       **Pricing**
@@ -213,9 +213,9 @@ entries:
 
       **Cons**
 
-      - The cheapest paid plan allows a single list
+      - Extra lists cost more, since Lite allows just one
       - It drafts the email and leaves reader replies to you
-      - The dashboard shows its age in places
+      - Only a few pages and automations on Lite
 
       **Pricing**
 
@@ -303,7 +303,7 @@ entries:
       **Cons**
 
       - Free emails carry the EmailOctopus name
-      - No website, archive pages or paid subscriptions
+      - A full website or paid subscriptions need another tool
       - Older reports disappear on the free plan
 
       **Pricing**
@@ -320,7 +320,7 @@ entries:
     best_for_short: "Letters to a small circle"
     price_short: "Free to 100 subscribers"
     body: |
-      [Buttondown](https://buttondown.com/) is a newsletter tool designed around the writing itself. The screen is mostly your words, and past issues collect on a tidy page anyone can visit. It leans toward privacy, so you can run a newsletter without tracking who opened what. Need polls, tags or a paid tier? Each one is a small extra you switch on. It suits developers, academics and letter-writers with a thoughtful audience.
+      [Buttondown](https://buttondown.com/) is a newsletter tool designed around the writing itself. The screen is mostly your words, and past issues collect on a tidy page anyone can visit. It leans toward privacy, and even reader statistics are something you choose to add. Need polls, tags or a paid tier? Each one is a small extra you switch on. It suits developers, academics and letter-writers with a thoughtful audience.
 
       **Pros**
 
@@ -334,7 +334,7 @@ entries:
 
       - Several extras together can add up
       - It won't suggest topics or bring in readers
-      - Plain by design, so photo-heavy issues feel cramped
+      - Plain by design, with fewer visual templates
 
       **Pricing**
 

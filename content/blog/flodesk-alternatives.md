@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and sends them from your own inbox
       - [Midas](/ai-employees/ai-sales-rep/) drafts replies to new inquiries
-      - You read and approve each email first
+      - Every email waits for your yes
       - [Leo](/ai-employees/ai-social-media-manager/) plans the matching Instagram posts
       - Picks up your style and services from your website
 
@@ -137,7 +137,7 @@ entries:
   - name: "Squarespace Email Campaigns"
     url: "https://www.squarespace.com/"
     shot: /img/blog/shots/squarespace.webp
-    known_for: "Emails that match your website"
+    known_for: "Emails dressed like your website"
     best_for_short: "Businesses on Squarespace"
     price_short: "$5/month"
     body: |
@@ -155,7 +155,7 @@ entries:
 
       - A busy month can use up your sends
       - No place to track inquiries or follow-ups
-      - Automations may need a higher plan
+      - Automatic emails can call for a pricier plan
 
       **Pricing**
 
@@ -208,8 +208,8 @@ entries:
 
       - Cart, welcome and thank-you flows ready to go
       - Products pulled from your store
-      - Texts and web push beside email
-      - Free move from your old tool
+      - Reaches shoppers by text and web push too
+      - They'll move you over from Flodesk
       - Free plan for 250 contacts
 
       **Cons**
@@ -263,13 +263,13 @@ entries:
     best_for_short: "Brands with a real newsletter"
     price_short: "$49/month"
     body: |
-      [beehiiv](https://www.beehiiv.com/) is a newsletter platform built for people who write to be read, week after week. Maybe your styling tips have picked up more fans than your services. In that case, its recommendations and referral rewards help readers bring in other readers, and paid subscriptions pass through with no cut taken. Flodesk makes a single email beautiful. beehiiv is better at turning a run of emails into a publication with an archive people can browse.
+      [beehiiv](https://www.beehiiv.com/) is a home for people who write to be read, week after week. Maybe your styling tips have picked up more fans than your services. In that case, its recommendations and referral rewards help readers bring in other readers, and paid subscriptions pass through with no cut taken. Flodesk makes a single email beautiful. beehiiv is better at turning a run of emails into a publication with an archive people can browse.
 
       **Pros**
 
       - Readers can recommend you to friends
       - Archive and website come with the account
-      - Keeps no share of paid subscriptions
+      - What readers pay goes to you
       - No limit on how often you send
       - Free for up to 2,500 subscribers
 
@@ -291,7 +291,7 @@ entries:
     url: "https://www.brevo.com/"
     shot: /img/blog/shots/brevo.webp
     known_for: "Pricing by sends, with a free CRM"
-    best_for_short: "Big lists, few emails"
+    best_for_short: "Long guest lists, few sends"
     price_short: "$8.08/month"
     body: |
       [Brevo](https://www.brevo.com/) is a widely used email and messaging platform that charges for what you send and lets your contact list grow. A wedding planner with 4,000 past guests and one email a month pays for 4,000 sends, which fits its smallest paid plan. You also get a simple pipeline for tracking inquiries at no cost. It's plainer to look at than Flodesk, so it suits people who care more about reach and records than typography.
@@ -300,8 +300,8 @@ entries:
 
       - Large lists don't raise the price
       - Free pipeline for tracking inquiries
-      - Email and texts in the same account
-      - AI help with subject lines
+      - Can text guests as well as email them
+      - AI suggests wording and subject lines
       - Free plan with 300 emails a day
 
       **Cons**
@@ -322,7 +322,7 @@ entries:
   - name: "EmailOctopus"
     url: "https://emailoctopus.com/"
     shot: /img/blog/shots/emailoctopus.webp
-    known_for: "A generous free plan"
+    known_for: "Room for 2,500 people, free"
     best_for_short: "Tight budgets and side projects"
     price_short: "$9/month"
     body: |
@@ -353,22 +353,22 @@ entries:
     url: "https://www.aweber.com/"
     shot: /img/blog/shots/aweber.webp
     known_for: "A branded template made for you"
-    best_for_short: "Owners who want hands-on help"
+    best_for_short: "Owners who want it set up for them"
     price_short: "$12.50/month"
     body: |
-      [AWeber](https://www.aweber.com/) is a long-running email service for people who'd rather ask a person than watch a tutorial. For a one-time setup fee, its team will design an email template in your branding, build a landing page and get your welcome emails running within a week. After that, you can call at two in the morning if a photo won't line up. It's a nice option when you like the finished look of Flodesk emails and don't enjoy making them.
+      [AWeber](https://www.aweber.com/) is a long-running email service for people who like to have someone walk them through it. For a one-time setup fee, its team will design an email template in your branding, build a landing page and get your welcome emails running within a week. After that, you can call at two in the morning if a photo won't line up. It's a nice option when you like the finished look of Flodesk emails and don't enjoy making them.
 
       **Pros**
 
       - Experts can build your first template
-      - Phone, chat and email help at any hour
+      - Someone to call, day or night
       - Landing pages with an AI builder
       - Sells simple products from a page
-      - Free move from your current tool
+      - Its team can bring your list across
 
       **Cons**
 
-      - The setup service costs extra
+      - Having it built for you costs extra
       - Regular emails are still yours to plan
       - The Lite plan is limited to one list
 
@@ -425,7 +425,7 @@ entries:
       - More than 1,690 templates to start from
       - AI builds a layout from a description
       - Exports to the big email platforms
-      - Free plan to try it out
+      - Free plan for the odd project
 
       **Cons**
 
@@ -446,7 +446,7 @@ faqs:
   - q: "Is there a free Flodesk alternative that can send emails?"
     a: "Yes. Flodesk's free plan covers forms and pages, so you need a paid plan to send. EmailOctopus and beehiiv both let you send to up to 2,500 people for free, AWeber covers 500 and MailerLite covers 250. Their emails usually carry a small logo until you upgrade, so send yourself one first and see how you feel about it."
   - q: "Is Flodesk's flat price cheaper than MailerLite?"
-    a: "It depends on your list. MailerLite Comfort is $33 a month for 2,500 subscribers and $49 for 5,000, while Flodesk's Email plan is $46 at any size on monthly billing. So MailerLite usually costs less until you're close to 5,000 people. After that, Flodesk's price stays still while MailerLite's keeps rising."
+    a: "That comes down to your list size. MailerLite Comfort is $33 a month for up to 2,500 subscribers and $49 for up to 5,000, while Flodesk's Email plan is $46 at any size on monthly billing. So MailerLite costs less until you pass 2,500 people. After that, Flodesk's price stays still while MailerLite's keeps rising."
   - q: "Can I take my Flodesk templates with me?"
     a: "Your subscribers move easily, because Flodesk lets you download them as a CSV file. The designs are a different story, since each email tool builds layouts in its own way. Plan to rebuild one good template in the new tool. Save your images, color codes and the text of your best emails first, and it usually takes an afternoon."
   - q: "Which Flodesk alternative is best for businesses that need more than pretty emails?"
@@ -456,7 +456,7 @@ offer:
   title: "Your next email, already written"
   text: "Cyrus drafts the campaign in your voice and Midas follows up with the people who reply. You read it, tweak it and say yes."
   points:
-    - "Emails sent from your own Gmail or Outlook"
+    - "Sent from the Gmail or Outlook you use now"
     - "Drafted replies to new inquiries"
     - "Nothing goes out without your OK"
     - "14-day free trial, no card"
@@ -481,7 +481,7 @@ Most tools include:
 - ✅ Templates you can fill with your own photos
 - ✅ Signup forms for your site or bio link
 - ✅ A welcome email that goes out by itself
-- ✅ Reports on opens and clicks
+- ✅ A look at who opened and clicked
 
 Keep your own style in mind as you read, because the best fit is the one you'll still be using in your busiest month.
 
@@ -524,10 +524,10 @@ A flat price is lovely when your list is big and a little unkind when it's small
 
 - **At 1,000 subscribers:** EmailOctopus Pro is $13.50 and MailerLite Comfort is $19. You'd be paying Flodesk about $27 to $33 extra for the design and the peace of mind.
 - **At 2,500:** EmailOctopus is $20 and MailerLite is $33, while Mailchimp Standard is already at $60.
-- **At 5,000:** MailerLite reaches $49, so it's nearly a tie with Flodesk.
+- **At 5,000:** MailerLite reaches $49, so Flodesk is already a few dollars cheaper.
 - **At 10,000:** MailerLite is $89 and Mailchimp Standard is $135. Flodesk looks like a bargain here, and only EmailOctopus sneaks under it at $44.50.
 
-So if you're below about 4,000 people, switching for price alone can make sense. Above that, look for a reason besides money, such as help with the writing or better tools for your shop.
+So if you have fewer than 2,500 people, switching for price alone can make sense. Above that, it helps to look for a reason besides money, such as help with the writing or better tools for your shop.
 
 It also helps to count what an empty month costs you. One missed mini session or one unsent holiday reminder is often worth more than a year of small savings.
 
@@ -560,6 +560,6 @@ If you mostly sell lessons or paid writing, our [Kit alternatives](/blog/kit-alt
 
 Flodesk set a high bar for good-looking email, and you don't have to lower it to move on. MailerLite and Squarespace keep things pretty, while Omnisend and Podia help you sell more of what you make.
 
-The harder question is who fills the template in your busiest week. A tool that writes the email, waits for your yes and helps you answer the replies will keep your name in front of people when you have no time to spare.
+The harder question is who fills the template in your busiest week.
 
 That is why [Morning Telos](/) stands out. It drafts the campaign and the follow-up in one place, in words that sound like yours. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with one email about the dates you still have open, and enjoy filling them.

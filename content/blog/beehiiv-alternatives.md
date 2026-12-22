@@ -27,7 +27,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) turns the issue into a week of posts
       - You approve the final version before it sends
       - [Midas](/ai-employees/ai-sales-rep/) follows up readers who ask about your services
-      - Learns what you do from your website
+      - Reads your website to learn what you offer
 
       **Cons**
 
@@ -48,7 +48,7 @@ entries:
     best_for_short: "Writers starting without an audience"
     price_short: "Free, plus 10% of paid subs"
     body: |
-      [Substack](https://substack.com/) is one of the most widely used beehiiv alternatives, and the easiest one to start tonight. There's nothing to set up beyond a name and a first post. Your writing goes to inboxes and into the Substack app, where people already come to look for something new. You never get a monthly bill. When you turn on paid subscriptions, Substack keeps one dollar in every ten, so it's kindest while your paid income is small.
+      [Substack](https://substack.com/) is one of the most widely used beehiiv alternatives, and the easiest one to start tonight. All you need is a name and something to say. Your writing goes to inboxes and into the Substack app, where people already come to look for something new. You never get a monthly bill. When you turn on paid subscriptions, Substack keeps one dollar in every ten, so it's kindest while your paid income is small.
 
       **Pros**
 
@@ -62,12 +62,12 @@ entries:
 
       - The 10% share gets bigger as you earn more
       - Your page looks a lot like other Substacks
-      - It won't help you answer people who want to hire you
+      - No help answering people who'd hire you
 
       **Pricing**
 
       - Free: [$0](https://substack.com/about) to publish and send
-      - Paid subscriptions: Substack keeps 10%, plus card processing fees
+      - When readers pay you: 10% to Substack, plus card fees
     best_for: "New essayists, reporters and podcasters who want help finding readers."
 
   - name: "Claritia"
@@ -108,7 +108,7 @@ entries:
     best_for_short: "Publishers who want their own site"
     price_short: "$15/month"
     body: |
-      [Ghost](https://ghost.org/) is an open source publishing platform run by a nonprofit, and it's a favorite of writers who want a proper website behind the newsletter. You pick a theme, publish an article once, and it goes to the site and to inboxes. Members can pay you monthly or yearly, and Ghost takes nothing from it. There's a built-in importer for beehiiv that brings your posts and subscribers over. If you ever fall out with the company, you can host the whole thing yourself.
+      [Ghost](https://ghost.org/) is a publishing platform that belongs to a nonprofit, with code anyone can use, and it's a favorite of writers who want a proper website behind the newsletter. You pick a theme, publish an article once, and it goes to the site and to inboxes. Members can pay you monthly or yearly, and Ghost takes nothing from it. There's a built-in importer for beehiiv that brings your posts and subscribers over. You can also host the whole thing yourself one day, if you'd like that freedom.
 
       **Pros**
 
@@ -175,7 +175,7 @@ entries:
 
       - Distraction-free editor with markdown
       - You add only the features you want
-      - Keeps no share of paid subscriptions
+      - Your paid income stays yours
       - Free help with moving your list
       - Free for your first 100 subscribers
 
@@ -243,13 +243,13 @@ entries:
 
       **Cons**
 
-      - A very small list may pay more than it needs to
+      - Small lists pay the same as big ones
       - Finding new readers and sponsors is up to you
       - The Email plan is for one person
 
       **Pricing**
 
-      - Free: [$0](https://flodesk.com/pricing) for forms and pages, without email sending
+      - Free: [$0](https://flodesk.com/pricing) for signup forms and pages, with sending on paid plans
       - Email: $38/month billed yearly or $46/month billed monthly
       - Everything: $79/month billed yearly or $99/month billed monthly
     best_for: "Food, travel, fashion and design newsletters where the pictures matter as much as the words."
@@ -319,7 +319,7 @@ entries:
     url: "https://www.linkedin.com/"
     shot: /img/blog/shots/linkedin.webp
     known_for: "Subscribers from people you already know"
-    best_for_short: "Consultants and B2B experts"
+    best_for_short: "Advisers with a busy LinkedIn"
     price_short: "Free"
     body: |
       [LinkedIn Newsletters](https://www.linkedin.com/help/linkedin/answer/a522525) are a free way to publish for anyone whose readers wear a name badge at work. You write an article, and LinkedIn helps you invite your connections to subscribe. Each new issue then reaches them by email, in the app and as a notification. You can see who subscribed along with their job title. The catch is that the list lives on LinkedIn, so it's wise to invite readers to join your own email list as well.
@@ -376,7 +376,7 @@ By the end, you'll know where your readers should live next. 🐝
 
 **A beehiiv alternative is a newsletter platform that lets you publish issues, collect subscribers and often earn from them, with a different price, more control or more help with the writing.** Some of these tools are publishing sites with email attached. Others are email tools that happen to do newsletters well.
 
-That difference shows up in small ways. Ghost and Substack treat each issue as an article with its own web page. MailerLite and EmailOctopus treat it as an email, with an archive as an afterthought. Morning Telos treats it as a job to be done for your business, from the first draft to the reply.
+That difference shows up in small ways. Ghost and Substack give every issue its own page on the web. MailerLite and EmailOctopus treat it as an email, with an archive as an afterthought. Morning Telos treats it as a job to be done for your business, from the first draft to the reply.
 
 Most tools include:
 
@@ -464,8 +464,8 @@ If you're comparing tools for a creator business with courses or coaching, the [
 
 ## Conclusion
 
-A newsletter is a promise to turn up, and the right tool makes that promise easier to keep. Writers who sell their work will feel at home on Substack or Ghost. Clubs and hobby projects can stay close to free with EmailOctopus.
+A newsletter is a promise to turn up, and the right tool makes that easier. Writers who sell their work will feel at home on Substack or Ghost, and clubs can stay close to free with EmailOctopus.
 
-For a business, the test is a little different. Does the issue get written in a busy month, and does someone follow up when a reader asks what you charge?
+For a business, the test is different. Does someone follow up when a reader asks what you charge?
 
 That is why [Morning Telos](/) stands out. It drafts the issue, shares it and helps you answer the people it reaches. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Tell it what happened in your business this month, and see what the first draft looks like. Your readers will be glad to hear from you.

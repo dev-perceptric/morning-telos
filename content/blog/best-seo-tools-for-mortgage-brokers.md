@@ -443,7 +443,7 @@ entries:
     best_for_short: "Reaching people on work computers"
     price_short: "Free"
     body: |
-      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is Microsoft's free version of Search Console, and brokers are smart to set it up. Bing is the starting search engine in Microsoft Edge, the browser that comes with Windows, so some borrowers use it on an office computer at lunch without thinking about it. The tool includes keyword research with search counts, a list of sites that link to you and a scan for page errors. That's more than some paid starter plans offer. Once you've verified your site, you can also send Bing a new page directly.
+      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is Microsoft's free version of Search Console, and brokers are smart to set it up. Bing is the starting search engine in Microsoft Edge, the browser that comes with Windows, so some borrowers use it on an office computer at lunch without thinking about it. The tool includes keyword research with search counts, a list of sites that link to you and a scan for page errors. Once you've verified your site, you can also send Bing a new page directly.
 
       **Pros**
 

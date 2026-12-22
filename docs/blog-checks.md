@@ -1759,3 +1759,55 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Semrush MCP: the plan cards list MCP access from Starter up. Whether the SEO plan has any MCP access isn't clear. ahrefs-alternatives, best-ai-marketing-assistant, best-seo-tools-for-med-spas and semrush-alternatives mention MCP without naming a plan, and I left them alone.
 - Yext: www.yext.com/pricing is a 404 and no price is public. The other Yext facts in brightlocal-vs-yext matched its Listings and Scout pages, so nothing changed there.
 - Profound "Agency Enterprise": the pricing page has a "For agencies" tab, which I didn't open. Those lines are unchanged.
+
+## flodesk-alternatives
+- Campaign Monitor and Canva block automated visits (403), so their paid prices say "See its pricing page". Campaign Monitor details come from its fact file.
+- Squarespace Email Campaigns: only the "from $5/month" entry price could be read. Higher plans link to its email pricing.
+- Canva Email details (draft to Mailchimp, HTML export) come from Mailchimp's help page and search results, because Canva's own help pages are blocked.
+- Whether Flodesk designs can be exported in any form wasn't confirmed. The post says to plan on rebuilding one template.
+- AWeber's Done For You setup fee was on sale ($79, list price $599) on Dec 22, 2026. The post only says there's a one-time fee.
+
+## beehiiv-alternatives
+- LinkedIn's help page doesn't say whether subscriber emails can be exported. The post says the list lives on LinkedIn.
+- LinkedIn has no built-in way to charge that we could find. The post says issues are free to read.
+- Buttondown's prices by list size come from product data inside its pricing page, not from visible text.
+- Kit and Patreon aren't listed because their sites block automated visits.
+- Paid subscriber moves: the point about beehiiv's Stripe account comes from Ghost's docs. beehiiv's own help pages weren't clear on it.
+
+## getresponse-alternatives
+- Livestorm was left out: its screenshot shows a cookie banner (site/img/blog/shots/livestorm.webp is unused).
+- site/img/blog/shots/systeme-io.webp was caught mid-animation and is unused. The posts use systeme-io-home.webp.
+- WebinarJam wasn't listed because its site blocks automated visits.
+- Demio plus an email tool "close to the price of GetResponse Creator" is our own sum: $63 + about $9 against $69, monthly billing.
+
+## aweber-alternatives
+- Constant Contact blocks automated visits (403). Its price says "See its pricing page", its phone support, live training and event tools come from our earlier posts, and its screenshot is the help center page.
+- AWeber's free plan limits (500 subscribers, 3,000 emails) come from its free plan page. Its pricing page doesn't show them.
+- AWeber's 1998 start date comes from the copyright line in its footer.
+- systeme.io's "under two hours on average" reply time is its own claim, and the post says so.
+
+## best-seo-tools-for-therapists
+- apa.org blocked the page on its ethics code, so the post cites the Georgia board rule and the ACA code instead.
+- Psychology Today's directory price appeared only on third-party blogs, so it was left out.
+
+## best-seo-tools-for-veterinarians
+- PetDesk prices aren't public, so the post says to ask for a quote.
+- State confidentiality rules for veterinarians couldn't be opened, so the post tells readers to check with their board and cites nothing.
+
+## best-seo-tools-for-medical-practices
+- The HHS online tracking guidance page returned only a stub. Its content, and the 2024 court ruling on part of it, were confirmed through search results only. Its 2026 status is unconfirmed. Please open the link once before publishing.
+- Tebra, Yext and Schema App prices are quote only.
+
+## best-seo-tools-for-real-estate-agents
+- Showcase IDX: MLS pass-through fees and the setup fee vary by board and offer, so the post mentions them without an amount.
+- NAR says its members should keep site information current (Article 12). State license ad rules and brokerage policies differ, so the post only tells agents to check theirs.
+
+## best-seo-tools-for-mortgage-brokers
+- Experience.com's paid prices aren't public (its /pricing page returns 404).
+- NMLS ID rules were read for Washington and North Carolina only. "Many states" rests on those plus search results.
+- The legal section is general information. A compliance reader should look at it before it goes live.
+
+## best-seo-tools-for-law-firms
+- americanbar.org couldn't be read, so the post cites Minnesota Rule 7.1 and Massachusetts Rule 7.2 instead of the ABA model rules.
+- Three general statements have no source link: that a website usually counts as lawyer advertising, that confidentiality usually applies to review replies, and that several bars have published AI guidance. A lawyer should look at that section before it goes live.
+- LawLytics Pro ($499/month) is for existing members only, so it was left out.

@@ -170,7 +170,7 @@ entries:
     best_for_short: "WordPress agent websites"
     price_short: "$94.95/month"
     body: |
-      [Showcase IDX](https://www.showcaseidx.com/) is a home search plugin for WordPress, and it solves an SEO problem that's special to real estate. IDX is the feed that puts MLS listings on your website. With some systems, those homes sit in a frame that search engines can't credit to you. Showcase IDX gives each home a readable address on your own domain, so Google can index it as part of your site. It also has map search, lead capture and a simple CRM. The Premium plan adds the sitemaps that help Google find every listing.
+      [Showcase IDX](https://www.showcaseidx.com/) is a home search plugin for WordPress, and it solves an SEO problem that's special to real estate. IDX is the feed that puts MLS listings on your website. With some systems, those homes sit in a frame that search engines can't credit to you. Showcase IDX gives each home a readable address on your own domain, so Google can index it as part of your site. It also has map search and a simple CRM. The Premium plan adds the sitemaps that help Google find every listing.
 
       **Pros**
 
