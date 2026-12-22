@@ -32,7 +32,7 @@ entries:
       **Cons**
 
       - Doesn't replace a sales team's custom pipelines
-      - No phone answering or texting
+      - Works in email and chat, with no phone answering
 
       **Pricing**
 
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Teams of 3 or more"
     price_short: "$12/seat/month"
     body: |
-      [monday CRM](https://mondaycrm.ai/) is a customizable CRM for teams that want the sale and the work after it on connected boards. You drag in the columns you need, and from Standard up you can set automations such as "when a deal is won, tell the install crew." It sends quotes and invoices on every plan, up to a monthly limit, where Nutshell charges for a proposals add-on. AI agents can source leads and watch the pipeline. The catch for tiny teams is that you pay for three seats at minimum.
+      [monday CRM](https://mondaycrm.ai/) is a customizable CRM for teams that want the sale and the work after it on connected boards. You drag in the columns you need, and from Standard up you can set automations such as "when a deal is won, tell the install crew." Every plan sends quotes and invoices up to a monthly limit, while Nutshell sells proposals as an add-on. AI agents can source leads and watch the pipeline. The catch for tiny teams is that you pay for three seats at minimum.
 
       **Pros**
 
@@ -238,7 +238,7 @@ entries:
 
       - Milestones and tasks on the same customer
       - Dashboards ready on day one
-      - AI Copilot drafts replies and finds records
+      - AI Copilot drafts replies on Professional
       - Workflow automation on Professional
       - Two-week trial without a card
 
@@ -323,7 +323,7 @@ entries:
     best_for_short: "Solo owners"
     price_short: "$15/user/month"
     body: |
-      [Less Annoying CRM](https://lessannoyingcrm.com/) is a plain contact manager for people who read Nutshell's plan table and felt tired. There's one plan. It costs $15 per person, and every pipeline, custom field and update is in it. Coaches answer by phone and email for free, even during the trial, so you don't lose the friendly support you may be used to. You do give up the chatbot and landing pages. For a one-person shop that mostly needs reminders, that can feel like a relief.
+      [Less Annoying CRM](https://lessannoyingcrm.com/) is a plain contact manager for people who read Nutshell's plan table and felt tired. There's one plan. It costs $15 per person, and every pipeline, custom field and update is in it. Real people answer by phone and email for free, even during the trial, so you don't lose the friendly support you may be used to. You do give up the chatbot and landing pages. For a one-person shop that mostly needs reminders, that can feel like a relief.
 
       **Pros**
 
@@ -350,7 +350,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "Follow-up campaigns with payments attached"
     best_for_short: "Busy service providers"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a CRM and automation platform for coaches, clinics and other service providers with steady lead flow. It handles more of the money side than Nutshell, with quotes, invoices, booking and card payments in the plan. Ready-made automations send the emails and texts after someone books or goes silent. A setup package is required, and the monthly price is far above anything else here. That can still work out if it replaces your scheduler, email tool and invoicing app.
 
@@ -370,7 +370,7 @@ entries:
 
       **Pricing**
 
-      - Keap: [$320/month](https://keap.com/pricing) billed monthly for 2 users and 1,500 contacts
+      - Keap: From [$299/month](https://keap.com/pricing) billed monthly, with 2 users and 1,500 contacts
       - Implementation: Required one-time package, listed at $1,500
       - 50,000+ contacts: Custom pricing, contact sales
     best_for: "Service providers with enough leads to justify automation, booking and payments in one tool."
@@ -518,7 +518,7 @@ offer:
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Nutshell alternative for most small businesses is Morning Telos, an AI team that follows up leads, writes campaigns and plans posts, with your approval on each one. If you mainly want a simple CRM with free human support, Less Annoying CRM is a good pick.
+> **Short answer:** The best Nutshell alternative for most small businesses is Morning Telos, an AI team that follows up your leads and writes your campaigns, with your approval on each one. If you mainly want a simple CRM with free human support, Less Annoying CRM is a good pick.
 
 Nutshell earns a lot of goodwill. The setup is gentle, people answer when you ask for help, and it never counts your contacts. Then you add texting, a proposal tool and better email reports, and the friendly little CRM has five lines on its invoice.
 
@@ -528,7 +528,7 @@ Grab last month's invoice before you scroll, because you'll want it. 🥜
 
 ## What Is a Nutshell Alternative?
 
-**A Nutshell alternative is a small-business CRM or AI tool that manages your leads and customer messages, and packages price, marketing or support in a different way than Nutshell does.** Nutshell itself is a sales CRM with a website chatbot, forms and landing pages included, and email marketing, texting and proposals sold on top.
+**A Nutshell alternative is a small-business CRM or AI tool that manages your leads and customer messages, and packages price, marketing or support in a different way than Nutshell does.** Nutshell itself is a sales CRM with a website chatbot, forms and landing pages included, and fuller email marketing, texting and proposals sold on top.
 
 Some choices below bundle more into the seat. Some strip things back to contacts and reminders. The first one on the list sends you finished drafts in place of another screen to fill in.
 
@@ -618,4 +618,4 @@ The best Nutshell alternative keeps what you liked, which for most people is the
 
 Think about the hours as well as the invoice. A CRM that's ten dollars cheaper won't help much if quotes still wait until Sunday night.
 
-That is why [Morning Telos](/) stands out. Its AI employees write the follow-ups, the campaigns and the posts, and you stay in charge of every one. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its AI employees write the follow-ups and the campaigns, and you stay in charge of every one. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

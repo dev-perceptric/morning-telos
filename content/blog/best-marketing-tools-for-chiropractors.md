@@ -109,7 +109,7 @@ entries:
     best_for_short: "Offices with a long list of past patients"
     price_short: "From $199/month"
     body: |
-      [The Smart Chiropractor](https://thesmartchiropractor.com/) was started by two practicing chiropractors who got tired of writing emails at night. Its Patient Pilot feature sends the right kind of message at each stage: a welcome for new patients, weekly education during care, and a kind nudge for people who haven't been in for a while. When somebody clicks to call or book, the front desk gets a text. It comes inside the company's CarePlan Pro software, which also builds and presents care plans.
+      [The Smart Chiropractor](https://thesmartchiropractor.com/) was started by two practicing chiropractors, and it shows in the writing. Its Patient Pilot feature sends the right kind of message at each stage: a welcome for new patients, weekly education during care, and a kind nudge for people who haven't been in for a while. When somebody clicks to call or book, the front desk gets a text. It comes inside the company's CarePlan Pro software, which also builds and presents care plans.
 
       **Pros**
 
@@ -327,7 +327,7 @@ entries:
 
       **Cons**
 
-      - No prices on its site
+      - You'll need to ask for a price
       - Reaching people who aren't patients yet needs another tool
       - You'll sit through a demo before you can test it
 
@@ -527,8 +527,8 @@ This is also how we suggest using Morning Telos in a clinic. Let it handle the p
 
 ## Conclusion
 
-Chiropractic offices tend to grow the way they always have: one person feels better and tells a friend. Good tools help that story travel a little further, and they make it easy for the friend to find you.
+Chiropractic offices tend to grow the way they always have: one person feels better and tells a friend. Good tools help that story travel further.
 
-Start with your Google listing, choose one safe way to reach past patients, and give yourself some help with weekly posts so they don't depend on a quiet Friday.
+Start with your Google listing and one safe way to reach past patients. Then get some help with weekly posts, so they don't depend on a slow Friday.
 
-That is why [Morning Telos](/) stands out. It takes on the public side of your marketing and leaves the final word to you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick one patient question you answered today and ask Leo to turn it into a post. You'll be teaching half the neighborhood by dinner.
+That is why [Morning Telos](/) stands out. It takes on the public side of your marketing and leaves the final word to you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick a question you hear every day and ask Leo to turn it into a post. Your neighbors will be glad you did.

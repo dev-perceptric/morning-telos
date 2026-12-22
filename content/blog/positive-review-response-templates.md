@@ -18,7 +18,7 @@ offer:
   points:
     - "Fresh wording for every reply"
     - "Review posts for Instagram and Facebook"
-    - "Review requests after each finished job"
+    - "Review requests by email after a job"
     - "Two weeks free, no card asked for"
   cta: "Start your free trial"
 promo: "Once a review is answered, it can keep working for you. [Leo](/ai-employees/ai-social-media-manager/), the social media teammate in Morning Telos, turns a good one into a post in your brand voice and holds it on your Approvals page until you're happy with it."
@@ -155,7 +155,7 @@ faqs:
   - q: "Should I add keywords or my city to review replies?"
     a: "Only when it fits the sentence naturally. A reply that lists your services and three nearby towns reads like an ad, and the customer you're thanking will notice. Write for the person first."
   - q: "Can I offer a discount to someone who left a good review?"
-    a: "It's safer to leave it out. US rules bar giving rewards in exchange for reviews with a certain opinion, and Google bans incentives for reviews too. A public \"here's 10% off\" can look like a reward even when you meant it kindly, so save offers for your regular emails."
+    a: "It's safer to leave it out. US rules [bar rewards in exchange for reviews](https://www.law.cornell.edu/cfr/text/16/465.4) that take a certain side, and Google bans incentives for reviews too. A public \"here's 10% off\" can look like a reward even when you meant it kindly, so save offers for your regular emails."
   - q: "Is there an AI that can reply to good reviews for me?"
     a: "Irene, the AI customer support teammate in Morning Telos, can draft a thank-you for each review you paste in, in your voice and with different wording each time. You check them and post them yourself. Leo can then turn your favorites into social posts for your OK."
 ---
@@ -233,7 +233,7 @@ If you have 60 unanswered reviews, please don't do them all tonight. A profile w
 
 1. **Start with the newest ten.** They're at the top, so more people see them.
 2. **Next, answer the long ones.** Anyone who wrote a story deserves a reply, even a year later. You can say so: "I'm sorry it took me this long to thank you."
-3. **Do five a week after that.** Put it on your calendar for a calm morning, and it'll be done by spring.
+3. **Do five a week after that.** Put it on your calendar for a calm morning, and you'll be caught up in a couple of months.
 4. **Leave the old star-only ones.** Nobody will mind.
 
 From then on, a ten-minute check every Friday keeps you up to date.

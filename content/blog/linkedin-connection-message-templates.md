@@ -375,8 +375,8 @@ Anything he writes waits for you in Approvals, so your new contact only ever get
 
 [[OFFER]]
 
-## Send One Thoughtful Note Today
+## Plan Your Notes for the Month
 
-Who's the person whose posts you always stop to read? Start with them. Mention the post, say what you did with the advice and leave it there. It takes two minutes, and it's a pleasant kind of message to get.
+With so few free notes, a short list helps. On the first of each month, jot down three people you'd love to know and one true detail about each. Then write to them when you have a calm ten minutes, rather than in a rush between jobs. Everyone else can get a plain request and a friendly message once they accept.
 
 As your network grows and more of those chats turn into emails, you can [try Morning Telos for 14 days, free and without a card](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=linkedin-connection-message-templates). Recruiters, who know this little box better than anyone, can read about the team on our [recruiting page](/solutions/recruiting/). We hope you meet some good people.

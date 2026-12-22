@@ -148,7 +148,7 @@ One more thing for yearly customers: moving up restarts your 12 months from that
 
 Charging by brand is kind to businesses with many networks and one name. A shop with seven profiles pays $25 on Metricool and would pay about $35 on Publer, before any volume discount. With two profiles, it flips the other way.
 
-If X is important to you, compare totals with [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=metricool-pricing), a scheduler from the team behind Morning Telos. X is one of its 14 networks, and Solo covers five channels for $15 a month. Metricool gives you more history, competitor tracking and ad results, so it's the stronger pick when reports are the reason you're shopping.
+If X is important to you, compare totals with [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=metricool-pricing), a scheduler from the team behind Morning Telos. X is one of its 14 networks, and Solo covers five channels for $15 a month. Metricool tracks your competitors and ad results too, so it's the stronger pick when reports are the reason you're shopping.
 
 ![Capybaroar homepage](/img/blog/shots/capybaroar.webp)
 
@@ -156,7 +156,7 @@ If X is important to you, compare totals with [Capybaroar](https://capybaroar.co
 
 A dashboard can tell you that Tuesday's before-and-after photo did twice as well as Friday's quote. It's then up to you to find another before-and-after, write about it and get it out next Tuesday. In a busy month, that second part is the bit that slips.
 
-[Leo](/ai-employees/ai-social-media-manager/) handles that part in [Morning Telos](/). His Monday report says what people liked, and the drafts for the coming week build on it. You approve what you like and skip the rest. It costs $49 a month and has fewer charts than Metricool, so some owners keep Metricool Free for the numbers and let Leo do the writing.
+[Leo](/ai-employees/ai-social-media-manager/) handles that part in [Morning Telos](/). His Monday report says what people liked, and the drafts for the coming week build on it. You approve what you like and skip the rest. It costs $49 a month and has fewer charts than Metricool, so you could keep Metricool Free for the numbers and let Leo do the writing.
 
 ![The Morning Telos Reports page, with new leads by week and notes on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
@@ -170,6 +170,6 @@ Want to see how the tool holds up day to day? The [Metricool review](/blog/metri
 
 Count your brands, and most of the work is done. One business with one profile per network can start free and move to Starter at $25 when 20 posts gets tight. Extra locations or a handful of clients fit on Starter as well. You'll want Advanced once other people need their own logins.
 
-Add $10 for each X account before you compare totals, since it's the extra most people forget.
+Add $10 for each X account before you compare totals, since it's an easy one to forget.
 
 And if you already know what your numbers say but never get to the next post, Morning Telos can help. It's an AI team that does the work for your business, with your OK before anything goes out. Good luck with the counting.

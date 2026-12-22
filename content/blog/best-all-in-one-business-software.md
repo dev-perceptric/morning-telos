@@ -78,9 +78,9 @@ entries:
     shot_alt: "Thryv investor relations website"
     known_for: "Booking, invoices and payroll together"
     best_for_short: "Local service businesses"
-    price_short: "Custom"
+    price_short: "$99/month"
     body: |
-      [Thryv](https://www.thryv.com/) is one of the most widely used small business management systems for local service businesses. Its Business Center covers a CRM, shared inbox, online booking, estimates, invoices and a client portal. The Marketing Center adds listings, reviews and social posts, and ThryvPay takes cards and bank transfers. A Workforce Center even handles payroll and tax filing. In 2026 Thryv relaunched as the Thryv Growth Platform, and it also owns Keap. It suits owners who want one vendor for most of the business.
+      [Thryv](https://www.thryv.com/) is one of the most widely used small business management systems for local service businesses. Its Business Center covers a CRM, shared inbox, online booking, estimates, invoices and a client portal. Its Starter and Signature plans add listings, reviews and social posts, and ThryvPay takes cards and bank transfers. A Workforce Center even handles payroll and tax filing. In 2026 Thryv relaunched as the Thryv Growth Platform, and it also owns Keap. It suits owners who want one vendor for most of the business.
 
       **Pros**
 
@@ -92,16 +92,16 @@ entries:
 
       **Cons**
 
-      - Prices need a demo, and terms auto-renew
+      - No public price for booking and invoicing tools
       - AI helps in spots, so most follow-up stays with you
       - Sold in only a few countries
 
       **Pricing**
 
-      - Free plan: None listed
-      - Business Center and Marketing Center: [See pricing](https://www.thryv.com/pricing/) (custom pricing, contact sales)
+      - Starter: [$85/month billed annually](https://www.thryv.com/pricing/) or $99/month billed monthly, for listings and reviews
+      - Signature: $340/month billed annually or $399/month billed monthly, adds social tools and a custom website
+      - Business Center and Workforce Center: Contact sales
       - ThryvPay Basic: 2.6% + $0.30 per in-person card payment, 2.9% + $0.30 online
-      - Contract: six-month minimum term that auto-renews
     best_for: "Local service businesses that want booking, invoices, payments, payroll and local marketing from one vendor."
 
   - name: "HubSpot"

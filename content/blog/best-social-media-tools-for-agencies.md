@@ -170,7 +170,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening for big client brands"
     best_for_short: "Agencies with large clients"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a widely used social media tool for larger agencies that run listening and reporting for big clients. Professional gives each user unlimited social accounts, custom reports and trend forecasting. Advanced is where approvals live, along with message routing and views of team performance. Wisdom AI drafts posts and images, and MCP connectors let staff run Hootsuite from AI assistants such as ChatGPT or Claude. It suits agencies whose clients expect brand monitoring along with posting.
 
@@ -191,7 +191,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Advanced: $399/month per user billed annually, with team approvals and message routing
       - Enterprise: Custom pricing, request a demo
     best_for: "Agencies with enterprise clients that want listening, routing and approvals in one place."
@@ -377,9 +378,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Pro, no card
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 1 workspace
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 5 workspaces
-      - Pro150 (Agency): $449/month billed monthly or $5,388/year billed annually, 30 workspaces
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 1 workspace
+      - Pro: $99/month billed monthly or $990/year billed annually, 5 workspaces
+      - Pro150 (Agency): $449/month billed monthly or $374.20/month billed annually, 30 workspaces
     best_for: "Agencies that keep each client's feed full with sorted, recycled evergreen posts."
 
   - name: "Buffer"

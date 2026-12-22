@@ -149,18 +149,18 @@ entries:
       - Reuse a Pin on other networks
       - Stock photos for quiet weeks
       - A small store for your bio link
-      - Free mobile plan
+      - Free plan for light posting
 
       **Cons**
 
-      - The free plan works only on a phone
+      - The free plan has a small monthly post limit
       - More users cost more
       - Fewer reports than some teams want
 
       **Pricing**
 
-      - Free: [$0](https://www.planoly.com/pricing), mobile app only
-      - Starter: $24/month billed yearly or $29/month billed monthly
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 1 user, 10 posts a month
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly
       - Growth: $38/month billed yearly or $48/month billed monthly
       - Pro: $64/month billed yearly or $79/month billed monthly
     best_for: "Creators and market sellers who plan their Pins on a phone between other jobs."

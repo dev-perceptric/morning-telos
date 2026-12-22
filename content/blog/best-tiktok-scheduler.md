@@ -324,7 +324,7 @@ entries:
     best_for_short: "Podcasters and coaches"
     price_short: "$14.50/month"
     body: |
-      [OpusClip](https://www.opus.pro/) is made for people who already have long recordings, such as a podcast, a class or a webinar. It finds the best moments, crops them for a phone screen and adds captions. Then its scheduler takes over. You put the clips in order, choose the first posting time and say how often the rest should follow. Each one can go straight to your feed, or land in your TikTok inbox so you can add a sound first.
+      [OpusClip](https://www.opus.pro/) is made for people who already have long recordings, such as a podcast, a class or a webinar. It picks out the best moments and turns them into tall, captioned clips. Then its scheduler takes over. You put the clips in order, choose the first posting time and say how often the rest should follow. Each one can go straight to your feed, or land in your TikTok inbox so you can add a sound first.
 
       **Pros**
 
@@ -404,7 +404,7 @@ TikTok asks for a steady stream of short videos, and that's hard to give when yo
 
 ## 11 Best TikTok Schedulers in 2027!
 
-If you'd like help with the thinking as well as the posting, begin with the first one. The rest are for people who enjoy running the calendar themselves.
+Begin with the first one if captions and ideas are where you get stuck. The rest are for people who enjoy running the calendar themselves.
 
 [[ENTRIES]]
 

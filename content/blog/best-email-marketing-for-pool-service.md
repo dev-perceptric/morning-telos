@@ -173,7 +173,7 @@ entries:
 
       - Price follows sends, so old customers are free to keep
       - Free CRM for equipment quotes
-      - Email, texts and WhatsApp in one place
+      - Texts and WhatsApp beside your emails
       - AI help with subject lines and copy
       - Free plan with a daily sending limit
 

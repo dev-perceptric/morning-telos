@@ -10,7 +10,7 @@ faqs:
   - q: "Is Housecall Pro better than Jobber?"
     a: "It depends on your size and how you sell. Housecall Pro is better for growing HVAC, plumbing and electrical teams that sell with a price book, good-better-best options and consumer financing. Jobber is better for solo pros and small crews in lawn care, cleaning and other trades who want a low price and automatic quote follow-ups."
   - q: "Which is cheaper, Housecall Pro or Jobber?"
-    a: "Jobber is cheaper to start. Its Core plan is $29/month billed annually for 1 user, while Housecall Pro's Basic plan is $79/month for 1 user. Jobber's Connect plan, which adds quote follow-ups, is $99/month billed annually. Housecall Pro's team plans include several users, such as Essentials at $299/month with 5 users."
+    a: "Jobber is cheaper to start. Its Core plan is $29/month billed annually for 1 user, while Housecall Pro's Basic plan is $79/month for 1 user, or $59/month billed annually in many trades. Jobber's Connect plan, which adds quote follow-ups, is $99/month billed annually. Housecall Pro's team plans include several users, such as Essentials with 5 users, and its prices depend on your trade."
   - q: "Can I switch from Jobber to Housecall Pro?"
     a: "Yes. Save your client list, open quotes, jobs and unpaid invoices from Jobber, then set them up in Housecall Pro during its 14-day trial of the Max plan, which needs no card. Connect QuickBooks Online, build your price book and run a week of real jobs before you cancel Jobber. Note that prepaid annual Jobber plans aren't refundable."
   - q: "Does Housecall Pro or Jobber have a free plan?"
@@ -43,7 +43,7 @@ By the end, you'll know which app fits your trade, your crew size and your budge
 | | Housecall Pro | Jobber |
 |---|---|---|
 | Best for | Growing HVAC, plumbing, electrical and cleaning teams | Solo pros and small crews in 50+ trades |
-| Starting price | [$79/month for 1 user](https://www.housecallpro.com/pricing/) | [$29/month billed annually for 1 user](https://www.getjobber.com/pricing/) |
+| Starting price | [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for 1 user in many trades | [$29/month billed annually for 1 user](https://www.getjobber.com/pricing/) |
 | Free plan or trial | 14-day trial of Max, no card | 14-day trial with Plus features, no card |
 | Team plans | Essentials with 5 users, Max with 8 | Listed prices are for 1 user |
 | Quote follow-ups | Automated follow-ups | Automatic quote and invoice follow-ups on Connect and up |
@@ -61,7 +61,9 @@ The price gap is the first thing most owners notice, and it shifts as your crew 
 
 Jobber starts low. Core is $29/month billed annually for 1 user, Connect is $99/month and Grow is $149/month, all billed annually for 1 user. You can also pay monthly with no commitment or monthly with a 1-year commitment, though an annual prepaid plan can't be refunded. Franchises and multi-location businesses get custom pricing.
 
-Housecall Pro starts higher and bundles users on its bigger plans. Basic is $79/month for 1 user. Essentials is $229/month for 1 user, or $299/month with 5 users and $100/month for each extra user. Max is $349/month for 1 user, or $649/month with 8 users and $75/month for each extra user. There are no long-term contracts, and a downgrade takes effect at the end of your billing period.
+Housecall Pro starts higher and bundles users on its bigger plans. What you pay depends on your trade. For cleaning, lawn care and pest control companies, Basic is $59/month billed annually or $79 billed monthly for 1 user. Essentials is $149/month billed annually or $189 billed monthly with 5 users, and Max is $299 or $329 with 8 users.
+
+HVAC, plumbing and electrical companies see higher prices. Basic is $79/month for 1 user. Essentials is $229/month for 1 user, or $299/month with 5 users and $100/month for each extra user. Max is $349/month for 1 user, or $649/month with 8 users and $75/month for each extra user. There are no long-term contracts, and a downgrade takes effect at the end of your billing period.
 
 ![Housecall Pro plans page](/img/blog/shots/housecall-pricing.webp)
 

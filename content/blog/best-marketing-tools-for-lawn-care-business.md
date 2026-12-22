@@ -77,7 +77,7 @@ entries:
     best_for_short: "Lawn pros who love making videos"
     price_short: "From $15/month"
     body: |
-      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawn-care-business), from the team behind Morning Telos, schedules your posts to 14 networks from a single calendar. Overgrown yard cleanups are some of the most watchable videos around, and one clip can go to TikTok, Instagram, Facebook and YouTube without four separate uploads. Its agent can draft a week of posts for you to check. Comments from every network arrive in one inbox, so "how much for my yard?" doesn't sit unseen under a video for a week.
+      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawn-care-business), from the team behind Morning Telos, schedules your posts to 14 networks from a single calendar. Overgrown yard cleanups are some of the most watchable videos around, and one clip can go to TikTok, Instagram, Facebook and YouTube without four separate uploads. If you're out of ideas, its agent will suggest a week of posts. Comments from every network arrive in one inbox, so "how much for my yard?" doesn't sit unseen under a video for a week.
 
       **Pros**
 
@@ -258,7 +258,7 @@ entries:
     best_for_short: "Owners picking a whole neighborhood"
     price_short: "$0.26 per piece"
     body: |
-      [USPS Every Door Direct Mail](https://www.usps.com/business/every-door-direct-mail.htm) delivers your postcard to each home on the mail routes you choose. You don't need a list of names or a permit for the retail version. The online map lets you filter routes by age, income and household size, so you can skip the apartment blocks and aim for streets with yards. One well-timed card in early spring, with a simple price and a photo of a local lawn, is a classic for good reason.
+      [USPS Every Door Direct Mail](https://www.usps.com/business/every-door-direct-mail.htm) delivers your postcard to each home on the mail routes you choose. You don't need a list of names or a permit for the retail version. The online map lets you filter routes by age, income and household size, so you can aim for the streets most likely to want a hand. One well-timed card in early spring, with a simple price and a photo of a local lawn, is a classic for good reason.
 
       **Pros**
 
@@ -478,6 +478,6 @@ Calls often come while you're wearing ear protection. If you miss a lot of them,
 
 The lawn companies that seem lucky in spring usually did a little work in winter. They wrote to past customers, chose their streets and had something ready to send when the first warm weekend came.
 
-You don't need a marketing degree for that. A free listing, a way to reach the people you already serve and a tool that does the writing will take you a long way.
+A free listing and a tool that does the writing will take you a long way toward that.
 
-That is why [Morning Telos](/) stands out. It handles the messages that are easy to put off when the grass is growing. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Why not begin with one renewal email this week? Here's to a full route and an early finish on Fridays.
+That is why [Morning Telos](/) stands out. It handles the messages that are easy to put off when the grass is growing. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try one renewal email this week, and here's to an early finish on Fridays.

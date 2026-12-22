@@ -77,7 +77,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Sentiment and trend tracking"
     best_for_short: "Teams that track sentiment"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media analytics tools for businesses that want to listen as well as count. Next to analytics and custom performance reports, it tracks competitors with sentiment analysis and marks the best times to post on its calendar. On Professional, trend forecasting looks up to 90 days ahead. Wisdom, its AI teammate, studies your results and recommends next steps. It suits social teams and agencies that watch public conversation closely.
 
@@ -98,7 +98,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, with custom reports and trend forecasting
       - Enterprise: Custom pricing, request a demo
     best_for: "Teams that want listening, sentiment and trend forecasts next to their regular reports."

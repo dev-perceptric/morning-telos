@@ -32,9 +32,9 @@ offer:
 
 You post something on a whim, and it takes off. Then you spend an evening on a careful video that gets nine likes. After a few months of that, social media starts to feel like guesswork.
 
-Metricool is for people who want fewer guesses. It collects the results from all your accounts, shows what they have in common and lets you plan the next posts on the same screen.
+Metricool is for people who want fewer guesses. It collects the results from all your accounts, so you can see what the good weeks had in common and plan the next one on the same screen.
 
-We'll walk through its main tools, spell out what the inbox can't do and share a short Monday routine that keeps the charts from taking over your morning. 📊
+We'll walk through its main tools, including the things its inbox can't do. Then you'll find a short Monday routine that keeps the charts from taking over your morning. 📊
 
 **Metricool is a social media analytics and scheduling tool that tracks your posts, ads, website and competitors in one dashboard, with a free plan for one brand.**
 

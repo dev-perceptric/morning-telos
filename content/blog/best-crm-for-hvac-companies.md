@@ -163,7 +163,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $229/month for 1 user, or $299/month with 5 users included
       - Max: $349/month for 1 user, or $649/month with 8 users included
-      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
+      - Extra users on team plans: $100/month each on Essentials, $75/month each on Max
     best_for: "Small and mid-size HVAC teams that want booking, estimates, financing and support in one app."
 
   - name: "Jobber"

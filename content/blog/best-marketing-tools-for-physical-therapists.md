@@ -108,12 +108,12 @@ entries:
     best_for_short: "Clinics already on WebPT"
     price_short: "From $79/provider/month"
     body: |
-      [WebPT](https://www.webpt.com/) is an EMR, the system where therapists chart and bill, and it was made for rehab from the start. Its marketing tools can ask patients for reviews, measure loyalty with short surveys and send campaigns to people who've finished care. Since it knows who was discharged and when, those messages can go out at a sensible time. Ask which plan includes the marketing pieces, because that isn't obvious from the outside.
+      [WebPT](https://www.webpt.com/) is an EMR, the system where therapists chart and bill, and it was made for rehab from the start. Its marketing tools can ask patients for reviews, measure loyalty with short surveys and send campaigns to people who've finished care. They come from the same system you chart in, which keeps things simple. Ask which plan includes the marketing pieces, because that isn't obvious from the outside.
 
       **Pros**
 
-      - Made for physical, occupational and speech therapy
-      - Campaigns based on discharge dates
+      - Fits physical, occupational and speech therapists
+      - Automated campaigns for past patients
       - Surveys that catch unhappy patients early
       - Review requests in its marketing tools
       - Used widely, so new hires may know it
@@ -148,7 +148,7 @@ entries:
 
       **Cons**
 
-      - You need a demo to see a price
+      - The price comes after a demo
       - Marketing comes as part of the whole EMR
       - Moving patient records takes careful planning
 
@@ -225,7 +225,7 @@ entries:
     best_for_short: "Private practices with open slots"
     price_short: "From $399/month"
     body: |
-      [Breakthrough](https://www.getbreakthrough.com/) started with physical therapy owners in mind, and workshops are a big part of what it does. The software helps you promote a back pain or balance talk, follow up with the people who signed up and track who books an evaluation. For past patients, it sends campaigns that invite them back when something new hurts. An AI agent replies to new leads after hours, so a person who fills in a form at 9 p.m. isn't left waiting.
+      [Breakthrough](https://www.getbreakthrough.com/) is made for private practice owners in therapy and chiropractic, and workshops are a big part of what it does. The software helps you promote a back pain or balance talk, follow up with the people who signed up and keep track of them until they book. For past patients, it sends campaigns that invite them back when something new hurts. An AI agent replies to new leads after hours, so a person who fills in a form at 9 p.m. isn't left waiting.
 
       **Pros**
 
@@ -586,6 +586,6 @@ Morning Telos can help with the lead-up. Leo can plan the posts, Theseus can sug
 
 Your clinic already does the hard part, which is helping people move without pain. Marketing is how you reach them before they've given up on feeling better.
 
-A free profile, one good way to stay in touch with past patients and a steady flow of helpful posts will cover most of what a private practice needs. Add workshops or an agency when you've got the space to welcome more people.
+A free profile, one good way to reach past patients and helpful weekly posts will cover most of what a private practice needs.
 
-That is why [Morning Telos](/) stands out. It handles the research and writing for your public marketing, so your energy can stay with patients. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. As a first step, ask Theseus what your town searches about back pain. We think you'll enjoy answering.
+That is why [Morning Telos](/) stands out. It handles the research and writing for your public marketing, so your energy can stay with patients. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. As a first step, ask Theseus what your town searches about back pain. You may enjoy answering.

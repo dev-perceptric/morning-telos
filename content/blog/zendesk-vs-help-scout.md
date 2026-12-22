@@ -109,7 +109,7 @@ So a five-person team that wants AI drafts would pay $225 a month on Help Scout 
 
 A few needs settle this choice right away:
 
-- **You answer a lot of calls.** Zendesk has phone support built in from Suite Team, with call recording and voicemail that turns into tickets. Help Scout connects to a phone app you buy separately.
+- **You answer a lot of calls.** Zendesk has phone support built in from Suite Team, with numbers and minutes charged by use. Help Scout connects to a phone app you buy separately.
 - **Your customers help each other.** Community forums come with Zendesk Suite Professional.
 - **You want tickets sent by skill.** Zendesk does this. Help Scout shares conversations out evenly, or by who has the lightest load on Pro.
 - **You'd like to start for $0.** Help Scout is the one with a free plan. Count your contacts first, because each person you reply to uses one of the 25.

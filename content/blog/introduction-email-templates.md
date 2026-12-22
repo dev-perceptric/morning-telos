@@ -425,7 +425,7 @@ Clients get attached to the people they deal with. Giving them a name, a face an
 
 ### Asking for an Introduction
 
-You're borrowing someone's good name here, so make it easy to forward and just as easy to refuse.
+You're borrowing someone's good name here, so give them something short to forward and an easy way to refuse.
 
 [[TPL askfor]]
 
@@ -455,7 +455,7 @@ You'll see each draft on the Approvals page, where you can add a personal touch 
 
 ![Email draft from Midas on the Morning Telos approvals page, ready for the owner to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-When they'd like to talk, Cleo finds a free time and books it, and the visit shows up on your Meetings page.
+When they'd like to talk, Cleo finds a free time and books it once you say yes, and the visit shows up on your Meetings page.
 
 ![Morning Telos Meetings page with booking links and this week's upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -485,8 +485,8 @@ If you want a full message for new customers, with what to expect in their first
 
 [[OFFER]]
 
-## Say Hello to One Person Today
+## If You Think It's Too Late to Say Hello
 
-There's probably somebody who should have heard from you already: a client you inherited, a neighbor, or two friends who'd get along. Send that note first. Late is fine, and a line like "I should have written sooner" is all the explanation you need.
+Many of us have one of these: a client we took over in the spring and never wrote to, or a neighbor we've nodded at for a year. A late introduction is still welcome. Add a line like "I should have written sooner," leave the excuse out, and carry on with the template as normal. People tend to remember that you wrote, and they forget when.
 
 If new leads are the ones waiting on you, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=introduction-email-templates) and let Midas draft the first hello. Insurance agencies, where new business often starts with an introduction, can see how the team fits on our [insurance page](/solutions/insurance/). It's nice to meet you, by the way.

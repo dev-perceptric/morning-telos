@@ -170,7 +170,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Wisdom AI and trend forecasts"
     best_for_short: "Full-time social teams"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media management suite whose AI piece is Wisdom, a teammate on every plan. Wisdom writes post and image drafts, flags trends and reads your results to suggest the next move. Around it you get a calendar with best times, an inbox with automated Instagram DMs and listening that tracks sentiment. MCP connectors bring Hootsuite into ChatGPT, Claude, Copilot or Gemini. It suits brands where social media is a full-time job.
 
@@ -191,7 +191,8 @@ entries:
       **Pricing**
 
       - Trial: 14 days free, with daily posting limits
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, 10 social accounts
       - Advanced: $399/month per user billed annually, with approvals and message routing
       - Enterprise: Custom pricing, request a demo
     best_for: "Brands with a dedicated social team that want AI drafts plus listening and trend forecasts."
@@ -313,10 +314,10 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles
-      - Pro50 (Agency): $179/month billed monthly or $2,148/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles
+      - Pro50 (Agency): $179/month billed monthly or $149.20/month billed annually
     best_for: "Owners who want AI to set a posting strategy and keep evergreen posts in rotation."
 
   - name: "Metricool"

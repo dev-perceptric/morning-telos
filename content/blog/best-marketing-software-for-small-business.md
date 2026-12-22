@@ -139,7 +139,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social listening and trend forecasts"
     best_for_short: "Busy social teams"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a widely used social media management platform for businesses and teams that run many social accounts. One calendar holds every scheduled post, with best times to post, and one inbox gathers DMs and comments. Social listening tracks competitors and sentiment, and the Professional plan can forecast trends up to 90 days ahead. Its Wisdom AI drafts posts and images on every plan. It suits teams that treat social media as a main sales channel.
 
@@ -160,7 +160,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Teams that run many social accounts and want listening, an inbox and reports in one place."

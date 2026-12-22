@@ -170,7 +170,7 @@ Mailchimp costs more than the simple newsletter tools once your list grows, and 
 
 There's one more number to look at. If you pay $60 a month and send one campaign a quarter, each campaign costs you $180. The tool is fine. Finding an evening to write is the hard part.
 
-[Cyrus](/ai-employees/ai-email-marketing/) takes that job on in [Morning Telos](/). You tell him about the fall special or the new hours, and he writes the email in your voice. A test lands in your inbox first. When you approve it, he sends it from your own Gmail or Outlook, a few at a time, so it reads like a note from you. It works best with past customers and people who know your business, and the $49 a month covers seven other AI employees as well.
+[Cyrus](/ai-employees/ai-email-marketing/) takes that job on in [Morning Telos](/). You tell him about the fall special or the new hours, and he writes the email in your voice. A test lands in your inbox first. Once you say yes, it goes out in small batches from your own Gmail or Outlook, with your name on it, so people can reply straight to you. It works best with past customers and people who know your business, and the $49 a month covers seven other AI employees as well.
 
 ![Cyrus's page in Morning Telos with a December newsletter ready to review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 

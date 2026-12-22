@@ -10,7 +10,7 @@ faqs:
   - q: "Is Hootsuite better than Buffer?"
     a: "It depends on your team. Hootsuite is better for social teams that need listening, competitor tracking, trend forecasts and an automated inbox. Buffer is better for solo owners and small teams that want to schedule posts to a few channels at a low price. Most small businesses with one person posting will find Buffer is enough."
   - q: "Which is cheaper, Hootsuite or Buffer?"
-    a: "Buffer is much cheaper. Its Essentials plan costs $5/month per channel billed yearly, and its free plan covers up to 3 channels. Hootsuite starts at $99/month per user billed annually on Standard and has no free plan. A small business with a handful of channels pays a fraction of a Hootsuite seat on Buffer."
+    a: "Buffer is much cheaper. Its Essentials plan costs $5/month per channel billed yearly, and its free plan covers up to 3 channels. Hootsuite starts at $69/month for one user on Essentials, or $99/month per user on Standard, both billed annually, and has no free plan. A small business with a handful of channels pays a fraction of that on Buffer."
   - q: "Can I switch from Hootsuite to Buffer?"
     a: "Yes. Save your Hootsuite reports and any post copy you want to keep, then connect your social accounts to Buffer and rebuild a week of posts. Buffer's 14-day trial of Essentials and Team lets you test it first. Keep Hootsuite running until Buffer has posted a full week, then cancel before your renewal."
   - q: "Does Hootsuite or Buffer have a free plan?"
@@ -43,11 +43,11 @@ By the end, you'll know which tool matches your team, your budget and the way yo
 | | Hootsuite | Buffer |
 |---|---|---|
 | Best for | Social teams, agencies and large companies | Solo creators, small businesses and agencies |
-| Starting price | [$99/month per user billed annually](https://www.hootsuite.com/plans) | [$5/month per channel billed yearly](https://buffer.com/pricing) |
+| Starting price | [$69/month billed annually](https://www.hootsuite.com/plans) for 1 user | [$5/month per channel billed yearly](https://buffer.com/pricing) |
 | Free plan or trial | No free plan; 14-day free trial | Free forever plan for up to 3 channels; 14-day trial of paid plans |
 | How you pay | Per user | Per channel |
 | Social listening | Yes, with sentiment and competitor tracking | Not a focus |
-| Inbox | DMs and comments, saved replies, automated Instagram DMs | Comment inbox with AI reply suggestions |
+| Inbox | DMs and comments from Standard up, saved replies, automated Instagram DMs | Comment inbox with AI reply suggestions |
 | Team approvals | Advanced plan | Team plan |
 | AI that does the work | Wisdom drafts posts and images; you plan and schedule | AI Assistant drafts and rewrites posts; you plan and schedule |
 
@@ -59,7 +59,7 @@ By the end, you'll know which tool matches your team, your budget and the way yo
 
 This is the biggest difference between the two, and it decides the answer for most small businesses.
 
-Hootsuite charges per user. Each person who logs in needs a seat, and the Standard seat covers up to 10 social accounts. Professional removes the account cap, and Advanced adds team workflows. Monthly billing is offered at a higher rate per user than the annual prices below.
+Hootsuite charges per user. Each person who logs in needs a seat. Essentials comes with one seat and 5 social accounts, and a Standard seat covers up to 10. Professional removes the account cap, and Advanced adds team workflows. Monthly billing is offered at a higher rate per user than the annual prices below.
 
 Buffer charges per channel. A channel is one connected account, like your Instagram or your Facebook Page. You pay the same rate for each one, and the Team plan includes unlimited users. So a business with four channels on Essentials pays for four channels at $5 each, billed yearly. That works out to about a fifth of one Hootsuite Standard seat.
 
@@ -113,7 +113,8 @@ Buffer puts unlimited team members, access levels and approval workflows on its 
 
 Hootsuite plans, all billed annually per user:
 
-- **Standard:** $99/month per user, up to 10 social accounts
+- **Essentials:** $69/month for 1 user, up to 5 social accounts, scheduling and basic reports
+- **Standard:** $99/month per user, up to 10 social accounts, one inbox and brand monitoring
 - **Professional:** $199/month per user, unlimited social accounts, inbox automation, trend forecasting and custom reports
 - **Advanced:** $399/month per user, team approvals, message routing and team performance
 - **Enterprise:** Custom pricing, request a demo

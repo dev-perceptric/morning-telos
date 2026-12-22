@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening and trend forecasts"
     best_for_short: "Large social teams"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used Sprout Social alternatives for teams that want the same depth with different strengths. Like Sprout, it charges per user and covers publishing, an inbox and reports. Where it stands apart is listening and trends: it tracks competitors with sentiment analysis and, on Professional, forecasts trends up to 90 days out. Professional also allows unlimited social accounts, and every plan includes Wisdom AI for post and image drafts. It suits larger social teams.
 
@@ -67,7 +67,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Enterprise: Custom pricing, request a demo
     best_for: "Larger social teams that want strong listening, trend forecasts and room for many accounts."
@@ -157,9 +158,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles and 1 user
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 3 users per workspace
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles and 1 user
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 3 users per workspace
       - Extra user: $10/month or $100/year
     best_for: "Owners and small agencies who want AI to build a posting plan at a flat monthly price."
 

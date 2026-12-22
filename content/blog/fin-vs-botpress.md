@@ -70,7 +70,7 @@ Every bot meets a question it can't answer. How it bows out matters a lot to the
 
 Fin passes the conversation to your team inside the help desk you already use, with the full history attached. You aren't charged for that conversation. If the customer asks for a human at any point, that's free too.
 
-Botpress lets you write the exit rules: a request for a person, a sensitive topic, a missing answer or a customer who sounds frustrated. Your teammate gets a summary and a suggested reply. The part I'd look at closely is what comes next. When a rep solves something the AI couldn't, Botpress spots the gap and drafts a fix to its knowledge for your team to apply, so the same question shouldn't stump it twice.
+Botpress lets you write the exit rules: a request for a person, a sensitive topic, a missing answer or a customer who sounds frustrated. Your teammate gets a summary and a suggested reply. What comes next is the clever part. When a rep solves something the AI couldn't, Botpress spots the gap and drafts a fix to its knowledge for your team to apply, so the same question shouldn't stump it twice.
 
 Fin has a similar idea in its Pro add-on, which starts at $100 a month and includes an assistant that suggests improvements.
 
@@ -116,7 +116,7 @@ You don't want an AI promising refunds you never offered. Both take this serious
 
 In Botpress, you set what the agent can say and do, what needs a person's approval and what's off limits. It strips personal data before a message reaches the AI model.
 
-In Fin, you test a change with simulated conversations before customers ever see it. Then you can watch live chats and get alerts on the topics you care about. For a new bot, I'd run those simulations with your ten strangest past emails, because the easy questions rarely cause trouble.
+In Fin, you test a change with simulated conversations before customers ever see it. Then you can watch live chats and get alerts on the topics you care about. For a new bot, it helps to run those simulations with your ten strangest past emails, because the easy questions rarely cause trouble.
 
 **Better controls:** Botpress for approval steps, Fin for testing ahead of time.
 
@@ -150,6 +150,6 @@ Comparing more bots? See how [Fin stacks up against Chatbase](/blog/fin-vs-chatb
 
 Fin gives you a trained support agent and charges when it solves something. Botpress gives you the workshop, a free plan to practice on and a bill based on conversations. Your help desk and your free hours should decide it.
 
-Whichever you choose, look for an AI that answers from your own policies, admits when it's lost and lets you check its work before customers rely on it.
+Whichever you choose, ask someone to read the bot's chats for the first few weeks. It's the surest way to catch a wrong answer while it's still a small one.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for email. To try a chatbot, start with Botpress's free plan or Fin's 14-day trial and feed it ten real questions tonight.

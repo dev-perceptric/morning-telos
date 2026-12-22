@@ -101,7 +101,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $299/month with 5 users
       - Max: $649/month with 8 users
-      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
+      - Extra users on team plans: $100/month each on Essentials, $75/month each on Max
     best_for: "Residential HVAC shops that want booking, reviews and follow-ups in the same app as their jobs."
 
   - name: "Google Business Profile"
@@ -383,7 +383,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social calendar plus listening"
     best_for_short: "Shops with a social media lead"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media tool for planning posts, answering messages and tracking results across many accounts. One calendar shows every scheduled post with the best times to post, and one inbox holds DMs and comments. Its AI teammate, Wisdom, drafts posts and images and spots trends. Social listening shows what people say about you and your rivals. It suits HVAC companies with several social accounts and one person who owns social media.
 
@@ -404,7 +404,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans)
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "HVAC companies with a social media lead who manages several accounts and wants listening tools."

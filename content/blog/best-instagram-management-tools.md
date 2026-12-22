@@ -329,7 +329,7 @@ entries:
       - Instagram DM automations on every plan
       - Link-in-bio store with no transaction fees
       - AI assistant for ideas and captions
-      - Free plan in the mobile app
+      - Free plan for light posting
 
       **Cons**
 
@@ -339,10 +339,10 @@ entries:
 
       **Pricing**
 
-      - Free: 10 uploads a month in the mobile app
-      - Starter: [$24/month](https://www.planoly.com/pricing), with savings on annual plans
-      - Growth: $38/month
-      - Pro: $64/month
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 1 user, 10 posts a month
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly
+      - Growth: $38/month billed yearly or $48/month billed monthly
+      - Pro: $64/month billed yearly or $79/month billed monthly
     best_for: "Creators and small shops that plan the Instagram grid visually and sell from a link in bio."
 
   - name: "Iconosquare"
@@ -471,7 +471,7 @@ faqs:
   - q: "What is an Instagram management tool?"
     a: "An Instagram management tool is software that helps you plan, schedule, publish and measure Instagram posts, and often answer comments and DMs, from one place. Most also cover Facebook, TikTok and other networks. The best ones show your grid before you post and tell you which posts brought results."
   - q: "Is there a free Instagram management tool?"
-    a: "Yes. Meta Business Suite is free and comes from Meta. Buffer, Metricool, Iconosquare, Publer and Pallyy all have free plans with limits, and Planoly has a free plan in its mobile app. Morning Telos has no free plan, but its 14-day trial needs no card."
+    a: "Yes. Meta Business Suite is free and comes from Meta. Buffer, Metricool, Iconosquare, Publer and Pallyy all have free plans with limits, and Planoly has one with 10 posts a month. Morning Telos has no free plan, but its 14-day trial needs no card."
   - q: "Can I schedule Instagram Reels and stories?"
     a: "Most tools on this list can schedule Reels, and Meta Business Suite can schedule stories. Later and Publer let you use trending audio on Reels. Planoly can auto-post or send you a reminder to post natively with music. Check each plan, since some free plans post images only."
   - q: "What features should an Instagram management tool include?"

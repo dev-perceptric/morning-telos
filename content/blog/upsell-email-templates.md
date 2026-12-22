@@ -672,8 +672,8 @@ If you're writing to customers about higher prices, that's a different sort of e
 
 [[OFFER]]
 
-## Write to One Customer This Week
+## Keep the Answers, Even the No's
 
-Think of someone who'd be better off with a little more of what you do. Send them two or three lines about why you thought of them, and see what they say. It'll tell you more about what your customers want than any list of tips can.
+Every reply teaches you something. If four people tell you the care plan costs too much, the plan may need a smaller version. If everyone who says yes bought the same thing first, that's who to write to next month. A few words in a notebook or your CRM after each answer will make the next round of emails better than this one.
 
 And if you'd like the drafts to be waiting for you on Monday morning, [Morning Telos has a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=upsell-email-templates) with no card needed. Shop owners can find out how the team helps with repeat sales on our [ecommerce page](/solutions/ecommerce/). Happy selling, and be kind to Mrs. Alvarez.

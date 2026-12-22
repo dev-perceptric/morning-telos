@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Best times plus trend forecasts"
     best_for_short: "Brands with a social team"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management tools for teams that schedule at volume. Posts for every network sit on one calendar that suggests the best times to post. Every plan includes Wisdom, an AI helper that writes post drafts, makes images and finds trends. On Professional, you can see trend forecasts as far as 90 days out. Social listening and a shared inbox sit right next to the calendar. It suits brands with a social team and a bigger budget.
 
@@ -96,7 +96,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Advanced: $399/month per user billed annually, with team approvals
       - Enterprise: Custom pricing, request a demo
@@ -157,10 +158,10 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$348/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
-      - Accelerate: $588/year billed annually or $49/month billed monthly
-      - Pro: $1,188/year billed annually or $99/month billed monthly
-      - Agency (Pro50): $2,148/year billed annually or $179/month billed monthly
+      - Bootstrap: [$290/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
+      - Accelerate: $490/year billed annually or $49/month billed monthly
+      - Pro: $990/year billed annually or $99/month billed monthly
+      - Agency (Pro50): $149.20/month billed annually or $179/month billed monthly
     best_for: "Small businesses that want tips, offers and stories to rotate on their own schedule."
 
   - name: "Publer"
@@ -302,18 +303,18 @@ entries:
       - Auto-posts to eight networks
       - Turns your media into a month's plan
       - Bio-link store that takes no share of sales
-      - Free mobile plan and a 14-day trial
+      - Free plan and a 14-day trial
 
       **Cons**
 
       - More social sets or users raise the price
       - No help with email, leads or support
-      - The free plan only works in the mobile app
+      - The free plan suits very light posting
 
       **Pricing**
 
-      - Free: [$0](https://www.planoly.com/pricing) in the mobile app, 10 uploads a month
-      - Starter: $24/month billed yearly or $29/month billed monthly
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 10 posts a month, 1 user
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly
       - Growth: $38/month billed yearly or $48/month billed monthly
       - Pro: $64/month billed yearly or $79/month billed monthly
     best_for: "Creators and online shops that plan their Instagram grid first and post everywhere else from it."

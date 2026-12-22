@@ -32,9 +32,9 @@ offer:
 
 Later's three prices are easy to read. Knowing which one you'll end up on is harder, because the plans differ in ways that don't show until you're using them. You might hit a monthly post cap in week three, or find that the inbox you were counting on lives one plan higher.
 
-So this guide does the arithmetic with you. It covers how many posts each plan really gives you, what a third brand costs and the exact point where Scale becomes the cheaper choice.
+So this guide does the arithmetic with you. It covers how many posts each plan gives you in practice, and the exact point where Scale becomes the cheaper choice.
 
-There's also a small trial trick near the end that takes away the worry of being charged. 🗓️
+There's also a small trial trick near the end, so you can test everything without worrying about a charge you didn't plan for. 🗓️
 
 **Later pricing is a flat monthly fee per plan: Starter is $25, Growth is $50 and Scale is $110, each with a set number of social profiles, users, posts and AI credits.**
 
@@ -150,7 +150,7 @@ You can't start a second trial, so pick two weeks when you'll have time to use i
 | Capybaroar | [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=later-pricing), or $12 yearly | 14-day trial, no card | Five channels with help from an AI agent |
 | Buffer | [$6/month per channel](https://buffer.com/pricing), or $5 yearly | Free for 3 channels | One to four channels |
 | Pallyy | [$25/month](https://pallyy.com/pricing), or $20 yearly | Free for 15 image posts a month | Simple planning for one brand |
-| Planoly | [$29/month](https://www.planoly.com/pricing), or $24 yearly | Free mobile plan | Instagram-first creators |
+| Planoly | [$29/month](https://www.planoly.com/pricing), or $24 yearly | Free for 10 posts a month | Instagram-first creators |
 | Vista Social | [$99/month](https://vistasocial.com/pricing/), or $80 yearly | See its pricing page | Agencies with many profiles |
 
 Buffer and Later cross over at five networks. Four channels on Buffer cost $24 a month and five cost $30, while Later stays at $25. So Buffer wins for a small presence, and Later wins once you're using most of a set.

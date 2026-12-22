@@ -159,7 +159,7 @@ Annual contracts carry a $299 early termination fee if you cancel before the one
 
 Keap names a 90-day money-back guarantee, but its full terms weren't available to read. Ask for the terms in writing, including what counts as purchase and whether the setup package is covered.
 
-Keap is now part of Thryv. Keap says its products, logins, subscriptions and billing stay the same for now, and any Thryv products you add later are billed separately through a Thryv subscription. If you're weighing Thryv's own software too, the [Thryv pricing guide](/blog/thryv-pricing/) covers how its quotes work.
+Keap is now part of Thryv. Keap says its products, logins, subscriptions and billing stay the same for now, and any Thryv products you add later are billed separately through a Thryv subscription. If you're weighing Thryv's own software too, the [Thryv pricing guide](/blog/thryv-pricing/) covers its public plans and what to ask sales about the rest.
 
 ## How to Pay Less
 
@@ -184,7 +184,7 @@ Keap charges by contacts and users and adds a one-time setup fee. Other tools ch
 | GoHighLevel | [$97/month](https://www.gohighlevel.com/pricing) billed monthly | 14-day free trial | Per agency account, unlimited contacts and users, usage extra |
 | ActiveCampaign | [$15/month billed yearly](https://www.activecampaign.com/pricing) | 14-day free trial, no card | By contacts (1,000 to start) |
 | Zoho CRM | [US$14/user/month billed yearly](https://www.zoho.com/en-us/crm/zohocrm-pricing.html), US$20 billed monthly | Free edition for up to 3 users | Per user |
-| Thryv | [Custom pricing, contact sales](https://www.thryv.com/pricing/) | 30-day trial announced for its Growth Platform | Quote on a demo call |
+| Thryv | [$99/month billed monthly](https://www.thryv.com/pricing/), $85/month billed annually | 30-day free trial, no card | Flat price for its two marketing plans; ask sales about other tools |
 
 ![Morning Telos Contacts page with leads and their next steps (sample data)](/img/blog/shots/morning-telos-contacts.webp)
 
@@ -193,7 +193,7 @@ What stands out:
 - **For a growing list,** GoHighLevel never charges more for contacts or users, though texts, calls, email and AI draw from a usage wallet.
 - **For email automation alone,** ActiveCampaign starts lower and also prices by contacts.
 - **For a low-cost CRM,** Zoho CRM charges per user and has a free edition.
-- **For a quote built around a local business,** Thryv sells through a demo call.
+- **For local listings and reviews,** Thryv Starter is $99/month. Ask sales whether its CRM, booking and invoicing tools cost extra.
 - **For owners who want the follow-up done for them,** Morning Telos Starter costs $49/month. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about your business with real numbers from your connected apps. It doesn't text, take calls or take payments, so it can't replace Keap's texting or checkout tools.
 
 To see how Keap's costs stack up against GoHighLevel's usage model in more detail, read [GoHighLevel vs Keap](/blog/gohighlevel-vs-keap/).

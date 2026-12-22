@@ -198,7 +198,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social calendar plus listening"
     best_for_short: "Painters with a marketer"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media platform designed for businesses that post on several networks and want to follow the conversation too. A painting company can line up a month of before-and-after posts on one calendar, with suggested times, and answer comments and DMs from one inbox. Its listening tools follow what people say about your company and rival painters. Wisdom, the built-in AI teammate, writes post drafts and makes images. Each user is billed, so it fits a company with an office manager or marketer.
 
@@ -219,7 +219,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans)
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Painting companies with an office manager or marketer who posts often and wants to watch what locals say online."
@@ -291,14 +292,14 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Reviews and financing tied to jobs"
     best_for_short: "Growing residential crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is field service software designed for home service pros, from solo painters to crews of 100+. Booking, estimates, invoicing and payments sit in one app, and it can manage reviews and send follow-ups once a job wraps up. Good-better-best proposals on Essentials let a homeowner compare paint grades side by side. Consumer financing comes with every plan, which helps when a whole-house exterior is a big bill. Extra marketing comes through the Campaigns and Websites add-ons.
+      [Housecall Pro](https://www.housecallpro.com/) is field service software designed for home service pros, from solo painters to crews of 100+. Booking, estimates, invoicing and payments sit in one app, and it can manage reviews and send follow-ups once a job wraps up. Good-better-best proposals on Max let a homeowner compare paint grades side by side. Consumer financing comes with every plan, which helps when a whole-house exterior is a big bill. Extra marketing comes through the Campaigns and Websites add-ons.
 
       **Pros**
 
       - Review management and automated follow-ups
-      - Good-better-best proposals on Essentials
+      - Good-better-best proposals on Max
       - Consumer financing on every plan
       - Spanish-language app for your crew
       - Try Max free for 14 days
@@ -312,9 +313,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Max, no card
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user
-      - Max: $349/month for 1 user
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Growing painting crews that want reviews, financing and follow-ups tied to every job."
 
   - name: "Google Local Services Ads"

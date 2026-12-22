@@ -157,6 +157,6 @@ Not sold on either? The [Zendesk alternatives](/blog/zendesk-alternatives/) and 
 
 Zendesk and Freshdesk start level at $19 and part ways at $55. Zendesk spends that step on channels, and Freshdesk spends it on deeper email tools. How many questions your AI solves decides the rest.
 
-A good help desk should also save you writing time. Look for one that knows your policies, tells you when it's unsure and lets you read a reply before a customer does.
+A good help desk should also save you writing time. Look for one that writes from your own policies and lets you read a reply before a customer does.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option. If you run a shared queue, start both 14-day trials this week and let your own emails pick the winner.

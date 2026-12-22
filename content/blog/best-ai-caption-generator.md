@@ -354,7 +354,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Wisdom drafts plus listening"
     best_for_short: "Social teams"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media management suite where Wisdom, its AI teammate on every plan, drafts captions and post ideas. Wisdom can also surface trends, which gives you something timely to write about. Social listening with sentiment shows how people talk about your brand, so your captions can use their words. Finished captions land on a calendar with suggested posting times. It suits brands with a social team that writes for many accounts.
 
@@ -375,7 +375,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, with daily posting limits
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Advanced: $399/month per user billed annually, with team approvals
       - Enterprise: Custom pricing, request a demo
     best_for: "Social teams that want AI caption drafts guided by trends and listening data."
@@ -467,9 +468,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Pro, no card
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 1 user
-      - Accelerate: $49/month billed monthly or $588/year billed annually, post approvals
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 3 users per workspace
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 1 user
+      - Accelerate: $49/month billed monthly or $490/year billed annually, post approvals
+      - Pro: $99/month billed monthly or $990/year billed annually, 3 users per workspace
     best_for: "Owners who want unlimited AI captions and hashtags sorted into themes they can reuse."
 
   - name: "CapCut"

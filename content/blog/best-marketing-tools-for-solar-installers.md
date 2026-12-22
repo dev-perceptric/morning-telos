@@ -228,7 +228,7 @@ entries:
       **Pros**
 
       - Full history on each homeowner
-      - Forms and live chat for your website
+      - Website forms and live chat
       - Deal stages you can name yourself
       - Connects to a very long list of apps
       - Free tools for up to 2 users
@@ -287,7 +287,7 @@ entries:
 
       **Pros**
 
-      - One inbox for texts, calls and chat
+      - Texts, calls and chat land together
       - Review requests by text
       - AI Employee can answer after hours
       - Payments by text message
@@ -325,7 +325,7 @@ entries:
 
       **Cons**
 
-      - The price rises as your list grows
+      - Bigger lists move you to a higher price
       - It sends well but won't answer the replies
       - Good paths need planning before you build
 
@@ -591,6 +591,6 @@ Someone has to write all of this, of course. Midas and Cyrus in Morning Telos ca
 
 Solar has always asked people to make a long-term choice, and that takes trust. Now that the credit is gone for homeowners, clear answers and steady contact carry even more of the sale.
 
-Pick tools that help you do both. Most installers can begin with a free listing and a free proposal tool, then add something that keeps talking to the people who weren't ready.
+Most installers can begin with a free listing and a free proposal tool, then add something that keeps talking to people who weren't ready.
 
-That is why [Morning Telos](/) stands out. It writes the follow-ups and emails that tend to slip when installs pile up. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. You could start today with last spring's unsigned proposals, and we hope a few of them say yes.
+That is why [Morning Telos](/) stands out. It writes the follow-ups and emails that tend to slip when installs pile up. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on last spring's unsigned proposals. We hope a few say yes.

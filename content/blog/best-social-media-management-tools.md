@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Inbox, listening and team routing"
     best_for_short: "Companies with social staff"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management tools for businesses that run many accounts with a team. One calendar handles publishing with suggested times, and a single inbox collects DMs and comments, with saved replies for common questions. Social listening and competitor tracking reveal how people talk about your brand, and custom reports arrive on Professional. Team approvals and message routing come on Advanced. It suits companies with staff who work on social every day.
 
@@ -66,7 +66,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited accounts and custom reports
       - Advanced: $399/month per user billed annually, team approvals and message routing
       - Enterprise: Custom pricing, request a demo
@@ -219,10 +220,10 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles and post approvals
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles and 5 workspaces
-      - Pro50 (Agency): $179/month billed monthly or $2,148/year billed annually, 50 profiles
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles and post approvals
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles and 5 workspaces
+      - Pro50 (Agency): $179/month billed monthly or $149.20/month billed annually, 50 profiles
     best_for: "Teams that want each profile to follow a set schedule of content categories."
 
   - name: "Metricool"
@@ -385,7 +386,7 @@ faqs:
   - q: "Which social media management tools have a free plan?"
     a: "Buffer is free for up to 3 channels, Metricool's free plan covers 1 brand and Zoho Social's free plan covers 1 brand with 6 channels. Agorapulse lets you keep a free plan after its 30-day trial. Morning Telos has no free plan, but its 14-day trial needs no card."
   - q: "How much do social media management tools cost?"
-    a: "It depends on how a tool counts. Buffer costs from $5/month per channel billed yearly, Zoho Social at US$10/month per brand billed yearly and Sendible at $30/month billed yearly with unlimited users. Hootsuite's first plan is $99/month per user billed annually. Count your accounts, users and locations before you compare."
+    a: "It depends on how a tool counts. Buffer costs from $5/month per channel billed yearly, Zoho Social at US$10/month per brand billed yearly and Sendible at $30/month billed yearly with unlimited users. Hootsuite's first plan is $69/month billed annually for one user. Count your accounts, users and locations before you compare."
   - q: "What features should a social media management tool include?"
     a: "Look for one calendar for every account, an inbox for comments and messages, an approval step and reports you can share. Agencies should also check client access and white-label options. Morning Telos is strong here because Leo plans and writes the posts too, and nothing goes out until you approve it."
   - q: "Which tool is best for businesses that need more than scheduling?"

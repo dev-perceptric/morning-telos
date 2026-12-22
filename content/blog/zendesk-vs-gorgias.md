@@ -64,7 +64,7 @@ Follow a single message through each tool and the difference gets clear quickly.
 
 If you sell on Shopify, Gorgias has the deepest link of the two. It also connects to WooCommerce, BigCommerce and Magento, and to store favorites such as Klaviyo for email and Recharge for subscriptions.
 
-**Our pick for order questions:** Gorgias.
+**Best for order questions:** Gorgias.
 
 ## By the Agent or by the Ticket?
 
@@ -110,7 +110,7 @@ You don't have to take the AI on Gorgias. Helpdesk-only plans are cheaper, at $6
 
 ## When a Store Outgrows a Store Help Desk
 
-Gorgias shows its limits when your work stretches past the shop. Say you also run classes, repair what you sell or handle wholesale accounts by phone. Those conversations have no order number, and order tools won't help with them.
+Gorgias shows its limits when your work stretches past the shop. Say you also run classes, or you handle wholesale accounts by phone. Those conversations have no order number, and order tools won't help with them.
 
 Zendesk copes better there. You can give each side of the business its own forms and rules, build up to five help centers on Suite Professional and set up a phone menu. It's more to look after, so it makes sense once you have someone whose job includes looking after it.
 
@@ -120,7 +120,7 @@ Gorgias does have one trick a general help desk lacks: it reports on the sales t
 
 ## Small Shop, Long To-Do List
 
-If you get ten customer emails a day, the inbox is one chore among many. There's a newsletter to write, a wholesale lead to chase and photos to post.
+If you get ten customer emails a day, the inbox is one chore among many. There's a newsletter to write, and a wholesale lead has been waiting since Tuesday.
 
 ![Morning Telos chat with the email teammate preparing a campaign (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 

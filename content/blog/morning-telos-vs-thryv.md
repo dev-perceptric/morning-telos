@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Thryv?"
     a: "They're good at different halves of the day. Thryv is better for estimates, invoices, card payments and keeping your directory listings correct. Morning Telos is better for writing: lead replies, quote follow-ups, newsletters and social posts, all drafted by AI employees for you to approve. Choose by which half is costing you the most evenings."
   - q: "Which is cheaper, Morning Telos or Thryv?"
-    a: "Morning Telos costs $49/month for Starter or $149/month for Pro, billed monthly after a free trial. What you'd pay for Thryv depends on the package and any extra services, so look at its pricing page for current numbers. Ask about setup fees and the length of the contract too, because both change the total."
+    a: "Morning Telos costs $49/month for Starter or $149/month for Pro, billed monthly after a free trial. Thryv Starter is $99/month and Signature is $399/month, with lower rates if you pay yearly. Its booking and invoicing tools have no public price, so ask whether they come with your plan. It helps to ask about setup fees and the contract length too, because both change the total."
   - q: "Can I switch from Thryv to Morning Telos?"
     a: "Only partly, and it's better to know that early. Morning Telos can take over lead emails, follow-ups, campaigns and social posts. It can't replace invoicing, card payments or listings, so line up another tool for those first. Check when your Thryv term renews before you cancel, and export your customer list."
   - q: "Does Morning Telos or Thryv have a free plan?"
-    a: "Morning Telos has no free plan, though its 14-day trial is free and doesn't need a card. Thryv announced a 30-day trial with its August 2026 relaunch, so ask whether it covers the package you want. Whichever trial you start, pick a normal working week for it, because a quiet week won't show you much."
+    a: "Morning Telos has no free plan, though its 14-day trial is free and doesn't need a card. Thryv has no free plan either, but its trial runs 30 days without a card and gives you limited access to its Signature plan. Whichever trial you start, pick a normal working week for it, because a quiet week won't show you much."
   - q: "Which is best for small businesses that need more than listings and invoices?"
     a: "Morning Telos is the one to look at. It's an AI team that does the work for your business, with your OK before anything goes out, so leads get answers and quotes get chased while you're on a job. If taking payments and sending invoices from one login matters more, stay with Thryv."
 offer:
@@ -43,8 +43,8 @@ So the most helpful thing we can do is go through your week one job at a time an
 | | Morning Telos | Thryv |
 |---|---|---|
 | Best for | Owners behind on replies and marketing | Local service businesses that want office tools and listings together |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-thryv) | [See its pricing page](https://www.thryv.com/pricing/) |
-| Free trial | 14 days, no card | 30-day trial announced in August 2026; ask if it covers your package |
+| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-thryv) | [$99/month](https://www.thryv.com/pricing/), or $85/month billed annually |
+| Free trial | 14 days, no card | 30 days, no card, with limited access to Signature |
 | Commitment | Billed monthly | Ask about the minimum term |
 | Invoices and payments | No | Yes |
 | Online listings | No | Yes |
@@ -117,10 +117,12 @@ If you're undecided, start with whichever one you could keep up through your bus
 
 Morning Telos has two prices. Starter is $49/month with 2,400 AI credits, and Pro is $149/month with 10,000. Both are billed monthly for the whole workspace, and optional credit top-ups start at $10. You can try it for 14 days without a card.
 
-Thryv relaunched its platform in August 2026, so price lists you find on other websites may well be out of date. Go by [its own pricing page](https://www.thryv.com/pricing/), then ask a few things before you agree to anything:
+Thryv has two public plans, and both lean toward marketing. [Starter](https://www.thryv.com/pricing/) is $99/month, or $85/month billed annually, and covers listings, reviews and trackable phone numbers. Signature is $399/month, or $340/month billed annually, and adds social media tools, a custom website and lead insights.
+
+The office side is different. Estimates, invoices and booking live in Business Center, and payroll has its own center. Neither has a public price, so ask sales whether they come with your plan or cost extra. It's worth asking a few other things before you agree to anything:
 
 - **How long is the minimum term, and does it renew by itself?** Thryv has used six-month terms that renew automatically. Put the renewal date in your calendar the day you sign.
-- **Is there a setup or onboarding fee?** If so, add it to the first six months and divide, so you can see the true monthly cost.
+- **Is there a setup or onboarding fee?** It can depend on your plan. If there is one, add it to the first six months and divide, so you can see the true monthly cost.
 - **Which services are extra?** Managed ads, posts and a custom site are usually priced separately from the software.
 - **What happens to my website if I leave?** This matters a lot if Thryv builds it for you, because your leads may depend on it.
 - **Can my type of business sign up?** Some countries and industries aren't covered, so it's worth checking first.

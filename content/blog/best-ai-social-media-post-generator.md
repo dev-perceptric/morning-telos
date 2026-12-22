@@ -292,7 +292,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Wisdom AI drafts and trends"
     best_for_short: "Brands with social staff"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media management suite where the post generator is Wisdom, an AI teammate on every plan. Ask Wisdom for a post and it drafts the copy and an image, and it can point out trends worth posting about. The finished draft lands on a calendar that marks the best times to post. Listening, a shared inbox and reports sit around it. It suits brands with a full-time social team that want AI drafts inside a bigger toolkit.
 
@@ -313,7 +313,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Enterprise: Custom pricing, request a demo
     best_for: "Brands with social media staff who want AI post and image drafts next to listening and reports."
@@ -405,9 +406,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Pro, no card
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles
     best_for: "Owners who run out of post ideas and want AI to draft a full calendar they can edit."
 
   - name: "ContentStudio"

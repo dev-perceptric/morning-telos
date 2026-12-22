@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Trend forecasting and listening"
     best_for_short: "HVAC firms with a marketer"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management platforms for businesses and agencies with many accounts. You plan posts on one calendar that suggests the best times to post, and you answer DMs and comments from a single inbox with saved replies. Wisdom, its built-in AI, drafts posts and finds trends. The Professional plan forecasts trends up to 90 days ahead, which can help an HVAC marketer get ready for the next season.
 
@@ -67,7 +67,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, with daily posting limits
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Advanced: $399/month per user billed annually, with team approvals
       - Enterprise: Custom pricing, request a demo
     best_for: "Larger HVAC companies with a marketing lead who wants trend forecasts and a shared inbox."

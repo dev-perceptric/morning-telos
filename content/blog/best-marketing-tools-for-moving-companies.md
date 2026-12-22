@@ -26,7 +26,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) follows up open quotes on day 3, 7 and 14
       - [Leo](/ai-employees/ai-social-media-manager/) plans posts from your crew's truck and packing photos
       - [Irene](/ai-employees/ai-customer-support/) drafts review requests after each finished move
-      - You approve every message before it leaves
+      - Every message waits until you've read it
       - One flat price for the office, with AI credits included
 
       **Cons**
@@ -373,7 +373,7 @@ faqs:
   - q: "When should a moving company spend the most on ads?"
     a: "A good rule is to spend when you have open trucks. Late spring and summer are busy for most movers, so your calendar may fill without much help. Early spring, the middle of the month and winter weekdays are often better times to pay for leads, because each new job fills a day that would sit empty."
   - q: "Which marketing tool is best for a moving company that needs several jobs done?"
-    a: "Morning Telos is a strong first choice. It gives you an AI team that does the work for your business, with your OK before anything goes out, from quote follow-ups and review requests to social posts. If all you need is labor-only jobs to fill a slow week, Moving Help is a simpler place to begin."
+    a: "Start with Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out, from quote follow-ups and review requests to social posts. If all you need is labor-only jobs to fill a slow week, Moving Help is a simpler place to begin."
 offer:
   kicker: "Morning Telos"
   title: "Follow up every moving quote before they book someone else"
@@ -446,7 +446,7 @@ If you carry household goods across state lines, [federal rules](https://www.law
 
 Beyond the legal part, a few details help people feel safe:
 
-- **Real crew photos:** Show the people who will turn up at the door. Stock pictures make shoppers wonder who's really coming.
+- **Real crew photos:** Show the people who'll be at the door. Stock pictures make shoppers wonder who will turn up.
 - **How you price:** Say whether you charge by the hour or by weight, and mention what might add to the bill, like stairs or a long carry. Surprises on moving day are a common reason for poor reviews.
 - **Where you go:** List your towns and whether you handle long-distance moves. It saves both sides a phone call.
 - **What happens if something breaks:** One plain sentence about your coverage choices answers a question many people feel shy about asking.
@@ -466,8 +466,8 @@ Try picking ten partners and checking in once a month, because one visit is easy
 
 ## Conclusion
 
-Moving companies rarely struggle because they're bad at moving. More often, a call goes to voicemail or a quote sits for a week, and a slower crew gets the job.
+Moving companies rarely struggle because they're bad at moving. More often, a call goes to voicemail or a quote sits for a week, and somebody quicker gets the job.
 
-A useful tool should do something about that. Look for one that writes the follow-up, asks for the review and keeps your name around during the slow months, while leaving the final say with you.
+Look for a tool that writes the follow-up and asks for the review, while leaving the final say with you.
 
 That is why [Morning Telos](/) stands out. It handles quotes, reviews and posts side by side for one flat price. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on this week's open estimates, and good luck out there this season.

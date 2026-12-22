@@ -254,7 +254,7 @@ entries:
     best_for_short: "A skincare tips email"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) is a widely used newsletter service with good-looking templates and lots of tutorials, and a monthly email about sunscreen or retinol is a natural fit. Keep treatment history out of it, because the company's [data terms](https://mailchimp.com/legal/data-processing-addendum/) rule out health information. It suits spas with a retail shelf and a public audience.
+      [Mailchimp](https://mailchimp.com/) is a widely used newsletter service with good-looking templates and lots of tutorials, and a monthly email about sunscreen or retinol is a natural fit. Keep treatment history out of it, because the company's [data terms](https://mailchimp.com/legal/data-processing-addendum/) rule out health information. It suits spas with a retail shelf and a public audience that likes to learn about skin.
 
       **Pros**
 

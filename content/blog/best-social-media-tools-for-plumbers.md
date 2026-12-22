@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Scheduling plus social listening"
     best_for_short: "Shops with a marketer"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management tools for businesses that run many accounts. It puts a posting calendar and a shared inbox for DMs and comments next to its social listening tools. Wisdom, its AI teammate, drafts posts and images and spots trends. Listening and competitor tracking let a plumbing company see what people say about it and what rivals post. It suits bigger plumbing shops with an office manager or marketer on staff.
 
@@ -97,7 +97,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, then billing starts unless you cancel
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Enterprise: Custom pricing, request a demo
     best_for: "Larger plumbing companies with a marketer who wants listening and scheduling in one dashboard."
@@ -190,9 +191,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Pro, no card needed
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 social profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 social profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Plumbers who want a balanced post mix that keeps running, with evergreen tips on repeat."
 
   - name: "Publer"

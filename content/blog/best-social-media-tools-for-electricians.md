@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening and competitor tracking"
     best_for_short: "Firms with a marketing lead"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used tools for teams juggling lots of social accounts. A shared calendar suggests the best hours to post, and DMs and comments land in a single inbox. Social listening and competitor tracking show what people say about you and other contractors nearby. Wisdom, an AI teammate on every plan, drafts posts and images. It suits larger electrical firms with someone whose job includes marketing.
 
@@ -97,7 +97,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, billing starts after unless you cancel
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), 10 accounts or fewer
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, 10 accounts or fewer
       - Professional: $199/month per user billed annually, adds trend forecasting
       - Advanced: $399/month per user billed annually, adds approvals and message routing
     best_for: "Electrical contractors with a marketing person who wants listening, competitor reports and one inbox."
@@ -190,9 +191,9 @@ entries:
       **Pricing**
 
       - Trial: two weeks of Pro, no card
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Electricians who want a bank of safety tips and job photos that repost on a schedule."
 
   - name: "Metricool"

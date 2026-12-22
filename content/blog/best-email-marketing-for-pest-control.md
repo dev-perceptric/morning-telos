@@ -356,9 +356,9 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Follow-ups plus review requests"
     best_for_short: "Growing service teams"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is a field service app designed for home service teams that want booking, dispatch and marketing in one login. Automated follow-ups and review management run after each visit. The Campaigns add-on adds email marketing on top. Good-better-best proposals on Essentials and up let you offer a basic quarterly plan next to a plan with termite monitoring. Every plan includes live phone and chat support and a Spanish-language app.
+      [Housecall Pro](https://www.housecallpro.com/) is a field service app designed for home service teams that want booking, dispatch and marketing in one login. Automated follow-ups and review management run after each visit. The Campaigns add-on adds email marketing on top. Good-better-best proposals on Max let you offer a basic quarterly plan next to a plan with termite monitoring. Every plan includes live phone and chat support and a Spanish-language app.
 
       **Pros**
 
@@ -377,9 +377,9 @@ entries:
       **Pricing**
 
       - Trial: 14 days on Max, no card
-      - Basic (1 user): [$79/month](https://www.housecallpro.com/pricing/)
-      - Essentials: $229/month solo, or $299/month for 5 users
-      - Max: $349/month solo, or $649/month for 8 users
+      - Basic (1 user): [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Growing pest control teams that want proposals, follow-ups and review requests in the app they dispatch from."
 faqs:
   - q: "What is email marketing software for pest control companies?"
@@ -487,7 +487,7 @@ Most pest control companies have a list in the low thousands and send a few camp
 - **Free to start:** Sender's free plan covers 2,500 subscribers, AWeber's covers 500, and MailerLite's and Mailchimp's cover around 250. Brevo is free for up to 300 emails a day, and HubSpot's free tools cover 2 users.
 - **Low monthly plans:** Brevo Starter is $8.08/month billed yearly. Sender Standard is $9/month billed monthly, and MailerLite Comfort is $10.80/month billed yearly. AWeber Lite is $12.50/month billed annually, and Mailchimp Essentials starts from $13/month.
 - **Automation-heavy plans:** ActiveCampaign Starter is $15/month billed yearly for 1,000 contacts. GetResponse Starter is $19/month billed monthly, with unlimited sends.
-- **Inside a field service app:** Jobber starts at $29/month billed annually, and its Marketing Tools add-on is $99/month more. Housecall Pro Basic is $79/month, with Campaigns sold as an add-on.
+- **Inside a field service app:** Jobber starts at $29/month billed annually, and its Marketing Tools add-on is $99/month more. Housecall Pro Basic starts at $59/month billed annually, with Campaigns sold as an add-on.
 - **Flat monthly price:** Morning Telos is $49/month for Starter or $149/month for Pro. It sends from your own inbox a few at a time, which suits a few thousand past customers better than a giant blast.
 
 Around the holidays, a gift offer for a pest-free year can work well for plan sign-ups. These [holiday sale email templates](/blog/holiday-sale-email-templates/) are easy to adapt for that kind of offer.

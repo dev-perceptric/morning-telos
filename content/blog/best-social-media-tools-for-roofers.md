@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Trend forecasting and listening"
     best_for_short: "Roofers with a social lead"
-    price_short: "$99/month per user"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media platforms for businesses and agencies that run many accounts. It pairs a posting calendar with social listening, so you can see when people in your area talk about roof leaks or storm damage. The Professional plan forecasts trends up to 90 days ahead. Wisdom, its AI teammate, drafts posts and images and suggests next steps. It suits larger roofing companies with someone whose main job is social media.
 
@@ -96,7 +96,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Advanced: $399/month per user billed annually
       - Enterprise: Custom pricing, request a demo
@@ -188,9 +189,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles
     best_for: "Roofers who want job photos, tips and crew news mixed through the week on a repeating schedule."
 
   - name: "Metricool"

@@ -260,7 +260,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social calendar and listening"
     best_for_short: "Teams with a social lead"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a strong social media tool for teams that post often and want to see what people say about them. You plan posts on one calendar with suggested best times, and one inbox gathers comments and DMs. Social listening tracks mentions of your business and your competitors. Wisdom, its AI teammate, drafts posts and images and spots trends. Pricing is per user. It suits cleaning companies with a staff member whose job includes social media.
 
@@ -281,7 +281,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Enterprise: Custom pricing, request a demo
     best_for: "Cleaning companies with someone on staff who runs social media and wants listening and reports."
@@ -383,7 +384,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Reviews and follow-ups tied to jobs"
     best_for_short: "Growing residential crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is field service software for home service pros, including cleaning businesses with one person or 100+. Booking, estimates, invoicing and payments live in one app, along with review management and automated follow-ups. Campaigns and Websites add-ons cover more marketing. Every plan includes live phone and chat support and a Spanish-language app, which helps if part of your crew prefers Spanish. It suits cleaning companies that want reviews and follow-ups tied to each job.
 
@@ -404,9 +405,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Max, no card
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user, and prices can vary by trade
-      - Essentials: $229/month for 1 user or $299/month for a team of 5
-      - Max: $349/month for 1 user or $649/month for a team of 8
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Growing residential cleaning companies that want reviews and follow-ups to run from the same app as their jobs."
 
   - name: "Google Local Services Ads"

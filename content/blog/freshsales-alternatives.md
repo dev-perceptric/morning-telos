@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners with no sales rep"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Freshsales alternatives for small businesses that like the idea of Freddy AI and wish it went further. Freddy scores a lead so a rep knows whom to contact. Midas, the AI sales rep here, reads the inquiry, drafts the reply with your real prices and plans the follow-up. You approve each one, edit it or skip it. Irene handles support emails on the same account. It fits owners who bought a CRM and then found nobody had time to work it.
+      Morning Telos is one of the most relevant Freshsales alternatives for small businesses that like the idea of Freddy AI and wish it went further. Freddy scores a lead so a rep knows whom to contact. Midas, the AI sales rep here, reads the inquiry, drafts the reply with your real prices and plans the follow-up. You approve each one, edit it or skip it. Irene handles support emails on the same account. It fits owners whose CRM is set up and gathering dust.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=freshsales-alternatives)**
 
@@ -147,7 +147,7 @@ entries:
       - A board new reps understand on day one
       - Meeting recaps with suggested updates
       - Revenue forecasts and rep goals
-      - Security sign-in options on every plan
+      - Hundreds of apps in its marketplace
       - Two weeks free, no card needed
 
       **Cons**
@@ -171,7 +171,7 @@ entries:
     best_for_short: "Outbound phone teams"
     price_short: "$9/month"
     body: |
-      [Close](https://close.com/) is a sales CRM for people who used the phone in Freshsales more than any other button. It goes further on calls, with local numbers on Essentials, a Power Dialer on Growth and live coaching on Scale. Texting is part of every plan. AI agents can qualify a new lead, follow up and put a meeting on the calendar. Live chat isn't part of it, and it expects your day to revolve around a list. If that's you, few CRMs feel faster.
+      [Close](https://close.com/) is a sales CRM for people who used the phone in Freshsales more than any other button. It goes further on calls, with local caller ID on Essentials, a Power Dialer on Growth and live coaching on Scale. Texting is part of every plan. AI agents can qualify a new lead, follow up and put a meeting on the calendar. Live chat isn't part of it, and it expects your day to revolve around a list. If that's you, few CRMs feel faster.
 
       **Pros**
 
@@ -356,7 +356,7 @@ entries:
     best_for_short: "Email and text marketers"
     price_short: "$8.08/month"
     body: |
-      [Brevo](https://www.brevo.com/) is an email, SMS and WhatsApp platform with a light sales CRM attached. The pipelines are free, and paid plans follow the number of emails you send each month instead of how many people log in. That flips the Freshsales model, where each rep adds to the bill. Its AI helps with subject lines and campaign copy. The CRM side is simple, so treat it as a place to track deals while your messages do the selling. Shops and event businesses with big lists tend to get good value.
+      [Brevo](https://www.brevo.com/) is an email, SMS and WhatsApp platform with a light sales CRM attached. The pipelines are free, and paid plans follow the number of emails you send each month instead of how many people log in. That flips the Freshsales model, where each rep adds to the bill. Its AI helps with subject lines and campaign copy. The CRM side is basic, so treat it as a place to track deals while your messages do the selling. Shops with big lists tend to get good value.
 
       **Pros**
 
@@ -392,7 +392,7 @@ entries:
       **Pros**
 
       - Won deals become projects with tasks
-      - Copilot searches your history in plain words
+      - Copilot searches your history on Professional
       - Lead routing rules on Professional
       - Connects with Slack, Gmail and ChatGPT
       - Free for 14 days without a card
@@ -442,7 +442,7 @@ entries:
     best_for: "Tech startups that want scoring and enrichment without filling in records by hand."
 faqs:
   - q: "What is the best Freshsales alternative?"
-    a: "Morning Telos is the best fit for most small businesses, since it answers leads and follows up quotes instead of only scoring them. You approve each message before it's sent. If you have a sales team and want chat, calling and marketing on one record, HubSpot is the strongest swap, and two people can start free."
+    a: "Morning Telos is the best fit for most small businesses, since it writes back to your leads and follows up on quotes. You approve each message before it's sent. If you have a sales team and want chat, calling and marketing on one record, HubSpot is the strongest swap, and two people can start free."
   - q: "Is there a free Freshsales alternative?"
     a: "Yes. EngageBay's free plan is the closest match, with a CRM, live chat and a help desk for 250 contacts. Zoho CRM and Attio are free for three users, HubSpot is free for two, and Brevo includes free deal pipelines. Freshsales has a 14-day trial, and its paid plans begin at $9 per user."
   - q: "Why do businesses look beyond Freshsales?"
@@ -454,7 +454,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "A lead score is nice. A reply is better."
-  text: "Midas reads each new inquiry, writes the answer and plans the next touch. It all waits in one place for your approval."
+  text: "Midas reads each new inquiry and writes the answer, then plans the next touch. It all waits in one place for your approval."
   points:
     - "Replies drafted within minutes"
     - "Your real prices, your tone"
@@ -511,7 +511,7 @@ Each entry says which part of Freshsales it replaces well and where you may need
 Most people use one or two parts of Freshsales every day and forget the rest. Naming yours makes this choice much easier.
 
 - **The phone:** Look at Close if calls are your main channel, or GoHighLevel if you want texting beside them. We go deeper on dialers in our guide to [Close alternatives](/blog/close-alternatives/).
-- **The chat box:** HubSpot, Nutshell and EngageBay all put live chat on your site at their lowest tier. If most of those chats are support questions, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=freshsales-alternatives), an AI help desk from the same team, answers them from your own help content and passes the hard ones to a person.
+- **The chat box:** HubSpot, Nutshell and EngageBay all put live chat on your site at their lowest tier. If most of those chats are support questions, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=freshsales-alternatives), an AI help desk from the same team, answers them from your own help content and checks each answer against it first.
 - **Freddy's scores:** Attio, Zoho CRM and HubSpot each have their own take on which lead comes first.
 - **The email templates:** ActiveCampaign and Brevo are stronger here, since email is their main trade. If that's your focus, these [Mailchimp alternatives](/blog/mailchimp-alternatives/) are worth a look too.
 - **None of it, because nobody logs in:** This is more common than you'd think, and a new CRM won't fix it. You may be happier with a tool that does the follow-up and shows you the result.
@@ -550,6 +550,6 @@ With Morning Telos, there's less to carry over. Connect your inbox, let Midas re
 
 A Freshsales alternative is worth the move when it fixes a daily annoyance, like a missing sequence or a chat nobody answers. A slightly nicer board probably isn't enough reason.
 
-So look past the score. The tool you choose should help a lead hear back quickly, keep the follow-up going and never send something you wouldn't say.
+So look past the score. The tool you choose should help a lead hear back quickly, in words you'd be happy to sign.
 
 That is why [Morning Telos](/) stands out here. Midas writes to your leads, Irene looks after customer emails, and you approve both. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

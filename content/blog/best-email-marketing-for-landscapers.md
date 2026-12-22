@@ -448,7 +448,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Follow-ups plus financing"
     best_for_short: "Design-build teams"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) runs booking, estimates, invoices and payments for home service teams of 1 to 100+. Follow-ups and review requests are part of the core app, with marketing emails sold separately as Campaigns. Business and consumer financing come with any plan, a real help when a client weighs a large planting or patio job. It is aimed mostly at trades like HVAC and plumbing, so check how well it fits route-based lawn work.
 
@@ -469,9 +469,9 @@ entries:
       **Pricing**
 
       - Trial: two weeks on Max, no card
-      - Basic (1 user): [$79/month](https://www.housecallpro.com/pricing/)
-      - Essentials: $229/month solo, or $299/month for a 5-user team
-      - Max: $349/month solo, or $649/month for an 8-user team
+      - Basic (1 user): [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Landscaping teams that sell larger projects and want estimates, follow-ups and financing in one app."
 faqs:
   - q: "What is email marketing software for landscapers?"

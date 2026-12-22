@@ -171,7 +171,7 @@ entries:
     best_for_short: "Solo sellers"
     price_short: "$19/user/month"
     body: |
-      [Waalaxy](https://www.waalaxy.com/) began as a friendly starter tool and now has an AI that does the homework. Give it your website, and it works out who might need you. Then it reads each person's profile and writes one opening line for them alone. Plans are measured by how many invitations you send in a month, so the bill is easy to understand. Ready-made sequences help if you'd like to begin without designing your own.
+      [Waalaxy](https://www.waalaxy.com/) has an AI that does the homework before it says hello. Give it your website, and it works out who might need you. Then it reads each person's profile and writes one opening line for them alone. Plans are measured by how many invitations you send in a month, so the bill is easy to understand. Ready-made sequences help if you'd like to begin without designing your own.
 
       **Pros**
 
@@ -416,7 +416,7 @@ entries:
     best_for_short: "Teams that want a human touch"
     price_short: "$35/user/month"
     body: |
-      [Reply.io](https://reply.io/) gives you a choice most tools skip. In a sequence, the emails can send themselves while a LinkedIn step waits as a task for a real person to do. That's a gentle middle ground, since you get the reminders and the order without a bot acting on your profile. If you do turn LinkedIn automation on, it suggests daily limits and pauses when it reaches them. LinkedIn comes with the Multichannel plan and up.
+      [Reply.io](https://reply.io/) gives you a helpful choice. In a sequence, the emails can send themselves while a LinkedIn step waits as a task for a real person to do. That's a gentle middle ground, since you get the reminders and the order without a bot acting on your profile. If you do turn LinkedIn automation on, it suggests daily limits and pauses when it reaches them. LinkedIn comes with the Multichannel plan and up.
 
       **Pros**
 
@@ -447,7 +447,7 @@ entries:
     best_for_short: "Creators who sell"
     price_short: "$32/month"
     body: |
-      [Taplio](https://taplio.com/) comes at automation from the content side. It helps you draft posts, publishes them at good hours and adds a first comment on its own. As people respond, it points out the ones worth getting to know. The top plan can also send a connection request and follow it with a message. Many people never use that part, because steady posts already bring the right visitors to their profile.
+      [Taplio](https://taplio.com/) comes at automation from the content side. It helps you draft posts, publishes them at good hours and adds a first comment on its own. As people respond, it points out the ones worth getting to know. The top plan can also send a connection request and follow it with a message. You may never need that part, since steady posts often bring visitors to your profile on their own.
 
       **Pros**
 

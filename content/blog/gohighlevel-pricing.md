@@ -198,7 +198,7 @@ GoHighLevel charges per agency account and adds usage on top. Other tools charge
 | HubSpot | Free; Starter lists at [$20/month per seat](https://www.hubspot.com/pricing/crm) | Free tools for up to 2 users | Per seat |
 | ActiveCampaign | [$15/month billed yearly](https://www.activecampaign.com/pricing) | 14-day free trial, no card | By contacts (1,000 to start) |
 | Podium | [$399/month](https://www.podium.com/pricing) | Talk to sales | Per account |
-| Thryv | Custom pricing, contact sales | 30-day trial announced for its Growth Platform | Quote on a demo call |
+| Thryv | [$99/month billed monthly](https://www.thryv.com/pricing/), $85/month billed annually | 30-day free trial, no card | Flat price for its two marketing plans; ask sales about other tools |
 
 What stands out:
 
@@ -206,7 +206,7 @@ What stands out:
 - **For a single business that wants the work done,** Morning Telos Starter costs about half of GoHighLevel Starter. Its AI employees answer leads, follow up quotes, write emails and plan posts, with your OK before anything goes out. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. It doesn't text or take calls, so it can't replace missed call text-back.
 - **For email marketing alone,** ActiveCampaign starts lower, with prices that rise with your contact list.
 - **For texting and reviews from a local storefront,** Podium is a focused option at a higher starting price.
-- **For a quote shaped around your business,** Thryv sells by demo. The [Thryv pricing guide](/blog/thryv-pricing/) covers what's confirmed and what to ask.
+- **For listings and reviews at a similar starting price,** Thryv Starter is $99/month. Ask sales whether booking and invoicing cost extra. The [Thryv pricing guide](/blog/thryv-pricing/) has a full list of questions.
 
 For more on features, read the [GoHighLevel review](/blog/gohighlevel-review/) or compare it head to head in [GoHighLevel vs Thryv](/blog/gohighlevel-vs-thryv/).
 

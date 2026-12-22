@@ -163,7 +163,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Job software with CSR AI"
     best_for_short: "Two to ten techs"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) offers scheduling and invoicing for home service companies, with an AI agent that can take calls and web chats after hours. You set the script, including what to say about your trip fee. A booked job appears on the calendar without anyone typing it in. The estimate tool shows good, better and best options, which is handy when a customer is weighing one new spring against a full opener swap.
 
@@ -183,9 +183,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Small to mid-size garage door teams that want simple job software with AI answering available."
 
   - name: "ServiceTitan"
@@ -220,7 +220,7 @@ entries:
     url: "https://heyrosie.com/"
     shot: /img/blog/shots/rosie.webp
     known_for: "Affordable AI answering"
-    best_for_short: "Owner-operators"
+    best_for_short: "Owner-operator shops"
     price_short: "$49/month"
     body: |
       [Rosie](https://heyrosie.com/) is an answering service that swaps the call center for AI. It picks up, takes the details and texts you a summary, so you can finish the cable you're winding and call back within minutes. There's a small chat widget for your site as well. On the middle plan it can also transfer an urgent caller straight to your cell, and many shops will want that for trapped cars.

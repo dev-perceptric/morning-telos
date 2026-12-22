@@ -55,7 +55,7 @@ entries:
       - Forms and email tied to the same record
       - Pipeline view from first call to contract
       - Connects to a very large app library
-      - Free tools for two users
+      - Free tools to start, for two people
 
       **Cons**
 

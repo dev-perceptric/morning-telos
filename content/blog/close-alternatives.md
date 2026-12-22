@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who sell by email"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Close alternatives for owners whose leads arrive by email or web form and who never wanted to run a call floor. Close gives a rep faster ways to reach people. Here, an AI sales rep named Midas writes the first reply, offers times for a call and checks back on every quote. Each message waits until you approve it. If you have no CRM, he keeps a Leads list with the next step for each person. It's a strong fit when the selling falls to you, between everything else.
+      Morning Telos is one of the most relevant Close alternatives for owners whose leads arrive by email or web form and who never wanted to run a call floor. Close gives a rep faster ways to reach people. Here, an AI sales rep named Midas writes the first reply, offers times for a call and checks back on every quote. Each message waits until you approve it. If you have no CRM, he keeps his own Leads list. It's a strong fit when the selling falls to you, between everything else.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=close-alternatives)**
 
@@ -79,7 +79,7 @@ entries:
     best_for_short: "B2B teams selling by email"
     price_short: "$39/seat/month"
     body: |
-      [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=close-alternatives), from the team behind Morning Telos, is a dedicated CRM for B2B sellers who start with a list and end with a video call. You describe your ideal buyer in one sentence, and it finds decision makers with work emails. Sequences go out from each rep's own mailbox and stop when someone replies. After a Zoom, Google Meet or Teams call, it suggests the new stage, amount and next step for the rep to accept. That covers the list building and note taking that Close users often do in other tools.
+      [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=close-alternatives), from the team behind Morning Telos, is a dedicated CRM for B2B sellers who start with a list and end with a video call. You describe your ideal buyer in one sentence, and it finds decision makers with work emails. Sequences go out from each rep's own mailbox and stop when someone replies. After a Zoom, Google Meet or Teams call, it suggests the new stage, amount and next step for the rep to accept. Close users often do that list building in other tools.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Teams of up to 3, free"
     price_short: "$14/user/month"
     body: |
-      [Zoho CRM](https://www.zoho.com/crm/) is a CRM built for teams that want calling plus a deep box of sales tools at a modest seat price. You can place calls from a record, run more than one pipeline and set rules that assign or nudge leads. Zia, its AI helper, predicts which deals may close and tidies up your emails. The free edition holds three users, which makes it one of the gentlest ways to test a Close replacement with real leads. Plan on an afternoon in the settings, because there are many.
+      [Zoho CRM](https://www.zoho.com/crm/) is a CRM built for teams that want calling plus a deep box of sales tools at a modest seat price. You can place calls from a record, run more than one pipeline and set rules that assign or nudge leads. Zia, its AI helper, predicts which deals may close and tidies up your emails. The free edition holds three users, which makes it one of the gentlest ways to test a Close replacement with real leads. Plan on an afternoon in the settings.
 
       **Pros**
 
@@ -262,7 +262,7 @@ entries:
     best_for_short: "Funded B2B sales teams"
     price_short: "$600/month"
     body: |
-      [Amplemarket](https://www.amplemarket.com/) is an AI sales platform built for B2B teams that have outgrown a plain power dialer. It watches for signs that an account is warming up, such as a visit to your pricing page or a champion changing jobs, and puts that person at the top of a rep's day. Parallel dialing and sequences are included, along with a B2B database. Duo Copilot helps write the outreach. The entry price covers two people for a year, so it makes the most sense once outbound already pays for itself.
+      [Amplemarket](https://www.amplemarket.com/) is an AI sales platform built for B2B teams that have outgrown a plain power dialer. It watches for signs that an account is warming up, such as a visit to your pricing page or a champion changing jobs, and puts that person at the top of a rep's day. Parallel dialing and sequences are included, along with a B2B database. The entry price covers two people for a year, so it makes the most sense once outbound already pays for itself.
 
       **Pros**
 

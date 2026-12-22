@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who work alone"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Less Annoying CRM alternatives for owners who get the morning reminder email and still don't get to it. The list was never the hard part. Finding twenty minutes to write six thoughtful messages is. Midas writes them for you, using your prices and your tone, and Cleo offers times that are really open on your calendar. You read each one and tap approve, maybe before the first job of the day. It costs more than a contact list, so it's best when a single saved lead pays for the month.
+      Morning Telos is one of the most relevant Less Annoying CRM alternatives for owners who read the morning reminder email and still don't get to it. The hard part is finding twenty minutes to write six thoughtful messages. Midas writes them in your tone with your prices, and Cleo offers times that are open on your calendar. You read each one and approve it, maybe before the first job. It costs more than a contact list, so it's best when one saved lead pays for the month.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=less-annoying-crm-alternatives)**
 
@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - No phone answering or texting
+      - Can't pick up the phone or send texts
       - Not a contact database for years of history
 
       **Pricing**
@@ -262,7 +262,7 @@ entries:
     best_for_short: "Relationship builders"
     price_short: "$24/user/month"
     body: |
-      [folk](https://www.folk.app/) is a light CRM for people who think in relationships more than deals. If you typed contacts into Less Annoying CRM by hand, this will save you hours, because it pulls people from LinkedIn, email and WhatsApp and fills in the missing details. You can sort a group such as "past clients in Denver" and send each person a note that reads as if it were written for them. Teams of one or two feel the benefit fastest. The price is higher, and there's no free plan to fall back on.
+      [folk](https://www.folk.app/) is a light CRM for people who think in relationships more than deals. If you typed contacts into Less Annoying CRM by hand, this will save you hours, because it pulls people from LinkedIn, email and WhatsApp and fills in the missing details. You can sort a group such as "past clients in Denver" and send each person a note that reads as if it were written for them. The price is higher, and there's no free plan to fall back on.
 
       **Pros**
 
@@ -353,7 +353,7 @@ entries:
     best_for_short: "New companies"
     price_short: "$40/month"
     body: |
-      [Attio](https://attio.com/) is a new-style CRM for young companies that want to skip data entry from day one. It builds records from your inbox, and three people can use the free plan. You can ask it questions in everyday words, such as which clients haven't heard from you since spring. The layout is yours to shape, which is a treat for some owners and a chore for others. If what you love about your current CRM is that every choice has been made for you, this may not be your match.
+      [Attio](https://attio.com/) is a new-style CRM for young companies that want to skip data entry from day one. It builds records from your inbox, and three people can use the free plan. You can ask it which clients haven't heard from you since spring. The layout is yours to shape, which is a treat for some owners and a chore for others. If what you love about your current CRM is that every choice has been made for you, this may not be your match.
 
       **Pros**
 
@@ -454,7 +454,7 @@ entries:
       - Invoices and payments in the same app
       - Automatic nudges on open quotes
       - AI helps you price a job
-      - 14-day trial, no card
+      - Two weeks to test it on real jobs
 
       **Cons**
 
@@ -473,7 +473,7 @@ faqs:
   - q: "What is the best Less Annoying CRM alternative?"
     a: "It depends on what you've outgrown. Morning Telos is the best next step for most owners, because it writes the follow-ups that a reminder only points at, and you approve each one. If you like working from a daily list and want to do the writing yourself, OnePageCRM is the closest match and costs a little less."
   - q: "Is there a free Less Annoying CRM alternative?"
-    a: "Yes. Capsule CRM is the gentlest free switch, with room for two users and 250 contacts. Zoho CRM and Attio are free for three users, and Bigin is free for one. Airtable is free for up to five editors. Less Annoying CRM doesn't have a free plan, although its 30-day trial is longer than most."
+    a: "Yes. Capsule CRM is the gentlest free switch, with room for two users and 250 contacts. Three people can use Zoho CRM or Attio at no cost, and Bigin is free for one. Airtable is free for up to five editors. Less Annoying CRM doesn't have a free plan, although its 30-day trial is longer than most."
   - q: "Why do businesses look beyond Less Annoying CRM?"
     a: "Usually because the business changed. They hired a salesperson, started sending newsletters or need to schedule crews. Less Annoying CRM stays simple on purpose, so it leaves those jobs to other apps. Some owners also find that reminders pile up, since the CRM can say who to call but can't write the message."
   - q: "What should a good Less Annoying CRM alternative include?"
@@ -558,7 +558,7 @@ Those numbers are close, and the cheaper ones hold back features for higher plan
 
 1. **Finish this sentence: "I wish it could..."** Write your answer on paper before looking at any website. If you end up with more than two wishes, circle the one that costs you money today.
 2. **Protect your mornings.** You're used to an email that tells you who to contact. Ask each tool how it will get your attention at 8 a.m., because a list you have to go looking for gets skipped.
-3. **Ask about health information.** Less Annoying CRM includes HIPAA compliance and will sign a BAA, the agreement that covers patient data. If you rely on that, get the same promise in writing from the next tool before you load a single record.
+3. **Ask about health information.** Less Annoying CRM includes HIPAA compliance and will sign a BAA, the agreement that covers patient data. If you rely on that, get the same promise in writing from the next tool before you load a single record. That goes for Morning Telos too, so ask us about a HIPAA agreement before you share patient details.
 4. **Bring your least technical teammate.** If they can add a contact and set a reminder without help, you've likely found a good one.
 5. **Decide whether you want a better list or fewer tasks.** A better list keeps you in charge of each message, and our [lead follow-up email templates](/blog/lead-follow-up-email-templates/) will save you typing. If you'd like the tasks done, that's a job for an AI team.
 
@@ -578,8 +578,8 @@ If Morning Telos is your next stop, begin with whoever is waiting to hear from y
 
 ## Conclusion
 
-A good Less Annoying CRM alternative adds the one thing you're missing and stays pleasant to open on a Monday. Keep that second part in mind when a longer feature list starts to look tempting.
+A good Less Annoying CRM alternative adds the one thing you're missing and stays pleasant to open on a Monday.
 
-Then ask for a bit more. If a tool already knows who needs a follow-up, it can write the first draft, find the time to meet and let you make the final call.
+Then ask for a bit more. If a tool already knows who needs a follow-up, it can write the first draft too, and let you make the final call.
 
-That is why [Morning Telos](/) stands out. It takes the to-do list you already have and hands it back mostly done. For businesses that want an AI team that does the work, with their OK first, it is the strongest option, and the trial is a gentle way to find out.
+That is why [Morning Telos](/) stands out. It takes the to-do list you already have and hands it back mostly done. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

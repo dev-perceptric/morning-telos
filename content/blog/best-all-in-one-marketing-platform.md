@@ -109,30 +109,30 @@ entries:
     shot_alt: "Thryv investor relations website"
     known_for: "Listings, reviews and local posts"
     best_for_short: "Local businesses getting found"
-    price_short: "Custom"
+    price_short: "$99/month"
     body: |
-      [Thryv](https://www.thryv.com/) is a dedicated local marketing platform designed for service businesses that want to get found nearby and turn calls into clients. Its Marketing Center handles listings, review management, social posts, call tracking and lead tracking. AI Review Response drafts replies to reviews, and Thryv CaptionAI writes social captions. If you'd rather hand the work off, Thryv staff can run your ads, social posts and a custom website as optional services. It suits local owners who care most about visibility.
+      [Thryv](https://www.thryv.com/) is a dedicated local marketing platform designed for service businesses that want to get found nearby and turn calls into clients. It handles listings, review management and call tracking from the first plan, and Signature adds social posts and lead insights. AI Review Response drafts replies to reviews, and Thryv CaptionAI writes social captions. If you'd rather hand the work off, Thryv staff can run your ads, social posts and a custom website as optional services. It suits local owners who care most about visibility.
 
       **Pros**
 
-      - Listings, reviews and social in one center
+      - Listings, reviews and social in one place
       - AI drafts review replies and captions
       - Call tracking and lead tracking
       - Done-for-you ads and posts available
-      - Google Business Profile help on Professional
+      - 30-day free trial, no card
 
       **Cons**
 
-      - No public prices, plus a minimum term
+      - A big price step between plans, plus a minimum term
       - AI handles small tasks, so campaigns stay with you
       - Some countries and business types can't sign up
 
       **Pricing**
 
-      - Free plan: None listed
-      - Marketing Center Plus: [See pricing](https://www.thryv.com/pricing/), 5 social profiles
-      - Marketing Center Professional: Custom pricing, contact sales, adds a 15-page website
-      - Term: six-month minimum that auto-renews
+      - Starter: [$85/month billed annually](https://www.thryv.com/pricing/) or $99/month billed monthly
+      - Signature: $340/month billed annually or $399/month billed monthly, adds social tools and a custom website
+      - Custom: Contact sales
+      - Term: six-month minimum that auto-renews, so ask how it applies to your plan
     best_for: "Local service businesses that want listings, reviews and social posts handled in one place, with done-for-you help if needed."
 
   - name: "Semrush"
@@ -388,7 +388,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Scheduling plus social listening"
     best_for_short: "Many social accounts"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a dedicated social media tool designed to help businesses plan posts, answer messages and track results across many accounts. One calendar schedules posts across networks and suggests the best times to post. A shared inbox collects DMs and comments, and social listening tracks what people say about you and your rivals. Wisdom, its AI teammate, drafts posts and images and spots trends. It suits businesses that run several social accounts.
 
@@ -409,7 +409,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Businesses that run several social accounts and want scheduling, an inbox and listening in one place."

@@ -552,7 +552,7 @@ The tools above range from free to several hundred dollars a month per location.
 
 Timing decides whether a customer writes a review or ignores the request. HVAC work has a few natural moments when people are most likely to say yes.
 
-- **Right after an emergency fix:** When the heat comes back on a cold night, the customer is relieved. Ask the same day or the next morning, and name the tech who came out.
+- **Right after an emergency fix:** When the heat comes back on a cold night, the customer is relieved. Ask the same day or the next morning, while the relief is still fresh.
 - **After each tune-up:** Maintenance plan members already trust you. A spring cooling tune-up or a fall heating check is an easy moment to ask.
 - **A few days after a new system install:** Give the homeowner time to feel the difference and see the first quiet days. Then ask about the whole job, from the quote to the cleanup.
 - **When a plan renews:** A customer who signs up for another year is telling you they are happy. That is a good time to ask them to say so in public.

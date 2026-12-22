@@ -413,7 +413,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Review management in the job app"
     best_for_short: "Residential cleaning crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is home service software used by cleaning companies of every size, from one person to 100+. Review management and automated follow-ups are built into the same app that books, invoices and collects payment, so a finished clean can lead straight to a review ask. Live phone and chat support come with every plan, along with AI team members and a Spanish-language app for crew members who would rather work in Spanish.
 
@@ -434,15 +434,15 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Max, no card
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user
-      - Max: $349/month for 1 user
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Residential cleaning crews that want review asks built into the software that books their cleans."
 faqs:
   - q: "What is review management software for cleaning businesses?"
     a: "Review management software for cleaning businesses is a tool that asks clients for reviews after a clean, collects the reviews that come in and helps you reply to each one. Most send requests by text or email and gather reviews from Google, Facebook and other sites into a single feed."
   - q: "When should a cleaning business ask for a review?"
-    a: "Ask weekly and biweekly regulars once, after the first month, when the routine feels smooth. Ask move-out and deep-clean clients the same day, while your work is fresh. If you fixed a problem with a re-clean, wait until the client says thanks. Name the cleaner in the request so clients can credit them."
+    a: "Ask weekly and biweekly regulars once, after the first month, when the routine feels smooth. Ask move-out and deep-clean clients the same day, while your work is fresh. If you fixed a problem with a re-clean, wait until the client says thanks. Let clients choose what to write, since Google doesn't want businesses asking for reviews that name a staff member."
   - q: "How should a cleaner reply to a bad review?"
     a: "Reply within a day. Thank the client, say sorry for what went wrong and offer to make it right, like a free re-clean of the missed area. Move the details to a call or email. Never mention their address, schedule or anything you saw in their home. Calm replies win over the next reader."
   - q: "What features should review tools for cleaning businesses include?"
@@ -526,7 +526,7 @@ A weekly client and a move-out client are very different people to ask. Match th
 - **Deep cleans and first visits:** Wait until the client tells you they're happy, by text, email or a rebooking. Then ask while the result still feels fresh.
 - **Office and post-construction cleans:** The person who hired you may be a property manager or builder. Ask them directly, since they tend to write about reliability, which other managers look for.
 - **After you fix a problem:** If you sent a crew back for a re-clean and the client was pleased, that turnaround can earn your best review. Wait for their thanks first.
-- **Name the cleaner:** Mention who cleaned in the request. Clients like to credit a person, and those reviews help your staff feel seen.
+- **Let names come up naturally:** Clients often thank their cleaner by name, and it's lovely to pass that on. Try not to ask for it, though. [Google's review policy](https://support.google.com/contributionpolicy/answer/7400114?hl=en) says businesses shouldn't request specific content in a review, including who did the work.
 
 For wording that fits each moment, the [review request templates](/blog/review-request-templates/) give you emails to copy and change. In Morning Telos, Cyrus drafts each request in your voice. You send yourself a test, approve it, and he mails the batch from your Gmail or Outlook in small groups. Set it up as a weekly Routine, and each Monday brings a list of last week's clients ready for your OK. Cyrus writes only to people who already know your business. Morning Telos doesn't send texts or post on Google itself. Cleaning companies and other trades can see how the team fits their work on the [home services page](/solutions/home-services/).
 

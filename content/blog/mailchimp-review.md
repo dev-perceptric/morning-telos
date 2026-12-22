@@ -30,11 +30,11 @@ offer:
 ---
 > **Short answer:** Mailchimp is worth it if you want polished newsletters and a tool that connects to the apps you already use. Paid plans start at [$13/month](https://mailchimp.com/pricing/marketing/) for 500 contacts, and Standard at $20 is the better buy for most owners because it adds AI help and longer automations. The price rises quickly with your list, and you'll still be the one writing.
 
-Almost everyone has received an email made in Mailchimp. Your dentist's holiday hours, the brewery's new release and the school fundraiser may well have come from the same place. That long history is part of the appeal, since most of the apps you use already know how to talk to it.
+Almost everyone has received an email made in Mailchimp. The brewery's new release and the school fundraiser may well have come from the same place. That long history is part of the appeal, since most of the apps you use already know how to talk to it.
 
 Being popular doesn't make it right for you, though. Mailchimp has grown from a newsletter tool into a full marketing platform, and a florist with 400 customers may only need a tenth of it.
 
-This review helps you find that tenth. We'll cover the parts a small business uses most, the ones you can skip and a one-week plan for getting started. 📮
+This review helps you find that tenth. We'll cover the parts a small business uses most, point out a few you can leave for later and finish with a one-week plan for getting started. 📮
 
 **Mailchimp is an email marketing platform from Intuit that lets small businesses design newsletters, automate follow-up emails and track results, with connections to more than 300 other apps.**
 
@@ -151,7 +151,7 @@ Owners usually start looking around when the bill grows or the newsletters stop.
 
 ## Conclusion
 
-Mailchimp has earned its place. It's well connected, pleasant to design in and quick to answer when you need support. If you have a modest list and someone who'll write, Standard is a sensible place to begin.
+Mailchimp has earned its place. It connects to nearly everything, and it's pleasant to design in. If you have a modest list and someone who'll write, Standard is a sensible place to begin.
 
 Follow the one-week plan and see how Friday goes. If the email went out, you've found your tool. If it didn't, the writing is what needs help. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
 

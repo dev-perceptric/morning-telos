@@ -444,7 +444,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Booking, dispatch and invoicing"
     best_for_short: "Home service crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) runs the whole job for HVAC, plumbing, electrical, cleaning and handyman companies, from the booking to the bill. Jobs booked online drop onto the schedule and the dispatch board. Estimates, invoices and card payments sit in the same place. Each plan comes with live support by phone and chat, built-in AI helpers and an app in Spanish, and a CSR AI add-on picks up calls and chats around the clock. Crews that have outgrown a booking page fit best.
 
@@ -464,9 +464,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Home service businesses that need booking, dispatch, estimates and invoices in one app."
 faqs:
   - q: "What is the best SimplyBook.me alternative?"

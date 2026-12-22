@@ -86,18 +86,18 @@ entries:
       - Media library for photos and video
       - AI sketches a month from your uploads
       - Link-in-bio store with no fee on sales
-      - Free mobile plan and a 14-day trial
+      - Free plan and a 14-day trial
 
       **Cons**
 
       - More users or social sets cost extra each month
       - Built for social, so email and leads live elsewhere
-      - The free plan is limited to the phone app
+      - The free plan can run out in a busy month
 
       **Pricing**
 
-      - Free: [$0](https://www.planoly.com/pricing) in the mobile app, 10 uploads a month
-      - Starter: $24/month billed yearly or $29/month billed monthly, 1 user
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 1 user, 10 posts a month
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly, 1 user
       - Growth: $38/month billed yearly or $48/month billed monthly, 2 users
       - Pro: $64/month billed yearly or $79/month billed monthly, 6 users
     best_for: "Creators and boutique shops that plan their month around how the Instagram grid will look."
@@ -167,7 +167,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Routing and approvals for big teams"
     best_for_short: "Brands with a social department"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a widely used social media management platform for larger teams that run social like a department. Every network sits on one calendar with best-time suggestions. On the Advanced plan, content approvals and message routing send each post or message to the right person. Wisdom AI drafts posts and images, and Professional looks ahead at trends for as long as 90 days, which is handy when you map out a season. It suits brands with a full social team.
 
@@ -187,7 +187,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Advanced: $399/month per user billed annually, with content approvals
       - Enterprise: Custom pricing, request a demo
@@ -249,9 +250,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$348/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
-      - Accelerate: $588/year billed annually or $49/month billed monthly
-      - Pro: $1,188/year billed annually or $99/month billed monthly
+      - Bootstrap: [$290/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
+      - Accelerate: $490/year billed annually or $49/month billed monthly
+      - Pro: $990/year billed annually or $99/month billed monthly
     best_for: "Owners who want a steady mix of post types on the calendar and a review step for a helper."
 
   - name: "Metricool"
