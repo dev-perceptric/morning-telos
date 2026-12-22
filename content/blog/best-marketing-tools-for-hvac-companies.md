@@ -232,14 +232,14 @@ entries:
     best_for_short: "Shops serious about SEO"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed to help businesses get found on Google and in AI answers like ChatGPT. Adobe now owns it, and it still sells under its own name. You research keywords, see what rival HVAC companies rank for and run a Site Audit to find problems on your website. Position Tracking checks your rankings daily, and it also shows how AI tools mention your brand. It suits shops that want data before they write new pages.
+      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed to help businesses get found on Google and in AI answers like ChatGPT. Adobe now owns it, and it still sells under its own name. You research keywords, see what rival HVAC companies rank for and run a Site Audit to find problems on your website. Position Tracking checks your rankings daily, and plans from Starter up also show how AI tools mention your brand. It suits shops that want data before they write new pages.
 
       **Pros**
 
       - Keyword research and competitor analysis
       - Daily rank tracking for 500 keywords on SEO
       - Site Audit finds problems on your site
-      - Tracks how AI answers mention your brand
+      - Tracks AI answers from the Starter plan up
       - Free plan and a 7-day free trial
 
       **Cons**

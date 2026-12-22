@@ -356,14 +356,14 @@ entries:
     best_for_short: "Data-led marketers"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a widely used SEO platform that works like a research assistant for search. Ask which keywords to target or why a page slipped, and its reports answer with data from 29 billion keywords. AI-powered dashboards sum up the numbers, and Semrush MCP plus a ChatGPT link bring that data into your AI chats. It also tracks how AI tools describe your brand, and it now belongs to Adobe. It suits marketers who want facts behind every brief.
+      [Semrush](https://www.semrush.com/) is a widely used SEO platform that works like a research assistant for search. Ask which keywords to target or why a page slipped, and its reports answer with data from 29 billion keywords. AI-powered dashboards sum up the numbers, and Semrush MCP plus a ChatGPT link bring that data into your AI chats. From the Starter plan up, it also tracks how AI tools describe your brand. Adobe now owns it. It suits marketers who want facts behind every brief.
 
       **Pros**
 
       - Answers keyword questions with real data
       - 29B keywords and 43T backlinks behind it
       - Brings its data into ChatGPT and other AI chats
-      - Tracks AI sentiment about your brand
+      - Tracks AI sentiment from the Starter plan up
       - Free plan to test it
 
       **Cons**
@@ -377,7 +377,7 @@ entries:
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 10 reports a day
       - SEO: $117.33/month billed yearly or $139/month billed monthly
       - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
-      - Advanced (SEO + AI Search): Custom pricing, talk to sales
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Marketers who want hard search data to back up what they ask an AI to write."
 
   - name: "Hypotenuse AI"

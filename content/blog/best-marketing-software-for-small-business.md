@@ -173,14 +173,14 @@ entries:
     best_for_short: "Businesses that win on search"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed for businesses that want to show up when customers search. Keyword research and competitor analysis show what people type, Position Tracking checks your rankings every day, and Site Audit finds problems on your site. It also tracks how your brand appears in AI answers like ChatGPT. Adobe now owns Semrush, which still sells under its own name. It suits owners who already get many customers from Google.
+      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed for businesses that want to show up when customers search. Keyword research and competitor analysis show what people type, Position Tracking checks your rankings every day, and Site Audit finds problems on your site. If you choose Starter or a higher plan, it also tracks how your brand appears in AI answers like ChatGPT. Adobe now owns Semrush, which still sells under its own name. It suits owners who already get many customers from Google.
 
       **Pros**
 
       - Shows what customers type into Google
       - Checks 500 keyword rankings every day
       - Site Audit flags SEO problems
-      - Tracks your brand in AI search
+      - Tracks your brand in AI search on Starter and up
       - Free plan and a 7-day trial
 
       **Cons**

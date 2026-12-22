@@ -299,7 +299,7 @@ entries:
       - Shows what homeowners search for
       - Research on rival roofers' rankings
       - Site Audit finds website problems
-      - AI search tracking for your brand
+      - AI search tracking from the Starter plan up
       - Free plan plus a 7-day trial
 
       **Cons**
@@ -312,8 +312,8 @@ entries:
 
       - Free: [$0](https://www.semrush.com/pricing/seo-ai-search/) with 1 demo project and 10 reports a day
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
-      - Advanced (SEO + AI Search): Custom pricing, talk to sales
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Roofers who are serious about ranking their website for repair and replacement searches."
 
   - name: "BrightLocal"

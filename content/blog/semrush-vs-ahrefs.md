@@ -166,6 +166,6 @@ Still weighing other tools? See the [14 best Semrush alternatives](/blog/semrush
 
 Semrush and Ahrefs are both excellent SEO tools. Semrush gives you daily rank tracking and a trial to start, with daily AI search tracking from its Starter plan up. Ahrefs leads on backlink data from its own crawler.
 
-The best SEO tool for a small business should do more than show the gaps. It should plan the content, check how AI answers see you, write the pages and let you approve each one.
+The best SEO tool for a small business should do more than show the gaps. It should plan the content, check how AI answers see you and help you act on what it finds, with your approval.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

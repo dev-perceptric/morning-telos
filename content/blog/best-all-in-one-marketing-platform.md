@@ -138,18 +138,18 @@ entries:
   - name: "Semrush"
     url: "https://www.semrush.com/"
     shot: /img/blog/shots/semrush.webp
-    known_for: "Rankings plus AI search tracking"
+    known_for: "Keyword research and daily rankings"
     best_for_short: "Search-led businesses"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a strong SEO platform for businesses that want more people to find them on Google and in AI answers. It covers keyword research, competitor analysis and Site Audit, while Position Tracking checks your rankings every day. AI search tracking shows how tools like ChatGPT talk about your brand, with sentiment and custom prompts. Adobe now owns Semrush, which keeps its own name. It suits owners and teams who count on search for most of their new leads.
+      [Semrush](https://www.semrush.com/) is a strong SEO platform for businesses that want more people to find them on Google and in AI answers. It covers keyword research, competitor analysis and Site Audit, while Position Tracking checks your rankings every day. Starter and higher plans add AI search tracking, which shows how tools like ChatGPT talk about your brand, with sentiment and custom prompts. Adobe now owns Semrush, which keeps its own name. It suits owners and teams who count on search for most of their new leads.
 
       **Pros**
 
       - Keyword research and competitor analysis
       - Daily rank tracking for 500 keywords on SEO
       - Site Audit flags problems to fix
-      - AI search tracking with sentiment
+      - AI search tracking from the Starter plan up
       - Free plan and a 7-day trial
 
       **Cons**
@@ -162,7 +162,7 @@ entries:
 
       - Free: [$0](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
       - Semrush for Enterprise: Custom pricing, request a demo
     best_for: "Businesses that win most new customers from search and want rankings and AI mentions tracked in one tool."
 

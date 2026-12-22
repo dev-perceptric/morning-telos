@@ -160,6 +160,6 @@ Thinking about an AI writer that also checks AI search? The [Jasper vs Writesoni
 
 Profound is a full platform for larger brands, with demand data, AI traffic and an AI Marketer behind a custom quote. Otterly.AI is a flexible, credit-based tracker with public prices, 11 engines and unlimited seats.
 
-For a small business, the bar sits higher than a good report. The right tool should spot where you're missing, then write and build the pages that fix it after you say yes.
+For a small business, the bar sits higher than a good report. The right tool should spot where you're missing, then hand you a short plan to fix it, ready for your yes.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

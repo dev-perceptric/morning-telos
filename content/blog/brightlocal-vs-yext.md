@@ -46,7 +46,7 @@ Here is how they stack up, side by side. ⚖️
 | Starting price | [$31/month for 1 location billed annually](https://www.brightlocal.com/pricing/) | Custom pricing, contact sales |
 | Free plan or trial | 14-day free trial, no card | No free plan, demos through sales |
 | Listings | Listing sync on Manage, Citation Builder through five data aggregators | Direct connections to 200+ publishers and AI tools, no aggregator |
-| Rank tracking | Geo-grid maps for up to 100 keywords | Scout tracks you against your 20 closest competitors |
+| Rank tracking | Up to 100 keywords, with geo-grid maps for up to 5 | Scout tracks you against your 20 closest competitors |
 | Reviews | Monitoring, replies and requests by email and SMS on Grow | Review tools, plus agents that respond to reviews |
 | AI that does the work | AI Insights gives ranked local SEO actions | Agents update listings, respond to reviews and manage social posts |
 
@@ -76,11 +76,11 @@ Yext sends your verified business info to 200+ publishers and AI tools through d
 
 Showing up in the Google map pack and in AI answers is the goal of all this work.
 
-BrightLocal tracks local rankings for up to 100 keywords, with geo-grid maps that show how your rank changes across your service area. Its Local AI Visibility Tracker shows how you appear in ChatGPT and Google's AI. On the Manage plan, AI Insights lists your local SEO actions in order of priority. It also audits your Google Business Profile and schedules Google posts.
+BrightLocal tracks local rankings for up to 100 keywords. For up to five of your most important ones, it also draws geo-grid maps that show how your rank changes across your service area. Its Local AI Visibility Tracker shows how you appear in ChatGPT and Google's AI. On the Manage plan, AI Insights lists your local SEO actions in order of priority. It also audits your Google Business Profile and schedules Google posts.
 
 Yext's Scout is an AI search visibility agent. It tracks how you show up in Google Search, Maps, AI Overviews, ChatGPT, Gemini, Claude and Perplexity, compared with your 20 closest competitors. Scout finds the gaps and recommends fixes, and it has a mobile app for iOS and Android.
 
-**Who wins:** BrightLocal for detailed map grids of your own service area. Yext for a wider view of AI tools and a direct comparison with nearby competitors.
+**Who wins:** BrightLocal for map grids of your own service area, as long as five keywords is enough. Yext for a wider view of AI tools and a direct comparison with nearby competitors.
 
 ## Reviews
 
@@ -146,6 +146,6 @@ Want more options? The [14 best Ahrefs alternatives](/blog/ahrefs-alternatives/)
 
 BrightLocal and Yext both keep your business details right where customers look. BrightLocal gives local businesses and agencies clear plans and map grids, and Yext gives big brands direct reach to hundreds of publishers.
 
-Listings are only part of local search. The best setup also plans the content, checks how AI answers see you, writes the pages and lets you approve each one.
+Listings are only part of local search. The best setup also plans the content, checks how AI answers see you and follows up the leads you get.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

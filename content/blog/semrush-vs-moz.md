@@ -10,11 +10,11 @@ faqs:
   - q: "Is Semrush better than Moz?"
     a: "Neither wins for everyone. Semrush suits marketers and agencies who want the biggest data set, daily rank tracking on several sites and a free plan to start. Moz suits owners who want a lower first bill, Domain Authority, more users on mid-tier plans and lots of free tools. Pick the one that matches how many sites and people you have."
   - q: "Which is cheaper, Semrush or Moz?"
-    a: "Moz costs less to start. Its Starter plan is $49/month for 1 website, and Standard is $79/month billed yearly or $99/month billed monthly. Semrush's SEO plan costs $117.33/month billed yearly or $139/month billed monthly. Semrush does have a free plan with 1 demo project, while Moz Pro has no free plan."
+    a: "Moz costs less to start. Its Starter plan is $49/month for 1 website, and Standard is $79/month billed yearly or $99/month billed monthly. Semrush's SEO plan costs $117.33/month billed yearly or $139/month billed monthly, and AI answer tracking starts on its $199/month Starter plan. Semrush does have a free plan with 1 demo project, while Moz Pro has no free plan."
   - q: "Can I switch from Semrush to Moz?"
     a: "Yes. Save your tracked keywords, competitor domains and latest site audit issues from Semrush, then add them to a Moz Pro campaign. Connect Google Search Console so your real search history carries over. Run both for two weeks and compare ranks. Semrush lets you cancel at any time unless you're on custom terms, so time it before your next bill."
   - q: "Does Semrush or Moz have a free plan?"
-    a: "Semrush has a free plan with 1 demo project and 10 reports a day, plus a 7-day free trial of paid plans. Moz has no free Moz Pro plan, though it offers a free trial and many free SEO tools, including Domain Analysis, Keyword Explorer, Link Explorer and the MozBar browser extension."
+    a: "Semrush has a free plan with 1 demo project and 10 reports a day, plus a 7-day free trial of SEO, Starter and Pro+. Moz has no free Moz Pro plan, though it offers a free trial and many free SEO tools, including Domain Analysis, Keyword Explorer, Link Explorer and the MozBar browser extension."
   - q: "Which is best for small businesses that need more than keyword data?"
     a: "Morning Telos fits best if you want the SEO work planned for you. It is an AI team that does the work for your business, with your OK before anything goes out. Theseus plans content and checks AI answers daily. If you mainly want Domain Authority and backlink research on a small budget, Moz is the better fit for that job."
 offer:
@@ -47,7 +47,7 @@ Read on, and you'll know which one suits your sites, your team and your budget. 
 | Free plan or trial | Free plan, plus a 7-day free trial | No free Moz Pro plan; free trial and free SEO tools |
 | Tracked sites and keywords (entry plan) | 5 websites, 500 keywords checked daily | Standard: 3 sites, 300 keywords |
 | Users included | Extra users from $45/month each | 1 on Standard, 2 on Medium, 3 on Large |
-| AI answer tracking | On the SEO plan; 50 prompts daily on Starter (SEO + AI Search) | 150 prompts on Standard, up to 600 on Large |
+| AI answer tracking | From Starter (SEO + AI Search) at $199/month, 50 prompts daily | 150 prompts on Standard, up to 600 on Large |
 | AI that does the work | AI dashboards and report summaries | AI content briefs and AI insights |
 
 ![Semrush homepage](/img/blog/shots/semrush.webp)
@@ -78,11 +78,11 @@ Moz Pro runs a site crawl that finds technical SEO issues, and its rank tracking
 
 More customers now ask ChatGPT, Gemini and Google's AI to recommend a business. Both tools track those answers, with different counts.
 
-Semrush includes AI search tracking on its SEO plan, with AI sentiment and custom prompts. Starter (SEO + AI Search) tracks 50 AI prompts every day and adds MCP access. Pro+ tracks 100 prompts a day, and the Advanced plan has unlimited prompts. Its AI-powered dashboards sum up what changed.
+Semrush's SEO plan covers classic search results only, so you'll need Starter (SEO + AI Search) or higher to follow AI answers. Starter tracks 50 AI prompts every day, reports on AI sentiment and adds MCP access. Pro+ tracks 100 prompts a day, and Advanced tracks 200. Its AI-powered dashboards sum up what changed.
 
 Moz's AI Visibility dashboards track prompts in GPT, Gemini and Google AI Mode, and Moz suggests prompts worth tracking. Standard tracks 150 prompts, Medium 300 and Large 600. Extra prompts cost $50 per 100, and extra AI Visibility Dashboards cost $20 each. Moz also writes AI content briefs to help you plan a page.
 
-**The verdict:** Moz gives you more tracked prompts on its cheaper plans. Semrush checks prompts daily and adds sentiment, which helps if you care how AI talks about you as well as whether it mentions you. For a small budget, Moz goes further. For tone and daily trends, Semrush has the edge.
+**The verdict:** Moz gives you more tracked prompts for less, with 150 on its $99/month Standard plan. Semrush asks $199/month to begin, then checks prompts daily and adds sentiment, which helps if you care how AI talks about you as well as whether it mentions you. For a small budget, Moz goes further. For tone and daily trends, Semrush has the edge.
 
 ## Users and Teams
 
@@ -98,7 +98,7 @@ Moz builds users into its plans. Standard includes 1 user, Medium includes 2 and
 
 Testing before you pay matters when a plan can cost hundreds a year.
 
-On Semrush, you can open a free account with 1 demo project and 10 reports a day, and no card is needed. Each paid plan can be tried free for seven days. After that, you can cancel, upgrade or downgrade whenever you like, unless you signed custom terms.
+On Semrush, you can open a free account with 1 demo project and 10 reports a day, and no card is needed. You can also try SEO, Starter or Pro+ free for seven days. After that, you can cancel, upgrade or downgrade whenever you like, unless you signed custom terms.
 
 Moz has no free Moz Pro plan, though it shows a free trial on its Medium plan. Its free SEO tools are a big draw. Domain Analysis, Keyword Explorer, Link Explorer and the MozBar browser extension cost nothing and give you a feel for the data before you buy.
 
@@ -114,9 +114,10 @@ This is what each plan costs today. Semrush saves up to 17% when you pay yearly.
 - SEO: $117.33/month billed yearly or $139/month billed monthly
 - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
 - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
-- Advanced and Semrush for Enterprise: Custom pricing, contact sales
+- Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
+- Semrush for Enterprise: Custom pricing, contact sales
 
-![Semrush plans page](/img/blog/shots/semrush-pricing.webp)
+![Semrush plans page with prices for SEO, Starter, Pro+ and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
 
 **Moz Pro** ([see plans](https://moz.com/products/pro/pricing)):
 
@@ -130,7 +131,7 @@ This is what each plan costs today. Semrush saves up to 17% when you pay yearly.
 
 Semrush also sells add-ons. The Base Report add-on costs $10/month, the Pro Report add-on costs $20/month for white-label reports with AI summaries, and Lead Generation costs $90/month. Moz's extras center on AI tracking, with more prompts and dashboards for a fee.
 
-**The verdict:** Moz is cheaper at almost every step. Semrush costs more, and in return you get its larger database, daily checks and AI sentiment. If price decides it, choose Moz. If data depth decides it, choose Semrush.
+**The verdict:** Moz is cheaper at almost every step. Semrush costs more, and in return you get its larger database and daily checks, plus AI sentiment once you reach Starter. If price decides it, choose Moz. If data depth decides it, choose Semrush.
 
 ## Links to Other Tools
 
@@ -154,7 +155,7 @@ Next to these two, Morning Telos has clear limits. It isn't a backlink research 
 
 ## Which Should You Pick?
 
-- **Pick Semrush if:** you manage several websites, want daily rank checks and AI sentiment, or need a very large keyword and backlink database. It also suits anyone who wants a free plan and a trial before paying.
+- **Pick Semrush if:** you manage several websites, want daily rank checks, or need a very large keyword and backlink database. Its Starter plan adds AI sentiment if you can stretch to $199/month. It also suits anyone who wants a free plan and a trial before paying.
 - **Pick Moz if:** you run one site or a small team, want Domain Authority as your main yardstick, and want two or three users included without paying per seat.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from keyword research to a content plan and daily AI answer checks.
 
@@ -166,6 +167,6 @@ If neither tool feels right, the guide to [Moz alternatives](/blog/moz-alternati
 
 Semrush and Moz are both solid, long-running SEO tools. Semrush brings more data, daily tracking and a free plan, and Moz brings lower prices, Domain Authority and users built into its plans.
 
-The best SEO tool for a small business should go past the report. It should find the searches worth winning, check how AI answers see you, write the pages and let you approve each one.
+The best SEO tool for a small business should go past the report. It should find the searches worth winning, check how AI answers see you and turn both into a plan you can approve.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

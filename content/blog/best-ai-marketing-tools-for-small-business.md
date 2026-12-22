@@ -232,14 +232,14 @@ entries:
     best_for_short: "Owners who win from search"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a well-known search tool that shows small businesses what customers type into Google. The free plan gives one demo project and 10 reports a day, enough to check a few keywords and look over your site. Paid plans add daily rank tracking for 500 keywords and tracking of AI search answers. Adobe now owns Semrush. It suits owners who get most of their customers from search and want hard numbers.
+      [Semrush](https://www.semrush.com/) is a well-known search tool that shows small businesses what customers type into Google. The free plan gives one demo project and 10 reports a day, enough to check a few keywords and look over your site. The SEO plan adds daily rank tracking for 500 keywords, and Starter also tracks AI search answers. Adobe now owns Semrush. It suits owners who get most of their customers from search and want hard numbers.
 
       **Pros**
 
       - Shows the words customers search for
       - Free plan with 10 reports a day
       - Finds technical problems on your site
-      - Watches how AI answers mention you
+      - Watches AI answers from the Starter plan up
       - 7-day free trial of paid plans
 
       **Cons**
@@ -252,8 +252,8 @@ entries:
 
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project, no card
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
-      - Advanced (SEO + AI Search): Custom pricing, talk to sales
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Owners who rely on Google for new customers and want to see which words bring them in."
 
   - name: "Predis.ai"

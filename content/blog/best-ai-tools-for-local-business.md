@@ -263,7 +263,7 @@ entries:
     best_for_short: "Ranking on Google Maps"
     price_short: "$31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is a strong local SEO tool for businesses and agencies that want to see where they rank on the map. Geo-grid rank tracking shows how you place across your area for up to 100 keywords. Its Local AI Visibility Tracker checks how you show up in ChatGPT and Google's AI. Higher plans add listing sync, Google Business Profile post scheduling, review replies and review requests. It suits local owners who depend on Google Maps.
+      [BrightLocal](https://www.brightlocal.com/) is a strong local SEO tool for businesses and agencies that want to see where they rank on the map. Its rank tracker follows up to 100 keywords, and geo-grid maps show how you place across your area for up to five. Its Local AI Visibility Tracker checks how you show up in ChatGPT and Google's AI. Higher plans add listing sync, Google Business Profile post scheduling, review replies and review requests. It suits local owners who depend on Google Maps.
 
       **Pros**
 

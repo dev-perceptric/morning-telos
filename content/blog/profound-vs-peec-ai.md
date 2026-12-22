@@ -93,7 +93,7 @@ This is the biggest practical difference between the two.
 
 Profound's Starter and Growth plans ($399 and $499) were retired in September 2026. They are no longer sold to new customers, so any older price you find online won't apply. [See Profound's plans](https://www.tryprofound.com/pricing).
 
-![Profound plans page](/img/blog/shots/profound-pricing.webp)
+![Profound plans page](/img/blog/shots/profound-pricing-2027.webp)
 
 **Peec AI** shows its prices up front. All plans are per account, with unlimited users:
 
@@ -142,6 +142,6 @@ If you also want classic SEO data, see the [14 best Ahrefs alternatives](/blog/a
 
 Profound and Peec AI both show you how AI answers talk about your brand. Profound adds an AI Marketer and enterprise tools behind a sales quote, and Peec AI offers focused tracking at a clear price.
 
-The best AI visibility tool should do more than report. It should find the gaps, write the pages that close them and let you approve each one first.
+The best AI visibility tool should do more than report. It should find the gaps and plan the content that closes them, so you know what to write next.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
