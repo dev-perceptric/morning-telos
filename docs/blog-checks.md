@@ -415,3 +415,63 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Google Workspace promo prices changed between page loads, so the post uses the regular one-year prices.
 - The 500,000 response and 1 GB limits are described by Google as "starting in September 2026".
 - "Help me design" is a Gemini Beta feature and may change.
+
+## socialbee-alternatives
+- SocialBee export steps (email support with category names, get a CSV back) were seen through a web search of SocialBee's own help center. The help page itself showed a bot check.
+- facts/socialbee.md has older yearly totals ($348, $588, $1,188). The live page shows $290, $490 and $990, and the posts use those. Older posts may still carry the old totals.
+- ContentStudio: a Christmas sale on yearly plans ends Dec 26, 2026, so only the regular monthly prices are used. Yearly prices are left out.
+- Metricool: which plans include Autolists isn't clear, so the post doesn't say.
+- Vista Social: "only posts sent from the app can be evergreen" comes from its support article.
+
+## metricool-alternatives
+- Iconosquare showed prices in euros here. The dollar prices come from facts/iconosquare.md.
+- Metricool: no export of planned calendar posts could be confirmed, so the moving steps only mention analytics CSV files.
+- Metricool add-ons are in US dollars from the pricing page: X $10 per account, Flows $12 per 2,500 monthly executions, Advanced Analytics from $12 (Starter) or $36 (Advanced).
+- facts/hootsuite.md has no Essentials plan. The live page shows Essentials at $69/month billed annually, and the posts use it.
+
+## publer-alternatives
+- Publer totals for 3, 5 and 10 accounts were read by changing the account number on its plans page.
+- Publer's daily posting limits per account: the help article returned a 404, so the post only says caps depend on the plan.
+- Telegram, WordPress and Mastodon lists name only tools whose support was seen. Other tools may support them too.
+
+## planoly-alternatives
+- Canva's site blocked the visit (403), so Pro and Business say "See its pricing page". Features come from facts/canva.md.
+- facts/planoly.md describes a mobile-only free plan with 10 uploads. Planoly's help page (updated Sept 4, 2026) says 1 workspace, 1 user and 10 posts a month, and the post uses that.
+- Planoly's AI now drafts a month of posts and waits for approval, so the post says so.
+- Predis.ai: a yearly sale ends Dec 26, 2026, so only monthly prices are used.
+- Flick prices are in pounds, before tax.
+
+## loomly-alternatives
+- The "fourth teammate" totals are worked out from published monthly prices: SocialPilot $50 + $5, Zoho $65 + $12, SocialBee $99 + $10, Buffer 10 x $12, Agorapulse 4 x $149.
+- SocialPilot doesn't say if the $5 extra user changes on yearly billing, so the total uses monthly billing.
+- Sprout Social: which plan has approvals wasn't clear, so it isn't in the approvals list.
+
+## best-seo-tools-for-contractors
+- CompanyCam: the price of its Marketing Suite isn't public, so the post doesn't state one.
+- Search Atlas, SpyFu and others: prices come from the vendor pages or fact files read 2026-12-22. Recheck before publishing if the date slips.
+
+## best-seo-tools-for-pool-service
+- Screaming Frog was left out because its site returned a 403 bot check.
+- Best months for each pool topic are general guidance and vary by region. The post tells readers to confirm with Google Trends.
+
+## best-seo-tools-for-remodelers
+- Houzz Pro was left out because its site returned 429 (blocked).
+- AIOSEO prices are first-year intro prices on its pricing page. Its older shot aioseo.webp has a Cyber Monday banner, so the post uses aioseo2.webp.
+
+## best-seo-tools-for-garage-door-companies
+- Nightwatch: the post lists only yearly billing (from EUR 79 a month). Its homepage also says EUR 99 when billed monthly.
+- CallRail: its HIPAA and healthcare pages came back empty, so no claim is made anywhere in this batch.
+- The Sterling Sky fake listing study is from 2022 and covers four years of data. The post gives the year.
+
+## best-seo-tools-for-dentists
+- Zocdoc and RealSelf were left out because both sites returned 403.
+- HHS pages returned 403, so the HIPAA settlement is cited through DLA Piper's summary. A legal read of the reviews section would be sensible.
+- Weave: review invites need the Attract bundle ($149/month) on top of the $199/month base plan. The post says so.
+- Birdeye: plans changed to Jay, Myna and Robin, and prices only show after a form. Listed as custom.
+- Yext: its healthcare page returned 404, so the post relies on its homepage. No public prices.
+- Moz Local: the number of directories wasn't confirmed, so the post says "many".
+
+## best-seo-tools-for-med-spas
+- Podium: AI employee price isn't public. "HIPAA compliant" is Podium's own claim on its med spa page, and the post attributes it to them.
+- OtterlyAI has two good shots, otterly.webp (used here) and otterlyai.webp. The older otterly-ai.webp shows a help page.
+- State rules on advertising Botox and before and after photos vary. The post points readers to their medical director.

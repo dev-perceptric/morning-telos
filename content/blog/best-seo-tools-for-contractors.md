@@ -25,7 +25,7 @@ entries:
 
       - [Theseus](/ai-employees/ai-seo-specialist/) finds local searches and sorts them by value
       - Daily checks on whether AI answers name you
-      - Nothing goes out until you approve it
+      - Every message waits for your OK
       - [Midas](/ai-employees/ai-sales-rep/) follows up your open bids by email
       - Learns your trades and towns from your website
 

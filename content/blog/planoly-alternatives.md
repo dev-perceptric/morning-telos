@@ -473,4 +473,4 @@ Planoly is lovely for arranging a feed, and its store is hard to match. If those
 
 A fair test for any replacement is a busy week. You want posts that keep going out while you're packing orders, and you want customers to hear back as well. You should also get to look before anything is sent.
 
-That is why [Morning Telos](/) stands out. Leo keeps the posts coming, and his teammates help with email and customers. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give the team one busy week, and see how much lighter it feels.
+That is why [Morning Telos](/) stands out. Your posts, emails and customer replies all get drafted, and you decide what goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give the team one busy week, and see how much lighter it feels.

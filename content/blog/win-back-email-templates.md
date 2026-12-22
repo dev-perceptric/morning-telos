@@ -599,7 +599,7 @@ faqs:
   - q: "Should a win-back email include a discount?"
     a: "It can, but try leaving it out of the first note. Some people only needed a reminder, and others left over something money won't fix. Save the offer for the second or third message, and give it a real end date."
   - q: "Do win-back emails need an unsubscribe link?"
-    a: "Yes, if you're promoting your business. US law asks commercial emails to include a clear way to opt out and your postal address, and to honor opt-outs within 10 business days. Past customers get the same rights as everyone else on your list."
+    a: "Yes, if you're promoting your business. [US law](https://www.law.cornell.edu/uscode/text/15/7704) asks commercial emails to include a clear way to opt out and your postal address, and to honor opt-outs within 10 business days. Past customers get the same rights as everyone else on your list."
 ---
 > **Short answer:** A good win-back email mentions something real about the customer's last visit, asks one easy question and saves any discount for later. For example: "Hi Priya, we fixed your back gate last spring. How's it holding up? If it's sagging again, reply here and I'll come take a look."
 
@@ -647,7 +647,7 @@ Use these when you know the reason or can make a fair guess from your notes.
 
 ### Comeback offers
 
-Pick one, put a real date on it and keep the promise if someone turns up a day late.
+One offer per email is plenty, and a real end date tells people where they stand. If someone turns up a day late, honoring it anyway will be remembered for longer than the discount.
 
 [[TPL offers]]
 

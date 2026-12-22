@@ -139,7 +139,7 @@ entries:
     best_for_short: "Exterior repaints"
     price_short: "From $59/project"
     body: |
-      [Hover](https://hover.to/) saves you the ladder and the tape measure on exterior work. Walk around the house with your phone, and it builds a 3D model with the measurements on it. The homeowner can even do the scan and send it over. Its AI design tools let people try paint colors on a photo of their own home, which moves things along when a couple can't agree on the trim. You pay per project on the basic plan, so it's easy to try on one big house.
+      [Hover](https://hover.to/) saves you the ladder and the tape measure on exterior work. Walk around the house with your phone, and it builds a 3D model with the measurements on it. The homeowner can even do the scan and send it over. Its AI design tools let people try paint colors on a photo of their own home, which moves things along when a couple can't agree on the trim. The basic plan charges per project, so it's easy to try once.
 
       **Pros**
 

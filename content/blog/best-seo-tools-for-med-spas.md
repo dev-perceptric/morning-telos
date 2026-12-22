@@ -139,7 +139,7 @@ entries:
     best_for_short: "Busy, text-first practices"
     price_short: "$399/month"
     body: |
-      [Podium](https://www.podium.com/) is a messaging and reviews platform with a [version for aesthetic practices](https://www.podium.com/industry/medspa). It texts clients a review link after a visit, which helps your standing on the map, and collects texts, calls and web chats in one inbox. Its AI employee, Avery, can answer a late-night question about lip filler and book the appointment. It isn't a keyword or website tool, so think of it as the part that turns visibility into bookings.
+      [Podium](https://www.podium.com/) is a messaging and reviews platform with a [version for aesthetic practices](https://www.podium.com/industry/medspa). It texts clients a review link after a visit, which helps your standing on the map, and collects texts, calls and web chats in one inbox. Its AI employee, Avery, can answer a late-night question about lip filler and book the appointment. Keyword and website work happen elsewhere, so think of Podium as the part that turns visibility into bookings.
 
       **Pros**
 
@@ -260,7 +260,7 @@ entries:
     best_for_short: "Naming your treatments"
     price_short: "Free"
     body: |
-      [Google Search Console](https://search.google.com/search-console/about) is a free report from Google that lists the exact words people typed before they saw your site. That's gold for a med spa, because clients rarely use the name on your menu. You may offer "neuromodulators" while everyone types "forehead lines." Skim the list once a month and borrow their wording for your headings. It also shows which treatment pages Google has skipped, so you don't promote one that nobody can find.
+      [Google Search Console](https://search.google.com/search-console/about) is a free report from Google that lists the exact words people typed before they saw your site. That's handy for a med spa, because clients often use different names from the ones on your menu. You may offer "neuromodulators" while everyone types "forehead lines." Skim the list once a month and borrow their wording for your headings. It also shows which treatment pages Google has skipped, so you don't promote one that nobody can find.
 
       **Pros**
 
@@ -320,7 +320,7 @@ entries:
     best_for_short: "Doing it yourself on Sundays"
     price_short: "$37.70/month"
     body: |
-      [Mangools](https://mangools.com/) is a set of five simple SEO tools for people who don't do this for a living. KWFinder shows how often a treatment is searched in your city and gives it an easy-to-read difficulty score. Look for the green ones first. SERPWatcher follows your rankings, and AI Search Watcher checks what chatbots say on every paid plan. If you've opened a bigger SEO tool and closed it five minutes later, this one may suit you better.
+      [Mangools](https://mangools.com/) is a set of five simple SEO tools for people who don't do this for a living. KWFinder shows how often a treatment is searched in your city and gives it an easy-to-read difficulty score. Start with the easier ones. SERPWatcher follows your rankings, and AI Search Watcher checks what chatbots say on every paid plan. If you've opened a bigger SEO tool and closed it five minutes later, this one may suit you better.
 
       **Pros**
 
@@ -419,7 +419,7 @@ entries:
       - Setup wizard explains each step
       - Checks titles and links while you write
       - Rank tracking added on Pro
-      - Generous free version
+      - Free version for a single site
 
       **Cons**
 
@@ -460,7 +460,7 @@ offer:
 
 Someone has been thinking about lip filler for six months. She's watched the videos, read the scary stories and asked a chatbot whether it hurts. Tonight she'll look up two or three med spas near her office and pick the one that feels honest and safe. Your next client is probably doing something similar right now.
 
-SEO tools for med spas help you be there for that search with a page that answers her worries. They show which treatments people look up, how you appear on the map and what AI tools say about you. This list includes free basics and platforms built for aesthetic practices.
+SEO tools for med spas help you be there for that search with a page that answers her worries. They show which treatments people look up, how you appear on the map and what AI tools say about you. This list runs from free basics to a platform with its own version for aesthetic practices.
 
 With the right few, your calm, careful work gets the attention it deserves. ✨
 
@@ -481,9 +481,9 @@ Pick by the gap you feel most, and leave the rest for later in the year.
 
 ## Why Do You Need SEO Tools for Your Med Spa?
 
-Instagram is wonderful for showing results, but a post fades within days and the algorithm decides who sees it. A strong treatment page can keep answering questions for years. SEO tools solve this.
+Instagram is wonderful for showing results, but a post usually fades within days and the algorithm decides who sees it. A strong treatment page can keep answering questions for years. SEO tools solve this.
 
-- **Reach people who've already decided to look:** A person searching "laser hair removal near me" is much closer to booking than someone scrolling past a video.
+- **Reach people who've already decided to look:** A person searching "laser hair removal near me" is usually closer to booking than someone scrolling past a video.
 - **Rely less on ads:** Google has extra rules for prescription drug names in ads, so your regular search results carry more of the load.
 - **Choose treatments with confidence:** Search data can tell you whether there's local interest before you invest in a device.
 - **Keep every channel in step:** With an AI team, one good topic becomes a page plan, a few posts and an email, and you sign off on each.
@@ -504,7 +504,7 @@ Each write-up covers where the tool helps an aesthetic practice, what it can't d
 
 Think about how clients come to you today, and where you lose them. That usually points to the right tool faster than a feature list.
 
-1. **Ask your last twenty new clients how they found you.** Add the question to your intake form if it isn't there. If most say Instagram, search is probably an open field for you.
+1. **Ask your last twenty new clients how they found you.** Add the question to your intake form if it isn't there. If most say Instagram, search may be where you have the most room to grow.
 2. **Follow one booking from start to finish.** Search for a treatment on your phone, open your site and try to book. If the page is slow or the button is hidden, begin with PageSpeed Insights and a quick fix.
 3. **Decide who checks the medical facts.** Any tool that writes, including Arrowsterr and Frase, needs a licensed person to review the draft. Agree on this before the first page, so it doesn't sit in someone's inbox for a month.
 4. **Ask about privacy.** If a tool will hold client names, photos or messages, find out how it protects them and whether it signs a HIPAA agreement. Podium, for example, says its aesthetics product is HIPAA compliant.

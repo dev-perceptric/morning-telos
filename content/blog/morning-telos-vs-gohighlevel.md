@@ -45,10 +45,10 @@ We'll be upfront about those gaps, so you can choose with a clear picture. 🧭
 | Best for | One small business and its owner | Agencies, and businesses that sell by text and phone |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gohighlevel) | [$97/month](https://www.gohighlevel.com/pricing) |
 | Free trial | 14 days, no card | 14 days on any plan |
-| Usage fees | None for messages; Pro has a larger AI allowance | Phone, texts, email and AI are billed on top |
+| How the bill works | One flat price a month | Plan price, with phone, texts, email and AI on top |
 | Texting and calls | No | Yes, in one inbox with email |
 | Landing pages and funnels | No | Yes |
-| Social posts | Leo plans and writes them for approval | Scheduling tools, plus AI writing help |
+| Who writes the messages | Your AI team drafts them for approval | You do, with AI writing help |
 | Running client accounts | Not designed for it | Sub-accounts, plus white-label on higher plans |
 | AI that does the work | 8 AI employees with set jobs | AI agents for chats and calls on paid plans |
 
@@ -60,7 +60,7 @@ This one question settles it for a lot of people.
 
 GoHighLevel was shaped by agencies. One main account holds many sub-accounts, and each client gets their own contacts, calendars and automations inside one. On the Unlimited plan, clients can see the agency's logo. On Founder, an agency can sell the whole platform under its own name. If you look after marketing for ten dentists, that structure is worth a great deal, and Morning Telos has nothing like it.
 
-A single business sees the other side of that design. You'd have menus made for running clients, and a setup that expects someone to build the pipelines, calendars and workflows. Owners who enjoy marketing can do very well with it. Others pay for it and mainly use the inbox.
+A single business sees the other side of that design. You'd have menus made for running clients, and a setup that expects someone to build the pipelines, calendars and workflows. Owners who enjoy marketing can do very well with it. It's also easy to pay for all of it and end up using only the inbox.
 
 **A better home for agencies:** GoHighLevel. **A better home for one owner:** Morning Telos, unless you need the phone tools described next.
 
@@ -152,4 +152,4 @@ GoHighLevel is a deep platform that shines in the hands of an agency or a keen m
 
 A long feature list only helps if somebody has time to use it. For a single business, a better measure is how much of this week's follow-up will go out, in your voice, without you writing it from scratch.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option. Start by looking through those last 20 leads tonight. They'll tell you more than any demo, including ours.
+If you want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option. A good place to start is those last 20 leads, because they'll tell you more about what you need than any demo can.

@@ -17,7 +17,7 @@ entries:
     best_for_short: "Businesses without a content team"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Clearscope alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only grading what your writers hand in, its AI employees research the questions your customers ask, rank the topics and show you where AI answers leave you out, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want direction for their content without hiring or juggling several tools.
+      Morning Telos is one of the most relevant Clearscope alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only checking what your writers hand in, its AI employees research the questions your customers ask, rank the topics and show you where AI answers leave you out, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want direction for their content without hiring or juggling several tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=clearscope-alternatives)**
 
@@ -48,7 +48,7 @@ entries:
     best_for_short: "Writers who like data"
     price_short: "From $49/month"
     body: |
-      [Surfer](https://surfer.ai/) is one of the most widely used content optimization tools, and it's the name that comes up most often beside Clearscope. Its number score comes with more detail, down to headings, length and how often a term appears. Some writers love that level of guidance, while others find it a bit noisy. It also starts at well under half of Clearscope's price, and a Topical Map suggests what to write after this piece.
+      [Surfer](https://surfer.ai/) is a content optimization tool for writers who want more direction than a letter grade gives. Its number score comes with extra detail, down to headings, length and how often a term appears. Some writers love that level of guidance, while others find it a bit noisy. It also starts at well under half of Clearscope's price, and a Topical Map suggests what to write after this piece.
 
       **Pros**
 
@@ -160,7 +160,7 @@ entries:
       - Starter: [$55/month billed yearly](https://www.frase.io/pricing) or $69/month billed monthly
       - Professional: $127/month billed yearly or $159/month billed monthly
       - Scale: $359/month billed yearly or $449/month billed monthly
-    best_for: "One or two people who need to publish more and are happy to edit AI drafts."
+    best_for: "One or two people who need to publish more and like having a draft to work from."
   - name: "Dashword"
     url: "https://www.dashword.com/"
     shot: /img/blog/shots/dashword.webp
@@ -278,7 +278,7 @@ entries:
 
       **Pricing**
 
-      - Free: One page score with no login
+      - Free: $0 to score a single page
       - Basic: [$40/month billed monthly](https://www.pageoptimizer.pro/pricing)
       - Unlimited: $62/month billed annually
       - Teams: $119/month billed annually
@@ -367,9 +367,9 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Clearscope alternative for most small businesses is Morning Telos, because its AI team picks the topics worth covering and shows where AI answers leave you out, with your OK first. Editors who want a similar grading routine for less should try Dashword, or Surfer for more detailed guidance.
+> **Short answer:** The best Clearscope alternative for most small businesses is Morning Telos, because its AI team works out which topics are worth covering and shows where AI answers leave you out, with your OK first. Editors who want a similar grading routine for less should try Dashword, or Surfer for more detailed guidance.
 
-Clearscope is easy to explain to a new writer. There's a grade, there's a list of ideas, and nobody needs a training day. That ease is worth a lot when you manage five freelancers.
+Clearscope is easy to explain to a new writer. There's a grade and a list of ideas, and nobody needs a training day. That ease is worth a lot when you manage five freelancers.
 
 The first plan is $129 a month, though, and that's a big line in the budget if you publish four articles. Maybe the drafts run out before the month does. Or your team has shrunk to one person who also runs the store.
 
@@ -466,4 +466,4 @@ Clearscope is a lovely tool for teams that publish often. If your numbers don't 
 
 Remember that a grade can only improve the page you chose to write. When you're short on time, picking the right topic makes a bigger difference than moving from a B to an A.
 
-That is why [Morning Telos](/) stands out. It finds the questions worth answering and keeps an eye on how AI talks about you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It tells you which questions are worth answering and keeps an eye on how AI talks about you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

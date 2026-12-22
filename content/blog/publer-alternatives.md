@@ -140,7 +140,7 @@ entries:
     best_for_short: "Owners with more than one business"
     price_short: "$20/month"
     body: |
-      [Metricool](https://metricool.com/) is a scheduler and analytics tool that charges by brand. That matters if you run a café and a bakery with four accounts each, because eight Publer accounts become two Metricool brands. Starter covers up to five brands for one price and keeps your data for good. Even the free plan shows ad results and a few competitors. It suits owners who juggle several small businesses and like seeing how they compare.
+      [Metricool](https://metricool.com/) is a scheduler and analytics tool that charges by brand. That matters if you run a café and a bakery with four accounts each, because eight Publer accounts become two Metricool brands. Starter has room for five and keeps your data for good. Even the free plan shows ad results and a few competitors. It suits owners who juggle several small businesses and like seeing how they compare.
 
       **Pros**
 

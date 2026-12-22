@@ -292,7 +292,7 @@ entries:
     best_for_short: "Dentists who outsource SEO"
     price_short: "Free"
     body: |
-      [Google Search Console](https://search.google.com/search-console/about) is a free Google tool that every dentist paying for SEO should be able to open. It shows real clicks from real searches. If a report says traffic doubled, you can check whether those visits came from "dental implants" in your city or from a blog post read by students in another country. Ask your agency to add you as an owner. A good one will be glad to.
+      [Google Search Console](https://search.google.com/search-console/about) is a free Google tool that every dentist paying for SEO should be able to open. It shows real clicks from real searches. If a report says traffic doubled, you can check whether those visits came from "dental implants" in your city or from a blog post read by students in another country. Ask your agency to add you as an owner, and a good one will be glad to help.
 
       **Pros**
 
@@ -471,7 +471,7 @@ faqs:
   - q: "What is an SEO tool for dentists?"
     a: "An SEO tool for dentists is software that helps new patients find your practice on Google, Google Maps and in AI answers. It may show which treatments people search for, keep your address right across directories, gather reviews or improve your website. Most practices use one for local listings and another for content."
   - q: "Is SEO worth it for a small dental practice?"
-    a: "It often is, because patients who find you through search are already looking for care nearby, and many stay for years. The free basics alone, such as a complete Google Business Profile and a clear page for each treatment, can do a lot. Start there, watch your new patient numbers for a few months and then decide about paid tools."
+    a: "It often is, because patients who find you through search are already looking for care nearby, and happy patients often stay for years. The free basics alone, such as a complete Google Business Profile and a clear page for each treatment, can do a lot. Start there, watch your new patient numbers for a few months and then decide about paid tools."
   - q: "Can a dentist reply to Google reviews under HIPAA?"
     a: "Yes, as long as the reply shares nothing about the person's care, including the fact that they're a patient. Thank them in general terms and invite them to call the office. Even if a reviewer describes their own treatment, you can't confirm it in public. When a review worries you, ask your compliance advisor before you answer."
   - q: "What features should SEO tools for dentists include?"
@@ -560,7 +560,7 @@ Set a reminder to check all of these twice a year. It takes ten minutes and prev
 Reviews help people choose you, yet dental practices have to be more careful than a restaurant would. In a 2022 settlement, federal regulators found that a dental practice had [shared patient details in its replies to online reviews](https://www.dlapiper.com/insights/publications/2023/01/hipaa-settlement-highlights-the-importance-of-caution-in-responding-to-negative-online-reviews). A simple routine helps you stay on the safe side.
 
 1. **Ask everyone the same way.** A short, friendly note after a visit is enough. Google [doesn't allow rewards for reviews](https://support.google.com/business/answer/7035772), so leave out the gift card.
-2. **Never confirm someone is a patient.** "Thank you for the kind words" is safe. "We loved seeing you for your crown" isn't, even when the reviewer mentioned the crown first.
+2. **Never confirm someone is a patient.** "Thank you for the kind words" is usually fine. "We loved seeing you for your crown" gives too much away, even when the reviewer mentioned the crown first.
 3. **Move worries offline.** Try: "We take feedback seriously and would like to help. Please call our office manager at [phone number]."
 4. **Agree on who replies.** One trained person using a few approved lines will be calmer and safer than whoever sees the review first.
 5. **Give it a night.** A harsh review stings. A reply written the next morning nearly always reads better.

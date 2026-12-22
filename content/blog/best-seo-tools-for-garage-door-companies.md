@@ -444,7 +444,7 @@ entries:
     best_for_short: "A quick extra win"
     price_short: "Free"
     body: |
-      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is a free toolkit for getting your website into Microsoft's search results. Fewer people use Bing, but it comes set up on many Windows computers, and few local companies bother with it. You can submit your pages, run a site scan for errors and look up search volumes without paying. Setup takes minutes once your Google side is done, so it's an easy addition for a rainy afternoon.
+      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is a free toolkit for getting your website into Microsoft's search results. Fewer people use Bing, but it comes set up on many Windows computers, and few local companies bother with it. You can submit your pages, run a site scan for errors and look up search volumes without paying. If you've already set up Google Search Console, the steps will feel familiar, so it's an easy addition for a rainy afternoon.
 
       **Pros**
 
@@ -524,7 +524,7 @@ It's 6:40 on a cold morning and somebody's car is trapped behind a door with a b
 
 SEO tools for garage door companies help you get into that short list and stay there. Some watch your place on the map. Others protect your listing, help with reviews or plan the pages that sell new doors.
 
-Get this right, and the next stuck door on your side of town is yours. 🚪
+Get this right, and the next stuck door on your side of town could be yours. 🚪
 
 ## What Is an SEO Tool for Garage Door Companies?
 
@@ -546,7 +546,7 @@ Two or three that cover your weak spots will do more than one expensive suite yo
 This trade has a trust problem on Google that honest companies didn't cause. In a [Sterling Sky study published in 2022](https://www.sterlingsky.ca/google-maps-spam-study/), Google removed 592 of the 676 garage door repair listings the researchers looked at for breaking its rules. Real local companies were competing with a crowd of fakes. SEO tools solve this.
 
 - **Win the urgent call:** Map tracking shows where you're visible, so you can work on the gaps street by street.
-- **Look real, because you are:** Photos of your truck, steady reviews and matching details help a nervous homeowner choose you.
+- **Show you're the real thing:** Photos of your truck, steady reviews and matching details help a nervous homeowner choose you.
 - **Sell more new doors:** A good page about styles, insulation and cost brings in larger jobs that don't depend on something breaking.
 - **Answer while you're on a ladder:** With an AI team, a web inquiry gets a drafted reply and a suggested time, ready for your quick yes.
 
@@ -569,7 +569,7 @@ Spend an evening with your last month of invoices before you compare plans. They
 1. **Split your sales into repairs and new doors.** If repairs pay the bills, put your money into map tools first. If you want more installs, spend on keyword research and content.
 2. **Search for yourself from three places.** Ask a friend across town to look up "garage door repair near me" and send a screenshot. It costs nothing, and it shows you whether you have a map problem.
 3. **Protect what already works.** Your Google listing may be your biggest source of calls. Whitespark and Localo can both guard it against outside edits, and Whitespark's version starts at a dollar a month.
-4. **Track calls before you raise spending.** CallRail often shows that one source is doing far better than you guessed.
+4. **Track calls before you raise spending.** CallRail can give each source its own number. That way, you'll put more money into the source that brings in jobs, instead of guessing which one it is.
 5. **Match the tool to who will use it.** Localo suits an owner with ten spare minutes. Semrush needs a marketer. Morning Telos works for someone who'd rather approve finished drafts than learn software. If a big suite is tempting but the price isn't, see these [Semrush alternatives](/blog/semrush-alternatives/).
 
 ## What to Do About Fake Listings Near You

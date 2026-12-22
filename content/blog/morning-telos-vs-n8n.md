@@ -63,7 +63,7 @@ If you do host it, expect a small but steady list of chores:
 
 - [Updating it at least once a month](https://docs.n8n.io/hosting/installation/updating/), after checking the release notes for changes that could break something
 - Backing up the database, along with the encryption key that protects your logins
-- Watching for failed runs, because nobody else will tell you
+- Watching for failed runs, because a workflow that stops is easy to miss
 - Keeping the server itself secure and paid for
 
 A developer will shrug at that list, and may even enjoy it. For a clinic manager or a shop owner, it's one more thing that can go wrong on a Sunday.
@@ -90,7 +90,7 @@ Reports are a good example. In n8n, a weekly summary means pulling figures from 
 
 ![Morning Telos Reports page with weekly numbers and why they changed (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-One project deserves a special mention, because so many people try it first in n8n: a support bot that answers from your help articles. If that's your plan, look at a finished one before you build. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-n8n), from the team behind Morning Telos, answers on chat, email and WhatsApp from your own help content, checks each answer against it and passes the hard ones to your team. It starts at [$49/month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-n8n) with 3 seats.
+If your plan is a support bot that answers from your help articles, it helps to look at a finished one before you build your own. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-n8n), from the team behind Morning Telos, answers on chat, email and WhatsApp from your own help content, checks each answer against it and passes the hard ones to your team. It starts at [$49/month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-n8n) with 3 seats.
 
 **Good match:** n8n when the agent must follow a process only you have. Morning Telos when the jobs are the ones every small business shares.
 
