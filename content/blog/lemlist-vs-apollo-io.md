@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Every inquiry gets a kind, quick answer"
-  text: "Midas reads the new lead, looks at what you've told him about prices and jobs, and drafts a helpful reply. You check it on your phone and send it with one tap."
+  text: "Midas reads the new lead, looks at what you've told him about prices and jobs, and drafts a helpful reply. You read it, say yes, and it's on its way."
   points:
     - "New inquiries answered fast"
     - "Estimates followed up for you"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick lemlist if you already know your market and want to reach people by email, LinkedIn and phone in one campaign. Pick Apollo.io if you need help finding the right companies, or you'd like to start on a free plan. If you'd rather look after the inquiries you already get, Morning Telos drafts those replies for you.
+> **Short answer:** Pick lemlist if you already know your market and your buyers are as likely to answer on LinkedIn as by email. Pick Apollo.io if you need help finding the right companies, or you'd like to start on a free plan. If you'd rather look after the inquiries you already get, Morning Telos drafts those replies for you.
 
 By the end of this page, you'll know which tool fits your sales routine, and you'll have a simple way to test them both without spending anything.
 
@@ -59,7 +59,7 @@ So where do they part ways? Mostly in how they charge for leads, how many mailbo
 
 ## Where Do Your Buyers Answer?
 
-Think about the last five people who said yes to you. How did that conversation begin?
+Think back to your most recent new customer. How did that conversation begin?
 
 If it was a LinkedIn message, lemlist's Multichannel plan is made for you. It can visit a profile, send an invite, leave a voice note and follow up by email, all in one series. Texts and WhatsApp can be added on. When someone answers, the campaign stops for that person, so they don't get an awkward "just checking in" the next day.
 
@@ -166,8 +166,8 @@ Already leaning toward Apollo.io? Our [Instantly vs Apollo.io](/blog/instantly-v
 
 ## Conclusion
 
-lemlist gives you more ways to start a conversation. Apollo.io gives you more people to start one with, and somewhere to keep track of it all. Both are good tools, so you're choosing between two decent options here.
+lemlist gives you more ways to start a conversation. Apollo.io gives you a low-cost way to look people up, and somewhere to keep track of the deal.
 
-Let the two-week test decide if you're torn. Twenty names and one honest email will tell you plenty.
+Both are good tools, so if you're torn, let the two-week test decide.
 
-If you've realized along the way that you don't need more strangers in your inbox, Morning Telos is the strongest option for taking care of the people who've already found you. Pick one inquiry from this week and answer it today. That's a good start, and it might be your next customer.
+If you've realized along the way that you don't need more strangers in your inbox, Morning Telos is the strongest option. Its AI team does the work of looking after people who've already found you, and you give the OK first. Pick one inquiry from this week and answer it today. That's a good start, and it might be your next customer.

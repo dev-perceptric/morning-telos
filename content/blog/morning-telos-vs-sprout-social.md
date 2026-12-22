@@ -78,7 +78,7 @@ The third line is the one to guard. Ask people at the bar how they heard about y
 
 Both products now have an AI you can talk to, and they know about different things.
 
-Sprout's agent is called Trellis. It comes with every plan and digs through your social data. Each seat includes [100 credits a month](https://sproutsocial.com/pricing/), with a paid upgrade for heavy use. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/) in Morning Telos, looks across the apps you've connected, such as your email, calendar and CRM.
+Sprout's agent is called Trellis. It comes with every plan and digs through your social data. Each seat includes [100 credits a month](https://sproutsocial.com/pricing/), with a paid upgrade for heavy use. [Alexander](/ai-employees/ai-chief-of-staff/), the AI chief of staff in Morning Telos, looks across the apps you've connected, such as your email, calendar and CRM.
 
 | If you asked... | Trellis | Alexander |
 |---|---|---|
@@ -159,6 +159,6 @@ Somewhere in between? These [Sprout Social alternatives](/blog/sprout-social-alt
 
 Sprout Social earns its good name with teams that have a lot of conversations to manage and people to report to. If that's where you work, it's money well spent.
 
-Most small businesses need something humbler first. They need the posts to happen, the inquiries to get answered, and one clear note a week about how it's going.
+Most small businesses need something humbler first. They need the posts to happen even in a busy week, and they need the inquiries answered before those people book somewhere else.
 
 [Morning Telos](/) covers that ground as an AI team that does the work for your business, with your OK before anything goes out. For your next step, try the tally mark behind the counter for a week. Whatever you end up buying, you'll know how many people your posts really bring through the door.

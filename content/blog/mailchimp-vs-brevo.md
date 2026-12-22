@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "A month of customer emails, drafted for you"
-  text: "Cyrus learns your business from your website, writes the email and shows it to you first. You read it, change what you like and approve it. Then it goes out from your own inbox."
+  text: "Cyrus learns your business from your website, writes the email and shows it to you first. Fix a line or two if you like, then approve it, and it goes out from your own inbox."
   points:
     - "Emails written in your voice"
     - "Quote follow-ups from Midas"
@@ -134,8 +134,8 @@ Mailchimp is also roomier for teams. Three people can use Essentials and five ca
 **Brevo plans:**
 
 - Free: [$0](https://www.brevo.com/pricing/) for 300 emails a day
-- Starter: $97 billed yearly or $9/month billed monthly
-- Standard: $194 billed yearly or $18/month billed monthly
+- Starter: From $9/month billed monthly, or $97 for the year
+- Standard: From $18/month billed monthly, or $194 for the year
 - Professional: From $499/month billed monthly, for 150,000 emails and 10 seats
 - Enterprise: Custom pricing, contact sales
 
@@ -168,8 +168,8 @@ Curious about other options? Our guide to [Mailchimp alternatives](/blog/mailchi
 
 ## Conclusion
 
-Mailchimp charges you for the people on your list, and Brevo mostly charges you for the emails. Once you know whether your list is big and quiet or small and chatty, the choice gets much easier.
+Mailchimp charges you for the people on your list, and Brevo mostly charges you for the emails. Once you know which kind of list you have, the choice gets much easier.
 
 Price is only half of it, though. The tool that helps you most is the one that gets a kind, useful email out the door every month, and checks with you before it does.
 
-If you want a team to handle the writing and the follow-ups, Morning Telos is the strongest option here. Otherwise, count your contacts, find your row in the table and start with a free plan this week. You've got this.
+For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option. Otherwise, count your contacts, find your row in the table and start with a free plan this week. You've got this.

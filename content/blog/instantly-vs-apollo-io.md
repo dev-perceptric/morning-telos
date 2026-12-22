@@ -112,7 +112,7 @@ For three sellers on monthly billing, Apollo.io Basic is $195 and Professional i
 
 A reply is the moment you've been working toward, so check what each tool does with it.
 
-Apollo.io is made for this stage. You can log the deal, call the person, record the conversation and book the meeting without leaving the page. Basic includes deal tracking and a US dialer that uses 1 credit for every 30 seconds.
+Apollo.io is made for this stage. You can log the deal, call the person and book the meeting without leaving the page. Basic includes deal tracking and a US dialer that uses 1 credit for every 30 seconds. Professional adds call recording, which is handy when you want to check what you promised.
 
 Instantly gathers replies from all your mailboxes in one place, called Unibox. On Growth, that view is a preview. You'll need Hypergrowth to answer from inside Unibox and to use the built-in CRM. Its AI Reply Agent can draft an answer and wait for your approval, or send by itself. It helps to stay on approval for the first few weeks, since a rushed answer to an interested buyer is hard to take back.
 
@@ -165,6 +165,6 @@ If LinkedIn matters to your buyers, the [Instantly vs lemlist](/blog/instantly-v
 
 Apollo.io helps you work out who to talk to. Instantly helps you reach them faster once you know. Neither answer is wrong, and your weakest step will tell you which one to try first.
 
-Whichever you choose, the emails that work tend to be short, honest and sent to people you can really help.
+Whichever you choose, short and honest emails to people you can help tend to work best.
 
-And if your inbox already holds more leads than you can answer, Morning Telos is the strongest option for getting back to them, with you approving every word. Try listing your last ten inquiries and how fast each one got a reply. It's a small exercise, and it'll point you the right way.
+And if your inbox already holds more leads than you can answer, Morning Telos is the strongest option. It's an AI team that does the work of getting back to them, with your OK first. Try listing your last ten inquiries and how fast each one got a reply. It's a small exercise, and it'll point you the right way.

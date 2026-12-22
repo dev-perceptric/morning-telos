@@ -46,7 +46,8 @@ So this guide starts with those later moments, using real numbers, to save you f
 | Starting price | [$12/month billed annually](https://www.make.com/pricing) | [$20/month billed annually](https://n8n.io/pricing/) |
 | Free option | Hosted plan, 1,000 credits a month | Community Edition on your own server |
 | What you're charged for | Credits, about one per step | Executions, one per full run |
-| Ready-made app links | 3,500+ | 500+, plus any API |
+| Ready-made app links | 3,500+ | 500+ |
+| Apps with no ready-made link | Build a custom app for any API | Call any API from a step |
 | Code steps | JavaScript and Python on paid plans | JavaScript and Python on every plan |
 | Run it yourself | No | Yes |
 | AI that does the work | AI Agents, in open beta | AI Agent node, with a human approval step |
@@ -59,7 +60,7 @@ So this guide starts with those later moments, using real numbers, to save you f
 
 Make is the friendlier of the two on day one. You click a bubble, pick an app, and the fields you need appear in a neat form. When a workflow runs, you can watch the data move along the lines, which makes it much easier to work out why a phone number landed in the wrong column. Routers split a flow into branches, and filters stop the runs you don't want.
 
-There's also Maia, Make's AI assistant, who builds and fixes workflows from a chat message. She's handy, and she uses your credits, so it's good to know how many. Make's own help page shows [a single reply using about 140 credits](https://help.make.com/maia-by-make-pricing), and one message can go up to 300. On a paid plan your first 70 messages are free for 28 days. That's a good window for getting your main workflows built.
+There's also Maia, Make's AI assistant, which builds and fixes workflows from a chat message. It's handy, and it draws on your credits, so it's good to know how many. Make's own help page shows [a single reply using about 140 credits](https://help.make.com/maia-by-make-pricing), and one message can go up to 300. On a paid plan your first 70 messages are free for 28 days. That's a good window for getting your main workflows built.
 
 n8n asks a little more of you. The canvas is just as clear, but the settings speak more like a developer. You'll see words such as JSON and expressions fairly early, and that can be tiring if you only wanted a form to reach a spreadsheet. The reward is freedom. If a step doesn't exist, you write a few lines of code and carry on. You can also save a set of test data and rerun one step at a time while you fix it.
 
@@ -129,7 +130,7 @@ n8n includes unlimited users and workflows on all of these:
 - **Community Edition:** [$0](https://n8n.io/pricing/), on your own server
 - **Starter:** $20/month billed annually or $24/month billed monthly, with 2,500 executions
 - **Pro:** $50/month billed annually or $60/month billed monthly, with 10,000 executions
-- **Business:** For companies under 100 people that host it themselves and need single sign-on
+- **Business:** A big step up in price, for companies under 100 people that host it themselves
 - **Enterprise:** Custom pricing
 
 Before you choose either, look at what you plan to build first. For a lot of owners it's "post this to all my social accounts," and a scheduler does that without any wiring. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n), from the team behind Morning Telos, plans and publishes to 14 networks from one calendar. It starts at [$12/month billed yearly](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n), and you can save your workflow credits for something it can't do.
@@ -151,7 +152,7 @@ If you're moving the other way, from n8n to Make, the usual reason is that the p
 
 You may have read this far and thought, "I don't want to build any of this." That's a perfectly good answer, and it points to a different kind of tool.
 
-![Morning Telos Routines page with jobs that repeat on a schedule (Example data)](/img/blog/shots/morning-telos-routines.webp)
+![Morning Telos Team page with Archon the Connector, who links your apps (example data)](/img/blog/shots/morning-telos-team.webp)
 
 Morning Telos gives you 8 AI employees with set jobs. Archon, the [AI automation builder](/ai-employees/ai-automation-builder/), takes a request like "add every paid invoice to my sales sheet," links the apps, tests it and turns it on once you approve. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), watches the bigger picture. Ask him how last week went and he'll answer with numbers from your connected apps, then suggest what each teammate should do next. Others reply to leads, answer customers and draft your posts.
 

@@ -14,7 +14,7 @@ faqs:
   - q: "Which has the better free plan, Mailchimp or Kit?"
     a: "Kit's free plan has far more room. It covers up to 10,000 subscribers with unlimited email broadcasts, while Mailchimp's covers 250 contacts and 500 emails a month. Neither free plan sends an automated series, so a welcome sequence means paying on both. For a growing newsletter, Kit gives you much longer before that day comes."
   - q: "Is it hard to switch from Mailchimp to Kit?"
-    a: "It's manageable for most people. Kit has a Mailchimp importer that brings your contacts across and turns your audience names and tags into Kit tags. You'll need to rebuild automations, templates and forms yourself. Before you import, check how people who unsubscribed will be handled, so nobody who left your list gets an email again."
+    a: "It's manageable for most people. Kit has a Mailchimp importer that brings your contacts across and turns your audience names and tags into Kit tags. Set aside time for your automations, templates and forms too, or ask Kit about its migration help. Before you import, check how people who unsubscribed will be handled, so nobody who left your list gets an email again."
   - q: "Which is best for coaches who also need help with clients?"
     a: "Many coaches will be glad of Morning Telos here. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes your emails, Midas replies to people who ask about working with you, and Cleo books the call. If you mainly publish to thousands of readers, Kit is the better home for that."
 offer:
@@ -34,7 +34,7 @@ Here's a question that sorts this out faster than any feature list: when someone
 
 [Mailchimp](https://mailchimp.com/) is an email marketing tool made for businesses that sell products and services. [Kit](https://kit.com/), which used to be called ConvertKit, is an email tool for creators, meaning people who earn a living from writing, teaching, podcasts or videos. Both send good-looking emails and both have a free plan, so the difference is mostly in what they expect you to do next.
 
-You'll see how three small businesses might choose, what each free plan covers, and how AI helps in both. 🎙️
+You'll find a quick way to tell which kind of list you have, plus what each free plan covers and how AI helps in both. 🎙️
 
 **Kit is an email tool for creators that keeps one list of subscribers sorted by tags, while Mailchimp is an email marketing tool for businesses with store connections, templates and separate audiences.**
 
@@ -53,15 +53,17 @@ You'll see how three small businesses might choose, what each free plan covers, 
 
 ![Mailchimp homepage](/img/blog/shots/mailchimp.webp)
 
-## Three Businesses, Three Answers
+## What Do Your Emails Ask People to Do?
+
+Try writing down the last five emails you sent, or five you'd like to send. If most of them ask people to buy or visit, you're running a customer list. If most of them share something you know, you're growing an audience.
+
+Here's how that might look in practice.
 
 **A running coach with a Sunday newsletter.** She has 3,000 readers, a free training plan and a $40 guide. Kit suits her well. Her whole list fits on the free plan, she can tag people who downloaded the plan, and she can sell the guide from the same account.
 
 **A candle shop on Shopify.** The owner wants to show new scents, remind people about a cart they left behind, and thank repeat buyers. Mailchimp makes more sense. It connects to the store, so the emails can follow what people have bought.
 
 **A café that also runs baking classes.** This one could go either way. If most emails are about the weekend menu, Mailchimp's templates will save time. If the classes are growing into videos and recipes for people in other cities, Kit will fit where the business is heading.
-
-Try writing down your last five emails, or the five you'd like to send. If most of them ask people to buy or visit, you're running a customer list. If most of them share something you know, you're growing an audience.
 
 ## One List or Several?
 
@@ -100,9 +102,9 @@ When you compare, use the number of people who'd count on each tool. If your Mai
 
 Creators often send emails that look like a letter from a friend, with a few paragraphs, a link and a signature. Kit fits that style, and you can publish a broadcast to the web as well, so new readers can find your older pieces.
 
-Mailchimp is the stronger choice for emails with product photos, columns and big buttons. It has 300+ templates sorted by season and industry, and you can test two versions to see which one people prefer.
+Mailchimp is the stronger choice for emails with product photos, columns and big buttons. It has 300+ templates sorted by season and industry, and paid plans let you test two versions to see which one people prefer.
 
-Neither style is better. A plain note often feels more personal, and a designed email shows off products nicely. If you'd like ideas for the first kind, our [newsletter templates](/blog/newsletter-templates/) include several short ones.
+Both can work well. A plain note often feels more personal, and a designed email shows off products nicely. If you'd like ideas for the first kind, our [newsletter templates](/blog/newsletter-templates/) include several short ones.
 
 **Who wins:** Kit for letters. Mailchimp for catalogs.
 
@@ -153,6 +155,6 @@ There are more tools for writers and coaches in our list of [Kit alternatives](/
 
 Customers or fans? Your answer points to the right tool most of the time. Mailchimp helps a shop stay in touch with buyers, and Kit helps a creator grow and look after an audience.
 
-You don't have to get it perfect, either. Your list is yours, and you can take it with you if your business changes.
+You don't have to get it perfect, either. You can take your list with you if your business changes.
 
-If your emails are really about starting conversations with clients, Morning Telos is the strongest option, since someone's there to help with the reply too. Why not write one short email today and send it to a few people who'd enjoy it? You'll learn a lot from who writes back.
+If your emails are there to win clients and you want an AI team that does the work, with your OK first, Morning Telos is the strongest option. It helps with the replies too. Why not write one short email today and send it to a few people who'd enjoy it? You'll learn a lot from who writes back.

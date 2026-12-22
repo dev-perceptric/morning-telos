@@ -1422,3 +1422,37 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 
 ## peec-ai-review
 - G2 score of 4.7 is on Peec's own site only, so it's left out.
+
+## mailchimp-vs-brevo
+- Mailchimp's page showed blank amounts in our reader, so the prices by list size come from the price data inside the same page.
+- Brevo's prices by email volume come from https://www.brevo.com/pricing.md. The "Unlimited" contacts jump (500,000 from the 20,000-email tier up) comes from there too.
+- The five example lists are our own math from those price lists.
+
+## instantly-vs-apollo-io
+- Apollo.io shows 30,000 (Basic) and 48,000 (Professional) credits with yearly billing on. The monthly-billing credit amount wasn't confirmed, so the post says "on yearly billing".
+- Instantly's calling inside the CRM and its agency bundles come from its llms.txt file, and weren't seen on the pricing page.
+- Mailbox math uses 40 emails a day per mailbox, inside Apollo.io's own 20 to 50 range.
+- apollo-pricing-clean.webp is a crop of apollo-pricing.webp: the cookie banner is cut off and the grey overlay behind it is brightened back to normal. No text or price was changed. Swap in a clean reshoot if you prefer.
+
+## mailchimp-vs-mailerlite
+- MailerLite renamed its plans in June 2026 (Growing Business is now Comfort, Advanced is now Power). Older posts on the blog may still use the old names.
+
+## lemlist-vs-smartlead
+- lemlist showed pounds to our reader. The dollar prices come from the page's own price data and the shared fact file.
+- lemlist client workspaces for agencies weren't confirmed, so the post says "ask its sales team" and "workspaces to confirm".
+- Smartlead's LinkedIn steps: its llms.txt says they exist, and its integrations list includes Expandi. The post counts LinkedIn as a separate tool. Please confirm.
+- LinkedIn's rules on automation were read at https://www.linkedin.com/help/linkedin/answer/a1341387.
+- Smartlead showed a "50% off the first month" offer. The post leaves it out because it may end.
+- lemlist-pricing-clean.webp is lemlist-plans.webp cropped above the cookie box.
+
+## mailchimp-vs-kit
+- kit.com and help.kit.com showed our reader a bot check (403), so there's no Kit screenshot and no Kit price. The post says "See its pricing page". It uses Mailchimp and Morning Telos screenshots only, and the cover alt text names those two.
+- These Kit facts come from search results for Kit's own help pages, which we couldn't open: free up to 10,000 subscribers with unlimited broadcasts, no sequences or visual automations on the free plan, billing on confirmed subscribers only, and the Mailchimp importer. Please open the two help links once before this goes live.
+- Kit's fees on sales are left out because sources disagreed (0.6% against 3.5% + 30 cents).
+- Other sites give $39 (Creator) and $79 (Creator Pro) a month at 1,000 subscribers. Not used, because we couldn't see them on kit.com.
+- The ChatGPT and Claude drafting facts come from https://developers.kit.com/mcp/kit-mcp, which opened fine.
+
+## lemlist-vs-apollo-io
+- "About 5 credits per email" and "about 25 per phone number" in lemlist are our math from its own line, 2,000 credits = 400 emails or 80 phones.
+- The team cost table adds one $20 lemlist credit pack per account, whatever the team size.
+- How much of Apollo.io's LinkedIn step runs by itself wasn't confirmed, so the post says "steps for networking sites inside a sequence".

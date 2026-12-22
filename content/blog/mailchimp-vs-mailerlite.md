@@ -12,7 +12,7 @@ faqs:
   - q: "How much cheaper is MailerLite than Mailchimp?"
     a: "At 500 contacts they're about even: $12/month for MailerLite Comfort and $13/month for Mailchimp Essentials. At 5,000 contacts, Comfort is $49/month and Essentials is $75/month. MailerLite also leaves unsubscribed people out of your bill, so your real saving can be larger. Paying yearly takes another 10% off MailerLite."
   - q: "Will I lose my subscribers if I switch to MailerLite?"
-    a: "You shouldn't. MailerLite has an importer that brings over subscribers, custom fields and segments from Mailchimp. Automations and form designs need to be rebuilt by hand. Keep your Mailchimp account open until your new sign-up form is live and your first campaign has gone out, so nothing slips between the two."
+    a: "You shouldn't. MailerLite has an importer that brings over subscribers, custom fields and segments from Mailchimp. You'll set up your automations and forms again, and its team can help with a move. Keep your Mailchimp account open until your new sign-up form is live and your first campaign has gone out, so nothing slips between the two."
   - q: "Do both have a free plan?"
     a: "Yes, and both cover up to 250 people. MailerLite's allows 2,500 emails a month and three automations. Mailchimp's allows 500 emails a month, with no automations and no scheduling. For a weekly newsletter to 200 readers, MailerLite's free plan has room, and Mailchimp's would run out after two sends."
   - q: "Which is best if I don't have time to write emails?"
@@ -85,7 +85,7 @@ You can fix this in Mailchimp by archiving the 400, which would bring you back d
 
 ## What You'll Pay as Your List Grows
 
-These are the month-to-month prices from each company's own list. MailerLite takes 10% off if you pay for the year.
+Here's what you'd pay each month without a yearly plan. MailerLite takes 10% off if you do pay for the year.
 
 | List size | Mailchimp Essentials | MailerLite Comfort | Mailchimp Standard | MailerLite Power |
 |---|---|---|---|---|
@@ -141,7 +141,7 @@ Moving sounds scarier than it is. If you take it in this order, your readers won
 
 1. **Clean first.** Archive people who haven't opened anything in a year, so you only bring over readers who want to hear from you.
 2. **Use the importer.** MailerLite's Mailchimp importer carries across subscribers, custom fields and segments, which saves you from fiddling with spreadsheets.
-3. **Rebuild your welcome email.** Automations don't travel between tools, so copy the words across and set the timing again.
+3. **Rebuild your welcome email.** The importer moves people and leaves your automations behind, so copy the words across and set the timing again.
 4. **Swap your sign-up form.** Check your website, your social bios and your email signature. Old forms are easy to forget, and they'll keep adding people to the old account.
 5. **Send to a small group.** Try your 50 most active readers first. If it lands well, send to the rest the next day.
 6. **Close Mailchimp last.** Download your past reports before you cancel, because you may want to compare open rates later.
@@ -152,7 +152,7 @@ If you'd like something fresh for that first send, borrow a layout from our [new
 
 Plenty of owners sign up for a lovely email tool and then never send anything. There's no shame in it. Writing takes time, and customers come first.
 
-[Morning Telos](/) is made for that situation. [Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/), learns how you talk from your website, drafts the newsletter and sends it from your own Gmail or Outlook after you've read it. [Leo](/ai-employees/ai-social-media-manager/) can share the same news on Instagram or Facebook. Nothing leaves until you say so.
+[Morning Telos](/) is made for that situation. [Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/), picks up how you talk from your website and drafts the newsletter for you. Once you've read it and said yes, he sends it from your usual Gmail or Outlook address. [Leo](/ai-employees/ai-social-media-manager/) can share the same news on Instagram or Facebook. Nothing leaves until you say so.
 
 ![Morning Telos Approvals page with a newsletter in the list of drafts to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -175,8 +175,8 @@ Want to see who else is out there? Browse the [MailerLite alternatives](/blog/ma
 
 ## Conclusion
 
-For most people starting out, MailerLite is the kinder choice. Its free plan does more, its prices grow slowly, and you don't pay for people who've left. Mailchimp earns its place with connections, templates and round-the-clock chat.
+For most people starting out, MailerLite is the kinder choice. Its free plan does more, and you don't pay for people who've left. Mailchimp earns its place with connections and round-the-clock chat.
 
 Still, the tool matters less than the habit. One helpful email a month, sent every month, will do more for you than a perfect setup you never use.
 
-If keeping that habit is the hard part, Morning Telos is the strongest option, because the draft is waiting for you when you sit down. Otherwise, open a free MailerLite account tonight and write a short hello to ten people you know. That's a lovely way to begin.
+If keeping that habit is the hard part, Morning Telos is the strongest option. Its AI team does the work and the draft is waiting for your OK when you sit down. Otherwise, open a free MailerLite account tonight and write a short hello to ten people you know. That's a lovely way to begin.

@@ -10,7 +10,7 @@ list_heading: "12 Best ChatGPT Rank Trackers in 2027!"
 entry_label: "Tool"
 entries:
   - name: "Morning Telos"
-    url: "https://morningtelos.com/"
+    url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
     shot_alt: "Morning Telos SEO specialist page listing this week's finished checks, including which AI answers name the business (example data)"
     known_for: "An AI team that does the work, with your OK"

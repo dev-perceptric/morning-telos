@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "The follow-up you keep meaning to send"
-  text: "Midas spots the quote nobody answered, writes a short check-in and puts it in front of you. Tap approve and it goes from your own email address."
+  text: "Midas spots the quote nobody answered, writes a short check-in and puts it in front of you. Once you approve it, it goes from your own email address."
   points:
     - "Quotes checked on, one by one"
     - "Notes for each customer"
@@ -126,7 +126,7 @@ You'll also want to budget for mailboxes. Smartlead sells them from about $4 to 
 
 Good outreach creates conversations, and those need a tidy home.
 
-Smartlead's Master Inbox pulls in replies from every mailbox and sorts them by what the person wants, so "yes, tell me more" rises above "I'm on holiday." With 30 mailboxes, you'd really feel the difference.
+Smartlead's Master Inbox pulls in replies from every mailbox and sorts them by what the person wants, so "yes, tell me more" rises above "I'm on holiday." With 30 mailboxes, you'd feel the difference.
 
 lemlist's inbox covers every channel, so a LinkedIn answer and an email answer from the same person show up together. It connects to HubSpot, Salesforce and Pipedrive on both plans, which helps if your team already keeps its deals there.
 
@@ -174,6 +174,6 @@ Weighing up a third sender? See how [Instantly compares with Smartlead](/blog/in
 
 Think about the desk again. If there's a rep sitting there with a phone and a LinkedIn tab open, lemlist will feel natural. If there's an agency owner looking after five clients, Smartlead will.
 
-Both offer 14 days to try them, so you can test with a small list and trust what you see.
+Both offer 14 days to try them, so you can test with a small list.
 
-And if the person at the desk is you, between jobs, with a stack of unanswered quotes, Morning Telos is the strongest option. Start with the three oldest quotes in your inbox. A short, friendly "still thinking it over?" is often all it takes.
+And if the person at the desk is you, between jobs, with a stack of unanswered quotes, you may want an AI team that does the work and asks for your OK first. For that, Morning Telos is the strongest option. Start with the three oldest quotes in your inbox. A short, friendly "still thinking it over?" is often all it takes.
