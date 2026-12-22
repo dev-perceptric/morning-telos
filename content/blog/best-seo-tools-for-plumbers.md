@@ -44,7 +44,7 @@ entries:
   - name: "Semrush"
     url: "https://www.semrush.com/"
     shot: /img/blog/shots/semrush.webp
-    known_for: "Rankings plus AI search tracking"
+    known_for: "Daily rankings and keyword research"
     best_for_short: "Shops with a marketer"
     price_short: "$117.33/month"
     body: |
@@ -54,7 +54,7 @@ entries:
 
       - Daily rank tracking for 500 keywords
       - Keyword data from a 29B keyword database
-      - Tracks how AI answers mention your brand
+      - Tracks AI answers from the Starter plan up
       - Site Audit finds SEO problems on your site
       - Free plan plus a 7-day free trial
 
@@ -69,7 +69,7 @@ entries:
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project and 10 reports a day
       - SEO: $117.33/month billed yearly or $139/month billed monthly
       - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
-      - Advanced: Custom pricing, contact sales
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Plumbing companies with a marketer or agency who want deep keyword and AI search data in one tool."
 
   - name: "Ahrefs"
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Shops focused on Maps"
     price_short: "$31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is a dedicated local SEO tool designed for local businesses and the agencies that serve them. It tracks up to 100 keywords with geo-grid maps, so you can see if you rank for drain cleaning on both sides of town. The Manage plan syncs your listings across key sites, and Grow adds review requests by email and SMS. Its Local AI Visibility Tracker shows how ChatGPT and Google's AI describe you. It suits owners who want local SEO in one place.
+      [BrightLocal](https://www.brightlocal.com/) is a dedicated local SEO tool designed for local businesses and the agencies that serve them. It tracks up to 100 keywords and draws geo-grid maps for up to five, so you can see if you rank for drain cleaning on both sides of town. The Manage plan syncs your listings across key sites, and Grow adds review requests by email and SMS. Its Local AI Visibility Tracker shows how ChatGPT and Google's AI describe you. It suits owners who want local SEO in one place.
 
       **Pros**
 
@@ -523,7 +523,7 @@ Many plumbers pay lead services or ads for every call, and the phone goes quiet 
 - **Show up for urgent jobs:** Ranking for searches like emergency plumber or burst pipe repair puts you in front of people who need someone tonight.
 - **Cover every town you serve:** Local rank tracking shows where you appear in each suburb, so you know where you are missing.
 - **Fix problems once:** Site checks point to the exact page or setting that holds you back.
-- **Get the pages written, with your OK:** The best tools research the searches and write the water heater and drain cleaning pages, and nothing goes live until you approve it.
+- **Get the pages planned, with your OK:** The best tools research the searches and plan the water heater and drain cleaning pages, so you know what to write and why.
 
 ## 15 Best SEO Tools for Plumbers in 2027!
 
@@ -545,7 +545,7 @@ Fifteen tools is a lot to sort through on a Sunday night. These steps narrow the
 2. **Decide if your problem is Maps or your website.** If you don't show up on the map for plumber near me, a local tracker like BrightLocal or Local Falcon will help most. If your site gets few clicks, you need better pages more than better reports.
 3. **Count your towns before you compare prices.** Many tools charge by location or keyword. Whitespark, for example, counts 10 keywords in 3 cities as 30 keywords. A shop that serves eight suburbs can outgrow a starter plan fast.
 4. **Ask who will write the pages.** Most SEO tools tell you what to fix. Someone still has to write the drain cleaning page and a page for each town. If that someone is you at 10 p.m., pick a tool that drafts the page for you.
-5. **Check AI answers too.** Some homeowners now ask ChatGPT or Google's AI to name a good plumber nearby. Semrush, Moz, Local Falcon and Morning Telos all track how those answers mention you.
+5. **Check AI answers too.** Some homeowners now ask ChatGPT or Google's AI to name a good plumber nearby. Semrush (from its Starter plan up), Moz, Local Falcon and Morning Telos all track how those answers mention you.
 6. **Test one money search during the trial.** Pick a search that pays, like water heater replacement plus your town. Watch what the tool tells you to do about it in the first week, and whether you can act on it.
 
 ## The Pages Every Plumbing Website Needs
@@ -586,6 +586,6 @@ Once search brings more calls, you need a way to track every quote. The list of 
 
 SEO tools help a plumbing business win calls from people searching right now. They show where you rank in each town and what is holding you back.
 
-The bar should be higher than a ranking report. The best SEO tool for a plumber finds the searches that bring real jobs, writes the pages that answer them, works on your own site and waits for your OK before anything goes live.
+The bar should be higher than a ranking report. The best SEO tool for a plumber finds the searches that bring real jobs, plans the pages that answer them and waits for your OK before the plan is set.
 
 That is why [Morning Telos](/) stands out. Theseus plans the content, tracks your rankings and checks AI answers in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

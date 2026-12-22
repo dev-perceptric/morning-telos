@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-all-in-one-business-software)
       - Pro: $149/month
-    best_for: "Small businesses that want AI employees to handle leads, customers, email, posts and pages across their current apps, with the owner's OK first."
+    best_for: "Small businesses that want AI employees to handle leads, customers, email and social posts across their current apps, with the owner's OK first."
 
   - name: "GoHighLevel"
     url: "https://www.gohighlevel.com/"

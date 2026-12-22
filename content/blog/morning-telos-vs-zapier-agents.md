@@ -98,7 +98,7 @@ Both tools let a person check the work, but they start from different defaults.
 
 Zapier Agents lets you add approval steps before an agent acts. An activity log shows what each agent did, so you can review its work after the fact. You decide which agents need approval and where.
 
-Morning Telos holds every email, post, page and booking until the owner says yes. Once one teammate keeps getting it right, you can switch that teammate to Autopilot while the others still wait for you. [Irene](/ai-employees/ai-customer-support/), for example, answers customers from your own knowledge only after you approve, and passes anything about refunds, legal matters or an angry customer straight to you.
+Morning Telos holds every email, post and booking until the owner says yes. Once one teammate keeps getting it right, you can switch that teammate to Autopilot while the others still wait for you. [Irene](/ai-employees/ai-customer-support/), for example, answers customers from your own knowledge only after you approve, and passes anything about refunds, legal matters or an angry customer straight to you.
 
 **Best fit:** Morning Telos, if you want approvals on from day one with no setup. Zapier Agents, if you want to place approval steps yourself.
 
@@ -143,7 +143,7 @@ If you need an agent for a niche app or an unusual process, Zapier Agents can do
 
 - **Pick Zapier Agents if:** your business already runs on Zaps and you have someone who enjoys building and testing agents.
 - **Pick Zapier Agents if:** you need agents to act in apps outside the common ones, or you want to start on a free plan.
-- **Pick Morning Telos if:** nobody on your team has time to build agents, and you need leads, customer email, posts and pages handled.
+- **Pick Morning Telos if:** nobody on your team has time to build agents, and you need leads, customer email and social posts handled.
 - **Pick Morning Telos if:** you want an AI team that does the work, and you'd like to give your OK first, for one flat monthly price.
 
 Still comparing builders? See how Morning Telos stacks up against another agent platform in [Morning Telos vs Gumloop](/blog/morning-telos-vs-gumloop/).

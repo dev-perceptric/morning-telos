@@ -100,7 +100,7 @@ Claude's paid plans let you hand off tasks and schedule them, so a job can keep 
 
 Morning Telos is designed around the hand-off. Each teammate owns a lane, so you don't explain the job from scratch each time. Routines let a teammate repeat work on a timetable. [Leo](/ai-employees/ai-social-media-manager/) can build next week's posts every Friday and schedule them on Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube after you give the go-ahead, then report which posts did best. [Cyrus](/ai-employees/ai-email-marketing/) drafts campaigns plus welcome and win-back emails that sound like you. Once you've checked a test and approved, they go out in small batches from your own Gmail or Outlook.
 
-Every email, post, page and booking waits for your OK. If a teammate has earned your trust, you can turn on Autopilot for that teammate alone and leave approvals on for everyone else.
+Every email, post and booking waits for your OK. If a teammate has earned your trust, you can turn on Autopilot for that teammate alone and leave approvals on for everyone else.
 
 **Best fit:** Claude, for long one-off tasks. Morning Telos, for the jobs that come back every week and touch customers.
 

@@ -578,4 +578,4 @@ AI tools for Slack help a team keep up with busy channels. The right ones sum up
 
 The bar is higher than a good summary. The best tool takes the work your team hands off in Slack, does it in your real apps, learns your business from your website and waits for your OK before anything goes out.
 
-That is why [Morning Telos](/) stands out. Its AI team takes jobs from Slack and handles customer replies, leads, posts and pages in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its AI team takes jobs from Slack and handles customer replies, leads, emails and posts in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

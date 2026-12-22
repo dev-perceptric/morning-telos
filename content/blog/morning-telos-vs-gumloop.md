@@ -137,7 +137,7 @@ If you need a custom agent for a job none of the 8 teammates cover, Gumloop give
 
 - **Pick Gumloop if:** you run a company with several teams that each want to build and share their own AI agents.
 - **Pick Gumloop if:** model choice, your own API keys and a view of AI spend across teams matter to you.
-- **Pick Morning Telos if:** you'd rather approve finished drafts than design agents, and your week needs help with leads, customer email, posts and pages.
+- **Pick Morning Telos if:** you'd rather approve finished drafts than design agents, and your week needs help with leads, customer email and social posts.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, for a flat $49 or $149 a month.
 
 Weighing other agent builders too? [Morning Telos vs Zapier Agents](/blog/morning-telos-vs-zapier-agents/) compares the team against agents built on Zapier's app connections.

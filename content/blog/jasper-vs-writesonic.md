@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Jasper if you need a lot of on-brand marketing content, like ads, emails, social posts and images, from [$59/month per seat billed yearly](https://www.jasper.ai/pricing). Pick Writesonic if your goal is showing up in ChatGPT, Gemini and Google AI Overviews, with SEO articles built in, from [$79/month billed yearly](https://writesonic.com/pricing). For small businesses that want AI search tracking plus pages and emails done for them, Morning Telos is the stronger pick.
+> **Short answer:** Pick Jasper if you need a lot of on-brand marketing content, like ads, emails, social posts and images, from [$59/month per seat billed yearly](https://www.jasper.ai/pricing). Pick Writesonic if your goal is showing up in ChatGPT, Gemini and Google AI Overviews, with SEO articles built in, from [$79/month billed yearly](https://writesonic.com/pricing). For small businesses that want AI search tracking plus emails and social posts done for them, Morning Telos is the stronger pick.
 
 A few years ago, Jasper and Writesonic were both AI writers, and comparing them meant comparing drafts. That's no longer the question. The two tools have moved in different directions, and picking the wrong one means paying for a job you didn't need done.
 
@@ -173,6 +173,6 @@ Comparing Jasper with a different kind of writer? The [Jasper vs Copy.ai](/blog/
 
 Jasper and Writesonic used to compete on drafts. Today Jasper is a marketing content platform built around brand control, and Writesonic is an AI search visibility platform with an article writer inside.
 
-For a small business, the bar is higher than either job alone. The best tool learns your business, spots where you're missing from AI answers, writes the fix and then builds the page or sends the email, with your OK first.
+For a small business, the bar is higher than either job alone. The best tool learns your business, spots where you're missing from AI answers, plans the fix and then gets the emails and posts out, with your OK first.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick BrightLocal if you want rank tracking, listings, reviews and AI visibility in one plan priced by location. Pick Whitespark if you'd rather buy one tool at a time, track Google and Bing, or pay a team to clean up your listings. For small businesses that also want their local pages written, Morning Telos makes a good add-on.
+> **Short answer:** Pick BrightLocal if you want rank tracking, listings, reviews and AI visibility in one plan priced by location. Pick Whitespark if you'd rather buy one tool at a time, track Google and Bing, or pay a team to clean up your listings. For small businesses that also want their local pages planned and their leads followed up, Morning Telos makes a good add-on.
 
 You know your Google Maps rank matters, and that your listings and reviews feed it. The hard part is picking a tool to keep it all in check without paying for things you'll never open.
 
@@ -45,7 +45,7 @@ Here's how they compare, piece by piece. 📍
 | Best for | Local businesses and agencies that want one bundled plan | Owners and agencies that want to pick single tools or services |
 | Starting price | [$31/month for 1 location billed annually](https://www.brightlocal.com/pricing/) | [$1/month per location for Local Platform](https://whitespark.ca/pricing/) |
 | Free plan or trial | 14-day free trial, no card | 14-day free trial of Local Rank Tracker, plus free tools |
-| Rank tracking | Up to 100 keywords with geo-grid maps | Google and Bing, desktop and mobile, plus ranking grids up to 225 points |
+| Rank tracking | Up to 100 keywords, with geo-grid maps for up to 5 | Google and Bing, desktop and mobile, plus ranking grids up to 225 points |
 | Listings | Citation tracking, listing sync on Manage, pay-as-you-go Citation Builder | Local Citation Finder, done-for-you listing packages |
 | Reviews | On Grow: watch, answer and request reviews by email or SMS | Reputation Builder: requests by email or SMS, monitors 100+ review sites |
 | AI features | Local AI Visibility Tracker and AI Insights | Centers on rankings, listings and reviews |
@@ -68,7 +68,7 @@ Whitespark sells each tool and service on its own, with no forced bundles. You m
 
 Both tools show where you appear when people nearby search for what you sell.
 
-BrightLocal follows up to 100 local keywords and draws them on geo-grid maps, so you can spot the parts of your area where you slip. A plumber can see if they rank on the north side of town but drop off past the river.
+BrightLocal follows up to 100 local keywords and draws geo-grid maps for up to five, so you can spot the parts of your area where you slip. A plumber can see if they rank on the north side of town but drop off past the river.
 
 Whitespark's Local Rank Tracker covers the Local Pack, Maps and organic results in both Google and Bing, on desktop and mobile. Plans track weekly, and the tracker page offers daily tracking for those who need it. Location keywords count each keyword in each city, so 10 keywords in 3 cities uses 30. For map grids, Local Ranking Grids monitors your rank across up to 225 map points and starts at $10/month.
 

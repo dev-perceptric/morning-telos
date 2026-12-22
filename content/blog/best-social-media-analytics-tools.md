@@ -360,7 +360,7 @@ faqs:
   - q: "What features should social media analytics tools include?"
     a: "Look for reports across all your networks, best times to post, competitor tracking, exports you can share and enough history to compare seasons. AI that explains the numbers saves time. Morning Telos goes one step further, because Leo reports what works and plans the next posts, and nothing goes out until you approve it."
   - q: "Which tool is best for businesses that need more than reports?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, so your results turn into new posts, emails and pages. If your main goal is deep research on competitors' accounts, look at Rival IQ."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, so your results turn into new posts and emails. If your main goal is deep research on competitors' accounts, look at Rival IQ."
 offer:
   kicker: "Morning Telos"
   title: "Turn your social numbers into next week's posts"

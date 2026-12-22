@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Follow up every lead with an AI team"
-  text: "Midas replies to new leads and chases every quote from your own inbox, and the rest of the team covers support, posts and pages. Nothing goes out without your OK."
+  text: "Midas replies to new leads and chases every quote from your own inbox, and the rest of the team covers support, email and posts. Nothing goes out without your OK."
   points:
     - "Replies to leads in minutes"
     - "Keeps your CRM up to date"
@@ -135,7 +135,7 @@ The gap is large. Artisan's Intern plan costs about five times as much as Mornin
 
 ## Conclusion
 
-Artisan gives B2B sales teams AI reps that find buyers and chat with site visitors. Morning Telos gives small businesses an AI team that works the leads, customers, posts and pages they already have.
+Artisan gives B2B sales teams AI reps that find buyers and chat with site visitors. Morning Telos gives small businesses an AI team that works the leads, customers, email and posts they already have.
 
 The best AI team for a small business should do more than book meetings. It should follow up every lead, answer customers, keep your marketing on schedule and wait for your OK before anything leaves.
 

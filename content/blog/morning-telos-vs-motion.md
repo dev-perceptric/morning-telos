@@ -144,7 +144,7 @@ Want a deeper look at Motion on its own? Read the full [Motion review](/blog/mot
 
 ## Conclusion
 
-Motion and Morning Telos both save time, in different places. Motion plans your tasks, projects and calendar so you always know what's next. Morning Telos drafts the replies, emails, posts and pages that fill your task list in the first place.
+Motion and Morning Telos both save time, in different places. Motion plans your tasks, projects and calendar so you always know what's next. Morning Telos drafts the replies, emails and posts that fill your task list in the first place.
 
 The best tool for a small business does more than organize the work. It writes the lead reply, answers the customer and keeps your marketing moving, and it checks with you before anything goes out.
 
