@@ -10,7 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT, SITE = ROOT / "content" / "blog", ROOT / "site"
 SISTERS = {"arrowsterr.com", "capybaroar.com", "tryclaritia.com", "tryomniscient.com", "magpiereply.com", "riselocale.com", "perceptric.com"}
 BANNED = r"\b(quietly|delve|unlock\w*|leverag\w+|seamless\w*|robust|game-chang\w+|supercharg\w+|revolutionary|cutting-edge|elevate\w*|obviously|simply|furthermore|moreover|interestingly|thankfully|notably|importantly|essentially|ultimately)\b"
-SOURCEY = r"homepage (says|opens)|pricing page (lists|shows|says)|according to its|didn't load|we didn't see|we couldn't|not listed on|falls short|we build|we built|our product|as an ai (language )?model|\[(tool|category|slug|n|x|y)\]"
+SOURCEY = r"homepage (says|opens)|pricing page (lists|shows|says)|according to its|didn't load|we didn't see|we couldn't|not listed on|falls short|we build|we built|\bour product|as an ai (language )?model|\[(tool|category|slug|n|x|y)\]"
 NO_CREDITS = r"\b(no|without|zero) ((seats|limits|caps) or )?(AI |usage )?(credits?|limits?|caps?)\b|unlimited (AI|work|tasks|use)\b"
 FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts (your |a )?(web)?site)"
 N_OK = {11, 12, 14, 15, 16}
@@ -37,7 +37,7 @@ def check(slug, typ):
     if not 130 <= len(desc) <= 165: out.append(f"description is {len(desc)} characters (140 to 160)")
     if "—" in raw or "–" in raw: out.append("em or en dash")
     # Customer templates may say "our product".
-    sourcey = SOURCEY.replace("|our product", "") if typ == "templates" else SOURCEY
+    sourcey = SOURCEY.replace(r"|\bour product", "") if typ == "templates" else SOURCEY
     for pat, what in ((BANNED, "banned word"), (sourcey, "source talk or unfilled bracket")):
         for m in sorted({m.group(0).lower() for m in re.finditer(pat, prose, re.I)}): out.append(f"{what}: {m}")
     # Our plans include a set number of AI credits a month, so we can't say there are none.
