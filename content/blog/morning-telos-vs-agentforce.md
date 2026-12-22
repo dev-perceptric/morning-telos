@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Agentforce?"
     a: "They fit different companies. Agentforce suits mid-size and large businesses that run on Salesforce and want agents for sales, service and HR, including phone and web chat agents. Morning Telos suits small businesses that want 8 ready-made AI employees for leads, customer email, bookings, campaigns, social posts, SEO and app automations, with the owner's OK first."
   - q: "Which is cheaper, Morning Telos or Agentforce?"
-    a: "It depends on how much work the agents do. Agentforce starts at $5/user/month plus Flex Credits, and customer-facing agents cost $2 per conversation. Flex Credits cost $500 per 100,000. Morning Telos has two flat monthly prices for the whole workspace: Starter at $49/month and Pro at $149/month, with no credits to count."
+    a: "It depends on how much work the agents do. Agentforce starts at $5/user/month plus Flex Credits, and customer-facing agents cost $2 per conversation. Flex Credits cost $500 per 100,000. Morning Telos has two flat monthly prices for the whole workspace: Starter at $49/month and Pro at $149/month, with monthly AI credits included (2,400 on Starter, 10,000 on Pro)."
   - q: "Can I use Morning Telos with Salesforce?"
     a: "Yes. Midas, the Morning Telos sales rep, connects to Salesforce in one click. He replies to new leads, books the call, follows up every quote and keeps your Salesforce records up to date. The rest of the team works in your Gmail or Outlook, calendar, help desk, social accounts and website."
   - q: "Does Morning Telos or Agentforce have a free plan?"

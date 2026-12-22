@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "A flat price for a full AI team"
-  text: "Morning Telos gives you 8 AI employees for one monthly price, with no credits to count. They answer leads, reply to customers and plan your posts, and nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees for one monthly price, with AI credits included each month. They answer leads, reply to customers and plan your posts, and nothing goes out without your OK."
   points:
     - "Starter $49/month, Pro $149/month"
     - "8 AI employees on every plan"

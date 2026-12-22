@@ -11,6 +11,7 @@ CONTENT, SITE = ROOT / "content" / "blog", ROOT / "site"
 SISTERS = {"arrowsterr.com", "capybaroar.com", "tryclaritia.com", "tryomniscient.com", "magpiereply.com", "riselocale.com", "perceptric.com"}
 BANNED = r"\b(quietly|delve|unlock\w*|leverag\w+|seamless\w*|robust|game-chang\w+|supercharg\w+|revolutionary|cutting-edge|elevate\w*|obviously|simply|furthermore|moreover|interestingly|thankfully|notably|importantly|essentially|ultimately)\b"
 SOURCEY = r"homepage (says|opens)|pricing page (lists|shows|says)|according to its|didn't load|we didn't see|we couldn't|not listed on|falls short|we build|we built|our product|as an ai (language )?model|\[(tool|category|slug|n|x|y)\]"
+NO_CREDITS = r"\b(no|without|zero) ((seats|limits|caps) or )?(AI |usage )?(credits?|limits?|caps?)\b|unlimited (AI|work|tasks|use)\b"
 FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts? (your |a )?(web)?site)"
 N_OK = {11, 12, 14, 15, 16}
 
@@ -38,6 +39,9 @@ def check(slug, typ):
     sourcey = SOURCEY.replace("|our product", "") if typ == "templates" else SOURCEY
     for pat, what in ((BANNED, "banned word"), (sourcey, "source talk or unfilled bracket")):
         for m in sorted({m.group(0).lower() for m in re.finditer(pat, prose, re.I)}): out.append(f"{what}: {m}")
+    # Our plans include a set number of AI credits a month, so we can't say there are none.
+    for s in re.split(r"(?<=[.!?])\s+|\n|\|", raw):
+        if "Morning Telos" in s and re.search(NO_CREDITS, s, re.I): out.append("says Morning Telos has no credits or limits")
     if "**Short answer:**" not in body: out.append("no short answer")
     if len(fm.get("faqs") or []) != 5: out.append(f"{len(fm.get('faqs') or [])} FAQs, needs 5")
     if not fm.get("team"): out.append("no team")

@@ -113,7 +113,7 @@ Current [Gumloop pricing](https://www.gumloop.com/pricing):
 
 Morning Telos keeps it to two plans after a free trial of 14 days that needs no card. [Starter costs $49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gumloop). Pro costs $149/month and adds a larger monthly AI allowance, and on Pro, Theseus tracks 40 AI questions instead of 15. Both plans bill monthly and include the whole team.
 
-**The verdict:** Gumloop Pro has the lower sticker price and unlimited seats, which helps a big team. Morning Telos is easier to predict, since there are no credits to run out of.
+**The verdict:** Gumloop Pro has the lower sticker price and unlimited seats, which helps a big team. Morning Telos keeps one monthly price for the whole workspace. It has monthly AI credits too, and a top-up is always your choice, so the bill is easy to predict.
 
 ## Where Each One Falls Short
 

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than HubSpot Breeze?"
     a: "It depends on where you want your AI to live. HubSpot Breeze suits businesses that run marketing, sales and service inside HubSpot and want agents built into it. Morning Telos suits small businesses that want 8 ready-made AI employees working across their email, calendar, CRM, help desk, social accounts and website, with every draft waiting for the owner's OK."
   - q: "Which is cheaper, Morning Telos or HubSpot Breeze?"
-    a: "HubSpot has free tools for up to 2 users, and Starter Customer Platform lists at $20/month per seat. Professional costs $1,300/month billed annually for 6 seats. Many agents also use HubSpot Credits. Morning Telos costs $49/month on Starter or $149/month on Pro for the whole workspace, billed monthly, with no credits."
+    a: "HubSpot has free tools for up to 2 users, and Starter Customer Platform lists at $20/month per seat. Professional costs $1,300/month billed annually for 6 seats. Many agents also use HubSpot Credits. Morning Telos costs $49/month on Starter or $149/month on Pro for the whole workspace, billed monthly, with monthly AI credits included (2,400 on Starter, 10,000 on Pro)."
   - q: "Can I use Morning Telos with HubSpot?"
     a: "Yes. Midas, the Morning Telos sales rep, connects to HubSpot in one click. He replies to new leads, books the call, follows up every quote and keeps your HubSpot records up to date. You can keep HubSpot as your CRM and let the rest of the team handle support, campaigns, social posts and app automations."
   - q: "Does Morning Telos or HubSpot Breeze have a free plan?"
@@ -156,7 +156,7 @@ If you want more add-ons for your account, the guide to the [best AI tools for H
 - **Pick HubSpot Breeze if:** your marketing, sales and service already run in HubSpot and you want AI agents built into the CRM.
 - **Pick HubSpot Breeze if:** you need a customer agent for website chat and calls, or an agent that chases unpaid invoices.
 - **Pick Morning Telos if:** you want leads answered, quotes followed up, customers helped and posts scheduled across the apps you already use.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, for one flat monthly price with no seats or credits.
+- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, for one flat monthly price that covers the whole workspace.
 - **Pick both if:** you love HubSpot as your CRM and want a ready-made team working on top of it.
 
 [[OFFER]]
