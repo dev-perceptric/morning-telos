@@ -200,7 +200,7 @@ templates:
   payment:
     - title: "The card was declined"
       text: |
-        Subject: Your payment didn't go through
+        Subject: Your card wasn't charged
 
         Hi [Name],
 
@@ -333,7 +333,7 @@ templates:
         [Shop name]
     - title: "The price is about to change"
       text: |
-        Subject: [Product] goes up on [Date]
+        Subject: [Product] will cost more from [Date]
 
         Hi [Name],
 

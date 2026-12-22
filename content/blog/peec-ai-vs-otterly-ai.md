@@ -34,7 +34,7 @@ Ask ChatGPT for a good bike shop in your town and you'll get a few names. Ask ag
 
 Peec AI and Otterly.AI both do that asking for you. They send your questions to AI tools, save each answer and show who got named. They look alike from the outside, and the differences hide in their limits.
 
-We've done the math on those limits, so you can compare the two fairly. 🔎
+So this guide does the math on those limits for you, and you can compare the two fairly. 🔎
 
 **Peec AI is an AI visibility platform that studies a brand in depth and suggests what to change, while Otterly.AI is a flexible AI answer tracker with a low starting price, 12 engines and room for as many brands as you like.**
 
@@ -164,7 +164,7 @@ Reading AI answers is interesting for the first week. After that it's one more c
 
 ![The Morning Telos approvals list, with a content plan from Theseus among the drafts (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-We should be fair about size. He follows 15 questions on Starter ($49/month) and 40 on Pro ($149/month), which is below the 50 that makes a score steady. Think of it as an early warning with a to-do list attached. You'd write the pages too.
+It's a small tracker, though. He follows 15 questions on Starter ($49/month) and 40 on Pro ($149/month), which is below the 50 that makes a score steady. Think of it as an early warning with a to-do list attached. You'd write the pages too.
 
 For the writing as well, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-vs-otterly-ai), from the team behind Morning Telos, tracks 25 prompts and drafts around six articles a month on its [$29 plan](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-vs-otterly-ai). It covers fewer engines than Otterly.AI, though Claude is one of them.
 

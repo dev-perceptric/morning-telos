@@ -110,7 +110,7 @@ entries:
     best_for_short: "Teams moving off a shared mailbox"
     price_short: "$19/agent/month"
     body: |
-      [Freshdesk](https://www.freshworks.com/freshdesk/) is a ticketing system with an AI named Freddy built in. New accounts get 500 AI agent sessions one time, enough for a small team to see a few weeks of real results. The rest of the product is easy to grasp, with tickets, a customer portal and reports on the first paid plan. On the higher plans, Copilot can sum up a long ticket or turn a solved one into an article. It suits teams that want order first and more AI a little later.
+      [Freshdesk](https://www.freshworks.com/freshdesk/) is a ticketing system with an AI named Freddy built in. New accounts get 500 AI agent sessions one time, which gives a small team plenty of real results to look at. The rest of the product is easy to grasp, with tickets, a customer portal and reports on the first paid plan. On the higher plans, Copilot can sum up a long ticket or turn a solved one into an article. It suits teams that want order first and more AI a little later.
 
       **Pros**
 
@@ -341,7 +341,7 @@ entries:
 
       - You'll open and manage an AI provider account yourself
       - One AI agent only on the Starter plan
-      - The screens are dense, so new staff may need a tour
+      - The screens can feel busy at first, so new staff may need a tour
 
       **Pricing**
 
@@ -420,7 +420,7 @@ entries:
     best_for_short: "Privacy-first organizations"
     price_short: "€7/agent/month"
     body: |
-      [Zammad](https://zammad.com/en) is an open source help desk from Germany for teams that want a choice about AI. It's off by default on the hosted plans, and you turn on one feature at a time, such as a summary button on long tickets. Each use costs a few cents, so you can see exactly what it adds. If your data can't leave the building, you can run the whole thing on your own server. It suits schools, nonprofits and public offices with rules about where information is kept.
+      [Zammad](https://zammad.com/en) is an open source help desk from Germany for teams that want a choice about AI. It's optional on the hosted plans, and you turn on one feature at a time, such as summaries for long tickets. Each use costs a few cents, so you can see exactly what it adds. If your data can't leave the building, you can run the whole thing on your own server. It suits schools, nonprofits and public offices with rules about where information is kept.
 
       **Pros**
 
@@ -447,9 +447,9 @@ faqs:
   - q: "What is an AI help desk?"
     a: "An AI help desk is support software that collects customer requests in one place and uses AI on them. Depending on the tool, the AI sorts tickets, drafts replies for your staff or answers customers directly. Your team can still see everything and take over at any point, just as they would in a regular help desk."
   - q: "Is there a free AI help desk?"
-    a: "There are free ways in, though the AI part is usually limited or costs extra. Help Scout has a free plan for 5 users, Zoho Desk has one for 3, and Jira Service Management is free for 3 agents. Zammad is free if you host it yourself. Morning Telos has a 14-day trial with everything included."
+    a: "There are free ways in, though the AI part is usually limited or costs extra. Help Scout has a free plan for 5 users, Zoho Desk has one for 3, and Jira Service Management is free for 3 agents. Zammad is free if you host it yourself. Morning Telos has a 14-day free trial with no card."
   - q: "Will AI replace my support team?"
-    a: "For most small businesses it changes the job more than it removes it. AI is good at the tenth 'where's my order' of the day, and people are far better with someone who's upset or has an unusual problem. Many owners use the saved hours to reply faster to the hard cases, or to put off a hire they can't afford yet."
+    a: "In most small businesses, AI changes the job more than it removes it. AI is good at the tenth 'where's my order' of the day, and people are far better with someone who's upset or has an unusual problem. Many owners use the saved hours to reply faster to the hard cases, or to put off a hire they can't afford yet."
   - q: "Do I have to switch help desks to get AI?"
     a: "Often you don't. Fin can join Zendesk, Freshdesk or HubSpot, and Morning Telos drafts replies inside Zendesk or Help Scout. Check what your current plan already includes too, since many help desks have added AI in the last year or two. Switching makes sense when the price or the missing features bother you every week."
   - q: "Which AI help desk is best for a very small team?"
@@ -471,7 +471,7 @@ Picture two help desks. In the first, AI stands at the counter and talks to cust
 
 They're also charged differently. One vendor bills for each solved question, another for each conversation, and a third sells packs. So two tools with the same price per seat can end up hundreds of dollars apart by the end of the month.
 
-This guide shows you which kind each tool is and what it might cost once the AI is switched on. A little tidying up beforehand helps too, and we'll get to that. 🧰
+This guide shows you which kind each tool is and what it might cost once the AI is switched on. You'll also see how a normal Monday could look with one running. 🧰
 
 ## What Is an AI Help Desk?
 
@@ -519,7 +519,7 @@ Each write-up tells you who the AI talks to, your customers or your staff, becau
 4. **Catching up.** A long thread becomes a few lines, which is a gift when you're covering for a colleague. Front and LiveAgent include summaries, and Zammad charges €0.03 for one.
 5. **Finding the gaps.** The AI notices what customers ask that your articles don't cover. Gorgias and Helply both do this, and Irene from Morning Telos turns repeat questions into FAQ answers for you to approve.
 
-Many teams start with sorting and drafting for a month. By then you've read enough of its work to know which topics it could answer alone.
+A gentle way in is to use only sorting and drafting for the first month. By then you'll have read enough of its work to know which topics it could answer alone.
 
 ## What 500 Conversations a Month Could Cost
 
@@ -544,21 +544,22 @@ A cheaper total doesn't always mean a better buy. If the $384 tool solves 50 mor
 2. **Look at your plan, line by line.** AI features are often spread across three or four plans. Write down the two you need most, then find the cheapest plan that has both.
 3. **Ask what happens at the limit.** Some tools stop the AI, some keep going and bill you, and some hand new requests to your team. For a small business, the first and third are easier to sleep on.
 4. **Test it on your own tickets.** Bring 20 real ones, with a few odd ones mixed in. You'll learn more from two strange questions than from 18 easy ones.
-5. **Think about who'll look after it.** Somebody has to update articles and read a sample of replies each week. It takes about an hour, and it tends to be skipped when no one's name is on it.
+5. **Think about who'll look after it.** Somebody has to update articles and read a sample of replies each week. It may only take an hour, but it tends to be skipped when no one's name is on it.
 
 Down to the two best-known names? Our [Zendesk and Intercom comparison](/blog/zendesk-vs-intercom/) goes through them side by side.
 
-## Tidy Up Before You Turn the AI On
+## A Monday Morning With an AI Help Desk
 
-AI reads everything you give it and takes it at face value. If an old article says you're open on Sundays, it'll happily tell people to come by on Sunday. An afternoon of tidying saves you a lot of apologies.
+It can be hard to picture what changes from day to day. So here's a made-up Monday at a small furniture shop, where two people look after support.
 
-- **Hide the out-of-date articles.** Start with anything about prices, opening hours, shipping and returns, because those change the most and cause the most trouble when they're wrong.
-- **Merge the twins.** Two articles on the same topic often disagree in small ways, and the AI has no idea which one you meant. Keep the newer one.
-- **Turn your best replies into articles.** You've probably got a few answers you paste every week. They make great source material, and our [canned response templates](/blog/canned-response-templates/) can fill in the rest.
-- **Write down what's off the table.** A short note such as "we don't give medical advice" or "we don't match prices" helps the AI say no politely.
-- **Name the person who catches handoffs.** Include a backup for lunch and holidays. A handoff to an empty chair feels worse to a customer than no AI at all.
+- **8:30, the weekend pile.** Forty-six tickets came in. The AI has answered 14 about delivery dates, drafted replies to 20 more and put 12 in a "needs a person" list. Nobody has to start by scrolling through everything.
+- **8:45, the hard ones.** Dana takes the 12 while her coffee's still hot. Two are upset customers, and they get a phone call. The AI has summed up each thread, so she knows the story before she dials.
+- **9:30, the drafts.** Luis reads the 20 and sends 15 as they are. He fixes four and throws one away, because it offered a sofa in green and that color was dropped in January. Then he updates the article, so the same slip won't come back.
+- **10:15, a pattern.** Seven people have asked whether the big sofa fits through a standard door. There's no article on it, so the AI drafts one. Luis measures the sofa himself before he approves it.
 
-It's a bit like clearing the counter before a new colleague starts. You'll be glad you did it, and so will they.
+You'll notice the AI did most of the typing, while each decision that needed judgment went to a person. That's a healthy split to aim for.
+
+Two bits of preparation make a morning like this more likely. Hide any article that's out of date before you switch the AI on, since it takes every word at face value. And agree who catches the "needs a person" list, with a backup for holidays, because a handoff to an empty chair feels worse to a customer than a slow reply. If you're short on articles, the answers you already paste every week are a fine start, and our [canned response templates](/blog/canned-response-templates/) can fill in the rest.
 
 [[OFFER]]
 
@@ -566,6 +567,6 @@ It's a bit like clearing the counter before a new colleague starts. You'll be gl
 
 The right AI help desk depends on who you want the AI to talk to and how you'd like to pay for it. Once those two things are clear, the list gets short.
 
-A good one uses your own words, admits when it's unsure and never surprises you with the bill. It should also leave you in charge of what customers read.
+A good one answers in your own words and says so when it's unsure. It should also leave you in charge of what customers read, and of the bill.
 
 That is why [Morning Telos](/) stands out. It writes the replies in the inbox or help desk you already have, then helps with the bookings and follow-ups. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on tomorrow morning's tickets, and see how many drafts you'd send as they are.

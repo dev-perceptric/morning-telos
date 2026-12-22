@@ -11,8 +11,8 @@ entry_label: "Tool"
 entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
-    shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page with Midas set to follow up every quote each morning (example data)"
+    shot: /img/blog/shots/morning-telos-contacts.webp
+    shot_alt: "Morning Telos Contacts page with a timeline of what Midas did for one lead, from the first form to the quote follow-up (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Small businesses with warm leads"
     price_short: "From $49/month"
@@ -110,14 +110,14 @@ entries:
     best_for_short: "Teams on HubSpot"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is a strong sales platform whose Prospecting Agent does the slow part of finding business. It watches for signals such as a funding round or a visit to your pricing page, then picks the right people at that company and drafts a message for each. You're charged when it recommends outreach for a lead, which makes the cost easy to follow. Everything it learns goes on the contact record. It suits teams that sell to other companies and already use HubSpot.
+      [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is a strong sales platform whose Prospecting Agent does the slow part of finding business. It watches for signals such as a funding round or a visit to your website, then picks the right people at that company and drafts a message for each. You're charged when it recommends outreach for a lead, which makes the cost easy to follow. Everything it learns goes on the contact record. It suits teams that sell to other companies and already use HubSpot.
 
       **Pros**
 
       - Spots buying signals and acts on them
       - Finds the other people involved in a deal
       - Drafts match each rep's voice
-      - Sequences and meeting links built in
+      - A booking link and deal tracking from the start
       - Free CRM for up to 2 users
 
       **Cons**
@@ -442,7 +442,7 @@ faqs:
   - q: "What is an AI sales agent?"
     a: "An AI sales agent is software you give a sales goal, such as answering every new lead, and it works through the steps to get there. It can read the inquiry, write a reply, ask a question, book a time and update your records. You decide how much it may do before it has to check with a person."
   - q: "Can an AI sales agent close a deal on its own?"
-    a: "For small, fixed-price purchases, some agents can take a buyer all the way to checkout. For anything with a quote, a contract or a nervous customer, a person usually does the closing. The agent's real help is getting there sooner: quick first answers, booked calls and follow-ups that don't get forgotten."
+    a: "For small, fixed-price purchases, it's possible with some tools. For anything with a quote, a contract or a nervous customer, a person usually does the closing. The agent's real help is getting there sooner: quick first answers, booked calls and follow-ups that don't get forgotten."
   - q: "How much does an AI sales agent cost?"
     a: "Published prices in December 2026 ran from about $19 a month for a build-your-own tool to $30,000 a year for a website agent aimed at large B2B teams. Ready-made agents for small businesses mostly sit between $24 and $150 a month. Check whether you also pay per lead, per action or per minute."
   - q: "Are AI sales agents safe to use with customers?"
@@ -535,7 +535,7 @@ Agents are sold in at least four different ways, so a small sum helps. Let's say
 - **By the year:** Artisan's Intern plan at $250 a month is $3,000 a year, whichever month you use it most.
 - **Flat:** Morning Telos Starter is $49 a month for the whole workspace, and it includes 2,400 AI credits. If you go past those, top-ups start at $10.
 
-None of these is wrong. The per-action price rewards small, tidy jobs, and a flat price suits owners who'd rather not do this math again.
+Each way suits somebody. The per-action price rewards small, tidy jobs, and a flat price suits owners who'd rather not do this math again.
 
 ## Test Your Agent Before Customers Do
 
@@ -568,6 +568,6 @@ Set a date in your calendar to look at the settings again. An agent that was rig
 
 A sales agent earns its place when people hear from you while they still care about the answer. Even a simple one can do that, provided it knows your prices and its own limits.
 
-So the bar for a small business is a bit different. The right agent should answer in your voice, remember every open quote, keep a clear record and ask you before it speaks for you.
+For a small business, the right agent should answer in your voice, remember every open quote, keep a clear record and ask before it speaks for you.
 
-That is why [Morning Telos](/) stands out. It works your leads with Midas and connects the rest of your apps with Archon in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're unsure, start with the ten test messages above. They'll tell you more than any demo, and we hope they make you smile.
+That is why [Morning Telos](/) stands out. It works your leads with Midas and connects the rest of your apps with Archon in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're unsure, start with the ten test messages above. We hope they make you smile.

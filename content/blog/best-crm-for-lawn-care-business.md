@@ -133,13 +133,13 @@ entries:
     best_for: "Lawn treatment businesses that need clean records and easy routes."
 
   - name: "Homeworks"
-    url: "https://www.copilotcrm.com/"
+    url: "https://www.home.works/"
     shot: /img/blog/shots/homeworks.webp
     known_for: "Made by lawn care owners"
     best_for_short: "Crews growing fast"
     price_short: "$219/month"
     body: |
-      [Homeworks](https://www.copilotcrm.com/), which you may know as CoPilot CRM, comes from people who run lawn companies themselves. You can price a yard from a table of sizes, keep a waitlist for each day's route and require a card on file before the first cut. If the business doesn't grow by 10% in your first year, the team refunds the software fees. They're also open about who it isn't for: a solo owner who plans to stay small will do better with something cheaper.
+      [Homeworks](https://www.home.works/), which you may know as CoPilot CRM, comes from people who run lawn companies themselves. You can price a yard from a table of sizes, keep a waitlist for each day's route and require a card on file before the first cut. If the business doesn't grow by 10% in your first year, the team refunds the software fees. They're also open about who it isn't for: a solo owner who plans to stay small will do better with something cheaper.
 
       **Pros**
 
@@ -157,7 +157,7 @@ entries:
 
       **Pricing**
 
-      - Growth: [$219/month billed annually or $299/month billed monthly](https://www.copilotcrm.com/pricing/), 10 users
+      - Growth: [$219/month billed annually or $299/month billed monthly](https://www.home.works/pricing), 10 users
       - Enterprise: $379/month billed annually or $499/month billed monthly, 20 users
       - Extra users: $15/month each
     best_for: "Lawn care owners past their first few hundred thousand in sales who want to keep climbing."

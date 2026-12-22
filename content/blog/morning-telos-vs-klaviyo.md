@@ -64,7 +64,7 @@ Before you compare features, try this with your last 20 sales. For each one, not
 
 If 15 or more began at a checkout, Klaviyo will have plenty to work with. If most began with a message or a friend, its best tools will sit idle, because there's no cart to watch.
 
-Our hot sauce maker might find that 16 of the 20 were online orders worth $30 each. The other four were delis and gift shops ordering by the case, and those four paid most of the rent. A mix like that isn't unusual for a small maker, and it's why the answer for some shops is "one of each."
+Our hot sauce maker might find that 16 of the 20 were online orders worth $30 each. The other four were delis and gift shops ordering by the case, and those four could easily bring in more than the rest put together. A mix like that isn't unusual for a small maker, and it's why the answer for some shops is "one of each."
 
 ## What Klaviyo Can Hear
 
@@ -95,24 +95,23 @@ In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) reads her note and checks
 >
 > I can send the price sheet over today. Would you like me to drop off three bottles for your staff to try on Friday?
 >
-> Dana
+> Renee
 
-Dana, the owner, changes "Friday" to "Thursday" and approves. If Carla doesn't write back, Midas brings a short follow-up after a few days. When she orders, he adds her to your leads list or your CRM, so you can ask him in two months which delis are due for a restock.
+Renee, the owner, changes "Friday" to "Thursday" and approves. If Carla doesn't write back, Midas brings a short follow-up after a few days. When she orders, he can update your leads list or your CRM, so you can ask him in two months which delis are due for a restock.
 
-![Morning Telos Contacts page, with each buyer's history and next step in one place (example data)](/img/blog/shots/morning-telos-contacts.webp)
+![Morning Telos Contacts page, with one customer's history open beside the list (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-[Cyrus](/ai-employees/ai-email-marketing/) covers the group emails. Tell him the peach batch is ready and he'll write a note to all 45 wholesale accounts. It goes out from Dana's own address after she's seen a test, so the replies come straight back to her.
+[Cyrus](/ai-employees/ai-email-marketing/) covers the group emails. Tell him the peach batch is ready and he'll write a note to all 45 wholesale accounts. It goes out from Renee's own address after she's seen a test, so the replies come straight back to her.
 
 ## Both Have AI, and Both Have a Meter
 
-AI features sound endless in the ads, and most of them have a monthly amount behind them. It's worth knowing yours before you plan around it.
+AI features usually come with a monthly amount, and it helps to know yours before you plan around it.
 
 | | Morning Telos | Klaviyo |
 |---|---|---|
 | Included each month | [2,400 credits on Starter, 10,000 on Pro](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-klaviyo) | [$10 of Composer use](https://www.klaviyo.com/pricing) on Email and Marketing |
 | Need more? | Top-ups from $10, and they don't expire | More Composer from $20/month |
 | AI that answers shoppers | Irene drafts email replies, included | Customer Agent, from $50/month for 75 solved conversations |
-| Unused amounts | Monthly credits reset | Don't carry over |
 
 The two meters count different things, so you can't line them up number for number. A fair way to judge is to run a normal week in each and look at how much is left.
 
@@ -132,7 +131,7 @@ Klaviyo charges for active profiles, meaning anyone you could email, including p
 
 ![Klaviyo pricing page with its free plan for 250 active profiles](/img/blog/shots/klaviyo-pricing.webp)
 
-The last column stays flat because it's paying for different work. Please don't read the 10,000 row as a bargain for sending store campaigns, though. Cyrus mails a few hundred people a day from your inbox, which is right for past clients and wholesale buyers and far too slow for a flash sale.
+The last column stays flat because it's paying for different work. Please don't read the 10,000 row as a bargain for sending store campaigns, though. Cyrus sends at the pace of a personal inbox, a few hundred emails daily. That's right for past clients and wholesale buyers, and far too slow for a flash sale.
 
 Klaviyo's Marketing plan adds social tools, reviews with no order limit and a page where shoppers can see their orders. Morning Telos Pro is $149/month for teams that need more AI work. Our [Klaviyo pricing guide](/blog/klaviyo-pricing/) covers the bigger lists and the texting rates.
 
@@ -140,7 +139,7 @@ Klaviyo's Marketing plan adds social tools, reviews with no order limit and a pa
 
 ## Running Both Without Crowding Anyone's Inbox
 
-Makers who sell to shoppers and shops can use the two side by side. The one thing to avoid is a deli owner getting "Come back for 10% off a bottle!" an hour after she placed a $600 order. Three small habits take care of it.
+Makers who sell to shoppers and shops can use the two side by side. The one thing to avoid is a deli owner getting "Come back for 10% off a bottle" an hour after she placed a $600 order. Three small habits take care of it.
 
 1. **Give each person one home.** Shoppers live in Klaviyo and trade buyers live in Morning Telos. Keep the trade buyers out of your Klaviyo campaigns with a segment, and suppress anyone who only ever buys by the case, since that can lower your profile count too.
 2. **Share one calendar.** Write down the week of each big send. Then you'd never announce a new flavor to shoppers before the delis have it in stock.
@@ -169,6 +168,6 @@ For more store tools, have a look at the [best ecommerce email marketing](/blog/
 
 Klaviyo is wonderful at noticing what shoppers do. It'll remember the cart, the refill and the sold-out flavor, and it'll write while you're bottling the next batch.
 
-Some of your best customers never touch the cart. They write to you, and they judge the business by how soon and how well you answer. Helping with that takes a tool that can read the question, find the price and come back again next week.
+Some of your best customers may never touch the cart. They write to you, and they judge the business by how soon and how well you answer. Helping with that takes a tool that can read the question, find the price and come back again next week.
 
 [Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. To see which side needs help first, go count those last 20 sales. It takes about ten minutes, and it's oddly satisfying.

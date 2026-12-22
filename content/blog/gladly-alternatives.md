@@ -17,7 +17,7 @@ entries:
     best_for_short: "Small brands without a care team"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Gladly alternatives for small brands that want an AI team that does the work, with their OK first. Instead of only keeping each shopper's history in one thread, its AI employees draft the reply, plan the win-back email and line up next week's posts, and nothing goes out until the owner approves it. That makes it a strong fit for founders who still sign their own customer emails and want to keep that personal touch without hiring a care team.
+      Morning Telos is one of the most relevant Gladly alternatives for small brands that want an AI team that does the work, with their OK first. Instead of only keeping each shopper's history in one thread, its AI employees draft the reply, plan the win-back email and line up next week's posts, and nothing goes out until the owner approves it. That makes it a strong fit for founders who sign their own customer emails and want to keep that personal touch.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gladly-alternatives)**
 
@@ -48,7 +48,7 @@ entries:
     best_for_short: "Care teams that love Gladly's idea"
     price_short: "Custom pricing"
     body: |
-      [Kustomer](https://www.kustomer.com/) is the closest match to Gladly on this list, because it's also a customer service platform built around people. Open a shopper's page and you see their emails, chats, calls and orders on a single timeline. You can also add your own fields and records, which helps when your business tracks something unusual, such as fittings or rentals. An AI agent called Concierge answers customers, and another named Envoy helps your reps. It suits care teams that want Gladly's way of working with more room to shape the data.
+      [Kustomer](https://www.kustomer.com/) is the closest match to Gladly on this list, because it's also a customer service platform built around people. Open a shopper's page and you see their emails, chats, calls and orders on a single timeline. You can add your own fields too, which helps when you track something unusual, such as fittings or rentals. An AI agent called Concierge answers customers, and another named Envoy helps your reps. It suits care teams that want Gladly's approach with more room to shape the data.
 
       **Pros**
 
@@ -77,7 +77,7 @@ entries:
     best_for_short: "Small teams on chat and WhatsApp"
     price_short: "$49/month"
     body: |
-      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gladly-alternatives), from the team behind Morning Telos, is an AI helpdesk built for small teams that hear the same questions all week. Its agent, Magpie, reads your help articles and website, drafts an answer and compares each claim with those sources before anything is sent. If a person needs to step in, they get a short note about what's happened so far, so your customer doesn't have to repeat the story. It's a good pick when you like Gladly's caring approach but have three people instead of thirty.
+      [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gladly-alternatives), from the team behind Morning Telos, is an AI helpdesk built for small teams that hear the same questions all week. Its agent, Magpie, reads your help articles and website, drafts an answer and compares each claim with those sources before anything is sent. If a person needs to step in, they get a short note on what's happened, so your customer doesn't have to repeat the story. It's a good pick when you like Gladly's caring approach but have a team of three.
 
       **Pros**
 
@@ -107,7 +107,7 @@ entries:
     best_for_short: "Large teams with an admin"
     price_short: "$19/agent/month"
     body: |
-      [Zendesk](https://www.zendesk.com/) is a widely used customer service suite that helps big teams keep email, chat, messaging and phone under one roof. It works from tickets, so each question gets its own case, and the agent sees details about the customer beside it. That structure is handy when a request has to pass through billing, the warehouse and a manager. AI agents come with every plan and are billed when they solve something. If you want a known name with posted prices, it's a safe place to start.
+      [Zendesk](https://www.zendesk.com/) is a widely used customer service suite that helps big teams keep email, chat, messaging and phone under one roof. It works from tickets, so each question gets its own case, and the agent sees details about the customer beside it. That structure is handy when a request has to pass through billing, the warehouse and a manager. AI agents come with every plan and are billed when they solve something. If you want a known name with posted prices, start here.
 
       **Pros**
 
@@ -138,7 +138,7 @@ entries:
     best_for_short: "Consumer brands with busy phones"
     price_short: "€49/agent/month"
     body: |
-      [Dixa](https://dixa.com/) is a strong Gladly alternative for mid-size consumer brands that take a lot of calls. Phone, email, chat and social all come with the first plan, so voice isn't an extra to bargain over. Its AI agent, Mim, can track a parcel, start a refund or answer the phone, and it costs €0.40 per conversation whether it finishes the job or passes it on. The company is European and keeps platform data in the EU. Most brands are up and running in two to four weeks.
+      [Dixa](https://dixa.com/) is a strong Gladly alternative for mid-size consumer brands that take a lot of calls. Phone, email, chat and social all come with the first plan, so voice isn't an extra to bargain over. Its AI agent, Mim, can track a parcel, start a refund or answer the phone, and it costs €0.40 per conversation whether it finishes the job or passes it on. The company is European and keeps platform data in the EU. Most brands are live in two to four weeks.
 
       **Pros**
 
@@ -169,7 +169,7 @@ entries:
     best_for_short: "Shopify brands with many helpers"
     price_short: "$40/month"
     body: |
-      [Gorgias](https://www.gorgias.com/) is a help desk built for online stores, with a special focus on Shopify. When a shopper writes in, the agent sees what they bought and can cancel the order or send a discount from the same screen. You pay for the number of tickets and can invite as many teammates as you like, which is kind to brands that bring in helpers every November. Its AI Agent can suggest products as well as answer questions, so it covers part of the selling that Gladly's AI does.
+      [Gorgias](https://www.gorgias.com/) is a help desk built for online stores, with a special focus on Shopify. When a shopper writes in, the agent sees what they bought and can cancel the order or send a discount from the same screen. You pay for tickets and can invite any number of teammates, which helps brands that bring in extra hands every November. Its AI Agent can suggest products as well as answer questions, so it covers part of the selling that Gladly's AI does.
 
       **Pros**
 
@@ -322,7 +322,7 @@ entries:
     best_for_short: "Enterprises with heavy volume"
     price_short: "Custom pricing"
     body: |
-      [Decagon](https://decagon.ai/) is an AI customer service platform for large companies that want one agent to handle chat, email and voice. Your team writes the steps in plain language, for example how to rebook a trip or extend a rental, and the agent follows them. Testing and monitoring tools show how it behaves before and after launch. American Airlines is among its customers, which gives you a sense of the scale. Think of it as an option when AI matters more to you than the inbox your people use.
+      [Decagon](https://decagon.ai/) is an AI customer service platform for large companies that want one agent to handle chat, email and voice. Your team writes the steps in plain language, for example how to rebook a trip or extend a rental, and the agent follows them. Testing and monitoring tools show how it behaves before and after launch. American Airlines is a customer, so that's the scale to picture. Consider it when AI matters more to you than the inbox your people use.
 
       **Pros**
 
@@ -386,11 +386,11 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Personal replies, even when you're a team of two"
-  text: "Irene drafts each customer email from your own policies in Gmail, Outlook, Zendesk or Help Scout. You read it, change what you like and approve it before it sends."
+  text: "Irene reads each email, checks your policies and prepares an answer in the inbox you already use. You can fix a line, add a kind word and send it with your OK."
   points:
     - "Answers built from what you teach her"
     - "Upset customers go straight to you"
-    - "Win-back emails from the same team"
+    - "Win-back campaigns planned by Cyrus"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -454,7 +454,7 @@ If you have a large team, high-value orders and shoppers who come back for years
 
 ## Ticket or Timeline: Which One Do You Need?
 
-This is the choice behind the whole list, and it's easier than it sounds.
+This is the choice behind the whole list, so it helps to settle it before you look at features.
 
 A **ticket** is a case. It opens when a customer asks something and closes when it's solved. A **timeline** is a person. Everything they've ever asked is there in order, and it never closes.
 
@@ -466,7 +466,7 @@ You'll likely feel the benefit of a timeline if:
 
 Tickets are often the better fit if most people ask one question and never return, or if each request passes through several departments. A case number makes those handoffs easier to follow.
 
-There's middle ground as well. Kustomer is a true timeline, and Richpanel shows one beside the message. HubSpot puts tickets on the contact's record. In Zendesk, the agent works from the ticket and sees customer details next to it. When you're in a demo, ask the person to pull up one customer with five past conversations. How long it takes to understand her story tells you more than any slide.
+There's middle ground as well. Kustomer is a true timeline, and Richpanel shows one beside the message. HubSpot puts tickets on the contact's record. In Zendesk, the agent works from the ticket and sees customer details next to it. When you're in a demo, ask the person to pull up one customer with five past conversations. Notice how long it takes you to understand her story, because your agents will do that all day.
 
 ## What Ten Agents Would Cost Each Month
 
@@ -483,7 +483,7 @@ To make the prices easier to compare, here's a team of ten on the plan that come
 
 Morning Telos works differently, since its Pro plan is $149 for the workspace. It replaces typing more than seats, so it suits a team of one or two better than a team of ten.
 
-AI is the second half of the bill. Say your AI takes on 1,000 conversations and solves all of them. That adds $990 with Intercom's Fin and €400 with Dixa, where you'd pay the same even if some went to a person. It's a good idea to ask each company what counts as "solved", because the definitions vary more than the prices.
+AI is the second half of the bill. Say your AI takes on 1,000 conversations and solves all of them. That adds $990 with Intercom's Fin and €400 with Dixa, where you'd pay the same even if some went to a person. It's a good idea to ask each company what counts as "solved", since they don't all count it the same way.
 
 ## How to Choose a Gladly Alternative
 
@@ -513,6 +513,6 @@ If you're a small shop and all this sounds like a lot, it doesn't have to be. Wi
 
 A good Gladly alternative makes each customer feel known, at a price and size that suit your business. That could be a shared timeline for thirty agents or a few well-written emails from a team of two.
 
-So set the bar at how the customer feels. The reply should show that someone looked at the history, and your team should have time to be kind.
+The reply should show that someone looked at the history, and your team should have time to be kind.
 
-That is why [Morning Telos](/) stands out. It drafts personal replies and plans the follow-up in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on tomorrow morning's inbox, and enjoy the extra time with the customers who need you most.
+That is why [Morning Telos](/) stands out. It drafts personal replies and plans the follow-up in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on tomorrow morning's inbox, and spend the extra time with customers who need you.

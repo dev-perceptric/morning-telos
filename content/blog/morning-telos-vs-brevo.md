@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Brevo have a free plan?"
     a: "Brevo has a very usable one. You can send 300 emails a day for as long as you like, and it includes a simple sales pipeline. Morning Telos gives you 14 days free with no card, and plans start at $49/month afterward. If money is tight, start with Brevo Free and come back when replies begin to pile up."
   - q: "Which is best for small businesses that need more than bulk email?"
-    a: "Look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, from guest questions to social posts and quote follow-ups. If your needs run toward text campaigns, WhatsApp or transactional email, Brevo has all of those in one account, and Morning Telos has none."
+    a: "Morning Telos is the closer fit. It's an AI team that does the work for your business, with your OK before anything goes out, from guest questions to social posts and quote follow-ups. If your needs run toward text campaigns, WhatsApp or transactional email, Brevo has all of those in one account, and Morning Telos has none."
 offer:
   kicker: "Morning Telos"
   title: "Thirty questions a week, answered"
@@ -36,7 +36,7 @@ It's the second week of May at a lakeside campground. The booking site opened on
 
 Two numbers from your own business will answer that, and you can find both in about five minutes. Grab a pen, and a coffee if the kettle's on. ⛺
 
-**Brevo is an email, SMS and CRM platform priced by how many emails you send, while Morning Telos is an AI team that writes campaigns and customer replies, books time and follows up leads from your own inbox for one flat monthly price.**
+**Brevo is a marketing platform for email, texts, chat and sales tracking that charges by how many emails you send, while Morning Telos is an AI team that writes campaigns and customer replies, books time and follows up leads from your own inbox for one flat monthly price.**
 
 ## Morning Telos vs Brevo at a Glance
 
@@ -66,13 +66,13 @@ Two numbers from your own business will answer that, and you can find both in ab
 | **Short list** (under about 1,000) | Brevo Free will do nicely | Morning Telos |
 | **Long list** (several thousand) | Brevo Starter or Standard | Brevo to send, Morning Telos to answer |
 
-Our campground sits in the bottom right corner, with 6,200 names and around 30 real questions a week from May to August. A dentist-turned-potter who sells mugs at two fairs a year would sit in the top left, and she shouldn't pay for more than she needs.
+Our campground sits in the bottom right corner, with 6,200 names and around 30 real questions a week from May to August. A retired teacher who sells mugs at two fairs a year would sit in the top left, and there's no reason for her to pay for more.
 
 People often shop for email tools with only the first number in mind. The second one tends to be where the evenings go.
 
 ## How Long Would It Take to Reach Everyone?
 
-Speed is the clearest difference between a bulk sender and a personal inbox. Morning Telos sends through your own Gmail or Outlook, in small batches, up to about 400 campaign emails a day from Gmail or 250 from Outlook. That pace protects your address, so your everyday mail keeps arriving.
+Speed is the clearest difference between a bulk sender and a personal inbox. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) writes the campaign and sends it through your own Gmail or Outlook, up to about 400 emails a day from the first or 250 from the second. That pace protects your address, so your everyday mail keeps arriving.
 
 | People on the list | Brevo Free, 300 a day | Morning Telos through Gmail | Morning Telos through Outlook |
 |---|---|---|---|
@@ -81,13 +81,13 @@ Speed is the clearest difference between a bulk sender and a personal inbox. Mor
 | 2,500 | 9 days | 7 days | 10 days |
 | 6,200 | 21 days | 16 days | 25 days |
 
-Brevo's paid plans count by the month, so the campground could send its opening news to everybody at once. For 6,200 people that settles it. A guest who hears on day 16 that booking is open will find the lakefront sites gone.
+Brevo's paid plans count by the month, so the campground could write to everybody in one campaign. For 6,200 people that settles it. A guest who hears on day 16 that booking is open may find the lakefront sites gone.
 
 For a list of 800, a two-day spread is no trouble, and it can even help. The questions arrive in two waves in place of one, which is kinder to whoever answers them.
 
 ## The Email About Two Dogs and a Long Trailer
 
-Here's one of the 31, more or less word for word what a campground gets every spring:
+Here's one of the 31, and if you run a campground it'll sound familiar:
 
 *"Hi, we stayed with you in 2023. We've got a bigger trailer now, 34 feet, and two dogs (one is a barker, sorry). Is there a site away from everyone over the July 4 weekend? And is the boat ramp fixed?"*
 
@@ -95,7 +95,7 @@ That's four questions in four lines, and no saved reply covers them all. In Morn
 
 > Hi Tom,
 >
-> Welcome back! A 34-foot trailer fits on sites 18 to 24, and 22 is at the far end by the trees, so your barker can say hello without waking anybody. Two dogs are fine on leashes. The boat ramp reopens on June 1.
+> It'll be good to have you back. A 34-foot trailer fits on sites 18 to 24, and 22 is at the far end by the trees, so your barker can say hello without waking anybody. Two dogs are fine on leashes. The boat ramp reopens on June 1.
 >
 > July 4 has a three-night minimum. Shall I hold 22 for you from Thursday to Sunday?
 >
@@ -138,7 +138,7 @@ These use Brevo's monthly prices for its Starter plan, with the tier picked by l
 
 ![Brevo pricing page with Starter, Standard, Professional and Enterprise plans](/img/blog/shots/brevo-pricing.webp)
 
-For the campground, using both comes to $972 a year, or $81 a month. That buys a season opener that reaches everybody in one go and help with the hundreds of questions that follow. Whether it's worth it depends on what an evening in July is worth to you.
+For the campground, using both comes to $972 a year, or $81 a month. That buys a season opener for the whole list, plus help with the hundreds of questions that follow. Whether it's worth it depends on what an evening in July is worth to you.
 
 A few price details to keep in mind:
 

@@ -213,7 +213,7 @@ entries:
 
       **Pricing**
 
-      - Activate: [$299/month](https://www.reviewwave.com/pricing), plus $499 setup
+      - Activate: [$299/month](https://getaloha.com/pricing/), plus $499 setup
       - Middle plan: $499/month
       - Dominate: $699/month
     best_for: "Offices where the phone never stops and patients would rather text."

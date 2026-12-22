@@ -109,7 +109,7 @@ entries:
     best_for_short: "Shops that use Cues a lot"
     price_short: "$24/month"
     body: |
-      [Tidio](https://www.tidio.com/) is a strong Re:amaze alternative for shops that like to greet visitors first. Its Flows do much the same job as Cues: they can rescue a cart, offer a discount or point someone to free shipping, and there are more than 40 templates to start from. Lyro, the AI agent, answers product questions and can recommend an item. Ten people can share a plan, so you pay for conversations and leave seats out of the math. On Growth, your team can change a Shopify order from the inbox.
+      [Tidio](https://www.tidio.com/) is a strong Re:amaze alternative for shops that like to greet visitors first. Its Flows do much the same job as Cues, such as rescuing a cart or offering a discount, and there are more than 40 templates to start from. Lyro, the AI agent, answers product questions and can recommend an item. Ten people can share a plan, so you pay for conversations and leave seats out of the math. On Growth, your team can change a Shopify order from the inbox.
 
       **Pros**
 
@@ -141,7 +141,7 @@ entries:
     best_for_short: "New Shopify stores"
     price_short: "Free"
     body: |
-      [Shopify Inbox](https://apps.shopify.com/inbox) is a free chat app built for merchants who already run their store on Shopify. It already knows what you sell, what's in stock and what your policies say, so the optional AI agent can answer "Do you have this in medium?" on day one. You can send a discount or an order update inside the chat and see how many sales followed. It's far simpler than Re:amaze, which is the appeal. If your support is mostly chat and a little email, you may not need to pay for anything yet.
+      [Shopify Inbox](https://apps.shopify.com/inbox) is a free chat app built for merchants who already run their store on Shopify. It already knows your catalog, stock and policies, so the optional AI agent can answer "Do you have this in medium?" on day one. You can send a discount or an order update inside the chat and see how many sales followed. It's far simpler than Re:amaze, which is the appeal. If your support is mostly chat, you may not need to pay for anything yet.
 
       **Pros**
 
@@ -169,7 +169,7 @@ entries:
     best_for_short: "Teams of four to ten"
     price_short: "$45/month"
     body: |
-      [Crisp](https://crisp.chat/en/) is a dedicated support inbox designed for small companies that would rather pay once for everybody. Four people share the Mini plan and ten share Essentials, so the bill holds steady when your cousin joins for the holidays. You get a chat widget, a shared inbox and a light contact list, and its AI agent, Hugo, can take the easy questions. Store connections are available even on the free plan. It isn't as focused on online shopping as Re:amaze, but it's pleasant to use and quick to set up.
+      [Crisp](https://crisp.chat/en/) is a dedicated support inbox designed for small companies that would rather pay once for everybody. Four people share the Mini plan and ten share Essentials, so the bill holds steady when your cousin joins for the holidays. You get a chat widget, a shared inbox and a light contact list, and its AI agent, Hugo, can take the easy questions. Store connections are available even on the free plan. It's less focused on online shopping than Re:amaze, but it's quick to set up.
 
       **Pros**
 
@@ -261,7 +261,7 @@ entries:
     best_for_short: "One-person support with some marketing"
     price_short: "$15/month"
     body: |
-      [HelpCrunch](https://helpcrunch.com/) is a customer messaging tool with a friendly starting price. Along with chat and a knowledge base, it has popups and automatic messages, so it can take over from Cues on a small site. You can also email your contacts from the same place, which Re:amaze leaves to other apps. The listed Basic and Pro prices cover one person, so work out what your team would pay before you compare. They move your old data for free, a kind touch when you're short on time.
+      [HelpCrunch](https://helpcrunch.com/) is a customer messaging tool with a friendly starting price. Along with chat and a knowledge base, it has popups and automatic messages, so it can take over from Cues on a small site. You can also email your contacts from the same place, which Re:amaze leaves to other apps. The listed Basic and Pro prices cover one person, so work out what your team would pay before you compare. They'll also move your old data for free.
 
       **Pros**
 
@@ -470,8 +470,8 @@ Your new chat will want a friendly first line, and these [live chat script templ
 
 ## Conclusion
 
-Choosing a Re:amaze alternative gets easier once you name the thing that's bothering you. A rising bill, a new sales channel and a lack of time each lead to a different tool on this list.
+Choosing a Re:amaze alternative gets easier once you name the thing that's bothering you. A rising bill and a new sales channel, for example, lead to different tools on this list.
 
 For many small stores, time is the real shortage. Another inbox can hold the messages, but someone still has to answer them.
 
-That is why [Morning Telos](/) stands out. It writes the replies and the newsletter, and you give the final yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give it a few of today's emails to try, and see how it feels to finish early.
+That is why [Morning Telos](/) stands out. It writes the replies and the newsletter, and you give the final yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on a few of today's emails, and see how it feels to finish early.

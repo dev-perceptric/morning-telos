@@ -48,7 +48,7 @@ entries:
     best_for_short: "Businesses that miss calls"
     price_short: "14-day free trial"
     body: |
-      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-booking-app-for-service-business), from the team behind Morning Telos, is an AI phone agent built for service businesses whose customers still pick up the phone. It answers at any hour in English or Spanish, books the appointment and texts the caller a confirmation. You keep the number that's already on your van and your Google listing. It learns your services from your website, so setup starts with what you've already written.
+      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-booking-app-for-service-business), from the team behind Morning Telos, is an AI phone agent built for service businesses whose customers still pick up the phone. Callers can speak English or Spanish at any hour. It books the appointment, then texts them a confirmation. Your phone number stays the same, so nothing on the van needs repainting. It learns your services from your website, so setup starts with what you've already written.
 
       **Pros**
 
@@ -286,7 +286,7 @@ entries:
   - name: "Jobber"
     url: "https://www.getjobber.com/"
     shot: /img/blog/shots/jobber.webp
-    known_for: "Quotes, visits and invoices together"
+    known_for: "From first request to final invoice"
     best_for_short: "Trades that quote first"
     price_short: "$29/month"
     body: |
@@ -492,7 +492,7 @@ offer:
 
 You're halfway up a ladder when someone decides they want to hire you. By the time you've climbed down, they may have already found someone else. That's the everyday puzzle of running a service business: the hands that do the work also answer the phone.
 
-A booking app lets people get on your calendar while you're busy. The tricky part is that a dog groomer, a plumber and a yoga studio need very different things from one. We've sorted 15 good options by the kind of work they fit, so you can skip the ones made for someone else.
+A booking app lets people get on your calendar while you're busy. The tricky part is that a dog groomer and a yoga studio need very different things from one. We've sorted 15 good options by the kind of work they fit, so you can skip the ones made for someone else.
 
 Your next customer could book while you're still holding the wrench. 🔧
 
@@ -550,7 +550,7 @@ It's tempting to pick the app with the longest feature page. These steps will us
 
 1. **Write down your five most common jobs.** Next to each one, note how long it takes, who can do it and whether the price is fixed. This little list becomes your service menu, and it shows you which apps can hold it.
 2. **Decide where a deposit makes sense.** A $30 trim probably doesn't need one. A four-hour color or a Saturday detail might, because a no-show there costs you half a day.
-3. **Count calendars.** Some apps charge by person, some by location and others by plan. Work out the price for the team you expect to have next summer, since moving later is a pain.
+3. **Count calendars.** Some apps charge by person, some by location and others by plan. Work out the price for the team you expect to have next summer, since moving later takes real effort.
 4. **Ask your last ten customers how they reached you.** If seven called, look hard at the phone side first. If most wrote an email, help with replies will do more for you than a prettier booking page.
 5. **Run one real week.** Send the link to a few regulars and ask what confused them. They'll tell you kindly, and you can fix it before strangers see it.
 
@@ -560,7 +560,7 @@ The price on the plan card is only part of what you'll pay. A quick sum now can 
 
 **Card fees.** Almost every app that takes payments keeps a small cut of each one. At 2.6% plus 15 cents, a $100 visit costs you $2.75. If you do 120 of those in a month, that's $330, which is far more than most plans on this list. Even a small difference in rate is worth checking.
 
-**New-client commission.** Marketplaces bring you strangers, and some charge for the introduction. Fresha, for example, takes 20% of a new marketplace client's first visit, with a $6 minimum, and nothing after that. It's a fair trade when that client comes back every six weeks. It stings if you mostly get one-time bargain hunters.
+**New-client commission.** Marketplaces bring you strangers, and some charge for the introduction. Fresha, for example, takes 20% of a new marketplace client's first visit, with a $6 minimum, and nothing after that. It's a fair trade when that client comes back every six weeks. It's harder to earn back if most new clients visit only once.
 
 **Texts and extra calendars.** Reminder texts often run on credits, and each new hire may add a monthly fee. Try pricing the app for your busiest month, because that's when the add-ons pile up.
 

@@ -2485,3 +2485,150 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - ABA pages blocked (403), so the post cites New York's Rule 7.1 at Cornell, opened and read, as its one state example.
 - Clio and InterAction blocked. MyCase, Smokeball and PracticePanther have no confirmed email marketing feature, so they aren't listed.
 - "Bar ethics hotline, often free" is general knowledge without a source.
+
+## gladly-alternatives
+- Gladly has no public prices: /pricing/ goes to the homepage. Other sites quote $180 and $210 per seat with minimums. Those figures are unconfirmed, so the post leaves them out.
+- Gladly's docs use new names: "Gladly (AI)" for Sidekick and "Gladly Team" for Gladly Hero. Recheck before publishing.
+- Kustomer has no public prices. Its pricing page offers an estimate and a sales call.
+- Dixa prices are in euros. The post keeps euros and doesn't convert them.
+- Gorgias and Intercom prices come from the shared fact files, because the numbers didn't load on their pricing pages.
+- The ten-agent cost list is our own math from posted yearly rates (Gorgias and MagpieReply monthly). AI fees and taxes are left out.
+
+## re-amaze-alternatives
+- No Re:amaze article on exporting old conversations was found. The post says contacts export to CSV and that the API may help with history.
+- Re:amaze's homepage labels its AI Agent "Beta". Recheck before publishing.
+- HelpCrunch was showing a first-year sale. The post uses regular monthly prices.
+- Gorgias prices come from the shared fact file (numbers didn't load on the page).
+- The $144.50 AI example is our own math: 200 resolutions, 30 included on three Pro seats, 170 at $0.85.
+- The post says shared browsing (Peek) is hard to find at this price. That is our reading of the ten other tools' pricing pages.
+
+## zoho-desk-alternatives
+- Jira Service Management shows monthly prices for one team size, so the per-agent price may differ.
+- HappyFox lists only starting prices.
+- Whether SalesIQ can be paired with a cheaper Zoho Desk plan isn't confirmed. The post tells readers to ask.
+- Which tools connect to Zoho CRM wasn't checked one by one. The post tells readers to test it.
+- LiveAgent and HappyFox migration help comes from their own pages. The others weren't confirmed for Zoho Desk.
+
+## hubspot-service-hub-alternatives
+- HubSpot was showing a $7 Starter offer for new customers. The post uses the $20 list price and mentions that lower offers exist.
+- The pricing page includes Customer Agent on Starter. An April 2026 HubSpot news post named only Professional and Enterprise. The post says "a paid Service seat", as the pricing page does.
+- HubSpot's knowledge base export article wasn't found (404). The post tells readers to look for an export option.
+- A HubSpot link for Zoho Desk isn't confirmed. The post tells readers to check it.
+- Intercom prices come from the shared fact file.
+- First-year costs for four people are our own math from posted yearly rates.
+
+## best-meeting-scheduler
+- Zoom's free Basic plan says "limited Scheduler features" without listing them, so the post only says "limited".
+- HubSpot Starter uses the $20 list price. New customers saw $10 as a promotion. Professional shows $100 monthly ($90 on annual billing).
+- Chili Piper: no self-serve signup seen, so the con says a demo call is needed.
+- Howie, Reclaim.ai and Microsoft Bookings prices come from their fact files.
+
+## best-booking-app-for-service-business
+- RiseLocale prices aren't public, so the entry says to ask.
+- Jobber and Vagaro block our reader (403), so their prices and features come from the fact files. Re-check before April.
+- Card fee sum uses 2.6% + 15 cents, Square's in-person rate on the free plan. The post doesn't name Square there.
+- Square shows cancellation fees under Plus; it isn't clear which plan has prepayment, so the post names no plan.
+- Housecall Pro prices depend on the trade. The post lists the standard plans and says HVAC, plumbing and electrical start at $79.
+- Booksy's AI Receptionist is "coming soon" or in beta, so it's left out.
+
+## best-client-scheduling-software
+- No HIPAA agreement confirmed for Morning Telos or Claritia. The Morning Telos con says to ask.
+- HoneyBook had a seasonal sale on annual plans. Check $30, $38 and $83 again before April.
+- SimplePractice had 50% off for 3 months. The post uses the standard prices. Not confirmed which plan includes online appointment requests, so no plan is named.
+- Dubsado's trial length isn't shown, so the post says "free to start".
+
+## free-calendly-alternatives
+- Trafft prices are the regular ones ($7.99, $19.99, $37.99) on annual billing. A December sale showed $5.99, $14.99 and $29.99.
+- YouCanBookMe's page showed two-year prices today ($7.20, $10.40, $14.40). The post uses yearly and monthly prices from the fact file, which match those discounts.
+- The free plan table is dated December 2026 in the post. TidyCal, Zoho Bookings, Square, Doodle, Google Calendar, HubSpot and SimplyBook.me were left out of it because one of the four columns wasn't clear.
+- Setmore's month-to-month Pro price doesn't show, so only the yearly price is given.
+
+## best-online-form-builder
+- Morning Telos isn't a form builder. The short answer, entry and conclusion say so.
+- WPForms prices are first-year sale prices. The renewal amounts don't show, so the post only says renewals cost more.
+- Zoho Forms and Paperform: monthly billing prices weren't captured, so only annual ones are given.
+- Tally: its pages disagree about a commission on free-plan payments, so the post says nothing about it.
+- forms.app has a fact file but isn't in the post, because its page showed euros.
+
+## testimonial-request-email-templates
+- All claims confirmed (16 CFR 465.5 and 255.5, Claritia testimonial request form).
+
+## product-launch-email-templates
+- Gmail limits (500 a day personal, 2,000 Workspace, 1,500 mail merge) read on Google's help pages. Google says they can change without notice.
+
+## abandoned-cart-email-templates
+- Shopify's help page describes the "legacy" abandoned checkout screen and says a newer one is rolling out. I couldn't confirm that the skip rules are the same in the newer one. The post says the screen may look different.
+
+## onboarding-email-templates
+- Nothing unconfirmed.
+
+## payment-reminder-email-templates
+- "Many states limit late fees" is general knowledge with no source link. The post tells readers to check their own rules.
+- RiseLocale's site says it answers with "hours, prices and policies" and transfers to staff. It doesn't mention taking card payments, so the post doesn't claim it.
+
+## invoice-email-templates
+- fbi.gov blocked the request, so the scam section cites the FBI's IC3 page instead.
+
+## apology-email-to-customers-templates
+- ftc.gov blocked the request, so its data breach guide isn't cited. The post cites California Civil Code 1798.82 (title, five headings, 30 calendar days).
+
+## out-of-office-message-templates
+- Gmail and Outlook steps come from their help pages. I didn't test them in a live account.
+
+## semrush-vs-ubersuggest
+- Ubersuggest's monthly and yearly prices come from facts/ubersuggest.md. The live page on 2026-12-22 showed the lifetime tab and a "$29 to $99" range only. Recheck all of them before April.
+- A holiday promo runs to January 5 (lifetime $246.50, $416.50, $841.50). The post uses the regular $290, $490 and $990, and Ubersuggest says the regular price may go up.
+- It isn't clear whether the lifetime plan includes AI tracking. An older banner on the site sold a "yearly AI add-on", so the post tells readers to ask support.
+- ubersuggest-pricing.webp (new) shows the holiday promo. Please retake it after January 5.
+
+## peec-ai-vs-otterly-ai
+- Peec's own pages don't state its trial length or card rule, so the post says "free trial" only.
+- The cost per 100 answers table is our own math from listed prices and monthly answers or credits.
+- Otterly now has 12 engines, and DeepSeek costs 3 credits, Grok 8 and Meta Muse 16. The older profound-vs-otterly-ai post still says 11 engines and that only Claude costs more. Worth updating.
+
+## yext-vs-local-falcon
+- Yext has no public prices.
+- Local Falcon's current FAQ lists ChatGPT, Gemini, AI Overviews and AI Mode. Its llms.txt still mentions Grok, so I left Grok out. brightlocal-vs-local-falcon and facts/local-falcon.md still name Grok.
+- Falcon Guard is listed as $0.10 per location and also as $1 per set of 10 locations, so the 12-shop example says "a dollar or two a month".
+- Whether Yext Scout covers Google AI Mode wasn't stated, so the table says "Ask on the call".
+
+## semrush-vs-mangools
+- The $955 yearly gap is $1,408 minus $452.40. Recheck both prices before May.
+
+## peec-ai-vs-athenahq
+- Credit totals are our own math, using AthenaHQ's published calculator formula (4.33 weeks a month).
+- It isn't clear whether AthenaHQ's free $25 credit is one time or monthly. The post treats it as one time.
+- Bloomreach now owns AthenaHQ, so its plans may change before May.
+
+## whitespark-vs-local-falcon
+- Credit totals are our own math: 81 points, 4 searches, 2.17 scans a month.
+- Whitespark's grid page showed no AI answer tracking. Recheck before May.
+- Local Falcon's monthly credits for Basic and Pro aren't listed next to the yearly ones. The table assumes about a twelfth of the yearly credits.
+
+## morning-telos-vs-mailchimp
+- "Well-known shop and booking apps" among the 300+ integrations is a general description. The page gives the total only.
+- Suggests keeping a free Mailchimp account for the sign-up form (up to 250 contacts). Whether the free plan includes automatic welcome emails wasn't confirmed, so the post doesn't promise one.
+
+## morning-telos-vs-klaviyo
+- The $1 first-month promo was left out because it may end.
+- Whether unused Composer usage carries over wasn't on the pricing page I read, so it's left out. The klaviyo-pricing post does say it doesn't carry over.
+- Whether Archon can connect Klaviyo or a store such as Shopify is unconfirmed. The post tells readers to check during the trial.
+
+## morning-telos-vs-constant-contact
+- constantcontact.com returned 403, so no prices are given and there's no homepage screenshot. The post uses two Knowledge Base shots and links to the pricing page.
+- Free trial length is unknown, so the post only says "free trial".
+- Plan limits come from the Knowledge Base article comparing Lite, Standard and Premium.
+
+## morning-telos-vs-brevo
+- Whether paid plans have any daily limit wasn't confirmed. The post says paid plans count by the month and doesn't claim there's no daily limit.
+- The reply-to setting is confirmed in Brevo's API docs. The exact button in the campaign editor wasn't checked.
+- Price of prepaid credits wasn't seen, so none is given.
+
+## morning-telos-vs-mailerlite
+- Personal email is in beta and free on paid plans during the test. Recheck the limits (50 a day) and price before publishing.
+- The free plan allows 5 steps per automation. The example (3 emails, 2 waits) should fit, but whether the trigger counts as a step wasn't confirmed.
+
+## morning-telos-vs-activecampaign
+- Prices were seen for 1,000 contacts billed yearly only. Monthly billing prices weren't seen.
+- help.activecampaign.com returned 403, so feature details come from the main site.
+- New shots: activecampaign-pricing.webp and claritia-pricing.webp (the second is used in the Constant Contact post).

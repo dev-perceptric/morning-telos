@@ -127,7 +127,7 @@ entries:
 
       **Pricing**
 
-      - Activate: [$299/month](https://www.reviewwave.com/pricing), plus $499 one-time setup
+      - Activate: [$299/month](https://getaloha.com/pricing/), plus $499 one-time setup
       - Middle plan: $499/month, adds missed call texts and website chat
       - Dominate: $699/month, adds Charlie AI
       - Agreement: 6 months, billed monthly

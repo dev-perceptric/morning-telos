@@ -210,7 +210,7 @@ templates:
         [Your name]
     - title: "They picked a plan"
       text: |
-        Subject: You're all set on [Plan]
+        Subject: Your new plan, and one new thing to try
 
         Hi [Name],
 
@@ -435,7 +435,7 @@ templates:
 
         Hi [Name],
 
-        You've lived with your [Product] for a couple of weeks. Is it doing what you hoped?
+        You've lived with your [Product] for a couple of weeks. Has it been what you were hoping for?
 
         If something's bugging you, tell me while it's easy to sort out. If you love it, there's a small trick that owners tend to find late: [tip].
 
@@ -703,7 +703,7 @@ faqs:
 ---
 > **Short answer:** A good onboarding email gives a new customer one thing to do, tells them how long it takes and says who to ask for help. For example: "Hi Dev, welcome. Today, please add your first client. It takes about 4 minutes, and the rest makes sense after that. If you get stuck, reply to this and I'll help. Maria."
 
-Somebody has said yes to you. They're keen, they're a little unsure, and they're wondering whether they chose well. What you send in the next few days will settle that for them.
+Somebody has said yes to you. They're keen, they're a little unsure, and they're wondering whether they chose well. What you send in the next few days will help settle that for them.
 
 It's tempting to tell them everything at once. Most of us have had that email, with nine links and a PDF, and most of us closed it. A person who's new can take in one step at a time, so it's kinder to give them the first one and hold the rest.
 

@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Mailchimp have a free plan?"
     a: "Mailchimp does. It's free for up to 250 contacts and 500 emails a month, with Mailchimp branding on your messages. Morning Telos has a 14-day free trial with no card and no free plan after that. If you've only got a small list and enjoy writing, Mailchimp Free is a lovely place to begin."
   - q: "Which is best for small businesses that need more than newsletters?"
-    a: "Morning Telos is the one to try. It's an AI team that does the work for your business, with your OK before anything goes out, so it covers quote follow-ups, customer questions, booking and social posts as well as email. If polished newsletters are the whole job, Mailchimp gives you better design tools for the money."
+    a: "Morning Telos is worth trying first. It's an AI team that does the work for your business, with your OK before anything goes out, so it covers quote follow-ups, customer questions, booking and social posts as well as email. If polished newsletters are the whole job, Mailchimp gives you better design tools for the money."
 offer:
   kicker: "Morning Telos"
   title: "The note you'd write if you had an hour"
@@ -66,7 +66,7 @@ Here's the message: bring in your diploma before June 12, and it'll be framed by
 >
 > Hi Ellen,
 >
-> If someone in your family is graduating, congratulations! A diploma that stays rolled up gets harder to flatten, so it's kind to get it out of the tube soon.
+> If someone in your family is graduating this year, congratulations. A diploma that stays rolled up gets harder to flatten, so it's kind to get it out of the tube soon.
 >
 > Bring it by before June 12 and it'll be framed by the end of the month. If you'd like a rough price first, reply with the size and I'll send one over.
 >
@@ -93,7 +93,7 @@ Go back over the last few emails you sent, or meant to send. If most of them sit
 
 This is where the two drift furthest apart. Say 40 people do something with the diploma email.
 
-Mailchimp shows you who opened it and what they clicked. On Standard, you can build custom reports and you can write again to everyone who clicked on frame styles. If you like learning from numbers, you'll enjoy this part, and Mailchimp is the stronger choice for it.
+Mailchimp shows you who opened it and what they clicked. On Standard, you can build custom reports, and you can write again to everyone who clicked on frame styles. If you like learning from numbers, you'll enjoy this part, and Mailchimp is the stronger choice for it.
 
 With Morning Telos, much of the action happens in your inbox. People hit reply, because the email came from you. Then the rest of the team steps in:
 
@@ -111,9 +111,9 @@ A good chunk of email marketing sits outside what Morning Telos covers. If two o
 
 - **Growing a list.** Pop-ups, sign-up forms and landing pages collect new names while you work. Morning Telos starts with people you already have.
 - **Emails on a timer.** A new subscriber can get a welcome today and a tip on Thursday. Cyrus will write you a welcome series, and you'd send the later ones yourself.
-- **Very large sends.** Cyrus mails a few hundred people a day from your inbox, which keeps your address in good standing. Twenty thousand readers need a bulk sender.
+- **Very large sends.** Cyrus mails a few hundred people a day from your inbox, which keeps your address in good standing. A list of twenty thousand needs a bulk sender.
 - **Text messages.** They're a paid extra on Mailchimp. Morning Telos doesn't text or take calls.
-- **App connections.** More than 300 tools plug in, including most online shops and booking pages.
+- **App connections.** More than 300 tools plug in, including well-known shop and booking apps.
 
 There's also a middle route for people who want finished campaigns without the writing. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-mailchimp), from the team behind Morning Telos, takes a goal like "fill the June framing schedule" and drafts the emails, posts and sign-up form for you to check. It can bring over a Mailchimp list with its tags and unsubscribes, and plans start at [$49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-mailchimp).
 
@@ -146,14 +146,14 @@ You'll find the rest of the numbers in our [Mailchimp pricing guide](/blog/mailc
 
 Switching email tools goes wrong in one common way: people who unsubscribed years ago get added back by mistake. It's an easy slip, and a few careful minutes will prevent it.
 
-1. **Export your audience.** Mailchimp often gives you a [ZIP file with separate lists](https://mailchimp.com/help/view-export-contacts/) for subscribed, unsubscribed, non-subscribed and cleaned contacts. The download stays in your account for 30 days.
+1. **Export your audience.** Mailchimp gives you a [ZIP file with separate lists](https://mailchimp.com/help/view-export-contacts/) for subscribed, unsubscribed, non-subscribed and cleaned contacts. The download stays in your account for 30 days.
 2. **Upload only the subscribed file.** Those people said yes to hearing from you.
 3. **Save the unsubscribed file somewhere safe.** They opted out of your business, whichever tool you use, and the law expects you to respect that. You'll want to check it before adding any names by hand.
 4. **Keep the columns short.** Email and name are enough. A third column called "list" lets you sort people into groups like "framing" and "art buyers."
 5. **Add your mailing address.** Cyrus puts it at the bottom of each email with an unsubscribe link, since marketing emails need both.
 6. **Start with your 50 warmest customers.** They'll forgive a clumsy sentence, and their replies will show you how the rest might react.
 
-Leave Mailchimp running for one more billing cycle while you do this. If you miss its forms or its automatic welcome, you can keep the free plan for new sign-ups and let Cyrus look after the older customers.
+Leave Mailchimp running for one more billing cycle while you do this. If you'd miss its sign-up form, you can keep a free account for new names, up to 250 of them, and let Cyrus look after the older customers.
 
 ## Which Should You Pick?
 
@@ -168,8 +168,8 @@ Still weighing up other names? Our [Mailchimp alternatives](/blog/mailchimp-alte
 
 ## Conclusion
 
-Mailchimp gives you a beautiful place to make an email. If you have the hour, and people love looking at what you sell, it's a good home for your list.
+Mailchimp gives you a beautiful place to make an email. If you have the hour to spend, it's a good home for your list.
 
 If the hour never comes, look for help that can write the email, send it from an address people recognize and stay around for the replies. Those replies are where the diploma turns into a framing job.
 
-[Morning Telos](/) was made for that kind of owner: an AI team that does the work for your business, with your OK before anything goes out. Whichever you choose, try writing one line today about what your customers could use this month. It's the start of a good email in either tool.
+[Morning Telos](/) was made for that kind of owner: an AI team that does the work for your business, with your OK before anything goes out. Try writing one line today about what your customers could use this month. It'll start a good email in either tool.

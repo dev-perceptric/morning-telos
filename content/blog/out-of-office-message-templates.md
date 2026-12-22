@@ -556,7 +556,7 @@ There are 45 to choose from here. We've included quick ones for a day out, a set
 
 ## 45 Out of Office Message Templates
 
-Copy one, change the brackets, and check the dates twice. Those are the bit that goes wrong.
+Copy one, change the brackets, and check the dates twice, since they're the part that's easiest to get wrong.
 
 ### Short and simple
 
@@ -634,13 +634,13 @@ A bit of planning makes the first morning much easier.
 | First morning back | Keep the calendar empty until noon | There's a lot to read |
 | By lunchtime | Turn the reply off, if it didn't stop by itself | It looks odd when you've already answered |
 
-Here's a tip from people who travel a lot. Set your return date for the day after you're really back. You'll have a day to catch up before anyone expects to hear from you, and early replies will seem like good service.
+If your job allows it, try setting the return date a day later than the real one. You'll have some time to catch up before anyone expects to hear from you, and an early reply feels like a nice surprise.
 
 ## Your Phone Doesn't Have a Vacation Responder
 
 Email looks after itself once this is set up. The phone still rings, though, and a customer with a leak or a birthday to book won't always leave a voicemail. They may just try the next business on the list.
 
-[RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=out-of-office-message-templates), from the team behind Morning Telos, answers calls while you're off. It's an AI phone agent that works in English and Spanish, books people into your schedule, and texts them to confirm. It can follow your hours too, so callers hear when you're open again. You forward your own number to it, and you can try it free for 14 days, which happens to cover most vacations.
+[RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=out-of-office-message-templates), from the team behind Morning Telos, answers calls while you're off. It's an AI phone agent that works in English and Spanish, books people into your schedule, and texts them to confirm. It can answer questions about your hours too, so callers know when you're open again. You keep your own number, and you can try it free for 14 days, which happens to cover most vacations.
 
 ![RiseLocale homepage, showing a call answered and a booking confirmed](/img/blog/shots/riselocale.webp)
 

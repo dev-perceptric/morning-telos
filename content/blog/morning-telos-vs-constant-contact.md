@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Constant Contact have a free plan?"
     a: "No, both offer a trial. Constant Contact's ends by itself if you don't choose a plan, and paying customers can ask for their money back within 30 days. Morning Telos gives you 14 days without a card. Try to send one real email to real customers in each trial, since that teaches you more than clicking around."
   - q: "Which is best for small businesses that need more than event emails?"
-    a: "Morning Telos covers more of the week. It's an AI team that does the work for your business, with your OK before anything goes out, so customer questions, bookings, quotes and social posts are looked after too. For a club or venue whose calendar is full of ticketed evenings, Constant Contact is still the better home."
+    a: "Morning Telos covers a wider set of jobs. It's an AI team that does the work for your business, with your OK before anything goes out, so customer questions, bookings, quotes and social posts are looked after too. For a club or venue whose calendar is full of ticketed evenings, Constant Contact is still the better home."
 offer:
   kicker: "Morning Telos"
   title: "Help that hands you the finished email"
@@ -79,13 +79,13 @@ Our wine shop has 1,100 people on its list and room for 24 at the big table. Her
 
 That's a tidy system, and it's the strongest reason to choose Constant Contact. Morning Telos doesn't sell tickets, count seats or run surveys.
 
-**With Morning Telos,** the owner tells Cyrus, "Tasting on the 20th, five wines from Portugal, $35, link is on our site." He writes the invitation and one reminder. She adds the name of the winemaker's dog, because regulars love that dog, and approves both for the times she wants.
+**With Morning Telos,** the owner tells Cyrus, "Tasting on the 20th, five wines from Portugal, $35, link is on our site." He writes the invitation and one reminder. She adds the name of the winemaker's dog, because regulars love that dog, and approves both for the times she wants. With 1,100 names, the invitation takes about three days to go out from Gmail, so she starts early.
 
-Then the emails start coming in, and this is where the AI team earns its place:
+Then the emails start coming in, and the rest of the AI team can help:
 
 - **"Is there parking? My mother uses a walker."** [Irene](/ai-employees/ai-customer-support/) drafts an answer from the shop's notes about the lot behind the building and the step-free door.
 - **"Could you do a private one for our office, maybe 15 people?"** [Cleo](/ai-employees/ai-scheduling-assistant/) checks the calendar and drafts a reply with two open evenings.
-- **"I was charged twice."** That goes to the owner, with the details laid out, because money questions deserve a person.
+- **"I was charged twice."** This one goes to the owner with the details laid out, since she'll want to look at the card payment herself.
 
 A private tasting for 15 may well bring in more than the public one. It's a shame when that email waits until Sunday.
 
@@ -103,7 +103,7 @@ Small rules decide how a tool feels in daily life. Constant Contact's [plan comp
 
 **Sharing the work.** Lite has a single login and Standard has three. A shop where the owner, the manager and two part-timers all pitch in would be looking at Premium. With Morning Telos you invite your staff into the workspace and the price stays put.
 
-**Emails that send themselves.** Constant Contact runs one automation at a time on Lite, three on Standard and as many as you like on Premium. A welcome or a birthday note fits nicely there. Cyrus writes welcome emails too, but he doesn't send a timed series by himself yet, so this point goes to Constant Contact.
+**Emails that send themselves.** Constant Contact runs one automation at a time on Lite, three on Standard and as many as you like on Premium. A welcome or a birthday note fits nicely there. Cyrus writes welcome emails too, but you'd send each one, so this point goes to Constant Contact.
 
 **Texts.** A two-line reminder on the day of the event works well for tastings. Constant Contact offers texting in the US and Australia. Morning Telos has none.
 
@@ -144,8 +144,8 @@ If you want to read more before deciding, our [Constant Contact review](/blog/co
 
 ## Conclusion
 
-Constant Contact teaches well, and it knows how to fill a room. For a venue, a club or a nervous beginner, that's a fine reason to choose it, and the trainers are friendly.
+Constant Contact teaches well, and it knows how to fill a room. For a venue, a club or a nervous beginner, that's a fine reason to choose it.
 
 If you already know how to write an invitation, more training won't give you Tuesday evening back. What helps then is a finished draft in front of you and somebody keeping up with the guests who write back.
 
-[Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. For a kind first step, borrow one of these [event invitation emails](/blog/event-invitation-email-templates/) for your next gathering, and see how many people reply. We hope it's a full table.
+[Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. For a gentle first step, borrow one of these [event invitation emails](/blog/event-invitation-email-templates/) for your next gathering, and see how many people reply. We hope it's a full table.

@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or MailerLite have a free plan?"
     a: "MailerLite is free for up to 250 subscribers and 2,500 emails a month, and that includes a website, a landing page and three short automations. Morning Telos has no free plan. You get a 14-day trial without entering a card, so it's best to start it in a week when real inquiries are coming in."
   - q: "Which is best for small businesses that need more than newsletters?"
-    a: "Give Morning Telos a try. It's an AI team that does the work for your business, with your OK before anything goes out, and that covers inquiries, quotes, scheduling and social posts beside your email. If you'd like to sell a paid newsletter or a digital guide, MailerLite is the one with those tools built in."
+    a: "Morning Telos would suit you. It's an AI team that does the work for your business, with your OK before anything goes out, and that covers inquiries, quotes, scheduling and social posts beside your email. If you'd like to sell a paid newsletter or a digital guide, MailerLite is the one with those tools built in."
 offer:
   kicker: "Morning Telos"
   title: "Someone to write back while you're working"
@@ -82,19 +82,18 @@ This is MailerLite at its best. You write a short guide called "A Wedding Day Ti
 
 Then the automation takes over:
 
-- **Day 2:** three questions to ask any photographer, including you.
-- **Day 5:** a real gallery from a rainy day that turned out lovely.
-- **Day 9:** how to check your date.
+- **Day 3:** a real gallery from a rainy day that turned out lovely.
+- **Day 7:** a few questions to ask any photographer, including you, and how to check your date.
 
-All of this fits in the free plan, which allows three automations of up to five steps each. It runs on Saturday while you're holding somebody's veil in the wind.
+That's three emails with two waits between them, so it should fit in the free plan, which allows three automations of up to five steps each. It runs on Saturday while you're holding somebody's veil in the wind.
 
-Morning Telos can't do this one. It has no forms or pages, and Cyrus doesn't send a timed series by himself yet. He could write all three of those emails for you to paste into MailerLite, though, which is a nice way to use the two at once.
+Morning Telos can't do this one. It has no forms or pages, and Cyrus can't send emails on a timer yet. He could write all three of those emails for you to paste into MailerLite, though, which is a nice way to use the two at once.
 
 ## The Friday Night Inquiry
 
 Now for the email that arrives at 9 p.m. on Friday:
 
-*"Hi! We're getting married October 9 at the old mill. Are you free, and what do you charge for about 8 hours? We're trying to decide by Monday."*
+*"Hi, we're getting married October 9 at the old mill. Are you free, and what do you charge for about 8 hours? We're trying to decide by Monday."*
 
 You're shooting all day Saturday and asleep for most of Sunday. By Monday lunch, they may have booked somebody else.
 
@@ -102,7 +101,7 @@ In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts the reply while yo
 
 ![Morning Telos Meetings page with booking links and upcoming calls (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-If they don't answer, a gentle follow-up shows up for your OK a few days later. Weddings are booked once, so a lost inquiry doesn't come around again. One extra booking could cover a year of either tool many times over.
+If they don't answer, a gentle follow-up shows up for your OK a few days later. Weddings are booked once, so a lost inquiry doesn't come around again. One extra booking would likely pay for a year of either tool.
 
 MailerLite does offer bookings, where a client can choose a time and pay. That suits mini sessions with set prices. A wedding quote usually needs a conversation first.
 
@@ -136,7 +135,7 @@ MailerLite only counts active subscribers, so people who've left don't cost you 
 
 ![MailerLite pricing page with its Free, Comfort and Power plans](/img/blog/shots/mailerlite-pricing.webp)
 
-Comfort and Morning Telos cost the same at 5,000 subscribers. Very few photographers get there, so for most readers MailerLite will be cheaper for as long as they use it. Paying yearly takes off another 10%, and nonprofits get 30% off.
+Comfort and Morning Telos cost the same at 5,000 subscribers. A one-person studio may never have a list that long, so MailerLite could stay the cheaper one for as long as you use it. Paying yearly takes off another 10%, and nonprofits get 30% off.
 
 **What each price covers:** Comfort lets you send 10 emails a month to each subscriber and gives you 3 logins. Power adds live chat and lifts most of the limits. Morning Telos Starter gives you 8 AI employees and 2,400 AI credits a month, and Pro has 10,000 credits for $149. When you hear about a list of 10,000 at $49, remember that your own inbox would need several weeks to reach them all.
 
@@ -169,4 +168,4 @@ MailerLite gives a new business a lot for a little. If you're still collecting y
 
 As the work grows, the harder emails tend to be the ones with a person waiting at the other end: the couple with a deadline, the client who'd book you again if you asked. Those are hard to get to when you've got a camera in your hands.
 
-[Morning Telos](/) can help with them. It's an AI team that does the work for your business, with your OK before anything goes out. This week, pick three past clients and send each one a short hello. You might be surprised how glad they are to hear from you.
+[Morning Telos](/) can help with them. It's an AI team that does the work for your business, with your OK before anything goes out. This week, pick three past clients and send each one a short hello. We bet they'll be glad you did.

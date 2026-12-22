@@ -55,7 +55,7 @@ entries:
       - Whole team on the free plan
       - Costs rise only when your sales do
       - Email and text reminders included
-      - Tips, receipts and refunds in the same app
+      - Calendar and card reader in the same app
       - Free plan, plus a 30-day trial of Plus
 
       **Cons**
@@ -171,7 +171,7 @@ entries:
     best_for_short: "Studios with regular clients"
     price_short: "$16/month"
     body: |
-      [Acuity Scheduling](https://acuityscheduling.com/) is a booking system built for studios that see the same faces again and again. Someone can buy ten sessions in January and book them one at a time, and Acuity keeps the count. Three teachers cost the same as six on the Standard plan, so growing doesn't change your bill for a while. New clients fill in your form before the first visit, which makes that visit calmer for both of you. You'll need to decide within a week, since there's no free plan to fall back on.
+      [Acuity Scheduling](https://acuityscheduling.com/) is a booking system built for studios that see the same faces again and again. Someone can buy ten sessions in January and book them one at a time, and Acuity keeps the count. Three teachers cost the same as six on the Standard plan, so growing doesn't change your bill for a while. New clients fill in your form before the first visit, which makes it calmer for both of you. You'll need to decide within a week, since there's no free plan.
 
       **Pros**
 
@@ -233,7 +233,7 @@ entries:
     best_for_short: "Small crews on the road"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is job software designed for small trades, where a booking is only step one. After it comes the quote, the visit, the photo of the finished gutter and the invoice. Jobber walks each job through those steps, so nothing gets stuck on a clipboard in the truck. The price goes up as you add automation, and a two-person crew should check the team rates before signing. For anyone who works from one address, it's more than you need.
+      [Jobber](https://www.getjobber.com/) is job software designed for small trades, where a booking is only step one. After it come the quote, the visit and the invoice. Jobber walks each job through those steps, so nothing gets stuck on a clipboard in the truck. The price goes up as you add automation, and a two-person crew should check the team rates before signing. For anyone who works from one address, it's more than you need.
 
       **Pros**
 
@@ -308,7 +308,7 @@ entries:
       **Cons**
 
       - Card payments may push you to the higher plan
-      - Follow-up emails still need someone to write them
+      - You'd still write the follow-up emails yourself
       - Joining several Zoho apps together takes patience
 
       **Pricing**
@@ -389,7 +389,7 @@ faqs:
   - q: "Can my staff manage their own bookings?"
     a: "Yes, in most systems each person has a login and their own hours. You decide whether they can move visits, see prices or view the whole team's calendar. It's a good idea to let staff block their own breaks, since they know best when they need one."
   - q: "What is the best online booking system for small business in 2027?"
-    a: "Morning Telos is the one we'd start with. It's an AI team that does the work for your business, with your OK before anything goes out, and one flat price covers booking, email and follow-up. If all you need is a shared calendar with a card reader, Square Appointments is free to run and easy to like."
+    a: "Morning Telos is our pick for most owners. It's an AI team that does the work for your business, with your OK before anything goes out, and one flat price covers booking, email and follow-up. If all you need is a shared calendar with a card reader, Square Appointments is free to run and easy to like."
 offer:
   kicker: "Morning Telos"
   title: "Office help for less than a day's wage"
@@ -466,7 +466,7 @@ Morning Telos stays at $49 at every size. That's more than a booking page costs,
 
 You don't have to set everything up on Sunday night. Spread it out, and each step takes about as long as a coffee break.
 
-**Monday: the basics.** Add your three most popular services with honest lengths. Everyone guesses short, so add ten minutes to whatever number you first think of.
+**Monday: the basics.** Add your three most popular services and how long each one takes. Everyone guesses short, so add ten minutes to whatever number you first think of.
 
 **Tuesday: your hours.** Set when you're open and block your lunch. If you leave lunch open, someone will book it.
 

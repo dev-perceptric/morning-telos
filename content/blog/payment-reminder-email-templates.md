@@ -587,9 +587,9 @@ Wherever you are, keep the final notice factual. State what's owed and what you'
 
 Send ten of these on a Monday morning and a few people will call instead of clicking. They want to know if you take checks, or they've lost the invoice, or they'd rather read out a card number to a person. If nobody picks up, that payment goes back to the bottom of the pile.
 
-If your phone often goes unanswered, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=payment-reminder-email-templates), from the team behind Morning Telos, is an AI phone agent that picks up day and night, in English or Spanish. It can explain your payment options from the policies you give it and put the caller through to someone on your team when they need a person. You keep your number, and there's a 14-day free trial.
+If your phone often goes unanswered, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=payment-reminder-email-templates), from the team behind Morning Telos, is an AI phone agent that picks up day and night, in English or Spanish. It can explain your payment options from the policies you give it and put the caller through to someone on your team when they need a person. Your phone number stays the same, and you can try it free for 14 days.
 
-![RiseLocale homepage, an AI phone agent for local businesses](/img/blog/shots/riselocale.webp)
+![RiseLocale homepage, an AI phone agent that picks up day and night](/img/blog/shots/riselocale.webp)
 
 Morning Telos handles the written half and leaves the calls to you. Once you've connected something like Stripe, [Alexander](/ai-employees/ai-chief-of-staff/) can tell you which invoices have slipped, and Cyrus can draft the notes.
 
@@ -597,7 +597,7 @@ Morning Telos handles the written half and leaves the calls to you. Once you've 
 
 A few small changes at the start of a job will save you more time than any email here.
 
-- **Take a deposit.** People who've paid something tend to pay the rest.
+- **Take a deposit.** It shows they're serious, and it leaves you less to chase at the end.
 - **Send the bill the day you finish,** while they're still pleased with the result. Our [invoice email templates](/blog/invoice-email-templates/) can help you get it out quickly.
 - **Put a real date on it.** "Due May 14" is easier to act on than "Net 30."
 - **Ask who pays the bills** before you start, along with whether they need a purchase order number.

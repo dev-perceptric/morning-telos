@@ -9,7 +9,7 @@ team: [cyrus, irene]
 manual:
   title: "Hard to write when you're upset too?"
   text: "The day something goes wrong is a bad day to find the right words. Tell Irene or Cyrus what happened, in whatever order it comes out, and you'll get back a calm draft to check."
-  link_text: "See how Cyrus can help"
+  link_text: "See what Cyrus can draft"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
@@ -686,7 +686,7 @@ These slip in when we're embarrassed, and nearly everybody has used one. It help
 |---|---|---|
 | "We're sorry if you were upset" | Maybe you're being touchy | "I'm sorry we let you down" |
 | "Mistakes were made" | Nobody's owning up | "I forgot to order the part" |
-| "We're sorry, but we've been very busy" | Your problem is our success | "I'm sorry. We took on too much that week" |
+| "We're sorry, but we've been very busy" | Other people came first | "I'm sorry. We took on too much that week" |
 | "We apologize for any inconvenience" | A sign on a broken elevator | "I know you had to drive back twice" |
 | "As per our policy" | We'll be hiding behind this now | "Here's what I can do" |
 

@@ -458,9 +458,9 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Your team chats, and your leads get answered"
-  text: "Midas drafts replies and follow-ups for the leads in your email, and Alexander sends a morning summary you can read in Slack. Customers hear from you only after you've approved the message."
+  text: "Midas drafts replies and follow-ups for the leads in your email, and Alexander sums up each morning what needs you. Customers hear from you only after you've approved the message."
   points:
-    - "A daily briefing in Slack or email"
+    - "A morning summary of what needs you"
     - "Lead replies ready for your OK"
     - "Works with HubSpot, Pipedrive and Salesforce"
     - "Flat price per workspace"
@@ -562,4 +562,4 @@ Connecting a CRM to Slack puts customers in front of the people who can help the
 
 An alert is still only a nudge. For a small team, the real test is whether the customer hears back that day.
 
-That is why [Morning Telos](/) stands out. It drafts the replies and follow-ups from your email and can post its morning briefing to Slack. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it alongside one new-leads channel for two weeks, and see how often someone still has to ask who's got it.
+That is why [Morning Telos](/) stands out. It drafts the replies and follow-ups from your email and can post updates to Slack once you approve them. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it alongside one new-leads channel for two weeks, and see how often someone still has to ask who's got it.

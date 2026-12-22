@@ -216,7 +216,7 @@ entries:
 
       **Pricing**
 
-      - Activate: [$299/month](https://www.reviewwave.com/pricing), plus $499 one-time setup
+      - Activate: [$299/month](https://getaloha.com/pricing/), plus $499 one-time setup
       - Middle plan: $499/month
       - Dominate: $699/month
     best_for: "Practices near campuses or young neighborhoods where people prefer texting to calling."

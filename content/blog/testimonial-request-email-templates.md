@@ -7,8 +7,8 @@ image: /img/blog/testimonial-request-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Kind words sitting in your inbox?"
-  text: "Most owners have a few lovely thank-you emails they never asked to use. Tell Cyrus who wrote them, and he'll draft the permission request for each one so you can read it and say yes."
+  title: "Already have a few lovely emails?"
+  text: "Most owners have some thank-you notes they never asked to share. Tell Cyrus who wrote them, and he'll draft the permission request for each one so you can read it and say yes."
   link_text: "Meet Cyrus"
   link: "/ai-employees/ai-email-marketing/"
 offer:
@@ -606,7 +606,7 @@ templates:
         [Your name]
     - title: "Coach or course creator"
       text: |
-        Subject: Look how far you've come
+        Subject: Remember your first day?
 
         Hi [Name],
 

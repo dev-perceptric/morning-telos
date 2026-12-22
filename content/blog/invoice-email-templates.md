@@ -151,7 +151,7 @@ templates:
         Less deposit and payments: [Amount]
         Left to pay: [Amount], by [Date]
 
-        Thank you for being so easy to work with.
+        Thank you for having us, and for all the tea.
 
         [Your name]
         [Business]
@@ -211,7 +211,7 @@ templates:
 
         Hi [Name],
 
-        Your [Month] invoice is attached for your records. You don't need to do anything. We'll charge the card ending [last four digits] on [Date].
+        Your [Month] invoice is attached for your records. There's nothing for you to do. We'll charge the card ending [last four digits] on [Date].
 
         If you've had a new card or you'd like to change something, do it here before then: [Link]
 

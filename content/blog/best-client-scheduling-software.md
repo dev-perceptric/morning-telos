@@ -166,11 +166,11 @@ entries:
   - name: "17hats"
     url: "https://www.17hats.com/"
     shot: /img/blog/shots/17hats.webp
-    known_for: "Every feature on one plan"
+    known_for: "A whole back office on one plan"
     best_for_short: "Solo owners"
     price_short: "$60/month"
     body: |
-      [17hats](https://www.17hats.com/) is a business manager made for owners who do nearly every job themselves, which is where the name comes from. Scheduling, contracts, invoices, texting and bookkeeping all come with the single plan. You never have to work out which tier has the piece you need. Clients can book, sign and pay without leaving it, and a pipeline shows who's waiting on what. It's a comfortable fit for photographers, balloon artists and coaches.
+      [17hats](https://www.17hats.com/) is a business manager made for owners who do nearly every job themselves, which is where the name comes from. Scheduling, contracts, invoices, texting and bookkeeping all come with the single plan. That saves you from comparing tiers to find the piece you need. Clients can book, sign and pay without leaving it, and a pipeline shows who's waiting on what. It's a comfortable fit for photographers, balloon artists and coaches.
 
       **Pros**
 
@@ -261,7 +261,7 @@ entries:
     best_for_short: "Firms with lots of clients"
     price_short: "$19/month"
     body: |
-      [SuiteDash](https://suitedash.com/) is an all-in-one client platform built for firms that want everything under their own name. Clients log in to your portal to book a call, sign a document or pick up a file, and they see your brand the whole way. The price doesn't change when you add staff or clients. Bookkeepers and small agencies with a long client list can do well here, as long as someone enjoys setting things up.
+      [SuiteDash](https://suitedash.com/) is a flat-price client platform built for firms that want everything under their own name. Clients log in to your portal to book a call, sign a document or pick up a file, and they see your brand the whole way. The price doesn't change when you add staff or clients. Bookkeepers and small agencies with a long client list can do well here, as long as someone enjoys setting things up.
 
       **Pros**
 
@@ -384,7 +384,7 @@ entries:
     best_for_short: "Solo yoga teachers"
     price_short: "$26/month"
     body: |
-      [OfferingTree](https://www.offeringtree.com/) is a friendly platform for wellness teachers who run a bit of everything: private sessions, a Tuesday class, the odd weekend retreat. Your website, schedule and email list come together, so there's less to connect. Solo teachers can start small and move to a studio plan if they open a space. It's an independent company, and it helps studios move their records over at no charge.
+      [OfferingTree](https://www.offeringtree.com/) is a friendly platform for wellness teachers who run a bit of everything: private sessions, a Tuesday class, the odd weekend retreat. Your website, schedule and email list come together, so there's less to connect. Solo teachers can start small and move to a studio plan if they open a space. It's an independent company, and it helps studios move their records over for free.
 
       **Pros**
 
@@ -414,7 +414,7 @@ entries:
     best_for_short: "Businesses on Zoho CRM"
     price_short: "$6/user/month"
     body: |
-      [Zoho Bookings](https://www.zoho.com/bookings/) is a client scheduler that belongs to the large Zoho family of business apps. If you keep contacts in Zoho CRM, a new appointment can sit beside everything else you know about that client. Zia, its AI, can read your website and set up a first booking page for you to tidy. One person can use it free with two-way calendar sync, which is generous for an adviser working alone.
+      [Zoho Bookings](https://www.zoho.com/bookings/) is a client scheduler that belongs to the large Zoho family of business apps. If you keep contacts in Zoho CRM, a new appointment can sit beside everything else you know about that client. Its AI, Zia, looks over your website and drafts the first booking page, so you only have to tidy it. The free plan covers one person and keeps both calendars in step, which is generous for an advisor working alone.
 
       **Pros**
 
@@ -492,9 +492,9 @@ offer:
 ---
 > **Short answer:** The best client scheduling software for most consultants, coaches and small agencies is Morning Telos, because its AI team books the session, drafts the reminder and writes the follow-up for you to approve. If you sell packs of sessions that clients book on their own, Acuity Scheduling is a good pick.
 
-Working with clients is mostly a string of small promises. You'll meet on Tuesday. You'll send the notes. You'll remember they have three sessions left. Each promise takes a minute to keep, and with 20 clients those minutes turn into a second job.
+Working with clients is mostly a string of small promises. You'll send the notes by Tuesday, and you'll remember they have three sessions left. Each promise takes a minute to keep, but with 20 clients those minutes turn into a second job.
 
-Client scheduling software helps you keep them. The booking part is only the start, because the right tool also handles what surrounds it, such as the intake form, the signed agreement and the gentle "see you tomorrow." We compared 15 options for people who see the same clients again and again.
+Client scheduling software helps you keep them. The booking part is only the start, because the right tool also handles what surrounds it, such as the intake form and the gentle "see you tomorrow" the day before. We compared 15 options for people who see the same clients again and again.
 
 You may even get your Sunday evenings back. ☕
 
@@ -524,7 +524,7 @@ When everything about a client lives in your head and your inbox, it's easy to f
 
 ## 15 Best Client Scheduling Software in 2027!
 
-We grouped our thinking around how you work with people: by the call, by the project or by the course of care.
+Some of these suit people who work call by call, and others suit projects or care that lasts for months.
 
 [[ENTRIES]]
 
@@ -568,7 +568,7 @@ Then tell them why it helps them. Something like this works well:
 
 > "Hi Sam, I've set up a page where you can see and move your sessions any time. Your Thursday slot is already in there. If you'd rather keep texting me, that's completely fine too."
 
-Give it a month before you judge. A few people will never use the page, and that's okay. You can keep booking for them while everyone else takes care of it alone. For the messages themselves, our [appointment reminder email templates](/blog/appointment-reminder-email-templates/) are ready to copy.
+Give it a month before you judge. A few people will never use the page, and that's okay. You can keep booking for them while everyone else books for themselves. For the messages themselves, our [appointment reminder email templates](/blog/appointment-reminder-email-templates/) are ready to copy.
 
 [[OFFER]]
 
