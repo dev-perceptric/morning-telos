@@ -395,7 +395,7 @@ entries:
       - Reminders by email, SMS and WhatsApp
       - Bookings from Google, Facebook and Instagram
       - Ask Simply AI helps with setup
-      - Free plan for 50 bookings a month
+      - Free plan for a first test
 
       **Cons**
 
@@ -405,7 +405,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://simplybook.me/en/pricing), 50 bookings a month and 1 provider
+      - Free: [$0](https://simplybook.me/en/pricing), 10 bookings a month and 1 provider
       - Basic: $11.9/month billed yearly or $13.9/month billed monthly
       - Standard: $24.9/month billed yearly or $29.9/month billed monthly
       - Enterprise: Custom pricing, contact sales

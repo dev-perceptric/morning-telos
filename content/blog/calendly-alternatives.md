@@ -363,7 +363,7 @@ entries:
       - Email, SMS and WhatsApp reminders
       - Classes, memberships and gift cards
       - Flat price per plan for your whole team
-      - Free plan for up to 50 bookings a month
+      - Free plan for a first test
 
       **Cons**
 
@@ -373,7 +373,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://simplybook.me/en/pricing), 50 bookings a month
+      - Free: [$0](https://simplybook.me/en/pricing), 10 bookings a month
       - Basic: $11.9/month billed yearly or $13.9/month billed monthly
       - Standard: $24.9/month billed yearly or $29.9/month billed monthly
       - Enterprise: Custom pricing, contact sales

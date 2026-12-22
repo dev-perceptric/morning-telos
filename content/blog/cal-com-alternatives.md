@@ -333,7 +333,7 @@ entries:
       - Booking from Facebook, Instagram and Google
       - Reminders by WhatsApp, text or email
       - Sells classes, memberships and gift cards
-      - Free plan for 50 bookings a month
+      - Free plan for a first test
 
       **Cons**
 
@@ -343,7 +343,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://simplybook.me/en/pricing), 50 bookings a month, 1 provider
+      - Free: [$0](https://simplybook.me/en/pricing), 10 bookings a month, 1 provider
       - Basic: $11.9/month billed yearly or $13.9/month billed monthly, 5 providers
       - Standard: $24.9/month billed yearly or $29.9/month billed monthly, 15 providers
       - Enterprise: Custom pricing, contact sales
@@ -469,7 +469,7 @@ Cal.com's free plan is the main reason many people pick it. Here is how the free
 - **Square Appointments:** No monthly fee, unlimited staff calendars and reminders. You pay card processing fees on every sale.
 - **Calendly:** One event type and one calendar connection.
 - **YouCanBookMe:** One calendar, one booking page and 30 bookings a month.
-- **SimplyBook.me:** 50 bookings a month for one provider.
+- **SimplyBook.me:** 10 bookings a month for one provider.
 - **Doodle:** A single poll, a single booking page and a single sign-up sheet, all with ads.
 - **SavvyCal:** You can set up links and polls for free, but people can only book once you pay.
 
