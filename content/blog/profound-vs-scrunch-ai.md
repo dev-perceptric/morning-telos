@@ -75,7 +75,7 @@ Two practical notes will save you some back and forth. Agent Pages comes with En
 
 Profound works on this from the other side. Its Agent Analytics shows which AI bots visit, what they read and which visits lead to people. It connects to Cloudflare, AWS, Vercel, WordPress and other hosts, so your team can see the trouble spots and fix them on the real page.
 
-**Who it favors:** Scrunch if your site is large, script-heavy and slow to change. Profound if you'd prefer to improve the pages everyone sees.
+**Who it favors:** Scrunch if your site relies on scripts and is slow to change. Profound if you'd prefer to improve the pages everyone sees.
 
 ## Learning What People Ask AI
 
@@ -93,7 +93,7 @@ Scrunch Core includes 15,000 AI answers a month. That sounds like a huge number 
 
 If you track all 8 platforms daily, each prompt uses about 240 answers a month. That leaves room for roughly 62 prompts. Drop to the 4 platforms your customers use most, and you can follow about 125.
 
-For one brand in one market, 62 is a comfortable number. You could cover your main services, a few comparisons with competitors and the common worries people have before they buy. If you sell several product lines or work in more than one country, you'll feel the edges sooner.
+For one brand in one market, 62 is a comfortable number. You could cover your main services and the common worries people have before they buy. If you sell several product lines or work in more than one country, you'll feel the edges sooner.
 
 Profound sets its prompt count with you as part of the quote. Bring a real list to the call. It's easy to agree to a big number that nobody ends up reading.
 
@@ -122,7 +122,7 @@ Profound's AI Marketer is built more like a member of staff. It notices when a p
 
 ![Scrunch pricing with the Core and Enterprise plans](/img/blog/shots/scrunch-pricing.webp)
 
-If you're weighing the two at the Enterprise level, ask both for a price on the same prompts, the same countries and the same number of brands. Otherwise the quotes will be hard to line up.
+If you're weighing the two at the Enterprise level, ask both for a price on the same prompts in the same countries. Otherwise the quotes will be hard to line up.
 
 ## If You're a Smaller Team
 
@@ -138,8 +138,8 @@ You'd have 15 questions to track on Starter at $49/month, or 40 on Pro at $149/m
 
 ## Which Should You Pick?
 
-- **Pick Profound if:** you have writers, a real budget and a long list of topics, and you want better research behind each decision.
-- **Pick Scrunch if:** you'd like to begin at $250/month, AI keeps getting your facts wrong, or your website is a puzzle for bots.
+- **Pick Profound if:** you have writers and a long list of topics, and you want better research behind each decision.
+- **Pick Scrunch if:** AI keeps getting your facts wrong, or your website is a puzzle for bots.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK, and checking AI answers is one task among many.
 
 To keep comparing, try [Profound vs AthenaHQ](/blog/profound-vs-athenahq/), which looks at a tool with a free plan, or [Profound vs Peec AI](/blog/profound-vs-peec-ai/). Our list of the [best AI SEO agents](/blog/best-ai-seo-agent/) covers tools that do more of the work.

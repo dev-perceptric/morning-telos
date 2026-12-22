@@ -483,7 +483,7 @@ You may want one tool for the team and a small one for yourself, and plenty of p
 
 Motion is a great fit for busy professionals and agencies who want AI to plan projects and calendars together. It can be more than you need if you work alone, or the wrong shape if planning was never the hard part. An alternative solves this.
 
-- **A smaller bill:** Auto-scheduling starts at $0 with FlowSavvy and Reclaim.ai, and simple lists cost about $5 a month.
+- **A smaller bill:** Automatic planning starts at $0 with FlowSavvy and Reclaim.ai, and simple lists cost about $5 a month.
 - **More say over your day:** Tools such as Morgen and Sunsama suggest or guide, so the plan only changes when you agree.
 - **Room for the whole team:** ClickUp, Asana and monday.com show who's doing what across every project.
 - **Tasks that get finished:** A planner can move "answer the quote request" from Tuesday to Thursday forever. An AI team like Morning Telos drafts the answer, and you approve it in a few seconds.

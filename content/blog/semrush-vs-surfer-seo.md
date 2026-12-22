@@ -30,9 +30,9 @@ offer:
 ---
 > **Short answer:** Pick Semrush if you need to work out what to write about, study competitors or keep an eye on backlinks. Pick Surfer if you already have topics and want help turning them into pages that rank and get quoted by AI. If you don't have anyone to do that thinking, Morning Telos can plan the content for you.
 
-Every page on your site goes through the same life. Someone picks a topic, someone writes it, and then it either climbs in Google or sits there waiting for attention. Semrush and Surfer both promise to help, but they're strongest at different moments along the way.
+Every page on your site goes through the same life. Someone picks a topic and writes it up, and then it either climbs in Google or sits there waiting for attention. Semrush and Surfer both promise to help, but they're strongest at different moments along the way.
 
-Semrush, which is owned by Adobe, starts at the beginning with research into searches, competitors and links. Surfer starts when you open a blank page and guides you as you write. Both have been growing toward each other, so it's harder than it used to be to see which one you need.
+Semrush, which is owned by Adobe, starts at the beginning, with research into what people search for and who already ranks. Surfer starts when you open a blank page and guides you as you write. Both have been growing toward each other, so it's harder than it used to be to see which one you need.
 
 Let's follow a page from first idea to first refresh and see who helps most at each step. ✍️
 
@@ -135,7 +135,7 @@ A document is one page you write or improve. On a yearly Surfer plan your credit
 
 Plenty of content teams pay for both. Semrush SEO plus Surfer Standard comes to $216.33 a month on yearly billing, or $258 month to month. That's reasonable if you publish every week, and it's hard to justify for one article a month.
 
-Before you spend it, try this small test. Find a page of yours that sits between 8th and 20th in Google Search Console, which is free. Improve it with only one of the tools, leave it alone for about six weeks, and look again. If it moved up, you've found your tool, and you can add the other later if you feel a gap.
+Before you spend it, try this small test. Find a page of yours that sits between 8th and 20th in Google Search Console, which is free. Improve it with only one of the tools, then give it about six weeks before you look again. If it moved up, you've found your tool, and you can add the other later if you feel a gap.
 
 A clear outline helps with either one, because both tools work better when your headings already make sense. Our [blog post outline templates](/blog/blog-post-outline-templates/) can save you some time there.
 
@@ -155,8 +155,8 @@ Morning Telos is $49/month on Starter and $149/month on Pro. That includes seven
 
 ## Which Should You Pick?
 
-- **Pick Semrush if:** you're still finding your topics, you watch competitors closely, or you need rank tracking and site checks as well as writing help.
-- **Pick Surfer if:** you write often, you have older pages worth reviving, or $49/month fits your budget better than $117.
+- **Pick Semrush if:** you're still finding your topics, or you need rank tracking and site checks as well as writing help.
+- **Pick Surfer if:** you write often and have older pages worth reviving, or $49/month fits your budget better than $117.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK, and you'd rather approve a plan than make one.
 
 If neither feels quite right, have a look at the [best Surfer SEO alternatives](/blog/surfer-seo-alternatives/) or at [Semrush vs SE Ranking](/blog/semrush-vs-se-ranking/), which compares a lower-cost all-in-one.
@@ -167,6 +167,6 @@ If neither feels quite right, have a look at the [best Surfer SEO alternatives](
 
 Semrush helps you choose the right page to write, and Surfer helps you write it well. If you know which of those two steps slows you down, you've already got your answer.
 
-It's fine to start with the smaller plan of either one. A single page that you research, write and refresh with care will teach you more than a month of clicking around.
+It's fine to start with the smaller plan of either one. One page that you research well and refresh with care will teach you more than a month of clicking around.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is a lovely way to keep the plan moving while you run everything else.

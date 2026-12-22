@@ -16,7 +16,7 @@ faqs:
   - q: "Does Semrush or SE Ranking have a free plan?"
     a: "Semrush does. Its free plan has 1 demo project and 10 reports a day, which is handy for a quick look at a competitor. It also has a 7-day free trial of the paid plans. SE Ranking has no free plan, but its 14-day trial needs no card and lets you track 750 keywords a day."
   - q: "What's best for a small business that needs more than an SEO tool?"
-    a: "Morning Telos is a good fit, because it's an AI team that does the work for your business, with your OK before anything goes out. Theseus handles keyword research and your content plan, while his teammates look after email, social posts and follow-ups. If you mainly need thousands of keywords tracked every day, SE Ranking will serve you better."
+    a: "Morning Telos is a good fit, because it's an AI team that does the work for your business, with your OK before anything goes out. Theseus handles keyword research and your content plan, while his teammates look after jobs like email and social posts. If you mainly need thousands of keywords tracked every day, SE Ranking will serve you better."
 offer:
   kicker: "Morning Telos"
   title: "SEO that comes with a teammate"
@@ -30,7 +30,7 @@ offer:
 ---
 > **Short answer:** Pick Semrush if you want the bigger keyword and backlink database, and you don't mind paying more as you add AI tracking or locations. Pick SE Ranking if you want 2,000 tracked keywords, local tools and AI answer checks inside one entry plan. If you'd like the planning done for you, take a look at Morning Telos too.
 
-You want to see where you rank on Google and find a few keywords worth chasing. Then you compare two pricing pages, and the starting prices look almost the same. The gap tends to show up a month or two later, once you've added more keywords, a teammate or a second location.
+You want to see where you rank on Google and find a few keywords worth chasing. Then you compare two pricing pages, and the starting prices look almost the same. The gap tends to show up a month or two later, once you've added more keywords or a second location.
 
 Semrush is an SEO and AI search platform that's now part of Adobe. SE Ranking is an all-in-one SEO platform that's popular with agencies and keeps more of its features in the base price. This guide is for owners, freelancers and small agencies who'd like to choose once and get back to work.
 
@@ -149,7 +149,7 @@ Semrush takes up to 17% off when you pay yearly, and SE Ranking takes 20% off.
 
 ## If You'd Rather Hand the Work to Someone
 
-Both of these tools give you good numbers. You still have to log in, decide what matters and find the time to act on it. That's fine if you enjoy SEO, and it's a lot to ask if you're also running the shop.
+Both of these tools give you good numbers. You still have to decide what matters, then find the time to act on it. That's fine if you enjoy SEO, and it's a lot to ask if you're also running the shop.
 
 [Morning Telos](/) gives you an AI teammate for that part. [Theseus](/ai-employees/ai-seo-specialist/) researches keywords, turns them into a content plan and keeps an eye on your rankings. Each day he also checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. You approve the plan before anything moves.
 
@@ -163,8 +163,8 @@ Morning Telos costs $49/month for Starter or $149/month for Pro, and that covers
 
 ## Which Should You Pick?
 
-- **Pick Semrush if:** research is a big part of your week, you study large competitors, or a few people need to share a short keyword list.
-- **Pick SE Ranking if:** you track hundreds of keywords, you need local tools, or you'd like AI answer checks without moving up a plan.
+- **Pick Semrush if:** you study large competitors, or a few people need to share a short keyword list.
+- **Pick SE Ranking if:** you track hundreds of keywords, or you'd like local tools and AI answer checks without moving up a plan.
 - **Pick Morning Telos if:** you want an AI team that does the work and waits for your OK, and SEO is only one of the jobs on your plate.
 
 Would you like to see a few more names first? Our guides to the [best SEO tools for small business](/blog/best-seo-tools-for-small-business/) and the [best Semrush alternatives](/blog/semrush-alternatives/) are good places to look, and [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) covers the other big rival.
@@ -175,6 +175,6 @@ Would you like to see a few more names first? Our guides to the [best SEO tools 
 
 Semrush gives you the deeper database, and many people will be glad of it. SE Ranking gives you more tracked keywords and more features in the plan you start on, which often makes the monthly bill easier to predict.
 
-Before you choose, count your keywords, your teammates and your locations. Those numbers will point you to the right plan faster than any feature list.
+Before you choose, count your keywords and the people who need a login. Those two numbers will point you to the right plan faster than any feature list.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the one to try. Whichever way you go, start with a free trial and one page you care about. You'll learn a lot from it.

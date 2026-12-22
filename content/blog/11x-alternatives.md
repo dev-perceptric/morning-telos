@@ -23,11 +23,11 @@ entries:
 
       **Pros**
 
-      - [Midas](/ai-employees/ai-sales-rep/) drafts lead replies and quote follow-ups
+      - [Midas](/ai-employees/ai-sales-rep/) answers new leads and chases open quotes
       - [Cleo](/ai-employees/ai-scheduling-assistant/) puts meetings on your calendar
-      - You approve each message before it's sent
-      - Eight AI employees for one flat price
-      - Reads your website to learn what you sell
+      - Every message waits for your approval
+      - Flat price for eight AI employees
+      - Learns your services from your website
 
       **Cons**
 
@@ -373,7 +373,7 @@ offer:
 
 11x is made for companies with a sales floor. Its AI agents call back new leads and write to target accounts, and some even talk to existing customers about upgrades. If you have a small team, though, you may have watched the demo, liked it and still wondered whether you'd use half of it.
 
-There are plenty of ways to get the part you need. Some 11x alternatives are AI reps with a published price. Others give you one piece on its own, like the contact data or the voice agent. This list is for owners and small sales teams who want to compare them side by side.
+There are plenty of ways to get the part you need. Some 11x alternatives are AI reps with a published price. Others give you one piece on its own, like the contact data or the voice agent. If you run a small sales team, or you are the sales team, this list puts them side by side.
 
 By the end, you'll know which one fits your next hundred leads. 📞
 
@@ -420,7 +420,7 @@ Each entry covers the tool's main job and current price, along with what to watc
 - **Fast answers to new leads:** 11x's voice agents reach out within a minute or so. HubSpot Breeze does something similar if your forms live in HubSpot, and Morning Telos drafts replies to email inquiries for you to approve.
 - **Finding new accounts:** Artisan and AiSDR act as the rep. Omniscient and Apollo.io give your own reps the contacts and the outreach tools.
 - **Growing current customers:** This one is mostly about remembering to ask. A CRM that updates itself, or a teammate who checks in after each job, usually covers it.
-- **Answering the phone at a local business:** 11x is priced and built for bigger sales teams. A salon or repair shop may prefer [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=11x-alternatives), an AI phone agent that answers every call in English or Spanish and books the customer. Morning Telos doesn't take calls, so the two sit well side by side.
+- **Answering the phone at a local business:** 11x is priced and built for bigger sales teams. A salon or repair shop may prefer [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=11x-alternatives), a 24/7 AI phone agent from the same team. It answers in English or Spanish and books the customer. Morning Telos doesn't take calls, so the two sit well side by side.
 
 ## What AI Sales Help Costs in a Normal Month
 
@@ -438,7 +438,7 @@ Now compare that with the leads already in your inbox. If 20 people asked for a 
 
 It's worth being fair to 11x here, because some teams should stay with it.
 
-- **Voice agents made for selling:** They qualify leads and handle upsell calls in many languages, with a tone you choose.
+- **Voice agents made for selling:** They qualify new leads and handle upsell calls, in many languages.
 - **Outbound with real research:** Agents read news and company filings before they write, and you can [preview messages](https://www.11x.ai/platform) for sample leads before a campaign starts.
 - **Its own contact data:** The outbound product draws on a database of [400 million contacts](https://www.11x.ai/worker/alice), plus signals such as funding rounds and new hires.
 - **Hands-on help:** Engineers and success managers deploy the agents with you.

@@ -398,7 +398,7 @@ offer:
 ---
 > **Short answer:** The best Beam AI alternative for small businesses is Morning Telos, because its AI employees take on customer emails and weekly routines, and you approve the results. For invoices and older back-office systems, UiPath is the stronger choice.
 
-Beam AI is very good at one kind of day. Forty invoices arrive that somebody has to match, and an agent does it before lunch. If that's your day too, its free plan is worth a try. Many people searching for something else have hit the same wall, though: Pro stops at 200 tasks a month, and the next plan costs $3,990.
+Beam AI is very good at one kind of day. Forty invoices arrive that somebody has to match, and an agent does it before lunch. If that's your day too, its free plan is worth a try. If you're growing, though, you may hit a wall: Pro stops at 200 tasks a month, and the next plan costs $3,990.
 
 Luckily, there's a lot of ground between those two numbers. The Beam AI alternatives below run from software robots to ready-made AI teams. Some cost nothing if you host them yourself.
 

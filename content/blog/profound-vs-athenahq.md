@@ -28,7 +28,7 @@ offer:
     - "14-day trial without a card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Profound if you're a larger brand that wants a tailored setup, website bot data and an AI Marketer that drafts updates for your team. Pick AthenaHQ if you want to try AI tracking for free and then pay a public price, starting at $295/month. If you run a small business and want the checks done for you, Morning Telos costs a lot less.
+> **Short answer:** Pick Profound if you're a larger brand that wants a tailored setup and an AI Marketer that drafts updates for your team. Pick AthenaHQ if you want to try AI tracking for free and then pay a public price, starting at $295/month. If you run a small business and want the checks done for you, Morning Telos costs a lot less.
 
 Ask ChatGPT to suggest a company like yours, and it'll name a few. AI visibility tools ask questions like that every day, then show you how often you're mentioned and who gets picked in your place. Profound and AthenaHQ are two of the names you'll meet first.
 
@@ -147,8 +147,8 @@ It tracks 15 questions on Starter ($49/month) or 40 on Pro ($149/month), so a bi
 
 ## Which Should You Pick?
 
-- **Pick Profound if:** you're a large brand or agency, you want someone to shape the setup with you, and drafted page updates would save your team real time.
-- **Pick AthenaHQ if:** you'd like to test for free, you want a price you can see, or you sell online and like where the Bloomreach deal is heading.
+- **Pick Profound if:** you're a large brand or agency, and drafted page updates would save your team real time.
+- **Pick AthenaHQ if:** you'd like to test for free first, or you sell online and like where the Bloomreach deal is heading.
 - **Pick Morning Telos if:** you want an AI team that does the work with your OK, and AI answers are one of several things you'd love some help with.
 
 You can also read [Profound vs Peec AI](/blog/profound-vs-peec-ai/) if you want another tool with public prices, or browse the [best AI SEO tools](/blog/best-ai-seo-tools/).

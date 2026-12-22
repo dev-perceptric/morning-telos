@@ -212,15 +212,16 @@ entries:
 
       **Cons**
 
-      - Higher tiers add one-time onboarding fees
+      - The jump from Starter to Professional is a big one
       - Someone still writes the campaigns and quotes
       - More platform than a support-only team needs
 
       **Pricing**
 
-      - Free: [$0](https://www.hubspot.com/pricing/crm), up to 2 users
-      - Starter: $20/month per seat, with Service Hub Starter included
-      - Professional and Enterprise: Priced by hub, with one-time onboarding fees
+      - Free: [$0](https://www.hubspot.com/pricing/service), up to 2 users
+      - Starter: $20/month per seat (regular price)
+      - Service Hub Professional: $90/month per seat billed annually or $100/month per seat billed monthly, plus one-time onboarding
+      - Service Hub Enterprise: $150/month per seat, plus one-time onboarding
     best_for: "Companies that already run sales in HubSpot and want support on the same record."
 
   - name: "Zoho Desk"

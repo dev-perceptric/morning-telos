@@ -64,7 +64,7 @@ Local Falcon's grids run from 3x3 (9 points) to 21x21 (441 points), and it sugge
 Once you've got your first grid, look at the shape before you look at the numbers:
 
 - **Green in the middle, red at the edges.** This is normal, since Google tends to favor businesses close to the person searching. Reviews and pages about the outer towns can help you reach further.
-- **Red patches in one direction.** A strong competitor probably sits over there. Open their profile and compare the categories, photos and reviews with yours.
+- **Red patches in one direction.** A strong competitor probably sits over there. Open their profile and compare the categories and reviews with yours.
 - **Red almost everywhere.** Check the basics first, starting with your main category and whether your profile is verified. A wrong category alone can hold a whole map back.
 
 Local Falcon also scores each scan with Share of Local Voice, or SoLV, which is how often you land in the top three across the whole grid. It's one number you can follow over time, and that makes it handy for a monthly check-in.
@@ -131,7 +131,7 @@ Local Falcon goes wider. It scans ChatGPT, Gemini, Grok, Google AI Overviews and
 
 ## When It Makes Sense to Use Both
 
-These two overlap less than you'd think, so some agencies will be happy paying for both. BrightLocal can handle the monthly report, the citations and the reviews. Local Falcon then comes out for the tricky clients, when you need to know exactly which side of town is slipping.
+These two overlap less than you'd think, so some agencies will be happy paying for both. BrightLocal can handle the monthly report and the citations. Local Falcon then comes out for the tricky clients, when you need to know exactly which side of town is slipping.
 
 If you have one location, one tool is enough. A nice way to decide is to use Local Falcon's 100 free credits for two 7x7 scans of your best keyword, two weeks apart. If the map is mostly green, your time is probably better spent on reviews and listings, which points to BrightLocal.
 
@@ -151,8 +151,8 @@ If the extra calls come while you're on a job, [RiseLocale](https://riselocale.c
 
 ## Which Should You Pick?
 
-- **Pick BrightLocal if:** you want one bill for rankings, citations and reviews, your details are messy around the web, or you look after 20 or more locations.
-- **Pick Local Falcon if:** you want to scan lots of keywords, you care about AI answers in each part of town, or you like the idea of paying by the scan.
+- **Pick BrightLocal if:** your details are messy around the web, or you look after 20 or more locations and want one bill for everything.
+- **Pick Local Falcon if:** you want to scan lots of keywords, or you care about AI answers in each part of town.
 - **Pick Morning Telos if:** you want an AI team that does the work after the scan, from topics to post drafts, with your OK each time.
 
 For your next step, you might like our [Google Business Profile post templates](/blog/google-business-profile-post-templates/) and [review request templates](/blog/review-request-templates/). If you have dozens of locations, [BrightLocal vs Yext](/blog/brightlocal-vs-yext/) is worth a read too.
