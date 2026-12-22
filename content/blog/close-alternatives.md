@@ -415,7 +415,7 @@ entries:
     best_for_short: "Teams happy with their CRM"
     price_short: "$29/user/month"
     body: |
-      [JustCall](https://justcall.io/) is a dedicated phone and texting platform designed to sit on top of the CRM you already have. It's the pick for anyone who likes Close's dialer but wants to keep HubSpot, Salesforce or another system. Outbound and inbound minutes in your region are unlimited under a fair usage policy, and calls are transcribed for you. The Pro plan adds a power dialer, and higher settings can dial up to ten lines at once. An AI Voice Agent for incoming calls is sold as an add-on.
+      [JustCall](https://justcall.io/) is a dedicated phone and texting platform designed to sit on top of the CRM you already have. It's the pick for anyone who likes Close's dialer but wants to keep HubSpot, Salesforce or another system. Outbound and inbound minutes in your region are unlimited under a fair usage policy, and calls are transcribed for you. The Pro plan adds a power dialer, and JustCall's sales dialers can ring up to ten lines at once. An AI Voice Agent for incoming calls is sold as an add-on.
 
       **Pros**
 
@@ -553,7 +553,7 @@ Now put the same three people on the phone-first tools here. JustCall's Pro plan
 ## How to Choose a Close Alternative
 
 1. **Look at your last ten wins.** Write down whether each one began with a call, a form, an email or a referral. The most common answer tells you which camp to shop in.
-2. **Count dials per day.** Above roughly 50 a day, a real dialer usually earns its keep. Below that, click-to-call inside a normal CRM is often enough.
+2. **Count your dials for a normal day.** If calling fills most of the day, a real dialer usually earns its keep. If it's a handful before lunch, click-to-call inside a normal CRM is often enough.
 3. **Decide what happens to incoming calls.** Outbound tools don't help when a customer rings while you're busy. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=close-alternatives), another product from the same team, answers those calls around the clock and books the customer. For a low-tech fix, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help tonight.
 4. **Ask who writes the second message.** Most deals need more than one touch, and the second is the one that slips. You can start with these [quote follow-up templates](/blog/quote-follow-up-templates/), or have Midas draft each one for your OK.
 5. **Test with your own list.** Load 30 real leads into the trial, because a demo account always looks tidy. You'll learn more from one messy afternoon than from a feature chart.
@@ -578,6 +578,6 @@ If you're moving to Morning Telos, you can skip the import on day one. Connect y
 
 A good Close alternative fits the way your deals begin. For some teams that means a cheaper dialer. For others it means fewer calls and better written follow-up.
 
-Raise the bar a little when you compare. The right tool should answer a new lead while you're busy, keep checking on open quotes and leave the final say with you.
+When you compare, look for a tool that answers a new lead while you're busy and still leaves the final say with you.
 
-That is why [Morning Telos](/) stands out for owners who sell between other jobs. Midas works the leads, Cleo handles the calendar and you approve what goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on this week's leads and see how the replies read.
+That is why [Morning Telos](/) stands out for owners who sell between other jobs. Midas works the leads, Cleo handles the calendar and you approve what goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

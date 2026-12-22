@@ -552,7 +552,7 @@ Most painters keep the schedule in their head for years, and it works right up u
 
 - **Rain has a plan B:** You can see which interior job is ready to start early, so a wet morning doesn't send people home without pay.
 - **Colors are settled in time:** A reminder a week ahead asks for the final color and sheen, because paint that isn't ordered can't go on a wall.
-- **Crews know the details:** Notes about loose trim, pets and the good parking spot travel with the job, even when a different lead shows up.
+- **Crews know the details:** Notes about loose trim and pets travel with the job, even when a different lead shows up.
 - **Estimates get booked first:** The best tools write back to a homeowner and suggest a visit, and you approve it before it's sent. Often the first painter to reply gets to walk the house.
 
 ## 16 Best Scheduling Software for Painters in 2027!

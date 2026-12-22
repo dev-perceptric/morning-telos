@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/taplio.webp
     known_for: "A library of viral LinkedIn posts"
     best_for_short: "Founders building a name"
-    price_short: "$39/month"
+    price_short: "$32/month"
     body: |
       [Taplio](https://taplio.com/) is a LinkedIn growth tool from lempire, built for founders and consultants who want to post under their own name. You can search a library of more than 5 million high-performing posts for ideas, then line up drafts on a board. The Growth plan brings AI writing in your voice and quicker replies to comments. It also plugs into ChatGPT and Claude, so you can draft from a chat you already have open. It suits people who treat LinkedIn as their main channel.
 
@@ -67,9 +67,9 @@ entries:
       **Pricing**
 
       - Free trial: 7 days
-      - Starter: [$39/month billed monthly](https://taplio.com/pricing), scheduling and analytics
-      - Growth: $69/month billed monthly, adds AI writing
-      - Pro: $199/month billed monthly, with 25% off any plan billed yearly
+      - Starter: [$32/month billed yearly](https://taplio.com/pricing) or $39/month billed monthly
+      - Growth: $49/month billed yearly or $69/month billed monthly, adds AI writing
+      - Pro: $149/month billed yearly or $199/month billed monthly
     best_for: "Founders and consultants who post on LinkedIn most days and want proven posts to learn from."
 
   - name: "Capybaroar"
@@ -159,8 +159,8 @@ entries:
       **Pricing**
 
       - Free trial: no card needed
-      - Individual: [$16.63/month billed yearly](https://authoredup.com/pricing) ($199.50/year), 1 profile
-      - Business: $37.38/month billed yearly ($448.50/year), from 3 profiles
+      - Individual: [$16.63/month billed yearly](https://authoredup.com/pricing) or $19.95/month billed monthly
+      - Business: $37.38/month billed yearly or $44.85/month billed monthly, from 3 profiles
     best_for: "Writers who draft their own posts and want better formatting, previews and numbers."
 
   - name: "Typefully"
@@ -503,7 +503,7 @@ faqs:
   - q: "What are AI tools for LinkedIn?"
     a: "AI tools for LinkedIn are apps that use AI to help you write posts, design carousels, answer comments, schedule content or research the people you want to meet. Some are built only for LinkedIn, such as AuthoredUp and MagicPost. Others cover several networks at once, or help with sales work that starts on LinkedIn."
   - q: "Are AI tools allowed on LinkedIn?"
-    a: "Writing with AI is fine, and apps that connect through LinkedIn's official sign-in are generally safe. LinkedIn doesn't allow unapproved software or extensions that copy its data or automate activity such as bulk connection requests, and accounts can be restricted for it. If a tool asks for your LinkedIn password or session cookies, it's wise to skip it."
+    a: "Drafting posts with AI is fine, and apps that connect through LinkedIn's official sign-in are generally safe. LinkedIn doesn't allow unapproved software or extensions that copy its data or automate activity such as bulk connection requests, and accounts can be restricted for it. If a tool asks for your LinkedIn password or session cookies, it's wise to skip it."
   - q: "Can AI make LinkedIn carousels?"
     a: "Yes. LinkedIn shows an uploaded document as slides people can swipe through, so any tool that makes a PDF can help. Gamma lays out slides from your notes, and Canva gives you templates to fill in. Typefully, Publer, Buffer and Capybaroar can then schedule the finished PDF. Keep each page to one idea with large text."
   - q: "How often should a small business post on LinkedIn?"
@@ -570,7 +570,7 @@ You'll find content tools first, then design and video, then the ones that help 
 The right pick depends on what stops you from posting today. These steps can help you narrow the list to one or two.
 
 1. **Find your sticking point.** If you have ideas but no time to write, look for strong drafting. If the writing is fine and the posts look dull, a carousel tool will do more for you.
-2. **Check profile and page support.** Some plans charge for each profile, and a few treat company pages as an extra. It's worth checking before you pay, especially if your team posts too.
+2. **Check profile and page support.** Some plans charge for each profile, so check whether your company page is included. This matters even more if other people on your team post too.
 3. **Look at how it connects.** Tools that send you to LinkedIn's own sign-in screen are the safer choice, because LinkedIn has approved that kind of access.
 4. **See where the AI sits.** On Taplio and MagicPost, the AI writing starts on a higher plan. The lower price can look tempting until you notice that.
 5. **Test it with a real story.** Feed the tool something that happened to you last week. If the draft still sounds like you after light edits, it's a keeper.
@@ -580,7 +580,7 @@ If you'd rather start from a structure and fill in the blanks, these [LinkedIn p
 
 ## Keep Your LinkedIn Account Safe While You Use AI
 
-This part is easy to miss, and it matters because your account may hold years of contacts. LinkedIn is happy for you to write with AI. What it [doesn't permit](https://www.linkedin.com/help/linkedin/answer/a1341387) is unapproved software, bots or browser extensions that copy data from the site or automate activity on it.
+This part is easy to miss, and it matters because your account may hold years of contacts. There's nothing wrong with drafting a post with AI. What LinkedIn [doesn't permit](https://www.linkedin.com/help/linkedin/answer/a1341387) is unapproved software, bots or browser extensions that copy data from the site or automate activity on it.
 
 A few habits will keep you on the right side of that line:
 

@@ -689,3 +689,34 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Postscript was dropped: its homepage never finished rendering, so there's no screenshot. Its place went to Moosend.
 - Omnisend's text rate of $0.0085 is the rate shown for a $50 pack. Rates vary by country.
 - Shopify's page names welcome, win-back and upsell automations. It doesn't name cart emails there, so the post doesn't claim them.
+
+## best-ai-tools-for-linkedin
+- MagicPost: $49 and $69 are the regular monthly prices. A Christmas promo ($39.20 and $55.20) was showing on 2026-12-22 and should end around Dec 25. Re-check before publishing.
+- AuthoredUp monthly rates ($19.95 and $44.85) and Taplio yearly rates ($32, $49 and $149) come from the shared fact files written by another writer today.
+- LinkedIn Sales Navigator: prices sit behind a link, so the post says "See pricing".
+- Gamma and Canva block automated visits (403), so exports to PDF and the "See pricing" lines come from the fact files and general knowledge.
+- Kleo was dropped: its homepage rendered blank in every screenshot. Publer took its place.
+- Clay: the shared clay.webp shows a cookie banner, so the post uses clay-home.webp, cropped above the banner.
+
+## best-ai-tools-for-tiktok
+- TikTok's help pages on commercial music didn't load, so the post only says to check licenses.
+- Captions: the prices shown are monthly. No yearly price was visible.
+- captions.webp is cropped to leave out a cookie banner.
+
+## best-ai-tools-for-google-business-profile
+- Localo Pro: the fact file says $69 (Pro 10), the pricing page showed $149. The post uses $149.
+- GMB Everywhere: $30/month was on the homepage comparison. No separate pricing page was found.
+- Semrush Local: prices are for annual billing. The monthly-billed rate wasn't visible.
+- Morning Telos doesn't post to Google Business Profile and the post says so. The demo screen mentions "Google" in Leo's weekly batch, which may confuse readers.
+
+## best-ai-tools-for-notion
+- HelpKit: the page has a monthly/yearly switch and it wasn't clear which one was showing for $15, $31 and $79.
+- ChatGPT: the Notion link was confirmed on Notion's help page, not on ChatGPT's own site (403).
+- Granola: which plan includes the Notion connection wasn't stated.
+
+## best-ai-tools-for-zendesk
+- My AskAI: the page has a monthly/annual switch (33% off yearly) and it wasn't clear which one was showing for $199 and $499.
+- Swifteq prices are in euros for most apps and dollars for Co-writer, as shown on each app's page.
+- Fin's site now says "from Salesforce" in its header. The post makes no claim about who owns it.
+- Kaizo was dropped (cookie pop-up covers the homepage). Guru took its place, with a cropped screenshot.
+- The "500 tickets a month" sums are our own example from the listed prices.

@@ -154,7 +154,7 @@ entries:
       **Cons**
 
       - Advanced features sit behind paid plans
-      - You start each chat, so nothing runs on its own by default
+      - You start each chat, so routine jobs wait for you
       - It can misread a page, so check the details
 
       **Pricing**

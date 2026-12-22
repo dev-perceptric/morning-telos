@@ -383,7 +383,7 @@ With a small setup that fits your habits, posting can feel fun again. 🎬
 
 **An AI tool for TikTok is an app that uses AI to help you plan, make or publish short vertical videos.** Some work on the footage itself, such as adding captions, cutting silences or cropping a wide video to fit a phone screen. Others work around it, by writing scripts and hashtags or picking a time to post. You stay in charge of what goes live.
 
-Because TikTok moves fast, the most useful tools are often the ones that save you a single annoying step. Automatic captions alone can turn a half-hour edit into a five-minute one.
+Because TikTok moves fast, the most useful tools are often the ones that save you a single annoying step. Automatic captions alone can save you a good chunk of editing time.
 
 Most tools include:
 

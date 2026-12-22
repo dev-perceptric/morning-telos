@@ -134,7 +134,7 @@ entries:
     url: "https://www.constantcontact.com/"
     shot: /img/blog/shots/constant-contact.webp
     known_for: "Email and texts in one login"
-    best_for_short: "Offices that want to call for help"
+    best_for_short: "One-person offices"
     price_short: "See pricing"
     body: |
       [Constant Contact](https://www.constantcontact.com/) is a long-running email service for small businesses that like simple steps and a familiar layout. A new customer who joins your list at a home show can get a welcome email the same day, and those automatic emails don't use up your sending allowance. Texts are part of the top plan, so a last call for closing slots can go to phones too. It suits offices with one person handling everything.
@@ -209,7 +209,7 @@ entries:
 
       **Cons**
 
-      - The price climbs as your list grows
+      - A longer list moves you up in price
       - Someone still has to write to open quotes
       - The free plan limits how many automations you run
 
@@ -287,7 +287,7 @@ entries:
     best_for_short: "Tight budgets"
     price_short: "$9/month"
     body: |
-      [Moosend](https://moosend.com/) is a budget email marketing tool with no cap on how many campaigns you send. That helps in a week when a dust storm or a hard freeze means three updates in five days. Ready-made automation recipes cover welcome and "we miss you" emails, and heatmaps show where people click. You can test it for a month before paying. It suits smaller companies that want simple flows at a low price.
+      [Moosend](https://moosend.com/) is a budget email marketing tool with no cap on how many campaigns you send. That helps in a week when a dust storm or a hard freeze means three updates in five days. Ready-made automation recipes cover welcome and "we miss you" emails, and heatmaps show where people click. With a free first month to test it, it suits smaller companies that want simple flows at a low price.
 
       **Pros**
 
@@ -347,7 +347,7 @@ entries:
     best_for_short: "Growing by word of mouth"
     price_short: "$95/month"
     body: |
-      [NiceJob](https://get.nicejob.com/) is reputation software that emails and texts customers for reviews, then for referrals. Backyard neighbors talk, so a happy customer on a cul-de-sac can be worth several stops on the same day of your route. The Pro plan adds referral campaigns, repeat-service reminders and one-off broadcasts. It links to Jobber, Housecall Pro and QuickBooks. It suits companies whose work is good and whose review count doesn't show it yet.
+      [NiceJob](https://get.nicejob.com/) is reputation software that emails and texts customers for reviews, then for referrals. Backyard neighbors talk, so a happy customer on a cul-de-sac can be worth several stops on the same day of your route. The Pro plan adds referral campaigns, repeat-service reminders and one-off broadcasts, and it links to Jobber, Housecall Pro and QuickBooks. It suits companies whose work is good and whose review count doesn't show it yet.
 
       **Pros**
 
@@ -443,7 +443,7 @@ You can narrow this list in about ten minutes with a cup of coffee and your cust
 4. **Decide what you're really selling.** Weekly service grows through reviews and neighbors, which points to NiceJob. Repairs and equipment grow through follow-up, so Jobber or Morning Telos will usually help more.
 5. **Try it on one street.** Send your first email to a single neighborhood you'd love to fill. A small test is easier to fix, and you'll learn what your customers respond to before you write to all of them.
 
-If the phone is your bigger problem in spring, that's worth solving first. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-pool-service) is an AI phone agent that answers every call in English or Spanish and books the visit, which pairs well with an opening email that makes the phone ring. For the calls you do miss, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help too.
+If the phone is your bigger problem in spring, that's worth solving first. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-pool-service) comes from the same team as Morning Telos and Claritia. It's an AI phone agent that answers every call in English or Spanish and books the visit, which pairs well with an opening email that makes the phone ring. For the calls you do miss, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help too.
 
 ## A Pool Company's Email Year
 
@@ -491,6 +491,6 @@ It helps to leave offers out of this one. A heater promotion under a price incre
 
 A pool company doesn't need a lot of email to feel the difference. A handful of well-timed notes each year can fill spring early and keep repairs from slipping away.
 
-The right tool depends on where your time goes. Skimmer is wonderful if your readings are already there, and Sender or MailerLite will serve you well if you enjoy writing. If writing is the part that never happens, let someone else draft it.
+The right tool depends on where your time goes. Skimmer is wonderful if your readings are already there, and MailerLite will serve you well if you enjoy writing.
 
-That is why [Morning Telos](/) stands out. It gives you an AI team that does the work for your business, with your OK before anything goes out. A nice first step is to ask Cyrus for your opening-season email and see how it reads. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. It gives you an AI team that does the work for your business, with your OK before anything goes out. A nice first step is asking Cyrus for your opening-season email. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

@@ -191,7 +191,7 @@ templates:
 
         Hi [Name],
 
-        Half the emergency calls we get could be avoided with one small habit. So on [Date] at [Time], [Staff name] is teaching a free class on [skill, like shutting off your water].
+        A lot of the emergency calls we get could be avoided with one small habit. So on [Date] at [Time], [Staff name] is teaching a free class on [skill, like shutting off your water].
 
         It's at [Place]. Bring questions, and photos of anything at home that worries you.
 
@@ -687,7 +687,7 @@ This page has 46 templates that follow an event from the first save-the-date to 
 - **It gives people a picture.** "Eat pizza, fix the playground" is easier to say yes to than "Annual fundraising event."
 - **It puts the facts on their own lines.** Guests come back to this email on the day, standing on a sidewalk, to find the address. Make it easy to spot.
 - **It says what it'll be like.** Will there be a speech? Do they have to talk to strangers? Can they leave early? Nervous guests want to know, and most won't ask.
-- **It asks for an answer either way.** A no is useful, and offering it as a choice gets you more replies.
+- **It asks for an answer either way.** A no is useful, and offering it as a choice tends to bring more replies.
 - **It gives a real deadline.** "By Tuesday, because the caterer needs numbers" is a reason people respect.
 
 ## 46 Event Invitation Email Templates
@@ -767,7 +767,7 @@ Whatever you use, keep the form short. Name, headcount and food needs cover most
 
 ## How Many People Will Actually Come?
 
-Fewer than said yes, nearly always. Free events lose the most people, because it costs nothing to skip them. Paid ones hold up better.
+Fewer than said yes, nearly always. Free events usually lose the most people, because it costs nothing to skip them. Paid ones tend to hold up better.
 
 There's no single number we could give you that would hold for every event. What helps is keeping your own. After each one, write down how many you invited, how many said yes and how many walked in. By your third event, you'll have a fair idea of how many chairs to put out, and you'll sleep better the night before.
 

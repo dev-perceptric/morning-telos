@@ -381,7 +381,7 @@ faqs:
   - q: "Is it OK to use AI for Google review replies?"
     a: "It's fine to start with an AI draft, as long as a person reads it. Google suggests replies that are short, polite and specific to the review, so add the customer's name and one true detail. Sending the same thank-you to everyone tends to look careless, and a rushed reply to a complaint can make things worse."
   - q: "How often should I post on my Google Business Profile?"
-    a: "Once a week is a comfortable pace for most local businesses. Google lets you schedule posts and repeat them weekly or monthly, so you can write a few in one sitting. Offers and events are good choices when you have them. On quieter weeks, a photo of a finished job with one line about it works nicely."
+    a: "Try for one post a week, which most local businesses can keep up without stress. Google lets you schedule posts and repeat them weekly or monthly, so you can write a few in one sitting. Offers and events are good choices when you have them. On quieter weeks, a photo of a finished job with one line about it works nicely."
   - q: "Can I offer a discount for a Google review?"
     a: "No. Google treats rewards for reviews, such as discounts or free items, as fake and misleading content, and that can lead to limits on your profile. The safe way is to ask every happy customer kindly and send them a direct link. A short email the day after the job usually works well."
   - q: "Which tool helps most if I want more than a tidy profile?"
@@ -477,7 +477,7 @@ This works well over a coffee, and it fits most trades and shops.
 
 Miss a week? Pick it up again on the next one. A profile that's looked after most weeks is already ahead of many others nearby.
 
-## Don't Forget What Happens After the Tap
+## What Happens After Someone Taps Call
 
 A better profile usually means more people press the call button, often while you're on a ladder or with another customer. If nobody picks up, many will tap the next name on the map.
 
