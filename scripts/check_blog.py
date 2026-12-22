@@ -15,6 +15,7 @@ NO_CREDITS = r"\b(no|without|zero) ((seats|limits|caps) or )?(AI |usage )?(credi
 FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts? (your |a )?(web)?site)"
 N_OK = {11, 12, 14, 15, 16}
 
+PAGES_MADE = r"(?i)\b(?:writes?|builds?|publish(?:es)?) (?:and (?:writes?|builds?) )?(?:the|your|those|a|missing|new) (?:\w+ ){0,3}pages?\b(?! (?:you|yourself))"
 
 def split(slug):
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", (CONTENT / f"{slug}.md").read_text(), re.S)
@@ -48,6 +49,8 @@ def check(slug, typ):
     if "[[OFFER]]" not in body: out.append("no [[OFFER]]")
     if f"utm_medium={slug}" not in raw: out.append("no sign-up link with this slug")
     if typ != "templates" and "## Conclusion" not in body: out.append("no conclusion")
+    # The conclusion sets the bar Morning Telos is judged by, and it only plans pages.
+    for m in re.finditer(PAGES_MADE, body.partition("## Conclusion")[2]): out.append(f"conclusion says the best tool makes pages: {m.group(0)}")
     # The builder and covers need every image on disk.
     for img in set(re.findall(r"/img/blog/[\w./-]+\.webp", raw)):
         if img != fm.get("image") and not (SITE / img.lstrip("/")).exists(): out.append(f"missing image {img}")
