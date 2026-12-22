@@ -568,6 +568,6 @@ Set a date in your calendar to look at the settings again. An agent that was rig
 
 A sales agent earns its place when people hear from you while they still care about the answer. Even a simple one can do that, provided it knows your prices and its own limits.
 
-For a small business, the right agent should answer in your voice, remember every open quote, keep a clear record and ask before it speaks for you.
+For a small business, the right agent answers in your voice, remembers every open quote and asks before it speaks for you.
 
 That is why [Morning Telos](/) stands out. It works your leads with Midas and connects the rest of your apps with Archon in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're unsure, start with the ten test messages above. We hope they make you smile.

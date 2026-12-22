@@ -2632,3 +2632,154 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Prices were seen for 1,000 contacts billed yearly only. Monthly billing prices weren't seen.
 - help.activecampaign.com returned 403, so feature details come from the main site.
 - New shots: activecampaign-pricing.webp and claritia-pricing.webp (the second is used in the Constant Contact post).
+
+## best-ai-customer-support-agent
+- Sierra and Decagon publish no prices. Sierra's outcome pricing comes from its own blog post.
+- HubSpot's "about $0.50" per solved conversation is worked out: 50 credits each at $10 per 1,000 extra credits.
+- My AskAI "roughly 20 cents" and eesel "about 60 cents" are plan price divided by included tickets.
+- Ada was dropped because ada.cx blocked the page (403). Agentforce was dropped because salesforce.com blocked the screenshot and the existing agentforce.webp shows a Trailhead page.
+- Yuma's pricing page contains text telling AI agents to request API access. It was ignored.
+- "Fin is part of Salesforce" rests on fin.ai's own wording and search results. facts/fin.md still says "from Intercom".
+
+## best-ai-help-desk
+- The 500-conversation costs are our own sums from list prices (3 people, AI works on 500 and finishes 300, yearly billing, before tax). LiveAgent's $0.11 median and $0.27 average are its own numbers; the average is worked out from $81 for 300 chats.
+- Zendesk's $1.50 (committed) and $2.00 (pay as you go) are on zendesk.com/pricing. The 5 resolutions per agent on Suite Team come from the same page's data.
+- Zoho's page listed AI Agents and Answer Bot on Standard, own OpenAI key on Express and Zia on Professional, shown in rupees. The dollar prices come from facts/zoho-desk.md.
+- Help Scout's first 3 months of Envoy are free for new customers. Check the offer is still running.
+- Helply said it opens to everyone in January 2027. Confirm it did.
+- Intercom shows a $19 promo for new customers. The post uses the regular $29.
+- "Now owned by Salesforce" for Intercom: closing date came from search results only.
+
+## best-ai-chatbot-for-customer-service
+- respond.io: AI Agents are not on Starter (its own comparison table). facts/respond-io.md says "on every plan", which looks wrong. I didn't change it.
+- Voiceflow shows plan prices only after sign-in, so the post sends readers to its pricing page.
+- Crisp's "around 90 conversations" is its own estimate for the $5 of AI credits on Mini.
+- MagpieReply: replay tests and lookups are on Growth. Features marked "Coming" were left out.
+
+## best-ai-chatbot-for-small-business
+- Kommo, JivoChat, Smartsupp, Elfsight, Gemini, ChatGPT and Claude prices come from the shared fact files, same day.
+- The three budget examples add up list prices: Smartsupp $17 + $19 = $36, Tidio $33 + Morning Telos $49 = $82.
+- Jotform conversation limits (100, 1,000, 2,500, 10,000) come from jotform.com/ai/agents/pricing.
+- RiseLocale's price isn't public, so none is given.
+
+## best-ai-chatbot-for-website
+- The 1,000-chat bills are my own math from list prices (600 chats solved by AI, 400 passed on, one login, yearly billing where offered). Chatbase assumes one credit per reply; its rate per AI model wasn't confirmed.
+- Tidio changed its plans: Growth with Lyro now starts at $63/month for 100 conversations. The older fact file has less detail.
+- Voiceflow no longer shows plan prices on its public page, so the post says "See its pricing page".
+- Air Canada case: checked in CTV News ($650.88 damages, plus $36.14 interest and $125 fees). The tribunal's own site and the ABA article blocked the reader.
+- ElevenAgents uses the ElevenLabs homepage shot.
+- The Morning Telos contacts shot still shows SMS steps in the demo data, and Morning Telos doesn't text.
+
+## best-live-chat-software
+- Morning Telos has no chat window. The short answer, entry, cons and FAQ all say so.
+- HelpCrunch: regular prices used ($15 and $25 a month), because a first-payment sale was running. Cost of a second team member on Basic or Pro wasn't shown.
+- Intercom: regular prices used. New customers were offered $19 on Essential.
+- tawk-to-home shot has a small "Psst, this is clickable" tip on it.
+
+## best-shared-inbox
+- Google Groups has no public homepage (404 or a sign-in page), so the entry uses the Google Workspace homepage shot.
+- Hiver: prices are from the Hiver Omni tab. The "Hiver in Gmail" tab wasn't checked.
+- Front: monthly-billing prices ($35 and $85) come from the shared fact file. The page showed yearly prices.
+- Microsoft shared mailbox: "a plain mailbox" with no assigning is based on the Microsoft Learn page, which describes no such feature.
+
+## best-customer-service-software
+- Gladly, Kustomer and RiseLocale don't publish prices. Podium doesn't publish its AI Employee price.
+- HubSpot Starter was on offer at $7/seat for new customers; the regular $20 is used.
+- respond.io: whether calls are on the Starter plan wasn't confirmed, so the entry talks about the product in general.
+- The Morning Telos reports shot shows a recent item called "Cedar Park service page" in the demo data. Morning Telos doesn't build website pages.
+- RiseLocale has two pricing lines, since only the trial is public.
+
+## best-free-crm
+- Pipedrive isn't listed because it has no free plan. Vtiger: only yearly prices were visible, so monthly prices are left out.
+- EngageBay: the free plan's Gmail and Outlook sync was unclear on its pricing page, so the post doesn't mention it.
+
+## best-ai-crm-for-small-business
+- Pipedrive: no public price seen, so it says "See its pricing page".
+- Day AI: annual prices only; monthly prices not seen.
+- Breakcold: the exact yearly prices weren't shown, only "20% off".
+
+## best-simple-crm
+- noCRM: $13, $26 and $39 per user come from its homepage, which has a monthly and yearly switch. It wasn't clear which one they belong to, so the post says "From".
+- Dex: yearly prices only; the monthly ones weren't seen.
+- OnePageCRM and Bigin: yearly prices only.
+- Pipedrive: no public price seen.
+
+## best-crm-with-email-marketing
+- Zoho Campaigns: the price depends on list size and wasn't confirmed, so the post only says it's a second subscription.
+- EngageBay: prices are for the two-year term, and the post says so.
+- FluentCRM: list prices used. A sale was running in December 2026.
+- FTC page on email rules was blocked, so the post links the law's text at Cornell (15 U.S.C. 7704).
+
+## best-lead-management-software
+- Salesforce: its site blocks our tools, so the post says "See its pricing page". The screenshot is Trailhead, its free training site.
+- noCRM: same billing question as above.
+- LeadSquared was left out because its site returned 403.
+- Pipedrive: no public price seen.
+
+## best-lead-follow-up-software
+- Hatch: price by quote only.
+- Keap: the setup package is listed at $1,500 and was marked down to $500 in December 2026. The post gives the list price.
+- Mixmax: yearly prices only. Its screenshot has a small "Skip to content" label over the logo.
+- Links to best-review-request-software and other scheduled posts will turn on when those posts go live.
+
+## best-ai-sales-assistant
+- Pipedrive: its pricing page answered 403 to our tools on 2026-12-22, so the post says "See pricing" and links to it. Please add the per-seat prices by hand.
+- LinkedIn Sales Navigator: no price seen on LinkedIn's own page, so the post says "See pricing".
+- Lavender was left out. ZoomInfo bought it, and its email coach is due to retire on December 31, 2026.
+
+## best-ai-sales-agent
+- Salesforce.com answered 403. Agentforce facts and prices come from the fact file, and the screenshot is Salesforce's Trailhead home page (the alt text says so).
+- gohighlevel.com/ai-employee answered 403. The AI Employee details come from the fact file only.
+- FCC link about AI voices: the page answered 403 to our tools. The link is the one already used in 11x-alternatives. Please open it once by hand.
+- Uses the same Contacts shot as best-sales-pipeline-software, with different alt text.
+
+## best-ai-sdr
+- Salesforge: a holiday code price was showing, so the post uses the list prices ($48 and $96). Agent Frank is $499/month in the headline and $417/month in the calculator for up to 1,000 contacts. Please recheck in January.
+- AiSDR, Artisan and 11x show customer results on their pages. None are quoted, because we couldn't check them.
+- FTC pages answered 403, so the CAN-SPAM rules link to the law itself at Cornell (opened on 2026-12-22).
+- "Rules in Canada, the UK and the EU are often stricter" is general knowledge, with no source opened.
+
+## best-sales-automation-tools
+- Pipedrive: same as above, "See pricing".
+- Keap's setup package was marked down from $1,500 to $500 in December 2026. The discount may end.
+- Calendly's pricing page now also shows plans with its Notetaker (Standard Plus and Teams Plus). The post lists only the main plans.
+- HubSpot sells a cheaper annual Starter price to new customers. The post gives the regular monthly price.
+
+## best-sales-pipeline-software
+- Pipedrive: same as above, "See pricing".
+- Insightly: its pricing page answered 403 on 2026-12-22. Prices come from the fact file.
+- The dollar amounts in the pipeline math section are a made-up example, and the text says "Say you have".
+
+## best-appointment-scheduling-software
+- RiseLocale: plan prices aren't public, so the entry shows the 14-day trial and location tiers only. No HIPAA claim found.
+- Jobber: getjobber.com/pricing blocked the reader on Dec 22, 2026. Prices come from facts/jobber.md, checked earlier the same day. Prices for crews of 2 or more aren't confirmed.
+- Vagaro: prices for 3 to 6 calendars weren't confirmed, so the post gives 1, 2 and 7+ only.
+- oncehub-pricing.webp has a small chat bubble in the corner. Usable, but worth retaking.
+
+## best-free-appointment-scheduling-app
+- Cal.com: free plan includes email and SMS reminders. Not confirmed if there's a monthly SMS cap.
+- YouCanBookMe and TidyCal: couldn't confirm if the free plans send reminders, so the post doesn't say.
+- Payment examples ($60 sale, 40 sales a month) are our own sums from the published rates.
+
+## best-online-booking-system
+- FareHarbor: no public price (fareharbor.com/pricing shows an error), so it says "Contact sales". The guest booking fee isn't confirmed; the post tells readers to ask.
+- Amelia: which features each plan leaves out couldn't be read. Pro is $179 and Elite $349 in a holiday sale; the post gives the regular Pro price of $329. amelia.webp and amelia-pricing.webp show the sale banner, so retake them after the holidays.
+- Mindbody: Accelerate and Ultimate prices need a sales call.
+- Fresha and Checkfront examples are our own sums from the published rates.
+
+## best-online-booking-system-for-small-business
+- Cost check for 1, 3 and 5 staff is our own sum from yearly-billing prices. GlossGenius with 3 or more staff assumes the Gold plan.
+- HubSpot Starter is listed at $20 a seat; a lower new-customer offer was running on Dec 22.
+
+## best-ai-scheduling-assistant
+- Calendly's Callie: Calendly's help center (updated mid-December 2026) says new customers can no longer copy Callie on emails. She is now an in-app helper on the Plus plans. calendly-alternatives.md and facts/calendly.md may still describe the email version, so please review them.
+- Calendly Standard Plus ($18) and Teams Plus ($24) are monthly-billing prices. Yearly prices weren't confirmed.
+- Outlook with Copilot: automatic rescheduling was announced for enterprise Copilot licenses. Not confirmed for Copilot Business.
+- skej.webp shows a Santa holiday theme. Retake it after the holidays.
+- Howie: the terms of the Google Labs move may change its price.
+
+## best-ai-calendar-app
+- Trevor AI: its prices "may include a signup discount", so recheck them before the post goes live.
+- FlowSavvy: monthly price for Pro wasn't confirmed, only $10 on yearly billing.
+- Fantastical: no Android app was named on its site, so the con is hedged.
+- akiflow.webp shows a Black Friday banner. Retake it.

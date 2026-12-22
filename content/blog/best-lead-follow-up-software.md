@@ -1,6 +1,6 @@
 ---
 title: "12 Best Lead Follow-Up Tools in 2027"
-description: "The best lead follow up software of 2027 for small teams. We compare 12 tools, from Morning Telos to Follow Up Boss and Podium, for email, texts and phone calls."
+description: "The best lead follow up software of 2027 for small teams. We compare 12 tools, from Morning Telos to Follow Up Boss, for email, texts and phone calls."
 category: best-tools
 date: 2027-04-28
 image: /img/blog/best-lead-follow-up-software.webp
@@ -108,7 +108,7 @@ entries:
     best_for_short: "Real estate agents"
     price_short: "$58/user/month"
     body: |
-      [Follow Up Boss](https://www.followupboss.com/) is a well-known follow-up CRM for real estate, a business where "just looking" can last fourteen months. New names arrive from the portals and ads you use, and a series of emails keeps you in mind without any fuss. Each morning, Smart Lists show who's due a call and who has started clicking on listings again. Teams can see who spoke to whom, so a buyer never has to tell their story twice. Outside of property, you'd be paying for a lot you can't use.
+      [Follow Up Boss](https://www.followupboss.com/) is a well-known follow-up CRM for real estate, a business where "just looking" can last fourteen months. New names arrive from the portals and ads you use, and a series of emails keeps you in mind without any fuss. Each morning, Smart Lists show who's due a call, and you can see who has been opening your emails. Teams can see who spoke to whom, so a buyer never has to tell their story twice. Outside of property, you'd be paying for a lot you can't use.
 
       **Pros**
 
@@ -227,7 +227,7 @@ entries:
     best_for_short: "One-person sales"
     price_short: "$9.95/user/month"
     body: |
-      [OnePageCRM](https://www.onepagecrm.com/) helps people who are happy to write their own follow-ups but forget to. Each lead has a next action and a deadline, and Focus Mode shows you one at a time so you aren't tempted to pick the easy ones. Finish with Tom, and it asks what's next for Tom before you go on to Aisha. If you'd like emails to go by themselves, sequences are on the top plan. It's the lowest-cost full CRM in this list for anyone who doesn't need a robot, only a good nudge.
+      [OnePageCRM](https://www.onepagecrm.com/) helps people who are happy to write their own follow-ups but forget to. Each lead has a next action and a deadline, and Focus Mode shows you one at a time so you aren't tempted to pick the easy ones. Finish with Tom, and it asks what's next for Tom before you go on to Aisha. If you'd like emails to go by themselves, sequences are on the top plan. The price is low too, so it's a kind choice if all you need is a good nudge.
 
       **Pros**
 

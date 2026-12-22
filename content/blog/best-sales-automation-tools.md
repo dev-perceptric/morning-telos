@@ -458,8 +458,8 @@ It's easy to let old automations run on after things change, too. Prices go up, 
 
 ## Conclusion
 
-When sales automation is set up with care, customers notice that you answered quickly and remembered what they asked for. The software stays in the background.
+When sales automation is set up with care, customers only notice that you answered quickly and remembered what they asked for.
 
-For a small business, the tool should fit around the way you already sell. It should also write for the person in front of you, connect the apps you have and wait for your nod before it acts.
+The right tool fits around the way you already sell. It writes for the person in front of you and waits for your nod before it acts.
 
 That is why [Morning Telos](/) stands out. It follows up leads and quotes with Midas and links your apps with Archon in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick the one step that bothers you most and hand it over this week. You've earned the evening off.

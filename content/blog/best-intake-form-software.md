@@ -24,7 +24,7 @@ entries:
       **Pros**
 
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books the kickoff once a form comes in
-      - [Alexander](/ai-employees/ai-chief-of-staff/) keeps new clients on your daily plan
+      - [Alexander](/ai-employees/ai-chief-of-staff/) helps plan your week around new clients
       - Sends invites from your own Gmail or Outlook
       - Follows your booking hours and breaks
       - Holds every message until you say yes

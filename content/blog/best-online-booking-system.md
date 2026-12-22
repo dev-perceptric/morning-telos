@@ -512,7 +512,7 @@ Most tools include:
 
 ## Why Do You Need an Online Booking System?
 
-Taking bookings by email or in a paper diary can work for years. Then one Saturday two families turn up for the same boat. An online booking system solves this.
+Taking bookings by email or in a paper planner can work for years. Then one Saturday two families turn up for the same boat. An online booking system solves this.
 
 - **It keeps count for you:** Seats, bikes and staff all run out. The system closes a slot as soon as it's full, so you never have to give someone bad news at the door.
 - **Money arrives earlier:** A deposit at booking means a rainy day hurts less. Customers also take a paid booking more seriously.

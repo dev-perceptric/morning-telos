@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
-    shot_alt: "Morning Telos Contacts page with leads marked Quote sent, Booked and Won, each with its history (example data)"
+    shot_alt: "Morning Telos Contacts page with leads marked Quote sent, Booked and Won, and the full history of one $4,800 quote (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Owners whose deals stall"
     price_short: "From $49/month"
@@ -549,8 +549,8 @@ Your own numbers will differ, and they'll be rough at first. Look back over your
 
 ## Conclusion
 
-A pipeline shows you what's coming, and it shows you who's still waiting to hear from you. That second part is where the money usually is.
+A pipeline shows you what's coming, and it reminds you who's still waiting to hear from you.
 
-So look for more than a tidy board. The tool you choose should keep itself up to date, know the next step for each deal and help you take it, with your approval before a customer hears anything.
+A tidy board is a fine start. It's even better when the tool knows the next step for each deal and helps you take it, with your approval before a customer hears anything.
 
 That is why [Morning Telos](/) stands out. It tracks your leads and follows them up with Midas, and sums up the week with Alexander, in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Whichever you pick, start with your ten open quotes. That's a good hour's work, and we hope a few of them turn into a yes.

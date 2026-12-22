@@ -1,6 +1,6 @@
 ---
 title: "15 Best Simple CRMs in 2027"
-description: "The best simple CRM options in 2027, judged by how fast you can add a customer. Compare 15 easy picks, from Morning Telos to Less Annoying CRM, Bigin and Trello."
+description: "The best simple CRM options in 2027, judged by how fast you can add a customer. Compare 15 easy picks, from Morning Telos to Less Annoying CRM and Trello."
 category: best-tools
 date: 2027-04-23
 image: /img/blog/best-simple-crm.webp
@@ -48,7 +48,7 @@ entries:
     best_for_short: "First-time CRM users"
     price_short: "$15/user/month"
     body: |
-      [Less Annoying CRM](https://www.lessannoyingcrm.com/) is one of the most widely loved simple CRMs, and the name is a fair description. You see your contacts, your calendar and today's tasks. That's about it, and everything has a plain English label. There's one price, so you never have to work out which tier holds the feature you want. If you get lost, you can phone them, even during the trial. People who describe themselves as "bad with computers" tend to do well here.
+      [Less Annoying CRM](https://www.lessannoyingcrm.com/) is a simple CRM with a name that's also a fair description. You see your contacts, your calendar and today's tasks. That's about it, and everything has a plain English label. There's one price, so you never have to work out which tier holds the feature you want. If you get lost, you can phone them, even during the trial. People who describe themselves as "bad with computers" tend to do well here.
 
       **Pros**
 
@@ -291,7 +291,7 @@ entries:
     best_for_short: "Google Workspace teams"
     price_short: "$23/seat/month"
     body: |
-      [Copper](https://www.copper.com/) lives inside Gmail and Google Calendar, so most of the learning is done before you start. It appears beside an email and shows who the person is, what they've bought and when you last met. Emails and meetings are saved without your help. After a sale, the deal can become a project with its own steps. It's made for teams that are fully on Google Workspace, and it wouldn't make sense for anyone else.
+      [Copper](https://www.copper.com/) lives inside Gmail and Google Calendar, so most of the learning is done before you start. It appears beside an email and shows who the person is, what you've discussed and when you last met. Emails and meetings are saved without your help. After a sale, the deal can become a project with its own steps. It's made for teams that are fully on Google Workspace, and it wouldn't make sense for anyone else.
 
       **Pros**
 
@@ -443,7 +443,7 @@ entries:
     best_for_short: "Keeping in touch"
     price_short: "$12/month"
     body: |
-      [Dex](https://getdex.com/) is a personal CRM, which means it's for people rather than sales. It reminds you to get in touch, tells you when someone changes jobs and holds small details like how you met or what their kids are called. LinkedIn, email and calendar feed into it. There's no pipeline anywhere, and that's on purpose. If your work grows through friends of friends, a gentle nudge to say hello may do more for you than any sales stage would.
+      [Dex](https://getdex.com/) is a personal CRM, which means it looks after friendships and contacts and leaves sales alone. It reminds you to get in touch, tells you when someone changes jobs and holds small details like how you met or what their kids are called. LinkedIn, email and calendar feed into it. There's no pipeline anywhere, and that's on purpose. If your work grows through friends of friends, a gentle nudge to say hello may do more for you than any sales stage would.
 
       **Pros**
 

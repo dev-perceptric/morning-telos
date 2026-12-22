@@ -59,6 +59,8 @@ Maia, Make's AI assistant, can lay out a first version from a prompt and help yo
 
 Morning Telos has no canvas. [Archon, the automation builder](/ai-employees/ai-automation-builder/), takes a sentence such as "when an invoice is paid in Stripe, add a row to my sales sheet" and comes back with something to approve. He runs a test first, and you can look up each run later. The trade-off is that you see less of the wiring. If you like having your hands on every connection, that may bother you.
 
+![Make homepage](/img/blog/shots/make.webp)
+
 **Who it suits:** Make for people who think in diagrams. Morning Telos for people who think in to-do lists.
 
 ## What Happens When a Message Doesn't Fit the Rule

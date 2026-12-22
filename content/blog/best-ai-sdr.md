@@ -129,7 +129,7 @@ entries:
 
       - Demo: [Book a demo](https://www.11x.ai/) for a quote
       - Custom: Custom pricing, contact sales
-      - Fit: Sold to mid-size and large revenue teams
+      - Team size: Built with mid-size and large sales teams in mind
     best_for: "Companies with human SDRs that want AI to widen the number of accounts each one can reach."
 
   - name: "AiSDR"
@@ -621,6 +621,6 @@ LinkedIn has its own rules. It [doesn't permit unauthorized tools](https://www.l
 
 An AI SDR gives new conversations a regular place in your week, even when you're busy looking after the customers you have.
 
-Volume is easy to buy. For a small business, the better test is whether the tool answers warm leads first, writes something you'd be happy to sign and lets you read it before a stranger does.
+For a small business, look for one that answers warm leads first and writes something you'd be happy to sign. It should also let you read it before a stranger does.
 
 That is why [Morning Telos](/) stands out. It finds and answers leads with Midas and books the calls with Cleo in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with last month's inquiries, since a few of them are probably still hoping to hear from you.

@@ -170,12 +170,12 @@ entries:
     best_for_short: "Online services with logins"
     price_short: "$29/seat/month"
     body: |
-      [Intercom](https://www.intercom.com/) is customer service software for online businesses, and it's now part of Salesforce. Fin, its AI agent, takes the first turn in a conversation, and your people join when it asks for help. You can also send messages inside your app, such as a tip for someone who's stuck on a setup step. It's a good match for subscription businesses that want AI to do much of the answering.
+      [Intercom](https://www.intercom.com/) is customer service software for online businesses, and it's now part of Salesforce. Fin, its AI agent, takes the first turn in a conversation, and your people join when it asks for help. With an add-on, you can also send tips inside your app, such as a nudge for someone who's stuck on a setup step. It's a good match for subscription businesses that want AI to do much of the answering.
 
       **Pros**
 
       - AI and people in one conversation
-      - Tips and notices inside your app
+      - Optional add-on for tips inside your app
       - Public help center on the first plan
       - A cap on AI spending if you want one
       - 14-day free trial, no card
