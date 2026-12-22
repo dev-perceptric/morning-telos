@@ -48,7 +48,7 @@ entries:
     best_for_short: "Sales and service teams"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is one of the most widely used booking link tools for people and teams who meet with clients all day. Like Cal.com, each link looks at your calendars before it offers a time. On top of that you get deposits, meeting packages and invoices through Stripe or PayPal, and forms that sort leads and pass each one to the best person on the team. Paid add-ons bring Notetaker, which records calls and writes recaps, and Callie, an AI helper you copy on email threads.
+      [Calendly](https://calendly.com/) is one of the most widely used booking link tools for people and teams who meet with clients all day. Like Cal.com, each link looks at your calendars before it offers a time. On top of that you get deposits, meeting packages and invoices through Stripe or PayPal, and forms that sort leads and pass each one to the best person on the team. Paid add-ons bring Notetaker, which records calls and writes recaps, and Callie, an AI helper you can ask about your meetings and contacts.
 
       **Pros**
 

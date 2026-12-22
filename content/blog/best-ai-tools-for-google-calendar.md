@@ -201,7 +201,7 @@ entries:
     best_for_short: "Teams that book many calls"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a widely used booking tool that turns your free hours in Google Calendar into a link anyone can book from. It looks at every calendar you connect, so a busy slot never shows as open. Reminders by email and text help people show up. A routing form can steer each lead to the right teammate, and clients can pay by Stripe or PayPal as they book. Paid add-ons Callie and Notetaker book from email chains and write up calls.
+      [Calendly](https://calendly.com/) is a widely used booking tool that turns your free hours in Google Calendar into a link anyone can book from. It looks at every calendar you connect, so a busy slot never shows as open. Reminders by email and text help people show up. A routing form can steer each lead to the right teammate, and clients can pay by Stripe or PayPal as they book. Paid add-ons bring Notetaker, which writes up calls, and Callie, which answers questions about your meetings.
 
       **Pros**
 

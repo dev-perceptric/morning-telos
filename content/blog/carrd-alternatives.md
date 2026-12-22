@@ -48,7 +48,7 @@ entries:
     best_for_short: "Designers and startups"
     price_short: "$10/month"
     body: |
-      [Framer](https://www.framer.com/) is one of the most widely used Carrd alternatives among designers, and you'll see why within ten minutes. The editor feels like a drawing app, where you can layer, animate and resize anything. If a blank canvas scares you, an AI agent will lay out the first version and keep editing by chat. You can stay on one page or grow to 30 on the Basic plan. It suits portfolios and product launches that need to look expensive.
+      [Framer](https://www.framer.com/) is one of the most widely used Carrd alternatives among designers, and you'll see why within ten minutes. The editor feels like a drawing app, where you can layer, animate and resize anything. If a blank canvas scares you, an AI agent will lay out the first version and keep editing by chat. You can stay on one page or grow to 30 on the Basic plan. Portfolios and product launches come out looking far more expensive than they were.
 
       **Pros**
 
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Carrd pages used as a bio link"
     price_short: "$12/month"
     body: |
-      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=carrd-alternatives), from the team behind Morning Telos, is a social media tool with a link in bio page built in. It's a fair swap when your Carrd site is really a list of links under your Instagram name. You add blocks for links, videos, an email address and your latest posts, and each one counts its own clicks. The same calendar then schedules posts to 14 networks. It suits people who post every week and want fewer tabs open.
+      [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=carrd-alternatives), from the team behind Morning Telos, is a social media tool with a link in bio page built in. It's a fair swap when your Carrd site is really a list of links under your Instagram name. You add blocks for links, videos, an email address and your latest posts, and each one counts its own clicks. The same calendar then schedules posts to 14 networks. People who post every week end up with fewer tabs open.
 
       **Pros**
 
@@ -110,7 +110,7 @@ entries:
     best_for_short: "People who'd rather not design"
     price_short: "Free, then $7/month"
     body: |
-      [Linktree](https://linktr.ee/) trades freedom for speed. Where Carrd hands you an open page, Linktree gives you a neat stack of buttons and asks only for the links. That's a relief if you spent an hour nudging a Carrd headline to the left. The free plan has no cap on basic links and can gather emails or phone numbers. You can sell downloads and courses as well, with no Linktree fee from the Pro plan up. It suits anyone who wants to be done by lunch.
+      [Linktree](https://linktr.ee/) trades freedom for speed. Where Carrd hands you an open page, Linktree gives you a neat stack of buttons and asks only for the links. That's a relief if you spent an hour nudging a Carrd headline to the left. The free plan has no cap on basic links and can gather emails or phone numbers. You can sell downloads and courses as well, with no Linktree fee from the Pro plan up. You can be done by lunch.
 
       **Pros**
 
@@ -171,7 +171,7 @@ entries:
     best_for_short: "Small startups and freelancers"
     price_short: "$7/month"
     body: |
-      [Umso](https://www.umso.com/) is a small Canadian website builder with an unusual promise: fewer buttons. A generator asks a few questions and drafts the site, then the editor keeps your choices short so you can't wreck the layout. Forms, a blog, visitor stats and a cookie banner are already inside, where Carrd leans on outside services. You pay per site and can invite as many teammates as you want. It suits people who want a small site with a few pages and no fuss.
+      [Umso](https://www.umso.com/) is a small Canadian website builder with an unusual promise: fewer buttons. A generator asks a few questions and drafts the site, then the editor keeps your choices short so you can't wreck the layout. Forms, a blog, visitor stats and a cookie banner are already inside, where Carrd leans on outside services. You pay per site and can invite as many teammates as you want. The result is a small site with a few pages and no fuss.
 
       **Pros**
 
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Course and event pages"
     price_short: "$10/month"
     body: |
-      [Tilda](https://tilda.cc/) shines on long pages that walk a reader from a headline to a sign-up button. You stack ready-made blocks such as schedules, speaker lists and price tables, and each one already looks right. For anything custom, Zero Block opens a free canvas much like Carrd's, with more control over phones and animation. Its AI can draft a full page from a short description. It suits course makers, event hosts and studios that care about type and spacing.
+      [Tilda](https://tilda.cc/) shines on long pages that walk a reader from a headline to a sign-up button. You stack ready-made blocks such as schedules, speaker lists and price tables, and each one already looks right. For anything custom, Zero Block opens a free canvas much like Carrd's, with more control over phones and animation. Its AI can draft a full page from a short description. Course makers and event hosts who care about type and spacing tend to love it.
 
       **Pros**
 
@@ -231,7 +231,7 @@ entries:
     best_for_short: "People who live in Notion"
     price_short: "$12/month"
     body: |
-      [Super](https://super.so/) skips the page editor altogether. You write in Notion, the notes and docs app, and Super dresses those pages up as a fast website with your own domain and fonts. Change a price in Notion, even from your phone, and the site updates. That makes it handy for resumes, help pages and link lists that change often. You can lock pages with a password or run a small membership too. It suits people who already keep their whole life in Notion.
+      [Super](https://super.so/) skips the page editor altogether. You write in Notion, the notes and docs app, and Super dresses those pages up as a fast website with your own domain and fonts. Change a price in Notion, even from your phone, and the site updates. That makes it handy for resumes, help pages and link lists that change often. You can lock pages with a password or run a small membership too. If your whole life is in Notion already, there's almost nothing new to learn.
 
       **Pros**
 
@@ -292,7 +292,7 @@ entries:
     best_for_short: "Owners without a laptop nearby"
     price_short: "$2.99/month"
     body: |
-      [Milkshake](https://milkshake.app/) is the pick if you've ever tried to edit a Carrd page from a phone and given up. It's an app where you fill in Cards, and visitors swipe through them like a story. A tutor might make one Card for subjects, one for rates and one for reviews. Hosting is free for good, and you can sell a digital file straight from a Card. It suits people who do their admin on the bus.
+      [Milkshake](https://milkshake.app/) is the pick if you've ever tried to edit a Carrd page from a phone and given up. It's an app where you fill in Cards, and visitors swipe through them like a story. A tutor might make one Card for subjects, one for rates and one for reviews. Hosting is free for good, and you can sell a digital file straight from a Card. It's made for people who do their admin on the bus.
 
       **Pros**
 
@@ -323,7 +323,7 @@ entries:
     best_for_short: "Businesses that run ads"
     price_short: "$29/month"
     body: |
-      [Leadpages](https://www.leadpages.com/) is a landing page tool for businesses that pay for clicks and want more of them to turn into leads. AI drafts the page around your offer and form. On the Grow plan you can run A/B tests, where half your visitors see one version and half see another, so you learn which headline wins. That's a big step up from Carrd in both price and purpose. It suits companies that spend real money on ads each month.
+      [Leadpages](https://www.leadpages.com/) is a landing page tool for businesses that pay for clicks and want more of them to turn into leads. AI drafts the page around your offer and form. On the Grow plan you can run A/B tests, where half your visitors see one version and half see another, so you learn which headline wins. That's a big step up from Carrd in both price and purpose. The cost makes sense once you're spending real money on ads each month.
 
       **Pros**
 
@@ -382,7 +382,7 @@ faqs:
   - q: "Can Carrd have more than one page?"
     a: "Carrd is made for one-page sites. You can split a page into sections that show one at a time, so it feels like a small website to a visitor. If you want a blog, a store or pages that can each rank on Google for their own topic, a tool with true separate pages, such as Umso or Framer, will serve you better."
   - q: "Why do people look beyond Carrd?"
-    a: "Usually because the project grew. They want a second page, a blog, a real store or a teammate who can edit. Others like Carrd fine but get few sign-ups, and that's a different problem. A new builder won't fix it. Better posts, a clear offer and a quick welcome email often help more than a redesign."
+    a: "Usually because the project grew. They want a second page, a blog, a real store or a teammate who can edit. Others like Carrd fine but get few sign-ups, and that's a different problem. A new builder won't fix it. A clear offer and a quick welcome email often help more than a redesign."
   - q: "Which Carrd alternative is best for businesses that need more than a landing page?"
     a: "Morning Telos fits best when you want help with the work behind the page. It's an AI team that does the work for your business, with your OK before anything goes out, from the welcome email to the weekly posts. If all you need is a better-looking page with room to grow, choose Framer instead."
 offer:
@@ -398,9 +398,9 @@ offer:
 ---
 > **Short answer:** Framer is the best Carrd alternative for a sharper-looking site, Strikingly is best when your one page needs to sell, and Linktree or Capybaroar fits a simple bio link. Morning Telos tops our list for what comes next. It doesn't make pages, but its AI team writes the welcome emails and posts that turn a small page into customers, with your OK first.
 
-Carrd is a lovely little tool. You can build a page in an evening, pay $19 for the whole year and forget about it. Then the project grows. You want a second page, or a shop, or a way to thank the 40 people who signed up last month and haven't heard from you since.
+Carrd is a lovely little tool. You can build a page in an evening, pay $19 for the whole year and forget about it. Then the project grows. You want a second page, or you'd like to thank the 40 people who signed up last month and haven't heard from you since.
 
-The right next step depends on what you've outgrown. Some tools here give you more pages, some help you sell, and some are built only for the link in your profile. This guide is for freelancers, creators and small businesses who like things simple and would like to keep them that way.
+The right next step depends on what you've outgrown. Some tools here give you more pages or help you sell, and others are built only for the link in your profile. This guide is for freelancers, creators and small businesses who like things simple and would like to keep them that way.
 
 You might even finish this page and decide to stay put, and that's a good result too. 🃏
 
@@ -504,6 +504,6 @@ One-page sites are the easiest kind to move, so this can fit into a single eveni
 
 A good Carrd alternative gives your project a bit more room without losing the simplicity you liked. Framer, Strikingly and Umso each do that in their own way, and Carrd stays a fine home for pages that only need to be small.
 
-Whatever you publish on, look at what happens after the visit. The setup worth paying for greets each new person, keeps your posts going and lets you read every word before it's sent.
+Whatever you publish on, look at what happens after the visit. It helps to have someone greet each new person and keep your posts going, as long as you can read every word before it's sent.
 
 That is why [Morning Telos](/) stands out. It writes the emails and drafts the posts in one place, next to any page you choose. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Tonight, try sending one friendly note to the last person who signed up.

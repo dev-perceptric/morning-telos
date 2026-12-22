@@ -387,7 +387,7 @@ entries:
       **Pros**
 
       - Chats and calls stay in one thread
-      - AI Agents sort and qualify new contacts
+      - AI Agents qualify new contacts, from Growth up
       - Send broadcasts on Growth and up
       - Links to HubSpot and Salesforce
       - 7-day trial without a card

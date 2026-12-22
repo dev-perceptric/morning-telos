@@ -398,9 +398,9 @@ offer:
 ---
 > **Short answer:** Squarespace is the best Strikingly alternative if you're ready for a fuller site, Carrd is best for a single low-cost page, and systeme.io is best for selling a course. Morning Telos leads our list for what happens after the visit. It doesn't publish websites, but its AI team replies to each sign-up and keeps your emails going, with your OK.
 
-Strikingly has a simple promise: one good-looking page, live before dinner. It keeps that promise for a lot of people. Then you try to sell a second product, or you notice a fee on each order, or a customer asks for a page your menu has no room for.
+Strikingly has a simple promise: one good-looking page, live before dinner. It keeps that promise for a lot of people. Then you notice a fee on each order, or a customer asks for a page your menu has no room for.
 
-You have good options from here. You can pay a lot less for the same kind of page, move up to a bigger site, or switch to a tool made for selling. We wrote this guide with makers, coaches, bands and small local businesses in mind, and we've done the math on fees so you don't have to.
+You have good options from here. You can pay a lot less for the same kind of page, move up to a bigger site, or switch to a tool made for selling. We wrote this guide with makers, coaches, bands and small local businesses in mind, and we've worked out the fees for you.
 
 Have your last month of orders handy while you read, because that number changes the answer. 🧮
 
@@ -502,6 +502,6 @@ Leave the old Strikingly page on its free address for a few weeks if you can, wi
 
 The right Strikingly alternative depends on what your page does for a living. Carrd keeps it small and cheap, Squarespace lets it grow, and systeme.io or Podia turn it into a shop for what you teach.
 
-Whichever you choose, the page is only the first hello. Someone still has to answer the sign-ups, send the newsletter and bring people back, and you'll want a look at each message first.
+Whichever you choose, the page is only the first hello. Someone still has to answer the sign-ups and send the newsletter, and you'll want a look at each message first.
 
 That is why [Morning Telos](/) stands out. It handles the replies and the emails in one place, right beside your page. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Check your form entries tonight, and send a warm note to anyone who's still waiting.

@@ -265,7 +265,7 @@ entries:
     best_for_short: "Estimate visit booking"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a widely used meeting scheduler that lets customers book from a link that checks your calendars first. A plumber can share one link for water heater or remodel estimate visits, and Calendly sends email and text reminders to cut no-shows. You can take a deposit at booking through Stripe or PayPal. Callie, a beta AI assistant, joins an email thread to suggest times and book the meeting.
+      [Calendly](https://calendly.com/) is a widely used meeting scheduler that lets customers book from a link that checks your calendars first. A plumber can share one link for water heater or remodel estimate visits, and Calendly sends email and text reminders to cut no-shows. You can take a deposit at booking through Stripe or PayPal. Callie, its AI assistant, answers questions about your upcoming visits and contacts inside the app.
 
       **Pros**
 

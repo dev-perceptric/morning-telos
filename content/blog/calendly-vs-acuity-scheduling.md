@@ -49,7 +49,7 @@ By the end, you'll know which tool matches your work, your team and your budget.
 | Payments | Stripe or PayPal, payment links, packages, invoices | Stripe, Square, PayPal or Venmo |
 | Text reminders | Email and text reminders | Email on every plan; text on Standard and Premium |
 | Packages and memberships | Meeting packages | Packages, memberships, subscriptions, gift certificates |
-| AI that does the work | Callie (beta) books from email threads; paid add-on | AI Booking Assistant chat bot on Premium |
+| AI that does the work | Callie answers questions about your meetings; paid add-on | AI Booking Assistant chat bot on Premium |
 
 ![Calendly homepage](/img/blog/shots/calendly.webp)
 
@@ -133,7 +133,7 @@ Acuity grows by calendars. Standard handles up to 6 and Premium up to 36. Enterp
 
 Both tools now include some AI, and both keep it on higher plans or add-ons.
 
-Calendly offers Callie, an AI assistant still in beta. You copy it on an email thread, and it suggests times and books the meeting. Notetaker joins your Zoom, Google Meet or Microsoft Teams calls and writes up summaries, next steps and draft follow-up emails. Both are paid add-ons on Standard and Teams and work in English only.
+Calendly offers Callie, an AI assistant you can ask about your meetings, your contacts and what was said on past calls. She used to book from email threads as well, but [new customers can't use that part anymore](https://calendly.com/help/how-to-schedule-with-callie). Notetaker joins your Zoom, Google Meet or Microsoft Teams calls and writes up summaries, next steps and draft follow-up emails. Both are paid add-ons on Standard and Teams and work in English only.
 
 Acuity's AI Booking Assistant is a chat bot that helps clients book. It comes with the Premium plan.
 

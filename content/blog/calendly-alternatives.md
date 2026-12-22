@@ -449,7 +449,7 @@ Calendly is popular for good reasons. Before you switch, check whether you would
 - **Booking that checks every calendar:** Your booking page and links check connected calendars before anyone books. Paid plans connect 6 calendars.
 - **Payments at booking:** You can collect payments through Stripe or PayPal, plus payment links, meeting packages and invoices.
 - **Lead routing:** Website embeds and routing forms qualify leads and send them to the right teammate. The Teams plan adds round-robin scheduling and Salesforce.
-- **AI add-ons:** Callie, still in beta, is an AI assistant you copy on an email thread to suggest times and book. Notetaker records meetings on Zoom, Google Meet and Microsoft Teams and writes recaps. Both are paid add-ons.
+- **AI add-ons:** Callie is an AI assistant inside Calendly that looks up your meetings, contacts and call recaps. New customers can no longer copy her on emails to book a time. Notetaker records meetings on Zoom, Google Meet and Microsoft Teams and writes recaps. Both are paid add-ons.
 - **A free plan:** Free covers one event type and one calendar. Standard is [$10/seat/month billed yearly](https://calendly.com/pricing) or $12/seat/month billed monthly, and Teams is $16/seat/month billed yearly.
 
 If you mostly need team routing and payments from a link, Calendly may still be right for you. Morning Telos also connects to Calendly, so Cleo can book from the account you already have.

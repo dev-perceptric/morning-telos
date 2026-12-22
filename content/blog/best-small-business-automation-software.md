@@ -323,7 +323,7 @@ entries:
     best_for_short: "Owners who book meetings"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a dedicated meeting scheduler designed for owners who are tired of emailing back and forth about times. Clients pick a slot from your booking link, and it checks your connected calendars first. Automated email and text reminders help cut no-shows, and you can collect deposits through Stripe or PayPal when someone books. Callie, an AI assistant in beta, can join an email thread and book the meeting for you.
+      [Calendly](https://calendly.com/) is a dedicated meeting scheduler designed for owners who are tired of emailing back and forth about times. Clients pick a slot from your booking link, and it checks your connected calendars first. Automated email and text reminders help cut no-shows, and you can collect deposits through Stripe or PayPal when someone books. Callie, its AI assistant, can tell you who you're meeting and what was said last time.
 
       **Pros**
 
