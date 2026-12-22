@@ -44,6 +44,15 @@ def load(slug):
     return raw, yaml.safe_load(m.group(1)), m.group(2)
 
 
+# Our own products. A review or pricing cover shows the tool the post is about, never one of these.
+OURS = r"/(morning-telos|arrowsterr|capybaroar|claritia|omniscient|magpiereply|riselocale|perceptric)[-.]"
+
+
+def is_plans(shot):
+    """A screenshot of a pricing page, saved as <tool>-pricing.webp or <tool>-plans.webp."""
+    return bool(re.search(r"-(pricing|plans)\b", shot))
+
+
 def body_shots(body, fm):
     """Screenshots shown in the body, with the tool's URL when an entry or link names it."""
     out = []
@@ -99,7 +108,7 @@ def compose(slug, typ, fm, body):
         kicker = f'{KICKER[typ]} · {len(entries)} tools'
     elif typ == "versus":
         shots = body_shots(body, fm)
-        homes = [s for s in shots if "-pricing" not in s["shot"]]
+        homes = [s for s in shots if not is_plans(s["shot"])]
         seen, pair = set(), []
         for s in homes:
             if s["name"] not in seen:
@@ -116,13 +125,14 @@ def compose(slug, typ, fm, body):
         kicker = KICKER[typ]
     elif typ in ("review", "pricing"):
         shots = body_shots(body, fm)
-        home = next((s for s in shots if "-pricing" not in s["shot"] and "morning-telos" not in s["shot"]), shots[0])
-        price = next((s for s in shots if "-pricing" in s["shot"]), None)
+        shots = [s for s in shots if not re.search(OURS, s["shot"])] or shots
+        home = next((s for s in shots if not is_plans(s["shot"])), shots[0])
+        price = next((s for s in shots if is_plans(s["shot"])), None)
         home["name"] = title_names(fm)[0]
         alt_tools = [home["name"]]
         big, small = (price, home) if typ == "pricing" and price else (home, price)
         stage = browser(big["shot"], home["url"], "solo", "left:0;top:90px")
-        if small:
+        if small and small["shot"] != big["shot"]:
             stage += browser(small["shot"], home["url"], "mini", "right:0;top:330px;transform:rotate(3deg)")
         label = chips([home["name"], "2027"])
         kicker = KICKER[typ]
