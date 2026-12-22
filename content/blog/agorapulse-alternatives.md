@@ -589,9 +589,9 @@ The inbox is usually the part people worry about, so it helps to sort your messa
 
 **Reviews.** Sprout Social and Vista Social keep reviews next to comments. Eclincher goes wider, with Trustpilot and Tripadvisor on its list, which matters a lot for hotels and restaurants.
 
-**Emails from customers.** Agorapulse was never made for these, and they often take the most time. In Morning Telos, Irene reads what comes in by email or through your help desk, drafts a reply and leaves it for your OK. Social comments still get answered in their own apps, so owners with a busy comment section usually pair it with one of the inboxes above.
+**Emails from customers.** Agorapulse was never made for these, and they often take the most time. In Morning Telos, Irene reads what comes in by email or through your help desk, drafts a reply and leaves it for your OK. Social comments still get answered in their own apps, so if your comment section is busy, it's a good idea to pair it with one of the inboxes above.
 
-Once you've matched each source, count how many you get in a week. Fewer than 20 comments probably doesn't call for a paid inbox. A few hundred does, and at that size good rules pay for themselves within days.
+Once you've matched each source, count how many you get in a week. Fewer than 20 comments probably doesn't call for a paid inbox. A few hundred does, and at that size good rules save you a lot of reading.
 
 ## Keeping Your ROI Report
 
@@ -606,7 +606,7 @@ Zoho Social can shorten this if you use its CRM, since a comment can become a le
 
 ## How to Choose an Agorapulse Alternative
 
-1. **Decide which of the three jobs matters most.** Calendar, inbox or reports: choose the one you'd protect if you could keep only one. That choice cuts this list in half.
+1. **Decide which of the three jobs matters most.** Calendar, inbox or reports: choose the one you'd protect if you could keep only one. That choice shortens this list a lot.
 2. **Count people and profiles separately.** Tools charge for one or the other, so the same team can pay $49 or $400. Try both numbers for this year and next.
 3. **Test the inbox on a busy day.** Connect your loudest profile during a sale or launch. You'll see within an hour whether messages arrive quickly and whether assigning them feels easy.
 4. **Check the plan for the feature you love.** Inboxes, approvals and moderation often sit a level above the advertised price, so it's worth reading the plan table to the bottom.

@@ -548,7 +548,7 @@ It would be a shame to leave over something small, because Sendible does a few t
 - **A pick-and-choose feel:** You can add a workspace without moving up a plan, and there's no contract holding you.
 - **Unlimited AI credits:** The writing assistant isn't metered, which is rare.
 
-Franchises with 15 or more locations should think hard before moving. Dynamic fields alone can save a head office days each month.
+Franchises with 15 or more locations should think hard before moving. Dynamic fields alone can save a head office a great deal of copying and pasting.
 
 ## What Five Clients Cost in Each Tool
 
@@ -567,7 +567,7 @@ Let's use a common setup to compare. You have five clients with five profiles ea
 
 Now divide by five. Your tool costs each client somewhere between $10 and $59 a month, and that's a helpful number to have when you write a proposal. Many agencies add it to the retainer as a small line of its own, so a price change doesn't come out of their pocket.
 
-Look at the second step too. SocialPilot and ContentStudio are full at five clients in this example, while Sendible Premium still has two empty workspaces. If you expect to sign two more this year, the gap shrinks.
+Look at the second step too. SocialPilot, SocialBee and ContentStudio are full at five clients in this example, while Sendible Premium still has two empty workspaces. If you expect to sign two more this year, the gap shrinks.
 
 ## White Label: Who Really Needs It?
 

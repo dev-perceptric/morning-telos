@@ -2079,3 +2079,61 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Keap: the required setup package was listed at $1,500 and marked down to $500 in December 2026. The post says "Required one-time package" with no figure.
 - HoneyBook: same sale note as above.
 - Omniscient isn't listed here because it's for B2B selling. RiseLocale is the sister product mention, with no price.
+
+## agorapulse-alternatives
+- Agorapulse: its FAQ mentions a "free plan", but the plan table has none. The post says nothing about a free plan.
+- Agorapulse: prices for the X Lite and X Plus add-ons are by quote, so they aren't in the post.
+- NapoleonCat: the pricing page has a monthly/yearly switch and doesn't say which one the price is. The post says "From $79/month" with no billing period.
+- Statusbrew: only yearly prices were read, so the post gives only those.
+- Planable was dropped: a cookie box stays on every screenshot.
+
+## sendible-alternatives
+- Sendible: extra workspaces are sold one at a time, but the price isn't public on the pricing page. The post tells readers to ask.
+- Sendible: the white label page gives a "from" price ($268 yearly, $315 monthly) that doesn't match the pricing page, where white label is an add-on on Elite and Enterprise. The post calls it an add-on with no price.
+- ContentStudio: a Christmas sale was running. The post uses the regular monthly prices.
+- Kontentino: the pricing page shows euros by default. The dollar prices came from its US dollar view.
+
+## vista-social-alternatives
+- Zoho Social: which plans include X wasn't confirmed, so the post doesn't mention X for Zoho.
+- Agorapulse: how X is charged wasn't confirmed, so it's left out of the section on X costs.
+- ManyChat was left out: its price isn't confirmed and there's no clean screenshot.
+
+## socialpilot-alternatives
+- FeedHive: only yearly prices were read, so the post gives only those.
+- SocialPilot: a cookie box covers the pricing screenshot, so the post doesn't use it.
+- Post Planner: yearly prices were rechecked today. Monthly prices come from the fact file.
+
+## ocoya-alternatives
+- Ocoya: a sale had the plans at $29, $79 and $199. The post uses the regular $39 for Starter. Yearly prices are left out because they're worked out from the sale price.
+- Predis.ai and Sintra AI: sales were running. The posts use the regular prices.
+- Canva: canva.com/pricing returned a bot check (403), so Pro and Business say "See its pricing page".
+- Flick: prices are in pounds, before tax.
+- Blaze was dropped: a cookie strip stays on every screenshot.
+- Sked Social (first planned for this batch) returned a bot check (403), so it isn't in any list.
+
+## best-email-marketing-software
+- Kit and Drip return a bot check (403), and Square Marketing a rate limit (429), so none of the three is in the list.
+- Campaign Monitor's prices move with a list-size slider, so the post says "See its pricing page".
+- The 5,000-person bill uses monthly rates from vendor pages for 20,000 emails a month. Brevo's $32 (20,000-email tier) and Mailchimp's $75 come from numbers already checked for the Mailchimp vs Brevo and Mailchimp pricing posts. ActiveCampaign, HubSpot and Campaign Monitor are left out because their price at that size wasn't confirmed.
+
+## best-email-marketing-for-small-business
+- Constant Contact blocks the reader (403). Plan prices are left as "See its pricing page".
+- Constant Contact's fit for events, and its past with local groups, comes from general knowledge of the product and its plan pages, so a quick look is worthwhile.
+- EngageBay's prices are shown on a two-year term. Monthly prices weren't checked.
+
+## best-email-marketing-for-squarespace
+- Klaviyo has no ready-made Squarespace link that we could find. That comes from answers in Klaviyo's own community.
+- Vendor setup guides name older Squarespace plans (Business, Commerce). The post uses the current names (Basic, Core, Plus, Advanced), based on Squarespace's help pages.
+- HubSpot by Hotglue: its own price wasn't checked.
+- Email Campaigns plans above 500 emails: prices not seen, so the post points to the pricing page.
+
+## best-free-email-marketing-software
+- AWeber's main pricing page doesn't show the free plan in its text. The title of aweber.com/free.htm confirms 500 subscribers and 3,000 emails.
+- EmailOctopus: its help center gives Starter 3 automations of up to 5 steps, while one of its blog posts says there is no limit. The post follows the help center.
+- Mailjet: online support on the free plan is unclear, so the post leaves it out.
+- Sender has a sale until December 31, 2026. Only list prices are used.
+
+## best-ai-email-marketing-tools
+- Mailmodo: not confirmed whether free emails carry its logo, so the post doesn't say.
+- Seventh Sense: $180/month (billed annually) is the "from" price, shown at 25,000 HubSpot marketing contacts. Smaller tiers weren't seen.
+- HubSpot's lead-nurturing agent and some Mailchimp AI features are in beta or limited by country, so they may change before the publish date.

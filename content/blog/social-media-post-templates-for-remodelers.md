@@ -26,7 +26,7 @@ templates:
   start:
     - title: "The \"before\" photo"
       text: |
-        This kitchen has cooked about 9,000 family dinners. You can tell.
+        This kitchen has cooked [number] years of family dinners. You can tell.
 
         One drawer hasn't opened since [year]. The fridge blocks the back door. And three people can't stand in here without somebody apologizing.
 
@@ -313,7 +313,7 @@ Give people three boxes to tick: yes, yes but show me first, and no thanks. Most
 
 It'll be the first comment on your best post, so have an answer ready. Ignoring it looks cagey, and an exact figure might belong to your client. Something like this usually works:
 
-*"Good question! Kitchens like this one usually land between [range] with us. The cabinets and moving the plumbing were the big pieces here. If you tell me your room size, I can say whether yours would be more or less."*
+*"Thanks for asking! Kitchens like this one usually land between [range] with us. The cabinets and moving the plumbing were the big pieces here. If you tell me your room size, I can say whether yours would be more or less."*
 
 It's friendly, it's useful to everyone reading, and it gives that person a reason to write back.
 
