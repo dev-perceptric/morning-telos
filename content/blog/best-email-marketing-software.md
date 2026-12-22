@@ -203,7 +203,7 @@ entries:
     best_for_short: "Long lists that hear from you rarely"
     price_short: "$8.08/month"
     body: |
-      [Brevo](https://www.brevo.com/) is a marketing platform for small and mid-sized businesses that would rather pay for sending than for storing names. Newsletters, order receipts, texts and WhatsApp all leave from one account, and a simple sales pipeline comes with it. Aura, its set of AI agents, helps with campaigns and chat. A membership club with thousands of old contacts and one letter a month is the sort of customer who comes out ahead here.
+      [Brevo](https://www.brevo.com/) is a marketing platform for small and mid-sized businesses that would rather pay for sending than for storing names. Newsletters, order receipts and texts all leave from one account, and a simple sales pipeline comes with it. Aura, its set of AI agents, helps with campaigns and chat. A membership club with thousands of old contacts and one letter a month is the sort of customer who comes out ahead here.
 
       **Pros**
 

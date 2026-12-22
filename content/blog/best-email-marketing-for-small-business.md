@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who wear every hat"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only storing your customers' addresses, it gives you a teammate who turns "we've got openings next week" into a finished email, and others who handle the calls to action it creates, like bookings and questions. Nothing is sent until the owner approves it. That makes it a strong fit for shops, trades and studios with no marketing person.
+      Morning Telos is one of the most relevant email marketing options for small businesses that want an AI team that does the work, with their OK first. Instead of only storing your customers' addresses, it gives you a teammate who turns "we've got openings next week" into a finished email, and others who help with the bookings and questions that follow. Nothing is sent until the owner approves it. That makes it a strong fit for shops, trades and studios with no marketing person.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-small-business)**
 
@@ -174,7 +174,7 @@ entries:
 
       **Pros**
 
-      - Email, SMS and WhatsApp in one login
+      - Email and text messages in one login
       - Pipeline for estimates and deals
       - AI drafts for subject lines and copy
       - A/B tests and automations on Standard
@@ -182,7 +182,7 @@ entries:
 
       **Cons**
 
-      - Texts and WhatsApp messages usually cost extra
+      - Text messages are usually paid for separately
       - Your pipeline can fill up without anyone following through
       - Phone support may require a much bigger plan
 
@@ -335,7 +335,7 @@ entries:
 
       **Cons**
 
-      - The Pro plan has no trial, so you'd start on Free
+      - There's no trial of Pro, so you'd start free
       - It stays with newsletters and skips customer questions
       - Free reports may vanish after about a month
 
@@ -410,7 +410,7 @@ entries:
   - name: "Benchmark Email"
     url: "https://www.benchmarkemail.com/"
     shot: /img/blog/shots/benchmark-email.webp
-    known_for: "One paid plan, easy to understand"
+    known_for: "A two-plan menu and quick setup"
     best_for_short: "People who dislike pricing pages"
     price_short: "$10/month"
     body: |
@@ -418,7 +418,7 @@ entries:
 
       **Pros**
 
-      - A two-plan menu for most businesses
+      - Very little to compare before you start
       - Phone support on the paid plan
       - AI credits for copy and design
       - Checks a list for bad addresses on Pro

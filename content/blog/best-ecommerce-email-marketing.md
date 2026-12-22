@@ -109,7 +109,7 @@ entries:
     best_for_short: "Quick setup on any big platform"
     price_short: "$16/month"
     body: |
-      [Omnisend](https://www.omnisend.com/) is an email and text platform built for online stores from the start. Connect Shopify, WooCommerce, BigCommerce or Wix, and the usual automations are waiting with sensible timing already in place. You change the pictures and wording, then turn them on. Browser notifications come along at no extra cost, which is useful for visitors who won't share an email address. If you're moving from another tool, its team will shift your lists and automations for free within five days.
+      [Omnisend](https://www.omnisend.com/) was made for online stores from the start, with email and texts together. Connect Shopify, WooCommerce, BigCommerce or Wix, and the usual automations are waiting with sensible timing already in place. You change the pictures and wording, then turn them on. Browser notifications come along at no extra cost, which is useful for visitors who won't share an email address. If you're moving from another tool, its team will shift your lists and automations for free within five days.
 
       **Pros**
 
@@ -139,7 +139,7 @@ entries:
     best_for_short: "New Shopify stores"
     price_short: "Free, then $1 per 1,000 emails"
     body: |
-      [Shopify Messaging](https://www.shopify.com/email-marketing) is the email and text tool that comes with Shopify. There's nothing to connect, because it reads the same products, customers and discounts you already manage. Emails can include a button that takes shoppers straight to checkout, and Sidekick will help with wording if you're stuck. A store with 2,000 subscribers could write to all of them every week and still stay inside the free amount. It's a sensible place to begin before you pay for anything.
+      [Shopify Messaging](https://www.shopify.com/email-marketing) comes with every Shopify plan and covers both email and texts. There's nothing to connect, because it reads the same products, customers and discounts you already manage. Emails can include a button that takes shoppers straight to checkout, and Sidekick will help with wording if you're stuck. A store with 2,000 subscribers could write to all of them every week and still stay inside the free amount. It's a sensible place to begin before you pay for anything.
 
       **Pros**
 
@@ -169,13 +169,13 @@ entries:
     best_for_short: "Shops that also sell in person"
     price_short: "$13/month"
     body: |
-      [Mailchimp](https://mailchimp.com/) is a general email platform that works well for shops with a foot in two worlds. Your online buyers, workshop guests and market-stall signups can share one list, with a label on each so you know who's who. Popup forms collect new addresses, and the Standard plan brings groups and content that changes by reader. If you can already find your way around it from an earlier job or business, you'll save yourself some learning time.
+      [Mailchimp](https://mailchimp.com/) is an all-round email platform, and a good match for shops with a foot in two worlds. Your online buyers, workshop guests and market-stall signups can share one list, with a label on each so you know who's who. Popup forms collect new addresses, and the Standard plan lets you show each group its own content. If you can already find your way around it from an earlier job or business, you'll save yourself some learning time.
 
       **Pros**
 
       - Keeps online and in-person customers together
       - Popup forms for your store
-      - Content that changes by reader on Standard
+      - Different content for each group on Standard
       - Large range of app connections
       - Free plan for lists under 250 contacts
 
@@ -200,7 +200,7 @@ entries:
     best_for_short: "Stores with visitors but few signups"
     price_short: "$30/month"
     body: |
-      [Privy](https://www.privy.com/) is an email, text and popup tool for small stores whose first problem is an empty list. It gives you several ways to ask for an address, from a simple corner form to a spin-to-win wheel, and you can show them only to people who are about to leave. Once someone joins, emails and texts go out from the same place. Coaches who know online retail can talk through your plan, which is rare at this price. It also works with Squarespace and Wix stores.
+      [Privy](https://www.privy.com/) is an email, text and popup tool for small stores whose first problem is an empty list. It gives you several ways to ask for an address, from a simple corner form to a spin-to-win wheel, so you can test which one your visitors like. Once someone joins, emails and texts go out from the same place. Coaches who know online retail can talk through your plan, which is rare at this price. It also works with Squarespace and Wix stores.
 
       **Pros**
 
@@ -261,7 +261,7 @@ entries:
     best_for_short: "Products people think over"
     price_short: "$15/month"
     body: |
-      [ActiveCampaign](https://www.activecampaign.com/) is an automation platform suited to shops where people take their time. A buyer choosing a mattress or a camera may visit six times before they decide. You can send the comparison guide to those who clicked on sizes and the care guide to those who've bought. Its AI can sketch the path and flag a step that has stopped working, and you approve the changes. Plan on a week or two to get comfortable, and help from its support team while you learn.
+      [ActiveCampaign](https://www.activecampaign.com/) is an automation platform suited to shops where people take their time. A buyer choosing a mattress or a camera may visit six times before they decide. You can send the comparison guide to those who clicked on sizes and the care guide to those who've bought. Its AI can sketch the path and flag a step that has stopped working, and you approve the changes. Give yourself a week or two to get comfortable, and ask its support team when you're stuck.
 
       **Pros**
 
@@ -292,7 +292,7 @@ entries:
     best_for_short: "Shops that teach as they sell"
     price_short: "$19/month"
     body: |
-      [GetResponse](https://www.getresponse.com/) is an email platform with landing pages, popups and webinars in the same account. That mix is lovely for shops that sell by showing. A yarn shop could run a free knitting class online, collect signups on a landing page and send the pattern kit offer the next morning. Paid plans don't limit how many emails you send, so writing more often won't change the bill. Automation can also react when someone looks at a product and leaves.
+      [GetResponse](https://www.getresponse.com/) is an email platform with landing pages, popups and webinars in the same account. That mix is lovely for shops that sell by showing. A yarn shop could run a free knitting class online, collect signups on a landing page and send the pattern kit offer the next morning. Paid plans don't limit how many emails you send, so writing more often won't change the bill. Its AI can draft the invitation for you, which helps when you'd rather be planning the class.
 
       **Pros**
 
@@ -380,17 +380,17 @@ entries:
   - name: "Sender"
     url: "https://www.sender.net/"
     shot: /img/blog/shots/sender.webp
-    known_for: "A roomy free plan"
+    known_for: "Room to grow for free"
     best_for_short: "Stores watching every dollar"
     price_short: "$9/month"
     body: |
-      [Sender](https://www.sender.net/) is a budget email and text tool whose free plan goes further than most. It covers 2,500 subscribers and 15,000 emails a month, and automation stays switched on. For a young store, that could mean a year or more of proper email marketing at no cost. Support answers around the clock, even if you've never paid. When you outgrow it, the first paid plan is still cheaper than lunch, and it takes Sender's name off your emails.
+      [Sender](https://www.sender.net/) keeps email and texts affordable, and its free plan goes further than most. It covers 2,500 subscribers and 15,000 emails a month, and automation stays switched on. For a young store, that could mean a year or more of proper email marketing at no cost. Support answers around the clock, even if you've never paid. When you outgrow it, the price follows the size of your list, and any paid plan takes Sender's name off your emails.
 
       **Pros**
 
       - Generous free plan for a small store
       - Automation on every plan
-      - Popups, forms and landing pages
+      - Signup forms and landing pages
       - Day and night support by chat and email
       - Free for up to 2,500 subscribers
 
@@ -515,7 +515,7 @@ Texts and AI writing help are common extras. They're often priced separately, so
 
 ## Why Do You Need Email Marketing for Your Online Store?
 
-Ads bring strangers, and you pay for each visit. Social posts reach whoever the app decides to show them to. Neither one gives you a reliable way to talk to last month's buyers. Ecommerce email marketing solves this.
+Ads bring strangers, and you pay for each visit. Social posts get seen by whoever the app picks that day. Neither one gives you a reliable way to talk to last month's buyers. Ecommerce email marketing solves this.
 
 - **Your list belongs to you:** If an app changes its rules tomorrow, you still have everyone's address.
 - **Orders at quiet times:** One good email on a slow Tuesday can fill the packing table by Wednesday.
@@ -545,7 +545,7 @@ If you've already narrowed it down to the biggest name on the list, our look at 
 
 ## Match Your Emails to What You Sell
 
-Advice about store emails often assumes everyone sells T-shirts. What you sell changes when people want to hear from you, so find the line that sounds like your shop.
+Advice about store emails often assumes everyone sells T-shirts. What you sell changes when people want to hear from you, so look for the kind of product closest to yours.
 
 - **Things that run out:** Coffee, skincare and pet food have a natural clock. Work out how long a bag or bottle lasts, then write a few days before it's empty. This may be the single most useful email you ever set up.
 - **Things people save up for:** With furniture, bikes or cameras, a discount in week one can feel pushy. Send the buying guide, the size chart and a real customer's photo, and let them take their time.

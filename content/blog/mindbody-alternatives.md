@@ -257,7 +257,7 @@ entries:
     best_for_short: "Small studios and class hosts"
     price_short: "$59/month"
     body: |
-      [Punchpass](https://punchpass.com/) is a simple class system designed around the pass, the ten-visit card many yoga and dance students still love. Students see your schedule, use a visit and join a waitlist when a class fills up. Pottery and other craft studios use it as well, since any class with a roster fits. Instructors are unlimited on every plan, and there's no extra fee on top of what Stripe charges. If Mindbody has felt like a cockpit, this one feels closer to a dashboard.
+      [Punchpass](https://punchpass.com/) is a simple class system designed around the pass, the ten-visit card many yoga and dance students still love. Students see your schedule, use a visit and join a waitlist when a class fills up. Pottery and other craft studios use it as well, since any class with a roster fits. Instructors are unlimited on every plan, and there's no extra fee on top of what Stripe charges. If Mindbody has felt like a cockpit, this one is closer to the dashboard of a small car.
 
       **Pros**
 
@@ -321,7 +321,7 @@ entries:
 
       **Pros**
 
-      - Marketplace listing with no booking fee in the US
+      - Marketplace listing that's free to book from in the US
       - Low starting price for one provider
       - Memberships, packages and inventory
       - Free data transfer and 24/7 support
@@ -399,7 +399,7 @@ You opened a studio to teach. Somewhere along the way you also became the person
 
 This guide compares 12 options for yoga, Pilates and dance studios, gyms, martial arts schools and spas. You'll find real prices, a side-by-side cost for a studio with 150 members, and a plain look at card fees, which can matter more than the monthly price. There's also a short section on Mindbody's contract terms, so your timing works out.
 
-By the end, you should have two or three names worth a trial. 🧘
+Two or three of these should feel right for your studio, and that's plenty for a round of trials. 🧘
 
 ## What Is a Mindbody Alternative?
 
@@ -490,7 +490,7 @@ If your renewal is months away, you've got the gift of time. Use it to run a pro
 4. **Ask how saved cards move.** Memberships depend on cards on file. Both companies need to agree on the transfer, and it can take longer than anything else on your list.
 5. **Decide who'll handle the messages.** If replies and newsletters are what wear you out, a new schedule won't fix that. Morning Telos was made for that part, and you can see how it works for [fitness businesses](/solutions/fitness/).
 
-For spas and salons, our list of [Vagaro alternatives](/blog/vagaro-alternatives/) goes deeper on front desks and treatment notes. Solo teachers who mostly give private lessons may only need a booking page, so the [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/) are worth a look too.
+For spas and salons, this list of [Vagaro alternatives](/blog/vagaro-alternatives/) goes deeper on front desks and treatment notes. Solo teachers who mostly give private lessons may only need a booking page, so the [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/) are worth a look too.
 
 ## How to Move from Mindbody Without Losing Members
 

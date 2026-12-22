@@ -50,7 +50,7 @@ entries:
     body: |
       **Rating:** ⭐ 4.7/5 on the [Shopify App Store](https://apps.shopify.com/klaviyo-email-marketing)
 
-      [Klaviyo](https://www.klaviyo.com/) is one of the most widely used email marketing tools on Shopify, and the usual next step once a store has real order history. New shops can set up a signup form, a welcome email and a checkout reminder without leaving the Shopify admin. As you grow, you can group people by what they bought, how much they spend or when they're likely to order again. Its AI agent, Composer, prepares campaigns for you to check. It suits brands with someone who enjoys working with data.
+      [Klaviyo](https://www.klaviyo.com/) is one of the most widely used email marketing tools on Shopify, and a common next step once a store has real order history. New shops can set up a signup form, a welcome email and a checkout reminder without leaving the Shopify admin. As you grow, you can group people by what they bought, how much they spend or when they're likely to order again. Its AI agent, Composer, prepares campaigns for you to check. Brands with someone who enjoys data get the most from it.
 
       **Pros**
 
@@ -81,7 +81,7 @@ entries:
     best_for_short: "Stores that launch often"
     price_short: "$49/month"
     body: |
-      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-shopify), from the team behind Morning Telos, is an email and campaign tool built for product drops. Tell it what's launching and it puts dates on a plan, then drafts the emails, the social posts and a waitlist form in your store's colors. A Shopify order can start a series, such as care tips followed by a request for feedback. You review every piece before it goes anywhere. It suits shops where each new collection means a week of scrambling.
+      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-shopify), from the team behind Morning Telos, is an email and campaign tool built for product drops. Tell it what's launching and it puts dates on a plan, then drafts the emails, the social posts and a waitlist form in your store's colors. A Shopify order can start a series, such as care tips followed by a request for feedback. You review every piece before it goes anywhere. If each new collection means a week of scrambling, this will feel like a relief.
 
       **Pros**
 
@@ -93,7 +93,7 @@ entries:
 
       **Cons**
 
-      - Paid plans begin when the trial is over
+      - No lasting free plan once the trial ends
       - Cart reminders may need a second app
       - Newer to stores than the long-running Shopify apps
 
@@ -146,7 +146,7 @@ entries:
     body: |
       **Rating:** ⭐ 4.8/5 on the [Shopify App Store](https://apps.shopify.com/shopify-email)
 
-      [Shopify Messaging](https://www.shopify.com/email-marketing), which you may remember as Shopify Email, is the email app Shopify makes itself. Your logo, products and prices are already there, so a decent first campaign takes a few minutes. It handles welcome, cart and win-back emails, and shoppers can start checkout straight from the message. Describe a change to Sidekick, Shopify's AI helper, and it updates the design. It suits stores with a small list, because many of them may never see a bill.
+      [Shopify Messaging](https://www.shopify.com/email-marketing), which you may remember as Shopify Email, is the email app Shopify makes itself. Your logo, products and prices are already there, so a decent first campaign takes a few minutes. It handles welcome, cart and win-back emails, and shoppers can start checkout straight from the message. Describe a change to Sidekick, Shopify's AI helper, and it updates the design. Stores with a small list may never see a bill.
 
       **Pros**
 
@@ -210,7 +210,7 @@ entries:
     body: |
       **Rating:** ⭐ 4.8/5 on the [Shopify App Store](https://apps.shopify.com/mailchimp)
 
-      [Mailchimp](https://mailchimp.com/) is a widely used email marketing tool that helps when Shopify is only part of your business. Say you also sell at markets, take wholesale orders or run classes. All those people can sit in one audience next to your online buyers. The Shopify app syncs your store's segments, sends cart and restock emails and gives each person their own discount code. It suits sellers with several kinds of customers who want one familiar place to email them.
+      [Mailchimp](https://mailchimp.com/) is a widely used email marketing tool that helps when Shopify is only part of your business. Say you also sell at markets, take wholesale orders or run classes. All those people can sit in one audience next to your online buyers. The Shopify app syncs your store's segments, sends cart and restock emails and gives each person their own discount code. Sellers with several kinds of customers will like having one familiar place to email them.
 
       **Pros**
 
@@ -243,7 +243,7 @@ entries:
     body: |
       **Rating:** ⭐ 4.5/5 on the [Shopify App Store](https://apps.shopify.com/privy)
 
-      [Privy](https://www.privy.com/) is an email and popup tool built for stores that get plenty of visitors and too few signups. You choose who sees an offer and when, such as a first-order discount as someone is about to leave. New addresses then flow into a welcome series and cart savers. Emails are unlimited on its email plans, and larger accounts get a strategist to talk to. It suits shops that send ads or social traffic to their store and want to keep more of it.
+      [Privy](https://www.privy.com/) is an email and popup tool built for stores that get plenty of visitors and too few signups. You choose who sees an offer and when, such as a first-order discount as someone is about to leave. New addresses then flow into a welcome series and cart savers. Emails are unlimited on its email plans, and larger accounts get a strategist to talk to. Shops that pay for ads or post a lot will keep more of that traffic.
 
       **Pros**
 
@@ -307,7 +307,7 @@ entries:
     body: |
       **Rating:** ⭐ 4.4/5 on the [Shopify App Store](https://apps.shopify.com/activecampaign)
 
-      [ActiveCampaign](https://www.activecampaign.com/) is a strong email automation tool for Shopify stores whose products take some thought to buy. Someone comparing sofas or e-bikes may need weeks of helpful emails, and you can send each person down a different path depending on the pages and links they click. There's a CRM as well, which helps if you quote large orders by hand. Its AI can sketch out a path and then wait for your approval. It suits stores with a long gap between the first visit and the sale.
+      [ActiveCampaign](https://www.activecampaign.com/) is a strong email automation tool for Shopify stores whose products take some thought to buy. Someone comparing sofas or e-bikes may need weeks of helpful emails, and you can send each person down a different path depending on what they click. There's a CRM as well, which helps if you quote large orders by hand. Its AI can sketch out a path and then wait for your approval. Stores with a long gap between the first visit and the sale are its best match.
 
       **Pros**
 
@@ -369,7 +369,7 @@ entries:
     best_for_short: "High-volume stores"
     price_short: "$100/month"
     body: |
-      [Sendlane](https://www.sendlane.com/) is an email platform for established stores that send a lot, and it's now part of Privy. Plans go by monthly volume, so 80,000 contacts cost the same as 8,000 if you send the same number of emails. Texts, reviews and forms share the account, which can replace a few separate apps. You can also see which emails led to which sales in detail. It suits teams with someone in charge of email who'd like fewer tools to log in to.
+      [Sendlane](https://www.sendlane.com/) is an email platform for established stores that send a lot, and it's now part of Privy. Plans go by monthly volume, so 80,000 contacts cost the same as 8,000 if you send the same number of emails. Texts, reviews and forms share the account, which can replace a few separate apps. You can also see which emails led to which sales in detail. A team with someone in charge of email, and too many logins, will feel the benefit.
 
       **Pros**
 
@@ -430,7 +430,7 @@ entries:
     best_for_short: "Style-led brands"
     price_short: "$38/month"
     body: |
-      [Flodesk](https://flodesk.com/) is an email tool with the look of a magazine, made for brands where style sells. The layouts give photos plenty of room, and you can type one sentence and get a designed email back. Every paid plan covers unlimited subscribers and sends at one price, so a holiday rush of signups won't change your bill. It suits boutiques, stationery shops and jewelry makers who care how each email looks.
+      [Flodesk](https://flodesk.com/) is an email tool with the look of a magazine, made for brands where style sells. The layouts give photos plenty of room, and you can type one sentence and get a designed email back. Every paid plan covers unlimited subscribers and sends at one price, so a holiday rush of signups won't change your bill. Boutiques, stationery shops and jewelry makers are a natural fit.
 
       **Pros**
 

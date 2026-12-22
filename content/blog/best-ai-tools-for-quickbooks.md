@@ -540,7 +540,7 @@ Three small habits can help you catch that missing money.
 1. **Name the job you put off most.** If it's receipts, look at Dext or Expensify. If it's vendor bills, look at BILL or Ramp. When it's chasing customers, Morning Telos is the closest match, because it does the writing and the reminding.
 2. **Try your built-in AI for two weeks.** You've already paid for it, and you'll learn which jobs it leaves behind. That list tells you what to shop for.
 3. **Start with read-only access.** You get useful answers from day one, and there's nothing to undo if you change your mind.
-4. **Add up the real monthly cost.** A per-seat price looks small until five people need a login. Payment fees and add-ons count too, so work it out for your actual team.
+4. **Add up the real monthly cost.** A per-seat price looks small until five people need a login. Payment fees and add-ons count too, so do the sum for the team you have today.
 5. **Test on last month.** You already know how that month ended, which makes it easy to spot a wrong category or a missed bill.
 6. **Pick one person to approve.** Drafts pile up when everyone assumes someone else is checking. One name and a set time each day is usually enough.
 

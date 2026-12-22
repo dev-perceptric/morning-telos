@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "The approvals page in Morning Telos, where drafted emails wait for the owner to say yes (example data)"
+    shot_alt: "The approvals page in Morning Telos, where a quote follow-up waits for the owner to say yes (example data)"
     known_for: "An AI team that does the work, with your OK"
     best_for_short: "Owners who want to check each send"
     price_short: "From $49/month"
@@ -79,7 +79,7 @@ entries:
     best_for_short: "Form and booking follow-up"
     price_short: "$49/month"
     body: |
-      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-automation-tools), from the team behind Morning Telos, is a marketing platform with timed workflows at its center. Say "follow up with everyone who books a call," and it drafts the emails and puts the waits between them. You check the whole thing once, switch it on, and it runs by itself from then on. A form, a link click, a Stripe payment or a booked call can each start one. It suits small teams that want hands-off follow-up without drawing the map.
+      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-automation-tools), from the team behind Morning Telos, is a marketing platform with timed workflows at its center. Say "follow up with everyone who books a call," and it drafts the emails and puts the waits between them. You check the whole thing once, switch it on, and it runs by itself from then on. A form, a link click, a Stripe payment or a booked call can each start one. Small teams get hands-off follow-up without having to draw the map.
 
       **Pros**
 
@@ -91,7 +91,7 @@ entries:
 
       **Cons**
 
-      - Paid plans begin when the trial is over
+      - It stops being free after the first month
       - Very frequent senders will need a bigger plan
       - Fewer rare app connections than Zapier
 
@@ -141,7 +141,7 @@ entries:
     best_for_short: "Long lists, modest sending"
     price_short: "$16.17/month"
     body: |
-      [Brevo](https://www.brevo.com/) is a strong email automation tool for businesses with far more contacts than emails to send. A driving school may keep ten years of past students, yet only message those with a birthday or a referral to thank. You're charged for the emails, so the rest of the list costs nothing. The Standard plan has unlimited workflows and picks a good send time for each person. It suits owners who'd like serious automation on a modest bill.
+      [Brevo](https://www.brevo.com/) is a strong email automation tool for businesses with far more contacts than emails to send. A driving school may keep ten years of past students, yet only message those with a birthday or a referral to thank. You're charged for the emails, so the rest of the list costs nothing. The Standard plan has unlimited workflows and picks a good send time for each person. That's serious automation on a modest bill.
 
       **Pros**
 
@@ -203,7 +203,7 @@ entries:
     best_for_short: "Online shops"
     price_short: "$16/month"
     body: |
-      [Omnisend](https://www.omnisend.com/) is an email automation tool made for online shops, and it's generous with beginners. You connect your store, choose a cart or welcome flow, and most of the wiring is done. A single flow can mix email, a browser alert and a text, so you reach people wherever they pay attention. Subscribers who leave your list stop counting toward the price. It suits shop owners who'd rather adjust a proven flow than invent one.
+      [Omnisend](https://www.omnisend.com/) is an email automation tool made for online shops, and it's generous with beginners. You connect your store, choose a cart or welcome flow, and most of the wiring is done. A single flow can mix email, a browser alert and a text, so you reach people wherever they pay attention. Subscribers who leave your list stop counting toward the price. Most owners find it easier to adjust a proven flow than to invent one.
 
       **Pros**
 
@@ -265,7 +265,7 @@ entries:
     best_for_short: "Apps and product teams"
     price_short: "Free, then pay as you go"
     body: |
-      [Customer.io](https://customer.io/) is a dedicated messaging platform for companies with an app or a busy website. It listens for things people do, like finishing a lesson or ignoring a feature for ten days, and answers with an email, a push alert or a note inside the app. An AI agent can help you put a campaign together. Someone technical needs to connect the data first, and after that the marketing side can run it. It suits product teams that think in events.
+      [Customer.io](https://customer.io/) is a dedicated messaging platform for companies with an app or a busy website. It listens for things people do, like finishing a lesson or ignoring a feature for ten days, and answers with an email, a push alert or a note inside the app. An AI agent can help you put a campaign together. Someone technical needs to connect the data first, and after that the marketing side can run it. Product teams who think in events will feel at home.
 
       **Pros**
 
@@ -296,7 +296,7 @@ entries:
     best_for_short: "Zoho users"
     price_short: "$3/month"
     body: |
-      [Zoho Campaigns](https://www.zoho.com/campaigns/) is an email tool that shares data with the rest of the Zoho family. If your deals already sit in Zoho CRM, a change there can start the right email here. The Professional plan includes advanced workflows and contact scoring for about the price of a sandwich, which is hard to match. The screens ask for some patience in the first week. It suits small offices that already run on Zoho.
+      [Zoho Campaigns](https://www.zoho.com/campaigns/) is an email tool that shares data with the rest of the Zoho family. If your deals already sit in Zoho CRM, a change there can start the right email here. The Professional plan includes advanced workflows and contact scoring for about the price of a sandwich, which is hard to match. The screens ask for some patience in the first week. For a small office that already runs on Zoho, it's an easy yes.
 
       **Pros**
 
@@ -357,7 +357,7 @@ entries:
     best_for_short: "Small teams replacing several apps"
     price_short: "$12.74/user/month"
     body: |
-      [EngageBay](https://www.engagebay.com/) is an all-in-one platform for small teams that want email, a CRM and a helpdesk without three separate bills. When a lead opens a support ticket, your sales person can see it before calling. Templates cover most everyday emails, and free onboarding sessions help you get going. Full marketing automation arrives with the Growth plan, so look there when you compare prices. It suits teams of two to ten who share every customer.
+      [EngageBay](https://www.engagebay.com/) is an all-in-one platform for small teams that want email, a CRM and a helpdesk without three separate bills. When a lead opens a support ticket, your sales person can see it before calling. Templates cover most everyday emails, and free onboarding sessions help you get going. Full marketing automation arrives with the Growth plan, so look there when you compare prices. Teams of two to ten who share every customer are the right size for it.
 
       **Pros**
 
@@ -388,7 +388,7 @@ entries:
     best_for_short: "Passing data to your email tool"
     price_short: "$19.99/month"
     body: |
-      [Zapier](https://zapier.com/) is a workflow automation tool that fills the gaps around your email. When a payment lands or a form comes in, it can add the person to your list, send a note from Gmail and tell your team in Slack. It connects more than 10,000 apps, so the odd scheduling tool you rely on is probably there. Most people pair it with an email platform, which does the designing and reporting. It suits owners with good tools that ignore each other.
+      [Zapier](https://zapier.com/) is a workflow automation tool that fills the gaps around your email. When a payment lands or a form comes in, it can add the person to your list, send a note from Gmail and tell your team in Slack. It connects more than 10,000 apps, so the odd scheduling tool you rely on is probably there. Most people pair it with an email platform, which does the designing and reporting. It's a big help when you own good tools that ignore each other.
 
       **Pros**
 
@@ -450,7 +450,7 @@ entries:
     best_for_short: "Early software startups"
     price_short: "$49/month"
     body: |
-      [Loops](https://loops.so/) is an email platform for young software companies that want every message in one place. Password resets, product news and onboarding emails share the same design and the same contact list. A workflow can wait a day, check whether someone has started using the product, and drop them if they have. The editor is pleasantly simple, and every feature is open on every plan. It suits founders who send the emails themselves.
+      [Loops](https://loops.so/) is an email platform for young software companies that want every message in one place. Password resets, product news and onboarding emails share the same design and the same contact list. A workflow can wait a day, check whether someone has started using the product, and drop them if they have. The editor is pleasantly simple, and every feature is open on every plan. Founders who send the emails themselves tend to enjoy it.
 
       **Pros**
 

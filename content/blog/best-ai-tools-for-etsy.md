@@ -136,7 +136,7 @@ entries:
 
   - name: "EverBee"
     url: "https://everbee.io/"
-    shot: /img/blog/shots/everbee.webp
+    shot: /img/blog/shots/everbee-home.webp
     known_for: "Sales estimates for Etsy products"
     best_for_short: "Choosing what to make next"
     price_short: "Free, then $24.99/month"
@@ -474,7 +474,7 @@ faqs:
   - q: "Can AI write my Etsy listings for me?"
     a: "Yes, AI can write a solid first draft, and tools like Alura and Vela do it with Etsy in mind. You'll still want to check each fact and add details only you know, such as how the clay feels or why you chose that blue. Etsy doesn't allow listings made by bots with no human involved, so stay part of the process."
   - q: "Do Etsy AI tools need access to my shop?"
-    a: "Some do. Tools that edit listings or read your stats ask you to connect your shop, while design and writing tools usually don't. Connect only the ones you truly use, and remove access when you stop. Etsy's current terms make you responsible for what any bot, extension or AI agent does on your account, so choose names you trust."
+    a: "Some do. Tools that edit listings or read your stats ask you to connect your shop, while design and writing tools usually don't. Connect only the ones you use, and remove access when you stop. Etsy's current terms make you responsible for what any bot, extension or AI agent does on your account, so choose names you trust."
   - q: "Which AI tool is best for Etsy sellers who don't have time for marketing?"
     a: "Morning Telos is the best fit there. It's an AI team that does the work for your business, with your OK before anything goes out. Leo plans and writes your social posts, and Cyrus handles the newsletter, so you can stay at the workbench. If you only want help picking Etsy keywords, eRank is a smaller and cheaper choice."
 offer:
@@ -548,7 +548,7 @@ A simple habit covers most of this: take one plain photo of each finished piece 
 
 ## Which Etsy Research Tool Should You Pick?
 
-Five tools on this list study Etsy search, and you really only need one. Paying for two mostly gets you the same advice in different colors.
+Five tools on this list study Etsy search, and one is enough for almost every shop. Paying for two mostly gets you the same advice twice.
 
 - **You're new and watching costs:** Start with eRank's free plan. When you hit the daily limit most days, the Basic plan is a small step up.
 - **Your sales follow the calendar:** Marmalead's seasonal charts help you list early enough for Valentine's Day, graduation or the winter holidays.

@@ -28,13 +28,13 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Semrush if someone at your business will spend a few hours a week on SEO and wants deep data on keywords, competitors and technical problems. Choose Morning Telos if you're the owner, your week is already full, and you'd like the research boiled down to a plan you can approve. Semrush goes much deeper on data. Morning Telos asks for far less of your time and also helps with leads, email and social posts.
+> **Short answer:** Choose Semrush if someone at your business will spend a few hours a week on SEO and wants deep data to work with. Choose Morning Telos if you're an owner with a full week who'd like the research boiled down to a plan you can approve. Semrush knows far more about your market. Morning Telos asks for much less of your time, and the same team helps with leads and email too.
 
 Picture yourself on a Tuesday in April with 40 free minutes to spend on getting found online. What would you want on the screen when you sit down?
 
 With [Semrush](https://www.semrush.com/), you'd have one of the largest SEO toolkits around, and you'd spend those minutes digging for an answer. With Morning Telos, you'd have a short plan from Theseus, the SEO specialist on an AI team of 8, and you'd spend them deciding what to approve.
 
-Both are good uses of 40 minutes. This guide looks at who does each part of the work, what a year costs and where each tool comes out ahead, so you can match it to the time you really have. 🧭
+Both are good uses of 40 minutes. This guide looks at who does each part of the work and what a year of it costs, so you can match the tool to the time you really have. 🧭
 
 **Semrush is an SEO platform that gives you deep data on keywords, competitors, rankings and site health, while Morning Telos is an AI team whose SEO specialist turns that kind of research into a plan for the owner to approve.**
 
@@ -60,9 +60,9 @@ Both are good uses of 40 minutes. This guide looks at who does each part of the 
 
 Say you run a moving company with three trucks. You've noticed that piano jobs pay well, and you'd like more of them before summer gets busy.
 
-In Semrush, you'd start by typing "piano movers" into the keyword tool. You'd look at how many people search for it, how hard it is to rank for and which related phrases come up. Next, you'd open the pages that rank now and see what they cover. After that, you'd check whether your own site has a page that could compete, then add the phrase to Position Tracking. You'd come out knowing the topic very well. For a first-timer, it can also take most of an afternoon.
+In Semrush, you'd start by typing "piano movers" into the keyword tool. You'd see how many people search for it and how hard it is to rank for, along with a long list of related phrases. Next, you'd open the pages that rank now and see what they cover. After that, you'd check whether your own site has a page that could compete, then add the phrase to Position Tracking. You'd come out knowing the topic very well. For a first-timer, it can also take most of an afternoon.
 
-In Morning Telos, you'd write to Theseus: "We want more piano moves. What should we do?" He looks up the searches and what your competitors are winning, then replies with the topics worth writing, each with a keyword, an angle and a due date. You approve the ones you like. You'll learn less about piano movers, and you'll be finished before your coffee gets cold.
+In Morning Telos, you'd write to Theseus: "We want more piano moves. What should we do?" He looks up the searches and what your competitors are winning, then replies with the topics worth writing, each with a keyword, an angle and a due date. You approve the ones you like. You'll learn less about piano movers this way, and you'll probably be done in one sitting.
 
 If you enjoy the digging, the first version is fun and you'll often spot something nobody else would. If you've been putting SEO off since last year, the second is more likely to happen at all.
 
@@ -122,7 +122,7 @@ Fifteen is enough for most small companies if you choose them with care. A mix l
 
 Semrush also charges from $45/month for each extra user. Morning Telos has one price for the workspace, with 2,400 AI credits a month on Starter and 10,000 on Pro. If a busy month uses them up, top-ups start at $10.
 
-The subscription is only part of the bill, though. Your hours count as well. Suppose you'd spend three hours a month in Semrush and you value your time at $60 an hour. That adds $2,160 over the year, which is more than the software itself. For a marketer on salary, those hours are the job, so the math looks completely different. The [Semrush pricing guide](/blog/semrush-pricing/) has more on add-ons and ways to pay less.
+The subscription is only part of the bill, though. Your hours count as well. Suppose you'd spend three hours a month in Semrush and you value your time at $60 an hour. That adds $2,160 over the year, which is more than the SEO plan itself. For a marketer on salary, those hours are the job, so the math looks completely different. The [Semrush pricing guide](/blog/semrush-pricing/) has more on add-ons and ways to pay less.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-semrush)**
 
@@ -143,7 +143,7 @@ There's a good case for having both, too. A marketer can live in Semrush while t
 
 - **Pick Semrush if:** you or a teammate will open it every week and act on what it shows.
 - **Pick Semrush if:** you need technical scans, link data or client reports, because Morning Telos doesn't offer those.
-- **Pick Morning Telos if:** you've tried an SEO tool before and the reports piled up unread.
+- **Pick Morning Telos if:** you've paid for an SEO tool before and stopped logging in after a few weeks.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and search is one of several things on your plate.
 
 If neither feels quite right, have a look at our list of [Semrush alternatives](/blog/semrush-alternatives/) or the [best SEO tools for small business](/blog/best-seo-tools-for-small-business/).
@@ -152,8 +152,8 @@ If neither feels quite right, have a look at our list of [Semrush alternatives](
 
 ## Conclusion
 
-Semrush gives you more to know, and Morning Telos gives you less to do. Which one helps you more depends on whether your business is short of information or short of time.
+Semrush suits a business that's short of information, and Morning Telos suits one that's short of time. A good SEO tool for a small company should still be useful in a month when you only have an hour to give it.
 
-A good SEO tool for a small company should leave you with a clear next step, and it should still be useful in a month when you only have an hour to give it.
+For owners who want an AI team that does the work for their business, with their OK before anything goes out, Morning Telos is the strongest option.
 
-For owners who want an AI team that does the work for their business, with their OK before anything goes out, Morning Telos is the strongest option. If you're still unsure, open a free Semrush account and start a Morning Telos trial in the same week, then ask both about the one service you'd most like to sell. You'll know fairly quickly which answer you'd act on.
+Still unsure? Open a free Semrush account and start a Morning Telos trial in the same week, then ask both about the one service you'd most like to sell. You'll soon see which answer you'd act on.

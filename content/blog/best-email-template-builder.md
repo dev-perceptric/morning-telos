@@ -1,5 +1,5 @@
 ---
-title: "12 Best Email Templates Builders in 2027"
+title: "12 Best Email Template Builders in 2027"
 description: "Compare the 12 best email template builders in 2027, with export limits, free plans and prices, plus a five-block master template you can build this week."
 category: best-tools
 date: 2027-03-26

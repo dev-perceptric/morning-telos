@@ -156,8 +156,8 @@ entries:
 
       **Pricing**
 
-      - Pro: [$45/month per location](https://www.reviewflowz.com/pricing), up to 3 users
-      - Premium: $70/month per location, no user limit
+      - Pro: [$45/month per location billed yearly](https://www.reviewflowz.com/pricing), up to 3 users
+      - Premium: $70/month per location billed yearly, no user limit
       - Sending: $5 per 100 texts or 1,000 emails
       - Enterprise: Custom pricing, contact sales
     best_for: "Practices that sell a lot of eyewear and want to see where complaints really come from."

@@ -1872,3 +1872,160 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Jotform's pages give 30+ and 40+ payment gateways. The post says 30+.
 - No HIPAA statement found for Tally, so the table says to ask its team.
 - It isn't clear if a signature field on a normal Jotform form counts toward the "signed documents" limit, so the camp example relies on the payment limit only.
+
+## mindbody-alternatives
+- Momence and ABC Glofox show no public prices, so both say "Custom pricing".
+- Mindbody's Accelerate and Ultimate prices come from sales. Only the Starter price ($79/month per location) is stated.
+- Left out short-term offers: TeamUp (half off 6 months), Punchpass (half off 2 months), WellnessLiving (December offer).
+- TeamUp was swapped for Gymdesk because both TeamUp screenshots show a cookie notice.
+- "More than 20 years" for Mindbody is general knowledge (founded in 2001). It wasn't on a page read today.
+- Dollar math in the studio cost table and card fee section uses list prices seen on Dec 22, 2026. Please recheck before March 30, 2027.
+
+## housecall-pro-alternatives
+- The HVAC, plumbing and electrical prices are the ones in the shared fact file. The page didn't make clear whether they need annual billing, so the table calls them list prices.
+- The 8, 10 and 20 person totals are worked out from the base price plus the listed price per extra user.
+- Housecall Pro doesn't list an extra-user price for Essentials in other trades, so the table moves those crews to Max.
+- Custom pricing only: ServiceTitan, FieldEdge, Service Fusion, Workiz, FieldPulse, Zuper, Successware.
+- Left out short-term offers: Housecall Pro (50% off 3 months), Workiz (90% off).
+
+## jobber-alternatives
+- getjobber.com and help.getjobber.com showed a bot check on Dec 22, 2026. Prices and features come from the shared fact file and the published Housecall Pro vs Jobber post. Please open the pricing page once by hand.
+- Search results say clients can be exported from the Clients page as CSV or vCard, and that access ends with the billing period. Neither could be opened, so the post only says to save a copy of the client list.
+- Jobber's price for more than one user isn't stated, because the listed prices are for 1 user.
+- Service Autopilot's sign-up fee and LMN's onboarding fee amounts aren't public.
+- RiseLocale's plan prices aren't public, so the entry says to contact the team.
+- ZenMaid's price rises with team size. The amounts for larger teams weren't checked.
+- Yardbook was dropped because its site blocked reading.
+- Left out short-term offers: LMN (winter), Joist (holiday).
+
+## youcanbookme-alternatives
+- OnceHub was swapped for SuperSaaS because both OnceHub screenshots show a cookie notice. Appointlet was dropped because its site blocked reading.
+- "Meetings already on your calendar should stay there" after canceling is hedged, because the help pages don't say it outright.
+- Cal.com's free HubSpot sync comes from the published Cal.com alternatives post.
+- Google Workspace has a 3-month offer on Business Standard, which was left out.
+
+## best-email-marketing-for-shopify
+- Shopify App Store ratings read 2026-12-22: Klaviyo 4.7, Omnisend 4.7, Shopify Messaging 4.8, Seguno 4.9, Mailchimp 4.8, Privy 4.5, Judge.me Email 4.9, ActiveCampaign 4.4. Refresh them before 2027-03-19. No listing found for Brevo, MailerLite or Sendlane, so those have no rating.
+- Judge.me Email: judge.me/email and judge.me/pricing were blocked (403). Facts come from https://apps.shopify.com/judgeme-email. The link goes to judge.me.
+- Privy: the fact file says $30/month includes 250 SMS credits. The App Store listing shows $30 for email only (up to 1,500 contacts) and $45 with texts. The post says "From $30/month" for email.
+- Sendlane has been bought by Privy (banner on its site). Check that it still sells its own plans near the publish date.
+- Flodesk's App Store listing shows older prices ($25, $28, $54) than flodesk.com. The post uses the fact file ($38, $79 yearly).
+- Morning Telos sending pace ("a list of 2,500 takes a week or more") comes from the daily caps in the app code (about 400 a day on Gmail, 250 on Outlook).
+- Mailchimp unsubscribed contacts counting toward the bill is written as "may". Not rechecked on its pricing page.
+- seguno.webp has a cookie box in the lower right corner. A clean reshoot would help.
+
+## best-newsletter-platforms
+- Kit is missing on purpose: kit.com was blocked (403), so no price or screenshot was possible.
+- LinkedIn keeping subscribers' email addresses to itself is based on its help page (authors see name, photo and headline). The page doesn't say "no emails" in those words.
+- AWeber's Lite and Plus prices are for up to 500 subscribers. A $79 setup offer (list $599) was running for Done For You, so the post gives no setup price.
+- Substack's own help page was blocked. The 10% share comes from https://substack.com/going-paid.
+
+## best-email-automation-tools
+- HubSpot Starter had a $7 promo for new customers. The post uses the regular $20. Onboarding fees seen: $3,000 for Professional and $7,000 for Enterprise. The post only says "plus onboarding".
+- EngageBay prices are per user on the two-year term, as the page showed them by default.
+- ActiveCampaign's price numbers didn't load ("--"). They come from the fact file and match the yearly prices on its Shopify App Store listing.
+- Morning Telos: the post says plainly that it has no timers for long sequences yet. Update this if that ships before 2027-03-21.
+
+## best-drip-campaign-software
+- The tool named Drip (drip.com) and Encharge (encharge.io) were blocked (403), so neither is an entry. Drip gets one line of text so readers don't mix up the name.
+- Campaign Monitor Essentials was on a promo until Jan 3, 2027, so the post says "See its pricing page". Lite $11.61 and Premier $153.83 are yearly prices for up to 500 contacts.
+- Keap's setup package was marked down in December 2026, so the post says "Required, paid once" with no amount.
+- lemlist stopping when someone replies, and ActiveCampaign waiting for a certain weekday, are common features I didn't reread on their pages.
+- The six-email example uses a made-up bookkeeper as a teaching example, with no claims about results.
+
+## best-email-marketing-for-wordpress
+- WordPress.org figures read 2026-12-22: MailPoet 4.4 and 500,000+ installs, FluentCRM 4.8, Newsletter 4.6, Groundhogg 4.8. Refresh before 2027-03-24.
+- Ratings are shown only for tools that are WordPress plugins themselves, and the post says so. The connector plugins score lower in some cases (MailerLite signup forms 2.9 from 42 ratings, Brevo 4.1, HubSpot 4.3).
+- FluentCRM and The Newsletter Plugin had December sales. The post uses list prices and says "sometimes discounted".
+- Morning Telos and WordPress: the app code no longer connects to WordPress, so the post says there's no plugin and that signups come in from a spreadsheet.
+- fluentcrm.webp shows a Christmas sale banner at the top.
+
+## best-cold-email-software
+- Woodpecker is left out. Its cookie banner covers the screenshot, and the billing period for the $39 price wasn't clear beside a 40% year-end offer.
+- GMass: only yearly prices were seen, so the post uses those.
+- Snov.io: monthly prices were worked out from the yearly saving shown on the page. Please confirm them.
+- Saleshandy: a Christmas discount code was showing. The post uses the listed prices.
+- The FTC's CAN-SPAM page returned a 403, so the post gives no legal detail.
+
+## best-email-deliverability-tools
+- GlockApps is left out. A sale popup covers the screenshot, and its yearly discount drops from 30% to 20% on Jan 1, 2027.
+- ZeroBounce is left out. Its homepage crashes in our browser. zerobounce.webp and zerobounce-home.webp (from another writer) show an error page and shouldn't be used.
+- Warmup Inbox: prices are for yearly billing only.
+- MailReach: an autumn sale was showing.
+- mxtoolbox.webp shows an IP address in its footer. Use mxtoolbox-home.webp.
+- Google Postmaster Tools may show little or no data to small senders. The post says so in general terms.
+
+## best-email-template-builder
+- The title says "Email Templates Builders", as given in the batch file. The headings say "Email Template Builders". Please decide whether to fix the title.
+- Beefree's builder product is now called RGE Studio.
+- Litmus is part of Validity and shows no public price.
+
+## best-ecommerce-email-marketing
+- Omnisend shows 30% off when three months are prepaid. The post uses the normal monthly prices.
+- Sendlane now belongs to Privy. Other posts that name Sendlane, such as best-email-marketing-for-shopify, may need an update.
+- SmartrMail's $41.25 a month for 2,500 subscribers is our sum: $10 plus 2,500 x $0.0125.
+- Flodesk and Seguno are left out because cookie banners cover their screenshots.
+- The $1,080 sales example and the five product types are made-up illustrations.
+
+## best-lead-nurturing-software
+- HubSpot Starter: $20 per seat is the regular price. New customers were being offered $7.
+- HubSpot's Nurture Agent was marked beta. Check whether it still is.
+- Keap: the required setup package was listed at $1,500 and marked down to $500 in December 2026, so the post gives no figure for it.
+- GoHighLevel, EngageBay, Nutshell and Customer.io prices come from the shared fact files.
+- Zoho Marketing Automation: only yearly billing prices were read.
+- The bookkeeper plan is an example written for the post.
+
+## best-ai-tools-for-quickbooks
+- quickbooks.intuit.com returns 502 to the browser tool, so prices were read with curl on Dec 22, 2026. The regular (list) prices are used. The page also shows 50% off for the first 3 months.
+- The Intuit entry uses intuit-home.webp (intuit.com homepage), because quickbooks.intuit.com couldn't be captured and quickbooks.webp shows a cookie banner. quickbooks-intuit.webp is an unused crop.
+- Dext shows only the yearly price in the page text ($302.50 a year). The monthly-billing price wasn't seen, so it's left out.
+- chatgpt.com/pricing returned 403. ChatGPT prices come from the fact file.
+- QuickBooks plugins for Claude and ChatGPT are described as US only and "varies by plan", per Intuit's pages. Recheck before launch if Intuit opens them to other countries.
+- expensify.webp and expensify-home.webp show a security check and cookie box, so the post uses expensify-use.webp (use.expensify.com, same homepage).
+- RiseLocale price isn't public, so none is stated.
+
+## best-ai-tools-for-etsy
+- etsy.com pages returned 403. The photo rules come from Etsy's help center page (read fine). The ban on AI-written patterns, bot listings and the December 16, 2026 terms come from Marmalead's policy guide, and the post names it. Someone should confirm these on Etsy's own policy pages.
+- Etsy's built-in AI tools (title suggestions, message helper) were only described by third parties, so the post doesn't mention them.
+- Etsy's rules on using buyer details for marketing weren't read. The post tells readers to check them.
+- Alura and EverBee monthly-billing prices weren't clear, so only yearly billing is shown. EverBee had a 40% holiday offer running.
+- Vela: Lite and Plus prices are for up to 500 listings. The page text can't show which features are crossed out per plan, so the post makes no plan-by-plan claims.
+- Kittl prices come from the structured data on its pricing page.
+- canva.com/pricing was blocked, so Canva Pro and Business say "See its pricing page".
+- Printify was dropped because every homepage shot had a cookie box. Its fact file is ready.
+- Morning Telos has no direct Etsy connection in the app code. Not confirmed: whether Archon can reach Etsy.
+
+## best-ai-tools-for-mailchimp
+- Mailchimp's page says its MCP server is free on every plan, while a footnote says the ready-made connectors for Claude and ChatGPT need Standard or Premium. The post says the ready-made connectors need Standard or Premium.
+- Morning Telos has no direct Mailchimp connection in the app code. Not confirmed: whether Archon can reach Mailchimp.
+- ZeroBounce was swapped for Bouncer because its homepage didn't load in the screenshot tool. zerobounce.webp and zerobounce-home.webp are bad shots, so please don't use them.
+- Bouncer is automated checking and not generative AI. The post says there's no writing involved.
+- canva.com/pricing was blocked, same as above.
+
+## best-ai-tools-for-zapier
+- Triggers and actions were read from each app's page on zapier.com on Dec 22, 2026.
+- Zapier says MCP calls use one task each from January 5, 2027. The post goes live after that, so the change is written as already in place. Recheck before launch.
+- An Anthropic API key is required for Claude inside a Zap (Zapier's page). For ChatGPT and Gemini the same is likely but wasn't confirmed, so the post says "usually".
+- Arrowsterr says it sends data to Zapier, but there's no Arrowsterr page in Zapier's app directory (404). It gets a body mention only. Someone on the team should confirm how that link works.
+- Claritia, Capybaroar, Omniscient and MagpieReply have no Zapier app page either, so none is a numbered entry.
+- Human in the Loop is marked Premium on Zapier, so the post says it needs a paid plan.
+
+## morning-telos-vs-semrush
+- AI tracking on the $139 SEO plan: the plan card marks it as not included. An older help article suggests some of it is. The post follows the plan card.
+- The three hours at $60 an hour is our own example and is worded as one.
+
+## morning-telos-vs-ahrefs
+- "Up to eight pieces" and the order (closest to buying first) come from Theseus's plan-content skill in web/src/skills/seo.
+- Standard yearly price ($2,490) comes from our ahrefs-pricing post. Today's page showed monthly prices only.
+- Midas drafting link request emails to partners is general email work, so it's worth trying once in the app before launch.
+
+## morning-telos-vs-surfer-seo
+- 120 documents on Discovery: the pricing page gives no period. Surfer's glossary says yearly plans set documents per year, so the post says "a year of Discovery".
+- The four-topic plan for the music school is made up and labeled that way.
+- surfer-home.webp caught the headline mid-typing ("Be the answer in Bi"). A retake would look cleaner.
+
+## morning-telos-vs-brightlocal
+- "$49 when both share one name and team" assumes two shops can use one workspace with one website.
+- Irene's review request after each job comes from the demo Routines page. How the job is marked finished depends on connected apps.
+- How often BrightLocal reruns its AI visibility checks wasn't stated, so the post doesn't say.
+- RiseLocale prices aren't public, so none is given.

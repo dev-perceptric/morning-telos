@@ -79,7 +79,7 @@ entries:
     best_for_short: "Newsletters that support a launch"
     price_short: "$49/month"
     body: |
-      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-newsletter-platforms), from the team behind Morning Telos, is a campaign platform where the newsletter is one part of a bigger push. Type what you're working toward, such as filling a spring course. It plans the dates, drafts the issues, writes matching social posts and builds the signup form. New readers can get a short welcome series while you sleep. It suits teams and creators whose newsletter always has something to promote.
+      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-newsletter-platforms), from the team behind Morning Telos, is a campaign platform where the newsletter is one part of a bigger push. Type what you're working toward, such as filling a spring course. It plans the dates, drafts the issues, writes matching social posts and builds the signup form. New readers can get a short welcome series while you sleep. Teams and creators who always have something to promote will put it to good use.
 
       **Pros**
 
@@ -91,7 +91,7 @@ entries:
 
       **Cons**
 
-      - Paid plans begin when the trial is over
+      - You will need a paid plan after the first month
       - More planning tools than a simple monthly letter needs
       - No paid subscriptions or reader community
 
@@ -110,7 +110,7 @@ entries:
     best_for_short: "Essayists and reporters"
     price_short: "Free, 10% of paid subs"
     body: |
-      [Substack](https://substack.com/) is one of the most widely used newsletter platforms, and part of its charm is the company you keep. Readers browse the app, writers recommend each other, and short notes work a bit like a friendly social feed. You can write, record a podcast or go live on video from one account. It costs nothing until readers start paying you, and then it takes a share. It suits essayists, reporters and hobby experts who want to write tonight.
+      [Substack](https://substack.com/) is one of the most widely used newsletter platforms, and part of its charm is the company you keep. Readers browse the app, writers recommend each other, and short notes work a bit like a friendly social feed. You can write, record a podcast or go live on video from one account. It costs nothing until readers start paying you, and then it takes a share. If you want to write tonight, this is the shortest road to a first reader.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Small teams and nonprofits"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a dedicated newsletter tool that covers most of what a small organization needs without much fuss. You drag in a photo, type a few paragraphs and see it on a phone before you send. If you already blog, it can gather your new posts into an issue for you. A simple website is included, and so is a way to charge for a paid edition. It suits schools, charities and studios with a monthly update to share.
+      [MailerLite](https://www.mailerlite.com/) is a dedicated newsletter tool that covers most of what a small organization needs without much fuss. You drag in a photo, type a few paragraphs and see it on a phone before you send. If you already blog, it can gather your new posts into an issue for you. A simple website is included, and so is a way to charge for a paid edition. Schools, charities and studios with a monthly update are well looked after here.
 
       **Pros**
 
@@ -232,7 +232,7 @@ entries:
     best_for_short: "Consultants and B2B experts"
     price_short: "Free"
     body: |
-      [LinkedIn](https://www.linkedin.com/) is a surprisingly good first home for a professional newsletter. When you create one, you can invite your connections to subscribe, so issue one won't land in an empty room. Subscribers hear about each new edition by email and in the app, and anyone can read it. You do write inside LinkedIn's rules, and you see names and headlines rather than email addresses. It suits consultants, recruiters and anyone whose readers already spend their mornings there.
+      [LinkedIn](https://www.linkedin.com/) is a surprisingly good first home for a professional newsletter. When you create one, you can invite your connections to subscribe, so issue one won't land in an empty room. Subscribers hear about each new edition by email and in the app, and anyone can read it. You do write inside LinkedIn's rules, and you see names and headlines rather than email addresses. Consultants and recruiters often find their readers are already there every morning.
 
       **Pros**
 
@@ -260,7 +260,7 @@ entries:
     best_for_short: "Visual creators"
     price_short: "$38/month"
     body: |
-      [Flodesk](https://flodesk.com/) is an email tool made for people who notice fonts. Interior designers, photographers and wedding planners can send an issue that feels like a page torn from a good magazine. You set your colors and photos once, and new emails follow that look. A link page for your Instagram bio comes along as well. The price doesn't change as readers arrive, which makes budgeting easy. It suits anyone whose newsletter is mostly pictures.
+      [Flodesk](https://flodesk.com/) is an email tool made for people who notice fonts. Interior designers, photographers and wedding planners can send an issue that feels like a page torn from a good magazine. You set your colors and photos once, and new emails follow that look. A link page for your Instagram bio comes along as well. The price doesn't change as readers arrive, which makes budgeting easy. If your newsletter is mostly pictures, start here.
 
       **Pros**
 
@@ -320,7 +320,7 @@ entries:
     best_for_short: "Letters to a small circle"
     price_short: "Free to 100 subscribers"
     body: |
-      [Buttondown](https://buttondown.com/) is a newsletter tool designed around the writing itself. The screen is mostly your words, and past issues collect on a tidy page anyone can visit. It leans toward privacy, and even reader statistics are something you choose to add. Need polls, tags or a paid tier? Each one is a small extra you switch on. It suits developers, academics and letter-writers with a thoughtful audience.
+      [Buttondown](https://buttondown.com/) is a newsletter tool designed around the writing itself. The screen is mostly your words, and past issues collect on a tidy page anyone can visit. It leans toward privacy, and even reader statistics are something you choose to add. Need polls, tags or a paid tier? Each one is a small extra you switch on. Developers, academics and letter-writers may feel right at home.
 
       **Pros**
 
@@ -423,7 +423,7 @@ If you're torn between two kinds, ask where you'd like people to read you: in th
 You could write to 30 people from your normal inbox and copy everyone in. It works for a while, then someone replies to the whole group, or your provider thinks you're a spammer. A newsletter platform solves this.
 
 - **Private, tidy sending:** Each reader gets their own copy, so nobody sees anyone else's address.
-- **A legal way out:** An unsubscribe link and your postal address are expected in marketing email, and the platform adds them for you.
+- **An easy way to leave:** An unsubscribe link and your postal address are expected in marketing email, and the platform adds them for you.
 - **Proof of what people like:** Click numbers show which story got read, so you know what to write next.
 - **A draft to start from:** Morning Telos turns your notes into a full issue, which is often the difference between sending and skipping.
 
