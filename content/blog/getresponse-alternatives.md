@@ -474,7 +474,7 @@ Pick the part that brings you customers, and let the rest go. 🎤
 
 ## What Is a GetResponse Alternative?
 
-**A GetResponse alternative is a marketing tool that sends campaigns and automatic emails, and may also run landing pages, webinars or courses, with a better match in price or focus.** An autoresponder, by the way, is an email that goes out by itself after someone signs up. GetResponse helped make those popular, and every tool here has some version of them.
+**A GetResponse alternative is a marketing tool that sends campaigns and automatic emails, and may also run landing pages, webinars or courses, with a better match in price or focus.** An autoresponder, by the way, is an email that goes out by itself after someone signs up. GetResponse has offered them for years, and most tools here have some version of them.
 
 The big choice is between one tool that does it all and two tools that each do their job well. Kajabi and systeme.io belong to the first group. Demio and Moosend belong to the second. Morning Telos works another way, since you give the job to an AI employee and check the result.
 

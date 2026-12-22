@@ -86,7 +86,7 @@ entries:
       - Spots topics other clinics already rank for
       - Writes articles with sources to check
       - Lists old pages that need attention
-      - Asks ChatGPT, Gemini and others about you daily
+      - Asks ChatGPT and Gemini about you daily
       - 7-day trial with no card
 
       **Cons**

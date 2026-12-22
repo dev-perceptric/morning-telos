@@ -409,28 +409,29 @@ entries:
     shot: /img/blog/shots/evertune.webp
     known_for: "Large samples per prompt"
     best_for_short: "Big advertisers"
-    price_short: "Custom pricing"
+    price_short: "From $60/month"
     body: |
-      [Evertune](https://www.evertune.ai/) treats AI answers a bit like an opinion poll. It can put the same question to a model as many as 100 times, across 11 models, so the result rests on a proper sample. For a national brand deciding where to spend a large ad budget, that extra certainty matters. It has a content studio too, and an agent that works on ChatGPT ads. A local business won't usually need this level of proof.
+      [Evertune](https://www.evertune.ai/) treats AI answers a bit like an opinion poll. On its larger plans it can put the same question to a model as many as 100 times, so the result rests on a proper sample. For a national brand deciding where to spend a large ad budget, that extra certainty matters. It has a content studio too, and an agent that works on ChatGPT ads. A local business won't usually need this level of proof.
 
       **Pros**
 
-      - Up to 100 answers per prompt
-      - 11 AI models covered
+      - Up to 100 answers per prompt on Pro
+      - 5 AI models on Starter, more on Pro
       - Data on what people ask AI
       - Helps plan ChatGPT ads
-      - Demo on request
+      - A low-cost Starter plan
 
       **Cons**
 
-      - Budgeting is hard before you've had a demo
-      - Small teams will need other tools for daily work
+      - The ads agent takes a cut of your ad spend
+      - It's a big jump in price from Starter to Pro
       - You may want an analyst to read the results
 
       **Pricing**
 
-      - Demo: On request
-      - Plans: [Custom pricing](https://www.evertune.ai/), contact sales
+      - Starter: [$60/month](https://www.evertune.ai/pricing), 5,000 prompt credits, 5 models
+      - Pro: $800/month billed annually, 100,000 prompt credits
+      - Enterprise: from $3,000/month
     best_for: "National brands and advertisers that need results they can defend in a boardroom."
 faqs:
   - q: "What is AI visibility?"

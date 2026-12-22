@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Booking emails answered while you're with a client"
-  text: "Cleo drafts a reply with times that suit your calendar, and Midas follows up with anyone who goes silent. You approve each message from your phone or laptop."
+  text: "Cleo drafts a reply with times that suit your calendar, and Midas follows up with anyone who goes silent. You approve each message before it's sent."
   points:
     - "Times checked against your calendar"
     - "Invites and reminders by email"
@@ -46,7 +46,7 @@ Read as far as the month you're in now, then peek at the next one. 🐕
 | Free plan covers | One event type and one calendar | Up to 4 users, unlimited appointments |
 | First paid plan | [$10/seat/month billed yearly](https://calendly.com/pricing) | [$5/user/month billed yearly](https://www.setmore.com/pricing) |
 | Payments | Stripe or PayPal, from Standard | Stripe, Square or PayPal, on every plan |
-| Two-way calendar sync | On every plan (one calendar on Free) | Pro |
+| Works around your own calendar | Every plan (one calendar on Free) | Two-way sync on Pro |
 | Text reminders | From Standard | Pro |
 | Lead routing | Teams | You share a booking page and clients choose |
 | Phone support | Enterprise | Every plan, 24/7 |
@@ -122,7 +122,7 @@ You don't have to leave Setmore for this. Many businesses would keep Setmore for
 
 ## Getting a Human on the Line
 
-Something will go wrong at the worst moment, so it's worth knowing who'll help. Setmore answers by phone, chat and email at any hour, and that includes people on the free plan. That's generous, and it's rare.
+Something will go wrong at the worst moment, so it's worth knowing who'll help. Setmore answers by phone, chat and email at any hour, and that includes people on the free plan. That's generous for a plan that costs nothing.
 
 Calendly has round-the-clock email help for everyone and live chat on paid plans. Phone support is for Enterprise customers. It also has a very thorough help center, so you can often fix things on your own.
 
@@ -132,7 +132,7 @@ Your clients may want a person too. Setmore sells a Live Receptionist service, w
 
 ## If You Book Health Appointments
 
-Therapists, dentists and massage therapists who keep health notes have one more thing to check. Setmore will sign a BAA on its Pro plan, which is the agreement US health practices need from a company that handles patient details. Ask Calendly's team what it can offer before you add health questions to a booking form. If you'd rather look wider, [Calendly vs SimplyBook.me](/blog/calendly-vs-simplybook-me/) covers another tool with health features.
+Therapists, dentists and massage therapists who keep health notes have one more thing to check. Setmore will sign a BAA on its Pro plan, which is the agreement US health practices usually need from a company that handles patient details. Ask Calendly's team what it can offer before you add health questions to a booking form. If you'd rather look wider, [Calendly vs SimplyBook.me](/blog/calendly-vs-simplybook-me/) covers another tool with health features.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=calendly-vs-setmore)**
 

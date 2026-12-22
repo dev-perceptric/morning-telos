@@ -54,7 +54,7 @@ entries:
 
       - Drafts full articles you can correct
       - Sources sit beside the claims they support
-      - Daily checks on six AI answer tools
+      - Follows what six AI answer tools say
       - Publishes to WordPress, Wix, Webflow and more
       - 7-day free trial, no card
 

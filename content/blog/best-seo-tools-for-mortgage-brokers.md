@@ -48,7 +48,7 @@ entries:
     best_for_short: "Brokerages licensed in many states"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is one of the most widely used SEO platforms, and it suits a brokerage that lends in several states and has to choose where to focus. "FHA loan requirements" is owned by national banks and big publishers. Add a state, a county program or a job type, and the difficulty often drops to something you can manage. Semrush shows both numbers side by side. It can also keep watch on 500 phrases, which covers a sensible set of loans and locations.
+      [Semrush](https://www.semrush.com/) is one of the most widely used SEO platforms, and it suits a brokerage that lends in several states and has to choose where to focus. "FHA loan requirements" tends to belong to national banks and big publishers. Add a state, a county program or a job type, and the difficulty often drops to something you can manage. Semrush shows both numbers side by side. It can also keep watch on 500 phrases, which covers a sensible set of loans and locations.
 
       **Pros**
 
@@ -198,7 +198,7 @@ entries:
     best_for_short: "Brokerages with several branches"
     price_short: "$103.20/month"
     body: |
-      [SE Ranking](https://seranking.com/) is an SEO platform that puts website research and local tracking on one bill. For a brokerage with branches in three cities, that means a single screen with map rankings for each office, reviews and the pages that bring in applications. It watches Gemini, Copilot and ChatGPT for mentions of your company, which is worth seeing before a borrower does. The trial lasts two weeks, long enough to compare a strong branch with a quiet one.
+      [SE Ranking](https://seranking.com/) is an SEO platform that puts website research and local tracking on one bill. For a brokerage with branches in three cities, that means map rankings and reviews for each office sit on one screen, next to the pages that bring in visitors. It watches Gemini, Copilot and ChatGPT for mentions of your company, which is worth seeing before a borrower does. The trial lasts two weeks, long enough to compare a strong branch with a quiet one.
 
       **Pros**
 
@@ -229,14 +229,14 @@ entries:
     best_for_short: "Brokers seeking local links"
     price_short: "$49/month"
     body: |
-      [Moz](https://moz.com/) is a long-standing SEO toolset, and it created Domain Authority, a 1 to 100 score for how much weight a website carries. That number is handy when someone offers you a sponsored article or asks you to join a paid directory, which happens to brokers a lot. Look up the site first. If its score is lower than yours, save your money. Moz Pro also covers keywords, rankings and site checks, and the Starter plan is priced for a single website.
+      [Moz](https://moz.com/) is a long-standing SEO toolset, and it created Domain Authority, a 1 to 100 score for how much weight a website carries. That number is handy when someone offers you a sponsored article or asks you to join a paid directory, which happens to brokers a lot. Look up the site first. If its score is lower than yours, save your money. Moz Pro also covers keyword research and rank tracking, and the Starter plan is priced for a single website.
 
       **Pros**
 
       - Quick score for any site's strength
       - Helps you turn down weak directories
       - Keyword and ranking tools in one plan
-      - Tracks prompts in several AI tools
+      - AI answer dashboards on the Standard plan
       - Many free tools without a subscription
 
       **Cons**
@@ -265,7 +265,7 @@ entries:
       **Pros**
 
       - Estimates visits to any lender's site
-      - Splits traffic by search, ads and referrals
+      - Splits traffic by channel, such as search or ads
       - Shows who sends partner traffic
       - AI agents answer questions about the data
       - Free sample to look around
@@ -443,7 +443,7 @@ entries:
     best_for_short: "Reaching people on work computers"
     price_short: "Free"
     body: |
-      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is Microsoft's free version of Search Console, and brokers are smart to set it up. Bing comes built into Windows, so plenty of borrowers use it on an office computer at lunch without thinking about it. The tool includes keyword research with search counts, a list of sites that link to you and a scan for page errors. That's more than some paid starter plans offer. Once you've verified your site, you can also send Bing a new page directly.
+      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is Microsoft's free version of Search Console, and brokers are smart to set it up. Bing is the starting search engine in Microsoft Edge, the browser that comes with Windows, so some borrowers use it on an office computer at lunch without thinking about it. The tool includes keyword research with search counts, a list of sites that link to you and a scan for page errors. That's more than some paid starter plans offer. Once you've verified your site, you can also send Bing a new page directly.
 
       **Pros**
 
@@ -525,7 +525,7 @@ Do the work in the slow months, and the busy ones will find you ready. 🔑
 
 ## What Is an SEO Tool for Mortgage Brokers?
 
-**An SEO tool for mortgage brokers is software that helps borrowers find you through search engines, maps and AI assistants, instead of only through referrals or paid leads.** It might research loan topics, compare you with other lenders, improve your pages or manage your reviews.
+**An SEO tool for mortgage brokers is software that helps borrowers find you on their own, whether they search on Google or ask an AI assistant.** Referrals and paid leads still matter, and this gives you one more way in. It might research loan topics, compare you with other lenders, improve your pages or manage your reviews.
 
 Two things set lending apart. Google counts money advice among the subjects where mistakes can really hurt people, so it looks for clear signs of who's behind a page. Regulators care about your words as well. The best setup gives you good ideas and also leaves time for somebody to check the final text.
 
@@ -540,7 +540,7 @@ You'll see free tools here beside a few made for large lenders.
 
 ## Why Do You Need SEO Tools for Your Mortgage Business?
 
-Referrals from agents are wonderful until your best one retires. Bought leads get called by four other lenders in the first five minutes. SEO tools solve this by building a source of borrowers who picked you before you spoke.
+Referrals from agents are wonderful until your best one retires. Bought leads often hear from several lenders before you've finished dialing. SEO tools solve this by building a source of borrowers who picked you before you spoke.
 
 - **Reach people with unusual files:** Self-employed borrowers and investors do a lot of reading before they call, and a clear page can win them early.
 - **Support your referral partners:** When an agent gives out your name, the client looks you up. What they find can finish the job or undo it.
@@ -567,7 +567,7 @@ Try answering these in order. By the last one, you'll probably have your pick.
 2. **Which loans do you want more of?** Write down two. KeySearch or SpyFu can tell you whether people search for them and who's in the way.
 3. **Who writes, and who approves?** If both are you, protect the time. NEURONwriter helps you write, Arrowsterr can draft for you, and Morning Telos gathers its drafts in one place for sign-off.
 4. **How many loan officers need to be found?** For one to three, a strong website with a page each will do. For thirty, look at Experience.com.
-5. **Does it touch borrower data?** Keep applications, credit details and documents in your loan system. None of the tools here need them to do their job.
+5. **Does it touch borrower data?** Keep applications, credit details and documents in your loan system. SEO work doesn't need any of it.
 
 A steady habit matters more than the size of the tool, so pick something you'll still open in a busy June.
 
@@ -576,7 +576,7 @@ A steady habit matters more than the size of the tool, so pick something you'll 
 Borrowers rarely search for a product by its proper name. They describe the thing that worries them. A page that starts there will feel like it was written for them, and it gives you a natural way to introduce the loan that might help.
 
 - **"I'm self-employed and the bank said no."** Explain how income is averaged and what a bank statement loan looks at instead.
-- **"We're getting divorced and I want to keep the house."** Talk through buyouts, timelines and what a lender will ask for from the agreement.
+- **"We're getting divorced and I want to keep the house."** Talk through how a buyout works and what a lender will need to see in the agreement.
 - **"My offer keeps losing to cash."** Describe a fully underwritten pre-approval in plain words, along with how fast you can close.
 - **"The house needs a new roof before anyone will lend on it."** Introduce renovation loans and who handles the contractor's payments.
 - **"I want to buy a rental but my income is tied up."** Cover loans based on the property's rent, and be clear about the bigger down payment.
@@ -586,7 +586,7 @@ Put your name, photo and NMLS number on each page. It reassures readers and show
 
 ## Get Ready for the Day Rates Move
 
-When rates fall by a noticeable amount, searches jump within hours, and it's too late to start writing. A little preparation lets you respond the same morning.
+When rates fall by a noticeable amount, searches can jump quickly, and by then it's late to start writing. A little preparation lets you respond the same morning.
 
 1. **Finish your refinance page now.** Explain break-even math with a made-up example, typical closing costs and when it isn't worth doing. Leave today's rate out so the page never goes stale.
 2. **Write three short notes ahead of time.** Prepare one for past clients, one for agents and one for social posts, with a blank where the news goes. Have them reviewed while nobody is in a hurry.

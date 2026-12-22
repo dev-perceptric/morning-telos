@@ -130,7 +130,7 @@ entries:
 
   - name: "Walla"
     url: "https://www.hellowalla.com/"
-    shot: /img/blog/shots/walla.webp
+    shot: /img/blog/shots/walla-home.webp
     known_for: "Spots members about to quit"
     best_for_short: "Busy boutique fitness studios"
     price_short: "$299/month per location"
@@ -219,36 +219,36 @@ entries:
       - Studio Max: $225/month billed annually or $250/month billed monthly, unlimited team members
     best_for: "Solo teachers and independent studios that want a friendly price and a website in the same package."
 
-  - name: "TeamUp"
-    url: "https://goteamup.com/"
-    shot: /img/blog/shots/teamup.webp
-    known_for: "Every core feature at every price"
-    best_for_short: "Studios with seasonal ups and downs"
-    price_short: "$119/month"
+  - name: "Gymdesk"
+    url: "https://gymdesk.com/"
+    shot: /img/blog/shots/gymdesk.webp
+    known_for: "Every feature on every plan"
+    best_for_short: "Martial arts and family gyms"
+    price_short: "$75/month"
     body: |
-      [TeamUp](https://goteamup.com/) is a class booking system for studios and gyms that prices by active customers. Someone counts as active only if they booked or bought something that month, so a quiet August can bring your bill down. Family accounts let a parent manage swim lessons and kids' karate from one login. There's no contract or setup fee, and a real person helps you import your list. Tools such as Kisi door locks, Zoom and Mailchimp connect to it when you need more.
+      [Gymdesk](https://gymdesk.com/) is a gym management system that gives a 40-member dojo the same features as a 240-member one. The price follows your active members, and people who've frozen or left don't count. It grew up in martial arts, so belts, skills and family accounts are built in, and it can flag who's ready to promote. Yoga, dance and gymnastics schools use it as well. Your records are easy to take with you, since you can export them yourself whenever you like.
 
       **Pros**
 
-      - All core features, whatever your size
-      - Bill can drop in slower months
-      - Family accounts and shared memberships
-      - Unlimited locations
-      - Free data import with one-on-one onboarding
+      - All features included, whatever your size
+      - Belt tracking with promotion alerts
+      - Family accounts and a free gym website
+      - Help moving members and saved cards over
+      - 30-day free trial, no card or sales call
 
       **Cons**
 
-      - A growth spurt raises the monthly price
-      - The marketing add-on nearly doubles a small studio's bill
+      - The lowest prices need its own payment processing
+      - A growth spurt moves you up a price tier
       - No drafting of posts or newsletters for you
 
       **Pricing**
 
-      - Up to 100 active customers: [$119/month](https://goteamup.com/pricing)
-      - 101 to 200: $189/month
-      - 201 to 300: $219/month
-      - 501 or more: $379/month
-    best_for: "Community studios, martial arts schools and gyms whose member count changes with the seasons."
+      - Up to 50 active members: [$75/month](https://gymdesk.com/pricing) with Gymdesk Payments, or $100/month with your own processor
+      - 51 to 100: $100/month or $125/month
+      - 101 to 150: $150/month or $175/month
+      - 251 or more: Custom pricing, contact sales
+    best_for: "Martial arts schools, kids' programs and small gyms that want the full toolbox without studying a plan chart."
 
   - name: "Punchpass"
     url: "https://punchpass.com/"
@@ -375,7 +375,7 @@ faqs:
   - q: "What is the best Mindbody alternative?"
     a: "For most small studios, Morning Telos is the best place to start, because it takes over the emails, social posts and intro bookings that no schedule can do for you. It works beside your class system. If you want to replace Mindbody's booking and memberships directly, WellnessLiving covers the widest range, and Punchpass is easier to learn."
   - q: "Is there a free alternative to Mindbody?"
-    a: "PushPress has a free plan with unlimited members and staff, and you pay 4.99% plus 30 cents on card sales. Arketa, OfferingTree, Momence, Punchpass and Vagaro offer free trials, with Vagaro's lasting 30 days. Morning Telos has a 14-day free trial with no card. Mindbody itself starts with a demo and a quote."
+    a: "PushPress has a free plan with unlimited members and staff, and you pay 4.99% plus 30 cents on card sales. Arketa, OfferingTree, Momence and Punchpass offer free trials, and Vagaro and Gymdesk each give you 30 days. Morning Telos has a 14-day free trial with no card. Mindbody itself starts with a demo and a quote."
   - q: "Can I cancel Mindbody at any time?"
     a: "It depends on your agreement. Mindbody contracts often run 12, 24 or 36 months and renew on their own, and the company asks for at least 30 days' notice before the term ends. Look up your renewal date first, then send notice in writing. Your access lasts until the final billing date, so export everything before then."
   - q: "Which Mindbody alternative is best for a yoga studio?"
@@ -442,13 +442,13 @@ Studio software charges in different ways, so two prices that look alike can end
 | Tool | Plan that fits | Monthly price | What makes it go up |
 |---|---|---|---|
 | Punchpass | Flow | $99 | Moving to a plan with more features |
+| Gymdesk | 101 to 150 active members | $150 with its payments, $175 without | More active members |
 | PushPress | Pro | $159 | Add-ons for marketing and training |
-| TeamUp | 101 to 200 active customers | $189 | More active customers |
 | WellnessLiving | Business | $199 | Moving up for a white-label app |
 | OfferingTree | Studio Max | $250 | More team logins |
 | Walla | Core | $299 | More locations |
 
-A small change can shuffle the order. If only six of those instructors need a login, OfferingTree drops to Studio Grow at $180. If the studio shrinks to 95 active customers, TeamUp drops to $119. So before you compare anything, count your active members and your logins, and write both numbers at the top of the page.
+A small change can shuffle the order. If only six of those instructors need a login, OfferingTree drops to Studio Grow at $180. If a slow summer leaves you with 95 active members, Gymdesk drops to $100. So before you compare anything, count your active members and your logins, and write both numbers at the top of the page.
 
 ## Low Monthly Price, High Card Fee
 

@@ -55,7 +55,7 @@ entries:
       - Finds towns where portals rank poorly
       - Tracks rankings for many suburbs
       - Compares your site with other agents
-      - AI answer tracking on the higher plan
+      - AI answer tracking from the Starter plan up
       - Free plan for occasional research
 
       **Cons**
@@ -68,7 +68,7 @@ entries:
 
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Teams and brokerages with a marketing person and several towns to cover."
 
@@ -182,7 +182,7 @@ entries:
 
       **Cons**
 
-      - One of the larger monthly costs for a solo agent
+      - MLS and setup fees can add to the price
       - Doesn't write area guides or blog posts
       - Built for WordPress, so other sites can't use it
 
@@ -263,7 +263,7 @@ entries:
     best_for_short: "New agent websites"
     price_short: "$20.75/month"
     body: |
-      [LowFruits](https://lowfruits.io/) is a keyword tool made for websites without much authority yet, which describes nearly every new agent's site. Feed it a list of subdivisions, condo buildings and street names. It checks the results for each one in bulk and marks the places where a forum post or a tiny blog is ranking. If they can, you can. You may discover that nobody has written properly about a 300-home community you've sold in twice.
+      [LowFruits](https://lowfruits.io/) is a keyword tool made for websites without much authority yet, which describes nearly every new agent's site. Feed it a list of subdivisions, condo buildings and street names. It checks the results for each one in bulk and marks the places where a forum post or a tiny blog is ranking. If they can rank there, you often can too. You may discover that nobody has written properly about a 300-home community you've sold in twice.
 
       **Pros**
 
@@ -543,7 +543,7 @@ Home search plugins and video tools make our list too, since both shape how agen
 
 ## Why Do You Need SEO Tools as a Real Estate Agent?
 
-Buying leads works for many agents, and it's a fair way to start. You're renting attention, though, and three other agents may get the same name. SEO tools solve this, because the pages and reviews you gather are yours to keep.
+Buying leads works for many agents, and it's a fair way to start. You're renting attention, though, and the same name may go to other agents too. SEO tools solve this, because the pages and reviews you gather are yours to keep.
 
 - **Meet people months early:** Many buyers read about an area long before they book a tour, and sellers check values well before they call.
 - **Win where you already work:** Five closings in one community give you more to say about it than anyone online.
@@ -580,7 +580,7 @@ You don't need a hundred pages. These four types tend to bring in people who are
 
 - **The one-neighborhood guide.** Cover the housing styles, typical lot sizes, HOA rules and fees, commute at 8 a.m. and what's being built nearby. Use your own photos. A map from a phone is fine.
 - **The single-building page.** Condo buyers search by building name. Explain the reserves, the pet policy, the parking and which floors get the train noise.
-- **The moving-here guide.** Write for someone who has never visited. Property taxes, car registration, utilities and how long a closing takes in your state will answer most of their late-night questions.
+- **The moving-here guide.** Write for someone who has never visited. Cover property taxes and car registration, then how long a closing usually takes in your state. Those are the late-night questions.
 - **The cost-to-sell page.** Homeowners look this up before they talk to anyone. Walk through commissions, closing costs, repairs and timing with a worked example, and invite them to ask you for their own numbers.
 
 Aim for one good page a month. It's a pace most agents can keep, and by next spring you'll have a dozen.
@@ -594,7 +594,7 @@ Listing pages have a short life, and that causes more trouble than people expect
 3. **Let the feed handle the rest.** Homes from other agents come and go through your IDX provider, so you can leave those alone.
 4. **Stay current.** The [REALTOR Code of Ethics](https://www.nar.realtor/about-nar/governing-documents/code-of-ethics/2026-code-of-ethics-standards-of-practice) asks members to use reasonable efforts to keep website information up to date and to show their firm's name clearly in advertising.
 
-Google has a rule here too. A home for sale [isn't eligible for its own Business Profile](https://support.google.com/business/answer/13763036), so please don't create one for a listing, even a spectacular one. It can put your main profile at risk.
+Google has a rule here too. A home for sale [isn't eligible for its own Business Profile](https://support.google.com/business/answer/13763036), so please don't create one for a listing, even a spectacular one. Google can suspend profiles that break its rules.
 
 ## Writing About Neighborhoods Under Fair Housing Rules
 

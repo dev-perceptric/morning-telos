@@ -86,7 +86,7 @@ entries:
       - Sources attached for clinical review
       - Content plan based on gaps against rivals
       - Internal links and FAQs added for you
-      - Logs what six AI tools say each day
+      - Logs what six AI answer tools say about you
       - 7-day free trial, no card
 
       **Cons**
