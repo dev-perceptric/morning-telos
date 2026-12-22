@@ -2029,3 +2029,53 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Irene's review request after each job comes from the demo Routines page. How the job is marked finished depends on connected apps.
 - How often BrightLocal reruns its AI visibility checks wasn't stated, so the post doesn't say.
 - RiseLocale prices aren't public, so none is given.
+
+## best-social-media-tools-for-moving-companies
+- Canva Pro and Business prices: canva.com/pricing blocks page.js with a bot check (403), so the post says "See pricing". Same in the other four posts.
+- fmcsa.dot.gov and transportation.gov blocked page.js (403). The U.S. DOT number rule is sourced from 49 CFR 375.207 on law.cornell.edu instead.
+
+## best-social-media-tools-for-remodelers
+- Houzz Pro was planned but pro.houzz.com returned HTTP 429 twice, so it was left out. Linktree took the last spot.
+
+## best-social-media-tools-for-solar-installers
+- seia.org and consumer.ftc.gov blocked page.js (403 or bot check), so the SEIA solar advertising code isn't cited. The CFPB, IRS and Department of Energy are used instead.
+
+## best-social-media-tools-for-garage-door-companies
+- EZDoor by Clopay: the site shows no price and never says "free". The post says "See site".
+- clopay-ezdoor.webp and clopay-ezdoor-tool.webp in site/img/blog/shots/ show a cookie banner. They aren't used in any post and can be removed.
+- Zonda's 2025 Cost vs. Value report was the newest one on Dec 22, 2026. Check for a 2026 edition before May 2, 2027.
+
+## best-social-media-tools-for-lawn-care-business
+- The post says states "can have" rules on lawn care pesticide ads and names none. The Texas rule we found (4 TAC 7.152) covers structural pest control licensees, so it isn't cited.
+
+## best-crm-for-google-workspace
+- Pipedrive: pricing page blocked (403), so the price is "See its pricing page". Plan names come from facts/pipedrive.md.
+- Nimble: only the annual price ($29.90/seat) is shown on its pricing page. The monthly price isn't listed, so the post gives the annual one only.
+- NetHunt CRM: Business and Business Plus show monthly prices only. Annual prices for those are on request.
+- OnePageCRM: monthly prices not listed in dollars (annual gives 4 months free), so only annual prices are used.
+- Nutshell: the Business plan ($59 annual) is left out of the pricing list to keep it short.
+- nimble-home.webp: the cookie banner couldn't be closed by shot.js, so the bottom strip was cropped and filled with the page's white background.
+- Which Google features come with which plan was read from page text for several tools, so plan names are only given where the plan page was clear.
+
+## best-crm-for-small-business
+- Salesforce skipped: homepage and pricing page were blocked, so there was no shot or price.
+- Pipedrive: price blocked (403), same as above. It's left out of the five-seat cost list, with a line telling readers how to work it out.
+- EngageBay: prices are for its two-year term. The post says so in the pricing list and the cost section.
+- HubSpot Starter: $20/seat is the regular price. Sale prices may show for new customers.
+- Five-seat costs are my own sums from the listed prices (5 x price, or the flat price).
+
+## best-crm-for-solopreneurs
+- HoneyBook: annual prices were on sale ("Fall savings") when read on 2026-12-22. Please recheck before the post goes live.
+- Moxie: billing cycle confirmed from the page HTML ($10/$20/$32 annual, $12/$25/$40 monthly).
+- Bigin: only annual prices noted. bigin-home.webp had its privacy banner strip cropped, like nimble-home.
+- Close: usage fees for calls and texts aren't priced in the post.
+
+## best-crm-for-service-business
+- vcita skipped: homepage blocked (403).
+- Accelo skipped: no public price.
+- Dubsado: trial length isn't shown on its site, so the post doesn't mention a trial.
+- Workiz: prices on request only ("Custom").
+- Housecall Pro: price depends on trade. The listed plans are for standard trades. HVAC, plumbing and electrical start at $79.
+- Keap: the required setup package was listed at $1,500 and marked down to $500 in December 2026. The post says "Required one-time package" with no figure.
+- HoneyBook: same sale note as above.
+- Omniscient isn't listed here because it's for B2B selling. RiseLocale is the sister product mention, with no price.

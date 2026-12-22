@@ -445,7 +445,7 @@ The first month is when good intentions tend to fade, usually because everybody 
 
 **Week 1: bring in this year's customers only.** Leave the 2019 list alone for now. Add a name, an email, a phone number and one note for each, and you'll have something useful by Friday.
 
-**Week 2: put every new inquiry in it.** Agree as a team that a lead doesn't count until it's in the CRM. This feels fussy for a few days, then it becomes habit.
+**Week 2: put every new inquiry in it.** Agree as a team that a lead doesn't count until it's in the CRM, because one missing name is enough to make people stop trusting the list. It feels fussy for a few days, then it becomes habit.
 
 **Week 3: set up one automatic thing.** A good first choice is a reminder three days after each quote. If you're using Morning Telos, ask Midas to draft that note and approve the first few yourself, so he picks up your style.
 

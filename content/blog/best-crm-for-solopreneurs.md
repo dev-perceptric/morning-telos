@@ -430,7 +430,7 @@ You're the person who sells and the person who delivers. When one job is loud, t
 
 ## 12 Best CRMs for Solopreneurs in 2027!
 
-Prices here are for one person, and we've pointed out the plans you can skip.
+Where a tool charges per person, you're seeing the price for one seat, so it's close to what you'd really pay.
 
 [[ENTRIES]]
 
@@ -444,7 +444,7 @@ Prices here are for one person, and we've pointed out the plans you can skip.
 
 The right tool has a lot to do with how your work arrives. See which of these sounds most like your week.
 
-- **"People find me, and I forget to answer."** You need speed more than structure. Morning Telos drafts the reply, and its [AI sales rep](/ai-employees/ai-sales-rep/) keeps following up until you hear back.
+- **"People find me, and I forget to answer."** You need speed more than structure. Morning Telos drafts the reply, and its [AI sales rep](/ai-employees/ai-sales-rep/) reminds people about open quotes on day 3, 7 and 14.
 - **"I book clients one project at a time."** Weddings, brand shoots and websites all follow the same steps. HoneyBook or Bonsai will carry you from inquiry to final invoice.
 - **"I sell my hours."** Moxie is a natural fit, since the timer, the invoice and the client record are already joined up.
 - **"I have to go out and find work."** Try Omniscient if you sell to companies by email, or Close if you'd rather call.
@@ -464,13 +464,13 @@ If you're putting together a wider kit, these [AI tools for solopreneurs](/blog/
 
 ## A 20-Minute Friday Habit That Keeps Work Coming
 
-This is a small routine, and it does more for a solo business than any feature. Put it on your calendar for Friday after lunch, when nobody expects deep work from you.
+This is a small routine, and it can help more than any feature on the list. Try putting it on your calendar for Friday after lunch, when nobody expects deep work from you.
 
 **Minutes 1 to 5: close the loops.** Look at everyone who wrote this week and make sure each one has an answer or a date. If you owe somebody a price, send it now, even if it's a range.
 
 **Minutes 6 to 12: write to two people from the past.** Choose one old client and one lead that went cold. Mention something real, such as "I saw you opened the second shop, congratulations." You don't have to ask for work. Being remembered is often enough.
 
-**Minutes 13 to 17: look eight weeks ahead.** If that part of the calendar is empty, this is the week to do something about it. Two months is roughly how long it can take for a hello to become a booking, though it varies a lot by trade.
+**Minutes 13 to 17: look eight weeks ahead.** New work often takes weeks to go from a first hello to a start date. If you spot an empty patch now, you still have time to fill it without any panic.
 
 **Minutes 18 to 20: tidy up.** Mark the wins, and let go of leads that have said no. A shorter list is easier to open next Friday.
 

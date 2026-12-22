@@ -17,7 +17,7 @@ entries:
     best_for_short: "A two-week test with real emails"
     price_short: "Free for 14 days, then $49/month"
     body: |
-      Morning Telos is one of the most relevant picks for small businesses that want an AI team that does the work, with their OK first. One thing to know up front: it has a 14-day free trial, and there's no free plan after that. Instead of only giving you a free editor and an empty page, the trial gives you an AI teammate who writes real campaigns for your customers and waits for your yes. That makes it a strong fit for owners who've had a free account before and never found time to use it.
+      Morning Telos is one of the most relevant options for small businesses that want an AI team that does the work, with their OK first. It has a 14-day free trial, and there's no free plan after that. Instead of only giving you an editor and an empty page, the trial gives you an AI teammate who writes real campaigns and waits for your yes. That makes it a strong fit for owners who've had a free account before and never found time to use it.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-email-marketing-software)**
 
@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free: [$0](https://www.sender.net/pricing/), 2,500 subscribers and 15,000 emails a month
-      - Standard: $9/month billed monthly for 500 subscribers (sale prices run until December 31, 2026)
+      - Standard: $9/month billed monthly for 500 subscribers
       - Professional: $15/month billed monthly for 500 subscribers
     best_for: "Small businesses that want automation and a sizeable list without paying, and don't mind a small badge."
 
@@ -90,7 +90,7 @@ entries:
 
       **Cons**
 
-      - The first paid plan is a big jump from free
+      - Moving to a paid plan can feel like a leap
       - Quotes, bookings and customer chats aren't its thing
       - Free reports usually look back about a month
 
@@ -108,14 +108,14 @@ entries:
     best_for_short: "Clubs and community lists"
     price_short: "Free, then $10/month"
     body: |
-      [EmailOctopus](https://emailoctopus.com/) is a no-fuss newsletter tool with a free plan that has no time limit. A running club with 2,000 members could write to everyone four times a month and never see a bill. You get automations and templates, along with one form and one landing page. When you outgrow it, the first paid step is one of the smallest on this list, so the move from free to paid doesn't sting.
+      [EmailOctopus](https://emailoctopus.com/) is a no-fuss newsletter tool with a free plan that has no time limit. A running club with 2,000 members could write to everyone four times a month and never see a bill. You get templates and a few short automations, along with one form and one landing page. When you outgrow it, the first paid step is one of the smallest on this list, so the move from free to paid doesn't sting.
 
       **Pros**
 
       - Enough free sends for a weekly email
-      - Automations included for free
+      - Three simple automations at no cost
       - Inexpensive when you do upgrade
-      - Support helps free users too
+      - Email support even if you never pay
       - Free plan for 2,500 subscribers
 
       **Cons**
@@ -162,7 +162,7 @@ entries:
 
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
-    shot: /img/blog/shots/mailerlite-pricing.webp
+    shot: /img/blog/shots/mailerlite-home.webp
     known_for: "The nicest free plan to use"
     best_for_short: "Learning with a tiny list"
     price_short: "Free, then $12/month"
@@ -224,7 +224,7 @@ entries:
     url: "https://www.mailjet.com/"
     shot: /img/blog/shots/mailjet.webp
     known_for: "Free sending for websites and apps"
-    best_for_short: "Businesses with a developer"
+    best_for_short: "Sites and apps that send email"
     price_short: "Free, then $8.10/month"
     body: |
       [Mailjet](https://www.mailjet.com/) is an email service that suits both marketers and developers, and its free plan reflects that. Along with an editor and forms, you get an API and SMTP access, which are ways for your website or app to send emails by itself. The monthly allowance is 6,000 emails with a 200-a-day ceiling. Password resets and booking confirmations slot in neatly. Automations and landing pages wait on the Premium plan.
@@ -265,12 +265,12 @@ entries:
       - Weekly emails fit in the free allowance
       - One welcome automation at no cost
       - Lots of beginner lessons
-      - Free help moving from another tool
+      - They'll move your old list for free
       - Free plan for 500 subscribers
 
       **Cons**
 
-      - Lite may feel close to the free plan for its price
+      - Lite can feel like a small step for the money
       - It doesn't follow up with people who show interest
       - AWeber's badge usually shows on free emails
 
@@ -343,7 +343,7 @@ entries:
 
   - name: "Mailchimp"
     url: "https://mailchimp.com/"
-    shot: /img/blog/shots/mailchimp-pricing.webp
+    shot: /img/blog/shots/mailchimp.webp
     known_for: "A small taste of a big platform"
     best_for_short: "Trying it before you subscribe"
     price_short: "Free, then $13/month"
@@ -508,7 +508,7 @@ A big number on a pricing page doesn't tell you much by itself. A better test is
 
 HubSpot sits outside this list, because its 2,000 emails aren't tied to a contact limit. With 400 subscribers you'd have room for a weekly email, and with 1,000 you'd manage two a month.
 
-Daily limits need a second look as well. Brevo allows 300 emails a day and Mailjet 200. If you're announcing a Saturday sale to 1,000 people, a daily limit means the last of them may hear about it on Wednesday or later. For welcome emails and receipts, which trickle out all month, you'd hardly notice.
+Daily limits need a second look as well. Brevo allows 300 emails a day and Mailjet 200. If you're announcing a weekend sale to 1,000 people, it would take four or five days to reach them all. For welcome emails and receipts, which trickle out all month, you'd hardly notice.
 
 ## How to Choose a Free Plan You Won't Outgrow by Summer
 
@@ -516,7 +516,7 @@ A bit of simple math saves a move later.
 
 1. **Count your list and guess its growth.** If you have 150 people and add 30 a month, you'll pass 250 in about four months. A 2,500-person plan would last you years.
 2. **Multiply by how often you'll write.** Be honest here. Two emails a month to 600 people is 1,200 sends, and nearly every plan on this list covers that.
-3. **Look at the first paid step.** You'll probably reach it one day. Zoho Campaigns starts at $4 and EmailOctopus at $10, while beehiiv jumps to $49 or more.
+3. **Check what the next plan costs.** You'll probably reach it one day. Zoho Campaigns starts at $4 and EmailOctopus at $10, while beehiiv jumps to $49 or more.
 4. **Decide on the one feature you can't skip.** For most people it's the automatic welcome email. Sender, MailerLite, EmailOctopus and AWeber all let you run one for free.
 5. **Send yourself a test.** See how big the logo looks on your phone. Some are tiny, and some you'd notice.
 

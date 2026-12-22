@@ -154,7 +154,7 @@ entries:
 
       - Second brands and approvals mean a bigger plan
       - Doesn't reply to leads or write emails for you
-      - So many charts can feel like a lot at first
+      - The reports take some getting used to
 
       **Pricing**
 
@@ -501,7 +501,7 @@ faqs:
   - q: "Can a mover post photos from inside a customer's home?"
     a: "It's best to ask first, in writing, and to wait until the family has settled in. Keep addresses, box labels, family photos and medicine out of the frame. If you'd like to skip the question altogether, film in your own warehouse with a spare sofa and some empty boxes. Viewers learn just as much from it."
   - q: "Does a moving company need a U.S. DOT number on social media ads?"
-    a: "If you move household goods between states, federal rules ask for your company or trade name and 'U.S. DOT No.' with your number in every advertisement. Many movers add both to their profile bio and their graphics template so it's never forgotten. States may have their own rules for local moves, so check with your state's regulator as well."
+    a: "For moves of household goods between states, federal rules ask for your company or trade name and 'U.S. DOT No.' with your number in every advertisement. Many movers add both to their profile bio and their graphics template so it's never forgotten. States may have their own rules for local moves, so check with your state's regulator as well."
   - q: "Which tool is best if I need more than scheduled posts?"
     a: "Morning Telos is a strong choice for that. It gives you an AI team that does the work for your business, with your OK before anything goes out, so one post about open dates can also become an email to past customers and a prompt reply to each quote request. If your main worry is reviews across several branches, take a look at Vista Social."
 offer:
@@ -563,7 +563,7 @@ Full calendars come first, followed by the free pages every mover should claim, 
 
 You only need one or two of these. A few questions about your own operation will narrow it down quickly.
 
-1. **Who has free hands in July?** If the honest answer is nobody, choose something that drafts the posts for you. If your office manager enjoys it, a plain scheduler will do.
+1. **Who has free hands in July?** If nobody comes to mind, look for something that drafts the posts for you. If your office manager enjoys it, a plain scheduler will do.
 2. **How many locations do you run?** One branch is cheap almost anywhere. With four, look closely at whether a tool charges by page, by user or by brand, because those bills grow at very different speeds.
 3. **Do your openings change every week?** Movers who sell last-minute dates do well with timed links or expiring posts, which Capybaroar and SocialBee both offer.
 4. **Which moves do you want more of?** Apartments and family homes point to Facebook, Nextdoor and Google. Office moves and agent referrals point to LinkedIn.
@@ -575,7 +575,7 @@ If reviews and paid leads are also on your list, the guide to [marketing tools f
 
 You can make very good videos without showing a single customer's belongings. Most movers have everything they need in the warehouse already.
 
-- **Wrap your own mirror.** Take a mirror or an old TV from the shop and show how you pad and tape it. It's oddly satisfying to watch, and it proves you take care.
+- **Wrap your own mirror.** Take a mirror or an old TV from the shop and show how you pad and tape it. It's a pleasure to watch, and it proves you take care.
 - **Load a practice wall.** Stack blank boxes in the truck and explain why the heavy ones go low and up front.
 - **Show the front door routine.** Floor runners, door pads and banister wraps say more about your standards than a slogan does.
 - **Pack a first-night box.** Bedding, a kettle, chargers and the dog's bowl. People love this one because they always forget something.

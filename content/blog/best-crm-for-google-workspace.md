@@ -202,14 +202,14 @@ entries:
     best_for_short: "Small B2B teams short on time"
     price_short: "$29/user/month"
     body: |
-      [Salesflare](https://salesflare.com/) is a CRM designed to need as little typing as possible. Connect your Google account and it creates a contact for the people you email or meet, then reads their email signature for the phone number and job title. Meetings from Google Calendar land on the timeline by themselves. It also shows who on your team knows a client best, which is lovely when you need a warm introduction. There's free onboarding, and somebody will even walk your team through it one to one.
+      [Salesflare](https://salesflare.com/) is a CRM designed to need as little typing as possible. Connect your Google account and it creates a contact for the people you email or meet, then reads their email signature for the phone number and job title. Meetings from Google Calendar land on the timeline by themselves. It also shows who on your team knows a client best, which is lovely when you need a warm introduction. There's free onboarding too, which takes some of the worry out of the first week.
 
       **Pros**
 
       - Creates contacts from emails and meetings
       - Reads phone numbers out of email signatures
       - Shows which teammate knows a client best
-      - Free onboarding and training
+      - Free onboarding included
       - 30-day free trial, no card
 
       **Cons**
@@ -318,7 +318,7 @@ entries:
   - name: "Zoho CRM"
     url: "https://www.zoho.com/crm/"
     shot: /img/blog/shots/zoho-crm-us.webp
-    known_for: "Real-time Google Contacts sync"
+    known_for: "Two-way Google Contacts sync"
     best_for_short: "Budget-minded sales teams"
     price_short: "$14/user/month"
     body: |
@@ -367,7 +367,7 @@ entries:
 
       - Marketing emails beyond the basics may cost extra
       - AI recaps calls, and the next message is up to you
-      - Automation arrives on the middle plan
+      - Sales automation can mean a higher plan
 
       **Pricing**
 
@@ -597,7 +597,7 @@ Plenty of good businesses run on a shared Sheet for years. When it's time to mov
 - **Test with 20 rows.** Go to File, then Download, and save a CSV. Import a small batch and open five records to see that everything landed in the right place.
 - **Bring the rest, then archive the Sheet.** Keep it in Drive for a few months. It's a comfort to have, and you probably won't open it.
 
-If columns and imports make you want to close the laptop, choose a tool whose team will do this part with you. Nutshell does it for free, and Salesflare offers help on its larger plan.
+If columns and imports make you want to close the laptop, choose a tool whose team will do this part with you. Nutshell does it for free, and that kind of help is worth a lot on moving day.
 
 [[OFFER]]
 

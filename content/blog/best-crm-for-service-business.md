@@ -27,7 +27,7 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books visits and sends reminders by email
       - You check the wording before customers read it
       - [Irene](/ai-employees/ai-customer-support/) answers the questions you get every week
-      - Learns your services and area from your website
+      - Reads your website to learn what you offer
 
       **Cons**
 
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Service firms with an office team"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is one of the most popular CRMs for companies with a front office, such as IT providers, training companies and property managers. A support ticket and a sales deal can sit on the same customer record, so nobody tries to sell an upgrade to someone who's waiting on a fix. An AI agent can answer common questions on chat and email, and pass the hard ones along. It has no idea where your vans are, so field teams will want a second app for the schedule.
+      [HubSpot](https://www.hubspot.com/) is a well-known CRM that suits companies with a front office, such as IT providers and property managers. A support ticket and a sales deal can sit on the same customer record, so nobody tries to sell an upgrade to someone who's waiting on a fix. An AI agent can answer common questions on chat and email, and pass the hard ones along. It has no idea where your vans are, so field teams will want a second app for the schedule.
 
       **Pros**
 
@@ -98,7 +98,7 @@ entries:
 
       - Free: [$0](https://www.hubspot.com/pricing/crm), up to 2 users
       - Starter: $20/month per seat
-      - Professional and Enterprise: Priced by hub, with one-time onboarding fees
+      - Professional and Enterprise: Priced by hub, plus onboarding
     best_for: "Service firms where sales and support both talk to the same clients."
 
   - name: "Housecall Pro"
@@ -465,7 +465,7 @@ When you sell a service, there's no box on a shelf to do the talking. People cho
 
 A CRM for service businesses keeps those promises on track. It holds each customer's requests, visits and quotes, and it reminds you when somebody is due for another. Some of these 14 tools send crews across town. Others are made for client projects or booked dates, so the trick is finding the one that matches how you work.
 
-Do that, and more of your one-time customers will become regulars. 🛎️
+Get that right, and more of your one-time customers can become regulars. 🛎️
 
 ## What Is a CRM for a Service Business?
 
@@ -489,7 +489,7 @@ Your busiest days are also the days when new requests come in, because good weat
 - **Estimates stop vanishing:** Each open quote has a date for the next nudge, so a "let me think about it" gets a friendly second note.
 - **Empty slots get filled:** When someone cancels, you can see who's waiting nearby or who's nearly due.
 - **New staff know the customer:** Gate codes, pets and past problems are on the record, and your new hire looks like a pro on day one.
-- **Replies go out while you work:** With an AI team, a request that lands at 10 a.m. can have a draft waiting before your coffee break.
+- **Replies get written while you work:** With an AI team, a request that lands at 10 a.m. can have a draft waiting before your coffee break.
 
 ## 14 Best CRMs for Service Businesses in 2027!
 

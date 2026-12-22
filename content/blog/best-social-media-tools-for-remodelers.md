@@ -17,7 +17,7 @@ entries:
     best_for_short: "Firms that finish great work and forget to share it"
     price_short: "From $49/month"
     body: |
-      Morning Telos gives a remodeling firm someone to carry the marketing between jobs. Leo turns your notes and project photos into a steady run of posts, so one bathroom can feed several weeks. When a homeowner emails after seeing your work, Cleo finds a time for the site visit and Midas keeps in touch while they think it over, which can take months. You get an AI team that does the work for your business, with your OK before anything goes out. That last part helps when a client is fussy about their privacy.
+      Morning Telos gives a remodeling firm someone to carry the marketing between jobs. Leo turns your notes and project photos into a steady run of posts, so one bathroom can feed several weeks. When a homeowner emails after seeing your work, Cleo offers times for a site visit and Midas keeps in touch while they think it over, which can take months. You get an AI team that does the work for your business, with your OK before anything goes out. That last part helps when a client is fussy about their privacy.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-remodelers)**
 
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Firms with several job sites"
     price_short: "$63/month"
     body: |
-      [CompanyCam](https://companycam.com/) is a photo app for contractors, and it solves a problem that comes before posting: finding the picture. Your carpenter snaps the old plaster coming down, and it files itself under that address with the date. Three months later, the "before" shots are waiting for you. On the Crew plan and above, AI can write captions and recaps from photos and voice notes. A Marketing Suite add-on handles social posts and review requests, if you'd like to keep it all in one app.
+      [CompanyCam](https://companycam.com/) is a photo app for contractors, and it solves a problem that comes before posting: finding the picture. Your carpenter snaps the old plaster coming down, and it files itself under that address with the date. Three months later, the "before" shots are waiting for you. If you're on the Crew plan or above, AI can turn those photos into captions and project recaps. There's also a paid Marketing Suite for social posts and review requests, if you'd like to keep it all in one app.
 
       **Pros**
 
@@ -170,7 +170,7 @@ entries:
     best_for_short: "Owners who care how it all looks"
     price_short: "$24/month"
     body: |
-      [Planoly](https://www.planoly.com/) shows how your Instagram profile will look before anything is posted. A homeowner who finds you will glance at the first nine squares, and three dusty demolition photos in a row can give the wrong idea. Shuffle them until a finished room sits near the top. The media library keeps your project photos together, and its AI can sketch out a month from what you've uploaded. You can test the idea on a free plan of ten posts a month.
+      [Planoly](https://www.planoly.com/) lets you see your Instagram page as visitors will see it, before anything is posted. A homeowner who finds you will glance at the first nine squares, and three dusty demolition photos in a row can give the wrong idea. Shuffle them until a finished room sits near the top. The media library keeps your project photos together, and its AI can sketch out a month from what you've uploaded. You can test the idea on a free plan of ten posts a month.
 
       **Pros**
 
@@ -435,7 +435,7 @@ The middle of a remodel isn't pretty, and that's a good reason to show it. Many 
 - **The countertop wait.** There's often a gap between cabinets going in and stone arriving, and it can feel like nothing is happening. Say why, so future clients expect it.
 - **Friday at five.** A swept floor and stacked tools at the end of the week may be the most convincing photo you take all month.
 
-Keep the tone calm and a little amused. You're showing that a mess can be well managed, and people find that surprisingly comforting.
+Keep the tone calm and a little amused. You're showing that a mess can be well managed, and that's a comfort to anyone who's nervous about starting.
 
 ## Three Checks Before a Project Photo Goes Public
 
@@ -455,7 +455,7 @@ An approval step catches most slips. In Morning Telos, each draft waits on the A
 
 Every remodel has a supporting cast. There's the cabinet maker, the tile shop, the designer and maybe a local architect. Each of them has followers who already care about homes in your area, and most would be glad to be mentioned.
 
-When you post a finished room, list who did what in the caption. On Instagram, you can go a step further and invite one of them as a collaborator. Once they accept, the same post shows on both profiles. It's a warm way to say thank you, and it puts your work in front of people who trust your partner's taste.
+When you post a finished room, list who did what in the caption. On Instagram, you can go a step further and invite one of them as a collaborator. Once they accept, the same post shows on both profiles. It's a kind gesture, and it puts your work in front of people who trust your partner's taste.
 
 Do it for the smaller trades too. The plasterer who gets a public thank-you will remember it the next time a homeowner asks for a recommendation. If you'd like help keeping up with those relationships by email, the [home services page](/solutions/home-services/) shows how the rest of the AI team works alongside Leo.
 

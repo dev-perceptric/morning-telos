@@ -233,7 +233,7 @@ entries:
     best_for_short: "Installers who explain well"
     price_short: "Free"
     body: |
-      [YouTube Studio](https://www.youtube.com/creators/) is the free dashboard behind every YouTube channel, and solar is a great subject for it. Homeowners look for "how to read a solar proposal" and will happily watch eight minutes on it. You can upload a video, pick a date and time, and it stays private until then. Shorts can run up to three minutes, so one good explainer can be trimmed into a few small ones. Your sales team can also send the link in a follow-up email instead of typing the answer again.
+      [YouTube Studio](https://www.youtube.com/creators/) comes free with a YouTube channel, and solar is a great subject for one. Homeowners look for "how to read a solar proposal" and will happily watch eight minutes on it. You can upload a video, pick a date and time, and it stays private until then. Shorts can run up to three minutes, so one good explainer can be trimmed into a few small ones. Your sales team can also send the link in a follow-up email instead of typing the answer again.
 
       **Pros**
 
@@ -276,7 +276,7 @@ entries:
 
       - The social tools cost extra
       - It keeps photos but won't plan a campaign
-      - Everyone on the crew has to use it for it to pay off
+      - It works best once the whole crew gets into the habit
 
       **Pricing**
 
@@ -518,7 +518,7 @@ Social is one piece of the puzzle, of course. The guide to [marketing tools for 
 
 ## How to Answer the Solar Skeptics in Your Comments
 
-You don't have to win the argument. You're writing for the quiet reader who has the same worry and is too shy to ask. These starting points can be adjusted to sound like you.
+You don't have to win the argument. You're writing for everyone else who has the same worry and is too shy to ask. These starting points can be adjusted to sound like you.
 
 - **"They don't work in winter."** Try: "Fair question, Rob. Output does drop when the days are short, and we plan for the whole year. Snow usually melts off within several hours to several days, according to the [Department of Energy's FAQ](https://www.energy.gov/sites/default/files/2024-02/wap-solar-faqs_022624.pdf). I'm happy to share a January reading from a roof near you."
 - **"One hailstorm and they're done."** Try: "That worries a lot of people. Panels are designed to take hail of at least an inch, and a single damaged panel can be swapped. It's smart to ask your insurer how they'd cover it, and we can tell you what to ask."

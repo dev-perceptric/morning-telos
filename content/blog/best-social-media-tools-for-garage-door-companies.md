@@ -340,7 +340,7 @@ entries:
       **Pricing**
 
       - Free: [$0](https://www.edits.com/)
-      - Paid plans: none shown today
+      - Paid plans: none
     best_for: "Installers who already film the first opening of every new door."
 
   - name: "NiceJob"
@@ -386,7 +386,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Your best doors, seen by the whole neighborhood"
-  text: "Tell Leo which door you hung today. He writes it up for the week ahead, Cleo books the measuring visits, and you give each one a quick yes from the van."
+  text: "Tell Leo which door you hung today. He writes it up for the week ahead, Cleo books the measuring visits, and you approve each one between jobs."
   points:
     - "A week of posts, ready to approve"
     - "Measuring visits on your calendar"
@@ -472,7 +472,7 @@ The International Door Association marks [Garage Door Safety Month](https://door
 - **Week three: test the reversal.** Lay a 2x4 flat under the door and close it with the opener. The door should reverse when it touches the wood. DASMA, the door makers' trade group, [suggests doing this monthly](https://www.dasma.com/paper-towels-vs-2x4s/).
 - **Week four: talk to the kids.** The remote isn't a toy, and nobody races under a closing door. Parents share this one more than any other.
 
-Some things are best kept off camera. DASMA calls springs "[arguably the most important and most dangerous part](https://www.dasma.com/safety-tips/garage-doors/)" of a door, and says that cables and bottom brackets should only be handled by a trained technician. So it's kinder not to show winding bars, spring tension or bracket removal, even when a commenter begs for it. You could answer like this: "I know it looks simple, and I'd hate for you to get hurt. Send us a photo, and we'll tell you honestly if it can wait."
+Some things are best kept off camera. DASMA calls springs "[arguably the most important and most dangerous part](https://www.dasma.com/safety-tips/garage-doors/)" of a door, and says that cables and bottom brackets should only be handled by a trained technician. So it's kinder not to show winding bars, spring tension or bracket removal, even when a commenter begs for it. You could answer like this: "I know it looks simple, and I'd hate for you to get hurt. If you message us a picture, we'll tell you honestly if it can wait."
 
 That reply shows people you care more about their hands than about winning a service call, and it's often the comment that gets you the job.
 
@@ -484,7 +484,7 @@ You can use it, with a little care. It's an average for the whole country, so it
 
 *"Thinking of selling next year? In a 2025 national report, a new garage door returned more of its cost at resale than any other project they looked at. Your home may be different, but it's a nice place to start. Here's one we finished in Oak Grove last week."*
 
-Pair it with your best before-and-after, and post it in early spring when people are getting a house ready to list. Then watch what it brings in. In Morning Telos, Alexander sums up the week for you, so you can see which posts led to new leads and which ones only got likes.
+Pair it with your best before-and-after, and post it in early spring when people are getting a house ready to list. Then watch what it brings in. In Morning Telos, Alexander writes a short report every Monday with your new leads and his best read on what moved them.
 
 ![The Reports page in Morning Telos, where Alexander sums up the week in plain words (example data)](/img/blog/shots/morning-telos-reports.webp)
 

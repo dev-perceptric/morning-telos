@@ -1,10 +1,10 @@
 ---
 title: "15 Best AI Tools for Solar Installers in 2027"
-description: "Here are the 15 best AI tools for solar installers in 2027, from Morning Telos to Solargraf, Demand IQ and Sunvoy, with clear pros, cons and pricing."
+description: "Here are the 15 best AI tools for solar installers in 2027, from Morning Telos to Aurora Solar, Demand IQ and Sunvoy, with clear pros, cons and pricing."
 category: best-tools
 date: 2027-04-19
 image: /img/blog/best-ai-tools-for-solar-installers.webp
-image_alt: "Statue of Cyrus beside screenshots of MagpieReply, OpenSolar and Solargraf"
+image_alt: "Statue of Cyrus beside screenshots of MagpieReply, Aurora Solar and OpenSolar"
 team: [cyrus, midas]
 list_heading: "15 Best AI Tools for Solar Installers in 2027!"
 entry_label: "Tool"
@@ -71,6 +71,37 @@ entries:
       - Scale: Custom pricing
     best_for: "Installers who answer the same net metering and warranty questions every single week."
 
+  - name: "Aurora Solar"
+    url: "https://aurorasolar.com/"
+    shot: /img/blog/shots/aurora-solar-clean.webp
+    known_for: "3D roof models from an address"
+    best_for_short: "Sales teams that quote all day"
+    price_short: "$159/user/month"
+    body: |
+      [Aurora Solar](https://aurorasolar.com/) is one of the most widely used design and sales platforms in solar. Its Aurora AI builds a 3D roof model from an address, places the panels, and works out shade and fire setbacks as it goes. Your rep can bring the finished design to the sales call and change it live if the homeowner asks about the garage roof. Proposals, financing and contracts live in the same place, so a yes can be signed before the coffee gets cold.
+
+      **Pros**
+
+      - Roof model and panel layout made by AI
+      - Shade and fire pathways handled in the design
+      - Proposals for the web or on paper
+      - Financing and bill comparisons
+      - High-resolution roof images included
+
+      **Cons**
+
+      - The price is per person, so big teams pay more
+      - Nurture emails and newsletters need another tool
+      - Some connections to other apps need the top plan
+
+      **Pricing**
+
+      - Basic: [$159/user/month billed monthly](https://aurorasolar.com/pricing/), 50 projects a month
+      - Premium: $259/user/month billed monthly
+      - Enterprise: Custom pricing
+      - Annual plans: 15% off
+    best_for: "Installers with several reps who need an accurate design in front of the customer fast."
+
   - name: "OpenSolar"
     url: "https://www.opensolar.com/"
     shot: /img/blog/shots/opensolar.webp
@@ -78,7 +109,7 @@ entries:
     best_for_short: "New and small solar companies"
     price_short: "Free"
     body: |
-      [OpenSolar](https://www.opensolar.com/) is one of the most widely used design and proposal platforms for solar, and it costs nothing because hardware and finance partners pay for it. You can lay out the panels, send a proposal the customer swipes through and let them accept and pay inside it. A CRM and project tools come along too. The AI side is light so far, with a chat helper for questions about the software. For a new installer, it's a fine base to add AI tools to.
+      [OpenSolar](https://www.opensolar.com/) is a design and proposal platform that costs installers nothing, because hardware and finance partners pay for it. You can lay out the panels, send a proposal the customer swipes through and let them accept and pay inside it. A CRM and project tools come along too. The AI side is light so far, with a chat helper for questions about the software. For a new installer, it's a fine base to add AI tools to.
 
       **Pros**
 
@@ -398,37 +429,6 @@ entries:
       - Professional and Enterprise: priced by product, with onboarding fees
     best_for: "Growing solar companies that want sales and service looking at the same record."
 
-  - name: "CallRail"
-    url: "https://www.callrail.com/"
-    shot: /img/blog/shots/callrail.webp
-    known_for: "Learning which ads bring buyers"
-    best_for_short: "Solar companies with an ad budget"
-    price_short: "$50/month"
-    body: |
-      [CallRail](https://www.callrail.com/) is a call tracking tool. It gives your radio spot, your Google ad and your yard sign different phone numbers, then shows which one rang. Solar leads cost real money, so knowing that one zip code only brings renters is worth a lot. On the Lead Conversion plan, AI sums up each call and tags the good ones. You could read a week of calls over one cup of coffee and hear, in people's own words, what they worry about.
-
-      **Pros**
-
-      - Shows the ad behind each call
-      - AI call summaries on Lead Conversion
-      - Tracks forms and texts as well
-      - Optional AI answering with Voice Assist
-      - 14-day free trial, no card
-
-      **Cons**
-
-      - Calls and texts add usage charges
-      - Reports on leads, then leaves the reply to you
-      - Numbers must be placed on each ad by hand
-
-      **Pricing**
-
-      - Lead Tracking: [$50/month billed annually](https://www.callrail.com/pricing) or $55/month billed monthly, plus usage
-      - Lead Tracking Complete: $95/month billed annually or $105/month billed monthly
-      - Lead Conversion: $150/month billed annually or $165/month billed monthly
-      - Voice Assist: from $95/month, added to Lead Tracking
-    best_for: "Installers who spend on ads in several towns and want to know which ones to keep."
-
   - name: "Claude"
     url: "https://claude.ai/"
     shot: /img/blog/shots/claude.webp
@@ -534,7 +534,7 @@ Start with the stage where jobs slow down. In a solar business that's rarely the
 4. **Count the full yearly cost.** Some of these charge per user, some per system and some by the year. Put them all in one column so the comparison is fair.
 5. **Decide what AI may send alone.** Appointment reminders are low risk. Anything about savings, rates or loans deserves a person's eyes first.
 
-Larger teams may also want to look at [Aurora Solar](https://aurorasolar.com/pricing/), a respected design platform priced from $159 per user a month. To see how an AI team works for field businesses in general, visit the [home services page](/solutions/home-services/).
+To see how an AI team works for field businesses in general, visit the [home services page](/solutions/home-services/).
 
 ## Check the Production Number Before It Goes Out
 
