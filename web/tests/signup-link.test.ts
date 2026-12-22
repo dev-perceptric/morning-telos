@@ -14,6 +14,13 @@ test("#signup and /signup ask for the sign-up form", () => {
   assert.equal(wantsSignup("/settings", "#signup"), true);
 });
 
+test("article links carry tracking tags after #signup, and still ask for the sign-up form", () => {
+  const hash = "#signup?utm_source=blog&utm_medium=article&utm_campaign=ai-team";
+  assert.equal(wantsSignup("/", hash), true);
+  assert.equal(wantsSignup("/", "#/signup/?utm_source=blog"), true);
+  assert.equal(withoutSignup("/", "", hash), "/");
+});
+
 test("other addresses open the normal sign-in form", () => {
   for (const [path, hash] of [
     ["/", ""],
@@ -21,6 +28,7 @@ test("other addresses open the normal sign-in form", () => {
     ["/", "#home"],
     ["/", "#signups"],
     ["/", "#signup-now"],
+    ["/", "#signups?utm_source=blog"],
     ["/signup/extra", ""],
     ["/signups", ""],
     ["/my/signup", ""],
