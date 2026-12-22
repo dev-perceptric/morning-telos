@@ -201,7 +201,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "Pre-built follow-up campaigns"
     best_for_short: "Service firms chasing leads"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a follow-up machine for service providers, combining a small business CRM with marketing automation. Contacts get tags and lead scores, and pre-built automation templates send emails and texts as leads move through your pipeline. The same plan covers an appointment scheduler, quotes, invoices, payments and automatic Google review requests. Thryv bought Keap, and the Keap name lives on. It suits coaches, consultants and service firms that want sales follow-up and billing in one place.
 
@@ -222,7 +222,7 @@ entries:
       **Pricing**
 
       - Free trial: No card, limited to 25 emails
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
       - Text marketing: Tier 1 included; higher tiers $24 to $279/month
       - Implementation: Required services sold as separate packages
     best_for: "Service businesses that want lead scoring, automated follow-up, quotes and payments in one system."

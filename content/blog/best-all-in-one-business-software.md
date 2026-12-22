@@ -140,7 +140,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "Follow-up automation templates"
     best_for_short: "Service providers who sell"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a small business CRM built for service providers who want sales follow-up to run on a schedule. One plan includes the whole platform: contacts with lead scoring, a sales pipeline, email campaigns, landing pages, appointment booking, quotes, invoices and payments. US businesses also get text marketing and a business phone line. Every account comes with a dedicated Customer Success Manager and pre-built automation templates. Keap now belongs to Thryv and is still sold under its own name.
 
@@ -161,7 +161,7 @@ entries:
       **Pricing**
 
       - Free trial: Yes, no credit card (25 emails, no payments or texts)
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
       - Text marketing: Tier 1 included, higher tiers $24 to $279/month
       - Implementation services: Sold separately
     best_for: "Service providers who want sales follow-up, booking, quotes and payments in one CRM, with a person to help set it up."

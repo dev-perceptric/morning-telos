@@ -194,7 +194,7 @@ GoHighLevel charges per agency account and adds usage on top. Other tools charge
 |---|---|---|---|
 | GoHighLevel | $97/month billed monthly | 14-day free trial | Per agency account, plus wallet usage |
 | Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price, billed monthly |
-| Keap | [$320/month billed monthly](https://keap.com/pricing) | Free trial, no card | By users and contacts (2 users, 1,500 contacts to start) |
+| Keap | [$299/month billed monthly](https://keap.com/pricing) | Free trial, no card | By users and contacts (2 users, 1,500 contacts to start) |
 | HubSpot | Free; Starter lists at [$20/month per seat](https://www.hubspot.com/pricing/crm) | Free tools for up to 2 users | Per seat |
 | ActiveCampaign | [$15/month billed yearly](https://www.activecampaign.com/pricing) | 14-day free trial, no card | By contacts (1,000 to start) |
 | Podium | [$399/month](https://www.podium.com/pricing) | Talk to sales | Per account |

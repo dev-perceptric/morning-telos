@@ -295,7 +295,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "Lead follow-up with lead scoring"
     best_for_short: "Service providers"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a CRM and marketing automation tool built for service providers that want every lead followed up on a schedule. You get email campaigns, landing pages, forms and text marketing in the US, all tied to contacts with tags and lead scoring. Keap can send Google review requests on its own, and the AI Automation Assistant builds campaigns from templates. A dedicated Customer Success Manager helps you get started. Keap is now part of Thryv and keeps its own name.
 
@@ -316,7 +316,7 @@ entries:
       **Pricing**
 
       - Free trial: No credit card, limited to 25 emails
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
       - Text marketing: Higher tiers $24 to $279/month
       - Overage: $0.015 per text
     best_for: "Service providers who want email, text and review requests tied to a CRM with lead scoring."

@@ -477,7 +477,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "CRM, email and payments in one"
     best_for_short: "Coaches and service firms"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a CRM and marketing automation tool for service businesses that want follow-up, booking and billing in one place. It goes past Brevo's light CRM with lead scoring, a sales pipeline, quotes, invoices and payments. Proven Automation Templates start your follow-up flows, and the AI Automation Assistant writes the copy for a whole campaign after a few questions. Every new account comes with a required setup package and a Customer Success Manager. Keap is now owned by Thryv and still sold as Keap.
 
@@ -498,8 +498,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card, with limited sending
-      - Keap: [$320/month](https://keap.com/pricing) billed monthly for 2 users and 1,500 contacts
-      - Implementation: Required one-time package, listed at $1,500
+      - Keap: [$299/month](https://keap.com/pricing) billed monthly for 2 users and 1,500 contacts
+      - Implementation: Required one-time package, listed at $1,500 and marked down to $500 in December 2026
       - 50,000+ contacts: Custom pricing, contact sales
     best_for: "Coaches, consultants and agencies that want leads, bookings and payments handled from one CRM."
 faqs:

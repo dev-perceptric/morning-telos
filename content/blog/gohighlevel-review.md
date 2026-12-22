@@ -143,7 +143,7 @@ GoHighLevel gives you tools to build almost any marketing system. Some owners fi
 
 1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't text or take calls.
 2. **[Thryv](https://www.thryv.com/)**: Software for local service businesses, with booking, estimates, invoices, ThryvPay and listings, plus done-for-you marketing from Thryv staff. Pricing is custom, so you get a quote on a demo call.
-3. **[Keap](https://keap.com/)**: A CRM with marketing automation for following up with leads by email and text. It starts at [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts.
+3. **[Keap](https://keap.com/)**: A CRM with marketing automation for following up with leads by email and text. It starts at [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts.
 4. **[HubSpot](https://www.hubspot.com/)**: A CRM platform with free tools for up to 2 users and paid hubs for marketing, sales and service as you grow.
 
 ![Morning Telos Reports page with new leads and what moved them (sample data)](/img/blog/shots/morning-telos-reports.webp)
