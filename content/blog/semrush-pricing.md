@@ -141,7 +141,7 @@ That leads to a slightly backward tip. If you're fairly sure about Semrush, the 
 | SE Ranking | [$129/month](https://seranking.com/subscription.html), or $103.20 paid yearly | 14-day trial, no card | Rank tracking for several sites |
 | Mangools | [$61/month](https://mangools.com/plans-and-pricing), or $37.70 paid yearly | Free plan | Beginners doing keyword research |
 
-Semrush has the widest set of tools here, and its keyword and backlink databases are huge. If SEO is someone's full-time job at your company, the price is easy to defend. [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) goes deeper on the two closest rivals, and there are more picks in [Semrush alternatives](/blog/semrush-alternatives/).
+Semrush has the widest set of tools here, and its keyword and backlink databases are huge. If SEO is someone's full-time job at your company, the price is easy to defend. [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) goes deeper on the two closest rivals, and there are more picks in [Semrush alternatives](/blog/semrush-alternatives/). For the features behind these prices, see the [Semrush review](/blog/semrush-review/).
 
 [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-pricing), from the team behind Morning Telos, is worth pricing against Starter in particular. It checks 25 prompts a day for $29/month, finds keywords your competitors rank for and writes the articles. Its data on backlinks and ads doesn't go as deep as Semrush's.
 
@@ -161,4 +161,4 @@ Try the free account first and see how often you use up the 10 daily reports. If
 
 If you hit the limit most days, SEO at $139 is the right starting point, and Starter is worth the extra $60 once AI answers are sending customers to your competitors. Remember to count logins and toolkits before you settle on a number.
 
-And if you'd like the plan without the learning curve, Morning Telos can put one in front of you during a 14-day trial, with no card to enter. Take your time with it, and see which one you open more often.
+And if you'd like the plan without the learning curve, Morning Telos can put one in front of you during a 14-day trial, with no card to enter. Take your time with it, and see whether it earns a place in your week.

@@ -210,20 +210,20 @@ entries:
       - Fixes sorted by expected effect
       - Tracks tone as well as mentions
       - Finds sites worth contacting
-      - AI articles included in each plan
+      - Unlimited team members on each plan
       - 7-day free trial
 
       **Cons**
 
       - The trial may ask for your card
       - Search focused, so inbox work stays with you
-      - Article limits can feel small for the price
+      - Monthly article limits aren't spelled out
 
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed annually](https://writesonic.com/pricing) or $99/month billed monthly, 15 AI articles
-      - Basic: $199/month billed annually or $249/month billed monthly
+      - Essentials: [$79/month billed annually](https://writesonic.com/pricing) or $99/month billed monthly, top 10 fixes every two weeks
+      - Pro: $199/month billed annually or $249/month billed monthly, top 25 fixes weekly
       - Enterprise: Custom pricing, contact sales
     best_for: "Marketing managers who want a clear next action each time they look at AI visibility."
 

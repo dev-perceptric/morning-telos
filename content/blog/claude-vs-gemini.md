@@ -69,7 +69,7 @@ This is the kind of work Claude does best. Give it your call notes and last year
 
 Claude also works inside Google Docs, Sheets and Slides through an add-on that's in beta. It shows each edit as a suggestion that you accept or skip.
 
-Gemini writes in Docs without any setup and can pull facts from other files in your Drive. Deep Research is a real help when the proposal needs market numbers, and Gemini Notebook answers questions using only the sources you give it.
+Gemini writes in Docs without any setup and can pull facts from other files in your Drive. Deep Research is a real help when the proposal needs market numbers, and Gemini Notebook, formerly NotebookLM, answers questions using only the sources you give it.
 
 Here's a fair way to test them. Take one proposal you were happy with, remove the client's name, and ask each tool to adapt it for a new job. Then count how many lines you'd have to change. That number will tell you more than any chart of test scores.
 

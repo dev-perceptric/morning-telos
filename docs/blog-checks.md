@@ -1333,3 +1333,92 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Yext prices aren't public. The post says to ask for a quote.
 - Whitespark gives two numbers for listings after leaving Yext: about 30% lost, and about 60% lost or changed back. The post uses 30% and says others go back to older details, and credits Whitespark.
 - The three-location cost is our own math from Whitespark's public prices and 5% discount.
+
+## best-free-keyword-research-tools
+- WordStream and AnswerThePublic answered 403, so both were left out (Bing Webmaster Tools and KWFinder used instead).
+- Morning Telos has no free-forever plan. The post says so plainly and calls it a 14-day trial.
+- Keyword Planner's "100 to 1,000" range is a common example of its wide bands. Google's help page doesn't state the exact bands.
+
+## best-rank-tracker
+- AccuRanker: the pricing page has a monthly/yearly switch and it wasn't clear which one $269 belongs to. The post says "$269/month, less if you pay yearly". Please confirm.
+- accuranker.webp shows a small Christmas calendar card on the homepage (it ends Dec 24). Worth a reshoot in January.
+- Wincher's pricing page says it joined Similarweb and takes no new subscribers, so it's a note and has no entry.
+- Mangools: Daily updates are listed on the Agency plan only.
+- Morning Telos tracks rankings weekly. Daily checks are for AI answers. The post keeps these apart.
+
+## best-local-seo-tools
+- Morning Telos has no map grid or directory sync. Stated in the short answer, overview and cons.
+- Localo: $39 is the yearly-billing price. Older posts call it "billed monthly" (best-ai-tools-for-google-business-profile), which looks out of date.
+- Birdeye: prices only appear after a form, so it's "Custom".
+
+## best-local-rank-tracker
+- Morning Telos at #1 doesn't scan Maps. The short answer sends grid buyers to Local Falcon and Grid My Business.
+- Local Viking's pricing page is branded LocalOptics. Prices come from https://localviking.com/pricing. A rename may be coming.
+- Semrush Local: how many credits one map scan uses wasn't stated, so the post only gives the plan totals (375 and 1,225).
+- Local Dominator was dropped. Its homepage had a large holiday sale banner.
+- Places Scout now redirects to Yext, so it was left out.
+
+## best-google-business-profile-management-tools
+- Morning Telos doesn't connect to Google Business Profile. Posts and replies are drafts the owner pastes in. Stated in the short answer, overview and cons.
+- Suspension triggers (keyword-stuffed names, wrong address) are common knowledge from Google's guidelines. The help page read today covers the appeal steps only.
+
+## best-citation-building-tools
+- Morning Telos doesn't build citations. Stated in the short answer, overview, cons and FAQ.
+- Yext, Uberall and Advice Local show no public prices.
+- "30 to 60 citations" and "ten minutes per site" are working advice from experience, with no source.
+- The 62% and 415 figures come from BrightLocal's Citation Builder page (its 2023 and 2026 reports).
+- Three-year totals: 50 x $3.20 = $160, plus $120 = $280. $399 + 52 x $2 = $503. $199 x 3 = $597. $60 x 36 = $2,160.
+
+## best-link-in-bio-tools
+- Morning Telos has no link in bio page. The post says so in the short answer, intro, entry and cons.
+- Skipped because their sites blocked us: Beacons, Lnk.Bio. Lnk.bio is only named as Buffer's transfer partner, from Buffer's own page.
+- Buffer Start Page dates come from https://buffer.com/start-page (Nov 4, 2026 and Feb 2, 2027). Reread this section after Feb 2, 2027, because the download and transfer tools may have changed.
+- Milkshake selling fees and Stan's card fees weren't confirmed as numbers, so none are given.
+
+## best-social-media-tools-for-instagram
+- Canva Pro and Business prices: canva.com/pricing blocked us, so the post says "see its pricing page".
+- CapCut says its prices are for reference and the final price shows after sign-in.
+- Elfsight had a sale on ($3 instead of $6). The post uses the regular yearly prices.
+- Skipped because their sites blocked us: ManyChat, Sked Social, Gleam.
+- Flick prices are in pounds, before tax.
+
+## best-social-media-tools-for-linkedin
+- Shield left out: its site showed "Deployment Paused". Oktopost left out: custom pricing only.
+- LinkedIn Premium Page price not confirmed, so the post says to see LinkedIn for the price.
+- The "30% more weekly views" line is LinkedIn's own claim and links to LinkedIn.
+
+## best-social-media-tools-for-shopify
+- Canva paid prices: same as above.
+- Judge.me's site blocked us. It's only named as a review source that Outfy lists.
+- Outfy calls its prices introductory. Predis.ai had a Christmas sale on yearly plans, so the post uses monthly prices.
+- Buffer's Shopify app was marked "not currently available" on 2026-12-22. The post gives the month we checked. Recheck before publishing.
+- "Opening a TikTok Shop may take extra setup and approval" is hedged because we didn't confirm the steps.
+- Shopify was removed from the Morning Telos app catalog with website building, so the post says Morning Telos doesn't sync the store's catalog. site/solutions/ecommerce still says Archon links the store to other apps. Worth a check.
+
+## publer-pricing
+- Totals for 2 to 10 accounts and the member prices ($2 Professional, $3 Business) come from the calculator code on publer.com/plans. Publer's blog confirms $12 for 3 accounts and $4 for each extra one. Move the sliders once to confirm the rest.
+- Approvals: the plans page hints they're on Professional too, while the help center puts approval workflows and roles on Business. The post follows the help center (updated September 15, 2026).
+
+## publer-review
+- Direct messages: Publer's help center covers comments on 8 networks only. A separate inbox product is in development on its feedback board, so check again at publish time.
+
+## semrush-pricing
+- AI search on the $139 SEO plan: the pricing page marks AI performance, sentiment, visibility reports and custom prompts as not included (red X). Semrush's KB article 1011 says some of these are included. The post follows the pricing page.
+- Older posts and facts/semrush.md say Advanced is custom. It's now $549/month, or $455.67/month paid yearly, with 200 prompts. semrush-vs-ahrefs may need an update, including what it says about AI tracking on the SEO plan.
+- Extra user prices above the $45 starting rate aren't public.
+- Local, Social and Traffic & Market toolkits: only yearly rates were read.
+
+## profound-pricing
+- The FAQ says "$399 and $499 prices" for the retired Starter and Growth plans without matching each price to a plan. Third-party posts say Growth was $399, Starter $99, and $499 was an older plan, so the post doesn't match them up either.
+- Trial or pilot availability isn't stated by Profound.
+
+## profound-review
+- AI tools tracked: the pricing page says up to 11, the Answer Engine Insights page says up to 9. The post uses 11.
+
+## peec-ai-pricing
+- Yearly price for brand plans: "roughly $81" for Starter is 15% off $95. The exact yearly price wasn't read.
+- Trial length and card rules aren't on Peec's own pages, so the post says "free trial" only. profound-vs-peec-ai says "7-day free trial with no credit card", which should be confirmed.
+- Price of extra agent credits only shows inside the app.
+
+## peec-ai-review
+- G2 score of 4.7 is on Peec's own site only, so it's left out.

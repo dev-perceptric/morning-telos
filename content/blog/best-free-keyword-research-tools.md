@@ -85,9 +85,9 @@ entries:
       **Pros**
 
       - Numbers come straight from Google
-      - Narrow results to your own city
+      - Set it to a single city or county
       - Pulls ideas from any web address
-      - Bid prices hint at buying intent
+      - Ad prices show which phrases sell
       - Free without spending on ads
 
       **Cons**
@@ -347,14 +347,14 @@ faqs:
     a: "Yes, in small amounts. Arrowsterr's free tool shows monthly volumes for five keywords a day without an account, and KWFinder shows them on its free plan. Google Keyword Planner is free too, though accounts that don't run ads usually see wide ranges. All of these figures are estimates, so use them to compare phrases with each other."
   - q: "Is free keyword research good enough for a small business?"
     a: "For most small businesses, it is. A local company may only need 20 or 30 good topics for the whole year, and free tools can find those in an afternoon. Paid plans start to earn their price when you publish every week, watch several competitors or look after more than one website."
-  - q: "How often should I do keyword research?"
+  - q: "How many times a year should I do keyword research?"
     a: "Twice a year works well for most small sites, with a quick look at Search Console each month in between. Do one round before your busy season, so your pages have time to be found. It also helps to look again whenever you add a service, open in a new town or hear customers using a new word."
   - q: "Which tool is best for businesses that need more than a keyword list?"
     a: "Morning Telos is a strong fit once you want the next step done too. It's an AI team that does the work for your business, with your OK before anything goes out, so the keywords lead to a content plan, social posts and lead follow-up. If you only need free numbers, use Google Keyword Planner."
 offer:
   kicker: "Morning Telos"
   title: "Tell Theseus what you sell, and get your topics back"
-  text: "Theseus looks up what your customers search for and puts the best topics in a plan. You read it, change what you like and approve it."
+  text: "Theseus looks up what your customers search for and puts the best topics in a plan. You look it over, swap anything that doesn't fit and give it your OK."
   points:
     - "Search numbers beside each topic"
     - "A plan in order of value"

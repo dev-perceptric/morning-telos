@@ -358,7 +358,7 @@ entries:
       **Cons**
 
       - A Sender badge shows on free emails
-      - You write every email from scratch
+      - AI help on the free plan has a small monthly limit
       - Emails stop for the month once you hit the limit
 
       **Pricing**

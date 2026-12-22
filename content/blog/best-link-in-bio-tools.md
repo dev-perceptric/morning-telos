@@ -458,4 +458,4 @@ A good link in bio page is a small kindness to the people who are already intere
 
 The page can only help people who arrive, though. So it's worth asking who'll write the posts that send them there.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try setting up a free page today with your best link at the top, and then let Leo help with the posts that lead people to it. We're cheering for you.
+That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try setting up a free page today with your best link at the top, and let Leo help with the rest. We're cheering for you.

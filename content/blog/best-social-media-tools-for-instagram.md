@@ -517,7 +517,7 @@ If posting on time is your main worry, we go deeper in our guide to the [best In
 
 ## A Sensible Set of Tools for Each Stage
 
-What helps an account with 200 followers can feel like overkill, and what suits a chain would swamp a solo owner. Here's how we'd build it up.
+What suits a chain with six branches would swamp someone working alone, so it helps to add tools slowly. Here's how we'd build it up.
 
 **You're getting started.** Use Meta Business Suite, Edits and Canva Free. That's $0 a month, and it covers posting, video and graphics. Your main goal right now is to find out what you enjoy making, because that's what you'll keep up.
 
@@ -549,4 +549,4 @@ The best social media tools for Instagram take one job away from you and do it w
 
 When the account starts to matter, look for help with the parts that come around every week, such as deciding what to say and getting back to people who are interested.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're not sure where to begin, open your last nine posts tonight and pick one thing to improve. Showing up was the hard part, and you've done it.
+That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. To begin, open your last nine posts tonight and pick one thing to improve. You've got this.

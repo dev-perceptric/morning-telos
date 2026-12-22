@@ -42,7 +42,7 @@ This review covers what it does well, where you might get stuck and how to use t
 
 ## What Publer Is Best At
 
-Publer shines when you have a lot to post. Picture a garden center in March. It has 80 plants to show off, a photo of each and about two free hours. In most schedulers that's an evening of copy and paste. In Publer you can put the captions and dates in a spreadsheet, upload it and see the whole season on a calendar.
+Publer shines when you have a lot to post. Picture a garden center in March. It has 80 plants to show off, a photo of each and about two free hours. Adding those one at a time would eat the whole evening. In Publer you can put the captions and dates in a spreadsheet, upload it and see the whole season on a calendar.
 
 It's also strong on places other tools skip. Google Business Profile is there on every plan, so your posts can show up beside your hours and reviews in search. Telegram, Mastodon and WordPress are covered as well.
 
@@ -131,6 +131,14 @@ The Professional trial is 7 days and asks for a card or PayPal, so a loose plan 
 3. **Days 3 to 5:** Let the posts go out, and check each one on your phone. You're looking for odd crops and broken links.
 4. **Day 6:** Ask yourself how long next week's posts took to write. If scheduling was fast but writing wasn't, a cheaper calendar won't solve the real problem.
 5. **Day 7:** Keep it, or cancel in the billing settings before the trial ends.
+
+## Do You Need Publer if You Only Use Facebook and Instagram?
+
+It's a fair thing to ask, because Meta gives you a free tool for exactly those two. Meta Business Suite schedules posts for your Page and your Instagram account, and it collects messages from both in one place. If that covers your whole social life, start there and keep your money.
+
+Publer begins to earn its spot with the third network. Once you add Google Business Profile, TikTok or LinkedIn, you'd be opening several apps to post the same news. It also helps if you like to prepare a month at a time, or if you want last spring's best tips to come around again without having to remember them.
+
+You could even use the two side by side. Let Publer handle the posting everywhere, and answer your DMs in Meta's app.
 
 ## Who Publer Is For
 

@@ -77,7 +77,7 @@ entries:
     shot: /img/blog/shots/service-autopilot.webp
     known_for: "Automations for green companies"
     best_for_short: "Growing mowing crews"
-    price_short: "See its pricing page"
+    price_short: "From $49/month"
     body: |
       [Service Autopilot](https://www.serviceautopilot.com/) has served lawn care, snow and cleaning companies since 2011. Its automations are the reason to look at it here. One can ask for a review after a job, another can chase an unpaid invoice, and a third can offer fall aeration to everyone on your mowing list. Routes can be planned with one click. It asks for more setup than a small app, so winter is a good time to switch, before the first cut of the year.
 
@@ -91,13 +91,17 @@ entries:
 
       **Cons**
 
-      - You need its calculator to see what you'd pay
+      - Review requests need Pro Plus, at $499/month
       - Setup can take a good part of the off season
       - More system than a solo mower needs
 
       **Pricing**
 
-      - Membership: [See its pricing page](https://www.serviceautopilot.com/sa-pricing-calculator), which works out a price from your needs
+      - Startup: [$49/month billed annually](https://www.serviceautopilot.com/pricing), for scheduling and invoices
+      - Pro: $199/month billed annually, for lead tracking and job costing
+      - Pro Plus: $499/month billed annually, the first plan with automations
+      - Elite: Custom pricing, with two-way texting
+      - Sign-up fee: Charged on top of Startup, Pro and Pro Plus
     best_for: "Lawn companies with several crews that want reviews, billing and upsells to run on set rules."
 
   - name: "Jobber"

@@ -522,7 +522,7 @@ It's natural to want to post first and connect things later. Doing it the other 
 4. **Set up your bio link.** Put the newest product or the current offer first. We compare the options in our guide to [link in bio tools](/blog/best-link-in-bio-tools/).
 5. **Now start posting.** Tag the product each time, and keep the caption about how it fits into someone's life.
 
-You can add a second network once the first one feels easy, and Pinterest is often the gentlest one to add. Its Pins can keep getting found for months, as we explain in our list of [Pinterest schedulers](/blog/best-pinterest-scheduler/).
+You can add a second network once the first one feels easy. Pinterest is often the gentlest one to add, and our list of [Pinterest schedulers](/blog/best-pinterest-scheduler/) can help you get going.
 
 ## A Simple Plan for Launch Week
 
@@ -541,7 +541,7 @@ When it sells out, say so proudly and let people sign up for the restock. A sold
 
 ## Conclusion
 
-The best social media tools for Shopify shorten the walk between "I love that" and "it's on its way". The free apps from Meta, TikTok and Pinterest do a surprising amount of that work, so they're a good place to start.
+The best social media tools for Shopify shorten the walk between "I love that" and "it's on its way". The free apps from Meta, TikTok and Pinterest do a surprising amount of that work, so they're a good first stop.
 
 After that, look at where your hours go. For many small stores, it's writing posts and answering the same delivery questions.
 

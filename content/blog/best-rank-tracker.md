@@ -52,7 +52,7 @@ entries:
 
       **Pros**
 
-      - Daily checks across six AI answer tools
+      - Asks six AI answer tools every day
       - Shows your position when AI names you
       - Lists the pages AI cites
       - Free rank checker, five checks a day

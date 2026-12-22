@@ -330,7 +330,7 @@ entries:
       **Cons**
 
       - Free emails carry the Sender logo
-      - No AI writer, so the words are up to you
+      - The free plan includes only 100 AI credits a month
       - Sending pauses once you reach the monthly cap
 
       **Pricing**

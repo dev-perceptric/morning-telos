@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside screenshots of MailerLite"
 team: [cyrus]
 faqs:
   - q: "Is MailerLite worth it for a small business?"
-    a: "Yes, if you want a tidy editor and a bill that stays low. Comfort starts at $12 a month, and you get the full set of tools at that price. It's also handy if you sell a class or a download on the side. You'd want something else for text message campaigns, or if you never find time to write."
+    a: "Yes, if you want a tidy editor and a bill that stays low. Comfort starts at $12 a month, and you get nearly all the tools at that price. It's also handy if you sell a class or a download on the side. You'd want something else for text message campaigns, or if you never find time to write."
   - q: "How good is the free MailerLite plan?"
     a: "It's a good starting point for a new list. You get 250 subscribers, 2,500 emails a month, three short automations, a landing page and a small website. The MailerLite logo appears on your emails, and help comes from the knowledge base. When you pass 250 active subscribers, sending pauses until you upgrade or trim the list."
   - q: "Why does MailerLite need to approve my account?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** MailerLite is worth it for small businesses that want nice newsletters at a fair price. Paid plans start at [$12/month](https://www.mailerlite.com/pricing) for 500 subscribers and include every main feature, plus ways to sell downloads and take bookings. There's a free plan for 250 subscribers. Allow a little time for account approval, and look elsewhere if you need text messages.
+> **Short answer:** MailerLite is worth it for small businesses that want nice newsletters at a fair price. Paid plans start at [$12/month](https://www.mailerlite.com/pricing) for 500 subscribers and include nearly every feature, plus ways to sell downloads and take bookings. There's a free plan for 250 subscribers. Allow a little time for account approval, and look elsewhere if you need text messages.
 
 Some email tools greet you with forty menu items and a sales call. MailerLite goes the other way. The screen is calm, and you can usually find the button you're looking for.
 
@@ -44,7 +44,7 @@ We'll start with the step that trips up new users. After that, we'll look at wha
 
 MailerLite is good at keeping things simple without making them basic. The editor has about 70 building blocks, including surveys, quizzes, countdown timers and event replies. So a cooking school can send next month's menu and let people say "I'm coming" right inside the email.
 
-It's fair about money as well. All the paid plans have the same main features, and the price changes with the size of your list. You're only charged for active subscribers. Someone who's in four groups counts once, and people who've unsubscribed or bounced don't count at all.
+It's fair about money as well. Both main paid plans, Comfort and Power, share most of the same tools. Comfort sets limits, such as 50 automations and 10 landing pages, and Power removes them. After that, the price follows the size of your list. You're only charged for active subscribers. Someone who's in four groups counts once, and people who've unsubscribed or bounced don't count at all.
 
 There's also more here than email. A small website, landing pages, sign-up forms and a checkout for digital products all come in the same account. If you're starting something new, that could save you from paying for two or three other tools in the first year.
 

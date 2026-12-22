@@ -138,7 +138,7 @@ entries:
     shot: /img/blog/shots/service-autopilot.webp
     known_for: "Automation built around lawn routes"
     best_for_short: "Companies with several crews"
-    price_short: "See its pricing page"
+    price_short: "From $49/month"
     body: |
       [Service Autopilot](https://www.serviceautopilot.com/) was made for lawn, landscape and snow companies, so the language will feel familiar. Its automations can send seasonal campaigns, remind people about unpaid invoices and ask for a review once a job is done. Say a customer has mowing but no fertilizer plan. An automation can offer it at the right time of year. When you set up the review step, ask everyone in the same neutral words, since Google doesn't allow businesses to invite only the happy ones.
 
@@ -152,13 +152,16 @@ entries:
 
       **Cons**
 
-      - You fill in a calculator to see a price
+      - Automations start on the $499/month Pro Plus plan
       - It's a full system, which is a lot if you only want marketing
       - Building good automations takes a slow month
 
       **Pricing**
 
-      - Membership: [see its price calculator](https://www.serviceautopilot.com/sa-pricing-calculator)
+      - Startup: [$49/month billed annually](https://www.serviceautopilot.com/pricing), plus a sign-up fee
+      - Pro: $199/month billed annually, plus a sign-up fee, adds chemical tracking and snow dispatch
+      - Pro Plus: $499/month billed annually, plus a sign-up fee, adds automations
+      - Elite: Custom pricing, contact sales
     best_for: "Lawn companies with more than one crew that want routing and seasonal campaigns in the same system."
 
   - name: "Deep Lawn"
