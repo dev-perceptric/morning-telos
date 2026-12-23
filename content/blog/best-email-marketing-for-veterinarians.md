@@ -160,7 +160,7 @@ entries:
     shot: /img/blog/shots/otto-vet.webp
     known_for: "One platform on top of your records"
     best_for_short: "Replacing several tools"
-    price_short: "Custom"
+    price_short: "From $350/month"
     body: |
       [Otto](https://otto.vet/) is a workflow platform that sits on top of the practice system you already use, from AVImark and Cornerstone to Shepherd and Vetspire. Its Otto Flow side handles reminders, booking and campaigns for lapsed clients, then keeps the record up to date. The same platform covers payments, care memberships and an AI scribe. It suits clinics paying for a texting app, a booking app and a payment app that don't talk to each other.
 
@@ -174,13 +174,13 @@ entries:
 
       **Cons**
 
-      - The price comes from a sales call
+      - The exact price depends on your clinic
       - Built around texts, with less focus on newsletters
       - Swapping out several tools at once takes planning
 
       **Pricing**
 
-      - Full platform: [Custom pricing](https://otto.vet/), request a demo
+      - Full platform: [$350 to $1,000+/month](https://otto.vet/pricing/)
     best_for: "Clinics that want to retire a pile of separate apps and keep their practice system."
   - name: "IDEXX Vello"
     url: "https://software.idexx.com/vello"
