@@ -133,7 +133,7 @@ Morning Telos gives a small business a team of 8 AI employees with set jobs. [Mi
 
 Routines let a teammate do the same job on a schedule, like a weekly post plan or a Monday report. Skills hold the playbook for each job, and you can copy and change them. You connect apps in one click, and nothing goes out until you approve it.
 
-Be clear on the limits. Morning Telos is not a builder for custom workflows or AI agents. It works with a set list of apps, including Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, and the main website builders and social networks. If you need to move data between two niche apps, Zapier or Make is the right tool. Plans cost $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card.
+Be clear on the limits. Morning Telos is not a builder for custom workflows or AI agents. It works with a set list of apps, including Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack and the main social networks. If you need to move data between two niche apps, Zapier or Make is the right tool. Plans cost $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card.
 
 ## What Small Businesses Automate First
 
@@ -143,7 +143,9 @@ Not sure where to start? These jobs give most owners the fastest payoff, whichev
 2. **Quote follow-ups.** A reminder a few days after you send a quote wins back jobs that would go quiet.
 3. **Weekly reports.** Pull last week's sales, leads and bookings into one place every Monday.
 4. **Social posts.** Plan a week of posts in one sitting and let them go out on schedule.
-5. **Rank tracking.** If you check your Google rankings by hand, an SEO tool can do it for you. The Ahrefs alternatives list has options at lower prices.
+5. **Rank tracking.** If you check your Google rankings by hand, an SEO tool can do it for you. The [Ahrefs alternatives](/blog/ahrefs-alternatives/) list has options at lower prices.
+
+Before you connect anything, check whether one tool already covers both ends of the job. Take a sign-up form that should start a few emails. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zapier-vs-make), from the team behind Morning Telos, includes the form and the email workflow together, so there's no link between two apps for you to build or fix.
 
 Some jobs need no automation at all. A clear message for missed calls after hours does a lot of work by itself, and these after-hours voicemail scripts give you wording to start with.
 

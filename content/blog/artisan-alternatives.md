@@ -134,6 +134,7 @@ entries:
   - name: "Salesforce Agentforce"
     url: "https://www.salesforce.com/agentforce/"
     shot: /img/blog/shots/agentforce.webp
+    shot_alt: "Salesforce Trailhead home page"
     known_for: "AI agents across the Salesforce CRM"
     best_for_short: "Companies on Salesforce"
     price_short: "From $500 in credits"
@@ -540,6 +541,8 @@ Artisan does several things very well, and it's fair to say so before you switch
 - **A free way to start:** The [free plan](https://www.artisan.co/pricing) gives you 300 credits a month for finding leads and building lists, with no card needed. Paid plans start with Intern at $250/month billed annually.
 
 If your main problem is not having enough people to talk to, Artisan is still worth a look. For a side-by-side view, read [Morning Telos vs Artisan](/blog/morning-telos-vs-artisan/).
+
+Another place to find new buyers is [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=artisan-alternatives), from the team behind Morning Telos, which keeps lead data and outbound inside a B2B sales CRM. You won't have to copy each new contact from one tool to another.
 
 ## How to Choose an Artisan Alternative
 

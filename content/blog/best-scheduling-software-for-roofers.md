@@ -230,7 +230,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Route optimization on Max"
     best_for_short: "Roofers covering wide areas"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is home service software that handles online booking, scheduling and dispatch for teams of one to 100 and more. The Max plan adds route optimization, which helps when crews cover a wide storm area. CSR AI, an add-on, answers calls and chats day or night. Automated follow-ups and review requests go out after each job. It suits roofing companies that want live support and simple dispatch in one app.
 
@@ -250,9 +250,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Roofing companies that cover a wide area and want routing, dispatch and live support together."
 
   - name: "Workiz"
@@ -432,7 +432,7 @@ The morning after a big storm, the inbox and the phone both fill up. The roofer 
 4. **Book the adjuster meeting next.** If the homeowner files a claim, schedule the meeting with the adjuster so you can walk the roof together.
 5. **Send the photos and the estimate.** Follow up within a day or two while the storm is still fresh in their mind.
 
-Steps 2 and 3 are where an AI team helps most. Midas answers each new request from your Gmail or Outlook, and [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for a free slot, then emails the invite and a reminder once you approve. Phone calls still need a person or a phone service, since Morning Telos works in email and calendars only. To keep each claim on track after the visit, the guide to the [best CRMs for roofers](/blog/best-crm-for-roofers/) covers the tools built for that.
+Steps 2 and 3 are where an AI team helps most. Midas answers each new request from your Gmail or Outlook, and [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for a free slot, then emails the invite and a reminder once you approve. Phone calls still need a person or a phone service, since Morning Telos works in email and calendars only. Hand the calls to [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-roofers), from the team behind Morning Telos, if your office can't keep up. It answers day or night on the number you already have and books the inspection while the homeowner is still on the line. To keep each claim on track after the visit, the guide to the [best CRMs for roofers](/blog/best-crm-for-roofers/) covers the tools built for that.
 
 ## Scheduling Crews Around Weather and Materials
 

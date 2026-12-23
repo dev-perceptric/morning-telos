@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social listening and trends"
     best_for_short: "Firms with a marketer"
-    price_short: "$99/month per user"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media platforms, best known for watching conversations as well as posting them. Its listening and competitor tools show what people in your market say about yard care, and the Professional plan forecasts trends weeks ahead. Wisdom, the built-in AI teammate, writes draft posts and images and points out what to try next. Plans are sold per user. It suits an established landscaping company with someone whose job is marketing.
 
@@ -96,7 +96,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited accounts
       - Advanced: $399/month per user billed annually, with team approvals
       - Enterprise: Custom pricing, request a demo
@@ -188,9 +189,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles
     best_for: "Landscapers who want a steady mix of project photos, tips and offers without planning every week."
 
   - name: "Metricool"
@@ -354,13 +355,13 @@ entries:
     best_for_short: "Owners who plan ahead"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler that also handles reviews, sold to small businesses, agencies and brands with several locations. Its big draw for planners is bulk scheduling. On Premium and Ultimate, one spreadsheet upload can hold hundreds of posts, so a January planning session can cover April through October. AI Pilot writes captions from monthly credits, and Standard adds an inbox for comments and DMs. It suits landscapers who would rather plan the year once than every Sunday night.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses, agencies and brands with several locations. Its big draw for planners is bulk scheduling. On Premium and Ultimate, one spreadsheet upload can hold hundreds of posts, so a January planning session can cover April through October. AI Pilot writes captions from monthly credits, and Standard adds an inbox for comments and DMs. It suits landscapers who would rather plan the year once than every Sunday night.
 
       **Pros**
 
       - Hundreds of posts from one CSV upload
       - AI Pilot drafts captions
-      - Reviews handled in the same tool
+      - Review management offered as a separate plan
       - Comment and DM inbox on Standard
       - Trial without a card
 
@@ -558,6 +559,8 @@ No tool can fix a blurry photo of a half-finished bed. A few habits on the job s
 - **Send photos to one place.** A shared album or a photo app like CompanyCam keeps them from getting lost on five different phones.
 
 With good photos coming in, planning becomes the easy part. The [social media content calendar templates](/blog/social-media-content-calendar-templates/) give you a month of post ideas to fill in.
+
+A blank month is still hard to face after ten hours in the sun, so it helps when something else goes first. The agent in [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-landscapers), from the team behind Morning Telos, drafts a week of posts, and all you have to do is check them.
 
 ## Which Networks Matter for Landscapers
 

@@ -109,47 +109,47 @@ entries:
     shot_alt: "Thryv investor relations website"
     known_for: "Listings, reviews and local posts"
     best_for_short: "Local businesses getting found"
-    price_short: "Custom"
+    price_short: "$99/month"
     body: |
-      [Thryv](https://www.thryv.com/) is a dedicated local marketing platform designed for service businesses that want to get found nearby and turn calls into clients. Its Marketing Center handles listings, review management, social posts, call tracking and lead tracking. AI Review Response drafts replies to reviews, and Thryv CaptionAI writes social captions. If you'd rather hand the work off, Thryv staff can run your ads, social posts and a custom website as optional services. It suits local owners who care most about visibility.
+      [Thryv](https://www.thryv.com/) is a dedicated local marketing platform designed for service businesses that want to get found nearby and turn calls into clients. It handles listings, review management and call tracking from the first plan, and Signature adds social posts and lead insights. AI Review Response drafts replies to reviews, and Thryv CaptionAI writes social captions. If you'd rather hand the work off, Thryv staff can run your ads, social posts and a custom website as optional services. It suits local owners who care most about visibility.
 
       **Pros**
 
-      - Listings, reviews and social in one center
+      - Listings, reviews and social in one place
       - AI drafts review replies and captions
       - Call tracking and lead tracking
       - Done-for-you ads and posts available
-      - Google Business Profile help on Professional
+      - 30-day free trial, no card
 
       **Cons**
 
-      - No public prices, plus a minimum term
+      - A big price step between plans, plus a minimum term
       - AI handles small tasks, so campaigns stay with you
       - Some countries and business types can't sign up
 
       **Pricing**
 
-      - Free plan: None listed
-      - Marketing Center Plus: [See pricing](https://www.thryv.com/pricing/), 5 social profiles
-      - Marketing Center Professional: Custom pricing, contact sales, adds a 15-page website
-      - Term: six-month minimum that auto-renews
+      - Starter: [$85/month billed annually](https://www.thryv.com/pricing/) or $99/month billed monthly
+      - Signature: $340/month billed annually or $399/month billed monthly, adds social tools and a custom website
+      - Custom: Contact sales
+      - Term: six-month minimum that auto-renews, so ask how it applies to your plan
     best_for: "Local service businesses that want listings, reviews and social posts handled in one place, with done-for-you help if needed."
 
   - name: "Semrush"
     url: "https://www.semrush.com/"
     shot: /img/blog/shots/semrush.webp
-    known_for: "Rankings plus AI search tracking"
+    known_for: "Keyword research and daily rankings"
     best_for_short: "Search-led businesses"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a strong SEO platform for businesses that want more people to find them on Google and in AI answers. It covers keyword research, competitor analysis and Site Audit, while Position Tracking checks your rankings every day. AI search tracking shows how tools like ChatGPT talk about your brand, with sentiment and custom prompts. Adobe now owns Semrush, which keeps its own name. It suits owners and teams who count on search for most of their new leads.
+      [Semrush](https://www.semrush.com/) is a strong SEO platform for businesses that want more people to find them on Google and in AI answers. It covers keyword research, competitor analysis and Site Audit, while Position Tracking checks your rankings every day. Starter and higher plans add AI search tracking, which shows how tools like ChatGPT talk about your brand, with sentiment and custom prompts. Adobe now owns Semrush, which keeps its own name. It suits owners and teams who count on search for most of their new leads.
 
       **Pros**
 
       - Keyword research and competitor analysis
       - Daily rank tracking for 500 keywords on SEO
       - Site Audit flags problems to fix
-      - AI search tracking with sentiment
+      - AI search tracking from the Starter plan up
       - Free plan and a 7-day trial
 
       **Cons**
@@ -162,7 +162,7 @@ entries:
 
       - Free: [$0](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
       - Semrush for Enterprise: Custom pricing, request a demo
     best_for: "Businesses that win most new customers from search and want rankings and AI mentions tracked in one tool."
 
@@ -295,7 +295,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "Lead follow-up with lead scoring"
     best_for_short: "Service providers"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a CRM and marketing automation tool built for service providers that want every lead followed up on a schedule. You get email campaigns, landing pages, forms and text marketing in the US, all tied to contacts with tags and lead scoring. Keap can send Google review requests on its own, and the AI Automation Assistant builds campaigns from templates. A dedicated Customer Success Manager helps you get started. Keap is now part of Thryv and keeps its own name.
 
@@ -316,7 +316,7 @@ entries:
       **Pricing**
 
       - Free trial: No credit card, limited to 25 emails
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
       - Text marketing: Higher tiers $24 to $279/month
       - Overage: $0.015 per text
     best_for: "Service providers who want email, text and review requests tied to a CRM with lead scoring."
@@ -388,7 +388,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Scheduling plus social listening"
     best_for_short: "Many social accounts"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a dedicated social media tool designed to help businesses plan posts, answer messages and track results across many accounts. One calendar schedules posts across networks and suggests the best times to post. A shared inbox collects DMs and comments, and social listening tracks what people say about you and your rivals. Wisdom, its AI teammate, drafts posts and images and spots trends. It suits businesses that run several social accounts.
 
@@ -409,7 +409,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Businesses that run several social accounts and want scheduling, an inbox and listening in one place."
@@ -483,7 +484,7 @@ entries:
     best_for_short: "Multi-location brands"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a dedicated reputation platform designed for brands with many locations. It asks customers for reviews, manages your replies and keeps your listings correct across the web. Messaging and a website chatbot catch new leads, and the Dominate plan adds social publishing across locations. Its AI coworkers, Jay for marketing, Myna for the front desk and Robin for customer experience, take on daily jobs. It suits dental groups, auto shops and other multi-location brands.
+      [Birdeye](https://birdeye.com/) is a dedicated reputation platform designed for brands with many locations. It asks customers for reviews, manages your replies and keeps your listings correct across the web. Messaging and a website chatbot catch new leads, and it handles social publishing across locations too. Its AI coworkers, Jay for marketing, Myna for the front desk and Robin for customer experience, take on daily jobs. It suits dental groups, auto shops and other multi-location brands.
 
       **Pros**
 
@@ -501,9 +502,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/) per location, with reviews and listings
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Brands with many locations that want reviews, listings and messaging managed in one place."
 faqs:
   - q: "What is an all-in-one marketing platform?"
@@ -578,7 +579,7 @@ The platforms above overlap a lot on paper. These steps help you pick one that f
 1. **Find where your best customers come from.** Ask your last ten customers how they heard about you. Word of mouth points to reviews and email. Searches point to SEO. Instagram points to social posts.
 2. **Pick a platform that is strong on that channel.** Every all-in-one tool is great at one or two things and only fine at the rest. Choose for your main channel first and treat the extras as a bonus.
 3. **Count contacts, seats and locations.** Email tools charge by contacts or sends. Social tools charge per user or seat. Birdeye charges per location. Work out your price at your real size, then at twice that size.
-4. **Check who writes the content.** A platform that sends email still needs someone to write the email. If nobody on your team has time, look for AI that drafts the work for you, with a way to approve it first.
+4. **Check who writes the content.** A platform that sends email still needs someone to write the email. If nobody on your team has time, look for AI that drafts the work for you, with a way to approve it first. One to test here is [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-all-in-one-marketing-platform), from the team behind Morning Telos. It plans a campaign and drafts the emails, social posts and form for your review, which keeps the offer worded the same way in each place. The 30-day free trial is long enough to send a real one.
 5. **Make sure it connects to your CRM and website.** Leads from a campaign should land in the same place as leads from your website form. Otherwise you end up with two lists and missed follow-ups.
 6. **Run one real campaign in the trial.** Send one email to past customers and schedule two weeks of posts. Then check the report. If you can't tell what worked, the tool won't help you grow.
 
@@ -589,7 +590,7 @@ Most small businesses get the bulk of their customers from one or two channels. 
 - **Email first:** Mailchimp is an easy start with a free plan. Brevo suits large lists on a small budget. ActiveCampaign suits detailed automations. Constant Contact pairs email with texts. GetResponse suits creators who sell courses and webinars. Klaviyo is the natural pick for online stores.
 - **Social first:** Hootsuite and Sprout Social handle scheduling, inboxes and reports for several accounts. Canva handles the design side and can schedule posts too. In Morning Telos, Leo plans and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works.
 - **Reviews and local first:** Birdeye suits brands with many locations. Thryv suits a single local business that wants listings, reviews and Google Business Profile help. GoHighLevel adds review requests to its funnels and texting. For a closer look at that platform, read the [GoHighLevel review](/blog/gohighlevel-review/).
-- **Search first:** Semrush gives you deep keyword and ranking data. Theseus, Morning Telos's SEO specialist, does keyword research, builds a content plan, tracks rankings and checks every day how you show up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+- **Search first:** Semrush gives you deep keyword and ranking data. Theseus, Morning Telos's SEO specialist, does keyword research, builds a content plan, tracks rankings and keeps checking how you show up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
 - **Leads and follow-up first:** HubSpot and Keap tie every campaign to a CRM. Morning Telos's sales rep, Midas, replies to new leads and follows up every quote from your own inbox.
 
 To see how it all adds up, Morning Telos's Reports page shows new leads and what moved them. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about the business with real numbers from every connected app.

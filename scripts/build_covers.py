@@ -44,6 +44,15 @@ def load(slug):
     return raw, yaml.safe_load(m.group(1)), m.group(2)
 
 
+# Our own products. A review or pricing cover shows the tool the post is about, never one of these.
+OURS = r"/(morning-telos|arrowsterr|capybaroar|claritia|omniscient|magpiereply|riselocale|perceptric)[-.]"
+
+
+def is_plans(shot):
+    """A screenshot of a pricing page, saved as <tool>-pricing.webp or <tool>-plans.webp."""
+    return bool(re.search(r"-(pricing|plans)\b", shot))
+
+
 def body_shots(body, fm):
     """Screenshots shown in the body, with the tool's URL when an entry or link names it."""
     out = []
@@ -99,7 +108,8 @@ def compose(slug, typ, fm, body):
         kicker = f'{KICKER[typ]} · {len(entries)} tools'
     elif typ == "versus":
         shots = body_shots(body, fm)
-        homes = [s for s in shots if "-pricing" not in s["shot"]]
+        # Homepages first. A tool with only a plans page still gets its window.
+        homes = sorted(shots, key=lambda s: is_plans(s["shot"]))
         seen, pair = set(), []
         for s in homes:
             if s["name"] not in seen:
@@ -111,18 +121,20 @@ def compose(slug, typ, fm, body):
         alt_tools = [p["name"] for p in pair]
         stage = (browser(pair[0]["shot"], pair[0]["url"], "vs l", "left:0;top:110px;transform:rotate(-3deg)") +
                  browser(pair[1]["shot"], pair[1]["url"], "vs r", "right:0;top:190px;transform:rotate(3deg)") +
-                 '<div class="vsb">VS</div>')
-        label = chips(alt_tools)
+                 '<div class="vsb">VS</div>') if len(pair) > 1 else \
+                browser(pair[0]["shot"], pair[0]["url"], "solo", "left:0;top:90px")  # one site blocks screenshots
+        label = chips(alt_tools if len(pair) > 1 else tn)
         kicker = KICKER[typ]
     elif typ in ("review", "pricing"):
         shots = body_shots(body, fm)
-        home = next((s for s in shots if "-pricing" not in s["shot"] and "morning-telos" not in s["shot"]), shots[0])
-        price = next((s for s in shots if "-pricing" in s["shot"]), None)
+        shots = [s for s in shots if not re.search(OURS, s["shot"])] or shots
+        home = next((s for s in shots if not is_plans(s["shot"])), shots[0])
+        price = next((s for s in shots if is_plans(s["shot"])), None)
         home["name"] = title_names(fm)[0]
         alt_tools = [home["name"]]
         big, small = (price, home) if typ == "pricing" and price else (home, price)
         stage = browser(big["shot"], home["url"], "solo", "left:0;top:90px")
-        if small:
+        if small and small["shot"] != big["shot"]:
             stage += browser(small["shot"], home["url"], "mini", "right:0;top:330px;transform:rotate(3deg)")
         label = chips([home["name"], "2027"])
         kicker = KICKER[typ]
@@ -165,6 +177,9 @@ def compose(slug, typ, fm, body):
     who = NAMES.get(lead, lead.capitalize())
     if typ == "templates":
         alt = f"Statue of {who} beside sample templates from this post"
+    elif typ == "versus" and len(alt_tools) == 1:
+        other = next((n for n in title_names(fm) if n != alt_tools[0]), "other tool")
+        alt = f"Statue of {who} beside a {alt_tools[0]} screenshot and the {other} name"
     elif typ == "versus":
         alt = f"Statue of {who} beside screenshots of {alt_tools[0]} and {alt_tools[1]}"
     elif len(alt_tools) == 1:

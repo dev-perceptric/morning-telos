@@ -170,7 +170,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Wisdom AI and trend forecasts"
     best_for_short: "Full-time social teams"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media management suite whose AI piece is Wisdom, a teammate on every plan. Wisdom writes post and image drafts, flags trends and reads your results to suggest the next move. Around it you get a calendar with best times, an inbox with automated Instagram DMs and listening that tracks sentiment. MCP connectors bring Hootsuite into ChatGPT, Claude, Copilot or Gemini. It suits brands where social media is a full-time job.
 
@@ -191,7 +191,8 @@ entries:
       **Pricing**
 
       - Trial: 14 days free, with daily posting limits
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, 10 social accounts
       - Advanced: $399/month per user billed annually, with approvals and message routing
       - Enterprise: Custom pricing, request a demo
     best_for: "Brands with a dedicated social team that want AI drafts plus listening and trend forecasts."
@@ -313,10 +314,10 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles
-      - Pro50 (Agency): $179/month billed monthly or $2,148/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles
+      - Pro50 (Agency): $179/month billed monthly or $149.20/month billed annually
     best_for: "Owners who want AI to set a posting strategy and keep evergreen posts in rotation."
 
   - name: "Metricool"
@@ -547,7 +548,7 @@ Follow a single post from idea to results and you can see which tool fits each s
 3. **The image:** Canva AI drafts a design from a prompt, and Background Remover cleans up a cluttered counter behind the cake. Publer and Predis.ai can also make images for a post.
 4. **The video:** If you filmed the decorating, CapCut adds auto captions and a voiceover. If you recorded a long baking class, OpusClip or Descript cuts it into short clips.
 5. **The timing:** Hootsuite and Later show best times to post on the calendar. Publer adds best times on its Business plan.
-6. **The replies:** Buffer, Publer and Loomly draft answers to comments. Sprout Social's Trellis and Vista Social's agents sum up a busy inbox.
+6. **The replies:** Buffer, Publer and Loomly draft answers to comments. Sprout Social's Trellis and Vista Social's agents sum up a busy inbox. With [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-social-media-tools), from the team behind Morning Telos, comments land in one inbox, so a question about cake sizes doesn't get lost on a page you rarely open.
 7. **The results:** Metricool adds AI analysis to its reports, Buffer's Takeaways explain what worked, and Leo reports which posts did best so next week's plan can build on them.
 
 You don't need a tool for every step. Most small businesses do well with one tool that plans and posts, plus one creative tool for the piece they find hardest. If you'd rather hand the whole job to one helper, the list of [AI social media managers](/blog/best-ai-social-media-manager/) compares tools built for that.

@@ -10,11 +10,11 @@ faqs:
   - q: "Is GoHighLevel better than Thryv?"
     a: "GoHighLevel is better for marketing agencies and owners who want funnels, two-way texting and automation they can build themselves, plus the option to resell it. Thryv is better for local businesses that want booking, estimates, invoices, payments, listings and reviews in one system without building much. The right pick depends on whether you sell marketing or run a local service."
   - q: "Which is cheaper, GoHighLevel or Thryv?"
-    a: "GoHighLevel publishes its prices. Starter is $97/month, Unlimited is $297/month and the top plan is $497/month, billed month to month, with extra usage charges for phone, texts, email and AI. Thryv doesn't publish plan prices, so you need a quote from its sales team. Compare full monthly totals, including card fees and add-ons."
+    a: "They start almost level. GoHighLevel Starter is $97/month and Unlimited is $297/month, with extra usage charges for phone, texts, email and AI. Thryv Starter is $99/month and Signature is $399/month, both a little less if you pay yearly. Ask Thryv whether booking and invoicing come with your plan, then compare full monthly totals."
   - q: "Can I switch from Thryv to GoHighLevel?"
     a: "Yes. Ask Thryv how to export your contacts and customer history, then import them into the GoHighLevel CRM and rebuild your pipelines, calendars and automations. Plan the move around your payment setup and your listings, since GoHighLevel handles those differently. Use its 14-day free trial to test one workflow before you cancel Thryv."
   - q: "Does GoHighLevel or Thryv have a free plan?"
-    a: "GoHighLevel has no free plan, but it offers a 14-day free trial on any plan, so you can test the CRM, funnels and automations first. Thryv doesn't publish a free plan or trial. It sells through quotes, so ask its sales team what a trial or starter setup looks like for your business before you sign anything."
+    a: "GoHighLevel has no free plan, but it offers a 14-day free trial on any plan, so you can test the CRM, funnels and automations first. Thryv has no free plan either, and its free trial runs 30 days with no card. That trial has limited access to its Signature plan, so ask which features are held back."
   - q: "Which is best for small businesses that need more than a CRM?"
     a: "Morning Telos is the best fit when you want the work itself done. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns and social posts. It doesn't text or answer calls, so if two-way texting and missed call text-back matter most, GoHighLevel is the better pick."
 offer:
@@ -43,8 +43,8 @@ Here is how they stack up where it counts. ⚖️
 | | GoHighLevel | Thryv |
 |---|---|---|
 | Best for | Marketing agencies and growth-focused small businesses | Local service businesses |
-| Starting price | [$97/month](https://www.gohighlevel.com/pricing) (Starter) | Custom pricing, contact sales |
-| Free plan or trial | No free plan; 14-day free trial on any plan | Not published; ask sales |
+| Starting price | [$97/month](https://www.gohighlevel.com/pricing) (Starter) | [$99/month](https://www.thryv.com/pricing/), or $85/month billed annually (Starter) |
+| Free plan or trial | No free plan; 14-day free trial on any plan | No free plan; 30-day free trial, no card |
 | CRM and inbox | CRM with unlimited contacts and users, unified conversations inbox | CRM, shared inbox and client portal |
 | Texting and calls | Two-way SMS, missed call text-back, Voice AI | Lead tracking and shared inbox |
 | Payments | Payments, invoicing, courses and communities | ThryvPay, estimates, invoices and consumer financing |
@@ -75,7 +75,9 @@ Thryv's Business Center pairs a CRM with a shared inbox, online booking and a cl
 
 GoHighLevel is built around marketing. It includes a website, funnel and landing page builder, two-way SMS and email marketing, and workflow automation that can run whole campaigns. Reviews and reputation management help you ask for and track reviews. Courses and communities let coaches sell programs from the same account.
 
-Thryv's Marketing Center covers listings, review management, social posting and lead tracking. It also includes email marketing, automated campaigns and a mobile-friendly website. The Marketing Center comes in Plus and Professional levels, and Professional adds a 15-page website and Google Business Profile optimization. Thryv CaptionAI helps write social captions.
+Thryv's Marketing Center covers listings, review management, social posting and lead tracking. It also includes email marketing, automated campaigns and a mobile-friendly website. The current plans are called Starter and Signature. Starter covers listings, AI review management and trackable phone numbers, and Signature adds social media management, a custom website and AI Lead Insights. Thryv CaptionAI helps write social captions.
+
+Either way, someone still has to plan the campaigns and keep them running. You might decide to hire that out, and [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gohighlevel-vs-thryv), from the team behind Morning Telos, is an AI marketing agency that can take on your SEO and paid ads. That way, you don't have to learn a new platform first.
 
 **Who wins:** GoHighLevel, for funnels and automated campaigns. Thryv, for local visibility through listings, reviews and your Google Business Profile.
 
@@ -110,9 +112,15 @@ GoHighLevel publishes its prices, and every plan is month to month with no long-
 
 On top of the plan, GoHighLevel charges for usage of phone numbers, texts, email and AI. Add-ons include WhatsApp at $10/month per sub-account and a white-label mobile app at $497/month. Your real bill depends on how much you text and call.
 
-Thryv doesn't publish plan prices. Pricing is custom, so you contact sales for a quote based on the centers you need, such as Business Center, Marketing Center and Workforce Center. Budget for ThryvPay card fees as well. Thryv also owns Keap, a CRM and marketing automation tool still sold under its own name, which starts at [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts.
+Thryv has two public plans, both focused on marketing ([see Thryv pricing](https://www.thryv.com/pricing/)):
 
-**Who wins:** GoHighLevel, if you want clear prices up front. Thryv, if you'd rather get a quote shaped around your business.
+- Starter: $99/month, or $85/month billed annually
+- Signature: $399/month, or $340/month billed annually
+- Custom: Contact sales
+
+Business Center, which holds the CRM, booking and invoicing, has no public price, and neither does Workforce Center for payroll. Ask the sales team whether either one comes with your plan or costs extra. Budget for ThryvPay card fees as well, and ask about the minimum term and any onboarding fee. Thryv also owns Keap, a CRM and marketing automation tool still sold under its own name, which starts at [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts.
+
+**Who wins:** GoHighLevel, if you want a CRM and month-to-month billing at a set price. Thryv, if listings and reviews are your main need, since Starter covers those for about the same money.
 
 ## Integrations
 
@@ -139,7 +147,7 @@ Calls you miss still need a plan. These after-hours voicemail scripts help you s
 ## Which Should You Pick?
 
 - **Pick GoHighLevel if:** you run a marketing agency, want to resell software under your own brand, or need funnels, two-way texting and missed call text-back with automations you build yourself.
-- **Pick Thryv if:** you run a local service business and want booking, estimates, invoices, payments, listings and reviews in one system, with a quote shaped around your needs.
+- **Pick Thryv if:** you run a local service business and want booking, estimates, invoices, payments, listings and reviews in one system, and you don't mind asking sales what the office side costs.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, like replying to leads, following up quotes, writing emails and planning posts in the apps you already use.
 
 [[OFFER]]

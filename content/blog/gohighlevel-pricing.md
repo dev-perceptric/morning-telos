@@ -36,6 +36,8 @@ This post covers each plan, every common usage charge, how to add up your real m
 
 If you want to know what will really hit your card each month, start here. 💵
 
+![GoHighLevel homepage](/img/blog/shots/gohighlevel-home.webp)
+
 ## GoHighLevel Plans at a Glance
 
 | Plan | Price billed monthly | Sub-accounts | Best for |
@@ -153,6 +155,8 @@ Premium actions cost $0.01 per run. Workflow Pro tiers bundle runs: Starter is $
 | Premium support | $500/month |
 | Advanced Account Setup | $1,000 one time |
 
+The $79 SEO add-on is worth comparing with a standalone tool if you run just one business. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gohighlevel-pricing), from the team behind Morning Telos, starts at $29/month, writes articles for your site and shows what ChatGPT and Gemini say about you. The trade-off is one more login next to GoHighLevel.
+
 ## How to Add Up Your Real Monthly Cost
 
 Your bill has two parts: the plan and the wallet. Use this worksheet to estimate yours.
@@ -194,11 +198,11 @@ GoHighLevel charges per agency account and adds usage on top. Other tools charge
 |---|---|---|---|
 | GoHighLevel | $97/month billed monthly | 14-day free trial | Per agency account, plus wallet usage |
 | Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price, billed monthly |
-| Keap | [$320/month billed monthly](https://keap.com/pricing) | Free trial, no card | By users and contacts (2 users, 1,500 contacts to start) |
+| Keap | [$299/month billed monthly](https://keap.com/pricing) | Free trial, no card | By users and contacts (2 users, 1,500 contacts to start) |
 | HubSpot | Free; Starter lists at [$20/month per seat](https://www.hubspot.com/pricing/crm) | Free tools for up to 2 users | Per seat |
 | ActiveCampaign | [$15/month billed yearly](https://www.activecampaign.com/pricing) | 14-day free trial, no card | By contacts (1,000 to start) |
 | Podium | [$399/month](https://www.podium.com/pricing) | Talk to sales | Per account |
-| Thryv | Custom pricing, contact sales | 30-day trial announced for its Growth Platform | Quote on a demo call |
+| Thryv | [$99/month billed monthly](https://www.thryv.com/pricing/), $85/month billed annually | 30-day free trial, no card | Flat price for its two marketing plans; ask sales about other tools |
 
 What stands out:
 
@@ -206,7 +210,7 @@ What stands out:
 - **For a single business that wants the work done,** Morning Telos Starter costs about half of GoHighLevel Starter. Its AI employees answer leads, follow up quotes, write emails and plan posts, with your OK before anything goes out. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. It doesn't text or take calls, so it can't replace missed call text-back.
 - **For email marketing alone,** ActiveCampaign starts lower, with prices that rise with your contact list.
 - **For texting and reviews from a local storefront,** Podium is a focused option at a higher starting price.
-- **For a quote shaped around your business,** Thryv sells by demo. The [Thryv pricing guide](/blog/thryv-pricing/) covers what's confirmed and what to ask.
+- **For listings and reviews at a similar starting price,** Thryv Starter is $99/month. Ask sales whether booking and invoicing cost extra. The [Thryv pricing guide](/blog/thryv-pricing/) has a full list of questions.
 
 For more on features, read the [GoHighLevel review](/blog/gohighlevel-review/) or compare it head to head in [GoHighLevel vs Thryv](/blog/gohighlevel-vs-thryv/).
 

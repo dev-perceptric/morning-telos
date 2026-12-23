@@ -38,6 +38,8 @@ Know your real number before you enter a card. 💵
 
 **Genspark charges a monthly or yearly fee that comes with a set number of credits, adds a weekly Free Quota on Plus and Pro, and charges more for bigger credit tiers and extra packs.**
 
+![Genspark homepage](/img/blog/shots/genspark.webp)
+
 ## Genspark Plans at a Glance
 
 | Plan | Price billed annually | Price billed monthly | Credits | Best for |
@@ -206,6 +208,8 @@ Genspark sits among general AI agents and AI assistants. Here is how its entry p
 **Claude** Pro is $20/month billed monthly, or $17/month with the annual subscription.
 
 **Lindy** charges $49.99/month for each active user, so it costs more as your team grows.
+
+General agents charge credits for whatever you ask. When blog articles are most of what you'd ask for, a tool built for that one job may be easier to budget. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=genspark-pricing), from the team behind Morning Telos, finds the searches you're missing and writes the articles in your brand's voice, from $29/month after a 7-day free trial.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=genspark-pricing)**
 

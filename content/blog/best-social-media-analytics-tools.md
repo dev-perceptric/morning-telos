@@ -77,7 +77,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Sentiment and trend tracking"
     best_for_short: "Teams that track sentiment"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media analytics tools for businesses that want to listen as well as count. Next to analytics and custom performance reports, it tracks competitors with sentiment analysis and marks the best times to post on its calendar. On Professional, trend forecasting looks up to 90 days ahead. Wisdom, its AI teammate, studies your results and recommends next steps. It suits social teams and agencies that watch public conversation closely.
 
@@ -98,7 +98,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, with custom reports and trend forecasting
       - Enterprise: Custom pricing, request a demo
     best_for: "Teams that want listening, sentiment and trend forecasts next to their regular reports."
@@ -326,13 +327,13 @@ entries:
     best_for_short: "Agencies on a budget"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a budget-friendly posting and reporting tool for small businesses and agencies that send reports to someone else. Analytics come with PDF reports, and higher plans add white label reports in your own branding. It also handles review management and client approvals in the same place. Extra social accounts and users are cheap to add, so the bill grows slowly. It suits agencies and multi-location brands that want shareable reports at a lower price.
+      [SocialPilot](https://www.socialpilot.co/) is a budget-friendly posting and reporting tool for small businesses and agencies that send reports to someone else. Analytics come with PDF reports, and higher plans add white label reports in your own branding. Client approvals are included too, and review management is sold as a separate plan. Extra social accounts and users are cheap to add, so the bill grows slowly. It suits agencies and multi-location brands that want shareable reports at a lower price.
 
       **Pros**
 
       - PDF and white label reports
       - Inbox for comments, messages and stories
-      - Review management built in
+      - Review management offered as a separate plan
       - Low cost for extra accounts
       - Trial needs no card
 
@@ -359,7 +360,7 @@ faqs:
   - q: "What features should social media analytics tools include?"
     a: "Look for reports across all your networks, best times to post, competitor tracking, exports you can share and enough history to compare seasons. AI that explains the numbers saves time. Morning Telos goes one step further, because Leo reports what works and plans the next posts, and nothing goes out until you approve it."
   - q: "Which tool is best for businesses that need more than reports?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, so your results turn into new posts, emails and pages. If your main goal is deep research on competitors' accounts, look at Rival IQ."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, so your results turn into new posts and emails. If your main goal is deep research on competitors' accounts, look at Rival IQ."
 offer:
   kicker: "Morning Telos"
   title: "Turn your social numbers into next week's posts"
@@ -450,6 +451,8 @@ A report only helps if it changes what you post. Here are simple moves that work
 - **Borrow from rivals with care.** Competitor tracking in Rival IQ, Metricool or Iconosquare shows which topics land in your market. Use the idea and keep your own voice.
 - **Follow the clicks.** Agorapulse ties posts to site visits and leads, and Later's Link in Bio shows which links get tapped.
 - **Put the plan on a schedule.** In Morning Telos, a Routine can have [Leo](/ai-employees/ai-social-media-manager/) send a post plan every week, so the next posts build on what worked. You approve the plan before anything goes out.
+
+It's easy to read a report on Monday and forget it by Thursday. One fix is to keep the numbers close to next week's drafts. In [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-analytics-tools), from the team behind Morning Telos, the analytics share a home with an agent that drafts a week of posts for you to check.
 
 If you are torn between Hootsuite's listening tools and Later's simpler timing view, the [Hootsuite vs Later](/blog/hootsuite-vs-later/) comparison goes deeper. Agencies that build reports for many clients should also look at the [social media tools for agencies](/blog/best-social-media-tools-for-agencies/) list.
 

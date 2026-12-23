@@ -10,7 +10,7 @@ faqs:
   - q: "Is Sintra AI better than Lindy?"
     a: "Neither is better for everyone. Sintra AI is the better pick for solo owners who want social posts, images, short video ads and blog content from one chat. Lindy is the better pick for teams buried in email and meetings, and for owners who want an AI that can make and answer phone calls."
   - q: "Which is cheaper, Sintra AI or Lindy?"
-    a: "Sintra AI costs $52/month on its 12-month plan, paid upfront, or $97/month month to month, per workspace with unlimited team members. Lindy's Team plan costs $49.99/month per active user. For one person paying monthly, Lindy costs less. For a team of several people, Sintra's flat workspace price can cost less."
+    a: "Sintra AI costs $52/month on its 12-month plan, paid upfront, or $97/month month to month, per workspace with unlimited team members. Lindy's Team plan costs $49.99/month per active user. Those are Sintra's list prices, and a December 2026 sale cut them to $15.60 and $48.50. At list price, Lindy costs less for one person paying monthly. For a team of several people, Sintra's flat workspace price can cost less."
   - q: "Can I switch from Sintra AI to Lindy?"
     a: "Yes. Start Lindy on its free $50 in credits while your Sintra plan still runs. Copy your brand notes and key files from Sintra's Brain AI into Lindy's memory, connect your inbox and calendar, and test a week of real email. Then cancel Sintra, which keeps your plan active until the paid term ends."
   - q: "Does Sintra AI or Lindy have a free plan?"
@@ -43,7 +43,7 @@ You'll know which tool to try first by the end of this page. ⚖️
 | | Sintra AI | Lindy |
 |---|---|---|
 | Best for | Solo owners and small teams who want content and social media help | Teams that live in email, meetings and Slack |
-| Starting price | [$52/month](https://sintra.ai/pricing) on the 12-month plan, paid upfront | [$49.99/month](https://www.lindy.ai/pricing) per active user |
+| Starting price | [$52/month](https://sintra.ai/pricing) list price on the 12-month plan, paid upfront | [$49.99/month](https://www.lindy.ai/pricing) per active user |
 | Free plan or trial | No trial; 14-day money-back guarantee | Free plan with $50 in credits for 7 days |
 | How it's set up | 12 named helpers, each with one job | One assistant that learns how you work |
 | Images and video ads | Yes, plus slide decks and websites | Decks, reports, dashboards and some video styles |
@@ -68,6 +68,8 @@ Lindy is a single assistant. It watches how you work and suggests jobs it can ta
 This is Sintra's home ground. It writes copy, plans and publishes social posts, writes SEO blog posts and builds and edits websites. It makes images in chat and short on-brand video ads with audio, in 5, 10 or 15 second lengths. It builds slide decks and opens a text editor so you can polish what it writes. Brain AI holds your Brand Kit, files and notes, so every piece sounds like you. A Facebook Commenter automation can also answer comments on your posts.
 
 Lindy can make content too, though it isn't the focus. It builds dashboards, reports, decks and simple web pages hosted on a link, and public links only go live after you approve them. Recent updates added talking-head videos and new video ad styles. For most owners, though, Lindy's strength is the work around clients, more than the posts that attract them.
+
+Leaning toward Lindy but still need a steady social feed? You could pair it with [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sintra-ai-vs-lindy), from the team behind Morning Telos. It schedules to 14 networks from one calendar and gathers your comments in one inbox, so your posts keep moving while Lindy looks after your email.
 
 **Who wins:** Sintra AI, clearly, for social posts, images, video ads and blog content.
 
@@ -121,7 +123,7 @@ Every plan includes all 12 helpers and 250 credits a month that reset monthly an
 
 ![Sintra AI plans page](/img/blog/shots/sintra-pricing.webp)
 
-The Sintra screenshot shows a limited-time offer that ends December 6, 2026. The crossed-out numbers are the regular prices used here.
+The Sintra prices above are list prices, the crossed-out numbers in the screenshot. Sintra's page had a sale on when we checked on December 22, 2026: $15.60/month on the 12-month plan, $23.60 on 3 months and $48.50 month to month. No end date was shown.
 
 Lindy charges per active user:
 

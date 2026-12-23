@@ -78,7 +78,7 @@ entries:
     best_for_short: "Teams that want a full suite"
     price_short: "$79/seat/month"
     body: |
-      [Sprout Social](https://sproutsocial.com/) is one of the most widely used Hootsuite alternatives for teams that want a full suite with a lower first step. Its Essentials plan starts below a Hootsuite Standard seat and covers publishing for up to five profiles. Higher plans add a Smart Inbox, review management and keyword and location monitoring. Every plan includes Trellis, an AI agent that briefs you on the inbox and drafts replies. It suits growing teams that want Hootsuite-level depth and a long trial to test it.
+      [Sprout Social](https://sproutsocial.com/) is one of the most widely used Hootsuite alternatives for teams that want a full suite from another big name. Its Essentials plan costs less than a Hootsuite Standard seat and covers publishing for up to five profiles. Higher plans add a Smart Inbox, review management and keyword and location monitoring. Every plan includes Trellis, an AI agent that briefs you on the inbox and drafts replies. It suits growing teams that want Hootsuite-level depth and a long trial to test it.
 
       **Pros**
 
@@ -157,9 +157,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$348/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
-      - Accelerate: $588/year billed annually or $49/month billed monthly
-      - Pro: $1,188/year billed annually or $99/month billed monthly
+      - Bootstrap: [$290/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
+      - Accelerate: $490/year billed annually or $49/month billed monthly
+      - Pro: $990/year billed annually or $99/month billed monthly
     best_for: "Small businesses that want a set-and-forget post queue with AI help writing it."
 
   - name: "Metricool"
@@ -262,13 +262,13 @@ entries:
     best_for_short: "Agencies and multi-location brands"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated Hootsuite alternative designed for agencies and brands with several locations. You can load 500 or more posts at once from a CSV file on the Premium and Ultimate plans. Clients approve posts before they go out, and review management sits in the same tool. AI Pilot writes post content with monthly AI credits. Extra social accounts cost $4 a month each, which keeps growth cheap. It suits agencies that post for many clients.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated Hootsuite alternative designed for agencies and brands with several locations. You can load 500 or more posts at once from a CSV file on the Premium and Ultimate plans. Clients approve posts before they go out, and review management is sold as a separate plan. AI Pilot writes post content with monthly AI credits. Extra social accounts cost $4 a month each, which keeps growth cheap. It suits agencies that post for many clients.
 
       **Pros**
 
       - Schedules to Facebook, Instagram, TikTok and Bluesky
       - Bulk schedule 500+ posts from a CSV
-      - Client approvals and review management
+      - Client approvals, with review management as a separate plan
       - Extra accounts cost $4 a month each
       - Free trial, no card needed
 
@@ -424,18 +424,18 @@ entries:
       - Visual grid planner for Instagram
       - Link-in-bio store with no cut of sales
       - Instagram DM automations on every plan
-      - Free mobile plan and 14-day trial
+      - Free plan and 14-day trial
 
       **Cons**
 
       - Extra social sets and users raise the price
       - Made for creators, with no lead follow-up
-      - The free plan is mobile only, with few uploads
+      - The free plan allows only a few posts
 
       **Pricing**
 
-      - Free: [$0](https://www.planoly.com/pricing) on the mobile app, 10 uploads a month
-      - Starter: $24/month billed yearly or $29/month billed monthly
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan) for 1 user, 10 posts a month
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly
       - Growth: $38/month billed yearly or $48/month billed monthly
       - Pro: $64/month billed yearly or $79/month billed monthly
     best_for: "Creators and small online shops that plan an Instagram grid and sell from a link in bio."
@@ -502,7 +502,7 @@ faqs:
   - q: "What is the best Hootsuite alternative?"
     a: "For most small businesses, Morning Telos is the best Hootsuite alternative because its AI social media manager plans and writes your posts, then waits for your OK. It costs less than one Hootsuite seat. If you want a plain scheduler at the lowest price, Buffer is a good pick, since you pay only for the channels you connect."
   - q: "Is there a free Hootsuite alternative?"
-    a: "Yes. Buffer, Publer and Metricool all have free forever plans with limits on posts or channels. Zoho Social has a free plan for one brand, and Planoly has a free mobile plan. Meta Business Suite is free for Facebook and Instagram. Morning Telos has a 14-day free trial with no card."
+    a: "Yes. Buffer, Publer and Metricool all have free forever plans with limits on posts or channels. Zoho Social has a free plan for one brand, and Planoly has a free plan with 10 posts a month. Meta Business Suite is free for Facebook and Instagram. Morning Telos has a 14-day free trial with no card."
   - q: "Why do businesses look beyond Hootsuite?"
     a: "Most want a lower bill or a simpler screen. Hootsuite is priced per user and built for teams that use listening, routing and detailed reports. A small business with one person posting may only need a calendar, a few networks and help writing posts. Some also want AI that does the writing for them."
   - q: "What should a good Hootsuite alternative include?"
@@ -522,7 +522,7 @@ offer:
 ---
 > **Short answer:** The best Hootsuite alternative for most small businesses is Morning Telos, because its AI social media manager plans, writes and schedules your posts for less than one Hootsuite seat, and nothing goes out until you approve it. For a plain, low-cost scheduler, Buffer is a good pick.
 
-Hootsuite does a lot. It plans posts, runs a shared inbox, listens for brand mentions and builds detailed reports. For a big social team, that depth earns its price of [$99/month per user billed annually](https://www.hootsuite.com/plans). For a small business with one person posting, it can feel like paying for a whole toolbox when you only need a hammer.
+Hootsuite does a lot. It plans posts, runs a shared inbox, listens for brand mentions and builds detailed reports. For a big social team, that depth earns its price of $99/month per user and up. The smaller [Essentials plan](https://www.hootsuite.com/plans) is $69/month billed annually, but it covers one person and leaves out the shared inbox. For a small business with one person posting, it can feel like paying for a whole toolbox when you only need a hammer.
 
 A good Hootsuite alternative keeps the parts you use and drops the rest. Some cost a few dollars per channel. Others add AI that writes the posts for you. This list is for owners and small teams who want a lower bill, a simpler screen, or both.
 
@@ -585,7 +585,7 @@ Hootsuite has no free plan, only a 14-day trial with daily posting limits. If pr
 - **Publer:** Free forever for 3 social accounts and 10 scheduled posts per account, though X is left out.
 - **Metricool:** Free forever for 1 brand and 20 scheduled posts a month, plus 30 days of analytics.
 - **Zoho Social:** Free for 1 brand and 6 channels, and the 15-day trial drops you onto it when it ends.
-- **Planoly:** Free on the mobile app with 10 uploads a month.
+- **Planoly:** Free for one user with 10 posts a month, though the media library and analytics need a paid plan.
 - **Meta Business Suite:** Free for Facebook and Instagram, with ads paid separately.
 
 Free plans work well for testing. Once you post every day, the limits tend to bite, so look at what the first paid plan costs before you settle in. Morning Telos has no free plan, but its 14-day trial needs no card.
@@ -594,7 +594,7 @@ Free plans work well for testing. Once you post every day, the limits tend to bi
 
 1. **List the networks you post on.** Write down every account you run today. Then check that each tool covers them. Some leave out X on the free plan or charge extra for it.
 2. **Count the people who post.** A per-user price looks small for one person and big for five. If several people share the work, a flat plan or a per-channel price may cost less.
-3. **Decide who writes the posts.** If you still write every caption yourself, a plain scheduler is fine. If writing is the part that slips, choose a tool with AI that drafts the week for you.
+3. **Decide who writes the posts.** If you still write every caption yourself, a plain scheduler is fine. If writing is the part that slips, choose a tool with AI that drafts the week for you. Both jobs fit in [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-alternatives), from the team behind Morning Telos. Its agent drafts a week of posts for you to check, then one calendar sends them to 14 networks for $15 a month on the Solo plan.
 4. **Check what you need besides posting.** Reviews, DMs, ads and reports are extras in some tools and built in for others. Only pay for the ones you will use.
 5. **Add up a real month.** Include extra channels, extra users, AI credits and add-ons like X. Compare that total, not the headline price.
 6. **Test with real posts.** Use the trial to schedule an actual week of content. If it still takes as long as before, keep looking.

@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - 12-month plan: [$52/month](https://sintra.ai/pricing), paid upfront for the year
+      - 12-month plan: [$52/month](https://sintra.ai/pricing), paid upfront for the year (list price; $15.60 in a December 2026 sale)
       - 3-month plan: $59/month, paid upfront for 3 months
       - 1-month plan: $97/month billed monthly
     best_for: "Solo owners and small teams who want social posts, copy, images and video ads from one plan, with no seat fees."
@@ -471,7 +471,7 @@ If those are the jobs you lean on most, Lindy may still be your best tool. The f
 2. **Set up the new tool.** Morning Telos reads your website at sign-up and saves what it learns in Knowledge. Add price lists and policies, then turn your Lindy routines into Routines, where a teammate does the same job on a schedule.
 3. **Connect your apps.** Link your Gmail or Outlook, calendar and CRM first. In Morning Telos, each app connects in one click.
 4. **Run both for a week.** Give the new tool real leads and customer emails while Lindy is still active, and check every draft.
-5. **Cover your phone first.** If Lindy answers your calls today, set up another way to handle them before you switch, since Morning Telos doesn't answer phones.
+5. **Cover your phone first.** If Lindy answers your calls today, set up another way to handle them before you switch, since Morning Telos doesn't answer phones. A good stand-in is [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=lindy-alternatives), from the team behind Morning Telos, which answers around the clock and books callers in. You also keep the business number people already know.
 6. **Cancel Lindy.** Owners cancel in Settings, then Billing. The workspace stays on the paid plan through the paid period with no mid-cycle proration, then work that uses credits stops.
 
 For a line-by-line look at the two, read [Morning Telos vs Lindy](/blog/morning-telos-vs-lindy/).

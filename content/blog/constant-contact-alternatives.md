@@ -110,7 +110,7 @@ entries:
     best_for_short: "Low-cost newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a strong pick for owners who send a regular newsletter and want a tidy editor with a smaller bill. Paid plans share one feature set, so moving up is only about list size and sending. You get automations, landing pages, a website builder and sign-up forms, plus click maps and A/B tests in your reports. Its HeyLite AI can draft copy, suggest A/B tests and put together a landing page. It suits owners who mostly send newsletters and a welcome series.
+      [MailerLite](https://www.mailerlite.com/) is a strong pick for owners who send a regular newsletter and want a tidy editor with a smaller bill. Comfort suits most small lists, with room for 50 automations and 10 forms, and Power lifts those limits. You get automations, landing pages, a website builder and sign-up forms, plus click maps and A/B tests in your reports. Its HeyLite AI can draft copy, suggest A/B tests and put together a landing page. It suits owners who mostly send newsletters and a welcome series.
 
       **Pros**
 
@@ -550,6 +550,8 @@ Think about what you mostly did in Constant Contact. That answer points to the r
 6. **Cancel once nothing runs there.** Constant Contact charges monthly even when you send no campaigns, so close the account as soon as your last automation is off.
 
 Moving to Morning Telos skips most of the rebuild. Cyrus reads your website at sign-up to learn your services and tone, drafts a first campaign and sends you a test. He emails only people who know your business, never a bought list.
+
+Sign-up forms can be the slow part of a move, since you may have one on several pages. With 1,000 form templates, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=constant-contact-alternatives), from the team behind Morning Telos, gives you a starting point for each, and its 30-day free trial needs no card, so you can rebuild while the old account is still open.
 
 [[OFFER]]
 

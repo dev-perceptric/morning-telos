@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening and trend forecasts"
     best_for_short: "Social teams and agencies"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used Later alternatives for teams that need far more than a posting calendar. You plan posts with best times to post, answer DMs and comments in one inbox and track competitors with social listening. Wisdom, an AI teammate on every plan, drafts posts and images and spots trends. Professional forecasts trends up to 90 days ahead. It suits social teams and agencies that need listening and reports as much as scheduling.
 
@@ -97,7 +97,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Social media teams and agencies that want listening, trend forecasts and detailed reports."
@@ -159,9 +160,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card needed
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Owners who want a steady mix of posts that recycle on a schedule, with AI help to start."
 
   - name: "Metricool"
@@ -241,18 +242,18 @@ entries:
       - Bio-link store that takes no sales cut
       - AI plans a month from your photos
       - Auto-sends a link when fans comment a keyword
-      - Free mobile plan and 14-day trial
+      - Free plan and 14-day trial
 
       **Cons**
 
       - Extra social sets and users cost more
       - No help with leads or email outside social
-      - The free plan only runs on mobile
+      - The free plan covers just a few posts
 
       **Pricing**
 
-      - Free: [$0](https://www.planoly.com/pricing) on the mobile app, 10 uploads a month
-      - Starter: $24/month billed yearly or $29/month billed monthly
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 1 user and 10 posts a month
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly
       - Growth: $38/month billed yearly or $48/month billed monthly
       - Pro: $64/month billed yearly or $79/month billed monthly
     best_for: "Creators and visual shops that plan their grid and want to sell straight from a link-in-bio store."
@@ -295,13 +296,13 @@ entries:
     best_for_short: "Agencies and busy teams"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated posting tool designed for small businesses, agencies and multi-location brands. Premium and higher plans let you bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly AI credits, and the social inbox handles comments, messages and stories on Standard and up. Client approval workflows, review management and white label reports help agencies. It suits teams that post a lot for many accounts.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated posting tool designed for small businesses, agencies and multi-location brands. Premium and higher plans let you bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly AI credits, and the social inbox handles comments, messages and stories on Standard and up. Client approval workflows and white label reports help agencies. It suits teams that post a lot for many accounts.
 
       **Pros**
 
       - Upload 500+ posts at once from a spreadsheet
       - Client approvals and white label reports
-      - Review management built in
+      - Review management offered as a separate plan
       - Extra social accounts are cheap to add
       - Free trial, no card needed
 
@@ -384,9 +385,9 @@ faqs:
   - q: "What is the best Later alternative?"
     a: "For most small businesses, Morning Telos is the best Later alternative. Its AI social media manager plans your posts, writes the captions and schedules them, and nothing goes out until you approve. If you love Later's visual grid and want a link-in-bio store that takes no cut of sales, Planoly is the closest match."
   - q: "Is there a free Later alternative?"
-    a: "Yes. Buffer is free for up to 3 channels, Publer is free for 3 social accounts and Metricool is free for one brand. Pallyy's free plan covers one social set with 15 image posts a month. Planoly has a free plan on its mobile app. The rest offer free trials instead."
+    a: "Yes. Buffer is free for up to 3 channels, Publer is free for 3 social accounts and Metricool is free for one brand. Pallyy's free plan covers one social set with 15 image posts a month. Planoly has a free plan with 10 posts a month. The rest offer free trials instead."
   - q: "Why do businesses look beyond Later?"
-    a: "Some want to post to networks Later doesn't list, like Google Business Profile, X or Bluesky. Others hit the Starter plan's post cap or its small AI allowance. Teams may want an inbox or approvals on a cheaper plan. Many owners simply want help writing posts, since filling a calendar each week takes time."
+    a: "Some want to post to networks Later doesn't list, like Google Business Profile, X or Bluesky. Others hit the Starter plan's post cap or its small AI allowance. Teams may want an inbox or approvals on a cheaper plan. Many owners just want help writing posts, since filling a calendar each week takes time."
   - q: "What should a good Later alternative include?"
     a: "Look for the networks you post on, a calendar you like using, a link-in-bio page if you rely on one, and analytics with enough history. Check how the tool counts accounts and posts. AI that writes the posts saves the most time. Morning Telos does that, and nothing goes out until you approve it."
   - q: "Which Later alternative is best for businesses that need more than a visual planner?"
@@ -483,7 +484,7 @@ Later's Link in Bio page is a big reason people stay. Several alternatives give 
 - **Vista Social:** Vista Page, included with its publishing tools.
 - **Pallyy:** A link-in-bio page on paid plans.
 
-If your link in bio mostly sends people to your website, any of these will do. If you sell from it, Planoly is the strongest fit.
+If your link in bio mostly sends people to your website, any of these will do. If you sell from it, Planoly is the strongest fit. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=later-alternatives), from the team behind Morning Telos, has a link in bio as well, and it posts to 14 networks from one calendar. That helps if you're active somewhere Later doesn't reach.
 
 ## How to Choose a Later Alternative
 

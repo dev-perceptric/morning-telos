@@ -17,13 +17,13 @@ entries:
     best_for_short: "Teams that hand off real work"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI tools for Slack users at small businesses that want an AI team that does the work, with their OK first. Instead of only summing up what your team said in a channel, its AI employees take the jobs you hand them from Slack, like answering customers, replying to leads and planning posts, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want work to leave the thread and get done, without hiring or juggling several tools.
+      Morning Telos is one of the most relevant AI tools for Slack users at small businesses that want an AI team that does the work, with their OK first. Instead of only summing up what your team said in a channel, its AI employees do the job that came up there, like answering a customer, replying to a lead or planning a post, and nothing goes out until the owner approves it. Connect Slack, and the team can read your channels and post the updates you OK. You hand out the work in Morning Telos itself, so it suits owners who want jobs to leave the thread and get done.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)**
 
       **Pros**
 
-      - Hand work to the team right from Slack
+      - Reads your channels and posts the updates you approve
       - [Alexander](/ai-employees/ai-chief-of-staff/) answers business questions with real numbers
       - Nothing goes out until you approve it
       - One team of 8, from [support](/ai-employees/ai-customer-support/) to [sales](/ai-employees/ai-sales-rep/)
@@ -31,6 +31,7 @@ entries:
 
       **Cons**
 
+      - You assign work in Morning Telos, since Slack is only for reading and updates
       - Ready-made teammates, with no custom agent builder
       - No phone answering or texting
 
@@ -39,7 +40,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)
       - Pro: $149/month
-    best_for: "Small businesses that want to hand jobs to an AI team from Slack and approve the work before it goes out."
+    best_for: "Small businesses that want an AI team to finish the work their Slack channels bring up, with approval before it goes out."
 
   - name: "Slack AI"
     url: "https://slack.com/features/ai"
@@ -479,21 +480,21 @@ faqs:
   - q: "Are AI tools for Slack safe for company data?"
     a: "Check each tool before you connect it. Slack says it does not train LLMs on customer data, Notion says customer data isn't used to train its AI models, and Dust offers SOC 2 Type II and US or EU data hosting. Limit which channels and apps each agent can see, and tell your team which calls get recorded."
   - q: "What features should AI tools for Slack include?"
-    a: "Look for summaries, answers drawn from your own messages and docs, clear billing per seat, and approvals before an agent acts. Check whether people who only mention the tool get billed. Morning Telos is strong here because you can hand work to its AI team from Slack, and nothing goes out until you approve it."
+    a: "Look for summaries, answers drawn from your own messages and docs, clear billing per seat, and approvals before an agent acts. Check whether people who only mention the tool get billed. Morning Telos is strong on approvals: its AI team can read your channels, and nothing goes out until you say yes."
   - q: "Which AI tool is best for Slack teams that need more than summaries?"
     a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from customer replies and lead follow-ups to posts and app automations. If you only want summaries and search on your own Slack messages, look at Slack AI on a paid plan."
 offer:
   kicker: "Morning Telos"
-  title: "Hand off work from Slack to your AI team"
-  text: "Send a job to your AI team from Slack. Alexander plans the week, Irene drafts customer replies and Midas follows up leads. Nothing goes out without your OK."
+  title: "Give the work in your channels to an AI team"
+  text: "Connect Slack so your AI team knows what came up. Alexander plans the week, Irene drafts customer replies and Midas follows up leads. Nothing goes out without your OK."
   points:
-    - "Hand off work from Slack"
+    - "Reads your Slack channels"
     - "8 ready-made AI employees"
     - "You approve before anything sends"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI tool for most Slack users at small businesses is Morning Telos, because you can hand jobs to its AI team from Slack, and it handles customer replies, leads and posts with your OK before anything goes out. For summaries and search inside Slack itself, Slack AI on a paid plan is a good pick.
+> **Short answer:** The best AI tool for most Slack users at small businesses is Morning Telos, because its AI team can read your channels, then handle the customer replies, leads and posts that come up, with your OK before anything goes out. For summaries and search inside Slack itself, Slack AI on a paid plan is a good pick.
 
 Slack is where a small team talks about the work. A customer question lands in a channel, a lead gets mentioned in a thread, and someone says they'll handle it. Then the thread scrolls away and the job waits.
 
@@ -546,7 +547,7 @@ Many teams already pay for some AI without knowing it. Slack doesn't sell AI as 
 - **Business+:** Everything in Pro plus Slackbot, daily recaps, file summaries, translations, AI search, AI writing in canvas and workflows built from a plain-English request.
 - **Enterprise+:** Slackbot with no weekly message limits, plus enterprise search across connected apps like Google Drive and Salesforce.
 
-Slack AI is strong at the talk inside Slack. Other tools help with what happens next. Meeting notetakers cover Zoom, Meet and Teams calls. Agent builders like Dust and Relevance AI act in other apps. An AI team like Morning Telos takes on outside work, such as customer email and lead follow-up. If your team also runs on Gmail and Google Docs, the list of [AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/) covers that side. Teams that pair Slack with Outlook and Word can compare options in the list of [AI tools for Microsoft 365](/blog/best-ai-tools-for-microsoft-365/).
+Slack AI is strong at the talk inside Slack. Other tools help with what happens next. Meeting notetakers cover Zoom, Meet and Teams calls. Agent builders like Dust and Relevance AI act in other apps. An AI team like Morning Telos takes on outside work, such as customer email and lead follow-up. Live customer questions need a home outside Slack too. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-slack), from the team behind Morning Telos, answers chat, email and WhatsApp from your own help content and passes the hard ones to your team, so fewer "can anyone take this?" messages land in your channels. If your team also runs on Gmail and Google Docs, the list of [AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/) covers that side. Teams that pair Slack with Outlook and Word can compare options in the list of [AI tools for Microsoft 365](/blog/best-ai-tools-for-microsoft-365/).
 
 ## How to Choose AI Tools for Slack
 
@@ -576,6 +577,6 @@ A new AI tool can make Slack louder if every agent posts everywhere. These habit
 
 AI tools for Slack help a team keep up with busy channels. The right ones sum up what you missed and find answers in seconds.
 
-The bar is higher than a good summary. The best tool takes the work your team hands off in Slack, does it in your real apps, learns your business from your website and waits for your OK before anything goes out.
+The bar is higher than a good summary. The best tool picks up what your team talks about in Slack, does the work in your real apps, learns your business from your website and waits for your OK before anything goes out.
 
-That is why [Morning Telos](/) stands out. Its AI team takes jobs from Slack and handles customer replies, leads, posts and pages in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out. Its AI team reads your Slack channels and handles customer replies, leads, emails and posts in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

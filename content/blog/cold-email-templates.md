@@ -515,7 +515,7 @@ Offices, property managers, HOAs and restaurants all buy home services. These te
 
 ### Agencies and freelancers pitching local businesses
 
-Lead with something you noticed. If you sell SEO, a site audit tool helps you research before you write. The Ahrefs alternatives guide covers several options.
+Lead with something you noticed. If you sell SEO, a site audit tool helps you research before you write. The [Ahrefs alternatives](/blog/ahrefs-alternatives/) guide covers several options.
 
 [[TPL agency]]
 
@@ -563,6 +563,8 @@ In Morning Telos, sales emails go through [Midas](/ai-employees/ai-sales-rep/), 
 | Opt-out reply | Same day | Confirm you removed them, and never email again |
 
 Send during their working hours, from your own inbox, a few at a time. Big blasts from a new address are more likely to land in spam.
+
+Dates like these are easy to lose track of once a few people on your team are writing. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=cold-email-templates), from the team behind Morning Telos, is a CRM for B2B sales teams that updates itself from your email and calls, so everyone can see who has already heard from you.
 
 ## Cold Email Rules to Follow
 

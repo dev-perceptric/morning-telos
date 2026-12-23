@@ -171,7 +171,7 @@ entries:
     best_for_short: "Shops that watch their site"
     price_short: "$19/user/month"
     body: |
-      [Text by LiveChat](https://www.livechat.com/) is a live chat tool built for teams that want to see and greet website visitors in real time. The product used to be sold simply as LiveChat. A visitor list shows which page each person is on, so you can reach out to someone reading about panel upgrades. The AI Agent answers around the clock, and AI Copilot suggests replies for your staff. It suits electrical shops with someone free to watch chat during the day.
+      [Text by LiveChat](https://www.livechat.com/) is a live chat tool built for teams that want to see and greet website visitors in real time. The product used to be sold under the name LiveChat. A visitor list shows which page each person is on, so you can reach out to someone reading about panel upgrades. The AI Agent answers around the clock, and AI Copilot suggests replies for your staff. It suits electrical shops with someone free to watch chat during the day.
 
       **Pros**
 
@@ -202,7 +202,7 @@ entries:
     best_for_short: "Multi-branch contractors"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform with a website chatbot and messaging, made mainly for brands with many locations. AI coworkers take on set jobs. Myna acts as a 24/7 front desk, Jay runs marketing tasks like review requests and listings updates, and Robin handles customer experience. The Dominate plan adds social publishing. It suits electrical franchises and multi-branch contractors that want chat, reviews and listings priced per location.
+      [Birdeye](https://birdeye.com/) is a reputation platform with a website chatbot and messaging, made mainly for brands with many locations. AI coworkers take on set jobs. Myna acts as a 24/7 front desk, Jay runs marketing tasks like review requests and listings updates, and Robin handles customer experience. It covers social publishing too. It suits electrical franchises and multi-branch contractors that want chat, reviews and listings priced per location.
 
       **Pros**
 
@@ -210,7 +210,7 @@ entries:
       - Myna works as a 24/7 front desk
       - Reviews and listings managed together
       - AI search optimization for each location
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
 
       **Cons**
 
@@ -220,9 +220,9 @@ entries:
 
       **Pricing**
 
-      - Starter: Reviews, listings, messaging and chatbot, [see pricing](https://birdeye.com/pricing/)
-      - Growth: Same core tools, custom pricing per location
-      - Dominate: Adds social, custom pricing per location
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Electrical franchises and contractors with several branches that want chat and reviews priced per location."
 
   - name: "Botpress"
@@ -447,7 +447,7 @@ The tools on this list split into four camps. Your choice decides how much time 
 - **Messaging suites:** Podium and Birdeye mix chat with texting and reviews. They suit bigger shops with a front desk or several branches.
 - **Ready-made team:** Morning Telos skips the chat window and works where most estimate requests already land, in your email and help desk. Irene answers customer emails in Gmail or Outlook and tickets in Zendesk or Help Scout. Midas replies to new leads, books the call through Google Calendar or Calendly, follows up every quote and keeps HubSpot, Pipedrive or Salesforce up to date. You approve each message before it goes out.
 
-Many electricians pair a website chat tool with Morning Telos. The chat catches visitors at night, and the team answers the emails and chases the quotes. You can see how it fits a trade business on the Morning Telos [home services page](/solutions/home-services/).
+Many electricians pair a website chat tool with Morning Telos. The chat catches visitors at night, and the team answers the emails and chases the quotes. You can see how it fits a trade business on the Morning Telos [home services page](/solutions/home-services/). For the chat half, one option is [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-electricians), from the team behind Morning Telos. It answers website chat from your own help content and hands the hard questions to you, which matters when someone asks about wiring.
 
 [[OFFER]]
 

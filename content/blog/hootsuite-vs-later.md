@@ -10,11 +10,11 @@ faqs:
   - q: "Is Hootsuite better than Later?"
     a: "It depends on your work. Hootsuite is better for teams that answer a lot of messages, watch what people say about the brand and need detailed reports. Later is better for visual brands that sell through Instagram, TikTok and Pinterest, want a Link in Bio page and work with creators. Most small businesses will find Later easier on the budget."
   - q: "Which is cheaper, Hootsuite or Later?"
-    a: "Later costs far less. Its Starter plan is $18.75/month billed yearly or $25/month billed monthly, with 8 profiles and 1 user. Hootsuite Standard is $99/month per user billed annually, and monthly billing costs more per user. Even Later's Scale plan, at $82.50/month billed yearly with 4 users, comes in under one Hootsuite seat."
+    a: "Later costs far less. Its Starter plan is $18.75/month billed yearly or $25/month billed monthly, with 8 profiles and 1 user. Hootsuite starts at $69/month for one user on Essentials, and Standard is $99/month per user, both billed annually. Even Later's Scale plan, at $82.50/month billed yearly with 4 users, comes in under one Hootsuite Standard seat."
   - q: "Can I switch from Hootsuite to Later?"
     a: "Yes. Start Later's 14-day free trial, connect your profiles and rebuild your next two weeks of posts on its calendar. Export any Hootsuite reports you want to keep before your plan ends. Set up your Link in Bio page early, since that link sits in your profiles. Cancel Hootsuite once a full week has posted on time."
   - q: "Does Hootsuite or Later have a free plan?"
-    a: "No, neither offers one. Both give you a 14-day free trial instead. Hootsuite's trial has daily posting limits and no bulk scheduling, and billing starts when it ends unless you cancel. Use Later's trial to test the calendar, Link in Bio page and AI caption tools before you pay for Starter, Growth or Scale."
+    a: "Hootsuite doesn't. Later has a [limited free plan](https://help.later.com/en/articles/14681473), though its pricing page doesn't show it. Both give you a 14-day free trial of the paid plans. Hootsuite's trial has daily posting limits and no bulk scheduling, and billing starts when it ends unless you cancel. Use Later's trial to test the calendar, Link in Bio page and AI caption tools before you pay for Starter, Growth or Scale."
   - q: "Which is best for small businesses that need more than a scheduler?"
     a: "Morning Telos is the strongest pick for that. It gives you an AI team that does the work for your business, with your OK before anything goes out, from planning and writing posts to scheduling them and reporting what works. If your main need is running influencer campaigns with creators, Later is the better fit."
 offer:
@@ -43,10 +43,10 @@ Here is how they stack up, one difference at a time. 📸
 | | Hootsuite | Later |
 |---|---|---|
 | Best for | Social teams, agencies and large companies | Visual brands, small businesses and creator campaigns |
-| Starting price | [$99/month per user billed annually](https://www.hootsuite.com/plans) | [$18.75/month billed yearly](https://later.com/pricing/) or $25/month billed monthly |
-| Free plan or trial | No free plan; 14-day free trial | No free plan; 14-day free trial |
+| Starting price | [$69/month billed annually](https://www.hootsuite.com/plans) for 1 user | [$18.75/month billed yearly](https://later.com/pricing/) or $25/month billed monthly |
+| Free plan or trial | No free plan; 14-day free trial | Limited free plan; 14-day free trial |
 | How you pay | Per user seat | Per plan, with profiles and users included |
-| Inbox | DMs and comments on every plan | Social inbox from Growth up |
+| Inbox | DMs and comments from Standard up | Social inbox from Growth up |
 | Listening | Listening, competitor tracking and sentiment | Benchmarking, brand mentions and brand health on Scale |
 | Extras | 100+ app integrations | Link in Bio page on every plan, UGC and influencer marketing |
 | AI that does the work | Wisdom drafts posts and images; you plan the week | AI Ideas and Caption Writer, on credits; you plan the week |
@@ -67,7 +67,7 @@ Later is built for social media managers, small businesses and agencies, with a 
 
 This difference settles the choice for most small businesses.
 
-Hootsuite charges per user. Every person who logs in needs a seat, and you can add as many as you need. Standard covers up to 10 social accounts per seat. Professional removes the account limit. Monthly billing is available, but it costs more per user than the yearly prices.
+Hootsuite charges per user. Every person who logs in needs a seat. Essentials comes with one seat and 5 social accounts. From Standard up you can add as many seats as you need, and Standard covers up to 10 social accounts. Professional removes the account limit. Monthly billing is available, but it costs more per user than the yearly prices.
 
 Later charges per plan, and each plan includes a set number of profiles and users. Profiles come in social sets, where one set is one profile on each network Later supports. Starter includes 1 social set (8 profiles) and 1 user. Growth includes 2 sets and 2 users. Scale includes 6 sets and 4 users. On Growth and Scale you can buy more: an extra social set is $11.25/month billed yearly ($15 monthly), and an extra user is $3.75/month billed yearly ($5 monthly).
 
@@ -89,7 +89,7 @@ Later schedules to Instagram, Facebook, TikTok, Threads, YouTube, Pinterest, Lin
 
 If customers message you on social, this section matters.
 
-Hootsuite puts one inbox for DMs and comments on every plan, with saved replies and automated Instagram DMs. Professional adds inbox automation. Advanced adds message routing, so each message goes to the right person on your team.
+Hootsuite puts DMs and comments in one inbox from the Standard plan up, with saved replies and automated Instagram DMs. Professional adds inbox automation. Advanced adds message routing, so each message goes to the right person on your team.
 
 Later adds a social inbox on the Growth plan and up. On Starter, plan to answer messages in each app. Growth also brings approvals and UGC collection, which lets you gather and reuse posts your customers make about you.
 
@@ -139,7 +139,8 @@ Hootsuite saves content approvals, message routing and team performance for Adva
 
 **Hootsuite plans**, billed annually per user ([see Hootsuite pricing](https://www.hootsuite.com/plans)):
 
-- Standard: $99/month per user, up to 10 social accounts
+- Essentials: $69/month for 1 user, up to 5 social accounts, scheduling and basic reports
+- Standard: $99/month per user, up to 10 social accounts, one inbox and brand monitoring
 - Professional: $199/month per user, unlimited social accounts, inbox automation, trend forecasting and custom reports
 - Advanced: $399/month per user, team approvals, message routing and team performance
 - Enterprise: Custom pricing, request a demo
@@ -165,6 +166,8 @@ Hootsuite and Later both help you publish, and their AI helps with drafts. But s
 Morning Telos is a team of 8 AI employees for small businesses. Its [AI social media manager](/ai-employees/ai-social-media-manager/), Leo, plans next week's posts, writes them in your voice and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. He also reports what works. Each post waits for your approval, and you can put Leo on Autopilot once you trust his work.
 
 Be clear about the limits. Leo's job is planning, writing, scheduling and reporting. If you need social listening, a Link in Bio page, Snapchat posting or creator campaigns, Hootsuite or Later is the better fit for those jobs. Morning Telos starts at $49/month on Starter or $149/month on Pro, after a 14-day free trial with no card. The same team includes Theseus for SEO and other teammates for email and lead replies.
+
+There's also a middle path if you like Later's bio link and still want help filling the week. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-vs-later), from the team behind Morning Telos, has a link in bio and an agent that drafts a week of posts for you to check. You can try it for 14 days without a card.
 
 ## Which Should You Pick?
 

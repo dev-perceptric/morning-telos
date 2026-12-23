@@ -518,6 +518,8 @@ Change the brackets to your own details. [Link] can be your calendar link, booki
 
 Arrival windows work better than exact times for most home service jobs. Say how you'll let the customer know when the tech is on the way.
 
+Plenty of these jobs start with a phone call you can't take in the middle of a repair. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=booking-confirmation-email-templates), from the team behind Morning Telos, can answer it and book the visit while you work. The customer gets a text confirmation, and the email below becomes their easy-to-find copy.
+
 [[TPL home_services]]
 
 ### Clinics, dental offices and vets

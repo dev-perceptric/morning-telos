@@ -756,6 +756,8 @@ In Morning Telos, scheduling belongs to [Cleo](/ai-employees/ai-scheduling-assis
 
 When a client writes in to cancel, [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate, drafts the reply from your own policies. Questions about fees or refunds come to you. Both of them work by email and calendar only, so they don't call or text clients.
 
+Many clients still pick up the phone when plans change. If those calls come in while you're with someone, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=appointment-cancellation-email-templates), from the team behind Morning Telos, can answer day or night, book the new time and text a confirmation. Clinics should ask about a HIPAA agreement first, since patients may share health details on the call.
+
 [[MANUAL]]
 
 ## When to Send Each Cancellation Email

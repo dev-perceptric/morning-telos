@@ -101,7 +101,7 @@ Sintra sells one bundle called Sintra X. It used to sell single helpers on their
 
 ![Sintra AI plans page](/img/blog/shots/sintra-pricing.webp)
 
-The screenshot shows a limited-time offer that ends December 6, 2026. The crossed-out numbers are the regular prices, and those are the ones in the table.
+The table shows Sintra's list prices, the crossed-out numbers in the screenshot. Sintra's page had a sale on when we checked on December 22, 2026: $15.60/month on the 12-month plan, $23.60 on 3 months and $48.50 month to month. No end date was shown.
 
 A few things shape what you really pay:
 
@@ -139,6 +139,8 @@ Sintra does content well. Some owners find their biggest gap is somewhere else: 
 4. **[Jasper](https://www.jasper.ai/)**: A marketing platform with Brand Voice and 100+ marketing agents, for teams that make a lot of content. Pro is [$59/month per seat billed yearly](https://www.jasper.ai/pricing).
 
 For a side-by-side look at the first option, read [Morning Telos vs Sintra AI](/blog/morning-telos-vs-sintra-ai/).
+
+A support inbox that keeps growing may only need a smaller fix. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sintra-ai-review), from the team behind Morning Telos, answers chat and email questions from your own help content, then passes the hard ones to your team.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-review)**
 

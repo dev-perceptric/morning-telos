@@ -117,6 +117,8 @@ You can reach Motion's support team through chat in the app and the help center,
 
 Motion may be less helpful if your to-do list is short and the hard part is the work itself. A planner can find you an hour to write a quote follow-up. It won't write the follow-up.
 
+Marketing works the same way. Motion can hold a slot for your spring campaign, and [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=motion-review), from the team behind Morning Telos, can plan that campaign and draft the emails for you to review. You'd spend the hour editing instead of facing a blank page.
+
 ## When Businesses Look Beyond Motion
 
 Motion is a great planner for people who like having their day mapped out. Some find that once the calendar is tidy, the real backlog is the customer-facing work: replies to new leads, answers to customer emails, and the marketing that never gets started. Others want something simpler for one person, or a free plan to start. Here are good next steps for each case.

@@ -101,7 +101,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for one user
       - Essentials: $229/month for one user, or $299/month for a team of 5
       - Max: $349/month for one user, or $649/month for a team of 8
-      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
+      - Extra users on team plans: $100/month each on Essentials, $75/month each on Max
     best_for: "Growing HVAC teams that want AI call help and pricing insights inside their job app."
 
   - name: "FieldEdge"
@@ -293,14 +293,14 @@ entries:
     best_for_short: "HVAC brands with branches"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a widely used reputation platform that helps brands with many locations manage reviews and listings. Its AI coworkers split the work: Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Search AI helps you show up in AI answers, and the Dominate plan adds social publishing across locations. Pricing is set per location. It suits HVAC companies with several branches that want every location managed the same way.
+      [Birdeye](https://birdeye.com/) is a widely used reputation platform that helps brands with many locations manage reviews and listings. Its AI coworkers split the work: Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Search AI helps you show up in AI answers, and it handles social publishing across locations too. Pricing is set per location. It suits HVAC companies with several branches that want every location managed the same way.
 
       **Pros**
 
       - AI coworkers for marketing and customer care
       - Search AI for visibility in AI answers
       - Review requests and listings in one place
-      - Social publishing on Dominate
+      - Social publishing across locations
       - Website chatbot included
 
       **Cons**
@@ -311,9 +311,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [See pricing](https://birdeye.com/pricing/), per location
-      - Growth: Quote by request, per location
-      - Dominate: Quote by request, adds social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "HVAC companies with several branches that want reviews and listings run the same way everywhere."
 
   - name: "CallRail"
@@ -585,7 +585,7 @@ Each season brings a different problem. Here is where AI helps most through the 
 - **Spring tune-up season:** Send AC tune-up reminders to members and past customers before the first warm week. Morning Telos's Cyrus drafts those emails, and once you send yourself a test and approve, they go out from your own inbox a few at a time. Leo plans posts about getting the AC ready before the heat.
 - **Summer rush:** Call volume spikes and quotes pile up. AI answering tools like Avoca, Workiz Genius Answering, Podium's AI Employee or Housecall Pro's CSR AI catch the overflow. Midas follows up each replacement quote so it doesn't go cold while you're busy.
 - **Fall heating prep:** Remind members about furnace tune-ups and plan renewals. Ask summer customers for reviews with NiceJob or Podium while the job is fresh.
-- **Winter cold snaps and quiet weeks:** No-heat calls on the coldest nights need fast answers, so keep your AI answering on. In the quiet weeks between cold snaps, plan next year's marketing. Fresh service pages help too, and the guide to website builders for HVAC companies shows how to add them.
+- **Winter cold snaps and quiet weeks:** No-heat calls on the coldest nights need fast answers, so keep your AI answering on. In the quiet weeks between cold snaps, plan next year's marketing. A good first step is to check [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-hvac-companies), from the team behind Morning Telos, for the searches your site misses and what ChatGPT says about your company. Those gaps become your topics for spring.
 
 For more ways to fill the shoulder months, see the [marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/) guide. The [home services page](/solutions/home-services/) shows how Morning Telos fits an HVAC business.
 

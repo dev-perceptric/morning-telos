@@ -823,6 +823,8 @@ People like to know who they're buying from. The same story you tell on your web
 
 ### Events, classes and open houses
 
+An event usually takes more than one email, plus somewhere to sign up. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=newsletter-templates), from the team behind Morning Telos, plans the whole campaign and then drafts the emails and the form together, so your date and details match everywhere.
+
 [[TPL events]]
 
 ### Win-back and re-engagement emails

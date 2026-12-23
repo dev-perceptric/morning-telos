@@ -530,6 +530,8 @@ Microsoft sells three AI tools that sound alike. Here is how they differ for a s
 
 None of the three gives you a ready-made team that answers leads and customers for you. That is where an outside tool fits. To see how a ready-made team compares with Copilot line by line, read [Morning Telos vs Microsoft Copilot](/blog/morning-telos-vs-microsoft-copilot/).
 
+If the agent you have in mind is website chat, you may not need to build it in Copilot Studio. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-microsoft-365), from the team behind Morning Telos, already answers customers from your help content and sends harder questions to your team, so your main job is keeping that content up to date.
+
 ## How to Choose AI Tools for Microsoft 365
 
 1. **Find the app where work piles up.** Is it Outlook, Excel, Teams calls or the steps between them? Start with a tool built for that app.

@@ -151,15 +151,16 @@ entries:
 
       **Cons**
 
-      - No free plan, and extra seats cost more
+      - No free plan, and extra prompts cost $85/month
       - Centered on articles, so social posts need another tool
-      - Tracking reports take time to read well
+      - Doesn't publish how many articles each plan covers
 
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 15 AI articles a month
-      - Growth: $399/month billed yearly or $499/month billed monthly, 50 AI articles a month
+      - Essentials: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly, 50 prompts tracked
+      - Pro: $199/month billed yearly or $249/month billed monthly, 150 prompts
+      - Scale: $399/month billed yearly or $499/month billed monthly, 350 prompts
       - Enterprise: Custom pricing, contact sales
     best_for: "Teams that mostly publish long search articles and want to see how AI chatbots mention them."
 
@@ -582,7 +583,7 @@ With 16 options, the easy mistake is paying for five tools and using one. These 
 
 Here is a simple routine that uses the tools above to turn one piece into many. Swap in the tools you already pay for.
 
-1. **Monday: make the main piece.** Film a five-minute tip on your phone, or write one helpful blog post that answers a common customer question.
+1. **Monday: make the main piece.** Film a five-minute tip on your phone, or write one helpful blog post that answers a common customer question. Stuck on the topic? [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-content-generator), from the team behind Morning Telos, finds searches your site doesn't cover yet and can write the post in your brand's voice, so the week starts with something people already look up.
 2. **Tuesday: cut it into clips.** OpusClip or Descript pulls short, captioned clips for Reels, TikTok and YouTube Shorts. CapCut handles quick touch-ups on your phone.
 3. **Wednesday: make the visuals.** Canva turns the key points into a carousel or quote graphic. Online stores can run new product photos through Photoroom for clean backgrounds.
 4. **Thursday: add a voice.** If a clip needs narration or a second language, ElevenLabs reads your script aloud and its Dubbing Studio handles translation.

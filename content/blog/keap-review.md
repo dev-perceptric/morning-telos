@@ -8,9 +8,9 @@ image_alt: "Statue of Midas beside screenshots of Keap"
 team: [midas, cyrus]
 faqs:
   - q: "Is Keap worth it?"
-    a: "Keap is worth it for growing service businesses that sell through follow-up, such as coaches, consultants and financial advisors. You get a CRM, automations, email, texting, booking and payments in one plan, plus hands-on setup help. It's a harder fit for a business with a small list or a tight budget, since the plan starts at $320/month and setup is extra."
+    a: "Keap is worth it for growing service businesses that sell through follow-up, such as coaches, consultants and financial advisors. You get a CRM, automations, email, texting, booking and payments in one plan, plus hands-on setup help. It's a harder fit for a business with a small list or a tight budget, since the plan starts at $299/month and setup is extra."
   - q: "Is Keap free?"
-    a: "No. Keap has no free plan. It offers a 14-day free trial with no credit card. During the trial you can send only 25 emails, after you set up DKIM, and you can't take payments or send texts. After the trial, the plan starts at $320/month for 2 users and 1,500 contacts, plus a required implementation package."
+    a: "No. Keap has no free plan. It offers a 14-day free trial with no credit card. During the trial you can send only 25 emails, after you set up DKIM, and you can't take payments or send texts. After the trial, the plan starts at $299/month for 2 users and 1,500 contacts, plus a required implementation package."
   - q: "What is Keap best for?"
     a: "Keap is best for automated sales follow-up. A form fill, a tag, a purchase or a pipeline stage can start a campaign of emails and texts that runs on its own. Ready-made templates cover lead magnets, webinars, review requests and referrals. Booking, quotes, invoices and payments sit in the same contact record."
   - q: "What are the best Keap alternatives?"
@@ -28,7 +28,7 @@ offer:
     - "Plans from $49/month"
   cta: "Start your free trial"
 ---
-> **Short answer:** Keap is worth it for growing service businesses that win work through follow-up, because one plan covers the CRM, automations, email, texting, booking and payments, with a person to help you set it up. It starts at [$320/month](https://keap.com/pricing) for 2 users and 1,500 contacts, plus a required setup package, so owners with small lists or tight budgets may be happier with a lighter tool.
+> **Short answer:** Keap is worth it for growing service businesses that win work through follow-up, because one plan covers the CRM, automations, email, texting, booking and payments, with a person to help you set it up. It starts at [$299/month](https://keap.com/pricing) for 2 users and 1,500 contacts, plus a required setup package, so owners with small lists or tight budgets may be happier with a lighter tool.
 
 Keap is a CRM and marketing automation tool that helps small businesses follow up with leads, send emails and texts, book appointments and take payments. Coaches, consultants, agencies, financial advisors, gyms and real estate agents are among the businesses it serves.
 
@@ -98,15 +98,15 @@ Keap has a single plan, and the price depends on your contacts and users. Here a
 
 | What you buy | Price |
 |---|---|
-| Up to 1,500 contacts | [$320/month](https://keap.com/pricing) |
-| Up to 2,500 contacts | $356/month |
-| Up to 6,500 contacts | $470/month |
-| Up to 26,500 contacts | $740/month |
+| Up to 1,500 contacts | [$299/month](https://keap.com/pricing) |
+| Up to 2,500 contacts | $335/month |
+| Up to 6,500 contacts | $449/month |
+| Up to 26,500 contacts | $719/month |
 | 50,000+ contacts | Custom pricing, contact sales |
 | Each user after the first 2 | $39/month |
-| Implementation package (required) | $1,500 one time |
+| Implementation package (required) | $1,500 one time, [marked down to $500](https://keap.com/resources/implementation-services) in December 2026 |
 
-![Keap plans page](/img/blog/shots/keap-pricing.webp)
+![Keap plans page](/img/blog/shots/keap-pricing-2027.webp)
 
 The first text tier comes with the plan. Larger tiers range from $24/month to $279/month, and payments carry the usual fees from Keap Pay or your own processor. Keap shows monthly prices. It also sells annual contracts, but it doesn't publish a yearly price, so ask sales for one if you want it.
 
@@ -141,7 +141,7 @@ Thryv now owns Keap. Keap says its products, logins, subscriptions and billing s
 
 Keap says more than 200,000 small businesses have grown with it, and it features customers such as Jenna Kutcher and Donald Miller of StoryBrand.
 
-It's a weaker fit for very small lists, where $320/month plus setup is a big jump. It's also a weaker fit outside the U.S. if text broadcasts matter to you.
+It's a weaker fit for very small lists, where $299/month plus setup is a big jump. It's also a weaker fit outside the U.S. if text broadcasts matter to you.
 
 ## When Businesses Look Beyond Keap
 
@@ -151,6 +151,8 @@ Keap gives you a strong set of tools for follow-up. Some owners find that buildi
 2. **[GoHighLevel](https://www.gohighlevel.com/)**: An all-in-one marketing platform with unlimited contacts and users on every plan, two-way texting and funnels, from [$97/month](https://www.gohighlevel.com/pricing). The [GoHighLevel vs Keap](/blog/gohighlevel-vs-keap/) comparison goes deeper.
 3. **[HubSpot](https://www.hubspot.com/)**: A CRM with free tools for up to 2 users and paid hubs for marketing, sales and service as you grow.
 4. **[ActiveCampaign](https://www.activecampaign.com/)**: Email marketing automation priced by contacts, from [$15/month billed yearly](https://www.activecampaign.com/pricing) for 1,000 contacts, with a 14-day free trial and no card.
+
+When the writing is what slows you down, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=keap-review), from the team behind Morning Telos, gives you a head start. It plans the campaign, then drafts the emails, social posts and form for you to review.
 
 ![Morning Telos Contacts page with leads and their next steps (sample data)](/img/blog/shots/morning-telos-contacts.webp)
 
@@ -162,6 +164,6 @@ Keap gives you a strong set of tools for follow-up. Some owners find that buildi
 
 Keap is a solid pick for service businesses that sell through steady follow-up. One plan holds the CRM, automations, email, texting, booking and payments, and a Customer Success Manager helps you set it up.
 
-Count the full cost before you sign. The plan starts at $320/month, setup is $1,500 one time, and the price climbs as your list grows. Canceling takes a phone call.
+Count the full cost before you sign. The plan starts at $299/month, setup is $1,500 one time (marked down to $500 in December 2026), and the price climbs as your list grows. Canceling takes a phone call.
 
 If you'd rather have the replies and campaigns written for you, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.

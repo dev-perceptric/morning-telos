@@ -97,9 +97,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing per location](https://birdeye.com/pricing/), reviews and listings included
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "HVAC companies with several branches that want reviews, listings and messaging managed per location."
 
   - name: "NiceJob"
@@ -552,7 +552,7 @@ The tools above range from free to several hundred dollars a month per location.
 
 Timing decides whether a customer writes a review or ignores the request. HVAC work has a few natural moments when people are most likely to say yes.
 
-- **Right after an emergency fix:** When the heat comes back on a cold night, the customer is relieved. Ask the same day or the next morning, and name the tech who came out.
+- **Right after an emergency fix:** When the heat comes back on a cold night, the customer is relieved. Ask the same day or the next morning, while the relief is still fresh.
 - **After each tune-up:** Maintenance plan members already trust you. A spring cooling tune-up or a fall heating check is an easy moment to ask.
 - **A few days after a new system install:** Give the homeowner time to feel the difference and see the first quiet days. Then ask about the whole job, from the quote to the cleanup.
 - **When a plan renews:** A customer who signs up for another year is telling you they are happy. That is a good time to ask them to say so in public.
@@ -568,7 +568,9 @@ Homeowners read your replies as closely as the reviews. A few habits make your a
 2. **Answer bad reviews within a day or two.** A fast, calm reply shows the next reader that you take problems seriously.
 3. **Own peak-season delays.** If a review is about a long wait during a heat wave, say sorry for the wait and explain what you are doing to shorten it.
 4. **Take the details offline.** Invite the customer to call or email the office. Never argue about the job in public.
-5. **Use reviews on your website.** Put a few recent ones on your service pages and next to your booking button. The guide to website builders for HVAC companies covers sites that make this easy.
+5. **Use reviews on your website.** Put a few recent ones on your service pages and next to your booking button.
+
+A great review also makes an easy social post for a quiet week in October. You can line it up in July with [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-review-management-for-hvac-companies), from the team behind Morning Telos, which schedules posts to your accounts from one calendar. It's kind to ask the customer first if you'd like to use their name.
 
 Reviews are one part of filling the schedule between seasons. For tune-up emails, social posts and ads, see the [best marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/).
 

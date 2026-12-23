@@ -592,6 +592,8 @@ Here is how a busy owner might use a few of these tools from morning to evening.
 - **All day, the team:** Morning Telos handles the jobs you'd rather not touch. Cleo books meetings without booking over another one, and Irene drafts answers to customer emails. Each one waits for your OK.
 - **Monday morning, the report:** A Routine has the weekly report ready before you sit down. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers and plans the week with you.
 
+Social posts aren't on that timeline because they're easier to do in one batch. Pick an hour, load the week's posts into [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-productivity-tools), from the team behind Morning Telos, and its calendar sends them out while you get on with your day.
+
 ## Where AI Productivity Tools Overlap
 
 Many tools on this list do the same job. Paying for two of them wastes money and splits your attention. Pick one from each group.

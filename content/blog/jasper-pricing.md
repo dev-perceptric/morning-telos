@@ -36,6 +36,8 @@ This post walks through both Jasper plans, the free trial, how the credits rate 
 
 If you want to know what Jasper will cost you before you enter a card, start here. 💵
 
+![Jasper homepage](/img/blog/shots/jasper-home.webp)
+
 ## Jasper Plans at a Glance
 
 Jasper keeps its lineup short. There's one self-serve plan for a single user and one sales-led plan for teams.
@@ -123,6 +125,8 @@ Here's the [credits rate card](https://www.jasper.ai/credits-rate-card), last up
 
 A quick way to plan: a Grid run with 50 rows uses 500 credits. Ten research runs use 400 credits. A month of GEO Hub tracking depends on how many query runs you set up, at 10 credits each.
 
+Is AI search tracking the main reason you're looking at Business? Try [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-pricing), from the team behind Morning Telos, before you book the sales call. It shows what ChatGPT, Gemini and other AI assistants say about your brand, and Starter is $29 a month after a 7-day free trial.
+
 When the base credits run out, you buy more through your Jasper account team. You can pick prepaid packs, which are usually discounted and expire at renewal, or pay-as-you-go, billed monthly with an optional cap. Ask your account team for the credit price when you get your Business quote, so you can plan a busy month.
 
 ## What Costs Extra
@@ -160,7 +164,7 @@ Jasper charges by the seat, with credits on Business. Here's how that compares w
 | Copy.ai | [$29/month for 5 seats billed monthly](https://www.copy.ai/prices) | [See pricing](https://www.copy.ai/prices) | Flat price for 5 seats |
 | ChatGPT | [$20/month](https://chatgpt.com/pricing/) for Plus | Free plan | Per person |
 | Claude | [$17/month](https://claude.com/pricing) for Pro with an annual subscription, $20/month monthly | Free plan | Per person |
-| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly | No trial; 14-day money-back guarantee | Per workspace, with credits |
+| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly (list price) | No trial; 14-day money-back guarantee | Per workspace, with credits |
 
 What the numbers mean for you:
 

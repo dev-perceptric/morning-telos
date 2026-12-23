@@ -186,7 +186,7 @@ If you serve several towns, give each town page its own description. Don't just 
 
 ### Blog Posts and Guides
 
-For blog posts, answer the question in the description or promise a clear payoff for reading.
+For blog posts, answer the question in the description or promise a clear payoff for reading. If the post isn't written yet, it helps to start there, because the description has to match what's on the page. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=meta-description-templates), from the team behind Morning Telos, finds searches your site is missing and writes the article in your brand's voice.
 
 [[TPL blog]]
 

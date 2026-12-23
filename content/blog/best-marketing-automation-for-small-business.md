@@ -201,7 +201,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "Pre-built follow-up campaigns"
     best_for_short: "Service firms chasing leads"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a follow-up machine for service providers, combining a small business CRM with marketing automation. Contacts get tags and lead scores, and pre-built automation templates send emails and texts as leads move through your pipeline. The same plan covers an appointment scheduler, quotes, invoices, payments and automatic Google review requests. Thryv bought Keap, and the Keap name lives on. It suits coaches, consultants and service firms that want sales follow-up and billing in one place.
 
@@ -222,7 +222,7 @@ entries:
       **Pricing**
 
       - Free trial: No card, limited to 25 emails
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
       - Text marketing: Tier 1 included; higher tiers $24 to $279/month
       - Implementation: Required services sold as separate packages
     best_for: "Service businesses that want lead scoring, automated follow-up, quotes and payments in one system."
@@ -322,16 +322,16 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every paid plan"
+    known_for: "Low-cost email automations"
     best_for_short: "Budget-minded creators"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses and creators who want simple automations at a low price. You design emails in a drag-and-drop editor and set up automations in the same account. No feature is held back for a pricier tier; the price moves only with list size and sending. HeyLite, its AI helper, writes copy and builds landing pages and A/B tests. It suits owners who want automation without a steep bill.
+      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses and creators who want simple automations at a low price. You design emails in a drag-and-drop editor and set up automations in the same account. Comfort runs up to 50 automations, while Power removes that cap and lets one automation start from several triggers. HeyLite, its AI helper, writes copy and builds landing pages and A/B tests. It suits owners who want automation without a steep bill.
 
       **Pros**
 
       - Automations on every plan, 3 on Free
-      - Full feature set on paid plans
+      - Up to 50 automations on Comfort, no cap on Power
       - AI writing help and an A/B test generator
       - Sell digital products through Stripe
       - Free plan and a 14-day trial
@@ -348,7 +348,7 @@ entries:
       - Comfort: $10.80/month billed yearly or $12/month billed monthly for 500 subscribers
       - Power: $22.50/month billed yearly or $25/month billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Creators and small businesses that want low-cost email automation with every feature included."
+    best_for: "Creators and small businesses that want low-cost email automation in an easy editor."
 
   - name: "Moosend"
     url: "https://moosend.com/"
@@ -481,7 +481,7 @@ entries:
     best_for_short: "Starting free"
     price_short: "$9/month"
     body: |
-      [Sender](https://www.sender.net/) is a dedicated email and SMS marketing tool built for small and growing businesses that want automation without paying on day one. On the Free Forever plan you get room for 2,500 subscribers, 15,000 monthly emails and ready-made workflows. Paid tiers add text messages, with SMS automation on Professional. Sending simply pauses when you hit your monthly cap, so surprise overage bills never arrive. It suits new businesses building their first list.
+      [Sender](https://www.sender.net/) is a dedicated email and SMS marketing tool built for small and growing businesses that want automation without paying on day one. On the Free Forever plan you get room for 2,500 subscribers, 15,000 monthly emails and ready-made workflows. Paid tiers add text messages, with SMS automation on Professional. Sending pauses when you hit your monthly cap, so surprise overage bills never arrive. It suits new businesses building their first list.
 
       **Pros**
 
@@ -593,6 +593,8 @@ You don't need fifty flows. These six cover most of the money a small business l
 4. **Review request after a job.** Trigger: a job is marked done. Keap sends automatic Google review requests. Morning Telos can write review request emails for you to approve.
 5. **Win-back for quiet customers.** Trigger: no purchase or booking in a set time. Mailchimp's Intuit Intelligence can point out these customers, and Cyrus in Morning Telos writes win-back emails in your voice.
 6. **Abandoned cart, for stores.** Trigger: a shopper leaves items in the cart. Klaviyo, Omnisend and GetResponse all ship this flow ready to use.
+
+Building all six from a blank page takes a while. You'll get there faster by editing drafts, and [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-automation-for-small-business), from the team behind Morning Telos, writes those for you: it plans the campaign, then drafts the emails and the sign-up form for your review.
 
 ## Triggers, Schedules and Approvals
 

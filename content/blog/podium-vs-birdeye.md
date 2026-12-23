@@ -48,7 +48,7 @@ Here is how they compare, side by side. ⚖️
 | Free plan or trial | No free plan, buy through sales | No free plan, quote through a form |
 | Reviews | Google and Facebook requests by text, AI replies | Review generation and management |
 | Messaging | One inbox for texts, calls, email, web chat and social | Messaging and a website chatbot |
-| Listings and social | Not its focus | Listings and AI search tools, social on Dominate |
+| Listings and social | Not its focus | Listings and AI search tools, social posting through Jay |
 | AI that does the work | AI Employee add-on answers and books leads | AI coworkers Jay, Myna and Robin |
 
 ![Podium homepage](/img/blog/shots/podium.webp)
@@ -83,7 +83,7 @@ Podium puts texts, calls, email, web chat and social messages in one inbox. Podi
 
 Birdeye includes messaging and a website chatbot on its plans. Myna, one of its AI coworkers, works as a 24/7 front desk and can book appointments. Mass texting is an add-on.
 
-If a chat bubble on your website is the main thing you want, standalone chatbots are worth a look too. The [best AI chatbots for landscapers](/blog/best-ai-chatbot-for-landscapers/) list shows how those tools compare for a local service business.
+If a chat bubble on your website is the main thing you want, standalone chatbots are worth a look too. The [best AI chatbots for landscapers](/blog/best-ai-chatbot-for-landscapers/) list shows how those tools compare for a local service business. A shop that wants chat without a full review platform could start with [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=podium-vs-birdeye), from the team behind Morning Telos, because it answers visitors from your own help content and hands the hard questions to your staff.
 
 **Who wins:** Podium if phone calls and texting run your business. Birdeye if you want a website chatbot and a front desk agent across locations.
 
@@ -97,7 +97,7 @@ Birdeye splits its AI into three coworkers. Jay handles marketing, including AI 
 
 ## Listings, Search and Social Posts
 
-Birdeye manages your business listings and adds AI search optimization, which Jay, its marketing coworker, helps run. The top plan, Dominate, adds social media publishing across locations.
+Birdeye manages your business listings and adds AI search optimization, which Jay, its marketing coworker, helps run. Jay also covers social posting across locations.
 
 Podium's focus is leads, messages, reviews and payments. If listings and social posts matter to you, plan to pair it with another tool.
 
@@ -126,9 +126,9 @@ Podium shows base prices, though it says pricing can vary by industry, partnersh
 
 **Birdeye:**
 
-- Starter: [Priced per location per month](https://birdeye.com/pricing/), with reviews, Search AI, listings, messaging and a chatbot
-- Growth: Priced per location per month
-- Dominate: Priced per location per month, adds social
+- Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+- Myna (front desk): Custom pricing per location each month
+- Robin (customer feedback): Custom pricing per location each month
 - To see prices: enter a business email or schedule a quote
 
 ![Birdeye plans page](/img/blog/shots/birdeye-pricing.webp)

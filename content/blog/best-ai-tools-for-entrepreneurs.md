@@ -523,7 +523,7 @@ A business at the idea stage needs different help than one with paying customers
 
 **Testing an idea.** Use Perplexity to size up the market and study competitors, with sources you can check. Ask ChatGPT or Claude to help you write a one-page plan and test a few prices. Then turn it into a short deck in Gamma that you can show a mentor or a first customer. You can do all of this on free plans.
 
-**Launching.** Get online with Durable if you sell a service, or Lovable if your product is an app. Make your launch posts and flyers in Canva. If your launch includes a demo video, Descript makes editing simple and ElevenLabs can add a clean voiceover. Run your emails and pitches through Grammarly before they go out.
+**Launching.** Get online with Durable if you sell a service, or Lovable if your product is an app. Make your launch posts and flyers in Canva. If your launch includes a demo video, Descript makes editing simple and ElevenLabs can add a clean voiceover. Run your emails and pitches through Grammarly before they go out. Because a launch works best as one story, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-entrepreneurs), from the team behind Morning Telos, plans the campaign first and then drafts the emails and signup form from it.
 
 **Winning your first customers.** This is where speed matters. Fathom records your sales calls and lists the action items, so no promise slips. Morning Telos's sales rep, Midas, replies to new leads and follows up every quote from your own inbox, with your OK on each message. Leo keeps your social posts going while you're busy serving people.
 

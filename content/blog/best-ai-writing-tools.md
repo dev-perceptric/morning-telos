@@ -212,15 +212,15 @@ entries:
 
       **Cons**
 
-      - Starter is pricey if you only need writing
+      - Essentials is pricey if you only need writing
       - No help with emails or customer replies
-      - Each plan limits how many people can log in
+      - You'll need to ask how many articles you get
 
       **Pricing**
 
       - Free trial: 7 days, card required
-      - Starter: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly
-      - Basic: $199/month billed yearly or $249/month billed monthly
+      - Essentials: [$79/month billed yearly](https://writesonic.com/pricing) or $99/month billed monthly
+      - Pro: $199/month billed yearly or $249/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Marketing teams whose main writing job is web articles that should show up in Google and AI answers."
 
@@ -229,30 +229,30 @@ entries:
     shot: /img/blog/shots/rytr.webp
     known_for: "Follow-ups that remember each client"
     best_for_short: "Client follow-up emails"
-    price_short: "$7.50/month"
+    price_short: "$19/month"
     body: |
-      [Rytr](https://rytr.me/) started as a low-cost AI writer and now calls itself an AI relationship manager and follow-up assistant. It reads Gmail, Outlook, Slack, Google Calendar and meeting notes to remember what you promised each person, then drafts follow-up emails that wait for your approval. The old writer lives on as Create, with 40+ use cases and 22 tones. A daily brief shows who is waiting on you. It suits founders and client-facing staff who juggle many conversations.
+      [Rytr](https://rytr.me/) started as a low-cost AI writer and now calls itself an AI relationship manager and follow-up assistant. It reads Gmail, Outlook, Slack, Google Calendar and meeting notes to remember what you promised each person, then drafts follow-up emails that wait for your approval. The old writer lives on as Create, where you can still draft short pieces in 20+ tones. A daily brief shows who is waiting on you. It suits founders and client-facing staff who juggle many conversations.
 
       **Pros**
 
       - Remembers promises from email and meetings
       - Follow-up drafts wait for your OK
-      - Create covers 40+ writing use cases
+      - Create still writes short pieces in 20+ tones
       - Extension works in Gmail, Slack and LinkedIn
       - Free forever plan
 
       **Cons**
 
-      - The free character limit can run out fast
+      - The free plan covers a small circle of contacts
       - Built for one-to-one follow-ups more than campaigns
       - Works best with access to your inbox and Slack
 
       **Pricing**
 
-      - Free: [$0](https://rytr.me/pricing), with 10,000 characters a month and 1 connected source
-      - Lite: $7.50/month billed yearly or $9/month billed monthly
-      - Personal: $15/month billed yearly or $19/month billed monthly
-      - Pro: $39/month billed yearly or $49/month billed monthly
+      - Free: [$0](https://rytr.me/pricing), with 1 connected source and 25 relationships
+      - Personal: $19/month billed monthly, with 2 sources and 250 relationships
+      - Pro: $49/month billed monthly, with every source and 1,000 relationships
+      - Yearly billing takes 20% off both paid plans
     best_for: "Founders and client-facing staff who want help remembering and writing every follow-up."
 
   - name: "Surfer"
@@ -324,13 +324,13 @@ entries:
     best_for_short: "Google Workspace users"
     price_short: "$4.99/month"
     body: |
-      [Google Gemini](https://gemini.google.com/app) is a widely used AI writing tool from Google for anyone whose workday runs through Gmail and Google Docs. On paid plans it drafts and rewrites inside Gmail, Docs, Sheets and Slides, so a reply or a memo starts on the page where it will live. Canvas gives you room to shape longer drafts, and Gemini Notebook keeps research and writing together. It suits small businesses that already run on Google Workspace.
+      [Google Gemini](https://gemini.google.com/app) is a widely used AI writing tool from Google for anyone whose workday runs through Gmail and Google Docs. On paid plans it drafts and rewrites inside Gmail, Docs, Sheets and Slides, so a reply or a memo starts on the page where it will live. Canvas gives you room to shape longer drafts, and Gemini Notebook (formerly NotebookLM) keeps research and writing together. It suits small businesses that already run on Google Workspace.
 
       **Pros**
 
       - Writes inside Gmail and Docs on paid plans
       - Canvas for shaping longer drafts
-      - Notebook keeps notes and drafts together
+      - Gemini Notebook keeps notes and drafts together
       - Also works in Chrome
       - Free plan with any Google Account
 
@@ -470,6 +470,8 @@ Most owners don't need one tool for everything. They need the right tool for eac
 - **A last read:** Grammarly checks tone and typos on anything you wrote by hand.
 
 In Morning Telos you don't have to pick the writer for each job. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), hands each task to the teammate who does it.
+
+Blog posts are the writing most weeks never reach. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-writing-tools), from the team behind Morning Telos, finds searches you're missing and writes the article in your brand's voice, so your blog keeps moving while you're busy with the inbox.
 
 ## How to Keep AI Writing Sounding Like You
 

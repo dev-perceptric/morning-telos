@@ -386,7 +386,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "CRM plus booking and payments"
     best_for_short: "Coaches and service providers"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a CRM and marketing automation tool for service providers who want follow-up, booking and payments in one account. Contacts carry tags and lead scores, and a pipeline tracks each deal. Proven Automation Templates run your follow-up emails and texts, and the AI Automation Assistant writes copy for a whole campaign. You can book appointments, send quotes and invoices and take payments. One plan covers the whole platform, with a required setup package. Thryv owns Keap now, and the Keap name stays.
 
@@ -407,8 +407,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card, with limited sending
-      - Keap: [$320/month](https://keap.com/pricing) billed monthly for 2 users and 1,500 contacts
-      - Implementation: Required one-time package, listed at $1,500
+      - Keap: [$299/month](https://keap.com/pricing) billed monthly for 2 users and 1,500 contacts
+      - Implementation: Required one-time package, listed at $1,500 and marked down to $500 in December 2026
       - 50,000+ contacts: Custom pricing, contact sales
     best_for: "Coaches, consultants and advisors who want leads, bookings and payments in one CRM."
 
@@ -565,7 +565,7 @@ If you do want a new CRM, the rest of this guide will help you pick and move. If
 
 1. **Count the features you used last quarter.** Open your Salesforce setup and list what the team really touched. Most small teams use contacts, a pipeline, email sync and reminders.
 2. **Price it at your real team size.** Nearly every tool on this list bills by the person. monday CRM starts at 3 seats, Attio prices by workspace and Keap bundles 2 users. Morning Telos is one monthly price for the whole team.
-3. **Match the CRM to how you sell.** Phone-heavy teams should look at Close or Freshsales. Google Workspace firms may like Copper. Teams that deliver projects after the sale can try Insightly or Capsule CRM.
+3. **Match the CRM to how you sell.** Phone-heavy teams should look at Close or Freshsales. Google Workspace firms may like Copper. Teams that deliver projects after the sale can try Insightly or Capsule CRM. For B2B teams that live in email and calls, [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=salesforce-alternatives), from the team behind Morning Telos, is a CRM that updates itself from both, so nobody spends the evening typing up notes.
 4. **Check the AI for real work.** Many tools score leads or summarize calls. Fewer write the reply and send it. Decide which one saves you more time.
 5. **Look at contracts and refunds.** Pipedrive's annual plans can't be refunded. Zoho CRM has no contracts. Close offers a 30-day money-back guarantee.
 6. **Run a real week in the trial.** Put ten live leads through the new tool and see which ones got a reply on time. Zoho CRM fans can compare more options in the [Zoho CRM alternatives](/blog/zoho-crm-alternatives/) list.

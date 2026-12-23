@@ -77,9 +77,9 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "AI team members on every plan"
     best_for_short: "Growing home service crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used home service apps for booking, estimates, invoices and payments, for teams of 1 to 100+. Every plan ships with AI team members, and people at Housecall Pro pick up when you need help by phone or chat. A paid add-on called CSR AI takes calls and chats at any hour. Max adds route optimization and AI Pricing Insights with real-time price benchmarks. Consumer financing on every plan helps when a client weighs a big hardscape job.
+      [Housecall Pro](https://www.housecallpro.com/) is one of the most widely used home service apps for booking, estimates, invoices and payments, for teams of 1 to 100+. Every plan ships with AI team members, and people at Housecall Pro pick up when you need help by phone or chat. A paid add-on called CSR AI takes calls and chats at any hour. Max adds route optimization, so crews spend less of the day driving. Consumer financing on every plan helps when a client weighs a big hardscape job.
 
       **Pros**
 
@@ -98,9 +98,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Max, no card
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Landscapers with growing crews who want AI help, route planning and financing in one home service app."
 
   - name: "Workiz"
@@ -326,7 +326,7 @@ entries:
     best_for_short: "Multi-branch landscapers"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform with AI coworkers, priced per location and built mainly for brands with many locations. Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Review tools, listings, messaging and a website chatbot come with every plan, and Dominate adds social publishing. It suits landscaping companies with several branches that want reviews and listings managed from one screen.
+      [Birdeye](https://birdeye.com/) is a reputation platform with AI coworkers, priced per location and built mainly for brands with many locations. Jay handles marketing, Myna runs a 24/7 front desk and Robin looks after customer experience. Review tools, listings, messaging and a website chatbot sit in one platform, and it handles social publishing too. It suits landscaping companies with several branches that want reviews and listings managed from one screen.
 
       **Pros**
 
@@ -334,7 +334,7 @@ entries:
       - Asks for reviews and helps answer them
       - Listings and AI search tools
       - Website chatbot on every plan
-      - Social publishing on Dominate
+      - Social publishing across locations
 
       **Cons**
 
@@ -344,9 +344,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Get a quote](https://birdeye.com/pricing/), priced per location each month
-      - Growth: Get a quote, per location
-      - Dominate: Get a quote, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Landscaping companies with several branches that want AI help with reviews, listings and messages."
 
   - name: "Smith.ai"
@@ -586,7 +586,7 @@ The tools on this list do very different jobs. Grouping them by where they work 
 - **On the phone:** Smith.ai, Avoca, CallRail and the phone add-ons from Jobber, Housecall Pro and Workiz answer or track calls. If missed calls are your biggest leak, this is the group to look at first.
 - **On your public profile:** Google Business Profile, NiceJob, Podium and Birdeye shape what homeowners see before they call. Canva helps the photos you post there look their best.
 
-A common setup for a small crew is one app from the truck group, one from the office group and a free Google Business Profile. Add a phone tool only if you know calls slip through.
+A common setup for a small crew is one app from the truck group, one from the office group and a free Google Business Profile. Add a phone tool only if you know calls slip through. If they do, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-landscapers), from the team behind Morning Telos, keeps your current number and answers while the mowers are running. It can book the spring cleanup on the call and text the client a confirmation.
 
 ## Landscaping Jobs to Hand to AI, and Jobs to Keep
 

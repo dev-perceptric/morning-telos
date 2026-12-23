@@ -137,15 +137,15 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every plan"
+    known_for: "A tidy editor with landing pages"
     best_for_short: "Low-cost email and pages"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses that want clean emails without a lot of setup. All paid plans share one feature set, automations and A/B tests included. HeyLite, its AI, writes emails and builds landing pages, and an MCP connection lets Claude or ChatGPT draft emails in your account. You could build a landing page just for EV charger installs and send people there from each email. It suits electricians who want simple tools at a low price.
+      [MailerLite](https://www.mailerlite.com/) is a strong email marketing tool for small businesses that want clean emails without a lot of setup. Comfort, the lower paid plan, includes A/B tests and up to 50 automations, which is plenty for most electrical shops. HeyLite, its AI, writes emails and builds landing pages, and an MCP connection lets Claude or ChatGPT draft emails in your account. You could build a landing page just for EV charger installs and send people there from each email. It suits electricians who want simple tools at a low price.
 
       **Pros**
 
-      - Every feature on every paid plan
+      - A/B tests on the lower paid plan
       - AI writing assistant and landing page builder
       - Click maps show what people tap
       - Works with Claude and ChatGPT
@@ -371,7 +371,7 @@ entries:
       **Cons**
 
       - Yearly savings apply only to the first year
-      - You may still write each email yourself
+      - AI drafts still need your prompt and a careful read
       - Sending pauses when you hit the monthly limit
 
       **Pricing**
@@ -442,7 +442,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $299/month with 5 users included
       - Max: $649/month with 8 users included
-      - Prices shown are for a plumbing business; other trades may see different prices
+      - Extra users on team plans: $100/month each on Essentials, $75/month each on Max
     best_for: "Electrical shops that want proposals and financing in the same app that runs the jobs."
 
   - name: "ServiceTitan"
@@ -574,7 +574,7 @@ A new email tool is only as good as the first few emails you put in it. Here is 
 2. **Split homeowners from commercial clients.** A property manager doesn't need a holiday lighting safety tip, and a homeowner doesn't need your commercial service rates.
 3. **Write your quote follow-up.** Two or three short emails after each quote work well. Explain the permit and inspection steps, and give a simple way to book.
 4. **Add a welcome email for new leads.** When someone fills out your website form, a quick welcome sets expectations. In Morning Telos, Cleo follows up on form replies that land in your inbox, and Cyrus writes welcome emails in your voice.
-5. **Plan a few seasonal emails.** Generator reminders before storm season and a safety check offer for older homes give people a reason to call.
+5. **Plan a few seasonal emails.** Generator reminders before storm season and a safety check offer for older homes give people a reason to call. It also helps to plan the season as one campaign, and [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-electricians), from the team behind Morning Telos, will draft each email for you to review, along with a sign-up form for generator checks.
 6. **Ask for reviews.** Send a thank-you with a review link after each job. Broadly and Housecall Pro handle review requests, and Morning Telos can write review request emails for you to approve.
 
 Email works best next to a fast first reply. If you want help answering website visitors the moment they arrive, see the [best AI chatbots for electricians](/blog/best-ai-chatbot-for-electricians/). The [home services page](/solutions/home-services/) on the Morning Telos site walks through how its AI team helps trade shops with leads and email. Plumbers lean on emergency work instead, and their [email marketing guide](/blog/best-email-marketing-for-plumbers/) covers the reminders that matter most to them.

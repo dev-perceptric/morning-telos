@@ -144,7 +144,7 @@ templates:
         [Staff name]
     - title: "After praise for a staff member"
       text: |
-        Thanks, [Name]! I'll pass that on to [Staff name]. If you'd like to mention them in a Google review, they'd love to see it: [Link]
+        Thanks, [Name]! I'll pass that on to [Staff name]. If you'd like to share how it went in a Google review, here's the link: [Link]
     - title: "After a referral"
       text: |
         Hi [Name], thanks for sending [friend's name] our way! We really appreciate it. If you haven't yet, would you leave us a quick review too? [Link]

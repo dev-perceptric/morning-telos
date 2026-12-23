@@ -46,7 +46,7 @@ Here's how to tell which one fits the way your week works. ⚖️
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-chatgpt) per workspace | Free plan, or [Plus at $20/month](https://chatgpt.com/pricing/) on monthly billing |
 | Free plan or trial | 14-day trial, no card needed | Free plan with no cap on text chats |
 | How you work with it | Tag a teammate with @ and approve what comes back | Type a prompt and use the answer |
-| Works inside | Gmail, Outlook, calendars, CRMs, help desks, social networks, site builders | Excel, Word, PowerPoint, Google Sheets |
+| Works inside | Gmail, Outlook, calendars, CRMs, help desks, social networks | Excel, Word, PowerPoint, Google Sheets |
 | Images and voice | No | Image creation and voice chats |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with scheduled tasks, ChatGPT Work and Codex |
 
@@ -58,7 +58,7 @@ Here's how to tell which one fits the way your week works. ⚖️
 
 ChatGPT starts with an empty box. You can ask it to plan a menu, fix a formula, explain a lease or write a toast. That range is its biggest strength. It also means you decide every job, write every prompt and carry every answer to wherever it needs to go.
 
-Morning Telos starts with a staff list. Each AI employee has a role, from sales rep to website builder, and you hand work over by tagging one with @. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), sits down with you to plan the week and routes each task to whoever owns it. He can answer questions about the business using real numbers pulled from each app you connect. He only reads data, so he never changes anything on his own.
+Morning Telos starts with a staff list. Each AI employee has a role, from sales rep to automation builder, and you hand work over by tagging one with @. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), sits down with you to plan the week and routes each task to whoever owns it. He can answer questions about the business using real numbers pulled from each app you connect. He only reads data, so he never changes anything on his own.
 
 **The verdict:** ChatGPT, if your needs change from hour to hour. Morning Telos, if the same jobs land on your desk every week.
 
@@ -76,7 +76,7 @@ Morning Telos isn't built as a general question box. You can chat with the team,
 
 ChatGPT has a wide creative kit. It makes images, holds voice chats and runs deep research across the web. It reads the files you upload and analyzes data, which helps when you want to make sense of a sales export or compare supplier quotes in a spreadsheet. Its extensions bring that help into Excel, Word, PowerPoint and Google Sheets.
 
-Morning Telos doesn't make images, take voice chats or build slide decks. Its research is narrow and tied to growth. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, handles keyword research, plans content and watches where you rank. He also runs a daily check of the questions people put to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, so you can see which businesses get named for your trade and whether yours is one of them.
+Morning Telos doesn't make images, take voice chats or build slide decks. Its research is narrow and tied to growth. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, handles keyword research, plans content and watches where you rank. He also checks the questions people put to AI tools, daily for ChatGPT, Gemini and Google AI Overviews and weekly for Claude and Perplexity, so you can see which businesses get named for your trade and whether yours is one of them.
 
 **The verdict:** ChatGPT, for images, voice and broad research. Morning Telos, for knowing how your business shows up in search and AI answers.
 
@@ -155,6 +155,8 @@ Morning Telos has clear limits too:
 - Bulk email goes out from your own inbox a few at a time, so it suits small lists better than very large ones
 - There's no way to design custom agents of your own; you get the 8 set roles
 - Nothing free once the 14-day trial ends
+
+The website chat gap has an easy fix. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-chatgpt), from the team behind Morning Telos, answers visitors from your own help content and checks each answer it gives. Tricky questions go to your team, so nobody gets stuck with a guess.
 
 ## Using ChatGPT and Morning Telos Together
 

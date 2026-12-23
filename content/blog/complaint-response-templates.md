@@ -714,7 +714,7 @@ If the complaint is about a quote, [Midas](/ai-employees/ai-sales-rep/), the AI 
 | A bad public review | Within a day, after you've read your records | Public Review or Comment |
 | The fix is done | One week later | After the Fix |
 
-Saved replies work well for everyday questions. Complaints are different, and they need a fresh line or two each time. For the quick, repeat answers, keep a set of [canned response templates](/blog/canned-response-templates/) and write complaint replies with more care.
+Saved replies work well for everyday questions. Complaints are different, and they need a fresh line or two each time. For the quick, repeat answers, keep a set of [canned response templates](/blog/canned-response-templates/) and write complaint replies with more care. Those everyday questions can also go to [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=complaint-response-templates), from the team behind Morning Telos. It's an AI helpdesk that answers them on chat, email and WhatsApp from your help content. The hard ones come to you, which leaves more of your day for the complaints.
 
 ## Mistakes to Avoid
 

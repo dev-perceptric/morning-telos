@@ -45,7 +45,7 @@ The answer depends on the kind of work you want off your plate. ⚖️
 | Best for | Owners who want customer and marketing jobs handled every week | People who write, research, code and build documents |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-claude), whole workspace | [$17/month](https://claude.com/pricing) with an annual subscription, or $20/month billed monthly |
 | Free plan or trial | 14-day trial with no card | Free plan, with limits every 5 hours and every week |
-| Builds files | Website pages on Framer, Webflow, WordPress, WordPress.com or Shopify | Documents, slides, spreadsheets, Artifacts and code |
+| What it builds | Automations that link your apps | Documents, slides, spreadsheets, Artifacts and code |
 | Works inside | Your inbox, calendar, CRM, help desk and social accounts | Chrome, Microsoft 365, Outlook and Google Workspace (paid plans) |
 | Learns about you | Reads your website at sign-up, plus Knowledge and Memory | Memory across conversations and connectors to your tools |
 | AI that does the work | Yes, and nothing goes out until you approve it | Yes, with tasks you hand off or schedule on paid plans |
@@ -72,7 +72,7 @@ Claude creates documents, slides, spreadsheets and other files right in the chat
 
 Morning Telos doesn't make documents, slide decks or spreadsheets. The one thing it builds is automations. [Archon](/ai-employees/ai-automation-builder/), the automation builder, links the apps you already use, like sending each new form lead to your CRM and inbox. He tests each automation and turns it on only after you approve it.
 
-**Best fit:** Claude, for any file you'd print, send or present. Morning Telos, for new pages on the website you already have.
+**Best fit:** Claude, for any file you'd print, send or present. Morning Telos, for the emails and posts your customers see each week.
 
 ## How Each One Gets to Know You
 
@@ -90,7 +90,7 @@ On paid plans, Claude comes to you. Claude in Chrome works alongside your browsi
 
 Morning Telos works in your apps on its own, one job per teammate. [Midas](/ai-employees/ai-sales-rep/) is the sales rep. New leads get a reply from your Gmail or Outlook, a call gets booked and every open quote gets a follow-up. He updates HubSpot, Pipedrive or Salesforce as he goes, and if you don't use a CRM, his Leads list does the job. [Irene](/ai-employees/ai-customer-support/) draws on your own business knowledge to answer customers in Gmail, Outlook, Zendesk or Help Scout, and she flags refunds, legal questions and upset customers for you to handle. Questions she sees again and again become an FAQ. [Cleo](/ai-employees/ai-scheduling-assistant/) looks at Google Calendar or Calendly, picks an open time, books the meeting and sends invites and reminders after your OK. She won't book on top of something already on your calendar.
 
-There are other ways to reach the team, too. The team has its own email address you can forward mail to, a Chrome extension that sends it any web page, and a Slack connection.
+There are other ways to reach the team, too. The team has its own email address you can forward mail to, and there's a Chrome extension that sends it any web page.
 
 **Best fit:** Claude, if you want help while you work your own inbox. Morning Telos, if you want the inbox worked for you and the replies held for approval.
 
@@ -100,7 +100,7 @@ Claude's paid plans let you hand off tasks and schedule them, so a job can keep 
 
 Morning Telos is designed around the hand-off. Each teammate owns a lane, so you don't explain the job from scratch each time. Routines let a teammate repeat work on a timetable. [Leo](/ai-employees/ai-social-media-manager/) can build next week's posts every Friday and schedule them on Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube after you give the go-ahead, then report which posts did best. [Cyrus](/ai-employees/ai-email-marketing/) drafts campaigns plus welcome and win-back emails that sound like you. Once you've checked a test and approved, they go out in small batches from your own Gmail or Outlook.
 
-Every email, post, page and booking waits for your OK. If a teammate has earned your trust, you can turn on Autopilot for that teammate alone and leave approvals on for everyone else.
+Every email, post and booking waits for your OK. If a teammate has earned your trust, you can turn on Autopilot for that teammate alone and leave approvals on for everyone else.
 
 **Best fit:** Claude, for long one-off tasks. Morning Telos, for the jobs that come back every week and touch customers.
 
@@ -162,7 +162,9 @@ Every tool has edges, and an honest comparison names them. Before you choose, kn
 
 The two fit side by side. Keep Claude for proposals, research, slide decks and anything you'd sit and think through. Let Morning Telos take the leads, customer emails, bookings, posts and campaigns that never stop.
 
-The tools also meet in one surprising place. Customers now ask assistants like Claude to recommend a local business. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, tracks that for you. On top of keyword research, a content plan and rank tracking, he looks each day at which businesses Claude, ChatGPT, Perplexity, Gemini and Google AI Overviews recommend for your trade.
+The tools also meet in one surprising place. Customers now ask assistants like Claude to recommend a local business. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, tracks that for you. On top of keyword research, a content plan and rank tracking, he looks at which businesses AI tools recommend for your trade, daily for ChatGPT, Gemini and Google AI Overviews and weekly for Claude and Perplexity.
+
+Theseus plans the content and leaves the writing to you, so this is another spot where Claude can pitch in. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-claude), from the team behind Morning Telos, works right from Claude: it finds the searches you're missing, then writes and publishes articles for them in your brand's voice.
 
 Still torn between the two big chat assistants? The [ChatGPT vs Claude](/blog/chatgpt-vs-claude/) breakdown puts them side by side. To see how Morning Telos lines up against OpenAI's assistant, read [Morning Telos vs ChatGPT](/blog/morning-telos-vs-chatgpt/).
 

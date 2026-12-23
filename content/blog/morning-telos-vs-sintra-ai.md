@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Sintra AI?"
     a: "It depends on the work you want off your plate. Sintra AI is a great fit for solo owners who want help making content, images, short video ads and slide decks from one chat. Morning Telos fits owners who want lead replies, quote follow-ups, support emails and bookings handled in their own inbox, calendar and CRM, with their OK first."
   - q: "Which is cheaper, Morning Telos or Sintra AI?"
-    a: "Sintra AI costs $52/month on its 12-month plan, paid upfront, or $97/month if you pay month to month. Morning Telos costs $49/month for Starter or $149/month for Pro, billed monthly. For month-to-month billing, Morning Telos Starter costs less. For a full year paid in advance, the two are close."
+    a: "It depends on whether Sintra has a sale on. Its list prices are $52/month on the 12-month plan, paid upfront, or $97 month to month. In December 2026 a sale cut those to $15.60 and $48.50, which makes Sintra cheaper if you prepay a year. Morning Telos is $49/month for Starter or $149/month for Pro, billed monthly, so month to month the two are about even during the sale."
   - q: "Can I switch from Sintra AI to Morning Telos?"
     a: "Yes. Start the 14-day Morning Telos trial while your Sintra plan is still active. Morning Telos reads your website at sign-up, so it learns your services and tone without a manual import. Copy any brand notes or files from Sintra's Brain AI into Morning Telos Knowledge, connect your inbox and calendar, then test one real job."
   - q: "Does Morning Telos or Sintra AI have a free plan?"
@@ -43,7 +43,7 @@ By the end, you'll know which one fits the work you actually need done. ⚖️
 | | Morning Telos | Sintra AI |
 |---|---|---|
 | Best for | Small businesses that want leads, customers and posts handled with their OK | Solo owners and small teams who want content and media help from one chat |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup) (Starter, billed monthly) | [$52/month](https://sintra.ai/pricing) on the 12-month plan, paid upfront |
+| Starting price | [$49/month](https://chat.morningtelos.com/#signup) (Starter, billed monthly) | [$52/month](https://sintra.ai/pricing) list price on the 12-month plan, paid upfront ($15.60 in a December 2026 sale) |
 | Free plan or trial | 14-day free trial, no card | No free trial; 14-day money-back guarantee |
 | AI roles | 8 AI employees, including a chief of staff and a sales rep | 12 AI helpers, from social media to recruiting |
 | Business memory | Learns from your website, plus Knowledge and Memory you can edit | Brain AI with a Brand Kit, uploaded files and saved notes |
@@ -81,9 +81,9 @@ Morning Telos also has a chief of staff. [Alexander](/ai-employees/ai-chief-of-s
 
 This is where Sintra AI shines. It writes copy, makes images and builds slide decks in chat. It makes short on-brand video ads with audio from a prompt, in 5, 10 or 15 second lengths. It can build and edit websites and write SEO blog posts. A built-in text editor lets you polish anything it writes before you use it. Soshie plans, writes and publishes social posts, and a Facebook Commenter automation can answer comments.
 
-Morning Telos focuses on the writing and the schedule. Leo plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. Cyrus writes campaigns, welcome emails and win-back emails in your voice and sends them from your own inbox after you send a test and approve. Archon links the apps you already use into automations, with nothing turned on until you approve. Theseus does keyword research, plans content and checks how your business shows up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day.
+Morning Telos focuses on the writing and the schedule. Leo plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. Cyrus writes campaigns, welcome emails and win-back emails in your voice and sends them from your own inbox after you send a test and approve. Archon links the apps you already use into automations, with nothing turned on until you approve. Theseus does keyword research, plans content and checks how your business shows up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews week after week.
 
-Morning Telos is not a video or image studio. If short video ads are a big part of your marketing, Sintra does more of that job.
+Morning Telos is not a video or image studio. If short video ads are a big part of your marketing, Sintra does more of that job. Morning Telos doesn't write blog posts either. For those, there's [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-sintra-ai), from the team behind Morning Telos, which finds searches you're missing and writes articles in your brand's voice.
 
 **Who wins:** Sintra AI for images, video ads and slide decks. Morning Telos for a steady post plan, email campaigns and search work tied to your own site.
 
@@ -99,7 +99,7 @@ Morning Telos makes approval the center of the product. Nothing goes out until y
 
 Sintra AI keeps one shared memory called Brain AI. It holds a Brand Kit, a knowledge base of uploaded files (PDF, TXT, CSV and 20 other formats) and notes saved from chats. Every helper uses it, and each workspace has its own. That helps if you run more than one business, since Sintra includes unlimited workspaces.
 
-Morning Telos reads your website at sign-up to learn your services, area, prices and tone. Everything it knows sits in Knowledge, which you can edit. It also keeps Memory, which holds facts it learned in chats that you can see and delete. Skills are playbooks for each job that you can copy and change. You can also send work to the team by email, from a Chrome extension or from Slack.
+Morning Telos reads your website at sign-up to learn your services, area, prices and tone. Everything it knows sits in Knowledge, which you can edit. It also keeps Memory, which holds facts it learned in chats that you can see and delete. Skills are playbooks for each job that you can copy and change. You can also send work to the team by email or from a Chrome extension.
 
 **Who wins:** Morning Telos if you want a fast start with no setup. Sintra AI if you want to upload a lot of brand files or manage several businesses.
 
@@ -117,7 +117,7 @@ Every Sintra X plan includes all 12 helpers, 250 credits a month, unlimited team
 
 ![Sintra AI plans page](/img/blog/shots/sintra-pricing.webp)
 
-The screenshot above shows a limited-time offer that ends December 6, 2026. The crossed-out numbers are Sintra's regular prices, and those are the prices used in this post.
+Those are Sintra's list prices, the crossed-out numbers in the screenshot. Sintra's page had a sale on when we checked on December 22, 2026: $15.60/month on the 12-month plan, $23.60 on 3 months and $48.50 month to month. No end date was shown. Sintra runs sales often enough that it's worth looking at its page on the day you decide.
 
 Morning Telos has two plans, both billed monthly:
 

@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - 12-month plan: [$52/month](https://sintra.ai/pricing), paid upfront for the year
+      - 12-month plan: [$52/month](https://sintra.ai/pricing), paid upfront for the year (list price; $15.60 in a December 2026 sale)
       - 3-month plan: $59/month, paid upfront for 3 months
       - 1-month plan: $97/month billed monthly
     best_for: "Solo owners and small teams who want content, SEO and social help from named helpers, with no seat fees."
@@ -593,7 +593,7 @@ The 16 tools above fall into five groups. Find yours first, then compare the too
 ## How to Choose a Relevance AI Alternative
 
 1. **Be honest about who will build.** If nobody on your team wants to design and test agents, skip the builders and look at ready-made teams first.
-2. **List the jobs that wait the longest.** Lead replies, quote follow-ups, support emails, posts and reports all count. Pick a tool that covers your top two without extra setup.
+2. **List the jobs that wait the longest.** Lead replies, quote follow-ups, support emails, posts and reports all count. Pick a tool that covers your top two without extra setup. Say your top two are finding B2B leads and keeping the CRM current. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=relevance-ai-alternatives), from the team behind Morning Telos, does both, and its 14-day free trial gives you time to test it on accounts you know.
 3. **Work out how each tool charges.** Relevance AI counts Actions and Vendor Credits. Others charge per seat, per credit, per hour of work, per task or per workflow run. Morning Telos charges a flat $49 or $149 a month. Estimate a busy month before you compare.
 4. **Check approvals and controls.** If a tool emails customers as you, you should see every message before it leaves. The better tools let you loosen this for one job after it has proven itself.
 5. **Look at support hours and trial terms.** Relevance AI support follows Sydney business hours. Ask each vendor when they answer, and use a trial or money-back window while you test.

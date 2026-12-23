@@ -519,6 +519,8 @@ It is easier to choose once you see where each tool lives. Here they are, sorted
 - **Google Sheets:** ChatGPT has an extension for Sheets, and Streak links its pipelines to Sheets.
 - **Across apps:** Claude works with Google Workspace on paid plans. Morning Telos runs a whole team from your Gmail and Calendar, while Alexander answers questions with real numbers from every connected service.
 
+A shared address like support@ is its own case. When three people answer from one Gmail login, it's easy for a customer to get two replies or none at all. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-google-workspace), from the team behind Morning Telos, gives the team a proper shared inbox and lets AI answer common questions from your help content, so people step in only for the hard ones.
+
 Most small businesses end up with two or three of these. A common mix is a notetaker for Meet plus an AI team for the follow-up work.
 
 ## How to Choose AI Tools for Google Workspace

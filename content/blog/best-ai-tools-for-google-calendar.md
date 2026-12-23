@@ -201,7 +201,7 @@ entries:
     best_for_short: "Teams that book many calls"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a widely used booking tool that turns your free hours in Google Calendar into a link anyone can book from. It looks at every calendar you connect, so a busy slot never shows as open. Reminders by email and text help people show up. A routing form can steer each lead to the right teammate, and clients can pay by Stripe or PayPal as they book. Paid add-ons Callie and Notetaker book from email chains and write up calls.
+      [Calendly](https://calendly.com/) is a widely used booking tool that turns your free hours in Google Calendar into a link anyone can book from. It looks at every calendar you connect, so a busy slot never shows as open. Reminders by email and text help people show up. A routing form can steer each lead to the right teammate, and clients can pay by Stripe or PayPal as they book. Paid add-ons bring Notetaker, which writes up calls, and Callie, which answers questions about your meetings.
 
       **Pros**
 
@@ -596,6 +596,8 @@ The kinds of tools on this list sound alike, but each one helps a different pers
 - **You need a booking tool if** clients already know they want to meet and just need to pick a time. Calendly, Cal.com and SavvyCal turn your free time into a link.
 - **You need an AI team if** leads email you first and someone has to answer, pick a time and send the invite. In Morning Telos, Midas answers the lead and Cleo books the meeting into Google Calendar, with every message held for you to approve.
 - **You need a notetaker if** calls end and nobody remembers who promised what. Otter.ai, Fireflies.ai and Granola write it down.
+
+The phone is a different story. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-google-calendar), from the team behind Morning Telos, answers calls day and night and books people while they talk, so a ringing phone doesn't break up your focus time. Use its 14-day free trial to check how those bookings will fit with your Google Calendar.
 
 Many owners pair one planner with one tool that handles client booking. If your clients book you through Calendly instead of straight into Google Calendar, the guide to [AI tools for Calendly users](/blog/best-ai-tools-for-calendly/) covers that setup. If your whole team runs on Gmail, Drive and Meet as well, the roundup of [AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/) goes beyond the calendar.
 

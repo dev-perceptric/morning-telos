@@ -263,7 +263,7 @@ entries:
     best_for_short: "Classes and multi-staff shops"
     price_short: "$11.9/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is an online booking system for salons, clinics, gyms and tutors that want one price for the whole team. Each plan covers a set number of providers and bookings, so adding a staff member doesn't raise your bill the way per-calendar pricing can. Clients book from a widget, Facebook, Instagram or Google, and reminders go by email, SMS or WhatsApp. AI Voice Booking takes bookings by voice, and Ask Simply helps you set up services.
+      [SimplyBook.me](https://simplybook.me/en/) is an online booking system for salons, clinics, gyms and tutors that want one price for the whole team. Each plan covers a set number of providers and bookings, so adding a staff member doesn't raise your bill the way per-calendar pricing can. Clients book from a widget, Facebook, Instagram or Google, and reminders go by email, SMS or WhatsApp. AI Voice Booking takes bookings by voice, and a built-in AI chat helps you set up services.
 
       **Pros**
 
@@ -271,7 +271,7 @@ entries:
       - Email, SMS and WhatsApp reminders
       - Classes, memberships, gift cards and coupons
       - Point of sale for in-person payments
-      - 50 free bookings a month to start
+      - Free plan for a first test
 
       **Cons**
 
@@ -281,7 +281,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://simplybook.me/en/pricing), 50 bookings a month and 1 provider
+      - Free: [$0](https://simplybook.me/en/pricing), 10 bookings a month and 1 provider
       - Basic: $11.9/month billed yearly or $13.9/month billed monthly
       - Premium: $49.9/month billed yearly or $59.9/month billed monthly
       - Enterprise: Custom pricing, contact sales
@@ -415,9 +415,9 @@ entries:
     shot: /img/blog/shots/booksy.webp
     known_for: "One flat plan for beauty pros"
     best_for_short: "Barbers and stylists"
-    price_short: "$29.99/month"
+    price_short: "$34.99/month"
     body: |
-      [Booksy](https://booksy.com/en-us/) is a booking app built for barbers, hair stylists, nail techs and lash artists, including solo pros and booth renters. Clients find you on the Booksy Marketplace or book from Instagram, Facebook, Reserve with Google or a QR code. One plan includes every feature, from deposits and waivers to 2,000 free SMS marketing messages a month. An AI Receptionist, still in beta, answers calls and books appointments in English or Spanish.
+      [Booksy](https://booksy.com/en-us/) is a booking app built for barbers, hair stylists, nail techs and lash artists, including solo pros and booth renters. Clients find you on the Booksy Marketplace or book from Instagram, Facebook, Reserve with Google or a QR code. One plan includes every feature, from deposits and waivers to 2,000 free SMS marketing messages a month. An AI Receptionist that answers calls in English or Spanish is marked as coming soon, and current customers can ask for early access to the beta.
 
       **Pros**
 
@@ -436,7 +436,7 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Booksy: [$29.99/month plus tax](https://biz.booksy.com/pricing), billed monthly
+      - Booksy: [$34.99/month plus tax](https://biz.booksy.com/pricing), billed monthly
       - Extra users: $20/month each
       - Boost (optional): one-time 30% fee on a new Boost client's first visit, capped at $100
     best_for: "Barbers, stylists and other beauty pros who want one simple price and new clients from a marketplace."
@@ -547,7 +547,7 @@ Switching takes a few hours of setup and a week of overlap. Plan it for a quiet 
 1. **Save your client list and service menu.** Save a copy of your client list and write down each appointment type with its length, price, buffers and intake questions. Vagaro offers free data transfer from other software, which can save time.
 2. **Note what clients already paid for.** List open packages, memberships and gift certificates, so you can honor every prepaid session in the new tool.
 3. **Rebuild and connect.** Set up your services, staff and calendars, then connect your payment processor. Turn on reminders and test the confirmation email a client receives.
-4. **Swap your links.** Update the booking link on your website, social profiles, Google listing and email signature.
+4. **Swap your links.** Update the booking link on your website, social profiles, Google listing and email signature. Regulars who saved the old link need a heads-up too. For a studio or coaching business, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=acuity-scheduling-alternatives), from the team behind Morning Telos, can draft that announcement as an email and as social posts, so you check the wording instead of writing it twice.
 5. **Run both for a week or two.** Keep Acuity open until the appointments already booked there have passed, then cancel before your next renewal.
 
 If you're leaving Calendly at the same time, the list of [Calendly alternatives](/blog/calendly-alternatives/) covers more meeting tools for client calls.

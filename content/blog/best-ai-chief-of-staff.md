@@ -546,7 +546,7 @@ A chief of staff is only as good as what it can see. Use these steps to find one
 3. **Decide who does the work after the plan.** Some tools plan and report, then leave the doing to you and your team. Others hand tasks to AI helpers that draft the emails or book the meetings. If your team is small, the second kind saves more time.
 4. **Check how it hands out tasks.** Tasks should land with a clear owner, whether that is a person in your project tool or an AI teammate. Vague to-do lists don't keep anyone on track.
 5. **Look for a regular rhythm.** A good chief of staff shows up without being asked. Look for a weekly report, a daily brief or a routine you can schedule.
-6. **Price it for the whole team.** Per-seat tools charge for every person who logs in. Flat plans can cost far less for a team of five or ten.
+6. **Price it for the whole team.** Per-seat tools charge for every person who logs in. Flat plans can cost far less for a team of five or ten. The same math applies to the tools your plan feeds. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chief-of-staff), from the team behind Morning Telos, is a marketing platform with unlimited teammates, so everyone can check the next campaign without adding to the bill.
 
 ## A Weekly Rhythm With an AI Chief of Staff
 

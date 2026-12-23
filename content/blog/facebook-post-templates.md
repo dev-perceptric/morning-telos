@@ -449,7 +449,7 @@ Create a Facebook event for anything with a date, then use these posts to point 
 
 ### Conversation Starters
 
-These posts invite comments. Answer each one the same day so the thread stays alive.
+These posts invite comments. Answer each one the same day so the thread stays alive. When a post takes off, [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=facebook-post-templates), from the team behind Morning Telos, keeps the comments in one inbox so you can reply between customers without hunting through notifications.
 
 [[TPL conversation]]
 

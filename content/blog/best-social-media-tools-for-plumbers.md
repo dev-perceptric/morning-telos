@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Scheduling plus social listening"
     best_for_short: "Shops with a marketer"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management tools for businesses that run many accounts. It puts a posting calendar and a shared inbox for DMs and comments next to its social listening tools. Wisdom, its AI teammate, drafts posts and images and spots trends. Listening and competitor tracking let a plumbing company see what people say about it and what rivals post. It suits bigger plumbing shops with an office manager or marketer on staff.
 
@@ -97,7 +97,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, then billing starts unless you cancel
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Enterprise: Custom pricing, request a demo
     best_for: "Larger plumbing companies with a marketer who wants listening and scheduling in one dashboard."
@@ -190,9 +191,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Pro, no card needed
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 social profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 social profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Plumbers who want a balanced post mix that keeps running, with evergreen tips on repeat."
 
   - name: "Publer"
@@ -325,13 +326,13 @@ entries:
     best_for_short: "Growing plumbing shops"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for small businesses and multi-location brands. It posts to Facebook, Instagram, TikTok, LinkedIn, YouTube and more, and higher plans can bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly credits, and review management and approval flows help teams. Extra social accounts cost $4 a month each, so the bill grows slowly as a plumbing company adds locations.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for small businesses and multi-location brands. It posts to Facebook, Instagram, TikTok, LinkedIn, YouTube and more, and higher plans can bulk schedule 500+ posts at once from a CSV file. AI Pilot writes post content with monthly credits, and approval flows help teams. Extra social accounts cost $4 a month each, so the bill grows slowly as a plumbing company adds locations.
 
       **Pros**
 
       - Bulk schedule 500+ posts from a CSV
       - AI Pilot drafts posts with monthly credits
-      - Review management and approval flows
+      - Approval flows, with review management as a separate plan
       - Works with Canva, Google Drive, Dropbox and Zapier
       - Free trial, no card needed
 
@@ -421,7 +422,7 @@ Every tool above can schedule a post. The differences show up in who writes the 
 1. **Start where your customers look.** For many local plumbers, a Facebook Page and a Google Business Profile matter more than TikTok. If Google posts are part of your plan, pick a tool that posts there. Buffer, Metricool, SocialBee and Publer all do.
 2. **Decide who will write the posts.** A scheduler only sends what someone writes. If nobody in the shop has time, look for AI that drafts the posts for you. Morning Telos goes further, with an AI teammate that plans the week and writes every post for your OK.
 3. **Count your accounts and people.** Buffer and Publer charge per account. Metricool charges per brand, and Hootsuite charges per user. A one-van plumber with two accounts will pay very different amounts across these tools, so do the math for your setup.
-4. **Check how you will answer comments.** Comments and DMs are where "Do you take weekend calls?" questions show up. Buffer, Hootsuite, Vista Social and Meta Business Suite all give you an inbox to reply from.
+4. **Check how you will answer comments.** Comments and DMs are where "Do you take weekend calls?" questions show up. Buffer, Hootsuite, Vista Social and Meta Business Suite all give you an inbox to reply from. So does [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-plumbers), from the team behind Morning Telos, and the same app has a calendar for 14 networks. That way you can answer Tuesday's comments and line up Friday's post in one sitting.
 5. **Look for approvals if more than one person posts.** If an office manager or a tech helps with posts, an approval step stops a typo or a blurry photo from going live. Buffer's Team plan, SocialBee's Accelerate plan, SocialPilot and Vista Social's Advanced plan include approvals.
 6. **Test it with a real week.** During the free trial, schedule a week of real posts: a job photo, a seasonal tip, a customer review and a team photo. If it takes longer than writing them by hand, keep looking.
 

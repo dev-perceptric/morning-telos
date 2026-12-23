@@ -16,14 +16,14 @@ faqs:
   - q: "Does Morning Telos or Gumloop have a free plan?"
     a: "Morning Telos skips the free plan. You get 14 days free with no card, and after that Starter is $49/month. Gumloop's listed plans are Pro at $37/month and a custom Enterprise plan. Ask Gumloop about a trial before you sign up, so you can test one agent on real work first."
   - q: "Which is best for small businesses that need more than an automation builder?"
-    a: "For most small businesses, Morning Telos fits better. You get an AI team that does the work for your business, with your OK before anything goes out, and there are no agents to build or credits to track. If you run a larger company that wants every team building its own agents and tracking AI spend, Gumloop is the better fit."
+    a: "For most small businesses, Morning Telos fits better. You get an AI team that does the work for your business, with your OK before anything goes out, and there are no agents to build. If you run a larger company that wants every team building its own agents and tracking AI spend, Gumloop is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that's ready on day one"
   text: "Midas answers new leads and Alexander plans your week with real numbers. Every teammate learns your business from your website, and nothing goes out without your OK."
   points:
     - "8 ready-made AI employees"
-    - "No credits or agents to manage"
+    - "No agents to build"
     - "You approve before anything sends"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -86,7 +86,7 @@ Gumloop lists lead generation, CRM updates and meeting prep among its use cases.
 
 Gumloop's use cases also include support, SEO and Shopify stores. You can build an agent for each, and many teams will. The trade-off is that each one is a build of its own.
 
-Morning Telos has a ready-made teammate for each of these jobs. [Irene](/ai-employees/ai-customer-support/) replies to customer emails using what the team knows about your business, once you approve, and she sends refunds, legal questions and angry customers back to you. Cyrus drafts campaigns, welcome emails and win-back emails in your voice, then mails them from your own account after you send yourself a test. Leo builds a posting plan and schedules posts across eight networks, from Facebook and Instagram to TikTok and YouTube. Theseus researches keywords, tracks rankings and checks daily whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. Archon links the apps you already use into automations, and none of them turns on without your yes.
+Morning Telos has a ready-made teammate for each of these jobs. [Irene](/ai-employees/ai-customer-support/) replies to customer emails using what the team knows about your business, once you approve, and she sends refunds, legal questions and angry customers back to you. Cyrus drafts campaigns, welcome emails and win-back emails in your voice, then mails them from your own account after you send yourself a test. Leo builds a posting plan and schedules posts across eight networks, from Facebook and Instagram to TikTok and YouTube. Theseus researches keywords, tracks rankings and checks regularly whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. Archon links the apps you already use into automations, and none of them turns on without your yes.
 
 **The verdict:** Morning Telos, if you'd like each of those jobs staffed on day one. Gumloop, if you want custom agents shaped to each team's process.
 
@@ -113,9 +113,9 @@ Current [Gumloop pricing](https://www.gumloop.com/pricing):
 
 Morning Telos keeps it to two plans after a free trial of 14 days that needs no card. [Starter costs $49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gumloop). Pro costs $149/month and adds a larger monthly AI allowance, and on Pro, Theseus tracks 40 AI questions instead of 15. Both plans bill monthly and include the whole team.
 
-**The verdict:** Gumloop Pro has the lower sticker price and unlimited seats, which helps a big team. Morning Telos is easier to predict, since there are no credits to run out of.
+**The verdict:** Gumloop Pro has the lower sticker price and unlimited seats, which helps a big team. Morning Telos keeps one monthly price for the whole workspace. It has monthly AI credits too, and a top-up is always your choice, so the bill is easy to predict.
 
-## Where Each One Falls Short
+## Where Each One Has Limits
 
 Every tool has limits. Here are the honest ones.
 
@@ -129,6 +129,8 @@ Morning Telos has clear scope limits:
 - It isn't a field service app, so there is no dispatch board, job tracking, invoicing or payments.
 - Cyrus sends bulk email from your own inbox a few at a time, so it suits small lists better than very large ones.
 
+You can fill the chat gap with [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-gumloop), from the team behind Morning Telos. It answers website visitors from your own help content and passes hard questions to your team, so there's no chat agent for you to build.
+
 If you need a custom agent for a job none of the 8 teammates cover, Gumloop gives you room to build it. If you're shopping for an agent builder and nobody on your team writes code, the [12 best no-code AI agent builders](/blog/best-no-code-ai-agent-builder/) cover more options.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gumloop)**
@@ -137,7 +139,7 @@ If you need a custom agent for a job none of the 8 teammates cover, Gumloop give
 
 - **Pick Gumloop if:** you run a company with several teams that each want to build and share their own AI agents.
 - **Pick Gumloop if:** model choice, your own API keys and a view of AI spend across teams matter to you.
-- **Pick Morning Telos if:** you'd rather approve finished drafts than design agents, and your week needs help with leads, customer email, posts and pages.
+- **Pick Morning Telos if:** you'd rather approve finished drafts than design agents, and your week needs help with leads, customer email and social posts.
 - **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, for a flat $49 or $149 a month.
 
 Weighing other agent builders too? [Morning Telos vs Zapier Agents](/blog/morning-telos-vs-zapier-agents/) compares the team against agents built on Zapier's app connections.

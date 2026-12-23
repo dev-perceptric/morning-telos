@@ -10,13 +10,13 @@ faqs:
   - q: "Is Vagaro better than Booksy?"
     a: "It depends on the size and type of your business. Vagaro is better for salons, spas and gyms with several staff, since its price stops rising after seven calendars and it adds inventory, payroll and class tools. Booksy is better for solo barbers, stylists and booth renters who want one flat plan with forms and text marketing included."
   - q: "Which is cheaper, Vagaro or Booksy?"
-    a: "For one person they cost about the same: Vagaro is $30/month for one calendar and Booksy is $29.99/month plus tax. Booksy stays cheaper if you need forms and text marketing, since both are included. Vagaro gets cheaper as you add staff, because Booksy charges $20/month per extra user and Vagaro stops at $90/month."
+    a: "For one person, Vagaro has the lower base price, at $30/month for one calendar against $34.99/month plus tax for Booksy. Booksy works out cheaper if you need forms and text marketing, since both are included. Vagaro gets cheaper as you add staff, because Booksy charges $20/month per extra user and Vagaro stops at $90/month."
   - q: "Can I switch from Booksy to Vagaro?"
     a: "Yes. Vagaro offers free data transfer from other software, so ask its team to move your client list and services. Then set up your staff calendars, connect payments and update your booking links on Instagram, Facebook and Google. Use the 30-day trial to test it, and keep Booksy until your booked appointments have passed."
   - q: "Does Vagaro or Booksy have a free plan?"
     a: "Neither has a free plan. Vagaro offers a 30-day free trial with no credit card, though email marketing, text marketing and the branded app aren't part of it. Booksy offers a 14-day free trial with no credit card or commitment. Both list you on their client marketplace with no booking fees (in the US, for Vagaro)."
   - q: "Which is best for salons that also need help with email and social posts?"
-    a: "Keep Vagaro or Booksy for the chair calendar, and add Morning Telos for the work around it. It gives you an AI team that does the work for your business, with your OK before anything goes out, from client emails to Instagram posts. If you only want an AI receptionist on the phone, Booksy's AI Receptionist beta is the narrower fit."
+    a: "Keep Vagaro or Booksy for the chair calendar, and add Morning Telos for the work around it. It gives you an AI team that does the work for your business, with your OK before anything goes out, from client emails to Instagram posts. If you only want an AI receptionist on the phone, Booksy has one on the way, and its current customers can ask to join the beta."
 offer:
   kicker: "Morning Telos"
   title: "Client emails and posts handled for your salon"
@@ -43,13 +43,13 @@ By the end, you'll know which one fits your chair count, your budget and how you
 | | Vagaro | Booksy |
 |---|---|---|
 | Best for | Salons, spas, barbers and fitness studios with staff | Solo barbers, stylists, nail and lash pros, booth renters |
-| Starting price | [$30/month for one calendar](https://www.vagaro.com/pro/pricing) | [$29.99/month plus tax](https://biz.booksy.com/pricing) |
+| Starting price | [$30/month for one calendar](https://www.vagaro.com/pro/pricing) | [$34.99/month plus tax](https://biz.booksy.com/pricing) |
 | Free plan or trial | No free plan; 30-day free trial, no card | No free plan; 14-day free trial, no card |
 | How the price grows | $10/month per extra calendar, capped at $90/month | $20/month per extra user, no cap |
 | Client marketplace | Free listing, no booking fees in the US | Free listing, no booking fees |
 | Forms and text marketing | Paid add-ons | Included |
 | Card processing | 2.6% + 10 cents per tap or dip under $4,000/month | 2.49% + $0.10 with the Booksy Card Reader |
-| AI help | Vera Receptionist chatbot, $10/month add-on | AI Receptionist (beta) answers phone calls |
+| AI help | Vera Receptionist chatbot, $10/month add-on | AI Receptionist for phone calls, coming soon (beta by request) |
 
 ![Vagaro homepage](/img/blog/shots/vagaro.webp)
 
@@ -61,16 +61,16 @@ The two apps charge in opposite ways, and that decides the answer for most shops
 
 Vagaro charges by bookable calendar at one location. One calendar is $30/month. Each extra calendar adds $10/month, and the price stops rising once you reach seven, at $90/month. Staff you add after seven cost nothing more. Prices are monthly, and you can cancel anytime with no cancellation fee. New accounts may see a lower price for the first six months, such as $23.99/month for one calendar, but that is a limited-time offer. Plan on the regular price.
 
-Booksy has one plan with every feature for $29.99/month plus tax, which includes one user. Each extra team member is $20/month, with no cap. It's billed monthly with no commitment.
+Booksy has one plan with every feature for $34.99/month plus tax, which includes one user. Each extra team member is $20/month, with no cap. The price went up from $29.99 in December 2026, so older guides may still show the lower figure. It's billed monthly with no commitment.
 
 ![Vagaro plans page](/img/blog/shots/vagaro-pricing.webp)
 
-![Booksy plans page](/img/blog/shots/booksy-pricing.webp)
+![Booksy plans page](/img/blog/shots/booksy-pricing-2027.webp)
 
 Three quick examples:
 
-- **A solo pro:** Vagaro is $30/month and Booksy is $29.99/month plus tax. That's a tie on the base price.
-- **A shop with three chairs:** Vagaro is $50/month. Booksy is $29.99 plus $20 for each of the two extra users.
+- **A solo pro:** Vagaro is $30/month and Booksy is $34.99/month plus tax, so Vagaro is about $5 less on the base price.
+- **A shop with three chairs:** Vagaro is $50/month. Booksy is $34.99 plus $20 for each of the two extra users, or $74.99 plus tax.
 - **A salon with seven or more staff:** Vagaro tops out at $90/month. Booksy keeps adding $20 for every person past the first, so it costs far more.
 
 **Who wins:** Booksy for solo pros once you count what's included (see the next section). Vagaro for any shop with three or more people, and by a wide margin for big teams.
@@ -91,7 +91,7 @@ Vagaro includes a lot in the base price too: a calendar, waitlist, unlimited app
 - Branded App: $100/month (a limited-time price) plus a $100 one-time development fee
 - Vagaro Payroll: $34/month plus $5/month per employee
 
-So a solo stylist on Vagaro who wants forms and text marketing pays $30 plus $10 plus $20, or $60 a month. The same stylist pays $29.99 plus tax on Booksy.
+So a solo stylist on Vagaro who wants forms and text marketing pays $30 plus $10 plus $20, or $60 a month. The same stylist pays $34.99 plus tax on Booksy.
 
 Both apps send reminders, but the wording is up to you. These [appointment reminder email templates](/blog/appointment-reminder-email-templates/) give you friendly versions to paste in.
 
@@ -133,13 +133,15 @@ Booksy focuses on what a chair-based pro needs every day: booking, payments, mar
 
 ## AI Help
 
-Both apps now offer an AI receptionist, and they work in different places.
+Vagaro's AI receptionist is out now, and Booksy's is still on its way. They also work in different places.
 
 Vagaro's Vera Receptionist launched on August 24, 2026 and costs $10/month in the US. It's an AI chatbot that answers client messages from your listing page and text number, checks availability, sends booking links and hands off to staff when needed. Vagaro also offers AI tools for form import, service descriptions and marketing content.
 
-Booksy's AI Receptionist is still in beta. It picks up phone calls, books appointments onto your calendar in English or Spanish, recognizes returning clients, filters spam calls and sends you a summary when a person needs to step in. It's free for at least 12 months for the first 500 providers who sign up.
+Booksy marks its [AI Receptionist](https://biz.booksy.com/features/ai-receptionist) as "Coming soon" and says current customers can request access to the beta. It's built to pick up phone calls, book appointments onto your calendar in English or Spanish, recognize returning clients, filter spam calls and send you a summary when a person needs to step in. Booksy hasn't posted a price for it, so ask what it'll cost once the beta ends.
 
-**Who wins:** Booksy, if most of your clients call. Vagaro, if they message you, and you want a set price today.
+Booksy's beta isn't your only option if the phone rings while your hands are in someone's hair. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=vagaro-vs-booksy), from the team behind Morning Telos, already answers calls in English or Spanish, books the client and texts a confirmation. During the trial, ask how its bookings would reach your Vagaro or Booksy calendar, so nobody gets double-booked.
+
+**Who wins:** Vagaro, since its assistant is ready today at a set price. If most of your clients call, keep an eye on Booksy's.
 
 ## Support and Switching
 

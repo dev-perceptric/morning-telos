@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening and trend forecasting"
     best_for_short: "Brands with a social team"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management tools for teams that have outgrown a simple scheduler. Beyond the calendar, it listens for brand mentions, tracks competitors with sentiment analysis and forecasts trends up to 90 days ahead on Professional. One inbox handles DMs and comments, with saved replies and automated Instagram DMs. Wisdom, its AI teammate, drafts posts and images on every plan. It suits brands that want every social job under one roof.
 
@@ -66,7 +66,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited accounts
       - Advanced: $399/month per user billed annually, with approvals and routing
       - Enterprise: Custom pricing, request a demo
@@ -158,9 +159,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$348/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
-      - Accelerate: $588/year billed annually or $49/month billed monthly
-      - Pro: $1,188/year billed annually or $99/month billed monthly
+      - Bootstrap: [$290/year billed annually](https://socialbee.com/pricing/) or $29/month billed monthly
+      - Accelerate: $490/year billed annually or $49/month billed monthly
+      - Pro: $990/year billed annually or $99/month billed monthly
     best_for: "Small businesses that want AI to set a posting strategy and keep evergreen posts in rotation."
 
   - name: "Metricool"
@@ -263,13 +264,13 @@ entries:
     best_for_short: "Agencies with many clients"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for agencies and multi-location brands that need volume. On Premium and Ultimate you can upload 500 or more posts at once from a CSV file, and clients can approve posts before they go out. Review management and white label reports sit in the same tool. AI Pilot writes posts with monthly AI credits, and Ultimate has no credit cap. It suits agencies that post for many clients at once.
+      [SocialPilot](https://www.socialpilot.co/) is a dedicated social media scheduler designed for agencies and multi-location brands that need volume. On Premium and Ultimate you can upload 500 or more posts at once from a CSV file, and clients can approve posts before they go out. White label reports are part of the higher plans, and review management is sold as a separate plan. AI Pilot writes posts with monthly AI credits, and Ultimate has no credit cap. It suits agencies that post for many clients at once.
 
       **Pros**
 
       - Bulk upload 500+ posts from a CSV
       - Client approval workflows
-      - Review management in the same tool
+      - Review management offered as a separate plan
       - White label reports for agencies
       - Free trial, no card needed
 
@@ -332,18 +333,18 @@ entries:
       - Link-in-bio store with no cut of sales
       - Keyword DM automations for Instagram
       - Onboarding call on every paid plan
-      - Free mobile plan and 14-day trial
+      - Free plan and 14-day trial
 
       **Cons**
 
       - Each extra social set adds to the bill
       - No help with lead replies or email campaigns
-      - The free plan works on mobile only
+      - The free plan leaves out analytics and AI captions
 
       **Pricing**
 
-      - Free: [$0](https://www.planoly.com/pricing) on the mobile app, 10 uploads a month
-      - Starter: $24/month billed yearly or $29/month billed monthly
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 10 posts a month for 1 user
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly
       - Growth: $38/month billed yearly or $48/month billed monthly
       - Pro: $64/month billed yearly or $79/month billed monthly
     best_for: "Creators and online shops that want AI planning and a store in their link in bio."
@@ -527,6 +528,8 @@ Buffer already reaches 12 networks. If you need one it doesn't cover, these tool
 - **Metricool:** Covers Twitch, and it manages Facebook, Google and TikTok Ads too.
 
 Before you switch for one network, count how often you would post there. A channel you use once a month may not be worth a new tool. Also check what each tool leaves out. Typefully, for example, focuses on text networks and skips Instagram and TikTok.
+
+More channels usually means more posts to write. That's where [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=buffer-alternatives), from the team behind Morning Telos, can help: it schedules to 14 networks from one calendar, and its agent drafts a week of posts for you to check.
 
 ## How to Choose a Buffer Alternative
 

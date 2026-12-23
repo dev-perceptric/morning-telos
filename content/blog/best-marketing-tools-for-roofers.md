@@ -299,7 +299,7 @@ entries:
       - Shows what homeowners search for
       - Research on rival roofers' rankings
       - Site Audit finds website problems
-      - AI search tracking for your brand
+      - AI search tracking from the Starter plan up
       - Free plan plus a 7-day trial
 
       **Cons**
@@ -312,8 +312,8 @@ entries:
 
       - Free: [$0](https://www.semrush.com/pricing/seo-ai-search/) with 1 demo project and 10 reports a day
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
-      - Advanced (SEO + AI Search): Custom pricing, talk to sales
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Roofers who are serious about ranking their website for repair and replacement searches."
 
   - name: "BrightLocal"
@@ -362,7 +362,7 @@ entries:
       - Website chatbot and messaging
       - AI coworkers for marketing and the front desk
       - Referral and survey add-ons
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
 
       **Cons**
 
@@ -372,9 +372,9 @@ entries:
 
       **Pricing**
 
-      - Starter: Reviews, listings, messaging and chatbot, [see pricing](https://birdeye.com/pricing/)
-      - Growth: Custom pricing per location
-      - Dominate: Adds social, custom pricing per location
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing companies with several offices that want reviews, listings and chat priced per location."
 
   - name: "NiceJob"
@@ -585,7 +585,7 @@ Storms bring the most leads and the most competition. A plan made ahead of time 
 3. **During the rush:** Photograph every roof before, during and after the work. Send homeowners updates so they aren't left wondering. Help with insurance paperwork, and never promise a claim will be approved.
 4. **When the work slows down:** Ask every happy homeowner for a review and a referral. Send a thank-you email and set a reminder to check in before next season.
 
-Morning Telos fits the before and after steps best. Leo can plan storm-season posts and Cyrus can write the past-customer emails, and each piece waits for your OK. It doesn't answer the phone, so pair it with a plan for calls during the rush.
+Morning Telos fits the before and after steps best. Leo can plan storm-season posts and Cyrus can write the past-customer emails, and each piece waits for your OK. It doesn't answer the phone, so pair it with a plan for calls during the rush. That plan could be [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-roofers), from the team behind Morning Telos, which answers day or night and texts the homeowner a confirmation once the inspection is booked. That way, fewer of them keep dialing down the list of roofers.
 
 ## What a Small Roofing Company Needs and What It Can Skip
 
@@ -601,7 +601,7 @@ What you need now:
 
 What can wait:
 
-- **Deep SEO suites:** Semrush is great once you invest in your website. Until then, a clear, fast site matters more, and the best website builders for roofers can help with that.
+- **Deep SEO suites:** Semrush is great once you invest in your website. Until then, a clear, fast site matters more.
 - **Multi-location platforms:** Birdeye makes the most sense once you run several offices.
 - **Call tracking:** CallRail is most useful once you run ads or mailers in more than one place.
 - **Measurement plans:** Start with pay-per-report from Roofr or pay-per-project from Hover, then move to a plan when your volume grows.

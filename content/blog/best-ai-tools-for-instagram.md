@@ -149,17 +149,17 @@ entries:
       - Keyword DM automations that send links
       - AI plans a month from your media
       - Bio-link shop with zero commission
-      - Free mobile plan and a 14-day trial
+      - Free plan and a 14-day trial
 
       **Cons**
 
       - Added sets and seats raise the price
       - No email campaigns for your followers
-      - The free plan lives only in the mobile app
+      - The free plan has a low monthly post limit
 
       **Pricing**
 
-      - Free: mobile app, 10 uploads per month
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 10 posts per month for 1 user
       - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed month to month
       - Growth: $38/month billed yearly or $48/month billed month to month
       - Pro: $64/month billed yearly or $79/month billed month to month
@@ -356,7 +356,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Automated Instagram DMs"
     best_for_short: "Teams with busy inboxes"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a big social media suite for teams that handle a busy Instagram inbox. DMs and comments land in one shared inbox, where saved replies and automated Instagram DMs speed things up. Wisdom, an AI helper included with all plans, can draft posts and images and point out trends. The calendar marks best times to post across networks. It suits larger businesses and teams that get a lot of Instagram messages.
 
@@ -377,7 +377,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, with inbox automation
       - Enterprise: Custom pricing, request a demo
     best_for: "Teams that answer a high volume of Instagram DMs and comments every day."
@@ -543,7 +544,7 @@ Each entry notes the Instagram job its AI handles best, with regular prices.
 
 Most Instagram accounts need two or three tools at most. These steps help you find the right ones without paying for overlap.
 
-1. **Name the job you avoid.** Is it video, captions, hashtags, replies or simply posting on time? Start with the tool that fixes your biggest gap.
+1. **Name the job you avoid.** Is it video, captions, hashtags, replies or just posting on time? Start with the tool that fixes your biggest gap.
 2. **Look at your content type.** Product shops lean on photos, so Photoroom or Canva may matter most. Service businesses and coaches often get more from video tools like CapCut and OpusClip.
 3. **Check that it posts to Instagram.** Some tools only make content. If you want posts to go out on their own, pair a creative tool with a scheduler or pick one that does both.
 4. **Watch for AI credits.** Later, Predis.ai, CapCut, Ocoya and Photoroom all limit AI use by plan. Guess how many posts and videos you make in a busy month.
@@ -577,6 +578,8 @@ You don't need to post every day to grow. A steady weekly rhythm works for most 
 4. **Thursday: write and schedule.** Draft captions and hashtags, read each one aloud, then schedule them at your best times.
 5. **Every day: reply fast.** Spend ten minutes on DMs and comments, or let keyword automations handle the common ones.
 6. **Friday: check the numbers.** Note which post did best and plan one more like it next week.
+
+One thing this routine leaves out is where people go next. Links in an Instagram caption don't open, so the link in your bio has to do that work. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-instagram), from the team behind Morning Telos, has a link in bio page alongside its scheduler, which means a new offer and the posts about it get set up in the same place.
 
 [[OFFER]]
 

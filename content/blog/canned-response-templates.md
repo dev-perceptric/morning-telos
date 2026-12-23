@@ -293,6 +293,8 @@ A good handoff tells the customer who has their message now and when they'll hea
 
 Chat and social replies should be even shorter than email. If you're weighing a move off a chat-first help desk like Intercom, these [Intercom alternatives](/blog/intercom-alternatives/) compare the options.
 
+Chat moves fast, so even pasting can fall behind. On website chat and WhatsApp, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=canned-response-templates), from the team behind Morning Telos, can answer from your help content and check each answer, which leaves these templates for the conversations that need a person.
+
 [[TPL chat_social]]
 
 ### Closing the Conversation

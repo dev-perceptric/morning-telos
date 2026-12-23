@@ -107,6 +107,8 @@ A few things affect what you'll really pay. Every active user is billed, and tha
 
 Lindy may be a weaker fit if you want ready-made helpers for social posts, email campaigns and SEO. It can do a lot through its app connections, though you set up those jobs yourself. Larger teams should also watch the per-user billing, since every active person adds a seat.
 
+You don't have to give up Lindy to fix the marketing side. Keep it on your inbox, and let [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=lindy-review), from the team behind Morning Telos, plan the campaigns. It drafts the emails, social posts and sign-up form together, so your part is mostly reviewing.
+
 ## When Businesses Look Beyond Lindy
 
 Lindy is a strong inbox and meeting assistant. Some owners find they want help with a wider set of jobs, or a price that doesn't grow with each new user. Others want a narrower tool that does one thing for less. Here are the options people often look at next.

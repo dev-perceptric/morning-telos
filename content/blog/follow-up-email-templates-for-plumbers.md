@@ -857,7 +857,7 @@ Check-ins, maintenance plan reminders, seasonal tips and win-back emails go to [
 | No visit in 12 to 18 months | Once or twice a year | Past Customers and Win-Back |
 | Big job finished | 1 day and 30 days after | Check-Ins After the Job |
 
-If you're picking a tool to send seasonal emails to your whole customer list, this guide to the [best email marketing tools for plumbers](/blog/best-email-marketing-for-plumbers/) compares the options.
+If you're picking a tool to send seasonal emails to your whole customer list, this guide to the [best email marketing tools for plumbers](/blog/best-email-marketing-for-plumbers/) compares the options. For a list-wide freeze warning, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-plumbers), from the team behind Morning Telos, can plan the campaign and draft the emails while the weather's still warm. When the first cold night shows up in the forecast, all that's left is a quick read and your OK.
 
 ## Mistakes to Avoid
 

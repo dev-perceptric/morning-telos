@@ -506,6 +506,8 @@ When the next step is another meeting, Cleo checks your Google Calendar or Calen
 
 If the meeting was a sales call and you've now sent a price or proposal, move on to these [sales follow-up email templates](/blog/sales-follow-up-email-templates/), which cover proposals and objections in more depth.
 
+B2B sales teams often lose time on the step after the email, which is logging it all. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=meeting-follow-up-email-templates), from the team behind Morning Telos, keeps your meeting notes and updates the CRM from your emails and calls, so the deal record matches what you promised in the recap.
+
 ## Mistakes to Avoid
 
 - **Waiting until next week.** By then, people have moved on and the notes feel stale.

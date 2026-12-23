@@ -10,7 +10,7 @@ faqs:
   - q: "Is GoHighLevel better than Keap?"
     a: "GoHighLevel is better for marketing agencies and owners who want unlimited contacts and users, two-way texting and the option to resell the software. Keap is better for growing service businesses, such as coaches and consultants, that want ready-made follow-up campaigns and a dedicated person to help set them up. Pick by how you sell and who will build the system."
   - q: "Which is cheaper, GoHighLevel or Keap?"
-    a: "GoHighLevel starts lower at $97/month, billed monthly, but texts, calls, email and some AI are paid from a usage wallet. Keap starts at $320/month for 2 users and 1,500 contacts, plus a required one-time implementation package listed at $1,500. Keap's price rises with your list, while GoHighLevel's usage rises with your activity."
+    a: "GoHighLevel starts lower at $97/month, billed monthly, but texts, calls, email and some AI are paid from a usage wallet. Keap starts at $299/month for 2 users and 1,500 contacts, plus a required one-time implementation package listed at $1,500 and marked down to $500 in December 2026. Keap's price rises with your list, while GoHighLevel's usage rises with your activity."
   - q: "Can I switch from Keap to GoHighLevel?"
     a: "Yes. Ask Keap how to export your contacts and history, then import them into GoHighLevel and rebuild your pipelines, calendars and workflows. Use GoHighLevel's 14-day trial to test one workflow first. To leave Keap, call support at least 10 days before your next invoice, and check whether an annual contract means a $299 early termination fee."
   - q: "Does GoHighLevel or Keap have a free plan?"
@@ -43,11 +43,11 @@ Here's where they really differ, one topic at a time. ⚖️
 | | GoHighLevel | Keap |
 |---|---|---|
 | Best for | Marketing agencies and owners who want one tool for everything | Growing service businesses, such as coaches, consultants and advisors |
-| Starting price | [$97/month](https://www.gohighlevel.com/pricing), billed monthly | [$320/month](https://keap.com/pricing), billed monthly, for 2 users and 1,500 contacts |
+| Starting price | [$97/month](https://www.gohighlevel.com/pricing), billed monthly | [$299/month](https://keap.com/pricing), billed monthly, for 2 users and 1,500 contacts |
 | Free plan or trial | No free plan; 14-day free trial | No free plan; 14-day free trial, no card |
 | Contacts and users | Unlimited on every plan | Price rises with contacts; $39/month per user after 2 |
 | Texting and calls | Two-way SMS, calls and missed call text-back, paid by usage | Business line with 500 texts and 100 minutes included |
-| Setup | Build it yourself or buy optional setup help | Required implementation package, listed at $1,500 |
+| Setup | Build it yourself or buy optional setup help | Required implementation package, listed at $1,500 and marked down to $500 in December 2026 |
 | AI that does the work | Paid AI agents answer chats and calls | AI writes emails and whole campaigns from templates |
 
 ![GoHighLevel homepage](/img/blog/shots/gohighlevel.webp)
@@ -79,13 +79,13 @@ Every GoHighLevel plan has unlimited contacts and users. Phone numbers, texts, c
 
 Keap has one plan with the whole platform:
 
-- **Base price:** $320/month for 2 users and 1,500 contacts
-- **More contacts:** $356/month up to 2,500, $470/month up to 6,500 and $800/month up to just under 50,000
+- **Base price:** $299/month for 2 users and 1,500 contacts
+- **More contacts:** $335/month up to 2,500, $449/month up to 6,500 and $779/month up to just under 50,000
 - **More users:** $39/month each after 2
 - **Text tiers:** Tier 1 included; Tiers 2 to 6 cost $24 to $279/month
-- **Setup:** a required implementation package, listed at $1,500 one time
+- **Setup:** a required implementation package, listed at $1,500 and marked down to $500 in December 2026
 
-![Keap plans page](/img/blog/shots/keap-pricing.webp)
+![Keap plans page](/img/blog/shots/keap-pricing-2027.webp)
 
 Keap shows monthly prices and also sells annual contracts, but it doesn't publish a yearly price, so ask sales if you want one.
 
@@ -138,6 +138,8 @@ Keap goes deeper on the sales side of payments. Quotes turn into invoices, invoi
 GoHighLevel gives you the parts and expects you or your agency to put them together. If you'd rather not, it sells an Advanced Account Setup for $1,000 one time. Support runs 24/7 by live chat in the desktop app, with Zoom support rooms, tickets and phone. New accounts get a success team for the first 90 days. Clients on sub-accounts get help through their agency. Plans are month to month, and you can cancel from your dashboard, by ticket or by phone. Fees are non-refundable under its terms.
 
 Keap makes setup part of the purchase. The implementation package includes a business mapping session, a basic data import and up to 15 hours of migration help. You also get U.S.-based phone support on weekdays, 24/7 chat and your Customer Success Manager. To cancel, you call support at least 10 days before your next invoice. Annual contracts carry a $299 early termination fee.
+
+Setup help from either company mostly covers the software, so someone still has to bring in the leads. Owners who want to hire that part out can talk to [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=gohighlevel-vs-keap), from the team behind Morning Telos, an AI marketing agency that handles social media and paid ads along with SEO.
 
 Keap is now owned by Thryv. Keap says its products, logins, subscriptions and billing stay the same for now. If you want to see how GoHighLevel compares with Keap's parent company, read [GoHighLevel vs Thryv](/blog/gohighlevel-vs-thryv/).
 

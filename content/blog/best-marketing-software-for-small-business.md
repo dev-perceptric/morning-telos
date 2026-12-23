@@ -139,7 +139,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social listening and trend forecasts"
     best_for_short: "Busy social teams"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a widely used social media management platform for businesses and teams that run many social accounts. One calendar holds every scheduled post, with best times to post, and one inbox gathers DMs and comments. Social listening tracks competitors and sentiment, and the Professional plan can forecast trends up to 90 days ahead. Its Wisdom AI drafts posts and images on every plan. It suits teams that treat social media as a main sales channel.
 
@@ -160,7 +160,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Teams that run many social accounts and want listening, an inbox and reports in one place."
@@ -172,14 +173,14 @@ entries:
     best_for_short: "Businesses that win on search"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed for businesses that want to show up when customers search. Keyword research and competitor analysis show what people type, Position Tracking checks your rankings every day, and Site Audit finds problems on your site. It also tracks how your brand appears in AI answers like ChatGPT. Adobe now owns Semrush, which still sells under its own name. It suits owners who already get many customers from Google.
+      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed for businesses that want to show up when customers search. Keyword research and competitor analysis show what people type, Position Tracking checks your rankings every day, and Site Audit finds problems on your site. If you choose Starter or a higher plan, it also tracks how your brand appears in AI answers like ChatGPT. Adobe now owns Semrush, which still sells under its own name. It suits owners who already get many customers from Google.
 
       **Pros**
 
       - Shows what customers type into Google
       - Checks 500 keyword rankings every day
       - Site Audit flags SEO problems
-      - Tracks your brand in AI search
+      - Tracks your brand in AI search on Starter and up
       - Free plan and a 7-day trial
 
       **Cons**
@@ -590,7 +591,7 @@ Think of your stack as a short list of jobs. Here is what each job needs, which 
 - **Stay in touch by email:** Mailchimp and Brevo are easy starts. Constant Contact adds texts, ActiveCampaign adds deep automation and Klaviyo fits online stores. Cyrus in Morning Telos writes campaigns in your voice and sends them from your own Gmail or Outlook after you send a test and approve. When you want emails to send on their own after a sign-up or a purchase, see the [best marketing automation for small business](/blog/best-marketing-automation-for-small-business/).
 - **Stay visible on social media:** Buffer and Later suit small accounts. Hootsuite and Sprout Social suit teams with a shared inbox. Leo in Morning Telos plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. You can skip social listening until people talk about you online often.
 - **Make graphics:** Canva covers flyers, posts and short videos. Most small businesses can skip a paid stock photo site once they have Canva.
-- **Rank in search:** Semrush gives deep keyword and ranking data. Theseus in Morning Telos does keyword research, a content plan and rank tracking, and checks every day how you show up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. If search brings you few customers today, start small here.
+- **Rank in search:** Semrush gives deep keyword and ranking data. Theseus in Morning Telos does keyword research, a content plan and rank tracking, and keeps an eye on how you show up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. If search brings you few customers today, start small here.
 - **Follow up leads:** HubSpot and GoHighLevel keep leads in a CRM. Midas in Morning Telos replies to new leads and follows up quotes from your inbox, and keeps HubSpot, Pipedrive or Salesforce up to date.
 
 ## Set Up Your Marketing Stack in This Order
@@ -605,6 +606,8 @@ Owners often start with the fun part, like a new logo or an Instagram account, a
 6. **Tie it together with one weekly look.** Check what brought in leads each Monday. In Morning Telos, [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), pulls real numbers from your connected apps to answer questions like where last month's leads came from, then passes each job to the right teammate. The Reports page lists new leads next to the work that brought them in.
 
 If budget is the main worry, the guide to [AI marketing tools for small business](/blog/best-ai-marketing-tools-for-small-business/) shows how far free plans can take you.
+
+Some owners read a list like this and decide they'd rather hire help. In that case, talk to [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-software-for-small-business), from the team behind Morning Telos. It's an AI marketing agency that can take on your SEO, social posts and paid ads, so you don't have to run the stack yourself.
 
 [[OFFER]]
 

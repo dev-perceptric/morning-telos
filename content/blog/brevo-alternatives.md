@@ -79,7 +79,7 @@ entries:
     best_for_short: "Budget-minded small teams"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is one of the most widely used Brevo alternatives for small businesses and creators who want automation without moving up a tier. Its Free plan includes 3 automations and Comfort includes 50, while Brevo keeps workflows for Standard and up. HeyLite AI writes copy, builds landing pages and suggests A/B tests, and an MCP link lets Claude or ChatGPT draft emails inside your account. Every paid plan carries the full feature set, so a bigger bill only comes from a bigger list.
+      [MailerLite](https://www.mailerlite.com/) is one of the most widely used Brevo alternatives for small businesses and creators who want automation without moving up a tier. Its Free plan includes 3 automations and Comfort includes 50, while Brevo keeps workflows for Standard and up. HeyLite AI writes copy, builds landing pages and suggests A/B tests, and an MCP link lets Claude or ChatGPT draft emails inside your account. Comfort already has most of the tools, and Power is there if you want unlimited sends, automations and seats.
 
       **Pros**
 
@@ -477,7 +477,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "CRM, email and payments in one"
     best_for_short: "Coaches and service firms"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a CRM and marketing automation tool for service businesses that want follow-up, booking and billing in one place. It goes past Brevo's light CRM with lead scoring, a sales pipeline, quotes, invoices and payments. Proven Automation Templates start your follow-up flows, and the AI Automation Assistant writes the copy for a whole campaign after a few questions. Every new account comes with a required setup package and a Customer Success Manager. Keap is now owned by Thryv and still sold as Keap.
 
@@ -498,8 +498,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card, with limited sending
-      - Keap: [$320/month](https://keap.com/pricing) billed monthly for 2 users and 1,500 contacts
-      - Implementation: Required one-time package, listed at $1,500
+      - Keap: [$299/month](https://keap.com/pricing) billed monthly for 2 users and 1,500 contacts
+      - Implementation: Required one-time package, listed at $1,500 and marked down to $500 in December 2026
       - 50,000+ contacts: Custom pricing, contact sales
     best_for: "Coaches, consultants and agencies that want leads, bookings and payments handled from one CRM."
 faqs:
@@ -613,6 +613,8 @@ Still weighing the biggest name on the list? The [Mailchimp alternatives](/blog/
 5. **Rebuild your flows and forms.** Do the welcome series first and the store or win-back flows after. Point every website form to the new tool.
 6. **Run a small test send.** Mail ten friendly contacts. Tap each link, look at the pictures and try the unsubscribe button on both a phone and a laptop.
 7. **Cancel once nothing runs in Brevo.** Use up any credits you bought first, then close the plan.
+
+Step 5 can be the slow one, since your forms and the emails behind them all have to be made again. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=brevo-alternatives), from the team behind Morning Telos, helps with both: you start from 1,000 form templates, and it drafts the form and the campaign emails together for you to review.
 
 Switching to Morning Telos takes less rebuilding. At sign-up the team studies your website for your services, prices and voice, so Cyrus can hand you a first campaign and a test copy on day one. He writes only to people who already know you and never to a bought list.
 

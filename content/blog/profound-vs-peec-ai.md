@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Show up in AI answers"
-  text: "Theseus checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about you every day. He plans the pages that fill the gaps, and nothing goes out without your OK."
+  text: "Theseus checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about you. He plans the pages that fill the gaps, and nothing goes out without your OK."
   points:
     - "Daily AI answer checks"
     - "A content plan from real gaps"
@@ -82,6 +82,8 @@ Peec AI recommends actions ranked by impact, so your team knows what to do first
 
 **Who wins:** Profound, if you want help writing the pages. Peec AI, if you already have writers and want a clear to-do list.
 
+Smaller teams have a middle path. With [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-vs-peec-ai), from the team behind Morning Telos, the tool that checks your AI answers also writes and publishes articles. A gap you spot today doesn't have to wait until a writer is free.
+
 ## Pricing
 
 This is the biggest practical difference between the two.
@@ -93,7 +95,7 @@ This is the biggest practical difference between the two.
 
 Profound's Starter and Growth plans ($399 and $499) were retired in September 2026. They are no longer sold to new customers, so any older price you find online won't apply. [See Profound's plans](https://www.tryprofound.com/pricing).
 
-![Profound plans page](/img/blog/shots/profound-pricing.webp)
+![Profound plans page](/img/blog/shots/profound-pricing-2027.webp)
 
 **Peec AI** shows its prices up front. All plans are per account, with unlimited users:
 
@@ -120,7 +122,7 @@ Profound offers exports, an API and SSO for larger teams. It connects to Google 
 
 Profound and Peec AI are built for marketing teams that track many prompts across one or more brands. Many small businesses want something simpler. They want to know what AI says about them, and they want someone to fix it.
 
-[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. Nothing goes out until you approve it. Clear pages about who you are help, too, and the About Us page templates are an easy place to start.
+[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. Nothing goes out until you approve it. Clear pages about who you are help, too, and the About Us page templates are an easy place to start.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -142,6 +144,6 @@ If you also want classic SEO data, see the [14 best Ahrefs alternatives](/blog/a
 
 Profound and Peec AI both show you how AI answers talk about your brand. Profound adds an AI Marketer and enterprise tools behind a sales quote, and Peec AI offers focused tracking at a clear price.
 
-The best AI visibility tool should do more than report. It should find the gaps, write the pages that close them and let you approve each one first.
+The best AI visibility tool should do more than report. It should find the gaps and plan the content that closes them, so you know what to write next.
 
 For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.

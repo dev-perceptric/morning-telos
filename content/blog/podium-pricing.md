@@ -174,6 +174,8 @@ Read your order form closely, since its terms win over these defaults.
 - **Ask about yearly prepay:** The default terms bill yearly in advance, so ask whether that comes with a lower rate.
 - **Plan your renewal:** Set a reminder at least 45 days before the term ends, so you have time to decide and give notice.
 
+Want Podium mainly for missed calls? Compare it with an AI phone agent first, because you may not need the full inbox. The 14-day free trial of [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=podium-pricing), from the team behind Morning Telos, lets you test one on real calls, so you can hear how it answers and books customers before you agree to 12 months.
+
 ## Podium Pricing vs Other Tools
 
 Podium sits at the higher end for review and lead tools. Here's how its starting price compares.

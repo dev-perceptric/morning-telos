@@ -36,6 +36,8 @@ This guide covers every Marblism plan, how hours turn into real tasks, what cost
 
 Here is what you'll actually pay. 💵
 
+![Marblism homepage](/img/blog/shots/marblism.webp)
+
 ## Marblism Plans at a Glance
 
 Marblism sells one product at different hour levels. Every plan includes all seven AI employees, unlimited team members and unlimited businesses. What changes is how many hours of AI work you get each month.
@@ -90,6 +92,8 @@ These middle plans are for owners who run out of hours on the base plan. The fea
 - **150 hours:** $66/month yearly, $90/month quarterly or $120/month monthly. Video cap of 82.5 hours.
 
 A busy phone line is the most common reason to move up. Each call uses 10 minutes of hours, so 100 calls take about 17 hours on their own.
+
+When calls are the only thing using up your hours, it helps to compare a tool made for the phone first. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=marblism-pricing), from the team behind Morning Telos, answers every call 24/7 and has a 14-day free trial, so you can test it on your real callers before you pay for a bigger Marblism plan.
 
 ## Marblism 300 Hour Plan and Up
 
@@ -147,7 +151,7 @@ Marblism is one of the cheapest AI teams on paper. Here is how its entry price l
 |---|---|---|---|
 | Marblism | $24/month billed yearly | 7-day money-back guarantee | Hours of AI work |
 | [Morning Telos](/) | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-pricing) (Pro $149/month) | 14-day free trial, no card | Flat monthly plan |
-| Sintra AI | [$52/month on the 12-month plan](https://sintra.ai/pricing) | 14-day money-back guarantee | Credits, 250 a month |
+| Sintra AI | [$52/month on the 12-month plan](https://sintra.ai/pricing) (list price) | 14-day money-back guarantee | Credits, 250 a month |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) | $50 in free credits for 7 days | Seats and credits |
 | Smith.ai | [$150/month for 75 AI calls](https://smith.ai/pricing/ai-receptionist) | Free plan with 25 calls a month | Calls answered |
 | Artisan | [$250/month billed annually](https://www.artisan.co/pricing) | Free plan with 300 credits a month | Credits |

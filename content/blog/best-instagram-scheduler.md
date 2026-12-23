@@ -425,20 +425,20 @@ entries:
       - Auto-posting with reminders as a backup
       - AI captions in your brand's style
       - Instagram DM automation
-      - Free mobile plan and 14-day trial
+      - Free plan and 14-day trial
 
       **Cons**
 
-      - The free plan only allows a few uploads
+      - The free plan only allows a few posts
       - No AI team for email or your site
       - Less suited to teams on many networks
 
       **Pricing**
 
-      - Free: mobile app, 10 uploads per month
-      - Starter: [$24/month billed monthly](https://www.planoly.com/pricing), 1 social set
-      - Growth: $38/month billed monthly, 2 social sets
-      - Pro: $64/month billed monthly, 6 social sets
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 10 posts per month
+      - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month billed monthly, 1 social set
+      - Growth: $38/month billed yearly or $48/month billed monthly, 2 social sets
+      - Pro: $64/month billed yearly or $79/month billed monthly, 6 social sets
     best_for: "Visual brands and creators that want to plan the Instagram grid before anything posts."
 
   - name: "Pallyy"
@@ -565,10 +565,12 @@ A scheduler gives you time back. These habits help you use that time well.
 
 You can test almost every tool on this list before you pay. Here is how the free options line up.
 
-- **Free forever:** Meta Business Suite costs nothing to use. Buffer, Metricool, Publer, Zoho Social and Pallyy have free plans with limits on posts or accounts. Planoly has a free plan in its phone app.
+- **Free forever:** Meta Business Suite costs nothing to use. Buffer, Metricool, Publer, Zoho Social and Pallyy have free plans with limits on posts or accounts. Planoly has a free plan with 10 posts a month.
 - **Long trials:** Sprout Social and Agorapulse give you 30 days. Agorapulse, SocialBee, Vista Social and Loomly don't ask for a card.
 - **Standard trials:** Later, Buffer, Hootsuite, Planoly and Pallyy offer 14 days, and Zoho Social offers 15.
 - **AI that writes for you:** Morning Telos gives you 14 days with no card, so you can see a full week of Instagram posts planned by Leo before you pay.
+
+It's worth adding [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-instagram-scheduler), from the team behind Morning Telos, to your test list. The trial runs 14 days with no card, which is long enough for its agent to draft a week of posts and for you to see how many you'd keep.
 
 [[OFFER]]
 

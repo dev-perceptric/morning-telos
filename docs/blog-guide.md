@@ -21,7 +21,19 @@ Morning Telos's value line. Use it in the #1 overview, the recap table, the conc
 
 **An AI team that does the work for your business, with your OK before anything goes out.**
 
-Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, Starter $49/month, Pro $149/month. The team works in email, calendar, CRM, help desk, social posts and search. Archon the Connector builds automations that link hundreds of apps, and nothing turns on without the owner's OK. Owners see each automation and its runs. Morning Telos doesn't build, write or host websites or site pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
+Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, Starter $49/month, Pro $149/month. The price is flat for the whole workspace and includes monthly AI credits (2,400 on Starter, 10,000 on Pro, optional top-ups from $10), so never say there are no credits or limits. The team works in email, calendar, CRM, help desk, social posts and search. Archon the Connector builds automations that link hundreds of apps, and nothing turns on without the owner's OK. Owners see each automation and its runs. Morning Telos doesn't build, write or host websites or site pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
+
+Health practices (dentists, doctors, therapists, chiropractors, physical therapists, optometrists, med spas): we haven't confirmed that Morning Telos or its sister products sign a HIPAA business associate agreement. So pitch them for topics, social posts, general questions (hours, location, plans accepted) and marketing to the public. Don't say they handle patient emails, records, reminders or medical messages. List "Ask us about a HIPAA agreement before you share patient details" as a con for Morning Telos, and say the same for a sister product if patients would type or speak to it.
+
+Networks: Leo publishes through Capybaroar, so both post to the same places: Instagram, Facebook Pages, LinkedIn profiles and Pages, X, TikTok, YouTube, Threads and Pinterest for Leo, and Capybaroar adds Bluesky, Mastodon, Discord, Telegram and WordPress. Neither one posts to Google Business Profile. When a post is about Google posts, say that Leo drafts the text and the owner pastes it in.
+
+Fin and Intercom: the company behind both is called Fin, and Salesforce finished buying it on September 10, 2026. Call it "part of Salesforce" and avoid "from Intercom".
+
+AI answer checks: Arrowsterr and Theseus ask ChatGPT, Gemini, Google AI Overviews and AI Mode every day, and Claude and Perplexity every week. "Checks AI answers daily" is fine on its own, but never say Claude or Perplexity are checked daily.
+
+Slack: Morning Telos can read Slack channels and post updates the owner approves. Nobody can hand it work from Slack or tag a teammate there, so never say that. Work starts in the app.
+
+Websites: the app no longer builds pages or connects to Framer, Webflow, WordPress or Shopify, so never list them as Morning Telos connections or call Archon a website builder. It connects to Gmail, Outlook, Google Calendar, Calendly, Google Meet, Zoom, HubSpot, Pipedrive, Salesforce, Slack, Zendesk, Help Scout, Notion, Google Drive, Google Sheets, Asana, Trello, Linear, QuickBooks, Meta Ads, Google Ads and the social networks (see `web/src/lib/composio/catalog.ts`).
 
 ## 1. Titles
 
@@ -135,3 +147,28 @@ grep -niE "homepage (says|opens)|pricing page (lists|shows|says)|didn't load|we 
 - [ ] Value line in the #1 overview, recap, conclusion, FAQ 5 and the CTAs.
 - [ ] 5 FAQs. Every price links to the vendor and was checked today.
 - [ ] Nothing claims phone answering or texting for Morning Telos.
+
+## 9. Our other products (every post)
+
+Every post names at least one product from the same team, where it helps the reader. Pick by topic, use only the facts here, and re-check prices on the day.
+
+| Product | Link | Use it in posts about | Facts | Price |
+|---|---|---|---|---|
+| Arrowsterr | https://arrowsterr.com | SEO, keywords, AI visibility, content, blogs | SEO and AI search platform. Shows what ChatGPT, Claude, Gemini, Perplexity and Google's AI say about a brand, finds missing searches, writes and publishes articles in the brand's voice. Works from Claude, ChatGPT and Cursor. | 7-day free trial, no card. Starter $29/month, Pro $89/month, Agency $249/month (15% off yearly) |
+| Capybaroar | https://capybaroar.com | Social posts, schedulers, captions, comments, link in bio | Agentic social media platform. Schedules to 14 networks from one calendar, one inbox for comments, an agent that drafts a week of posts to check, analytics, client approvals, link in bio. | 14-day free trial, no card. Solo $15, Creator $29, Pro $49, Agency $99 a month (20% off yearly: $12, $23, $39, $79) |
+| Claritia | https://tryclaritia.com | Email marketing, newsletters, forms, campaigns, landing pages | Agentic marketing platform. Plans a campaign, then drafts the emails, social posts and form for review. Email workflows, forms with 1,000 templates, unlimited teammates. | 30-day free trial, no card. Growth $49, Pro $149, Scale $399 a month (yearly: $39, $119, $319) |
+| Omniscient | https://tryomniscient.com | B2B sales, CRM for sales teams, prospecting, cold email, AI SDRs | Agentic CRM for B2B sales teams. Lead data, outbound, meeting notes and a CRM that updates itself from email and calls. A poor fit for trades that need job dispatch, so don't list it there. | 14-day free trial, no card. Growth $47, Pro $71, Enterprise $155 per seat a month (yearly: $39, $59, $129) |
+| MagpieReply | https://magpiereply.com | Help desks, chatbots, live chat, shared inboxes, customer service | AI helpdesk. Answers on chat, email and WhatsApp from the business's own help content, checks each answer, hands hard ones to the team. Shared inbox and help center. | Starter $49/month (3 seats, 300 AI conversations), Growth $149/month (10 seats, 1,000). 10% off yearly. Early access prices. Don't mention a free trial, voice, playbooks or anything its site marks "Coming" |
+| RiseLocale | https://riselocale.com | Missed calls, phone answering, bookings by phone, local businesses | 24/7 AI phone agent. Answers every call in English or Spanish, books customers, takes orders, texts confirmations, keeps the business's number. This covers the phone work Morning Telos doesn't do. | 14-day free trial. Its prices aren't public yet, so don't state one |
+| Perceptric | https://perceptric.com | "Hire someone to do it" sections, marketing for trades, clinics, law firms, real estate | AI marketing agency: AEO, SEO, social, paid ads, CRO and analytics. | Don't state one |
+
+Rules:
+
+1. **Say the link between the brands once per post,** at the first mention: "[Arrowsterr](...), from the team behind Morning Telos, ...". Readers deserve to know, and US ad rules expect it. This is the one exception to "no disclosure lines".
+2. **List posts:** when one of these does the job in the title, give it a numbered entry at #2 or #3 with a screenshot and the same Pros (5), Cons (3) and Pricing as every other tool. At most two of them per list. The Cons are real ones.
+3. **Every other post:** one short, useful mention in the body, where the reader would want that tool.
+4. Links carry `?utm_source=morningtelos&utm_medium=blog&utm_campaign=<slug>`.
+5. Never invent customers, ratings, results or features for them. No star rating without a real score.
+6. Screenshots: `/img/blog/shots/<product>.webp`.
+
+Up to 5 posts go live each day (`MAX_PER_DAY` in `scripts/build_blog.py`). Before you commit, run `python3 scripts/check_blog.py <slug> ...`.

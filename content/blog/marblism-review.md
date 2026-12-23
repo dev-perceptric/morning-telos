@@ -110,7 +110,7 @@ Marblism is a weaker fit if you need the AI to work inside an existing help desk
 
 ## When Businesses Look Beyond Marblism
 
-Marblism covers a lot of ground. Some owners still want something it doesn't focus on. They may get most leads by email and web form and want faster follow-up on those. They may run a help desk like Zendesk or want a CRM like HubSpot kept current without extra setup. Others want live people on the phone, or simply want a free trial first.
+Marblism covers a lot of ground. Some owners still want something it doesn't focus on. They may get most leads by email and web form and want faster follow-up on those. They may run a help desk like Zendesk or want a CRM like HubSpot kept current without extra setup. Others want live people on the phone, or just want a free trial first.
 
 1. **[Morning Telos](/)**: an AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes in your own inbox and CRM, [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions with real numbers from your connected apps. It does not answer phone calls.
 2. **[Sintra AI](https://sintra.ai/)**: 12 role-based helpers for content, social media and SEO, with a 14-day money-back guarantee.
@@ -119,6 +119,8 @@ Marblism covers a lot of ground. Some owners still want something it doesn't foc
 5. **[Artisan](https://www.artisan.co/)**: AI sales reps for B2B teams that want outbound campaigns and website chat.
 
 If you're weighing Marblism against Morning Telos in detail, the [Morning Telos vs Marblism](/blog/morning-telos-vs-marblism/) comparison goes job by job.
+
+Stan's lead list is a big draw for B2B teams. Once people reply, though, someone has to keep track of each deal, and [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=marblism-review), from the team behind Morning Telos, is a CRM built for that. It updates itself from your email and calls, so your pipeline stays current without extra typing.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-review)**
 

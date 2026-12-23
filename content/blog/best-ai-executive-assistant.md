@@ -586,7 +586,7 @@ Few leaders use just one of these tools. The trick is to give each job to one to
 
 **Calendar:** Pick one tool that books meetings with outside people and, if you want, one that guards your own time. Howie or Martin can schedule on the thread, while Reclaim.ai and Motion protect focus time. In Morning Telos, Cleo finds open times in Google Calendar or Calendly and never books over another meeting.
 
-**Meetings:** Pick one notetaker. Read AI, Fireflies.ai and Otter.ai join the call as a bot or record from an app. Granola records from your own device with no bot at all.
+**Meetings:** Pick one notetaker. Read AI, Fireflies.ai and Otter.ai join the call as a bot or record from an app. Granola records from your own device with no bot at all. B2B sales calls are a special case, because the notes also need to reach your CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-executive-assistant), from the team behind Morning Telos, writes the meeting notes and updates its own CRM from the call, so the deal is current before your next one.
 
 **Planning:** Sunsama and Akiflow pull tasks from your other tools into one daily plan. They work well next to a notetaker, since the action items have somewhere to land.
 

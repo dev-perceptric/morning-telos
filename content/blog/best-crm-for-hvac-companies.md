@@ -163,7 +163,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $229/month for 1 user, or $299/month with 5 users included
       - Max: $349/month for 1 user, or $649/month with 8 users included
-      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
+      - Extra users on team plans: $100/month each on Essentials, $75/month each on Max
     best_for: "Small and mid-size HVAC teams that want booking, estimates, financing and support in one app."
 
   - name: "Jobber"
@@ -445,11 +445,11 @@ The best time to set up a CRM is the shoulder season, before the first heat wave
 1. **Bring in your customer list.** Import past customers and current maintenance members first. These are the people most likely to book a tune-up or ask about a new system.
 2. **Mark who has a plan.** Note which customers have a maintenance agreement and when their next tune-up is due. This turns the CRM into a list of booked work for spring and fall.
 3. **Decide on your quote follow-up steps.** Choose how soon an open replacement quote gets its first follow-up and how many times you reach out after that. Write it down so every quote gets the same care.
-4. **Connect your inbox and calendar.** Web form leads often land in your email. Connect the inbox so the CRM, or an AI rep, can see each lead and reply while the homeowner is still shopping.
+4. **Connect your inbox and calendar.** Web form leads often land in your email. Connect the inbox so the CRM, or an AI rep, can see each lead and reply while the homeowner is still shopping. Plenty of leads still call, though, and [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-hvac-companies), from the team behind Morning Telos, can pick up while every tech is out on a no-cool job. It books the visit, so the homeowner doesn't need to dial the next shop.
 5. **Write your tune-up emails early.** Draft the spring cooling tune-up email and the fall heating tune-up email now, so they go out on time. In Morning Telos, Cyrus writes them in your voice and sends them from your own Gmail or Outlook after you send a test and approve.
 6. **Set a Monday check.** Look at new leads and open quotes every week. In Morning Telos, Alexander answers questions with real numbers from your connected apps, and a Routine can deliver a Monday report on its own.
 
-Your website is where most of these leads start, so make sure it asks visitors to book. The best website builders for HVAC companies can help if yours needs work.
+Your website is where most of these leads start, so make sure it asks visitors to book.
 
 [[OFFER]]
 

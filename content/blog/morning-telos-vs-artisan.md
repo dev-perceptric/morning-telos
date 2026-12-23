@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Follow up every lead with an AI team"
-  text: "Midas replies to new leads and chases every quote from your own inbox, and the rest of the team covers support, posts and pages. Nothing goes out without your OK."
+  text: "Midas replies to new leads and chases every quote from your own inbox, and the rest of the team covers support, email and posts. Nothing goes out without your OK."
   points:
     - "Replies to leads in minutes"
     - "Keeps your CRM up to date"
@@ -86,7 +86,7 @@ Morning Telos covers those jobs with the same team:
 
 - **[Irene](/ai-employees/ai-customer-support/)** answers customers from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you.
 - **[Leo](/ai-employees/ai-social-media-manager/)** plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube.
-- **[Theseus](/ai-employees/ai-seo-specialist/)** does keyword research, tracks rankings and checks every day whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. If SEO tools are your main gap, the list of Ahrefs alternatives is worth a look too.
+- **[Theseus](/ai-employees/ai-seo-specialist/)** does keyword research, tracks rankings and keeps checking whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. If SEO tools are your main gap, the list of Ahrefs alternatives is worth a look too.
 - **[Archon](/ai-employees/ai-automation-builder/)** builds automations that link your apps, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it.
 
 [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, ties it together. He answers questions about the business with real numbers from your connected apps, plans the week with you and hands each task to the right teammate.
@@ -121,6 +121,8 @@ Morning Telos has two plans, billed monthly. Starter costs $49/month. Pro costs 
 
 The gap is large. Artisan's Intern plan costs about five times as much as Morning Telos Starter, and it covers one job in more depth. Morning Telos covers many jobs for a small team at a lower price.
 
+Your budget may land between those two numbers. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-artisan), from the team behind Morning Telos, gives B2B sales teams lead data and outbound from $47 per seat a month. That can suit one or two reps who need new buyers but aren't ready for a bigger spend.
+
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-artisan)**
 
 ## Which Should You Pick?
@@ -135,7 +137,7 @@ The gap is large. Artisan's Intern plan costs about five times as much as Mornin
 
 ## Conclusion
 
-Artisan gives B2B sales teams AI reps that find buyers and chat with site visitors. Morning Telos gives small businesses an AI team that works the leads, customers, posts and pages they already have.
+Artisan gives B2B sales teams AI reps that find buyers and chat with site visitors. Morning Telos gives small businesses an AI team that works the leads, customers, email and posts they already have.
 
 The best AI team for a small business should do more than book meetings. It should follow up every lead, answer customers, keep your marketing on schedule and wait for your OK before anything leaves.
 

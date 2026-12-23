@@ -48,7 +48,7 @@ By the end, you'll know which team fits the way your business runs. ⚖️
 | Phone answering | No | Yes, Rachel answers calls 24/7 |
 | Finding new leads | Works the leads you already have | Stan searches 700M+ contacts |
 | Customer support desk | Irene works in Gmail, Outlook, Zendesk or Help Scout | Eva handles the inbox |
-| Website | Builds pages on Framer, Webflow, WordPress or Shopify | Walter builds and hosts a site from a prompt |
+| Website | Doesn't build or host websites | Walter builds and hosts a site from a prompt |
 | Approvals | Nothing goes out without your OK, Autopilot per teammate | Sending, posting, contracts and outbound calls wait for your OK |
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
@@ -62,6 +62,8 @@ This is the biggest difference, so it comes first. Marblism's Rachel answers you
 Morning Telos does not answer phone calls, and it does not send texts. Its team works in email, calendar, CRM, help desk, social posts, search and app automations. If calls are how most of your customers reach you, and missed calls cost you jobs, Marblism covers a job Morning Telos can't.
 
 Each call uses 10 minutes of Marblism's monthly hours. Spam and test calls are free. On the base plan's 50 hours, that is about 300 calls if Rachel did nothing else, so a busy phone line can eat into the time left for the other workers.
+
+The phone doesn't have to settle the whole choice, though. Owners who prefer Morning Telos for the written work can add [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-marblism), from the team behind Morning Telos, as a separate AI phone agent. It answers around the clock and books the caller, so a lead who rings while you're busy still ends up on your schedule.
 
 ## Who Is on Each Team
 
@@ -120,7 +122,7 @@ Ask Alexander "how many quotes are still open?" and he answers with real numbers
 
 Walter, Marblism's website builder, builds a site from a prompt, connects your domain and keeps editing it by chat. Your first site build is free. Penny writes SEO articles, tracks rankings, audits site health and publishes to your site. Sonny makes photos and videos, with your first two videos free.
 
-Morning Telos does not build or host websites. Archon links the apps you already use instead, like sending each new form lead to your CRM and inbox, and nothing turns on until you approve it. Theseus checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every day and tells you whether your business shows up.
+Morning Telos does not build or host websites. Archon links the apps you already use instead, like sending each new form lead to your CRM and inbox, and nothing turns on until you approve it. Theseus checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews on a regular schedule and tells you whether your business shows up.
 
 If you have no website yet, Walter gets you one fast. If you already have a site you like, Morning Telos works around it without moving you.
 

@@ -125,7 +125,7 @@ Pro customers get email support at hey@jasper.ai, where the team responds in 4 t
 - **Teams watching AI search:** GEO Hub on Business tracks your brand across four AI assistants and suggests fixes.
 - **Companies with security reviews:** SOC 2 Type II, SSO and SCIM help Jasper pass IT checks in finance, healthcare and other careful industries.
 
-Jasper is a weaker fit for a small team that wants to share one low-cost plan. Pro covers a single user, and adding people means moving to Business.
+Jasper is a weaker fit for a small team that wants to share one low-cost plan. Pro covers a single user, and adding people means moving to Business. A team in that spot could try [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-review), from the team behind Morning Telos. It comes with unlimited teammates, and it plans a campaign before it drafts the emails and posts, so everyone reviews the same set.
 
 ## When Businesses Look Beyond Jasper
 

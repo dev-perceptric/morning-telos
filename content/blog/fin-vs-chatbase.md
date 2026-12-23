@@ -32,11 +32,11 @@ offer:
 
 Customers ask the same questions at 9 p.m. and on Sundays. An AI chatbot can answer them while you sleep, and Fin and Chatbase are two names you will see on every shortlist. They look alike from the outside. Underneath, they are built and billed in very different ways.
 
-Fin is the AI agent from Intercom, made only for customer service. Chatbase is a no-code builder for AI agents you train on your own content. This post is for owners and support leads who want a bot that answers well without a surprise bill.
+Fin is an AI agent made only for customer service. It comes from the makers of the Intercom help desk, which [Salesforce bought in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/). Chatbase is a no-code builder for AI agents you train on your own content. This post is for owners and support leads who want a bot that answers well without a surprise bill.
 
 Here is how they compare, one real difference at a time. 🤖
 
-**Fin is an AI customer service agent from Intercom that plugs into your help desk and charges per solved conversation, while Chatbase is a no-code AI agent builder that you train on your own content and pay for with a flat monthly plan and message credits.**
+**Fin is an AI customer service agent that plugs into your help desk and charges per solved conversation, while Chatbase is a no-code AI agent builder that you train on your own content and pay for with a flat monthly plan and message credits.**
 
 ## Fin vs Chatbase at a Glance
 
@@ -82,6 +82,8 @@ Do the math with your own numbers. Take last month's chats, guess how many an AI
 Fin keeps your help desk in charge. It works natively in Intercom and on top of Zendesk, Salesforce Service Cloud, HubSpot Service Hub and Freshdesk, which stay your system of record. When Fin can't solve a chat, it passes it to your team with the full history. If you would rather move to Intercom's own help desk, Essential seats cost $29 per seat/month billed yearly or $39 billed monthly at regular prices, plus $0.99 per outcome. Still choosing the help desk itself? The [Zendesk vs Intercom](/blog/zendesk-vs-intercom/) comparison walks through that decision.
 
 Chatbase brings its own. Basic and higher plans include a helpdesk inbox where your team picks up handed-off chats, with the full conversation and the customer's details. It also connects to Zendesk, Salesforce and HubSpot. For a small team with no help desk at all, that inbox may be all you need.
+
+Between those two approaches sits [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=fin-vs-chatbase), from the team behind Morning Telos. It's a helpdesk with AI built in, so you get the shared inbox along with answers from your own help content on chat, email and WhatsApp.
 
 **Who wins:** Fin, if you already run a help desk and don't want to move. Chatbase, if you don't have one yet and want the bot and the inbox in one place.
 

@@ -137,11 +137,11 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Every feature on every paid plan"
+    known_for: "Easy newsletters and seasonal pages"
     best_for_short: "Simple seasonal newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a budget-friendly newsletter tool, and none of its features are locked behind a pricier tier. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. You pay more only when your list or sending grows, which keeps the bill easy to plan for a small landscaping company.
+      [MailerLite](https://www.mailerlite.com/) is a budget-friendly newsletter tool with two main paid plans, Comfort and Power. You build newsletters in a drag-and-drop editor, set up automations and make a landing page or simple website for a seasonal offer. HeyLite, its AI helper, writes copy and builds landing pages. Comfort allows ten emails a month for each subscriber you pay for, which is more than most landscaping companies need, so you can usually skip Power until you want unlimited sends or live chat.
 
       **Pros**
 
@@ -296,7 +296,7 @@ entries:
     best_for_short: "Big lists, small budgets"
     price_short: "$9/month"
     body: |
-      [Sender](https://www.sender.net/) gives small businesses room to grow for free: 2,500 subscribers, 15,000 monthly emails and working automations on the no-cost tier. Pre-built workflows handle welcome emails, and forms and popups grow your list from your website. Standard adds SMS campaigns. There are no overage charges, since sending simply stops at your monthly limit. It suits landscapers with a big list of past clients and a small budget.
+      [Sender](https://www.sender.net/) gives small businesses room to grow for free: 2,500 subscribers, 15,000 monthly emails and working automations on the no-cost tier. Pre-built workflows handle welcome emails, and forms and popups grow your list from your website. Standard adds SMS campaigns. There are no overage charges, since sending just stops at your monthly limit. It suits landscapers with a big list of past clients and a small budget.
 
       **Pros**
 
@@ -448,7 +448,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Follow-ups plus financing"
     best_for_short: "Design-build teams"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) runs booking, estimates, invoices and payments for home service teams of 1 to 100+. Follow-ups and review requests are part of the core app, with marketing emails sold separately as Campaigns. Business and consumer financing come with any plan, a real help when a client weighs a large planting or patio job. It is aimed mostly at trades like HVAC and plumbing, so check how well it fits route-based lawn work.
 
@@ -469,9 +469,9 @@ entries:
       **Pricing**
 
       - Trial: two weeks on Max, no card
-      - Basic (1 user): [$79/month](https://www.housecallpro.com/pricing/)
-      - Essentials: $229/month solo, or $299/month for a 5-user team
-      - Max: $349/month solo, or $649/month for an 8-user team
+      - Basic (1 user): [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Landscaping teams that sell larger projects and want estimates, follow-ups and financing in one app."
 faqs:
   - q: "What is email marketing software for landscapers?"
@@ -561,7 +561,7 @@ You don't need a weekly newsletter. A handful of well-timed emails covers most o
 - **Early fall:** Open snow removal sign-ups and book fall cleanups. Email mowing clients first, since they already know your crew.
 - **Winter:** Send storm updates to snow clients. Close the year with a thank-you and a peek at next spring's renewal.
 
-If you want ready wording for offers, these [promotional email templates](/blog/promotional-email-templates/) are easy to adapt for a cleanup or aeration push.
+If you want ready wording for offers, these [promotional email templates](/blog/promotional-email-templates/) are easy to adapt for a cleanup or aeration push. A bigger effort, like fall snow sign-ups, works better as a set, and [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-landscapers), from the team behind Morning Telos, can plan the campaign and draft the emails plus a sign-up form for you to review. That way, every piece gives the same deadline.
 
 ## Emails That Keep Maintenance Contracts Renewing
 

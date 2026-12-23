@@ -101,7 +101,7 @@ entries:
       - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
       - Essentials: $299/month with 5 users
       - Max: $649/month with 8 users
-      - Prices shown are for a plumbing business; HVAC and other trades may see different prices
+      - Extra users on team plans: $100/month each on Essentials, $75/month each on Max
     best_for: "Residential HVAC shops that want booking, reviews and follow-ups in the same app as their jobs."
 
   - name: "Google Business Profile"
@@ -232,14 +232,14 @@ entries:
     best_for_short: "Shops serious about SEO"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed to help businesses get found on Google and in AI answers like ChatGPT. Adobe now owns it, and it still sells under its own name. You research keywords, see what rival HVAC companies rank for and run a Site Audit to find problems on your website. Position Tracking checks your rankings daily, and it also shows how AI tools mention your brand. It suits shops that want data before they write new pages.
+      [Semrush](https://www.semrush.com/) is a dedicated SEO tool designed to help businesses get found on Google and in AI answers like ChatGPT. Adobe now owns it, and it still sells under its own name. You research keywords, see what rival HVAC companies rank for and run a Site Audit to find problems on your website. Position Tracking checks your rankings daily, and plans from Starter up also show how AI tools mention your brand. It suits shops that want data before they write new pages.
 
       **Pros**
 
       - Keyword research and competitor analysis
       - Daily rank tracking for 500 keywords on SEO
       - Site Audit finds problems on your site
-      - Tracks how AI answers mention your brand
+      - Tracks AI answers from the Starter plan up
       - Free plan and a 7-day free trial
 
       **Cons**
@@ -294,14 +294,14 @@ entries:
     best_for_short: "Multi-location HVAC brands"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a review and listings platform with AI coworkers, made mainly for brands with many locations. It asks customers for reviews, keeps your listings correct and helps you show up in AI search. Jay, its AI marketing coworker, handles jobs like review requests and listings updates, while Myna covers the front desk. The Dominate plan adds social publishing across locations. It suits HVAC companies with several branches that want reviews and listings priced per location.
+      [Birdeye](https://birdeye.com/) is a review and listings platform with AI coworkers, made mainly for brands with many locations. It asks customers for reviews, keeps your listings correct and helps you show up in AI search. Jay, its AI marketing coworker, handles jobs like review requests and listings updates, while Myna covers the front desk. It also covers social publishing across locations. It suits HVAC companies with several branches that want reviews and listings priced per location.
 
       **Pros**
 
       - Review requests and replies in one place
       - Listings and AI search optimization
       - Jay runs marketing tasks for you
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
       - Add-ons for referrals, surveys and mass texting
 
       **Cons**
@@ -312,9 +312,9 @@ entries:
 
       **Pricing**
 
-      - Starter: Reviews, listings, messaging and chatbot, [see pricing](https://birdeye.com/pricing/)
-      - Growth: Same core tools, custom pricing per location
-      - Dominate: Adds social publishing, custom pricing per location
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "HVAC companies with several branches that want reviews, listings and social posts managed per location."
 
   - name: "Podium"
@@ -383,7 +383,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social calendar plus listening"
     best_for_short: "Shops with a social media lead"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media tool for planning posts, answering messages and tracking results across many accounts. One calendar shows every scheduled post with the best times to post, and one inbox holds DMs and comments. Its AI teammate, Wisdom, drafts posts and images and spots trends. Social listening shows what people say about you and your rivals. It suits HVAC companies with several social accounts and one person who owns social media.
 
@@ -404,7 +404,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans)
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "HVAC companies with a social media lead who manages several accounts and wants listening tools."
@@ -449,7 +450,7 @@ faqs:
   - q: "What features should HVAC marketing tools include?"
     a: "Look for local search help, review requests after each job, email to past customers and reports that tie leads to their source. Make sure the tool works with your field service app. Morning Telos is strong here because its AI employees write your emails and social posts from what they learn on your website, then wait for your OK."
   - q: "Which tool is best for HVAC companies that need more than one marketing job done?"
-    a: "Morning Telos is the best fit for most HVAC companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, from seasonal emails and social posts to SEO and new service pages. If you mainly want to know which ads make your phone ring, look at CallRail."
+    a: "Morning Telos is the best fit for most HVAC companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, from seasonal emails and social posts to SEO research and a content plan. If you mainly want to know which ads make your phone ring, look at CallRail."
 offer:
   kicker: "Morning Telos"
   title: "Your HVAC marketing, written for you"
@@ -457,7 +458,7 @@ offer:
   points:
     - "Seasonal emails to past customers"
     - "Social posts planned each month"
-    - "SEO and service pages too"
+    - "SEO research and a content plan"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -514,7 +515,7 @@ You can't use every tool on this list, and you don't need to. These steps help y
 3. **Find out where your calls come from.** Before you spend more on ads, put tracking numbers on them with a tool like CallRail. You may learn your mailers beat your search ads, or the other way around.
 4. **Pick one channel to own first.** For many HVAC shops, email to past customers is the cheapest place to start, because those people already trust you. Tune-up reminders and maintenance plan renewals can pay off within a season.
 5. **Count the real yearly cost.** Some tools charge per user, some per location, some per lead and some by list size. Add them up for twelve months, slow months included.
-6. **Decide who does the work.** A tool can't send your emails if nobody opens it. If your office is stretched thin in July, look for AI that drafts the posts and emails and asks you to approve them.
+6. **Decide who does the work.** A tool can't send your emails if nobody opens it. If your office is stretched thin in July, look for AI that drafts the posts and emails and asks you to approve them. Owners who'd rather hire it out can talk to [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-hvac-companies), from the team behind Morning Telos. It's an AI marketing agency that runs channels like SEO and paid ads for you, so nobody in the office has to learn another app.
 
 ## An HVAC Marketing Calendar for the Year
 
@@ -532,7 +533,7 @@ Morning Telos can run parts of this plan on a schedule. Its Routines let a teamm
 
 Most HVAC companies end up with a small stack of tools. Here is how the ones on this list fit together, from getting found to bringing customers back.
 
-- **Getting found:** Google Business Profile and Local Services Ads put you on the map. Semrush and BrightLocal show where you rank and what to fix. Your website matters just as much, and the best website builders for HVAC companies cover that piece.
+- **Getting found:** Google Business Profile and Local Services Ads put you on the map. Semrush and BrightLocal show where you rank and what to fix. Your website matters just as much, so check that people can book from it on a phone.
 - **Earning trust:** NiceJob, Birdeye and Podium ask for reviews after each job. You can compare more options in the [best review tools for HVAC companies](/blog/best-review-management-for-hvac-companies/).
 - **Staying in touch:** Mailchimp sends campaigns to your list. Morning Telos's Cyrus writes tune-up and win-back emails and sends them from your own Gmail or Outlook after you send a test and approve.
 - **Showing up on social:** Canva makes the graphics, and Hootsuite or Morning Telos's Leo schedules the posts.

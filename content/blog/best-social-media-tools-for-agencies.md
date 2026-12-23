@@ -141,14 +141,14 @@ entries:
     best_for_short: "Growing agencies"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media tool built for agencies that want client features at a modest price. Premium brings client approval, bulk scheduling and white label reports, and Ultimate opens 50 accounts with unlimited users. Extra accounts cost [$4/month](https://www.socialpilot.co/plans) and extra users $5/month, so one new client rarely forces a bigger plan. Review management sits in the same app. It suits growing agencies that sign new clients often.
+      [SocialPilot](https://www.socialpilot.co/) is a social media tool built for agencies that want client features at a modest price. Premium brings client approval, bulk scheduling and white label reports, and Ultimate opens 50 accounts with unlimited users. Extra accounts cost [$4/month](https://www.socialpilot.co/plans) and extra users $5/month, so one new client rarely forces a bigger plan. Review management is sold as a separate plan. It suits growing agencies that sign new clients often.
 
       **Pros**
 
       - Client approvals and white label reports
       - Cheap add-on accounts and users
       - Bulk scheduling of 500+ posts at once
-      - Review management for local clients
+      - Review management offered as a separate plan
       - Free trial with no card
 
       **Cons**
@@ -170,7 +170,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening for big client brands"
     best_for_short: "Agencies with large clients"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a widely used social media tool for larger agencies that run listening and reporting for big clients. Professional gives each user unlimited social accounts, custom reports and trend forecasting. Advanced is where approvals live, along with message routing and views of team performance. Wisdom AI drafts posts and images, and MCP connectors let staff run Hootsuite from AI assistants such as ChatGPT or Claude. It suits agencies whose clients expect brand monitoring along with posting.
 
@@ -191,7 +191,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Advanced: $399/month per user billed annually, with team approvals and message routing
       - Enterprise: Custom pricing, request a demo
     best_for: "Agencies with enterprise clients that want listening, routing and approvals in one place."
@@ -377,9 +378,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Pro, no card
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 1 workspace
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 5 workspaces
-      - Pro150 (Agency): $449/month billed monthly or $5,388/year billed annually, 30 workspaces
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 1 workspace
+      - Pro: $99/month billed monthly or $990/year billed annually, 5 workspaces
+      - Pro150 (Agency): $449/month billed monthly or $374.20/month billed annually, 30 workspaces
     best_for: "Agencies that keep each client's feed full with sorted, recycled evergreen posts."
 
   - name: "Buffer"
@@ -540,7 +541,7 @@ A smooth first week sets the tone for the whole retainer. Here is a simple order
 
 1. **Create the client's space.** Set up a workspace, brand or social set and give it the client's name, logo and colors.
 2. **Connect accounts the safe way.** Use a client-side connection link where the tool offers one, so no passwords change hands.
-3. **Agree on the approval path.** Decide who signs off on the client's side and how fast they reply. Put it in writing.
+3. **Agree on the approval path.** Decide who signs off on the client's side and how fast they reply. Put it in writing. A tool can hold those sign-offs for you. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-agencies), from the team behind Morning Telos, has client approvals on its $99/month Agency plan, which beats digging through email for a yes.
 4. **Load the first two weeks of posts.** Start with a short runway so you can adjust after the first round of feedback.
 5. **Schedule the first report.** Pick a send date and a format. If the client cares about reach and engagement, the list of [social media analytics tools](/blog/best-social-media-analytics-tools/) shows which tools go deepest on reports.
 6. **Hand the repeat work to AI.** If the writing load is heavy, let [Leo in Morning Telos](/ai-employees/ai-social-media-manager/) draft the week's posts on a Routine, then review and approve them in one sitting.

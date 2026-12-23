@@ -435,9 +435,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Price on request](https://birdeye.com/pricing/), per location per month
-      - Growth: Price on request, per location per month
-      - Dominate: Price on request, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing brands with several offices that want reviews, listings and messaging run by AI coworkers."
 
   - name: "Smith.ai"
@@ -596,6 +596,8 @@ The right mix depends on how many crews you run and who sells the jobs.
 - **Several offices or many reps:** ServiceTitan or Zuper can run the whole operation, Birdeye can manage reviews across locations and Avoca can take calls at scale.
 
 Whatever the size, someone has to keep track of the big picture. In Morning Telos, [Alexander](/ai-employees/ai-chief-of-staff/) answers questions like "how many estimates are still open this month?" with real numbers from your connected apps, plans the week with you and hands each task to the right teammate. When it's time to market between storms, Leo plans the posts and Cyrus writes the past-customer emails, and the [best marketing tools for roofers](/blog/best-marketing-tools-for-roofers/) cover the rest of that job. The [home services page](/solutions/home-services/) shows how the team works for roofers and other trades. If you also run an electrical crew, the list of [AI tools for electricians](/blog/best-ai-tools-for-electricians/) covers that trade.
+
+After a hailstorm, a homeowner may ask ChatGPT who to call. To find out what it says about your company, try [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-roofers), from the team behind Morning Telos. It checks Gemini and Google's AI as well, and it finds searches you're missing, so you know what to write about next.
 
 [[OFFER]]
 

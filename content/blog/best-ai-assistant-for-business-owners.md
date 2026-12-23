@@ -450,7 +450,7 @@ Each tool below is ranked for an owner who wants one assistant to lean on, with 
 
 Most of these tools look alike in a demo. The gap shows up in week two, when you need them to know your prices and act inside your apps. Use these steps to narrow the list.
 
-1. **Start with the hour you want back.** Think about last week. Where did time go that you didn't plan for? Maybe it was replying to leads at night or moving meetings around. Pick a tool built for that job first.
+1. **Start with the hour you want back.** Think about last week. Where did time go that you didn't plan for? Maybe it was replying to leads at night or moving meetings around. Pick a tool built for that job first. Say last week's hours went to typing the same answers to customers. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-assistant-for-business-owners), from the team behind Morning Telos, is an AI helpdesk that replies from your own help content and checks each answer, so only the hard questions reach you.
 2. **Decide if you need answers or actions.** A chat assistant like ChatGPT, Claude or Gemini is great for writing and thinking things through. If you want the assistant to send the follow-up or book the call, it has to connect to your email and calendar.
 3. **Check the apps it connects to.** Write down the inbox, calendar and CRM you use today. Cross off any tool that can't work with them, or you will spend your days copying and pasting.
 4. **See how it learns your business.** Your assistant should know your prices and the way you talk. Some tools read your website. Others need you to upload files or teach them in chat. Look for a place where you can see and fix what it knows.

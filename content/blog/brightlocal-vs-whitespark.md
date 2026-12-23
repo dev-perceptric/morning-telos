@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick BrightLocal if you want rank tracking, listings, reviews and AI visibility in one plan priced by location. Pick Whitespark if you'd rather buy one tool at a time, track Google and Bing, or pay a team to clean up your listings. For small businesses that also want their local pages written, Morning Telos makes a good add-on.
+> **Short answer:** Pick BrightLocal if you want rank tracking, listings, reviews and AI visibility in one plan priced by location. Pick Whitespark if you'd rather buy one tool at a time, track Google and Bing, or pay a team to clean up your listings. For small businesses that also want their local pages planned and their leads followed up, Morning Telos makes a good add-on.
 
 You know your Google Maps rank matters, and that your listings and reviews feed it. The hard part is picking a tool to keep it all in check without paying for things you'll never open.
 
@@ -45,7 +45,7 @@ Here's how they compare, piece by piece. 📍
 | Best for | Local businesses and agencies that want one bundled plan | Owners and agencies that want to pick single tools or services |
 | Starting price | [$31/month for 1 location billed annually](https://www.brightlocal.com/pricing/) | [$1/month per location for Local Platform](https://whitespark.ca/pricing/) |
 | Free plan or trial | 14-day free trial, no card | 14-day free trial of Local Rank Tracker, plus free tools |
-| Rank tracking | Up to 100 keywords with geo-grid maps | Google and Bing, desktop and mobile, plus ranking grids up to 225 points |
+| Rank tracking | Up to 100 keywords, with geo-grid maps for up to 5 | Google and Bing, desktop and mobile, plus ranking grids up to 225 points |
 | Listings | Citation tracking, listing sync on Manage, pay-as-you-go Citation Builder | Local Citation Finder, done-for-you listing packages |
 | Reviews | On Grow: watch, answer and request reviews by email or SMS | Reputation Builder: requests by email or SMS, monitors 100+ review sites |
 | AI features | Local AI Visibility Tracker and AI Insights | Centers on rankings, listings and reviews |
@@ -68,7 +68,7 @@ Whitespark sells each tool and service on its own, with no forced bundles. You m
 
 Both tools show where you appear when people nearby search for what you sell.
 
-BrightLocal follows up to 100 local keywords and draws them on geo-grid maps, so you can spot the parts of your area where you slip. A plumber can see if they rank on the north side of town but drop off past the river.
+BrightLocal follows up to 100 local keywords and draws geo-grid maps for up to five, so you can spot the parts of your area where you slip. A plumber can see if they rank on the north side of town but drop off past the river.
 
 Whitespark's Local Rank Tracker covers the Local Pack, Maps and organic results in both Google and Bing, on desktop and mobile. Plans track weekly, and the tracker page offers daily tracking for those who need it. Location keywords count each keyword in each city, so 10 keywords in 3 cities uses 30. For map grids, Local Ranking Grids monitors your rank across up to 225 map points and starts at $10/month.
 
@@ -122,6 +122,8 @@ Whitespark's SEO Services run from $499/month to $1,999/month, with add-ons and 
 
 **Bottom line:** Both start at the same monthly price. Whitespark offers more room to grow, with higher service tiers and franchise work.
 
+Local search may be only one piece of what you'd like to hand over. [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=brightlocal-vs-whitespark), from the team behind Morning Telos, is an AI marketing agency that handles SEO, social and paid ads together, which gives you one team to talk to about all of it.
+
 ## Pricing
 
 BrightLocal and Whitespark both show prices up front. All Whitespark prices are in USD.
@@ -156,7 +158,7 @@ Every plan starts with a 14-day free trial, no card needed, and prices rise as y
 
 BrightLocal and Whitespark keep your listings right, track your map rank and help with reviews. Neither one writes the pages on your own website that explain each service and town you cover, which is often what search engines and AI tools pull from.
 
-[Morning Telos](/) can fill that gap as an add-on. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and checks every day what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
+[Morning Telos](/) can help with the planning side of that. You'd still write the pages, and you'd know which ones to write first. [Theseus](/ai-employees/ai-seo-specialist/), its SEO specialist, researches local keywords, plans content and keeps checking what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say when people ask about businesses like yours. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your own inbox. You approve everything before it goes out.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 

@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Money-back guarantee: 14 days, with no free trial
-      - Yearly: [$52/month on the yearly plan](https://sintra.ai/pricing)
+      - Yearly: [$52/month on the yearly plan](https://sintra.ai/pricing) (list price; $15.60 in a December 2026 sale)
       - Quarterly: $59/month on the quarterly plan
       - Monthly: $97/month billed monthly
     best_for: "Solo owners who want one app with many content and admin helpers that share the same brand memory."
@@ -418,7 +418,7 @@ Here are 11 AI employees, from small business teams to enterprise platforms, wit
 Every tool on this list fits one of four shapes. Knowing which one you need cuts the list in half before you start a single trial.
 
 - **Ready-made teams:** Morning Telos, Sintra AI and Marblism give you several named roles on day one. You hand over work in chat and approve the results. Pick this shape when you want help in many areas without designing anything. The [AI employees for small business](/blog/best-ai-employees-for-small-business/) guide goes deeper on this group.
-- **Sales specialists:** Artisan and 11x each focus on pipeline. They find buyers and book meetings, often at high volume. Pick this shape when sales is the one job that matters most and you already have a CRM.
+- **Sales specialists:** Artisan and 11x each focus on pipeline. They find buyers and book meetings, often at high volume. Pick this shape when sales is the one job that matters most and you already have a CRM. Still need a CRM as well? [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-employees), from the team behind Morning Telos, puts B2B lead data and outreach in the same place as a CRM that updates itself from your email and calls, which saves your reps some typing.
 - **Builders:** Relevance AI and Beam AI let you describe a job and get an agent shaped to it. HubSpot also has an Agent Builder inside its CRM. Pick this shape when your work is unusual and someone on the team has time to set up and tune agents. The list of [AI agents for small business](/blog/best-ai-agents-for-small-business/) covers more of these.
 - **Enterprise role platforms:** Ema covers back-office roles for large companies, with on-premise options and audit trails. Pick this shape when security reviews and big internal systems drive the choice.
 

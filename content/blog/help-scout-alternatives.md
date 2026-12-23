@@ -354,7 +354,7 @@ entries:
     best_for_short: "High-volume repeat questions"
     price_short: "$0.99 per outcome"
     body: |
-      [Fin](https://fin.ai/) is an AI agent from Intercom that answers support chats, emails and calls and passes hard cases to a person. It can run inside Intercom or on top of Zendesk, Salesforce, HubSpot or Freshdesk, which stay your system of record. Procedures let it handle multi-step jobs like refunds and account updates through your other tools. You pay per outcome, and nothing if it hands off or fails. It replies in more than 60 languages. It suits teams with many repeat questions.
+      [Fin](https://fin.ai/) is an AI agent from the makers of the Intercom help desk, now part of Salesforce, that answers support chats, emails and calls and passes hard cases to a person. It can run inside Intercom or on top of Zendesk, Salesforce, HubSpot or Freshdesk, which stay your system of record. Procedures let it handle multi-step jobs like refunds and account updates through your other tools. You pay per outcome, and nothing if it hands off or fails. It replies in more than 60 languages. It suits teams with many repeat questions.
 
       **Pros**
 
@@ -588,6 +588,8 @@ The right alternative often depends on how many messages you get and who answers
 - **An online store with order questions:** Gorgias, Text by LiveChat and ChatBot show orders and carts inside each chat.
 - **Lots of repeat questions:** Fin, Chatbase and Botpress answer simple questions alone, priced by outcome, credits or conversations. The [Intercom alternatives](/blog/intercom-alternatives/) guide goes deeper on chat-first tools with AI agents.
 - **Support and sales in one place:** HubSpot puts tickets on the same CRM as deals. In Morning Telos, Irene handles support while Midas answers new leads and chases quotes in the same workspace.
+
+Some teams sit between these groups, with too much mail for one owner and no wish to hire yet. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=help-scout-alternatives), from the team behind Morning Telos, suits that stage: it answers chat, email and WhatsApp from your help content, checks each answer and passes the hard ones to your team. Starter is $49/month with 3 seats and 300 AI conversations, so you can compare it with your own monthly count.
 
 ## How to Choose a Help Scout Alternative
 

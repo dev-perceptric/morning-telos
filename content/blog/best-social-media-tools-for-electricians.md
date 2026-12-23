@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening and competitor tracking"
     best_for_short: "Firms with a marketing lead"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used tools for teams juggling lots of social accounts. A shared calendar suggests the best hours to post, and DMs and comments land in a single inbox. Social listening and competitor tracking show what people say about you and other contractors nearby. Wisdom, an AI teammate on every plan, drafts posts and images. It suits larger electrical firms with someone whose job includes marketing.
 
@@ -97,7 +97,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, billing starts after unless you cancel
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), 10 accounts or fewer
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, 10 accounts or fewer
       - Professional: $199/month per user billed annually, adds trend forecasting
       - Advanced: $399/month per user billed annually, adds approvals and message routing
     best_for: "Electrical contractors with a marketing person who wants listening, competitor reports and one inbox."
@@ -190,9 +191,9 @@ entries:
       **Pricing**
 
       - Trial: two weeks of Pro, no card
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually
-      - Accelerate: $49/month billed monthly or $588/year billed annually
-      - Pro: $99/month billed monthly or $1,188/year billed annually
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually
+      - Accelerate: $49/month billed monthly or $490/year billed annually
+      - Pro: $99/month billed monthly or $990/year billed annually
     best_for: "Electricians who want a bank of safety tips and job photos that repost on a schedule."
 
   - name: "Metricool"
@@ -356,14 +357,14 @@ entries:
     best_for_short: "Batch planners"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses, agencies and multi-location brands. Premium and Ultimate plans can bulk-schedule 500+ posts from a CSV file, so you can load a full year of safety tips in one go. Posts can be drafted by AI Pilot, which uses a monthly credit pool, and a shared inbox starts on Standard. Review management and approval workflows help when a second office or a family member handles posts.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses, agencies and multi-location brands. Premium and Ultimate plans can bulk-schedule 500+ posts from a CSV file, so you can load a full year of safety tips in one go. Posts can be drafted by AI Pilot, which uses a monthly credit pool, and a shared inbox starts on Standard. Approval workflows help when a second office or a family member handles posts.
 
       **Pros**
 
       - Bulk scheduling of 500+ posts by CSV
       - AI Pilot writes posts with monthly credits
       - Inbox for comments and DMs on Standard
-      - Review management and approvals
+      - Approvals, with review management as a separate plan
       - Free trial, no card needed
 
       **Cons**
@@ -570,7 +571,7 @@ You don't need a new idea every day. One good job can fill a week if you capture
 3. **Write one short story per photo.** Say what was wrong, what you did and what it means for the homeowner. Skip the jargon.
 4. **Spread them out.** Post the before on Monday, the rough-in on Wednesday and the finished job on Friday. Save the review for the next week.
 5. **Hand off the writing.** In Morning Telos, drop your job notes in chat or forward them to the team email address, and Leo drafts the week for your OK. A Routine can repeat the plan every week. Found a utility's EV charger rebate? The Chrome extension sends that page to the team, and Leo can turn it into a post.
-6. **Answer comments within a day.** A question under a post is often a lead. Reply fast, or move it to email or a call.
+6. **Answer comments within a day.** A question under a post is often a lead. Reply fast, or move it to email or a call. With accounts on several networks, that's hard to do by hand. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-electricians), from the team behind Morning Telos, gathers the comments in one inbox, so a homeowner asking about a charger on Instagram doesn't get missed because you only checked Facebook.
 
 AI can help with much more than posts, from quotes to follow-ups. The list of [AI tools for electricians](/blog/best-ai-tools-for-electricians/) covers the rest of the office, and the Morning Telos page for [home services](/solutions/home-services/) shows how the full AI team supports a trade business.
 

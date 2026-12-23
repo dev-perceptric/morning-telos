@@ -46,7 +46,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Trend forecasting and listening"
     best_for_short: "HVAC firms with a marketer"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management platforms for businesses and agencies with many accounts. You plan posts on one calendar that suggests the best times to post, and you answer DMs and comments from a single inbox with saved replies. Wisdom, its built-in AI, drafts posts and finds trends. The Professional plan forecasts trends up to 90 days ahead, which can help an HVAC marketer get ready for the next season.
 
@@ -67,7 +67,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, with daily posting limits
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Advanced: $399/month per user billed annually, with team approvals
       - Enterprise: Custom pricing, request a demo
     best_for: "Larger HVAC companies with a marketing lead who wants trend forecasts and a shared inbox."
@@ -435,7 +436,9 @@ You don't need to think about social media every day. Two planning sessions in t
 4. **Leave room for the weather.** When a heat wave or cold snap hits, post a quick update on wait times and simple safety tips. The batch handles the plan, and these posts handle the news.
 5. **Hand off the writing.** If writing is the bottleneck, let an AI teammate draft each batch. In Morning Telos, Leo writes the posts from what the team knows about your services and service area, and a Routine can repeat the weekly plan. You can also send a utility rebate page to the team with the Chrome extension and ask Leo for a post about it.
 
-Posts work best when they lead somewhere useful. A tune-up post should send people to a page that makes booking easy, and the best website builders for HVAC companies help if your site needs a refresh. For email and other ways to fill the shoulder months, see the [best marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/).
+On weeks when the plan runs thin, [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-hvac-companies), from the team behind Morning Telos, has an agent that drafts a week of posts for you to check. Its one inbox for comments helps too, since a question about heat pumps is easy to miss in July.
+
+Posts work best when they lead somewhere useful. A tune-up post should send people to a page that makes booking easy. For email and other ways to fill the shoulder months, see the [best marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/).
 
 ## How Social Media Tools Charge (and What It Means as You Grow)
 

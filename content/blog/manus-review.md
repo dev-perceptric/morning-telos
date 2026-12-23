@@ -133,6 +133,8 @@ Support starts in the help center, where an AI chatbot takes billing and refund 
 
 Manus may be a weaker fit if you want help with the same follow-up work every day, or if you need to know your bill to the dollar. Credit use depends on the size of each job, and a long video or a big app uses far more than a quick answer.
 
+Social media is a good example of work that comes back every week. An agent made for it, like the one in [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=manus-review), from the team behind Morning Telos, drafts the week's posts and leaves them for you to check. You don't have to write a fresh request each time.
+
 ## When Businesses Look Beyond Manus
 
 Manus is great at finishing a project. Some owners find that their real bottleneck is the work that never ends: the lead that needs a reply today, the quote that needs a nudge, the customer email that needs an answer. Others want a flat price they can plan around. These are the tools they often compare next.

@@ -522,6 +522,8 @@ Most Microsoft 365 businesses start by asking whether Copilot is enough. For som
 
 A good setup for a small office is Copilot for writing in the moment, plus one tool for the jobs that need to happen every week whether you remember them or not.
 
+Once your newsletter list gets long, it helps to move it out of your mailbox, since Outlook is made for one-to-one mail. You could run it in [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-outlook), from the team behind Morning Telos, which drafts each campaign for you to review and has forms to help new readers sign up.
+
 ## How to Choose AI Tools for Outlook
 
 1. **Start with the job that slips most.** Is it replying, sorting, meeting notes or follow-ups? Choose a tool built for that job before you look at extras.

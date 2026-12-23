@@ -355,7 +355,7 @@ entries:
     best_for_short: "Service businesses with staff"
     price_short: "$11.9/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is a dedicated online booking system designed for salons, clinics, gyms and tutors. Clients book from a booking website, a widget, Facebook, Instagram or Google. Reminders go out by email, SMS and WhatsApp, and you can sell classes, memberships, packages and gift cards. Ask Simply, its AI chat, helps set up services and schedules. Plans have a flat price instead of a per-user fee, which helps businesses with several staff.
+      [SimplyBook.me](https://simplybook.me/en/) is a dedicated online booking system designed for salons, clinics, gyms and tutors. Clients book from a booking website, a widget, Facebook, Instagram or Google. Reminders go out by email, SMS and WhatsApp, and you can sell classes, memberships, packages and gift cards. Its AI chat helps set up services and schedules. Plans have a flat price instead of a per-user fee, which helps businesses with several staff.
 
       **Pros**
 
@@ -363,7 +363,7 @@ entries:
       - Email, SMS and WhatsApp reminders
       - Classes, memberships and gift cards
       - Flat price per plan for your whole team
-      - Free plan for up to 50 bookings a month
+      - Free plan for a first test
 
       **Cons**
 
@@ -373,7 +373,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://simplybook.me/en/pricing), 50 bookings a month
+      - Free: [$0](https://simplybook.me/en/pricing), 10 bookings a month
       - Basic: $11.9/month billed yearly or $13.9/month billed monthly
       - Standard: $24.9/month billed yearly or $29.9/month billed monthly
       - Enterprise: Custom pricing, contact sales
@@ -449,7 +449,7 @@ Calendly is popular for good reasons. Before you switch, check whether you would
 - **Booking that checks every calendar:** Your booking page and links check connected calendars before anyone books. Paid plans connect 6 calendars.
 - **Payments at booking:** You can collect payments through Stripe or PayPal, plus payment links, meeting packages and invoices.
 - **Lead routing:** Website embeds and routing forms qualify leads and send them to the right teammate. The Teams plan adds round-robin scheduling and Salesforce.
-- **AI add-ons:** Callie, still in beta, is an AI assistant you copy on an email thread to suggest times and book. Notetaker records meetings on Zoom, Google Meet and Microsoft Teams and writes recaps. Both are paid add-ons.
+- **AI add-ons:** Callie is an AI assistant inside Calendly that looks up your meetings, contacts and call recaps. New customers can no longer copy her on emails to book a time. Notetaker records meetings on Zoom, Google Meet and Microsoft Teams and writes recaps. Both are paid add-ons.
 - **A free plan:** Free covers one event type and one calendar. Standard is [$10/seat/month billed yearly](https://calendly.com/pricing) or $12/seat/month billed monthly, and Teams is $16/seat/month billed yearly.
 
 If you mostly need team routing and payments from a link, Calendly may still be right for you. Morning Telos also connects to Calendly, so Cleo can book from the account you already have.
@@ -464,6 +464,8 @@ These tools look alike at first. They differ a lot once real customers start boo
 4. **Decide what happens before the link.** A link only helps once someone clicks it. If leads go cold before they book, look for a tool that replies and follows up. Morning Telos handles that part, with your OK on every message.
 5. **Check the reminders.** Email reminders are common. Text reminders often need a higher plan, so check the tier you would buy.
 6. **Test with a real week.** Send your new booking link to real customers during the trial. Watch for no-shows, double-bookings and confused clients.
+
+A booking page can't help the customer who'd rather pick up the phone. For those callers, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=calendly-alternatives), from the team behind Morning Telos, answers day and night in English or Spanish and books them in, so they get the same quick booking as everyone who clicks your link.
 
 ## How to Move from Calendly
 

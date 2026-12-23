@@ -292,7 +292,7 @@ Replace anything in square brackets. Add a photo to every post, even a simple on
 
 ### Emergency and After-Hours Calls
 
-Pin one of these to the top of your page so people find your emergency number fast.
+Pin one of these to the top of your page so people find your emergency number fast. It's safest to promise night calls only if someone will pick up, since a homeowner with water on the floor won't wait for voicemail. If that isn't always you, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-plumbers), from the team behind Morning Telos, can take the 2 a.m. call and book the visit.
 
 [[TPL emergency]]
 

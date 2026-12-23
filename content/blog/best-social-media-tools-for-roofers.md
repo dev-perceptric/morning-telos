@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Trend forecasting and listening"
     best_for_short: "Roofers with a social lead"
-    price_short: "$99/month per user"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media platforms for businesses and agencies that run many accounts. It pairs a posting calendar with social listening, so you can see when people in your area talk about roof leaks or storm damage. The Professional plan forecasts trends up to 90 days ahead. Wisdom, its AI teammate, drafts posts and images and suggests next steps. It suits larger roofing companies with someone whose main job is social media.
 
@@ -96,7 +96,8 @@ entries:
 
       **Pricing**
 
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually
       - Advanced: $399/month per user billed annually
       - Enterprise: Custom pricing, request a demo
@@ -188,9 +189,9 @@ entries:
 
       **Pricing**
 
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles
     best_for: "Roofers who want job photos, tips and crew news mixed through the week on a repeating schedule."
 
   - name: "Metricool"
@@ -354,13 +355,13 @@ entries:
     best_for_short: "Season-ahead planners"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler with review management, aimed at small businesses, agencies and brands with many locations. On Premium and Ultimate you can schedule 500+ posts at once from a CSV file, so a whole spring of roofing tips can go in with one upload. AI Pilot writes post copy using monthly credits. Client approvals and white label reports serve agencies well. It suits roofers who like to plan a season ahead.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler aimed at small businesses, agencies and brands with many locations. On Premium and Ultimate you can schedule 500+ posts at once from a CSV file, so a whole spring of roofing tips can go in with one upload. AI Pilot writes post copy using monthly credits. Client approvals and white label reports serve agencies well. It suits roofers who like to plan a season ahead.
 
       **Pros**
 
       - Load hundreds of posts from a spreadsheet
       - AI Pilot writes post copy
-      - Review management included
+      - Review management offered as a separate plan
       - Comment and DM inbox from Standard
       - Free trial, no card required
 
@@ -376,7 +377,7 @@ entries:
       - Standard: $50/month list price, 15 accounts and 3 users
       - Premium: $100/month list price, 25 accounts and bulk scheduling
       - Ultimate: $200/month list price, 50 accounts and unlimited users
-    best_for: "Roofers who like to load a whole season of posts at once and want review management on the side."
+    best_for: "Roofers who like to load a whole season of posts at once and may want to add review management later."
 
   - name: "Predis.ai"
     url: "https://predis.ai/"
@@ -571,7 +572,7 @@ Every tool here can publish a photo. The differences show up in who writes, wher
 1. **Go where your homeowners scroll.** Facebook and Google reach the widest group of homeowners. Instagram and YouTube suit drone shots and tear-off time-lapses. If you roof apartment buildings or strip malls, LinkedIn reaches property managers.
 2. **Decide who writes the posts.** A scheduler only sends what you give it. SocialBee, Predis.ai and Loomly add AI that drafts copy. In Morning Telos, Leo plans the week and writes each post, and you approve or edit before anything goes out.
 3. **Plan for your Google profile.** Buffer, SocialBee, Metricool, Publer and Loomly can post to Google Business Profile. Morning Telos doesn't post there, so pair it with one of them or add Google updates yourself.
-4. **Work out the real cost.** Buffer charges per channel and Publer per account. Metricool prices by brand. Hootsuite charges per user and Sprout Social per seat. Loomly, Later, Vista Social and SocialBee sell plans with set limits.
+4. **Work out the real cost.** Buffer charges per channel and Publer per account. Metricool prices by brand. Hootsuite charges per user and Sprout Social per seat. Loomly, Later, Vista Social and SocialBee sell plans with set limits. Among the cheaper starts is [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-roofers), from the team behind Morning Telos, at $15 a month on the Solo plan. It schedules to 14 networks from one calendar, so adding YouTube later doesn't mean learning another app.
 5. **Add approvals if staff help.** If an office manager or crew lead drafts posts, you'll want to see them before they go out. Approvals come with Loomly's first plan. On Buffer you need Team, on SocialBee you need Accelerate, and on Vista Social you need Advanced.
 6. **Run the trial on last month's jobs.** Load photos from four real roofs and schedule two weeks. If it takes longer than posting from your phone, move on.
 

@@ -36,6 +36,8 @@ This post walks through every Manus plan and every credit level, what the add-on
 
 If you want to know what lands on your card each month, read this first. 💵
 
+![Manus homepage](/img/blog/shots/manus.webp)
+
 ## Manus Plans at a Glance
 
 Manus sells four plans you can buy online and an Enterprise plan through sales. Pro, Max and Team each come in credit levels: you choose how many credits you want each month, and the price rises with them. The table shows each plan at its base level.
@@ -196,6 +198,8 @@ When Manus returned to running as an independent company in 2026, some users had
 - **Students:** A Campus pass is open to students with a verified school email.
 - **Grow Team past 30 seats:** SSO becomes free.
 
+It's also worth checking what eats your credits. If it's mostly blog articles, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=manus-pricing), from the team behind Morning Telos, can write and publish them in your brand's voice, which leaves your Manus credits for the big projects.
+
 ## Manus Pricing vs Other Tools
 
 Manus charges by monthly credit level. Other AI tools charge per seat, per workspace or a flat fee. Here's how they compare.
@@ -206,7 +210,7 @@ Manus charges by monthly credit level. Other AI tools charge per seat, per works
 | Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price, billed monthly |
 | Genspark | [$19.99/month billed annually](https://www.genspark.ai/business/pricing) or $24.99/month monthly | Free plan, 100 credits a day | Credits, with a weekly Free Quota on paid plans |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) | $50 in free credits for 7 days | Per active user, 5,000 credits each |
-| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly | No trial; 14-day money-back guarantee | Per workspace, 250 credits a month |
+| Sintra AI | [$52/month](https://sintra.ai/pricing) on the 12-month plan, $97/month monthly (list price) | No trial; 14-day money-back guarantee | Per workspace, 250 credits a month |
 | Relevance AI | [$19/month billed annually](https://relevanceai.com/pricing) or $29/month monthly | No free plan or trial | Per organization, Actions plus AI credits |
 
 What this means for a small business:

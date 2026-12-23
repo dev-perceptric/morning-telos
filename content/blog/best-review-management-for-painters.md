@@ -66,9 +66,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/), per location each month
-      - Growth: Custom pricing, per location each month
-      - Dominate: Custom pricing, adds social publishing
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Painting companies with several branches or franchise territories that want reviews and listings managed together."
 
   - name: "Podium"
@@ -410,15 +410,15 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Review management in the job app"
     best_for_short: "Residential painting crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is job management software for home service pros, with review management and automated follow-ups built in. Because the job lives in the same app, asking for a review can be part of closing out the work. Good-better-best proposals on Essentials and up let you offer a basic, standard and premium paint package. Consumer financing comes with every plan, which can help on a large exterior repaint.
+      [Housecall Pro](https://www.housecallpro.com/) is job management software for home service pros, with review management and automated follow-ups built in. Because the job lives in the same app, asking for a review can be part of closing out the work. Good-better-best proposals on Max let you offer a basic, standard and premium paint package. Consumer financing comes with every plan, which can help on a large exterior repaint.
 
       **Pros**
 
       - Review management built into the job app
       - Automated follow-ups after each job
-      - Good-better-best proposals on Essentials
+      - Good-better-best proposals on Max
       - Consumer financing on every plan
       - 14-day free trial of the Max plan
 
@@ -430,9 +430,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Residential painting crews who want reviews, proposals and financing inside the app that runs their jobs."
 
   - name: "BrightLocal"
@@ -552,7 +552,7 @@ Most happy homeowners mean to leave a review and forget by the weekend. Asking b
 
 ## 16 Best Review Tools for Painters in 2027!
 
-Here is how each tool brings in reviews for a painting business, where it falls short and what it costs today.
+Here is how each tool brings in reviews for a painting business, along with its limits and today's price.
 
 [[ENTRIES]]
 
@@ -594,11 +594,11 @@ A review that only says "Great job" helps a little. A review that says "They tap
 
 - **Mention the room or the house in your request.** "How did the new kitchen cabinets turn out?" gets a more specific answer than "How did we do?"
 - **Invite a photo.** Google lets customers add pictures to a review. A short line like "We'd love to see a photo if you have one" often brings in a real before-and-after.
-- **Name the crew lead.** Homeowners like to credit a person. Reviews that name your painters also help you reward the right people, and tools like Cloutly and NiceJob track this for you.
+- **Let homeowners bring up names on their own.** Some will thank a painter by name, and tools like Cloutly and NiceJob can track that for you. It's best not to ask for it, because [Google's review policy](https://support.google.com/contributionpolicy/answer/7400114?hl=en) says businesses shouldn't request specific content, such as a staff member's name.
 - **Make the link one tap.** Whitespark's free Google Review Link Generator makes a direct link, and Trustpilot, Cloutly and Grade.us offer QR codes your crew can hand over at the walkthrough.
 - **Thank people in your reply.** A short, specific thank-you under each review shows the next reader that a real person runs the company.
 
-When a new review comes in, you can paste it into Morning Telos chat and get a reply draft to post yourself. If the homeowner emails with a question about touch-ups, [Irene](/ai-employees/ai-customer-support/) drafts an answer from your business knowledge for you to approve, and she hands upset customers and refund questions straight to you. Reviews are one piece of filling the schedule. The guide to [marketing tools for painters](/blog/best-marketing-tools-for-painters/) covers social posts, local ads and the rest. The [home services page](/solutions/home-services/) shows how the full Morning Telos team works for painters and other trades.
+When a new review comes in, you can paste it into Morning Telos chat and get a reply draft to post yourself. If the homeowner emails with a question about touch-ups, [Irene](/ai-employees/ai-customer-support/) drafts an answer from your business knowledge for you to approve, and she hands upset customers and refund questions straight to you. Reviews are one piece of filling the schedule. The guide to [marketing tools for painters](/blog/best-marketing-tools-for-painters/) covers social posts, local ads and the rest. Some owners prefer to hand that whole list to someone else. [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-review-management-for-painters), from the team behind Morning Telos, is an AI marketing agency that runs SEO and paid ads, which leaves you free to quote jobs and look after your crews. The [home services page](/solutions/home-services/) shows how the full Morning Telos team works for painters and other trades.
 
 [[OFFER]]
 

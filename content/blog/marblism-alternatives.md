@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - Sintra X: [$52/month on the 12-month plan](https://sintra.ai/pricing), paid upfront
+      - Sintra X: [$52/month on the 12-month plan](https://sintra.ai/pricing), paid upfront (list price; $15.60 in a December 2026 sale)
       - Sintra X: $59/month on the 3-month plan, paid upfront
       - Sintra X: $97/month billed monthly
     best_for: "Solo owners and small teams who want help writing posts, emails and blog content from one chat."
@@ -355,7 +355,7 @@ faqs:
   - q: "Is there a free Marblism alternative?"
     a: "Yes. Artisan, Genspark, Manus, Taskade and Zapier Agents all have free plans, and Smith.ai has a free AI receptionist plan with 25 calls a month. Lindy gives you $50 in credits for 7 days. Morning Telos has a 14-day free trial with no card, while Marblism has no free trial at all."
   - q: "Why do businesses look beyond Marblism?"
-    a: "Most want something more focused. Some want an AI team that works inside their current CRM and help desk. Others want live people on the phone, deeper B2B sales tools or a flat price instead of hours. Many simply want to try a tool free before paying, which Marblism doesn't offer."
+    a: "Most want something more focused. Some want an AI team that works inside their current CRM and help desk. Others want live people on the phone, deeper B2B sales tools or a flat price instead of hours. Many also want to try a tool free before paying, which Marblism doesn't offer."
   - q: "What should a good Marblism alternative include?"
     a: "Look for named roles with clear jobs, links to your inbox, calendar and CRM, a memory of your business you can edit, and a clear way to see what it costs each month. It should also show you drafts before they go out. Morning Telos does this by default: nothing goes out until you approve it."
   - q: "Which Marblism alternative is best for businesses that need more than an AI receptionist?"
@@ -435,6 +435,8 @@ If Rachel is the part of Marblism you'd miss most, a few tools on this list can 
 - **Relevance AI** offers calling agents on its Team and Enterprise plans.
 
 Many owners pair a phone service with an AI team for the written work. Smith.ai takes the calls, and Morning Telos handles the emails, quotes, support replies and posts that follow.
+
+For the phone half of that pair, you could also try [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=marblism-alternatives), from the team behind Morning Telos. You keep your current business number, so there's nothing to change on your cards or trucks, and it answers in English or Spanish.
 
 ## How to Choose a Marblism Alternative
 

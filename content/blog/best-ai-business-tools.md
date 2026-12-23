@@ -462,7 +462,7 @@ Most companies don't need every tool on this list. Here is where each one does i
 
 - **Sales:** HubSpot keeps every lead and deal in one CRM. Morning Telos's [Midas](/ai-employees/ai-sales-rep/) replies to new leads from your own inbox and keeps the CRM current.
 - **Marketing:** Jasper suits larger teams that need one brand voice across many writers. Canva keeps designs on brand. Morning Telos covers email campaigns, social posts, SEO and app automations with an owner's OK on each piece.
-- **Customer support:** Morning Telos answers customer emails in Gmail, Outlook, Zendesk or Help Scout after you approve, and hands refunds and upset customers to you.
+- **Customer support:** Morning Telos answers customer emails in Gmail, Outlook, Zendesk or Help Scout after you approve, and hands refunds and upset customers to you. Customers who'd sooner chat than email can get answers from [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-business-tools), from the team behind Morning Telos, right on your website. It replies from your own help content and passes harder questions to a person.
 - **Finance:** QuickBooks puts AI agents on bookkeeping, payments, payroll and sales tax. It also drafts invoices and sends reminders after you approve.
 - **Operations:** Zapier moves data between apps, and Notion AI keeps company guides and projects searchable.
 - **Meetings:** Fireflies.ai records and summarizes calls across teams, so decisions don't get lost.

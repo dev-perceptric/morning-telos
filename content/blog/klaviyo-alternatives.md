@@ -167,16 +167,16 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every plan"
+    known_for: "A simple editor with pages built in"
     best_for_short: "Owners who want simple"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a simple email marketing tool designed for small businesses and creators who like a tidy editor and plain pricing. Every paid plan gets the full feature set, so you only pay more for a bigger list or more sending. You can also build landing pages, signup forms and a small website, and sell digital products through Stripe. HeyLite AI helps write emails and build landing pages. It suits owners who find Klaviyo bigger than they need.
+      [MailerLite](https://www.mailerlite.com/) is a simple email marketing tool designed for small businesses and creators who like a tidy editor and plain pricing. The Comfort plan covers up to 50 automations and ten emails a month for each person on your list, and Power takes both limits away. You can also build landing pages, signup forms and a small website, and sell digital products through Stripe. HeyLite AI helps write emails and build landing pages. It suits owners who find Klaviyo bigger than they need.
 
       **Pros**
 
       - Clean drag-and-drop editor
-      - Every feature on every paid tier
+      - Unlimited templates on both paid plans
       - Landing pages, forms and websites included
       - Sell digital products through Stripe
       - Free plan for 250 subscribers
@@ -193,7 +193,7 @@ entries:
       - Comfort: $10.80/month billed yearly or $12/month billed monthly for 500 subscribers
       - Power: $22.50/month billed yearly or $25/month billed monthly for 500 subscribers
       - Enterprise: Custom pricing, contact sales
-    best_for: "Small businesses and creators who want an easy editor and every feature on even the cheapest paid plan."
+    best_for: "Small businesses and creators who want an easy editor and plenty of tools on the cheaper paid plan."
 
   - name: "GetResponse"
     url: "https://www.getresponse.com/"
@@ -246,7 +246,7 @@ entries:
       **Cons**
 
       - The yearly discount applies to year one only
-      - No AI teammate to write campaigns for you
+      - AI email drafts run on a monthly credit limit
       - Sending pauses at your monthly limit
 
       **Pricing**
@@ -489,6 +489,8 @@ This is the question that sorts the list fastest. Klaviyo's strength is store da
 - You would rather approve a finished draft than build one
 
 Many small businesses sit in the second group. A cleaning company or a law office may have a few hundred past customers. For them, a warm note from the owner's own inbox can beat a polished store template. That is the gap Morning Telos fills, since Cyrus writes and sends from your Gmail or Outlook and emails only people who know your business.
+
+To bring new people onto that list, you'll need a signup form as well. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=klaviyo-alternatives), from the team behind Morning Telos, has 1,000 form templates next to its email workflows, so you can start from one that's close and adjust it.
 
 ## How to Move from Klaviyo
 

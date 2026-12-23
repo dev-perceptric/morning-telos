@@ -156,9 +156,11 @@ Morning Telos is not a form builder, so you'll still want Typeform or Jotform fo
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
-When form replies land in your Gmail or Outlook inbox, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), follows up, finds an open time in Google Calendar or Calendly and books the meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads and follows up every quote. [Archon](/ai-employees/ai-automation-builder/) can link your form to your CRM and inbox, so every reply lands where you work. If you're rewriting that page yourself, these homepage copy templates give you a head start.
+When form replies land in your Gmail or Outlook inbox, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), follows up, finds an open time in Google Calendar or Calendly and books the meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads and follows up every quote. [Archon](/ai-employees/ai-automation-builder/) can link your form to your CRM and inbox, so every reply lands where you work.
 
 Its limits matter here. Morning Telos doesn't build forms, take payments or collect signatures, and it doesn't send texts.
+
+Not every form should end in a meeting. Someone who signs up for your newsletter needs a welcome email while they still remember you. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=typeform-vs-jotform), from the team behind Morning Telos, drafts the form and the emails that follow it as one campaign, so that first hello is ready before anyone signs up.
 
 ## Which Should You Pick?
 

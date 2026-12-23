@@ -232,14 +232,14 @@ entries:
     best_for_short: "Owners who win from search"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a well-known search tool that shows small businesses what customers type into Google. The free plan gives one demo project and 10 reports a day, enough to check a few keywords and look over your site. Paid plans add daily rank tracking for 500 keywords and tracking of AI search answers. Adobe now owns Semrush. It suits owners who get most of their customers from search and want hard numbers.
+      [Semrush](https://www.semrush.com/) is a well-known search tool that shows small businesses what customers type into Google. The free plan gives one demo project and 10 reports a day, enough to check a few keywords and look over your site. The SEO plan adds daily rank tracking for 500 keywords, and Starter also tracks AI search answers. Adobe now owns Semrush. It suits owners who get most of their customers from search and want hard numbers.
 
       **Pros**
 
       - Shows the words customers search for
       - Free plan with 10 reports a day
       - Finds technical problems on your site
-      - Watches how AI answers mention you
+      - Watches AI answers from the Starter plan up
       - 7-day free trial of paid plans
 
       **Cons**
@@ -252,8 +252,8 @@ entries:
 
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 1 demo project, no card
       - SEO: $117.33/month billed yearly or $139/month billed monthly
-      - Pro+ (SEO + AI Search): $248.17/month billed yearly or $299/month billed monthly
-      - Advanced (SEO + AI Search): Custom pricing, talk to sales
+      - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Owners who rely on Google for new customers and want to see which words bring them in."
 
   - name: "Predis.ai"
@@ -313,7 +313,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - 12-month plan: [$52/month, paid upfront](https://sintra.ai/pricing)
+      - 12-month plan: [$52/month, paid upfront](https://sintra.ai/pricing) (list price; $15.60 in a December 2026 sale)
       - 3-month plan: $59/month, paid upfront
       - 1-month plan: $97/month billed monthly
     best_for: "Solo owners who want a set of AI helpers for content and are happy to pay for a year upfront."
@@ -464,7 +464,7 @@ Here are four honest setups and what they cost at the prices on this page. Pick 
 - **The $0 setup:** Canva Free for graphics, ChatGPT Free for captions and email drafts, Mailchimp Free for a list under 250 contacts and HubSpot's free tools for up to 2 users. It costs nothing, but you do all the posting and sending yourself.
 - **The $49 setup:** Morning Telos Starter at $49 a month, plus Canva Free if you like to design your own graphics. Leo schedules posts and Cyrus sends email after you approve, so this setup saves the most hours per dollar.
 - **The writer's setup:** ChatGPT Plus at $20 a month, Grammarly Pro at $12 per member a month billed annually and Mailchimp Essentials from $13 a month. That is about $45 a month, and you still post and send by hand.
-- **The search setup:** Semrush SEO at $117.33 a month billed yearly, plus a writing tool. This makes sense only if Google already brings you most of your customers.
+- **The search setup:** Semrush SEO at $117.33 a month billed yearly, plus a writing tool. This makes sense only if Google already brings you most of your customers. On a tighter search budget, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-marketing-tools-for-small-business), from the team behind Morning Telos, starts at $29 a month and writes the articles too, so you may not need the separate writing tool.
 
 Watch for costs that grow. Mailchimp rises with your contact count, Jasper bills per seat and Grammarly per member, and Predis.ai and Descript limit credits or media hours. If you also want AI help with bookkeeping, meeting notes or support, the wider list of [AI tools for small business](/blog/best-ai-tools-for-small-business/) covers those jobs.
 

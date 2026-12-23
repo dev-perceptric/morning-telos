@@ -438,7 +438,7 @@ AI agents can save hours, but each tool bills for them differently. Check this b
 - **Credits and conversation limits:** Crisp includes AI credits on paid plans. Tidio prices its plans by how many AI and human conversations you have each month.
 - **Flat monthly price:** Morning Telos costs $49/month for Starter or $149/month for Pro, and the Pro plan has a larger monthly AI allowance.
 
-A per-resolution price looks small, but a busy month can add up. Guess how many questions the AI would answer, then do the math.
+A per-resolution price looks small, but a busy month can add up. Guess how many questions the AI would answer, then do the math. The math is shorter with [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zendesk-alternatives), from the team behind Morning Telos, because its $49/month Starter plan already includes 3 seats and 300 AI conversations.
 
 ## How to Choose a Zendesk Alternative
 

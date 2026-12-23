@@ -307,6 +307,8 @@ Morning Telos doesn't post on Google, Yelp or Facebook, and it doesn't call or t
 
 Replies are half the job. The other half is asking every customer for a review in the first place, and these [review request templates](/blog/review-request-templates/) help with that. If you're comparing software to ask for reviews and track them in one place, see the [best review tools for HVAC companies](/blog/best-review-management-for-hvac-companies/).
 
+Some complaints can be stopped before they're written. During a heat wave, when nobody can get to the phone, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-hvac-companies), from the team behind Morning Telos, answers in English or Spanish and books the visit. That leaves fewer homeowners with a reason to write "they never called me back."
+
 ## Mistakes to Avoid
 
 - **Pasting the same reply on every review.** Homeowners notice. Change at least one word and mention the job.

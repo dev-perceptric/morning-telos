@@ -88,13 +88,15 @@ Genspark covers ground Morning Telos doesn't. Call For Me places phone calls to 
 
 Morning Telos has no phone answering and no texting. Its team works in email, calendar, CRM, help desk, social posts, search and app automations.
 
+Call For Me covers calls you'd like placed. If your trouble is the ones coming in, like a customer who reaches voicemail at lunch, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-genspark), from the team behind Morning Telos, picks up around the clock and can book that person before they try someone else.
+
 **Who wins:** Genspark, clearly. If phone calls or video are a big part of your week, it does work Morning Telos won't.
 
 ## Websites and Search
 
 Ask Genspark Code for a website or app and it builds one, and on Plus or higher Genspark Hosting keeps it online. Paid plans can also publish public forms made in AgentBase.
 
-Morning Telos doesn't build or host websites. [Archon](/ai-employees/ai-automation-builder/) builds automations that link the apps you already use, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks every day how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+Morning Telos doesn't build or host websites. [Archon](/ai-employees/ai-automation-builder/) builds automations that link the apps you already use, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks regularly how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
 
 **Who wins:** Genspark for a fresh site or app from scratch. Morning Telos if you already have a site and want it to bring in more searches and bookings.
 
@@ -122,7 +124,7 @@ Morning Telos keeps it short. After a 14-day free trial with no card, Starter is
 
 Genspark has a Team plan for 2 to 150 seats, with central billing, usage analytics and connector controls. Admins can't see members' project content. On security, Genspark is certified for SOC 2 Type II and ISO 27001:2022, and Team and Enterprise accounts start opted out of model training. Enterprise adds pooled credits, audit logs, SCIM and data residency choices.
 
-Morning Telos is built around one owner and their team of AI employees. The owner approves the work, decides which teammate goes on Autopilot and can reach the team by email, the Chrome extension or Slack.
+Morning Telos is built around one owner and their team of AI employees. The owner approves the work, decides which teammate goes on Autopilot and can reach the team by email or with the Chrome extension.
 
 **Who wins:** Genspark, for larger groups that need seat management and security paperwork.
 

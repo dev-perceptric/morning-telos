@@ -33,7 +33,7 @@ offer:
 
 Your inbox is full of the same five questions, and a few urgent ones are hiding underneath. You need a help desk, and two names keep coming up. Both have AI now, both have live chat, and both charge per person. So where's the real difference?
 
-Zendesk is a customer service platform built around tickets, with chat, phone and AI agents in its Suite plans. Intercom is a help desk built around Fin, an AI agent that answers customers first. This post is for owners and support leads choosing between them.
+Zendesk is a customer service platform built around tickets, with chat, phone and AI agents in its Suite plans. Intercom is a help desk built around Fin, an AI agent that answers customers first. The company behind it took the name Fin, and [Salesforce bought it in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/). This post is for owners and support leads choosing between them.
 
 Here is how they compare, one difference at a time. ⚖️
 
@@ -71,7 +71,7 @@ Zendesk includes AI agents in every plan and bills them per automated resolution
 
 Intercom's Fin AI Agent answers across chat, email, phone, Slack and more, and it can take actions as well as answer. You pay $0.99 only when Fin resolves a conversation, and you set spending limits. Fin Voice handles phone calls at $1.99 per voice outcome. Copilot, which helps your team inside the inbox, costs $29/teammate/month and is free for 10 conversations per agent each month.
 
-Per-resolution pricing looks small, but a busy month adds up. Before you buy, guess how many questions AI would close each month and do the math for both.
+Per-resolution pricing looks small, but a busy month adds up. Before you buy, guess how many questions AI would close each month and do the math for both. A set allowance can be easier to plan around, and that's how [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zendesk-vs-intercom), from the team behind Morning Telos, charges for its AI helpdesk: the $49/month Starter plan covers 3 seats and 300 AI conversations.
 
 **Who wins:** Intercom for a clear per-outcome AI price and spending limits. Zendesk if you want AI inside a broader suite and plan to use its included allowance.
 

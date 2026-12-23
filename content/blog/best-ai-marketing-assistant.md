@@ -127,7 +127,7 @@ entries:
       **Pricing**
 
       - Free trial: None, but a 14-day money-back guarantee
-      - 12-month plan: [$52/month, paid upfront](https://sintra.ai/pricing)
+      - 12-month plan: [$52/month, paid upfront](https://sintra.ai/pricing) (list price; $15.60 in a December 2026 sale)
       - 3-month plan: $59/month, paid upfront
       - 1-month plan: $97/month billed monthly
     best_for: "Solo owners who like chatting with named helpers and want content jobs repeated on a schedule."
@@ -201,14 +201,14 @@ entries:
     best_for_short: "Teams on Google Workspace"
     price_short: "$4.99/month"
     body: |
-      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant and a strong fit for marketers who already live in Google's apps. On paid plans it drafts inside Gmail, Docs and Sheets, so a brief in a Doc can turn into copy on the same page. Deep Research digs into a market question, and it turns a prompt into images or short video. Gemini Notebook keeps your research and writing together. It suits small teams that run their day on Google Workspace.
+      [Google Gemini](https://gemini.google.com/app) is Google's AI assistant and a strong fit for marketers who already live in Google's apps. On paid plans it drafts inside Gmail, Docs and Sheets, so a brief in a Doc can turn into copy on the same page. Deep Research digs into a market question, and it turns a prompt into images or short video. Gemini Notebook, formerly NotebookLM, keeps your research and writing together. It suits small teams that run their day on Google Workspace.
 
       **Pros**
 
       - Drafts inside Gmail and Docs on paid plans
       - Deep Research for market questions
       - Images and video from a prompt
-      - Notebook keeps research in one spot
+      - Gemini Notebook keeps research in one spot
       - Free plan with any Google Account
 
       **Cons**
@@ -356,14 +356,14 @@ entries:
     best_for_short: "Data-led marketers"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is a widely used SEO platform that works like a research assistant for search. Ask which keywords to target or why a page slipped, and its reports answer with data from 29 billion keywords. AI-powered dashboards sum up the numbers, and Semrush MCP plus a ChatGPT link bring that data into your AI chats. It also tracks how AI tools describe your brand, and it now belongs to Adobe. It suits marketers who want facts behind every brief.
+      [Semrush](https://www.semrush.com/) is a widely used SEO platform that works like a research assistant for search. Ask which keywords to target or why a page slipped, and its reports answer with data from 29 billion keywords. AI-powered dashboards sum up the numbers, and Semrush MCP plus a ChatGPT link bring that data into your AI chats. From the Starter plan up, it also tracks how AI tools describe your brand. Adobe now owns it. It suits marketers who want facts behind every brief.
 
       **Pros**
 
       - Answers keyword questions with real data
       - 29B keywords and 43T backlinks behind it
       - Brings its data into ChatGPT and other AI chats
-      - Tracks AI sentiment about your brand
+      - Tracks AI sentiment from the Starter plan up
       - Free plan to test it
 
       **Cons**
@@ -377,7 +377,7 @@ entries:
       - Free: [$0/month](https://www.semrush.com/pricing/seo-ai-search/), 10 reports a day
       - SEO: $117.33/month billed yearly or $139/month billed monthly
       - Starter (SEO + AI Search): $165.17/month billed yearly or $199/month billed monthly
-      - Advanced (SEO + AI Search): Custom pricing, talk to sales
+      - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
     best_for: "Marketers who want hard search data to back up what they ask an AI to write."
 
   - name: "Hypotenuse AI"
@@ -548,6 +548,8 @@ Most weak AI output comes from a weak brief. A good brief takes two minutes and 
 7. **Save the brief.** When a brief works, keep it. In Morning Telos, a repeat job can become a Routine, such as a weekly post plan.
 
 Here is a short brief you can copy: "Write four Facebook posts for our spring tune-up offer. Readers are past customers. Use the price on our website and say the offer ends April 30. Friendly and short, no jokes. End each post with the booking link."
+
+For a push that's bigger than four posts, try briefing the whole campaign at once in [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-marketing-assistant), from the team behind Morning Telos. It works out the plan first, then drafts the emails, social posts and form from it, so you only explain the offer one time.
 
 You don't always need to pick the right helper yourself. In Morning Telos you can give the brief to [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), and he hands it to Leo for posts or Theseus for search.
 

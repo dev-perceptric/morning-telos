@@ -137,11 +137,11 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Full features on every paid plan"
+    known_for: "A gentle start with email"
     best_for_short: "Simple project newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for owners who want to learn it in an evening. Paid plans don't lock features behind tiers; the price moves only with list size and sending. A contractor might set up a landing page for a "remodel planning guide" offer and send new sign-ups an automated welcome. Click maps show which finished-project photos people tap the most.
+      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for owners who want to learn it in an evening. The Comfort plan comes with three logins and up to 50 automations, so your office manager can help, and Power adds live chat and unlimited sending. A contractor might set up a landing page for a "remodel planning guide" offer and send new sign-ups an automated welcome. Click maps show which finished-project photos people tap the most.
 
       **Pros**
 
@@ -278,7 +278,7 @@ entries:
       **Cons**
 
       - Free plan emails show Sender branding
-      - No built-in AI writer for your emails
+      - AI drafts on Free stop at 100 credits a month
       - Sending stops when you hit the monthly cap
 
       **Pricing**
@@ -356,14 +356,14 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Good-better-best proposals"
     best_for_short: "Bids with options"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is job management software designed for trades that book, estimate and collect payment in one system. On Essentials and up, its Sales Proposal Tool lets you send good-better-best options, which fits contractors who price a project at more than one level. Automated follow-ups and review management come built in, and Campaigns is an add-on for marketing email. Live phone and chat help come with every plan.
+      [Housecall Pro](https://www.housecallpro.com/) is job management software designed for trades that book, estimate and collect payment in one system. On the Max plan, its Sales Proposal Tool lets you send good-better-best options, which fits contractors who price a project at more than one level. Automated follow-ups and review management come built in, and Campaigns is an add-on for marketing email. Live phone and chat help come with every plan.
 
       **Pros**
 
       - Estimates, invoices and payments together
-      - Good-better-best proposals on Essentials
+      - Good-better-best proposals on Max
       - Automated follow-ups and review requests
       - Consumer financing on every plan
       - 14-day free trial of the Max plan
@@ -376,9 +376,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
       - Add-ons: Campaigns, Websites and more, priced separately
     best_for: "Contractors who send tiered proposals and want follow-ups and financing in the same app."
 
@@ -418,7 +418,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "CRM plus campaign automation"
     best_for_short: "Service firms with a sales process"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a small business CRM and marketing automation tool that helps service firms follow up with leads, send emails and texts and take payments. Keap is now owned by Thryv but still sold under its own name. Its AI Automation Assistant takes a proven campaign template, asks about your offer and writes every email in it. Every new customer gets a required setup package with a dedicated Customer Success Manager, so you don't build it alone.
 
@@ -439,8 +439,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, 25 email sends
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
-      - Setup: Required implementation package, listed at $1,500; extra users $39/month each
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Setup: Required implementation package, listed at $1,500 and marked down to $500 in December 2026; extra users $39/month each
       - 50,000+ contacts: Custom pricing, contact sales
     best_for: "Contracting firms with a set sales process who want a CRM and automated campaigns with guided setup."
 faqs:
@@ -551,6 +551,8 @@ Contractors send two kinds of email, and mixing them up causes trouble.
 **Marketing email** is about the next job. Bid follow-ups, seasonal notes to past clients, project spotlights and referral requests belong here. These go to groups of people, and they are where the tools in this list shine.
 
 Keep the two apart. A client in the middle of a messy remodel doesn't want a cheerful promo email the same week as a change order. Most tools let you tag active jobs and leave them out of campaigns until the work is done. In Morning Telos, client questions about a job in progress can go to [Irene](/ai-employees/ai-customer-support/), who answers from what the team knows about your business once you OK the draft, while Cyrus keeps the marketing side moving.
+
+A finished project can carry more than one email, too. Tell [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-contractors), from the team behind Morning Telos, about the kitchen you just wrapped up, and it plans a small campaign around that job, then drafts the email and matching social posts for you to review. That way a single kitchen reaches past clients and new neighbors with the same story.
 
 If you are weighing a budget email tool that also sends texts, the guide to [Brevo alternatives](/blog/brevo-alternatives/) compares several options side by side. Pest control owners face a different rhythm with recurring visits, and the [email marketing tools for pest control](/blog/best-email-marketing-for-pest-control/) post covers that case. For the bigger picture, see how Morning Telos works across [home services](/solutions/home-services/).
 

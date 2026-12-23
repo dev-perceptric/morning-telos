@@ -447,7 +447,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "CRM plus payments and texts"
     best_for_short: "Service providers"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a dedicated CRM and marketing automation tool designed for small businesses and service providers that want automated follow-up. It combines contacts, tags, lead scoring and a pipeline with email marketing, landing pages and automated campaigns. One plan also covers text marketing, a U.S. business phone line, an appointment scheduler, quotes, invoices and payments. Keap is now part of Thryv and is still sold under the Keap name. A dedicated Customer Success Manager helps you get set up.
 
@@ -468,7 +468,7 @@ entries:
       **Pricing**
 
       - Free trial: Yes, no card, limited to 25 emails
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
       - Implementation: Required services sold as separate packages
     best_for: "Service providers who want CRM, email, texts and payments in one platform with hands-on help."
 faqs:
@@ -560,6 +560,8 @@ At its regular price, Starter costs $20/month per seat and includes Starter edit
 6. **Test with last month's leads.** Use the free plan or trial to load a few real leads and run them through. If your team skips the CRM by the second week, try another.
 
 If you run a trade business, the [best CRM for HVAC companies](/blog/best-crm-for-hvac-companies/) and the [best CRM for plumbers](/blog/best-crm-for-plumbers/) cover tools built for jobs and service calls.
+
+Small teams that sell to other businesses can put [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-alternatives), from the team behind Morning Telos, on the test list too. It takes meeting notes and updates records from your email and calls, which helps when nobody on the team enjoys data entry. Growth costs $47 a month per seat.
 
 ## How to Move from HubSpot
 

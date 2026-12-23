@@ -383,7 +383,7 @@ faqs:
   - q: "What is an AI tool for Calendly users?"
     a: "It is software that uses AI to handle the work around the meetings people book through your Calendly link. That can mean answering the lead who emails first, planning your week around booked calls or writing notes after the call. A few tools connect to Calendly directly. Most work beside it, on your calendar, inbox or video calls."
   - q: "Does Calendly have its own AI?"
-    a: "Yes, two add-ons. Callie, a beta assistant, joins an email chain when you copy it in, offers times and books one. Notetaker sits in on Zoom, Google Meet and Teams calls and writes a recap. You buy them on top of Standard or Teams, and they work in English only. Standard with both costs $18/seat/month billed yearly."
+    a: "Yes, two add-ons. Callie is an assistant inside Calendly that answers questions about your meetings and contacts. Notetaker sits in on Zoom, Google Meet and Teams calls and writes a recap. You buy them on top of Standard or Teams, and they work in English only. Standard with both costs $18/seat/month billed yearly."
   - q: "Which AI tools work with Calendly directly?"
     a: "Morning Telos connects to Calendly, so Cleo can find open times and book from the account you already have. Most other tools on this list work beside Calendly. Planners use the same Google or Outlook calendar, and notetakers join the video calls your bookings lead to. Check each tool's app list before you pay."
   - q: "What features should AI tools for Calendly users include?"
@@ -449,10 +449,10 @@ First come the tools that act for you, then planners and an agent builder, then 
 
 Before you add a new app, look at what Calendly sells itself. Two AI add-ons come on its Standard and Teams plans.
 
-- **Callie (beta):** Add callie@calendly.com to an email chain and it offers times, then books the slot the other person picks.
+- **Callie:** Click Ask Callie inside Calendly to look up a meeting, a contact or what was said on a call. She used to join email chains and book times too, but Calendly has [closed that part to new customers](https://calendly.com/help/how-to-schedule-with-callie).
 - **Notetaker:** It sits in on your Zoom, Google Meet and Microsoft Teams calls and writes up a recap with next steps and a draft follow-up.
 - **What it costs:** Adding both raises Standard from [$10/seat/month billed yearly](https://calendly.com/pricing) to $18/seat/month billed yearly, or $24/seat/month billed monthly. On Teams, the total comes to $24/seat/month billed yearly or $32/seat/month billed monthly.
-- **The limits:** Both add-ons work in English only, and Callie is still in beta.
+- **The limits:** Both add-ons work in English only, and Callie won't write to your customers for you.
 
 If those two cover your needs, start there and skip a second bill. The tools on this list help when you want deeper call notes, a better-planned week or someone who handles the whole lead from first email to booked call. If you're still weighing Calendly against an appointment app built for service businesses, the [Calendly vs Acuity Scheduling](/blog/calendly-vs-acuity-scheduling/) comparison shows who each one suits.
 
@@ -466,6 +466,8 @@ Each tool on this list works on a different part of a booking. Sorting them by s
 - **After the call:** Motion, Fathom, Granola and Fyxer AI draft follow-up emails from your notes. Morning Telos keeps chasing quotes after the call, with each email held for your OK.
 
 Most owners need two of these at most. A common pair is one notetaker plus one tool that answers leads before they book.
+
+Selling to other businesses adds one more step, because every call should end up in the CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-calendly), from the team behind Morning Telos, keeps the meeting notes and updates the deal from your calls and email, which saves a round of typing after each booking.
 
 ## How to Choose AI Tools for Calendly Users
 

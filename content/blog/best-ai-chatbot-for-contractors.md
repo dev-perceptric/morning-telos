@@ -403,9 +403,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/), per location each month
-      - Growth: Custom pricing, per location each month
-      - Dominate: Custom pricing, adds social posting
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Contractors with several offices who want a chatbot, reviews and listings managed per location."
 
   - name: "Fin"
@@ -415,7 +415,7 @@ entries:
     best_for_short: "Firms with a help desk"
     price_short: "$0.99/outcome"
     body: |
-      [Fin](https://fin.ai/) is an AI customer service agent from Intercom that answers chats, emails and calls and passes hard cases to a person. It works inside Intercom or on top of Zendesk, HubSpot, Salesforce and Freshdesk, so you keep the help desk you already use. You pay $0.99 per outcome, only when Fin solves a conversation. Procedures let it handle multi-step tasks by connecting to your other tools.
+      [Fin](https://fin.ai/) is an AI customer service agent from the makers of the Intercom help desk, now part of Salesforce, that answers chats, emails and calls and passes hard cases to a person. It works inside Intercom or on top of Zendesk, HubSpot, Salesforce and Freshdesk, so you keep the help desk you already use. You pay $0.99 per outcome, only when Fin solves a conversation. Procedures let it handle multi-step tasks by connecting to your other tools.
 
       **Pros**
 
@@ -568,6 +568,8 @@ Not every message needs the same tool. Sorting them helps you see where a bot pa
 4. **Vendors, subs and sales pitches.** Supplier quotes, sub availability and endless marketing offers. A bot shouldn't answer these at all, but it can keep them out of your way.
 
 Morning Telos covers the written side of the first three. Irene replies to client emails in Gmail, Outlook, Zendesk or Help Scout, and she passes upset clients, refunds and legal questions straight to you. Midas answers new leads and keeps after every bid. Without a CRM he tracks them in his own Leads list, and with HubSpot, Pipedrive or Salesforce connected he keeps that up to date. Morning Telos won't put a chat window on your site, won't answer the phone and won't send texts. It also isn't job management software, so your scheduling and invoicing stay where they are. To cover the gaps, add a chat box or a call service from the list above. You can see the whole team at work for trades on the [home services](/solutions/home-services/) page.
+
+When you're ready to add that chat box, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-contractors), from the team behind Morning Telos, is worth a look. It answers from the help content you write and checks each answer, which means a homeowner asking about permits hears your real policy.
 
 If you are torn between two website agents, the [Fin vs Chatbase](/blog/fin-vs-chatbase/) comparison walks through how they differ. Trades with recurring service work face different questions, and the lists for [pest control chatbots](/blog/best-ai-chatbot-for-pest-control/) and [landscaping chatbots](/blog/best-ai-chatbot-for-landscapers/) cover those cases.
 

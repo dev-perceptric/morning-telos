@@ -23,7 +23,7 @@ offer:
   text: "Eight ready-made AI employees learn your business from your website, then answer leads, help customers and plan your posts. Nothing goes out until you approve it."
   points:
     - "Ready on day one"
-    - "No Actions or credits to track"
+    - "One price for the whole team"
     - "You approve before anything sends"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -112,6 +112,8 @@ Since there's no trial, a little planning saves money. These steps help you get 
 - **Larger companies:** Enterprise adds SSO, audit logs, model controls and a dedicated account manager.
 
 Relevance AI may not suit an owner who wants help this week with no build step. Someone has to design, test and look after the agents. The support hours also follow Sydney time, which matters if you work in the Americas or Europe.
+
+B2B sales teams that like the idea but don't have a builder on staff could look at [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=relevance-ai-review), from the team behind Morning Telos. Lead data and outbound are already part of its CRM, so your reps can start with people to contact instead of an agent to design.
 
 ## When Businesses Look Beyond Relevance AI
 

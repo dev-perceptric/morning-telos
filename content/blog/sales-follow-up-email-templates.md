@@ -750,6 +750,8 @@ In Morning Telos, sales follow-ups belong to [Midas](/ai-employees/ai-sales-rep/
 | After the sale | Day 1 and day 7 | Thanks, what's next and a check-in |
 | Old leads | Each season or after a change | A new reason to talk |
 
+The first row is the hardest one to hit on a busy day, above all when the inquiry is a phone call. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sales-follow-up-email-templates), from the team behind Morning Telos, can pick up for you and book the caller right then. That leaves your emails to cover everyone else.
+
 ## Mistakes to Avoid
 
 - **Waiting too long.** A lead who waits a few days for a reply often books someone else.

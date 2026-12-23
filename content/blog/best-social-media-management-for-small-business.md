@@ -76,7 +76,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Listening plus a shared inbox"
     best_for_short: "Teams with many accounts"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is one of the most widely used social media management platforms for businesses with several accounts and more than one person answering messages. One calendar suggests the best times to post, and one inbox gathers DMs and comments with saved replies. Social listening tracks competitors and sentiment. Wisdom, its AI teammate, drafts posts and images and spots trends, and Professional adds trend forecasting up to 90 days ahead. It suits growing businesses that need listening and reports.
 
@@ -97,7 +97,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Enterprise: Custom pricing, request a demo
     best_for: "Growing businesses and small teams that need a shared inbox, listening and custom reports across many accounts."
@@ -159,9 +160,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days with Pro access, no card
-      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $348/year billed annually, 5 profiles
-      - Accelerate: $49/month billed monthly or $588/year billed annually, 10 profiles
-      - Pro: $99/month billed monthly or $1,188/year billed annually, 25 profiles
+      - Bootstrap: [$29/month billed monthly](https://socialbee.com/pricing/) or $290/year billed annually, 5 profiles
+      - Accelerate: $49/month billed monthly or $490/year billed annually, 10 profiles
+      - Pro: $99/month billed monthly or $990/year billed annually, 25 profiles
     best_for: "Owners with lots of evergreen tips and offers who want a balanced mix that keeps posting on busy weeks."
 
   - name: "Metricool"
@@ -325,13 +326,13 @@ entries:
     best_for_short: "Owners who batch posts"
     price_short: "$30/month"
     body: |
-      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses and agencies that post in volume. Premium and Ultimate let you bulk schedule 500+ posts at once from a CSV file, and AI Pilot writes post content with monthly credits. Standard adds a social inbox, analytics and approvals, and review management sits alongside your posts. Extra social accounts are $4 a month each, which keeps growth affordable. It suits businesses that plan a month of posts in one sitting.
+      [SocialPilot](https://www.socialpilot.co/) is a social media scheduler for small businesses and agencies that post in volume. Premium and Ultimate let you bulk schedule 500+ posts at once from a CSV file, and AI Pilot writes post content with monthly credits. Standard adds a social inbox, analytics and approvals. Review management is sold as a separate plan. Extra social accounts are $4 a month each, which keeps growth affordable. It suits businesses that plan a month of posts in one sitting.
 
       **Pros**
 
       - Schedule 500+ posts in one CSV upload
       - AI Pilot writes post content
-      - Review management next to your posts
+      - Review management offered as a separate plan
       - Low-cost extra accounts
       - Free trial, no card needed
 
@@ -347,7 +348,7 @@ entries:
       - Essentials: [$30/month list price](https://www.socialpilot.co/plans), 7 social accounts and 1 user
       - Standard: $50/month list price, 15 accounts, 3 users and the inbox
       - Premium: $100/month list price, 25 accounts and bulk scheduling
-    best_for: "Businesses that batch a month of posts at once and want review management in the same tool."
+    best_for: "Businesses that batch a month of posts at once and want the option to add review management later."
 
   - name: "Planoly"
     url: "https://www.planoly.com/"
@@ -368,13 +369,13 @@ entries:
 
       **Cons**
 
-      - Free use is limited to the phone app
+      - Free use stops at a small monthly post cap
       - Email inquiries need another tool
       - May feel most at home on Instagram
 
       **Pricing**
 
-      - Free: $0 on the mobile app, 10 uploads a month
+      - Free: [$0](https://www.planoly.com/help/account-and-workspace/free-plan), 1 user and 10 posts a month
       - Starter: [$24/month billed yearly](https://www.planoly.com/pricing) or $29/month month to month
       - Growth: $38/month billed yearly or $48/month month to month, 2 users
       - Pro: $64/month billed yearly or $79/month month to month, 6 users
@@ -445,7 +446,7 @@ faqs:
   - q: "What is the best social media management tool for a small business?"
     a: "For most small businesses, Morning Telos is the best pick, because Leo plans, writes and schedules your posts and nothing goes out until you approve it. That saves the hours most owners don't have. If you want a simple, low-cost queue and prefer to write every post yourself, Buffer is a strong choice."
   - q: "Is there a free social media management tool for small business?"
-    a: "Yes. Buffer, Metricool, Publer and Zoho Social all have free plans, Canva Free stays free for individuals, and Meta Business Suite is free for Facebook and Instagram. Planoly has a free mobile plan with 10 uploads a month. Free plans limit posts, accounts or history, so check those caps before you commit."
+    a: "Yes. Buffer, Metricool, Publer and Zoho Social all have free plans, Canva Free stays free for individuals, and Meta Business Suite is free for Facebook and Instagram. Planoly has a free plan with 10 posts a month. Free plans limit posts, accounts or history, so check those caps before you commit."
   - q: "How much should a small business spend on social media management software?"
     a: "Most small businesses can stay under $50 a month. Buffer, Publer, Metricool and Zoho Social start well below that, and Later starts at $18.75/month billed yearly. Team tools like Hootsuite and Vista Social cost more because they add inboxes, listening and seats. Pay more only when a feature saves you real time each week."
   - q: "What features matter most in a social media management tool?"
@@ -533,7 +534,7 @@ Two tools with the same starting price can cost very different amounts once you 
 
 - **Per channel:** Buffer charges for each connected account. Three channels on Essentials come to $15/month billed yearly, or $18/month billed monthly.
 - **Per account, with a discount:** Publer starts with one social account and makes every 10th account free.
-- **Per user:** Hootsuite charges each person who logs in, starting at $99/month per user billed annually. That adds up fast if two people answer messages.
+- **Per user:** Hootsuite's Essentials plan is $69/month billed annually and covers one person. A second person means moving up to Standard, at $99/month per user. That adds up fast if two people answer messages.
 - **Per brand:** Metricool counts each business or location as one brand, with one profile per network, and Zoho Social also prices per brand. That suits a single-location shop well.
 - **Per social set:** Later sells social sets, each one profile on every network it supports, so the price stays the same whether you use two networks or eight. Planoly also prices its plans by social set.
 - **Plan limits:** SocialBee, Loomly, Vista Social and SocialPilot set a number of profiles and users per plan. Check both numbers.
@@ -551,7 +552,7 @@ Use these steps to find a tool that fits the time and money you really have.
 3. **Count everyone who needs to log in.** One owner fits almost any plan. A team of three points you to Loomly, Vista Social or Buffer's Team plan.
 4. **Check how you'll answer people.** Comments and DMs need an inbox. Leads that arrive by email need someone to reply fast.
 5. **Price a full year with your real numbers.** Add channels, users, brands and add-ons like X profiles or extra AI credits.
-6. **Test with one real week.** Use the free trial to plan, write and schedule a full week of posts. If that took longer than doing it by hand, try the next tool. If you're leaving Buffer over price or features, the [Buffer alternatives](/blog/buffer-alternatives/) list compares what owners switch to.
+6. **Test with one real week.** Use the free trial to plan, write and schedule a full week of posts. If that took longer than doing it by hand, try the next tool. An easy one to try this on is [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-management-for-small-business), from the team behind Morning Telos, since its 14-day trial needs no card. Its agent drafts a week of posts for you to check, so you'll see fast whether the words sound like you. If you're leaving Buffer over price or features, the [Buffer alternatives](/blog/buffer-alternatives/) list compares what owners switch to.
 
 [[OFFER]]
 

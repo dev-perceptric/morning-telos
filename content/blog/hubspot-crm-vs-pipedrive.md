@@ -153,7 +153,7 @@ Morning Telos isn't a CRM replacement. It works alongside your CRM, keeps a simp
 - **Pick Pipedrive if:** you want AI call notes and recaps on the cheapest plan.
 - **Add Morning Telos if:** you want an AI team that does the work, with your OK first, so leads get a reply and quotes get a follow-up in whichever CRM you use.
 
-Still not sure either one is right? The [Pipedrive alternatives](/blog/pipedrive-alternatives/) and [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) lists cover other CRMs worth a look.
+Still not sure either one is right? The [Pipedrive alternatives](/blog/pipedrive-alternatives/) and [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) lists cover other CRMs worth a look. There's one more name for B2B teams: [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-vs-pipedrive), from the team behind Morning Telos. Its CRM updates itself from email and calls, which helps when record keeping is the chore your reps put off.
 
 [[OFFER]]
 

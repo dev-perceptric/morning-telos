@@ -137,18 +137,18 @@ entries:
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
-    known_for: "Simple editor, full features"
+    known_for: "Simple editor with automations"
     best_for_short: "Simple monthly newsletters"
     price_short: "$10.80/month"
     body: |
-      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for small businesses and creators who want something simple. Its drag-and-drop editor and newsletter templates make a clean monthly email easy to put together, and automations handle the follow-ups. You can also build landing pages and pop-ups. Every paid plan gets the full feature set, so you only pay more for a bigger list or more sending. It suits plumbers who want a tidy newsletter without a steep learning curve.
+      [MailerLite](https://www.mailerlite.com/) is a dedicated email marketing tool designed for small businesses and creators who want something simple. Its drag-and-drop editor and newsletter templates make a clean monthly email easy to put together, and automations handle the follow-ups. You can also build landing pages and pop-ups. Comfort handles a monthly newsletter and up to 50 automations, and you'd only need Power for unlimited sending or live chat. It suits plumbers who want a tidy newsletter without a steep learning curve.
 
       **Pros**
 
       - Drag-and-drop editor with newsletter templates
       - Automations for follow-up emails
       - Landing pages and signup forms
-      - Full features on every paid plan
+      - No MailerLite logo on paid plans
       - Free plan for 250 subscribers
 
       **Cons**
@@ -371,7 +371,7 @@ entries:
       **Cons**
 
       - The yearly discount only lasts the first year
-      - May not write your emails or follow up quotes
+      - Following up on open quotes is still your job
       - Free plan shows Sender branding
 
       **Pricing**
@@ -475,7 +475,7 @@ Keep each one short and send it only to people who hired you or asked to hear fr
 A good email list is made of people who already know you. Here is where most plumbing companies can find theirs.
 
 - **Past jobs:** Export customers from your field service app or invoicing tool. Mailchimp connects to QuickBooks Online, and Housecall Pro and Jobber keep your full job history.
-- **Your website:** Add a signup form or popup that offers seasonal tips. Mailchimp, MailerLite, GetResponse and Sender all include forms or popups.
+- **Your website:** Add a signup form or popup that offers seasonal tips. Mailchimp, MailerLite, GetResponse and Sender all include forms or popups. You can also start from one of the 1,000 form templates in [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-plumbers), from the team behind Morning Telos. It drafts the emails that follow the form as well, which helps a new signup hear from you while they still remember your name.
 - **The end of each visit:** Ask the customer if they would like maintenance reminders by email, and note it on the job.
 - **Your inbox:** People who emailed you for a quote already know your name. Morning Telos's Midas keeps a Leads list from your inbox, so those people don't get lost.
 - **Never a bought list:** Bought lists annoy people who never asked to hear from you and can hurt your email reputation. Cyrus only emails people who know the business.

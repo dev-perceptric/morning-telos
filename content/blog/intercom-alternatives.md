@@ -520,7 +520,7 @@ The right pick depends on where your customers write and how much you trust AI t
 
 ## Why Do You Need an Intercom Alternative?
 
-Intercom is a great fit for startups and support teams that want Fin answering on chat, email and phone at once. Some small businesses want a tool sized to a team of two, or a different balance between AI and people. An Intercom alternative solves this.
+Intercom is a great fit for startups and support teams that want Fin answering on chat, email and phone at once. [Salesforce bought the company in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/), so if you use a different CRM, it helps to ask about its plans for your other tools. Some small businesses want a tool sized to a team of two, or a different balance between AI and people. An Intercom alternative solves this.
 
 - **Costs you can forecast:** Flat workspace prices, included AI sessions or a free plan can be easier to budget than seats plus outcomes.
 - **An email-first inbox:** If customers mostly email you, a help desk built around email may suit you better than a chat tool.
@@ -572,6 +572,8 @@ This choice matters more than any feature list. It decides what your customers s
 **AI that answers alone** works best when questions repeat and the stakes are low. Think "Where is my order?" or "How do I reset my password?" Intercom's Fin, Tidio's Lyro, Gorgias's AI Agent and the bot builders work this way. You set rules and handoffs, and the AI replies on its own.
 
 **AI that drafts for you** works best when each answer carries weight. A homeowner asking about a warranty or a client upset about a bill deserves a careful reply. Help Scout's AI Drafts and Front's Copilot help a person write faster. Morning Telos goes further: Irene writes the full reply from your business knowledge, hands refunds and legal questions to you, and sends only once you approve.
+
+**A middle path** works too. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=intercom-alternatives), from the team behind Morning Telos, answers on chat, email and WhatsApp from your own help content, checks each answer and hands the hard ones to your team. It's worth a look if you want AI on live chat, which Morning Telos doesn't offer, with a person still close by.
 
 Many owners start with drafts, then let the AI reply alone on the simplest questions once they trust it. Morning Telos allows that too, since you can put one teammate on Autopilot.
 

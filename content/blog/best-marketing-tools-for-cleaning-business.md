@@ -201,7 +201,7 @@ entries:
     best_for_short: "Cleaning brands in many cities"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform built mainly for brands with many locations. It handles review requests, business listings, messaging and a website chatbot from one place, and the Dominate plan adds social publishing across locations. AI coworkers named Jay, Myna and Robin take on marketing, front desk and customer experience jobs. Pricing is per location, through a quote. It suits cleaning franchises and companies with offices in several cities that want every branch to look the same online.
+      [Birdeye](https://birdeye.com/) is a reputation platform built mainly for brands with many locations. It handles review requests, business listings, messaging and a website chatbot from one place, and it handles social publishing across locations too. AI coworkers named Jay, Myna and Robin take on marketing, front desk and customer experience jobs. Pricing is per location, through a quote. It suits cleaning franchises and companies with offices in several cities that want every branch to look the same online.
 
       **Pros**
 
@@ -209,7 +209,7 @@ entries:
       - Listings kept current across locations
       - AI coworkers for marketing and front desk
       - Website chatbot and messaging included
-      - Social publishing on the Dominate plan
+      - Social publishing across locations
 
       **Cons**
 
@@ -219,9 +219,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/) per location each month
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Cleaning franchises and multi-city companies that need reviews and listings managed for every location."
 
   - name: "Podium"
@@ -260,7 +260,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social calendar and listening"
     best_for_short: "Teams with a social lead"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a strong social media tool for teams that post often and want to see what people say about them. You plan posts on one calendar with suggested best times, and one inbox gathers comments and DMs. Social listening tracks mentions of your business and your competitors. Wisdom, its AI teammate, drafts posts and images and spots trends. Pricing is per user. It suits cleaning companies with a staff member whose job includes social media.
 
@@ -281,7 +281,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans), up to 10 social accounts
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually, up to 10 social accounts
       - Professional: $199/month per user billed annually, unlimited social accounts
       - Enterprise: Custom pricing, request a demo
     best_for: "Cleaning companies with someone on staff who runs social media and wants listening and reports."
@@ -383,7 +384,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Reviews and follow-ups tied to jobs"
     best_for_short: "Growing residential crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) is field service software for home service pros, including cleaning businesses with one person or 100+. Booking, estimates, invoicing and payments live in one app, along with review management and automated follow-ups. Campaigns and Websites add-ons cover more marketing. Every plan includes live phone and chat support and a Spanish-language app, which helps if part of your crew prefers Spanish. It suits cleaning companies that want reviews and follow-ups tied to each job.
 
@@ -404,9 +405,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Max, no card
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user, and prices can vary by trade
-      - Essentials: $229/month for 1 user or $299/month for a team of 5
-      - Max: $349/month for 1 user or $649/month for a team of 8
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Growing residential cleaning companies that want reviews and follow-ups to run from the same app as their jobs."
 
   - name: "Google Local Services Ads"
@@ -532,13 +533,15 @@ Morning Telos can run much of this through Routines, which are jobs a teammate r
 
 Office, clinic and building contracts bring steady income, but they're sold differently from house cleans. The buyer is an office manager or property manager who wants proof, a clear bid and fast answers.
 
-- **Give commercial work its own page.** List the kinds of buildings you clean, how often you can come, after-hours options and the insurance you carry. If your site needs work first, the website builders for cleaning businesses guide compares your options.
+- **Give commercial work its own page.** List the kinds of buildings you clean, how often you can come, after-hours options and the insurance you carry.
 - **Show up where managers look.** Office managers check Google and LinkedIn. Leo can post to your LinkedIn page as well as Facebook and Instagram, so your commercial work gets seen by the people who hire for it.
 - **Make the walk-through easy to book.** Most bids start with a site visit. Morning Telos's Cleo finds an open time in Google Calendar or Calendly and sends the invite from your inbox once you approve.
 - **Follow up every bid.** Commercial buyers often compare three or four quotes and decide slowly. Midas follows up every quote from your own Gmail or Outlook, so a bid doesn't fade just because you got busy.
 - **Collect references.** A short quote from a happy office manager on your commercial page does a lot of selling to the next one.
 
 Morning Telos doesn't answer phones, send texts or post to Google Business Profile, so pair it with Buffer or your own phone for those jobs. You can see how the team works for cleaners and other trades on its [home services page](/solutions/home-services/).
+
+Hard to pick up the phone with rubber gloves on? [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-cleaning-business), from the team behind Morning Telos, has an AI agent that answers while you clean and texts the client once the job is booked, so you don't have to stop halfway through a bathroom.
 
 [[OFFER]]
 

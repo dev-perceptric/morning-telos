@@ -124,6 +124,8 @@ The 200 bonus credits on a new account are the one exception to the reset rule, 
 - **More than five people:** Chat includes 5 seats. Copy.ai doesn't state a price for extra Chat seats, so ask support or sales if your team is bigger.
 - **Integrations and API:** These come only with Enterprise, so needing them means a larger contract.
 
+Marketing teams that are already past five people may like [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=copy-ai-pricing), from the team behind Morning Telos, because it has unlimited teammates. It plans a campaign and drafts the emails for you to review, and adding a sixth person doesn't mean a call to sales.
+
 ## Refunds, Cancelling and Plan Changes
 
 Under Copy.ai's terms, you can get your money back within 5 days of your first purchase, which it calls a 5-day money-back guarantee. There are no refunds for partial billing periods or earlier months. You must contact support within those 5 days. One help article adds a condition about not using the account in the same calendar month, so the terms and the help pages don't fully match. Ask early and in writing if you think you'll want a refund.

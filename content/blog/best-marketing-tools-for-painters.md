@@ -170,7 +170,7 @@ entries:
     best_for_short: "Multi-branch painting firms"
     price_short: "Custom"
     body: |
-      [Birdeye](https://birdeye.com/) is a reputation platform made mainly for multi-location brands, so it fits a painting franchise or a company with branches in several cities. You manage review requests, listings, messages and a website chatbot from one login, and the top plan, Dominate, brings social publishing to every branch. AI coworkers split the work, with Jay on marketing, Myna at the front desk and Robin on customer experience. You get a price per location after you ask for a quote.
+      [Birdeye](https://birdeye.com/) is a reputation platform made mainly for multi-location brands, so it fits a painting franchise or a company with branches in several cities. You manage review requests, listings, messages and a website chatbot from one login, and it brings social publishing to every branch. AI coworkers split the work, with Jay on marketing, Myna at the front desk and Robin on customer experience. You get a price per location after you ask for a quote.
 
       **Pros**
 
@@ -178,7 +178,7 @@ entries:
       - Listings kept current, with AI search optimization
       - A chatbot for your website plus messaging
       - Jay, Myna and Robin take on set AI jobs
-      - Dominate posts to social for every branch
+      - Posts to social for every branch
 
       **Cons**
 
@@ -188,9 +188,9 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://birdeye.com/pricing/) per location each month
-      - Growth: Custom pricing per location
-      - Dominate: Custom pricing per location, adds Social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Myna (front desk): Custom pricing per location each month
+      - Robin (customer feedback): Custom pricing per location each month
     best_for: "Painting franchises and multi-branch companies that want reviews and listings run the same way in every city."
 
   - name: "Hootsuite"
@@ -198,7 +198,7 @@ entries:
     shot: /img/blog/shots/hootsuite.webp
     known_for: "Social calendar plus listening"
     best_for_short: "Painters with a marketer"
-    price_short: "$99/user/month"
+    price_short: "$69/month"
     body: |
       [Hootsuite](https://www.hootsuite.com/) is a social media platform designed for businesses that post on several networks and want to follow the conversation too. A painting company can line up a month of before-and-after posts on one calendar, with suggested times, and answer comments and DMs from one inbox. Its listening tools follow what people say about your company and rival painters. Wisdom, the built-in AI teammate, writes post drafts and makes images. Each user is billed, so it fits a company with an office manager or marketer.
 
@@ -219,7 +219,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days
-      - Standard: [$99/month per user billed annually](https://www.hootsuite.com/plans)
+      - Essentials: [$69/month billed annually](https://www.hootsuite.com/plans), 1 user and 5 social accounts
+      - Standard: $99/month per user billed annually
       - Professional: $199/month per user billed annually
       - Enterprise: Custom pricing, request a demo
     best_for: "Painting companies with an office manager or marketer who posts often and wants to watch what locals say online."
@@ -291,14 +292,14 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Reviews and financing tied to jobs"
     best_for_short: "Growing residential crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
-      [Housecall Pro](https://www.housecallpro.com/) is field service software designed for home service pros, from solo painters to crews of 100+. Booking, estimates, invoicing and payments sit in one app, and it can manage reviews and send follow-ups once a job wraps up. Good-better-best proposals on Essentials let a homeowner compare paint grades side by side. Consumer financing comes with every plan, which helps when a whole-house exterior is a big bill. Extra marketing comes through the Campaigns and Websites add-ons.
+      [Housecall Pro](https://www.housecallpro.com/) is field service software designed for home service pros, from solo painters to crews of 100+. Booking, estimates, invoicing and payments sit in one app, and it can manage reviews and send follow-ups once a job wraps up. Good-better-best proposals on Max let a homeowner compare paint grades side by side. Consumer financing comes with every plan, which helps when a whole-house exterior is a big bill. Extra marketing comes through the Campaigns and Websites add-ons.
 
       **Pros**
 
       - Review management and automated follow-ups
-      - Good-better-best proposals on Essentials
+      - Good-better-best proposals on Max
       - Consumer financing on every plan
       - Spanish-language app for your crew
       - Try Max free for 14 days
@@ -312,9 +313,9 @@ entries:
       **Pricing**
 
       - Free trial: 14 days of Max, no card
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/), 1 user
-      - Essentials: $229/month for 1 user
-      - Max: $349/month for 1 user
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Growing painting crews that want reviews, financing and follow-ups tied to every job."
 
   - name: "Google Local Services Ads"
@@ -477,7 +478,7 @@ Each tool on this list covers one step in turning a finished job into the next o
 - **Reach more people:** Mailchimp or Cyrus emails past clients, and Local Services Ads buy new leads where painting qualifies.
 - **Close the job:** Jobber or Housecall Pro send the estimate, and Midas follows it up from your own Gmail or Outlook.
 
-A solo painter can start with a Google profile, a sorted photo album, Canva Free and a short list of past clients, then add paid tools as the jobs grow. If your website needs work first, the website builders for painters guide compares your options. Morning Telos doesn't answer phones or send texts, so keep your phone close for calls. The [home services page](/solutions/home-services/) shows how the team works with painters, roofers and cleaners.
+A solo painter can start with a Google profile, a sorted photo album, Canva Free and a short list of past clients, then add paid tools as the jobs grow. Morning Telos doesn't answer phones or send texts, so keep your phone close for calls. Wet hands and a ringing phone don't mix, though. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-painters), from the team behind Morning Telos, answers every call in English or Spanish and books the estimate visit, so a homeowner calling three painters doesn't land in your voicemail. The [home services page](/solutions/home-services/) shows how the team works with painters, roofers and cleaners.
 
 [[OFFER]]
 

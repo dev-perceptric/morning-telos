@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-all-in-one-business-software)
       - Pro: $149/month
-    best_for: "Small businesses that want AI employees to handle leads, customers, email, posts and pages across their current apps, with the owner's OK first."
+    best_for: "Small businesses that want AI employees to handle leads, customers, email and social posts across their current apps, with the owner's OK first."
 
   - name: "GoHighLevel"
     url: "https://www.gohighlevel.com/"
@@ -78,9 +78,9 @@ entries:
     shot_alt: "Thryv investor relations website"
     known_for: "Booking, invoices and payroll together"
     best_for_short: "Local service businesses"
-    price_short: "Custom"
+    price_short: "$99/month"
     body: |
-      [Thryv](https://www.thryv.com/) is one of the most widely used small business management systems for local service businesses. Its Business Center covers a CRM, shared inbox, online booking, estimates, invoices and a client portal. The Marketing Center adds listings, reviews and social posts, and ThryvPay takes cards and bank transfers. A Workforce Center even handles payroll and tax filing. In 2026 Thryv relaunched as the Thryv Growth Platform, and it also owns Keap. It suits owners who want one vendor for most of the business.
+      [Thryv](https://www.thryv.com/) is one of the most widely used small business management systems for local service businesses. Its Business Center covers a CRM, shared inbox, online booking, estimates, invoices and a client portal. Its Starter and Signature plans add listings, reviews and social posts, and ThryvPay takes cards and bank transfers. A Workforce Center even handles payroll and tax filing. In 2026 Thryv relaunched as the Thryv Growth Platform, and it also owns Keap. It suits owners who want one vendor for most of the business.
 
       **Pros**
 
@@ -92,16 +92,16 @@ entries:
 
       **Cons**
 
-      - Prices need a demo, and terms auto-renew
+      - No public price for booking and invoicing tools
       - AI helps in spots, so most follow-up stays with you
       - Sold in only a few countries
 
       **Pricing**
 
-      - Free plan: None listed
-      - Business Center and Marketing Center: [See pricing](https://www.thryv.com/pricing/) (custom pricing, contact sales)
+      - Starter: [$85/month billed annually](https://www.thryv.com/pricing/) or $99/month billed monthly, for listings and reviews
+      - Signature: $340/month billed annually or $399/month billed monthly, adds social tools and a custom website
+      - Business Center and Workforce Center: Contact sales
       - ThryvPay Basic: 2.6% + $0.30 per in-person card payment, 2.9% + $0.30 online
-      - Contract: six-month minimum term that auto-renews
     best_for: "Local service businesses that want booking, invoices, payments, payroll and local marketing from one vendor."
 
   - name: "HubSpot"
@@ -140,7 +140,7 @@ entries:
     shot: /img/blog/shots/keap.webp
     known_for: "Follow-up automation templates"
     best_for_short: "Service providers who sell"
-    price_short: "$320/month"
+    price_short: "$299/month"
     body: |
       [Keap](https://keap.com/) is a small business CRM built for service providers who want sales follow-up to run on a schedule. One plan includes the whole platform: contacts with lead scoring, a sales pipeline, email campaigns, landing pages, appointment booking, quotes, invoices and payments. US businesses also get text marketing and a business phone line. Every account comes with a dedicated Customer Success Manager and pre-built automation templates. Keap now belongs to Thryv and is still sold under its own name.
 
@@ -161,7 +161,7 @@ entries:
       **Pricing**
 
       - Free trial: Yes, no credit card (25 emails, no payments or texts)
-      - Keap: [$320/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
+      - Keap: [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts
       - Text marketing: Tier 1 included, higher tiers $24 to $279/month
       - Implementation services: Sold separately
     best_for: "Service providers who want sales follow-up, booking, quotes and payments in one CRM, with a person to help set it up."
@@ -437,7 +437,7 @@ It helps to stop thinking in apps and start thinking in jobs. Almost every small
 3. **Money.** Quotes, invoices, payments and books. QuickBooks keeps the books. Jobber, Thryv and Keap handle quotes, invoices and payments. GoHighLevel handles payments and invoicing too. Morning Telos stays out of this job, so pair it with one of these.
 4. **Team and planning.** Who does what this week, and how the business is doing. Project tools cover the first part. For the second, Morning Telos's chief of staff, Alexander, answers questions with real numbers from every connected app and hands each task to the right teammate.
 
-Marketing is a fifth job for many owners. If getting new customers worries you more than running jobs, the [16 best all-in-one marketing platforms](/blog/best-all-in-one-marketing-platform/) cover email, social posts, reviews and SEO in more depth.
+Marketing is a fifth job for many owners. If getting new customers worries you more than running jobs, the [16 best all-in-one marketing platforms](/blog/best-all-in-one-marketing-platform/) cover email, social posts, reviews and SEO in more depth. Owners who'd rather hire that job out can talk to [Perceptric](https://perceptric.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-all-in-one-business-software), from the team behind Morning Telos. It's an AI marketing agency, so the search, social and ad work gets done without one more app for you to learn.
 
 ## One Platform or a Small Stack?
 

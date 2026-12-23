@@ -108,7 +108,7 @@ Where the assistant lives matters as much as how smart it is. You'll use the one
 
 ChatGPT reaches into Microsoft's world. Its extensions put it inside Excel, Word and PowerPoint, and also Google Sheets. It also links up with Google Drive, Slack and Microsoft Teams. So a team that builds quotes in Excel and pitches in PowerPoint can ask ChatGPT for help without leaving the file.
 
-Gemini lives inside Google's own apps. On paid plans, it drafts and analyzes right inside Gmail, Docs, Sheets and Slides. So you can ask for help on a customer email or a price sheet without copying it anywhere. Gemini in Chrome works alongside your browsing, and there's a Daily Brief too. Gemini Notebook acts as a research and writing assistant for longer projects.
+Gemini lives inside Google's own apps. On paid plans, it drafts and analyzes right inside Gmail, Docs, Sheets and Slides. So you can ask for help on a customer email or a price sheet without copying it anywhere. Gemini in Chrome works alongside your browsing, and there's a Daily Brief too. Gemini Notebook, formerly NotebookLM, acts as a research and writing assistant for longer projects.
 
 **Who wins:** ChatGPT for Microsoft Office teams. Gemini for Gmail and Google Docs teams.
 
@@ -120,7 +120,7 @@ ChatGPT can run deep research, read the files you upload and analyze data. You c
 
 Gemini offers Deep Research, Canvas and Gemini Live for spoken conversations. It makes images and also generates video, which helps if you post short clips on social media. Gemini Notebook keeps your sources and notes together while you write.
 
-For content work, either assistant can draft a blog post or a product page. If writing is your main job, a dedicated tool may fit better, and this list of [AI writing tools](/blog/best-ai-writing-tools/) covers those.
+For content work, either assistant can draft a blog post or a product page. If writing is your main job, a dedicated tool may fit better, and this list of [AI writing tools](/blog/best-ai-writing-tools/) covers those. ChatGPT users have another choice in [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatgpt-vs-gemini), from the team behind Morning Telos, because this SEO tool works right from ChatGPT. You can ask it which searches your site is missing and have it write the article, all without leaving the chat.
 
 **Who wins:** Gemini if you want video in the same plan. ChatGPT if you want saved custom GPTs for jobs you repeat.
 
@@ -142,7 +142,7 @@ ChatGPT and Gemini are both great at helping you think and draft. For a small bu
 
 Morning Telos hands that part to a team of 8 AI employees working inside your own apps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), pulls real numbers from every connected service to answer questions about the business. He plans the week with you and passes each job to the teammate who handles it, though he only reads and never changes anything himself. [Cleo](/ai-employees/ai-scheduling-assistant/) looks for open slots in Google Calendar or Calendly, books the meeting, and sends the invite and reminders from Gmail or Outlook. She won't book over another meeting. [Midas](/ai-employees/ai-sales-rep/) answers new leads, sets up the call and chases every open quote. You approve each piece before it goes out.
 
-There's a second link to these assistants. More customers now ask ChatGPT and Gemini which local business to call. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, checks every day which businesses ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews name when someone asks for a business like yours.
+There's a second link to these assistants. More customers now ask ChatGPT and Gemini which local business to call. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, keeps track of which businesses ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews name when someone asks for a business like yours.
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 

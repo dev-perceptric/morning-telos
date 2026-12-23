@@ -593,6 +593,8 @@ Electrical jobs have more steps than most trades, and each step is a chance for 
 
 Field service apps cover steps 2 through 7 best. Steps 1, 3 and 8 are where most shops lose money, because nobody remembers to write the email. That's the gap an AI sales rep fills. To see how the whole team works for contractors, look at the Morning Telos [home services page](/solutions/home-services/). For more AI help across the business, the list of [AI tools for electricians](/blog/best-ai-tools-for-electricians/) covers options beyond the CRM.
 
+Step 8 is easier as one small campaign than as fifty separate reminders. Say you want every generator customer to book a yearly check. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-electricians), from the team behind Morning Telos, plans that campaign and drafts the emails and a request form for you to review, which makes it a good job for a slow week.
+
 ## Questions to Ask Before You Sign
 
 Many of these tools only share prices after a demo. Go in with a list so you leave with real answers.

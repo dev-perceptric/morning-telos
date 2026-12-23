@@ -44,17 +44,17 @@ entries:
   - name: "Semrush"
     url: "https://www.semrush.com/"
     shot: /img/blog/shots/semrush.webp
-    known_for: "Keyword data plus AI search tracking"
+    known_for: "Keyword data and daily rankings"
     best_for_short: "Firms with a marketer"
     price_short: "$117.33/month"
     body: |
-      [Semrush](https://www.semrush.com/) is one of the most widely used SEO platforms for small businesses and agencies. Adobe now owns it, though it still goes by its own name. Keyword research shows how often people search terms like paver patio cost or lawn aeration, and which landscapers rank above you. Position Tracking updates your rankings daily, Site Audit lists what's broken on your site and AI search tracking shows how ChatGPT talks about your brand. It suits landscapers with a marketer or agency.
+      [Semrush](https://www.semrush.com/) is one of the most widely used SEO platforms for small businesses and agencies. Adobe now owns it, though it still goes by its own name. Keyword research shows how often people search terms like paver patio cost or lawn aeration, and which landscapers rank above you. Position Tracking updates your rankings daily, and Site Audit lists what's broken on your site. Starter and higher plans also track how ChatGPT talks about your brand. It suits landscapers with a marketer or agency.
 
       **Pros**
 
       - Search volume for patio, sod and lawn terms
       - Daily rank checks for 500 keywords
-      - AI search tracking with sentiment
+      - AI search tracking from the Starter plan up
       - Site Audit flags problems on your pages
       - Free plan and a 7-day trial
 
@@ -234,7 +234,7 @@ entries:
     best_for_short: "Owners focused on Maps"
     price_short: "$31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is a dedicated local SEO tool for local businesses and the agencies behind them. Up to 100 keywords show up on geo-grid maps, which reveals whether landscaper searches in the far corner of your area find you. Audits and scheduled posts keep your Google profile in shape through the spring rush. Listing sync on Manage fixes your details across key sites, Grow adds review requests, and a Local AI Visibility Tracker covers ChatGPT and Google's AI.
+      [BrightLocal](https://www.brightlocal.com/) is a dedicated local SEO tool for local businesses and the agencies behind them. It follows up to 100 keywords and draws geo-grid maps for up to five, which reveal whether landscaper searches in the far corner of your area find you. Audits and scheduled posts keep your Google profile in shape through the spring rush. Listing sync on Manage fixes your details across key sites, Grow adds review requests, and a Local AI Visibility Tracker covers ChatGPT and Google's AI.
 
       **Pros**
 
@@ -552,7 +552,7 @@ Most landscapers grow on referrals, yard signs and the odd lead site. That works
 - **Catch the spring rush early:** Ranking for lawn care and cleanup searches before March fills your route before the season starts.
 - **Win the bigger projects:** Patio, retaining wall and outdoor lighting searches come from homeowners ready to spend, and they read websites closely.
 - **Cover the whole service area:** Map rank tracking shows the towns where you disappear, so you know where a page or more reviews would help.
-- **Pages planned and built, with your OK:** The best tools find the searches, write the service and town pages and hold them for your approval before anything goes live.
+- **Pages planned, with your OK:** The best tools find the searches, then line up the service and town pages to write, so you always know which one comes next.
 
 ## 16 Best SEO Tools for Landscapers in 2027!
 
@@ -574,7 +574,7 @@ Sixteen tools is more than any landscaper needs. Work through these steps, and y
 2. **Split maintenance and project searches.** Mowing and cleanup are mostly map searches. Patios, walls and design work are mostly website searches. Track each group on its own so a strong mowing rank doesn't hide a weak patio page.
 3. **Measure your service area before you compare prices.** Local Falcon charges one credit per map point, so a 7x7 scan uses 49 credits. BrightLocal prices rise with each location, and Whitespark counts each keyword in each city separately.
 4. **Decide who will write the pages.** Surfer and Yoast SEO coach you while you write. Search Atlas writes and publishes by itself. Morning Telos plans which pages to write from real searches, and you or your writer write them.
-5. **Check AI answers as well.** More homeowners now type a question like "who's a good landscaper near me" into ChatGPT or Google's AI. Semrush, Moz, Mangools, Local Falcon and Morning Telos all track those answers. Theseus checks 15 questions every day on Starter and 40 on Pro.
+5. **Check AI answers as well.** More homeowners now type a question like "who's a good landscaper near me" into ChatGPT or Google's AI. Semrush (from its Starter plan up), Moz, Mangools, Local Falcon and Morning Telos all track those answers. Theseus checks 15 questions every day on Starter and 40 on Pro.
 6. **Run your trial in winter.** January and February are quiet for most crews. That's the time to test a tool, fix what it finds and get spring pages live before the phones get busy.
 
 ## A Seasonal SEO Calendar for Landscapers
@@ -587,6 +587,8 @@ Search demand for landscaping follows the weather. New pages can take weeks to s
 - **September to November:** Fall cleanup, leaf removal and overseeding take center stage. If you plow, get your snow removal page live by October.
 
 Morning Telos can run this on a schedule. Theseus builds a content plan from keyword research and checks AI answers about your business every day, and the plan lists each page to write next. You approve the plan before anything goes out. Morning Telos doesn't post to your Google Business Profile, so keep that weekly job on your own list or use a local tool for it. Landscapers and other trades can see how the team fits their work on the [home services page](/solutions/home-services/).
+
+Spring guides are easy to plan in January and just as easy to leave half written. That's a good job for [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-landscapers), from the team behind Morning Telos, because it can draft a post on aeration or sod care in your company's voice and publish it before the rush.
 
 ## Maintenance Searches vs Project Searches
 
@@ -605,6 +607,6 @@ The mix is different from an emergency trade, where searches hit all year. The g
 
 SEO tools help a landscaping company get found when homeowners start planning their yards. They reveal your rank town by town and what's holding you back each season.
 
-A rank report is only half the job. The best SEO tool for a landscaper also spots the seasonal searches early, writes a page for each service and town, builds it on your site and holds it for your OK before it goes live.
+A rank report is only half the job. The best SEO tool for a landscaper also spots the seasonal searches early, plans a page for each service and town, and holds that plan for your OK while there's still time to write it.
 
 That is why [Morning Telos](/) stands out. Theseus plans the pages season by season and checks how AI answers talk about you every day. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.

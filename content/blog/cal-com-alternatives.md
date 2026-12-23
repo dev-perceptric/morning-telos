@@ -48,7 +48,7 @@ entries:
     best_for_short: "Sales and service teams"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is one of the most widely used booking link tools for people and teams who meet with clients all day. Like Cal.com, each link looks at your calendars before it offers a time. On top of that you get deposits, meeting packages and invoices through Stripe or PayPal, and forms that sort leads and pass each one to the best person on the team. Paid add-ons bring Notetaker, which records calls and writes recaps, and Callie, an AI helper you copy on email threads.
+      [Calendly](https://calendly.com/) is one of the most widely used booking link tools for people and teams who meet with clients all day. Like Cal.com, each link looks at your calendars before it offers a time. On top of that you get deposits, meeting packages and invoices through Stripe or PayPal, and forms that sort leads and pass each one to the best person on the team. Paid add-ons bring Notetaker, which records calls and writes recaps, and Callie, an AI helper you can ask about your meetings and contacts.
 
       **Pros**
 
@@ -325,7 +325,7 @@ entries:
     best_for_short: "Classes and memberships"
     price_short: "$11.9/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is an online booking system built for salons, clinics, gyms and tutors. You pay one price per plan instead of per user, which helps when several providers share the account. Clients can book from your booking site, Facebook, Instagram or Google, and get reminders by email, SMS or WhatsApp. It also sells classes, memberships, packages and gift cards, and its Ask Simply AI helps set up services and schedules.
+      [SimplyBook.me](https://simplybook.me/en/) is an online booking system built for salons, clinics, gyms and tutors. You pay one price per plan instead of per user, which helps when several providers share the account. Clients can book from your booking site, Facebook, Instagram or Google, and get reminders by email, SMS or WhatsApp. It also sells classes, memberships, packages and gift cards, and its built-in AI helps set up services and schedules.
 
       **Pros**
 
@@ -333,7 +333,7 @@ entries:
       - Booking from Facebook, Instagram and Google
       - Reminders by WhatsApp, text or email
       - Sells classes, memberships and gift cards
-      - Free plan for 50 bookings a month
+      - Free plan for a first test
 
       **Cons**
 
@@ -343,7 +343,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://simplybook.me/en/pricing), 50 bookings a month, 1 provider
+      - Free: [$0](https://simplybook.me/en/pricing), 10 bookings a month, 1 provider
       - Basic: $11.9/month billed yearly or $13.9/month billed monthly, 5 providers
       - Standard: $24.9/month billed yearly or $29.9/month billed monthly, 15 providers
       - Enterprise: Custom pricing, contact sales
@@ -469,7 +469,7 @@ Cal.com's free plan is the main reason many people pick it. Here is how the free
 - **Square Appointments:** No monthly fee, unlimited staff calendars and reminders. You pay card processing fees on every sale.
 - **Calendly:** One event type and one calendar connection.
 - **YouCanBookMe:** One calendar, one booking page and 30 bookings a month.
-- **SimplyBook.me:** 50 bookings a month for one provider.
+- **SimplyBook.me:** 10 bookings a month for one provider.
 - **Doodle:** A single poll, a single booking page and a single sign-up sheet, all with ads.
 - **SavvyCal:** You can set up links and polls for free, but people can only book once you pay.
 
@@ -493,6 +493,8 @@ Acuity Scheduling has no free plan, and Microsoft Bookings comes with paid Micro
 5. **Keep Cal.com open until booked meetings pass.** Then close the account.
 
 If you move to Morning Telos, note that Cleo works with Google Calendar or Calendly. Connect one of those, and she books from there. If you are leaving Calendly too, the [Calendly alternatives](/blog/calendly-alternatives/) list covers that switch, and service businesses comparing booking apps can read the [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/). Still deciding between the two big names? The [Calendly vs Acuity Scheduling](/blog/calendly-vs-acuity-scheduling/) comparison lays out who each one suits.
+
+It's easy to forget the link in your Instagram or TikTok bio. A link in bio page helps here, and [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=cal-com-alternatives), from the team behind Morning Telos, includes one alongside its post scheduler. Point it at your booking page, and you'll only have one link to change the next time you switch.
 
 [[OFFER]]
 

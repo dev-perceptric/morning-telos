@@ -952,6 +952,8 @@ Each group covers a different situation. Replace anything in [brackets] with you
 | Scope or price change | As soon as you know | Old total, new total, what changed |
 | Rush job | Right away | Price, rush fee, arrival time |
 
+You can skip a round of questions by asking for details up front with a quote form. With 1,000 form templates to start from, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=quote-email-templates), from the team behind Morning Telos, makes that a short job, and each request can arrive with the address and rough size already filled in.
+
 If a customer doesn't reply within a couple of days, switch to a follow-up. Our [quote follow-up templates](/blog/quote-follow-up-templates/) cover each step after the quote goes out.
 
 ## Mistakes to Avoid

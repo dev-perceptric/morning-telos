@@ -200,9 +200,9 @@ entries:
     shot: /img/blog/shots/booksy.webp
     known_for: "One plan with every feature"
     best_for_short: "Barbers and beauty pros"
-    price_short: "$29.99/month"
+    price_short: "$34.99/month"
     body: |
-      [Booksy](https://booksy.com/en-us/) is a booking app made for barbers, stylists, nail techs and other beauty pros who want one plan with every feature. New clients can discover you in the Booksy Marketplace, while regulars book from your social pages, Google or a QR code at the chair. Email and text blasts come with 2,000 free SMS marketing messages a month. The AI Receptionist, still in beta, picks up calls and books in English or Spanish. Solo pros and booth renters like the simple bill.
+      [Booksy](https://booksy.com/en-us/) is a booking app made for barbers, stylists, nail techs and other beauty pros who want one plan with every feature. New clients can discover you in the Booksy Marketplace, while regulars book from your social pages, Google or a QR code at the chair. Email and text blasts come with 2,000 free SMS marketing messages a month. Booksy is also building an AI Receptionist to pick up calls. It's labeled "Coming soon" for now, though existing customers can request a spot in the beta. Solo pros and booth renters like the simple bill.
 
       **Pros**
 
@@ -221,7 +221,7 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no credit card
-      - Booksy (all features): [$29.99/month plus tax](https://biz.booksy.com/pricing), billed monthly, 1 user
+      - Booksy (all features): [$34.99/month plus tax](https://biz.booksy.com/pricing), billed monthly, 1 user
       - Extra users: $20/month each
     best_for: "Barbers, stylists and beauty pros who want marketplace bookings and marketing on one flat plan."
 
@@ -444,7 +444,7 @@ entries:
     shot: /img/blog/shots/housecall.webp
     known_for: "Booking, dispatch and invoicing"
     best_for_short: "Home service crews"
-    price_short: "$79/month"
+    price_short: "$59/month"
     body: |
       [Housecall Pro](https://www.housecallpro.com/) runs the whole job for HVAC, plumbing, electrical, cleaning and handyman companies, from the booking to the bill. Jobs booked online drop onto the schedule and the dispatch board. Estimates, invoices and card payments sit in the same place. Each plan comes with live support by phone and chat, built-in AI helpers and an app in Spanish, and a CSR AI add-on picks up calls and chats around the clock. Crews that have outgrown a booking page fit best.
 
@@ -464,9 +464,9 @@ entries:
 
       **Pricing**
 
-      - Basic: [$79/month](https://www.housecallpro.com/pricing/) for 1 user
-      - Essentials: $229/month for 1 user or $299/month for 5 users
-      - Max: $349/month for 1 user or $649/month for 8 users
+      - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly for 1 user
+      - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
+      - Max: $299/month billed annually or $329/month billed monthly, 8 users
     best_for: "Home service businesses that need booking, dispatch, estimates and invoices in one app."
 faqs:
   - q: "What is the best SimplyBook.me alternative?"
@@ -543,8 +543,8 @@ SimplyBook.me does a lot for its price. Check this list against your week before
 - **Booking from many places:** Clients book from your booking website or widget, and also from Facebook, Instagram and Google.
 - **Reminders on more channels:** Clients can get a nudge by email, SMS or WhatsApp. Text and WhatsApp credits cost $8 per 100.
 - **Payments at the counter and online:** It takes online payments, deposits and tips, and it has a point of sale for the front counter.
-- **Built-in AI:** Ask Simply is an AI chat that sets up services, schedules and bookings for you. AI Voice Booking takes bookings by voice using credits, and you can connect Claude or ChatGPT.
-- **A real free plan:** Free covers 50 bookings a month for 1 provider, and a 7-day trial of premium features needs no card.
+- **Built-in AI:** An AI chat sets up services, schedules and bookings for you. AI Voice Booking takes bookings by voice using credits, and you can connect Claude or ChatGPT.
+- **A real free plan:** Free covers 10 bookings a month for 1 provider, which is enough to test it. The 7-day trial of premium features includes 50 bookings and needs no card.
 
 Keep an eye on the extras. More bookings cost $4 per 100 once you pass your plan's limit, the Social Media & Ads feature is $11/month, and a full setup service starts at $499. If those costs fit your month, SimplyBook.me may still be the right home.
 
@@ -577,6 +577,8 @@ SimplyBook.me charges one price per account with a booking limit. The alternativ
 3. **Set up the new tool.** Add services and staff calendars, link your payment processor and switch on reminders. Book yourself a test visit and read every message a client would get.
 4. **Swap your booking links.** Replace the widget on your website and the booking buttons on Facebook, Instagram and Google. Update your email signature too.
 5. **Overlap for two weeks.** Leave SimplyBook.me running for visits clients have already booked. Cancel it once those dates pass and before the plan renews.
+
+New links won't reach the clients who always call to book. A salon or studio can send those calls to [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=simplybook-me-alternatives), from the team behind Morning Telos, which keeps your number and books the caller for you, so nobody at the front desk has to step away from the person in the chair.
 
 If Acuity Scheduling is also on your shortlist, the list of [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/) looks at the same tools from Acuity's side.
 

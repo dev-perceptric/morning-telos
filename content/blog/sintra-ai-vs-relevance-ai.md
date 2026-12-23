@@ -10,11 +10,11 @@ faqs:
   - q: "Is Sintra AI better than Relevance AI?"
     a: "It depends on the job. Sintra AI suits one-person shops and small crews that want posts, blog articles, emails and short video ads made by ready-made helpers. Relevance AI suits sales and marketing teams willing to build their own agents to research leads, write outreach and book meetings."
   - q: "Which is cheaper, Sintra AI or Relevance AI?"
-    a: "Relevance AI Pro starts at $19/month billed annually or $29/month billed monthly, per organization. Sintra AI costs $52/month per workspace when you prepay 12 months, or $97/month if you pay as you go. Relevance AI costs less to start, but its Team plan, which adds calling and meeting agents, costs $234/month billed annually."
+    a: "Relevance AI Pro starts at $19/month billed annually or $29/month billed monthly, per organization. Sintra AI costs $52/month per workspace when you prepay 12 months, or $97/month if you pay as you go. A December 2026 sale cut those to $15.60 and $48.50, so check Sintra's page first. At list price, Relevance AI costs less to start, but its Team plan, which adds calling and meeting agents, costs $234/month billed annually."
   - q: "Can I switch from Sintra AI to Relevance AI?"
     a: "Yes, but plan for build time. Relevance AI has no ready-made team, so you describe each agent to Invent and test it before it runs. Copy your brand notes and files out of Sintra's Brain AI into a Relevance knowledge table. Keep Sintra running until your new agents work, since Sintra keeps your plan active to the end of the paid term."
   - q: "Does Sintra AI or Relevance AI have a free plan?"
-    a: "New sign-ups get neither a free plan nor a free trial from either tool. Sintra AI will refund your first web purchase in full if you ask within 14 days, and a lapsed workspace drops to 20 free credits a month. Relevance AI has retired its Free plan, and it won't refund fees if you simply change your mind."
+    a: "New sign-ups get neither a free plan nor a free trial from either tool. Sintra AI will refund your first web purchase in full if you ask within 14 days, and a lapsed workspace drops to 20 free credits a month. Relevance AI has retired its Free plan, and it won't refund fees if you change your mind."
   - q: "Which is best for small businesses that need more than content or sales agents?"
     a: "For most small businesses, Morning Telos fits better than either: an AI team that does the work for your business, with your OK before anything goes out. Its teammates cover lead replies, quote follow-ups, support, email campaigns and social posts. If you need AI agents that make and take phone calls, Relevance AI's Team plan covers that narrower job."
 offer:
@@ -74,6 +74,8 @@ Sintra draws its own lines, too. It names enterprise needs, AI coding, complex w
 
 Relevance AI points its agents at revenue work. A typical build looks up prospects, tailors outreach to each one, books meetings and warns you when a deal looks shaky. Team and Enterprise add phone agents that place and answer calls, plus meeting agents that sit in on calls and respond to chat commands. More than 1,000 app triggers can start an agent, and every plan can use the premium WhatsApp, LinkedIn and Telegram triggers. Companies like Canva and Autodesk use it, and its plans are shaped around sales, success and support teams.
 
+There's a middle option for a B2B team with nobody to build agents: a sales CRM that has lead data and outbound inside, such as [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sintra-ai-vs-relevance-ai), from the team behind Morning Telos. It keeps meeting notes too, so your follow-ups have something to go on.
+
 **Who wins:** Sintra AI for posts, blogs, images and video ads. Relevance AI for outbound sales and anything that needs a phone agent.
 
 ## Seats, Projects and Workspaces
@@ -108,7 +110,7 @@ All three include the 12 helpers, 250 credits a month, Brain AI, unlimited team 
 
 ![Sintra AI plans page](/img/blog/shots/sintra-pricing.webp)
 
-The screenshot was taken during a short holiday sale that ended December 6, 2026. The prices above are Sintra's regular prices.
+The prices above are Sintra's list prices, the crossed-out numbers in the screenshot. Sintra's page had a sale on when we checked on December 22, 2026: $15.60/month on the 12-month plan, $23.60 on 3 months and $48.50 month to month. No end date was shown.
 
 Relevance AI prices per organization. Its main pricing page leads with Enterprise, and its docs list the other plans:
 
