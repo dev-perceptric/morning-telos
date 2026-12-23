@@ -2851,3 +2851,9 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - systeme.io lifetime sales cap ($10,000) is in the fact file. The post mentions the cap without the number.
 - Claritia: forms on your own domain need Scale. Own domain for landing pages not confirmed, so not mentioned.
 - Dorik, Tilda and Hostinger prices are yearly or multi-year rates read on 2026-12-22.
+
+## Pictures to retake after January 5, 2027
+- The holiday sale is part of the page itself in these: accuranker, leadpages, contentstudio, ubersuggest, ubersuggest-pricing, predis-pricing, jotform-pricing, ocoya-pricing, prospectsplus.
+- These sites blocked us or showed an error, so their Black Friday pictures are still in use: jobnimbus, genspark, taskade-pricing.
+- Holiday decorations without a sale, so these can wait: leadsnap, grid-my-business.
+- Run `python3 scripts/build_covers.py <slugs>` afterwards for posts whose cover shows one of them.
