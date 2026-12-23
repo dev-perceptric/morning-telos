@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 
@@ -293,7 +294,7 @@ const givenNames = () => {
   const line = sh.split("\n").find((l) => l.startsWith('GIVEN_NAMES="')) ?? "";
   return line.slice('GIVEN_NAMES="'.length, -'"'.length).split(" ");
 };
-const GITHUB_KEYS = ["MOLTSETS_API_KEY", "TELNYX_API_KEY", "TELNYX_FROM", "TELNYX_MESSAGING_PROFILE_ID", "TELNYX_PUBLIC_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_BOT_USERNAME", "TELEGRAM_WEBHOOK_SECRET", "DEEPGRAM_API_KEY", "COMPOSIO_AUTH_CONFIG_GOOGLEMEET"];
+const GITHUB_KEYS = ["MOLTSETS_API_KEY", "TELNYX_API_KEY", "TELNYX_FROM", "TELNYX_MESSAGING_PROFILE_ID", "TELNYX_PUBLIC_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_BOT_USERNAME", "TELEGRAM_WEBHOOK_SECRET", "DEEPGRAM_API_KEY", "COMPOSIO_AUTH_CONFIG_GOOGLEMEET", "STRIPE_SECRET_KEY"];
 
 test("the deploy takes only an allow-list of keys from GitHub, and the workflow sends each of them from a secret", () => {
   assert.deepEqual(givenNames(), GITHUB_KEYS);
@@ -339,4 +340,23 @@ test("the deploy points the Telegram bot at the app after the restart, only with
   assert.ok(sh.indexOf("\nsetup_telegram\n") > sh.indexOf('"${COMPOSE[@]}" up -d'), "after the app restarts with the route");
   const dockerfile = read("../Dockerfile");
   assert.ok(dockerfile.includes("/app/scripts/telegram-setup.mjs") && dockerfile.includes("/app/src/lib/telegramApi.ts"), "the image carries the script and what it reads");
+});
+
+test("a Stripe key from GitHub wins over the saved one, and only a live secret key counts", () => {
+  const sh = readFileSync(new URL("../../deploy/deploy-web.sh", import.meta.url), "utf8");
+  const start = sh.indexOf("SAFE_VALUE='");
+  const take = sh.slice(start, sh.indexOf("\n}\n", sh.indexOf("take_given_keys() {")) + "\n}\n".length);
+  const script = `GIVEN_NAMES=STRIPE_SECRET_KEY\ngiven() { printf '%s' "$FROM_GITHUB"; }\nsave_env() { export "$1=$2"; }\n${take}\ntake_given_keys >/dev/null 2>&1\nprintf '%s' "$STRIPE_SECRET_KEY"`;
+  const keyAfter = (fromGithub: string) =>
+    execFileSync("bash", ["-euo", "pipefail", "-c", script], { env: { PATH: process.env.PATH, FROM_GITHUB: fromGithub, STRIPE_SECRET_KEY: "saved" }, encoding: "utf8" });
+  // Built here so no key-shaped text sits in the code.
+  const live = (kind: string) => [kind, "live", "abc123"].join("_");
+  assert.equal(keyAfter(live("rk")), live("rk"));
+  assert.equal(keyAfter(live("sk")), live("sk"));
+  assert.equal(keyAfter(live("pk")), "saved", "a publishable key is skipped");
+  assert.equal(keyAfter(["sk", "test", "abc123"].join("_")), "saved", "a test key is skipped");
+  assert.equal(keyAfter(""), "saved", "no key keeps the saved one");
+  // Another app's key is copied only after GitHub's had its turn, and Stripe is set up with the winner.
+  const order = ["\ntake_given_keys\n", "\ncopy_stripe_key\n", "\nsetup_stripe\n"].map((s) => sh.indexOf(s));
+  assert.ok(order.every((at, i) => at > 0 && (i === 0 || at > order[i - 1])), "take, copy, then set up");
 });

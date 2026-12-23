@@ -18,7 +18,7 @@ set -euo pipefail
 # The workflow puts every key on one line that starts with MOLTSETS_API_KEY=, because an older copy of this script on
 # the server reads stdin itself and hands that whole line on as GIVEN_MOLTSETS_KEY. A newer copy (below) gets the keys
 # through GIVEN_KEYS, or reads stdin itself when the older copy on the server doesn't know to read it.
-GIVEN_NAMES="MOLTSETS_API_KEY TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY TELEGRAM_BOT_TOKEN TELEGRAM_BOT_USERNAME TELEGRAM_WEBHOOK_SECRET DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET"
+GIVEN_NAMES="MOLTSETS_API_KEY TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY TELEGRAM_BOT_TOKEN TELEGRAM_BOT_USERNAME TELEGRAM_WEBHOOK_SECRET DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET STRIPE_SECRET_KEY"
 if [ -z "${GIVEN_KEYS:-}" ] && [ -n "${GIVEN_MOLTSETS_KEY:-}" ]; then
   GIVEN_KEYS="MOLTSETS_API_KEY=$GIVEN_MOLTSETS_KEY"
 fi
@@ -154,7 +154,8 @@ else
     echo "deploy: couldn't find the app's database (no single supabase/postgres container on its network or on $DB_NETWORK). Skipping database updates. Set MIGRATE_DATABASE_URL in .env to point at it." >&2
   fi
 fi
-# Stripe. When this app's .env has no Stripe key, take it from another app on this server that has one: the old app
+# Stripe. A key from GitHub (secret STRIPE_SECRET_KEY, through take_given_keys) wins: that's Morning Telos's own account.
+# When there is none and this app's .env has no Stripe key, take it from another app on this server that has one: the old app
 # (service "app" in the website's compose project, docker-compose.yml) first, then Arrowsterr's or Omniscient's web app,
 # which use the same Stripe account. Each app's webhook skips subscriptions that aren't its own, and Morning Telos's
 # prices have their own lookup keys (morningtelos_*), so sharing the account mixes nothing up.
@@ -260,6 +261,11 @@ take_given_keys() {
     [ -n "$value" ] || continue
     if ! [[ "$value" =~ $SAFE_VALUE ]]; then
       echo "deploy: skipping $name from GitHub: it has characters a key can't have" >&2
+      continue
+    fi
+    # A publishable or test key pasted by mistake would stop real payments, so only a live secret key replaces ours.
+    if [ "$name" = STRIPE_SECRET_KEY ] && ! [[ "$value" =~ ^(sk|rk)_live_[A-Za-z0-9]+$ ]]; then
+      echo "deploy: skipping $name from GitHub: it isn't a live secret key (sk_live_ or rk_live_)" >&2
       continue
     fi
     [ "$value" = "${!name:-}" ] && continue
