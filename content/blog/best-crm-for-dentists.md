@@ -2,7 +2,7 @@
 title: "16 Best CRMs for Dentists in 2027"
 description: "Compare the 16 best CRMs for dentists in 2027, from Morning Telos to NexHealth and Weave, with real prices, privacy tips and help keeping new patients."
 category: best-tools
-date: 2027-05-15
+date: 2027-05-11
 image: /img/blog/best-crm-for-dentists.webp
 image_alt: "Statue of Midas beside screenshots of NexHealth, Weave and RevenueWell"
 team: [midas, leo]

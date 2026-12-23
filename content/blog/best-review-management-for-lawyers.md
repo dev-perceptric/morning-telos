@@ -2,7 +2,7 @@
 title: "12 Best Review Tools for Lawyers in 2027"
 description: "Compare the 12 best review management tools for lawyers in 2027, from Morning Telos to Case Status and Lawmatics, with prices and bar-safe reply advice."
 category: best-tools
-date: 2027-05-15
+date: 2027-05-12
 image: /img/blog/best-review-management-for-lawyers.webp
 image_alt: "Statue of Alexander beside screenshots of Case Status, Lawmatics and Reviewflowz"
 team: [alexander, theseus, irene]

@@ -2,7 +2,7 @@
 title: "14 Best Marketing Tools for Lawyers in 2027"
 description: "Compare the 14 best marketing tools for lawyers in 2027, from Morning Telos and Lawmatics to Ruby and MyCase, with prices, pros and cons and tips on ad rules."
 category: best-tools
-date: 2027-05-13
+date: 2027-05-11
 image: /img/blog/best-marketing-tools-for-lawyers.webp
 image_alt: "Statue of Theseus beside screenshots of Lawmatics, Arrowsterr and Google Local Services Ads"
 team: [theseus, midas]

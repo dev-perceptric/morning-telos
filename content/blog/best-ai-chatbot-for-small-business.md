@@ -2,7 +2,7 @@
 title: "15 Best AI Chatbots for Small Business in 2027"
 description: "The 15 best AI chatbots for small business in 2027, from free website chat to assistants like ChatGPT, with prices, pros and cons, and a fact sheet to copy."
 category: best-tools
-date: 2027-05-13
+date: 2026-12-23
 image: /img/blog/best-ai-chatbot-for-small-business.webp
 image_alt: "Statue of Irene beside screenshots of Tidio, MagpieReply and ChatGPT"
 team: [irene, midas, cleo]

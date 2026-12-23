@@ -2,7 +2,7 @@
 title: "11 Best HubSpot Service Hub Alternatives in 2027"
 description: "The 11 best HubSpot Service Hub alternatives in 2027, from Morning Telos to Help Scout, Hiver and Zendesk, with prices and which ones connect to your CRM."
 category: alternatives
-date: 2027-05-11
+date: 2026-12-25
 image: /img/blog/hubspot-service-hub-alternatives.webp
 image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply and Help Scout"
 team: [irene, midas]

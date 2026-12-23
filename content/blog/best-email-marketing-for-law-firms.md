@@ -2,7 +2,7 @@
 title: "15 Best Email Marketing Tools for Law Firms (2027)"
 description: "Compare the 15 best email marketing tools for law firms in 2027, from Morning Telos to Lawmatics and Law Ruler, with prices, ad label rules and sample emails."
 category: best-tools
-date: 2027-05-11
+date: 2027-05-10
 image: /img/blog/best-email-marketing-for-law-firms.webp
 image_alt: "Statue of Cyrus beside screenshots of Lawmatics, Claritia and Law Ruler"
 team: [cyrus, midas, cleo]

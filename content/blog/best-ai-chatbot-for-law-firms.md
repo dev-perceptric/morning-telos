@@ -2,7 +2,7 @@
 title: "12 Best AI Chatbots for Law Firms in 2027"
 description: "See the 12 best AI chatbots for law firms in 2027, with Morning Telos, Intaker and Lawmatics compared on intake, ethics, honest pros and cons, and prices."
 category: best-tools
-date: 2027-05-12
+date: 2027-05-10
 image: /img/blog/best-ai-chatbot-for-law-firms.webp
 image_alt: "Statue of Cleo beside screenshots of RiseLocale, MagpieReply and Intaker"
 team: [cleo, midas]

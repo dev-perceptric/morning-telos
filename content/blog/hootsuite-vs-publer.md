@@ -2,7 +2,7 @@
 title: "Hootsuite vs Publer: Which Social Tool Is Best? (2027)"
 description: "Hootsuite vs Publer in 2027: what you'd pay at 3, 5, 10 and 20 accounts, which one suits batch days, and when Hootsuite's inbox is worth the extra money."
 category: comparisons
-date: 2027-05-11
+date: 2026-12-23
 image: /img/blog/hootsuite-vs-publer.webp
 image_alt: "Statue of Leo beside screenshots of Hootsuite and Publer"
 team: [leo]

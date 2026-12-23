@@ -2,7 +2,7 @@
 title: "11 Best Dust Alternatives in 2027"
 description: "Compare the 11 best Dust alternatives in 2027, from Morning Telos to Glean and Onyx, with prices, the cost for 25 people and which one fits where your files live."
 category: alternatives
-date: 2027-05-12
+date: 2026-12-26
 image: /img/blog/dust-alternatives.webp
 image_alt: "Statue of Alexander beside screenshots of Glean, Claude and ChatGPT"
 team: [alexander, irene]

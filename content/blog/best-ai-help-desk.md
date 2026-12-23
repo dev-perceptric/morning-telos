@@ -2,7 +2,7 @@
 title: "14 Best AI Help Desk Software in 2027"
 description: "Compare the 14 best AI help desk tools in 2027: which ones sort, draft or answer tickets for you, what the AI costs on top, and who each one suits best."
 category: best-tools
-date: 2027-05-11
+date: 2027-05-10
 image: /img/blog/best-ai-help-desk.webp
 image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply and Freshdesk"
 team: [irene, archon]

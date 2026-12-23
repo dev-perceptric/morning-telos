@@ -2,7 +2,7 @@
 title: "12 Best Shared Inbox Tools in 2027"
 description: "Compare the 12 best shared inbox tools in 2027, from Front and Missive to the free ones in Google and Microsoft, with house rules that stop double replies."
 category: best-tools
-date: 2027-05-15
+date: 2026-12-23
 image: /img/blog/best-shared-inbox.webp
 image_alt: "Statue of Irene beside screenshots of Front, MagpieReply and Missive"
 team: [irene, midas]

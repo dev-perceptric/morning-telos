@@ -2,7 +2,7 @@
 title: "12 Best Strikingly Alternatives in 2027"
 description: "Looking for Strikingly alternatives in 2027? Compare 12 tools on price, sales fees and design, and see how Morning Telos follows up with each sign-up you get."
 category: alternatives
-date: 2027-05-15
+date: 2026-12-24
 image: /img/blog/strikingly-alternatives.webp
 image_alt: "Statue of Archon beside screenshots of Squarespace, Claritia and Carrd"
 team: [archon, midas, cyrus]

@@ -2,7 +2,7 @@
 title: "11 Best AI Chatbots for Customer Service in 2027"
 description: "The 11 best AI chatbots for customer service in 2027, compared on answers, handoffs to a person and price, plus sample replies you can judge each one against."
 category: best-tools
-date: 2027-05-12
+date: 2026-12-27
 image: /img/blog/best-ai-chatbot-for-customer-service.webp
 image_alt: "Statue of Irene beside screenshots of MagpieReply, Fin and Tidio"
 team: [irene, cleo]
