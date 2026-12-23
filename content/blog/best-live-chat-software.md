@@ -2,7 +2,7 @@
 title: "11 Best Live Chat Software in 2027"
 description: "The 11 best live chat software picks for 2027, from Text by LiveChat to free tawk.to, plus how two people can run a chat window without dropping their day jobs."
 category: best-tools
-date: 2027-05-14
+date: 2026-12-26
 image: /img/blog/best-live-chat-software.webp
 image_alt: "Statue of Irene beside screenshots of Text by LiveChat, MagpieReply and Intercom"
 team: [irene, alexander]

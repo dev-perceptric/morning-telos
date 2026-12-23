@@ -2,7 +2,7 @@
 title: "11 Best Yext Alternatives in 2027"
 description: "Yext is priced by quote and built for big brands. Compare the 11 best Yext alternatives in 2027 by number of locations, with public prices where they exist."
 category: alternatives
-date: 2027-05-14
+date: 2026-12-27
 image: /img/blog/yext-alternatives.webp
 image_alt: "Statue of Theseus beside screenshots of BrightLocal, Uberall and Moz Local"
 team: [theseus, alexander]

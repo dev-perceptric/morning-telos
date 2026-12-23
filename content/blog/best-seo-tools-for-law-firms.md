@@ -2,7 +2,7 @@
 title: "15 Best SEO Tools for Law Firms in 2027"
 description: "The 15 best SEO tools for law firms in 2027, from Morning Telos to LawLytics and CallRail, with advertising rule tips, honest cons and current prices."
 category: best-tools
-date: 2027-05-13
+date: 2027-05-11
 image: /img/blog/best-seo-tools-for-law-firms.webp
 image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr and Ahrefs"
 team: [theseus, midas]

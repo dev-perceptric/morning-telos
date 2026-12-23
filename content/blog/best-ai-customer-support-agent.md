@@ -2,7 +2,7 @@
 title: "12 Best AI Customer Support Agents in 2027"
 description: "Compare the 12 best AI customer support agents in 2027, with what each one can do alone, how it counts a solved ticket and what you'll pay for each answer."
 category: best-tools
-date: 2027-05-11
+date: 2026-12-26
 image: /img/blog/best-ai-customer-support-agent.webp
 image_alt: "Statue of Irene beside screenshots of Fin, MagpieReply and Zendesk AI agents"
 team: [irene, alexander]

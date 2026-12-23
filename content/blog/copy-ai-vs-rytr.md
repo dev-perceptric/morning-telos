@@ -2,7 +2,7 @@
 title: "Copy.ai vs Rytr: Which AI Writer Is Best? (2027)"
 description: "Copy.ai vs Rytr in 2027: one writes copy for your whole audience, the other helps you reply to people you know. Compare jobs, privacy and team costs."
 category: comparisons
-date: 2027-05-10
+date: 2026-12-25
 image: /img/blog/copy-ai-vs-rytr.webp
 image_alt: "Statue of Cyrus beside screenshots of Copy.ai and Rytr"
 team: [cyrus, midas, alexander]
@@ -112,7 +112,7 @@ Before connecting a work inbox to any AI tool, take ten minutes to check your cl
 
 You're remembering correctly. Rytr used to have a free plan with 10,000 characters a month and a Lite plan for $7.50, and it was a sweet little deal for captions and product blurbs.
 
-Those plans are gone. So if a list from last year sends you to Rytr for low-cost copy, you'll land on something that looks unfamiliar. It isn't a mistake on your part. The product moved on.
+Those plans are gone. So if an older list sends you to Rytr for low-cost copy, you'll land on something that looks unfamiliar. It isn't a mistake on your part. The product moved on.
 
 If that old deal is what you were hoping for, a general chatbot with a free plan is probably the closest thing now. It'll handle a caption or two a week, and you can put your money toward a specialist tool when you've outgrown it.
 

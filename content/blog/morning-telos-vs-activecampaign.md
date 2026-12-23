@@ -2,7 +2,7 @@
 title: "Morning Telos vs ActiveCampaign: Which Email Tool Is Best? (2027)"
 description: "Morning Telos vs ActiveCampaign in 2027: approve a whole flow once or each email as it comes. Compare the AI, the plan you'd need and two ways to spend $49."
 category: comparisons
-date: 2027-05-14
+date: 2026-12-25
 image: /img/blog/morning-telos-vs-activecampaign.webp
 image_alt: "Statue of Cyrus beside screenshots of ActiveCampaign and Morning Telos"
 team: [cyrus, archon, irene]
