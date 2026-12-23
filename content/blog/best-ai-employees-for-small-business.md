@@ -418,7 +418,7 @@ Here is what each tool does and who it suits, with current prices.
 
 The tools on this list look alike on their websites. They work very differently once you sign up. These steps help you find the right fit before you pay for a year.
 
-1. **Write down the jobs that slip.** List the tasks that fall behind in a normal week, like lead replies, quote follow-ups, social posts or support emails. Start with the one that costs you the most money when it waits.
+1. **Write down the jobs that slip.** List the tasks that fall behind in a normal week, like lead replies, quote follow-ups, social posts or support emails. Start with the one that costs you the most money when it waits. For a lot of local shops, that's the phone, because a caller who hits voicemail often tries the next name. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-employees-for-small-business), from the team behind Morning Telos, can answer every call day or night and book the customer in.
 2. **Pick a ready-made team or a builder.** Ready-made AI employees can start work on day one. Agent builders like Zapier Agents and Taskade can handle more custom jobs, but someone on your team has to design and test each agent. If you want to build your own, see the [11 best AI agents for small business](/blog/best-ai-agents-for-small-business/).
 3. **Check that it works in your apps.** The tool should connect to the inbox and calendar you use today. If you keep leads in a CRM, make sure the AI updates it, so you don't end up with two lists.
 4. **Look at what happens before anything goes out.** An AI that sends email or posts in your name should show you the draft first. Look for approvals you can turn off for one role once you trust it.

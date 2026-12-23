@@ -590,7 +590,7 @@ The word "free" covers four different deals on this list. Here is how they break
 - **Free trials that need a card:** Microsoft 365 Copilot offers a one-month trial on business plans. Mailchimp's 14-day trial of Standard or Essentials also asks for payment details.
 - **One-time allowances:** Tidio's 50 Lyro AI conversations are a one-time gift. Otter.ai's free plan includes 3 file imports for the life of the account.
 
-A trial with no card is the safest way to test a paid tool. Nothing renews by surprise, and you can decide with a clear head when the trial ends.
+A trial with no card is the safest way to test a paid tool. Nothing renews by surprise, and you can decide with a clear head when the trial ends. Longer trials help most with slow jobs like email marketing, since it can take a few weeks to see who writes back. That's a good reason to look at [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-ai-tools-for-small-business), from the team behind Morning Telos, which gives you 30 days with no card and drafts the campaign emails for you to review.
 
 ## A $0 AI Toolkit for Your Small Business
 

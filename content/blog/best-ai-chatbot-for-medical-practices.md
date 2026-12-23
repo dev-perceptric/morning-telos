@@ -136,7 +136,7 @@ entries:
     best_for_short: "Patients on the go"
     price_short: "Custom"
     body: |
-      People often start a chat at their desk and then get pulled into a meeting. With [Emitrr](https://emitrr.com/), that chat can carry on by text, so the thread isn't lost. Its AI answers common questions, screens new requests and books visits over chat, text or voice. For private details, it can send the patient to a secure page that opens with a one-time code. The company says a BAA is available and that it writes back to many practice systems.
+      People often start a chat at their desk and then get pulled into a meeting. With [Emitrr](https://emitrr.com/), that chat can carry on by text and pick up where it stopped. Its AI answers common questions, screens new requests and books visits over chat, text or voice. For private details, it can send the patient to a secure page that opens with a one-time code. The company says a BAA is available and that it writes back to many practice systems.
 
       **Pros**
 
@@ -336,7 +336,7 @@ entries:
     best_for_short: "Replacing the whole system"
     price_short: "Custom"
     body: |
-      Sometimes the chat problem is really a systems problem. [Tebra](https://www.tebra.com/) runs charting, billing, online scheduling and patient messages from one login, so fewer questions fall between two programs. AI helps with notes and with replies to public reviews. It came from joining two companies, Kareo and PatientPop, which is why it covers both the clinical side and practice growth. Quotes are set per provider and staff accounts are unlimited.
+      Sometimes the chat problem is really a systems problem. [Tebra](https://www.tebra.com/) runs charting, billing, online scheduling and patient messages from one login. That leaves fewer gaps for a question to fall into. AI helps with notes and with replies to public reviews. It came from joining two companies, Kareo and PatientPop, which is why it covers both the clinical side and practice growth. Quotes are set per provider and staff accounts are unlimited.
 
       **Pros**
 
@@ -468,13 +468,13 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI chatbot for the public side of most medical practices is Morning Telos, because its AI employees plan search topics, draft posts and prepare answers to general questions, all with your OK. It isn't meant for patient conversations. For calls and texts with patients, OhMD is a good pick, with a BAA on every plan.
+> **Short answer:** The best AI chatbot for the public side of most medical practices is Morning Telos, because its AI employees plan search topics, draft posts and prepare answers to general questions, all with your OK. It isn't meant for patient conversations. For calls and texts with patients, OhMD is a good pick, because every plan includes a BAA, the contract that covers patient privacy.
 
 "Please listen carefully, as our menu options have changed." Your patients know that line by heart, and so does the person at your front desk who takes the call six minutes later.
 
 A good AI chatbot shortens that wait. It answers the easy questions right away, and the better healthcare ones can book a visit or start a refill request too. Your staff then have more patience left for the caller who's scared about a lump or lost with a bill.
 
-Choosing one for a medical office takes a little more care than usual, because privacy rules apply. So for each of the fifteen tools below, we note what its maker says about HIPAA where we found it. You'll also get a list of questions to bring to every demo. 🩺
+Choosing one for a medical office takes a little more care than usual, because privacy rules apply. So for each of the fifteen tools below, we note what its maker says about HIPAA, the US patient privacy law, where we found it. You'll also get a list of questions to bring to every demo. 🩺
 
 ## What Is an AI Chatbot for Medical Practices?
 
@@ -515,7 +515,7 @@ We start with two tools for public questions and marketing. The rest are mainly 
 "We're HIPAA compliant" is a friendly start to the conversation, and it helps to know what's behind it. These questions are polite, and a good vendor will be glad you asked.
 
 - **"Will you sign a BAA, and on which plan?"** Some companies include it for everyone, while others save it for their top tier. The answer can change the price a lot.
-- **"Where are chats stored, and for how long?"** Shorter is usually safer. You'll also want to know if you can delete a chat when a patient asks.
+- **"Where are chats stored, and for how long?"** Shorter is usually safer. You'll also want to know how deletion works, since some messages may count as part of a patient's record.
 - **"Is our data used to train AI models?"** Many vendors say no by default. Ask to see where that's written.
 - **"Which other companies touch the data?"** A chatbot may rely on a separate AI provider and a texting service, and each link in that chain matters.
 - **"What happens if there's a breach?"** You're listening for a clear plan and a promise about how fast they'd tell you.
@@ -526,7 +526,7 @@ Write the answers down next to each tool's name. After three demos they start to
 
 Some jobs are easy to share with AI, and others still need a human voice. This rough guide can help you decide where to begin.
 
-- **Good first jobs:** Hours, directions, new patient steps, forms and which plans you accept. The facts rarely change, so the bot is rarely wrong.
+- **Good first jobs:** Hours, directions, new patient steps, forms and which plans you accept. These facts rarely change, and that makes mistakes less likely.
 - **Good second jobs, in a healthcare tool:** Booking, rescheduling and refill requests. Let the bot collect the request and have staff confirm it until you're comfortable.
 - **Referrals:** A bot can tell a patient that the referral arrived. Chasing the missing notes from another office still goes better with a person who knows who to call.
 - **Bills:** Payment links work well. A question like "Why did I get this?" deserves someone who can look at the account and listen.

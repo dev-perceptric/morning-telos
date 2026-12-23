@@ -400,7 +400,7 @@ A paper calendar can't keep up when one emergency bumps several jobs at once. Ev
 
 - **Emergencies fit without chaos:** You slot the burst pipe call in, see which jobs need to move and tell those customers fast.
 - **Fewer wasted trips:** Reminders mean the homeowner is home and the gate is open when the plumber pulls up.
-- **Booking around the clock:** Customers book a drain cleaning or a water heater estimate at night, when they finally have time.
+- **Booking around the clock:** Customers book a drain cleaning or a water heater estimate at night, when they finally have time. Some people would still rather call than click, though. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-scheduling-software-for-plumbers), from the team behind Morning Telos, takes those bookings by phone in English or Spanish, so your night callers get a visit on the books too.
 - **Estimate visits get booked fast:** The best tools reply to each new lead and book the visit for you, and nothing goes out until you approve it.
 
 ## 11 Best Scheduling Software for Plumbers in 2027!

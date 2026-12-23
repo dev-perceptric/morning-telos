@@ -447,6 +447,8 @@ You don't have to pick one or the other. The smart move is to split the work by 
 - Refunds, legal questions and upset customers
 - Choices that need real judgment about money or people
 
+The phone is the one item on that list you may be able to move over. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-virtual-assistant), from the team behind Morning Telos, is an AI phone agent that answers every call and books customers in, and that leaves your person more time for callbacks that need a human ear.
+
 AI assistants do best with work that repeats and lives inside your apps. They also work nights and weekends, which a part-time VA usually doesn't. Many owners start by moving the routine work to AI, then decide whether they still need extra hours from a person. For a wider view of AI that owns whole jobs like sales or support, see the [best AI employees for small business](/blog/best-ai-employees-for-small-business/).
 
 ## How to Test an AI Virtual Assistant in a Free Trial

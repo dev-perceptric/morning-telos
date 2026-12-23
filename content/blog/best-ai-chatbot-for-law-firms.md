@@ -83,7 +83,7 @@ entries:
 
       - Each reply is checked against your content
       - A partner can approve drafts at first
-      - Covers private details that slip into chat
+      - Masks private details that slip into chat
       - Works from as many as five websites
       - Chat, WhatsApp and email side by side
 

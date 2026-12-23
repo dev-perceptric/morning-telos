@@ -139,7 +139,7 @@ entries:
     best_for_short: "Growing sales teams"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is a sales platform where the quote sits on the same record as every email and call. You build it from a product library, and HubSpot [shows when a buyer views, downloads or shares it](https://www.hubspot.com/automate-efficient-sales-quoting-process). Sequences then send a planned set of emails and reminders until someone replies. That feature waits on the Professional plan, so check the seat price against how many people really send quotes. Sales managers, account reps and operations staff get the most from it.
+      [HubSpot Sales Hub](https://www.hubspot.com/products/sales) is a sales platform where the quote sits on the same record as every email and call. You build it from a product library, and HubSpot [shows when a buyer views, downloads or shares it](https://www.hubspot.com/automate-efficient-sales-quoting-process). Sequences then send a planned set of emails and reminders until someone replies. That feature waits on the Professional plan, so check the seat price against how many people really send quotes. Sales managers get the most from it, because every open quote shows up in one report.
 
       **Pros**
 

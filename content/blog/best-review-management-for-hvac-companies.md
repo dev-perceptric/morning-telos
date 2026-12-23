@@ -568,7 +568,9 @@ Homeowners read your replies as closely as the reviews. A few habits make your a
 2. **Answer bad reviews within a day or two.** A fast, calm reply shows the next reader that you take problems seriously.
 3. **Own peak-season delays.** If a review is about a long wait during a heat wave, say sorry for the wait and explain what you are doing to shorten it.
 4. **Take the details offline.** Invite the customer to call or email the office. Never argue about the job in public.
-5. **Use reviews on your website.** Put a few recent ones on your service pages and next to your booking button. The guide to website builders for HVAC companies covers sites that make this easy.
+5. **Use reviews on your website.** Put a few recent ones on your service pages and next to your booking button.
+
+A great review also makes an easy social post for a quiet week in October. You can line it up in July with [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-review-management-for-hvac-companies), from the team behind Morning Telos, which schedules posts to your accounts from one calendar. It's kind to ask the customer first if you'd like to use their name.
 
 Reviews are one part of filling the schedule between seasons. For tune-up emails, social posts and ads, see the [best marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/).
 

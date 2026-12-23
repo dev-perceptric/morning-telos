@@ -585,7 +585,7 @@ You don't need every tool on this list. This quick split of must-haves and nice-
 **Get these first:**
 
 - **A job app with built-in AI:** Scheduling, quotes and invoices are the backbone. Jobber and Housecall Pro are easy starting points for small teams. The guide to [scheduling software for plumbers](/blog/best-scheduling-software-for-plumbers/) compares more options.
-- **A plan for after-hours calls:** If you sell emergency service, an AI receptionist or an answering add-on pays for itself the first time it books a burst-pipe job.
+- **A plan for after-hours calls:** If you sell emergency service, an AI receptionist or an answering add-on pays for itself the first time it books a burst-pipe job. One to try is [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-plumbers), from the team behind Morning Telos, since it answers around the clock in English or Spanish and you keep the number that's already on your van. The free trial runs 14 days, which gives you two weekends of real calls to judge it by.
 - **Lead and quote follow-up:** Big jobs like repipes and water heater swaps are often won by whoever follows up first. An AI sales rep like Midas makes sure that's you. The list of [CRMs for plumbers](/blog/best-crm-for-plumbers/) covers other ways to track these leads.
 - **Automatic review requests:** Reviews drive local search. NiceJob and Podium send requests after every job, so you don't have to remember.
 

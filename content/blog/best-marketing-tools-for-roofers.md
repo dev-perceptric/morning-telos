@@ -601,7 +601,7 @@ What you need now:
 
 What can wait:
 
-- **Deep SEO suites:** Semrush is great once you invest in your website. Until then, a clear, fast site matters more, and the best website builders for roofers can help with that.
+- **Deep SEO suites:** Semrush is great once you invest in your website. Until then, a clear, fast site matters more.
 - **Multi-location platforms:** Birdeye makes the most sense once you run several offices.
 - **Call tracking:** CallRail is most useful once you run ads or mailers in more than one place.
 - **Measurement plans:** Start with pay-per-report from Roofr or pay-per-project from Hover, then move to a plan when your volume grows.

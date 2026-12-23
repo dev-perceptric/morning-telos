@@ -475,7 +475,7 @@ Keep each one short and send it only to people who hired you or asked to hear fr
 A good email list is made of people who already know you. Here is where most plumbing companies can find theirs.
 
 - **Past jobs:** Export customers from your field service app or invoicing tool. Mailchimp connects to QuickBooks Online, and Housecall Pro and Jobber keep your full job history.
-- **Your website:** Add a signup form or popup that offers seasonal tips. Mailchimp, MailerLite, GetResponse and Sender all include forms or popups.
+- **Your website:** Add a signup form or popup that offers seasonal tips. Mailchimp, MailerLite, GetResponse and Sender all include forms or popups. You can also start from one of the 1,000 form templates in [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-plumbers), from the team behind Morning Telos. It drafts the emails that follow the form as well, which helps a new signup hear from you while they still remember your name.
 - **The end of each visit:** Ask the customer if they would like maintenance reminders by email, and note it on the job.
 - **Your inbox:** People who emailed you for a quote already know your name. Morning Telos's Midas keeps a Leads list from your inbox, so those people don't get lost.
 - **Never a bought list:** Bought lists annoy people who never asked to hear from you and can hurt your email reputation. Cyrus only emails people who know the business.

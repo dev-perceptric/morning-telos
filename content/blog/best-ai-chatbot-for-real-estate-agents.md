@@ -398,7 +398,7 @@ entries:
     best_for_short: "Brokerages with many listings"
     price_short: "Custom"
     body: |
-      [Rechat](https://rechat.com/) gives each agent an assistant called Lucy who notices a new listing and gets to work. By morning there may be an email draft, a one-page site for the property and a week of social posts, all waiting for a yes. Contacts and deals live in the same app. Lucy talks with agents more than with buyers, so think of her as help behind the scenes. Training sessions run daily for people who like to learn live.
+      [Rechat](https://rechat.com/) gives each agent an assistant called Lucy who notices a new listing and gets to work. By morning there may be an email draft, a one-page site for the property and a week of social posts, all waiting for a yes. Contacts and deals live in the same app. Lucy talks with agents more than with buyers. Think of her as help behind the scenes. Training sessions run daily for people who like to learn live.
 
       **Pros**
 
@@ -426,7 +426,7 @@ entries:
     best_for_short: "Two to four agents"
     price_short: "$45/month"
     body: |
-      For a simple chat box that several people can answer, [Crisp](https://crisp.chat/en/) is easy to like. You pay for the workspace, so your partner and your assistant can log in without another fee. The AI agent studies your website and PDFs, such as a neighborhood guide or a seller checklist, and replies when nobody's free. It won't know today's listings unless you add them, so point listing questions to your search page.
+      For a simple chat box that several people can answer, [Crisp](https://crisp.chat/en/) is easy to like. You pay for the workspace, and your partner and assistant can log in without another fee. The AI agent studies your website and PDFs, such as a neighborhood guide or a seller checklist, and replies when nobody's free. It won't know today's listings unless you add them, so point listing questions to your search page.
 
       **Pros**
 

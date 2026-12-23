@@ -78,7 +78,7 @@ entries:
     best_for_short: "Clinics that miss calls"
     price_short: "14-day free trial"
     body: |
-      Most pet owners still pick up the phone first, and [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-veterinarians) is built for that moment. It's a voice agent, also from the team behind Morning Telos, that answers day and night in English or Spanish. Callers can ask about your services, book a time and get a text to confirm. You keep your current number, and it learns the basics from your website, so there's less to set up.
+      Most pet owners still pick up the phone first, and [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chatbot-for-veterinarians) is built for that moment. It's a voice agent, also from the team behind Morning Telos, that answers day and night in English or Spanish. Callers can ask about your services, book a time and get a text to confirm. You keep your current number, and setup is lighter because it learns the basics from your website.
 
       **Pros**
 
@@ -248,7 +248,7 @@ entries:
     best_for_short: "Replacing the phone system"
     price_short: "From $199/month"
     body: |
-      [Weave](https://www.getweave.com/) starts with your phones. When a client calls, their details pop up on screen, so your receptionist can say hello to Mrs. Alvarez and ask about Biscuit. Missed calls get a text, bills can be paid from a link, and review requests go out after visits if you add that bundle. Its AI Receptionist can take calls and texts for you, and it's sold as an extra through their sales team.
+      [Weave](https://www.getweave.com/) starts with your phones. When a client calls, their details pop up on screen. Your receptionist can say hello to Mrs. Alvarez and ask about Biscuit right away. Missed calls get a text, bills can be paid from a link, and review requests go out after visits if you add that bundle. Its AI Receptionist can take calls and texts for you, and it's sold as an extra through their sales team.
 
       **Pros**
 

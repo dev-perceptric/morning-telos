@@ -437,7 +437,7 @@ Good jobs to hand an agent:
 - **Quote and invoice follow-ups:** HubSpot's Revenue Agent chases unpaid invoices, and Morning Telos's Midas follows up every quote.
 - **Booking and reminders:** Calendar agents find open times and send invites and reminders, so meetings stop slipping.
 - **Research and reports:** Manus and Genspark can read many sources and turn them into a report or a deck.
-- **Planned marketing:** Social posts and email campaigns go out on a schedule instead of when you find a spare hour.
+- **Planned marketing:** Social posts and email campaigns go out on a schedule instead of when you find a spare hour. On the social side, [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-agents-for-small-business), from the team behind Morning Telos, has an agent that drafts a week of posts for you to check. That turns a daily chore into one short read.
 
 Jobs to keep for yourself:
 

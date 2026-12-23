@@ -438,7 +438,7 @@ You don't need to think about social media every day. Two planning sessions in t
 
 On weeks when the plan runs thin, [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-hvac-companies), from the team behind Morning Telos, has an agent that drafts a week of posts for you to check. Its one inbox for comments helps too, since a question about heat pumps is easy to miss in July.
 
-Posts work best when they lead somewhere useful. A tune-up post should send people to a page that makes booking easy, and the best website builders for HVAC companies help if your site needs a refresh. For email and other ways to fill the shoulder months, see the [best marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/).
+Posts work best when they lead somewhere useful. A tune-up post should send people to a page that makes booking easy. For email and other ways to fill the shoulder months, see the [best marketing tools for HVAC companies](/blog/best-marketing-tools-for-hvac-companies/).
 
 ## How Social Media Tools Charge (and What It Means as You Grow)
 

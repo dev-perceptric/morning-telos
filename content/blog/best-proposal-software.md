@@ -139,7 +139,7 @@ entries:
     best_for_short: "Freelancers and small agencies"
     price_short: "$13/month"
     body: |
-      [Better Proposals](https://betterproposals.io/) is a strong proposal tool for people who care how things look and don't have a designer to call. Set your fonts and colors once, and new content falls into place around them. When a client signs, they can move straight into a welcome flow that collects payment and the details you need to begin. Every plan includes unlimited templates, though each has a monthly sending limit, so count last month's proposals before you choose. Support is always a human, even at 3 a.m.
+      [Better Proposals](https://betterproposals.io/) is a strong proposal tool for people who care how things look and don't have a designer to call. Set your fonts and colors once, and new content falls into place around them. When a client signs, they can move straight into a welcome flow that collects payment and the details you need to begin. Every plan includes unlimited templates, though the two smaller plans limit how many documents you send, so count last month's proposals before you choose. Support is always a human, even at 3 a.m.
 
       **Pros**
 
@@ -377,7 +377,7 @@ entries:
     best_for_short: "Design and SEO shops"
     price_short: "$15/month"
     body: |
-      [Bidsketch](https://www.bidsketch.com/) is a long-running proposal app that treats your services like building blocks. Save a section, a fee or a whole design once, then drop it into the next proposal in a few clicks. Its best trick is optional fees, where a client can tick a box to add a logo refresh or an extra month of care. Each proposal gets its own landing page, and you can use your own domain. It keeps to the basics, which many small agencies find restful.
+      [Bidsketch](https://www.bidsketch.com/) is a long-running proposal app that treats your services like building blocks. Save a section, a fee or a whole design once, then drop it into the next proposal in a few clicks. Its best trick is optional fees, where a client can tick a box to add a logo refresh or an extra month of care. Each proposal gets its own landing page, and you can use your own domain. It keeps to the basics, which is a relief if busy screens put you off.
 
       **Pros**
 
