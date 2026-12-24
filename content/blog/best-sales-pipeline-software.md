@@ -301,7 +301,7 @@ entries:
       - Suggests stages that suit your business
       - Reports on won and lost sales
       - Project boards for won work
-      - Links to Xero, QuickBooks and FreshBooks
+      - Links to Xero, QuickBooks, and FreshBooks
       - Free for 2 users and 250 contacts
 
       **Cons**
@@ -454,7 +454,7 @@ offer:
   title: "A pipeline where every deal has a next step"
   text: "Midas keeps your leads in one list, drafts the next message for each deal, and updates your CRM."
   points:
-    - "Value, next step and date for each lead"
+    - "Value, next step, and date for each lead"
     - "Quote follow-ups drafted on time"
     - "Works with HubSpot, Pipedrive, and Salesforce"
     - "14-day free trial, no card"

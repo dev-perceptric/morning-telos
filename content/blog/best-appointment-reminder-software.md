@@ -148,7 +148,7 @@ entries:
       - Easy to learn, including for part-time staff
       - Unlimited visits for one provider
       - Team plans don't charge by provider
-      - Syncs with Google, iCloud and Outlook
+      - Syncs with Google, iCloud, and Outlook
       - 14-day trial with no card
 
       **Cons**

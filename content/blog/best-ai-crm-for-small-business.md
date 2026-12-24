@@ -53,7 +53,7 @@ entries:
       **Pros**
 
       - Assistant that knows your contact history
-      - Agents for support, prospecting and content
+      - Agents for support, prospecting, and content
       - Build a custom agent without code
       - 2,000+ app connections
       - Free tools for 2 users

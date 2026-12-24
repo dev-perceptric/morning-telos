@@ -47,7 +47,7 @@ You'll also find what each tool costs for the same 100 chats, and how the price 
 | Free option | 14-day trial | Free plan, plus a 7-day trial of paid plans |
 | Inbox for your team | From Intercom or your own help desk | Included, up to 10 logins |
 | When you pay | The AI solves it | You or Lyro reply |
-| Channels for the AI | Chat, email, phone, SMS and social apps | Chat and email |
+| Channels for the AI | Chat, email, phone, SMS, and social apps | Chat and email |
 | Languages | Dozens | Detects the customer's language and replies in it |
 
 ![Fin homepage](/img/blog/shots/fin-home.webp)

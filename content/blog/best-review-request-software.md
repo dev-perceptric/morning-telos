@@ -54,7 +54,7 @@ entries:
 
       - Requests start when a job closes
       - Mixes text and email in one campaign
-      - Connects to Jobber, QuickBooks or Square in minutes
+      - Connects to Jobber, QuickBooks, or Square in minutes
       - Full request campaign on the first plan
       - 14-day trial, no card or contract
 

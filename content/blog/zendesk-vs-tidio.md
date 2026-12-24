@@ -12,7 +12,7 @@ faqs:
   - q: "Which is cheaper, Zendesk or Tidio?"
     a: "Tidio is cheaper for most small teams that want chat. Paid plans start at $24/month billed yearly without AI, or $33 with it, and up to ten people can log in. Zendesk includes live chat from Suite Team, at $55/agent/month billed yearly. If you only need email tickets and have one agent, Zendesk Support Team costs less at $19."
   - q: "Can I switch from Tidio to Zendesk?"
-    a: "Yes, you can switch from Tidio to Zendesk, and many teams consider it when they add support staff. Copy your contact list and quick replies first. Then swap the chat code on your website, reconnect your email and social accounts, and rebuild your automatic greetings. If you're moving the other way, Tidio can import your Zendesk help articles."
+    a: "Yes, you can switch from Tidio to Zendesk, and it makes sense once you have a support team. Copy your contact list and quick replies first. Then swap the chat code on your website, reconnect your email and social accounts, and rebuild your automatic greetings. If you're moving the other way, Tidio can import your Zendesk help articles."
   - q: "Does Zendesk or Tidio have a free plan?"
     a: "Tidio has a free plan, and Zendesk doesn't. Tidio's covers 50 conversations a month handled by people, plus 50 AI conversations in total to try Lyro. That's enough to learn whether visitors want to chat. Zendesk offers a 14-day trial of its Suite Professional plan without a card, and after that you need a paid plan."
   - q: "Which is best for small businesses that need more than website chat?"
@@ -46,7 +46,7 @@ You'll also find sample costs for three team sizes and a list of reasons to pick
 | Starting price | [$19/agent/month billed yearly](https://www.zendesk.com/pricing/), email only | [$24/month billed yearly](https://www.tidio.com/pricing/), people only |
 | Live chat | From Suite Team, $55 per agent | On all plans, including free |
 | What's limited | Number of agents | Number of conversations |
-| Logins | One per paid seat | Up to 10 on Free, Starter and Growth |
+| Logins | One per paid seat | Up to 10 on Free, Starter, and Growth |
 | Free plan | No, 14-day trial | Yes, 50 human conversations a month |
 | Phone | Included tools from Suite Team | Add-on, in the US, Canada, Australia, and the UK |
 

@@ -305,7 +305,7 @@ Then add a calendar reminder for six months after the project ends. "Six months 
 
 Ask for photo permission when the client signs the contract, because it's harder to arrange at the end of the job. You can use wording like this, and have your attorney review it:
 
-*"May we take photos and short videos of the project and share them on our website and social media? We'll never show your address, your last name or your family without asking you first. You can change your mind at any time, and we'll take the post down."*
+*"May we take photos and short videos of the project and share them on our website and social media? We'll never show your address, your last name, or your family without asking you first. You can change your mind at any time, and we'll take the post down."*
 
 Give clients three options: yes, yes but show me first, and no thanks. Most will choose one of the first two. The middle option helps private clients agree.
 

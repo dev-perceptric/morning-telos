@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - No solar design, permits or crew dispatch
+      - No solar design, permits, or crew dispatch
       - No phone answering or texting
 
       **Pricing**

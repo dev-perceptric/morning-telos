@@ -117,9 +117,9 @@ Those are the regular prices. Sintra often has a sale, and when we checked on De
 
 ![Marblism plan shown as a receipt, with 50 hours of work included](/img/blog/shots/marblism-pricing.webp)
 
-Marblism also has one plan. You choose how many hours you want and how often you pay:
+Marblism prices its plan by hours of work. You choose how many hours you want and how often you pay:
 
-- **50 hours:** [$44 monthly, $33/month quarterly or $24/month yearly](https://www.marblism.com/pricing)
+- **50 hours:** [$44 monthly, $33/month quarterly, or $24/month yearly](https://www.marblism.com/pricing)
 - **70 hours:** $60 monthly or $33/month yearly
 - **100 hours:** $82 monthly or $45/month yearly
 

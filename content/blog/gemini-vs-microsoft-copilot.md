@@ -166,7 +166,7 @@ Starter is $49/month for the whole workspace, with monthly AI credits included. 
 
 ## Should You Choose Gemini or Microsoft Copilot?
 
-- **Pick Gemini if** you use Gmail, share files in Drive or want strong research and image tools at a low price.
+- **Pick Gemini if** you use Gmail, share files in Drive, or want strong research and image tools at a low price.
 - **Pick Microsoft Copilot if** your team works in Outlook and Excel, and moving would cost more than the license.
 - **Pick Morning Telos if** email takes up too much of your time, and you want replies and follow-ups written for you.
 - **Use the free versions if** you aren't sure yet. Ask one of them a real question each day for a week, and you'll know whether a paid plan is worth it.

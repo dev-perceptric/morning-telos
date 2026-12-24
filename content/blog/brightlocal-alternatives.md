@@ -627,7 +627,7 @@ Our guide to the [best local SEO tools](/blog/best-local-seo-tools/) covers each
 
 Allow a couple of weeks when both tools are running, so you can check that everything has moved correctly.
 
-1. **Download your reports.** They lock when the plan ends, so save the rankings, audits and citation lists as files.
+1. **Download your reports.** They lock when the plan ends, so save the rankings, audits, and citation lists as files.
 2. **Save the listing logins.** Any citation made for you has a web address and often a login. You'll need both when your hours change.
 3. **Write down your grid settings.** Note the center point, the spacing, and the keywords. A new grid with different settings can show a drop when your ranking hasn't changed.
 4. **Pause review requests in the old tool.** Otherwise, the same customer may get two requests.
