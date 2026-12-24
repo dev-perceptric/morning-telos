@@ -61,7 +61,7 @@ These eight everyday writing tasks show where each tool works best.
 
 | Writing task | Best tool | Why |
 |---|---|---|
-| A newsletter to 600 people | Copy.ai | You can try several openings and keep your brand facts handy |
+| A newsletter to 600 people | Copy.ai | You can try several openings and reuse your saved brand facts |
 | A reply to a customer who asked about a refund last week | Rytr | It can see what the customer said and what you told them |
 | Five captions for a sale | Copy.ai | It can write ten options to choose from, with no word limit |
 | Notes before a client meeting | Rytr | It gathers past emails and open commitments for you |

@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who want whole processes handled"
     price_short: "From $49/month"
     body: |
-      Morning Telos is a business automation tool for small businesses that need whole processes handled, not just data moved between apps. Its AI employees each cover one area: Irene answers customers, Cyrus sends email campaigns, Midas follows up with leads, and Leo plans social posts. The team reads your website to learn your services and prices. It doesn't handle invoicing or let you build custom agents. Pricing is flat per workspace.
+      Morning Telos is a business automation tool for small businesses that need whole processes handled by AI employees. Each one covers an area: Irene answers customers, Cyrus sends email campaigns, Midas follows up with leads, and Leo plans social posts. The team reads your website to learn your services and prices. It doesn't handle invoicing or let you build custom agents. Pricing is flat per workspace.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-business-automation-tools)**
 

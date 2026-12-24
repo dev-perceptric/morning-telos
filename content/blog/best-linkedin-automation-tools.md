@@ -206,7 +206,7 @@ entries:
 
       **Pros**
 
-      - Mixes email, calls and LinkedIn steps
+      - Mixes email, calls, and LinkedIn steps
       - Drafts a campaign from a short request
       - Lead database included
       - Collects replies in one inbox
@@ -469,7 +469,7 @@ entries:
       - Starter: [$32/month billed yearly](https://taplio.com/pricing) or $39/month billed monthly
       - Growth: $49/month billed yearly or $69/month billed monthly
       - Pro: $149/month billed yearly or $199/month billed monthly
-    best_for: "Coaches, founders and creators whose clients find them through their posts."
+    best_for: "Coaches, founders, and creators whose clients find them through their posts."
 
   - name: "Zapier"
     url: "https://zapier.com/"

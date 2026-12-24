@@ -81,7 +81,7 @@ The table below shows what you'd pay at three response levels, using yearly bill
 
 ![Tally plans page](/img/blog/shots/tally-pricing.webp)
 
-Billed monthly, Typeform costs $39 for Basic, $79 for Plus, and, for Business, $129, while Tally Pro is $29. Unused Typeform responses don't carry over, so choose a plan based on your busiest month. You can also buy a larger response pack on each plan, up to 750 on Basic.
+Billed monthly, Typeform's Basic plan is $39 and Plus is $79. Business is $129, and Tally Pro is $29. Unused Typeform responses don't carry over, so choose a plan based on your busiest month. You can also buy a larger response pack on each plan, up to 750 on Basic.
 
 Each tool has one higher plan. Tally's Business plan is $74/month billed yearly, and it can delete responses on a schedule and check that an email address is real. Typeform's Growth Flow is $266/month billed yearly, and it adds company details to each lead plus follow-up emails and texts.
 

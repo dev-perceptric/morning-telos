@@ -43,7 +43,7 @@ You'll also find ways to reduce your bill and a price comparison with other AI t
 | Plan | Price billed annually | Price billed monthly | Best for |
 |---|---|---|---|
 | Free | $0 | $0 with $50 in credits for 7 days | Testing Lindy on real work before you pay |
-| Team | Shown in the app, if offered | [$49.99/month per active user](https://www.lindy.ai/pricing) for 5,000 credits | Solo owners, small teams and agencies |
+| Team | Shown in the app, if offered | [$49.99/month per active user](https://www.lindy.ai/pricing) for 5,000 credits | Solo owners, small teams, and agencies |
 | Enterprise | Custom | Custom | Larger or regulated teams that need SSO and a HIPAA BAA |
 
 ![Lindy plans page](/img/blog/shots/lindy-pricing.webp)

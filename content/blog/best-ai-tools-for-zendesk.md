@@ -550,7 +550,7 @@ Both types learn from what you've already written, so good help articles and pas
 Tickets arrive at all hours, but your team has limited time. As the queue grows, replies slow down, and customers may think you've forgotten them. AI tools for Zendesk can help with:
 
 - **Faster first replies:** Repeat questions can get a draft or an answer in moments, even on a weekend.
-- **Less sorting:** AI can read a ticket, add the right tag and send it to the right person before anyone opens it.
+- **Less sorting:** AI can read a ticket, add the right tag, and send it to the right person before anyone opens it.
 - **Consistent answers:** When every reply comes from the same source, customers get the same policy from everyone.
 - **Support without extra staff:** Irene in Morning Telos drafts each reply and passes sensitive tickets to you.
 

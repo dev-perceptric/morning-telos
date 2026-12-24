@@ -1,6 +1,6 @@
 ---
 title: "Morning Telos vs Make: Which Automation Tool Is Best? (2027)"
-description: "Morning Telos vs Make in 2027: a visual canvas you build on or an AI team you brief in chat. See how they handle odd requests, credits, setup and price."
+description: "Morning Telos vs Make in 2027: compare a visual automation builder with an AI team you instruct in chat, including setup, credits, exceptions, and pricing."
 category: comparisons
 date: 2027-01-03
 image: /img/blog/morning-telos-vs-make.webp
@@ -8,96 +8,96 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Make"
 team: [alexander, archon]
 faqs:
   - q: "Is Morning Telos better than Make?"
-    a: "For a busy owner who wants help with leads, customers and marketing, usually yes, because the roles are ready and nobody has to draw a workflow. Make is better when the job has many branches and moves a lot of data, and when someone on your team likes to see and adjust every step."
+    a: "For owners who want help with leads, customers, and marketing, usually yes. The AI employees come with ready-made roles, and nobody has to design a workflow. Make is better when the job has many branches and moves a lot of data, and when someone on your team wants to see and adjust every step."
   - q: "Which is cheaper, Morning Telos or Make?"
-    a: "Make is cheaper by a wide margin. Core costs $12/month billed annually or $16/month billed monthly for 10,000 credits. Morning Telos Starter is $49/month and Pro is $149/month. Your own hours are the other half of the sum, since you design, test and look after each Make scenario yourself."
+    a: "Make is much cheaper. Core costs $12/month billed annually or $16/month billed monthly for 10,000 credits. Morning Telos Starter is $49/month and Pro is $149/month. Include your own time in the comparison, since you design, test, and maintain each Make scenario yourself."
   - q: "Can I switch from Make to Morning Telos?"
-    a: "You can, although a scenario can't be moved across with a button. Open each one, write down in a sentence or two what it does, and give that description to Archon. Start with a simple scenario to see how it goes. Heavy data jobs with lots of branches are often better left in Make."
+    a: "Yes, but you can't transfer a scenario automatically. Open each one, write a sentence or two about what it does, and give that description to Archon, the Morning Telos automation builder. Start with a simple scenario to test the result. Large data jobs with many branches are often better left in Make."
   - q: "Does Morning Telos or Make have a free plan?"
-    a: "Make has a free plan with no time limit. It includes 1,000 credits a month and 2 active scenarios, so it's a good place to learn. Morning Telos doesn't have a free plan, but you can use the full 14-day trial without entering a card, which is enough time to see real drafts for your business."
+    a: "Make has a free plan with no time limit. It includes 1,000 credits a month and 2 active scenarios, so it's a good way to learn the tool. Morning Telos doesn't have a free plan, but it offers a 14-day trial with no card, which is enough time to see real drafts for your business."
   - q: "Which is best for small businesses that need more than a workflow builder?"
-    a: "We'd point most of them to Morning Telos, an AI team that works in the email, calendar and CRM you already use. It covers customer replies, campaigns, social posts and SEO planning as well as automations. Make is the better buy if a detailed, visual data workflow is the one thing you need."
+    a: "Morning Telos is the better fit for most of them. It's an AI team that works in the email, calendar, and CRM you already use, and it covers customer replies, campaigns, social posts, and SEO planning as well as automations. Make is the better choice if you only need a detailed, visual data workflow."
 offer:
   kicker: "Morning Telos"
-  title: "Skip the canvas, keep the result"
-  text: "Explain the job in a chat message. Your AI team drafts the reply, links the apps and shows you everything before it goes live."
+  title: "Automate your work without building workflows"
+  text: "Describe the job in a chat message, and your AI team writes the reply or links the apps for you."
   points:
     - "8 AI employees with set jobs"
-    - "Unusual requests come to you first"
+    - "Unusual requests are sent to you"
     - "Every automation run is visible"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Make if you enjoy mapping a process on a visual canvas and want a lot of automation for a small monthly price. Pick Morning Telos if you'd rather describe the job in a message and approve finished work from a team of 8 AI employees. Owners short on time will usually get further with Morning Telos.
+> **Short answer:** Choose Make if you want to design processes on a visual canvas and run a lot of automation for a low monthly price. Choose Morning Telos if you'd rather describe the job in a message and have a team of 8 AI employees do the work. Morning Telos is usually the better choice for owners with little time.
 
-Some people love Make from the first minute. They open the canvas, connect two bubbles and spend a happy evening adding branches. Other people open the same canvas and feel tired.
+Morning Telos and Make both automate work for small businesses, but you set them up in different ways. Make is a visual builder for automations, called scenarios. Morning Telos is an AI team that takes instructions in plain English.
 
-Both reactions are fair, and yours is the best clue to which tool fits. Make is a visual builder for automations, called scenarios. Morning Telos is an AI team for small businesses that takes instructions in plain English.
+This guide compares the two for business owners. It covers setup, how each tool handles unusual requests, and what Make's credits cost in practice.
 
-Below you'll find how each one copes with messy real-life requests, what credits really add up to and a two-week test you can run for free. 🎨
+You'll also find a side-by-side pricing table and a two-week test you can run for free.
 
-**Make is a visual automation platform where you design each workflow on a canvas, while Morning Telos is a team of AI employees who do sales, support and marketing work and build simple automations when you ask.**
+**Make is a visual automation platform where you design each workflow on a canvas, while Morning Telos is a team of AI employees that do sales, support, and marketing work and build simple automations when you ask.**
 
 ## Morning Telos vs Make at a Glance
 
 | | Morning Telos | Make |
 |---|---|---|
-| Best for | Owners who want to hand work over | Hands-on builders and detail lovers |
+| Best for | Owners who want to delegate work | People who like to build and control each step |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-make) | [$12/month billed annually](https://www.make.com/pricing) |
 | Free plan or trial | 14 days free, no card | Free plan with 1,000 credits a month |
 | How you set up a job | Write a chat message | Drag modules onto a canvas, or ask Maia |
 | Apps | Hundreds through Archon | 3,500+ |
 | Branches and rules | Explained in words | Routers and filters you place yourself |
-| Handling of unclear cases | A teammate asks you | Follows the path you designed |
-| AI that does the work | Sales, support, scheduling, email, social, SEO and automations | AI steps and AI Agents (beta) you configure |
+| Handling of unclear cases | An AI employee asks you | Follows the path you designed |
+| AI that does the work | Sales, support, scheduling, email, social, SEO, and automations | AI steps and AI Agents (beta) you configure |
 
-## Drawing the Work vs Describing It
+## Setup: Visual Canvas or Chat Instructions
 
-In Make, you can see your whole process at once. An order comes in on the left, a router splits it by country, and each branch carries on to its own set of apps. When it runs, you can follow the data from one bubble to the next. For a visual thinker, this is a lovely way to work, and it makes a complicated flow much easier to explain to a colleague.
+Make shows your whole process on one screen. For example, an order comes in, a router splits it by country, and each branch continues to its own set of apps. When the scenario runs, you can follow the data from one step to the next. This makes a complicated workflow easier to build, check, and explain to a colleague.
 
-Maia, Make's AI assistant, can lay out a first version from a prompt and help you fix it. You still need to know roughly what you're looking at. Terms like bundles, iterators and field mapping take most beginners a few sessions to feel at home with, so it's worth setting aside some unhurried time.
+Maia, Make's AI assistant, can create a first version from a prompt and help you fix it. You still need to understand the basics. Most beginners need a few sessions to learn terms such as bundles, iterators, and field mapping.
 
-Morning Telos has no canvas. [Archon, the automation builder](/ai-employees/ai-automation-builder/), takes a sentence such as "when an invoice is paid in Stripe, add a row to my sales sheet" and comes back with something to approve. He runs a test first, and you can look up each run later. The trade-off is that you see less of the wiring. If you like having your hands on every connection, that may bother you.
+Morning Telos has no canvas. [Archon, the automation builder](/ai-employees/ai-automation-builder/), takes a sentence such as "when an invoice is paid in Stripe, add a row to my sales sheet" and builds the automation. It runs a test first, and you can look up each run later. The trade-off is that you see less detail about how the apps are connected, and you have less control over each step.
 
 ![Make homepage](/img/blog/shots/make.webp)
 
-**Who it suits:** Make for people who think in diagrams. Morning Telos for people who think in to-do lists.
+**Who it suits:** Make for people who want a visual workflow. Morning Telos for people who want to describe a task and have it done.
 
-## What Happens When a Message Doesn't Fit the Rule
+## How Each Tool Handles Unusual Requests
 
-Picture a heating company that gets this email on a cold Thursday:
+For example, a heating company might receive this email:
 
 > "Hi, you quoted us $4,800 for the new unit. Is there any way to spread that out? Also we have family coming Saturday so it would need to be before then."
 
-A scenario can spot the word "quote" and send it down a path. You could add an AI step to sort the message and another to draft an answer. You'd also have to decide ahead of time what should happen with payment plans, tight deadlines and people who ask two things at once. Good builders do this well, and it takes them a while.
+A Make scenario can detect the word "quote" and send the email down a set path. You could add an AI step to sort the message and another to draft an answer. You'd also have to decide in advance how to handle payment plans, tight deadlines, and emails with two questions. An experienced builder can do this well, but it takes time.
 
-In Morning Telos, that email goes to [Midas, the AI sales rep](/ai-employees/ai-sales-rep/). He knows the quote, checks the calendar and drafts a reply. Because it touches money terms, he flags the draft so you look at it closely.
+In Morning Telos, that email goes to [Midas, the AI sales rep](/ai-employees/ai-sales-rep/). Midas uses the quote and the calendar to draft a reply. Because the message involves payment terms, Midas flags the draft for you to check.
 
 ![Morning Telos Approvals page showing a quote follow-up flagged for mentioning financing (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Irene works the same way on the support side. When an answer isn't in the knowledge you've given her, she asks you. Refunds, legal questions and upset customers come straight to you with a summary.
+Irene, the AI customer support employee, works the same way. When an answer isn't in the information you've provided, Irene asks you. Refunds, legal questions, and complaints are sent to you with a summary.
 
-**Who it suits:** Make when the inputs are tidy, such as orders, rows and form fields. Morning Telos when the inputs are people writing the way people write.
+**Who it suits:** Make when the inputs are structured, such as orders, rows, and form fields. Morning Telos when the inputs are messages written by people.
 
 ## How Make Credits Add Up
 
-Make charges in credits, and [its credit rules](https://help.make.com/how-features-use-credits) are friendlier than they look at first:
+Make charges in credits, and [its credit rules](https://help.make.com/how-features-use-credits) work like this:
 
-- A trigger uses 1 credit when it finds something new, and none when it finds nothing.
+- A trigger uses 1 credit when it finds something new, and no credits when it finds nothing.
 - Each action uses 1 credit for every item it handles.
-- Routers, filters and error handlers are free.
+- Routers, filters, and error handlers are free.
 - AI steps on Make's own AI provider cost 1 credit plus more for the tokens they use.
 - Custom code uses 2 credits for each second it runs.
 
-Say you run an online shop. For each order, a scenario notices the sale, looks up the customer, updates a sheet and sends a note to the warehouse. That's 4 credits an order, so Core's 10,000 credits would cover about 2,500 orders a month.
+For example, an online shop might run a scenario that detects each sale, looks up the customer, updates a sheet, and sends a note to the warehouse. That's 4 credits an order, so Core's 10,000 credits would cover about 2,500 orders a month.
 
-It's worth keeping an eye on lists, because they can use credits faster than you'd guess. If an order holds 6 items and you handle each one separately, a single step becomes 6 credits. You can usually bring that down by combining the items before the last step.
+Lists can use credits quickly. If an order contains 6 items and you process each one separately, a single step uses 6 credits. You can usually reduce that by combining the items before the last step.
 
-## Pricing Side by Side
+## Morning Telos vs Make Pricing
 
 ![Make plans page at 10,000 credits a month](/img/blog/shots/make-pricing.webp)
 
-| Plan | Price | Good to know |
+| Plan | Price | What's included |
 |---|---|---|
 | Make Free | [$0](https://www.make.com/pricing) | 1,000 credits a month, 2 active scenarios |
 | Make Core | $12/month billed annually or $16/month billed monthly | 10,000 credits, unlimited active scenarios |
@@ -107,55 +107,55 @@ It's worth keeping an eye on lists, because they can use credits faster than you
 | Morning Telos Starter | $49/month | All 8 AI employees, 2,400 AI credits a month |
 | Morning Telos Pro | $149/month | All 8 AI employees, 10,000 AI credits a month |
 
-Both tools use the word "credits," but they measure different things, so the two totals can't be compared directly. Make's count the steps in a scenario, while Morning Telos's cover the AI work your team does. Extra Morning Telos credits start at $10.
+Both tools use the word "credits," but they measure different things, so you can't compare the totals directly. Make's credits count the steps in a scenario, while Morning Telos's credits cover the AI work your team does. Extra Morning Telos credits start at $10.
 
-If you compare only the prices, Make wins easily. The fuller picture includes your time. A useful question is what an hour of your week is worth, and how many of those hours you'd spend building and fixing. For someone who enjoys it, the answer may be "I'd do it for fun," and then Make is a bargain.
+On price alone, Make costs far less. To compare the full cost, estimate the hours you'd spend building and fixing scenarios and what those hours are worth to you. If you like that work, Make is very good value.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-make)**
 
-## The Work Around the Workflow
+## Tasks That Don't Have a Trigger
 
-A scenario starts when something happens. Plenty of the work in a small business has no trigger at all. Nobody fills in a form that says "it's been a month since your last newsletter."
+A Make scenario starts when something happens, but many small business tasks have no trigger. For example, no event tells you that a month has passed since your last newsletter.
 
-This is where a team helps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), lays out your week on Monday, tells you which invoice or lead has slipped and suggests who should deal with it. He only reads your tools and never changes them. Cyrus, the email marketer, drafts the newsletter and sends you a test copy. It then goes out from your own Gmail or Outlook in small batches.
+Morning Telos covers some of these tasks. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans your week on Monday, identifies overdue invoices and leads, and suggests who should handle them. Alexander has read-only access to your tools. Cyrus, the email marketer, writes the newsletter, sends you a test copy, and then sends it from your own Gmail or Outlook in small batches.
 
 ![Cyrus, the Morning Telos email marketer, with a newsletter waiting for review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Sending from your own inbox works nicely for a modest customer list. If you're sketching a Make scenario that is really a signup form feeding a long email series, a marketing platform will save you the wiring. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-make), from the team behind Morning Telos, has the forms and email workflows in one place and drafts the whole campaign for your review. It starts at $49/month after a 30-day free trial with no card.
+Sending from your own inbox works well for a modest customer list. If you need a signup form connected to a long email series, a marketing platform is easier than a Make scenario. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-make), from the team behind Morning Telos, includes forms and email workflows and drafts the whole campaign for your review. It starts at $49/month after a 30-day free trial with no card.
 
-## A Fair Two-Week Test
+## How to Test Both Tools in Two Weeks
 
-You can try both without paying, so it makes sense to let your own work decide.
+You can try both tools without paying, so test them on the same job before you choose.
 
-1. **Choose one annoying job.** Something you did at least five times last week is ideal, because you'll get enough examples to judge.
-2. **Give it to Make first.** The free plan allows 2 active scenarios, which is plenty. Jot down how long the setup takes, including the videos you watch along the way.
-3. **Give it to Morning Telos next.** Start the 14-day trial, connect the same apps and describe the job in chat. Note the time here too.
-4. **Send both something odd.** Try an email with two questions in it, or a form with a missing phone number. How a tool handles the odd ones tells you more than ten perfect runs.
-5. **Check who did the last step.** If you still wrote the reply yourself, count those minutes as well.
+1. **Choose one repeated job.** Pick something you did at least five times last week, so you have enough examples to compare.
+2. **Set it up in Make first.** The free plan allows 2 active scenarios, which is enough for a test. Record how long the setup takes, including any tutorials you watch.
+3. **Set it up in Morning Telos next.** Start the 14-day trial, connect the same apps, and describe the job in chat. Record the time here too.
+4. **Test both with an unusual request.** Try an email with two questions in it, or a form with a missing phone number. These cases show more differences than ten standard ones.
+5. **Count the manual work that's left.** If you still wrote the reply yourself, include those minutes as well.
 
-By the second Friday, you'll probably know. You may find you look forward to opening Make each evening. Or you may notice you haven't been back to the canvas since day three, and that's useful to learn before you pay for a year.
+At the end of the two weeks, compare the setup time, the manual work, and how often you used each tool. Do this before you pay for a yearly plan.
 
-## Where Morning Telos Isn't the Answer
+## When to Choose Make Instead of Morning Telos
 
-Make is the better tool for moving thousands of records, reshaping data or connecting an app through its API. It also gives you far finer control over timing and errors.
+Make is the better tool for moving thousands of records, reformatting data, or connecting an app through its API. It also gives you more precise control over timing and errors.
 
-Morning Telos has no phone answering or texting, and it won't build or host a website. For a closer look at Make beside its best-known rival, read [Zapier vs Make](/blog/zapier-vs-make/).
+Morning Telos has no phone answering or texting, and it doesn't build or host websites. To compare Make with another well-known automation tool, read [Zapier vs Make](/blog/zapier-vs-make/).
 
-## Which Should You Pick?
+## Which Should You Choose?
 
-- **Pick Make if:** you like building, you have clean data to move and you want the lowest price for a high volume of steps.
-- **Pick Make if:** a process has so many branches that you need to see it drawn out to trust it.
-- **Pick Morning Telos if:** the backlog is mostly messages, posts and follow-ups that somebody has to write.
-- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, and you'd like it running this week.
+- **Choose Make if:** you like building workflows, your data is well structured, and you want the lowest price for a high volume of steps.
+- **Choose Make if:** your process has many branches and you need to see each one on a canvas.
+- **Choose Morning Telos if:** most of your unfinished work is messages, posts, and follow-ups that someone has to write.
+- **Choose Morning Telos if:** you want ready-made AI employees and a short setup.
 
-Running both is reasonable too. Make can keep your stock sheet in order while Morning Telos looks after the people. If you're still exploring, the guide to [marketing automation for small business](/blog/best-marketing-automation-for-small-business/) covers tools that sit between the two.
+You can also use both. For example, Make can update your stock sheet while Morning Telos handles customer messages. For other options, see the guide to [marketing automation for small business](/blog/best-marketing-automation-for-small-business/).
 
 [[OFFER]]
 
 ## Conclusion
 
-Make turns a process into a picture you can build, watch and improve. Morning Telos turns a request into finished work.
+Make is the better choice for detailed, high-volume workflows that someone on your team can build and maintain. Morning Telos is the better choice for customer messages, marketing, and follow-up.
 
-A good tool should fit the hours you really have. It should also cope with a customer who asks two things in one email, and let you see what's about to be sent in your name.
+Before you decide, consider how much time you have for setup, and test how each tool handles a customer email with two questions.
 
-If you want a whole AI team for one flat monthly price, [Morning Telos](/) is the strongest option. Try the two-week test with one job this month, and trust what you find.
+[Morning Telos](/) gives you 8 AI employees for sales, support, scheduling, and marketing at one flat monthly price. Use the 14-day free trial and Make's free plan to run the two-week test on one job.

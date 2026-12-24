@@ -1,27 +1,27 @@
 ---
 title: "40+ Contact Form Templates (Copy & Paste)"
-description: "Copy-and-paste contact form templates for trades, clinics, law firms, restaurants and online stores, with consent lines, thank-you messages and auto-replies."
+description: "Copy-and-paste contact form templates for trades, clinics, law firms, restaurants, and online stores, with consent lines, thank-you messages, and auto-replies."
 category: templates
 date: 2027-02-01
 image: /img/blog/contact-form-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene, midas]
 manual:
-  title: "Answering every form by hand?"
-  text: "Form messages tend to arrive while you're on a job, and each one needs a reply, a time and a note somewhere. Your AI team can draft that reply while you work and have it ready for a quick look."
+  title: "Get Help Answering Contact Forms"
+  text: "Form messages often arrive while you're on a job, and each one needs a reply, a time, and a note in your records. Your AI team can draft that reply while you work."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "A reply ready for every form"
-  text: "Cleo offers open times to people who want to book. Irene drafts answers to questions. Midas keeps in touch with the ones still deciding. You see each message first and choose what goes out."
+  title: "Faster Replies to Every Form"
+  text: "Cleo offers open times to people who want to book. Irene answers questions from customers. Midas follows up with people who are still deciding."
   points:
-    - "Works from the inbox your form already uses"
-    - "Real open times in the first reply"
-    - "Follow-up drafts for people who go silent"
-    - "No card needed for the 14-day trial"
+    - "Works with the inbox your form already uses"
+    - "Open calendar times in the first reply"
+    - "Follow-up for people who stop replying"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "The form is half of the job, and the reply is the other half. When someone writes in to book, [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos drafts an answer with two or three times from your calendar."
+promo: "A contact form only helps if someone replies quickly. When a person writes in to book, [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos drafts an answer with two or three times from your calendar."
 templates:
   basic:
     - title: "Three-field contact form"
@@ -494,32 +494,32 @@ templates:
         [Business]
 faqs:
   - q: "What fields should a contact form have?"
-    a: "A name, one way to reach the person and a message box are enough for most businesses. Add a ZIP code if you only serve certain areas, and a topic menu if different people handle different questions. Anything beyond that should help you answer the very first reply."
+    a: "A name, one way to reach the person, and a message box are enough for most businesses. Add a ZIP code if you only serve certain areas, and a topic menu if different people handle different questions. Any other field should help you write the first reply."
   - q: "Should the phone number be required on a contact form?"
-    a: "Only if you plan to call. Some people leave a form when a phone number is forced on them, since they're worried about sales calls. A gentle middle ground is one box that says \"Email or phone,\" which lets people choose."
+    a: "Only require a phone number if you plan to call. Some people leave a form that requires one, since they're worried about sales calls. A good alternative is one box that says \"Email or phone,\" which lets people choose."
   - q: "What should a contact form say after someone submits it?"
-    a: "Thank them, confirm the message arrived and say when you'll answer. Add a phone number for anything urgent. If you take bookings online, this is a great spot for the link, because the person is still on the page and thinking about you."
+    a: "Thank them, confirm the message arrived, and say when you'll answer. Add a phone number for anything urgent. If you take bookings online, include the booking link here too, because the person is still on the page."
   - q: "How do I stop contact form spam?"
-    a: "Start with the spam filter your form tool includes, then add a simple question that a person can answer at a glance. Try to avoid hard picture puzzles as a first step, since they can frustrate real customers, especially on a phone or with a screen reader."
+    a: "Start with the spam filter your form tool includes, then add a simple question that a person can answer quickly. Avoid hard picture puzzles as a first step, since they can frustrate real customers, especially on a phone or with a screen reader."
   - q: "Can Morning Telos build a contact form for my website?"
-    a: "It works on the part after the form. Morning Telos doesn't build website pages, so you'd use your site builder or a form tool for the form itself. When messages reach your inbox, its AI employees draft the replies and offer open times."
+    a: "No, Morning Telos doesn't build website pages, so you need your site builder or a form tool for the form itself. It helps after the form is submitted. When messages reach your inbox, its AI employees draft the replies and offer open times."
 ---
 
-> **Short answer:** The best contact form is short: a name, one way to reach the person and a message box, plus a line that says when you'll reply. For example: "Your name. Email or phone. How can we help? [Send message] We'll answer by the end of the next business day." Add a field only when it helps you write a better first reply.
+> **Short answer:** The best contact form is short: a name, one way to reach the person, and a message box, plus a line that says when you'll reply. For example: "Your name. Email or phone. How can we help? [Send message] We'll answer by the end of the next business day." Add a field only when it helps you write a better first reply.
 
-Someone on your contact page has already decided you might be the one to help. Maybe they have a baby asleep on one arm, or a ceiling dripping onto the couch, and your form is the last small step. The easier it feels, the more of those people you'll hear from.
+Contact form templates give you ready wording for the fields, buttons, and messages on your contact page. A short, clear form matters because people who reach that page are often ready to ask for help, and each extra field gives them a reason to stop.
 
-These 42 contact form templates are ready to paste into your website builder or form tool. Most are full forms for one kind of business, and the rest cover pieces people tend to forget: the consent line, the thank-you message and the email that goes out right after. A star (*) means the field is required.
+These 42 contact form templates are ready to paste into your website builder or form tool. Most are full forms for one type of business. The rest cover consent lines, thank-you messages, and the email that goes out right after. A star (*) means the field is required.
 
 ## What Makes a Good Contact Form?
 
-A contact form has one job, which is to start a conversation. That's a helpful test when you're deciding what to put in it.
+A good contact form collects enough information for a useful first reply and nothing more. Check yours against these points:
 
-- **It fits on one phone screen.** When the button sits below the fold, try cutting a field or two so it's in view right away.
-- **The button says what happens.** "Get my price" or "Call me back" feels better to press than "Submit," because the person knows what they'll get.
-- **It sets a time.** "By tomorrow at noon" is a promise people can plan around. "We'll be in touch soon" leaves them wondering whether to try someone else.
-- **It offers another way in.** Keep your phone number and hours beside the form, since plenty of people would rather talk.
-- **It helps the person who answers.** A roofer needs an address, and a caterer needs a date. One well-chosen question can save two emails.
+- **It fits on one phone screen.** If people have to scroll to reach the button, try removing a field or two.
+- **The button says what happens.** "Get my price" and "Call me back" are clearer than "Submit," because the person knows what they'll get.
+- **It sets a time.** "By tomorrow at noon" tells people when to expect an answer. "We'll be in touch soon" may lead them to contact someone else.
+- **It offers another way to contact you.** Keep your phone number and hours beside the form, since many people prefer to talk.
+- **It helps the person who answers.** A roofer needs an address, and a caterer needs a date. One relevant question can save two emails.
 
 ## 42 Contact Form Templates
 
@@ -531,35 +531,35 @@ Change the words in [brackets] to match your business. Text inside (parentheses)
 
 ### Trades and Home Services
 
-The first question for a trade is often "how bad is it?" These forms sort the burst pipe from the slow drip, so you know whom to call first.
+Trades need to know how urgent a job is. These forms help you tell a burst pipe from a slow drip, so you know whom to call first.
 
 [[TPL trades]]
 
-### Clinics, Dentists and Vets
+### Clinics, Dentists, and Vets
 
-Keep health details out of an ordinary web form. These ask for the reason in general terms and leave the rest for a private call or a patient portal.
+Keep health details out of an ordinary web form. These forms ask for the reason in general terms and leave the rest for a private call or a patient portal.
 
 [[TPL care]]
 
 [[PROMO]]
 
-### Law, Money and Advice
+### Law, Money, and Advice
 
 [[TPL pros]]
 
-### Restaurants, Venues and Events
+### Restaurants, Venues, and Events
 
-Dates run this kind of work. Put the date near the top, because the answer to "are you free?" decides everything after it.
+Put the date near the top of these forms, because your availability decides whether you can take the booking.
 
 [[TPL hospitality]]
 
-### Online Stores, Software and Special Requests
+### Online Stores, Software, and Special Requests
 
 [[TPL online]]
 
 ### Consent Lines and Small Print
 
-If you plan to send marketing texts, ask for a clear yes and leave the box unticked. US rules on automated marketing texts say people [can't be required to agree as a condition of buying](https://www.law.cornell.edu/cfr/text/47/64.1200), which is why the first line below says so. For anything beyond the basics, a quick check with a lawyer is worth it.
+If you plan to send marketing texts, ask for a clear yes and leave the box unticked. US rules on automated marketing texts say people [can't be required to agree as a condition of buying](https://www.law.cornell.edu/cfr/text/47/64.1200), which is why the first line below says so. For anything beyond the basics, check with a lawyer.
 
 [[TPL small_print]]
 
@@ -567,71 +567,71 @@ If you plan to send marketing texts, ask for a clear yes and leave the box untic
 
 [[TPL after]]
 
-## Which Fields to Keep, and Which to Drop
+## Which Contact Form Fields to Keep
 
-When you're not sure about a field, picture your first reply. If the answer would change what you write, the field has earned its spot.
+Keep a field only if the answer would change your first reply. This table shows when common fields are useful and what to do instead.
 
 | Field | Keep it when | Otherwise |
 |---|---|---|
-| Phone number | You'll call them, or jobs are urgent | Offer "Email or phone" in one box |
+| Phone number | You plan to call, or jobs are urgent | Offer "Email or phone" in one box |
 | Street address | You need it to price or visit | Ask for a ZIP code |
-| Budget | Your prices vary a lot by size | Leave it for the first call |
+| Budget | Your prices vary a lot by size | Ask on the first call |
 | Photo upload | A picture shows the problem faster | Invite photos in your reply |
-| "How did you hear about us?" | You really use the answer each month | Ask in person |
+| "How did you hear about us?" | You use the answer each month | Ask in person |
 | Company name | You sell mostly to businesses | Drop it |
 | Date of birth, card or ID number | Never on a contact form | Collect it later in a secure place |
 
-## Building the Form
+## How to Build a Contact Form
 
-Your website builder most likely has a form block already, and for a three-field form that's often all you need. If you'd like something you can paste into any page, here are two more routes.
+Your website builder most likely includes a form block, which is often enough for a three-field form. If you need a form you can paste into any page, here are two other options.
 
-[Google Forms](https://workspace.google.com/products/forms/) is easy to learn and sends every answer to one place. It looks like a Google page, which some owners don't mind and others do.
+[Google Forms](https://workspace.google.com/products/forms/) is easy to learn and sends every answer to one place. The form looks like a Google page, so it won't match your website's design.
 
 ![Google Forms homepage](/img/blog/shots/google-forms.webp)
 
-[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=contact-form-templates), from the team behind Morning Telos, suits people who want the form and the follow-up in one place. It has ready contact forms, including one that sends each message to the right person, and it can email someone automatically the moment they press the button.
+[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=contact-form-templates), from the team behind Morning Telos, suits people who want the form and the follow-up in one place. It has ready contact forms, including one that sends each message to the right person, and it can email someone automatically as soon as they press the button.
 
-Whichever you choose, there's one habit worth starting: fill out your own form on the first of every month. Forms can break without telling anyone, for example after a website update, and you'd rather find out from a test than from a customer who gave up.
+Whichever you choose, test your own form on the first of every month. Forms can stop working without warning, for example after a website update, and a test finds the problem before a customer does.
 
-## What to Do When a Message Comes In
+## How to Reply to Contact Form Messages
 
-A quick, useful reply is worth more than a perfect form. Here's a simple plan you can share with whoever checks the inbox.
+A quick, useful reply matters more than a perfect form. Share these steps with whoever checks the inbox.
 
-1. **Read for urgency first.** Water, pain, deadlines and "today" go to the top.
-2. **Answer the question they asked.** It's tempting to paste a standard welcome, but people can tell. One sentence about their own problem shows you read it.
-3. **Offer a next step with a time in it.** "I can come by Wednesday at 9 or 1" gets a faster yes than "let us know."
-4. **Follow up once or twice.** People get busy. If they don't answer, send a short note two days later.
+1. **Check for urgency first.** Answer messages about water, pain, deadlines, or "today" before the others.
+2. **Answer the question they asked.** A standard welcome message can look like nobody read the form. Include at least one sentence about their specific problem.
+3. **Offer a next step with a time.** "I can come by Wednesday at 9 or 1" gets a faster answer than "let us know."
+4. **Follow up once or twice.** If they don't answer, send a short note two days later.
 
-For messages that arrive at night, you'll find more wording in our [auto-reply message templates](/blog/auto-reply-message-templates/).
+For messages that arrive at night, see our [auto-reply message templates](/blog/auto-reply-message-templates/).
 
 ### How Your AI Team Can Help
 
-In Morning Telos, each kind of message has a teammate who suits it. Someone asking for a visit gets a draft from Cleo with open times from your calendar. Someone with a question about their bill or order gets a draft from [Irene](/ai-employees/ai-customer-support/), based on what you've taught her. If a new lead goes silent after your first answer, [Midas](/ai-employees/ai-sales-rep/) drafts the follow-up.
+In Morning Telos, a different AI employee handles each type of message. When someone asks for a visit, Cleo drafts a reply with open times from your calendar. When someone has a question about a bill or order, [Irene](/ai-employees/ai-customer-support/) drafts an answer based on what you've taught her. If a new lead stops replying after your first answer, [Midas](/ai-employees/ai-sales-rep/) drafts the follow-up.
 
-You can see the whole story for each person in one place, starting with the form they filled out.
+Each person's history is in one place, starting with the form they filled out.
 
 ![Morning Telos Contacts page showing a customer's timeline, from filling out a form to a quote and follow-up (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
 [[MANUAL]]
 
-## Some People Will Always Call Instead
+## What to Do About Phone Calls
 
-Even a lovely form won't suit a person standing in an inch of water. They'll tap the phone number, and if nobody picks up, your form can't help.
+Some people will call instead of using your form, especially in an emergency such as a flood. If nobody answers the phone, the form can't help them.
 
-Morning Telos doesn't answer phones. If calls slip by while you're working, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=contact-form-templates), made by the same team, covers that side. Its AI agent takes the call at any hour, in English or Spanish, and can book the customer and text them a confirmation. Your phone number stays the same. If you'd rather start with something free, set up a [missed call text back](/blog/missed-call-text-back-templates/) that includes a link to your form.
+Morning Telos doesn't answer phones. If you miss calls while you're working, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=contact-form-templates), made by the same team, covers them. Its AI agent takes the call at any hour, in English or Spanish, and can book the customer and text them a confirmation. Your phone number stays the same. For a free option, set up a [missed call text back](/blog/missed-call-text-back-templates/) that includes a link to your form.
 
-## Common Slips, and How to Fix Them
+## Common Contact Form Mistakes
 
-- **Sending messages to an inbox nobody checks.** It happens a lot when an employee leaves. Look up where your form delivers today.
+- **Sending messages to an inbox nobody checks.** This often happens when an employee leaves. Check where your form delivers today.
 - **Hiding the form.** If "Contact" is only in the footer, add it to the top menu, so people on phones can find it.
-- **Error messages that don't help.** "Invalid input" is confusing. "Please add an @ to your email" tells people what to fix.
-- **Labels that vanish.** When the label sits inside the box, it disappears as soon as someone types. Put it above the box, which also helps people who use screen readers.
-- **Asking for everything now.** Once someone books, you can send a longer form. Our [intake form templates](/blog/intake-form-templates/) are made for that second step.
+- **Unclear error messages.** "Invalid input" is confusing. "Please add an @ to your email" tells people what to fix.
+- **Labels inside the box.** These labels disappear as soon as someone types. Put each label above the box, which also helps people who use screen readers.
+- **Asking for everything at once.** After someone books, you can send a longer form. Our [intake form templates](/blog/intake-form-templates/) are made for that second step.
 
 [[OFFER]]
 
-## Make It Easy to Reach You
+## Choose Your Contact Form Template
 
-The three-field version is a good start if you have nothing yet. If you'd rather use the form for your trade, trim it until it fits on your own phone. Then send yourself a message and see how it feels from the other side.
+Start with the three-field version if you don't have a form yet. If you prefer the template for your trade, shorten it until it fits on a phone screen. Then send yourself a test message to check that it works.
 
-When you'd like help with what comes next, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=contact-form-templates). Online shops can see how the team handles order questions on the [ecommerce page](/solutions/ecommerce/). Here's to more hellos in your inbox.
+After the form is live, someone still has to answer each message. Morning Telos helps with that work, because its AI employees draft replies, offer open times, and follow up. [Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=contact-form-templates). Online shops can see how the team handles order questions on the [ecommerce page](/solutions/ecommerce/).

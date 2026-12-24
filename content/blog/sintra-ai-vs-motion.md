@@ -47,10 +47,10 @@ You'll also find recommendations by type of business, plus an alternative for ow
 | How it charges | Per workspace, unlimited members | Per person |
 | Free plan | No | No |
 | Try before you pay | 14-day money-back guarantee | Free trial, billing details needed |
-| Social posts, images and video | Yes | No |
+| Social posts, images, and video | Yes | No |
 | Plans your calendar | Edits events when you approve | Builds and rebuilds your whole day |
 | Projects and Gantt charts | No | Yes, Gantt on Business AI |
-| AI that does the work | 12 role-based helpers | Drafts docs, notes and reports, schedules tasks |
+| AI that does the work | 12 role-based helpers | Drafts docs, notes, and reports, and schedules tasks |
 
 ![Sintra AI homepage](/img/blog/shots/sintra-home.webp)
 

@@ -55,7 +55,7 @@ entries:
       - One-tap automatic captions
       - AI voices for clips without talking
       - Removes backgrounds and noise
-      - Phone, tablet, desktop and web apps
+      - Phone, tablet, desktop, and web apps
       - Free plan that covers the basics
 
       **Cons**

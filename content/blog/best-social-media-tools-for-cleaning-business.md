@@ -142,7 +142,7 @@ entries:
 
       **Pros**
 
-      - Edits on a phone, tablet or computer
+      - Edits on a phone, tablet, or computer
       - Automatic captions from your speech
       - AI voice for people who don't want to speak on camera
       - Noise removal reduces vacuum sound

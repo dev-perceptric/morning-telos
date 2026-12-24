@@ -52,7 +52,7 @@ entries:
 
       **Pros**
 
-      - Text, images, video, links and PDFs
+      - Text, images, video, links, and PDFs
       - Separate queues for profile and Page
       - Reply to comments without opening LinkedIn
       - Clear post analytics
@@ -82,7 +82,7 @@ entries:
 
       **Pros**
 
-      - PDF, video and multi-picture posts
+      - PDF, video, and multi-picture posts
       - Choose the audience for profile posts
       - First comment goes up with the post
       - Reply to Page comments in the inbox
@@ -383,7 +383,7 @@ LinkedIn has a few formats that other networks don't, so check that a tool suppo
 
 Most tools include:
 
-- ✅ Posts for a profile, a Page or both
+- ✅ Posts for a profile, a Page, or both
 - ✅ Text, pictures, video, and PDFs
 - ✅ A queue with regular time slots
 - ✅ Views, likes, and comments in one report

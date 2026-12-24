@@ -117,7 +117,7 @@ entries:
       - Takeaways summarize results in plain language
       - Two years of data on paid plans
       - PDF, CSV, and markdown report exports
-      - Covers 12 networks, X and Substack included
+      - Covers 12 networks, including X and Substack
       - Three channels on a permanent free plan
 
       **Cons**
