@@ -1,29 +1,29 @@
 ---
 title: '30+ Missed Call Text Back Templates ("Sorry I Missed Your Call")'
-description: "Copy-and-paste missed call text back templates for business hours, after hours, weekends, emergencies and trades like HVAC, plumbing, dental and law."
+description: "Missed call text back templates to copy and paste for business hours, after hours, weekends, emergencies, and trades like HVAC, plumbing, dental, and law."
 category: templates
 date: 2026-11-16
 image: /img/blog/missed-call-text-back.webp
 image_alt: "Marble statue of a smiling young Greek man talking on a smartphone"
 team: [midas, cleo]
 manual:
-  title: "Sending these by hand?"
-  text: "Watching the call log and texting each missed caller yourself is easy to forget on a busy day. Your phone system or a texting app can send these automatically."
+  title: "Do you text missed callers by hand?"
+  text: "Checking the call log and texting each missed caller yourself is easy to forget on a busy day. Your phone system or a texting app can send these texts automatically."
   link_text: "See how it works for home services"
   link: "/solutions/home-services/"
 offer:
   kicker: "Your AI team at Morning Telos"
-  title: "Every lead followed up"
-  text: "When a lead emails or fills out your form, Midas drafts a reply in minutes and follows up until there's a call. Cleo offers open times from your calendar."
+  title: "AI follow-up for email and web leads"
+  text: "When a lead emails or fills out your form, Midas drafts a reply in minutes and follows up until a call is booked. Cleo offers open times from your calendar."
   points:
     - "Replies drafted in minutes"
     - "Follow-ups until the call is booked"
     - "Open times from your calendar"
     - "Every lead saved with a next step"
   cta: "Start your free trial"
-  side_title: "Still losing leads to slow replies?"
-  side_text: "Midas answers every email and form lead."
-promo: "Texts catch the caller. The next step is a real reply: [Midas](/ai-employees/ai-sales-rep/) at Morning Telos answers every email and web form lead and follows up until the call is booked. Here's [what an AI receptionist costs](/blog/ai-receptionist-cost/)."
+  side_title: "Reply to new leads faster"
+  side_text: "Midas answers every email and web form lead."
+promo: "A text back covers missed calls. For leads that arrive by email or web form, [Midas](/ai-employees/ai-sales-rep/) at Morning Telos replies and follows up until the call is booked. If you want calls answered too, see [what an AI receptionist costs](/blog/ai-receptionist-cost/)."
 stats:
   - n: "78%"
     text: "of consumers have given up on a business after an unanswered call."
@@ -150,42 +150,42 @@ templates:
         Thank you for calling [Business]. Sorry we missed you. Please reply with your name and the best time to call you back. To protect your privacy, please don't share case details by text.
 faqs:
   - q: "What is a missed call text back?"
-    a: "It's an automatic text that goes to anyone whose call you didn't answer. It tells them who you are, says sorry and gives them a quick way to keep the conversation going by text."
+    a: "A missed call text back is an automatic text sent to anyone whose call you didn't answer. It tells them who you are, apologizes for missing the call, and gives them a quick way to continue the conversation by text."
   - q: "What should I say when I miss a customer's call?"
-    a: "Say who you are, say sorry and give one next step. For example: Hi, this is [Business]. Sorry we missed your call! How can we help? Reply here and we'll get right back to you."
+    a: "Say who you are, apologize, and give one next step. For example: \"Hi, this is [Business]. Sorry we missed your call! How can we help? Reply here and we'll get right back to you.\""
   - q: "How fast should a missed call text go out?"
-    a: "As fast as you can, ideally within a minute. The caller is still thinking about the call, and they may be about to try another business."
+    a: "A missed call text should go out as fast as possible, ideally within a minute. At that point the caller still has your business in mind and may be about to try another one."
   - q: "Is it legal to text people who called my business?"
     a: "Rules vary by country and state. Most businesses keep the first text about the call itself, don't add callers to marketing lists without permission, and honor STOP replies right away. Ask a lawyer if you're unsure."
   - q: "What if the caller used a landline?"
-    a: "Landlines usually can't get texts, so the message won't arrive. Some tools can check whether a number can take texts. Either way, call back anyone who doesn't reply."
+    a: "Landlines usually can't receive texts, so the message won't arrive. Some tools can check whether a number accepts texts. In either case, call back anyone who doesn't reply."
 sources:
   - title: "CallRail, missed calls survey (2025)"
     url: "https://www.callrail.com/blog/missed-calls-cost-businesses-more-than-ever"
 ---
 
-> **Short answer:** A missed call text back is an automatic text sent to anyone whose call you didn't answer. Keep it short: say who you are, say sorry and give one next step. For example: "Hi, this is [Business]. Sorry we missed your call! How can we help? Reply here and we'll get right back to you."
+> **Short answer:** A missed call text back is an automatic text sent to anyone whose call you didn't answer. Keep it short: say who you are, say sorry, and give one next step. For example: "Hi, this is [Business]. Sorry we missed your call! How can we help? Reply here and we'll get right back to you."
 
-Every business misses calls. Maybe you're on a job or closed for the night.
+Missed call text back is a quick way to keep a customer in contact when you can't answer the phone, such as when you're on a job or closed for the night. Many callers don't wait for a callback.
 
-The problem is what callers do next. In CallRail's 2025 survey of 1,000 U.S. consumers, many said they'd simply move on:
+In CallRail's 2025 survey of 1,000 U.S. consumers, many said they'd contact another business instead:
 
 [[STATS]]
 
-A quick text keeps that caller talking to you. This guide has templates for business hours, nights, weekends, emergencies and eight trades. Swap the words in [brackets] for your own details.
+This guide has text templates for business hours, nights, weekends, emergencies, and eight trades. Replace the words in [brackets] with your own details. You'll also find advice on when to send each text and which mistakes to avoid.
 
-## What makes a good missed call text back?
+## What Makes a Good Missed Call Text Back?
 
-- **Send it fast:** The best time is right after the call ends, while the caller still has their phone in hand.
+- **Send it fast:** The best time is right after the call ends, while the caller is still holding their phone.
 - **Say who you are:** Put your business name in the first line. The caller may not have your number saved.
-- **Say sorry, then offer help:** A short "Sorry we missed your call" sets a friendly tone.
-- **Give one next step:** Ask them to reply, share a booking link or promise a callback time. Pick one per text.
+- **Say sorry, then offer help:** A short "Sorry we missed your call" is enough.
+- **Give one next step:** Ask them to reply, share a booking link, or promise a callback time. Use one per text.
 - **Match the time of day:** A daytime text can promise a quick callback. A night text should say when you'll be back.
-- **Keep it short:** Aim for two or three short sentences. Long texts get skimmed.
+- **Keep it short:** Aim for two or three short sentences. People tend to skim long texts.
 
 ## 34 missed call text back templates
 
-Pick the group that fits the moment, then edit the wording so it sounds like you.
+Choose the group that fits the situation, then edit the wording to match how your business writes.
 
 ### General "sorry I missed your call" texts
 
@@ -201,7 +201,7 @@ Pick the group that fits the moment, then edit the wording so it sounds like you
 
 ### Busy on a job
 
-These work best when they come from a real person's name, like the owner or the tech on the job.
+These work best when they come from a real person's name, like the owner or the technician on the job.
 
 [[TPL busy]]
 
@@ -213,7 +213,7 @@ These work best when they come from a real person's name, like the owner or the 
 
 ### With a quick question
 
-A question they can answer in one word makes it easy to reply.
+A question that takes one word to answer makes it easy to reply.
 
 [[TPL question]]
 
@@ -223,13 +223,13 @@ A question they can answer in one word makes it easy to reply.
 
 ### By industry
 
-Trade-specific versions for [home services](/solutions/home-services/), [clinics](/solutions/clinics/), salons, [real estate](/solutions/real-estate/) and law firms.
+These versions are written for [home services](/solutions/home-services/), [clinics](/solutions/clinics/), salons, [real estate](/solutions/real-estate/), and law firms.
 
 [[TPL industry]]
 
 [[MANUAL]]
 
-## When to send a missed call text
+## When to Send a Missed Call Text
 
 | Situation | When to send | Template to use |
 |---|---|---|
@@ -240,20 +240,22 @@ Trade-specific versions for [home services](/solutions/home-services/), [clinics
 | Caller replies that it's urgent | Right away, then call them | Emergency routing |
 | No reply to the first text | Next business day | Next-day follow-up |
 
-## Tips and mistakes to avoid
+## Missed Call Text Tips and Common Mistakes
 
 - **Text from your business number.** Replies should come back to the same number the customer called.
-- **Promise only what you can keep.** If you say "within an hour," call back within an hour.
+- **Promise only what you can deliver.** If you say "within an hour," call back within an hour.
 - **Send one text per caller per day.** If the same person calls three times, they should get one text.
-- **Send urgent replies to a real phone.** Don't let an emergency sit in an inbox until morning.
-- **Ask for privacy in sensitive fields.** Dental offices, clinics and law firms should ask callers to keep health or case details out of texts.
+- **Send urgent replies to a phone someone answers.** An emergency shouldn't wait in an inbox until morning.
+- **Ask for privacy in sensitive fields.** Dental offices, clinics, and law firms should ask callers to keep health or case details out of texts.
 - **Add "Reply STOP to opt out" to follow-ups.** Then honor it right away.
 - **Track which texts get replies.** Try two versions for a month and keep the one that works better.
 
 [[OFFER]]
 
-## Set up missed call text back
+## How to Set Up Missed Call Text Back
 
-You can copy these templates into your phone system today. If you'd rather have it done for you, with the right message for each time of day and urgent replies sent to your team, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup).
+Copy these templates into your phone system or texting app, and set a different message for each time of day. Send urgent replies to a team member who can call back.
 
-We work with plumbers, HVAC companies and other [home service businesses](/solutions/home-services/). Running a dental office? See our [dental appointment reminder templates](/blog/dental-appointment-reminder-templates/) too.
+Morning Telos doesn't send texts or answer calls. It covers the leads who email or fill out your web form: Midas replies, follows up, and offers times to talk. You can [start a free Morning Telos trial](https://chat.morningtelos.com/#signup) to test it with your own leads.
+
+Plumbers, HVAC companies, and other trades can read more on the [home services page](/solutions/home-services/). Dental offices can also use the [dental appointment reminder templates](/blog/dental-appointment-reminder-templates/).

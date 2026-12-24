@@ -1,27 +1,27 @@
 ---
 title: "50+ Instagram Caption Templates (Copy & Paste)"
-description: "Copy-and-paste Instagram caption templates for small businesses: services, before and after shots, reviews, tips, offers, holidays and a set for each industry."
+description: "Copy-and-paste Instagram caption templates for small businesses: services, before and after photos, reviews, tips, offers, holidays, and sets by industry."
 category: templates
 date: 2027-01-09
 image: /img/blog/instagram-caption-templates.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
-  title: "Writing captions by hand?"
-  text: "Coming up with a fresh caption for every photo can eat an hour a day, and posts get skipped on busy weeks. Your AI team can draft a full week of captions from your own photos and notes."
+  title: "Draft a Week of Captions With AI"
+  text: "Writing a new caption for every photo can take an hour a day, and posts get skipped on busy weeks. Your AI team can draft a full week of captions from your own photos and notes."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Instagram captions, drafted for you"
-  text: "Leo plans your week of posts, writes each caption in your voice and schedules it to Instagram."
+  title: "Get Your Instagram Captions Drafted"
+  text: "Leo plans your week of posts, writes each caption in your voice, and schedules it to Instagram."
   points:
     - "A week of posts planned at once"
     - "Captions in your own voice"
     - "Scheduled to Instagram and more"
-    - "Gets to know your tone as you edit"
+    - "Learns your tone from your edits"
   cta: "Start your free trial"
-promo: "Out of ideas by Wednesday? [Leo](/ai-employees/ai-social-media-manager/) plans your posts for the week at Morning Telos and writes the captions."
+promo: "Need captions for the whole week? [Leo](/ai-employees/ai-social-media-manager/) plans your posts at Morning Telos and writes the captions."
 templates:
   services:
     - title: "Meet a service"
@@ -345,36 +345,36 @@ templates:
         [He/She/They] started in [month] and now [result]. So proud of the work.
 faqs:
   - q: "What should I write in an Instagram caption for my business?"
-    a: "Start with one line that makes people stop, like a question or a clear before and after. Add a sentence or two about the photo, then tell people what to do next, such as book through the link in your bio."
+    a: "Start with one line that gets attention, like a question or a clear before and after. Add a sentence or two about the photo, then tell people what to do next, such as book through the link in your bio. Keep each caption to one idea, and write the way you talk to customers."
   - q: "How long should an Instagram caption be?"
-    a: "Most small business captions work best at one to four short lines. Only the first line or so shows before people tap more, so put the most important words first. Longer captions are fine for stories and tips."
+    a: "An Instagram caption for a small business usually works best at one to four short lines. Only the first line or so shows before people tap more, so put the most important words first. Longer captions are fine for stories and tips, as long as the first line explains what the post is about."
   - q: "How many hashtags should I use?"
-    a: "A handful of specific hashtags usually works better than a long list. Mix your city or area with your service, like your town name plus your trade. Skip broad tags that millions of posts already use."
+    a: "A few specific hashtags usually work better than a long list. Combine your city or area with your service, like your town name plus your trade. Skip broad tags that millions of posts already use, because they don't tell people where you work or who you serve."
   - q: "Can I use the same caption on Facebook?"
-    a: "Yes, most of these work on Facebook too. Swap \"link in bio\" for a real link, since Facebook posts can hold one, and drop most of the hashtags."
+    a: "Yes, most of these captions work on Facebook too. Replace \"link in bio\" with a direct link, since Facebook posts can hold one, and remove most of the hashtags. The rest of the caption can stay the same, including the first line and the call to action."
   - q: "How often should a small business post on Instagram?"
-    a: "Pick a pace you can keep, like three posts a week. Posting on a steady schedule matters more than posting every day for a week and then nothing for a month."
+    a: "Choose a pace you can keep, such as three posts a week. A steady schedule matters more than posting every day for a week and then stopping for a month. If you only have time for one post a week, share a before and after or a customer review."
 ---
-> **Short answer:** A good Instagram caption for a small business opens with one line that stops the scroll, adds a sentence of detail and ends with a clear next step. For example: "Before and after: [Service] in [Neighborhood]. Swipe to see the change. Want results like this? Link in bio."
+> **Short answer:** A good Instagram caption for a small business opens with one line that gets attention, adds a sentence of detail, and ends with a clear next step. For example: "Before and after: [Service] in [Neighborhood]. Swipe to see the change. Want results like this? Link in bio."
 
-You took a great photo of a finished job. Then you stared at the caption box for ten minutes and posted it with "New work" and a few hashtags. Most owners have been there.
+Instagram caption templates give you a structure to fill in, so you don't have to write each caption from the start. Many business owners have good photos of their work but post them with "New work" and a few hashtags. That tells followers little about the service or how to book it.
 
-This guide is for anyone who runs Instagram for a small business: plumbers and cleaners, clinics, salons, agencies and local shops. You don't need to be a writer. You need a starting point you can fill in fast.
+This guide includes 54 caption templates in 9 groups. It's for anyone who runs Instagram for a small business, including plumbers, cleaners, clinics, salons, agencies, and local shops.
 
-Inside you'll find 54 caption templates in 9 groups. They cover services, behind-the-scenes posts, before and after shots, reviews, tips, offers, questions for your followers, holidays and a set for each industry.
+The groups cover services, behind-the-scenes posts, before and after photos, reviews, tips, offers, questions for followers, holidays, and specific industries. You'll also find a weekly posting plan and a list of common mistakes.
 
 ## What Makes a Good Instagram Caption?
 
-- **Hook first:** only the first line or so shows before people tap "more." Make it a question, a result or a bold claim you can back up.
-- **One idea per post:** a caption that tries to sell three services sells none. Pick one thing to talk about.
-- **Sound like you:** write the way you talk to customers at the counter. Short sentences beat polished copy.
-- **A clear next step:** tell people what to do. Book through the link in bio, send a DM, save the post or comment below.
-- **Local words help:** your town, your neighborhood and your trade tell Instagram and new followers who you serve.
-- **Ask before you share:** get a customer's OK before you post their face, their home or their name.
+- **Put the main point first:** Only the first line or so shows before people tap "more." Make it a question, a result, or a claim you can support.
+- **Cover one idea per post:** A caption that promotes three services is hard to follow. Choose one topic.
+- **Use your own voice:** Write the way you talk to customers. Short sentences work better than formal copy.
+- **Give a clear next step:** Tell people what to do. They can book through the link in bio, send a DM, save the post, or comment below.
+- **Include local words:** Your town, neighborhood, and trade tell Instagram and new followers who you serve.
+- **Ask for permission:** Get a customer's agreement before you post their face, their home, or their name.
 
 ## 54 Instagram Caption Templates
 
-Replace anything in square brackets. [Hashtags] means a few local and service hashtags, like your town plus your trade.
+Replace anything in square brackets with your own details. [Hashtags] means a few local and service hashtags, like your town plus your trade.
 
 ### Show Off a Service or Product
 
@@ -384,19 +384,19 @@ Use these when you want people to know what you sell and how to book it.
 
 ### Behind the Scenes and Your Team
 
-People buy from people. These help followers put faces to your business name.
+These captions introduce your team and show how you work, so followers know who they'll deal with.
 
 [[TPL behind_scenes]]
 
 ### Before and After Posts
 
-Before and after photos are the easiest posts to make if you do hands-on work. Shoot from the same spot both times so the change is clear.
+Before and after photos are among the easiest posts to make if you do hands-on work. Take both photos from the same spot so the change is clear.
 
 [[TPL before_after]]
 
 ### Customer Reviews and Stories
 
-Turn a good review into a post. Always ask the customer before you use their name or photo.
+Use these to turn a good review into a post. Always ask the customer before you use their name or photo.
 
 [[TPL reviews]]
 
@@ -404,71 +404,71 @@ Turn a good review into a post. Always ask the customer before you use their nam
 
 ### Tips and How-Tos
 
-Tip posts get saved and shared, which helps new people find you. Keep each one to a single tip.
+People save and share tip posts, which helps new people find you. Keep each post to a single tip.
 
 [[TPL tips]]
 
 ### Offers, Launches and Booking Pushes
 
-Use these sparingly. If every post is a sale, followers start to scroll past.
+Use these sparingly. If every post is a sale, followers start to ignore them.
 
 [[TPL offers]]
 
 ### Questions and Polls for Your Followers
 
-These posts invite comments. Reply to every comment in the first hour or two so the conversation keeps going. That's easier with [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=instagram-caption-templates), from the team behind Morning Telos, because it gathers comments in one inbox and you can answer them between jobs.
+These posts invite comments. Reply to each comment in the first hour or two to keep the conversation going. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=instagram-caption-templates), from the team behind Morning Telos, helps by collecting comments in one inbox, so you can answer them between jobs.
 
 [[TPL engagement]]
 
 ### Holidays and Seasons
 
-Plan these a few weeks ahead so you're not scrambling the night before.
+Plan these a few weeks ahead so they're ready to publish on the day.
 
 [[TPL seasonal]]
 
 ### By Industry
 
-Short versions for the most common kinds of small business. Mix them with the groups above.
+These are short versions for the most common types of small business. Combine them with the groups above.
 
 [[TPL industry]]
 
-## Who Drafts Instagram Captions in Morning Telos
+## How Morning Telos Writes Instagram Captions
 
-In Morning Telos, captions are a job for [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans a week of posts at a time, writes each caption from what he knows about your business, and schedules it to Instagram, Facebook and the other networks you connect. You can edit a caption, ask for a new one or approve it as is.
+[Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in Morning Telos, plans a week of posts at a time. He writes each caption from what he knows about your business and schedules it to Instagram, Facebook, and the other networks you connect. You can edit a caption or ask for a new one.
 
-Theseus, the AI SEO specialist, does keyword research. That helps you pick the words people in your area use when they search for your kind of business, which is handy for captions and your bio too.
+Theseus, the AI SEO specialist, does keyword research. It shows the words people in your area use when they search for your type of business, which you can use in captions and in your bio.
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-social.webp)
 
 [[MANUAL]]
 
-## A Simple Weekly Posting Plan
+## A Weekly Instagram Posting Plan
 
-You don't need to post every day. A steady plan you can stick to works better. Here's one that fits most small businesses at three to five posts a week.
+A steady schedule works better than daily posting you can't keep up. This plan fits most small businesses at three to five posts a week.
 
 | Day | Post type | Template group |
 |---|---|---|
 | Monday | A quick tip or myth | Tips and How-Tos |
 | Tuesday | A recent job or result | Before and After |
 | Wednesday | A team member or a look inside | Behind the Scenes |
-| Thursday | A service, product or offer | Show Off a Service, or Offers |
+| Thursday | A service, product, or offer | Show Off a Service, or Offers |
 | Friday | A review or a question for followers | Reviews, or Questions and Polls |
 
-Swap in a holiday post when one comes up. If you only have time for one post a week, make it a before and after or a review. Those show real work from real customers.
+Replace one of these with a holiday post when needed. If you only have time for one post a week, choose a before and after or a review, because both show real work for real customers.
 
-Your Instagram bio should tell the same story as your website. If yours needs a refresh, these about us page templates can help you get the wording right in both places.
+Your Instagram bio should match the message on your website. If yours needs an update, these about us page templates can help you write both.
 
-## Mistakes to Avoid
+## Instagram Caption Mistakes to Avoid
 
-- **Burying the point.** If the first line is "Happy Monday everyone," most people won't tap to read the rest.
-- **Hashtag walls.** A long block of hashtags looks like spam. Use a few that fit the post.
-- **Only selling.** Mix in tips, people and stories. Offers work best when they're the odd post out.
-- **No next step.** Every caption should tell people what to do, even if it's only "save this for later."
-- **Posting faces or homes without asking.** Get a clear OK from the customer first, in writing if you can.
-- **Ignoring DMs and comments.** Instagram is a two-way channel. Check messages daily, and set up an auto reply for nights and weekends. For calls that come in after you close, these after-hours voicemail scripts work well alongside it.
+- **Hiding the main point.** If the first line is "Happy Monday everyone," most people won't tap to read the rest.
+- **Using too many hashtags.** A long block of hashtags looks like spam. Use a few that fit the post.
+- **Only selling.** Include tips, people, and stories. Offers work best when they're a small share of your posts.
+- **Leaving out the next step.** Every caption should tell people what to do, even if it's only "save this for later."
+- **Posting faces or homes without asking.** Get clear permission from the customer first, in writing if you can.
+- **Ignoring DMs and comments.** Check messages daily, and set up an auto reply for nights and weekends. For calls that come in after you close, use these after-hours voicemail scripts.
 
 [[OFFER]]
 
-## Post More Often Without Writing Every Caption
+## Get Help Writing Instagram Captions
 
-The best caption is the one that gets posted. If writing them keeps getting pushed to next week, let an AI team draft the week for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=instagram-caption-templates) and see what Leo plans for your first week. If you run a trade business, see how it works for [home services](/solutions/home-services/).
+These templates cover most of the posts a small business needs. If you don't have time to fill them in each week, Morning Telos can draft the captions for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=instagram-caption-templates) to see what Leo plans for your first week. If you run a trade business, see how it works for [home services](/solutions/home-services/).

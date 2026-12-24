@@ -1,29 +1,29 @@
 ---
 title: "30+ After-Hours Voicemail Greeting & Text Scripts"
-description: "Copy-and-paste after-hours voicemail greetings for evenings, weekends, holidays, lunch breaks and emergency lines, plus matching texts to send callers."
+description: "After-hours voicemail greetings to copy and paste for evenings, weekends, holidays, lunch breaks, and emergency lines, plus matching texts to send callers."
 category: templates
 date: 2026-11-16
 image: /img/blog/after-hours-voicemail-scripts.webp
 image_alt: "Marble statue of a Greek woman holding a small lit oil lamp"
 team: [irene, midas, cleo]
 manual:
-  title: "Calling everyone back by hand?"
-  text: "Listening to voicemails every morning and writing back to each caller takes time, and callers wait all night. Your AI team can draft the replies to after-hours emails and forms, so people hear back first thing."
+  title: "Do you return every after-hours message yourself?"
+  text: "Checking messages each morning and replying to each person takes time, and customers wait overnight for an answer. An AI team can draft replies to after-hours emails and forms, so people hear back first thing."
   link_text: "See how it works for clinics"
   link: "/solutions/clinics/"
 offer:
   kicker: "Your AI team at Morning Telos"
-  title: "After-hours follow-up, handled"
-  text: "Irene and Midas answer the emails and web forms that come in after hours, and Cleo offers open times from your calendar."
+  title: "AI employees for after-hours follow-up"
+  text: "Irene and Midas answer the emails and web forms that arrive after hours, and Cleo offers open times from your calendar."
   points:
     - "Replies drafted overnight"
     - "Open times from your calendar"
     - "Urgent messages flagged for you"
     - "Runs on the days you choose"
   cta: "Start your free trial"
-  side_title: "Want every message answered by morning?"
+  side_title: "Reply to every after-hours email by morning"
   side_text: "Your AI team drafts the replies overnight."
-promo: "Voicemail can't book a visit. With Morning Telos, [Irene](/ai-employees/ai-customer-support/) and [Midas](/ai-employees/ai-sales-rep/) answer the emails and forms that arrive after hours, so every caller hears back first thing."
+promo: "Voicemail can't book a visit. With Morning Telos, [Irene](/ai-employees/ai-customer-support/) and [Midas](/ai-employees/ai-sales-rep/) answer the emails and forms that arrive after hours, so those customers hear back first thing."
 stats:
   - n: "78%"
     text: "of consumers have given up on a business after an unanswered call."
@@ -140,15 +140,15 @@ templates:
         Hi, this is [Business]. We're closed right now. For urgent maintenance, like a leak or no heat, call [Phone]. For routine repairs, submit a request here: [Link]. If anyone is in danger, call 911.
 faqs:
   - q: "What should an after-hours voicemail greeting say?"
-    a: "Say your business name, that you're closed, your hours and when you'll call back. If you offer emergency service, say how to reach the on-call line, and tell callers with a life-threatening emergency to hang up and call 911."
+    a: "An after-hours voicemail greeting should give your business name, say that you're closed, and state your hours and when you'll call back. If you offer emergency service, explain how to reach the on-call line. Tell callers with a life-threatening emergency to hang up and call 911."
   - q: "How long should an after-hours voicemail greeting be?"
-    a: "Aim for about 20 to 30 seconds. Put the most important details first, like your name, your hours and any emergency instructions."
+    a: "Aim for about 20 to 30 seconds. Put the most important details first, such as your business name, your hours, and any emergency instructions. Long greetings lead some callers to hang up before the beep."
   - q: "Should I send a text after a missed after-hours call?"
-    a: "Yes, if your phone system can text from your business number. Many callers won't leave a voicemail, and a quick text lets them reply or book without waiting for morning. Only text people who called you, and don't ask for private medical or legal details by text."
+    a: "Yes, if your phone system can text from your business number. Many callers won't leave a voicemail, and a short text lets them reply or book without waiting for morning. Only text people who called you, and don't ask for private medical or legal details by text."
   - q: "Do I need a separate voicemail greeting for holidays?"
-    a: "Yes. Update your greeting before each holiday with the exact days you're closed and the day you'll start returning calls. Set a reminder to switch it back when you reopen."
+    a: "Yes. Update your greeting before each holiday with the exact days you're closed and the day you'll start returning calls. Set a reminder to switch back to the standard greeting when you reopen."
   - q: "Is an AI receptionist better than after-hours voicemail?"
-    a: "An AI receptionist can answer the call, answer common questions and book an appointment, so the caller gets help right away. Voicemail is cheaper and simpler, but the caller has to wait for a callback. Our [AI receptionist cost guide](/blog/ai-receptionist-cost/) compares prices."
+    a: "An AI receptionist can answer the call, respond to common questions, and book an appointment, so the caller gets help right away. Voicemail is cheaper and easier to set up, but the caller has to wait for a callback. The [AI receptionist cost guide](/blog/ai-receptionist-cost/) compares prices."
 sources:
   - title: "CallRail, missed calls survey (2025)"
     url: "https://www.callrail.com/blog/missed-calls-cost-businesses-more-than-ever"
@@ -158,28 +158,28 @@ sources:
     url: "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm"
 ---
 
-> **Short answer:** A good after-hours voicemail greeting says your business name, tells callers you're closed, gives your hours and says when you'll call back. If you offer emergency service, explain how to reach the on-call line, and tell anyone with a life-threatening emergency to call 911. Example: "Hi, you've reached [Business]. We're closed right now. Leave your name and number and we'll call you back tomorrow by [Time]."
+> **Short answer:** A good after-hours voicemail greeting says your business name, tells callers you're closed, gives your hours, and says when you'll call back. If you offer emergency service, explain how to reach the on-call line, and tell anyone with a life-threatening emergency to call 911. Example: "Hi, you've reached [Business]. We're closed right now. Leave your name and number and we'll call you back tomorrow by [Time]."
 
-Calls don't stop when you lock the door. People call about a leaky pipe at 8 p.m., a sick child on Saturday or a legal problem over a holiday weekend.
+An after-hours voicemail greeting tells callers you're closed, when you'll call back, and what to do if the call is urgent. Many calls come in outside business hours: a leaking pipe at 8 p.m., a sick child on Saturday, or a legal problem over a holiday weekend. A greeting without those details leaves callers unsure whether to wait or call another business.
 
-This guide is for clinics, law firms, home service companies, property managers and any business that gets calls after hours. You'll find 31 scripts: voicemail greetings for every situation, plus short texts to send callers so they aren't left waiting.
+This guide has 31 scripts for clinics, law firms, home service companies, property managers, and any other business that gets calls after hours. It includes voicemail greetings for each situation and short texts to send callers after a missed call.
 
-Callers don't wait long for an answer:
+Response time matters because callers often contact another business when no one answers:
 
 [[STATS]]
 
 ## What makes a good after-hours voicemail greeting?
 
-- **Say your business name first.** Callers want to know right away that they dialed the right number.
+- **Say your business name first.** Callers want to confirm that they dialed the right number.
 - **Give your hours.** Tell people when you open again so they know when to expect a call.
-- **Say when you'll call back.** "By 10 a.m. tomorrow" is more reassuring than "as soon as possible."
+- **Say when you'll call back.** "By 10 a.m. tomorrow" is more useful than "as soon as possible."
 - **Handle emergencies clearly.** Tell callers with a life-threatening emergency to hang up and call 911. Give urgent callers your on-call number or a menu option.
-- **Keep it short.** Aim for 20 to 30 seconds. Put the most important details at the start.
-- **Give another way to reach you.** A booking link or "text this number" helps callers who won't leave a message.
+- **Keep it short.** Aim for 20 to 30 seconds, with the most important details at the start.
+- **Give another way to reach you.** A booking link or a number to text helps callers who won't leave a message.
 
 ## 31 after-hours voicemail greetings and text scripts
 
-Read greetings slowly and smile while you record. Replace anything in [brackets] with your own details.
+Read each greeting slowly and in a friendly tone when you record it. Replace anything in [brackets] with your own details.
 
 ### Standard after-hours greetings
 
@@ -205,7 +205,7 @@ Read greetings slowly and smile while you record. Replace anything in [brackets]
 
 ### After-hours texts to send callers
 
-These match the greetings above. Send them from your business number right after a missed call or a voicemail.
+These texts match the greetings above. Send them from your business number right after a missed call or a voicemail.
 
 [[TPL texts]]
 
@@ -215,7 +215,7 @@ These match the greetings above. Send them from your business number right after
 
 [[MANUAL]]
 
-## Which greeting to use when
+## Which After-Hours Greeting to Use
 
 | Situation | Greeting | Text to pair with it |
 |---|---|---|
@@ -226,25 +226,27 @@ These match the greetings above. Send them from your business number right after
 | Lunch break | Lunch greeting | Usually none needed |
 | Caller left a voicemail | Any of the above | Text after someone leaves a voicemail |
 
-## Voicemail, answering service or AI receptionist?
+## Voicemail, Answering Service, or AI Receptionist?
 
-A voicemail greeting is free and takes five minutes to record. The trade-off is that every caller has to wait for a callback, and some will call someone else instead.
+A voicemail greeting is free and takes about five minutes to record. The drawback is that every caller has to wait for a callback, and some will call another business instead.
 
 Having a person answer costs more. A full-time receptionist earns a median of $38,010 a year, or $18.27 an hour, according to the [U.S. Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm). One person also can't cover every night and weekend.
 
-An AI receptionist sits in between. It can answer the call at any hour, answer common questions and book appointments. For real prices, see our [AI receptionist cost guide](/blog/ai-receptionist-cost/).
+An AI receptionist falls between the two. It can answer calls at any hour, respond to common questions, and book appointments. For current prices, see the [AI receptionist cost guide](/blog/ai-receptionist-cost/).
 
-## Tips and mistakes to avoid
+## Common After-Hours Voicemail Mistakes to Avoid
 
 - **Forgetting to change your holiday greeting back.** Set a calendar reminder for the day you reopen.
 - **Promising a callback time you can't keep.** If you say "by 10 a.m.," make sure someone actually calls by then.
-- **Rambling.** Long greetings make people hang up before the beep.
+- **Recording a long greeting.** Callers may hang up before the beep.
 - **Leaving out the 911 line.** If you run any kind of emergency line, always tell callers with a life-threatening emergency to call 911 first.
 - **Asking for private details.** Clinics and law firms shouldn't ask callers to leave medical or case details by text.
-- **Letting your mailbox fill up.** A full mailbox means callers can't leave a message at all. Clear it every morning.
+- **Letting your mailbox fill up.** Callers can't leave a message when the mailbox is full. Clear it every morning.
 
 [[OFFER]]
 
-## Never miss an after-hours lead again
+## Set Up Your After-Hours Follow-Up
 
-A clear greeting and a quick text go a long way. If you'd like every after-hours call answered instead, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup) and see what your AI team can take off your plate. Law firms can see how we handle new client calls on our [law firm page](/solutions/law-firms/).
+Record a standard greeting, a weekend greeting, and a holiday greeting first, then pair each one with a short text. Together they tell callers when to expect a reply and what to do in an emergency.
+
+Morning Telos handles the written side of after-hours follow-up. Its AI employees reply to the emails and web forms that arrive while you're closed and offer open times from your calendar. It doesn't answer phone calls. Law firms can read about new client inquiries on the [law firm page](/solutions/law-firms/), and any business can [start a free Morning Telos trial](https://chat.morningtelos.com/#signup).

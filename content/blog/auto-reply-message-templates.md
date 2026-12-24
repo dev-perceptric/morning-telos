@@ -1,29 +1,29 @@
 ---
 title: "40+ Auto Reply Message Templates for Small Business"
-description: "Copy-and-paste auto reply messages for texts, email, after hours, holidays, social DMs, new leads and website chat."
+description: "Auto reply message templates to copy and paste for small business texts, email, after hours, holidays, social media DMs, new leads, and website chat."
 category: templates
 date: 2026-11-16
 image: /img/blog/auto-reply-message-templates.webp
 image_alt: "Marble statue of a young Greek man ringing a small brass bell"
 team: [irene, midas]
 manual:
-  title: "Writing every reply by hand?"
-  text: "Answering each email and form one at a time can take hours a week, and leads go cold while they wait. Your AI team can draft a real answer to each one in minutes."
+  title: "Do you answer every message by hand?"
+  text: "Answering each email and form one at a time can take hours a week, and leads wait in the meantime. An AI team can draft a specific answer to each one in minutes."
   link_text: "Meet Irene, your AI support agent"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Your AI team at Morning Telos"
-  title: "Real replies for email and web forms"
+  title: "AI replies for email and web forms"
   text: "Irene answers customer emails from your policies, and Midas answers new leads and offers times to talk."
   points:
     - "Replies drafted in minutes"
     - "Open times from your calendar"
-    - "Hard questions handed to you"
-    - "Uses your hours, prices and rules"
+    - "Complex questions passed to you"
+    - "Uses your hours, prices, and rules"
   cta: "Start your free trial"
-  side_title: "Want replies that answer the question?"
-  side_text: "Irene and Midas write real answers, in your voice."
-promo: "Auto replies buy you time. If you want the reply to answer the question and book the call too, that's what [Irene](/ai-employees/ai-customer-support/) and [Midas](/ai-employees/ai-sales-rep/) do at Morning Telos."
+  side_title: "Send replies that answer the question"
+  side_text: "Irene and Midas write specific answers in your voice."
+promo: "An auto reply only confirms that a message arrived. At Morning Telos, [Irene](/ai-employees/ai-customer-support/) and [Midas](/ai-employees/ai-sales-rep/) can also answer the question by email and book the call."
 stats:
   - n: "74%"
     text: "of consumers now expect 24/7 customer service because of AI."
@@ -255,15 +255,15 @@ templates:
         Questions about pricing? We're happy to help you pick the right option. Ask away and we'll answer right here.
 faqs:
   - q: "What should an auto reply message say?"
-    a: "Thank the person, confirm you got their message and say when they'll hear back. Then give one next step, like a booking link or a phone number for urgent issues."
+    a: "An auto reply message should thank the person, confirm you got their message, and say when they'll hear back. Then it should give one next step, like a booking link or a phone number for urgent issues. Two or three sentences are enough for texts and DMs."
   - q: "How fast should an auto reply go out?"
-    a: "Right away. The whole point is to reply within seconds, so the customer knows the message landed and doesn't move on to the next business."
+    a: "An auto reply should go out right away, within seconds of the customer's message. A fast reply tells the customer the message arrived, so they're less likely to contact another business while they wait."
   - q: "Can I use auto replies for business texts?"
     a: "Yes. Auto replies to people who texted you first are common. If you send marketing texts, like offers or follow-ups, get the customer's permission first and include a way to opt out, such as Reply STOP."
   - q: "What is the difference between an auto reply and an AI receptionist?"
     a: "An auto reply sends the same fixed message every time. An AI receptionist reads the message, answers the question, and can book an appointment or pass the lead to your team."
   - q: "How do I set up auto replies on Instagram and Facebook?"
-    a: "Meta Business Suite has inbox settings for instant replies and away messages. Paste in one of the templates above, add your booking link, and test it from a personal account."
+    a: "Use the inbox settings in Meta Business Suite, which cover instant replies and away messages for Instagram and Facebook. Paste in one of the templates above, add your booking link, and test it from a personal account."
 sources:
   - title: "Zendesk, CX Trends 2026 press release"
     url: "https://www.zendesk.com/newsroom/press-releases/contextual-intelligence-becomes-the-new-standard-for-exceptional-customer-experience-in-2026/"
@@ -271,28 +271,28 @@ sources:
     url: "https://www.callrail.com/blog/missed-calls-cost-businesses-more-than-ever"
 ---
 
-> **Short answer:** A good auto reply thanks the customer, says when they'll hear back and gives one next step. For example: "Thanks for texting [Business]! We'll reply within an hour. Want to book now? Pick a time here: [Link]."
+> **Short answer:** A good auto reply thanks the customer, says when they'll hear back, and gives one next step. For example: "Thanks for texting [Business]! We'll reply within an hour. Want to book now? Pick a time here: [Link]."
 
-Customers text, email and DM at all hours. When nobody answers, many of them move on to the next business on the list.
+An auto reply message confirms that you received a customer's text, email, or DM and tells them when you'll respond. Customers write at all hours, and many contact another business when nobody answers. An immediate reply gives you time to finish what you're doing before you follow up.
 
-An auto reply fixes the first few minutes. It tells the customer you got their message and keeps them from shopping around while you finish what you're doing.
+This guide has 45 auto reply templates that small businesses can copy and paste. They cover texts, email, after hours, holidays, social media DMs, new leads, and website chat.
 
-Below are 45 auto reply templates you can copy and paste. They cover texts, email, after hours, holidays, social DMs, new leads and website chat.
+You'll also find a table that shows which reply to use in each situation and a list of common mistakes to avoid.
 
 [[STATS]]
 
-## What makes a good auto reply message?
+## What Makes a Good Auto Reply Message?
 
-- **Say thanks first:** a short "thanks for reaching out" sets a friendly tone.
-- **Confirm you got it:** people want to know their message didn't vanish.
-- **Set a clear time:** "within an hour" or "by 9am tomorrow" beats "soon."
-- **Give one next step:** a booking link, a phone number or a quick question to answer.
-- **Keep it short:** two or three sentences for texts and DMs. Email can be a bit longer.
-- **Sound like you:** use your business name and, where it fits, a real staff name.
+- **Say thanks first:** Open with a short "thanks for reaching out."
+- **Confirm you got it:** Tell customers their message arrived.
+- **Set a clear time:** "Within an hour" or "by 9am tomorrow" is more useful than "soon."
+- **Give one next step:** Add a booking link, a phone number, or a quick question to answer.
+- **Keep it short:** Write two or three sentences for texts and DMs. Email can be a bit longer.
+- **Match your business voice:** Use your business name and, where it fits, a real staff name.
 
 ## 45 auto reply message templates
 
-Swap the words in square brackets for your own details. Keep the time frames honest, so customers trust the next message too.
+Replace the words in square brackets with your own details. Use time frames you can meet, so customers can rely on them.
 
 ### Text message auto replies
 
@@ -324,13 +324,13 @@ Meta Business Suite lets you set an instant reply and an away message for both i
 
 ### Google, Yelp and other listing messages
 
-Google Business Profile no longer has its own chat inbox, so most Google leads reach you by phone, website or text. Yelp and other directories still have message inboxes. Use these for leads from any listing.
+Google Business Profile no longer has its own chat inbox, so most Google leads reach you by phone, website, or text. Yelp and other directories still have message inboxes. Use these templates for leads from any listing.
 
 [[TPL listings]]
 
 ### New lead instant replies
 
-Speed matters most here. Someone who just filled out your form is often contacting other businesses at the same time.
+Speed matters most for new leads. Someone who just filled out your form is often contacting other businesses at the same time.
 
 [[TPL new_lead]]
 
@@ -340,7 +340,7 @@ Speed matters most here. Someone who just filled out your form is often contacti
 
 [[MANUAL]]
 
-## When to use each auto reply
+## When to Use Each Auto Reply
 
 | Situation | Channel | What the reply should do |
 |---|---|---|
@@ -353,17 +353,19 @@ Speed matters most here. Someone who just filled out your form is often contacti
 | New form or quote request | Text and email | Reply within seconds and set up a call |
 | Website visitor | Chat | Greet them and offer quick options |
 
-## Tips and mistakes to avoid
+## Auto Reply Tips and Common Mistakes
 
 - **Don't promise times you can't keep.** If you say "within an hour," reply within an hour.
-- **Turn off holiday replies when you're back.** An old "we're closed" message makes you look closed for good.
-- **Give urgent issues a path.** Add a phone number or emergency line for anything that can't wait.
-- **Don't stop at the auto reply.** Someone still needs to follow up. Set a reminder or route the message to a person.
-- **Test every reply.** Text, email and DM your own business to see exactly what customers see.
-- **Know when to upgrade.** If the same questions come in all day, an AI receptionist can answer them. See [what an AI receptionist costs](/blog/ai-receptionist-cost/) to compare it with hiring.
+- **Turn off holiday replies when you're back.** An old "we're closed" message can make customers think the business has shut down.
+- **Give urgent issues a separate contact.** Add a phone number or emergency line for anything that can't wait.
+- **Follow up after the auto reply.** Someone still needs to answer the customer. Set a reminder or route the message to a person.
+- **Test every reply.** Text, email, and DM your own business to see exactly what customers see.
+- **Consider an AI receptionist for repeat questions.** If the same questions come in all day, an AI receptionist can answer them. See [what an AI receptionist costs](/blog/ai-receptionist-cost/) to compare it with hiring.
 
 [[OFFER]]
 
-## Need replies that do more?
+## When You Need More Than an Auto Reply
 
-A fixed auto reply is a great start. When you're ready for replies that answer questions and book appointments for you, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup). If you run a trade business, see how we help [home services companies](/solutions/home-services/).
+Start with fixed auto replies for your busiest channels, such as text, email, and social media. They confirm the message and set a response time, but someone still has to answer the question.
+
+Morning Telos handles that step for email and web forms. Irene answers customer questions from your policies, and Midas answers new leads and offers times to talk. It doesn't cover texting or live chat. Trade businesses can read the [home services page](/solutions/home-services/), or you can [start a free Morning Telos trial](https://chat.morningtelos.com/#signup).
