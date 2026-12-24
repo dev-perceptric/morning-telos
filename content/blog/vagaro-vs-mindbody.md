@@ -1,6 +1,6 @@
 ---
 title: "Vagaro vs Mindbody: Which Salon App Is Best? (2027)"
-description: "Vagaro vs Mindbody in 2027: compare monthly prices by team size, marketplace fees for new clients, plan features, and five questions to ask Mindbody's sales."
+description: "Vagaro vs Mindbody in 2027: compare monthly prices by team size, marketplace fees for new clients, plan features, and questions for Mindbody's sales team."
 category: comparisons
 date: 2027-04-27
 image: /img/blog/vagaro-vs-mindbody.webp
