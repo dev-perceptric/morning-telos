@@ -805,7 +805,7 @@ Choose the template that matches the cause. Before you name the weather or the c
 
 [[TPL cause]]
 
-### Backorders, preorders and sold-out items
+### Backorders, preorders, and sold-out items
 
 [[TPL stock]]
 

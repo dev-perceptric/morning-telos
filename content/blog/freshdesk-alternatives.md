@@ -123,7 +123,7 @@ entries:
       **Cons**
 
       - Per-seat fees and Fin charges both grow with volume
-      - Few tools for chasing sales leads
+      - Few tools for following up with sales leads
       - The chat-first design may not suit email-only teams
 
       **Pricing**

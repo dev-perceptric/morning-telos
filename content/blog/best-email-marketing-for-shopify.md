@@ -23,7 +23,7 @@ entries:
 
       **Pros**
 
-      - [Cyrus](/ai-employees/ai-email-marketing/) writes launch, sale and win-back emails
+      - [Cyrus](/ai-employees/ai-email-marketing/) writes launch, sale, and win-back emails
       - [Irene](/ai-employees/ai-customer-support/) drafts replies to shipping and return questions
       - Keeps campaigns on schedule during busy weeks
       - One team for email, [social posts](/ai-employees/ai-social-media-manager/), and support

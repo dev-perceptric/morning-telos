@@ -94,10 +94,10 @@ Choose the Mailchimp integration that matches how your business sells. This tabl
 
 | If you run | Connect | An email to try first |
 |---|---|---|
-| An online shop | Shopify, WooCommerce or Square | A reminder when someone leaves items in the cart |
+| An online shop | Shopify, WooCommerce, or Square | A reminder when someone leaves items in the cart |
 | A business that bills by invoice | QuickBooks Online | A check-in with customers who haven't bought in a year |
 | A business that takes appointments | Calendly | A thank-you with a link to book again |
-| A site on WordPress, Wix or Squarespace | Your website | A welcome email for new sign-ups |
+| A site on WordPress, Wix, or Squarespace | Your website | A welcome email for new signups |
 | Facebook lead ads | Meta Lead Ads | A quick reply to people who asked for a quote |
 
 Start with one integration and send a couple of emails before you add another. Each connection brings in more contacts, and more contacts can move you to a higher price.
