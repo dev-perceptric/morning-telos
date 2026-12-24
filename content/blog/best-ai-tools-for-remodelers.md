@@ -503,7 +503,7 @@ You'll also find advice on choosing a tool, a list of where AI helps in each pha
 
 ## What Is an AI Tool for Remodelers?
 
-**An AI tool for remodelers is software that uses artificial intelligence to help with estimates, design pictures, job records, client messages or marketing for home remodeling projects.** You give it something you already have, such as a photo, a voice note or a rough description, and it gives you a draft to work from.
+**An AI tool for remodelers is software that uses artificial intelligence to help with estimates, design pictures, job records, client messages, or marketing for home remodeling projects.** You give it something you already have, such as a photo, a voice note, or a rough description, and it gives you a draft to edit.
 
 Most tools include:
 

@@ -620,7 +620,7 @@ These suit people you've joked with before. If you're unsure, use a plain wish.
 
 [[PROMO]]
 
-### Children, pets and family
+### Children, pets, and family
 
 Address the email to the parent, and only use the child's first name.
 

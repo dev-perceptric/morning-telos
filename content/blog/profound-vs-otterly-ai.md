@@ -46,7 +46,7 @@ It covers pricing, AI engines, prompt limits, content help, and integrations, wi
 | Starting price | [Custom pricing, contact sales](https://www.tryprofound.com/pricing) | $29/month billed monthly (yearly is 15% off) |
 | Free plan or trial | No free plan; trial not stated | 7-day free trial, no card |
 | AI engines | Up to 11, including ChatGPT, Gemini, Claude, Perplexity, Grok, and DeepSeek | 11, including ChatGPT, Google AI Mode, Grok, DeepSeek, Meta AI, and Naver |
-| Finding prompts | Prompt Volumes shows what people ask AI tools | Prompt research from keywords, a brand name or a URL |
+| Finding prompts | Prompt Volumes shows what people ask AI tools | Prompt research from keywords, a brand name, or a URL |
 | Site checks | Agent Analytics tracks AI traffic | GEO audit checks if AI crawlers can read your pages |
 | AI that does the work | AI Marketer drafts and rewrites pages for your approval | Recommends ways to get cited more |
 

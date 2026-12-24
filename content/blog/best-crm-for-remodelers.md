@@ -263,7 +263,7 @@ entries:
       - Pipeline and proposals in one app
       - Photo updates for clients
       - Little training needed
-      - Phone, tablet and web apps
+      - Phone, tablet, and web apps
       - New features added often
 
       **Cons**
@@ -288,7 +288,7 @@ entries:
 
       **Pros**
 
-      - Estimates from voice, photos or plans
+      - Estimates from voice, photos, or plans
       - Prices from local suppliers
       - Before-and-after pictures by AI
       - Client portal, proposals, and invoices

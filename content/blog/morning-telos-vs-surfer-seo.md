@@ -42,7 +42,7 @@ This guide compares their features, AI answer tracking, and prices for small bus
 
 | | Morning Telos | Surfer SEO |
 |---|---|---|
-| Best for | Owners who need topics, tracking and promotion | People who write or edit articles every month |
+| Best for | Owners who need topics, tracking, and promotion | People who write or edit articles every month |
 | Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-surfer-seo) | [$59/month](https://surfer.ai/pricing/), or $49/month billed yearly |
 | Free trial | 14 days, no card | 7 days of Pro, card needed |
 | Topic planning | On every plan | Keyword research from Standard, topic maps from Pro |

@@ -36,7 +36,7 @@ Make and Gumloop are both automation tools, but they handle different kinds of w
 
 This guide compares their agents, credits, and prices for small businesses and growing teams. It also includes a simple test for sorting your own tasks and a worked example in both tools.
 
-**Make is a visual automation tool that runs the steps you set, while Gumloop lets a company build AI agents that read, decide and act across its apps.**
+**Make is a visual automation tool that runs the steps you set, while Gumloop lets a company build AI agents that read, decide, and act across its apps.**
 
 ## Make vs Gumloop at a Glance
 
