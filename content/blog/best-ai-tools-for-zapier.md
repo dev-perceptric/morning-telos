@@ -206,7 +206,7 @@ entries:
       **Pros**
 
       - Separate triggers for summaries and action items
-      - Works with Zoom, Google Meet and Teams
+      - Works with Zoom, Google Meet, and Teams
       - No monthly cap on recordings
       - Drafts a follow-up after the call
       - Free plan with no time limit

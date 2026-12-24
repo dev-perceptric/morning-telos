@@ -1,27 +1,27 @@
 ---
 title: "40+ Customer Testimonial Post Templates (Copy & Paste)"
-description: "Customer testimonial post templates for social media: quotes, stories, video captions and carousels, plus the messages to ask a customer for permission first."
+description: "Copy and paste 44 customer testimonial post templates for social media, including quotes, stories, video captions, carousels, and permission requests."
 category: templates
 date: 2027-02-22
 image: /img/blog/customer-testimonial-post-templates.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, irene]
 manual:
-  title: "Kind words sitting in your inbox?"
-  text: "Most owners have a dozen lovely messages they've never shared. Leo can turn the ones you pick into posts."
+  title: "Have customer feedback you haven't shared?"
+  text: "Leo can turn the customer messages you choose into social media posts, with a version for each network."
   link_text: "See how Leo writes posts"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Turn praise into posts"
-  text: "Irene spots the happy replies in your inbox, Leo drafts the post, and you decide what gets shared."
+  title: "Turn customer feedback into posts"
+  text: "Irene finds positive replies in your inbox, and Leo drafts a post from the ones you choose to share."
   points:
     - "Drafts that keep the customer's own words"
     - "Versions for each network"
     - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Paste a customer's message to [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos and he'll draft the post around it, leaving their words as they wrote them."
+promo: "Paste a customer's message to [Leo](/ai-employees/ai-social-media-manager/) in Morning Telos, and he drafts a post around it while keeping their exact words."
 templates:
   ask:
     - title: "Ask by text or DM"
@@ -324,38 +324,38 @@ templates:
         The full case study is here: [Link]
 faqs:
   - q: "How do you post a customer testimonial on social media?"
-    a: "Ask the customer first, choose their most specific sentence and put it in quotation marks with a first name and town. Add a line about what they needed and a photo of the work. End with one easy next step, or leave the quote to speak for itself."
+    a: "To post a customer testimonial on social media, ask the customer first, then choose their most specific sentence. Put it in quotation marks with a first name and town. Add a line about what they needed and a photo of the work. End with one clear next step, or post the quote without one."
   - q: "Do I need permission to share a Google review?"
-    a: "The review is public, but asking is still the kinder habit, especially if you'd add the person's photo, their home or their last name. A short message is enough. Health practices have stricter rules and need the patient's written authorization before using their information in marketing."
+    a: "A Google review is public, but it's still best to ask before you share it, especially if you'd add the person's photo, their home, or their last name. A short message is enough. Health practices have stricter rules and need the patient's written authorization before using their information in marketing."
   - q: "Can I edit a customer's testimonial?"
-    a: "You can shorten it, as long as the meaning stays the same. Anything inside quotation marks should be the customer's exact words. If you cut a section, show the gap with three dots, and send the trimmed version back to them if the change is more than a few words."
+    a: "Yes, you can shorten a customer's testimonial, as long as the meaning stays the same. Anything inside quotation marks should be the customer's exact words. If you cut a section, show the gap with three dots. If the change is more than a few words, send the shortened version to the customer to check."
   - q: "Can I offer a discount in return for a testimonial?"
-    a: "You can thank people, but you can't pay for a positive review, because federal rules ban rewards tied to what the review says. If someone received a gift or discount and you share their testimonial, say so in the post, for example \"We gave Sam a free month for sharing this.\""
+    a: "No, you can't offer a reward for a positive testimonial, because federal rules ban rewards tied to what the review says. You can still thank people. If someone received a gift or discount and you share their testimonial, say so in the post, for example \"We gave Sam a free month for sharing this.\""
   - q: "How often should I post testimonials?"
-    a: "Once a week is comfortable for most small businesses. Change the format as you go, with a plain quote one week and a video or a longer story the next. If your page starts to feel like a wall of praise, mix in posts that teach something."
+    a: "Once a week works for most small businesses. Vary the format, with a plain quote one week and a video or a longer story the next. If most of your recent posts are testimonials, add posts that teach something."
 ---
-> **Short answer:** The best customer testimonial posts use one specific sentence in the customer's own words, say who they are and what they needed, and are shared with their permission. For example: "They folded the drop cloths before they left. Who does that?" Then add the first name, the town and a photo of the finished room.
+> **Short answer:** The best customer testimonial posts use one specific sentence in the customer's own words, say who they are and what they needed, and are shared with their permission. For example: "They folded the drop cloths before they left. Who does that?" Then add the first name, the town, and a photo of the finished room.
 
-Somewhere in your phone there's a message from a customer that made you sit up straighter. You showed it to one person and got back to work.
+Customer testimonial posts show new customers what it's like to work with you. People often trust another customer's experience more than an ad. Many businesses already receive positive messages and reviews but never share them.
 
-That message can do more than you'd think. A stranger who's nervous about hiring you will believe another customer long before they believe your ad. The trick is sharing it in a way that sounds like a person and treats the customer well.
+This page has 44 customer testimonial post templates for small businesses. The first group covers how to ask a customer for permission. The others cover short quotes, full stories, answers to common doubts, results, video captions, visual posts, and versions for six types of business.
 
-You'll find 44 templates below. The first group covers what to say when you ask a customer for permission. After that come short quotes, full stories, answers to common doubts, video captions, visual posts and versions for six kinds of business.
+You'll also learn how to shorten a quote without changing its meaning, which FTC and HIPAA rules apply, and where to find testimonials you already have.
 
 ## What Makes a Good Testimonial Post?
 
-- **It's oddly specific.** "Great service, highly recommend" could be about anyone. "He drew me a little map of my own fuse box" could only be about your electrician.
-- **It includes the worry.** A quote that admits "I thought this would be a nightmare" is easier to believe than pure praise, since the reader is worried too.
-- **It sounds like the customer.** Leave in the slang and the run-on sentence. Smoothing them out makes real people sound invented.
-- **It tells the reader who's talking.** A first name, a town and the kind of job help someone think, "That's me."
+- **It's specific.** "Great service, highly recommend" could describe any business. "He drew me a little map of my own fuse box" could only describe your electrician.
+- **It includes the concern.** A quote that admits "I thought this would be a nightmare" is easier to believe than pure praise, because new customers often have the same concern.
+- **It sounds like the customer.** Keep their informal wording and long sentences. Too much editing makes a real quote sound invented.
+- **It says who's talking.** A first name, a town, and the type of job help readers see that the customer is similar to them.
 
 ## 44 Customer Testimonial Post Templates
 
-Put the customer's exact words where you see a quote in brackets. Everything else is yours to change.
+Put the customer's exact words where you see a quote in brackets. You can change everything else.
 
 ### Ask for permission first
 
-Many people say yes, and they're often flattered you asked. Showing them the finished post before it goes up makes yes even easier.
+Many customers agree when you ask. They're more likely to say yes if you show them the finished post before you publish it.
 
 [[TPL ask]]
 
@@ -365,13 +365,13 @@ Many people say yes, and they're often flattered you asked. Showing them the fin
 
 ### Story posts
 
-Use these when there's a beginning, a middle and an end. A photo from each stage helps, and even one is fine.
+Use these when you can describe the problem, the work, and the result. A photo from each stage helps, but one is enough.
 
 [[TPL story]]
 
 ### Posts that answer a doubt
 
-Think of the last person who almost hired you and didn't. One of these probably speaks to them.
+Choose the template that matches the most common reason people hesitate to hire you.
 
 [[TPL doubts]]
 
@@ -379,7 +379,7 @@ Think of the last person who almost hired you and didn't. One of these probably 
 
 ### Posts with results and numbers
 
-Numbers catch the eye, so they deserve extra care. If one customer did far better than most, tell people what's typical as well.
+Posts with numbers get attention, so check that each one is accurate. If one customer did far better than most, say what's typical as well.
 
 [[TPL results]]
 
@@ -387,13 +387,13 @@ Numbers catch the eye, so they deserve extra care. If one customer did far bette
 
 [[TPL video]]
 
-### Quote cards, carousels and Stories
+### Quote cards, carousels, and Stories
 
 [[TPL visual]]
 
 ### Thank-you posts
 
-These put the attention on the customer or your team. They tend to be the ones people comment on, because everybody likes seeing someone they know get credit.
+These posts focus on the customer or your team. They often get more comments, because people like to see someone they know get credit.
 
 [[TPL thanks]]
 
@@ -405,57 +405,57 @@ These put the attention on the customer or your team. They tend to be the ones p
 
 ## How to Trim a Long Quote Without Changing It
 
-Customers write the way they talk, which can mean the best line is buried in the middle. Here's a made-up example.
+You can shorten a long quote by cutting the start and the end, as long as you keep the customer's words and meaning. Here's a made-up example.
 
 **What the customer sent:** "Hi there, just wanted to say thanks, we were a bit worried because the last company left such a mess and my husband works nights so noise was a thing, but your guys were so quiet and cleaned everything, even the bit of the driveway that was dirty before they came! Will definitely call again."
 
 **What you could post:** "We were a bit worried because the last company left such a mess and my husband works nights so noise was a thing, but your guys were so quiet and cleaned everything, even the bit of the driveway that was dirty before they came!"
 
-Only the start and the end came off. The worry stayed, along with the night shift and the driveway, because those are the details that make it sound like a real person.
+Only the start and the end were removed. The concern, the night shift, and the driveway stayed, because those details make the quote believable.
 
-It's tempting to turn "a bit worried" into "terrified" or to stitch two sentences into a stronger one. Please don't, even with good intentions. [Federal guidance on endorsements](https://www.law.cornell.edu/cfr/text/16/255.1) says quotation marks tell readers these are the person's exact words, and that you can't reword someone in a way that distorts what they meant.
+Don't change "a bit worried" to "terrified" or join two sentences to make a stronger one. [Federal guidance on endorsements](https://www.law.cornell.edu/cfr/text/16/255.1) says quotation marks tell readers these are the person's exact words, and that you can't reword someone in a way that distorts what they meant.
 
-## A Few Rules to Know Before You Share
+## Rules for Sharing Customer Testimonials
 
-None of these are hard to follow once you've heard them.
+Follow these five rules when you use testimonials in your marketing.
 
 1. **It has to be real.** The FTC's rule [bans made-up reviews and testimonials](https://www.law.cornell.edu/cfr/text/16/465.2), including ones about an experience the person didn't have. That covers AI-written "customers" too.
-2. **You can't buy the opinion.** Offering something in exchange for a [positive review](https://www.law.cornell.edu/cfr/text/16/465.4) isn't allowed. Asking everyone for honest feedback is fine.
-3. **Say so if there's a connection.** If the person is family, staff or [got something free](https://www.law.cornell.edu/cfr/text/16/255.5), mention it in the post where people will see it.
+2. **You can't pay for a positive opinion.** Offering something in exchange for a [positive review](https://www.law.cornell.edu/cfr/text/16/465.4) isn't allowed. Asking everyone for honest feedback is fine.
+3. **Disclose any connection.** If the person is family, staff, or [got something free](https://www.law.cornell.edu/cfr/text/16/255.5), mention it in the post where people will see it.
 4. **Big results need context.** The guidance says readers take a customer's result as [typical](https://www.law.cornell.edu/cfr/text/16/255.2), and a small "results not typical" line doesn't fix that. Tell them what most customers can expect.
-5. **Health practices need it in writing.** Under HIPAA, using a patient's information for marketing [takes a signed authorization](https://www.law.cornell.edu/cfr/text/45/164.508). A friendly text saying "sure" isn't enough.
+5. **Health practices need written permission.** Under HIPAA, using a patient's information for marketing [takes a signed authorization](https://www.law.cornell.edu/cfr/text/45/164.508). A text saying "sure" isn't enough.
 
-Your state may have rules of its own, so a quick check with a lawyer is sensible if you plan to use testimonials in paid ads.
+Your state may have its own rules, so check with a lawyer if you plan to use testimonials in paid ads.
 
-## Keep Track of Who Said Yes
+## How to Track Testimonial Permissions
 
-Six months from now, you won't remember if Maria agreed to her photo or only her first name. A small spreadsheet settles it. Give each customer a row with the quote, the date they agreed, where you can use it and whether you can show their name, face or home. Save a screenshot of the message next to it.
+Keep a record of what each customer agreed to, such as whether you can use their photo or only their first name. A small spreadsheet is enough. Give each customer a row with the quote, the date they agreed, where you can use it, and whether you can show their name, face, or home. Save a screenshot of the message with it.
 
-If you'd like the customer to see the finished post before it's published, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-testimonial-post-templates), from the team behind Morning Telos, has an approval link made for that kind of sign-off. The person opens it, sees the post as it will look and approves it or sends it back with a note. It was designed for agencies and their clients, and it suits a customer who'd like to check their own words too.
+If you want the customer to see the finished post before it's published, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-testimonial-post-templates), from the team behind Morning Telos, has an approval link for that. The person opens it, sees the post as it will look, and approves it or sends it back with a note. It was designed for agencies and their clients, but it also works for customers who want to check their own words.
 
 ![Capybaroar homepage, a tool for planning and approving social posts](/img/blog/shots/capybaroar.webp)
 
 ## Where to Find Testimonials You Already Have
 
-Before you ask for new ones, have a look around. You may be sitting on a year's worth.
+Check these places before you ask for new testimonials:
 
-- Search your inbox for "thank you," "so happy" and "recommend."
-- Scroll back through texts from the week after each big job, when people tend to write.
+- Search your inbox for "thank you," "so happy," and "recommend."
+- Check texts from the week after each big job, when customers often write.
 - Read your Google and Facebook reviews from the oldest, since those rarely get shared.
-- Ask your front desk or crew what customers say in person, then message that customer to see if you can quote them.
+- Ask your front desk or crew what customers say in person, then message those customers to ask if you can quote them.
 
-When you're ready to collect more, these [review request templates](/blog/review-request-templates/) cover the ask by text and email.
+When you're ready to collect more, use these [review request templates](/blog/review-request-templates/) to ask by text and email.
 
-## How Morning Telos Fits In
+## How Morning Telos Helps With Testimonial Posts
 
-Irene, the AI customer support teammate, reads the messages that come into your inbox, so happy ones don't sink under the invoices. Leo takes the ones you choose and drafts a post for each network. On the Routines page, you can also have Irene ask for a Google review after each finished job.
+Two AI employees in Morning Telos help with testimonial posts. Irene, the AI customer support agent, reads the messages in your inbox and finds the positive ones. Leo, the AI social media manager, drafts a post for each network from the ones you choose. On the Routines page, you can also have Irene ask for a Google review after each finished job.
 
 ![Routines in Morning Telos, including a Google review request after each completed job (example data)](/img/blog/shots/morning-telos-routines.webp)
 
 [[OFFER]]
 
-## Say Yes to the Next Kind Message
+## Create Your First Testimonial Post
 
-Pick one message you've already received, send the "Ask by text or DM" template and see what they say. You could have your first testimonial post ready by dinner.
+Choose one positive message you've already received and send that customer the "Ask by text or DM" template. Once they agree, pick a quote template and add their exact words.
 
-If a pile of kind words is waiting and you never get to it, [a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-testimonial-post-templates) lasts 14 days and doesn't ask for a card. Practices that handle patient information can read how the team works with [clinics](/solutions/clinics/). Your customers have said lovely things about you, and we hope you get to share a few of them.
+If you have many messages to share, Irene and Leo can help. [A free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-testimonial-post-templates) lasts 14 days and doesn't ask for a card. Practices that handle patient information can read how the team works with [clinics](/solutions/clinics/).

@@ -208,7 +208,7 @@ entries:
 
       - Often shows results on the first day
       - Look up any brand, including rivals
-      - Covers ChatGPT, Gemini and Google's AI
+      - Covers ChatGPT, Gemini, and Google's AI
       - Own prompts available as well
       - Pairs with Ahrefs link data
 

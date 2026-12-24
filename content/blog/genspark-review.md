@@ -58,7 +58,7 @@ Super Agent is the main tool in Genspark. You describe the result you want, and 
 
 Paid plans add a weekly Free Quota. Standard-mode work in Super Agent, the office agents, and Deep Research doesn't use your credits until that quota runs out. It refills 7 days after you first use it, and Pro gets 10 times the Plus amount.
 
-### AI Slides, AI Sheets and AI Docs
+### AI Slides, AI Sheets, and AI Docs
 
 These agents build decks, spreadsheets, and documents from a prompt. Slides export to PowerPoint and PDF, while Sheets and Docs stay editable inside Genspark. Anyone can build, but downloading and exporting need a paid plan.
 
@@ -124,7 +124,7 @@ Support runs through tickets from the Support link in the Genspark menu, backed 
 - **Consultants and analysts:** Super Agent turns a research question into a report or deck you can send.
 - **Marketers and creators:** Media Studio covers images, video, music, and narration in one place.
 - **Solo founders:** One Plus plan bundles slides, docs, sheets, websites, meeting notes, and phone calls.
-- **Teams of 2 to 150 people:** Team adds central billing, seat control, usage analytics and opt-out from model training by default.
+- **Teams of 2 to 150 people:** Team adds central billing, seat control, usage analytics, and opt-out from model training by default.
 - **Large organizations:** Enterprise adds credit pooling, audit logs, SCIM, and a dedicated success manager.
 
 Genspark is less suitable for owners whose main problem is a busy inbox, slow lead replies, or an out-of-date CRM. It can connect to those apps, but most of its features are about making files and media.

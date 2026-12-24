@@ -716,7 +716,7 @@ When a client cancels, a quick confirmation shows them that you received the mes
 
 [[TPL client_cancels]]
 
-### Late Cancellations, No-Shows and Fees
+### Late Cancellations, No-Shows, and Fees
 
 Emails about fees work best when the tone is neutral and they refer to a policy the client has already seen.
 
@@ -736,11 +736,11 @@ The best time to explain your policy is before anyone cancels. Many businesses a
 
 [[TPL policy]]
 
-### Recurring Visits, Packages and Memberships
+### Recurring Visits, Packages, and Memberships
 
 [[TPL recurring]]
 
-### Classes, Workshops and Group Bookings
+### Classes, Workshops, and Group Bookings
 
 [[TPL group]]
 

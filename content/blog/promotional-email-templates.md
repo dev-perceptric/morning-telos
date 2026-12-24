@@ -1,27 +1,27 @@
 ---
 title: "21+ Promotional Email Templates (Copy & Paste)"
-description: "Copy-and-paste promotional email templates for small businesses: sales, launches, holiday deals, last-chance reminders, VIP offers and win-back promos."
+description: "Copy and paste 30 promotional email templates for small businesses, including sales, launches, holiday deals, last-chance reminders, and win-back offers."
 category: templates
 date: 2027-02-21
 image: /img/blog/promotional-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
-  title: "Writing every promo by hand?"
-  text: "A sale needs an announcement, a reminder and a last call, and writing all three takes longer than planning the sale. Your AI team can draft the whole set in your voice."
+  title: "Need help writing promotional emails?"
+  text: "A sale needs an announcement, a reminder, and a last call. Your AI team can draft the whole set in your voice."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Promotional emails, drafted for you"
-  text: "Cyrus writes your promo emails in your voice, sends you a test and sends them from your own Gmail or Outlook."
+  text: "Cyrus writes your promotional emails in your voice, sends you a test, and then sends them from your own Gmail or Outlook."
   points:
-    - "Launch, reminder and last call"
+    - "Launch, reminder, and last-call emails"
     - "A test email before anything sends"
     - "Sent from your own inbox"
-    - "Only to people who know you"
+    - "Sent only to people who know your business"
   cta: "Start your free trial"
-promo: "Running a sale next month? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the launch email and the reminders in your voice."
+promo: "Running a sale next month? In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the launch email and the reminders in your voice."
 templates:
   sale:
     - title: "Seasonal sale"
@@ -458,37 +458,37 @@ templates:
         [Business]
 faqs:
   - q: "What is a promotional email?"
-    a: "A promotional email tells people on your list about an offer, a sale, a launch or an event, with a clear reason to act now. It differs from a newsletter, which mostly shares news and tips."
+    a: "A promotional email tells people on your list about an offer, a sale, a launch, or an event, and gives them a clear reason to act now. It differs from a newsletter, which mostly shares news and tips."
   - q: "How often should a small business send promotional emails?"
-    a: "For most small businesses, one or two promotions a month is plenty. Mix them with helpful emails so people keep opening your messages when there isn't a deal."
+    a: "For most small businesses, one or two promotional emails a month is enough. Mix them with helpful emails so people keep opening your messages when there isn't a deal."
   - q: "What should a promotional email include?"
-    a: "A clear subject line, the offer in the first two lines, the end date, one button or link and your name. Every marketing email also needs an unsubscribe link and your mailing address."
+    a: "A promotional email should include a clear subject line, the offer in the first two lines, the end date, one button or link, and your name. Every marketing email also needs an unsubscribe link and your mailing address."
   - q: "Who can I send promotional emails to?"
-    a: "Send them to customers and people who signed up to hear from you. Don't buy email lists or add strangers, since it hurts your sender reputation and can break email rules."
+    a: "Send promotional emails to customers and people who signed up to hear from you. Don't buy email lists or add strangers, since it hurts your sender reputation and can break email rules."
   - q: "Can AI write promotional emails?"
-    a: "Yes. AI can draft a promo email and its reminders from a few notes about your offer. Read each one, check the dates and prices, and send yourself a test before it goes out."
+    a: "Yes, AI can write a promotional email and its reminders from a few notes about your offer. Read each one, check the dates and prices, and send yourself a test before it goes out."
 ---
 
-> **Short answer:** A good promotional email puts the offer and the deadline in the subject line, explains it in two or three sentences and ends with one button. For example: "Subject: Our [Season] sale starts today. Hi [Name], from now until [Date], you get [Discount] on [Service]. [Link]"
+> **Short answer:** A good promotional email puts the offer and the deadline in the subject line, explains the offer in two or three sentences, and ends with one button. For example: "Subject: Our [Season] sale starts today. Hi [Name], from now until [Date], you get [Discount] on [Service]. [Link]"
 
-A promotional email is one of the cheapest ways to fill a slow week. The people on your list already know you, so a short note with a good reason to book often does more than an ad.
+A promotional email tells your customers about a sale, a launch, or a limited offer. It's one of the lowest-cost ways to bring in bookings during a slow week. The people on your list already know you, so a short email with a clear offer often works better than an ad.
 
-This guide is for small business owners who send their own emails and want promos that feel friendly instead of pushy. Each template is short, written in plain words and easy to fill in.
+This page has 30 promotional email templates for small business owners who send their own emails. Each one is short, uses plain language, and is easy to fill in. The 8 groups cover sales, launches, holidays, last-chance reminders, offers for regulars, win-back promotions, flash sales and events, and industry examples.
 
-Inside you'll find 30 promotional email templates in 8 groups. They cover sales, launches, holidays, last-chance reminders, offers for regulars, win-back promos, flash sales and events, plus a set by industry.
+You'll also find tips for writing a good promotion, a sending schedule, and common mistakes to avoid.
 
 ## What Makes a Good Promotional Email?
 
-- **Put the offer in the subject line:** people decide to open in a second. Say what it is and when it ends.
-- **Use the preview text:** the short line after the subject shows in most inboxes. Use it to add the deadline or a detail.
-- **Lead with the deal:** the offer goes in the first two lines. The reason and the details come after.
-- **One button:** pick one action, like book, shop or claim, and make the link easy to tap on a phone.
-- **Real deadlines only:** if you say it ends Friday, end it Friday. Fake urgency wears out your list fast.
-- **Follow the rules:** send only to people who know you, and include an unsubscribe link and your mailing address.
+- **Put the offer in the subject line:** People decide quickly whether to open an email. Say what the offer is and when it ends.
+- **Use the preview text:** The short line after the subject shows in most inboxes. Use it to add the deadline or a detail.
+- **Start with the deal:** Put the offer in the first two lines. The reason and the details come after.
+- **Use one button:** Choose one action, such as book, shop, or claim, and make the link easy to tap on a phone.
+- **Set real deadlines:** If you say the sale ends Friday, end it Friday. False urgency makes people stop trusting your emails.
+- **Follow the rules:** Send only to people who know you, and include an unsubscribe link and your mailing address.
 
 ## 30 Promotional Email Templates
 
-Swap anything in square brackets for your own details. [Offer] and [Discount] stand for whatever deal you're running, such as money off or a free extra. [Price] is where your real price goes.
+Replace anything in square brackets with your own details. [Offer] and [Discount] stand for the deal you're running, such as money off or a free extra. [Price] is where your real price goes.
 
 ### Sale Announcements
 
@@ -498,7 +498,7 @@ Use these on the first day of a sale. Pair each one with a reminder from the las
 
 ### New Product and Service Launches
 
-A teaser a few days before a launch gets people watching for the main email.
+Send a teaser a few days before a launch so people look for the main email.
 
 [[TPL launch]]
 
@@ -512,7 +512,7 @@ Send holiday emails two to three weeks before the date so people have time to pl
 
 ### Last-Chance Reminders
 
-Plenty of people wait until the last day of a sale. These reminders catch the ones who meant to act.
+Many people wait until the last day of a sale. Use these reminders to reach customers who planned to buy but haven't yet.
 
 [[TPL last_chance]]
 
@@ -530,21 +530,21 @@ Send these to customers who haven't booked or bought in a while. Stop after two 
 
 ### Flash Sales and Events
 
-Short notice works for small, simple offers. Keep the email just as short.
+Short notice works for small, simple offers. Keep the email short as well.
 
 [[TPL flash]]
 
 ### By Industry
 
-Promo emails for a few common kinds of local business, ready to fill in.
+These promotional emails cover a few common types of local business.
 
 [[TPL industry]]
 
-## Who Drafts Promotional Emails in Morning Telos
+## How Morning Telos Helps With Promotional Emails
 
-In Morning Telos, promo emails are the job of [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes campaigns, win-back emails and follow-ups in your voice. He sends you a test first, then sends the campaign from your own Gmail or Outlook a few emails at a time. That makes him a better fit for a list of past customers than a very large list. He emails only people who know your business, never a bought list.
+In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, handles promotional emails. He writes campaigns, win-back emails, and follow-ups in your voice. He sends you a test first, then sends the campaign from your own Gmail or Outlook a few emails at a time. That makes him a better fit for a list of past customers than for a very large list. He emails only people who know your business, never a bought list.
 
-When a customer replies to a promo asking for a quote or a time, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can reply, book the call and follow up on the quote, again.
+When a customer replies to ask for a quote or a time, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can reply, book the call, and follow up on the quote.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -552,7 +552,7 @@ When a customer replies to a promo asking for a quote or a time, [Midas](/ai-emp
 
 ## When to Send Each Promotional Email
 
-A single sale works best as a short series. Here's a simple plan for a one- or two-week promotion.
+A sale works best with a short series of emails. Use this schedule for a one- or two-week promotion.
 
 | When | Email | Template group |
 |---|---|---|
@@ -563,21 +563,21 @@ A single sale works best as a short series. Here's a simple plan for a one- or t
 | Final day | Ends tonight | Last-Chance Reminders |
 | A week after | Win-back for people who didn't book | Win-Back Promotions |
 
-People often see a sale on social media too, so it helps to plan both at once. That's the idea behind [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=promotional-email-templates), from the team behind Morning Telos: it plans the campaign, then drafts the emails and social posts as one set, so the offer and end date match wherever people see them.
+Many customers also see your sales on social media, so plan both together. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=promotional-email-templates), from the team behind Morning Telos, plans the campaign, then drafts the emails and social posts as one set, so the offer and end date match on every channel.
 
-Keep the rest of the month for emails that aren't selling. These [newsletter templates](/blog/newsletter-templates/) give you monthly updates and tips to send between promos. New subscribers should hear a hello before they hear a pitch, so start them with one of these [welcome email templates](/blog/welcome-email-templates/). And if you're sending promos from Klaviyo and want to compare other email tools, see this list of [Klaviyo alternatives](/blog/klaviyo-alternatives/).
+Use the rest of the month for emails that aren't selling. These [newsletter templates](/blog/newsletter-templates/) give you monthly updates and tips to send between promotions. New subscribers should get a welcome before a sales email, so start them with one of these [welcome email templates](/blog/welcome-email-templates/). If you use Klaviyo and want to compare other email tools, see this list of [Klaviyo alternatives](/blog/klaviyo-alternatives/).
 
-## Mistakes to Avoid
+## Promotional Email Mistakes to Avoid
 
-- **Hiding the offer.** If people have to scroll to find the deal, many won't.
-- **Misleading subject lines.** The subject should match what's inside. Tricks get you marked as spam.
-- **Too many promos in a row.** If every email is a sale, people stop opening or wait for the next one.
-- **Fake deadlines.** Saying "last chance" three times in a week trains people to ignore you.
-- **Skipping the test.** Send it to yourself first and tap every link. Check each date and price too.
+- **Hiding the offer.** If people have to scroll to find the deal, many won't see it.
+- **Misleading subject lines.** The subject should match the content. Misleading ones get you marked as spam.
+- **Too many promotions in a row.** If every email is a sale, people stop opening them or wait for the next one.
+- **Fake deadlines.** If you say "last chance" three times in a week, people stop believing it.
+- **Skipping the test.** Send the email to yourself first and tap every link. Check each date and price too.
 - **Emailing people who never signed up.** Bought lists hurt your sender reputation and can break email rules.
 
 [[OFFER]]
 
-## Send Promos That Feel Like a Friendly Note
+## Start Your Next Promotional Email
 
-The best promotional email reads like a short message from someone the customer already trusts. If writing the launch, the reminder and the last call keeps eating your evenings, let an AI teammate draft them. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=promotional-email-templates) and ask Cyrus for your next promo. Trade businesses can see how it works for [home services](/solutions/home-services/).
+Choose the template that matches your offer, add your details, and send yourself a test. If you want help writing the launch email, the reminder, and the last call, Cyrus can draft all three. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=promotional-email-templates) and ask him for your next promotion. Trade businesses can see how it works for [home services](/solutions/home-services/).

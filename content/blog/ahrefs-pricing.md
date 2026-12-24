@@ -136,7 +136,7 @@ These use the published monthly prices and leave out tax.
 
 **A small business with a part-time marketer.** Lite plus one extra user is $129 plus $40. Total: $169/month, or $2,028 over a year.
 
-**A two-person SEO agency.** Standard is $249, one extra user is $60 and Report Builder for client reports is $99. Total: $408/month.
+**A two-person SEO agency.** Standard ($249) plus one extra user ($60) and Report Builder for client reports ($99). Total: $408/month.
 
 ## How to Pay Less for Ahrefs
 

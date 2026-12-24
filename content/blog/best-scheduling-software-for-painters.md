@@ -153,7 +153,7 @@ entries:
       **Cons**
 
       - Add-ons can raise the price quickly
-      - Doesn't handle search, posts or support
+      - Doesn't handle search, posts, or support
       - No free trial
 
       **Pricing**
@@ -336,7 +336,7 @@ entries:
       **Cons**
 
       - Map tools need a higher plan
-      - No AI for replies, posts or follow-ups
+      - No AI for replies, posts, or follow-ups
       - Fewer paint-specific features than some
 
       **Pricing**
@@ -389,7 +389,7 @@ entries:
 
       **Pros**
 
-      - Brings in Thumbtack, Yelp and Angi leads
+      - Brings in Thumbtack, Yelp, and Angi leads
       - Assigns estimates by area and schedule
       - Good-better-best quote options
       - Calls recorded inside the app
@@ -412,7 +412,7 @@ entries:
   - name: "Calendly"
     url: "https://calendly.com/"
     shot: /img/blog/shots/calendly.webp
-    known_for: "Simple link for estimate visits"
+    known_for: "Booking link for estimate visits"
     best_for_short: "Booking estimates by link"
     price_short: "$10/seat/month"
     body: |
@@ -429,7 +429,7 @@ entries:
       **Cons**
 
       - Per-seat pricing may grow with your team
-      - No quotes, follow-ups or crew days
+      - No quotes, follow-ups, or crew days
       - Homeowners still have to open the link
 
       **Pricing**

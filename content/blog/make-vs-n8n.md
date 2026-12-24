@@ -1,6 +1,6 @@
 ---
 title: "Make vs n8n: Which Automation Tool Is Best? (2027)"
-description: "Make vs n8n in 2027: see the same three jobs billed both ways, how each one handles errors and AI, and which automation tool suits your team and budget."
+description: "Make vs n8n in 2027: compare pricing on three real workflows, error handling, AI features, and hosting to find the automation tool that fits your team."
 category: comparisons
 date: 2027-03-01
 image: /img/blog/make-vs-n8n.webp
@@ -8,41 +8,41 @@ image_alt: "Statue of Archon beside screenshots of Make and n8n"
 team: [archon, alexander]
 faqs:
   - q: "Is Make better than n8n?"
-    a: "For most small businesses, yes. Make connects to more apps, costs less to start and never asks you to look after a server. n8n pulls ahead when you have a developer, when your workflows run to eight or ten steps, or when customer data has to stay on a machine you own. Both have a free way to try them, so it's easy to check."
+    a: "Make is better than n8n for most small businesses. It connects to more apps, costs less to start, and doesn't need a server. n8n is better when you have a developer, when your workflows run to eight or ten steps, or when customer data has to stay on a machine you own. Both have a free option, so you can test them first."
   - q: "Which is cheaper, Make or n8n?"
-    a: "Make has the lower starting price at $12/month billed annually, against $20/month billed annually for n8n Starter. Long workflows can flip that, because Make counts nearly every step and n8n counts the whole run once. If your runs average more than about six or seven steps, n8n often works out cheaper."
+    a: "Make has the lower starting price at $12/month billed annually, against $20/month billed annually for n8n Starter. n8n can be cheaper for long workflows, because Make counts nearly every step and n8n counts the whole run once. If your runs average more than about six or seven steps, n8n often costs less."
   - q: "Can I switch from Make to n8n?"
-    a: "You can, though it helps to think of it as a rebuild. Each tool stores workflows in its own way, so you'll recreate them one at a time. Start with your longest workflow, since that's where n8n's pricing helps most. Keep the Make version switched on until the new one has run cleanly for a week or two."
+    a: "Yes, but you'll need to rebuild your workflows. Each tool stores them in its own way, so you recreate them one at a time. Start with your longest workflow, since that's where n8n's pricing helps most. Keep the Make version switched on until the new one has run without errors for a week or two."
   - q: "Does Make or n8n have a free plan?"
     a: "Make has a free hosted plan with 1,000 credits a month and 2 active scenarios, and it has no end date. n8n's free option is the Community Edition, which you install and run on your own server. If you'd rather have n8n host it, you get a 14-day trial with no card, and then you pick a paid plan."
   - q: "Which is best for a small business with nobody to build workflows?"
-    a: "Morning Telos is a good fit there. It's an AI team that takes real work off your plate, and its automation builder sets up app links from a plain request. If you have thousands of tidy records to move between apps each month, Make will do that job for less."
+    a: "Morning Telos is a good fit for a small business with nobody to build workflows. Its AI employees do sales, support, and marketing work, and its automation builder sets up app links from a plain request. If you need to move thousands of organized records between apps each month, Make does that for less."
 offer:
   kicker: "Morning Telos"
-  title: "Tell Archon what should happen"
-  text: "Describe the job in a sentence, and Archon links your apps, tests it and shows you the result. It switches on."
+  title: "Get automations built from a plain request"
+  text: "Describe the job in a sentence. Archon links your apps, tests the automation, shows you the result, and turns it on."
   points:
     - "Links hundreds of apps"
     - "Tested before it goes live"
-    - "See every run in one list"
+    - "Every run shown in one list"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Make is the better choice for most small businesses, because it costs less to start, connects to 3,500+ apps and needs no upkeep. n8n is the better choice if you have someone technical on hand, your workflows are long or your data has to stay on your own server. If you'd rather not build anything, Morning Telos is a third option worth a look.
+> **Short answer:** Make is the better choice for most small businesses, because it costs less to start, connects to 3,500+ apps, and needs no upkeep. n8n is the better choice if you have a technical person, your workflows are long, or your data has to stay on your own server. If you don't want to build workflows yourself, consider Morning Telos as a third option.
 
-Open Make and n8n side by side and you could easily mix them up. Each one gives you a blank canvas and a set of small icons to join with lines, and each can put an end to copying orders from one tab to another.
+Make and n8n are both visual automation tools that connect your apps and move data between them. You build a workflow on a canvas by linking steps, such as copying a new order into a spreadsheet.
 
-The differences show up later. You'll meet them on your first proper bill, and again on the night a workflow stops halfway through. [Make](https://www.make.com/) keeps things easy to see and easy to run. [n8n](https://n8n.io/) hands you more control and expects you to know what to do with it.
+They differ most in pricing, error handling, and hosting. [Make](https://www.make.com/) is easier to learn and runs entirely in the cloud. [n8n](https://n8n.io/) gives you more control, but it expects more technical skill.
 
-So this guide starts with those later moments and puts real numbers on them, to save you finding out the slow way. 🧩
+This comparison is for small businesses and teams choosing between the two. It prices the same three jobs in both tools, then covers failed runs, AI features, hosting, plans, and how to switch.
 
-**Make is a hosted visual automation platform that charges for each step, while n8n is a more technical workflow tool that charges for each full run and can also live on your own server for free.**
+**Make is a hosted visual automation platform that charges for each step, while n8n is a more technical workflow tool that charges for each full run and can also run on your own server for free.**
 
 ## Make vs n8n at a Glance
 
 | | Make | n8n |
 |---|---|---|
-| Best for | Owners and office teams who like to see the whole flow | Developers and teams with technical help |
+| Best for | Owners and office teams who want a visual builder | Developers and teams with technical help |
 | Starting price | [$12/month billed annually](https://www.make.com/pricing) | [$20/month billed annually](https://n8n.io/pricing/) |
 | Free option | Hosted plan, 1,000 credits a month | Community Edition on your own server |
 | What you're charged for | Credits, about one per step | Executions, one per full run |
@@ -56,21 +56,21 @@ So this guide starts with those later moments and puts real numbers on them, to 
 
 ![n8n homepage with an example workflow](/img/blog/shots/n8n-home.webp)
 
-## How Building Feels in Each One
+## Ease of Use: Building Workflows in Make and n8n
 
-Make is the friendlier of the two on day one. You click a bubble, pick an app, and the fields you need appear in a neat form. When a workflow runs, you can watch the data move along the lines, which makes it much easier to work out why a phone number landed in the wrong column. Routers split a flow into branches, and filters stop the runs you don't want.
+Make is easier for beginners. You click a bubble, pick an app, and fill in the fields that appear in a form. When a workflow runs, you can watch the data move between steps, which makes it easier to find out why a phone number ended up in the wrong column. Routers split a workflow into branches, and filters stop the runs you don't want.
 
-There's also Maia, Make's AI assistant, which builds and fixes workflows from a chat message. It's handy, and it draws on your credits, so it's good to know how many. Make's own help page shows [a single reply using about 140 credits](https://help.make.com/maia-by-make-pricing), and one message can go up to 300. On a paid plan your first 70 messages are free for 28 days. That's a good window for getting your main workflows built.
+Make also includes Maia, an AI assistant that builds and fixes workflows from a chat message. Maia uses your credits. Make's own help page shows [a single reply using about 140 credits](https://help.make.com/maia-by-make-pricing), and one message can use up to 300. On a paid plan, your first 70 messages are free for 28 days, so build your main workflows in that period.
 
-n8n asks a little more of you. The canvas is just as clear, but the settings speak more like a developer. You'll see words such as JSON and expressions fairly early, and that can be tiring if you only wanted a form to reach a spreadsheet. The reward is freedom. If a step doesn't exist, you write a few lines of code and carry on. You can also save a set of test data and rerun one step at a time while you fix it.
+n8n takes more technical knowledge. The canvas is just as clear, but the settings use developer terms such as JSON and expressions early on. In return, you get more flexibility. If a step doesn't exist, you can write a few lines of code. You can also save a set of test data and rerun one step at a time while you fix it.
 
-If you've never built a workflow before, you'll usually be happier starting in Make. If you already write scripts for fun, n8n will feel like home.
+If you've never built a workflow before, start with Make. If you already write scripts, n8n will be familiar.
 
-## The Same Three Jobs, Billed Both Ways
+## Make vs n8n Pricing: Three Example Workflows
 
-This part catches people out, so let's put some numbers on it. Imagine a small shop that sells candles online and has three jobs to automate.
+The two billing methods can produce very different costs for the same work. This example uses a small shop that sells candles online and has three jobs to automate.
 
-Make counts [about one credit for each thing a step handles](https://help.make.com/how-features-use-credits). Routers and filters are free. n8n counts one execution each time a workflow runs from start to finish, however many steps are inside.
+Make counts [about one credit for each thing a step handles](https://help.make.com/how-features-use-credits). Routers and filters are free. n8n counts one execution each time a workflow runs from start to finish, however many steps it has.
 
 | Job | How often | Make | n8n |
 |---|---|---|---|
@@ -79,43 +79,43 @@ Make counts [about one credit for each thing a step handles](https://help.make.c
 | Weekly price check: search the sheet, then update 200 rows | 4 a month | 804 credits | 4 executions |
 | **Total** | | **6,404 credits** | **1,304 executions** |
 
-The shop fits inside Make Core at $12/month and inside n8n Starter at $20/month, so Make wins by $8. Have a look at the last row, though. The price check costs 201 credits a time in Make and a single execution in n8n. If the shop ran it every day, Make's bill would climb and n8n's would barely move.
+The shop fits inside Make Core at $12/month and n8n Starter at $20/month, so Make costs $8 less. The weekly price check shows where that can change. It costs 201 credits a time in Make and a single execution in n8n. If the shop ran it every day, Make's usage would rise quickly, while n8n's would barely change.
 
-There's a simple way to guess your own answer. At their entry prices, one n8n run costs about the same as six or seven Make credits. Count the steps in your busiest workflow. Under six, Make is likely cheaper. Well over seven, n8n starts to look like the bargain.
+You can estimate your own costs with a simple rule. At their entry prices, one n8n run costs about the same as six or seven Make credits. Count the steps in your busiest workflow. Under six, Make is likely cheaper. Well over seven, n8n is likely cheaper.
 
-Timers deserve a thought as well. In n8n, a workflow set to start every few minutes counts every time it starts, even on a slow Sunday when there's nothing to do. In Make, a trigger that finds nothing new costs you nothing.
+Scheduled workflows also affect the cost. In n8n, a workflow set to start every few minutes counts every time it starts, even when there's nothing to process. In Make, a trigger that finds nothing new costs nothing.
 
-## What Happens When a Run Fails
+## How Make and n8n Handle Errors
 
-Something will fail one day. An app changes its login, or a customer types their name into the phone field. It happens to careful builders too.
+Any workflow can fail, for example when an app changes its login or a customer types their name into the phone field. Both tools can catch these errors, but they do it differently.
 
-Make lets you attach an error handler to any step, and those don't use credits. You can tell it to skip the bad record, try again later or undo what it did. On the Pro plan you can search the full text of your logs, which is a relief when a customer asks what became of order 1184.
+Make lets you attach an error handler to any step, and error handlers don't use credits. They can skip the bad record, try again later, or undo what the step did. On the Pro plan, you can search the full text of your logs, which helps when a customer asks about a specific order.
 
-n8n can start a separate "error workflow" whenever another one breaks, so a message reaches you before a customer does. It can also retry on its own. Searching past runs by the data inside them starts on Pro, where logs are kept for up to 30 days. On Starter they're kept for 7. One more limit to know: a single run on Starter can last up to 5 minutes, and Pro stretches that to 40.
+n8n can start a separate "error workflow" whenever another one fails, so you can get a message right away. It can also retry automatically. Searching past runs by the data inside them starts on Pro, where logs are kept for up to 30 days. On Starter, they're kept for 7. A single run on Starter can last up to 5 minutes, and Pro extends that to 40.
 
-A good habit with either tool is to break your workflow on purpose before you rely on it. Send in a form with a missing email address and see what you hear back.
+With either tool, test a failure before you rely on a workflow. For example, submit a form with a missing email address and check what alert you receive.
 
-## Putting AI Inside a Workflow
+## AI Features in Make and n8n
 
-Both tools let an AI model make a decision partway through a flow. Say a customer writes in, and the AI works out whether it's a refund, a question or a wholesale enquiry.
+Both tools let an AI model make a decision partway through a workflow. For example, when a customer writes in, the AI can decide whether the message is a refund request, a question, or a wholesale enquiry.
 
-Make's AI Agents are in open beta and work on every plan. You give the agent instructions and tools, and you can read its reasoning afterward. Each run costs 1 credit plus whatever the AI model uses, or a flat 1 credit if you connect your own AI account on a paid plan. Make gives [refreshingly sensible advice](https://help.make.com/introduction-to-make-ai-agent-new) on when to use one: pick tasks you'd trust to an intern, and keep it away from sensitive data and big money decisions.
+Make's AI Agents are in open beta and work on every plan. You give the agent instructions and tools, and you can read its reasoning afterward. Each run costs 1 credit plus whatever the AI model uses, or a flat 1 credit if you connect your own AI account on a paid plan. Make also publishes [clear advice](https://help.make.com/introduction-to-make-ai-agent-new) on when to use an agent: pick tasks you'd trust to an intern, and avoid sensitive data and big money decisions.
 
-n8n goes further for people who want to fine-tune. Every plan has the AI Agent node, support for MCP (a standard way for AI apps to use other tools) and a step that waits for a person to approve before the agent acts. You can also run tests on your agent's answers, which helps you spot trouble before customers do.
+n8n offers more control. Every plan has the AI Agent node, support for MCP (a standard way for AI apps to use other tools), and a step that waits for a person to approve before the agent acts. You can also run tests on your agent's answers, which helps you find problems before customers do.
 
-For a first try, Make is gentler. For an agent that a team will depend on every day, n8n gives you better controls.
+Make is easier for a first AI agent. n8n has better controls for an agent that a team will depend on every day.
 
-## Your Server or Theirs
+## Hosting: Cloud vs Your Own Server
 
-Make runs in Make's cloud, and that's the only choice. It's GDPR compliant and has SOC 2 Type II and SOC 3 reports, which will satisfy most small companies and their clients.
+Make runs only in Make's cloud. It's GDPR compliant and has SOC 2 Type II and SOC 3 reports, which will satisfy most small companies and their clients.
 
-n8n can run in n8n's cloud or on a server you control. That second option matters if a contract says customer records can't leave your building, or if you'd like to pay for a small server instead of a subscription. It also gives you a new chore, since someone has to update it, back it up and notice when it goes down. The guide to [Morning Telos vs n8n](/blog/morning-telos-vs-n8n/) covers that upkeep in more detail.
+n8n can run in n8n's cloud or on a server you control. Self-hosting matters if a contract says customer records must stay on your premises, or if you'd rather pay for a small server than a subscription. It also adds work, since someone has to update the server, back it up, and notice when it goes down. The guide to [Morning Telos vs n8n](/blog/morning-telos-vs-n8n/) covers that upkeep in more detail.
 
-## Plans and Prices
+## Make and n8n Plans and Prices
 
 ![Make plans at 10,000 credits a month](/img/blog/shots/make-pricing.webp)
 
-Here's what Make costs with 10,000 credits a month. If you need more, you choose a bigger bundle and the price goes up with it:
+These are Make's prices with 10,000 credits a month. If you need more, you choose a larger bundle at a higher price:
 
 - **Free:** [$0](https://www.make.com/pricing) for 1,000 credits, 2 active scenarios and at least 15 minutes between runs
 - **Core:** $12/month billed annually or $16/month billed monthly, with unlimited active scenarios that can run every minute
@@ -133,47 +133,47 @@ n8n includes unlimited users and workflows on all of these:
 - **Business:** For self-hosting companies with fewer than 100 people, and priced well above Pro
 - **Enterprise:** Custom pricing
 
-Before you choose either, look at what you plan to build first. For a lot of owners it's "post this to all my social accounts," and a scheduler does that without any wiring. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n), from the team behind Morning Telos, plans and publishes to 14 networks from one calendar. It starts at [$12/month billed yearly](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n), and you can save your workflow credits for something it can't do.
+Check what you plan to build before you choose either tool. If your main goal is to post to several social accounts, a social media scheduler can do that without any workflow. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n), from the team behind Morning Telos, plans and publishes to 14 networks from one calendar. It starts at [$12/month billed yearly](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=make-vs-n8n).
 
-## If You're Thinking of Switching
+## How to Switch from Make to n8n
 
-Plenty of people start in Make and wonder about n8n once the bill grows. The move is doable, and it goes better in small pieces.
+Many people start with Make and consider n8n when their bill grows. Switching is easier if you move a few workflows at a time.
 
 1. **List your workflows with their step counts.** The long, busy ones are the only ones likely to save you money.
 2. **Rebuild one of those in the n8n trial.** You get 14 days with Pro features, which is enough time for a fair test.
-3. **Run both for a week,** with the new copy writing to a test sheet, so no customer hears from you twice.
-4. **Leave the short ones where they are.** Make's free plan may cover them, and there's no prize for having everything in one place.
+3. **Run both for a week.** Have the new copy write to a test sheet, so no customer hears from you twice.
+4. **Leave the short ones in Make.** Make's free plan may cover them, and you don't need to keep everything in one tool.
 
-If you're moving the other way, from n8n to Make, the usual reason is that the person who understood n8n has left. In that case, ask them for a one-page note on each workflow while you still can.
+Businesses that move from n8n to Make usually do so because the person who managed n8n has left. In that case, ask them for a one-page note on each workflow while they're still available.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-n8n)**
 
-## When You'd Rather Skip the Canvas: Morning Telos
+## Morning Telos: An Alternative to Building Workflows
 
-You may have read this far and thought, "I don't want to build any of this." That's a perfectly good answer, and it points to a different kind of tool.
+Make and n8n both require someone to build and maintain workflows. If you don't have time for that, an AI team is a different option.
 
 ![Morning Telos Team page with Archon the Connector, who links your apps (example data)](/img/blog/shots/morning-telos-team.webp)
 
-Morning Telos gives you 8 AI employees with set jobs. Archon, the [AI automation builder](/ai-employees/ai-automation-builder/), takes a request like "add every paid invoice to my sales sheet," links the apps, tests it and turns it on. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), watches the bigger picture. Ask him how last week went and he'll answer with numbers from your connected apps, then suggest what each teammate should do next. Others reply to leads, answer customers and draft your posts.
+Morning Telos gives you 8 AI employees with set jobs. Archon, the [AI automation builder](/ai-employees/ai-automation-builder/), takes a request like "add every paid invoice to my sales sheet," links the apps, tests the automation, and turns it on. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business with numbers from your connected apps and suggests what each teammate should do next. Others reply to leads, answer customers, and draft your posts.
 
-It's one flat price, [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-n8n) for Starter or $149/month for Pro, with a monthly set of AI credits included. You give up fine control in return. There's no code step and no canvas to rearrange, so a warehouse syncing thousands of rows is better off with Make or n8n.
+The price is flat, at [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-n8n) for Starter or $149/month for Pro, with a monthly set of AI credits included. You get less control than in Make or n8n, because there's no code step and no canvas to edit. A warehouse syncing thousands of rows is better served by Make or n8n.
 
-## Which Should You Pick?
+## Make or n8n: Which Should You Pick?
 
-- **Pick Make if:** you want to build it yourself, you'd like to see every step, and most of your workflows are short.
-- **Pick Make's free plan if:** you have one or two jobs in mind and want to learn without spending anything.
+- **Pick Make if:** you want to build workflows yourself, see every step, and keep most of them short.
+- **Pick Make's free plan if:** you have one or two jobs to automate and want to learn at no cost.
 - **Pick n8n if:** someone on your team writes code, or your workflows run long and often.
-- **Pick n8n Community Edition if:** your data must stay on your own server and you have a person to look after it.
-- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, and building isn't how you want to spend your evenings.
+- **Pick n8n Community Edition if:** your data must stay on your own server and you have someone to maintain it.
+- **Pick Morning Telos if:** you want automations and marketing, sales, and support work done for you, without building workflows.
 
-Still deciding between more than two? [Zapier vs Make](/blog/zapier-vs-make/) adds the tool most people hear about first, and the list of [no-code AI agent builders](/blog/best-no-code-ai-agent-builder/) covers newer choices.
+If you're comparing more than two tools, [Zapier vs Make](/blog/zapier-vs-make/) covers another widely known option, and the list of [no-code AI agent builders](/blog/best-no-code-ai-agent-builder/) covers newer choices.
 
 [[OFFER]]
 
 ## Conclusion
 
-Make suits the owner who wants short workflows, a clear picture and a small bill. n8n suits the team with technical help, where long workflows or strict data rules make the extra effort pay off.
+Make is the better choice for owners who want short workflows, a visual builder, and a low starting price. n8n is the better choice for teams with technical help, especially with long workflows or strict data rules.
 
-Whichever way you lean, try it on one real job first. Count its steps, run it for a week and see how you feel when it breaks.
+Test either tool on one real job before you commit. Count its steps, run it for a week, and check how it handles an error.
 
-If you'd like the finished result without the building, Morning Telos is the strongest option. Good luck with that first workflow, whoever ends up building it.
+If you'd rather not build workflows at all, Morning Telos is the strongest option. Archon sets up automations from a plain request, and the other AI employees handle leads, customer emails, and marketing. You can try it free for 14 days with no card.

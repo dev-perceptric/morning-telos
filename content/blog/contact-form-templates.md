@@ -579,7 +579,7 @@ Keep a field only if the answer would change your first reply. This table shows 
 | Photo upload | A picture shows the problem faster | Invite photos in your reply |
 | "How did you hear about us?" | You use the answer each month | Ask in person |
 | Company name | You sell mostly to businesses | Drop it |
-| Date of birth, card or ID number | Never on a contact form | Collect it later in a secure place |
+| Date of birth, card number, or ID number | Never on a contact form | Collect it later in a secure place |
 
 ## How to Build a Contact Form
 

@@ -534,7 +534,7 @@ Many shops use one tool for each group. If your budget is limited, begin with th
 
 Once you know which type of customer you need help with, follow these steps to narrow your options.
 
-1. **Check your dispatch app first.** Workiz, Housecall Pro and ServiceTitan each have their own AI. If you already pay for one, its agent can see your schedule from day one, which saves you a connection to maintain.
+1. **Check your dispatch app first.** Workiz, Housecall Pro, and ServiceTitan each have their own AI. If you already pay for one, its agent can see your schedule from day one, which saves you a connection to maintain.
 2. **Ask what happens in an emergency.** You need a live transfer or an instant text to the on-duty tech. A voicemail summary at 9 a.m. doesn't help a customer whose car was trapped at 6.
 3. **Test a sample call.** Pretend your door is off its track, and speak unclearly at one point. A good agent asks you to repeat what it missed, while a weak one guesses.
 4. **Calculate the cost of a busy week.** Some tools bill per minute, some per call, and some per customer. Take your busiest week from this winter and price it under each plan.

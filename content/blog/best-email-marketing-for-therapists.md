@@ -588,7 +588,7 @@ After three months, review how much time it takes. If the schedule is manageable
 
 ## Conclusion
 
-The best email marketing tool for a therapist depends on who's on the list and who will do the writing. If clients may be on your list, choose Paubox, because it signs a BAA on every plan. If you enjoy writing, Buttondown and MailerLite are good low-cost options.
+The best email marketing tool for a therapist depends on who's on the list and who will do the writing. If clients may be on your list, choose Paubox, because it signs a BAA on every plan. If you enjoy writing, Buttondown and MailerLite are good options.
 
 For a public newsletter at a practice with no marketing staff, [Morning Telos](/) is the best choice here. Theseus suggests topics, Cyrus drafts each newsletter in your voice, and Irene drafts answers to general questions.
 

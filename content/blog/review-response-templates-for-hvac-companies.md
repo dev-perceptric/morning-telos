@@ -1,27 +1,27 @@
 ---
 title: "50+ Review Response Templates for HVAC Companies (Copy & Paste)"
-description: "Copy-and-paste review replies for HVAC companies: 5-star thanks, no-heat and no-cool calls, tune-ups, installs, seasonal delays, price complaints and callbacks."
+description: "HVAC review response templates to copy and paste: 5-star thanks, no-heat and no-cool calls, tune-ups, installs, seasonal delays, price complaints, and more."
 category: templates
 date: 2027-03-22
 image: /img/blog/review-response-templates-for-hvac-companies.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
-  title: "Replying to every review by hand?"
-  text: "In July and January, reviews come in faster than anyone in the office can answer them. Your AI team can write a reply draft for each one, and you paste it in once you're happy with it."
+  title: "Get review replies drafted for you"
+  text: "HVAC reviews often increase in July and January, when your office is busiest. Your AI team can write a reply draft for each one, and you paste the final version into your review site."
   link_text: "See how it works for home services"
   link: "/solutions/home-services/"
 offer:
   kicker: "Morning Telos"
-  title: "Review replies drafted for your HVAC shop"
-  text: "Irene writes reply drafts in your voice for good and bad reviews, using what she knows about your services and service area. You paste the one you like into Google."
+  title: "Review replies drafted for your HVAC company"
+  text: "Irene writes reply drafts in your voice for good and bad reviews, using what she knows about your services and service area. You paste the reply you choose into Google."
   points:
     - "Reply drafts in your voice"
     - "Knows your services and area"
     - "Bad reviews flagged for you"
     - "Install quotes followed up by Midas"
   cta: "Start your free trial"
-promo: "Busy season is when reviews pile up and replies slip. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) writes a reply draft for each review in your voice, and you paste it in."
+promo: "Review replies often get delayed in busy season. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) writes a reply draft for each review in your voice, and you paste it into the review site."
 templates:
   five_star:
     - title: "Short thank you"
@@ -196,58 +196,58 @@ templates:
         Hi [Name], thank you for the review. It sounds like this may have been another company, since we don't [offer that service or serve that address]. If we did work for you, please call us at [Phone] and we'll look into it.
 faqs:
   - q: "Should HVAC companies reply to every review?"
-    a: "Yes. A short thank you is enough for good reviews. Bad reviews need a calm reply within a day or two. Homeowners read replies when they compare companies, so every one helps."
+    a: "Yes. A short thank you is enough for good reviews, and bad reviews need a calm reply within a day or two. Homeowners read replies when they compare companies, so each reply can influence the next customer."
   - q: "How do I respond to a bad HVAC review?"
-    a: "Thank them, say sorry for what went wrong and invite them to call or email the owner. Keep job details, prices and names out of the public reply, and never argue."
+    a: "Thank the customer, apologize for what went wrong, and invite them to call or email the owner. Keep job details, prices, and names out of the public reply, and never argue."
   - q: "Should I mention the tech by name in a reply?"
-    a: "If the customer named the tech, yes. It shows you read the review and pass praise on. In a negative reply, leave staff names out and handle that part in private."
+    a: "Yes, if the customer named the tech. It shows you read the review and passes the praise on. In a negative reply, leave staff names out and handle that part in private."
   - q: "How fast should I reply to HVAC reviews?"
-    a: "Within a day or two. During the summer and winter rush, set aside a few minutes each morning to work through new reviews so none sit for a week."
+    a: "Reply within a day or two. During the summer and winter rush, set aside a few minutes each morning for new reviews so none wait a week."
   - q: "Can AI write review replies for my HVAC company?"
-    a: "Yes. Morning Telos's Irene writes reply drafts in your voice using what she knows about your services. You paste each one into Google yourself, since Morning Telos doesn't post on review sites."
+    a: "Yes. In Morning Telos, Irene writes reply drafts in your voice using what she knows about your services. You paste each one into Google yourself, since Morning Telos doesn't post on review sites."
 ---
 > **Short answer:** A good HVAC review reply thanks the customer by name, mentions the job or the tech, and moves any problem to a phone call or email. For example: "Thanks, [Name]. We're glad [Tech name] got your furnace running again on such a cold night."
 
-Homeowners read your Google reviews before they call about a broken AC. They also read your replies. A short, warm answer to a 5-star review and a calm answer to a 1-star one both tell the next customer how you treat people.
+HVAC review responses show homeowners how your company treats customers, and many people read them before they call about a broken AC. A short, friendly reply to a 5-star review and a calm reply to a 1-star review both help the next customer decide.
 
-HVAC reviews follow the seasons. Praise rolls in after no-heat calls in January and fast AC repairs in July. Complaints come from long waits during those same rushes, and from install quotes that felt high. These templates are written for those moments.
+HVAC reviews follow the seasons. Positive reviews often come after no-heat calls in January and fast AC repairs in July. Complaints come from long waits during the same busy periods, and from install quotes that felt high. These templates are written for those situations.
 
-Inside are 54 review response templates for HVAC companies in 9 groups. They cover 5-star thanks, emergency calls, tune-ups and maintenance plans, new installs, reviews that name a tech, 3- and 4-star reviews, seasonal delays, price and callback complaints, and tricky reviews.
+This guide includes 54 review response templates for HVAC companies in 9 groups. They cover 5-star thanks, emergency calls, tune-ups and maintenance plans, new installs, reviews that name a tech, 3- and 4-star reviews, seasonal delays, price and callback complaints, and tricky reviews.
 
 ## What Makes a Good HVAC Review Response?
 
-- **Short and specific:** one or two sentences that mention the furnace, the AC or the tech. Long replies look copied.
-- **The customer's name:** use the name they gave in the review. It shows a real person read it.
+- **Short and specific:** write one or two sentences that mention the furnace, the AC, or the tech. Long replies look copied.
+- **The customer's name:** use the name they gave in the review. It shows that a person read it.
 - **Credit for your techs:** when a customer names a tech, thank the tech by name too. Your team will see it.
-- **Calm about seasonal delays:** own the long wait during a heat wave, and say what you're doing about it.
-- **No private details:** keep prices, addresses and job notes out of public replies.
-- **A way to reach the owner:** every negative reply should end with a phone number or email for the owner.
+- **Calm about seasonal delays:** acknowledge the long wait during a heat wave, and say what you're doing about it.
+- **No private details:** keep prices, addresses, and job notes out of public replies.
+- **A way to reach the owner:** end every negative reply with a phone number or email for the owner.
 
 ## 54 Review Response Templates for HVAC Companies
 
-Replace anything in [brackets]. Change a word or two in each reply so no two read the same on your Google profile.
+Replace anything in [brackets]. Change a word or two in each reply so no two are the same on your Google profile.
 
 ### Short Replies to 5-Star Reviews
 
-Most of your replies will be these. Keep them short and vary them so your profile doesn't look automated.
+Use these for most of your positive reviews. Keep them short and vary them so your profile doesn't look automated.
 
 [[TPL five_star]]
 
 ### No-Heat and No-Cool Emergency Calls
 
-Emergency calls earn the warmest reviews. Mention the weather and the tech, since those are what the customer remembers.
+Emergency repairs often earn the most positive reviews. Mention the weather and the tech, since customers tend to remember both.
 
 [[TPL emergency]]
 
 ### Tune-Ups and Maintenance Plans
 
-Plan members are your most loyal customers. Thank them and point to their next visit.
+Maintenance plan members are your most loyal customers. Thank them and mention their next visit.
 
 [[TPL tuneup]]
 
 ### New System Installs and Replacements
 
-An install review covers the whole job, from the quote to the cleanup. Thank the crew and offer help as the homeowner gets used to the new system.
+An install review covers the whole job, from the quote to the cleanup. Thank the crew and offer help while the homeowner learns the new system.
 
 [[TPL install]]
 
@@ -255,39 +255,39 @@ An install review covers the whole job, from the quote to the cleanup. Thank the
 
 ### Reviews That Name a Tech
 
-Techs who get named in reviews are doing something right. Say thank you in public and share the review with them.
+When a review names a tech, thank them in public and share the review with them.
 
 [[TPL tech]]
 
 ### 3- and 4-Star Reviews
 
-Mixed reviews are a chance to show you listen. Thank them for the good part and own the rest.
+Mixed reviews let you show that you listen. Thank the customer for the positive feedback and take responsibility for the rest.
 
 [[TPL mixed]]
 
-### Negative Reviews: Waits, Delays and the Seasonal Rush
+### Negative Reviews: Waits, Delays, and the Seasonal Rush
 
-Peak season brings the most frustrated reviews. Say sorry for the wait without blaming the weather, and offer a direct line to the owner.
+Peak season brings the most frustrated reviews. Apologize for the wait without blaming the weather, and offer a direct line to the owner.
 
 [[TPL rush]]
 
-### Negative Reviews: Price, Repairs and Callbacks
+### Negative Reviews: Price, Repairs, and Callbacks
 
-Price and callback reviews need extra care. Keep numbers out of the reply and invite the customer to talk it through. For complaints that arrive by email instead of on Google, these [complaint response templates](/blog/complaint-response-templates/) cover billing, poor work and damage in more detail.
+Price and callback reviews need extra care. Keep numbers out of the reply and invite the customer to discuss it. For complaints that arrive by email instead of on Google, these [complaint response templates](/blog/complaint-response-templates/) cover billing, poor work, and damage in more detail.
 
 [[TPL negative]]
 
-### Tricky Reviews: Mix-Ups, Updates and Warranty Parts
+### Tricky Reviews: Mix-Ups, Updates, and Warranty Parts
 
-Some reviews don't fit any group. These cover people you can't find in your records, homes outside your area and reviews that get updated after a fix.
+Use these for reviews that don't fit the other groups. They cover people you can't find in your records, homes outside your area, and reviews that get updated after a fix.
 
 [[TPL tricky]]
 
-## Who Drafts Review Replies in Morning Telos
+## How Morning Telos Drafts HVAC Review Replies
 
-In Morning Telos, review replies go to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. She knows your services, service area and tone from your website, so a reply to a no-heat review sounds like your shop. Send her the review in the chat and she writes a draft. Bad reviews come to you to decide on next steps.
+In Morning Telos, [Irene](/ai-employees/ai-customer-support/), the AI customer support employee, drafts review replies. She learns your services, service area, and tone from your website, so her replies match how your company writes. Send her a review in the chat and she writes a draft. She flags bad reviews so you can decide on next steps.
 
-Morning Telos doesn't post on Google, Yelp or Facebook, and it doesn't call or text customers. You paste the draft into your review site. When a review is about an install quote, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can follow up on that quote by email from your inbox.
+Morning Telos doesn't post on Google, Yelp, or Facebook, and it doesn't call or text customers. You paste the draft into your review site. When a review is about an install quote, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can follow up on that quote by email from your inbox.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -299,27 +299,27 @@ Morning Telos doesn't post on Google, Yelp or Facebook, and it doesn't call or t
 |---|---|---|
 | 5-star, any season | Within 2 or 3 days | Mention the job or the tech |
 | Emergency call praise | Within a day or two | Thank the tech who went out |
-| Tune-up or plan review | Within a week | Point to the next visit |
-| New install review | Within a few days | Offer help as they settle in |
-| 3- or 4-star | Within a day or two | Thank them and own the weak spot |
-| Negative, peak season | Within a day | Say sorry for the wait and give the owner's number |
+| Tune-up or plan review | Within a week | Mention the next visit |
+| New install review | Within a few days | Offer help with the new system |
+| 3- or 4-star | Within a day or two | Thank them and acknowledge the problem |
+| Negative, peak season | Within a day | Apologize for the wait and give the owner's number |
 | Negative, price or callback | Within a day, after you check the job notes | Keep prices out and offer a call |
 
-Replies are half the job. The other half is asking every customer for a review in the first place, and these [review request templates](/blog/review-request-templates/) help with that. If you're comparing software to ask for reviews and track them in one place, see the [best review tools for HVAC companies](/blog/best-review-management-for-hvac-companies/).
+You also need to ask customers for reviews, and these [review request templates](/blog/review-request-templates/) help with that. If you're comparing software that requests and tracks reviews in one place, see the [best review tools for HVAC companies](/blog/best-review-management-for-hvac-companies/).
 
-Some complaints can be stopped before they're written. During a heat wave, when nobody can get to the phone, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-hvac-companies), from the team behind Morning Telos, answers in English or Spanish and books the visit. That leaves fewer homeowners with a reason to write "they never called me back."
+Answering calls during busy periods can prevent some complaints. If nobody can get to the phone during a heat wave, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-hvac-companies), from the team behind Morning Telos, answers in English or Spanish and books the visit. That can mean fewer reviews about unreturned calls.
 
-## Mistakes to Avoid
+## HVAC Review Response Mistakes to Avoid
 
 - **Pasting the same reply on every review.** Homeowners notice. Change at least one word and mention the job.
-- **Blaming the weather.** A heat wave explains a long wait, but the customer still waited. Say sorry first.
-- **Sharing the invoice in public.** Prices, model numbers and addresses belong in a private call or email.
+- **Blaming the weather.** A heat wave explains a long wait, but the customer still waited. Apologize first.
+- **Sharing the invoice in public.** Discuss prices, model numbers, and addresses in a private call or email.
 - **Arguing about a diagnosis.** Offer a second visit or a second opinion instead of debating in the comments.
 - **Ignoring old reviews.** A reply to last summer's complaint still helps the next person who reads it.
 - **Asking for a better rating in your reply.** Fix the problem first. Some customers update their review once it's fixed.
 
 [[OFFER]]
 
-## Keep Your Reviews Working for You
+## Start Replying to Your HVAC Reviews
 
-Every reply you write shows the next homeowner how your shop treats people. If review replies keep slipping during the summer and winter rush, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-hvac-companies) and let Irene write the drafts. See how the team helps HVAC companies and other trades on the [home services page](/solutions/home-services/).
+Choose the template that fits each review, add the job details, and reply within a day or two. If replies get delayed during the summer and winter rush, Irene can write the drafts for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-hvac-companies), or see how its AI employees help HVAC companies and other trades on the [home services page](/solutions/home-services/).

@@ -84,9 +84,9 @@ entries:
 
       - Previews each network before you post
       - Uploads a folder of job photos at once
-      - Posts to Pinterest, TikTok and 12 more places
+      - Posts to Pinterest, TikTok, and 12 more places
       - Agent drafts captions you can edit
-      - No card needed for the 14-day trial
+      - 14-day free trial, no card
 
       **Cons**
 

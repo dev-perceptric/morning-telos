@@ -562,7 +562,7 @@ Many popular schedulers don't support Telegram, WordPress, or Mastodon. Check th
 
 - **Telegram:** Capybaroar and Zoho Social both post to it.
 - **WordPress:** Capybaroar can publish to a WordPress site from the same calendar as your social posts.
-- **Mastodon:** Buffer, Capybaroar, Typefully and Zoho Social all support it.
+- **Mastodon:** Buffer, Capybaroar, Typefully, and Zoho Social all support it.
 - **Google Business Profile:** Buffer, Metricool, SocialBee, and Zoho Social cover it, which matters if customers find you on Maps.
 
 If you need Publer for only one unusual network, you can keep a small Publer plan for that account. This can cost less than finding one tool that covers everything.

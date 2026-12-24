@@ -119,7 +119,7 @@ lemlist includes lemwarm, its email warm-up tool, and a deliverability hub on al
 
 Instantly's Lead Finder is a database of B2B leads. Credits for it are sold separately from the sending plans.
 
-lemlist has a lead database of 650M+ contacts with an email and phone finder. lemAgent can find buying signals, enrich lead data and research accounts. Enrichment and buying signals are paid add-ons.
+lemlist has a lead database of 650M+ contacts with an email and phone finder. lemAgent can find buying signals, enrich lead data, and research accounts. Enrichment and buying signals are paid add-ons.
 
 **Who wins:** lemlist, for teams that want deep research and phone numbers next to email addresses. Use either database with care. A large database makes it easy to email people your offer doesn't fit, which leads to low replies and spam complaints.
 
