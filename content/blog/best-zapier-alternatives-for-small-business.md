@@ -48,7 +48,7 @@ entries:
     best_for_short: "Owners who need more automation"
     price_short: "$12/month"
     body: |
-      [Make](https://www.make.com/) is a visual automation tool for small businesses that want more actions for less money. You build scenarios (Make's word for workflows) on a canvas and connect 3,500+ apps. Make charges by credits, and most actions use one credit, so the Core plan includes enough for about 10,000 basic actions. Maia, its AI assistant, can build a scenario from a typed prompt. The canvas shows every step of a workflow, but it takes longer to learn than a simple list.
+      [Make](https://www.make.com/) is a visual automation tool for small businesses that want more actions for less money. You build scenarios (Make's word for workflows) on a canvas and connect 3,500+ apps. Make charges by credits, and most actions use one credit. The Core plan includes 10,000 credits. Maia, its AI assistant, can build a scenario from a typed prompt. The canvas shows every step of a workflow, but it takes longer to learn than a simple list.
 
       **Pros**
 

@@ -234,7 +234,7 @@ entries:
     best_for_short: "Small electrical crews"
     price_short: "$60/month"
     body: |
-      [Kickserv](https://www.kickserv.com/) is job management software for small and growing service teams, with plans that include 5, 10 or 20 users. The Planner shows each day's jobs, and customers get automated email and text reminders before the visit. You can add a contact form to your website that turns visitors into job requests. The Run plan adds dispatch mapping and GPS check-ins. The Kickback program takes 5% off your fees when you process enough online payments.
+      [Kickserv](https://www.kickserv.com/) is job management software for small and growing service teams, with plans that include 5 to 20 users. The Planner shows each day's jobs, and customers get automated email and text reminders before the visit. You can add a contact form to your website that turns visitors into job requests. The Run plan adds dispatch mapping and GPS check-ins. The Kickback program takes 5% off your fees when you process enough online payments.
 
       **Pros**
 

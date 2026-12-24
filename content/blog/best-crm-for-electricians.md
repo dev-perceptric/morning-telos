@@ -591,7 +591,7 @@ Electrical jobs often include site visits, permits, and inspections, so it helps
 7. **Paid and closed:** Send the invoice, collect payment, and ask for a review.
 8. **Next service:** Set a reminder for follow-up work, such as a generator check or a second EV charger.
 
-Field service apps handle steps 2 through 7 best. Lead replies, quote follow-ups, and next-service reminders (steps 1, 3 and 8) depend on someone writing an email, so they're the easiest to miss. An AI sales rep can do that writing. The Morning Telos [home services page](/solutions/home-services/) shows how the full team works for contractors. For options beyond the CRM, see this list of [AI tools for electricians](/blog/best-ai-tools-for-electricians/).
+Field service apps handle steps 2 through 7 best. Lead replies, quote follow-ups, and next-service reminders depend on someone writing an email, so they're the easiest steps to miss. An AI sales rep can do that writing. The Morning Telos [home services page](/solutions/home-services/) shows how the full team works for contractors. For options beyond the CRM, see this list of [AI tools for electricians](/blog/best-ai-tools-for-electricians/).
 
 One small campaign can cover step 8 with less work than fifty separate reminders. For example, you might want every generator customer to book a yearly check. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-electricians), from the team behind Morning Telos, plans that campaign and drafts the emails and a request form for you to review.
 
