@@ -1,27 +1,27 @@
 ---
 title: "35+ Holiday Sale Email Templates (Copy & Paste)"
-description: "Copy-and-paste holiday sale email templates for small businesses: Black Friday, gift guides, Christmas, New Year, last calls and holidays all year."
+description: "Holiday sale email templates to copy and paste for small businesses: Black Friday, gift guides, Christmas, New Year, last calls, and holidays all year."
 category: templates
 date: 2027-03-25
 image: /img/blog/holiday-sale-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
-  title: "Writing holiday emails by hand?"
-  text: "A holiday sale needs a preview, a launch, two reminders and a thank-you, all during your busiest weeks of the year. An AI teammate can write the full set from one note about your offer."
+  title: "Get your holiday sale emails written"
+  text: "A holiday sale needs a preview, a launch, two reminders, and a thank-you, often during your busiest weeks of the year. An AI employee can write the full set from one note about your offer."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Holiday sale emails, drafted for you"
-  text: "Cyrus plans and writes every email in your holiday sale, from the first preview to the thank-you. You get a test copy first, and he only sends."
+  text: "Cyrus plans and writes every email in your holiday sale, from the first preview to the thank-you, and sends you a test copy before each campaign."
   points:
     - "The whole series from one note"
     - "Real dates and deadlines in every email"
     - "Goes out from your Gmail or Outlook"
-    - "Your customers only, never bought lists"
+    - "Sent only to your customers, never to bought lists"
   cta: "Start your free trial"
-promo: "Already behind on your holiday emails? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the whole holiday sale series in your voice."
+promo: "Behind on your holiday emails? In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the whole holiday sale series in your voice."
 templates:
   early:
     - title: "Save the date"
@@ -664,46 +664,46 @@ templates:
         [Business]
 faqs:
   - q: "When should I send holiday sale emails?"
-    a: "Start one to two weeks before the sale with a preview, send the launch email on day one, then a reminder halfway through and a last call on the final day. Black Friday previews often go out in early or mid-November."
+    a: "Start one to two weeks before the sale with a preview, send the launch email on day one, then send a reminder halfway through and a last call on the final day. Black Friday previews often go out in early or mid-November."
   - q: "How many holiday sale emails should I send?"
-    a: "Four or five per sale is plenty for most small businesses: a preview, a launch, one or two reminders and a thank-you. Mix in a non-sale email, like holiday hours, so your list isn't all deals."
+    a: "Four or five emails per sale are enough for most small businesses: a preview, a launch, one or two reminders, and a thank-you. Add an email that isn't about a sale, like holiday hours, so your list doesn't only receive offers."
   - q: "What's a good subject line for a holiday sale email?"
     a: "Say what the deal is and when it ends, in plain words. For example: \"Our holiday sale ends tonight\" or \"Order by [Date] for delivery before [Holiday].\""
   - q: "Do holiday sale emails need an unsubscribe link?"
     a: "Yes. Every marketing email should have an easy way to opt out and your business's postal address. Holiday emails should go only to customers and people who asked to get your emails."
   - q: "Can AI write holiday sale emails?"
-    a: "Yes. Give an AI tool your offer, start date and end date, and it can write the whole series. Before sending, compare each email against your calendar so the deadlines and shipping dates all match."
+    a: "Yes. Give an AI tool your offer, start date, and end date, and it can write the whole series. Before sending, compare each email against your calendar so the deadlines and shipping dates all match."
 ---
-> **Short answer:** A good holiday sale email names the holiday, the deal and the end date in the subject line, then gives one button. For example: "Subject: Our holiday sale starts today. Hi [Name], until [Date], you'll get [Offer] on [Service or product]. [Link]"
+> **Short answer:** A good holiday sale email names the holiday, the deal, and the end date in the subject line, then gives one button. For example: "Subject: Our holiday sale starts today. Hi [Name], until [Date], you'll get [Offer] on [Service or product]. [Link]"
 
-The weeks from Thanksgiving to New Year's are busy for almost every small business. Your customers' inboxes are busy too, full of big-brand sales. A short, friendly note from a business they already know can still stand out.
+Holiday sale emails help small businesses reach past customers between Thanksgiving and New Year's, when inboxes are full of big-brand promotions. A short, friendly email from a business the customer already knows can still get attention.
 
-This guide is for owners who want to run a holiday sale without spending every night in December writing emails. You can send a whole series or pick one email when you need it.
+This guide is for owners who want to run a holiday sale without writing every email from the beginning. You can send a whole series or choose one email when you need it.
 
-Inside you'll find 44 holiday sale email templates in 8 groups. They cover previews and early access, Black Friday and Cyber Monday, gift guides and gift cards, December sales, after-Christmas and New Year sales, holidays through the rest of the year, last calls and a set for service businesses.
+It includes 44 holiday sale email templates in 8 groups. They cover previews and early access, Black Friday and Cyber Monday, gift guides and gift cards, December sales, after-Christmas and New Year sales, holidays through the rest of the year, last calls, and a set for service businesses.
 
 ## What Makes a Good Holiday Sale Email?
 
-- **Deal and deadline up top:** put the offer and the end date in the subject line or the preview text. People sort holiday email fast.
-- **Plan a short series:** one email is easy to miss. A preview, a launch and a last call give people three chances.
-- **Give real dates:** shipping cutoffs, last booking days and when the sale ends. Holiday shoppers plan around them.
-- **One button per email:** shop, book or buy a gift card. Pick one and make it easy to tap on a phone.
-- **Sound like you:** a few warm lines from the owner feel different from a store's ad. Keep your normal voice.
-- **Stay on the right side of the rules:** send to customers and subscribers only, and put an opt-out link and your postal address at the bottom.
+- **Deal and deadline first:** put the offer and the end date in the subject line or the preview text. People read holiday email quickly.
+- **A short series:** one email is easy to miss. A preview, a launch, and a last call give people three chances to respond.
+- **Real dates:** include shipping cutoffs, last booking days, and the sale's end date. Holiday shoppers plan around them.
+- **One button per email:** choose one action, such as shop, book, or buy a gift card, and make it easy to tap on a phone.
+- **Your normal voice:** write the way you usually talk to customers. A few friendly lines from the owner feel different from a store's ad.
+- **Email rules:** send to customers and subscribers only, and put an opt-out link and your postal address at the bottom.
 
 ## 44 Holiday Sale Email Templates
 
-Fill in the parts in square brackets. [Offer] stands for your deal, whether that's a percent off, a bonus gift card or a free add-on. Put your own prices where you see [Price], and the holiday you're planning for where you see [Holiday].
+Fill in the parts in square brackets. [Offer] stands for your deal, such as a percent off, a bonus gift card, or a free add-on. Put your own prices where you see [Price], and the holiday you're planning for where you see [Holiday].
 
 ### Previews and Early Access
 
-Send these one to two weeks before the sale. Early access for your list is a simple way to thank people who signed up.
+Send these one to two weeks before the sale. Early access is a good way to thank people who signed up for your list.
 
 [[TPL early]]
 
 ### Black Friday and Cyber Monday
 
-Black Friday is the day after Thanksgiving, and Cyber Monday is the Monday after. Big brands start early, so a preview email helps you get noticed.
+Black Friday is the day after Thanksgiving, and Cyber Monday is the Monday after. Big brands start early, so a preview email helps customers notice your sale.
 
 [[TPL bfcm]]
 
@@ -715,7 +715,7 @@ Gift cards work for almost any business, including service businesses that don't
 
 ### December Holiday Sales
 
-Most of these work for any December holiday. Swap in the holiday your customers celebrate.
+Most of these work for any December holiday. Use the holiday your customers celebrate.
 
 [[TPL december]]
 
@@ -723,41 +723,41 @@ Most of these work for any December holiday. Swap in the holiday your customers 
 
 ### After-Christmas and New Year Sales
 
-The week after Christmas is good for clearing stock and getting people to use gift cards.
+The week after Christmas is a good time to clear stock and encourage people to use gift cards.
 
 [[TPL after]]
 
 ### Holidays Through the Year
 
-Not every holiday sale happens in December. Use these for the other big days on the calendar.
+Use these for holiday sales outside December.
 
 [[TPL year_round]]
 
 ### Last Calls and Wrap-Ups
 
-Many people wait until the last day. These catch them, and the last one thanks everyone once the sale ends.
+Many people wait until the last day to buy. These emails remind them of the deadline, and the last one thanks everyone once the sale ends.
 
 [[TPL last_call]]
 
 ### For Service Businesses
 
-You don't need a product to run a holiday sale. These fit trades, clinics, salons and studios.
+You don't need a product to run a holiday sale. These templates fit trades, clinics, salons, and studios.
 
 [[TPL services]]
 
 ## How Cyrus Drafts Holiday Sale Emails in Morning Telos
 
-Morning Telos gives email campaigns to [Cyrus](/ai-employees/ai-email-marketing/), its AI email marketer. Tell him your offer, start date and end date in chat, and he drafts the preview, the launch, the reminders and the thank-you to sound like you. Each one lands in your test inbox first. He sends from your own Gmail or Outlook in small batches, which fits a small list of past customers better than a huge one. He only writes to people who already know your business.
+In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes your holiday campaigns. Tell him your offer, start date, and end date in chat, and he drafts the preview, the launch, the reminders, and the thank-you in your voice. Each one goes to your test inbox first. He sends from your own Gmail or Outlook in small batches, which fits a small list of past customers better than a very large one. He only writes to people who already know your business.
 
-Holiday emails often bring replies like "Can you fit me in before the 20th?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the time and follow up on any quote.
+Holiday emails often bring replies like "Can you fit me in before the 20th?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the time, and follow up on any quote.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
 [[MANUAL]]
 
-## A Holiday Sale Email Calendar
+## Holiday Sale Email Calendar
 
-Here's a simple plan for the busiest stretch of the year. Pick the rows that fit your business and skip the rest.
+This calendar covers November through early January. Use the rows that fit your business and skip the rest.
 
 | When | Email | Template group |
 |---|---|---|
@@ -772,27 +772,27 @@ Here's a simple plan for the busiest stretch of the year. Pick the rows that fit
 | December 26 to 31 | After-Christmas sale | After-Christmas and New Year Sales |
 | Early January | Use your gift card, January dates | After-Christmas and New Year Sales |
 
-Hanukkah moves each year, so check the dates before you plan that email. Mother's Day falls on the second Sunday in May and Father's Day on the third Sunday in June in the US.
+Hanukkah moves each year, so check the dates before you plan that email. In the US, Mother's Day falls on the second Sunday in May and Father's Day on the third Sunday in June.
 
-Your social posts should carry the same dates as these emails. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=holiday-sale-email-templates), from the team behind Morning Telos, can draft both from one campaign plan. When you review them together, a wrong date is easier to catch.
+Use the same dates in your social posts and your emails. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=holiday-sale-email-templates), from the team behind Morning Telos, can draft both from one campaign plan. Reviewing them together makes a wrong date easier to catch.
 
-## How Many Emails Is Too Many?
+## How Many Holiday Sale Emails to Send
 
-For most small businesses, one sale with four or five emails is plenty: a preview, a launch, one or two reminders and a thank-you. If you run a Black Friday sale and a December sale, leave a few days between them.
+For most small businesses, four or five emails are enough for one sale: a preview, a launch, one or two reminders, and a thank-you. If you run a Black Friday sale and a December sale, leave a few days between them.
 
-Keep some emails that don't sell. Holiday hours, a thank-you note or a tip for the season give people a reason to keep opening. These [newsletter templates](/blog/newsletter-templates/) include seasonal issues you can send between sale emails. For sales the rest of the year, like a spring special or a product launch, use these [promotional email templates](/blog/promotional-email-templates/). And if you're sending from Constant Contact and want to see other email tools before next season, this list of [Constant Contact alternatives](/blog/constant-contact-alternatives/) compares the main options.
+Send some emails that don't sell. Holiday hours, a thank-you note, or a seasonal tip gives people a reason to keep opening. These [newsletter templates](/blog/newsletter-templates/) include seasonal issues you can send between sale emails. For sales the rest of the year, like a spring special or a product launch, use these [promotional email templates](/blog/promotional-email-templates/). If you use Constant Contact and want to compare other email tools before next season, see this list of [Constant Contact alternatives](/blog/constant-contact-alternatives/).
 
-## Mistakes to Avoid
+## Holiday Sale Email Mistakes to Avoid
 
-- **Starting too late.** If your first email goes out on Black Friday morning, it lands next to hundreds of others. Send a preview first.
-- **Vague deadlines.** "Ends soon" gives people nothing to plan around. Give the day and time.
+- **Starting too late.** An email sent on Black Friday morning competes with hundreds of others. Send a preview first.
+- **Vague deadlines.** "Ends soon" doesn't help people plan. Give the day and time.
 - **Fake last chances.** If you extend the sale after a "last call," people stop trusting your deadlines.
-- **Missing shipping dates.** A gift that shows up after the holiday leads to refunds and bad reviews. Put cutoffs in your emails.
-- **Sending without a test.** A broken link on Black Friday morning costs real sales. Open the test on your phone and tap everything.
-- **Adding strangers to your list.** Holiday sales tempt people to buy lists. Those emails often end up in spam and can break email laws.
+- **Missing shipping dates.** A gift that arrives after the holiday leads to refunds and bad reviews. Put cutoffs in your emails.
+- **Sending without a test.** A broken link on Black Friday morning costs you sales. Open the test on your phone and tap every link.
+- **Adding people who didn't sign up.** Some businesses buy lists for holiday sales. Those emails often end up in spam and can break email laws.
 
 [[OFFER]]
 
-## Make This Your Easiest Holiday Season Yet
+## Plan Your Holiday Sale Emails Early
 
-A holiday sale works best as a short, planned series that starts before the rush. If the emails keep losing out to the work in front of you, give the first drafts to an AI teammate. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=holiday-sale-email-templates) and ask Cyrus to plan your holiday series around your dates. Trades like HVAC and cleaning can also read how the team helps [home services](/solutions/home-services/) companies.
+A holiday sale works best as a short, planned series that starts before the busiest weeks. If you don't have time to write it, an AI employee can do the first drafts. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=holiday-sale-email-templates) and ask Cyrus to plan your holiday series around your dates. Trades like HVAC and cleaning can also read how Morning Telos helps [home services](/solutions/home-services/) companies.

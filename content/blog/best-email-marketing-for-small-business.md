@@ -567,7 +567,7 @@ All prices were checked in December 2026. Each tool has a free plan or a trial, 
 Starting prices usually assume 500 contacts, and many small businesses pass that number in their first year or two. These are the month-to-month prices for 1,000 contacts, for the tools that show a clear price at that size.
 
 - **Under $15:** Zoho Campaigns Standard is $7, and EmailOctopus Pro is $13.50.
-- **$17 to $19:** Brevo Starter is $17, SendPulse Standard is $18, and MailerLite Comfort, Benchmark Email Pro and GetResponse Starter are each $19.
+- **$17 to $19:** Brevo Starter is $17, SendPulse Standard is $18, and MailerLite Comfort, Benchmark Email Pro, and GetResponse Starter are each $19.
 - **$25 to $27:** AWeber Lite is $25. Mailchimp Essentials is $26.50, because its next step after 500 contacts goes up to 1,500.
 - **$46 to $49:** Flodesk is $46, while Claritia Growth and Morning Telos Starter are $49 each.
 

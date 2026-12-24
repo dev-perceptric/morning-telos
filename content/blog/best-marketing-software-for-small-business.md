@@ -432,7 +432,7 @@ entries:
 
       **Cons**
 
-      - SMS, Composer and Customer Agent are paid add-ons
+      - SMS, Composer, and Customer Agent are paid add-ons
       - Built for stores more than service businesses
       - Works best once your store data is connected
 
