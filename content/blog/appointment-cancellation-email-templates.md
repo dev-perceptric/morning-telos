@@ -1,27 +1,27 @@
 ---
 title: "50+ Appointment Cancellation Email Templates (Copy & Paste)"
-description: "Copy-and-paste appointment cancellation emails for when you cancel, when a client cancels, late cancel fees, bad weather, rebooking and recurring visits."
+description: "Copy 56 appointment cancellation email templates for business and client cancellations, late cancellation fees, bad weather, rebooking, and recurring visits."
 category: templates
 date: 2027-02-06
 image: /img/blog/appointment-cancellation-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
-  title: "Cancelling a full day by hand?"
-  text: "When you have to cancel a whole day, writing to each client and finding each one a new time can eat an hour or more. Your AI team can draft every email with fresh open times."
+  title: "Need to Cancel a Full Day of Appointments?"
+  text: "Writing to each client and finding each one a new time can take an hour or more. Morning Telos can draft every email with open times from your calendar."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "Cancellations and rebooking, drafted for you"
-  text: "Cleo checks your calendar for open times and drafts the email that offers a new slot. Irene answers clients who write in to cancel."
+  title: "Cancellation and Rebooking Emails, Drafted for You"
+  text: "Cleo checks your calendar for open times and drafts the email that offers a new appointment. Irene answers clients who write in to cancel."
   points:
     - "New times from your own calendar"
     - "Never books over another meeting"
     - "Sent from your Gmail or Outlook"
-    - "One price for the whole team"
+    - "One flat price for the whole team"
   cta: "Start your free trial"
-promo: "A cancelled visit is easier to save when the new time is in the same email. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in your calendar and drafts the rebooking email."
+promo: "Clients are more likely to rebook when the cancellation email includes a new time. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in your calendar and drafts the rebooking email."
 templates:
   you_cancel:
     - title: "Staff member is sick"
@@ -667,58 +667,58 @@ templates:
         [Your name]
 faqs:
   - q: "How do I politely cancel an appointment by email?"
-    a: "Say sorry, name the appointment you're cancelling and give a short reason. Then offer one or two new times in the same email so the client can rebook with one reply."
+    a: "Apologize, name the appointment you're cancelling, and give a short reason. Then offer one or two new times in the same email so the client can rebook with one reply."
   - q: "How much notice should I give when I cancel on a client?"
-    a: "As much as you can. Email the moment you know, even if it's the same day. For bad weather, send a heads-up the day before and a final call that morning."
+    a: "Give as much notice as you can. Email the client as soon as you know, even if it's the same day. For bad weather, send a warning the day before and a final decision that morning."
   - q: "Should I charge a cancellation fee?"
-    a: "Many businesses do for late cancellations and no-shows. Put the policy in writing at booking, remind clients before the visit, and decide when you'll waive it, like a first late cancel."
+    a: "Many businesses charge a fee for late cancellations and no-shows. Put the policy in writing at booking, remind clients before the visit, and decide when you'll waive it, such as for a first late cancellation."
   - q: "What should a cancellation confirmation email include?"
-    a: "The service, date and time that was cancelled, whether any fee applies, and a link to book again. Keep it short so the client can see at a glance that the change went through."
+    a: "A cancellation confirmation email should include the service, date, and time that was cancelled, whether any fee applies, and a link to book again. Keep it short so the client can quickly see that the change went through."
   - q: "Can AI draft cancellation and rebooking emails?"
     a: "Yes. In Morning Telos, Cleo finds open times in Google Calendar or Calendly and drafts the email with new options. It goes out from your Gmail or Outlook."
 ---
-> **Short answer:** A good appointment cancellation email says sorry, names the date and time that's off, and offers a new time in the same message. For example: "Hi [Name], I'm sorry, but we need to cancel your [Service] on [Date] at [Time]. Do [Date] at [Time] or [Date] at [Time] work instead? Just reply with the one you'd like."
+> **Short answer:** A good appointment cancellation email apologizes, names the cancelled date and time, and offers a new time in the same message. For example: "Hi [Name], I'm sorry, but we need to cancel your [Service] on [Date] at [Time]. Do [Date] at [Time] or [Date] at [Time] work instead? Just reply with the one you'd like."
 
-Cancellations happen on both sides. A staff member gets sick, or a client's kid wakes up with a fever. How you handle the email decides whether that client rebooks or drifts away.
+An appointment cancellation email tells a client that a visit is off and gives them a way to rebook. A clear message with a new time can keep the client, while a vague or late one may lose them.
 
-This guide is for clinics, salons, home service companies, studios and any business that runs on appointments. Every template is written to keep the client, even when the news is bad.
+These templates are for clinics, salons, home service companies, studios, and any other business that runs on appointments. Each one is written to help you keep the client.
 
-Inside are 56 appointment cancellation email templates in 9 groups. They cover cancelling on a client, weather closures, confirming a client's cancellation, late fees, rebooking, policy notes, recurring visits, classes and a set by industry.
+You'll find 56 appointment cancellation email templates in 9 groups. They cover cancelling on a client, weather closures, confirming a client's cancellation, late fees, rebooking, policy notes, recurring visits, classes, and specific industries. The guide also explains when to send each email and which mistakes to avoid.
 
 ## What Makes a Good Appointment Cancellation Email?
 
 - **Lead with the change:** put the date and time that's cancelled in the subject line or the first sentence.
-- **Say sorry once and mean it:** when you cancel, own it in one line. Long excuses make it worse.
-- **Offer a new time right away:** two real options in the email beat "let us know when you're free."
-- **Be clear about money:** say if a fee applies, if a deposit is refunded or if a credit is waiting.
+- **Apologize once:** when you cancel, take responsibility in one line. Long excuses weaken the message.
+- **Offer a new time right away:** two specific options are more useful than "let us know when you're free."
+- **Be clear about money:** say if a fee applies, if a deposit is refunded, or if a credit is available.
 - **Keep private details out:** clinics and law offices should skip anything about the client's health or case.
-- **Make rebooking one click:** add your booking link, or ask for a one-word reply.
+- **Make rebooking easy:** add your booking link, or ask for a one-word reply.
 
 ## 56 Appointment Cancellation Email Templates
 
-Swap anything in [brackets] for your own details. [Fee] and [Price] stand for your real amounts.
+Replace anything in [brackets] with your own details. [Fee] and [Price] stand for your real amounts.
 
 ### When You Have to Cancel
 
-These are for when the change is on your side. Offer new times in the same email whenever you can.
+Use these when the change is on your side. Offer new times in the same email whenever you can.
 
 [[TPL you_cancel]]
 
 ### Weather and Closures
 
-Send a heads-up early when the forecast looks bad, then a final call the morning of.
+Send a warning early when the forecast looks bad, then a final decision that morning.
 
 [[TPL weather]]
 
 ### Confirming a Client's Cancellation
 
-When a client cancels, a quick confirmation stops them wondering if the message got through. These are shorter than the "your booking is confirmed" emails in these [booking confirmation email templates](/blog/booking-confirmation-email-templates/), and they always include a way back.
+When a client cancels, a quick confirmation shows them that you received the message. These emails are shorter than the ones in these [booking confirmation email templates](/blog/booking-confirmation-email-templates/), and they always include a way to rebook.
 
 [[TPL client_cancels]]
 
 ### Late Cancellations, No-Shows and Fees
 
-Fee emails go best when they're calm and point to a policy the client already saw.
+Emails about fees work best when the tone is neutral and they refer to a policy the client has already seen.
 
 [[TPL late_cancel]]
 
@@ -726,7 +726,7 @@ Fee emails go best when they're calm and point to a policy the client already sa
 
 ### Rebooking After a Cancellation
 
-A cancelled visit is only lost if nobody follows up. Space these out over a couple of weeks.
+Follow up after a cancelled visit, because many clients won't rebook without a reminder. Space these out over a couple of weeks.
 
 [[TPL rebook]]
 
@@ -750,13 +750,13 @@ The best time to explain your policy is before anyone cancels. Many businesses a
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
-## Who Drafts These Emails in Morning Telos
+## How Morning Telos Handles Cancellation Emails
 
-In Morning Telos, scheduling belongs to [Cleo](/ai-employees/ai-scheduling-assistant/), the forms and scheduling teammate. When a visit falls through, she looks for open times in Google Calendar or Calendly and drafts the email that offers a new slot. She never books over another meeting, and the email goes out from your Gmail or Outlook.
+Morning Telos drafts cancellation and rebooking emails through [Cleo](/ai-employees/ai-scheduling-assistant/), its AI scheduling assistant. When a visit is cancelled, she looks for open times in Google Calendar or Calendly and drafts the email that offers a new appointment. She never books over another meeting, and the email goes out from your Gmail or Outlook.
 
-When a client writes in to cancel, [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate, drafts the reply from your own policies. Questions about fees or refunds come to you. Both of them work by email and calendar only, so they don't call or text clients.
+When a client writes in to cancel, [Irene](/ai-employees/ai-customer-support/), the AI customer support agent, drafts the reply from your own policies. Questions about fees or refunds come to you. Both work by email and calendar only, so they don't call or text clients.
 
-Many clients still pick up the phone when plans change. If those calls come in while you're with someone, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=appointment-cancellation-email-templates), from the team behind Morning Telos, can answer day or night, book the new time and text a confirmation. Clinics should ask about a HIPAA agreement first, since patients may share health details on the call.
+Many clients still call when their plans change. If you can't answer, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=appointment-cancellation-email-templates), from the team behind Morning Telos, can take the call day or night, book the new time, and text a confirmation. Clinics should ask about a HIPAA agreement first, since patients may share health details on the call.
 
 [[MANUAL]]
 
@@ -764,27 +764,27 @@ Many clients still pick up the phone when plans change. If those calls come in w
 
 | Situation | When to send | What to include |
 |---|---|---|
-| You have to cancel | The moment you know | Sorry, the old time and two new times |
-| Bad weather in the forecast | The day before | A heads-up and when you'll decide |
-| Weather closure confirmed | Early that morning | The cancel and first open times |
+| You have to cancel | As soon as you know | An apology, the old time, and two new times |
+| Bad weather in the forecast | The day before | A warning and when you'll decide |
+| Weather closure confirmed | Early that morning | The cancellation and first open times |
 | A client cancels | Within an hour | Confirmation and a booking link |
-| A late cancel or no-show | Same day | The policy, any fee and a way to rebook |
-| No rebooking yet | 1 week later, then 2 weeks later | New times, then a last check-in |
+| A late cancellation or no-show | Same day | The policy, any fee, and a way to rebook |
+| No rebooking yet | 1 week later, then 2 weeks later | New times, then a final follow-up |
 | Policy change | 2 to 4 weeks before it starts | The new rule and the start date |
 
-If clients cancel and rebook through an online booking page, that tool can send some of these for you. For help picking one, this [Calendly vs Acuity Scheduling](/blog/calendly-vs-acuity-scheduling/) comparison covers two popular choices.
+If clients cancel and rebook through an online booking page, that tool can send some of these emails for you. To choose one, see this [Calendly vs Acuity Scheduling](/blog/calendly-vs-acuity-scheduling/) comparison of two popular options.
 
-## Mistakes to Avoid
+## Cancellation Email Mistakes to Avoid
 
 - **Cancelling without a new time.** "We'll be in touch" leaves the client to start over. Offer options in the first email.
-- **Burying the cancellation.** If the client has to read three lines to find out the visit is off, move it up.
-- **Surprise fees.** Charging a fee the client never heard about leads to angry replies and bad reviews.
+- **Placing the cancellation too far down.** If the client has to read three lines to find out the visit is off, move it up.
+- **Charging unexpected fees.** Charging a fee the client never heard about leads to angry replies and bad reviews.
 - **Sending from a no-reply address.** Clients reply to cancellation emails to rebook. Make sure someone reads them.
-- **Forgetting the calendar.** Remove the old time from your calendar and theirs so nobody shows up for a cancelled visit.
-- **Too many reasons.** One short, honest reason is enough. Details about staff problems belong inside the business.
+- **Not updating the calendar.** Remove the old time from your calendar and theirs so nobody shows up for a cancelled visit.
+- **Giving too many reasons.** One short, honest reason is enough. Don't share details about staff problems.
 
 [[OFFER]]
 
-## Keep Clients When Plans Change
+## Send Your First Cancellation Email
 
-A kind cancellation email with a new time attached often saves the visit. If you'd like each one drafted with open times from your own calendar, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=appointment-cancellation-email-templates). Running a trade or repair business? See how it works for [home services](/solutions/home-services/).
+A polite cancellation email with a new time attached often saves the visit. Choose the closest template, add your details, and send it as soon as plans change. To have each email drafted with open times from your own calendar, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=appointment-cancellation-email-templates). If you run a trade or repair business, see how it works for [home services](/solutions/home-services/).

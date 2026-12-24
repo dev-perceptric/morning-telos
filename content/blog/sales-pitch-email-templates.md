@@ -1,27 +1,27 @@
 ---
 title: "21+ Sales Pitch Email Templates (Copy & Paste)"
-description: "Copy-and-paste sales pitch email templates by angle, by buyer and by what you sell, plus a four-line method and subject lines for writing your own pitch."
+description: "25 sales pitch email templates to copy and paste, sorted by angle, buyer, and what you sell, plus a four-line writing method and subject line examples."
 category: templates
 date: 2027-01-25
 image: /img/blog/sales-pitch-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas]
 manual:
-  title: "Stuck on the first line of your pitch?"
-  text: "Writing about your own business is oddly hard. Give Midas a few facts about the buyer and what you'd like to sell them, and you'll have a draft to react to, which is much easier than a blank page."
+  title: "Need help writing your sales pitch?"
+  text: "Give Midas a few facts about the buyer and what you'd like to sell them. He writes a first draft you can edit, so you don't have to start from a blank page."
   link_text: "See what Midas can draft"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "A pitch for each buyer, ready to check"
-  text: "Midas learns what you sell from your website, drafts a pitch for the person you pick and answers when they write back."
+  title: "Sales pitches written for each buyer"
+  text: "Midas learns what you sell from your website, drafts a pitch for the person you pick, and replies when they write back."
   points:
     - "Uses your real services and prices"
-    - "Goes out from your Gmail or Outlook"
+    - "Sent from your Gmail or Outlook"
     - "Replies and call times drafted for you"
     - "One flat price for the whole workspace"
   cta: "Start your free trial"
-promo: "If you already know who you want to pitch, tell [Midas](/ai-employees/ai-sales-rep/) in Morning Telos about them in a sentence or two. He writes the first draft around your real services, and you decide whether it goes."
+promo: "If you already know who you want to pitch, describe them to [Midas](/ai-employees/ai-sales-rep/) in Morning Telos in a sentence or two. He writes the first draft around your real services."
 templates:
   angle:
     - title: "Start with a problem they'll recognize"
@@ -386,65 +386,65 @@ templates:
         [Business]
 faqs:
   - q: "How do you write a sales pitch email?"
-    a: "Work out four lines before you open your inbox: the buyer's problem, what you'd do about it, one piece of proof and one small ask. Put them in that order, sign with your real name and stop. Most good pitches fit in 60 to 120 words."
+    a: "To write a sales pitch email, prepare four lines: the buyer's problem, what you'd do about it, one piece of proof, and one small ask. Put them in that order, sign with your real name, and stop. Most good pitches fit in 60 to 120 words."
   - q: "How long should a sales pitch email be?"
-    a: "Short enough to read without scrolling on a phone, which is about 100 words. If you need more room to explain, send the short version first and offer the details in a second email or a link. People who are interested will ask for them."
+    a: "A sales pitch email should be about 100 words, which is short enough to read without scrolling on a phone. If you need more room to explain, send the short version first and offer the details in a second email or a link. People who are interested will ask for them."
   - q: "What's the best subject line for a sales pitch?"
-    a: "One that names something specific to the reader, such as their new location, their schedule or a task they handle. Keep it to six words or so, and make sure the email delivers what the subject promises. US law also bans subject lines that mislead people about what's inside."
+    a: "The best subject line for a sales pitch names something specific to the reader, such as their new location, their schedule, or a task they handle. Keep it to six words or so, and make sure the email delivers what the subject promises. US law also bans subject lines that mislead people about what's inside."
   - q: "Should I put the price in a pitch email?"
-    a: "It usually helps when your price is simple. A number or a starting price saves time for both of you, and the people who reply already know what to expect. If the cost depends on size or scope, give a range and say what you'd need to know to narrow it down."
+    a: "Yes, it usually helps to include the price when your pricing is easy to explain. A number or a starting price saves time for both of you, and the people who reply already know what to expect. If the cost depends on size or scope, give a range and say what you'd need to know to narrow it down."
   - q: "What's the difference between a cold email and a sales pitch email?"
-    a: "A cold email goes to someone who doesn't know you, whatever it asks for. A sales pitch email makes an offer, and it can go to strangers, past customers or people who asked for details. For writing to strangers specifically, see our [cold email templates](/blog/cold-email-templates/)."
+    a: "A cold email goes to someone who doesn't know you, whatever it asks for. A sales pitch email makes an offer, and it can go to strangers, past customers, or people who asked for details. For writing to strangers specifically, see our [cold email templates](/blog/cold-email-templates/)."
 ---
 
-> **Short answer:** A good sales pitch email names one problem the buyer has, says how you'd solve it, gives one piece of proof and ends with a small ask. For example: "Hi [Name], a lot of cafe owners tell me their windows look streaky by noon. We clean them before you open, every Tuesday, for [Amount] a month. Could I do your front window for free this week so you can see?"
+> **Short answer:** A good sales pitch email names one problem the buyer has, says how you'd solve it, gives one piece of proof, and ends with a small ask. For example: "Hi [Name], a lot of cafe owners tell me their windows look streaky by noon. We clean them before you open, every Tuesday, for [Amount] a month. Could I do your front window for free this week so you can see?"
 
-Pitching feels awkward to many of us, especially when the thing we're selling is our own work. It gets easier once you stop trying to describe everything you do and pick the one part this reader would care about.
+A sales pitch email presents one offer to one buyer and asks for a clear next step. Many pitches fail because they describe everything the business does. A stronger pitch focuses on the one service that matters to the reader.
 
-Below are 25 sales pitch email templates to start from. The first set is sorted by angle, the next by who's reading, and there's a group for people who already know you. You'll also find pitches for specific things, from software to sponsorships, and three for a second try. Before the templates there's a short method for writing your own, because the best pitch you send will probably be half template and half you.
+This guide includes 25 sales pitch email templates for small business owners and sales reps. They're grouped by angle, by type of buyer, by what you're selling, and by relationship, with three templates for a second attempt. You'll also find a four-line method for writing your own pitch, subject line examples, and the best times to contact different buyers.
 
-## Build Your Pitch From Four Lines
+## How to Write a Sales Pitch in Four Lines
 
-Try answering these on paper first. If one of them stumps you, that's useful to know, since the buyer would have noticed the gap too.
+Answer these four questions before you write the email. If you can't answer one, work on that point first, since the buyer will probably notice it too.
 
-1. **The problem:** what's annoying, slow or costly for this person right now?
-2. **The offer:** what would you do about it, in words a neighbor would understand?
-3. **The proof:** what have you done that shows you can?
-4. **The ask:** what's the smallest useful next step?
+1. **The problem:** What's inconvenient, slow, or costly for this person right now?
+2. **The offer:** What would you do about it, in plain language?
+3. **The proof:** What have you done that shows you can?
+4. **The ask:** What's the smallest useful next step?
 
-Here's how a made-up window cleaning company might fill it in for a cafe:
+For example, a window cleaning company might complete it like this for a cafe:
 
-| Line | What they'd write |
+| Line | Example |
 |---|---|
 | Problem | Morning sun shows every streak on the front window |
 | Offer | We clean it before you open, every Tuesday |
 | Proof | We already do the bakery and the bank on your street |
 | Ask | Can I do it once for free this week? |
 
-Put those together and you have the whole email. There's no company history in it, and nobody will miss it.
+Together, these lines make a complete email. You don't need to add your company history.
 
 ## What Makes a Good Sales Pitch Email?
 
-- **It's about one thing.** If you offer six services, choose the one that fits this buyer. You can mention the others after they say yes.
-- **It sounds like you talk.** Read it aloud. Any phrase you'd be embarrassed to say across a counter can go.
-- **The proof is real.** A street they know or a photo of finished work is easier to believe than "trusted by hundreds." Ask customers before you name them.
-- **Saying no is easy.** When people can decline without a fuss, they're often friendlier about it, and some of them come back.
+- **It covers one offer.** If you sell six services, choose the one that fits this buyer. You can mention the others after they say yes.
+- **It sounds natural.** Read it aloud, and remove any phrase you wouldn't say to a customer in person.
+- **The proof is real.** A street they know or a photo of finished work is more convincing than "trusted by hundreds." Ask customers before you name them.
+- **It's easy to decline.** When people can say no easily, they often reply more politely, and some of them come back later.
 
 ## 25 Sales Pitch Email Templates
 
-Fill in the brackets with your own facts, and take out any line that isn't true for you.
+Fill in the brackets with your own facts, and remove any line that isn't true for you.
 
 ### Pitches by Angle
 
-Each of these opens the conversation in a different way. If you're unsure which to pick, go with the one where you have the strongest detail to share.
+Each template uses a different reason to start the conversation. Choose the one where you have the strongest detail to share.
 
 [[TPL angle]]
 
-If you pitch other companies every week, spotting news like a new location or a new manager takes up a lot of mornings. [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=sales-pitch-email-templates), from the team behind Morning Telos, is a CRM for B2B sales teams that finds people who match your ideal customer and flags job changes and hiring, so you have a fresh reason to write. It's more than you'd need for a handful of pitches a month.
+If you pitch other companies every week, finding news such as a new location or a new manager takes time. [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=sales-pitch-email-templates), from the team behind Morning Telos, is a CRM for B2B sales teams that finds people who match your ideal customer and flags job changes and hiring, so you have a current reason to write. You won't need it if you only send a few pitches a month.
 
 ### The Same Offer, Written for Each Buyer
 
-An owner thinks about their weekend and a finance manager thinks about next year's budget, even when they're reading about the same service. These five show how the message shifts.
+Different buyers care about different things, even for the same service. An owner may want to save time, while a finance manager is planning next year's budget. These five templates show how to adjust the message.
 
 [[TPL buyer]]
 
@@ -460,70 +460,70 @@ An owner thinks about their weekend and a finance manager thinks about next year
 
 ### Second Tries
 
-One pitch rarely settles it. If you'd like a full set of check-ins, our [sales follow-up email templates](/blog/sales-follow-up-email-templates/) cover the weeks after the first email.
+Buyers rarely decide after one pitch. For a full set of check-ins, our [sales follow-up email templates](/blog/sales-follow-up-email-templates/) cover the weeks after the first email.
 
 [[TPL again]]
 
-## Subject Lines You Can Borrow
+## Sales Pitch Email Subject Lines
 
-The subject has one job: helping the right person see that this email is for them.
+A subject line should help the right person see that the email is relevant to them.
 
-| Subject line | Good for |
+| Subject line | When to use it |
 |---|---|
-| Congratulations on the new [location] | Someone with recent news |
+| Congratulations on the new [location] | Buyers with recent news |
 | Your Tuesday deliveries | A buyer whose routine you know |
 | [Customer's name] thought we should talk | A referral, with permission |
 | A second price for [Service] | Someone who has a supplier now |
-| Can I drop off a sample? | Shops, cafes and offices nearby |
+| Can I drop off a sample? | Shops, cafes, and offices nearby |
 | [Service] for [Their business]: [Amount] a month | Buyers who care most about cost |
 
-It's best to skip "Re:" on a first email. It can get an open, but people feel tricked when they find there was no earlier message.
+Avoid "Re:" on a first email. It may get an open, but it misleads the reader when there was no earlier message.
 
-## When Buyers Have Time to Read
+## Best Times to Send a Sales Pitch Email
 
-A pitch can be good and still land in the middle of someone's worst week. These are general patterns, so go with what you know about your own buyers.
+Timing affects whether a buyer reads your pitch. These are general patterns, so adjust them to what you know about your own buyers.
 
 | Buyer | Often a better time | Often a harder time |
 |---|---|---|
-| Restaurants and cafes | Mid-afternoon, Tuesday to Thursday | Lunch, dinner and weekends |
+| Restaurants and cafes | Mid-afternoon, Tuesday to Thursday | Lunch, dinner, and weekends |
 | Accountants | May to December | January to mid-April |
 | Gift shops | Summer, when they plan for the holidays | Late November and December |
 | Schools | Spring, before the next budget year | The first weeks of term |
 | Landscapers and roofers | Winter, or a rainy day | The first warm weeks of spring |
 | Offices | Tuesday to Thursday mornings | Monday morning and Friday afternoon |
 
-## Two Rules for Pitching by Email
+## Email Laws and Contact Lists
 
-In the US, a sales email has to follow the federal CAN-SPAM law, even when you send it to a single business. [The law asks for](https://www.law.cornell.edu/uscode/text/15/7704) an honest subject line, your postal address and a clear way to opt out, and you have to stop within 10 business days of someone opting out. The first two templates show how both lines can look at the bottom of an email. Please add them to any of the others you send to someone new.
+In the US, a sales email has to follow the federal CAN-SPAM law, even when you send it to a single business. [The law asks for](https://www.law.cornell.edu/uscode/text/15/7704) an honest subject line, your postal address, and a clear way to opt out, and you have to stop within 10 business days of someone opting out. The first two templates show how both lines can look at the bottom of an email. Add them to any of the others you send to someone new.
 
-The other rule is about where addresses come from. It's kinder, and it works better, to look up each buyer yourself than to buy a list. Other countries can be stricter about writing to people without their OK, so check the local rules first if you sell abroad.
+Look up each buyer yourself instead of buying a list. It's more respectful and usually gets better results. Other countries can be stricter about contacting people without their permission, so check the local rules first if you sell abroad.
 
-## Pitching With Midas
+## How Midas Writes Sales Pitches
 
-Morning Telos gives your business a team of AI employees, and Midas is the one who handles sales. He learns what you offer from your website, so when you ask for a pitch to the dentist on Main Street, the draft already has your services in it. You'll want to add the detail only you know, like the fact that you've been a patient there for years.
+Morning Telos provides a team of AI employees, and Midas handles sales. He learns what you offer from your website, so when you ask for a pitch to a local dentist, the draft already includes your services. You can then add details only you know, such as an existing relationship with the buyer.
 
-Every pitch waits on the Approvals page first. If you change the wording, he learns from the edit and gets closer to your style next time.
+You can review and edit each pitch on the Approvals page. When you change the wording, Midas learns from the edit and matches your style more closely next time.
 
 ![A Midas sales draft on the Morning Telos approvals page, waiting to be approved or edited (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 
-## Lines Worth Cutting Before You Send
+## Phrases to Remove from Your Sales Pitch
 
-These slip into everyone's drafts, usually when we're nervous.
+These phrases are common in sales pitches, but they don't tell the buyer anything specific.
 
-| If you wrote | Try this |
+| Phrase | Replace it with |
 |---|---|
-| "We're a leading provider of..." | What you do, for whom and where |
+| "We're a leading provider of..." | What you do, for whom, and where |
 | "I know you're busy, but..." | Your first useful sentence |
 | "We offer a wide range of services" | The one service that fits them |
-| "Let me know your thoughts" | A question they can answer in a word |
+| "Let me know your thoughts" | A question they can answer in one word |
 | "Best prices in town" | The price |
 
 [[OFFER]]
 
-## Pick One Buyer and Write to Them Today
+## Write Your First Sales Pitch
 
-Think of a business you'd truly enjoy working with. Fill in the four lines for them, match it to a template and send it this afternoon, while the idea still feels fresh.
+Choose one business you'd like to work with. Answer the four questions for that buyer, match your answers to a template, and send the email today.
 
-If you'd like a second pair of hands for the ones after that, [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sales-pitch-email-templates), and you won't need a card. Software companies can see what the team does for them on our [SaaS page](/solutions/saas/). We're rooting for you.
+If you need help writing more pitches, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sales-pitch-email-templates), with no card needed. Midas drafts each pitch, replies when buyers write back, and follows up on quotes. Software companies can read more on our [SaaS page](/solutions/saas/).

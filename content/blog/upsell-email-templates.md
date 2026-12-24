@@ -1,25 +1,25 @@
 ---
 title: "35+ Upsell Email Templates (Copy & Paste)"
-description: "Copy-and-paste upsell email templates for add-ons, plan upgrades, maintenance plans and repeat clients, plus how to tell when a customer is ready for more."
+description: "Copy and paste 38 upsell email templates for add-ons, plan upgrades, maintenance plans, and repeat clients, plus advice on when and how to send each offer."
 category: templates
 date: 2027-02-20
 image: /img/blog/upsell-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
-  title: "Meaning to tell customers about the bigger plan?"
-  text: "It's one of those emails that stays on the list for months, because today's customers always come first. Midas can draft it for one client, and Cyrus can write the version for your whole list."
+  title: "Get help writing upsell emails"
+  text: "Upsell emails often get delayed because current work comes first. Midas can draft one for a single client, and Cyrus can write a version for your whole list."
   link_text: "See how Midas helps you sell"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "The next good offer, drafted for you"
-  text: "Ask Midas to look through your contacts for people who might want more, and he'll draft a personal note to each. You choose which ones to send and which to leave alone."
+  title: "Find customers who may want more"
+  text: "Ask Midas to look through your contacts for people who might need an upgrade, and he drafts a personal note to each one. You choose which ones to send."
   points:
-    - "One-to-one offers in your own words"
-    - "Only the prices you've given him"
+    - "Personal offers in your own voice"
+    - "Uses only the prices you've given him"
     - "Campaigns from Cyrus, with a test email first"
-    - "14 days free, and no card to start"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
 promo: "Morning Telos can draft these for you. [Midas](/ai-employees/ai-sales-rep/) writes the one-to-one offers and never promises a discount you haven't approved, and [Cyrus](/ai-employees/ai-email-marketing/) handles the ones that go to a list."
 templates:
@@ -549,48 +549,48 @@ templates:
         [Business]
 faqs:
   - q: "What is an upsell email?"
-    a: "It's an email that invites a current customer to choose a bigger, better or longer version of something they're buying or already have. A cross-sell is a close cousin: it suggests a different item that goes with the first one. Many of the templates here work for both."
+    a: "An upsell email invites a current customer to choose a bigger, better, or longer version of something they're buying or already have. A cross-sell email is similar, but it suggests a different item that goes with the first one. Many of the templates here work for both."
   - q: "How do you upsell without being pushy?"
-    a: "Tie the offer to something you've noticed, such as a limit they keep reaching, and say plainly when they don't need it. Give the price up front, make \"no\" an easy answer, and wait at least a few weeks before you mention it again."
+    a: "To upsell without being pushy, tie the offer to something you've noticed, such as a limit the customer keeps reaching. Say plainly when they don't need it. Give the price up front, make it easy to say no, and wait at least a few weeks before you mention it again."
   - q: "When is the best time to send an upsell email?"
-    a: "Send it after something has gone well: a finished job, a good result or a run of regular visits. For add-ons to a booking, two or three days before the visit works nicely. It's wise to hold off while a customer has an open complaint."
+    a: "The best time to send an upsell email is after something has gone well, such as a finished job, a good result, or a run of regular visits. For add-ons to a booking, send it two or three days before the visit. Don't send one while a customer has an open complaint."
   - q: "How much more should an upsell cost?"
-    a: "There's no fixed rule, but a small step is easier to say yes to than a big leap. An add-on that costs a fraction of the original purchase often feels natural. For larger jumps, offer a trial or a short call so the customer can see what the extra money buys."
+    a: "There's no fixed rule for how much more an upsell should cost, but customers accept a small increase more easily than a large one. An add-on that costs a fraction of the original purchase often works well. For larger increases, offer a trial or a short call so the customer can see what the extra money buys."
   - q: "Should I offer a discount in an upsell email?"
-    a: "Only if there's a true reason for it, like saving a trip or paying for the year at once. A discount every time teaches people to wait for the next one. Explaining the benefit clearly usually does more than taking a little off the price."
+    a: "Offer a discount in an upsell email only if there's a real reason for it, such as saving a trip or paying for the year at once. Frequent discounts teach people to wait for the next one. Explaining the benefit clearly usually works better than a small price cut."
 ---
 
-> **Short answer:** A good upsell email points to something you've noticed about the customer, offers one next step with a clear price and makes it easy to stay as they are. For example: "Hi [Name], you're booked for [Service] on [Day]. While you're here, would you like to add [Add-on]? It's [Amount] and takes 15 minutes. Reply 'add it' and I'll make the time."
+> **Short answer:** A good upsell email points to something you've noticed about the customer, offers one next step with a clear price, and makes it easy to stay as they are. For example: "Hi [Name], you're booked for [Service] on [Day]. While you're here, would you like to add [Add-on]? It's [Amount] and takes 15 minutes. Reply 'add it' and I'll make the time."
 
-Suggesting something extra to a customer can feel a bit uncomfortable. You've earned their trust, and you don't want to spend it on a sales pitch. But think of the last time a mechanic told you your brakes would need doing by winter. If the advice was honest, you were probably glad to hear it.
+An upsell email offers a current customer an upgrade, an add-on, or a longer plan. It works best when the offer solves a problem the customer already has. A generic sales pitch can damage the trust you've built, so timing and relevance matter.
 
-That's the spirit of the 38 upsell email templates below. They're grouped by moment, such as before a visit, after a purchase or when someone is outgrowing their plan. A set by industry covers salons, gyms, caterers and a few others. The last group helps with the replies, including one that offers a customer a *smaller* plan, which may be the most useful email on the page.
+This page has 38 upsell email templates, grouped by situation, such as before a visit, after a purchase, or when someone is outgrowing their plan. A set by industry covers salons, gyms, caterers, and a few others. The last group covers replies and follow-ups, including an email that offers a customer a *smaller* plan.
 
-## How to Tell When Someone Is Ready for More
+## When to Send an Upsell Email
 
-The offer matters less than the moment. When the customer can already feel the need, a two-line email is enough. When they can't, a long one won't help much.
+Send an upsell email when the customer already has a reason to want more. At that point, a two-line email is enough. If the customer doesn't see the need yet, a longer email won't help much.
 
 | What you notice | What it may mean | What you could offer |
 |---|---|---|
 | They reach a limit most months | They've outgrown the plan | The next size up, or a one-time top-up |
-| They book the same thing every few weeks | It's part of their routine | A package or a membership |
+| They book the same thing every few weeks | It's a regular need | A package or a membership |
 | They ask, "Do you also do...?" | They'd rather have one supplier | The second service, with a price |
-| The same repair comes up twice | Fixing it is starting to cost more than replacing it | A replacement quote, with no rush |
-| They've added staff or a location | Their old setup is getting tight | More seats, or a second site |
+| The same repair comes up twice | Repairs are starting to cost more than a replacement | A replacement quote, with no rush |
+| They've added staff or a location | Their current setup is too small | More seats, or a second site |
 | They sent you a friend | They're happy with you | An early look at something new |
 
-A spreadsheet with a "might want" column is enough to track this. Add a note whenever something comes up in conversation, then read through it once a month.
+You can track these signs in a spreadsheet with a "might want" column. Add a note whenever something comes up in conversation, then review the list once a month.
 
 ## What Makes a Good Upsell Email?
 
-- **It starts with them.** "You've used 480 of your 500 credits" is a reason to write. "We have an exciting new plan" is mostly about you.
-- **The price comes with the offer.** If people have to ask what it costs, some will assume the worst and move on.
-- **It says who shouldn't buy.** A line like "If you're selling soon, I'd stick with what you have" can feel like giving away a sale. In return, the customer has a reason to believe the rest.
-- **Yes takes one reply.** Existing customers already know you, so there's no need for a form or a call unless the change is large.
+- **It starts with the customer.** "You've used 480 of your 500 credits" is a reason to write. "We have an exciting new plan" is mostly about you.
+- **It includes the price.** If people have to ask what it costs, some will assume it's too expensive and stop reading.
+- **It says who shouldn't buy.** A line such as "If you're selling soon, I'd stick with what you have" may cost you a sale, but it gives the customer a reason to trust the rest of the email.
+- **It takes one reply to accept.** Existing customers already know you, so there's no need for a form or a call unless the change is large.
 
 ## 38 Upsell Email Templates
 
-Trade the brackets for your own details. It's fine to delete a line that doesn't apply, and you should always use your real prices and true reasons.
+Replace the brackets with your own details. Delete any line that doesn't apply, and always use your real prices and reasons.
 
 ### Before the Visit or Order
 
@@ -600,7 +600,7 @@ Trade the brackets for your own details. It's fine to delete a line that doesn't
 
 [[TPL after]]
 
-If you run an online store, you may not want to send these one at a time. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=upsell-email-templates), from the team behind Morning Telos, can start an email workflow when a Shopify order or a Stripe payment comes in, wait two weeks and then send the accessory email. You approve the messages before the workflow begins.
+If you run an online store, you may want to automate these emails. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=upsell-email-templates), from the team behind Morning Telos, can start an email workflow when a Shopify order or a Stripe payment comes in, wait two weeks, and then send the accessory email. You approve the messages before the workflow begins.
 
 ### When They're Outgrowing a Plan
 
@@ -608,7 +608,7 @@ If you run an online store, you may not want to send these one at a time. [Clari
 
 ### For Long-Term Clients
 
-With clients you know well, one email can start a conversation that you finish on your next call.
+With clients you know well, one email can start a conversation that you continue on your next call.
 
 [[TPL clients]]
 
@@ -630,25 +630,25 @@ With clients you know well, one email can start a conversation that you finish o
 
 [[TPL replies]]
 
-## Why Suggesting Less Can Be Good Business
+## When to Offer a Smaller Plan
 
-It's strange advice for an article about selling more, so here's the thinking behind it. Customers who pay for things they don't use tend to notice eventually, often while they're looking at their bank statement in a bad mood. At that point they may cancel the whole thing.
+Offer a smaller plan when a customer pays for things they don't use. They usually notice at some point, often when they review their bank statement, and they may cancel completely.
 
-If you spot it first and offer them the smaller plan, you lose a few dollars a month and keep a customer who now believes you. The next time you say, "I think you'd get a lot out of this," they have a good reason to listen.
+If you suggest the smaller plan first, you lose a few dollars a month but keep the customer and earn their trust. They're also more likely to consider your next recommendation.
 
-## How Midas and Cyrus Share the Work
+## How Morning Telos Helps With Upsell Emails
 
-In Morning Telos, this job belongs to two teammates. Midas handles the personal emails. You could ask him, "Who booked three or more times since summer?" and then have him draft a package offer to each one. Cyrus writes campaigns for bigger groups, and he sends you a test copy before anything goes to your list.
+Two AI employees in Morning Telos handle upsell emails. Midas, the sales rep, writes the personal ones. You could ask him, "Who booked three or more times since summer?" and then have him draft a package offer to each one. Cyrus, the email marketer, writes campaigns for bigger groups and sends you a test copy before anything goes to your list.
 
 ![Cyrus's page in Morning Telos with recent campaigns and one waiting for review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Either way, the drafts wait for you. That's handy with upsells in particular, because you may remember that Mrs. Alvarez had a hard month and this isn't the week to ask.
+You can also skip a customer when the timing is wrong, such as someone who recently had a difficult month.
 
 ![Drafts from Midas and Cyrus waiting for the owner's OK in Morning Telos (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 
-## A Good Time for Each Kind of Offer
+## Best Time to Send Each Type of Upsell Offer
 
 | Offer | When to send it | When to hold off |
 |---|---|---|
@@ -660,20 +660,20 @@ Either way, the drafts wait for you. That's handy with upsells in particular, be
 | Second service | Just after a good result | While a complaint is open |
 | Care plan | Within a week of the job | Months later, with no reminder of the work |
 
-## Small Things That Can Go Wrong
+## Common Upsell Email Mistakes
 
-- **Asking too soon.** Someone who bought yesterday may wonder what was wrong with the first thing. Give them time to enjoy it.
-- **Offering four upgrades at once.** Choice is tiring. Pick the one you'd suggest to a friend in their position.
-- **Emailing the whole list the same offer.** A customer who already has the bigger plan will feel like a stranger when you try to sell it to them. Take those people out first.
-- **Inventing a deadline.** If the price isn't really going up on Friday, leave that line out. Regular customers will still be around on Saturday to notice.
-- **Forgetting to follow through.** When they say yes, make the change that day and tell them it's done.
+- **Asking too soon.** Someone who bought yesterday may wonder what was wrong with the first purchase. Give them time to use it.
+- **Offering four upgrades at once.** Too many choices make it harder to decide. Pick the one that fits the customer best.
+- **Sending the whole list the same offer.** A customer who already has the bigger plan will notice that you didn't check. Remove those people first.
+- **Inventing a deadline.** If the price isn't really going up on Friday, leave that line out. Regular customers will notice when the price stays the same.
+- **Not following through.** When they say yes, make the change that day and confirm that it's done.
 
-If you're writing to customers about higher prices, that's a different sort of email, and our [price increase email templates](/blog/price-increase-email-templates/) can help you do it kindly.
+If you're writing to customers about higher prices, use our [price increase email templates](/blog/price-increase-email-templates/) instead.
 
 [[OFFER]]
 
-## Keep the Answers, Even the No's
+## Track the Replies to Your Upsell Emails
 
-Every reply teaches you something. If four people tell you the care plan costs too much, the plan may need a smaller version. If everyone who says yes bought the same thing first, that's who to write to next month. A few words in a notebook or your CRM after each answer will make the next round of emails better than this one.
+Record every reply, including the refusals, because they show you how to improve the offer. If four people tell you the care plan costs too much, you may need a smaller version. If most people who say yes bought the same thing first, write to other buyers of that product next month. A short note in your CRM after each answer is enough.
 
-And if you'd like the drafts to be waiting for you on Monday morning, [Morning Telos has a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=upsell-email-templates) with no card needed. Shop owners can find out how the team helps with repeat sales on our [ecommerce page](/solutions/ecommerce/). Happy selling, and be kind to Mrs. Alvarez.
+If you want help writing these emails, [Morning Telos has a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=upsell-email-templates) with no card needed. Midas drafts the personal offers, and Cyrus writes the campaigns. Shop owners can read how the team helps with repeat sales on our [ecommerce page](/solutions/ecommerce/).

@@ -419,7 +419,7 @@ Marblism is still a good choice for many owners. Before you switch, check whethe
 
 - **Phone answering in the bundle:** Rachel answers your business phone 24/7, books jobs into your calendar, transfers urgent calls, and texts you a summary. Morning Telos doesn't answer calls or send texts, so consider this if most customers reach you by phone.
 - **A big lead database:** Stan searches 700M+ verified contacts and can enrich up to 10,000 leads a month, with email and LinkedIn outreach built in.
-- **A website from a prompt:** Walter builds and hosts a site, connects your domain and keeps improving it. Your first build is free.
+- **A website from a prompt:** Walter builds and hosts a site, connects your domain, and keeps improving it. Your first build is free.
 - **Contract help:** Linda drafts contracts, flags risky clauses, and explains legal terms in plain English.
 - **Low price with no seat fees:** The base plan is $24/month billed yearly, with unlimited team members and businesses.
 

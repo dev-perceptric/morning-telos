@@ -1,27 +1,27 @@
 ---
 title: "30+ Review Response Templates for Landscapers (Copy & Paste)"
-description: "Copy-and-paste review replies for landscapers: patios and plantings, weekly mowing, cleanups, dead plants, lawn damage, rain delays, slow callbacks and more."
+description: "Copy-and-paste review response templates for landscapers, covering patios, weekly mowing, cleanups, dead plants, lawn damage, rain delays, and slow callbacks."
 category: templates
 date: 2027-02-02
 image: /img/blog/review-response-templates-for-landscapers.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, leo]
 manual:
-  title: "Reviews piling up since spring?"
-  text: "Paste a review into the chat and Irene drafts a reply in your voice, using what she knows about your services. When a customer is upset, she brings it to you with a short summary so you can decide what to say."
+  title: "Get Help Replying to Reviews"
+  text: "Paste a review into the chat, and Irene drafts a reply in your voice, using what she knows about your services. When a customer is upset, she sends it to you with a short summary so you can decide what to say."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Review replies and review requests, off your plate"
-  text: "Irene drafts replies to happy customers and emails a review request after each finished job. Anything sensitive comes straight to you."
+  title: "Review Replies and Requests Written for You"
+  text: "Irene drafts replies to happy customers and emails a review request after each finished job. She passes sensitive reviews to you."
   points:
-    - "Reply drafts that sound like you"
+    - "Reply drafts in your voice"
     - "Review requests after finished jobs"
-    - "Upset customers handed to you"
+    - "Upset customers passed to you"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "In peak season, replies are easy to put off until the leaves fall. [Irene](/ai-employees/ai-customer-support/), the support teammate at Morning Telos, can draft your thank-yous in a batch so you only have to read, approve and paste."
+promo: "Review replies often get delayed in peak season. [Irene](/ai-employees/ai-customer-support/), the AI customer support specialist at Morning Telos, can draft your thank-you replies in a batch, ready for you to post."
 templates:
   design:
     - title: "New patio or hardscape"
@@ -131,60 +131,60 @@ templates:
         [Name], this reply is long overdue, and I'm sorry for that. Since your visit we've [change you made, like added a second mowing crew]. If you're ever open to having us back, I'll come and walk the yard with you myself: [Phone]. [Owner name]
 faqs:
   - q: "How should a landscaper respond to a review about dead plants?"
-    a: "Say you're sorry, offer to come look and move the talk to a phone call. Hold off on blaming watering in public, even if you suspect it. Check your plant warranty, planting date and photos before the visit, so you can offer a fair fix when you see the plants in person."
+    a: "Say you're sorry, offer to visit, and move the conversation to a phone call. Don't blame watering in public, even if you suspect it. Check your plant warranty, planting date, and photos before the visit, so you can offer a fair fix when you see the plants in person."
   - q: "Do I need to reply to every review?"
-    a: "Try to answer every review with a complaint or a question in it, and as many of the good ones as you can. Google suggests replying where you have something helpful to say instead of posting the same thank-you to everyone. A few specific replies a week read better than twenty identical ones."
+    a: "Try to answer every review that includes a complaint or a question, and as many of the good ones as you can. Google suggests replying where you have something helpful to say instead of posting the same thank-you to everyone. A few specific replies a week are more useful than twenty identical ones."
   - q: "What if the weather caused the problem?"
-    a: "You can mention rain, drought or an early frost, as long as you start with the customer's side of it. Say sorry for the missed visit or the wait, explain what happened in one sentence, and then say what you'll do next. People are usually kind about weather once they feel heard."
+    a: "You can mention rain, drought, or an early frost, but acknowledge the customer's problem first. Apologize for the missed visit or the wait, explain what happened in one sentence, and then say what you'll do next. Customers are usually understanding about weather once you've acknowledged the problem."
   - q: "Can I offer a discount if they change a bad review?"
-    a: "It's best not to. Google doesn't allow free or discounted work in exchange for posting, changing or removing a review. Fix the problem because it needs fixing, then leave the rest to the customer. Some people will update the review on their own once the yard looks right."
+    a: "No, you shouldn't. Google doesn't allow free or discounted work in exchange for posting, changing, or removing a review. Fix the problem because it needs fixing, and let the customer decide about the review. Some people update it on their own once the yard looks right."
   - q: "Can Morning Telos answer my landscaping reviews for me?"
-    a: "It can do most of the writing. Paste a review into the chat and Irene drafts a reply in your voice, and complaints are handed to you with a summary. You then post the reply on Google yourself, because Morning Telos doesn't publish to review sites."
+    a: "Morning Telos can do most of the writing. Paste a review into the chat, and Irene drafts a reply in your voice. She passes complaints to you with a summary. You then post the reply on Google yourself, because Morning Telos doesn't publish to review sites."
 sources:
   - title: "Google Business Profile Help: manage customer reviews"
     url: "https://support.google.com/business/answer/3474050"
   - title: "Google Business Profile Help: tips to get more reviews"
     url: "https://support.google.com/business/answer/3474122"
 ---
-> **Short answer:** A good landscaping review reply names something from that yard, thanks the crew, and takes any problem to a phone call. For a happy customer: "Thank you, [Name]! That patio was a fun one, especially working around the old maple. We hope it's full of friends all summer."
+> **Short answer:** A good landscaping review reply names something from that yard, thanks the crew, and moves any problem to a phone call. For a happy customer: "Thank you, [Name]! That patio was a fun one, especially working around the old maple. We hope it's full of friends all summer."
 
-Landscaping reviews work a little differently from reviews in other trades, because the job keeps changing after you leave. A hedge fills out, a new shrub struggles through July, a lawn thins in the shade. So a customer may love the job in May and have a question by August, and your reply is where the next customer sees how you handle both.
+Review response templates for landscapers help you answer Google reviews quickly and professionally. Landscaping reviews differ from reviews in other trades because the work keeps changing after you leave. A customer may be happy with the job in May and have a question about a struggling shrub by August. Future customers read how you handle both.
 
-Below are 33 replies you can copy, for owners and office managers at landscaping, lawn care and design companies. They cover patios and plantings, weekly mowing, seasonal cleanups, named crew members, mixed reviews and the tough ones, like dead plants or a gate left open.
+These 33 replies are for owners and office managers at landscaping, lawn care, and design companies. They cover patios and plantings, weekly mowing, seasonal cleanups, named crew members, mixed reviews, and complaints such as dead plants or a gate left open.
 
-They're written the way you'd talk to someone over the fence. Swap in a real detail wherever you see brackets, since that's what makes a reply feel like it came from you.
+Replace each bracket with a real detail from the job so the reply sounds personal. You'll also find steps to take before you answer a complaint and a list of common reviews by season.
 
 ## What Should a Landscaper Say in a Review Reply?
 
-- **Something from that yard.** The maple, the slope, the dog who supervised. One small detail shows you remember the job.
-- **What comes next for the plants.** A line like "they'll fill in by next summer" helps this customer, and it reassures the next one reading along.
-- **Your name on the hard ones.** Sign complaints as the owner, so people know a real person with the power to fix it is listening.
-- **A phone number or email.** Sorting out ruts or a bill in public rarely goes well, and a quick call often settles it.
-- **Nothing private.** Keep the street, the price and any gate code out of your reply, because everyone can see it.
+- **Something from that yard.** Mention the maple, the slope, or the customer's dog. One small detail shows you remember the job.
+- **What comes next for the plants.** A line such as "they'll fill in by next summer" helps this customer and reassures others who read the review.
+- **Your name on complaints.** Sign these as the owner, so people know that someone who can fix the problem has read the review.
+- **A phone number or email.** Discussing lawn damage or a bill in public rarely goes well, and a quick call often settles it.
+- **No private details.** Keep the street, the price, and any gate code out of your reply, because everyone can see it.
 
 ## 33 Review Response Templates for Landscapers
 
-If you're catching up on a backlog, begin with the complaints. Those are the replies future customers look for first.
+If you have several unanswered reviews, start with the complaints. Future customers look for those replies first.
 
-### Patios, Plantings and Design Work
+### Patios, Plantings, and Design Work
 
-Big projects bring the longest, warmest reviews. Try matching their energy, and add a care tip if you have one.
+Large projects often bring long, detailed reviews. Match the customer's tone, and add a care tip if you have one.
 
 [[TPL design]]
 
 ### Weekly Mowing and Maintenance
 
-These customers see you more often than they see some of their relatives. A light, familiar tone fits well.
+Maintenance customers see your crew often, so a friendly, familiar tone works well.
 
 [[TPL weekly]]
 
-### Cleanups, Hedges and Snow
+### Cleanups, Hedges, and Snow
 
 [[TPL seasonal]]
 
 ### Reviews That Praise Your Crew
 
-Read these out at the shop before you reply. Then tell the customer you did, because people love knowing their words reached the right person.
+Share these reviews with your crew before you reply. Then tell the customer you did, so they know the right person saw their comments.
 
 [[TPL crew]]
 
@@ -192,13 +192,13 @@ Read these out at the shop before you reply. Then tell the customer you did, bec
 
 ### Three and Four Stars
 
-A mixed review is usually written by someone who likes you and wants you to know about one thing. Thank them for both halves.
+A mixed review usually comes from a customer who is mostly happy and wants to point out one problem. Thank them for the praise and the feedback.
 
 [[TPL mixed]]
 
-### Complaints About Plants, Lawns, Delays and Bills
+### Complaints About Plants, Lawns, Delays, and Bills
 
-Take a breath before you answer these. It's hard to read criticism after a 12-hour day, and a reply written the next morning is nearly always kinder.
+Don't reply to a complaint while you're upset. If you read it at the end of a 12-hour day, wait until the next morning to answer.
 
 [[TPL problems]]
 
@@ -208,44 +208,44 @@ Take a breath before you answer these. It's hard to read criticism after a 12-ho
 
 [[MANUAL]]
 
-## Before You Answer a Plant or Lawn Complaint
+## What to Check Before You Answer a Plant or Lawn Complaint
 
-A dead shrub has many possible causes, and guessing in public can box you in. Ten minutes with your records first will help you make a fair offer.
+Check your records before you reply, because a dead shrub has many possible causes and a wrong guess in public is hard to take back. Ten minutes of preparation will help you make a fair offer.
 
-1. **Look up the planting date and your warranty.** You'll know right away if a free replacement is on the table.
-2. **Pull the photos from the last visit.** They show what the plants looked like when your crew left, which keeps the talk friendly and factual.
+1. **Look up the planting date and your warranty.** This tells you if the customer qualifies for a free replacement.
+2. **Find the photos from the last visit.** They show what the plants looked like when your crew left, which keeps the conversation factual.
 3. **Check the weather since then.** A late frost or three dry weeks can explain a lot, and it helps you suggest the right fix.
-4. **Ask the crew lead.** They may remember a sprinkler zone that wasn't running or a spot where water sits.
-5. **Visit before you decide.** Customers can tell when you've come to look and when you've come to argue.
+4. **Ask the crew lead.** They may remember a sprinkler zone that wasn't running or an area with standing water.
+5. **Visit before you decide.** Seeing the plants in person helps you offer the right fix, and it shows the customer you take the problem seriously.
 
-Once it's settled, you can edit your public reply to say so. Google [lets you update a reply and tells the reviewer when you respond](https://support.google.com/business/answer/3474050), and customers can still change their review afterward.
+After you've resolved the problem, you can edit your public reply to say so. Google [lets you update a reply and tells the reviewer when you respond](https://support.google.com/business/answer/3474050), and customers can still change their review afterward.
 
-## What Reviews Tend to Be About, Month by Month
+## Common Landscaping Reviews by Season
 
-Knowing what's coming makes replies faster. It also shows you what to fix before the next round.
+Landscaping reviews follow the seasons, so you can prepare replies in advance. This table also shows which problems to prevent.
 
-| Season | Praise you'll often see | Complaints to watch for | What can head them off |
+| Season | Common praise | Common complaints | How to prevent them |
 |---|---|---|---|
 | Early spring | Cleanups, mulch, clean bed lines | Slow callbacks on estimates | An email that says when you'll be in touch |
-| Late spring | New plantings and patios | Start dates that slipped | A new date as soon as you know the old one is off |
-| Summer | Steady weekly mowing | Brown patches, thirsty new plants | A watering guide the day you plant |
+| Late spring | New plantings and patios | Start dates that slipped | A new date as soon as you know the old one has changed |
+| Summer | Reliable weekly mowing | Brown patches, dry new plants | A watering guide on the day you plant |
 | Fall | Leaf removal, final trims | Leaves that fell after the visit | A note on how many visits are included |
 | Winter | Early morning plowing | Piles in the wrong spot, missed walks | A marked-up photo of the driveway before the first snow |
 
-Slow callbacks deserve a special mention, since the crew is usually on a mower when the phone rings. If that shows up in your reviews, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-landscapers), from the team behind Morning Telos, can answer those calls day or night, book the estimate and text the customer a confirmation. It comes with a 14-day free trial.
+Slow callbacks are a common complaint, since crews often can't answer the phone while they work. If they appear in your reviews, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-landscapers), from the team behind Morning Telos, can answer those calls day or night, book the estimate, and text the customer a confirmation. It comes with a 14-day free trial.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-## Turning Good Reviews Into More Good Reviews
+## How to Get More Landscaping Reviews
 
-Most happy customers never think to write a review, so it helps to ask while the mulch still smells fresh. In Morning Telos, that can be a routine: Irene emails a request after each completed job. Leo can then turn a glowing review and a photo of the yard into a post for your Facebook page.
+Many happy customers don't think to write a review, so ask them soon after the job is done. In Morning Telos, Irene can email a request after each completed job. Leo can then turn a positive review and a photo of the yard into a post for your Facebook page.
 
 ![The Routines page in Morning Telos, where Irene asks for Google reviews after each completed job (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-If you'd rather send those requests yourself, these [review request templates](/blog/review-request-templates/) will give you a head start. For complaints that arrive by email, try our [complaint response templates](/blog/complaint-response-templates/).
+If you prefer to send those requests yourself, use these [review request templates](/blog/review-request-templates/). For complaints that arrive by email, try our [complaint response templates](/blog/complaint-response-templates/).
 
 [[OFFER]]
 
-## One Reply Before You Head Out
+## Start with Your Oldest Unanswered Review
 
-Pick the oldest unanswered review on your profile and reply to it today, even if it's a year old. It takes a couple of minutes, and everyone who reads it from now on will see an owner who pays attention. If you'd like help with the rest, [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-landscapers), and our [home services page](/solutions/home-services/) shows what the whole team can take off your hands.
+Reply to the oldest unanswered review on your profile today, even if it's a year old. It takes a couple of minutes, and it shows future customers that you read your reviews. Morning Telos can help with the rest, because Irene drafts replies in your voice and emails review requests after each job. [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-landscapers), and the [home services page](/solutions/home-services/) shows what else the AI team does.
