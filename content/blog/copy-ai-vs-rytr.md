@@ -42,12 +42,12 @@ You'll also find a third option for businesses that need both types of writing.
 
 | | Copy.ai | Rytr |
 |---|---|---|
-| Best for | Marketing copy written by a small team | Consultants, founders and anyone with many client conversations |
+| Best for | Marketing copy written by a small team | Consultants, founders, and anyone with many client conversations |
 | Starting price | [$29/month, or $24/month billed yearly](https://www.copy.ai/prices) | [Free, then $19/month](https://rytr.me/pricing) |
 | Free plan | No, 5-day money-back window | Yes |
 | Words | Unlimited on Chat | Plans count contacts and actions |
 | Reads your email | No, you paste in what it needs | Yes, once you connect it |
-| Where it works | Its own website | Its website, Gmail, Slack and LinkedIn |
+| Where it works | Its own website | Its website, Gmail, Slack, and LinkedIn |
 | Reply reminders | No | Yes, in a daily briefing |
 | AI features | Drafts on Chat, workflows on Enterprise | Finds who's waiting and drafts the message |
 

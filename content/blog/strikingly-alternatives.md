@@ -264,7 +264,7 @@ entries:
 
       **Pros**
 
-      - Pages, checkout and emails already connected
+      - Pages, checkout, and emails already connected
       - Courses and communities in the same account
       - Unlimited emails, including on the free plan
       - No commission on sales

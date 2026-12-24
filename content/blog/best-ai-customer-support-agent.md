@@ -23,7 +23,7 @@ entries:
 
       **Pros**
 
-      - [Irene](/ai-employees/ai-customer-support/) writes replies in Gmail, Outlook, Zendesk or Help Scout
+      - [Irene](/ai-employees/ai-customer-support/) writes replies in Gmail, Outlook, Zendesk, or Help Scout
       - [Cleo](/ai-employees/ai-scheduling-assistant/) handles the emails that turn into bookings
       - Keeps working when you're fully booked
       - Sends refund and legal questions to you

@@ -514,7 +514,7 @@ offer:
   title: "Customer service help for businesses without a support team"
   text: "Irene answers customer questions, Cleo arranges appointment times, and Midas follows up on quotes, all for one flat monthly price."
   points:
-    - "Works with Gmail, Outlook, Zendesk and Help Scout"
+    - "Works with Gmail, Outlook, Zendesk, and Help Scout"
     - "Asks you when it isn't sure"
     - "Review requests after a finished job"
     - "14-day free trial, no card"
@@ -597,7 +597,7 @@ If your business falls between two of these examples, begin with the smaller set
 
 Customer service companies use their own terms on pricing pages, which can make plans hard to compare. These are the most common ones.
 
-- **Agent, seat or user:** One person on your team with a login. An "AI agent" is the software, so check which one the price refers to.
+- **Agent, seat, or user:** One person on your team with a login. An "AI agent" is the software, so check which one the price refers to.
 - **Ticket:** One customer request, from the first message to the last. Gorgias charges by these.
 - **Conversation:** Usually one chat or thread, however many messages it has. MagpieReply counts only the ones where the AI replies.
 - **Resolution or outcome:** A request the AI finished without a person. You pay for the result, so a chat it can't solve is typically free.

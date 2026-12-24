@@ -47,7 +47,7 @@ It also covers Morning Telos, a third option for small businesses that want the 
 | Free plan or trial | No free plan; 7-day free trial of Pro | No free plan |
 | Brand voice | Brand Voice, audiences, and a style guide | Brand Voice and Infobase |
 | Agents and workflows | 100+ ready-made marketing agents | Multi-step Workflows on Enterprise |
-| Images | Generate, edit, upscale, and swap backgrounds | Text only |
+| Images | Generate, edit, upscale, and swap backgrounds | Focuses on text |
 | AI that does the work | Writes drafts; you publish them | Writes drafts; you send them |
 
 ![Jasper homepage](/img/blog/shots/jasper.webp)
@@ -64,7 +64,7 @@ Copy.ai covers sales as well as marketing. It writes SEO articles, social posts,
 
 ## Brand Voice and Company Knowledge
 
-Both tools can write in your brand's style, which a general chatbot doesn't do without setup.
+Both tools can write in your brand's style, which sets them apart from a basic chatbot.
 
 Jasper's Brand Voice learns your tone and formatting rules. You can also save audiences and knowledge assets, and a style guide helps writers follow your rules. The Pro plan includes 2 Brand Voices, 5 knowledge assets, and 3 audiences. Business adds unlimited Brand Voices for companies with several brands.
 
