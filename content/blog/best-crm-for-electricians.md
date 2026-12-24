@@ -502,8 +502,7 @@ entries:
     best_for: "One-person electrical shops that want a simple, low-cost way to track customers and callbacks."
 faqs:
   - q: "What is a CRM for electricians?"
-    a: "A CRM for electricians is software that keeps every lead, customer and open quote for an electrical business in one list and shows you who needs a call or email today. Some are part of a larger field service app with dispatch and invoices.
- Others focus on sales, and the newest use AI to write the follow-ups for you to approve."
+    a: "A CRM for electricians is software that keeps every lead, customer, and open quote for an electrical business in one list and shows you who needs a call or email today. Some are part of a larger field service app with dispatch and invoices. Others focus on sales, and the newest ones use AI to write follow-ups for you."
   - q: "How do CRMs help electricians win more jobs?"
     a: "CRMs help electricians win more jobs by keeping quotes and leads from being forgotten. A panel upgrade or generator quote gets a reminder or a drafted follow-up. New EV charger leads get a reply while the homeowner is still comparing electricians. Past customers hear from you when their system is due for work, so they're more likely to call you again."
   - q: "Do electricians need a CRM and a field service app?"

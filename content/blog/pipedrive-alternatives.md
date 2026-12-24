@@ -507,8 +507,7 @@ faqs:
   - q: "Why do businesses look beyond Pipedrive?"
     a: "Most businesses look beyond Pipedrive because they want a feature it puts on a higher plan or sells as an add-on. Email sync and automations start on Growth, and Campaigns costs extra on every plan. Some want built-in calling or a free plan. Others like the board but need help writing replies and following up on quotes."
   - q: "What should a good Pipedrive alternative include?"
-    a: "Start with a pipeline your team can read at a glance and email sync on a plan you can afford. Make sure the lead and deal limits fit your volume, and check how seats and AI are billed. Then ask who writes the follow-ups.
- Morning Telos stands out here because Midas writes each reply and quote follow-up."
+    a: "Start with a pipeline your team can read at a glance and email sync on a plan you can afford. Make sure the lead and deal limits fit your volume, and check how seats and AI are billed. Then ask who writes the follow-ups. In Morning Telos, Midas writes each reply and quote follow-up."
   - q: "Which Pipedrive alternative is best for businesses that need more than a deal board?"
     a: "Morning Telos is the best choice if you need more than a deal board. Its AI team handles lead replies, quote follow-ups, support emails, and social posts. It can also work with the Pipedrive account you already have. If you only need a CRM that works inside Gmail, Streak is a good, more focused choice."
 offer:

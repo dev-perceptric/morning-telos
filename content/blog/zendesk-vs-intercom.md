@@ -12,8 +12,7 @@ faqs:
   - q: "Which is cheaper, Zendesk or Intercom?"
     a: "Zendesk has the lower starting price. Support Team costs $19/agent/month paid yearly for email ticketing. Intercom Essential costs $29/seat/month billed annually or $39/seat/month billed monthly at its regular price, plus $0.99 each time Fin resolves a conversation. Zendesk also bills AI agents per automated resolution, so compare costs using your real ticket volume."
   - q: "Can I switch from Zendesk to Intercom?"
-    a: "Yes. Export your tickets, users and help center articles from Zendesk, then add the articles to Intercom's help center so your answers live in one place.
- Rebuild your routing rules and saved replies, then point your support email at Intercom. Run both for a week before you cancel, and give Fin a spending limit at first."
+    a: "Yes. Export your tickets, users, and help center articles from Zendesk, then add the articles to Intercom's help center so your answers live in one place. Rebuild your routing rules and saved replies, then point your support email at Intercom. Run both for a week before you cancel, and set a spending limit for Fin at first."
   - q: "Does Zendesk or Intercom have a free plan?"
     a: "Neither has a free plan. Both offer a 14-day free trial with no credit card. Zendesk's trial gives you Suite Professional, and startups can apply for a 6-month Suite trial for up to 50 agents. Intercom offers a large discount for early-stage startups with under $10M raised and 15 or fewer employees."
   - q: "Which is best for small businesses that need more than a help desk?"

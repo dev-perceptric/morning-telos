@@ -165,7 +165,7 @@ Keap is now part of Thryv. Keap says its products, logins, subscriptions, and bi
 - **Clean your list often:** Every contact counts toward your tier. Remove the ones you no longer plan to email.
 - **Ask about promotions:** Keap tells buyers to ask about current promotional offers. It doesn't list a specific offer, so ask on the call.
 - **Ask how to save on setup:** Call +1 866-800-0004 and ask what options exist for the implementation package.
-- **Use the add-on before a new tier:** If you exceed your limit by a few hundred texts, the 500-text add-on at $6/month costs less than paying $0.015 per message.
+- **Use the add-on before a new tier:** If you go over your limit by close to 500 texts, the 500-text add-on at $6/month costs less than paying $0.015 per message.
 - **Add users only when needed:** Each user costs $39/month, even one who logs in once a month.
 - **Read the annual terms:** An annual contract may suit you if you're sure about Keap, but the $299 early termination fee applies if you leave early.
 

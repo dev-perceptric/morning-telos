@@ -12,8 +12,7 @@ faqs:
   - q: "Which is cheaper, Podium or Birdeye?"
     a: "It depends on your quote, because Birdeye doesn't publish its prices. Podium shows base prices: Core is $399/month and Pro is $599/month, though prices can vary by industry, and phone seats and fees cost extra. Birdeye prices each plan per location and shows the amount only after you enter a business email. For one location, get a quote from both before you decide."
   - q: "Can I switch from Podium to Birdeye?"
-    a: "Yes. Before you switch, ask Podium about your contract end date and export your contacts. Then set up each location in Birdeye and turn on review requests. If you use Podium Phones, plan how calls will reach you after the switch.
- Your Google and Facebook reviews stay on those sites, so you don't lose them."
+    a: "Yes. Before you switch, ask Podium about your contract end date and export your contacts. Then set up each location in Birdeye and turn on review requests. If you use Podium Phones, plan how calls will reach you after the switch. Your Google and Facebook reviews stay on those sites, so you don't lose them."
   - q: "Does Podium or Birdeye have a free plan?"
     a: "No, neither Podium nor Birdeye offers a free plan. Podium sells its Core and Pro plans through its sales team, and Signature has custom pricing. Birdeye asks for a business email to show prices, or you can schedule a quote. Ask either team about a demo so you can see the inbox and review tools before you sign."
   - q: "Which is best for small businesses that need more than review requests?"
