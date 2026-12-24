@@ -399,7 +399,7 @@ These reports give you a clear reason for each post you schedule.
 
 Built-in insights show one network at a time, and many keep only a short history, so it's hard to compare results. A social media analytics tool solves this.
 
-- **Every network side by side:** One report shows whether Instagram, Facebook or LinkedIn earns you the most attention.
+- **Every network side by side:** One report shows whether Instagram, Facebook, or LinkedIn earns you the most attention.
 - **Competitor data:** Competitor tracking shows what similar businesses post and how well it performs.
 - **Better timing:** Best-time suggestions tell you when your followers are most likely to see a post.
 - **A basis for your next posts:** Some tools read the results and plan the next posts.
@@ -434,7 +434,7 @@ If you also need a calendar and inbox in the same app, compare these [social med
 Data history matters if you want to compare seasons. Seasonal businesses need a year or more to see reliable patterns. These tools keep the following amounts, based on their plans:
 
 - **Metricool:** 30 days on the free plan and unlimited history on paid plans.
-- **Iconosquare:** 1 month on the free plan, 1 year on Starter and 2 years on Scale.
+- **Iconosquare:** 1 month on the free plan, 1 year on Starter, and 2 years on Scale.
 - **Buffer:** 30 days on the free plan and 2 years on paid plans.
 - **Rival IQ:** 6 months on Drive, 12 months on Engage, and 24 months on Engage Pro.
 - **Agorapulse:** 6, 12, or 24 months, depending on your plan.
@@ -446,7 +446,7 @@ If history is your main requirement, start the trial early. Most tools can only 
 A report only helps if it changes what you post. These steps work for most small businesses:
 
 - **Repeat your top post type.** If before-and-after photos get the best results, plan more of them next month.
-- **Move your posting times.** Use the best-time view in Later, Hootsuite or Sprout Social, then check a month later whether reach went up.
+- **Move your posting times.** Use the best-time view in Later, Hootsuite, or Sprout Social, then check a month later whether reach went up.
 - **Post less where few people see it.** If one network gets almost no views, spend that time on the networks where people respond.
 - **Learn from competitors.** Competitor tracking in Rival IQ, Metricool, or Iconosquare shows which topics perform well in your market. Use the topic, but write in your own voice.
 - **Track clicks.** Agorapulse ties posts to site visits and leads, and Later's Link in Bio shows which links people tap.

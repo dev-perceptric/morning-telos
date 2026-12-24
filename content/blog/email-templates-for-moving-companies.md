@@ -1,27 +1,27 @@
 ---
 title: "40+ Email Templates for Moving Companies (Copy & Paste)"
-description: "Copy-and-paste emails for moving companies: quotes, video surveys, booking, packing countdowns, moving day, delays, damage claims, storage and office moves."
+description: "Copy-and-paste email templates for moving companies: quotes, video surveys, bookings, packing, moving day, delays, damage claims, storage, and office moves."
 category: templates
 date: 2027-04-17
 image: /img/blog/email-templates-for-moving-companies.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas, irene]
 manual:
-  title: "Typing the same packing advice for every family?"
-  text: "Each move needs a dozen emails, and most of them are nearly the same as last week's. Your AI team can draft the survey invite, the countdown and the check-in for each booking."
+  title: "Need help writing customer emails for each move?"
+  text: "Each move needs a dozen emails, and most of them are similar from job to job. The AI employees at Morning Telos can draft the survey invite, the packing countdown, and the check-in for each booking."
   link_text: "See how Cleo schedules"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "Every family kept in the loop, without the typing"
-  text: "Midas follows up open quotes, Cleo books surveys and emails reminders, and Irene drafts answers to the \"what time will you be here?\" emails."
+  title: "Keep every moving customer informed"
+  text: "Midas follows up on open quotes, Cleo books surveys and emails reminders, and Irene drafts answers to customer questions about arrival times and other details."
   points:
     - "Surveys booked around your calendar"
-    - "Quote check-ins that don't get forgotten"
+    - "Follow-ups on every open quote"
     - "Answers drafted from your own policies"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Booking a survey can take five emails when one would do. [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling teammate at Morning Telos, checks your calendar, offers times that are free and sends the invite."
+promo: "[Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling assistant at Morning Telos, books your video and in-person surveys. She checks your calendar, offers times that are free, and sends the invite."
 templates:
   quotes:
     - title: "First reply to a quote request"
@@ -554,15 +554,15 @@ templates:
         To stop these emails, reply "unsubscribe."
 faqs:
   - q: "What emails should a moving company send before a move?"
-    a: "At the least, send a booking confirmation, a countdown email at two weeks and one week, and a short note the day before with the arrival time and a phone number. A long-distance customer also needs the paperwork, the delivery window and the coverage choice, so spread those out to keep each email short."
+    a: "Before a move, a moving company should send at least a booking confirmation, a countdown email at two weeks and one week, and a short note the day before with the arrival time and a phone number. A long-distance customer also needs the paperwork, the delivery window, and the coverage choice, so spread those out to keep each email short."
   - q: "How should movers reply to an online quote request?"
-    a: "Reply within the hour if you can, because people often fill in three or four forms in one sitting. Thank them, repeat the cities and the date, and ask about floors, rooms and heavy items. Then offer a video or in-person survey, so your price is based on what's really there."
+    a: "Reply within the hour if you can, because people often fill in three or four forms at once. Thank them, repeat the cities and the date, and ask about floors, rooms, and heavy items. Then offer a video or in-person survey, so your price is based on an accurate inventory."
   - q: "What do I say when a customer reports damage?"
-    a: "Say you're sorry, ask for photos and the item's inventory number, and tell them when they'll hear from you next. Hold off on promising an amount until you've checked the coverage they picked. For interstate moves, federal rules set deadlines for replying in writing, so log the date you got the claim."
+    a: "Apologize, ask for photos and the item's inventory number, and tell them when they'll hear from you next. Don't promise an amount until you've checked the coverage they chose. For interstate moves, federal rules set deadlines for replying in writing, so log the date you received the claim."
   - q: "How do I tell a customer their delivery is late?"
-    a: "Tell them the same day you find out, with the reason and a new date range. Movers crossing state lines have to notify customers as soon as a delay is clear, and email is one of the allowed ways. Following it with a phone call is kind, since their beds are on your truck."
+    a: "Tell them the same day you find out, with the reason and a new date range. Movers crossing state lines have to notify customers as soon as a delay is clear, and email is one of the allowed ways. Follow up with a phone call, since the customer is waiting for essential items such as beds."
   - q: "Can AI write these emails for my moving company?"
-    a: "Yes. In Morning Telos, Cleo books surveys and sends reminder emails, Midas follows up quotes and Irene drafts answers to customer questions. It doesn't plan truck routes or answer phones, so keep your dispatch tool. Starter is $49 a month after a 14-day trial."
+    a: "Yes. In Morning Telos, Cleo books surveys and sends reminder emails, Midas follows up on quotes, and Irene drafts answers to customer questions. It doesn't plan truck routes or answer phones, so keep your dispatch tool. Starter is $49 a month after a 14-day trial."
 sources:
   - title: "49 CFR 375, appendix A: Your Rights and Responsibilities When You Move"
     url: "https://www.law.cornell.edu/cfr/text/49/appendix-A_to_part_375"
@@ -577,21 +577,21 @@ sources:
   - title: "USPS: Standard Forward Mail and change of address"
     url: "https://www.usps.com/manage/forward.htm"
 ---
-> **Short answer:** A good moving company email gives the date, the arrival window and one thing to do next. For example: "Hi [Name], see you tomorrow between 8 and 9. Marcus is leading your crew and will call 30 minutes before. Tonight, please empty the fridge and pack a box marked 'open first.'"
+> **Short answer:** A good moving company email gives the date, the arrival window, and one thing to do next. For example: "Hi [Name], see you tomorrow between 8 and 9. Marcus is leading your crew and will call 30 minutes before. Tonight, please empty the fridge and pack a box marked 'open first.'"
 
-Moving is one of the more stressful things a family does, and much of that stress comes from waiting to hear. Did they get my booking? Will the truck fit? Where are my beds right now? Every one of those questions can be answered by an email you send before they ask.
+Email templates for moving companies help you answer customers' questions before they have to ask. Most questions are about the booking, the arrival time, access for the truck, and where their belongings are. A clear email at each stage of the move means fewer calls to your office.
 
-Here are 41 of them, from the first quote to the referral a year later. They're for owners, dispatchers and office staff at local and long-distance moving companies, and there's a set for storage and one for office moves too.
+This guide has 41 templates, from the first quote to a referral request a year later. They're for owners, dispatchers, and office staff at local and long-distance moving companies, and they include sets for storage and office moves.
 
-If you carry goods across state lines, a few of these emails also have rules behind them. You'll find those in a table after the templates, along with links so you can read the originals.
+You'll also find a table of the federal rules that apply to some emails for interstate moves, with links to the original sources, and a schedule you can use for every booking.
 
-## What Makes a Good Email From a Mover?
+## What Makes a Good Moving Company Email?
 
-- **It works on a phone with 20% battery.** By moving week the printer is packed and the laptop is in a box. Put the time, the address and your number in the message itself.
-- **It has the date in the subject line.** Your customer is also hearing from a landlord, a bank and an internet company. "Your move on June 28" gets found.
-- **It gives small jobs, spaced out.** Nobody can act on a list of 40 packing tips. Three this week and three next week will get done.
-- **It explains words like "binding."** You say them daily. Your customer may be hearing them for the first time in ten years.
-- **It says who's coming.** A crew leader's name turns four strangers at the door into people who were expected.
+- **It's easy to read on a phone.** By moving week, the customer's printer and laptop are packed. Put the time, the address, and your number in the message itself.
+- **It has the date in the subject line.** Your customer is also hearing from a landlord, a bank, and an internet company. A subject like "Your move on June 28" is easy to find.
+- **It gives a few tasks at a time.** A list of 40 packing tips is too much to act on. Send three this week and three next week.
+- **It explains words like "binding."** You use these terms daily, but your customer may not have heard them in ten years.
+- **It says who's coming.** Include the crew leader's name, so the customer knows whom to expect.
 
 ## 41 Email Templates for Moving Companies
 
@@ -599,17 +599,17 @@ Replace the brackets with your details. Where a template mentions coverage, depo
 
 ### Quote Requests and Estimates
 
-Speed helps here, and so does clarity. Someone comparing four movers will often go with the one whose email they understood.
+Reply quickly and keep the message clear. Someone comparing four movers will often choose the one whose email they understood.
 
 [[TPL quotes]]
 
-### Bookings, Deposits and Coverage
+### Bookings, Deposits, and Coverage
 
 [[TPL booking]]
 
 ### The Packing Countdown
 
-These are the emails people thank you for. You can write them once and use them for every family. One detail that helps customers who are between homes: the Postal Service treats a stay of [15 days to a year](https://www.usps.com/manage/forward.htm) as a temporary move, which has its own request.
+You can write the packing countdown emails once and use them for every customer. If a customer is between homes, one detail helps: the Postal Service treats a stay of [15 days to a year](https://www.usps.com/manage/forward.htm) as a temporary move, which has its own request.
 
 [[TPL countdown]]
 
@@ -617,7 +617,7 @@ These are the emails people thank you for. You can write them once and use them 
 
 ### Moving Day
 
-Your customer may not see an email while they're carrying lamps, so call as well when it's urgent. The email keeps a record for both of you.
+Your customer may not see an email during the move, so call as well when it's urgent. The email gives both of you a record.
 
 [[TPL moving_day]]
 
@@ -627,7 +627,7 @@ Your customer may not see an email while they're carrying lamps, so call as well
 
 ### After the Move, and Claims
 
-How you handle one scratched table can decide the review. A fast, kind first reply usually matters more to people than the size of the check.
+How you handle a damage claim can affect your review. A fast, polite first reply usually matters more to customers than the amount you pay.
 
 [[TPL after]]
 
@@ -639,17 +639,17 @@ How you handle one scratched table can decide the review. A fast, kind first rep
 
 [[TPL offices]]
 
-### Reviews, Referrals and Slow Weeks
+### Reviews, Referrals, and Slow Weeks
 
-Most families won't need you again for years. The people who will are real estate agents and building managers, so it's worth writing to them by name.
+Most families won't need a mover again for years. Real estate agents and building managers can send you work more often, so write to them by name.
 
 [[TPL growing]]
 
 [[MANUAL]]
 
-## Emails With a Deadline on Interstate Moves
+## Email Deadlines for Interstate Moves
 
-Federal rules for household moves between states say when you have to write to a customer, and sometimes what you have to send. This is a plain summary to help you plan your emails. It isn't legal advice, and moves within one state follow that state's rules.
+Federal rules for household moves between states say when you have to write to a customer, and sometimes what you have to send. This summary can help you plan your emails. It isn't legal advice, and moves within one state follow that state's rules.
 
 | When | What the rule asks for | Template to use |
 |---|---|---|
@@ -658,17 +658,17 @@ Federal rules for household moves between states say when you have to write to a
 | At delivery, non-binding estimate | You must hand over the goods once the customer pays [up to 110% of the estimate](https://www.law.cornell.edu/cfr/text/49/375.407), plus any extra services they asked for | Payment before delivery |
 | As soon as a delay is clear | [Tell the customer the new dates](https://www.law.cornell.edu/cfr/text/49/375.605), and keep a record of when and how you did | Delay on the road |
 | Within 30 days of a written claim | [Acknowledge it in writing](https://www.law.cornell.edu/cfr/text/49/370.5) | Claim received |
-| Within 120 days of a claim | [Pay, decline or make an offer](https://www.law.cornell.edu/cfr/text/49/370.9), or explain the wait | Claim decision |
+| Within 120 days of a claim | [Pay, decline, or make an offer](https://www.law.cornell.edu/cfr/text/49/370.9), or explain the wait | Claim decision |
 
-Customers have [9 months from delivery to file a claim](https://www.law.cornell.edu/cfr/text/49/appendix-A_to_part_375). The same guide explains the 60-cents-a-pound coverage in the "Choosing coverage" email. If you do both local and interstate work, try keeping two folders of templates, since mixing them up is an easy slip on a busy Friday.
+Customers have [9 months from delivery to file a claim](https://www.law.cornell.edu/cfr/text/49/appendix-A_to_part_375). The same guide explains the 60-cents-a-pound coverage in the "Choosing coverage" email. If you do both local and interstate work, keep two folders of templates so you don't mix them up.
 
-## A Simple Schedule for Every Booking
+## Email Schedule for Every Moving Job
 
-Once a customer says yes, the rest can run on a calendar. Set these up the day they book:
+You can schedule the remaining emails as soon as a customer books. Set these up the same day:
 
 - **Day 0:** You're booked, plus the deposit receipt
 - **Within a week:** Choosing coverage, and the building certificate if there's an elevator
-- **4 weeks, 2 weeks and 1 week before:** The countdown
+- **4 weeks, 2 weeks, and 1 week before:** The countdown
 - **5 days before:** What can't go on the truck
 - **The day before:** Arrival window and crew leader
 - **The evening after:** First night in the new home
@@ -678,18 +678,18 @@ For a move booked with only ten days to go, combine the countdown emails into on
 
 ![Booking links and upcoming visits on the Meetings page in Morning Telos, where Cleo handles the calendar (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-In Morning Telos, a booking link like the "Free estimate visit" above could be your video survey. The customer picks an open time, and Cleo sends the reminder. If you're choosing a system for jobs and trucks as well, have a look at the [best CRMs for moving companies](/blog/best-crm-for-moving-companies/). For more wording on that first yes, there are these [booking confirmation email templates](/blog/booking-confirmation-email-templates/).
+In Morning Telos, a booking link like the "Free estimate visit" above could be your video survey. The customer picks an open time, and Cleo sends the reminder. If you also need a system for jobs and trucks, compare the [best CRMs for moving companies](/blog/best-crm-for-moving-companies/). For more ways to confirm a job, use these [booking confirmation email templates](/blog/booking-confirmation-email-templates/).
 
-## The Calls That Come In While You're Loading
+## How to Handle Calls During a Move
 
-Plenty of people still want to talk to someone before they trust a company with everything they own. They tend to call after work, or on Saturday morning when your whole crew is on a staircase. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-moving-companies), from the team behind Morning Telos, is a 24/7 AI phone agent that answers those calls in English or Spanish, books the survey and texts a confirmation. It learns about your services from your website, and you can test it free for 14 days with your existing number.
+Many customers want to speak to someone before they choose a mover, and they often call after work or on Saturday morning when your crew is busy. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-moving-companies), from the team behind Morning Telos, is a 24/7 AI phone agent that answers those calls in English or Spanish, books the survey, and texts a confirmation. It learns about your services from your website, and you can test it free for 14 days with your existing number.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
 [[OFFER]]
 
-## Begin With the Day Before
+## Which Moving Email Should You Set Up First?
 
-If you only set up one email this week, make it "The day before." It takes two minutes per customer and answers the question everyone has the night before a move. Add the two-week and one-week emails next, and you'll have most of the worry covered.
+Start with "The day before." It takes two minutes per customer and answers the most common question before a move: when the crew will arrive. Add the two-week and one-week emails next, since those three cover most of what customers need to know.
 
-When you're ready to have them drafted for you, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-moving-companies), or read about how it helps [home service companies](/solutions/home-services/) stay on top of their inbox. Safe travels to you and your crews.
+To have these emails drafted for you, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-moving-companies). You can also read about how its AI team helps [home service companies](/solutions/home-services/) keep up with their inbox.

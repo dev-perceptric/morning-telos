@@ -430,7 +430,7 @@ entries:
       **Cons**
 
       - Premium stock and bigger AI limits cost extra
-      - No AI employee that plans captions for you
+      - No AI employee to write captions for you
       - Planning features are secondary to the design tools
 
       **Pricing**

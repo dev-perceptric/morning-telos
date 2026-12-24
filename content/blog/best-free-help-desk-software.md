@@ -1,6 +1,6 @@
 ---
 title: "15 Best Free Help Desk Software in 2027"
-description: "Compare the 15 best free help desk software picks in 2027, from Zoho Desk and tawk.to to open source osTicket, with every user limit and hidden cost explained."
+description: "Compare the 15 best free help desk software tools in 2027, from Zoho Desk and tawk.to to open source osTicket, with user limits, features, and hidden costs."
 category: best-tools
 date: 2027-05-09
 image: /img/blog/best-free-help-desk-software.webp
@@ -13,54 +13,54 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page listing drafts from the AI team, each with Approve and Edit buttons (example data)"
-    known_for: "Irene, an AI support teammate"
+    known_for: "Irene, an AI customer support employee"
     best_for_short: "A free two-week test with AI"
     price_short: "Free for 14 days, then from $49/month"
     body: |
-      Morning Telos is one of the handiest tools to try beside free help desk software for small businesses. It isn't free forever. You get 14 days without a card, and in that time its AI employees write replies to your real customer emails, sort the inbox and follow up on open quotes. It's made for owners who'd rather save hours than software fees.
+      Morning Telos is an AI team for owners who want customer emails written for them, and you can try it alongside free help desk software. It isn't free forever. The trial lasts 14 days without a card, and in that time its AI employees write replies to your real customer emails, sort the inbox, and follow up on open quotes. It suits owners who value saving time more than avoiding software fees.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-help-desk-software)**
 
       **Pros**
 
-      - [Irene](/ai-employees/ai-customer-support/) writes answers from what your business knows
-      - [Archon](/ai-employees/ai-automation-builder/) links your forms, inbox and other apps
-      - Runs regular jobs on the days you choose
+      - [Irene](/ai-employees/ai-customer-support/) writes answers from your business information
+      - [Archon](/ai-employees/ai-automation-builder/) connects your forms, inbox, and other apps
+      - Recurring jobs run on the days you choose
       - Every AI employee is included in the trial
       - Two weeks free with no card
 
       **Cons**
 
       - The free period ends after two weeks
-      - No ticket queue, phone answering or texting
+      - No ticket queue, phone answering, or texting
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-help-desk-software)
       - Pro: $149/month
-    best_for: "Owners who can spare a small budget later and want to see what AI-written replies would save them."
+    best_for: "Owners with a small future budget who want to test AI-written replies."
 
   - name: "HubSpot"
     url: "https://www.hubspot.com/"
     shot: /img/blog/shots/hubspot.webp
     known_for: "Free tickets with a free CRM"
-    best_for_short: "Two people, many contacts"
+    best_for_short: "Two-person teams with many contacts"
     price_short: "Free for 2 users"
     body: |
-      [HubSpot](https://www.hubspot.com/) is one of the most widely used free help desk software options, largely because the ticketing sits on top of a free CRM. Two people can log tickets, share an inbox and see each customer's history. The same account has free forms, live chat and a meeting link, so a new business can run much of its front office on it. Expect HubSpot's name on the chat until you pay. It suits pairs who are building a contact list as well as answering questions.
+      [HubSpot](https://www.hubspot.com/) is one of the most widely used free help desk software options, because its ticketing is part of a free CRM. Two people can log tickets, share an inbox, and see each customer's history. The same account has free forms, live chat, and a meeting link, so a new business can manage sales and support together. HubSpot's branding appears on the chat until you pay. It suits two-person teams that are building a contact list as well as answering questions.
 
       **Pros**
 
-      - Tickets, shared inbox and CRM at no cost
+      - Tickets, shared inbox, and CRM at no cost
       - Customer history next to each request
-      - Free forms, chat and meeting links too
+      - Free forms, chat, and meeting links
       - Works on phones through its app
       - No card to sign up
 
       **Cons**
 
-      - The bill can jump once you need advanced service tools
+      - Costs rise sharply once you need advanced service tools
       - AI answers aren't part of the free tools
       - HubSpot's branding stays on free chat
 
@@ -69,30 +69,30 @@ entries:
       - Free: [$0](https://www.hubspot.com/pricing/service), up to 2 users
       - Starter: $20/month per seat (regular price)
       - Service Hub Professional: $90/month per seat billed annually, plus one-time onboarding
-    best_for: "Two-person businesses that want free tickets and a free place to keep their contacts."
+    best_for: "Two-person businesses that want free tickets and a free contact database."
 
   - name: "Zoho Desk"
     url: "https://www.zoho.com/desk/"
     shot: /img/blog/shots/zoho-desk.webp
-    known_for: "Free email tickets for three"
+    known_for: "Free email tickets for three people"
     best_for_short: "Small email support teams"
     price_short: "Free for 3 users"
     body: |
-      [Zoho Desk](https://www.zoho.com/desk/) is one of the most widely used help desk software names with a free edition, and that edition covers three people. It turns incoming email into tickets you can assign and close. There's no server to look after and no end date. If you outgrow it, the next plan is only a few dollars a person, which makes this one of the softest landings when free runs out. It suits tiny teams who answer by email and don't need much else yet.
+      [Zoho Desk](https://www.zoho.com/desk/) is one of the most widely used help desk tools with a free edition, which covers three people. It turns incoming email into tickets you can assign and close. Zoho hosts it, and the free edition has no end date. The next plan costs only a few dollars per person, so upgrading is affordable. It suits very small teams that answer by email and don't need many other features yet.
 
       **Pros**
 
       - Three people for free with no end date
       - Email becomes tickets automatically
-      - Hosted by Zoho, so nothing to install
-      - A gentle price when you upgrade
-      - Your tickets stay put when you change plans
+      - Hosted by Zoho, with nothing to install
+      - Low price when you upgrade
+      - You keep your tickets when you change plans
 
       **Cons**
 
-      - Social messages and web forms need a paid plan
+      - Social messages and web forms require a paid plan
       - You write each reply yourself on the free edition
-      - Help articles arrive two plans up
+      - Help articles require an upgrade of two plan levels
 
       **Pricing**
 
@@ -105,53 +105,53 @@ entries:
     url: "https://www.helpscout.com/"
     shot: /img/blog/shots/help-scout.webp
     known_for: "A polished free plan"
-    best_for_short: "Low volume, high care"
+    best_for_short: "Teams with few customer contacts"
     price_short: "Free for 5 users"
     body: |
-      [Help Scout](https://www.helpscout.com/) is a strong free help desk software choice when you have several helpers and only a few customers writing in. Five people can share one inbox and publish one help site. The catch is a limit on how many contacts you can help in a month, set at 25. For a consultant, a small wholesaler or a new app with a dozen customers, that can be plenty. It suits teams that care about looking polished from their very first support email.
+      [Help Scout](https://www.helpscout.com/) is a good free help desk software choice for teams with several helpers and few customer contacts. Five people can share one inbox and publish one help site. The main limit is 25 contacts a month. That can be enough for a consultant, a small wholesaler, or a new app with a dozen customers. It suits teams that want a professional look from their first support email.
 
       **Pros**
 
       - Five logins without paying
       - One help site included
       - Notes and assignments work as on paid plans
-      - Clean screens that are easy to learn
+      - Clean interface that's easy to learn
       - No time limit on the free plan
 
       **Cons**
 
-      - A busy month can push you onto a per-person price
+      - A busy month can require a per-person paid plan
       - AI that answers customers is a paid extra
-      - You only get a single inbox
+      - Only one inbox
 
       **Pricing**
 
       - Free: [$0](https://www.helpscout.com/pricing/), 5 users, 1 inbox, 25 contacts a month
       - Standard: $25/user/month billed annually or $30/user/month billed monthly
       - Plus: $45/user/month billed annually or $54/user/month billed monthly
-    best_for: "Consultants, wholesalers and new apps with a small circle of customers."
+    best_for: "Consultants, wholesalers, and new apps with a small number of customers."
 
   - name: "tawk.to"
     url: "https://www.tawk.to/"
     shot: /img/blog/shots/tawk-to.webp
-    known_for: "Free with no limit on people"
+    known_for: "Free for unlimited users"
     best_for_short: "Volunteer teams and clubs"
     price_short: "Free"
     body: |
-      [tawk.to](https://www.tawk.to/) is free help desk software in the fullest sense, since the chat, tickets, help center and CRM all cost nothing for any number of people. The company makes its money from a few optional add-ons. You can answer chats live, turn a longer problem into a ticket and publish articles for the common questions. A free helping of its AI Assist is included for low volumes. It suits volunteer groups and larger teams with no software budget at all.
+      [tawk.to](https://www.tawk.to/) is free help desk software for any number of people. The chat, tickets, help center, and CRM all cost nothing, and the company earns money from a few optional add-ons. You can answer chats live, turn a longer problem into a ticket, and publish articles for common questions. A free level of its AI Assist is included for low volumes. It suits volunteer groups and larger teams with no software budget.
 
       **Pros**
 
-      - As many people as you like
-      - Chat, tickets and help center together
+      - Unlimited users
+      - Chat, tickets, and help center together
       - Some AI answers at no charge
-      - Real people run its 24/7 support
-      - Buy one add-on without buying a plan
+      - 24/7 support from real people
+      - You can buy one add-on without a full plan
 
       **Cons**
 
-      - Custom domains and badge removal are paid
-      - Follow-up with leads is a manual job
+      - Custom domains and badge removal cost extra
+      - You follow up with leads manually
       - The dashboard can feel crowded at first
 
       **Pricing**
@@ -160,21 +160,21 @@ entries:
       - AI Assist: free level, then from $29/month
       - Whitelabel: $29/month
       - Voice: from $29/month
-    best_for: "Charities, clubs and bigger teams that need many logins and have nothing to spend."
+    best_for: "Charities, clubs, and larger teams that need many logins and have no budget."
 
   - name: "Jira Service Management"
     url: "https://www.atlassian.com/software/jira/service-management"
     shot: /img/blog/shots/jira-service-management.webp
-    known_for: "A free portal for staff requests"
-    best_for_short: "A tiny IT team"
+    known_for: "A free portal for internal IT requests"
+    best_for_short: "Very small IT teams"
     price_short: "Free for 3 agents"
     body: |
-      [Jira Service Management](https://www.atlassian.com/software/jira/service-management) is free help desk software for up to three agents, and it's remarkably complete at that size. Staff raise requests through a portal, email, Slack or Teams. You build forms and queues, write articles and set on-call hours. Even alerts for outages are part of the free plan. The free tier does limit how many automation steps you can run in a month. It suits the one or two people who look after computers for a company of fifty.
+      [Jira Service Management](https://www.atlassian.com/software/jira/service-management) is free help desk software for up to three agents, with a wide set of features at that size. Staff raise requests through a portal, email, Slack, or Teams. You build forms and queues, write articles, and set on-call hours. Alerts for outages are included in the free plan too. The free tier limits how many automation steps you can run in a month. It suits one or two IT people who support a company of fifty.
 
       **Pros**
 
-      - Portal, forms and queues for free
-      - Help articles that suggest themselves
+      - Portal, forms, and queues for free
+      - Automatic help article suggestions
       - On-call schedules and alerts included
       - Any number of staff can send requests
       - Free forever for three agents
@@ -182,7 +182,7 @@ entries:
       **Cons**
 
       - The fourth agent moves everyone to a paid plan
-      - Its AI agents begin on Standard
+      - AI agents require the Standard plan or higher
       - Free support comes from the user community
 
       **Pricing**
@@ -190,59 +190,59 @@ entries:
       - Free: [$0](https://www.atlassian.com/software/jira/service-management/pricing), 3 agents
       - Standard: $21.50/agent/month billed monthly
       - Premium: $55.28/agent/month billed monthly
-    best_for: "One to three IT people who support everyone else in a small company."
+    best_for: "One to three IT people who support the rest of a small company."
 
   - name: "Spiceworks"
     url: "https://www.spiceworks.com/free-help-desk-software/"
     shot: /img/blog/shots/spiceworks.webp
-    known_for: "Free IT tickets, paid for by ads"
+    known_for: "Free, ad-supported IT tickets"
     best_for_short: "School and office IT"
     price_short: "Free for 5 seats"
     body: |
-      [Spiceworks](https://www.spiceworks.com/free-help-desk-software/) Cloud Help Desk is free help desk software that IT people have used since 2006. Up to five technicians can track tickets, set alerts and run reports for an unlimited number of coworkers. It's hosted for you, so there's nothing to back up. The Core plan is paid for by advertising, which you'll see around the screen. When a printer has you beat, the Spiceworks community is a friendly place to ask. It suits schools and small offices with an IT person or two.
+      [Spiceworks](https://www.spiceworks.com/free-help-desk-software/) Cloud Help Desk is free help desk software that IT teams have used since 2006. Up to five technicians can track tickets, set alerts, and run reports for an unlimited number of coworkers. It's hosted for you, so you don't manage backups. The Core plan is paid for by advertising, which appears in the interface. The Spiceworks community can also help with IT problems. It suits schools and small offices with one or two IT people.
 
       **Pros**
 
       - Five technician seats at no charge
-      - No cap on the coworkers who send tickets
-      - Portal, reports and alerts included
+      - Unlimited coworkers can send tickets
+      - Portal, reports, and alerts included
       - Two-factor sign-in on every plan
       - A large community of IT people
 
       **Cons**
 
       - Ads appear until you move to Premium
-      - Built for computers and equipment more than customers
+      - Designed for IT equipment more than customer support
       - Bulk edits and custom statuses are paid features
 
       **Pricing**
 
       - Core: [Free](https://www.spiceworks.com/free-help-desk-software/pricing/), 1 to 5 technician seats
       - Premium: $6/seat/month billed annually
-    best_for: "IT staff at schools and small offices who don't mind ads in exchange for five free seats."
+    best_for: "IT staff at schools and small offices who accept ads in exchange for five free seats."
 
   - name: "Chatwoot"
     url: "https://www.chatwoot.com/"
     shot: /img/blog/shots/chatwoot-live-chat.webp
-    known_for: "Open source with a modern feel"
+    known_for: "Open source with a modern design"
     best_for_short: "Startups with a developer"
     price_short: "Free for 2 agents, or self-hosted"
     body: |
-      [Chatwoot](https://www.chatwoot.com/) is open source help desk software you can use for free in two ways. The hosted Hacker plan gives two agents a website chat with up to 500 conversations a month, and it remembers them for 30 days. With the Community Edition, you run it on your own server, and it stays free for as many agents as you need. It looks as current as the paid tools it competes with. It suits startups with a developer who's happy to look after it.
+      [Chatwoot](https://www.chatwoot.com/) is open source help desk software you can use for free in two ways. The hosted Hacker plan gives two agents a website chat with up to 500 conversations a month, stored for 30 days. With the Community Edition, you run it on your own server, and it stays free for any number of agents. Its design is as modern as that of many paid tools. It suits startups with a developer who can maintain it.
 
       **Pros**
 
       - Free for two agents with nothing to install
       - Free for everyone if you host it
-      - Email, WhatsApp and social on your own server
-      - A tidy, up-to-date design
+      - Email, WhatsApp, and social on your own server
+      - Clean, modern design
       - Code you can inspect and change
 
       **Cons**
 
-      - AI features come with paid plans
-      - Hosted free accounts only get website chat
-      - Old conversations vanish after a month on the free cloud plan
+      - AI features require a paid plan
+      - The hosted free plan includes website chat only
+      - The free cloud plan deletes conversations after a month
 
       **Pricing**
 
@@ -250,20 +250,20 @@ entries:
       - Community Edition (your server): [$0](https://www.chatwoot.com/pricing/self-hosted-plans)
       - Startups: $19/agent/month
       - Business: $39/agent/month
-    best_for: "Startups with a developer on hand that want a modern inbox and control of their own data."
+    best_for: "Startups with a developer that want a modern inbox and control of their own data."
 
   - name: "osTicket"
     url: "https://osticket.com/"
     shot: /img/blog/shots/osticket.webp
-    known_for: "Every feature free, on your server"
+    known_for: "Every feature free on your own server"
     best_for_short: "Departments and institutions"
     price_short: "Free, self-hosted"
     body: |
-      [osTicket](https://osticket.com/) is open source help desk software with a simple promise. Everything it does is in the free download, with no locked features. You get custom forms, ticket filters, departments, response time goals and a portal where people check their own tickets. A lock stops two agents from replying at once. The look is plain, and a full redesign called osTicket 2.0 is on its way. It suits universities, councils and support offices with someone to run a web server.
+      [osTicket](https://osticket.com/) is open source help desk software that includes every feature in the free download. You get custom forms, ticket filters, departments, response time goals, and a portal where people check their own tickets. A lock stops two agents from replying at once. The design is plain, and a full redesign called osTicket 2.0 is in progress. It suits universities, councils, and support offices with someone to run a web server.
 
       **Pros**
 
-      - No paid tier hiding the good parts
+      - No features reserved for a paid tier
       - Filters that send tickets to departments
       - Custom forms for each type of request
       - Response time goals built in
@@ -271,39 +271,39 @@ entries:
 
       **Cons**
 
-      - Hosting and upkeep are your own cost
+      - You pay for hosting and maintenance
       - Email and web tickets only, without AI replies
-      - The current design shows its age
+      - The current design looks dated
 
       **Pricing**
 
       - Open source: [Free](https://osticket.com/editions/), on your own server
       - Cloud-hosted: from $12/agent/month
       - Virtual appliance: Contact sales
-    best_for: "Universities, councils and support offices that have a server and somebody to mind it."
+    best_for: "Universities, councils, and support offices with a server and someone to maintain it."
 
   - name: "FreeScout"
     url: "https://freescout.net/"
     shot: /img/blog/shots/freescout.webp
-    known_for: "Free core, tiny one-time add-ons"
-    best_for_short: "Handy owners and agencies"
+    known_for: "Free core with low-cost, one-time add-ons"
+    best_for_short: "Technical owners and agencies"
     price_short: "Free, self-hosted"
     body: |
-      [FreeScout](https://freescout.net/) is open source help desk software made as a free answer to Zendesk and Help Scout. It's light enough to run on ordinary shared web hosting, the kind many small businesses already pay for. Agents, mailboxes and tickets are all unlimited. Extras such as saved replies, tags and a help center are small modules you buy once and keep. Most cost less than a takeaway lunch. It suits web agencies and handy owners who like paying once.
+      [FreeScout](https://freescout.net/) is open source help desk software made as a free alternative to Zendesk and Help Scout. It can run on ordinary shared web hosting, which many small businesses already pay for. Agents, mailboxes, and tickets are all unlimited. Extras such as saved replies, tags, and a help center are small modules you buy once and keep, and most cost only a few dollars. It suits web agencies and technical owners who prefer one-time payments.
 
       **Pros**
 
-      - Unlimited people, mailboxes and tickets
+      - Unlimited people, mailboxes, and tickets
       - Runs on basic shared hosting
-      - Warns you when a coworker has the same email open
+      - Alerts you when a coworker has the same email open
       - Add-ons are bought once, with lifetime updates
       - One-click installs from several hosts
 
       **Cons**
 
-      - Everyday extras like saved replies cost a few dollars
-      - Sales and marketing are outside what it does
-      - Updates and backups are in your hands
+      - Common features such as saved replies cost a few dollars
+      - No sales or marketing features
+      - You handle updates and backups
 
       **Pricing**
 
@@ -311,7 +311,7 @@ entries:
       - Saved Replies module: [$4.99 once](https://freescout.net/modules/)
       - Knowledge Base module: $11.99 once
       - Workflows module: $14.99 once
-    best_for: "Web agencies and hands-on owners with hosting they already pay for."
+    best_for: "Web agencies and technical owners who already pay for hosting."
 
   - name: "Zammad"
     url: "https://zammad.com/en"
@@ -320,41 +320,41 @@ entries:
     best_for_short: "IT teams that value privacy"
     price_short: "Free, self-hosted"
     body: |
-      [Zammad](https://zammad.com/en) is open source help desk software whose free version is the whole product. The company says so plainly, and its paid plans are for hosting or support. You can pull in email, chat, phone and social messages, then search across all of it in seconds. It needs more server power and know-how than FreeScout or Hesk. In return you get something that feels like a commercial suite. It suits IT teams that must keep support data inside their own walls.
+      [Zammad](https://zammad.com/en) is open source help desk software whose free version includes the full product. The paid plans cover hosting or support. You can bring in email, chat, phone, and social messages, then search across all of them in seconds. It needs more server power and technical knowledge than FreeScout or Hesk, but its features are closer to those of a commercial suite. It suits IT teams that must keep support data on their own systems.
 
       **Pros**
 
       - The same features as the paid version
-      - Chat, phone and social as well as email
+      - Chat, phone, and social as well as email
       - Quick search across a large archive
       - Keeps data on servers you control
-      - Can be used in over 40 languages
+      - Available in over 40 languages
 
       **Cons**
 
-      - Paid help for your own server is priced for companies
+      - Paid support for self-hosting is priced for larger companies
       - Its AI can add a small fee for each use
-      - Installation is a job for someone technical
+      - Installation requires technical skills
 
       **Pricing**
 
       - Open source: [Free](https://zammad.com/en/company/open-source), on your own server
       - Starter (hosted): [€7/agent/month billed annually](https://zammad.com/en/pricing)
       - Professional (hosted): €16/agent/month billed annually
-    best_for: "Technical teams that want a complete suite and must keep the data in-house."
+    best_for: "Technical teams that want a full suite and must keep the data in-house."
 
   - name: "Hesk"
     url: "https://www.hesk.com/"
     shot: /img/blog/shots/hesk.webp
-    known_for: "The simplest one to install"
+    known_for: "Simple installation and setup"
     best_for_short: "Schools and maintenance teams"
     price_short: "Free, self-hosted"
     body: |
-      [Hesk](https://www.hesk.com/) is free help desk software that has kept things small on purpose for more than twenty years. People submit a ticket through a web page, it lands in a category, and someone picks it up. There's a built-in knowledge base, canned replies and automatic assignment. The short list makes it quick to teach to a caretaker or a school secretary. A small "Powered by Hesk" line stays on the page unless you buy a license. It suits teams that want tickets and nothing fancy.
+      [Hesk](https://www.hesk.com/) is free help desk software that has kept a small, simple feature set for more than twenty years. People submit a ticket through a web page, it goes into a category, and someone answers it. It includes a knowledge base, canned replies, and automatic assignment. The short feature list makes it quick to teach to non-technical staff. A small "Powered by Hesk" line stays on the page unless you buy a license. It suits teams that only need basic tickets.
 
       **Pros**
 
-      - Few menus, so training is short
+      - Few menus, so training is quick
       - Runs on standard PHP and MySQL hosting
       - Knowledge base and canned replies included
       - Translated into more than 35 languages
@@ -362,8 +362,8 @@ entries:
 
       **Cons**
 
-      - Removing its credit line takes a one-time fee
-      - Replies are all written by hand
+      - Removing the credit line requires a one-time fee
+      - You write all replies yourself
       - Turning emails into tickets takes extra setup
 
       **Pricing**
@@ -372,90 +372,90 @@ entries:
       - Website License: [$49.99 once](https://www.hesk.com/buy.php), removes the credit line
       - Advanced License: $199.99 once, for five sites
       - Hesk Cloud: Flat price by plan
-    best_for: "Schools, clubs and maintenance teams that want a basic ticket form without a monthly bill."
+    best_for: "Schools, clubs, and maintenance teams that want a basic ticket form without a monthly bill."
 
   - name: "Crisp"
     url: "https://crisp.chat/en/"
     shot: /img/blog/shots/crisp.webp
-    known_for: "Free chat for two founders"
+    known_for: "Free website chat for two people"
     best_for_short: "New websites and side projects"
     price_short: "Free for 2 seats"
     body: |
-      [Crisp](https://crisp.chat/en/) is help desk software with a free plan aimed at people starting something on their own. You get a chat box and contact form for your website, a shared inbox for two and phone apps, so you can answer from the bus. It connects to online stores as well. Your support email isn't part of the free plan, and neither is AI, so think of it as a first step. It suits founders with a new website and a handful of visitors.
+      [Crisp](https://crisp.chat/en/) is help desk software with a free plan for founders and new websites. You get a chat box and contact form for your website, a shared inbox for two, and phone apps, so you can answer from anywhere. It connects to online stores as well. The free plan doesn't include your support email or AI, so you may need to upgrade as you grow. It suits founders with a new website and few visitors.
 
       **Pros**
 
       - Website chat and contact form
       - Two seats and phone apps
-      - Works with common store platforms
-      - Pleasant to use, even on day one
-      - Free for as long as you like
+      - Connects to common store platforms
+      - Easy to use from the first day
+      - No time limit on the free plan
 
       **Cons**
 
       - Email support starts on the first paid plan
       - No AI credits until you upgrade
-      - Keeps only a small number of customer profiles
+      - Stores only a small number of customer profiles
 
       **Pricing**
 
       - Free: [$0](https://crisp.chat/en/pricing/), 2 seats and 100 customer profiles
       - Mini: $45/month per workspace, 4 seats
       - Essentials: $95/month per workspace, 10 seats
-    best_for: "Founders with a brand-new site who want to talk to their first visitors."
+    best_for: "Founders with a new site who want to chat with their first visitors."
 
   - name: "EngageBay"
     url: "https://www.engagebay.com/"
     shot: /img/blog/shots/engagebay.webp
-    known_for: "Help desk, CRM and newsletters"
-    best_for_short: "Young businesses that want it all"
+    known_for: "Help desk, CRM, and newsletters"
+    best_for_short: "Young businesses that want all-in-one software"
     price_short: "Free for 250 contacts"
     body: |
-      [EngageBay](https://www.engagebay.com/) is an all-in-one CRM with free help desk software included. The free plan has tickets, live chat, a contact list, landing pages and up to 1,000 branded emails a month. The limit is on contacts, set at 250, so it works while your list is short. Since everything shares those contacts, a support question and a newsletter sign-up show up on the same person. It suits young service businesses that would like to try several jobs in one place before paying for any.
+      [EngageBay](https://www.engagebay.com/) is an all-in-one CRM with free help desk software included. The free plan has tickets, live chat, a contact list, landing pages, and up to 1,000 branded emails a month. It's limited to 250 contacts, so it works while your list is short. All features share those contacts, so a support question and a newsletter sign-up appear on the same record. It suits young service businesses that want to test several tools in one place before paying.
 
       **Pros**
 
       - Tickets and live chat cost nothing
       - Newsletters to the same contact list
       - A sales pipeline included
-      - They'll move your data for free
-      - No fee until you pass the contact limit
+      - Free data migration
+      - Free until you pass the contact limit
 
       **Cons**
 
       - Paid plans are charged per person
       - You write every email and reply yourself
-      - So many features can bury the ticket screen
+      - The many features can make tickets harder to find
 
       **Pricing**
 
       - Free: [$0](https://www.engagebay.com/pricing), 250 contacts
       - Basic: $12.74/user/month billed every two years
       - Growth: $55.24/user/month billed every two years
-    best_for: "Young businesses that want tickets, a CRM and newsletters to share one short contact list."
+    best_for: "Young businesses that want tickets, a CRM, and newsletters to share one short contact list."
 
   - name: "JivoChat"
     url: "https://www.jivochat.com/"
     shot: /img/blog/shots/jivochat.webp
-    known_for: "Chat and callbacks for five"
+    known_for: "Chat and callbacks for five agents"
     best_for_short: "Shops that sell by chat"
     price_short: "Free for 5 agents"
     body: |
-      [JivoChat](https://www.jivochat.com/) is a dedicated chat tool that can stand in for free help desk software when most questions come from your website or social pages. Five agents can answer website chat, Instagram, Facebook, Telegram and Viber without paying. There's a callback button too, so a visitor can leave a number and hear from you. After hours, an offline form collects messages. It suits shops where a quick chat usually ends in a sale and formal tickets would only slow things down.
+      [JivoChat](https://www.jivochat.com/) is a chat tool that can replace free help desk software when most questions come from your website or social pages. Five agents can answer website chat, Instagram, Facebook, Telegram, and Viber without paying. A callback button lets visitors leave a number and hear from you. An offline form collects messages after hours. It suits shops where a quick chat often leads to a sale and formal tickets aren't needed.
 
       **Pros**
 
       - Five agents for free
-      - Instagram, Facebook, Telegram and Viber
+      - Instagram, Facebook, Telegram, and Viber
       - Callback button for visitors who prefer to talk
       - Offline form for nights and weekends
       - Desktop and phone apps
 
       **Cons**
 
-      - WhatsApp is a separate monthly charge
+      - WhatsApp costs extra each month
       - The AI agent is a paid add-on
-      - Weaker for problems that take days to solve
+      - Less suited to problems that take days to solve
 
       **Pricing**
 
@@ -466,39 +466,39 @@ entries:
     best_for: "Small shops with up to five people who sell through chat and social messages."
 faqs:
   - q: "Is there help desk software that's completely free?"
-    a: "Yes. tawk.to is free for any number of people, and osTicket, FreeScout, Zammad and Hesk are free to run on your own server. Zoho Desk, HubSpot, Help Scout and Jira Service Management have free plans that never expire but limit how many people or contacts you can have. Each one makes its money somewhere else, such as add-ons or upgrades."
+    a: "Yes. tawk.to is free for any number of people, and osTicket, FreeScout, Zammad, and Hesk are free to run on your own server. Zoho Desk, HubSpot, Help Scout, and Jira Service Management have free plans that never expire but limit how many people or contacts you can have. Each company earns money in another way, such as add-ons or upgrades."
   - q: "Can I run a free help desk without technical skills?"
-    a: "You can if you pick a hosted one. Zoho Desk, HubSpot, tawk.to and Spiceworks need only an email address to start, and the company runs the servers. Leave the self-hosted tools for when you have a technical friend or a web agency on call, because a server needs updates and backups for as long as you use it."
+    a: "Yes, if you choose a hosted tool. Zoho Desk, HubSpot, tawk.to, and Spiceworks need only an email address to start, and the company runs the servers. Self-hosted tools need regular updates and backups, so choose one only if you have technical help available."
   - q: "Is it safe to use a free help desk for customer data?"
-    a: "It can be, with a few checks. Turn on two-step sign-in, give each person their own login and read how the company handles data. With self-hosted software, safety is up to you, so install updates soon after they come out and test your backups. If you hold medical or payment details, get advice before you use any free plan."
+    a: "It can be, if you take a few precautions. Turn on two-step sign-in, give each person their own login, and read how the company handles data. With self-hosted software, you're responsible for security, so install updates soon after they come out and test your backups. If you hold medical or payment details, get advice before you use any free plan."
   - q: "What happens to my tickets when I outgrow a free plan?"
-    a: "On most hosted tools your tickets stay where they are, and new features switch on when you pay. Moving to a different company takes more work. Look for an export option while your account is small, and try it once. A plain file of old tickets is enough to keep your history safe."
+    a: "On most hosted tools, your tickets stay where they are, and new features turn on when you pay. Moving to a different company takes more work. Look for an export option while your account is small, and test it once. A plain file of old tickets is enough to keep your history."
   - q: "What's better value than free if I have a small budget?"
-    a: "Morning Telos is the strongest step up for most owners. It gives you an AI team that learns your business and gets to work, and the first 14 days cost nothing. A free tool stores the messages, while this one writes the answers. If you only need a place to keep tickets, stay with Zoho Desk's free edition."
+    a: "Morning Telos is the strongest upgrade for most owners, because it writes the answers instead of only storing the messages. The first 14 days cost nothing. If you only need a place to keep tickets, stay with Zoho Desk's free edition."
 offer:
   kicker: "Morning Telos"
-  title: "Two free weeks of answered email"
-  text: "Connect your inbox and let Irene write the replies. At the end you'll know how many hours it gave back."
+  title: "Try AI-written customer replies free for 14 days"
+  text: "Connect your inbox and let Irene write the replies. By the end of the trial, you'll know how much time it saves."
   points:
     - "14 days free, no card"
     - "The whole AI team is included"
-    - "Gets to know your tone as you edit"
-    - "Keep the email address you have"
+    - "Learns your tone as you edit"
+    - "Works with your current email address"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best free help desk software for a small email team is Zoho Desk, which covers three people with no end date, and tawk.to is the pick if you need many logins. Our top choice overall is Morning Telos. It's free for 14 days instead of forever, but it writes the replies for you.
+> **Short answer:** The best free help desk software for a small email team is Zoho Desk, which covers three people with no end date, and tawk.to is the best choice if you need many logins. Our top choice overall is Morning Telos. It's free for 14 days instead of forever, but it writes the replies for you.
 
-Starting free makes good sense, and there's more to choose from in this category than in almost any other. There's also more small print. One tool gives you unlimited people and charges to hide its badge. Another gives you every feature and expects you to run a server. A third is generous right up to your twenty-sixth customer.
+Free help desk software tracks customer or staff requests without a subscription fee, but every free tool has a limit. Some cap the number of users or contacts, some charge to remove their branding, and some require you to run your own server.
 
-This guide spells out what "free" means for each one: how many people, how many conversations, and what it asks of you in return. It's written for new businesses, nonprofits, schools and small IT teams that need order in the inbox before they have a budget.
+This guide compares 15 options and explains what "free" means for each one: how many people, how many conversations, and what costs extra. It's written for new businesses, nonprofits, schools, and small IT teams that need to organize requests before they have a budget.
 
-Choose the limit you can live with, and free can last for years. 🌱
+It also covers the work involved in hosting a help desk yourself and the signs that a paid tool would cost you less overall.
 
 ## What Is Free Help Desk Software?
 
 **Free help desk software is a tool that collects and tracks support requests at no cost, either through a limited free plan or as open source software you run yourself.** Someone sends an email or fills in a form, it becomes a ticket, and your team works through the list.
 
-The free part takes different shapes. A hosted plan runs on the company's servers, with a cap on people or usage. Open source software has no cap, since you download it and look after it yourself. A few tools are free because they show ads or sell extras.
+There are several types of free help desk software. A hosted plan runs on the company's servers, with a limit on people or usage. Open source software has no limit, since you download it and maintain it yourself. A few tools are free because they show ads or sell extras.
 
 Most tools include:
 
@@ -507,20 +507,20 @@ Most tools include:
 - ✅ Canned replies for common questions
 - ✅ A basic list of help articles
 
-Reports, automation and AI are usually where paid plans begin. A good free tool should still let you see who's waiting.
+Reports, automation, and AI usually require a paid plan. A good free tool should still show you who's waiting for a reply.
 
 ## Why Do You Need Free Help Desk Software?
 
-Early on, support lives in somebody's personal email, a group chat and a few text messages. Nobody can cover for anyone, and there's no money set aside to fix it. Free help desk software solves this.
+You need free help desk software when requests are spread across personal email, group chats, and texts, and there's no budget for a paid tool. Without a shared list, nobody can cover for a coworker. A free tool helps in several ways.
 
-- **Order from day one:** Requests go to one list, even if there are only four of them this week.
-- **Practice before you pay:** A few months on a free plan teaches you which features you use and which ones only sounded good.
-- **Proof for a budget:** Showing a board or a boss 300 closed tickets makes a stronger case than saying you're busy.
-- **A fair comparison with AI:** Run a free tool beside a Morning Telos trial, and you'll see whether you need somewhere to put messages or someone to write them.
+- **Organized requests from the start:** Every request goes to one list, even if there are only four of them this week.
+- **Experience before you pay:** A few months on a free plan shows you which features you use and which ones you don't need.
+- **Evidence for a budget:** Showing a board or a manager 300 closed tickets makes a stronger case than saying you're busy.
+- **A fair comparison with AI:** Run a free tool alongside a Morning Telos trial to find out whether you need a place to store messages or help writing the replies.
 
 ## 15 Best Free Help Desk Software in 2027!
 
-Our top pick is a free trial. The other fourteen can stay free, and we've noted the limit on each.
+Our top choice is a free trial. The other fourteen can stay free, and we've noted the limit on each.
 
 [[ENTRIES]]
 
@@ -530,54 +530,54 @@ Our top pick is a free trial. The other fourteen can stay free, and we've noted 
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-help-desk-software)**
 
-## The Four Kinds of Free
+## Four Types of Free Help Desk Software
 
-Knowing which kind you're looking at tells you where the cost will turn up later.
+Each type of free help desk software has different costs later. Check which type you're considering before you commit.
 
-1. **Free up to a limit.** Zoho Desk, HubSpot, Help Scout, Crisp and Jira Service Management give you the real product for a set number of people or contacts. You pay when you grow, so check the price of the next step before you settle in.
-2. **Free with extras for sale.** tawk.to and JivoChat keep the core free and charge for things like AI, branding or WhatsApp. This works out well if you can name the extras you'd want and there are only one or two.
-3. **Free because of ads.** Spiceworks shows advertising on its Core plan. Many IT people don't mind. For a screen customers might see over your shoulder, you may prefer something else.
-4. **Free to run yourself.** osTicket, FreeScout, Zammad, Hesk and Chatwoot's Community Edition cost nothing to download. You supply the server and the care.
+1. **Free up to a limit.** Zoho Desk, HubSpot, Help Scout, Crisp, and Jira Service Management give you the real product for a set number of people or contacts. You pay when you grow, so check the price of the next plan first.
+2. **Free with paid extras.** tawk.to and JivoChat keep the core free and charge for features such as AI, branding, or WhatsApp. This works well if you only need one or two extras.
+3. **Free with ads.** Spiceworks shows advertising on its Core plan. Many IT people don't mind. If customers might see your screen, you may prefer another tool.
+4. **Free to host yourself.** osTicket, FreeScout, Zammad, Hesk, and Chatwoot's Community Edition cost nothing to download. You provide the server and the maintenance.
 
-A free trial is a fifth thing altogether, and it's meant for deciding. Morning Telos is in this group. So is Freshdesk, whose paid plans come with a 14-day trial, which is why it isn't on the list above.
+A free trial is different, because it's only for testing. Morning Telos is in this group. So is Freshdesk, whose paid plans come with a 14-day trial, which is why it isn't on the list above.
 
-## What "Free" Costs When You Host It Yourself
+## The Real Cost of Self-Hosted Help Desk Software
 
-Open source help desks are a gift, and plenty of teams run them happily for years. It's kinder to know the chores before you start. Here's what falls to you.
+Open source help desk software is free to download, but you're responsible for running it. Plan for these tasks before you start.
 
-- **A place to run it.** FreeScout and Hesk can live on ordinary web hosting. Chatwoot and Zammad want a server of their own, so ask your host what that adds each month.
-- **Email that arrives.** Your replies need to reach inboxes and stay out of spam folders. Setting up the sending records for your domain is the fiddliest part, and it's where many people ask for help.
+- **Hosting.** FreeScout and Hesk can run on ordinary web hosting. Chatwoot and Zammad need a server of their own, so ask your host what that adds each month.
+- **Email delivery.** Your replies need to reach inboxes and stay out of spam folders. Setting up the sending records for your domain is the most difficult part, and many people ask for help with it.
 - **Updates.** Set a monthly reminder. Support software holds names, emails and sometimes addresses, so security fixes shouldn't wait.
-- **Backups you've tested.** Restore one to a spare folder at least once. A backup nobody has opened is only a hope.
-- **A second person who knows how.** If the one volunteer who set it up moves away, someone else needs the passwords and a page of notes.
+- **Tested backups.** Restore one to a spare folder at least once, so you know it works.
+- **A second trained person.** If the person who set it up leaves, someone else needs the passwords and written instructions.
 
-As a rough guide, set aside a day to install one and an hour or two a month after that. If that sounds like a pleasant Saturday, go for it. If your heart sank, choose a hosted free plan.
+As a rough guide, allow a day to install one and an hour or two a month after that. If you don't have that time, choose a hosted free plan.
 
 ## How to Choose Free Help Desk Software
 
-1. **Count people first, then messages.** Need more than five logins? That rules out most hosted free plans and points you to tawk.to or a self-hosted tool. With two or three people, you have plenty of choice.
-2. **Separate customers from coworkers.** For staff requests, begin with Jira Service Management or Spiceworks. Both are made for equipment and access. For customers, the others will feel more natural.
-3. **Look one step ahead.** Write down what the next plan costs for your team. Zoho Desk adds $7 a person, while Crisp goes from nothing to $45 for the workspace.
-4. **Read the time limits on your data.** Some free plans keep old conversations for only 30 days. If you may need to check a promise from last spring, that matters.
-5. **Test it with a stranger.** Ask a friend to send a request and watch what they receive. A badge or an odd "from" address may bother you more once you see it through a customer's eyes.
+1. **Count people first, then messages.** If you need more than five logins, most hosted free plans won't work, so look at tawk.to or a self-hosted tool. With two or three people, you have plenty of choice.
+2. **Separate customers from coworkers.** For staff requests, begin with Jira Service Management or Spiceworks. Both are made for equipment and access. For customers, the others are a better fit.
+3. **Check the next plan's price.** Write down what an upgrade costs for your team. Zoho Desk adds $7 a person, while Crisp goes from nothing to $45 for the workspace.
+4. **Check how long your data is kept.** Some free plans keep old conversations for only 30 days, which matters if you need older records.
+5. **Test it from the customer's side.** Ask someone to send a request and show you what they receive. Check the branding and the "from" address.
 
-## When Paying Starts to Make Sense
+## When to Upgrade from Free Help Desk Software
 
-There's no shame in staying free. Still, a few changes usually mean the free plan has started to cost you in other ways.
+Many teams can stay on a free plan for years. These signs usually mean the free plan is costing you in other ways.
 
-- **Typing takes longer than tracking.** If the list is tidy and you're still answering until eight, storage isn't the problem. Try something that writes replies, such as Morning Telos.
-- **Customers want answers while you sleep.** AI replies are rare on free plans. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-help-desk-software), from the team behind Morning Telos, is a paid help desk that checks each AI answer against your own content before it goes out. It starts at $49 a month for three seats.
-- **You're dodging the limit.** Sharing one login to stay under a seat cap means nobody knows who said what.
-- **You've started writing workarounds.** Once there's a spreadsheet to track what the free tool can't, add up the minutes.
+- **Writing replies takes longer than tracking them.** If the list is organized and you're still answering late in the day, try a tool that writes replies, such as Morning Telos.
+- **Customers want answers after hours.** AI replies are rare on free plans. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-help-desk-software), from the team behind Morning Telos, is a paid help desk that checks each AI answer against your own content before it goes out. It starts at $49 a month for three seats.
+- **You're working around the user limit.** Sharing one login to stay under a seat limit means nobody knows who wrote each reply.
+- **You use other tools to fill gaps.** If you keep a spreadsheet to track what the free tool can't, count the time it takes.
 
-Good saved replies stretch any free plan further, so it's worth copying a few from these [customer service email templates](/blog/customer-service-email-templates/). And if you're building a whole toolkit on nothing, have a look at our list of [free AI tools for small business](/blog/best-free-ai-tools-for-small-business/).
+Good saved replies help you get more from any free plan. You can copy a few from these [customer service email templates](/blog/customer-service-email-templates/). For other free tools, see our list of [free AI tools for small business](/blog/best-free-ai-tools-for-small-business/).
 
 [[OFFER]]
 
 ## Conclusion
 
-Free help desk software can carry a small team a long way. Once you know which kind of free you're choosing, there are few nasty surprises.
+Zoho Desk is the best free help desk software for small email teams, tawk.to is best for unlimited users, and osTicket or FreeScout suit teams that can host their own.
 
-When you compare it with paid options, count your hours as well as your dollars. A tool that writes good replies may turn out cheaper by Friday.
+When you compare free and paid tools, count your time as well as the price. A paid tool that writes good replies may cost less than the hours you spend writing them.
 
-That's where [Morning Telos](/) comes in. It answers the emails and follows up with customers. Teach Irene your policies once and stop typing the same reply. Start one free plan and one free trial this week, side by side. Your customers will notice the difference.
+[Morning Telos](/) answers customer emails and follows up with customers. Irene learns your policies once and uses them in every reply. To compare, run one free plan and the 14-day Morning Telos trial at the same time.

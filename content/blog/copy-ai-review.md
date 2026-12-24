@@ -58,7 +58,7 @@ Copy.ai has changed a lot since many guides were written. These are the main cha
 - **October 15, 2025:** Fullcast, a revenue operations software company, announced it had bought Copy.ai. Fullcast's other products are Ebsta, Atrium, and Commissionly.
 - **2026:** The help center moved to Fullcast's support site, and support email now goes to a Fullcast address.
 
-Copy.ai is still sold under its own name at copy.ai. You may also see it called Fullcast Copy.ai or Fullcast Propel (powered by Copy.ai). The newest entry in the [Copy.ai changelog](https://www.copy.ai/changelog) is from June 16, 2025, so there have been no public product updates in the last 12 months. Consider that if you need a tool that adds features often.
+Copy.ai is still sold under its own name at copy.ai. You may also see it called Fullcast Copy.ai or Fullcast Propel (powered by Copy.ai). The newest entry in the [Copy.ai changelog](https://www.copy.ai/changelog) is from June 16, 2025, so there have been no public product updates for more than a year. Consider that if you need a tool that adds features often.
 
 ## Copy.ai Key Features
 

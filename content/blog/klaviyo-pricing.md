@@ -71,7 +71,7 @@ The cost per person drops as your list grows, up to 10,000 profiles. It then ris
 
 ### Price Increases Between 10,000 and 15,000 Profiles
 
-At 10,000 profiles you pay $150 a month. Each extra 500 people then adds $25, until you're at $350 by 15,000. That's $200 more a month for 5,000 more people. The next 10,000 people after that only add $50.
+At 10,000 profiles you pay $150 a month. Each extra 500 people then adds $25 at first, so 12,000 profiles cost $250, and you reach $350 by 15,000. That's $200 more a month for 5,000 more people. The next 10,000 people after that only add $50.
 
 If your list has around 11,000 or 12,000 profiles, clean it before it grows further. Say you have 12,000 profiles and 2,000 of them haven't opened an email in a year. Moving those people off your active list would take you from $250 back to $150, which saves $1,200 a year.
 

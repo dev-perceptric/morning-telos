@@ -316,6 +316,7 @@ entries:
 
       - Free: [$0](https://www.fathom.ai/pricing) forever, unlimited recordings
       - Team: $15/month per user billed annually or $19/month billed monthly, 2 user minimum
+      - Business: $25/month per user billed annually or $34/month billed monthly, 2 user minimum
       - Premium (Individuals): $16/month per user billed annually
       - Enterprise: $35/month per user billed annually
     best_for: "Owners and sales teams who want free, unlimited call recordings with fast summaries."

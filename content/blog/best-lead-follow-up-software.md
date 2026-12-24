@@ -378,7 +378,7 @@ faqs:
     a: "Lead follow-up software is a tool that helps you get back to people who have shown interest. Some tools, like Boomerang, only remind you. Others send messages you've written in advance, and a few write the message as well. Choose based on your main problem: forgetting, not having time, or not knowing what to say."
   - q: "How many times should I follow up with a lead?"
     a: "For someone who asked you for a quote, follow up three or four times over two weeks. Space the messages out, and give each one a purpose, such as answering a common question or offering a date. In the last one, tell them you won't write again unless they reply. Some people come back months later if you end the conversation politely."
-  - q: "Is it better to follow up by text, phone or email?"
+  - q: "Is it better to follow up by text, phone, or email?"
     a: "Use the channel they first contacted you on. Email suits quotes and anything with details. A text works well for a quick time or a yes or no question, if they've agreed to get texts. Call for urgent or larger jobs, where the customer may want to discuss concerns."
   - q: "What should I say when a lead doesn't reply?"
     a: "Keep it short and make it easy to answer. Mention something from their request, then ask one question, such as \"Would you like me to hold the 14th for the gutters?\" Don't suggest they're at fault for not replying. They're usually busy, and a friendly message is more likely to get an answer."

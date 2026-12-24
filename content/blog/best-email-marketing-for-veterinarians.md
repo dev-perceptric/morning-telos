@@ -314,7 +314,7 @@ entries:
 
       **Cons**
 
-      - Your bill is based on your highest contact count of the month
+      - The bill doesn't drop by itself when your list shrinks
       - Doesn't draft replies to pet owners
       - Texting is only included in the top plan
 
