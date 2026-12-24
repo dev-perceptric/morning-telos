@@ -13,8 +13,8 @@ manual:
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Calm, careful replies while you check the numbers"
-  text: "Irene drafts review replies and answers homeowner emails from your own policies. Theseus watches how your company shows up on Google and in AI answers. You have the final say on every reply."
+  title: "Calm, careful replies"
+  text: "Irene drafts review replies and answers homeowner emails from your own policies. Theseus watches how your company shows up on Google and in AI answers."
   points:
     - "Drafts that make no new promises"
     - "Heated reviews handed to you"

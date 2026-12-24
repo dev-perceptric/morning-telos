@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter draft waiting for approval (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that keeps your marketing moving"
     best_for_short: "Newsletters without the blank page"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for therapists that want an AI team that does the work, with their OK first. Instead of only offering a template, its AI employees suggest topics, draft a newsletter for people who joined through your website and answer general questions about location or accepted plans, and nothing goes out until the owner approves it. That makes it a strong fit for private practices whose owner has six sessions a day and little energy left for writing.
+      Among email marketing tools, Morning Telos is the one that takes jobs off your list. Its AI employees suggest topics, draft a newsletter for people who joined through your website and answer general questions about location or accepted plans. It's a comfortable fit for private practices whose owner has six sessions a day and little energy left for writing.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-therapists)**
 
@@ -495,7 +495,7 @@ faqs:
   - q: "What features do therapists need in an email tool?"
     a: "You need a simple editor, a sign-up form that asks for very little, an easy way to leave and a clear answer on privacy. After that, look for help with the writing, since that's where most newsletters stop. Morning Telos is strong there, because Cyrus drafts each letter in your voice and it waits until you're happy with it."
   - q: "What is the best email marketing tool for therapists?"
-    a: "For a public newsletter, Morning Telos is the best fit for most private practices. It gives you an AI team that does the work for your business, with your OK before anything goes out, so a full week of sessions doesn't end your newsletter. If clients may be on your list, choose Paubox, because it signs a BAA on every plan."
+    a: "For a public newsletter, Morning Telos is the best fit for most private practices. It gives you an AI team that picks up the jobs you keep saving for tonight, so a full week of sessions doesn't end your newsletter. If clients may be on your list, choose Paubox, because it signs a BAA on every plan."
 offer:
   kicker: "Morning Telos"
   title: "A newsletter that still gets written in a full week"
@@ -503,11 +503,11 @@ offer:
   points:
     - "Letters for people who signed up"
     - "Topics readers are already searching for"
-    - "Your approval on every line"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most therapists writing to the public is Morning Telos, because its AI team drafts a newsletter in your voice and you approve every line. If current or former clients may be on your list, Paubox is the safer choice, since it signs a HIPAA agreement on every plan.
+> **Short answer:** The best email marketing tool for most therapists writing to the public is Morning Telos, because its AI team drafts a newsletter in your voice. If current or former clients may be on your list, Paubox is the safer choice, since it signs a HIPAA agreement on every plan.
 
 Marketing can feel strange when your work is built on trust and privacy. You'd never want a client to feel sold to. At the same time, there are people nearby lying awake tonight who don't know you exist, or who've looked at your website three times and haven't felt ready to call.
 
@@ -535,7 +535,7 @@ Openings come in waves. You have a waitlist in one month and four empty hours in
 - **People can take their time:** Someone may read your letters for half a year before they write to you, and that slow trust is worth having.
 - **Referral partners remember you:** A pediatrician who gets a short update each quarter knows whether you're taking teens.
 - **Groups fill more easily:** A grief group or a parenting class needs enough people in the same month, and email reaches many at once.
-- **Writing help on heavy weeks:** An AI team can bring you a draft when you've given everything to your clients, and nothing leaves without your approval.
+- **Writing help on heavy weeks:** An AI team can bring you a draft when you've given everything to your clients.
 
 ## 16 Best Email Marketing Tools for Therapists in 2027!
 
@@ -594,4 +594,4 @@ Email can be one of the kindest forms of marketing. People choose it, they read 
 
 If clients may be on your list, Paubox is a careful place to start. If you love to write, Buttondown and MailerLite will treat you well. And if you have plenty to say and no evening left to say it, a drafted letter can help.
 
-That is why [Morning Telos](/) stands out for a public newsletter. With it, you have an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's why [Morning Telos](/) is such a good match for a public newsletter. With it, you have an AI team that learns your business and gets to work. For a practice with no marketing person, it's the best pick here.

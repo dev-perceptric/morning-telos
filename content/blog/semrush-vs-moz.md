@@ -16,11 +16,11 @@ faqs:
   - q: "Does Semrush or Moz have a free plan?"
     a: "Semrush has a free plan with 1 demo project and 10 reports a day, plus a 7-day free trial of SEO, Starter and Pro+. Moz has no free Moz Pro plan, though it offers a free trial and many free SEO tools, including Domain Analysis, Keyword Explorer, Link Explorer and the MozBar browser extension."
   - q: "Which is best for small businesses that need more than keyword data?"
-    a: "Morning Telos fits best if you want the SEO work planned for you. It is an AI team that does the work for your business, with your OK before anything goes out. Theseus plans content and checks AI answers daily. If you mainly want Domain Authority and backlink research on a small budget, Moz is the better fit for that job."
+    a: "Morning Telos fits best if you want the SEO work planned for you. It is an AI team that works in the email, calendar and CRM you already use. Theseus plans content and checks AI answers daily. If you mainly want Domain Authority and backlink research on a small budget, Moz is the better fit for that job."
 offer:
   kicker: "Morning Telos"
   title: "SEO findings turned into a plan"
-  text: "Theseus picks the searches worth winning and checks what AI answers say about you. You approve each plan first."
+  text: "Theseus picks the searches worth winning and checks what AI answers say about you."
   points:
     - "A content plan from real searches"
     - "AI answers checked every day"
@@ -145,7 +145,7 @@ Moz leans on its own tools. MozBar shows key metrics as you browse any page, and
 
 Semrush and Moz both tell you what to fix and what to write. Neither one writes the finished page and builds it on your website. For many small businesses, that's the step that never happens.
 
-[Morning Telos](/) is a third option for owners who want the work done. Its SEO specialist, [Theseus](/ai-employees/ai-seo-specialist/), researches keywords, turns them into a content plan and follows your rankings. He also checks the questions your customers ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. You approve every plan before it's used.
+[Morning Telos](/) is a third option for owners who want the work done. Its SEO specialist, [Theseus](/ai-employees/ai-seo-specialist/), researches keywords, turns them into a content plan and follows your rankings. He also checks the questions your customers ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -159,7 +159,7 @@ Blog articles are the part you can still hand off. [Arrowsterr](https://arrowste
 
 - **Pick Semrush if:** you manage several websites, want daily rank checks, or need a very large keyword and backlink database. Its Starter plan adds AI sentiment if you can stretch to $199/month. It also suits anyone who wants a free plan and a trial before paying.
 - **Pick Moz if:** you run one site or a small team, want Domain Authority as your main yardstick, and want two or three users included without paying per seat.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from keyword research to a content plan and daily AI answer checks.
+- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price, from keyword research to a content plan and daily AI answer checks.
 
 If neither tool feels right, the guide to [Moz alternatives](/blog/moz-alternatives/) and the list of [Semrush alternatives](/blog/semrush-alternatives/) cover other options. For the other big head-to-head, see [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/).
 
@@ -169,6 +169,6 @@ If neither tool feels right, the guide to [Moz alternatives](/blog/moz-alternati
 
 Semrush and Moz are both solid, long-running SEO tools. Semrush brings more data, daily tracking and a free plan, and Moz brings lower prices, Domain Authority and users built into its plans.
 
-The best SEO tool for a small business should go past the report. It should find the searches worth winning, check how AI answers see you and turn both into a plan you can approve.
+The best SEO tool for a small business should go past the report. It should find the searches worth winning, check how AI answers see you and turn both into a plan.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If what you need is the work done, take a look at Morning Telos. Its eight AI employees cover sales, support, scheduling and marketing.

@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside screenshots of ActiveCampaign and Morning Tel
 team: [cyrus, archon, irene]
 faqs:
   - q: "Is Morning Telos better than ActiveCampaign?"
-    a: "Neither one is better for everybody. ActiveCampaign is stronger when customers follow the same steps each time and you want emails to go out by rule, day or night. Morning Telos is stronger when each message needs some thought, because its AI team drafts it and waits for your OK. Try sketching your customer's path on paper, and the right one tends to stand out."
+    a: "Neither one is better for everybody. ActiveCampaign is stronger when customers follow the same steps each time and you want emails to go out by rule, day or night. Morning Telos is stronger when each message needs some thought, because its AI team drafts it. Try sketching your customer's path on paper, and the right one tends to stand out."
   - q: "Which is cheaper, Morning Telos or ActiveCampaign?"
     a: "ActiveCampaign Starter is cheaper, at $15/month for 1,000 contacts when you pay for a year. Plus is $49/month on the same terms, which matches Morning Telos Starter exactly. After that ActiveCampaign climbs with your contacts and features, while Morning Telos stays at $49 or $149. Remember to price in the hours for building and looking after your flows."
   - q: "Can I switch from ActiveCampaign to Morning Telos?"
@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or ActiveCampaign have a free plan?"
     a: "There's no free plan on either side, but both give you a 14-day trial without a card. ActiveCampaign also has a 30-day money-back guarantee, and it'll move your contacts for you at no charge. For a fair test, build one real flow there and approve one real week of drafts in Morning Telos."
   - q: "Which is best for small businesses that need more than automation?"
-    a: "That's the gap Morning Telos fills. It's an AI team that does the work for your business, with your OK before anything goes out, including replies, scheduling, quotes, social posts and SEO planning. If you've got someone who loves building flows and a list of thousands, ActiveCampaign will give them far more to build with."
+    a: "That's the gap Morning Telos fills. It's an AI team that takes real work off your plate, including replies, scheduling, quotes, social posts and SEO planning. If you've got someone who loves building flows and a list of thousands, ActiveCampaign will give them far more to build with."
 offer:
   kicker: "Morning Telos"
   title: "No flowchart needed"
-  text: "Ask for what you want in a sentence. Cyrus writes the campaign, Irene drafts the replies and Archon sets up the small automations, and you give the OK."
+  text: "Ask for what you want in a sentence. Cyrus writes the campaign, Irene drafts the replies and Archon sets up the small automations."
   points:
     - "Drafts ready in your chat"
     - "Routines that run each week"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** ActiveCampaign is the better choice if your customers move through clear steps and you've got someone to build and look after the automations. Morning Telos is the better choice if you'd like an AI team to write each email and reply for you to approve. ActiveCampaign starts at [$15/month](https://www.activecampaign.com/pricing), billed yearly for 1,000 contacts, and its Plus plan costs $49. Morning Telos is $49/month for the whole workspace.
+> **Short answer:** ActiveCampaign is the better choice if your customers move through clear steps and you've got someone to build and look after the automations. Morning Telos is the better choice if you'd like an AI team to write each email and reply. ActiveCampaign starts at [$15/month](https://www.activecampaign.com/pricing), billed yearly for 1,000 contacts, and its Plus plan costs $49. Morning Telos is $49/month for the whole workspace.
 
 At a swim school, every child follows a path. Seahorses become Otters, Otters become Dolphins, and one proud day somebody dives for a ring at the deep end. About 900 families are somewhere along the way.
 
@@ -36,7 +36,7 @@ At a swim school, every child follows a path. Seahorses become Otters, Otters be
 
 You may have both kinds of email in your own business. We'll help you work out which kind fills more of your week, and what each tool would cost to handle it. 🏊
 
-**ActiveCampaign is a marketing automation platform that sends emails, texts and messages by following flows you build and switch on, while Morning Telos is an AI team that writes campaigns and customer replies one at a time and sends them when you approve.**
+**ActiveCampaign is a marketing automation platform that sends emails, texts and messages by following flows you build and switch on, while Morning Telos is an AI team that writes campaigns and customer replies one at a time and sends them.**
 
 ## Morning Telos vs ActiveCampaign at a Glance
 
@@ -56,7 +56,7 @@ You may have both kinds of email in your own business. We'll help you work out w
 
 ## What Are You Saying Yes To?
 
-Both tools ask for your approval, and that can make them sound alike. The thing you're approving is quite different, though.
+Both tools ask, and that can make them sound alike. The thing you're approving is quite different, though.
 
 **In ActiveCampaign, you approve a plan.** You build a flow, or ask its AI to draft one, and check it over. Once you switch it on, it writes to every Otter family who meets the conditions, this week and next year. You might never read those emails again.
 
@@ -172,4 +172,4 @@ ActiveCampaign turns a well-understood path into emails that arrive right on tim
 
 Most small businesses also have a Mia. Her mom needs someone to read the question, think about it and write back like a person who knows her child. The more of those you get, the less a flow can help.
 
-[Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. Before you try either one, spend ten minutes with that sheet of paper. You'll understand your customers a little better, whatever you end up drawing.
+[Morning Telos](/) is an AI team that gets through the office work before it eats your evening. Before you try either one, spend ten minutes with that sheet of paper. You'll understand your customers a little better, whatever you end up drawing.

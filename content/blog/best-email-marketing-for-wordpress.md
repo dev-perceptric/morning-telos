@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "The contacts page in Morning Telos, showing each lead and customer with what happens next (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "Site owners with no time to write"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only adding another plugin to look after, its AI employees read your website to learn your business, write emails that match it and draft answers when people reply, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want more from their site without hiring or juggling several tools.
+      Most email marketing tools still need someone to run them. Morning Telos comes with its own team. Its AI employees read your website to learn your business, write emails that match it and draft answers when people reply. It's a good match for owners who want more from their site.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-wordpress)**
 
@@ -367,11 +367,11 @@ faqs:
   - q: "Will an email plugin slow down my WordPress site?"
     a: "Usually only a little. The heavier work happens while a large newsletter is going out, because a plugin shares your site's server. Sending at a quiet hour helps, and so does using an outside sending service. If your hosting is already slow, a service that runs on its own website is the gentler choice."
   - q: "Which tool is best if I don't want another plugin?"
-    a: "Morning Telos is a good answer, because it's an AI team that does the work for your business, with your OK before anything goes out, and there's nothing to install. It writes emails from what's on your site and helps with replies. If your main goal is sending each new blog post, MailerLite is the better pick."
+    a: "Morning Telos is a good answer, because it's a whole AI team for one flat monthly price, and there's nothing to install. It writes emails from what's on your site and helps with replies. If your main goal is sending each new blog post, MailerLite is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Your website already says it. Now email it."
-  text: "Cyrus reads your site, learns how you talk about your work and writes the next email from it. You approve a test, and it goes out from your own inbox."
+  text: "Cyrus reads your site, learns how you talk about your work and writes the next email from it."
   points:
     - "Emails written from your own pages"
     - "No plugin to update"
@@ -379,7 +379,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most small businesses on WordPress is Morning Telos, because its AI team learns from your site, writes the emails and waits for your OK, with nothing to install. It has no signup form, so keep the one you use now. If you want everything inside WordPress, choose MailPoet, or FluentCRM for a large list.
+> **Short answer:** The best email marketing tool for most small businesses on WordPress is Morning Telos, because its AI team learns from your site and writes the emails, with nothing to install. It has no signup form, so keep the one you use now. If you want everything inside WordPress, choose MailPoet, or FluentCRM for a large list.
 
 Your WordPress site works hard for every visitor. Then they leave, and unless they bookmark you, that may be the last you see of them.
 
@@ -478,4 +478,4 @@ WordPress gives you more choice than any other website tool, and email is no dif
 
 If you've had a newsletter plugin installed for months and never sent anything, software isn't what's missing.
 
-That is why [Morning Telos](/) stands out. It writes the emails from what your site already says and shows you each one first. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give it your web address and see what it suggests. Your site has plenty to say, and we hope more people get to hear it.
+It's also why [Morning Telos](/) leads this list. It writes the emails from what your site already says. If the newsletter has been on your list since spring, hand it to Cyrus. Give it your web address and see what it suggests. Your site has plenty to say, and we hope more people get to hear it.

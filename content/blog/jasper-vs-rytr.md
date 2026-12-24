@@ -16,11 +16,11 @@ faqs:
   - q: "Do Jasper and Rytr have free plans?"
     a: "Rytr has one. It covers 1 connected source, 25 active relationships and 25 Engage actions a month, plus a daily briefing. Jasper has no free plan. It mentions a free trial for people who'd like to explore alone, so check the sign-up page for the current length and whether you'll need a card."
   - q: "Which is best for small businesses that need more than an AI writer?"
-    a: "Morning Telos helps when writing is only half the chore. It's an AI team that does the work for your business, with your OK before anything goes out, so emails get sent and posts get scheduled once you approve them. If you only need long marketing articles in your brand voice, Jasper is the better tool."
+    a: "Morning Telos helps when writing is only half the chore. It's an AI team that keeps things moving while you're busy, so emails get sent and posts get scheduled. If you only need long marketing articles in your brand voice, Jasper is the better tool."
 offer:
   kicker: "Morning Telos"
-  title: "Written, approved and sent"
-  text: "Midas drafts the lead replies and quote follow-ups, Cyrus writes the campaigns and Leo handles your posts. Read them, tap approve and they go out from your own accounts."
+  title: "Written, scheduled and sent"
+  text: "Midas drafts the lead replies and quote follow-ups, Cyrus writes the campaigns and Leo handles your posts."
   points:
     - "Sends from your Gmail or Outlook"
     - "Learns your tone from your website"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Jasper is the better AI writer for marketing teams that publish a lot and care about sounding consistent. Rytr is the better choice for freelancers and consultants, since it has turned into an assistant that remembers your clients and drafts follow-ups in your voice. If you'd like the message written and also sent once you approve it, Morning Telos is a third option.
+> **Short answer:** Jasper is the better AI writer for marketing teams that publish a lot and care about sounding consistent. Rytr is the better choice for freelancers and consultants, since it has turned into an assistant that remembers your clients and drafts follow-ups in your voice. If you'd like the message written and also sent, Morning Telos is a third option.
 
 If you last looked at these two a year or so ago, one of them has changed. Rytr used to be the budget version of Jasper. You'd pick a tone, type a few words and get a caption for a few dollars a month.
 
@@ -131,7 +131,7 @@ A draft still leaves you with chores. You paste it somewhere, choose a time, pre
 
 ![Morning Telos Social Media page with Leo's posts for the week (Example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Morning Telos finishes those chores. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and sends them from your own inbox after you've seen a test. [Midas](/ai-employees/ai-sales-rep/) writes back to new leads and follows up on quotes until he gets an answer. [Leo](/ai-employees/ai-social-media-manager/) writes posts and schedules them on eight networks. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week and passes out the work. All of it waits for your OK.
+Morning Telos finishes those chores. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and sends them from your own inbox after you've seen a test. [Midas](/ai-employees/ai-sales-rep/) writes back to new leads and follows up on quotes until he gets an answer. [Leo](/ai-employees/ai-social-media-manager/) writes posts and schedules them on eight networks. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week and passes out the work.
 
 It's not a content studio. It won't write blog posts or website pages, and Jasper gives you far more control over a long piece. Starter is [$49/month](https://chat.morningtelos.com/#signup) for the whole team, billed monthly.
 
@@ -152,4 +152,4 @@ Jasper is the best AI writer of the two for marketing content. Rytr has become s
 
 Try sorting your sent folder and your published work from last month into two piles. The bigger pile tells you which tool you'd open every day.
 
-If both piles are big and you're tired of pressing send, Morning Telos is the strongest option. Its AI team does the writing and the sending, with your OK in between. Happy writing, however you get there.
+If both piles are big and you're tired of pressing send, Morning Telos is the strongest option. Its AI team does the writing and the sending. Happy writing, however you get there.

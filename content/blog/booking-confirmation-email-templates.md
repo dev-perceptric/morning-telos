@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Booking confirmations, handled"
-  text: "Cleo finds open times in Google Calendar or Calendly, books the visit and sends the invite and reminders from your own inbox after you approve."
+  text: "Cleo finds open times in Google Calendar or Calendly, books the visit and sends the invite and reminders from your own inbox."
   points:
     - "Right date and time, every time"
     - "Never books over another meeting"
     - "Invites and reminders by email"
-    - "Your OK before anything sends"
+    - "Gets to know your tone as you edit"
   cta: "Start your free trial"
-promo: "Want confirmations without the copy and paste? [Cleo](/ai-employees/ai-scheduling-assistant/), the Morning Telos scheduling assistant, drafts them from your calendar and sends them from your inbox once you approve."
+promo: "Want confirmations without the copy and paste? [Cleo](/ai-employees/ai-scheduling-assistant/), the Morning Telos scheduling assistant, drafts them from your calendar and sends them from your inbox."
 templates:
   general:
     - title: "Standard booking confirmation"
@@ -556,7 +556,7 @@ Some customers will call to change a booking after you close. These after-hours 
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
-In Morning Telos, booking confirmations are a job for [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling assistant. She finds open times in Google Calendar or Calendly, books the visit without double-booking you and drafts the invite and reminders. They go out from your Gmail or Outlook after you approve. She works by email and calendar, so she doesn't send text messages.
+In Morning Telos, booking confirmations are a job for [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling assistant. She finds open times in Google Calendar or Calendly, books the visit without double-booking you and drafts the invite and reminders. They go out from your Gmail or Outlook. She works by email and calendar, so she doesn't send text messages.
 
 [[MANUAL]]
 

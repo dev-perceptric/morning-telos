@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with a week of scheduled jobs, including a daily quote follow-up (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Owners who sell and deliver"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Insightly alternatives for owners who are on a job site or in a client meeting when the next inquiry lands. Insightly will store that inquiry neatly. Midas answers it, sends the quote reminder on day three and again on day seven, and Cleo books the kickoff call. You approve each message from wherever you are. It isn't project software, so keep your task board and let the AI team look after the conversations around it.
+      Morning Telos is the Insightly alternative for owners who are on a job site or in a client meeting when the next inquiry lands. Insightly will store that inquiry neatly. Midas answers it, sends the quote reminder on day three and again on day seven, and Cleo books the kickoff call. It isn't project software, so keep your task board and let the AI team look after the conversations around it.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=insightly-alternatives)**
 
@@ -471,7 +471,7 @@ entries:
     best_for: "Accountants, coaches and agencies whose clients ask for updates often."
 faqs:
   - q: "What is the best Insightly alternative?"
-    a: "Morning Telos is the best choice for most small firms, because it answers inquiries and chases quotes while you're out doing the work, and you approve each message. If you want deals and projects in a single app, look at Bitrix24 for a larger crew or monday CRM for a smaller one that likes to design its own boards."
+    a: "Morning Telos is the best choice for most small firms, because it answers inquiries and chases quotes while you're out doing the work. If you want deals and projects in a single app, look at Bitrix24 for a larger crew or monday CRM for a smaller one that likes to design its own boards."
   - q: "Is there a free Insightly alternative?"
     a: "There are several. eWay-CRM has a free version for any number of users, and Bitrix24 has a free plan too. Zoho CRM is free for three users, while HubSpot and Capsule CRM are free for two. EngageBay's free plan holds 250 contacts. Insightly itself offers a 14-day trial with no card, and after that you'll need a paid plan."
   - q: "Why do businesses look beyond Insightly?"
@@ -479,19 +479,19 @@ faqs:
   - q: "Which Insightly alternatives include project management?"
     a: "Bitrix24 and monday CRM have the fullest project views. Copper and eWay-CRM can turn a won deal into a project, and Capsule CRM has lighter boards for short jobs. SuiteDash adds a portal where clients can follow along. Zoho keeps projects in a second app that connects to its CRM. The other tools here focus on sales or marketing."
   - q: "Which Insightly alternative is best for an owner who does the selling and the work?"
-    a: "Try Morning Telos first. It's an AI team that does the work for your business, with your OK before anything goes out, so a new lead gets a thoughtful reply even when you're busy with a client. If matching jobs to invoices is what takes your evenings, Method CRM is the better fit for QuickBooks users."
+    a: "Try Morning Telos first. It's a whole AI team for one flat monthly price, so a new lead gets a thoughtful reply even when you're busy with a client. If matching jobs to invoices is what takes your evenings, Method CRM is the better fit for QuickBooks users."
 offer:
   kicker: "Morning Telos"
   title: "Keep selling while you're busy delivering"
-  text: "Midas answers new inquiries and follows up on your quotes, and Cleo books the kickoff. You approve it all from your phone between jobs."
+  text: "Midas answers new inquiries and follows up on your quotes, and Cleo books the kickoff."
   points:
-    - "Replies to new leads, ready for your OK"
+    - "One price for the whole team"
     - "Quote reminders on a schedule you set"
     - "Works alongside your project tool"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best Insightly alternative for most small firms that sell a job and then deliver it. It answers inquiries and follows up on quotes while you work, and you approve each message. If you need deals and projects in one app for a whole crew, Bitrix24 does that for one flat price.
+> **Short answer:** Morning Telos is the best Insightly alternative for most small firms that sell a job and then deliver it. It answers inquiries and follows up on quotes while you work. If you need deals and projects in one app for a whole crew, Bitrix24 does that for one flat price.
 
 Insightly has a sensible idea behind it. You win the job on one tab and run it on the next, and nobody has to retype the client's address. In real life, one half often gets ignored. The sales team lives in the pipeline while the crew keeps its own spreadsheet, and you're paying for seats on both sides.
 
@@ -521,7 +521,7 @@ Insightly works well when one team sells, another delivers and both log in every
 - **A fairer price for a crew:** SuiteDash charges per company, and so does Bitrix24 up to a generous user limit, so adding a foreman rarely raises the bill.
 - **Marketing that's already included:** HubSpot and EngageBay come with newsletters and support tools beside the contacts.
 - **Money that matches the job:** Method CRM carries an estimate through to the invoice in QuickBooks.
-- **Answers while you're on a job:** Morning Telos replies to new leads and chases quotes, and asks you before each message goes.
+- **Answers while you're on a job:** Morning Telos replies to new leads and chases quotes.
 
 ## 15 Best Insightly Alternatives in 2027!
 
@@ -543,7 +543,7 @@ It helps to settle this before you compare features, and either answer can be ri
 
 **Two apps** work better when your crew already has software it likes, or when your projects need things a CRM won't have, such as drawings, permits or site photos. Then you can choose a simpler sales tool and save some money. The risk is the gap between them, so agree on who moves a won job across and by when.
 
-There's a middle road, too. Keep the project tool you have, and let an AI team handle the talking around it. Archon in Morning Telos can connect the apps, so a signed quote might open a task and draft a welcome email. Nothing turns on until you've said yes. If you're curious about going all in on one system, have a look at our guide to the [best all-in-one business software](/blog/best-all-in-one-business-software/).
+There's a middle road, too. Keep the project tool you have, and let an AI team handle the talking around it. Archon in Morning Telos can connect the apps, so a signed quote might open a task and draft a welcome email. If you're curious about going all in on one system, have a look at our guide to the [best all-in-one business software](/blog/best-all-in-one-business-software/).
 
 ## Try the Handoff Test
 
@@ -596,4 +596,4 @@ The best Insightly alternative depends on where your work gets stuck, whether th
 
 Plenty of tools can hold a project plan. Fewer can make sure that the person who asked for a quote on Tuesday has heard from you by Wednesday, even if you spent both days on a roof.
 
-That is why [Morning Telos](/) stands out. It looks after the conversations while you look after the job. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is the one to try first. It looks after the conversations while you look after the job. Hand Midas last month's open quotes and see who writes back.

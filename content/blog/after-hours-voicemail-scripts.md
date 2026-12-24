@@ -14,15 +14,15 @@ manual:
 offer:
   kicker: "Your AI team at Morning Telos"
   title: "After-hours follow-up, handled"
-  text: "Irene and Midas answer the emails and web forms that come in after hours, and Cleo offers open times from your calendar. Every reply waits for your OK in the morning."
+  text: "Irene and Midas answer the emails and web forms that come in after hours, and Cleo offers open times from your calendar."
   points:
     - "Replies drafted overnight"
     - "Open times from your calendar"
     - "Urgent messages flagged for you"
-    - "Nothing sent without your OK"
+    - "Runs on the days you choose"
   cta: "Start your free trial"
   side_title: "Want every message answered by morning?"
-  side_text: "Your AI team drafts the replies overnight. You approve them with your coffee."
+  side_text: "Your AI team drafts the replies overnight."
 promo: "Voicemail can't book a visit. With Morning Telos, [Irene](/ai-employees/ai-customer-support/) and [Midas](/ai-employees/ai-sales-rep/) answer the emails and forms that arrive after hours, so every caller hears back first thing."
 stats:
   - n: "78%"

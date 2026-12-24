@@ -8,20 +8,20 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, cyrus]
 manual:
   title: "Who answers when they hit reply?"
-  text: "\"Can I change the size?\" \"Did you get my note?\" A confirmation often brings a question back within the hour. Irene reads those replies, checks your policies and has an answer waiting for your OK."
+  text: "\"Can I change the size?\" \"Did you get my note?\" A confirmation often brings a question back within the hour. Irene reads those replies, checks your policies and has an answer waiting."
   link_text: "Find out what Irene does"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Look after buyers once the order is in"
-  text: "Your store sends the receipt. Irene drafts answers to the questions that follow, Cyrus writes the emails that bring people back and you approve what goes out."
+  text: "Your store sends the receipt. Irene drafts answers to the questions that follow and Cyrus writes the emails that bring people back."
   points:
     - "Order questions drafted from your policies"
     - "Follow-up campaigns written for you"
     - "Store and other apps linked by Archon"
     - "14 days to try it, no card"
   cta: "Start your free trial"
-promo: "Your shop system should send the confirmation itself, since buyers expect it within seconds. Morning Telos helps with what comes next: [Irene](/ai-employees/ai-customer-support/) writes a first answer when buyers have a question, and [Cyrus](/ai-employees/ai-email-marketing/) prepares the thank-you and restock emails. You approve both."
+promo: "Your shop system should send the confirmation itself, since buyers expect it within seconds. Morning Telos helps with what comes next: [Irene](/ai-employees/ai-customer-support/) writes a first answer when buyers have a question, and [Cyrus](/ai-employees/ai-email-marketing/) prepares the thank-you and restock emails."
 templates:
   store:
     - title: "The everyday order confirmation"
@@ -588,7 +588,7 @@ faqs:
   - q: "Can I add products or a discount to an order confirmation?"
     a: "You can add a little at the bottom, as long as the receipt comes first and the subject line is about the order. In the US, an email that leads with promotion can count as marketing, which brings extra rules like an unsubscribe link. When in doubt, send the offer as its own email."
   - q: "Does Morning Telos send order confirmations?"
-    a: "Your store or checkout is the right place for the automatic receipt. Morning Telos looks after the inbox around it: Irene drafts answers when buyers write back, Cyrus writes the follow-up emails, and you approve both before they're sent. If you want emails that send themselves after a Shopify order, Claritia is built for that."
+    a: "Your store or checkout is the right place for the automatic receipt. Morning Telos looks after the inbox around it: Irene drafts answers when buyers write back and Cyrus writes the follow-up emails. If you want emails that send themselves after a Shopify order, Claritia is built for that."
 ---
 > **Short answer:** An order confirmation email should show the order number, the items, the total, the address and the arrival date near the top, with one link to view the order and one way to get help. A simple subject line works best: "Order 1042 confirmed." Send it within a minute of checkout, so buyers know their payment went through.
 

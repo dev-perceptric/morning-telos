@@ -16,11 +16,11 @@ faqs:
   - q: "Do Copy.ai or Writesonic have a free plan?"
     a: "Neither one does right now. Writesonic gives you a 7-day free trial, which needs a card. Copy.ai has no self-serve trial and offers a 5-day money-back window after you pay. If you'd like to test both, start with a real piece of writing you need this week, so those few days tell you something useful."
   - q: "Which is best for small businesses that need more than an AI writer?"
-    a: "Morning Telos is a good match when the drafts pile up because nobody has time to send them. It's an AI team that does the work for your business, with your OK before anything goes out, from campaign emails to social posts. If you mainly need long search articles for your own website, Writesonic is the better pick."
+    a: "Morning Telos is a good match when the drafts pile up because nobody has time to send them. It's an AI team that learns your business and gets to work, from campaign emails to social posts. If you mainly need long search articles for your own website, Writesonic is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "For the drafts that never get sent"
-  text: "Cyrus writes your email campaigns, Leo fills the social calendar and Midas follows up on quotes. Everything waits in one place for you to read, and nothing goes out without your OK."
+  text: "Cyrus writes your email campaigns, Leo fills the social calendar and Midas follows up on quotes."
   points:
     - "Campaigns sent from your own Gmail or Outlook"
     - "Posts scheduled to 8 social networks"
@@ -142,7 +142,7 @@ If one tool wins the short piece and the other wins the article, go with whichev
 
 [Morning Telos](https://morningtelos.com/) solves a problem that sits just past both of these. You have the draft. It's good. And it's still in a tab from last Tuesday.
 
-It gives you 8 AI employees who share what they know about your business. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and sends them from your own Gmail or Outlook. [Leo](/ai-employees/ai-social-media-manager/) prepares posts for 8 networks. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), reads your connected apps, tells you how the week is going in real numbers and passes jobs to the right teammate. Each piece waits for your yes.
+It gives you 8 AI employees who share what they know about your business. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and sends them from your own Gmail or Outlook. [Leo](/ai-employees/ai-social-media-manager/) prepares posts for 8 networks. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), reads your connected apps, tells you how the week is going in real numbers and passes jobs to the right teammate.
 
 ![An email newsletter waiting for approval in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 

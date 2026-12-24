@@ -16,7 +16,7 @@ faqs:
   - q: "How do I move my forms from Jotform to Tally?"
     a: "There's no one-click Jotform import, though there's a handy shortcut. Save your form as a PDF or take a screenshot, then upload it to Tally, which turns it into a draft you can edit. The questions come across, and you'll add the logic again by hand. Download your old submissions from Jotform before you close the account."
   - q: "Which one helps me reply to people faster?"
-    a: "Neither tool writes a personal answer for you, so that's where Morning Telos comes in. It's an AI team that does the work for your business, with your OK before anything goes out, and it drafts a reply to each form entry that reaches your inbox. If a standard thank-you message is enough, Jotform can send one automatically, even on the free plan."
+    a: "Neither tool writes a personal answer for you, so that's where Morning Telos comes in. It's an AI team that helps you start each day ahead, and it drafts a reply to each form entry that reaches your inbox. If a standard thank-you message is enough, Jotform can send one automatically, even on the free plan."
 offer:
   kicker: "Morning Telos"
   title: "Turn a stack of form entries into finished work"
@@ -156,14 +156,14 @@ Most form entries need two small chores: somebody copies the details into anothe
 
 ![Morning Telos Routines page showing scheduled work for the week (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-No automation starts until you turn it on, and no email leaves until you've said yes. Morning Telos doesn't make forms, take payments or collect signatures, so it works alongside whichever builder you pick. It's $49 a month after 14 free days. For a form that gets two entries a week, a notification email will serve you fine.
+Morning Telos doesn't make forms, take payments or collect signatures, so it works alongside whichever builder you pick. It's $49 a month after 14 free days. For a form that gets two entries a week, a notification email will serve you fine.
 
 ## Which Should You Pick?
 
 - **Pick Jotform if:** you work in the field, you need approvals or HIPAA features, or you want to be paid through Square or PayPal.
 - **Pick Tally if:** you'd like to stop counting forms, several people share the account, or you want something you can learn in one coffee break.
 - **Start with Tally and keep Jotform in mind if:** you're not sure. It costs nothing to find out what you're missing.
-- **Add Morning Telos if:** entries pile up unanswered, and you want an AI team that does the work after the click, with your OK first.
+- **Add Morning Telos if:** entries pile up unanswered, and you want an AI team that does the work after the click.
 
 [[OFFER]]
 
@@ -173,4 +173,4 @@ Tally makes everyday forms feel easy and keeps them free for longer. Jotform doe
 
 Try this today: count the forms you have now, then the entries you got last month. If either number is close to a Jotform limit, build your next form in Tally and see how it feels.
 
-Once entries start rolling in, you can hand the sorting and answering to Morning Telos, where an AI team does the work and waits for your OK. We hope sign-up season is your best one yet.
+Once entries start rolling in, you can hand the sorting and answering to Morning Telos, where an AI team does the work. We hope sign-up season is your best one yet.

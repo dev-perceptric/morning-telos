@@ -16,7 +16,7 @@ faqs:
   - q: "What are the closest alternatives to MailerLite?"
     a: "EmailOctopus and Sender are cheaper for plain newsletters, and both have free plans for 2,500 subscribers. Mailchimp connects to more apps. Brevo adds text messages and charges by emails sent. Morning Telos fits owners who'd like the email written for them. Compare them all in our [MailerLite alternatives](/blog/mailerlite-alternatives/) guide."
   - q: "Which is better if I have a list but never email it?"
-    a: "Morning Telos is the better match for that. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus drafts the message, sends you a test and then writes to your past customers from your own inbox. If you like writing and just need a pleasant place to do it, MailerLite is lovely and costs less."
+    a: "Morning Telos is the better match for that. It's an AI team that helps you start each day ahead. Cyrus drafts the message, sends you a test and then writes to your past customers from your own inbox. If you like writing and just need a pleasant place to do it, MailerLite is lovely and costs less."
 offer:
   kicker: "Morning Telos"
   title: "Wake up your customer list"
@@ -140,7 +140,7 @@ It may frustrate you if your account can't wait for approval, if you want to tex
 
 A calm editor is still an empty page until you fill it. That's one reason people look around, and the need for texts or a CRM is another. Here's where each path tends to lead.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Cyrus](/ai-employees/ai-email-marketing/) drafts your emails from what he knows about your business, and they go to your customers from your own Gmail or Outlook. Plans start at $49/month, with a 14-day free trial and no card. He sends in small batches to people who know you. If you publish to thousands of readers or sell downloads, keep MailerLite for that side.
+1. **[Morning Telos](/)**: A whole AI team for one flat monthly price. [Cyrus](/ai-employees/ai-email-marketing/) drafts your emails from what he knows about your business, and they go to your customers from your own Gmail or Outlook. Plans start at $49/month, with a 14-day free trial and no card. He sends in small batches to people who know you. If you publish to thousands of readers or sell downloads, keep MailerLite for that side.
 2. **[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailerlite-review)**: Comes from the team behind Morning Telos and works well when an email is one part of a launch. Tell it what you're promoting, and it plans the emails, social posts and form as a set. It's $49/month for 10,000 emails, with unlimited teammates and a 30-day trial.
 3. **[Brevo](https://www.brevo.com/)**: Adds text campaigns and a light CRM, from [$9/month](https://www.brevo.com/pricing/). Our [Brevo review](/blog/brevo-review/) explains its contact limits.
 4. **[EmailOctopus](https://emailoctopus.com/)**: Plain newsletters for less, with a free plan for 2,500 subscribers and paid plans from [$10/month](https://emailoctopus.com/pricing).
@@ -157,6 +157,6 @@ If you plan to write your own and need a starting point, our [newsletter templat
 
 MailerLite is an easy tool to like. The prices are fair, and you don't pay for people who've left. If you teach classes or make things by hand, the selling and booking tools are a welcome extra.
 
-Open a free account, get the approval out of the way and send one short note to people who already know you. If that note is still a draft in two weeks, let someone else write the first version. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+Open a free account, get the approval out of the way and send one short note to people who already know you. If that note is still a draft in two weeks, let someone else write the first version. Morning Telos is an AI team that keeps the follow-up and the marketing moving.
 
 We hope your next email gets a few warm replies.

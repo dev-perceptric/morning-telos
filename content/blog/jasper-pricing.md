@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Jasper?"
     a: "Pay yearly if you're sure you'll stay, since Pro drops from $69 to $59 per seat each month in exchange for a 12-month commitment. Nonprofits can ask for 20% off by emailing hey@jasper.ai with proof of status. On Business, prepaid credit packs usually cost less than pay-as-you-go credits."
   - q: "What is a good option for small businesses that need more than AI writing?"
-    a: "Morning Telos is a strong option. It gives you an AI team that does the work for your business, with your OK before anything goes out. Starter costs $49/month after a 14-day free trial with no card, and Cyrus sends your email campaigns from your own inbox. If you only want a low-cost shared AI chat, Copy.ai is worth a look."
+    a: "Morning Telos is a strong option. It gives you an AI team that gets through the office work before it eats your evening. Starter costs $49/month after a 14-day free trial with no card, and Cyrus sends your email campaigns from your own inbox. If you only want a low-cost shared AI chat, Copy.ai is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "A flat monthly price for your marketing team"
-  text: "Cyrus writes and sends your email campaigns and Leo plans and schedules your posts, in your voice. Nothing goes out without your OK."
+  text: "Cyrus writes and sends your email campaigns and Leo plans and schedules your posts, in your voice."
   points:
     - "Starter $49/month, Pro $149/month"
     - "Emails sent from your own inbox"
-    - "You approve before anything sends"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -168,7 +168,7 @@ Jasper charges by the seat, with credits on Business. Here's how that compares w
 
 What the numbers mean for you:
 
-- **For a business without a marketer:** Morning Telos Starter costs $49/month, billed monthly, after a 14-day trial with no card. [Cyrus](/ai-employees/ai-email-marketing/) writes your campaigns and sends them from your own Gmail or Outlook, a few at a time, once you approve a test. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business and hands jobs to the right teammate. It has no phone answering or texting, and it suits small email lists better than very large ones.
+- **For a business without a marketer:** Morning Telos Starter costs $49/month, billed monthly, after a 14-day trial with no card. [Cyrus](/ai-employees/ai-email-marketing/) writes your campaigns and sends them from your own Gmail or Outlook, a few at a time. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business and hands jobs to the right teammate. It has no phone answering or texting, and it suits small email lists better than very large ones.
 - **For a small team on a budget:** Copy.ai covers five seats for less than one Jasper Pro seat. The [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) comparison looks at what you give up for the lower price.
 - **For general drafts and research:** ChatGPT Plus and Claude Pro cost about a third of Jasper Pro, and both have free plans. You'll set up your own brand rules in prompts.
 - **For one strict brand voice across many writers:** Jasper's Brand Voice, Style Guide and admin controls are what the higher price buys.
@@ -185,4 +185,4 @@ Jasper Pro costs $59/month per seat billed yearly or $69/month billed monthly, f
 
 The cheapest path is the 7-day trial, then monthly billing until you know you'll stay. Teams should get the seat count and credit terms in writing before they sign.
 
-If you want marketing written and sent for one flat monthly price, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you want marketing written and sent for one flat monthly price, Morning Telos is worth a look. It is an AI team that picks up the jobs you keep saving for tonight.

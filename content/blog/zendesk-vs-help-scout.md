@@ -16,11 +16,11 @@ faqs:
   - q: "Does Zendesk or Help Scout have a free plan?"
     a: "Help Scout does. Its free plan covers up to 5 users with one inbox, one Docs site and 25 contacts a month, which suits a brand-new business. Zendesk offers a 14-day trial of Suite Professional with no card. Help Scout's paid plans have a 15-day trial, also with no card, on Standard and Plus."
   - q: "Which is best for small businesses that need more than a shared inbox?"
-    a: "Morning Telos is the strongest pick, and it works alongside both. It's an AI team that does the work for your business, with your OK before anything goes out. Irene drafts replies inside Zendesk or Help Scout while her teammates handle leads, bookings and social posts. If you only want a better inbox, Help Scout's free plan is a lovely place to start."
+    a: "Morning Telos is the strongest pick, and it works alongside both. It's an AI team that handles sales, support, scheduling and marketing. Irene drafts replies inside Zendesk or Help Scout while her teammates handle leads, bookings and social posts. If you only want a better inbox, Help Scout's free plan is a lovely place to start."
 offer:
   kicker: "Morning Telos"
   title: "Keep your help desk and hand off the typing"
-  text: "Irene works right inside Zendesk or Help Scout. She writes each reply from your own knowledge and waits for your OK before it goes out."
+  text: "Irene works right inside Zendesk or Help Scout. She writes each reply from your own knowledge."
   points:
     - "Drafts answers where your team works"
     - "Sorts the inbox every morning"
@@ -144,7 +144,7 @@ Would you prefer an inbox with the AI agent already inside? [MagpieReply](https:
 - **Pick Help Scout Free if:** you're new, and you reply to fewer than 25 people a month.
 - **Pick Zendesk Support Team if:** you only need orderly email and every dollar per seat counts.
 - **Pick Zendesk Suite if:** calls, forums or skill-based routing are part of the job.
-- **Pick Morning Telos if:** you'd like an AI team that does the work, with your OK first, on top of the help desk you choose.
+- **Pick Morning Telos if:** you'd like a whole AI team for one flat monthly price, on top of the help desk you choose.
 
 For more choices, see the [Help Scout alternatives](/blog/help-scout-alternatives/) list, or read how [Zendesk compares with Intercom](/blog/zendesk-vs-intercom/) if website chat is your main channel.
 
@@ -154,6 +154,6 @@ For more choices, see the [Help Scout alternatives](/blog/help-scout-alternative
 
 Help Scout keeps support close to the email you already know, and it costs less once you add chat and a help center. Zendesk takes more setup and gives you phones and finer control in return.
 
-Ask one more thing of any help desk: does it make the next reply easier to write? The best setup drafts an answer and leaves the final word to you.
+Ask one more thing of any help desk: does it make the next reply easier to write? The best setup drafts an answer.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option, and it fits inside both of these. Try Help Scout's free plan with one inbox this week, and you'll soon know if it's enough.
+For an owner who needs help more than features, Morning Telos is the strongest pick. Try Help Scout's free plan with one inbox this week, and you'll soon know if it's enough.

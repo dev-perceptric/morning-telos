@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page listing drafts from the AI team, each with Approve and Edit buttons (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Irene, an AI support teammate"
     best_for_short: "A free two-week test with AI"
     price_short: "Free for 14 days, then from $49/month"
     body: |
-      Morning Telos is one of the most relevant tools to try beside free help desk software, for small businesses that want an AI team that does the work, with their OK first. It isn't free forever. You get 14 days without a card, and in that time its AI employees write replies to your real customer emails, sort the inbox and follow up on open quotes, and nothing goes out until the owner approves it. That makes it a strong fit for owners who'd rather save hours than software fees, without hiring or juggling several tools.
+      Morning Telos is one of the handiest tools to try beside free help desk software for small businesses. It isn't free forever. You get 14 days without a card, and in that time its AI employees write replies to your real customer emails, sort the inbox and follow up on open quotes. It's made for owners who'd rather save hours than software fees.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-help-desk-software)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Irene](/ai-employees/ai-customer-support/) writes answers from what your business knows
       - [Archon](/ai-employees/ai-automation-builder/) links your forms, inbox and other apps
-      - Nothing goes out until you approve it
+      - Runs regular jobs on the days you choose
       - Every AI employee is included in the trial
       - Two weeks free with no card
 
@@ -474,15 +474,15 @@ faqs:
   - q: "What happens to my tickets when I outgrow a free plan?"
     a: "On most hosted tools your tickets stay where they are, and new features switch on when you pay. Moving to a different company takes more work. Look for an export option while your account is small, and try it once. A plain file of old tickets is enough to keep your history safe."
   - q: "What's better value than free if I have a small budget?"
-    a: "Morning Telos is the strongest step up for most owners. It gives you an AI team that does the work for your business, with your OK before anything goes out, and the first 14 days cost nothing. A free tool stores the messages, while this one writes the answers. If you only need a place to keep tickets, stay with Zoho Desk's free edition."
+    a: "Morning Telos is the strongest step up for most owners. It gives you an AI team that learns your business and gets to work, and the first 14 days cost nothing. A free tool stores the messages, while this one writes the answers. If you only need a place to keep tickets, stay with Zoho Desk's free edition."
 offer:
   kicker: "Morning Telos"
   title: "Two free weeks of answered email"
-  text: "Connect your inbox, let Irene write the replies and approve the ones you like. At the end you'll know how many hours it gave back."
+  text: "Connect your inbox and let Irene write the replies. At the end you'll know how many hours it gave back."
   points:
     - "14 days free, no card"
     - "The whole AI team is included"
-    - "You approve before anything goes out"
+    - "Gets to know your tone as you edit"
     - "Keep the email address you have"
   cta: "Start your free trial"
 ---
@@ -580,4 +580,4 @@ Free help desk software can carry a small team a long way. Once you know which k
 
 When you compare it with paid options, count your hours as well as your dollars. A tool that writes good replies may turn out cheaper by Friday.
 
-That is why [Morning Telos](/) stands out. It answers the emails, asks for your OK and follows up with customers. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start one free plan and one free trial this week, side by side. Your customers will notice the difference.
+That's where [Morning Telos](/) comes in. It answers the emails and follows up with customers. Teach Irene your policies once and stop typing the same reply. Start one free plan and one free trial this week, side by side. Your customers will notice the difference.

@@ -16,11 +16,11 @@ faqs:
   - q: "Does Make or n8n have a free plan?"
     a: "Make has a free hosted plan with 1,000 credits a month and 2 active scenarios, and it has no end date. n8n's free option is the Community Edition, which you install and run on your own server. If you'd rather have n8n host it, you get a 14-day trial with no card, and then you pick a paid plan."
   - q: "Which is best for a small business with nobody to build workflows?"
-    a: "Morning Telos is a good fit there. It's an AI team that does the work for your business, with your OK before anything goes out, and its automation builder sets up app links from a plain request. If you have thousands of tidy records to move between apps each month, Make will do that job for less."
+    a: "Morning Telos is a good fit there. It's an AI team that takes real work off your plate, and its automation builder sets up app links from a plain request. If you have thousands of tidy records to move between apps each month, Make will do that job for less."
 offer:
   kicker: "Morning Telos"
   title: "Tell Archon what should happen"
-  text: "Describe the job in a sentence, and Archon links your apps, tests it and shows you the result. It switches on after you say yes."
+  text: "Describe the job in a sentence, and Archon links your apps, tests it and shows you the result. It switches on."
   points:
     - "Links hundreds of apps"
     - "Tested before it goes live"
@@ -154,7 +154,7 @@ You may have read this far and thought, "I don't want to build any of this." Tha
 
 ![Morning Telos Team page with Archon the Connector, who links your apps (example data)](/img/blog/shots/morning-telos-team.webp)
 
-Morning Telos gives you 8 AI employees with set jobs. Archon, the [AI automation builder](/ai-employees/ai-automation-builder/), takes a request like "add every paid invoice to my sales sheet," links the apps, tests it and turns it on once you approve. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), watches the bigger picture. Ask him how last week went and he'll answer with numbers from your connected apps, then suggest what each teammate should do next. Others reply to leads, answer customers and draft your posts.
+Morning Telos gives you 8 AI employees with set jobs. Archon, the [AI automation builder](/ai-employees/ai-automation-builder/), takes a request like "add every paid invoice to my sales sheet," links the apps, tests it and turns it on. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), watches the bigger picture. Ask him how last week went and he'll answer with numbers from your connected apps, then suggest what each teammate should do next. Others reply to leads, answer customers and draft your posts.
 
 It's one flat price, [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-n8n) for Starter or $149/month for Pro, with a monthly set of AI credits included. You give up fine control in return. There's no code step and no canvas to rearrange, so a warehouse syncing thousands of rows is better off with Make or n8n.
 
@@ -164,7 +164,7 @@ It's one flat price, [$49/month](https://chat.morningtelos.com/#signup?utm_sourc
 - **Pick Make's free plan if:** you have one or two jobs in mind and want to learn without spending anything.
 - **Pick n8n if:** someone on your team writes code, or your workflows run long and often.
 - **Pick n8n Community Edition if:** your data must stay on your own server and you have a person to look after it.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and building isn't how you want to spend your evenings.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, and building isn't how you want to spend your evenings.
 
 Still deciding between more than two? [Zapier vs Make](/blog/zapier-vs-make/) adds the tool most people hear about first, and the list of [no-code AI agent builders](/blog/best-no-code-ai-agent-builder/) covers newer choices.
 
@@ -176,4 +176,4 @@ Make suits the owner who wants short workflows, a clear picture and a small bill
 
 Whichever way you lean, try it on one real job first. Count its steps, run it for a week and see how you feel when it breaks.
 
-If you'd like the finished result without the building, Morning Telos is the strongest option. It's an AI team that does the work and waits for your OK before anything goes out. Good luck with that first workflow, whoever ends up building it.
+If you'd like the finished result without the building, Morning Telos is the strongest option. Good luck with that first workflow, whoever ends up building it.

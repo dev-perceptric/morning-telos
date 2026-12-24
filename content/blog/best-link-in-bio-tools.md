@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners whose link gets few visits"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant partners to a link in bio page for small businesses that want an AI team that does the work, with their OK first. It doesn't host the page itself, so you'd pair it with one of the tools below. Instead of only giving you a place to put links, its AI employees write the posts that point people there and follow up afterward, and nothing goes out until the owner approves it. That makes it a strong fit if your page looks fine but hardly anyone visits.
+      Morning Telos is one of the handiest partners to a link in bio page for small businesses. It doesn't host the page itself, so you'd pair it with one of the tools below. Instead of only giving you a place to put links, its AI employees write the posts that point people there and follow up afterward. That makes it a strong fit if your page looks fine but hardly anyone visits.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-link-in-bio-tools)**
 
@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) plans and writes a week of posts
       - Captions can end with a clear "link in bio" nudge
       - [Midas](/ai-employees/ai-sales-rep/) drafts follow-ups to new leads
-      - Nothing goes out until you approve it
+      - One flat price covers the whole team
       - One flat price for the whole workspace
 
       **Cons**
@@ -356,19 +356,19 @@ faqs:
   - q: "Does a link in bio page hurt my website's SEO?"
     a: "It shouldn't harm your site, though it can keep some visits away from it. People land on the bio tool's address first and may stop there. If you have a website, one option is to build a simple links page on it, so those visitors arrive on your own domain and find the rest of your pages."
   - q: "Which tool should I pick if I need visitors as well as a page?"
-    a: "Try Morning Telos next to a free page. It's an AI team that does the work for your business, with your OK before anything goes out. Leo writes the posts that give people a reason to tap, and the team helps with the replies and emails that follow. If you only need the page, Linktree is a friendly start."
+    a: "Try Morning Telos next to a free page. It's an AI team that helps you start each day ahead. Leo writes the posts that give people a reason to tap, and the team helps with the replies and emails that follow. If you only need the page, Linktree is a friendly start."
 offer:
   kicker: "Morning Telos"
   title: "Give people a reason to tap your link"
-  text: "Leo plans your week, writes each post and points readers to the page you've built. You read the drafts, change what you like and say yes. Nothing goes out without your OK."
+  text: "Leo plans your week, writes each post and points readers to the page you've built. You read the drafts and change what you like."
   points:
     - "A week of posts drafted for you"
     - "Works with the bio page you already have"
-    - "Approve, edit or skip each post"
+    - "Gets to know your tone as you edit"
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is our top pick when your link gets too few taps, because its AI employee Leo writes the posts that send people there and you approve each one. It doesn't host the page itself, so pair it with one that does. Linktree is the easiest to start with, Carrd costs very little on your own domain, and Stan Store is great for selling digital products.
+> **Short answer:** Morning Telos is our top pick when your link gets too few taps, because its AI employee Leo writes the posts that send people there. It doesn't host the page itself, so pair it with one that does. Linktree is the easiest to start with, Carrd costs very little on your own domain, and Stan Store is great for selling digital products.
 
 You get one tiny spot in your profile to answer every question a follower might have. Where's the menu? How do I book? Is that jacket still in stock?
 
@@ -458,4 +458,4 @@ A good link in bio page is a small kindness to the people who are already intere
 
 The page can only help people who arrive, though. So it's worth asking who'll write the posts that send them there.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try setting up a free page today with your best link at the top, and let Leo help with the rest. We're cheering for you.
+That's where [Morning Telos](/) comes in. Give Leo one week of posts and see how much of your evening comes back. Try setting up a free page today with your best link at the top, and let Leo help with the rest. We're cheering for you.

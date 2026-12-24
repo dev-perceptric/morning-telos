@@ -8,20 +8,20 @@ image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas]
 manual:
   title: "Writing recaps after every meeting?"
-  text: "Typing up notes, chasing action items and finding a time for the next call can eat the hour after each meeting. Your AI team can draft the recap and the next invite for your OK."
+  text: "Typing up notes, chasing action items and finding a time for the next call can eat the hour after each meeting. Your AI team can draft the recap and the next invite."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
   title: "Meeting follow-ups, drafted for you"
-  text: "After a sales meeting, Midas writes the recap and the next step, and Cleo looks for a free time for the next meeting. Every email waits in Approvals until you say OK."
+  text: "After a sales meeting, Midas writes the recap and the next step, and Cleo looks for a free time for the next meeting."
   points:
     - "Recaps drafted from your notes"
     - "Next meeting times from your calendar"
     - "Sent from your own Gmail or Outlook"
-    - "Your OK before anything goes out"
+    - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "The follow-up is the part that slips when the next meeting starts. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds a free slot in your calendar and drafts the invite for the next meeting, so you only have to approve it."
+promo: "The follow-up is the part that slips when the next meeting starts. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds a free slot in your calendar and drafts the invite for the next meeting."
 templates:
   recap:
     - title: "Recap with owners and dates"
@@ -417,7 +417,7 @@ faqs:
   - q: "Should I send meeting notes to everyone who attended?"
     a: "Yes, send one recap to everyone who was there and anyone who owns a task. Use reply-all on one email so the whole group sees the same version."
   - q: "Can AI write meeting follow-up emails for me?"
-    a: "Yes. In Morning Telos, you share your notes in chat, Midas drafts the recap after a sales meeting and Cleo drafts the invite for the next meeting. You approve each email before it goes out."
+    a: "Yes. In Morning Telos, you share your notes in chat, Midas drafts the recap after a sales meeting and Cleo drafts the invite for the next meeting."
 ---
 
 > **Short answer:** A good meeting follow-up email goes out the same day, thanks the person, lists what you agreed and names the next step. For example: "Hi [Name], thanks for meeting today. We agreed that I'll send the plan by [Date] and you'll check the budget by [Date]. Our next call is [Date] at [Time]."
@@ -487,7 +487,7 @@ Clients notice when you write things down. A recap after each check-in also give
 
 After a sales meeting, you can tag [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, in chat and paste your notes. He turns them into a recap email in your Gmail or Outlook and logs the next step on the deal in HubSpot, Pipedrive or Salesforce. With no CRM connected, he keeps it on his Leads list.
 
-When the next step is another meeting, Cleo checks your Google Calendar or Calendly for a free slot and writes up the invite. She never books over another meeting. Both teammates wait for your OK before anything is sent.
+When the next step is another meeting, Cleo checks your Google Calendar or Calendly for a free slot and writes up the invite. She never books over another meeting.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -521,4 +521,4 @@ B2B sales teams often lose time on the step after the email, which is logging it
 
 ## Make Every Meeting Count
 
-A meeting only pays off when the follow-up happens. Send the recap the same day, book the next step and nudge kindly when things go quiet. If you'd like a hand with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-follow-up-email-templates) and let your AI team draft them for your OK. Contractors and other trades who meet clients on site can read more about Morning Telos for [home services](/solutions/home-services/).
+A meeting only pays off when the follow-up happens. Send the recap the same day, book the next step and nudge kindly when things go quiet. If you'd like a hand with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-follow-up-email-templates) and let your AI team draft them. Contractors and other trades who meet clients on site can read more about Morning Telos for [home services](/solutions/home-services/).

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with drafts from Midas, Leo, Cyrus and Theseus waiting for the owner (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI chief of staff and seven teammates"
     best_for_short: "Small businesses with customers to answer"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Ema alternatives for small businesses that want an AI team that does the work, with their OK first. Ema's AI employees mostly look after a big company's own staff. These ones look after your customers. They answer support email and follow up leads, and nothing goes out until the owner approves it. It's a strong fit for owners who like the AI employee idea and have no IT department to run it.
+      Plenty of Ema alternatives give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Ema's AI employees mostly look after a big company's own staff. These ones look after your customers. They answer support email and follow up leads. It's a strong fit for owners who like the AI employee idea and have no IT department to run it.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ema-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to customer emails
       - [Alexander](/ai-employees/ai-chief-of-staff/) splits the week's work across the team
-      - An approval step on everything that leaves your business
+      - Runs regular jobs on the days you choose
       - Flat price, however many people you invite
       - Sets itself up by reading your website
 
@@ -350,7 +350,7 @@ faqs:
   - q: "Do you need developers to use an Ema alternative?"
     a: "For most tools here, no. Sintra AI, Lindy and Morning Telos need only a sign-up and your app logins. Dust, Beam AI and StackAI are no-code, though someone has to design and test each agent. UiPath and Workato work best with a trained person who looks after them, because they reach deep into older systems."
   - q: "Which Ema alternative is best for customer-facing work?"
-    a: "Choose Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, and it covers support email, lead follow-up, bookings, campaigns and social posts. If you only want help with your own inbox and meetings, Lindy is a good narrower choice for a single busy person."
+    a: "Choose Morning Telos. It's an AI team that helps you start each day ahead, and it covers support email, lead follow-up, bookings, campaigns and social posts. If you only want help with your own inbox and meetings, Lindy is a good narrower choice for a single busy person."
 offer:
   kicker: "Morning Telos"
   title: "AI employees without the enterprise project"
@@ -358,11 +358,11 @@ offer:
   points:
     - "Ready-made roles from day one"
     - "One flat price for the workspace"
-    - "An approval step on every message"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Ema alternative for small businesses is Morning Telos, a ready-made AI team for customers and marketing, where nothing goes out until you approve it. Large companies that want AI for HR and IT should start with Microsoft Copilot Studio or Kore.ai.
+> **Short answer:** The best Ema alternative for small businesses is Morning Telos, a ready-made AI team for customers and marketing. Large companies that want AI for HR and IT should start with Microsoft Copilot Studio or Kore.ai.
 
 "AI employee" can mean two very different things. At Ema (the AI platform at ema.ai), it mostly means software that helps a large company's own staff with things like hiring questions and IT requests. At a ten-person business, it means someone to answer the inbox while you're out on a job. If Ema's demo felt like it was meant for a bigger building, that's why.
 
@@ -457,4 +457,4 @@ The right Ema alternative takes a steady stream of small requests off people's p
 
 If you run a small business, look for roles that are ready on the first day and a team that learns from your website. Then insist on seeing each draft before anyone else does.
 
-That is why [Morning Telos](/) stands out. It gives you help with customers and marketing under one chief of staff, at a flat price. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is a good place to start. It gives you help with customers and marketing under one chief of staff, at a flat price. It's the closest thing here to hiring help, at the price of an app.

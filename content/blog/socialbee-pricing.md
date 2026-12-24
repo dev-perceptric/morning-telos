@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for SocialBee?"
     a: "Paying yearly saves you $58 on Bootstrap, $98 on Accelerate and $198 on Pro. Adding one $10 user or workspace to a lower plan often costs less than moving up. Registered nonprofits can email the team for 50% off any plan, and yearly customers can have their old posts moved over for free, which normally costs $199."
   - q: "What is a good option for small businesses that need more than post scheduling?"
-    a: "Take a look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. For $49/month, Leo writes and schedules your posts while other teammates handle quotes, emails and support questions. If all you want is a queue that repeats your best posts, MeetEdgar does that one job nicely."
+    a: "Take a look at Morning Telos. It's a whole AI team for one flat monthly price. For $49/month, Leo writes and schedules your posts while other teammates handle quotes, emails and support questions. If all you want is a queue that repeats your best posts, MeetEdgar does that one job nicely."
 offer:
   kicker: "Morning Telos"
   title: "Never stare at an empty queue again"
-  text: "Leo decides what to post, writes it and picks a time. Read the week over coffee, fix anything that sounds off and approve it. The rest is taken care of."
+  text: "Leo decides what to post, writes it and picks a time. Read the week over coffee and fix anything that sounds off. The rest is taken care of."
   points:
     - "$49/month for your whole workspace"
     - "Fresh posts planned around your goal"
@@ -142,7 +142,7 @@ To keep this fair, the table shows what you'd pay for roughly 10 profiles on mon
 
 SocialBee holds up well on price. Which one feels right depends on where your time goes.
 
-If coming up with posts is the slow part, look at [Leo](/ai-employees/ai-social-media-manager/). He's the social media manager on the Morning Telos team, and he writes a new week of posts for you to approve. The same $49 brings in teammates for sales, email and customer questions. SocialBee also posts to Google Business Profile, which Leo doesn't, so that could tip things the other way for a local shop.
+If coming up with posts is the slow part, look at [Leo](/ai-employees/ai-social-media-manager/). He's the social media manager on the Morning Telos team, and he writes a new week of posts. The same $49 brings in teammates for sales, email and customer questions. SocialBee also posts to Google Business Profile, which Leo doesn't, so that could tip things the other way for a local shop.
 
 If you like SocialBee's repeating queue and want room for a couple of teammates, Capybaroar does something close to it. It shares your best posts again on a schedule, and that's included from the cheapest plan up. There's an AI agent on hand for the weeks when you're out of ideas.
 
@@ -158,6 +158,6 @@ MeetEdgar is the closest match for evergreen posting, which means sharing posts 
 
 SocialBee gives you a lot for the money. Go with Bootstrap if you're on your own with a few accounts, and with Accelerate if you want room to grow. Before you jump to Pro, check whether one or two $10 add-ons would do the trick.
 
-You may find that the price was never the real worry, and that filling the queue is. In that case, Morning Telos is worth a try. It's an AI team that does the work for your business, with your OK before anything goes out.
+You may find that the price was never the real worry, and that filling the queue is. In that case, Morning Telos is worth a try. It's an AI team that keeps the follow-up and the marketing moving.
 
 For now, count your active profiles and the people who need a login. With those two numbers, you'll know your plan in about a minute. Happy posting!

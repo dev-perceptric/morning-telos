@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo's page in Morning Telos, with next week's five posts ready for the owner to review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Owners who want to win their own clients"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Fresha alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only charging for the new faces a marketplace sends, its AI employees help you bring in your own by writing your posts, answering the email that follows and booking the visit, and nothing goes out until the owner approves it. Picture it as an AI team that does the work for your business, with your OK before anything goes out. It also sits well next to Fresha, since bookings from your own links carry no commission there.
+      Morning Telos is a natural pick among Fresha alternatives for small businesses with more work than hours. Its AI employees help you bring in your own by writing your posts, answering the email that follows and booking the visit. Picture it as an AI team for the work that piles up while you're with customers. It also sits well next to Fresha, since bookings from your own links carry no commission there.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=fresha-alternatives)**
 
@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) plans a week of posts for you to check
       - [Cleo](/ai-employees/ai-scheduling-assistant/) turns a reply into a booked time
       - [Midas](/ai-employees/ai-sales-rep/) keeps in touch with undecided clients
-      - Nothing goes out until you approve it
+      - Picks up your tone from the edits you make
       - No commission on the clients it helps you win
 
       **Cons**
@@ -433,7 +433,7 @@ entries:
     best_for: "Lash, nail and brow artists who work part time and want to start without a monthly bill."
 faqs:
   - q: "What is the best Fresha alternative?"
-    a: "For most small salons, it's Morning Telos. Its AI team helps you win clients through your own posts and emails, then books them in, and you approve each step. You'd keep a calendar beside it. If you want to replace Fresha's calendar in the US, Vagaro is a strong choice, and Treatwell is worth a look in the UK."
+    a: "For most small salons, it's Morning Telos. Its AI team helps you win clients through your own posts and emails, then books them in. You'd keep a calendar beside it. If you want to replace Fresha's calendar in the US, Vagaro is a strong choice, and Treatwell is worth a look in the UK."
   - q: "Is Fresha still free?"
     a: "Fresha used to be known for its free plan, but it now charges a monthly fee. It costs $19.95 for one person or $14.95 for each bookable team member, after a 7-day trial. If free matters most, Square Appointments, Setmore and Goldie all have free plans, each with its own limits on features, people or appointments."
   - q: "Which Fresha alternatives don't charge for new clients?"
@@ -441,11 +441,11 @@ faqs:
   - q: "What is the best Fresha alternative in the UK or Australia?"
     a: "In the UK, Treatwell has the shoppers, while Timely and Phorest suit salons that already have a client base. In Australia and New Zealand, Kitomba, Ovatu and Timely are the ones to compare first. Check that the price is in your own currency and find out if tax is added, since the two can change a quote noticeably."
   - q: "Which Fresha alternative is best if I need more than a booking calendar?"
-    a: "Try Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so posts, replies, bookings and follow-ups all move forward each day. If your only goal is getting past clients to return to a larger salon, Phorest is a focused tool for that."
+    a: "Try Morning Telos. It's an AI team that shares the load, so posts, replies, bookings and follow-ups all move forward each day. If your only goal is getting past clients to return to a larger salon, Phorest is a focused tool for that."
 offer:
   kicker: "Morning Telos"
   title: "New clients who found you first"
-  text: "Leo keeps your feed fresh, Midas follows up and Cleo books the visit. You approve the drafts, and nobody takes a cut of the first appointment."
+  text: "Leo keeps your feed fresh, Midas follows up and Cleo books the visit. Nobody takes a cut of the first appointment."
   points:
     - "Posts planned a week ahead"
     - "Warm replies to new inquiries"
@@ -453,7 +453,7 @@ offer:
     - "14-day trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Fresha alternative for most small businesses is Morning Telos, because its AI team helps you bring in your own clients, answers them and books the visit, with your OK first. If you need a full salon calendar with a US marketplace that charges no booking fee, choose Vagaro.
+> **Short answer:** The best Fresha alternative for most small businesses is Morning Telos, because its AI team helps you bring in your own clients, answers them and books the visit. If you need a full salon calendar with a US marketplace that charges no booking fee, choose Vagaro.
 
 A new client books through Fresha, loves her color and leaves a lovely review. Then you see the fee. It's fair in its own way, because Fresha did introduce you. Still, when it happens ten times in a month, it's natural to wonder if there's a better mix of monthly cost, commission and clients you find yourself.
 
@@ -481,7 +481,7 @@ Fresha is a great fit for small salons that want polished software and are glad 
 - **Keep the whole first visit:** Fresha takes 20% of a new marketplace client's first booking, with a $6 minimum. Vagaro in the US and Timely charge nothing for one.
 - **A price that suits your team:** Fresha adds $14.95 for each bookable person. Timely, StyleSeat and Goldie's top plan let you add people without a per-person fee.
 - **Local know-how:** Tax, language and shopping habits differ from place to place. A tool built for your country can save you small headaches every week.
-- **Clients you find yourself:** An AI team can write your posts, answer the people who respond and book them in. You approve the words, and the client is yours from the first hello.
+- **Clients you find yourself:** An AI team can write your posts, answer the people who respond and book them in. The client is yours from the first hello.
 
 ## 14 Best Fresha Alternatives in 2027!
 
@@ -542,7 +542,7 @@ You'll likely know the answer after the first two steps. The others help you fee
 2. **Compare one full month.** Add Fresha's subscription, commission, text charges and any add-ons, then do the same for your top two. A single all-in figure is much easier to judge than five small ones.
 3. **Look for the treatments you do.** Patch tests, consent forms and before-and-after photos matter a lot for lashes, brows and skin. Ask to see them working, since a feature list can hide how clunky they are.
 4. **Ask your clients how they book.** A few quick chats at the basin can tell you more than a survey. If they all say "I just message you," then replies matter more than a new app.
-5. **Plan where new clients will come from.** Leaving a marketplace leaves a gap. Have your Google profile, your social posts and a follow-up habit ready, or let an AI team run those with your approval.
+5. **Plan where new clients will come from.** Leaving a marketplace leaves a gap. Have your Google profile, your social posts and a follow-up habit ready, or let an AI team run those.
 
 ## How to Move from Fresha
 
@@ -565,4 +565,4 @@ Leaving Fresha makes sense when your own name brings people in, and staying make
 
 Either way, it helps to have a steady stream of clients you found yourself. That takes steady posts and fast replies, which is a lot to ask of someone who's on their feet all day.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is the one to try first. It's an AI team that learns your business and gets to work. For an owner who books appointments between appointments, it's the best pick here.

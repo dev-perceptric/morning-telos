@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing Black Friday emails by hand?"
-  text: "A full Black Friday week can mean eight or more emails, all due while you're busy with customers. An AI teammate can write the whole series from one note about your deal and hold each email for your OK."
+  text: "A full Black Friday week can mean eight or more emails, all due while you're busy with customers. An AI teammate can write the whole series from one note about your deal."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Black Friday emails, drafted for you"
-  text: "Cyrus writes your Black Friday series in your voice, from the first teaser to the thank-you. You get a test copy of each email, and nothing sends until you approve it."
+  text: "Cyrus writes your Black Friday series in your voice, from the first teaser to the thank-you. You get a test copy of each email."
   points:
     - "The full week planned from one note"
     - "Real end dates in every email"
     - "Sent from your own Gmail or Outlook"
     - "Only to people who know your business"
   cta: "Start your free trial"
-promo: "Black Friday creeping up again? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) can draft every email for the week and wait for your OK on each test before anything sends."
+promo: "Black Friday creeping up again? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) can draft every email for the week."
 templates:
   teasers:
     - title: "Save the date"
@@ -664,9 +664,9 @@ Not every business discounts on Black Friday. These keep you in touch with custo
 
 ## Give the Series to Cyrus
 
-In Morning Telos, email campaigns belong to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. Tell him your deal and the dates in a chat message, and he drafts the teaser, early access, launch, reminders and thank-you in your voice. You get a test of each one first. Once you approve, he sends from your own Gmail or Outlook a few at a time. That suits a small list of past customers better than a very large one, and he only emails people who already know your business.
+In Morning Telos, email campaigns belong to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. Tell him your deal and the dates in a chat message, and he drafts the teaser, early access, launch, reminders and thank-you in your voice. You get a test of each one first. He sends from your own Gmail or Outlook a few at a time. That suits a small list of past customers better than a very large one, and he only emails people who already know your business.
 
-Black Friday emails bring replies like "Can I use this for two rooms?" or "Do you have a date in March?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the visit and follow up on any quote, and he waits for your OK too.
+Black Friday emails bring replies like "Can I use this for two rooms?" or "Do you have a date in March?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the visit and follow up on any quote.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 

@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Review replies drafted for your HVAC shop"
-  text: "Irene writes reply drafts in your voice for good and bad reviews, using what she knows about your services and service area. You read each one, approve it and paste it into Google."
+  text: "Irene writes reply drafts in your voice for good and bad reviews, using what she knows about your services and service area. You paste the one you like into Google."
   points:
     - "Reply drafts in your voice"
     - "Knows your services and area"
     - "Bad reviews flagged for you"
     - "Install quotes followed up by Midas"
   cta: "Start your free trial"
-promo: "Busy season is when reviews pile up and replies slip. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) writes a reply draft for each review in your voice, and you paste it in once you've approved it."
+promo: "Busy season is when reviews pile up and replies slip. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) writes a reply draft for each review in your voice, and you paste it in."
 templates:
   five_star:
     - title: "Short thank you"
@@ -204,7 +204,7 @@ faqs:
   - q: "How fast should I reply to HVAC reviews?"
     a: "Within a day or two. During the summer and winter rush, set aside a few minutes each morning to work through new reviews so none sit for a week."
   - q: "Can AI write review replies for my HVAC company?"
-    a: "Yes. Morning Telos's Irene writes reply drafts in your voice using what she knows about your services. You approve each one and paste it into Google, since Morning Telos doesn't post on review sites itself."
+    a: "Yes. Morning Telos's Irene writes reply drafts in your voice using what she knows about your services. You paste each one into Google yourself, since Morning Telos doesn't post on review sites."
 ---
 > **Short answer:** A good HVAC review reply thanks the customer by name, mentions the job or the tech, and moves any problem to a phone call or email. For example: "Thanks, [Name]. We're glad [Tech name] got your furnace running again on such a cold night."
 
@@ -287,7 +287,7 @@ Some reviews don't fit any group. These cover people you can't find in your reco
 
 In Morning Telos, review replies go to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. She knows your services, service area and tone from your website, so a reply to a no-heat review sounds like your shop. Send her the review in the chat and she writes a draft. Bad reviews come to you to decide on next steps.
 
-Morning Telos doesn't post on Google, Yelp or Facebook, and it doesn't call or text customers. You approve the draft and paste it into your review site. When a review is about an install quote, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can follow up on that quote by email from your inbox.
+Morning Telos doesn't post on Google, Yelp or Facebook, and it doesn't call or text customers. You paste the draft into your review site. When a review is about an install quote, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can follow up on that quote by email from your inbox.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -322,4 +322,4 @@ Some complaints can be stopped before they're written. During a heat wave, when 
 
 ## Keep Your Reviews Working for You
 
-Every reply you write shows the next homeowner how your shop treats people. If review replies keep slipping during the summer and winter rush, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-hvac-companies) and let Irene write the drafts for your OK. See how the team helps HVAC companies and other trades on the [home services page](/solutions/home-services/).
+Every reply you write shows the next homeowner how your shop treats people. If review replies keep slipping during the summer and winter rush, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-hvac-companies) and let Irene write the drafts. See how the team helps HVAC companies and other trades on the [home services page](/solutions/home-services/).

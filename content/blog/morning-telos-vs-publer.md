@@ -16,19 +16,19 @@ faqs:
   - q: "Does Morning Telos or Publer have a free plan?"
     a: "Publer has a free plan with 3 social accounts, 10 scheduled posts for each and no X. It also has trials of the paid plans, 7 days for Professional and 14 for Business. Morning Telos has a 14-day trial with no card needed, and paid plans start at $49 a month once it's finished."
   - q: "Which is best for small businesses that need more than bulk scheduling?"
-    a: "Go with Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, and for most businesses a quick reply to a lead is worth more than a tenth scheduled post. When bulk scheduling truly is the whole job, Publer does it well for a few dollars."
+    a: "Go with Morning Telos. It's an AI team that takes real work off your plate, and for most businesses a quick reply to a lead is worth more than a tenth scheduled post. When bulk scheduling truly is the whole job, Publer does it well for a few dollars."
 offer:
   kicker: "Morning Telos"
   title: "Posts out, and leads answered the same day"
-  text: "Leo drafts the week's posts from your listings and notes. Midas writes back to the people who ask, and you approve both."
+  text: "Leo drafts the week's posts from your listings and notes. Midas writes back to the people who ask."
   points:
     - "Captions drafted from the facts you give"
-    - "New leads get a reply to approve fast"
+    - "One price for the whole team"
     - "Follow-ups that don't get forgotten"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Publer is the better tool for getting a lot of finished posts onto a lot of accounts. It's free for 3 accounts and [$5/month](https://publer.com/plans) for one on its first paid plan. Morning Telos, at $49/month, is the better choice if you need the posts written in the first place, or if leads go cold while you're out working. Leo writes, Midas replies, and you approve both.
+> **Short answer:** Publer is the better tool for getting a lot of finished posts onto a lot of accounts. It's free for 3 accounts and [$5/month](https://publer.com/plans) for one on its first paid plan. Morning Telos, at $49/month, is the better choice if you need the posts written in the first place, or if leads go cold while you're out working. Leo writes, Midas replies.
 
 Spring is a funny time to be a real estate agent. You have more to post about than at any other time of year, and less time to do it. There are three new listings, an open house on Sunday, and eleven people waiting to hear from you.
 
@@ -36,7 +36,7 @@ Spring is a funny time to be a real estate agent. You have more to post about th
 
 Agents make a good test case, because they need both kinds of help. If you sell something else, swap "listing" for "product" and most of this will still fit. 🏡
 
-**Publer is a low-cost social media scheduler, priced by the account, for people who prepare posts in bulk, while Morning Telos is an AI team that drafts social posts, lead replies and follow-up emails for a small business and sends them after the owner approves.**
+**Publer is a low-cost social media scheduler, priced by the account, for people who prepare posts in bulk, while Morning Telos is an AI team that drafts social posts, lead replies and follow-up emails for a small business and sends them.**
 
 ## Morning Telos vs Publer at a Glance
 
@@ -165,4 +165,4 @@ Publer is proof that a scheduler can be cheap and thoughtful at once. For anyone
 
 A post is only the start of a sale, though. Someone has to answer the person who saw it, and in spring that someone is usually driving.
 
-[Morning Telos](/) helps with both ends, as an AI team that does the work for your business, with your OK before anything goes out. Try writing down one small story from each home or job you visit this week. Those are the posts people remember, and now you'll have the raw material ready.
+[Morning Telos](/) helps with both ends, as an AI team that picks up the jobs you keep saving for tonight. Try writing down one small story from each home or job you visit this week. Those are the posts people remember, and now you'll have the raw material ready.

@@ -16,11 +16,11 @@ faqs:
   - q: "Does BrightLocal or Local Falcon have a free plan?"
     a: "Local Falcon gives new accounts 100 free credits with no card, which covers two 7x7 map scans. BrightLocal gives you 14 days free, also without a card, and it has free tools you can keep using, such as a Google review link maker and a local search results checker. Neither one has a full free plan."
   - q: "What's best for a small local business that needs help beyond map rankings?"
-    a: "Consider Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Theseus plans local topics, and Leo drafts Google posts that you can paste into your profile. It has no map grid and doesn't manage listings, so keep BrightLocal or Local Falcon for those jobs."
+    a: "Consider Morning Telos, a whole AI team for one flat monthly price. Theseus plans local topics, and Leo drafts Google posts that you can paste into your profile. It has no map grid and doesn't manage listings, so keep BrightLocal or Local Falcon for those jobs."
 offer:
   kicker: "Morning Telos"
   title: "Give your local marketing a team"
-  text: "Theseus plans the local topics worth covering and Leo drafts your posts. You read everything first and approve what you like."
+  text: "Theseus plans the local topics worth covering and Leo drafts your posts."
   points:
     - "Local keyword ideas"
     - "Google post drafts to paste in"
@@ -153,7 +153,7 @@ If the extra calls come while you're on a job, [RiseLocale](https://riselocale.c
 
 - **Pick BrightLocal if:** your details are messy around the web, or you look after 20 or more locations and want one bill for everything.
 - **Pick Local Falcon if:** you want to scan lots of keywords, or you care about AI answers in each part of town.
-- **Pick Morning Telos if:** you want an AI team that does the work after the scan, from topics to post drafts, with your OK each time.
+- **Pick Morning Telos if:** you want an AI team that does the work after the scan, from topics to post drafts.
 
 For your next step, you might like our [Google Business Profile post templates](/blog/google-business-profile-post-templates/) and [review request templates](/blog/review-request-templates/). If you have dozens of locations, [BrightLocal vs Yext](/blog/brightlocal-vs-yext/) is worth a read too.
 
@@ -165,4 +165,4 @@ BrightLocal helps you run local SEO from end to end, and Local Falcon shows you,
 
 Pick one keyword, scan it, and fix the first weak spot you find. Small, steady changes add up nicely in local search.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is a helpful partner to either tool. Good luck turning those pins green.
+For businesses that want an AI team that learns their business and gets to work, Morning Telos is a helpful partner to either tool. Good luck turning those pins green.

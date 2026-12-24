@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Fill the role without living in your inbox"
-  text: "Leo drafts a run of hiring posts from your job notes, and Cleo offers interview times that fit your calendar. You approve what goes out."
+  text: "Leo drafts a run of hiring posts from your job notes, and Cleo offers interview times that fit your calendar."
   points:
     - "Fresh wording for every repost"
     - "Pay and hours stated the same way each time"
     - "Interview times that fit your day"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
-promo: "Reposting the same opening gets stale by week two. [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos can write new versions from one set of job notes, and you approve each before it's shared."
+promo: "Reposting the same opening gets stale by week two. [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos can write new versions from one set of job notes."
 templates:
   quick:
     - title: "The plain one"

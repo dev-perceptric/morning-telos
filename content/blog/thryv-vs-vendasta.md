@@ -16,11 +16,11 @@ faqs:
   - q: "Do Thryv and Vendasta offer a free trial?"
     a: "Both do, and neither one asks for a card. Thryv's lasts 30 days and gives you limited access to its larger Signature plan. Vendasta's lasts 14 days and is aimed at agencies trying out the platform. Before Thryv's trial ends, ask which features you haven't been able to see, so the paid version holds no surprises."
   - q: "Which is best for small businesses that need more than listings and reviews?"
-    a: "Morning Telos suits shops that get found but don't always follow up. It's an AI team that does the work for your business, with your OK before anything goes out, so new leads hear back and quotes get chased. If your main worry is wrong opening hours all over the internet, Thryv is the better place to start."
+    a: "Morning Telos suits shops that get found but don't always follow up. It's an AI team that learns your business and gets to work, so new leads hear back and quotes get chased. If your main worry is wrong opening hours all over the internet, Thryv is the better place to start."
 offer:
   kicker: "Morning Telos"
   title: "You've been found. Now what?"
-  text: "Midas replies to the lead, Cleo books the visit and Irene answers the questions in between. You see every message first, and nothing goes out without your OK."
+  text: "Midas replies to the lead, Cleo books the visit and Irene answers the questions in between. You see every message first."
   points:
     - "You hold the account, with no middleman"
     - "Quotes followed up until there's an answer"

@@ -17,11 +17,11 @@ faqs:
   - q: "Does Zendesk or Intercom have a free plan?"
     a: "Neither has a free plan. Both offer a 14-day free trial with no credit card. Zendesk's trial gives you Suite Professional, and startups can apply for a 6-month Suite trial for up to 50 agents. Intercom offers a large discount for early-stage startups with under $10M raised and 15 or fewer employees."
   - q: "Which is best for small businesses that need more than a help desk?"
-    a: "Morning Telos is the strongest pick for small teams. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene drafts replies from your own knowledge in Gmail, Outlook or Zendesk. It has no chat bubble for your website, so if live chat matters most, Intercom is the better fit."
+    a: "Morning Telos is the strongest pick for small teams. It gives you an AI team for the work that piles up while you're with customers. Irene drafts replies from your own knowledge in Gmail, Outlook or Zendesk. It has no chat bubble for your website, so if live chat matters most, Intercom is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Customer replies written by your AI team"
-  text: "Irene answers customer emails from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands tricky ones to you. Nothing goes out without your OK."
+  text: "Irene answers customer emails from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands tricky ones to you."
   points:
     - "Works inside Zendesk or your inbox"
     - "Answers from your own knowledge"
@@ -29,7 +29,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Zendesk if you want email ticketing at a low starting price and room to add chat, phone and IVR later. Pick Intercom if you want an AI agent answering first on chat, email and phone, paid per resolved conversation. For small businesses that answer customers by email and want each reply drafted for their OK, Morning Telos works inside Zendesk.
+> **Short answer:** Pick Zendesk if you want email ticketing at a low starting price and room to add chat, phone and IVR later. Pick Intercom if you want an AI agent answering first on chat, email and phone, paid per resolved conversation. For small businesses that answer customers by email and want each reply drafted, Morning Telos works inside Zendesk.
 
 Your inbox is full of the same five questions, and a few urgent ones are hiding underneath. You need a help desk, and two names keep coming up. Both have AI now, both have live chat, and both charge per person. So where's the real difference?
 
@@ -137,7 +137,7 @@ Zendesk and Intercom are built for support teams. Many small businesses have one
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-[Irene](/ai-employees/ai-customer-support/), the customer support teammate in Morning Telos, answers customers from your business's own knowledge in Gmail, Outlook, Zendesk or Help Scout. Each reply waits for your OK before it sends. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. If a support email is really a new lead, [Midas](/ai-employees/ai-sales-rep/) can reply and book the call.
+[Irene](/ai-employees/ai-customer-support/), the customer support teammate in Morning Telos, answers customers from your business's own knowledge in Gmail, Outlook, Zendesk or Help Scout. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. If a support email is really a new lead, [Midas](/ai-employees/ai-sales-rep/) can reply and book the call.
 
 Know the limits. Morning Telos has no chat bubble or live chat widget for your website, and it doesn't answer phone calls. Of the two help desks here, it connects only to Zendesk, so if you already use Zendesk, Irene works inside it. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
 
@@ -149,7 +149,7 @@ Know the limits. Morning Telos has no chat bubble or live chat widget for your w
 - **Pick Zendesk if:** you expect to add phone support with IVR and skills-based routing later.
 - **Pick Intercom if:** customers reach you through chat on your site or app and expect fast answers.
 - **Pick Intercom if:** you want an AI agent that answers first and costs only when it resolves.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, answering customer emails in your inbox or in Zendesk.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, answering customer emails in your inbox or in Zendesk.
 
 Still weighing other help desks? The [Zendesk alternatives](/blog/zendesk-alternatives/) and [Intercom alternatives](/blog/intercom-alternatives/) lists cover more options.
 
@@ -159,6 +159,6 @@ Still weighing other help desks? The [Zendesk alternatives](/blog/zendesk-altern
 
 Zendesk is a ticket-first help desk with a low start and a long road to a full support suite. Intercom is an AI-first help desk where Fin answers on chat, email and phone before your team steps in.
 
-For a small business, the best help desk does more than sort tickets. It writes clear answers from what you know, sends the hard cases to you and waits for your OK before anything reaches a customer.
+For a small business, the best help desk does more than sort tickets. It writes clear answers from what you know and sends the hard cases to you.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option, and it fits right inside Zendesk.
+If you'd like a team to go with your tools, start with Morning Telos.

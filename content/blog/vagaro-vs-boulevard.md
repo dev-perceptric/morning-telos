@@ -16,11 +16,11 @@ faqs:
   - q: "How long does it take to move from Vagaro to Boulevard?"
     a: "Boulevard says to expect three to four weeks and around 15 hours of one person's time. An onboarding specialist helps with your menu, staff accounts and client data. Try to start at least six weeks before a busy season, so your team isn't learning a new checkout screen on a packed Saturday. Keep your old account open until booked visits have passed."
   - q: "What helps a salon market itself between appointments?"
-    a: "Morning Telos does, next to either app. It's an AI team that does the work for your business, with your OK before anything goes out: posts for Instagram and Facebook, win-back emails and replies to client questions. It has no treatment calendar or checkout. If you only want texts to clients about openings, the marketing tools inside Vagaro or Boulevard may be enough."
+    a: "Morning Telos does, next to either app. It's a whole AI team for one flat monthly price: posts for Instagram and Facebook, win-back emails and replies to client questions. It has no treatment calendar or checkout. If you only want texts to clients about openings, the marketing tools inside Vagaro or Boulevard may be enough."
 offer:
   kicker: "Morning Telos"
   title: "Keep your chairs on people's minds"
-  text: "Leo plans posts from your latest work, and Cyrus writes to the clients you haven't seen in a while. You approve every one before it goes out."
+  text: "Leo plans posts from your latest work, and Cyrus writes to the clients you haven't seen in a while."
   points:
     - "A week of posts drafted at a time"
     - "Win-back notes in your own voice"
@@ -149,14 +149,14 @@ Morning Telos takes on that part. [Leo](/ai-employees/ai-social-media-manager/) 
 
 ![Leo the AI social media manager in Morning Telos, with a week of posts to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Nothing is sent until you approve it. Morning Telos doesn't book treatments, take payments or answer the phone, so it works beside your salon app. Plans start at $49 a month after a 14-day trial. If you run a med spa, keep it to public marketing, and ask about a HIPAA agreement before you share patient details.
+Morning Telos doesn't book treatments, take payments or answer the phone, so it works beside your salon app. Plans start at $49 a month after a 14-day trial. If you run a med spa, keep it to public marketing, and ask about a HIPAA agreement before you share patient details.
 
 ## Which Should You Pick?
 
 - **Pick Vagaro if:** you're starting out, you have simple services, you want marketplace clients, or every dollar has a job right now.
 - **Pick Boulevard if:** you have a full book, a front desk and long appointments, or you run a med spa that needs charts and sign-offs.
 - **Wait a season if:** you have five providers and you're happy. The jump in price makes more sense once hire number six is real.
-- **Add Morning Telos if:** the posts and emails keep slipping, and you want an AI team that does the work, with your OK first.
+- **Add Morning Telos if:** the posts and emails keep slipping, and you want an AI team that keeps the follow-up and the marketing moving.
 
 [[OFFER]]
 
@@ -166,4 +166,4 @@ Vagaro gives you a lot of salon for the money, and it helps new people find you.
 
 Before you book the demo or start the trial, spend a week writing down two numbers: the gaps you couldn't fill, and the calls you couldn't take. They'll tell you more than any feature list, and they give you something real to ask about on the demo.
 
-Whichever app you choose, your chairs fill faster when people hear from you. Morning Telos gives you an AI team that does the work on posts and emails, with your OK first. Wishing you a smooth spring and a very full book.
+Whichever app you choose, your chairs fill faster when people hear from you. Morning Telos gives you an AI team that does the work on posts and emails. Wishing you a smooth spring and a very full book.

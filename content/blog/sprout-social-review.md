@@ -16,14 +16,14 @@ faqs:
   - q: "What are the best Sprout Social alternatives?"
     a: "Hootsuite is the nearest match for a big team, while Agorapulse and Vista Social cover similar jobs for less per month. Buffer is a friendly pick for one person. The full list of [Sprout Social alternatives](/blog/sprout-social-alternatives/) compares each one by price and by the kind of business it fits."
   - q: "What is the best option for more than social media management?"
-    a: "Morning Telos is the one to try when posting is only part of what's piling up. It's an AI team that does the work for your business, with your OK before anything goes out. Leo handles social posts while Irene drafts support replies and Midas follows up with leads. For deep social reports across many brands, Sprout is still the stronger tool."
+    a: "Morning Telos is the one to try when posting is only part of what's piling up. It's an AI team that works in the email, calendar and CRM you already use. Leo handles social posts while Irene drafts support replies and Midas follows up with leads. For deep social reports across many brands, Sprout is still the stronger tool."
 offer:
   kicker: "Morning Telos"
   title: "What if the posts were already written?"
   text: "Leo plans your week, writes each post in your voice and sends it to you for a quick yes. On Monday he tells you what worked and what to try next."
   points:
     - "Posts to eight networks, including Instagram, Facebook and LinkedIn"
-    - "You approve or edit every post"
+    - "Learns your business from your website"
     - "Seven teammates for email, sales, support and more"
     - "Free for 14 days, no card needed"
   cta: "Start your free trial"
@@ -135,7 +135,7 @@ The trial lasts 30 days and doesn't ask for a card. After that, the bill grows w
 
 Sprout does its job well, so people who leave usually have a different job in mind, or a smaller budget. Here are four places they go.
 
-1. **[Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-review)** suits owners who need the work taken off their plate. [Leo](/ai-employees/ai-social-media-manager/) plans a week of posts, writes them for eight networks and schedules them once you say yes. His teammates draft emails, follow up on quotes and answer support questions in the same workspace. It costs $49/month on Starter, whatever the size of your team, with monthly AI credits included. Leo doesn't reply to online reviews or track public conversations, so keep a separate tool for those.
+1. **[Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-review)** suits owners who need the work taken off their plate. [Leo](/ai-employees/ai-social-media-manager/) plans a week of posts, writes them for eight networks and schedules them. His teammates draft emails, follow up on quotes and answer support questions in the same workspace. It costs $49/month on Starter, whatever the size of your team, with monthly AI credits included. Leo doesn't reply to online reviews or track public conversations, so keep a separate tool for those.
 
 2. **Capybaroar**, from the team behind Morning Telos, is for people who like to run their own calendar. You can post to 14 networks, answer comments in one inbox and have an AI agent draft posts when you're stuck. [Solo is $15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=sprout-social-review) for 5 channels, and Pro is $49/month with unlimited team members and 5 brands.
 
@@ -166,6 +166,6 @@ Write down how many minutes you saved each week. At $199 or more per seat, that 
 
 Sprout Social is a polished, dependable tool, and teams with busy inboxes and regular reports get a lot from it. The seat price asks you to be sure, though, and the free trial gives you a fair way to find out.
 
-If your real trouble is that nobody has time to write the posts, or chase the leads they bring in, Morning Telos may be a better match. It's an AI team that does the work for your business, with your OK before anything goes out.
+If your real trouble is that nobody has time to write the posts, or chase the leads they bring in, Morning Telos may be a better match. It's an AI team that helps you start each day ahead.
 
 Why not start with a quick look at last month's messages? If you missed several, an inbox comes first. If there were hardly any, begin with better posts. Good luck out there.

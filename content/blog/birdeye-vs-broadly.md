@@ -16,7 +16,7 @@ faqs:
   - q: "Does Birdeye or Broadly have a free trial?"
     a: "Neither lists a free trial of its main plans, so a demo is the usual first step. You can still try before you pay. Birdeye's front desk AI, Myna, has a live line on its website that you can call and talk to like a patient would. Ask Broadly for a sample call that uses your own services."
   - q: "Which is best for a small business that needs more than reviews and calls?"
-    a: "Morning Telos covers the writing side of the business. It's an AI team that does the work for your business, with your OK before anything goes out, including inquiry replies, quote follow-ups and seasonal emails to past customers. It can't answer the phone or update your listings. If those are your biggest gaps, Broadly is a better place to begin."
+    a: "Morning Telos covers the writing side of the business. It's an AI team that helps you start each day ahead, including inquiry replies, quote follow-ups and seasonal emails to past customers. It can't answer the phone or update your listings. If those are your biggest gaps, Broadly is a better place to begin."
 offer:
   kicker: "Morning Telos"
   title: "Bring last year's customers back"
@@ -146,7 +146,7 @@ Think about last summer's customers. The dogs who boarded for a week in July and
 
 ![Cyrus in Morning Telos with a customer newsletter ready to review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos has an AI employee for that. [Cyrus](/ai-employees/ai-email-marketing/) writes the seasonal email in your voice, and [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers the people who write back asking for dates or a price. He also follows up any quote that's still open. You read each message first and approve it, and you can stop or change anything.
+Morning Telos has an AI employee for that. [Cyrus](/ai-employees/ai-email-marketing/) writes the seasonal email in your voice, and [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers the people who write back asking for dates or a price. He also follows up any quote that's still open.
 
 Broadly's top plan does include campaigns to bring customers back, so if you're already paying $699 you may be covered. For everyone else, Morning Telos starts at $49/month. It doesn't take calls, send texts or fix a listing, so think of it as the writer on your team while another tool minds the phone.
 
@@ -156,7 +156,7 @@ Broadly's top plan does include campaigns to bring customers back, so if you're 
 - **Pick Broadly if:** you want somebody else to set it all up before the busy season.
 - **Pick Birdeye if:** you run a clinic group and your front desk is buried in scheduling calls.
 - **Pick Birdeye if:** you have ten or more branches and need one standard for all of them.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, on inquiries, quotes and customer emails.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, on inquiries, quotes and customer emails.
 
 If neither one feels right, a lighter review tool may be enough. Compare [Birdeye vs NiceJob](/blog/birdeye-vs-nicejob/), or see how Broadly does against a bigger inbox in [Podium vs Broadly](/blog/podium-vs-broadly/).
 
@@ -168,4 +168,4 @@ Broadly is the natural choice for a local service or pet business that wants the
 
 Call both AI receptionists this week with the five questions above. You'll hear the difference, and so would your customers.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for the writing that's left over.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work.

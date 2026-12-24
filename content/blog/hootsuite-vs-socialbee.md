@@ -16,7 +16,7 @@ faqs:
   - q: "Does SocialBee or Hootsuite have a free version?"
     a: "There's no free plan on either side, so you'll be working with a trial. Both last 14 days. SocialBee opens its full Pro plan and doesn't ask for a card. Hootsuite lets you publish 10 to 20 posts a day while you test, with bulk scheduling switched off, and it starts billing when the two weeks are up."
   - q: "What should I use if my content categories keep running empty?"
-    a: "Look at Morning Telos. It gives you an AI team that does the work for your business and asks for your OK before anything goes out, so Leo writes fresh posts each week in place of a category you'd have to refill. If you already have plenty of evergreen tips and enjoy writing, SocialBee is the better buy."
+    a: "Look at Morning Telos. It gives you an AI team that does the work for your business, so Leo writes fresh posts each week in place of a category you'd have to refill. If you already have plenty of evergreen tips and enjoy writing, SocialBee is the better buy."
 offer:
   kicker: "Morning Telos"
   title: "Fresh posts every week, without refilling a thing"
@@ -153,7 +153,7 @@ Around month three, most category plans hit the same bump. The tips have all gon
 
 ![Leo's page in Morning Telos, with a weekly batch waiting for review and last week's results explained (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-[Leo](/ai-employees/ai-social-media-manager/), the social media manager on the Morning Telos team, starts that work for you. He reads your website to learn what you offer, plans the coming week and drafts every caption. You get a batch to look over, and nothing is published until you say yes. When you change a line, your edit helps teach him how you like things said.
+[Leo](/ai-employees/ai-social-media-manager/), the social media manager on the Morning Telos team, starts that work for you. He reads your website to learn what you offer, plans the coming week and drafts every caption. You get a batch to look over. When you change a line, your edit helps teach him how you like things said.
 
 There's one price for the whole team of eight AI employees: $49/month on Starter or $149/month on Pro, with a monthly allowance of AI credits in each. Leo doesn't post to Google Business Profile, and there's no category system to tinker with. If you enjoy arranging your own content, you may find SocialBee more fun.
 

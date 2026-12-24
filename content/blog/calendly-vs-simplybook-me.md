@@ -16,11 +16,11 @@ faqs:
   - q: "Which one is better for classes and group sessions?"
     a: "SimplyBook.me, in most cases. It handles class schedules, recurring appointments, memberships and packages, and you can set how many people fit in each session. Calendly offers group events on its paid plans, which works nicely for a webinar or an open house. It wasn't made for a weekly class timetable with members, though."
   - q: "Which is best for businesses that spend too long emailing about times?"
-    a: "If people already use your booking link, either tool will do. If they keep emailing to ask instead, Morning Telos can help. It's an AI team that does the work for your business, with your OK before anything goes out, and one teammate handles the back and forth in your inbox. It has no booking website of its own, so keep SimplyBook.me or Calendly for that."
+    a: "If people already use your booking link, either tool will do. If they keep emailing to ask instead, Morning Telos can help. It's an AI team that learns your business and gets to work, and one teammate handles the back and forth in your inbox. It has no booking website of its own, so keep SimplyBook.me or Calendly for that."
 offer:
   kicker: "Morning Telos"
   title: "For the people who email instead of clicking your link"
-  text: "Cleo reads the request, suggests times that are open and sends the invite. Irene answers the questions that come with it. Nothing goes out without your OK."
+  text: "Cleo reads the request, suggests times that are open and sends the invite. Irene answers the questions that come with it."
   points:
     - "Works from Gmail or Outlook"
     - "Offers only times that are free"
@@ -134,7 +134,7 @@ And if many of your clients still prefer to call, a booking page won't catch the
 
 Even with a lovely booking page, some people will write "Hi, do you have anything next week?" They're ready to come in, and they want a person to answer.
 
-[Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/) at Morning Telos, is there for exactly those messages. She checks your Google Calendar or Calendly, writes back with times that are really open, and sends the invite once you approve it. Her teammate [Irene](/ai-employees/ai-customer-support/) can answer the "Where do I park?" and "Do you take cards?" questions from the information you give her.
+[Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/) at Morning Telos, is there for exactly those messages. She checks your Google Calendar or Calendly, writes back with times that are really open and sends the invite. Her teammate [Irene](/ai-employees/ai-customer-support/) can answer the "Where do I park?" and "Do you take cards?" questions from the information you give her.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -144,7 +144,7 @@ There are limits to know about. Cleo doesn't connect to SimplyBook.me's calendar
 
 - **Pick Calendly if:** you book calls and consultations, you want the quickest possible setup, or your team shares incoming leads.
 - **Pick SimplyBook.me if:** you sell services or classes, several staff take bookings, or you need HIPAA features without a big budget.
-- **Add Morning Telos if:** people keep emailing to arrange a time, and you want an AI team that does the work of replying, with your OK first.
+- **Add Morning Telos if:** people keep emailing to arrange a time, and you want an AI team that does the work of replying.
 
 [[OFFER]]
 
@@ -154,4 +154,4 @@ Both tools are good at what they were made for, so your clients can settle this 
 
 A nice way to decide is to set up one real service in each trial and ask a friendly client to book it. Watch where they pause, because that tells you more than any table can.
 
-For the messages that never touch your booking page, Morning Telos is an AI team that does the work, with your OK first. We hope your calendar fills up with people you enjoy seeing.
+For the messages that never touch your booking page, Morning Telos is a whole AI team for one flat monthly price. We hope your calendar fills up with people you enjoy seeing.

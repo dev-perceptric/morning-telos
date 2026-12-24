@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus]
 manual:
   title: "Finding out about birthdays a day late?"
-  text: "Checking dates every morning is nobody's idea of fun. At the start of each month, give Cyrus the names on your birthday list and he'll draft a note for each one, ready for your OK."
+  text: "Checking dates every morning is nobody's idea of fun. At the start of each month, give Cyrus the names on your birthday list and he'll draft a note for each one."
   link_text: "See what Cyrus writes"
   link: "/ai-employees/ai-email-marketing/"
 offer:
@@ -18,7 +18,7 @@ offer:
   points:
     - "A different note for each person"
     - "Sent from your own email address"
-    - "You approve every wish"
+    - "Runs on the days you choose"
     - "14 days free, no card"
   cta: "Start your free trial"
 promo: "If you keep a list of birthdays, [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can turn it into a batch of drafts. Tell him \"Nadia, 12th, loves the lemon cake,\" and he'll write something Nadia would smile at."

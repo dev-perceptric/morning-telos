@@ -8,20 +8,20 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Pasting the same reply all day?"
-  text: "Finding the right saved reply, then fixing the name and details, still takes a few minutes per message. Your AI team can draft each answer from your own help content and wait for your OK."
+  text: "Finding the right saved reply, then fixing the name and details, still takes a few minutes per message. Your AI team can draft each answer from your own help content."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Support replies that fit the question"
-  text: "Irene reads each customer email and drafts a reply from what she knows about your business. Refunds, legal questions and upset customers go to you, and nothing is sent until you approve it."
+  text: "Irene reads each customer email and drafts a reply from what she knows about your business. Refunds, legal questions and upset customers go to you."
   points:
     - "Drafts from your own help content"
     - "Works in Gmail, Outlook, Zendesk and Help Scout"
     - "Hard cases handed to you"
     - "Repeat questions turned into an FAQ"
   cta: "Start your free trial"
-promo: "Saved replies still need someone to pick one and fill it in. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts the reply from your own help content, and you approve it with one click."
+promo: "Saved replies still need someone to pick one and fill it in. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts the reply from your own help content."
 templates:
   openers:
     - title: "Warm hello"
@@ -224,7 +224,7 @@ faqs:
   - q: "Where do I save canned responses?"
     a: "Most email apps and help desks let you save replies. They may be called templates, macros, snippets or saved replies. Pick one place, give each reply a clear name, and share the set with your team so everyone answers the same way."
   - q: "Can AI write my canned responses for me?"
-    a: "Yes. Morning Telos can draft a reply to each customer email from your own help content, so you don't have to pick and edit a saved reply. You review the draft and approve it before it goes out."
+    a: "Yes. Morning Telos can draft a reply to each customer email from your own help content, so you don't have to pick and edit a saved reply."
 ---
 > **Short answer:** A good canned response is short, uses the customer's name and leaves room for one line about their problem. For example: "Hi [Name], thanks for the details. I'm checking this now and I'll write back by [Time] today with an answer or an update."
 
@@ -305,7 +305,7 @@ Chat moves fast, so even pasting can fall behind. On website chat and WhatsApp, 
 
 In Morning Telos, support email belongs to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. Instead of picking a saved reply, she reads each message in Gmail, Outlook, Zendesk or Help Scout and drafts an answer from your own knowledge, like your prices, hours and policies. Refunds, legal questions and upset customers go to you. When the same question keeps coming in, she turns it into an FAQ.
 
-Sales questions that land in the support inbox go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. Every draft waits on the Approvals page until you say OK. Irene works in email and help desk tools only. Phone calls and website chat stay with you.
+Sales questions that land in the support inbox go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. Irene works in email and help desk tools only. Phone calls and website chat stay with you.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 

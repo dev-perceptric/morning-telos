@@ -611,4 +611,4 @@ If a price change is what's behind the delay, these [price increase emails](/blo
 
 Open your list of unpaid invoices and find the one that's been sitting there longest. You probably know which it is without looking. Pick a template, fill in the number, and send it before you have time to talk yourself out of it.
 
-For the ones after that, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=payment-reminder-email-templates) and have the drafts ready each week for your OK. If you keep the books for other people, the [accounting page](/solutions/accounting/) shows how the team fits in. You earned that money, and it's fine to ask for it.
+For the ones after that, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=payment-reminder-email-templates) and have the drafts ready each week. If you keep the books for other people, the [accounting page](/solutions/accounting/) shows how the team fits in. You earned that money, and it's fine to ask for it.

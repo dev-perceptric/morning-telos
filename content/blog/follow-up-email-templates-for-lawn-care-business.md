@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Fill next season before the grass grows"
-  text: "Cyrus drafts renewals, aeration reminders and win-back notes. Midas keeps after the quotes that are still open. Every email goes out from your Gmail or Outlook, once you've approved it."
+  text: "Cyrus drafts renewals, aeration reminders and win-back notes. Midas keeps after the quotes that are still open. Every email goes out from your Gmail or Outlook."
   points:
     - "Renewal emails drafted in winter"
     - "Open quotes checked every week"
     - "Lost customers invited back"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "It's hard to write emails with a trimmer in your hands. [Cyrus](/ai-employees/ai-email-marketing/), who looks after email in Morning Telos, drafts the seasonal ones for your past customers and sends you a test copy first, so you can check it between yards."
+promo: "It's hard to write emails with a trimmer in your hands. [Cyrus](/ai-employees/ai-email-marketing/), who looks after email in Morning Telos, drafts the seasonal ones for your past customers and sends you a test copy first."
 templates:
   quotes:
     - title: "Price from the address"
@@ -467,7 +467,7 @@ faqs:
   - q: "What's the best way to get lawn customers back?"
     a: "Ask why they left, and mean it. Then offer something specific, like their old day at a set price. Early spring works best, because that's when last year's plan has worn off and the mower won't start. Write once or twice, then let it go if they don't answer."
   - q: "Can AI send follow-up emails to my lawn care customers?"
-    a: "Yes, with your OK. Cyrus in Morning Telos drafts renewals and seasonal emails to your past customers, and Midas checks in on open quotes. You read each one before it's sent from your own inbox. It doesn't plan mowing routes or take card payments, so keep your usual app for those. Starter is $49 a month."
+    a: "Yes. Cyrus in Morning Telos drafts renewals and seasonal emails to your past customers, and Midas checks in on open quotes. It doesn't plan mowing routes or take card payments, so keep your usual app for those. Starter is $49 a month."
 sources:
   - title: "15 U.S. Code 7704: rules for commercial email"
     url: "https://www.law.cornell.edu/uscode/text/15/7704"

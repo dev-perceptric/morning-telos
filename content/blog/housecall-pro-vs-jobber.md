@@ -16,11 +16,11 @@ faqs:
   - q: "Does Housecall Pro or Jobber have a free plan?"
     a: "Neither has a free plan. Housecall Pro gives a 14-day free trial with full access to its Max plan and no credit card. Jobber gives a 14-day free trial with Plus plan features, except paid add-ons, and no credit card. Both let you test with real jobs before you pay."
   - q: "Which is best for small businesses that need more than scheduling jobs?"
-    a: "Morning Telos pairs well with either app. It gives you an AI team that does the work for your business, with your OK before anything goes out, from replying to email leads to booking estimate visits and following up quotes. If you need an AI that answers your phone, Jobber's Receptionist add-on is the narrower fit."
+    a: "Morning Telos pairs well with either app. It gives you an AI team that shares the load, from replying to email leads to booking estimate visits and following up quotes. If you need an AI that answers your phone, Jobber's Receptionist add-on is the narrower fit."
 offer:
   kicker: "Morning Telos"
   title: "Leads answered and estimates booked for you"
-  text: "Midas replies to new leads and follows up every quote, and Cleo books the estimate visit in your calendar. Nothing goes out without your OK."
+  text: "Midas replies to new leads and follows up every quote, and Cleo books the estimate visit in your calendar."
   points:
     - "Replies to email and web leads"
     - "Books visits in Google Calendar"
@@ -133,7 +133,7 @@ If you also want a CRM view of every customer, the roundup of [CRMs for electric
 
 Don't expect Morning Telos to replace either app. It has no dispatch board, job tracking, invoicing or payments, and it doesn't answer the phone or send texts. Housecall Pro or Jobber should still run your jobs.
 
-It helps with the office work that happens before the job is booked. Many leads arrive by email or web form, and they need a quick, friendly reply before a competitor calls them back. Morning Telos gives the business 8 AI employees, and the owner approves their work before anything goes out.
+It helps with the office work that happens before the job is booked. Many leads arrive by email or web form, and they need a quick, friendly reply before a competitor calls them back. Morning Telos gives the business 8 AI employees.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -143,7 +143,7 @@ It helps with the office work that happens before the job is booked. Many leads 
 
 - **Pick Housecall Pro if:** you run an HVAC, plumbing or electrical team of five or more, you sell good-better-best options, or customer financing helps you close installs.
 - **Pick Jobber if:** you're a solo pro or small crew in lawn care, cleaning or another trade, you want the lowest starting price, or you want quotes and invoices followed up for you.
-- **Add Morning Telos if:** you want an AI team that does the work, with your OK first, so email leads get answered and estimate visits get booked while you're on a job.
+- **Add Morning Telos if:** you want an AI team that helps you start each day ahead, so email leads get answered and estimate visits get booked while you're on a job.
 
 [[OFFER]]
 
@@ -151,6 +151,6 @@ It helps with the office work that happens before the job is booked. Many leads 
 
 Housecall Pro is the better pick for growing home service teams that sell big jobs with price books, proposals and financing. Jobber is the better pick for solo pros and small crews who want a low price and steady follow-ups on quotes and invoices.
 
-Running the job is only part of the work, though. The best setup also answers every new lead fast, books the estimate and keeps your name in front of local customers, and it checks with you before anything goes out.
+Running the job is only part of the work, though. The best setup also answers every new lead fast, books the estimate and keeps your name in front of local customers.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to pair with your field service app.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try.

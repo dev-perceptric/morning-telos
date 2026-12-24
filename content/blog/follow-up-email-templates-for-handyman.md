@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "An office helper for a one-person business"
-  text: "Midas follows up your open quotes and Cyrus writes to past customers when a season changes. The emails sound like you, come from your own inbox and wait for your OK."
+  text: "Midas follows up your open quotes and Cyrus writes to past customers when a season changes. The emails sound like you and come from your own inbox."
   points:
     - "Every small quote gets a check-in"
     - "Old customers hear from you again"
     - "One flat price, no per-user fees"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Most handymen are better with a drill than a keyboard, and that's fine. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, turns a line like \"quoted Pat for the gate and two shelves\" into a ready-to-send email you can approve from the truck."
+promo: "Most handymen are better with a drill than a keyboard, and that's fine. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, turns a line like \"quoted Pat for the gate and two shelves\" into a ready-to-send email while you're still in the truck."
 templates:
   quotes:
     - title: "Price for a short list"
@@ -595,7 +595,7 @@ faqs:
   - q: "Can I email old customers to drum up work?"
     a: "Yes, in the US you can write to people who've hired you, as long as you follow the email rules. A note that promotes your services needs your mailing address and an easy way to say stop. Two or four a year is plenty, and mentioning their house by name keeps it personal."
   - q: "Can AI handle follow-up emails for a one-person handyman business?"
-    a: "It can take care of the drafting. In Morning Telos, Midas writes quote check-ins and Cyrus writes to past customers, and you approve each email before it goes out from your own Gmail or Outlook. Starter is $49 a month for the whole workspace, after a 14-day trial without a card."
+    a: "It can take care of the drafting. In Morning Telos, Midas writes quote check-ins and Cyrus writes to past customers. Starter is $49 a month for the whole workspace, after a 14-day trial without a card."
 sources:
   - title: "CSLB: Handyperson exemption to increase to $1,000 in 2025"
     url: "https://www.cslb.ca.gov/Resources/PressReleases/2024/AB2622.FINAL.pdf"

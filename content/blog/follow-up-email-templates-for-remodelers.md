@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Patient follow-up for slow decisions"
-  text: "Midas drafts check-ins on open proposals, and Cyrus stays in touch with past clients and the people who weren't ready yet. The emails go out from your own Gmail or Outlook after you've approved them."
+  text: "Midas drafts check-ins on open proposals, and Cyrus stays in touch with past clients and the people who weren't ready yet. The emails go out from your own Gmail or Outlook."
   points:
     - "Open proposals tracked for you"
     - "Past clients kept warm all year"
@@ -554,7 +554,7 @@ faqs:
   - q: "Should I follow up with people who said they aren't ready?"
     a: "Yes, as long as they've agreed to it. Many will remodel within a couple of years, and they'll go with someone they remember fondly. Ask how often you may write, note the season they mentioned and keep your promise. A twice-a-year email with one good photo is enough."
   - q: "Can AI follow up with remodeling leads for me?"
-    a: "It can draft the emails and remember the dates. In Morning Telos, Midas tracks each lead and writes the next check-in, and Cyrus writes to past clients. You approve what gets sent, and the price is a flat $49 a month on Starter. If you'd like automatic email sequences with forms, Claritia is a good fit."
+    a: "It can draft the emails and remember the dates. In Morning Telos, Midas tracks each lead and writes the next check-in, and Cyrus writes to past clients. The price is a flat $49 a month on Starter. If you'd like automatic email sequences with forms, Claritia is a good fit."
 sources:
   - title: "15 U.S. Code 7702: commercial and transactional email defined"
     url: "https://www.law.cornell.edu/uscode/text/15/7702"
@@ -650,7 +650,7 @@ You can do this by hand with a spreadsheet: name, room, the reason they paused, 
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
-Morning Telos suits the one-to-one side of it. When Midas drafts a note to the couple with the galley kitchen, it lands on your Approvals page with the reason it needs your eyes. In this example it's a heating quote that mentions financing, and yours might mention a start date.
+Morning Telos suits the one-to-one side of it. When Midas drafts a note to the couple with the galley kitchen, it tells you why now is a good time to write. In this example it's a heating quote that mentions financing, and yours might mention a start date.
 
 ![The Approvals page in Morning Telos with a quote follow-up flagged for the owner to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 

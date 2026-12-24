@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best GoHighLevel alternatives?"
     a: "Morning Telos suits owners who want an AI team to reply to leads and follow up quotes from their own inbox. Thryv suits local service businesses that want invoices, payments and listings in one place. Keap is a CRM with marketing automation, and HubSpot has free CRM tools for up to 2 users."
   - q: "What is the best option for small businesses that need more than a CRM?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns and social posts. It doesn't text or take calls, so if missed call text-back matters most, GoHighLevel fits better."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that shares the load, from lead replies and quote follow-ups to email campaigns and social posts. It doesn't text or take calls, so if missed call text-back matters most, GoHighLevel fits better."
 offer:
   kicker: "Morning Telos"
   title: "Lead follow-up, done by your AI team"
-  text: "Midas replies to new leads and follows up quotes from your own inbox, and Leo plans your posts. Nothing goes out without your OK."
+  text: "Midas replies to new leads and follows up quotes from your own inbox, and Leo plans your posts."
   points:
     - "Lead replies from Gmail or Outlook"
     - "Keeps your CRM up to date"
-    - "You approve before anything sends"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -143,7 +143,7 @@ It's a weaker fit for owners who want to hand off the work itself, or who don't 
 
 GoHighLevel gives you tools to build almost any marketing system. Some owners find the build is the hard part. Others want someone, or something, to write the replies and chase the quotes for them. Some want invoices, payments and listings to sit closer to the center. These are the tools they often look at next.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't text or take calls.
+1. **[Morning Telos](/)**: An AI team that learns your business and gets to work. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't text or take calls.
 2. **[Thryv](https://www.thryv.com/)**: Software for local service businesses, with booking, estimates, invoices, ThryvPay and listings, plus done-for-you marketing from Thryv staff. Its marketing plans start at [$99/month](https://www.thryv.com/pricing/), so ask sales whether booking and invoicing cost extra.
 3. **[Keap](https://keap.com/)**: A CRM with marketing automation for following up with leads by email and text. It starts at [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts.
 4. **[HubSpot](https://www.hubspot.com/)**: A CRM platform with free tools for up to 2 users and paid hubs for marketing, sales and service as you grow.
@@ -162,4 +162,4 @@ GoHighLevel is a strong choice for agencies and for owners who want one login fo
 
 Plan for two things. You'll build most of the system yourself, and your monthly bill grows with texts, calls, email and AI. Use the 14-day trial to set up one real workflow before you commit.
 
-If you want the follow-up written and sent for you instead, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you want the follow-up written and sent for you instead, Morning Telos is worth a look. It is an AI team that works in the email, calendar and CRM you already use.

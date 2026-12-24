@@ -16,11 +16,11 @@ faqs:
   - q: "Do GoHighLevel and Vendasta have free plans?"
     a: "GoHighLevel has no free plan, but every plan comes with a 14-day free trial. Vendasta lets you sign up free with no credit card, so you can look around before you choose a plan. Some parts stay locked until you pay, including payments, email campaigns and outside Marketplace products."
   - q: "Which is best for small businesses that need more than agency software?"
-    a: "Morning Telos is the better fit for an owner who isn't reselling anything. It's an AI team that does the work for your business, with your OK before anything goes out, and one $49/month plan covers the workspace. If you run an agency and want client sub-accounts to resell, choose GoHighLevel."
+    a: "Morning Telos is the better fit for an owner who isn't reselling anything. It's an AI team that learns your business and gets to work, and one $49/month plan covers the workspace. If you run an agency and want client sub-accounts to resell, choose GoHighLevel."
 offer:
   kicker: "Morning Telos"
   title: "Your own leads, answered while you serve clients"
-  text: "Midas replies to new leads and follows up every quote from your inbox. Alexander shows you the week in real numbers. You approve each message first."
+  text: "Midas replies to new leads and follows up every quote from your inbox. Alexander shows you the week in real numbers."
   points:
     - "Works in Gmail or Outlook"
     - "Updates HubSpot, Pipedrive or Salesforce"
@@ -151,7 +151,7 @@ Many people reading this don't run an agency at all. An agency pitched them one 
 
 ![Morning Telos Contacts page with leads and their next steps (Example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Morning Telos skips the building. You get 8 AI employees with jobs already assigned. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up quotes from your Gmail or Outlook. Irene answers customers, and Leo keeps your social pages going. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and answers questions with real numbers from your connected apps. Drafts wait for your OK. Starter is [$49/month](https://chat.morningtelos.com/#signup) and includes monthly AI credits.
+Morning Telos skips the building. You get 8 AI employees with jobs already assigned. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up quotes from your Gmail or Outlook. Irene answers customers, and Leo keeps your social pages going. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and answers questions with real numbers from your connected apps. Starter is [$49/month](https://chat.morningtelos.com/#signup) and includes monthly AI credits.
 
 Agencies can put it to work on their own leads and follow-ups, too. It doesn't offer client sub-accounts or reselling, and it doesn't text or answer phones. For those, stay with one of the platforms above.
 
@@ -160,7 +160,7 @@ Agencies can put it to work on their own leads and follow-ups, too. It doesn't o
 - **Pick GoHighLevel if:** you have someone who loves building automations, your clients pay for leads and you want to keep contracts short.
 - **Pick Vendasta if:** you want to sell more services without hiring, and you have at least three clients ready to buy.
 - **Start on either Starter plan if:** you're testing the agency idea. The two cost within $2 of each other, and neither ties you down.
-- **Pick Morning Telos if:** you want your own leads, customers and posts handled, with your OK first.
+- **Pick Morning Telos if:** you want your own leads, customers and posts handled.
 
 For more detail on each platform, read the [GoHighLevel review](/blog/gohighlevel-review/) and the [Vendasta review](/blog/vendasta-review/). If you're a local service business, [GoHighLevel vs Thryv](/blog/gohighlevel-vs-thryv/) may be closer to your question.
 
@@ -172,4 +172,4 @@ GoHighLevel is the better pick for agencies that build their own systems and wan
 
 A good first step is to write down what your next three clients would buy and what you'd charge them. The right platform tends to become clear once those numbers are on paper.
 
-If the business you want to grow is your own, Morning Telos is the strongest option. Its AI team does the work and waits for your OK. Wishing you a full calendar and very few spreadsheets.
+If the business you want to grow is your own, Morning Telos is the strongest option. Its AI team does the work. Wishing you a full calendar and very few spreadsheets.

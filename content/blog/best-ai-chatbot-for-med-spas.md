@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo's social media page in Morning Telos with a weekly batch of posts to review (example data)"
-    known_for: "An AI team that does the work"
+    known_for: "An AI team that keeps your marketing moving"
     best_for_short: "Social posts and local reach"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI chatbots for med spas that want an AI team that does the work, with their OK first. You talk to each teammate in a chat, and they come back with finished drafts. Leo plans posts around your treatments and events. Theseus finds the questions people nearby ask before they try filler. Irene drafts replies to general questions, like hours or whether you offer gift cards. Client details and treatment questions stay in your med spa software.
+      Good AI chatbots save you a few clicks. Morning Telos takes on the whole job. You talk to each teammate in a chat, and they come back with finished drafts. Leo plans posts around your treatments and events. Theseus finds the questions people nearby ask before they try filler. Irene drafts replies to general questions, like hours or whether you offer gift cards. Client details and treatment questions stay in your med spa software.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-med-spas)**
 
@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) drafts posts for each season
       - [Theseus](/ai-employees/ai-seo-specialist/) spots what locals search for
       - [Irene](/ai-employees/ai-customer-support/) drafts replies to general questions
-      - Nothing is posted until you say yes
+      - Runs regular jobs on the days you choose
       - 14-day free trial with no card
 
       **Cons**
@@ -468,19 +468,19 @@ faqs:
   - q: "Can AI reply to my Instagram messages?"
     a: "Yes, several tools can. Podium, Pabau and Tidio each bring Instagram messages into one inbox, and their AI features can help with replies. Keep answers general in DMs, since they're not a private place for health questions. A friendly link to your booking page or phone number usually works best."
   - q: "What's the best AI tool for growing a med spa?"
-    a: "For growth, Morning Telos is the best fit for most med spas. It's an AI team that does the work for your business, with your OK before anything goes out, covering social posts, local search topics and general questions. If answering and booking calls is the bigger need, look at Mangomint with Mira Plus."
+    a: "For growth, Morning Telos is the best fit for most med spas. It's an AI team that learns your business and gets to work, covering social posts, local search topics and general questions. If answering and booking calls is the bigger need, look at Mangomint with Mira Plus."
 offer:
   kicker: "Morning Telos"
   title: "Stay in front of local clients"
-  text: "Leo plans posts around your treatments and events, Theseus finds what people nearby search for, and Irene drafts replies to general questions. You see each draft first."
+  text: "Leo plans posts around your treatments and events, Theseus finds what people nearby search for, and Irene drafts replies to general questions."
   points:
     - "Posts planned around busy seasons"
     - "Topics your future clients search for"
-    - "You approve before anything is public"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI chatbot for growing a med spa is Morning Telos, because its AI employees draft your posts, find local search topics and answer general questions, with your OK first. It works on the public side only, so keep client health details in your med spa software. To answer and book calls, look at Boulevard, Mangomint or Zenoti, which build AI into the calendar.
+> **Short answer:** The best AI chatbot for growing a med spa is Morning Telos, because its AI employees draft your posts, find local search topics and answer general questions. It works on the public side only, so keep client health details in your med spa software. To answer and book calls, look at Boulevard, Mangomint or Zenoti, which build AI into the calendar.
 
 People decide on filler at 11 at night, on the couch, with your Instagram open in one hand. They'd like to know the price, whether it hurts and if they'll look normal by their sister's wedding.
 
@@ -572,4 +572,4 @@ A med spa chatbot should feel like a warm hello from someone who knows the menu 
 
 Begin with the AI in your booking software, then look at what's missing. Often the calendar side is covered, and the harder part is being seen by people who haven't found you yet.
 
-That is why [Morning Telos](/) stands out for growth. It keeps your posts, local topics and general replies moving, while client care stays with your clinical tools. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Wishing you a glowing spring season.
+That's why [Morning Telos](/) is such a good match for growth. It keeps your posts, local topics and general replies moving, while client care stays with your clinical tools. It keeps your name in front of new people while you look after the ones in the room. Wishing you a glowing spring season.

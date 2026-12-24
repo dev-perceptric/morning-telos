@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Later have a free plan?"
     a: "Both offer 14 free days in place of a free plan. During that time, load one real week of photos into each and see which one gets them posted. You won't need a card to begin on Morning Telos. After the trials, Later starts at $25/month on monthly billing and Morning Telos at $49/month."
   - q: "Which is best for small businesses that need more than a visual planner?"
-    a: "Morning Telos is made for that. Beyond posts, it answers customer emails, follows up on inquiries and offers appointment times. Think of it as an AI team that does the work for your business, with your OK before anything goes out. If a polished Instagram grid is the goal and you enjoy arranging it, Later is the one to get."
+    a: "Morning Telos is made for that. Beyond posts, it answers customer emails, follows up on inquiries and offers appointment times. Think of it as an AI team that picks up the jobs you keep saving for tonight. If a polished Instagram grid is the goal and you enjoy arranging it, Later is the one to get."
 offer:
   kicker: "Morning Telos"
   title: "Your photos, with the words already written"
-  text: "Share the pictures you took today and a line about each. Leo writes the captions, spaces them through the week and waits for your OK."
+  text: "Share the pictures you took today and a line about each. Leo writes the captions and spaces them through the week."
   points:
     - "Captions that sound like your shop"
     - "Different wording for each network"
@@ -28,15 +28,15 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Later if you sell with your eyes and want to arrange your Instagram grid by hand before it goes live. It starts at [$25/month, or $18.75 billed yearly](https://later.com/pricing/). Choose Morning Telos, from $49/month, if you have plenty of photos and never get around to the captions. Leo writes them, plans the week and waits for your yes, and the rest of the team answers the people who get in touch.
+> **Short answer:** Choose Later if you sell with your eyes and want to arrange your Instagram grid by hand before it goes live. It starts at [$25/month, or $18.75 billed yearly](https://later.com/pricing/). Choose Morning Telos, from $49/month, if you have plenty of photos and never get around to the captions. Leo writes them, plans the week, and the rest of the team answers the people who get in touch.
 
 Your camera roll probably holds a month of good posts already. There's the customer twirling in front of the mirror, the window display you were proud of, and forty shots nobody has seen because each one needs a caption.
 
-Two tools can help with that, from opposite ends. [Later](https://later.com/social-media-management/) is a visual planner where you lay out photos and see how your feed will look. Morning Telos is an AI team, and its social media employee, Leo, turns the photos into finished posts for you to approve.
+Two tools can help with that, from opposite ends. [Later](https://later.com/social-media-management/) is a visual planner where you lay out photos and see how your feed will look. Morning Telos is an AI team, and its social media employee, Leo, turns the photos into finished posts.
 
 To make it concrete, we'll follow a single photo from a dress shop in prom season, all the way to a fitting. 👗
 
-**Later is a visual social media planner that lets you arrange and schedule photos and short videos across eight networks, while Morning Telos is an AI team that writes the posts to go with your photos, schedules them once you approve and helps with the customers who reply by email.**
+**Later is a visual social media planner that lets you arrange and schedule photos and short videos across eight networks, while Morning Telos is an AI team that writes the posts to go with your photos, schedules them and helps with the customers who reply by email.**
 
 ## Morning Telos vs Later at a Glance
 
@@ -136,7 +136,7 @@ Later's answer is its [Link in Bio](https://later.com/link-in-bio/) page, includ
 
 Morning Telos has no bio page. If you want one next to Leo, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-later), from the team behind Morning Telos, includes a link in bio page on every plan, along with a calendar for 14 networks. It starts at [$12/month billed yearly](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-later).
 
-What Morning Telos does well is the conversation after the click. When somebody emails, [Irene](/ai-employees/ai-customer-support/) answers from what you've taught her about sizes, hours and your alterations policy. If they'd like to come in, [Cleo](/ai-employees/ai-scheduling-assistant/) checks your calendar and offers times. And when an August bride writes in March, [Midas](/ai-employees/ai-sales-rep/) makes sure she hears from you again in a week. You read each message before it's sent. Instagram DMs, calls and texts are still yours to answer.
+What Morning Telos does well is the conversation after the click. When somebody emails, [Irene](/ai-employees/ai-customer-support/) answers from what you've taught her about sizes, hours and your alterations policy. If they'd like to come in, [Cleo](/ai-employees/ai-scheduling-assistant/) checks your calendar and offers times. And when an August bride writes in March, [Midas](/ai-employees/ai-sales-rep/) makes sure she hears from you again in a week. Instagram DMs, calls and texts are still yours to answer.
 
 ## Four Photos to Take This Saturday
 
@@ -166,4 +166,4 @@ Later is a pleasure to use when the arranging is the fun part. It gives a visual
 
 A strong social tool also has to cope with the Saturday when four people are waiting for a fitting room. On that day, you need something that can run with a photo and six words.
 
-[Morning Telos](/) does that, and then helps with what comes next. It's an AI team that does the work for your business, with your OK before anything goes out. So choose one photo from your camera roll tonight and write down what made that moment special. That's your next post, already started.
+[Morning Telos](/) does that, and then helps with what comes next. It's an AI team that handles sales, support, scheduling and marketing. So choose one photo from your camera roll tonight and write down what made that moment special. That's your next post, already started.

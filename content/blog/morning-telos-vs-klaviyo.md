@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Klaviyo have a free plan?"
     a: "Klaviyo is free for up to 250 active profiles and 500 emails a month, and that includes a little of each AI tool. It's one of the nicer free plans for a brand-new shop. Morning Telos has a 14-day free trial that doesn't ask for a card, which is long enough to see it answer a real week of inquiries."
   - q: "Which is best for small businesses that need more than store emails?"
-    a: "Morning Telos, since store emails are only one slice of the week. It's an AI team that does the work for your business, with your OK before anything goes out, from wholesale replies to booking and social posts. If nearly all your sales happen at an online checkout, put your money into Klaviyo first and add help later."
+    a: "Morning Telos, since store emails are only one slice of the week. It's an AI team that takes real work off your plate, from wholesale replies to booking and social posts. If nearly all your sales happen at an online checkout, put your money into Klaviyo first and add help later."
 offer:
   kicker: "Morning Telos"
   title: "For the orders that start with 'Quick question'"
-  text: "Midas drafts the reply to a new buyer, follows up if they go silent and keeps track of who's waiting. You read each message before it leaves."
+  text: "Midas drafts the reply to a new buyer, follows up if they go silent and keeps track of who's waiting."
   points:
     - "Replies built from your own price list"
     - "A reminder when a buyer is due to reorder"
@@ -32,11 +32,11 @@ offer:
 
 A hot sauce maker gets two notifications on the same morning. One says somebody left three bottles in an online cart. The other is an email from a deli: "Love the smoked pineapple one. Do you do wholesale?"
 
-Both could turn into money, and they need opposite kinds of help. [Klaviyo](https://www.klaviyo.com/) can nudge the cart shopper before lunch without anyone lifting a finger. Morning Telos can have a thoughtful reply to the deli drafted and waiting for the owner to approve.
+Both could turn into money, and they need opposite kinds of help. [Klaviyo](https://www.klaviyo.com/) can nudge the cart shopper before lunch without anyone lifting a finger. Morning Telos can have a thoughtful reply to the deli drafted and waiting.
 
 If you sell anything online, this guide will help you see where your own sales start, and which tool belongs there. 🌶️
 
-**Klaviyo is an email, text and service platform that sends messages based on what online shoppers do, while Morning Telos is an AI team that answers leads, writes to past customers and handles daily business tasks from your own inbox, with your approval.**
+**Klaviyo is an email, text and service platform that sends messages based on what online shoppers do, while Morning Telos is an AI team that answers leads, writes to past customers and handles daily business tasks from your own inbox.**
 
 ## Morning Telos vs Klaviyo at a Glance
 
@@ -170,4 +170,4 @@ Klaviyo is wonderful at noticing what shoppers do. It'll remember the cart, the 
 
 Some of your best customers may never touch the cart. They write to you, and they judge the business by how soon and how well you answer. Helping with that takes a tool that can read the question, find the price and come back again next week.
 
-[Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. To see which side needs help first, go count those last 20 sales. It takes about ten minutes, and it's oddly satisfying.
+[Morning Telos](/) is an AI team that gets through the office work before it eats your evening. To see which side needs help first, go count those last 20 sales. It takes about ten minutes, and it's oddly satisfying.

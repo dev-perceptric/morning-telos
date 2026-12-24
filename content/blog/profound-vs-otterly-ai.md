@@ -16,11 +16,11 @@ faqs:
   - q: "Does Profound or Otterly.AI have a free plan?"
     a: "Neither one has a free plan. Otterly.AI gives you a 7-day free trial with 7,440 credits and no credit card, which covers about 60 prompts on 4 engines checked daily. Profound doesn't list a trial, so ask its sales team about a pilot when you request a quote."
   - q: "Which is best for small businesses that need more than AI visibility tracking?"
-    a: "For most small businesses, Morning Telos fits better. You get an AI team that does the work for your business, with your OK before anything goes out. Theseus checks AI answers daily and plans content. If you only want cheap tracking across many brands and engines, Otterly.AI is the better fit."
+    a: "For most small businesses, Morning Telos fits better. You get an AI team that picks up the jobs you keep saving for tonight. Theseus checks AI answers daily and plans content. If you only want cheap tracking across many brands and engines, Otterly.AI is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Get named in AI answers"
-  text: "Theseus watches what AI chatbots say about your field every day and turns the gaps into a content plan. Nothing goes out until you approve it."
+  text: "Theseus watches what AI chatbots say about your field every day and turns the gaps into a content plan."
   points:
     - "AI answers checked daily"
     - "Keyword research and rankings"
@@ -137,7 +137,7 @@ If you're also weighing Profound against another tracker with public prices, the
 
 Both tools assume someone on staff will read the reports and act on them. Many small businesses have no such person. The owner wants the gap found and a clear next step, without learning a new dashboard.
 
-[Morning Telos](/) is a set of 8 AI employees for small businesses. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, runs your customers' likely questions through ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews and notes who gets named. Claude and Perplexity get a weekly check, and the rest are daily. He also does keyword research, tracks rankings and builds a content plan from what he finds. Nothing goes out until you approve it.
+[Morning Telos](/) is a set of 8 AI employees for small businesses. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, runs your customers' likely questions through ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews and notes who gets named. Claude and Perplexity get a weekly check, and the rest are daily. He also does keyword research, tracks rankings and builds a content plan from what he finds.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -152,7 +152,7 @@ Want rank tracking for Google alongside AI answers? The [SE Ranking alternatives
 - **Pick Profound if:** you lead marketing at a large brand or agency, you want demand data and AI traffic side by side, and drafts from an AI Marketer would save your writers time.
 - **Pick Otterly.AI if:** you want a public price, a free trial without a card, 11 engines and the freedom to add brands and seats at no extra cost.
 - **Pick Otterly.AI Lite if:** you want to watch a few key questions for one brand on a small budget and plan to do the fixes yourself.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so the questions you're missing from turn into a plan of pages to write.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, so the questions you're missing from turn into a plan of pages to write.
 
 Thinking about an AI writer that also checks AI search? The [Jasper vs Writesonic](/blog/jasper-vs-writesonic/) comparison looks at two tools that mix writing with visibility.
 
@@ -162,6 +162,6 @@ Thinking about an AI writer that also checks AI search? The [Jasper vs Writesoni
 
 Profound is a full platform for larger brands, with demand data, AI traffic and an AI Marketer behind a custom quote. Otterly.AI is a flexible, credit-based tracker with public prices, 11 engines and unlimited seats.
 
-For a small business, the bar sits higher than a good report. The right tool should spot where you're missing, then hand you a short plan to fix it, ready for your yes.
+For a small business, the bar sits higher than a good report. The right tool should spot where you're missing, then hand you a short plan to fix it.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+For an owner who needs help more than features, Morning Telos is the strongest pick.

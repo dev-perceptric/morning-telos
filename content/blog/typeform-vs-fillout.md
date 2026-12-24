@@ -16,11 +16,11 @@ faqs:
   - q: "How many people can use one account?"
     a: "Fillout doesn't charge for seats, so your whole team can join on any plan, including the free one. Typeform includes one user on Basic, three on Plus and five on Business and Growth Flow. If four of you need to see the answers, that takes you to Typeform Business at $91 a month billed yearly, even when you don't need all of its responses."
   - q: "Who answers the people who fill in my form?"
-    a: "You can, or Morning Telos can help. It's an AI team that does the work for your business, with your OK before anything goes out, so each new entry gets a personal reply and an offer of a time to talk. It doesn't build forms, so you'd keep Typeform or Fillout. If an automatic thank-you is all you need, Fillout Starter can send one."
+    a: "You can, or Morning Telos can help. It's an AI team that shares the load, so each new entry gets a personal reply and an offer of a time to talk. It doesn't build forms, so you'd keep Typeform or Fillout. If an automatic thank-you is all you need, Fillout Starter can send one."
 offer:
   kicker: "Morning Telos"
   title: "A thoughtful reply to every new inquiry"
-  text: "When a form entry reaches your inbox, Midas drafts an answer that fits it and Cleo offers a time. You can tweak anything before you approve it."
+  text: "When a form entry reaches your inbox, Midas drafts an answer that fits it and Cleo offers a time. You can tweak anything you like."
   points:
     - "Replies that pick up on the details"
     - "Tours and calls placed on your calendar"
@@ -143,14 +143,14 @@ Morning Telos helps you be that one. [Midas, the AI sales rep](/ai-employees/ai-
 
 ![Morning Telos Contacts page with each lead and what happens next (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Everything waits for your approval. It won't build the form, collect the deposit or gather signatures, so think of it as the person who reads the mail. It costs $49 a month after a 14-day trial, and it's most useful once you get more inquiries than you can answer the same day.
+ It won't build the form, collect the deposit or gather signatures, so think of it as the person who reads the mail. It costs $49 a month after a 14-day trial, and it's most useful once you get more inquiries than you can answer the same day.
 
 ## Which Should You Pick?
 
 - **Pick Typeform if:** you run surveys or quizzes, you want video or AI follow-up questions, or your brand depends on how a form feels.
 - **Pick Fillout if:** you need bookings, payments and signatures in one place, or several people share the account.
 - **Pick Typeform Basic for one reason:** you work alone and want to see unfinished entries without paying for a bigger plan.
-- **Add Morning Telos if:** replies are slow to go out, and you want an AI team that does the work of answering, with your OK first.
+- **Add Morning Telos if:** replies are slow to go out, and you want an AI team that does the work of answering.
 
 [[OFFER]]
 
@@ -160,4 +160,4 @@ Fillout packs a surprising amount into a small bill, and teams will love not cou
 
 Write down the next two forms you'll need after this one. If they're a booking and a contract, start with Fillout. If they're a survey and a quiz, give Typeform a go.
 
-Then plan for what happens after the click. Morning Telos is an AI team that does the work of replying, with your OK first, so nobody who reached out is left wondering. We're cheering for that first signed agreement.
+Then plan for what happens after the click. Morning Telos is an AI team that does the work of replying, so nobody who reached out is left wondering. We're cheering for that first signed agreement.

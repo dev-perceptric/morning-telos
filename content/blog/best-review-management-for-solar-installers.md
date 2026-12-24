@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page showing each customer's timeline and next step (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Installers with long projects"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant review tools for solar installers that want an AI team that does the work, with their OK first. Instead of only firing off one request on install day, its AI employees can write to customers again after the system is switched on, answer status questions and follow up proposals, and nothing goes out until the owner approves it. That makes it a strong fit for small and mid-size installers whose projects stretch over many weeks.
+      What sets Morning Telos apart from other review tools is that it brings its own staff. Its AI employees can write to customers again after the system is switched on, answer status questions and follow up proposals. It works best for small and mid-size installers whose projects stretch over many weeks.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-solar-installers)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) drafts requests for each project stage
       - [Midas](/ai-employees/ai-sales-rep/) follows up proposals on set days
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to "when do we go live?"
-      - Your approval comes before every send
+      - Runs regular jobs on the days you choose
       - 14-day free trial, no card
 
       **Cons**
@@ -347,11 +347,11 @@ faqs:
   - q: "Can sales reps ask customers for reviews?"
     a: "They can, though the request usually works better from the person who stayed in touch during the install. Reps often meet the customer before anything has been built. Google also discourages setting a target number of reviews for staff or asking for reviews that name them, so keep it out of the commission plan."
   - q: "What's the best review tool for a solar company that also needs proposal follow-up?"
-    a: "For most, it's Morning Telos. You get an AI team that does the work for your business, with your OK before anything goes out, so proposals get followed up and customers get asked at the right stage. If you mainly want customer surveys that turn into verified reviews, GuildQuality is the better match."
+    a: "For most, it's Morning Telos. You get an AI team that takes real work off your plate, so proposals get followed up and customers get asked at the right stage. If you mainly want customer surveys that turn into verified reviews, GuildQuality is the better match."
 offer:
   kicker: "Morning Telos"
   title: "Stay in touch from signed contract to first bill"
-  text: "Your AI team drafts the project updates, the review requests and the proposal follow-ups. You read them, change what you like and approve."
+  text: "Your AI team drafts the project updates, the review requests and the proposal follow-ups."
   points:
     - "Emails for each project stage"
     - "Proposal follow-ups on day 3, 7 and 14"
@@ -359,7 +359,7 @@ offer:
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best review management tool for most solar installers is Morning Telos, because its AI team drafts a request for each stage of the project along with your updates and proposal follow-ups, all with your OK. For reviews where solar shoppers already compare companies, make sure you're also on SolarReviews.
+> **Short answer:** The best review management tool for most solar installers is Morning Telos, because its AI team drafts a request for each stage of the project along with your updates and proposal follow-ups. For reviews where solar shoppers already compare companies, make sure you're also on SolarReviews.
 
 By the time a solar system is switched on, your customer has met a sales rep, a site surveyor, an install crew and maybe an inspector. They may have gone three weeks without hearing from anyone. So what kind of review will they write, and when?
 
@@ -389,7 +389,7 @@ Solar got harder to sell when the [federal tax credit for home systems ended](ht
 - **They show that you finish the job.** Someone who writes "switched on in April, first bill in May" answers a worry no brochure can.
 - **They prove you're still here.** Homeowners have heard stories about installers closing down. A steady run of recent reviews is a good sign that you haven't.
 - **They bring service issues to light.** A comment about an app that stopped showing production may be the first you hear of a dead inverter.
-- **They work best with follow-up around them.** With Morning Telos, the update, the review request and the proposal reminder are drafted together and wait for your approval.
+- **They work best with follow-up around them.** With Morning Telos, the update, the review request and the proposal reminder are drafted together.
 
 ## 11 Best Review Tools for Solar Installers in 2027!
 
@@ -445,4 +445,4 @@ Solar reviews take patience, because the customer can't judge your work until th
 
 Keep your Google profile and one or two solar sites current, talk to people during the wait and give older customers a chance to speak up. Then choose the tool that takes the most work off your desk.
 
-That is why [Morning Telos](/) stands out. It drafts the updates, the requests and the proposal follow-ups for each stage. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's the part [Morning Telos](/) takes off your hands. It drafts the updates, the requests and the proposal follow-ups for each stage. The customers you already have hear from you again, without a late night at the keyboard.

@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Filling in the calendar by hand?"
-  text: "Planning a month of posts, then writing and scheduling each one, can take a full afternoon you rarely have. An AI teammate can fill in next week's calendar from your notes and hold every post for your OK."
+  text: "Planning a month of posts, then writing and scheduling each one, can take a full afternoon you rarely have. An AI teammate can fill in next week's calendar from your notes."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Your posting calendar, planned for you"
-  text: "Leo plans your posts for the week, writes each one in your voice and schedules it to your accounts. Nothing goes live until you approve it."
+  text: "Leo plans your posts for the week, writes each one in your voice and schedules it to your accounts."
   points:
     - "A weekly post plan on a set schedule"
     - "Posts written from what you actually do"
     - "Eight networks from one place"
-    - "Every post waits for your OK"
+    - "One price for the whole team"
   cta: "Start your free trial"
-promo: "Is your calendar full of blank squares? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can plan next week's posts, write them and hold each one until you approve it."
+promo: "Is your calendar full of blank squares? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can plan next week's posts and write them."
 templates:
   weekly:
     - title: "Two posts a week"
@@ -531,7 +531,7 @@ These keep the calendar running: a layout for your spreadsheet, a checklist, an 
 
 ## Let Leo Fill In the Calendar
 
-In Morning Telos, the posting calendar belongs to [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans the week's posts, writes each one in your voice and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. You can set him up with a Routine, so a fresh weekly post plan shows up on the same day each week. Every post waits in a queue until you approve it, change it or ask for a new version, and he reports which posts do best.
+In Morning Telos, the posting calendar belongs to [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans the week's posts, writes each one in your voice and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. You can set him up with a Routine, so a fresh weekly post plan shows up on the same day each week. He also reports which posts do best.
 
 Leo starts from what Morning Telos learned about your business when it read your website, so posts mention your real services and service area. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, builds a content plan from keyword research. That helps when you want posts and website pages to cover the same topics people search for.
 

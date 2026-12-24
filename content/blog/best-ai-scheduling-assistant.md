@@ -17,7 +17,7 @@ entries:
     best_for_short: "Small businesses that book clients"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI scheduling assistants for small businesses that want an AI team that does the work, with their OK first. You can type "find Dana 30 minutes this week" and Cleo checks your calendar, writes the message and holds it for you to read. The meeting doesn't even have to be your idea, because Midas can spot a lead who went cold and ask her for a time. Once she earns your trust, you can let her send on her own.
+      Morning Telos is for small businesses that like the idea of AI scheduling assistants but don't have time to run another app. You can type "find Dana 30 minutes this week" and Cleo checks your calendar and writes the message. The meeting doesn't even have to be your idea, because Midas can spot a lead who went cold and ask her for a time. Once she earns your trust, you can let her send on her own.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-scheduling-assistant)**
 
@@ -482,20 +482,20 @@ faqs:
   - q: "How is an AI scheduling assistant different from a booking link?"
     a: "A booking link waits for your guest to do the work. An assistant does it for them, in the email, chat or call they're already using. Links are great for people who are ready to book, while an assistant helps with everyone else. Plenty of businesses are happiest using both together."
   - q: "What is the best AI scheduling assistant in 2027?"
-    a: "For a small business, we'd go with Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so your scheduler shares notes with the teammates handling sales and support. If you only want help with long email threads, Howie is wonderful at that one job."
+    a: "For a small business, we'd go with Morning Telos. It's an AI team that learns your business and gets to work, so your scheduler shares notes with the teammates handling sales and support. If you only want help with long email threads, Howie is wonderful at that one job."
 offer:
   kicker: "Morning Telos"
   title: "Ask Cleo to find a time"
-  text: "Type what you need the way you'd say it to a colleague. Cleo checks the calendar, writes to your guest and shows you the message before it leaves."
+  text: "Type what you need the way you'd say it to a colleague. Cleo checks the calendar and writes to your guest."
   points:
     - "Plain requests, with no forms to fill in"
-    - "Approve each message, or let her send once you trust her"
+    - "Learns your business from your website"
     - "Midas passes her the leads who are ready to talk"
     - "Free for 14 days, no card needed"
   cta: "Start your free trial"
 ---
 
-> **Short answer:** The best AI scheduling assistant for small businesses in 2027 is Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so Cleo can arrange a meeting that your sales teammate started. Howie is excellent for email threads, and Reclaim.ai is the one to try if you mostly want to protect your own time.
+> **Short answer:** The best AI scheduling assistant for small businesses in 2027 is Morning Telos. It's an AI team that shares the load, so Cleo can arrange a meeting that your sales teammate started. Howie is excellent for email threads, and Reclaim.ai is the one to try if you mostly want to protect your own time.
 
 "Does Tuesday work?" "Sorry, how about Thursday?" "I'm traveling, maybe next week?" Anyone who has set up a meeting knows this little dance, and an AI scheduling assistant can dance it for you.
 
@@ -521,7 +521,7 @@ A single meeting can take five or six messages to set up, and those messages arr
 - **You leave the thread early:** Hand over after the first "yes, let's talk", and the next thing you see is an entry on your calendar.
 - **Nobody gets forgotten:** People mean to reply and then don't. An assistant checks back politely, on time, every time.
 - **Your best hours stay yours:** Tell it you never meet before ten, and it will hold that line far better than you do when someone asks nicely.
-- **Meetings lead somewhere:** With Morning Telos, the scheduler has colleagues. A lead gets an answer, a time and a follow-up from one team, and you approve each step.
+- **Meetings lead somewhere:** With Morning Telos, the scheduler has colleagues. A lead gets an answer, a time and a follow-up from one team.
 
 ## 15 Best AI Scheduling Assistants in 2027!
 
@@ -575,7 +575,7 @@ Watch two things here. The old slot should open up again, and the new one should
 
 > "Before we meet, can you tell me roughly what this will cost?"
 
-This is where scheduling stops and your business begins. Many assistants will skip the question or pass it back to you. Morning Telos can draft an answer from the prices you've given it and leave it in your approvals, next to the suggested time.
+This is where scheduling stops and your business begins. Many assistants will skip the question or pass it back to you. Morning Telos can draft an answer from the prices you've given it, next to the suggested time.
 
 If you'd like more examples to test with, our [meeting request email templates](/blog/meeting-request-email-templates/) have plenty.
 
@@ -599,4 +599,4 @@ The best assistant is the one that takes away the part you like least. Howie and
 
 Send your pick those three test messages, stay close for a week or two, and then enjoy the empty space in your inbox.
 
-That is why [Morning Telos](/) stands out. Its scheduler knows what your sales and support teammates know, so meetings start with the full story. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's the part [Morning Telos](/) takes off your hands. Its scheduler knows what your sales and support teammates know, so meetings start with the full story. Hand Cleo your next three bookings and see how it goes.

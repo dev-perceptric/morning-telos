@@ -16,11 +16,11 @@ faqs:
   - q: "Does Podium or Broadly have a free plan?"
     a: "Podium has no free plan, and you start with a demo. Broadly has a Get started free button on its site, but its calling and review plans are paid, with a 12-month agreement. Since both ask for a long commitment, use the demo to hear a live call and see a real review request."
   - q: "Which is best for home service businesses that also need quotes followed up?"
-    a: "Morning Telos fits well next to either one. It's an AI team that does the work for your business, with your OK before anything goes out, and Midas keeps writing to people with open quotes until they decide. It doesn't pick up the phone or send texts. For calls and text review requests alone, Broadly's AI Front Desk is the closer match."
+    a: "Morning Telos fits well next to either one. It's an AI team that shares the load, and Midas keeps writing to people with open quotes until they decide. It doesn't pick up the phone or send texts. For calls and text review requests alone, Broadly's AI Front Desk is the closer match."
 offer:
   kicker: "Morning Telos"
   title: "The follow-up after the phone call"
-  text: "Once an estimate is out, Midas keeps in touch by email until you hear yes or no. He drafts, you approve, and nothing sends by itself."
+  text: "Once an estimate is out, Midas keeps in touch by email until you hear yes or no. He keeps at it until you hear back."
   points:
     - "Estimate follow-ups in your voice"
     - "Answers to website and email inquiries"
@@ -137,7 +137,7 @@ Answering the call wins you the visit. In heating and roofing, the bigger money 
 
 ![Morning Telos approvals screen with an AC install quote follow-up ready for the owner to approve (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-[Midas, the AI sales rep](/ai-employees/ai-sales-rep/) at Morning Telos, stays on those. He writes to each open quote from your own email address, answers simple questions from the prices you gave him and asks you when he isn't sure. You approve each note first. Irene can email a review request once the job is done.
+[Midas, the AI sales rep](/ai-employees/ai-sales-rep/) at Morning Telos, stays on those. He writes to each open quote from your own email address, answers simple questions from the prices you gave him and asks you when he isn't sure. Irene can email a review request once the job is done.
 
 He can't replace a phone receptionist, and Morning Telos sends no texts. Many shops will want one tool for calls and another for quotes. Starter is $49/month, so it adds a small amount to either bill. If you'd rather write your own, borrow from these [quote follow-up templates](/blog/quote-follow-up-templates/).
 
@@ -147,7 +147,7 @@ He can't replace a phone receptionist, and Morning Telos sends no texts. Many sh
 - **Pick Broadly if:** you want someone else to do the setup and keep your Facebook and Google posts fresh.
 - **Pick Podium if:** you have a dispatcher or front desk who'll live in the inbox.
 - **Pick Podium if:** collecting payment by text would save your techs a trip back.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, on the estimates and emails that come after the call.
+- **Pick Morning Telos if:** you want an AI team that helps you start each day ahead, on the estimates and emails that come after the call.
 
 HVAC owners can see more choices in our list of the [best review management for HVAC companies](/blog/best-review-management-for-hvac-companies/).
 
@@ -159,4 +159,4 @@ Broadly suits the owner who is also the technician. It answers, books, asks for 
 
 Both want a year from you, so make the demo count. Call the AI yourself, describe a burst pipe and see if you'd book.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option once the estimate is sent.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try.

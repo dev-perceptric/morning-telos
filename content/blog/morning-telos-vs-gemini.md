@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Gemini"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than Gemini?"
-    a: "It depends on the job. Gemini is the better helper for writing and analysis inside Gmail, Docs, Sheets and Slides, and for making images and video. Morning Telos wins when you'd rather have AI employees reply to leads and customers, set up meetings and keep posts and campaigns on schedule, with every draft parked until you approve it."
+    a: "It depends on the job. Gemini is the better helper for writing and analysis inside Gmail, Docs, Sheets and Slides, and for making images and video. Morning Telos wins when you'd rather have AI employees reply to leads and customers, set up meetings and keep posts and campaigns on schedule."
   - q: "Which is cheaper, Morning Telos or Gemini?"
     a: "Gemini starts lower. A single user can start with Google AI Plus at $4.99/month or step up to Google AI Pro at $19.99/month. For a business, the Workspace plan begins at $14/month per seat. Morning Telos runs $49/month for Starter or $149/month for Pro. Gemini charges per seat for teams, while one Morning Telos price covers the whole workspace."
   - q: "Does Morning Telos work with Gmail and Google Calendar?"
@@ -16,19 +16,19 @@ faqs:
   - q: "Does Morning Telos or Gemini have a free plan?"
     a: "Gemini does. Anyone with a Google Account can use it for $0/month, and that comes with 15 GB of storage. The Workspace plan also offers a trial. Morning Telos has no free plan. You can test the whole team for 14 days without a card. To keep going, pick Starter ($49/month) or Pro ($149/month)."
   - q: "Which is best for small businesses that need more than a writing helper?"
-    a: "Morning Telos suits most small businesses best here. It gives you an AI team that does the work for your business, with your OK before anything goes out, covering leads, support, scheduling, email campaigns, social media, search and app automations. If drafting faster in Gmail and Docs is all you need, Gemini covers that well."
+    a: "Morning Telos suits most small businesses best here. It gives you an AI team that helps you start each day ahead, covering leads, support, scheduling, email campaigns, social media, search and app automations. If drafting faster in Gmail and Docs is all you need, Gemini covers that well."
 offer:
   kicker: "Morning Telos"
   title: "Turn your Gmail into a working team"
-  text: "Eight AI employees answer leads, reply to customers, book calls on your Google Calendar and plan your posts. Nothing goes out until you approve it."
+  text: "Eight AI employees answer leads, reply to customers, book calls on your Google Calendar and plan your posts."
   points:
     - "Connects to Gmail and Google Calendar"
     - "One price for the whole workspace"
-    - "You approve every draft"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Gemini if your days are spent in Gmail, Docs and Sheets and you'd like AI help built into each one, plus images, video and extra Google storage at a low price. Pick Morning Telos if you want AI employees who answer leads, reply to customers, book calls and keep your marketing going on their own, with your OK on each piece. For small businesses that want those jobs taken off their plate, with a final check by the owner, Morning Telos is the stronger pick.
+> **Short answer:** Pick Gemini if your days are spent in Gmail, Docs and Sheets and you'd like AI help built into each one, plus images, video and extra Google storage at a low price. Pick Morning Telos if you want AI employees who answer leads, reply to customers, book calls and keep your marketing going on their own. For small businesses that want those jobs taken off their plate, with a final check by the owner, Morning Telos is the stronger pick.
 
 If your business already runs on Google, Gemini is right there in the apps you open every morning. That makes it easy to try, and it raises a fair question: is a helper in your inbox enough, or do you need someone to work the inbox for you?
 
@@ -36,7 +36,7 @@ Google Gemini is Google's AI assistant for chat, research, writing, images and v
 
 Let's sort out which one belongs in your toolkit. ⚖️
 
-**Gemini is Google's AI assistant that helps you write, research and create inside Gmail, Docs and the rest of Google's apps, while Morning Telos gives a small business AI employees who handle its leads, customers and bookings in those same apps, holding every draft for the owner to approve.**
+**Gemini is Google's AI assistant that helps you write, research and create inside Gmail, Docs and the rest of Google's apps, while Morning Telos gives a small business AI employees who handle its leads, customers and bookings in those same apps, holding every draft.**
 
 ## Morning Telos vs Gemini at a Glance
 
@@ -58,7 +58,7 @@ Let's sort out which one belongs in your toolkit. ⚖️
 
 Gemini's biggest advantage is where it sits. Pay for a plan and it shows up in Gmail, Docs, Sheets, Slides and more of Google's tools, ready to draft a reply, sum up a long thread or make sense of a price list. Gemini in Chrome works next to your browsing. You don't need to learn a new app, because the AI comes to the ones you already use.
 
-Morning Telos takes a different route. It's a separate workspace where 8 AI employees each own one job. You talk to the team in chat, @ mention whoever should take a job, and sign off on the result. The work then happens in the tools you've connected, which can include your inbox, your calendar, a CRM like HubSpot, a help desk like Zendesk, Slack and your social accounts.
+Morning Telos takes a different route. It's a separate workspace where 8 AI employees each own one job. You talk to the team in chat, @ mention whoever should take a job, and get the result back. The work then happens in the tools you've connected, which can include your inbox, your calendar, a CRM like HubSpot, a help desk like Zendesk, Slack and your social accounts.
 
 **Bottom line:** Gemini, if you want AI help without leaving Google's apps. Morning Telos, if you want jobs done in those apps by someone else.
 
@@ -68,7 +68,7 @@ Gmail is where both tools meet, so it's the best place to see the difference.
 
 With Gemini in Gmail, you open a message and ask for help. It can draft a reply or pull out the key points, and you edit and send. It saves you typing on each email you choose to work on.
 
-With Morning Telos, the email jobs belong to teammates. When a lead writes in, [Midas](/ai-employees/ai-sales-rep/) drafts the reply, books a call and follows up on every quote. He also logs the lead in HubSpot, Pipedrive or Salesforce, or in his own Leads list if you don't have a CRM. When a customer asks a question, [Irene](/ai-employees/ai-customer-support/) answers from what Morning Telos knows about your business. She sends refunds, legal questions and upset customers to you and turns common questions into an FAQ. Each reply sits as a draft until you say yes. Morning Telos also works the same way in Outlook, which helps if part of your team doesn't use Google.
+With Morning Telos, the email jobs belong to teammates. When a lead writes in, [Midas](/ai-employees/ai-sales-rep/) drafts the reply, books a call and follows up on every quote. He also logs the lead in HubSpot, Pipedrive or Salesforce, or in his own Leads list if you don't have a CRM. When a customer asks a question, [Irene](/ai-employees/ai-customer-support/) answers from what Morning Telos knows about your business. She sends refunds, legal questions and upset customers to you and turns common questions into an FAQ. Morning Telos also works the same way in Outlook, which helps if part of your team doesn't use Google.
 
 **Bottom line:** Gemini, for faster writing on the emails you open. Morning Telos, for leads and customers who get an answer even when you haven't opened the email yet.
 
@@ -76,7 +76,7 @@ With Morning Telos, the email jobs belong to teammates. When a lead writes in, [
 
 The Gemini with Google Workspace plan includes booking pages, which let people pick a time on your calendar. It also adds AI meeting notes for the calls themselves. For a team that books lots of calls, that's a handy pair.
 
-[Cleo](/ai-employees/ai-scheduling-assistant/), the Morning Telos scheduling assistant, works the other side of the booking. She finds a free slot in Google Calendar or Calendly. Once you approve, she books the meeting and emails the invite, then a reminder, from your Gmail or Outlook. When someone fills in a form and the reply lands in your inbox, she follows up so the lead doesn't go cold. Two meetings never end up in the same slot.
+[Cleo](/ai-employees/ai-scheduling-assistant/), the Morning Telos scheduling assistant, works the other side of the booking. She finds a free slot in Google Calendar or Calendly. She books the meeting and emails the invite, then a reminder, from your Gmail or Outlook. When someone fills in a form and the reply lands in your inbox, she follows up so the lead doesn't go cold. Two meetings never end up in the same slot.
 
 **Bottom line:** Gemini Workspace, if you want a booking link and notes from the call. Morning Telos, if you want someone to reach out, set the time and send the reminders for you.
 
@@ -100,7 +100,7 @@ Morning Telos doesn't make images or video and has no voice chat. [Leo](/ai-empl
 
 Gemini comes bundled with a lot of Google. Each paid personal plan raises your storage, starting at 400 GB on Google AI Plus and climbing to 20 TB or more on Ultra. For businesses, the Workspace plan bundles professional email, AI meeting notes, booking pages and eSignature, and each user adds 2 TB to a shared storage pool, up to 300 seats. Google keeps company data on that plan out of AI model training and ads.
 
-Morning Telos is not an office suite. It doesn't host email, store files, take meeting notes or collect signatures. It plugs into the email and calendar you already have and works the jobs inside them. It also builds automations: [Archon](/ai-employees/ai-automation-builder/) links the apps you already use, like sending each new form lead to your CRM and inbox. An automation turns on only after your OK.
+Morning Telos is not an office suite. It doesn't host email, store files, take meeting notes or collect signatures. It plugs into the email and calendar you already have and works the jobs inside them. It also builds automations: [Archon](/ai-employees/ai-automation-builder/) links the apps you already use, like sending each new form lead to your CRM and inbox. An automation turns on.
 
 **Bottom line:** Gemini Workspace, if you want email, storage, signatures and AI on one Google bill. Morning Telos, if you already have those and want the work in them done.
 
@@ -158,7 +158,7 @@ The missing website chat has an easy fix. [MagpieReply](https://magpiereply.com/
 
 For a business on Google, the two fit well. Keep Gemini for writing in Docs, working through numbers in Sheets, building slides and making images or video. Connect Morning Telos to the same Gmail and Google Calendar, and let the team handle leads, customer emails, bookings, campaigns and posts.
 
-[Cyrus](/ai-employees/ai-email-marketing/), the email marketing teammate, is a good example. He drafts the welcome series, a win-back note for customers you haven't seen in a while, and seasonal campaigns. You get a test in your inbox first. After you approve, he sends from your own Gmail in small batches, and only to people who already know your business. Bought lists are off the table.
+[Cyrus](/ai-employees/ai-email-marketing/), the email marketing teammate, is a good example. He drafts the welcome series, a win-back note for customers you haven't seen in a while, and seasonal campaigns. You get a test in your inbox first. He sends from your own Gmail in small batches, and only to people who already know your business. Bought lists are off the table.
 
 If you're still comparing general assistants, the [ChatGPT vs Gemini](/blog/chatgpt-vs-gemini/) guide puts Google's assistant next to OpenAI's. You can also see how Morning Telos stacks up in [Morning Telos vs ChatGPT](/blog/morning-telos-vs-chatgpt/) and [Morning Telos vs Claude](/blog/morning-telos-vs-claude/).
 
@@ -170,7 +170,7 @@ If you're still comparing general assistants, the [ChatGPT vs Gemini](/blog/chat
 - **Pick Gemini if:** making images and short videos matters to you, or more cloud storage would be welcome.
 - **Pick Gemini with Google Workspace if:** you're setting up a team from scratch and want professional email, meeting notes, booking pages and eSignature from one company.
 - **Pick Morning Telos if:** leads and customer emails pile up in Gmail faster than you can answer them, and calls take too long to book.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, across Gmail, Google Calendar, your CRM and your social pages.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, across Gmail, Google Calendar, your CRM and your social pages.
 
 [[OFFER]]
 
@@ -180,4 +180,4 @@ Gemini is a smart, low-cost helper for anyone who works in Google's apps, with i
 
 For a small business, the best AI does more than help you write faster. It gets back to the lead first, puts the call on the calendar, keeps your posts on schedule and lets you look over each piece first.
 
-For businesses that want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option.
+And if you'd rather hand the work over than run another tool, [Morning Telos](/) is the one to try.

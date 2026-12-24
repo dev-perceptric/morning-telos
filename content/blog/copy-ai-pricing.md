@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Copy.ai?"
     a: "Move to yearly billing when you know you'll stay, since Chat drops from $29 to $24 a month, a 20% saving. Fill all five seats so the cost per person stays low. Start on monthly billing first, because moving from yearly back to monthly needs a request to support. Copy.ai doesn't publish a startup or nonprofit discount."
   - q: "What is a good option for small businesses that need more than AI writing?"
-    a: "Morning Telos is worth a look. You get an AI team that does the work for your business, with your OK before anything goes out. Starter is $49/month after a 14-day free trial with no card, and Midas follows up your leads while Cyrus sends your campaigns. If you only need sales contact data, Apollo.io is worth a look."
+    a: "Morning Telos is worth a look. You get an AI team that gets through the office work before it eats your evening. Starter is $49/month after a 14-day free trial with no card, and Midas follows up your leads while Cyrus sends your campaigns. If you only need sales contact data, Apollo.io is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "One price for a team that sends the work"
-  text: "Midas follows up your leads and Cyrus writes and sends your campaigns, in your voice. Nothing goes out without your OK."
+  text: "Midas follows up your leads and Cyrus writes and sends your campaigns, in your voice."
   points:
     - "Starter $49/month, Pro $149/month"
     - "Leads and quotes followed up"
@@ -165,7 +165,7 @@ For a team of five, Copy.ai Chat costs less than giving each person their own Ch
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos costs more than Chat, and it does a different job. Copy.ai's Chat plan writes drafts that you then move by hand. Morning Telos gives you 8 AI employees that carry the work through after you approve it. [Midas](/ai-employees/ai-sales-rep/) answers new leads, sets up the call on your calendar and keeps after open quotes from your Gmail or Outlook. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns in your voice and sends them from your own inbox. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and gives each job to the right teammate. Morning Telos won't take phone calls or send texts, and Cyrus sends a few emails at a time, so very large lists suit other tools better.
+Morning Telos costs more than Chat, and it does a different job. Copy.ai's Chat plan writes drafts that you then move by hand. Morning Telos gives you 8 AI employees that carry the work through. [Midas](/ai-employees/ai-sales-rep/) answers new leads, sets up the call on your calendar and keeps after open quotes from your Gmail or Outlook. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns in your voice and sends them from your own inbox. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and gives each job to the right teammate. Morning Telos won't take phone calls or send texts, and Cyrus sends a few emails at a time, so very large lists suit other tools better.
 
 Still deciding between the two big AI writers? The side-by-side of [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) weighs features as well as price. For more on what Copy.ai does day to day, read the [Copy.ai review](/blog/copy-ai-review/).
 
@@ -179,4 +179,4 @@ Copy.ai's pricing is simple at the low end. Chat costs $24/month billed yearly o
 
 The costs to watch sit higher up. Workflows, the API and integrations need Enterprise, and its credits and add-ons are priced by sales. Start monthly, use the 5-day refund window, and get every credit number in writing before you sign a bigger deal.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, Morning Telos is a strong option at one flat monthly price.
+If you want an AI team that takes real work off your plate, Morning Telos is a strong option at one flat monthly price.

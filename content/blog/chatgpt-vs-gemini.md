@@ -16,15 +16,15 @@ faqs:
   - q: "Does ChatGPT or Gemini have a free plan?"
     a: "Both do. ChatGPT Free has no cap on text chats with GPT-6, apart from abuse guardrails, and smaller allowances for uploads, images, voice and deep research. Gemini Free costs $0/month with a Google Account and comes with 15 GB of storage. Gemini's usage limits refresh every 5 hours up to a weekly cap, and you can buy AI credits for more."
   - q: "Which is best for small businesses that need more than a chat assistant?"
-    a: "Morning Telos is the best fit for most small businesses: an AI team that does the work for your business, with your OK before anything goes out. It handles replying to leads, booking meetings and following up quotes in your own inbox and calendar. If you only want AI help writing inside Gmail and Docs, Gemini with Google Workspace covers that narrower need."
+    a: "Morning Telos is the best fit for most small businesses: an AI team that picks up the jobs you keep saving for tonight. It handles replying to leads, booking meetings and following up quotes in your own inbox and calendar. If you only want AI help writing inside Gmail and Docs, Gemini with Google Workspace covers that narrower need."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that works in your inbox and calendar"
-  text: "Morning Telos gives you 8 AI employees who reply to leads, book meetings and plan your week inside your own apps. Nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees who reply to leads, book meetings and plan your week inside your own apps."
   points:
     - "Works in Gmail or Outlook and your calendar"
     - "Answers with your real business numbers"
-    - "You approve before anything sends"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -140,7 +140,7 @@ If you're also weighing Anthropic's assistant, the [ChatGPT vs Claude](/blog/cha
 
 ChatGPT and Gemini are both great at helping you think and draft. For a small business, though, much of the day goes to replying to the new lead before a rival does, finding a time that works and sending the invite. With a chat assistant, you still copy each answer into your inbox or calendar yourself.
 
-Morning Telos hands that part to a team of 8 AI employees working inside your own apps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), pulls real numbers from every connected service to answer questions about the business. He plans the week with you and passes each job to the teammate who handles it, though he only reads and never changes anything himself. [Cleo](/ai-employees/ai-scheduling-assistant/) looks for open slots in Google Calendar or Calendly, books the meeting, and sends the invite and reminders from Gmail or Outlook. She won't book over another meeting. [Midas](/ai-employees/ai-sales-rep/) answers new leads, sets up the call and chases every open quote. You approve each piece before it goes out.
+Morning Telos hands that part to a team of 8 AI employees working inside your own apps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), pulls real numbers from every connected service to answer questions about the business. He plans the week with you and passes each job to the teammate who handles it, though he only reads and never changes anything himself. [Cleo](/ai-employees/ai-scheduling-assistant/) looks for open slots in Google Calendar or Calendly, books the meeting, and sends the invite and reminders from Gmail or Outlook. She won't book over another meeting. [Midas](/ai-employees/ai-sales-rep/) answers new leads, sets up the call and chases every open quote.
 
 There's a second link to these assistants. More customers now ask ChatGPT and Gemini which local business to call. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, keeps track of which businesses ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews name when someone asks for a business like yours.
 
@@ -154,7 +154,7 @@ Morning Telos is made for business jobs, so keep a general assistant around for 
 - **Pick ChatGPT Business if:** your team mixes light and heavy users, or you run a nonprofit and can use the discount.
 - **Pick Gemini if:** you live in Gmail, Docs and Sheets, you want video generation, or you'd pay for Google storage anyway.
 - **Pick Gemini with Google Workspace if:** you're a small team that wants professional email, meeting notes, booking pages and AI on one bill.
-- **Pick Morning Telos if:** you want an AI team that does the work for your business, with your OK before anything goes out, right in your inbox and calendar.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, right in your inbox and calendar.
 
 [[OFFER]]
 
@@ -164,4 +164,4 @@ ChatGPT and Gemini are close on quality and both have strong free plans. ChatGPT
 
 For a small business, a good answer in a chat window is only the first step. What counts is the lead getting a reply, the meeting landing on the calendar and the quote getting chased, all in your real apps and all checked by you first.
 
-For businesses that want an AI team that does the work, with their OK first, [Morning Telos](/) is the strongest option.
+For an owner who needs help more than features, [Morning Telos](/) is the strongest pick.

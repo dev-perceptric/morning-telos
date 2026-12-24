@@ -14,17 +14,17 @@ faqs:
   - q: "What is Hootsuite best for?"
     a: "It's best for keeping many accounts and conversations under control. You can load weeks of posts at once, answer comments and DMs from six networks in one inbox, and see what people say about your brand. Companies that need to prove results to a manager will also get a lot from the reports."
   - q: "What are the best Hootsuite alternatives?"
-    a: "Buffer is a good pick for simple, low-cost posting, and Later suits visual brands. Sprout Social is the closest match for bigger teams. Morning Telos is different, since its AI team writes the posts and waits for your approval. You can compare all of them and more in the [Hootsuite alternatives](/blog/hootsuite-alternatives/) guide."
+    a: "Buffer is a good pick for simple, low-cost posting, and Later suits visual brands. Sprout Social is the closest match for bigger teams. Morning Telos is different, since its AI team writes the posts. You can compare all of them and more in the [Hootsuite alternatives](/blog/hootsuite-alternatives/) guide."
   - q: "What should I use if I need more than social media management?"
-    a: "Try Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Leo handles the posts while his teammates follow up leads, answer support emails and send campaigns. It doesn't include social listening, so a brand that needs to track mentions across the web should stay with Hootsuite."
+    a: "Try Morning Telos, an AI team that handles sales, support, scheduling and marketing. Leo handles the posts while his teammates follow up leads, answer support emails and send campaigns. It doesn't include social listening, so a brand that needs to track mentions across the web should stay with Hootsuite."
 offer:
   kicker: "Morning Telos"
   title: "Your social media, handled by Leo"
-  text: "Tell Leo your goal and he fills next week's calendar with posts in your voice. You read them over coffee, approve the ones you like and skip the rest."
+  text: "Tell Leo your goal and he fills next week's calendar with posts in your voice."
   points:
     - "Captions sized for each network"
     - "Posts scheduled at good times"
-    - "You can edit, approve or skip"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -158,7 +158,7 @@ Hootsuite gives you 14 days free on any plan up to Advanced. It's easy to spend 
 
 Sometimes you outgrow a tool. With Hootsuite, you may find the reverse and notice you only ever open the calendar. Or you love the calendar and still run out of ideas every Sunday night. These are the tools they tend to look at next.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Leo](/ai-employees/ai-social-media-manager/) plans a week of posts around your goal, writes the captions and reports back each Monday. Starter is $49/month with a 14-day free trial and no card. He won't track brand mentions or run ads.
+1. **[Morning Telos](/)**: An AI team for the work that piles up while you're with customers. [Leo](/ai-employees/ai-social-media-manager/) plans a week of posts around your goal, writes the captions and reports back each Monday. Starter is $49/month with a 14-day free trial and no card. He won't track brand mentions or run ads.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-review)**: From the team behind Morning Telos, this is a social calendar for people who like to stay hands-on. It posts to 14 networks, keeps comments in one inbox and costs from $15/month. Every plan includes a link in bio page.
 3. **[Buffer](https://buffer.com/)**: A calm, simple scheduler with a free plan for 3 channels, then [$6/month per channel](https://buffer.com/pricing). It also posts to Google Business Profile.
 4. **[Sprout Social](https://sproutsocial.com/)**: The closest swap for a full social team, with polished reports from [$99/month per seat](https://sproutsocial.com/pricing/).
@@ -173,6 +173,6 @@ Sometimes you outgrow a tool. With Hootsuite, you may find the reverse and notic
 
 Hootsuite earns its price when social media is busy work with real customers on the other end. The inbox and reports can save you hours, and Essentials makes it easier for one person to get started. Check the plan table before you buy, because the feature you want may be one level up.
 
-If your calendar stays empty because nobody has time to fill it, look for help with the writing. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If your calendar stays empty because nobody has time to fill it, look for help with the writing. Morning Telos is an AI team that learns your business and gets to work.
 
 The kindest next step is a trial with your own accounts. Two weeks will tell you more than any review can.

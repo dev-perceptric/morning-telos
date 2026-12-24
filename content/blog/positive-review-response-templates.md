@@ -21,7 +21,7 @@ offer:
     - "Review requests by email after a job"
     - "Two weeks free, no card asked for"
   cta: "Start your free trial"
-promo: "Once a review is answered, it can keep working for you. [Leo](/ai-employees/ai-social-media-manager/), the social media teammate in Morning Telos, turns a good one into a post in your brand voice and holds it on your Approvals page until you're happy with it."
+promo: "Once a review is answered, it can keep working for you. [Leo](/ai-employees/ai-social-media-manager/), the social media teammate in Morning Telos, turns a good one into a post in your brand voice."
 templates:
   short:
     - title: "Five stars, no comment"
@@ -157,7 +157,7 @@ faqs:
   - q: "Can I offer a discount to someone who left a good review?"
     a: "It's safer to leave it out. US rules [bar rewards in exchange for reviews](https://www.law.cornell.edu/cfr/text/16/465.4) that take a certain side, and Google bans incentives for reviews too. A public \"here's 10% off\" can look like a reward even when you meant it kindly, so save offers for your regular emails."
   - q: "Is there an AI that can reply to good reviews for me?"
-    a: "Irene, the AI customer support teammate in Morning Telos, can draft a thank-you for each review you paste in, in your voice and with different wording each time. You check them and post them yourself. Leo can then turn your favorites into social posts for your OK."
+    a: "Irene, the AI customer support teammate in Morning Telos, can draft a thank-you for each review you paste in, in your voice and with different wording each time. You check them and post them yourself. Leo can then turn your favorites into social posts."
 ---
 > **Short answer:** The best reply to a positive review is a sentence or two with the person's name and one detail they mentioned. For example: "You spotted the handwritten note! Hardly anyone mentions those. Thank you, Dana. I'll tell Luis, who started it." One detail is enough to show a real person read it.
 

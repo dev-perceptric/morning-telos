@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "The Routines page in Morning Telos with a newsletter and win-back emails on a weekly schedule (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Small firms with no marketer"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for law firms that want an AI team that does the work, with their OK first. Instead of only holding a mailing list, its AI employees draft the client newsletter, answer consultation requests and find a time on your calendar, and nothing goes out until the owner approves it. That makes it a strong fit for firms where a lawyer has to read every public word anyway.
+      Good email marketing tools save you a few clicks. Morning Telos takes on the whole job. Its AI employees draft the client newsletter, answer consultation requests and find a time on your calendar. It's a comfortable fit for firms where a lawyer has to read every public word anyway.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-law-firms)**
 
@@ -466,11 +466,11 @@ faqs:
   - q: "What features should law firm email tools include?"
     a: "Look for groups by practice area, saved templates that keep your disclaimer in place and a record of what you sent. A review step matters too, since a lawyer should read anything the public will see. Morning Telos has that built in, because each draft waits for approval before it can go out."
   - q: "Which tool is best for firms that need more than a newsletter?"
-    a: "Morning Telos is a strong choice for small firms. You get an AI team that does the work for your business, with your OK before anything goes out, including newsletters, consultation replies and scheduling. If you want conflict checks and intake forms in the same system as your email, Lawmatics is the better fit for that need."
+    a: "Morning Telos is a strong choice for small firms. You get an AI team that keeps things moving while you're busy, including newsletters, consultation replies and scheduling. If you want conflict checks and intake forms in the same system as your email, Lawmatics is the better fit for that need."
 offer:
   kicker: "Morning Telos"
   title: "Client emails drafted for you, approved by a lawyer"
-  text: "Cyrus drafts newsletters, Midas prepares replies to new inquiries and Cleo books the consultation. An attorney at your firm reads each draft, and nothing goes out without your OK."
+  text: "Cyrus drafts newsletters, Midas prepares replies to new inquiries and Cleo books the consultation. An attorney at your firm reads each draft."
   points:
     - "Newsletters in your firm's own tone"
     - "Quick first replies to new inquiries"
@@ -601,4 +601,4 @@ People forget law firms because life goes well for a while, and that's a nice pr
 
 Lawmatics and Law Ruler are both strong when intake is the priority. For regular contact, the challenge is getting something written and properly reviewed.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Someone you once helped will be glad to hear from you.
+[Morning Telos](/) is the one to try first. It's an AI team that keeps the follow-up and the marketing moving. It's the closest thing here to an email marketer on your team. Someone you once helped will be glad to hear from you.

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page listing leads and customers beside one person's timeline (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that chases your quotes"
     best_for_short: "Owner-run businesses"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant lead management tools for small businesses that want an AI team that does the work, with your OK first. When an inquiry lands in your inbox, Midas reads it, adds the person to your lead list and has a reply ready within minutes. He asks the questions you'd ask, suggests a time and sets the next step with a date, so nobody sits there forgotten. If a lead turns out to be a poor fit, you can tell him in a sentence and he'll close it politely.
+      Morning Telos is a strong choice among lead management tools for small businesses that want an AI team for the work that piles up while you're with customers. When an inquiry lands in your inbox, Midas reads it, adds the person to your lead list and has a reply ready within minutes. He asks the questions you'd ask, suggests a time and sets the next step with a date, so nobody sits there forgotten. If a lead turns out to be a poor fit, you can tell him in a sentence and he'll close it politely.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-management-software)**
 
@@ -476,12 +476,12 @@ faqs:
   - q: "How many leads do I need before software is worth it?"
     a: "A rough guide is ten new inquiries a month, or any month in which you forgot one. Below that, a notebook and calendar reminders can work well. Look at the value too. If one job is worth $3,000, saving a single forgotten lead could pay for a small tool for years."
   - q: "What's the best lead management software for a one-person business?"
-    a: "Morning Telos is a strong fit, because there's nobody else to pick up the slack. It's an AI team that does the work for your business, with your OK before anything goes out, so replies get drafted while you're on a job. If you sell mainly by phone, the Solo plan from Close is a good-value alternative."
+    a: "Morning Telos is a strong fit, because there's nobody else to pick up the slack. It's a whole AI team for one flat monthly price, so replies get drafted while you're on a job. If you sell mainly by phone, the Solo plan from Close is a good-value alternative."
 
 offer:
   kicker: "Morning Telos"
   title: "Every inquiry gets an answer, even on a busy day"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Midas greets the lead, asks the right questions and saves you a slot on the calendar."
+  text: "An AI team that learns your business and gets to work. Midas greets the lead, asks the right questions and saves you a slot on the calendar."
   points:
     - "Replies drafted within minutes"
     - "A next step for each lead"
@@ -489,7 +489,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** If you run a small business, the best lead management software to try first is Morning Telos, because it answers new leads, sets the next step and follows up, and you approve each message. If you need fresh B2B leads as well, choose Omniscient. For a clear visual pipeline that your sales team runs, go with Pipedrive.
+> **Short answer:** If you run a small business, the best lead management software to try first is Morning Telos, because it answers new leads, sets the next step and follows up. If you need fresh B2B leads as well, choose Omniscient. For a clear visual pipeline that your sales team runs, go with Pipedrive.
 
 It's a good feeling when someone asks for a price. It's a bad one when you find the same message eight days later, under a delivery notice, and they've already hired somebody else. You were busy doing good work for other people. It happens to nearly everyone.
 
@@ -586,4 +586,4 @@ Good lead management is mostly good manners. You answer when someone asks, remem
 
 The hard part is doing it on the days when you're flat out. That's why the reply itself matters more than another chart. Look for a tool that notices the lead, drafts something kind and true, and then keeps an eye on it for you.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with last month's 20 names, and see who might still be glad to hear from you.
+[Morning Telos](/) is a good place to start. It's the closest thing here to a sales rep who never forgets a name. Start with last month's 20 names, and see who might still be glad to hear from you.

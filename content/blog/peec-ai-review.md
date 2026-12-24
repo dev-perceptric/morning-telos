@@ -16,7 +16,7 @@ faqs:
   - q: "What is the difference between Peec AI and Google Search Console?"
     a: "Google Search Console is free and shows how your pages do in Google Search. Peec AI shows what tools like ChatGPT and Perplexity say when someone asks about your field, and who gets named. They work well together. You can take real searches from Search Console and turn them into prompts to track in Peec AI."
   - q: "What should a very small business use in place of Peec AI?"
-    a: "Give Morning Telos a try. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus watches how AI tools answer your main questions and plans your content, and his teammates handle email and customer support. For a bigger prompt list with detailed source data, go with Peec AI."
+    a: "Give Morning Telos a try. It's an AI team that handles sales, support, scheduling and marketing. Theseus watches how AI tools answer your main questions and plans your content, and his teammates handle email and customer support. For a bigger prompt list with detailed source data, go with Peec AI."
 offer:
   kicker: "Morning Telos"
   title: "Skip the dashboard and get the to-do list"
@@ -24,7 +24,7 @@ offer:
   points:
     - "Daily AI answer checks"
     - "A weekly report in plain English"
-    - "You approve every step"
+    - "Gets to know your tone as you edit"
     - "From $49/month after a free trial"
   cta: "Start your free trial"
 ---
@@ -144,7 +144,7 @@ It's less suited to a business that gets nearly all its work from word of mouth.
 
 People who move on from Peec usually like the data and run out of hours. Here are four other directions to consider.
 
-1. **[Morning Telos](/)**: Gives you a teammate to do the looking. [Theseus](/ai-employees/ai-seo-specialist/) checks 15 questions across five AI tools on the $49 plan, with Claude and Perplexity weekly and the rest daily, and brings you a content plan to approve. The other seven AI employees take on email, support, sales and more. Its reports are much simpler than Peec's, and it doesn't read your server logs.
+1. **[Morning Telos](/)**: Gives you a teammate to do the looking. [Theseus](/ai-employees/ai-seo-specialist/) checks 15 questions across five AI tools on the $49 plan, with Claude and Perplexity weekly and the rest daily, and brings you a content plan. The other seven AI employees take on email, support, sales and more. Its reports are much simpler than Peec's, and it doesn't read your server logs.
 2. **[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-review)**: Comes from the team behind Morning Telos and joins tracking with Google keyword research and article writing. Starter is [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-review) with 25 prompts a day, after a 7-day free trial.
 3. **[Otterly.AI](https://otterly.ai/)**: A lighter tracker with a [$29/month](https://otterly.ai/pricing) plan for 20 prompts. It's a low-risk way to see whether AI answers matter in your field.
 4. **[Profound](https://www.tryprofound.com/)**: A step up in size, with data on what people ask AI tools. You'll [talk to sales](https://www.tryprofound.com/pricing) for a price, and the [Profound review](/blog/profound-review/) explains who it suits.

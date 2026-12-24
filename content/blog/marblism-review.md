@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best Marblism alternatives?"
     a: "Morning Telos is a strong pick for small businesses that want an AI team inside their own inbox, CRM and help desk, with approval on every step. Sintra AI suits solo owners who mostly need content. Smith.ai suits businesses that want live people on the phone. See the full list of [Marblism alternatives](/blog/marblism-alternatives/)."
   - q: "What is the best option for small businesses that need more than an AI receptionist?"
-    a: "Morning Telos is the best fit for most small businesses that want more than calls answered. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support emails to social posts and app automations. If you want live human receptionists as backup, look at Smith.ai."
+    a: "Morning Telos is the best fit for most small businesses that want more than calls answered. It gives you an AI team that picks up the jobs you keep saving for tonight, from lead replies and support emails to social posts and app automations. If you want live human receptionists as backup, look at Smith.ai."
 offer:
   kicker: "Morning Telos"
   title: "Hand your follow-up to an AI team"
-  text: "Eight AI employees learn your business from your website, then reply to leads, answer customers and plan your posts. Nothing goes out without your OK."
+  text: "Eight AI employees learn your business from your website, then reply to leads, answer customers and plan your posts."
   points:
     - "Midas follows up every quote"
     - "Irene answers support emails"
-    - "You approve before anything sends"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -112,7 +112,7 @@ Marblism is a weaker fit if you need the AI to work inside an existing help desk
 
 Marblism covers a lot of ground. Some owners still want something it doesn't focus on. They may get most leads by email and web form and want faster follow-up on those. They may run a help desk like Zendesk or want a CRM like HubSpot kept current without extra setup. Others want live people on the phone, or just want a free trial first.
 
-1. **[Morning Telos](/)**: an AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes in your own inbox and CRM, [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions with real numbers from your connected apps. It does not answer phone calls.
+1. **[Morning Telos](/)**: An AI team for the work that piles up while you're with customers. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes in your own inbox and CRM, [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions with real numbers from your connected apps. It does not answer phone calls.
 2. **[Sintra AI](https://sintra.ai/)**: 12 role-based helpers for content, social media and SEO, with a 14-day money-back guarantee.
 3. **[Smith.ai](https://smith.ai/)**: AI and live human receptionists, for businesses that want a real person to take hard calls.
 4. **[Lindy](https://www.lindy.ai/)**: an AI assistant for inbox and meetings that works in Slack and connects to 3,000+ apps.
@@ -132,4 +132,4 @@ Marblism gives you a lot for a small price. Rachel on the phone and Stan on lead
 
 The catch is how you buy it. There's no free trial, and the cheapest price means paying for a year up front. Watch your hours in a busy month, too.
 
-If calls and cold outreach are your main jobs, Marblism is worth it. If you want an AI team that does the work inside your own inbox, CRM and help desk, with your OK first, Morning Telos is the stronger option.
+If calls and cold outreach are your main jobs, Marblism is worth it. If you want an AI team that does the work inside your own inbox, CRM and help desk, Morning Telos is the stronger option.

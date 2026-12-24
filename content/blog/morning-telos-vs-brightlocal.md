@@ -16,13 +16,13 @@ faqs:
   - q: "Can I use BrightLocal and Morning Telos together?"
     a: "Yes, and there's very little overlap. BrightLocal looks after your place on the map, and Morning Telos looks after people once they get in touch. One shop would pay $114 a month for BrightLocal Grow and Morning Telos Starter. Both have a 14-day free trial with no card, so you can test them side by side before paying."
   - q: "What if my business needs help with more than Google rankings?"
-    a: "Then Morning Telos is the better fit. It's an AI team that does the work for your business, with your OK before anything goes out, from quote follow-ups to newsletters and social posts. If you already answer every lead quickly and only want to climb the map, put your money into BrightLocal, since that's its specialty."
+    a: "Then Morning Telos is the better fit. It's an AI team that shares the load, from quote follow-ups to newsletters and social posts. If you already answer every lead quickly and only want to climb the map, put your money into BrightLocal, since that's its specialty."
 offer:
   kicker: "Morning Telos"
-  title: "They found you. Now make it easy to say yes."
-  text: "Midas drafts a reply to each new lead and follows up on the quote. Irene writes the review request once the job is done. You check each message before it goes."
+  title: "They found you. Now make it easy to choose you."
+  text: "Midas drafts a reply to each new lead and follows up on the quote. Irene writes the review request once the job is done."
   points:
-    - "Lead replies ready for your OK"
+    - "One price for the whole team"
     - "Quote follow-ups you won't forget"
     - "Review request emails after each job"
     - "14-day free trial with no card"
@@ -36,7 +36,7 @@ Being in that story takes two different skills. You have to show up on the map, 
 
 We'll follow a repair garage through both halves, so you can see which one needs your attention first. 🔧
 
-**BrightLocal is a local SEO platform for map rankings, listings and reviews, while Morning Telos is an AI team that plans a small business's SEO and also answers its leads and customers with the owner's OK.**
+**BrightLocal is a local SEO platform for map rankings, listings and reviews, while Morning Telos is an AI team that plans a small business's SEO and also answers its leads and customers.**
 
 ## Morning Telos vs BrightLocal at a Glance
 
@@ -79,13 +79,13 @@ Both tools can help you ask for reviews, and they go about it in their own ways.
 
 BrightLocal's Grow plan sends requests by email or text, or lets customers scan a QR code at the counter. It gathers reviews from [more than 80 sites](https://www.brightlocal.com/reputation-manager/), and you can answer the Google and Facebook ones right there. You can also show your best reviews on your website.
 
-In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts a review request once a job is finished. It can mention the work you did, which makes it feel like a note from a person. You approve it and it goes out by email. She doesn't text, and she won't gather your reviews in one place, so you'd read and answer those on Google.
+In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts a review request once a job is finished. It can mention the work you did, which makes it feel like a note from a person. She doesn't text, and she won't gather your reviews in one place, so you'd read and answer those on Google.
 
 A garage where customers pay at a counter will probably do best with the QR code. One that emails every invoice may find Irene's note does the trick. Whichever you use, keep gifts and discounts out of it, because [Google doesn't allow rewards for reviews](https://support.google.com/business/answer/3474122). If you'd like wording to borrow, we have a set of [review request templates](/blog/review-request-templates/).
 
 ## Google Posts and Business Listings
 
-Your Google profile has room for short updates, such as a spring brake check or new Saturday hours. BrightLocal schedules those for you from the Manage plan up. With Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) writes the text and you paste it into Google. He can publish to places like Facebook and Instagram himself once you approve.
+Your Google profile has room for short updates, such as a spring brake check or new Saturday hours. BrightLocal schedules those for you from the Manage plan up. With Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) writes the text and you paste it into Google. He can publish to places like Facebook and Instagram himself.
 
 Listings are easier to call. If you've moved, changed your number or rebranded, old details can linger on dozens of websites for years. BrightLocal watches for them, and its team can fix or add listings for a one-time fee per site. Morning Telos has no tool for that.
 
@@ -93,7 +93,7 @@ Listings are easier to call. If you've moved, changed your number or rebranded, 
 
 Now let's return to our driver. She's found the garage, and what she does next decides whether the ranking was worth it.
 
-**She sends an email.** [Midas](/ai-employees/ai-sales-rep/) drafts a reply that answers her question and offers a time, and you approve it from your phone. If you send a quote and hear nothing, he has a follow-up ready a few days later. BrightLocal isn't built for this part.
+**She sends an email.** [Midas](/ai-employees/ai-sales-rep/) drafts a reply that answers her question and offers a time. If you send a quote and hear nothing, he has a follow-up ready a few days later. BrightLocal isn't built for this part.
 
 **She calls while you're under a car.** Neither tool picks up the phone, and Morning Telos doesn't text customers. For that, there's [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-brightlocal), from the team behind Morning Telos. Its AI phone agent takes her call in English or Spanish at any hour and books the brake check, and you keep your own number. There's a 14-day free trial.
 
@@ -137,7 +137,7 @@ You may see a little of yourself in both. If so, fix the replies first. New visi
 
 - **Pick BrightLocal if:** you want to know street by street where you rank, and you'll set aside time each month to act on it.
 - **Pick BrightLocal if:** your listings are out of date, or you'd like to ask for reviews by text or QR code.
-- **Pick Morning Telos if:** leads and quotes slip through the cracks, and you want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** leads and quotes slip through the cracks, and you want an AI team that handles sales, support, scheduling and marketing.
 - **Pick both if:** you have the budget, and you're weak on the map as well as slow to reply.
 
 For more on the local side, read our [BrightLocal review](/blog/brightlocal-review/) or see the [best local SEO tools](/blog/best-local-seo-tools/).
@@ -150,4 +150,4 @@ BrightLocal helps nearby customers find your door, and it does that job very wel
 
 When you compare SEO tools for a local business, try to look past the ranking to the booking. The best tool is the one that fixes the step where you're losing people today.
 
-If that step is replying and following up, Morning Telos is the strongest option. It's an AI team that does the work for your business, with your OK before anything goes out. Have a look through last month's emails tonight and count the ones that never got an answer. If it's more than a few, you've found your starting point.
+If that step is replying and following up, Morning Telos is the strongest option. It's an AI team for the work that piles up while you're with customers. Have a look through last month's emails tonight and count the ones that never got an answer. If it's more than a few, you've found your starting point.

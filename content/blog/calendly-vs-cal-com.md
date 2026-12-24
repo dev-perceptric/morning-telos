@@ -16,11 +16,11 @@ faqs:
   - q: "Does Calendly or Cal.com have a free plan?"
     a: "Both do. Calendly Free gives you one event type and one calendar connection for one-on-one meetings. Cal.com's Individuals plan is free forever for one user, with unlimited links and calendars, email and text notifications, and Stripe and PayPal payments. Calendly also gives a 14-day trial of paid features."
   - q: "Which is best for small businesses that need more than a booking link?"
-    a: "Morning Telos fits most small businesses that want the booking handled from the first email. It gives you an AI team that does the work for your business, with your OK before anything goes out, and it works with your Calendly account. If you only need a free booking page, Cal.com is the better choice."
+    a: "Morning Telos fits most small businesses that want the booking handled from the first email. It gives you a whole AI team for one flat monthly price, and it works with your Calendly account. If you only need a free booking page, Cal.com is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "Meetings booked from the first email"
-  text: "Midas answers new leads, and Cleo finds an open time in Google Calendar or Calendly, books it and sends the invite. Nothing goes out without your OK."
+  text: "Midas answers new leads, and Cleo finds an open time in Google Calendar or Calendly, books it and sends the invite."
   points:
     - "Works with your Calendly account"
     - "Never books over another meeting"
@@ -145,7 +145,7 @@ Calendly and Cal.com both wait for the guest to click the link. Before that, som
 
 ![Morning Telos Meetings page with booking links and upcoming visits (Example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-Morning Telos gives a small business a team of 8 AI employees. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), finds open times in Google Calendar or Calendly, books the meeting and sends invites and reminders from your Gmail or Outlook. She never books over another meeting, and she drafts the follow-up email after each call. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads, books the call and follows up every quote. Nothing goes out until you approve it.
+Morning Telos gives a small business a team of 8 AI employees. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), finds open times in Google Calendar or Calendly, books the meeting and sends invites and reminders from your Gmail or Outlook. She never books over another meeting, and she drafts the follow-up email after each call. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads, books the call and follows up every quote.
 
 It works with your Calendly account, so you keep your booking link. It doesn't connect to Cal.com. It also doesn't take payments, send texts or answer the phone. If you need a booking page on its own, pick one of the two tools above. Clients who'd rather call than click can be looked after by [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=calendly-vs-cal-com), from the team behind Morning Telos. Its AI phone agent picks up 24/7 in English or Spanish and books them, so a ringing phone doesn't interrupt the meeting you're in.
 
@@ -155,7 +155,7 @@ It works with your Calendly account, so you keep your booking link. It doesn't c
 - **Pick Cal.com if you build software:** its API and self-hosting give developers room that Calendly doesn't.
 - **Pick Calendly if:** you run a sales team in Salesforce and want routing that ties into it.
 - **Pick Calendly if you want AI notes:** Notetaker writes up your Zoom, Google Meet and Microsoft Teams calls.
-- **Pick Morning Telos if:** you use Calendly and want an AI team that does the work, with your OK first, from the first reply to the booked meeting.
+- **Pick Morning Telos if:** you use Calendly and want an AI team that takes real work off your plate, from the first reply to the booked meeting.
 
 Want more choices? The list of [Calendly alternatives](/blog/calendly-alternatives/) covers more booking tools. If you book client appointments with intake forms and packages, read [Calendly vs Acuity Scheduling](/blog/calendly-vs-acuity-scheduling/).
 
@@ -165,6 +165,6 @@ Want more choices? The list of [Calendly alternatives](/blog/calendly-alternativ
 
 Cal.com wins for most solo users and small teams, with a free plan that covers a full setup and lower team prices. Calendly wins for sales teams that want Salesforce routing and AI meeting notes.
 
-A booking link only covers part of the job. The best setup also replies to the first message and nudges anyone who went quiet. And it asks for your OK before it sends a thing.
+A booking link only covers part of the job. The best setup also replies to the first message and nudges anyone who went quiet.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to pair with Calendly.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try.

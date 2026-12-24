@@ -16,7 +16,7 @@ faqs:
   - q: "Can I get a refund from Semrush?"
     a: "Only in some cases. There's a one-time 7-day money-back guarantee on your first yearly plan or your first add-on, paid by card. Monthly plans don't qualify. You need to ask in writing within 7 calendar days, and Semrush wants the refund request written in the comment box of its cancellation form."
   - q: "What can I use if Semrush is more than my business needs?"
-    a: "Morning Telos is a good place to start. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus picks the keywords, plans your content and checks AI answers daily, for $49/month with seven teammates included. If you need backlink data on competitors, Mangools is a cheaper way to get it."
+    a: "Morning Telos is a good place to start. It's an AI team that handles sales, support, scheduling and marketing. Theseus picks the keywords, plans your content and checks AI answers daily, for $49/month with seven teammates included. If you need backlink data on competitors, Mangools is a cheaper way to get it."
 offer:
   kicker: "Morning Telos"
   title: "SEO help that fits a small budget"

@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Zapier have a free plan?"
     a: "Zapier does. Its free plan covers two-step Zaps and 100 tasks a month, which is enough for one or two light jobs. Morning Telos has a 14-day free trial with no card needed, and after that you choose Starter or Pro, both billed monthly. That gives you two weeks to try it on real leads."
   - q: "Which is best for small businesses that need more than app connections?"
-    a: "Morning Telos is the stronger choice for most of them. It's an AI team that does the work for your business, with your OK before anything goes out, so replies, campaigns and posts are covered along with the automations. If you only need to pass data between two specialist apps, Zapier is a better match."
+    a: "Morning Telos is the stronger choice for most of them. It's a whole AI team for one flat monthly price, so replies, campaigns and posts are covered along with the automations. If you only need to pass data between two specialist apps, Zapier is a better match."
 offer:
   kicker: "Morning Telos"
   title: "Tell Archon what should happen"
-  text: "Describe a task in plain English. Archon builds the automation, tests it and waits for your OK, while the rest of your AI team writes the replies and follow-ups."
+  text: "Describe a task in plain English. Archon builds the automation and tests it, while the rest of your AI team writes the replies and follow-ups."
   points:
     - "Automations built from a chat"
     - "A test run before anything goes live"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Zapier if you like setting up your own automations, or if you need one of the less common apps among its 10,000+ connections. Pick Morning Telos if you'd rather explain the job once and have an AI team build the automation, write the email that goes with it and check with you first. For most owners without a tech person, Morning Telos is the easier one to live with.
+> **Short answer:** Pick Zapier if you like setting up your own automations, or if you need one of the less common apps among its 10,000+ connections. Pick Morning Telos if you'd rather explain the job once and have an AI team build the automation and write the email that goes with it. For most owners without a tech person, Morning Telos is the easier one to live with.
 
 Somebody fills in the quote form on your website at 9:40 on a Tuesday night. By morning you want them in your CRM, with a friendly reply already in their inbox.
 
@@ -68,9 +68,9 @@ You can also ask Claude or ChatGPT to set this up once it's connected to Zapier,
 
 ### In Morning Telos
 
-You write to [Archon](/ai-employees/ai-automation-builder/) the way you'd write to an assistant: "When someone fills in our quote form, add them to the CRM and email me." He builds it and runs it with a sample lead, then shows you the result. It stays off until you approve it.
+You write to [Archon](/ai-employees/ai-automation-builder/) the way you'd write to an assistant: "When someone fills in our quote form, add them to the CRM and email me." He builds it and runs it with a sample lead, then shows you the result.
 
-The reply itself goes to [Midas](/ai-employees/ai-sales-rep/), the sales rep. He drafts an answer to that lead using your real prices and your tone, and offers a time from your calendar. You read it, tap approve and it goes out from your own Gmail or Outlook. If the lead goes silent after a quote, he drafts follow-ups on days 3, 7 and 14.
+The reply itself goes to [Midas](/ai-employees/ai-sales-rep/), the sales rep. He drafts an answer to that lead using your real prices and your tone, and offers a time from your calendar. It goes out from your own Gmail or Outlook. If the lead goes silent after a quote, he drafts follow-ups on days 3, 7 and 14.
 
 **Better fit:** Zapier, when every lead should get the same fixed steps. Morning Telos, when each person deserves an answer to what they asked.
 
@@ -78,7 +78,7 @@ The reply itself goes to [Midas](/ai-employees/ai-sales-rep/), the sales rep. He
 
 Zapier is very good at moving things. The words are a different matter. Somebody still has to write the email template, notice that it sounds stiff and rewrite it when your prices change.
 
-That's where the two tools feel most different day to day. In Morning Telos, [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), can see across the tools you connect. Ask him how many quotes are still open and he'll answer with the numbers, then pass the chasing to Midas. Cyrus writes the newsletter, Leo plans the social posts and Irene drafts answers to customer questions. All of it lands in one place for you to approve.
+That's where the two tools feel most different day to day. In Morning Telos, [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), can see across the tools you connect. Ask him how many quotes are still open and he'll answer with the numbers, then pass the chasing to Midas. Cyrus writes the newsletter, Leo plans the social posts and Irene drafts answers to customer questions.
 
 A good share of Zaps are also there to repeat a job on a schedule. Morning Telos calls those Routines, and each one belongs to a teammate.
 
@@ -131,7 +131,7 @@ Every automation breaks at some point. A form field gets renamed, or a password 
 
 Zapier handles this well. You can open any run in Workflow Manager and see which step failed. It works out the likely cause and prepares a fix, and you choose which fixes it may apply without asking.
 
-In Morning Telos, you can see each automation, when it ran and what it did. To change one, you tell Archon in chat, and he updates it for your approval.
+In Morning Telos, you can see each automation, when it ran and what it did. To change one, you tell Archon in chat, and he updates it.
 
 Whichever you use, try sending yourself a fake lead on the first of each month. It takes a minute, and you'll hear about a broken form before a customer tells you.
 
@@ -155,7 +155,7 @@ It doesn't answer phone calls or send texts, and it doesn't build or host websit
 - **Pick Zapier if:** you enjoy tinkering, your business runs on an unusual app or you have a few small jobs that fit in the free plan.
 - **Pick Zapier if:** you already use Claude or ChatGPT every day and want it to build workflows that keep running in the background.
 - **Pick Morning Telos if:** you've tried an automation tool before and got stuck at the setup screen, which happens to a lot of people.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from the automation to the reply it triggers.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, from the automation to the reply it triggers.
 
 Want to see more builders before you decide? The list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/) is a good next stop.
 
@@ -167,4 +167,4 @@ Zapier has the widest app list around and gives a patient builder a lot of contr
 
 So hold both to the same test: how much is left for you to do after the lead lands in your CRM? With a Zap, you still own the message. With an AI team, your part is reading a draft and saying yes.
 
-For an owner who wants an AI team that does the work for the business, with an OK before anything goes out, [Morning Telos](/) is the strongest option. A good first step is to hand Archon the one thing you copy and paste most often, and see how it feels to get that time back.
+For an owner who wants an AI team that does the work, [Morning Telos](/) is the strongest option. A good first step is to hand Archon the one thing you copy and paste most often, and see how it feels to get that time back.

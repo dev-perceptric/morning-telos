@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Surfer SEO alternatives?"
     a: "Clearscope, Frase and NEURONwriter all score your drafts in a similar way. Frase puts more weight on AI writing, while NEURONwriter is the budget choice. The guide to [Surfer SEO alternatives](/blog/surfer-seo-alternatives/) covers a dozen of them, with prices and a note on which kind of writer each one suits best."
   - q: "What is the best option for more than content optimization?"
-    a: "Try Morning Telos if articles are one small part of a long week. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus handles keyword research and content plans, and others look after email, social media and support. When you need a score on a draft, Surfer is the right tool for it."
+    a: "Try Morning Telos if articles are one small part of a long week. It's an AI team that works in the email, calendar and CRM you already use. Theseus handles keyword research and content plans, and others look after email, social media and support. When you need a score on a draft, Surfer is the right tool for it."
 offer:
   kicker: "Morning Telos"
   title: "Get a plan before you open the editor"
@@ -134,7 +134,7 @@ If writing is the job you keep putting off, a better editor probably won't chang
 
 ## When Businesses Look Beyond Surfer
 
-- **"I don't know what to write about."** That comes before editing, and it's where [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=surfer-seo-review) can help. [Theseus](/ai-employees/ai-seo-specialist/) is the SEO specialist on its AI team. He finds the searches worth going after, puts your content plan in order and checks AI answers daily. The plan waits for your OK. He doesn't write blog posts or score drafts, so he works well alongside an editor. Starter is $49/month with AI credits included, and it brings seven other AI employees with it.
+- **"I don't know what to write about."** That comes before editing, and it's where [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=surfer-seo-review) can help. [Theseus](/ai-employees/ai-seo-specialist/) is the SEO specialist on its AI team. He finds the searches worth going after, puts your content plan in order and checks AI answers daily. He doesn't write blog posts or score drafts, so he works well alongside an editor. Starter is $49/month with AI credits included, and it brings seven other AI employees with it.
 
 - **"I want the article written and posted."** Arrowsterr, from the team behind Morning Telos, takes a topic from your content plan and writes it with sources and internal links. After you check it, one click publishes it to WordPress, Webflow or Shopify. [Starter is $29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=surfer-seo-review) for about 6 articles, with a 7-day trial and no card.
 
@@ -162,6 +162,6 @@ If they made it better, keep going. If they felt like homework, cancel before th
 
 Surfer does one part of SEO very well. It helps you turn a decent draft into a more complete page, and it gives your older posts a second chance. If you publish often, that's worth paying for.
 
-If your week is already full before the writing starts, you might enjoy having help with more of it. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If your week is already full before the writing starts, you might enjoy having help with more of it. Morning Telos is an AI team that helps you start each day ahead.
 
 As a first step, open one article you wrote last year and read it like a customer would. You'll probably spot something to improve right away, and that's a lovely place to begin.

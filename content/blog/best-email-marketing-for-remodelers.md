@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "The approvals screen in Morning Telos, with emails waiting for the owner's yes (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Design consults and old leads"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for remodelers that want an AI team that does the work, with their OK first. Instead of only storing your contacts, its AI employees write a note to the couple who toured your showroom last fall, answer their questions about timelines and put the design consult on your calendar, and nothing goes out until the owner approves it. That makes it a strong fit for small design-build firms where the owner is also the salesperson.
+      If you're comparing email marketing tools because there's too much on your plate, start with Morning Telos. Its AI employees write a note to the couple who toured your showroom last fall, answer their questions about timelines and put the design consult on your calendar. It's made for small design-build firms where the owner is also the salesperson.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-remodelers)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes project stories and anniversary notes
       - [Midas](/ai-employees/ai-sales-rep/) stays in touch with undecided homeowners
       - Cleo books design consults on your calendar
-      - Drafts sound like your firm, and you approve them
+      - Picks up your tone from the edits you make
       - 14-day free trial with no card
 
       **Cons**
@@ -373,13 +373,13 @@ faqs:
   - q: "What should a remodeler put in a newsletter?"
     a: "One finished project is plenty. Share the problem the family had, a before photo, an after photo and something they'd do differently. Add a rough timeline too, since that's what readers wonder about most. Always ask the homeowner before you use their house or their name, and leave the street out so nobody can find it."
   - q: "What features matter most in email software for remodelers?"
-    a: "Look for good photo layouts, groups by project type and a clear list of who's still deciding. Booking links help too, because a consult is your real goal. Morning Telos is strong for this, since Cyrus writes the emails, Midas keeps up with undecided homeowners and Cleo books the meeting, each with your approval first."
+    a: "Look for good photo layouts, groups by project type and a clear list of who's still deciding. Booking links help too, because a consult is your real goal. Morning Telos is strong for this, since Cyrus writes the emails, Midas keeps up with undecided homeowners and Cleo books the meeting."
   - q: "What is the best email marketing tool for a small remodeling firm?"
-    a: "Morning Telos is the best fit for most small firms. It's an AI team that does the work for your business, with your OK before anything goes out, so leads hear from you during a busy build. If you also need schedules, selections and change orders in the same place, take a close look at Buildertrend."
+    a: "Morning Telos is the best fit for most small firms. It's an AI team that helps you start each day ahead, so leads hear from you during a busy build. If you also need schedules, selections and change orders in the same place, take a close look at Buildertrend."
 offer:
   kicker: "Morning Telos"
   title: "Stay close to homeowners who are still deciding"
-  text: "Cyrus shares your finished projects, Midas keeps up with undecided leads and Cleo books the consult. You approve each message first."
+  text: "Cyrus shares your finished projects, Midas keeps up with undecided leads and Cleo books the consult."
   points:
     - "Friendly check-ins for long decisions"
     - "Project stories from your photos and notes"
@@ -387,7 +387,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most remodelers is Morning Telos, because its AI team writes your project emails, keeps up with homeowners who are still deciding and books the design consult, with your approval on each message. If you want leads, proposals and construction in a single system, Buildertrend is worth a demo.
+> **Short answer:** The best email marketing tool for most remodelers is Morning Telos, because its AI team writes your project emails, keeps up with homeowners who are still deciding and books the design consult. If you want leads, proposals and construction in a single system, Buildertrend is worth a demo.
 
 A couple walks through your showroom in October. They love the walnut cabinets, take a card and say they're "just starting to look." You know they're real buyers. Then a tile delivery goes wrong, two crews need answers, and by spring you can't remember their last name.
 
@@ -415,7 +415,7 @@ Your next three contracts are probably people you've already met. They asked for
 - **You stay top of mind:** When a homeowner finally gets the loan approved, the firm that wrote last month gets the call.
 - **Better first meetings:** People who've read about your process arrive with realistic budgets, so the consult goes further.
 - **Past clients come back:** A family that loved their kitchen will often do the primary bath in a few years.
-- **Follow-up that survives a busy build:** An AI team can draft each note while you're on site, then wait for your yes before it sends.
+- **Follow-up that survives a busy build:** An AI team can draft each note while you're on site.
 
 ## 12 Best Email Marketing Tools for Remodelers in 2027!
 
@@ -475,4 +475,4 @@ Remodeling clients take their time, and the firm that stays kind and present oft
 
 Buildertrend and MarketSharp make sense when sales and production need to share a system. Flodesk and Mailchimp are lovely if you have the photos and a free evening.
 
-That is why [Morning Telos](/) stands out for busy owners. It's an AI team that does the work for your business, with your OK before anything goes out. You might start by handing it one lead from last fall. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's why [Morning Telos](/) is such a good match for busy owners. It's an AI team for the work that piles up while you're with customers. You might start by handing it one lead from last fall. It's the closest thing here to an email marketer on your team.

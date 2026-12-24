@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-reports.webp
     shot_alt: "Morning Telos Reports page with support numbers for the month (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Irene, an AI support teammate"
     best_for_short: "Customers who write by email"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI chatbot options for customer service at small businesses that want an AI team that does the work, with their OK first. Instead of only chatting with whoever is on your website, its AI employees answer the customer emails that pile up in your inbox and book the visit the customer asked for, and nothing goes out until the owner approves it. That makes it a strong fit for businesses whose customers write more than they chat.
+      Morning Telos is one of the handiest AI chatbot options for customer service at small businesses. Its AI employees answer the customer emails that pile up in your inbox and book the visit the customer asked for. It's a comfortable fit for businesses whose customers write more than they chat.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-customer-service)**
 
@@ -360,11 +360,11 @@ faqs:
   - q: "How long does it take to set up a customer service chatbot?"
     a: "The technical part is often done in under an hour, because you paste a short code into your website and point the bot at your pages. Getting good answers takes longer. Set aside a day or two to fix gaps in your content, test it and choose who takes over, then plan a short check each week."
   - q: "Which option is best if my customers mostly send emails?"
-    a: "Go with Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so each email gets an answer you've seen. If you also need a chat window on your website, add MagpieReply or Tidio, since Morning Telos doesn't have one."
+    a: "Go with Morning Telos. It's an AI team that takes real work off your plate, so each email gets an answer you've seen. If you also need a chat window on your website, add MagpieReply or Tidio, since Morning Telos doesn't have one."
 offer:
   kicker: "Morning Telos"
   title: "For the customers who'd rather write"
-  text: "Irene answers the emails, Cleo books the visits and Alexander tells you what still needs you. It's the calm side of customer service, with your OK on each reply."
+  text: "Irene answers the emails, Cleo books the visits and Alexander tells you what still needs you. It's the calm side of customer service."
   points:
     - "Replies in Gmail, Outlook, Zendesk or Help Scout"
     - "Refunds and upset customers come to you"
@@ -372,7 +372,7 @@ offer:
     - "Try it free for 14 days, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI chatbot for customer service depends on where your customers write. If it's mostly email, choose Morning Telos, whose AI team drafts each reply and waits for your OK. For a chat window on your website, MagpieReply is careful with facts, Fin suits bigger support teams and Tidio is easy for a small shop.
+> **Short answer:** The best AI chatbot for customer service depends on where your customers write. If it's mostly email, choose Morning Telos and whose AI team drafts each reply. For a chat window on your website, MagpieReply is careful with facts, Fin suits bigger support teams and Tidio is easy for a small shop.
 
 You've probably met a bad one. You explain the problem, it sends you a link you've already read, and by the third try you're typing "let me talk to a person" with some force. It's a small thing, but you remember the company that did it.
 
@@ -402,7 +402,7 @@ Support questions come in waves. You'll have a silent Tuesday, then nine people 
 - **Everyone gets a first answer:** Nine people can ask at once, and nobody waits in line behind the other eight.
 - **Nights and weekends are covered:** Someone shopping at 11 p.m. gets the size chart while they still have the page open.
 - **Your team gets the interesting work:** With fewer "what time do you close" chats, people have the patience for the customer who's upset.
-- **You can keep an eye on quality:** If you'd like to approve replies first, Morning Telos does that for email, and nothing reaches a customer without your OK.
+- **You can keep an eye on quality:** If you'd like to approve replies first, Morning Telos does that for email.
 
 ## 11 Best AI Chatbots for Customer Service in 2027!
 
@@ -497,4 +497,4 @@ A good customer service chatbot is quick with simple facts and quick to fetch a 
 
 So choose the tool that fits where your customers already write, and judge it on the replies you'd be happy to sign.
 
-That is why [Morning Telos](/) stands out for email. It answers from your policies, books what needs booking and shows you each message first. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try the five moments above on your shortlist this week. Your customers will notice the difference.
+That's why [Morning Telos](/) is such a good match for email. It answers from your policies and books what needs booking. If you answer the same five questions every day, let Irene take the next round. Try the five moments above on your shortlist this week. Your customers will notice the difference.

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Plumbers who want emails written"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you templates to fill in, its AI employees write your water heater reminders and quote follow-ups and send them from your own inbox, and nothing goes out until the owner approves it. That makes it a strong fit for plumbers who want steady repeat work without hiring or juggling several tools.
+      Morning Telos tops this list of email marketing tools because it does the part that usually lands back on you. Its AI employees write your water heater reminders and quote follow-ups and send them from your own inbox. It's an easy choice for plumbers who want steady repeat work.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-plumbers)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and win-back emails
       - Sends from your own Gmail or Outlook
-      - Nothing goes out until you approve it
+      - Runs regular jobs on the days you choose
       - [Midas](/ai-employees/ai-sales-rep/) follows up your open quotes
       - Learns your business from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-plumbers)
       - Pro: $149/month
-    best_for: "Plumbing companies that want an AI teammate to write reminder and follow-up emails and send them from their own inbox, with the owner's OK first."
+    best_for: "Plumbing companies that want an AI teammate to write reminder and follow-up emails and send them from their own inbox."
 
   - name: "Mailchimp"
     url: "https://mailchimp.com/"
@@ -389,21 +389,21 @@ faqs:
   - q: "How often should a plumber email customers?"
     a: "A good starting point is one useful email a month, plus automatic emails tied to a job, like a thank-you and review request the next day. Add a seasonal email before winter and in the spring. If people open and reply, you can send more. If they unsubscribe, send less and make each email shorter."
   - q: "What features should plumbers look for in email marketing software?"
-    a: "Look for automated thank-you and reminder emails and pricing that fits your list size. Check that you can bring in customers from your job software. Most of all, decide who will write the emails. Morning Telos is strong here because Cyrus writes them in your voice and sends them from your own inbox after you approve."
+    a: "Look for automated thank-you and reminder emails and pricing that fits your list size. Check that you can bring in customers from your job software. Most of all, decide who will write the emails. Morning Telos is strong here because Cyrus writes them in your voice and sends them from your own inbox."
   - q: "Which tool is best for plumbers who need more than email templates?"
-    a: "Morning Telos is the best fit for most plumbing companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, from reminder emails to quote follow-ups and social posts. If you want follow-ups built into the app that runs your jobs, look at Jobber."
+    a: "Morning Telos is the best fit for most plumbing companies. It gives you an AI team that picks up the jobs you keep saving for tonight, from reminder emails to quote follow-ups and social posts. If you want follow-ups built into the app that runs your jobs, look at Jobber."
 offer:
   kicker: "Morning Telos"
   title: "Reminder emails, written and sent for you"
-  text: "Cyrus writes your seasonal reminders and win-back emails in your voice, then sends them from your own inbox. Nothing goes out without your OK."
+  text: "Cyrus writes your seasonal reminders and win-back emails in your voice, then sends them from your own inbox."
   points:
     - "Sends from your Gmail or Outlook"
     - "Learns from your website"
-    - "You approve every email"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most plumbers is Morning Telos, because its AI email marketer writes your reminder and follow-up emails and sends them from your own inbox after you approve them. For a free plan with automation for a big list, Sender is a good pick.
+> **Short answer:** The best email marketing tool for most plumbers is Morning Telos, because its AI email marketer writes your reminder and follow-up emails and sends them from your own inbox. For a free plan with automation for a big list, Sender is a good pick.
 
 Most plumbing customers find you in a hurry. The water heater dies or the basement drain backs up, so they search and call whoever picks up first. Once the job is done, they forget your name. Next time something leaks, they search again, and you have to win them over from scratch.
 
@@ -433,7 +433,7 @@ Ads and search bring in new customers, but you pay for every click. A customer y
 - **Repeat work on a schedule:** Water heater reminders and yearly drain cleaning offers go out when they are due.
 - **Seasonal warnings:** A freeze warning before the first cold snap can save a customer's pipes, and you are the first name they think of if one bursts.
 - **More reviews:** A thank-you email after each job, with one link to leave a review, builds your reputation.
-- **Emails written for you, with your OK:** The best tools draft each email in your voice and send it only after you approve it.
+- **Emails written for you:** The best tools draft each email in your voice and send it.
 
 ## 12 Best Email Marketing Tools for Plumbers in 2027!
 
@@ -453,7 +453,7 @@ The tools on this list send email in very different ways. Some are built for big
 
 1. **Find where your customer list lives.** If your past jobs sit in Housecall Pro or Jobber, look at their marketing add-ons first. If you plan to use a separate email tool, make sure you can export your customers from the job app.
 2. **Count your contacts, then price it.** Mailchimp, MailerLite, Moosend and Sender charge by contacts or subscribers. Brevo charges by emails sent, and GetResponse includes unlimited sends. A plumber with a long list who emails once a month can pay very different amounts across these tools.
-3. **Decide who writes the emails.** Templates help, but someone still has to write about water heaters and frozen pipes. If nobody has time, choose a tool with AI that drafts emails, or an AI teammate like Morning Telos's Cyrus that writes them in your voice for your OK.
+3. **Decide who writes the emails.** Templates help, but someone still has to write about water heaters and frozen pipes. If nobody has time, choose a tool with AI that drafts emails, or an AI teammate like Morning Telos's Cyrus that writes them in your voice.
 4. **Look for emails that run on their own.** A thank-you after each job and a yearly water heater reminder are good first automations. ActiveCampaign and Moosend have deep automation builders, Mailchimp has automated flows, and Sender includes automation even on its free plan.
 5. **Check where the email comes from.** An email from your own Gmail or Outlook reads like a personal note from the shop. Bulk email tools send from their own servers and handle very large lists better.
 6. **Send a real email during the trial.** Write your winter freeze warning and send it to a small test group. Check how it looks on a phone before you pay for anything.
@@ -465,7 +465,7 @@ You don't need a weekly newsletter. These five emails cover most of the repeat w
 1. **The thank-you and review request.** Send it the day after a job. Thank the customer for the work and ask for a review with one simple link. Keep it to a few lines.
 2. **The water heater reminder.** A yearly note offering a flush or a check keeps you in mind before the tank fails. Send it to customers who had water heater work, or to everyone with a tank.
 3. **The freeze warning.** Before the first hard freeze, send tips on dripping faucets and finding the main shut-off, plus the number to call if a pipe bursts.
-4. **The quote follow-up.** Bigger jobs like a repipe or a sewer line replacement often sit open for days. Follow up after a few days, and again a week later. In Morning Telos, Midas follows up every quote from your inbox once you approve the draft.
+4. **The quote follow-up.** Bigger jobs like a repipe or a sewer line replacement often sit open for days. Follow up after a few days, and again a week later. In Morning Telos, Midas follows up every quote from your inbox.
 5. **The win-back email.** Once a year, write to customers you haven't seen in a while with a simple offer, like a drain inspection or a camera check. Cyrus in Morning Telos writes these win-back emails in your voice.
 
 Keep each one short and send it only to people who hired you or asked to hear from you. For more ways to put AI to work in the shop, see the [best AI tools for plumbers](/blog/best-ai-tools-for-plumbers/).
@@ -488,6 +488,6 @@ Once your list is in one place, a CRM helps you see who is due for what. The [be
 
 Email marketing turns one emergency call into a customer for years. A short reminder at the right time costs very little and brings work back to your van.
 
-The bar is higher than a template library. The best tool writes emails in your voice, knows your services, sends at the right time and waits for your OK before anything goes out.
+The bar is higher than a template library. The best tool writes emails in your voice, knows your services and sends at the right time.
 
-That is why [Morning Telos](/) stands out. Cyrus writes and sends your reminder emails, and Midas follows up open quotes from the same inbox. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is a good place to start. Cyrus writes and sends your reminder emails, and Midas follows up open quotes from the same inbox. Give Cyrus your next offer and see how the first draft reads.

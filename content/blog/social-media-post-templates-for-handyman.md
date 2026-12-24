@@ -8,7 +8,7 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, midas]
 manual:
   title: "One-person business, zero-person marketing team?"
-  text: "When you're the one holding the drill, posting comes last. Tell Leo what you fixed this week in a sentence or two, and he drafts the posts for you to approve over lunch."
+  text: "When you're the one holding the drill, posting comes last. Tell Leo what you fixed this week in a sentence or two, and he drafts the posts."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
@@ -18,7 +18,7 @@ offer:
   points:
     - "Posts drafted from your job notes"
     - "Replies ready for new requests"
-    - "You approve everything first"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 promo: "Hands full of drywall mud? Send [Leo](/ai-employees/ai-social-media-manager/) a photo and one line about the job when you get a minute. He's the social media teammate at Morning Telos, and he'll have the post written and waiting for your thumbs-up."
@@ -294,7 +294,7 @@ faqs:
   - q: "How can one person keep up with posting?"
     a: "Take two photos on every job, before and after, and save them in one album. Once a month, sit down for half an hour and write eight posts from it, which gives you two a week. A scheduling tool or an AI teammate can send them out while you're working."
   - q: "Can AI write my handyman posts?"
-    a: "Yes. Leo, from Morning Telos, plans your week and writes posts from the photos and notes you give him. You approve, edit or skip each one, and he keeps your tone in mind for the next batch. Starter costs $49 a month after a 14-day free trial."
+    a: "Yes. Leo, from Morning Telos, plans your week and writes posts from the photos and notes you give him. He keeps your tone in mind for the next batch. Starter costs $49 a month after a 14-day free trial."
 ---
 > **Short answer:** The best social media posts for a handyman show one small job and make it easy to ask for the next. For example: "This bedroom door hadn't closed properly since they moved in. It needed one long screw and a few minutes with a plane. Got one like it? Send me a photo."
 
@@ -391,7 +391,7 @@ Here's a nice problem to plan for: a post does well, and three people call while
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-Morning Telos covers the writing side. Leo looks after the posts and Midas drafts replies to people who email or fill in your website form, so you can approve both in one sitting. It doesn't answer calls or send texts, which is why the two fit well together.
+Morning Telos covers the writing side. Leo looks after the posts and Midas drafts replies to people who email or fill in your website form. It doesn't answer calls or send texts, which is why the two fit well together.
 
 ![Leo in Morning Telos with a week of posts to review and the results so far (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
     shot_alt: "Theseus in Morning Telos showing keyword counts, site visits and a content plan with a Review button (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "A clear plan for what to write next"
     best_for_short: "Solo lawyers and small firms"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant SEO tools for law firms that want an AI team that does the work, with their OK first. Instead of only reporting where you rank for "divorce lawyer," its AI employees plan which practice area questions to cover, draft social posts and prepare an email to the person who asked about a consultation and never booked. A lawyer reads each draft before it leaves the building. When one careless sentence can bring a complaint, that pause is worth a lot.
+      Morning Telos tops this list of SEO tools because it does the part that usually lands back on you. Instead of only reporting where you rank for "divorce lawyer," its AI employees plan which practice area questions to cover, draft social posts and prepare an email to the person who asked about a consultation and never booked. A lawyer reads each draft before it leaves the building. When one careless sentence can bring a complaint, that pause is worth a lot.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-law-firms)**
 
@@ -475,7 +475,7 @@ faqs:
   - q: "How many practice area pages does a law firm need?"
     a: "Start with one strong page for each type of case you truly want, then add pages for the questions people ask about it. A family lawyer might add custody schedules or moving out of state. Skip the copied page for each nearby town. One page with real local details, such as the courthouse and its filing steps, usually serves people better than ten thin ones."
   - q: "What's the best SEO tool for a small law firm without a marketing person?"
-    a: "Morning Telos fits that well. It's an AI team that does the work for your business, with your OK before anything goes out, so topics, posts and follow-ups to inquiries are drafted while you're in court. If your bigger problem is an old website, LawLytics can give you a new one with a redline review built in."
+    a: "Morning Telos fits that well. It's a whole AI team for one flat monthly price, so topics, posts and follow-ups to inquiries are drafted while you're in court. If your bigger problem is an old website, LawLytics can give you a new one with a redline review built in."
 offer:
   kicker: "Morning Telos"
   title: "Marketing help that waits for a lawyer's OK"
@@ -483,7 +483,7 @@ offer:
   points:
     - "Topics for each practice area"
     - "Inquiry follow-ups drafted"
-    - "A lawyer approves every message"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -587,4 +587,4 @@ The firms that do well in search are usually the ones that explain things clearl
 
 As you compare them, look for one that respects your license as much as your schedule. It should get the work ready and then wait for a lawyer to look.
 
-That is why [Morning Telos](/) stands out. It plans topics and prepares follow-ups, then brings them to you for review. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Choose one page this week and rewrite its first paragraph for a frightened reader. It's a small kindness, and it may be why they call you.
+That's where [Morning Telos](/) comes in. It plans topics and prepares follow-ups, then brings them to you for review. Ask Theseus what to write first, and you'll have a place to begin today. Choose one page this week and rewrite its first paragraph for a frightened reader. It's a small kindness, and it may be why they call you.

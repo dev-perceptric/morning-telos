@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Metricool have a free plan?"
     a: "Metricool has a free plan with no end date. It covers one brand, 20 scheduled posts a month and 30 days of stats, with LinkedIn and X left out. Morning Telos has a 14-day free trial, which doesn't need a card. When it's over, you'd choose Starter at $49/month or Pro at $149/month."
   - q: "Which is best for small businesses that need more than analytics?"
-    a: "Morning Telos, since it can act on what the numbers say. Think of it as an AI team that does the work for your business, with your OK before anything goes out, from the next post to the reply that lands a group booking. For deep reports, ad tracking or several client brands, we'd still send you to Metricool."
+    a: "Morning Telos, since it can act on what the numbers say. Think of it as an AI team that helps you start each day ahead, from the next post to the reply that lands a group booking. For deep reports, ad tracking or several client brands, we'd still send you to Metricool."
 offer:
   kicker: "Morning Telos"
   title: "From Monday's numbers to Tuesday's post"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Metricool is the better tool for understanding your social media. It has a free plan, starts at [$20/month billed yearly](https://metricool.com/pricing/) after that, and puts posts, ads, competitors and Google reviews on one screen. Morning Telos is the better tool for getting something done about it, because Leo writes and schedules the next posts for your approval. It's $49/month. A lot of small businesses could happily use Morning Telos with Metricool's free plan beside it.
+> **Short answer:** Metricool is the better tool for understanding your social media. It has a free plan, starts at [$20/month billed yearly](https://metricool.com/pricing/) after that, and puts posts, ads, competitors and Google reviews on one screen. Morning Telos is the better tool for getting something done about it, because Leo writes and schedules the next posts. It's $49/month. A lot of small businesses could happily use Morning Telos with Metricool's free plan beside it.
 
 You check your stats and see that Reels do twice as well as photos. Great! So you make a note to film more Reels. A month later you check again, and there's the same note.
 
@@ -36,7 +36,7 @@ You check your stats and see that Reels do twice as well as photos. Great! So yo
 
 Our example is an escape room with four rooms, two game masters and a lot of numbers nobody has acted on yet. 🔐
 
-**Metricool is a social media analytics and planning tool that shows how your posts, ads and competitors are doing, while Morning Telos is an AI team that uses your results to write and schedule new posts, and handles leads, emails and bookings once you approve.**
+**Metricool is a social media analytics and planning tool that shows how your posts, ads and competitors are doing, while Morning Telos is an AI team that uses your results to write and schedule new posts, and handles leads, emails and bookings.**
 
 ## Morning Telos vs Metricool at a Glance
 
@@ -166,4 +166,4 @@ Metricool gives small businesses a clear view of what's working at a price that'
 
 If the acting is where you stall, look for a tool that can carry a chart through to the next post.
 
-[Morning Telos](/) is that kind of help: an AI team that does the work for your business, with your OK before anything goes out. For a good first step, add "How did you hear about us?" to your booking form today. In a month, you'll have the one number that matters most.
+[Morning Telos](/) is that kind of help: an AI team that helps you start each day ahead. For a good first step, add "How did you hear about us?" to your booking form today. In a month, you'll have the one number that matters most.

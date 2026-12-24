@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
     shot_alt: "Theseus, the SEO specialist in Morning Telos, with work waiting for approval (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Owners who want the research done"
     price_short: "Free for 14 days, then $49/month"
     body: |
-      Morning Telos is one of the most relevant free-to-try keyword research tools for small businesses that want an AI team that does the work, with their OK first. Instead of only listing phrases, its AI employees look up how many people search each one and put the winners in a plan, and nothing goes out until the owner approves it. The free part is a two-week trial, so think of it as a head start. That makes it a strong fit for owners who want answers without hiring or juggling several tools.
+      If you're comparing free-to-try keyword research tools because there's too much on your plate, start with Morning Telos. Its AI employees look up how many people search each one and put the winners in a plan. The free part is a two-week trial, so think of it as a head start. It's a good match for owners who want answers.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-keyword-research-tools)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Theseus](/ai-employees/ai-seo-specialist/) finds phrases with monthly search numbers
       - Puts topics in order of value
-      - You say yes before a plan goes ahead
+      - Picks up your tone from the edits you make
       - [Leo](/ai-employees/ai-social-media-manager/) can turn the same topics into social posts
       - Two free weeks, with no card needed
 
@@ -350,19 +350,19 @@ faqs:
   - q: "How many times a year should I do keyword research?"
     a: "Twice a year works well for most small sites, with a quick look at Search Console each month in between. Do one round before your busy season, so your pages have time to be found. It also helps to look again whenever you add a service, open in a new town or hear customers using a new word."
   - q: "Which tool is best for businesses that need more than a keyword list?"
-    a: "Morning Telos is a strong fit once you want the next step done too. It's an AI team that does the work for your business, with your OK before anything goes out, so the keywords lead to a content plan, social posts and lead follow-up. If you only need free numbers, use Google Keyword Planner."
+    a: "Morning Telos is a strong fit once you want the next step done too. It's an AI team that shares the load, so the keywords lead to a content plan, social posts and lead follow-up. If you only need free numbers, use Google Keyword Planner."
 offer:
   kicker: "Morning Telos"
   title: "Tell Theseus what you sell, and get your topics back"
-  text: "Theseus looks up what your customers search for and puts the best topics in a plan. You look it over, swap anything that doesn't fit and give it your OK."
+  text: "Theseus looks up what your customers search for and puts the best topics in a plan. You look it over, swap anything that doesn't fit and start writing."
   points:
     - "Search numbers beside each topic"
     - "A plan in order of value"
-    - "Nothing happens without your OK"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best free start for most small businesses is Morning Telos, because its 14-day trial has an SEO teammate find your phrases, look up the search numbers and build a plan for you to approve. If you need a tool that stays free, use Google Keyword Planner for volumes and Google Search Console for the searches where you already appear.
+> **Short answer:** The best free start for most small businesses is Morning Telos, because its 14-day trial has an SEO teammate find your phrases, look up the search numbers and build a plan. If you need a tool that stays free, use Google Keyword Planner for volumes and Google Search Console for the searches where you already appear.
 
 "Free" can mean a lot of things in keyword research. Sometimes it's free forever. Often it's three searches, a blurred table and a button asking for your card, right when the list was getting good.
 
@@ -392,7 +392,7 @@ It's easy to write about your work in your own words and never notice that custo
 - **Your customers' words:** You see the exact phrases people use, so your headings match them.
 - **Less wasted writing:** Ten minutes of checking can save you a day spent on a page nobody looks for.
 - **Better timing:** You can see when demand rises and publish a couple of months ahead.
-- **A plan you'll follow:** Numbers alone don't write anything. Morning Telos turns them into an ordered list you approve, which makes it easier to begin.
+- **A plan you'll follow:** Numbers alone don't write anything. Morning Telos turns them into an ordered list, which makes it easier to begin.
 
 ## 11 Best Free Keyword Research Tools in 2027!
 
@@ -452,4 +452,4 @@ Free keyword research tools take the guesswork out of what to write. With one id
 
 The research is only useful once it becomes a page, a post or an answer. So a good test for any tool is what happens after the list. Does it help you choose, plan and get started, with the final say left to you?
 
-That is why [Morning Telos](/) stands out. It finds the phrases and turns them into a plan in one place, free for the first 14 days. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Whichever tool you open first, start with one real question a customer asked you this week.
+That's the part [Morning Telos](/) takes off your hands. It finds the phrases and turns them into a plan in one place, free for the first 14 days. For an owner who wants a plan and not another chart, it's the best pick here. Whichever tool you open first, start with one real question a customer asked you this week.

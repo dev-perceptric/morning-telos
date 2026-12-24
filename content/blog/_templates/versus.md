@@ -25,7 +25,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "[The job, done by your AI team]"
-  text: "One or two sentences on what the AI employee does, and that nothing goes out without your OK."
+  text: "One or two sentences on what the AI employee does and what that gives you back."
   points:
     - "Short benefit"
     - "Short benefit"
@@ -80,7 +80,7 @@ offer:
 
 - **Pick [A] if:** [reader type].
 - **Pick [B] if:** [reader type].
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** [the job this reader wants off their plate].
 
 [[OFFER]]
 
@@ -90,4 +90,4 @@ offer:
 
 [Raise the bar: what the best tool must do beyond the basic job.]
 
-[For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.]
+[When the reader needs help more than another tool, say what Morning Telos would take on for them.]

@@ -16,11 +16,11 @@ faqs:
   - q: "Does Instantly or Apollo.io have a free plan?"
     a: "Apollo.io does. Its free plan has 900 credits, two sequences and one mailbox, and you can only connect Gmail. Paid plans also come with a 14-day trial. Instantly gives you a 14-day trial with no card, capped at 250 contacts and 1,000 emails, and you'll need a paid plan after that."
   - q: "What should I use if I don't want to send cold email at all?"
-    a: "Morning Telos is a gentler fit. It's an AI team that does the work for your business, with your OK before anything goes out. Midas answers the leads who write to you and follows up on quotes, and Cyrus writes to past customers. If you do need to reach brand new companies in volume, Instantly is the better tool."
+    a: "Morning Telos is a gentler fit. It's an AI team that works in the email, calendar and CRM you already use. Midas answers the leads who write to you and follows up on quotes, and Cyrus writes to past customers. If you do need to reach brand new companies in volume, Instantly is the better tool."
 offer:
   kicker: "Morning Telos"
   title: "Warm leads, answered while they're still warm"
-  text: "Midas drafts a reply to each new inquiry, offers a time to talk and checks back on open quotes. You approve the message, and it goes from your own inbox."
+  text: "Midas drafts a reply to each new inquiry, offers a time to talk and checks back on open quotes."
   points:
     - "Replies drafted for every lead"
     - "Meetings added to your calendar"
@@ -140,7 +140,7 @@ Need words to begin with? These [cold email templates](/blog/cold-email-template
 
 Many small businesses look at cold email because sales feel slow, when the quicker win is sitting in their inbox. Someone who asked for a price last Tuesday is usually an easier sale than a stranger.
 
-[Morning Telos](/) looks after those people. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), drafts a reply to each new inquiry and follows up on open quotes. [Cyrus](/ai-employees/ai-email-marketing/) writes to past customers who might need you again. Both work from your own Gmail or Outlook, and you approve each message.
+[Morning Telos](/) looks after those people. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), drafts a reply to each new inquiry and follows up on open quotes. [Cyrus](/ai-employees/ai-email-marketing/) writes to past customers who might need you again. Both work from your own Gmail or Outlook.
 
 ![Morning Telos Approvals page with a quote follow-up waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -155,7 +155,7 @@ If you sell to other businesses and want leads and a CRM without big volume, the
 - **Pick Instantly if:** you have a solid list, want several mailboxes working at once, or send for clients.
 - **Pick Apollo.io if:** you need to find buyers first, or your team calls people as often as it emails them.
 - **Start with Apollo.io's free plan if:** you're new to this. You can test your idea on a few dozen companies before you spend anything.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and your best leads are already in your inbox.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, and your best leads are already in your inbox.
 
 If LinkedIn matters to your buyers, the [Instantly vs lemlist](/blog/instantly-vs-lemlist/) comparison looks at that side.
 
@@ -167,4 +167,4 @@ Apollo.io helps you work out who to talk to. Instantly helps you reach them fast
 
 Whichever you choose, short and honest emails to people you can help tend to work best.
 
-And if your inbox already holds more leads than you can answer, Morning Telos is the strongest option. It's an AI team that does the work of getting back to them, with your OK first. Try listing your last ten inquiries and how fast each one got a reply. It's a small exercise, and it'll point you the right way.
+And if your inbox already holds more leads than you can answer, Morning Telos is the strongest option. It's an AI team that does the work of getting back to them. Try listing your last ten inquiries and how fast each one got a reply. It's a small exercise, and it'll point you the right way.

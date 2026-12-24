@@ -16,11 +16,11 @@ faqs:
   - q: "How many responses do you get for free?"
     a: "Typeform's free plan allows 10 responses a month, shared by every form in your account. Tally's free plan has no set monthly number. It asks you to stay within fair use, and gives 50,000 submissions a month, several months running, as an example of heavy use. Most small businesses won't come close to that."
   - q: "Which is best for turning form replies into booked calls?"
-    a: "Typeform can show a calendar right inside the form, which is handy for ready buyers. For everyone else, add Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so new replies get an answer and a time to talk. It doesn't make forms, though, so you'll still want Typeform or Tally."
+    a: "Typeform can show a calendar right inside the form, which is handy for ready buyers. For everyone else, add Morning Telos. It's an AI team that keeps things moving while you're busy, so new replies get an answer and a time to talk. It doesn't make forms, though, so you'll still want Typeform or Tally."
 offer:
   kicker: "Morning Telos"
   title: "Give every form reply a real answer"
-  text: "Midas drafts a personal reply when a form entry lands in your inbox, and Cleo suggests a time to talk. Nothing goes out without your OK."
+  text: "Midas drafts a personal reply when a form entry lands in your inbox, and Cleo suggests a time to talk."
   points:
     - "Replies that mention what they asked for"
     - "Call times that match your calendar"
@@ -145,7 +145,7 @@ You see each message before it leaves. Morning Telos isn't a form builder and do
 
 - **Pick Typeform if:** the form is a big part of how you sell, you want video or a guided quiz, or you need HIPAA or single sign-on and have an Enterprise budget.
 - **Pick Tally if:** you want to stop counting replies, you take simple payments or signatures, or you'd like to pay $0 until your business grows.
-- **Add Morning Telos if:** replies sit unanswered, and you want an AI team that does the work of getting back to people, with your OK first.
+- **Add Morning Telos if:** replies sit unanswered, and you want an AI team that does the work of getting back to people.
 
 [[OFFER]]
 
@@ -155,4 +155,4 @@ Tally is a generous tool, and for most small businesses it covers everyday forms
 
 Try building the same form in both this week. It should take under an hour, and you'll soon notice which one feels natural to you and which link you'd rather send to a customer.
 
-Then make sure someone replies. Morning Telos gives you an AI team that does the work, with your OK first, so the people who fill in your form hear back while they're still interested. Happy building.
+Then make sure someone replies. Morning Telos gives you a whole AI team for one flat monthly price, so the people who fill in your form hear back while they're still interested. Happy building.

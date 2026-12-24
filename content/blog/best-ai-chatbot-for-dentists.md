@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo's page in Morning Telos with next week's social posts ready for review (example data)"
-    known_for: "An AI team that does the work"
+    known_for: "A week of posts, planned and written"
     best_for_short: "Getting found by new patients"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI chatbots for dental offices that want an AI team that does the work, with their OK first. Its job here is the public side of your practice. You chat with Leo about next month's posts, ask Theseus what people nearby search for, and let Irene draft answers to general questions about hours, parking and the plans you accept. Keep patient records and medical messages in your dental software, where they belong.
+      Morning Telos tops this list of AI chatbots because it does the part that usually lands back on you. Its job here is the public side of your practice. You chat with Leo about next month's posts, ask Theseus what people nearby search for, and let Irene draft answers to general questions about hours, parking and the plans you accept. Keep patient records and medical messages in your dental software, where they belong.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-dentists)**
 
@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) plans and drafts your social posts
       - [Theseus](/ai-employees/ai-seo-specialist/) finds what local patients search for
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to general office questions
-      - You approve everything before the public sees it
+      - Runs regular jobs on the days you choose
       - 14-day free trial with no card
 
       **Cons**
@@ -463,11 +463,11 @@ faqs:
   - q: "Will patients mind talking to AI at a dental office?"
     a: "Most people are fine with it for simple things, like hours or moving a cleaning, as long as it's honest about being an AI. They're less happy when they're in pain or upset. A clear way to reach a person makes the difference, so put that option near the start of the chat."
   - q: "Which AI tool should a dental office add first?"
-    a: "If new patients aren't finding you, Morning Telos is the best fit for most offices. It's an AI team that does the work for your business, with your OK before anything goes out, from social posts to local search topics and general questions. If your phone rings nonstop, Dentina is a sensible first step."
+    a: "If new patients aren't finding you, Morning Telos is the best fit for most offices. It's an AI team that picks up the jobs you keep saving for tonight, from social posts to local search topics and general questions. If your phone rings nonstop, Dentina is a sensible first step."
 offer:
   kicker: "Morning Telos"
   title: "Keep new patients finding your office"
-  text: "Leo drafts your social posts, Theseus finds what local patients search for, and Irene drafts answers to general questions about hours and plans. You approve each one before it's public."
+  text: "Leo drafts your social posts, Theseus finds what local patients search for, and Irene drafts answers to general questions about hours and plans."
   points:
     - "A week of posts ready to review"
     - "Local search topics for your services"
@@ -475,7 +475,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI chatbot for the public side of a dental office is Morning Telos, because its AI employees draft your posts, find local search topics and answer general questions, and you approve each one. It isn't the place for patient details. For booking visits by chat or phone, look at Adit, RevenueWell or Dentina, and settle the HIPAA paperwork before you start.
+> **Short answer:** The best AI chatbot for the public side of a dental office is Morning Telos, because its AI employees draft your posts, find local search topics and answer general questions. It isn't the place for patient details. For booking visits by chat or phone, look at Adit, RevenueWell or Dentina, and settle the HIPAA paperwork before you start.
 
 It's 12:40, and the front desk has a phone on one shoulder, a parent at the counter and a hygienist mouthing "Is my one o'clock here?" The website form has been blinking since breakfast.
 
@@ -503,7 +503,7 @@ People look for a dentist at odd times, often right after a filling falls out du
 - **Help after hours:** A new patient can learn if you're taking patients and ask for a visit at 9 p.m.
 - **A calmer front desk:** When the AI covers parking and hours, your team can look up and smile at the person standing there.
 - **Fewer empty chairs:** Several tools offer canceled times to a waitlist, so a gap at 2 p.m. has a better chance of being filled.
-- **Steady marketing with your OK:** The best tools for growth draft posts and answers for the public, then wait for you to approve them.
+- **Steady marketing:** The best tools for growth draft posts and answers for the public.
 
 ## 15 Best AI Chatbots for Dentists in 2027!
 
@@ -567,4 +567,4 @@ The right AI chatbot gives your front desk room to breathe. Patients get quick a
 
 Start with the paperwork, then the practice system, then the price. That order keeps patient details safe and saves you from falling for a tool you can't use.
 
-That is why [Morning Telos](/) stands out for the public side of your office. It handles posts, search topics and everyday questions, while patient care stays in your dental software. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. May your schedule be full and your lunch break real.
+That's why [Morning Telos](/) is such a good match for the public side of your office. It handles posts, search topics and everyday questions, while patient care stays in your dental software. If posting and planning keep slipping, this is a kind place to start. May your schedule be full and your lunch break real.

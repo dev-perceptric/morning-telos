@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
     shot_alt: "Morning Telos Team page with the AI employees and the jobs each one does (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that chases your quotes"
     best_for_short: "Owners short on hours"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Nutshell alternatives for small businesses that need hands more than software. Nutshell brings sales, chat and email campaigns into one app, and then your team does the work inside it. Morning Telos starts from the work. Midas answers a new lead and checks on the quote, Cyrus writes the newsletter, and Leo plans the week's social posts. You read each draft and approve it before anyone else sees it. It suits an owner who already has too many tabs open.
+      Morning Telos is the Nutshell alternative for small businesses that need hands more than software. Nutshell brings sales, chat and email campaigns into one app, and then your team does the work inside it. Morning Telos starts from the work. Midas answers a new lead and checks on the quote, Cyrus writes the newsletter, and Leo plans the week's social posts. It suits an owner who already has too many tabs open.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=nutshell-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) keeps leads and quotes moving
       - [Cyrus](/ai-employees/ai-email-marketing/) drafts campaigns and win-back emails
-      - You approve everything that leaves the building
+      - Keeps going in the weeks you're fully booked
       - Eight AI employees on one bill
       - Gets to know your business from your website
 
@@ -498,15 +498,15 @@ entries:
     best_for: "Agencies and founders who win work through introductions."
 faqs:
   - q: "What is the best Nutshell alternative?"
-    a: "For most small businesses it's Morning Telos, because it takes on the follow-up that a CRM leaves for you. Midas writes to leads, Cyrus drafts campaigns, and you approve both. If you want a CRM that feels as friendly as Nutshell at one flat price, Less Annoying CRM is the easiest switch on this list."
+    a: "For most small businesses it's Morning Telos, because it takes on the follow-up that a CRM leaves for you. Midas writes to leads and Cyrus drafts campaigns. If you want a CRM that feels as friendly as Nutshell at one flat price, Less Annoying CRM is the easiest switch on this list."
   - q: "Is there a free Nutshell alternative?"
     a: "Yes. Capsule CRM is free for two users and 250 contacts, EngageBay has a free plan for 250 contacts, Zoho CRM is free for three users and HubSpot's free tools cover two. Nutshell has a 14-day trial but no free plan. Streak also gives away its Gmail tracking and mail merge tools."
   - q: "Why do businesses look beyond Nutshell?"
     a: "Add-ons are one reason. Marketing, engagement, proposals and prospecting are each priced apart from the seat, so the total can surprise you. Others need more pipelines than their plan allows, or project tracking after the sale. And some teams like the software but don't have anyone with time to work it."
   - q: "What should a good Nutshell alternative include?"
-    a: "Look for the same easy setup and a real person to ask when you're stuck. Check pipelines, contact limits and AI limits on the plan you'd buy. Then see how much typing is left for you at the end of the day. Morning Telos cuts that down by drafting the replies and campaigns itself, for your approval."
+    a: "Look for the same easy setup and a real person to ask when you're stuck. Check pipelines, contact limits and AI limits on the plan you'd buy. Then see how much typing is left for you at the end of the day. Morning Telos cuts that down by drafting the replies and campaigns itself."
   - q: "Which Nutshell alternative is best for businesses that need more than sales and email?"
-    a: "Morning Telos covers the most ground. It's an AI team that does the work for your business, with your OK before anything goes out, from lead replies to support, scheduling, social posts and SEO. If what you need is project tracking after a sale, Insightly is the better specialist."
+    a: "Morning Telos covers the most ground. It's a whole AI team for one flat monthly price, from lead replies to support, scheduling, social posts and SEO. If what you need is project tracking after a sale, Insightly is the better specialist."
 offer:
   kicker: "Morning Telos"
   title: "Eight AI employees for less than a stack of add-ons"
@@ -518,7 +518,7 @@ offer:
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Nutshell alternative for most small businesses is Morning Telos, an AI team that follows up your leads and writes your campaigns, with your approval on each one. If you mainly want a simple CRM with free human support, Less Annoying CRM is a good pick.
+> **Short answer:** The best Nutshell alternative for most small businesses is Morning Telos, an AI team that follows up your leads and writes your campaigns. If you mainly want a simple CRM with free human support, Less Annoying CRM is a good pick.
 
 Nutshell earns a lot of goodwill. The setup is gentle, people answer when you ask for help, and it never counts your contacts. Then you add texting, a proposal tool and better email reports, and the friendly little CRM has five lines on its invoice.
 
@@ -596,7 +596,7 @@ The plans climb in sensible steps too. Foundation is $13 per user billed annuall
 2. **Decide if marketing belongs in the CRM.** Sending two newsletters a year is a job for a simple tool. If you send every week, look at EngageBay or read up on [ActiveCampaign alternatives](/blog/activecampaign-alternatives/).
 3. **Count your sales processes.** New customers, renewals and partners often need separate boards. Check how many the entry plan allows, because this is a common reason people upgrade.
 4. **Name the person who'll run it.** Zoho CRM and monday CRM reward someone who likes settings. If no one comes to mind, pick a tool that needs less care.
-5. **Be honest about follow-up.** When quotes go cold because everyone's busy, a different pipeline won't warm them up. You could borrow our [sales follow-up email templates](/blog/sales-follow-up-email-templates/), or let Midas write each one and ask for your OK.
+5. **Be honest about follow-up.** When quotes go cold because everyone's busy, a different pipeline won't warm them up. You could borrow our [sales follow-up email templates](/blog/sales-follow-up-email-templates/), or let Midas write each one.
 
 Still torn between the big names? The [Pipedrive alternatives](/blog/pipedrive-alternatives/) guide looks at many of the same tools from another angle.
 
@@ -618,4 +618,4 @@ The best Nutshell alternative keeps what you liked, which for most people is the
 
 Think about the hours as well as the invoice. A CRM that's ten dollars cheaper won't help much if quotes still wait until Sunday night.
 
-That is why [Morning Telos](/) stands out. Its AI employees write the follow-ups and the campaigns, and you stay in charge of every one. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) was made for that. Its AI employees write the follow-ups and the campaigns. Every lead gets a reply and every quote gets a follow-up, even in your busiest week.

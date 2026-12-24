@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Leo, an AI social media manager"
     best_for_short: "Plumbers who want posts done"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant social media tools for small businesses that want an AI team that does the work, with their OK first. Instead of only handing you a calendar to fill, its AI employees write a week of posts about your drain and water heater jobs and schedule them to eight networks, and nothing goes out until the owner approves it. That makes it a strong fit for plumbers who want a busy page without hiring or juggling several tools.
+      Most social media tools still need someone to run them. Morning Telos comes with its own team. Its AI employees write a week of posts about your drain and water heater jobs and schedule them to eight networks. It's a good match for plumbers who want a busy page.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-plumbers)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Leo](/ai-employees/ai-social-media-manager/) writes and schedules your weekly posts
       - Posts to Facebook, Instagram, TikTok and five more networks
-      - Nothing goes out until you approve it
+      - Runs regular jobs on the days you choose
       - One team, with [Theseus](/ai-employees/ai-seo-specialist/) for Google and AI search
       - Learns your business from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-plumbers)
       - Pro: $149/month
-    best_for: "Plumbing companies that want an AI teammate to write and schedule posts every week, with the owner's OK first."
+    best_for: "Plumbing companies that want an AI teammate to write and schedule posts every week."
 
   - name: "Buffer"
     url: "https://buffer.com/"
@@ -351,31 +351,31 @@ entries:
     best_for: "Plumbing companies that want to load a month of posts at once and add accounts cheaply."
 faqs:
   - q: "What is a social media tool for plumbers?"
-    a: "A social media tool for plumbers is software that writes or schedules posts for a plumbing business and tracks how they do. It lets you post to Facebook, Instagram and other networks from one place. Some tools only send what you write, while newer ones use AI to draft the posts for you to approve."
+    a: "A social media tool for plumbers is software that writes or schedules posts for a plumbing business and tracks how they do. It lets you post to Facebook, Instagram and other networks from one place. Some tools only send what you write, while newer ones use AI to draft the posts."
   - q: "How do social media tools work for a plumbing business?"
     a: "You connect your Facebook Page and other accounts once. Then you write posts, or let the AI draft them, and pick when each one goes out. The tool sends them on time, even when you are on a job. Most also show which posts got the most likes and clicks, so you can do more of what works."
   - q: "Why should plumbers use a social media tool instead of posting by hand?"
     a: "Posting by hand is the first thing to slip when the phone rings. A tool lets you write a month of posts on a slow day and send them out on schedule. Your page stays active through busy weeks, and seasonal tips about frozen pipes or sump pumps go out right when homeowners need them."
   - q: "What features should a plumber look for in a social media tool?"
-    a: "Look for scheduling to the networks your customers use and an easy way to turn job photos into posts. Check whether it posts to Google Business Profile and gives you an inbox for comments. Most of all, decide who writes the posts. Morning Telos is strong here because Leo writes them from what he knows about your business, and you approve each one."
+    a: "Look for scheduling to the networks your customers use and an easy way to turn job photos into posts. Check whether it posts to Google Business Profile and gives you an inbox for comments. Most of all, decide who writes the posts. Morning Telos is strong here because Leo writes them from what he knows about your business."
   - q: "Which tool is best for plumbers who need more than a post scheduler?"
-    a: "Morning Telos is the best fit for most plumbing companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, from weekly social posts to SEO and email. If you only post to Facebook and Instagram and want to pay nothing, Meta Business Suite is a good place to start."
+    a: "Morning Telos is the best fit for most plumbing companies. It gives you a whole AI team for one flat monthly price, from weekly social posts to SEO and email. If you only post to Facebook and Instagram and want to pay nothing, Meta Business Suite is a good place to start."
 offer:
   kicker: "Morning Telos"
   title: "Your plumbing posts, written and scheduled"
-  text: "Leo learns your services and service area from your website, then writes and schedules a week of posts to your social accounts. Nothing goes out without your OK."
+  text: "Leo learns your services and service area from your website, then writes and schedules a week of posts to your social accounts."
   points:
     - "Posts to 8 social networks"
     - "Learns from your website"
-    - "You approve every post"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best social media tool for most plumbers is Morning Telos, because its AI social media manager writes and schedules a week of posts about your real jobs, and nothing goes out until you approve it. For a cheap scheduler that also posts to Google Business Profile, Buffer is a good pick.
+> **Short answer:** The best social media tool for most plumbers is Morning Telos, because its AI social media manager writes and schedules a week of posts about your real jobs. For a cheap scheduler that also posts to Google Business Profile, Buffer is a good pick.
 
 Most plumbers know they should post more. Then a slab leak eats the whole afternoon, and the Facebook Page sits quiet for another month. When a homeowner with water on the floor checks you out, a page with no posts since spring makes them wonder if you are still in business.
 
-Social media tools fix that. They let you plan posts ahead and send them to Facebook, Instagram and other networks on a schedule. The newer ones add AI that writes the posts for you to approve. They suit plumbing shops of any size, from one van to a full crew.
+Social media tools fix that. They let you plan posts ahead and send them to Facebook, Instagram and other networks on a schedule. The newer ones add AI that writes the posts. They suit plumbing shops of any size, from one van to a full crew.
 
 Pick the right one and your page stays busy even on the weeks you spend under sinks. 🔧
 
@@ -401,7 +401,7 @@ Posting by hand works until the phone starts ringing. Then posts slip for weeks,
 - **Trust before the call:** Many homeowners look you up before they book. Recent posts of real jobs show that you are active and careful in people's homes.
 - **Steady posts in busy weeks:** Write a month of posts on a slow afternoon and let the tool send them.
 - **Seasonal tips on time:** Frozen pipe advice in January and sump pump checks in April go out right when people need them.
-- **Posts written for you, with your OK:** The best tools draft the posts from what they know about your business, and nothing goes out until you approve it.
+- **Posts written for you:** The best tools draft the posts from what they know about your business.
 
 ## 11 Best Social Media Tools for Plumbers in 2027!
 
@@ -420,7 +420,7 @@ Here is what each tool does for a plumbing business and what it costs today.
 Every tool above can schedule a post. The differences show up in who writes the posts and how the bill grows. Work through these steps before you sign up.
 
 1. **Start where your customers look.** For many local plumbers, a Facebook Page and a Google Business Profile matter more than TikTok. If Google posts are part of your plan, pick a tool that posts there. Buffer, Metricool, SocialBee and Publer all do.
-2. **Decide who will write the posts.** A scheduler only sends what someone writes. If nobody in the shop has time, look for AI that drafts the posts for you. Morning Telos goes further, with an AI teammate that plans the week and writes every post for your OK.
+2. **Decide who will write the posts.** A scheduler only sends what someone writes. If nobody in the shop has time, look for AI that drafts the posts for you. Morning Telos goes further, with an AI teammate that plans the week and writes every post.
 3. **Count your accounts and people.** Buffer and Publer charge per account. Metricool charges per brand, and Hootsuite charges per user. A one-van plumber with two accounts will pay very different amounts across these tools, so do the math for your setup.
 4. **Check how you will answer comments.** Comments and DMs are where "Do you take weekend calls?" questions show up. Buffer, Hootsuite, Vista Social and Meta Business Suite all give you an inbox to reply from. So does [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-social-media-tools-for-plumbers), from the team behind Morning Telos, and the same app has a calendar for 14 networks. That way you can answer Tuesday's comments and line up Friday's post in one sitting.
 5. **Look for approvals if more than one person posts.** If an office manager or a tech helps with posts, an approval step stops a typo or a blurry photo from going live. Buffer's Team plan, SocialBee's Accelerate plan, SocialPilot and Vista Social's Advanced plan include approvals.
@@ -437,7 +437,7 @@ The hardest part of social media is knowing what to say. Plumbing has a built-in
 - **Fall:** Talk about water heater checks before the cold arrives and how to winterize hose bibs.
 - **Any time of year:** Show a clean drain line after a jetting job, a new water heater install, a tech of the month, or a 5-star review with the customer's OK.
 
-Two posts a week that you keep up will do more for you than ten posts one week and nothing after. In Morning Telos, you can give Leo a Routine to draft next week's posts every Friday, so the plan is waiting for your OK before Monday. If you want more ways to use AI around the shop, see the [best AI tools for plumbers](/blog/best-ai-tools-for-plumbers/).
+Two posts a week that you keep up will do more for you than ten posts one week and nothing after. In Morning Telos, you can give Leo a Routine to draft next week's posts every Friday, so the plan is ready before Monday. If you want more ways to use AI around the shop, see the [best AI tools for plumbers](/blog/best-ai-tools-for-plumbers/).
 
 ## What a Small Plumbing Shop Needs (and What It Can Skip)
 
@@ -465,6 +465,6 @@ Social posts work best when the rest of your marketing keeps up. A post brings a
 
 A good social media tool keeps a plumbing company visible between emergencies. It turns jobs you already do into posts that build trust.
 
-The bar is higher than a calendar. The best tool writes posts about your real work, knows your services and service area, reaches the networks your customers use and waits for your OK before anything goes out.
+The bar is higher than a calendar. The best tool writes posts about your real work, knows your services and service area and reaches the networks your customers use.
 
-That is why [Morning Telos](/) stands out. Its AI social media manager writes your posts, and the same team helps with SEO and email. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's the part [Morning Telos](/) takes off your hands. Its AI social media manager writes your posts, and the same team helps with SEO and email. It's the closest thing here to having a social media manager on staff.

@@ -16,15 +16,15 @@ faqs:
   - q: "Does ChatGPT or Claude have a free plan?"
     a: "Both do. ChatGPT's free plan has unlimited text chats with GPT-6, within abuse guardrails, plus limited uploads, images, voice and deep research. Claude's free plan costs $0 with limited usage that resets every 5 hours and every week. Heavy free users will hit Claude's limits sooner."
   - q: "Which is best for small businesses that need more than a chat assistant?"
-    a: "Morning Telos is the better fit when you want the work done in your own apps. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, support, email, social posts, SEO and app automations. If you mainly need web research with sources, Perplexity is a good fit."
+    a: "Morning Telos is the better fit when you want the work done in your own apps. It gives you an AI team that keeps things moving while you're busy, across lead replies, support, email, social posts, SEO and app automations. If you mainly need web research with sources, Perplexity is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Stop copying AI answers into your inbox"
-  text: "Morning Telos's AI employees draft lead replies, customer answers, emails and posts right inside your apps. Nothing goes out until you approve it."
+  text: "Morning Telos's AI employees draft lead replies, customer answers, emails and posts right inside your apps."
   points:
     - "8 ready-made AI employees"
     - "Learns your business from your website"
-    - "You approve before anything sends"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -129,7 +129,7 @@ Claude lets paid users hand off and schedule tasks. Claude Code is its coding to
 
 ChatGPT and Claude are great at answering questions and drafting. A common pattern goes like this: paste in a customer email, get a reply, copy it into Gmail, then do the same for the next one. The assistant helps, but you still move every piece of work by hand.
 
-That is the gap Morning Telos fills. It gives a small business a team of 8 AI employees who work inside the business's own apps. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote from your Gmail or Outlook. [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in Google Calendar or Calendly, books meetings and sends reminders. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from every connected app and hands each task to the right teammate. Nothing goes out until you approve it.
+That is the gap Morning Telos fills. It gives a small business a team of 8 AI employees who work inside the business's own apps. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote from your Gmail or Outlook. [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in Google Calendar or Calendly, books meetings and sends reminders. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from every connected app and hands each task to the right teammate.
 
 Morning Telos also helps you show up inside these assistants. [Theseus](/ai-employees/ai-seo-specialist/) checks what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews say when people ask about your kind of business. If you want to compare classic SEO tools as well, see these Ahrefs alternatives.
 
@@ -145,7 +145,7 @@ Morning Telos is built for business work, so it won't replace a general assistan
 - **Pick ChatGPT if:** you run a nonprofit and want a team plan, since Business offers up to 75% off.
 - **Pick Claude if:** you turn ideas into documents, slides and spreadsheets, or you write code.
 - **Pick Claude if:** you work in Chrome, Outlook or Google Workspace and want the assistant built in, or you want to pay for a year at $17/month.
-- **Pick Morning Telos if:** you want an AI team that does the work for your business, with your OK first, inside your inbox, calendar, CRM and social accounts.
+- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price, inside your inbox, calendar, CRM and social accounts.
 
 [[OFFER]]
 
@@ -153,6 +153,6 @@ Morning Telos is built for business work, so it won't replace a general assistan
 
 ChatGPT and Claude are close on price and both strong at writing and research. ChatGPT stands out for its free plan, images, voice and Office add-ons. Claude stands out for building files, coding and working inside Chrome, Outlook and Google Workspace.
 
-For a small business, the bar is higher than a good answer in a chat window. The best AI help replies to the lead, answers the customer and books the meeting in your real apps, and it checks with you first.
+For a small business, the bar is higher than a good answer in a chat window. The best AI help replies to the lead, answers the customer and books the meeting in your real apps.
 
-For businesses that want an AI team that does the work, with their OK first, [Morning Telos](/) is the strongest option.
+If neither one gives you more time, [Morning Telos](/) might. It's a team of eight AI employees for the work around your work.

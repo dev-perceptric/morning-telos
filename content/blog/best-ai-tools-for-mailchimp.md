@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who skip newsletters"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI tools for Mailchimp users who want an AI team that does the work, with their OK first. Instead of only filling a template with text, its AI employees plan the campaign, write each email in your voice and answer the people who write back, and nothing goes out until the owner approves it. Cyrus sends from your own Gmail or Outlook, a few at a time, so his emails go out beside Mailchimp and don't run through it. It fits owners with a modest list who'd love to hand over the writing.
+      Plenty of AI tools give you a better place to do the work. Morning Telos gives Mailchimp users a team to do it with. Its AI employees plan the campaign, write each email in your voice and answer the people who write back. Cyrus sends from your own Gmail or Outlook, a few at a time, so his emails go out beside Mailchimp and don't run through it. It fits owners with a modest list who'd love to hand over the writing.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-mailchimp)**
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-mailchimp)
       - Pro: $149/month, with a larger monthly AI allowance
-    best_for: "Small businesses that want campaigns written and replies answered by an AI team, with the owner's OK first."
+    best_for: "Small businesses that want campaigns written and replies answered by an AI team."
 
   - name: "Mailchimp's own AI"
     url: "https://mailchimp.com/solutions/ai-tools/"
@@ -385,11 +385,11 @@ faqs:
   - q: "How many AI tools does a Mailchimp user need?"
     a: "Two or three is plenty for most small businesses. One should help with writing, and another should look after the list or the design, whichever bothers you more. Every extra app is another login and another bill. If you find you're paying for four tools around a small list, a single platform or an AI team may cost less."
   - q: "Which AI tool is best for Mailchimp users who never get around to sending?"
-    a: "Morning Telos is the strongest choice for you. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus plans and writes the email, then sends it from your own address once you approve it. If you do send often and only want nicer layouts, Stripo is a good smaller step."
+    a: "Morning Telos is the strongest choice for you. It's a whole AI team for one flat monthly price. Cyrus plans and writes the email, then sends it from your own address. If you do send often and only want nicer layouts, Stripo is a good smaller step."
 offer:
   kicker: "Morning Telos"
   title: "Send the newsletter you keep putting off"
-  text: "Cyrus plans the campaign, writes it in your voice and sends you a test. When you say yes, it goes out from your own inbox."
+  text: "Cyrus plans the campaign, writes it in your voice and sends you a test. It goes out from your own inbox."
   points:
     - "Newsletters, welcomes and win-backs"
     - "Sent from your Gmail or Outlook"
@@ -397,7 +397,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI tool for most Mailchimp users is Morning Telos, because its AI email marketer plans and writes your campaigns, then a teammate answers the people who reply, all after you approve. If you're happy writing and only want better-looking emails in Mailchimp, try Stripo.
+> **Short answer:** The best AI tool for most Mailchimp users is Morning Telos, because its AI email marketer plans and writes your campaigns, then a teammate answers the people who reply. If you're happy writing and only want better-looking emails in Mailchimp, try Stripo.
 
 There's a good chance your last Mailchimp campaign says "sent 4 months ago." You meant to send another. You even picked a template. Then a customer called, the week got away from you, and the draft is still sitting there with "Your headline here" across the top.
 
@@ -493,4 +493,4 @@ Mailchimp does its part well, and a helper or two can take care of the steps aro
 
 Writing the email and answering the replies are still the biggest jobs, and those are the ones worth handing over.
 
-That is why [Morning Telos](/) stands out. Cyrus writes the campaign and Midas looks after the people who respond. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Your readers will be glad to hear from you.
+That's where [Morning Telos](/) comes in. Cyrus writes the campaign and Midas looks after the people who respond. If the newsletter has been on your list since spring, hand it to Cyrus. Your readers will be glad to hear from you.

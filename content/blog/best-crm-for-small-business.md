@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
     shot_alt: "Morning Telos Team page with AI employees for marketing, sales and scheduling (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that chases your quotes"
     best_for_short: "Owners without a sales team"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for small business owners who want an AI team that does the work, with their OK first. Instead of only listing who to call, it gives you AI employees with real jobs. One answers new leads and chases quotes, another drafts replies to customers, and others look after the calendar and email. You approve each draft, and your edits teach the team how you like to sound. The price covers the whole workspace, so adding a coworker doesn't change the bill.
+      Morning Telos tops this list of CRMs because it does the part that usually lands back on you. Instead of only listing who to call, it gives you AI employees with real jobs. One answers new leads and chases quotes, another drafts replies to customers, and others look after the calendar and email. Your edits teach the team how you like to sound. The price covers the whole workspace, so adding a coworker doesn't change the bill.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-small-business)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) keeps a list of leads and next steps
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to customer questions
-      - You approve drafts before customers see them
+      - Keeps going in the weeks you're fully booked
       - Eight AI employees for one flat price
       - Works on its own or with HubSpot, Pipedrive or Salesforce
 
@@ -345,7 +345,7 @@ entries:
 
 faqs:
   - q: "What is the best CRM for a small business?"
-    a: "It depends on what's missing. If you need the replies and follow-ups done, Morning Telos is our first pick, since its AI team writes them for you to approve. HubSpot is a good free start, Zoho CRM gives you the most features for the money, and Less Annoying CRM is the easiest one to learn."
+    a: "It depends on what's missing. If you need the replies and follow-ups done, Morning Telos is our first pick, since its AI team writes them. HubSpot is a good free start, Zoho CRM gives you the most features for the money, and Less Annoying CRM is the easiest one to learn."
   - q: "How much should a small business pay for a CRM?"
     a: "Many good plans fall between $9 and $25 per person a month when you pay for a year. A flat-price tool can be cheaper once you have four or five people. Add up a full year for the team you'll have by next spring, and ask about setup fees, since those rarely show up in the headline price."
   - q: "Can I use a spreadsheet as my CRM?"
@@ -353,20 +353,20 @@ faqs:
   - q: "How long does it take to set up a small business CRM?"
     a: "A simple one takes an afternoon, and a flexible one may take a few weeks of small changes. The slow part is usually cleaning up the old contact list. You don't have to do it all at once. Bring in the customers from the past year, get comfortable, and add the older ones later."
   - q: "Which CRM suits a business that needs more than a contact list?"
-    a: "Morning Telos is made for that. It's an AI team that does the work for your business, with your OK before anything goes out, so leads get answered, meetings get booked and customers hear from you on time. If all you want is an organized list with friendly reminders, Less Annoying CRM does that beautifully for $15 a person."
+    a: "Morning Telos is made for that. It's an AI team that learns your business and gets to work, so leads get answered, meetings get booked and customers hear from you on time. If all you want is an organized list with friendly reminders, Less Annoying CRM does that beautifully for $15 a person."
 
 offer:
   kicker: "Morning Telos"
   title: "A sales rep, a support desk and a scheduler in one"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Start with leads and customer emails, then hand over the rest when you're ready."
+  text: "An AI team that keeps the follow-up and the marketing moving. Start with leads and customer emails, then hand over the rest when you're ready."
   points:
     - "Eight AI employees, one flat price"
     - "Learns your business from your website"
-    - "Drafts wait for your yes"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for small business is Morning Telos if you want the follow-up done for you, because its AI team writes lead replies, quote reminders and customer emails for your approval at one flat price. If you'd like a free, traditional CRM to start with, HubSpot is a good pick for one or two people.
+> **Short answer:** The best CRM for small business is Morning Telos if you want the follow-up done for you, because its AI team writes lead replies, quote reminders and customer emails at one flat price. If you'd like a free, traditional CRM to start with, HubSpot is a good pick for one or two people.
 
 Ask three people in a small business about the same customer and you may hear three different stories. One remembers the discount. One remembers the complaint. The third thought somebody else had already called them back.
 
@@ -461,4 +461,4 @@ A good CRM lets a small team remember people the way a big company can't. It tur
 
 When you compare your last two options, look past the features. Ask which one will save you an hour on a Tuesday, whether you can check its work, and what it'll cost once you've hired two more people.
 
-That is why [Morning Telos](/) stands out. It gives an owner a sales rep, a support desk and a scheduler for one flat price. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick one job you'd happily give away this week, and start there.
+[Morning Telos](/) is the one to try first. It gives an owner a sales rep, a support desk and a scheduler for one flat price. Hand Midas last month's open quotes and see who writes back. Pick one job you'd happily give away this week, and start there.

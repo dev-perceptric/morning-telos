@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Bio done. Now what do people see?"
-  text: "A new visitor reads your bio, then looks at your last nine posts. Leo keeps those coming by drafting a week at a time for you to approve."
+  text: "A new visitor reads your bio, then looks at your last nine posts. Leo keeps those coming by drafting a week at a time."
   link_text: "See how Leo fills a grid"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "A profile that looks open for business"
-  text: "Your bio makes the promise and your posts back it up. Leo plans and writes those posts, and you approve each one."
+  text: "Your bio makes the promise and your posts back it up. Leo plans and writes those posts."
   points:
     - "A steady rhythm you choose"
     - "Posts that match what your bio says"
     - "Hashtags and captions included"
     - "Try it for 14 days without a card"
   cta: "Start your free trial"
-promo: "Not sure what to say you do? [Theseus](/ai-employees/ai-seo-specialist/) at Morning Telos looks up the words your customers search for, and [Leo](/ai-employees/ai-social-media-manager/) uses them in the posts he drafts for your approval."
+promo: "Not sure what to say you do? [Theseus](/ai-employees/ai-seo-specialist/) at Morning Telos looks up the words your customers search for, and [Leo](/ai-employees/ai-social-media-manager/) uses them in the posts he drafts."
 templates:
   local:
     - title: "Trade and towns"
@@ -367,7 +367,7 @@ For a tiny standalone page with nothing else attached, [Carrd](https://carrd.co/
 
 Your bio says "New things every Thursday." If the last post was in October, the squares underneath tell a different story. A bio and a grid that agree are what turn a visitor into a follower.
 
-That's the part Leo handles in Morning Telos. He plans your posts, writes them in your voice and shows you each one before it's scheduled. When you want to write some yourself, start with these [Instagram caption templates](/blog/instagram-caption-templates/) or a [customer testimonial post](/blog/customer-testimonial-post-templates/), which makes a good pinned post at the top of your profile.
+That's the part Leo handles in Morning Telos. He plans your posts and writes them in your voice. When you want to write some yourself, start with these [Instagram caption templates](/blog/instagram-caption-templates/) or a [customer testimonial post](/blog/customer-testimonial-post-templates/), which makes a good pinned post at the top of your profile.
 
 ![Leo's page in Morning Telos, showing a week of posts ready for approval (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

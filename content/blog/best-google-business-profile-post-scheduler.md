@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-reports.webp
     shot_alt: "The Reports page in Morning Telos, with new leads by week and notes on a local search ranking that moved up (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Leo, an AI social media manager"
     best_for_short: "Marketing help beyond Google posts"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only timing a post, its AI employee Leo can draft the wording for you in chat, and nothing goes out until the owner approves it. It doesn't publish to Google Business Profile, so you'd paste that post in yourself. That makes it a strong fit for owners who want wider help, with email and social included.
+      Morning Telos is for small businesses that like the idea of marketing tools but don't have time to run another app. Its AI employee Leo can draft the wording for you in chat. It doesn't publish to Google Business Profile, so you'd paste that post in yourself. It's made for owners who want wider help, with email and social included.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-google-business-profile-post-scheduler)**
 
@@ -27,7 +27,7 @@ entries:
       - Schedules posts on eight social networks
       - [Theseus](/ai-employees/ai-seo-specialist/) works on your search rankings
       - [Cyrus](/ai-employees/ai-email-marketing/) writes your newsletters
-      - You approve the work before customers see it
+      - Picks up your tone from the edits you make
 
       **Cons**
 
@@ -445,11 +445,11 @@ faqs:
   - q: "Can I post to several Google locations at once?"
     a: "You can. Google lets you choose more than one profile when you publish. Metricool, OneUp, SocialPilot, Loomly, BrightLocal and Search Atlas can also share a post across branches. It's kind to your readers to change one detail for each place, such as the team member's name or the street, so every post feels like it comes from that shop."
   - q: "What is the best tool for Google Business Profile posts?"
-    a: "It depends on how much help you'd like. If you want posts, email and search looked after together, Morning Telos is our top pick: an AI team that does the work for your business, with your OK before anything goes out. It doesn't publish to Google Business Profile, though. If posting there is your only need, Localo writes and schedules those posts for you."
+    a: "It depends on how much help you'd like. If you want posts, email and search looked after together, Morning Telos is our top pick: an AI team that learns your business and gets to work. It doesn't publish to Google Business Profile, though. If posting there is your only need, Localo writes and schedules those posts for you."
 offer:
   kicker: "Morning Telos"
   title: "Help with everything around your Google profile"
-  text: "Leo drafts your posts and runs your social channels, Theseus works on search and Cyrus writes your emails. An AI team that does the work for your business, with your OK before anything goes out."
+  text: "Leo drafts your posts and runs your social channels, Theseus works on search and Cyrus writes your emails. An AI team that works in the email, calendar and CRM you already use."
   points:
     - "Post drafts whenever you ask"
     - "Eight social networks on one plan"
@@ -555,4 +555,4 @@ A fresh Google post is a small thing that helps a nearby customer feel sure abou
 
 If your profile is one of many things that need attention, wider help may serve you better.
 
-That is why [Morning Telos](/) stands out. It won't publish to your Google profile, but it can draft the words and handle social, email and search. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try booking one post for next week today.
+That's how [Morning Telos](/) earned the top spot. It won't publish to your Google profile, but it can draft the words and handle social, email and search. You bring the photos and the stories, and the posts stop being a Sunday night job. Try booking one post for next week today.

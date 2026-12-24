@@ -8,20 +8,20 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, cyrus]
 manual:
   title: "Bracing for a hundred \"where is it?\" emails?"
-  text: "When a shipment runs late, the replies come faster than you can type. Tell Irene the new date and what you're offering, and she'll draft an answer to each customer who writes in, ready for your OK."
+  text: "When a shipment runs late, the replies come faster than you can type. Tell Irene the new date and what you're offering, and she'll draft an answer to each customer who writes in."
   link_text: "See Irene answer order emails"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Late boxes, calm inbox"
-  text: "Cyrus writes the notice to everyone who's affected. Irene drafts the replies that come back, using your shipping policy, and passes refund requests to you. You approve each one before it's sent."
+  text: "Cyrus writes the notice to everyone who's affected. Irene drafts the replies that come back, using your shipping policy, and passes refund requests to you."
   points:
     - "Delay notices written from a quick note"
     - "Order questions answered from your policy"
     - "Refund decisions stay with you"
     - "Free for 14 days, card not needed"
   cta: "Start your free trial"
-promo: "Got a delay to announce? In Morning Telos, give [Cyrus](/ai-employees/ai-email-marketing/) the facts in one message, like \"blue mugs are ten days late, offer free shipping back,\" and he'll write the email for you to approve. [Irene](/ai-employees/ai-customer-support/) handles the replies that follow."
+promo: "Got a delay to announce? In Morning Telos, give [Cyrus](/ai-employees/ai-email-marketing/) the facts in one message, like \"blue mugs are ten days late, offer free shipping back,\" and he'll write the email. [Irene](/ai-employees/ai-customer-support/) handles the replies that follow."
 templates:
   early:
     - title: "Standard delay notice"
@@ -761,7 +761,7 @@ faqs:
   - q: "Should I give a discount for a late order?"
     a: "It depends on how late and what they paid for. If someone bought fast shipping, refund that fee. For a few days on a standard order, a sincere apology is usually enough. Save bigger gestures for missed birthdays and second delays."
   - q: "Can AI answer \"where is my order\" emails?"
-    a: "Yes, for the everyday ones. In Morning Telos, Irene drafts replies from your shipping policy and the details you give her, and nothing is sent without your OK. She sends refund requests to you. For the notice to everyone at once, Cyrus writes the email."
+    a: "Yes, for the everyday ones. In Morning Telos, Irene drafts replies from your shipping policy and the details you give her. She sends refund requests to you. For the notice to everyone at once, Cyrus writes the email."
 ---
 > **Short answer:** A good shipping delay email puts the new date in the first two lines and gives the reason in one sentence. It also lets the customer cancel if they'd rather not wait. For example: "Hi [Name], your order will ship on March 28 instead of March 21 because our supplier is late. I'm sorry about the wait. If that doesn't work for you, reply and we'll refund you in full."
 

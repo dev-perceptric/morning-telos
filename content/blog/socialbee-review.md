@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best SocialBee alternatives?"
     a: "MeetEdgar is the closest match for repeating posts, and Publer covers similar ground at a low price per account. Metricool is a good pick if you care most about results. For the full rundown, see the list of [SocialBee alternatives](/blog/socialbee-alternatives/), which compares each one by price and by how it handles evergreen posts."
   - q: "What is the best option for more than scheduling posts?"
-    a: "Morning Telos is the stronger choice when you'd like the work itself off your list. It's an AI team that does the work for your business, with your OK before anything goes out. Leo writes and schedules new posts, and his teammates handle emails, quotes and support. For a big library of posts on repeat, SocialBee remains the better fit."
+    a: "Morning Telos is the stronger choice when you'd like the work itself off your list. It's an AI team that gets through the office work before it eats your evening. Leo writes and schedules new posts, and his teammates handle emails, quotes and support. For a big library of posts on repeat, SocialBee remains the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Meet the teammate who fills the calendar"
-  text: "Leo learns how your business talks, plans the week's posts and writes them for you. You skim, tweak and approve. He handles the schedule from there."
+  text: "Leo learns how your business talks, plans the week's posts and writes them for you. He handles the schedule from there."
   points:
     - "New posts each week, written in your voice"
     - "Works toward a goal you set, such as more followers by spring"
-    - "One tap to approve or skip each post"
+    - "Works in the apps you already use"
     - "Try it free for 14 days, no card"
   cta: "Start your free trial"
 ---
@@ -142,7 +142,7 @@ It's a tougher fit for a newsroom, a food truck or anyone else whose best posts 
 
 A few needs tend to send people looking. Each one points to a different tool.
 
-**You need someone to come up with the posts.** This is the most common reason. Copilot can draft a batch, and you're still the one steering it. With [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialbee-review), [Leo](/ai-employees/ai-social-media-manager/) works more like a hire. Give him a goal, and each week he plans and writes new posts, then waits for your yes. He also sends a report every Monday on what worked. Starter is $49/month with AI credits included, and you get seven more AI employees for jobs like email and sales. He doesn't recycle a library of old posts or publish to Google Business Profile, so SocialBee keeps the edge on both.
+**You need someone to come up with the posts.** This is the most common reason. Copilot can draft a batch, and you're still the one steering it. With [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialbee-review), [Leo](/ai-employees/ai-social-media-manager/) works more like a hire. Give him a goal, and each week he plans and writes new posts. He also sends a report every Monday on what worked. Starter is $49/month with AI credits included, and you get seven more AI employees for jobs like email and sales. He doesn't recycle a library of old posts or publish to Google Business Profile, so SocialBee keeps the edge on both.
 
 **You want repeats and a team for less.** Capybaroar, from the team behind Morning Telos, can send your best posts out again on every plan. [Creator costs $29/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=socialbee-review) for 10 channels and 3 team members, and its inbox and AI drafting agent are built in.
 
@@ -166,6 +166,6 @@ Then leave it alone for a week and watch. Did posts go out on time? Did the mix 
 
 SocialBee is one of the nicest ways to give good posts a longer life. If you have a pile of tips and stories already, its categories will keep them working for you at a fair price.
 
-If the pile is empty, you'll want help filling it. That's a job for Morning Telos, an AI team that does the work for your business, with your OK before anything goes out.
+If the pile is empty, you'll want help filling it. That's a job for Morning Telos, an AI team that picks up the jobs you keep saving for tonight.
 
 Here's an easy way to find out which one you are. Scroll back through last year and save every post that's still true today. Two dozen or more, and SocialBee will feel like a gift. Enjoy the hunt.

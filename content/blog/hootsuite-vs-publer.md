@@ -16,11 +16,11 @@ faqs:
   - q: "Is Publer's free plan enough to run a business page?"
     a: "It can be for a new or quiet one. You get three accounts, ten scheduled posts for each and 25 saved drafts, and there's no time limit. X isn't included, and Publer keeps your post history for only 24 hours. Hootsuite doesn't offer a free plan, so you'd have 14 days to test it before paying."
   - q: "Which one should I choose if I never get around to batching posts?"
-    a: "Consider Morning Telos, because both of these tools need you to bring the posts. It's an AI team that does the work for your business, with your OK before anything goes out, so Leo writes the batch and you review it. If you like writing your own and only want them sent on time, Publer is hard to beat on price."
+    a: "Consider Morning Telos, because both of these tools need you to bring the posts. It's an AI team that picks up the jobs you keep saving for tonight, so Leo writes the batch and you review it. If you like writing your own and only want them sent on time, Publer is hard to beat on price."
 offer:
   kicker: "Morning Telos"
   title: "Have your batch day done for you"
-  text: "Leo writes a full week of captions, fits each one to its network and picks the times. Sit down with a coffee, read through them and approve the ones you like."
+  text: "Leo writes a full week of captions, fits each one to its network and picks the times. Sit down with a coffee and read through them."
   points:
     - "The week's captions, already drafted"
     - "Sized and worded for each network"
@@ -151,7 +151,7 @@ You can have the best uploader in the world and still not find those two hours. 
 
 ![Morning Telos approvals list with a week of social posts from Leo waiting beside other drafts (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-With Morning Telos, the batch gets made for you. [Leo, your AI social media manager](/ai-employees/ai-social-media-manager/), writes a week of posts from what he knows about your business and puts them in your approvals list. You read them on a break, fix a word here and there, and approve. He schedules them to Instagram, Facebook, TikTok, LinkedIn, X, YouTube, Threads and Pinterest.
+With Morning Telos, the batch gets made for you. [Leo, your AI social media manager](/ai-employees/ai-social-media-manager/), writes a week of posts from what he knows about your business. He schedules them to Instagram, Facebook, TikTok, LinkedIn, X, YouTube, Threads and Pinterest.
 
 It costs $49/month on Starter or $149/month on Pro for your whole workspace. A monthly amount of AI credits comes with each plan, and you can top up from $10 in a heavy month. Telegram, WordPress and Google updates aren't part of what Leo posts, and Publer handles all of those for less if you'd rather write them yourself.
 

@@ -16,19 +16,19 @@ faqs:
   - q: "Does Morning Telos or Zapier Agents have a free plan?"
     a: "Zapier has a Free plan at $0 with 100 tasks a month, and Agents Free includes 400 agent activities a month, with tests counted. New accounts also get a 14-day trial of Professional with no card. Morning Telos has no free plan, but its 14-day free trial needs no card."
   - q: "Which is best for small businesses that need more than an agent builder?"
-    a: "Most small businesses will do better with Morning Telos. It is an AI team that does the work for your business, with your OK before anything goes out, and you never design an agent or count a task. If your work depends on niche apps that only Zapier connects to, Zapier Agents is the better fit."
+    a: "Most small businesses will do better with Morning Telos. It is an AI team that helps you start each day ahead, and you never design an agent or count a task. If your work depends on niche apps that only Zapier connects to, Zapier Agents is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "An AI team with nothing to build"
-  text: "Eight ready-made AI employees learn your business from your website, then answer leads, help customers and run weekly Routines. Nothing goes out without your OK."
+  text: "Eight ready-made AI employees learn your business from your website, then answer leads, help customers and run weekly Routines."
   points:
     - "No agents or Zaps to set up"
     - "Routines run jobs on a schedule"
-    - "You approve before anything sends"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Zapier Agents if you already run your business on Zapier and want to build AI agents that act across 10,000+ apps. Pick Morning Telos if you'd rather skip the building and hand jobs to 8 AI employees who work in your email, calendar, CRM, help desk and social accounts. For an owner who wants finished work to sign off on, Morning Telos is the better match.
+> **Short answer:** Pick Zapier Agents if you already run your business on Zapier and want to build AI agents that act across 10,000+ apps. Pick Morning Telos if you'd rather skip the building and hand jobs to 8 AI employees who work in your email, calendar, CRM, help desk and social accounts. For an owner who wants finished work, Morning Telos is the better match.
 
 You want AI to take real work off your plate, and both tools promise that. The question is how much of the setup you want to do yourself.
 
@@ -36,7 +36,7 @@ Zapier Agents lets you build AI teammates on top of Zapier's huge library of app
 
 Here is how the two compare, side by side. ⚖️
 
-**Zapier Agents is a builder for AI agents that act across the 10,000+ apps Zapier connects, while Morning Telos is a staffed AI team that handles a small business's sales, support and marketing once the owner says yes.**
+**Zapier Agents is a builder for AI agents that act across the 10,000+ apps Zapier connects, while Morning Telos is a staffed AI team that handles a small business's sales, support and marketing.**
 
 ## Morning Telos vs Zapier Agents at a Glance
 
@@ -60,7 +60,7 @@ This is the biggest difference between the two.
 
 Zapier Agents starts with a blank agent. Zapier Copilot helps you set it up, and you give it company knowledge to work from. Templates cover common jobs like meeting prep, lead qualification, content creation and Zendesk tickets. You decide what the agent does and which apps it can touch. That gives you a lot of freedom. It also means someone has to design and test each agent, then fix it when a step goes wrong.
 
-Morning Telos starts with a team. Midas is the sales rep, Irene handles customer support, Cleo books meetings, Cyrus writes email campaigns, Leo runs social media, Theseus works on SEO and Archon builds automations that link your apps. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, looks across every connected service to answer questions with real numbers, then routes work to whoever owns it. Your part is to describe the job in chat, mention the teammate by name and sign off on the result.
+Morning Telos starts with a team. Midas is the sales rep, Irene handles customer support, Cleo books meetings, Cyrus writes email campaigns, Leo runs social media, Theseus works on SEO and Archon builds automations that link your apps. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, looks across every connected service to answer questions with real numbers, then routes work to whoever owns it. Your part is to describe the job in chat, and mention the teammate by name.
 
 **Best fit:** Zapier Agents, if you like building and want agents shaped exactly to your process. Morning Telos, if you want jobs off your desk by Friday with no design work.
 
@@ -98,7 +98,7 @@ Both tools let a person check the work, but they start from different defaults.
 
 Zapier Agents lets you add approval steps before an agent acts. An activity log shows what each agent did, so you can review its work after the fact. You decide which agents need approval and where.
 
-Morning Telos holds every email, post and booking until the owner says yes. Once one teammate keeps getting it right, you can switch that teammate to Autopilot while the others still wait for you. [Irene](/ai-employees/ai-customer-support/), for example, answers customers from your own knowledge only after you approve, and passes anything about refunds, legal matters or an angry customer straight to you.
+Morning Telos holds every email, post and booking until the owner says yes. Once one teammate keeps getting it right, you can switch that teammate to Autopilot while the others still wait for you. [Irene](/ai-employees/ai-customer-support/), for example, answers customers from your own knowledge, and passes anything about refunds, legal matters or an angry customer straight to you.
 
 **Best fit:** Morning Telos, if you want approvals on from day one with no setup. Zapier Agents, if you want to place approval steps yourself.
 
@@ -146,7 +146,7 @@ If you need an agent for a niche app or an unusual process, Zapier Agents can do
 - **Pick Zapier Agents if:** your business already runs on Zaps and you have someone who enjoys building and testing agents.
 - **Pick Zapier Agents if:** you need agents to act in apps outside the common ones, or you want to start on a free plan.
 - **Pick Morning Telos if:** nobody on your team has time to build agents, and you need leads, customer email and social posts handled.
-- **Pick Morning Telos if:** you want an AI team that does the work, and you'd like to give your OK first, for one flat monthly price.
+- **Pick Morning Telos if:** you want an AI team that does the work, for one flat monthly price.
 
 Still comparing builders? See how Morning Telos stacks up against another agent platform in [Morning Telos vs Gumloop](/blog/morning-telos-vs-gumloop/).
 
@@ -158,4 +158,4 @@ Zapier Agents gives builders a way to put AI to work across thousands of apps. M
 
 For a small business, the right AI tool learns the business on its own and covers more than one job. It should also show you every draft before anything goes out, without you wiring up the approval steps.
 
-When you want an AI team that does the work for your business, with your OK before anything goes out, Morning Telos is the strongest option.
+When you want an AI team that keeps things moving while you're busy, Morning Telos is the strongest option.

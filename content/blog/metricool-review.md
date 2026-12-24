@@ -16,7 +16,7 @@ faqs:
   - q: "What are the main Metricool alternatives?"
     a: "Buffer is simpler and charges by channel. Later is made for planning a pretty Instagram feed. Agorapulse has a stronger team inbox, with a higher price per person. Morning Telos is the one to try if you want posts drafted for you. You'll find prices and more picks in our [Metricool alternatives](/blog/metricool-alternatives/) guide."
   - q: "Which tool turns my social stats into new posts?"
-    a: "Morning Telos does that. It's an AI team that does the work for your business, with your OK before anything goes out. Leo reads your results each week, explains them in plain words and drafts the next set of posts. For detailed competitor charts or ad reports, Metricool gives you much more to work with."
+    a: "Morning Telos does that. It's an AI team that helps you start each day ahead. Leo reads your results each week, explains them in plain words and drafts the next set of posts. For detailed competitor charts or ad reports, Metricool gives you much more to work with."
 offer:
   kicker: "Morning Telos"
   title: "Skip the dashboard, keep the lesson"
@@ -24,7 +24,7 @@ offer:
   points:
     - "A short report in plain English"
     - "Posts based on what worked"
-    - "You approve or skip each one"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -142,7 +142,7 @@ You might want something else if several people answer messages all day, or if y
 
 People tend to move on for one of two reasons. Their messages have outgrown the inbox, or they know what works and can't find time to make more of it. These options cover both.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Leo](/ai-employees/ai-social-media-manager/) writes next week's posts and lines them up for review, then follows up with a plain-English report. It's $49/month on Starter, with a 14-day free trial and no card. His report is a short summary, so data lovers may want to keep Metricool Free beside it.
+1. **[Morning Telos](/)**: A whole AI team for one flat monthly price. [Leo](/ai-employees/ai-social-media-manager/) writes next week's posts and lines them up for review, then follows up with a plain-English report. It's $49/month on Starter, with a 14-day free trial and no card. His report is a short summary, so data lovers may want to keep Metricool Free beside it.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=metricool-review)**: Built by the team behind Morning Telos, with X among its 14 networks and one inbox for comments. Its agent can draft a week of posts. Plans start at $15/month.
 3. **[Agorapulse](https://www.agorapulse.com/)**: A sturdier inbox for teams that share the replies, from [$99/month per user](https://www.agorapulse.com/pricing/), or $79 with yearly billing.
 4. **[Buffer](https://buffer.com/)**: Much simpler, with a free plan for 3 channels and paid plans from [$6/month per channel](https://buffer.com/pricing). It's a relief if you've been ignoring most of the menu.
@@ -159,6 +159,6 @@ If measurement is still your top priority, our list of the [best social media an
 
 Metricool gives small businesses a level of detail that used to be reserved for agencies, and the free plan makes it easy to try. Connect your accounts tonight, let it gather a week of data and run through the Monday routine once.
 
-By then you'll know which kind of person you are. If you enjoyed it, Starter is money well spent. If the numbers made sense and the posts still didn't get written, Morning Telos can carry that part. It's an AI team that does the work for your business, with your OK before anything goes out.
+By then you'll know which kind of person you are. If you enjoyed it, Starter is money well spent. If the numbers made sense and the posts still didn't get written, Morning Telos can carry that part. It's an AI team that keeps the follow-up and the marketing moving.
 
 Either way, you'll be guessing a lot less a month from now.

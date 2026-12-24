@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a campaign waiting for approval (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Opening season and repair quotes"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for pool companies that want an AI team that does the work, with their OK first. Instead of only handing you a template, its AI employees write the opening-season email, follow up the heater quote from last Tuesday and answer questions about green water, and nothing goes out until the owner approves it. That makes it a strong fit for owners who still run a route themselves and do the office work after dinner.
+      Morning Telos is a natural pick among email marketing tools for pool companies with more work than hours. Its AI employees write the opening-season email, follow up the heater quote from last Tuesday and answer questions about green water. It's a comfortable fit for owners who still run a route themselves and do the office work after dinner.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-pool-service)**
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-pool-service)
       - Pro: $149/month
-    best_for: "Pool service owners who want the emails written and the quotes chased, with a final say on each one."
+    best_for: "Pool service owners who want the emails written and the quotes chased."
   - name: "Skimmer"
     url: "https://www.getskimmer.com/"
     shot: /img/blog/shots/skimmer.webp
@@ -377,13 +377,13 @@ faqs:
   - q: "When should I send pool opening emails?"
     a: "A good rule is 8 to 10 weeks before most of your customers want to swim. The early email fills your calendar while there's still room to group stops by neighborhood. Follow it with a reminder about a month later. In warm states where pools stay open, use the same timing for filter cleans and equipment checks before summer."
   - q: "What should I look for in email software for pool service?"
-    a: "Start with groups, so weekly customers, opening-only customers and old leads can get different emails. Then check that it works with your pool software or QuickBooks, and see how it handles quotes. Morning Telos is strong on that last part, because Midas follows up each quote from your inbox and you approve the message first."
+    a: "Start with groups, so weekly customers, opening-only customers and old leads can get different emails. Then check that it works with your pool software or QuickBooks, and see how it handles quotes. Morning Telos is strong on that last part, because Midas follows up each quote from your inbox."
   - q: "Which email tool is best for a small pool company?"
-    a: "Morning Telos is the best fit for most small pool companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, so the emails get written even in July. If you want offers based on water readings and equipment, Skimmer's Marketing Suite is made for exactly that."
+    a: "Morning Telos is the best fit for most small pool companies. It gives you an AI team that learns your business and gets to work, so the emails get written even in July. If you want offers based on water readings and equipment, Skimmer's Marketing Suite is made for exactly that."
 offer:
   kicker: "Morning Telos"
   title: "Fill your opening calendar before the phone gets loud"
-  text: "Cyrus writes your seasonal emails and Midas follows up your repair quotes. You read each one and say yes before it goes out."
+  text: "Cyrus writes your seasonal emails and Midas follows up your repair quotes."
   points:
     - "Opening, closing and win-back emails"
     - "Follow-ups on heater and pump quotes"
@@ -391,7 +391,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most pool service companies is Morning Telos, because its AI team writes your seasonal emails and follows up repair quotes from your own inbox, and you approve each one first. If your routes already run in Skimmer, its Marketing Suite is a great pick for offers based on water readings and equipment.
+> **Short answer:** The best email marketing tool for most pool service companies is Morning Telos, because its AI team writes your seasonal emails and follows up repair quotes from your own inbox. If your routes already run in Skimmer, its Marketing Suite is a great pick for offers based on water readings and equipment.
 
 April is a funny month in the pool business. Your phone rings all day with people who want to swim by Saturday, while forty customers who'd happily have booked in February never heard from you. By July you're on the route from dawn, and the pump quote you wrote on Monday is still sitting there with no reply.
 
@@ -493,4 +493,4 @@ A pool company doesn't need a lot of email to feel the difference. A handful of 
 
 The right tool depends on where your time goes. Skimmer is wonderful if your readings are already there, and MailerLite will serve you well if you enjoy writing.
 
-That is why [Morning Telos](/) stands out. It gives you an AI team that does the work for your business, with your OK before anything goes out. A nice first step is asking Cyrus for your opening-season email. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+It's also why [Morning Telos](/) leads this list. It gives you an AI team that picks up the jobs you keep saving for tonight. A nice first step is asking Cyrus for your opening-season email. The customers you already have hear from you again, without a late night at the keyboard.

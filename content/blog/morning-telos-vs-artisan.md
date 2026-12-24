@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Artisan"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Artisan?"
-    a: "They fit different businesses. Artisan is better for B2B sales teams that need AI reps to find new buyers and book meetings. Morning Telos is better for small businesses that already get inquiries and want an AI team to reply, follow up quotes, answer customers and keep marketing moving, with the owner's OK first."
+    a: "They fit different businesses. Artisan is better for B2B sales teams that need AI reps to find new buyers and book meetings. Morning Telos is better for small businesses that already get inquiries and want an AI team to reply, follow up quotes, answer customers and keep marketing moving."
   - q: "Which is cheaper, Morning Telos or Artisan?"
     a: "Morning Telos costs less to start on a paid plan. Starter is $49/month and Pro is $149/month, billed monthly. Artisan's paid plans start at $250/month billed annually for Intern, then $600/month billed annually for Employee. Artisan does have a free plan with 300 credits a month for finding and enriching leads."
   - q: "Can I switch from Artisan to Morning Telos?"
@@ -16,19 +16,19 @@ faqs:
   - q: "Does Morning Telos or Artisan have a free plan?"
     a: "Artisan has a free plan at $0/month with 300 credits a month and no card needed. It covers finding leads and building and enriching lists. Morning Telos has no free plan, but it has a 14-day free trial with no card, so you can test the full team on real work first."
   - q: "Which is best for small businesses that need more than sales outreach?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, support emails, scheduling, email campaigns, social posts, SEO and app automations. If cold B2B outbound at scale is your one big need, choose Artisan."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that helps you start each day ahead, across lead replies, support emails, scheduling, email campaigns, social posts, SEO and app automations. If cold B2B outbound at scale is your one big need, choose Artisan."
 offer:
   kicker: "Morning Telos"
   title: "Follow up every lead with an AI team"
-  text: "Midas replies to new leads and chases every quote from your own inbox, and the rest of the team covers support, email and posts. Nothing goes out without your OK."
+  text: "Midas replies to new leads and chases every quote from your own inbox, and the rest of the team covers support, email and posts."
   points:
     - "Replies to leads in minutes"
     - "Keeps your CRM up to date"
-    - "You approve before anything sends"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Artisan if you run a B2B sales team that needs AI reps to find new buyers and chat with your website visitors. Pick Morning Telos if you run a small business that wants an AI team to follow up the leads you already get and handle support and marketing too, with your OK before anything goes out.
+> **Short answer:** Pick Artisan if you run a B2B sales team that needs AI reps to find new buyers and chat with your website visitors. Pick Morning Telos if you run a small business that wants an AI team to follow up the leads you already get and handle support and marketing too.
 
 Artisan and Morning Telos both give you AI employees with names. Both can reply to leads and book meetings. So it's fair to ask which one belongs in your business.
 
@@ -36,7 +36,7 @@ Artisan sells AI sales reps to B2B companies: Ava for outbound and Aaron for web
 
 Once you see what each one is built to do, the choice gets easy. ⚖️
 
-**Artisan is an AI sales rep that finds new B2B buyers and books meetings for your sales team, while Morning Telos is an AI team that does the work for a small business across sales, support, scheduling and marketing, with the owner's OK before anything goes out.**
+**Artisan is an AI sales rep that finds new B2B buyers and books meetings for your sales team, while Morning Telos is an AI team that does the work for a small business across sales, support, scheduling and marketing.**
 
 ## Morning Telos vs Artisan at a Glance
 
@@ -74,7 +74,7 @@ So ask yourself where you lose money today. If you don't have enough people to t
 
 Artisan's Aaron works on your website. He identifies visitors, answers their questions by chat and video using your knowledge base, qualifies them and books meetings. Aaron and Ava share context on the same accounts, so a buyer who chats on your site and later replies to an email doesn't fall between them.
 
-Morning Telos has no chat bubble or live chat widget for your website. It handles what visitors send after they leave: web form replies that land in your inbox, emails and booking requests. [Cleo](/ai-employees/ai-scheduling-assistant/) follows up on form replies, finds open times and sends invites after you approve.
+Morning Telos has no chat bubble or live chat widget for your website. It handles what visitors send after they leave: web form replies that land in your inbox, emails and booking requests. [Cleo](/ai-employees/ai-scheduling-assistant/) follows up on form replies, finds open times and sends invites.
 
 If live chat on your site is a must, Artisan covers it and Morning Telos doesn't.
 
@@ -87,7 +87,7 @@ Morning Telos covers those jobs with the same team:
 - **[Irene](/ai-employees/ai-customer-support/)** answers customers from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you.
 - **[Leo](/ai-employees/ai-social-media-manager/)** plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube.
 - **[Theseus](/ai-employees/ai-seo-specialist/)** does keyword research, tracks rankings and keeps checking whether ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention you. If SEO tools are your main gap, the list of Ahrefs alternatives is worth a look too.
-- **[Archon](/ai-employees/ai-automation-builder/)** builds automations that link your apps, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it.
+- **[Archon](/ai-employees/ai-automation-builder/)** builds automations that link your apps, like sending each new form lead to your CRM and inbox.
 
 [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, ties it together. He answers questions about the business with real numbers from your connected apps, plans the week with you and hands each task to the right teammate.
 
@@ -99,7 +99,7 @@ Morning Telos does not make or answer phone calls, and it does not send texts. I
 
 ## Approvals and Control
 
-In Morning Telos, nothing goes out until the owner approves it: an email, a post, a page or a booking. You see a draft, change it if you like and approve. Once a teammate earns your trust, you can put just that one on Autopilot. Everyone else keeps asking first.
+You see a draft first. Once a teammate earns your trust, you can put just that one on Autopilot. Everyone else keeps asking first.
 
 Skills hold the playbook for each job, and you can copy and change them. Routines put repeat work on a schedule, like a Monday report or a weekly post plan. Knowledge holds what the team learned from your website, and you can edit it anytime.
 
@@ -131,7 +131,7 @@ Your budget may land between those two numbers. [Omniscient](https://tryomniscie
 - **Pick Artisan if:** you want AI to chat with website visitors and qualify them in real time.
 - **Pick Morning Telos if:** leads already find you and some slip away because nobody replies fast or follows up the quote.
 - **Pick Morning Telos if:** you need help with support emails, social posts, SEO and app automations, along with sales.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, at a small business price.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, at a small business price.
 
 [[OFFER]]
 
@@ -139,6 +139,6 @@ Your budget may land between those two numbers. [Omniscient](https://tryomniscie
 
 Artisan gives B2B sales teams AI reps that find buyers and chat with site visitors. Morning Telos gives small businesses an AI team that works the leads, customers, email and posts they already have.
 
-The best AI team for a small business should do more than book meetings. It should follow up every lead, answer customers, keep your marketing on schedule and wait for your OK before anything leaves.
+The best AI team for a small business should do more than book meetings. It should follow up every lead, answer customers and keep your marketing on schedule.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+For an owner who needs help more than features, Morning Telos is the strongest pick.

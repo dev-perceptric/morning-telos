@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "A pitch for each buyer, ready to check"
-  text: "Midas learns what you sell from your website, drafts a pitch for the person you pick and answers when they write back. You approve every email first."
+  text: "Midas learns what you sell from your website, drafts a pitch for the person you pick and answers when they write back."
   points:
     - "Uses your real services and prices"
     - "Goes out from your Gmail or Outlook"

@@ -12,20 +12,20 @@ image_alt: "[What the cover shows]"
 team: [cyrus]
 manual:
   title: "Writing these by hand?"
-  text: "One or two sentences on the time it takes by hand, and that your AI team can draft them for your OK."
+  text: "One or two sentences on the time it takes by hand, and that your AI team can draft them."
   link_text: "See how [AI employee] works"
   link: "/ai-employees/[page]/"
 offer:
   kicker: "Morning Telos"
   title: "[Thing], drafted for you"
-  text: "One or two sentences on what the AI employee does, and that nothing goes out without your OK."
+  text: "One or two sentences on what the AI employee does and what that gives you back."
   points:
     - "Short benefit"
     - "Short benefit"
     - "Short benefit"
     - "Short benefit"
   cta: "Start your free trial"
-promo: "One sentence with a Markdown link, e.g. [Cyrus](/ai-employees/ai-email-marketing/) drafts these from your own notes and waits for your OK."
+promo: "One sentence with a Markdown link, e.g. [Cyrus](/ai-employees/ai-email-marketing/) drafts these from your own notes."
 templates:
   group1:
     - title: "Short label"

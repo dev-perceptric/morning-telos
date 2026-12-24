@@ -323,7 +323,7 @@ faqs:
   - q: "Can I charge a client's card for a missed appointment?"
     a: "You'll want their clear permission first. Show the policy before they book, have them tick a box that names the fee and keep a copy of that agreement. It protects both of you if they question the charge with their bank later on."
   - q: "How can AI help with cancellations?"
-    a: "It can handle the writing. In Morning Telos, Irene drafts replies to people who email to cancel, using the policy you've taught her, and Cleo suggests new times from your calendar. You approve each one, so you can always waive a fee for someone having a hard week."
+    a: "It can handle the writing. In Morning Telos, Irene drafts replies to people who email to cancel, using the policy you've taught her, and Cleo suggests new times from your calendar."
 ---
 
 > **Short answer:** A fair cancellation policy says how much notice you need, what a late cancellation costs, how to cancel and when you'll make an exception. For example: "Cancel or move your visit for free up to 24 hours before. After that, a $25 late fee applies. If you're sick or have an emergency, call us and we'll sort it out."

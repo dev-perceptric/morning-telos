@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside screenshots of Brevo and Morning Telos"
 team: [cyrus, irene, midas]
 faqs:
   - q: "Is Morning Telos better than Brevo?"
-    a: "They're good at opposite ends of email. Brevo is better at sending a lot of it, along with texts, receipts and chat. Morning Telos is better at the messages that need thought, such as a booking question or a quote, because its AI team drafts them for you to approve. Plenty of seasonal businesses could use one of each."
+    a: "They're good at opposite ends of email. Brevo is better at sending a lot of it, along with texts, receipts and chat. Morning Telos is better at the messages that need thought, such as a booking question or a quote, because its AI team drafts them. Plenty of seasonal businesses could use one of each."
   - q: "Which is cheaper, Morning Telos or Brevo?"
     a: "Brevo costs less at nearly every size. Starter begins at $9/month for 5,000 emails and 500 contacts, and a list of several thousand people starts at $32/month. Morning Telos is $49/month on Starter and $149/month on Pro. The higher price pays for the writing and the replies, so weigh it against the hours those take you now."
   - q: "Can I switch from Brevo to Morning Telos?"
@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Brevo have a free plan?"
     a: "Brevo has a very usable one. You can send 300 emails a day for as long as you like, and it includes a simple sales pipeline. Morning Telos gives you 14 days free with no card, and plans start at $49/month afterward. If money is tight, start with Brevo Free and come back when replies begin to pile up."
   - q: "Which is best for small businesses that need more than bulk email?"
-    a: "Morning Telos is the closer fit. It's an AI team that does the work for your business, with your OK before anything goes out, from guest questions to social posts and quote follow-ups. If your needs run toward text campaigns, WhatsApp or transactional email, Brevo has all of those in one account, and Morning Telos has none."
+    a: "Morning Telos is the closer fit. It's an AI team that learns your business and gets to work, from guest questions to social posts and quote follow-ups. If your needs run toward text campaigns, WhatsApp or transactional email, Brevo has all of those in one account, and Morning Telos has none."
 offer:
   kicker: "Morning Telos"
   title: "Thirty questions a week, answered"
-  text: "Irene drafts replies from your own rules and prices, and Midas follows up on the bigger bookings. Cyrus writes the season opener. You say yes to each one."
+  text: "Irene drafts replies from your own rules and prices, and Midas follows up on the bigger bookings. Cyrus writes the season opener."
   points:
     - "Replies that know your policies"
     - "Works in Gmail, Outlook, Zendesk and Help Scout"
@@ -174,4 +174,4 @@ Brevo is one of the kindest deals in email for anyone with a long list, and its 
 
 Sending is only half of it, though. Good news brings questions, and a quick, correct answer often wins the booking. Your tools should help with that part as well, using your own rules and showing you each reply first.
 
-That's the job of [Morning Telos](/), an AI team that does the work for your business, with your OK before anything goes out. Tonight, count last week's thoughtful replies. If the number surprises you, you'll know where to start.
+That's the job of [Morning Telos](/), an AI team that picks up the jobs you keep saving for tonight. Tonight, count last week's thoughtful replies. If the number surprises you, you'll know where to start.

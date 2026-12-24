@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Relevance AI?"
     a: "Pay annually to save 33% once you know the plan fits. Bring your own AI keys so your agents skip Vendor Credits. Stay subscribed so unused Vendor Credits keep rolling over. Watch your Action count each month, since extra Actions cost $80 per 1,000 and can add up fast on the Pro plan."
   - q: "What is a good option for small businesses that need more than sales agents?"
-    a: "Morning Telos is a strong pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. It costs $49/month for Starter. If you want to build your own agents across thousands of apps, Zapier Agents is a good fit."
+    a: "Morning Telos is a strong pick. It gives you an AI team that helps you start each day ahead, across sales, support, email, social posts, SEO and app automations. It costs $49/month for Starter. If you want to build your own agents across thousands of apps, Zapier Agents is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Sales help at one flat monthly price"
-  text: "Midas replies to new leads, books the call and follows up every quote from your own inbox. Nothing goes out until you approve it."
+  text: "Midas replies to new leads, books the call and follows up every quote from your own inbox."
   points:
     - "One price for the whole team"
     - "8 ready-made AI employees"
-    - "You approve before anything sends"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -171,7 +171,7 @@ How does Relevance AI compare with other AI agent and AI employee tools? Each on
 | Zapier Agents | [From $19.99/month billed yearly](https://zapier.com/pricing) | Free plan | Tasks and activities |
 | Artisan | [$250/month billed annually](https://www.artisan.co/pricing) (Intern) | Free plan with 300 credits a month | Credits for leads contacted |
 
-**Morning Telos** charges a flat $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card needed. Monthly AI credits come with each plan (2,400 on Starter, 10,000 on Pro), so there are no Actions to count. Its 8 AI employees come ready-made, so you skip the building. [Midas](/ai-employees/ai-sales-rep/), the sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook, and keeps HubSpot, Pipedrive or Salesforce up to date. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from your connected apps. Nothing goes out until you approve it. It is a poor fit if you want to design your own custom agents, and it does not make or answer phone calls, which Relevance AI's calling agents on Team can do. For a closer look at the two side by side, see [Morning Telos vs Relevance AI](/blog/morning-telos-vs-relevance-ai/).
+**Morning Telos** charges a flat $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card needed. Monthly AI credits come with each plan (2,400 on Starter, 10,000 on Pro), so there are no Actions to count. Its 8 AI employees come ready-made, so you skip the building. [Midas](/ai-employees/ai-sales-rep/), the sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook, and keeps HubSpot, Pipedrive or Salesforce up to date. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from your connected apps. It is a poor fit if you want to design your own custom agents, and it does not make or answer phone calls, which Relevance AI's calling agents on Team can do. For a closer look at the two side by side, see [Morning Telos vs Relevance AI](/blog/morning-telos-vs-relevance-ai/).
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 
@@ -191,4 +191,4 @@ Relevance AI is priced for teams that want to build and tune their own sales age
 
 Before you pay for a year, test on monthly billing. There is no trial and no refund for a change of mind.
 
-If you would rather skip the building and the meters, [Morning Telos](/) gives you an AI team that does the work for your business, with your OK before anything goes out, at one flat monthly price.
+If you would rather skip the building and the meters, [Morning Telos](/) gives you an AI team that keeps things moving while you're busy, at one flat monthly price.

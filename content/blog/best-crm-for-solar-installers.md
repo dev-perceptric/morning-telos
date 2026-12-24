@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos routines page with weekly quote follow-ups and lead checks (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "Installers with unsigned proposals"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for solar installers that want an AI team that does the work, with their OK first. Instead of only moving a homeowner from "proposal sent" to "stalled," its AI employees answer their questions by email, book the consult and check in on a schedule you set, and nothing goes out until the owner approves it. That makes it a strong fit for local installers who sell on trust and have no sales floor to chase quotes.
+      Morning Telos is a natural pick among CRMs for solar installers with more work than hours. Instead of only moving a homeowner from "proposal sent" to "stalled," its AI employees answer their questions by email, book the consult and check in on a schedule you set. It's made for local installers who sell on trust and have no sales floor to chase quotes.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solar-installers)**
 
@@ -467,20 +467,20 @@ faqs:
   - q: "How should an installer track customers with older systems?"
     a: "Give each one a record with the install date, panel and inverter model, warranty end dates and whether they have a battery. Add a yearly reminder to check in. Those customers often need service first and may want a battery or an EV charger later, so a short friendly email once a year can bring in steady work."
   - q: "Which CRM should a small solar company start with?"
-    a: "Start with Morning Telos if proposals keep going cold. It's an AI team that does the work for your business, with your OK before anything goes out, and it works beside whatever you use for design. If you still need that design tool and can't spend much yet, OpenSolar covers layouts and proposals for free."
+    a: "Start with Morning Telos if proposals keep going cold. It's an AI team that shares the load, and it works beside whatever you use for design. If you still need that design tool and can't spend much yet, OpenSolar covers layouts and proposals for free."
 
 offer:
   kicker: "Morning Telos"
   title: "Give last spring's proposals another chance"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Your crew stays on the roof, and every homeowner still hears from you."
+  text: "An AI team that gets through the office work before it eats your evening. Your crew stays on the roof, and every homeowner still hears from you."
   points:
     - "Midas checks in after each proposal"
     - "Cleo books consults and roof surveys"
     - "Irene drafts replies to permit and timing questions"
-    - "You approve it all from one page"
+    - "Works in the apps you already use"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for most solar installers is Morning Telos, because its AI team answers homeowners, books consults and keeps checking on each proposal, and you OK every message. If you want design, financing and contracts tied together, Enerflo is a strong pick for home solar, and OpenSolar does a lot for free.
+> **Short answer:** The best CRM for most solar installers is Morning Telos, because its AI team answers homeowners, books consults and keeps checking on each proposal. If you want design, financing and contracts tied together, Enerflo is a strong pick for home solar, and OpenSolar does a lot for free.
 
 Ask any installer about the ones that got away and you'll hear the same story. The roof faced south. The numbers worked. The couple loved the design, asked for a week to think, and then the week became a season.
 
@@ -510,7 +510,7 @@ An install crew can see its work from the street. Your sales work is invisible, 
 - **Leads you paid for get a full chance:** You can see who was called once and dropped, then give them another friendly try.
 - **Handoffs keep their promises:** The design team can read that the customer wanted no panels on the street side, because the rep wrote it down.
 - **You learn your real timeline:** After a year you'll know how many days pass between first call and signature, so you can plan crews and cash around it.
-- **Follow-up stops depending on willpower:** An AI teammate drafts the next note on the day it's due, and you approve it before heading out.
+- **Follow-up stops depending on willpower:** An AI teammate drafts the next note on the day it's due.
 
 ## 15 Best CRMs for Solar Installers in 2027!
 
@@ -576,4 +576,4 @@ Solar sales reward patience. The company that's still friendly and helpful in mo
 
 As you compare, notice who does the writing. Reminders are useful, but a tool that drafts the answer, books the visit and shows you both before they go out gives you hours back in the week.
 
-That is why [Morning Telos](/) stands out. It stays with each homeowner through the thinking stage and works beside your design software, as you can see on the [home services page](/solutions/home-services/). For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Choose ten unsigned proposals from the past year and begin there. We hope the sun is with you.
+That's how [Morning Telos](/) earned the top spot. It stays with each homeowner through the thinking stage and works beside your design software, as you can see on the [home services page](/solutions/home-services/). It's the closest thing here to a sales rep who never forgets a name. Choose ten unsigned proposals from the past year and begin there. We hope the sun is with you.

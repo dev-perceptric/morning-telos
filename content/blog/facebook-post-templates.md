@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Posting to Facebook by hand?"
-  text: "Finding a photo, writing the post and logging in to share it takes longer than it should, so Pages go weeks without an update. Your AI team can draft a week of Facebook posts from your notes and wait for your OK."
+  text: "Finding a photo, writing the post and logging in to share it takes longer than it should, so Pages go weeks without an update. Your AI team can draft a week of Facebook posts from your notes."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Facebook posts, drafted for you"
-  text: "Leo plans your Facebook posts for the week, writes them in your voice and schedules them to your Page. Nothing goes live until you approve it."
+  text: "Leo plans your Facebook posts for the week, writes them in your voice and schedules them to your Page."
   points:
     - "A full week of posts at once"
     - "Written from what your business does"
     - "Instagram, LinkedIn and more too"
-    - "Nothing posts without your OK"
+    - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "Is your Page a month behind? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) drafts your Facebook posts for the week and holds each one until you say yes."
+promo: "Is your Page a month behind? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) drafts your Facebook posts for the week."
 templates:
   news:
     - title: "New hours"
@@ -487,7 +487,7 @@ Short starters for common kinds of local business. Mix them in with the groups a
 
 ## Who Drafts Facebook Posts in Morning Telos
 
-In Morning Telos, Facebook posts belong to [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. You tell him what's coming up, like an event, a hiring push or new hours, and he plans the week's posts, writes each one in your voice and schedules them to your Facebook Page. He can post the same week to Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, and he reports which posts do best. Each draft sits in a queue until you approve it, edit it or ask for a new version.
+In Morning Telos, Facebook posts belong to [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. You tell him what's coming up, like an event, a hiring push or new hours, and he plans the week's posts, writes each one in your voice and schedules them to your Facebook Page. He can post the same week to Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, and he reports which posts do best.
 
 [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, does keyword research. That's handy when you want posts to use the same words local people type into Google, like "[Service] in [Town]."
 

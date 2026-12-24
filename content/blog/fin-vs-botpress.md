@@ -16,11 +16,11 @@ faqs:
   - q: "Does Fin or Botpress have a free plan?"
     a: "Botpress does. Its free plan covers 100 conversations a month with 3 seats and 3 AI agents, and it stops at the limit, so there's no surprise charge. Fin has a 14-day free trial with no card, and its add-ons are included while you test. Botpress is the easier one to try slowly over a month or two."
   - q: "Which is best for small businesses that need more than a chatbot?"
-    a: "Morning Telos fits owners whose questions mostly arrive by email. It's an AI team that does the work for your business, with your OK before anything goes out: Irene drafts support replies, and Archon links your apps with automations you approve. It has no website chat window, so choose Botpress if a custom bot on your site is the goal."
+    a: "Morning Telos fits owners whose questions mostly arrive by email. It's an AI team that works in the email, calendar and CRM you already use: Irene drafts support replies, and Archon links your apps with automations. It has no website chat window, so choose Botpress if a custom bot on your site is the goal."
 offer:
   kicker: "Morning Telos"
   title: "Support answers without building a bot"
-  text: "Teach Irene your policies once, and she drafts replies to customer emails in your inbox or help desk. You read each one before it goes out."
+  text: "Teach Irene your policies once, and she drafts replies to customer emails in your inbox or help desk."
   points:
     - "No flows to design"
     - "Gmail, Outlook, Zendesk or Help Scout"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Fin if you have a help desk and want an AI agent that's nearly ready on day one, for [$0.99 per solved conversation](https://fin.ai/pricing). Pick Botpress if you want to build your own agent and pay by the conversation, from a free plan up to [$150/month billed annually](https://botpress.com/pricing) and beyond. If your customers mostly email you, Morning Telos drafts those replies for your approval instead.
+> **Short answer:** Pick Fin if you have a help desk and want an AI agent that's nearly ready on day one, for [$0.99 per solved conversation](https://fin.ai/pricing). Pick Botpress if you want to build your own agent and pay by the conversation, from a free plan up to [$150/month billed annually](https://botpress.com/pricing) and beyond. If your customers mostly email you, Morning Telos drafts those replies instead.
 
 Choosing a chatbot can feel like choosing between hiring someone trained and training someone yourself. Both can work out well. They ask for very different amounts of your time, though, and that rarely shows up on a pricing page.
 
@@ -128,7 +128,7 @@ Count last month's customer questions by where they came in. If most are emails,
 
 ![Morning Telos team page showing AI employees and their jobs (example data)](/img/blog/shots/morning-telos-team.webp)
 
-That's the case Morning Telos is made for. [Irene](/ai-employees/ai-customer-support/) reads customer emails in Gmail, Outlook, Zendesk or Help Scout and drafts answers from what you've taught her. You approve them, or fix a line and approve. [Archon](/ai-employees/ai-automation-builder/) can link hundreds of apps with automations, and nothing switches on without your OK. Starter is $49/month and Pro is $149/month for the whole workspace, each with a monthly allowance of AI work.
+That's the case Morning Telos is made for. [Irene](/ai-employees/ai-customer-support/) reads customer emails in Gmail, Outlook, Zendesk or Help Scout and drafts answers from what you've taught her. [Archon](/ai-employees/ai-automation-builder/) can link hundreds of apps with automations. Starter is $49/month and Pro is $149/month for the whole workspace, each with a monthly allowance of AI work.
 
 It won't replace a website bot, since there's no chat window, and it doesn't take calls or texts.
 
@@ -140,7 +140,7 @@ Want a chat agent with less to build? [MagpieReply](https://magpiereply.com/?utm
 - **Pick Fin if:** phone support is on your list and you'd like a public price for it.
 - **Pick Botpress if:** someone on your team enjoys building things and has a few hours a week to improve the bot.
 - **Pick Botpress if:** you need one bot for support and another for leads, without paying per seat for either.
-- **Pick Morning Telos if:** your questions come by email and you want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** your questions come by email and you want an AI team that helps you start each day ahead.
 
 Comparing more bots? See how [Fin stacks up against Chatbase](/blog/fin-vs-chatbase/), or browse the [Intercom alternatives](/blog/intercom-alternatives/) list for full help desks. If you're starting from zero, our guide on [how to automate customer service](/blog/how-to-automate-customer-service/) walks through what to hand over first.
 
@@ -152,4 +152,4 @@ Fin gives you a trained support agent and charges when it solves something. Botp
 
 Whichever you choose, ask someone to read the bot's chats for the first few weeks. It's the surest way to catch a wrong answer while it's still a small one.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for email. To try a chatbot, start with Botpress's free plan or Fin's 14-day trial and feed it ten real questions tonight.
+If you'd like a team to go with your tools, start with Morning Telos. To try a chatbot, start with Botpress's free plan or Fin's 14-day trial and feed it ten real questions tonight.

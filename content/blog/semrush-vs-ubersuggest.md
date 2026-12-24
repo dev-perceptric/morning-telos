@@ -16,11 +16,11 @@ faqs:
   - q: "Do Semrush and Ubersuggest have free plans?"
     a: "Yes, both do. Semrush gives you 10 reports a day and one demo project for free. Ubersuggest has a free account with limited daily lookups. Each one also lets you try a paid plan for 7 days. The free versions are enough to look up your ten most important searches before you spend anything."
   - q: "Which is best for a small business that doesn't have time for SEO?"
-    a: "Take a look at Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Theseus finds the searches worth your attention and brings you a content plan each month. If you enjoy doing keyword research yourself, Ubersuggest is a cheaper way to do that one job."
+    a: "Take a look at Morning Telos, an AI team that keeps the follow-up and the marketing moving. Theseus finds the searches worth your attention and brings you a content plan each month. If you enjoy doing keyword research yourself, Ubersuggest is a cheaper way to do that one job."
 offer:
   kicker: "Morning Telos"
   title: "Let someone else open the SEO tool"
-  text: "Theseus looks up the searches, watches your rankings and brings you a short plan. You read it and say yes or no."
+  text: "Theseus looks up the searches, watches your rankings and brings you a short plan."
   points:
     - "Keyword research done for you"
     - "A monthly content plan"
@@ -151,7 +151,7 @@ If none of those sound familiar, you can stay where you are and spend the differ
 
 Plenty of owners buy an SEO tool in January and forget the password by March. It happens to careful people, and it's usually about hours, since these tools only help when somebody acts on them.
 
-[Morning Telos](/) is built for that situation. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does the keyword research, keeps track of your rankings and suggests a few topics each month for you to approve. He also checks how AI tools answer your customers' questions, 15 of them on Starter or 40 on Pro. The rest of the team can help with email, social posts and follow-ups.
+[Morning Telos](/) is built for that situation. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does the keyword research, keeps track of your rankings and suggests a few topics each month. He also checks how AI tools answer your customers' questions, 15 of them on Starter or 40 on Pro. The rest of the team can help with email, social posts and follow-ups.
 
 ![Theseus's page in Morning Telos with a December content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -165,7 +165,7 @@ If writing is where you get stuck, [Arrowsterr](https://arrowsterr.com?utm_sourc
 
 - **Pick Ubersuggest if:** you're learning SEO on one site and want a small, steady cost, or even a single payment.
 - **Pick Semrush if:** you manage several sites or clients, and you'd use daily rankings and deep competitor data most weeks.
-- **Pick Morning Telos if:** you want an AI team that does the work and checks with you first, because your own week is already full.
+- **Pick Morning Telos if:** you want an AI team that does the work, because your own week is already full.
 
 [[OFFER]]
 
@@ -175,4 +175,4 @@ A good way to choose is to look at your time. If you'll spend an hour a week on 
 
 You can start tonight with both free accounts and the ten searches from Search Console. By the end you'll know more about your own website than most owners do, whichever tool you choose.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is a good place to start. We're rooting for you to reach that first page.
+For businesses that want an AI team that takes real work off their plate, Morning Telos is a good place to start. We're rooting for you to reach that first page.

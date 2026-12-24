@@ -8,18 +8,18 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Answering refund requests one by one?"
-  text: "Each refund email means looking up the order, checking your policy and finding the right words. Your AI team can flag each request and draft the reply you choose, ready for your OK."
+  text: "Each refund email means looking up the order, checking your policy and finding the right words. Your AI team can flag each request and draft the reply you choose."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Refund replies, ready for your OK"
-  text: "Irene spots refund requests in your support inbox and passes each one to you. Once you decide, she drafts the reply in your voice, and it only goes out after you approve it."
+  title: "Refund replies that keep the customer"
+  text: "Irene spots refund requests in your support inbox and passes each one to you. Once you decide, she drafts the reply in your voice, and it only goes out."
   points:
     - "Every refund request flagged for you"
     - "Replies that follow your own policy"
     - "Works in Gmail, Outlook, Zendesk or Help Scout"
-    - "Nothing sent without your OK"
+    - "Learns your business from your website"
   cta: "Start your free trial"
 promo: "Refunds are a decision for the owner, and the email after it still takes time. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) flags each refund request for you, then drafts the reply once you've made the call."
 templates:
@@ -514,7 +514,7 @@ faqs:
   - q: "Should I offer store credit instead of a refund?"
     a: "You can offer it as a choice. Many customers will take a credit when it's offered kindly, but forcing it on someone who wants their money back can turn a small problem into a bad review."
   - q: "Can AI handle refund emails for me?"
-    a: "AI can draft them, but you should make the refund decision. In Morning Telos, Irene passes every refund request to you, then drafts the reply you choose for your approval."
+    a: "AI can draft them, but you should make the refund decision. In Morning Telos, Irene passes every refund request to you, then drafts the reply you choose."
 ---
 
 > **Short answer:** A good refund email tells the customer what's happening with their money, how much, and when to expect it. For example: "Hi [Name], we've refunded [Price] to the card you paid with. Depending on your bank, it may take [time frame] to show up. Thanks for your patience."
@@ -590,7 +590,7 @@ A short follow-up can turn a refund into a second chance. Send one or two at mos
 
 [Irene](/ai-employees/ai-customer-support/) is the Morning Telos teammate who works your support inbox. She replies to customers using what she knows about your business, wherever your email lives: Gmail, Outlook, Zendesk or Help Scout. A refund request is something she never settles herself. She sends it to you, so the money decision stays with the owner.
 
-Once you've decided, ask Irene to draft the reply. It lands on the Approvals page, and you can edit it or approve it as is. When a customer cancels before a job starts and their deposit goes back, Midas, the sales rep, can update the deal in your CRM so it doesn't sit there as an open lead.
+Once you've decided, ask Irene to draft the reply. When a customer cancels before a job starts and their deposit goes back, Midas, the sales rep, can update the deal in your CRM so it doesn't sit there as an open lead.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -622,4 +622,4 @@ If you answer the same refund questions every week, save your best replies as [c
 
 ## Handle Refunds Without the Stress
 
-A refund handled well can earn back a customer's trust. Answer fast, be clear about the money and stay kind when the answer is no. If you'd like help writing those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=refund-email-templates) and let Irene draft them for your OK. For contractors and other trades, there's more on how the team works for [home services](/solutions/home-services/).
+A refund handled well can earn back a customer's trust. Answer fast, be clear about the money and stay kind when the answer is no. If you'd like help writing those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=refund-email-templates) and let Irene draft them. For contractors and other trades, there's more on how the team works for [home services](/solutions/home-services/).

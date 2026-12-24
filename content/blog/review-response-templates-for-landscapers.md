@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Review replies and review requests, off your plate"
-  text: "Irene drafts replies to happy customers and emails a review request after each finished job. You approve every word, and anything sensitive comes straight to you."
+  text: "Irene drafts replies to happy customers and emails a review request after each finished job. Anything sensitive comes straight to you."
   points:
     - "Reply drafts that sound like you"
     - "Review requests after finished jobs"
@@ -139,7 +139,7 @@ faqs:
   - q: "Can I offer a discount if they change a bad review?"
     a: "It's best not to. Google doesn't allow free or discounted work in exchange for posting, changing or removing a review. Fix the problem because it needs fixing, then leave the rest to the customer. Some people will update the review on their own once the yard looks right."
   - q: "Can Morning Telos answer my landscaping reviews for me?"
-    a: "It can do most of the writing. Paste a review into the chat and Irene drafts a reply in your voice for you to approve, and complaints are handed to you with a summary. You then post the reply on Google yourself, because Morning Telos doesn't publish to review sites."
+    a: "It can do most of the writing. Paste a review into the chat and Irene drafts a reply in your voice, and complaints are handed to you with a summary. You then post the reply on Google yourself, because Morning Telos doesn't publish to review sites."
 sources:
   - title: "Google Business Profile Help: manage customer reviews"
     url: "https://support.google.com/business/answer/3474050"
@@ -238,7 +238,7 @@ Slow callbacks deserve a special mention, since the crew is usually on a mower w
 
 ## Turning Good Reviews Into More Good Reviews
 
-Most happy customers never think to write a review, so it helps to ask while the mulch still smells fresh. In Morning Telos, that can be a routine: Irene emails a request after each completed job, once you've approved the wording. Leo can then turn a glowing review and a photo of the yard into a post for your Facebook page.
+Most happy customers never think to write a review, so it helps to ask while the mulch still smells fresh. In Morning Telos, that can be a routine: Irene emails a request after each completed job. Leo can then turn a glowing review and a photo of the yard into a post for your Facebook page.
 
 ![The Routines page in Morning Telos, where Irene asks for Google reviews after each completed job (example data)](/img/blog/shots/morning-telos-routines.webp)
 

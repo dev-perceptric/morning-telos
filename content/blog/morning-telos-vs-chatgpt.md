@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and ChatGPT"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than ChatGPT?"
-    a: "They are built for different work. ChatGPT is better for open questions, research, images, voice chats and help inside Excel, Word and PowerPoint. Morning Telos is better when you want AI employees to reply to leads, answer customers, book meetings and run your marketing inside your own apps, with each draft held until you approve it."
+    a: "They are built for different work. ChatGPT is better for open questions, research, images, voice chats and help inside Excel, Word and PowerPoint. Morning Telos is better when you want AI employees to reply to leads, answer customers, book meetings and run your marketing inside your own apps."
   - q: "Which is cheaper, Morning Telos or ChatGPT?"
     a: "ChatGPT is cheaper to start. Its Free plan costs $0, and Plus costs $20/month billed monthly. Business starts at $20/user/month billed annually, for at least 2 users. Morning Telos is $49/month for Starter and $149/month for Pro. That price covers the whole workspace, and adding staff doesn't raise it."
   - q: "Can I use ChatGPT and Morning Telos together?"
@@ -16,15 +16,15 @@ faqs:
   - q: "Does Morning Telos or ChatGPT have a free plan?"
     a: "ChatGPT does. Text chats with GPT-6 have no cap on its Free plan, within OpenAI's abuse guardrails, while uploads, images, voice and deep research get smaller allowances. Morning Telos has no free plan. There's a 14-day free trial, no card required, then Starter ($49/month) or Pro ($149/month)."
   - q: "Which is best for small businesses that need more than a chat assistant?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, support, scheduling, campaigns, posts, SEO and app automations. If you mostly need images, voice chats or help inside Excel, ChatGPT is the better fit."
+    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that helps you start each day ahead, across lead replies, support, scheduling, campaigns, posts, SEO and app automations. If you mostly need images, voice chats or help inside Excel, ChatGPT is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Give the weekly jobs to your AI team"
-  text: "Eight AI employees answer leads, reply to customers, book calls and plan your posts inside your own apps. Nothing goes out until you approve it."
+  text: "Eight AI employees answer leads, reply to customers, book calls and plan your posts inside your own apps."
   points:
     - "Works in Gmail or Outlook"
     - "Learns your business from your website"
-    - "You approve every draft"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -36,7 +36,7 @@ ChatGPT is OpenAI's AI chat assistant. Morning Telos gives you 8 AI employees wi
 
 Here's how to tell which one fits the way your week works. ⚖️
 
-**ChatGPT is a general AI assistant that answers, writes, researches and creates on request, while Morning Telos is a team of AI employees that handles a small business's daily sales, support and marketing work in its own apps and holds each piece until the owner approves it.**
+**ChatGPT is a general AI assistant that answers, writes, researches and creates on request, while Morning Telos is a team of AI employees that handles a small business's daily sales, support and marketing work in its own apps.**
 
 ## Morning Telos vs ChatGPT at a Glance
 
@@ -94,7 +94,7 @@ Both tools can repeat a job on a schedule, and this is where the gap between the
 
 From Plus upward, ChatGPT's scheduled tasks let a prompt run at a set time. For bigger jobs and code, there's ChatGPT Work and Codex. The result comes back to you in ChatGPT, ready for you to read and use.
 
-With Morning Telos Routines, you set a teammate to repeat a job on a schedule, such as a weekly post plan or a Monday report. The result lands in your real apps as a draft to approve. [Leo](/ai-employees/ai-social-media-manager/) can plan the week's posts and queue them for Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube once you sign off. [Cyrus](/ai-employees/ai-email-marketing/) can draft a monthly email to past customers and send it a few at a time from your own Gmail or Outlook, after you've sent yourself a test.
+With Morning Telos Routines, you set a teammate to repeat a job on a schedule, such as a weekly post plan or a Monday report. The result lands in your real apps as a draft to approve. [Leo](/ai-employees/ai-social-media-manager/) can plan the week's posts and queue them for Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. [Cyrus](/ai-employees/ai-email-marketing/) can draft a monthly email to past customers and send it a few at a time from your own Gmail or Outlook, after you've sent yourself a test.
 
 **The verdict:** ChatGPT, for scheduled prompts that feed your own work. Morning Telos, for repeat jobs that need to end up in front of customers.
 
@@ -104,7 +104,7 @@ Think about a normal Tuesday. A lead fills in your contact form, a customer asks
 
 With a chat assistant, the usual flow is to paste each message in, get a good draft, then copy it into your inbox, calendar or CRM. ChatGPT links to Google Drive, Slack and Microsoft Teams, which helps with files and team chat. The customer side of the work still runs through you.
 
-Morning Telos connects to the apps where that work lives. Working from your Gmail or Outlook, [Midas](/ai-employees/ai-sales-rep/) answers the new lead, books the call and follows up each quote. He also updates HubSpot, Pipedrive or Salesforce. [Irene](/ai-employees/ai-customer-support/) replies to the customer in Gmail, Outlook, Zendesk or Help Scout, using what she knows about your business. Refunds, legal questions and upset customers go straight to you. [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for an open slot, then sends the invite and a reminder once you approve. She won't put a visit on top of another meeting. Each app connects with one click, with no keys to paste.
+Morning Telos connects to the apps where that work lives. Working from your Gmail or Outlook, [Midas](/ai-employees/ai-sales-rep/) answers the new lead, books the call and follows up each quote. He also updates HubSpot, Pipedrive or Salesforce. [Irene](/ai-employees/ai-customer-support/) replies to the customer in Gmail, Outlook, Zendesk or Help Scout, using what she knows about your business. Refunds, legal questions and upset customers go straight to you. [Cleo](/ai-employees/ai-scheduling-assistant/) checks Google Calendar or Calendly for an open slot, then sends the invite and a reminder. She won't put a visit on top of another meeting. Each app connects with one click, with no keys to paste.
 
 **The verdict:** Morning Telos, clearly, for customer work that has to land in your inbox, calendar and CRM.
 
@@ -112,7 +112,7 @@ Morning Telos connects to the apps where that work lives. Working from your Gmai
 
 ChatGPT gives you a draft, and you decide what to do with it. That keeps you in control, and it also keeps you as the person who moves every piece of work.
 
-Morning Telos flips that around. The team does the moving, and you make the final call. Emails, posts, app automations and bookings all wait in line for your OK. Once you trust a teammate's drafts, you can switch that one teammate to Autopilot while the rest still wait for you. If you're weighing other assistants on this point, the [Morning Telos vs Claude](/blog/morning-telos-vs-claude/) guide looks at the same question from another angle.
+Morning Telos flips that around. The team does the moving, and you make the final call. Emails, posts, app automations and bookings all wait in line. Once you trust a teammate's drafts, you can switch that one teammate to Autopilot while the rest still wait for you. If you're weighing other assistants on this point, the [Morning Telos vs Claude](/blog/morning-telos-vs-claude/) guide looks at the same question from another angle.
 
 **The verdict:** Morning Telos, for owners who want the work done for them with a final check.
 
@@ -160,7 +160,7 @@ The website chat gap has an easy fix. [MagpieReply](https://magpiereply.com/?utm
 
 ## Using ChatGPT and Morning Telos Together
 
-Many owners will keep ChatGPT open for ideas, research and odd jobs. Morning Telos then takes over the work that repeats: lead replies, support emails, bookings, campaigns, social posts, search and the busywork between your apps. [Archon](/ai-employees/ai-automation-builder/) can even take a task you copy between apps every week and turn it into an automation. It stays off until you say yes.
+Many owners will keep ChatGPT open for ideas, research and odd jobs. Morning Telos then takes over the work that repeats: lead replies, support emails, bookings, campaigns, social posts, search and the busywork between your apps. [Archon](/ai-employees/ai-automation-builder/) can even take a task you copy between apps every week and turn it into an automation.
 
 If your business runs on Google apps, see how Morning Telos stacks up against Google's assistant in [Morning Telos vs Gemini](/blog/morning-telos-vs-gemini/).
 
@@ -171,7 +171,7 @@ If your business runs on Google apps, see how Morning Telos stacks up against Go
 - **Pick ChatGPT if:** free help on any topic matters most, and you like having no cap on text chats.
 - **Pick ChatGPT if:** you make images, like to talk ideas through out loud, or spend your day in Excel, Word and PowerPoint.
 - **Pick Morning Telos if:** new leads sit unanswered, open quotes never get a follow-up, or booking calls eats your afternoons.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, inside the apps you already use.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, inside the apps you already use.
 - **Pick both if:** you want a general assistant for thinking and a ready-made team for the weekly jobs.
 
 [[OFFER]]
@@ -180,6 +180,6 @@ If your business runs on Google apps, see how Morning Telos stacks up against Go
 
 ChatGPT is one of the best general assistants you can use, and its free plan alone makes it worth having. Morning Telos is a team for the sales, support and marketing jobs that come back every week.
 
-The real test for a small business is what happens after the draft. The best AI help knows your business, puts the reply in your inbox, the call on your calendar and the post in your queue, and gets your yes before a customer sees any of it.
+The real test for a small business is what happens after the draft. The best AI help knows your business, puts the reply in your inbox, the call on your calendar and the post in your queue.
 
-For businesses that want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option.
+If you'd like a team to go with your tools, start with [Morning Telos](/).

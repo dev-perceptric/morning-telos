@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Your AI team at Morning Telos"
   title: "Real replies for email and web forms"
-  text: "Irene answers customer emails from your policies, and Midas answers new leads and offers times to talk. Every reply waits for your OK."
+  text: "Irene answers customer emails from your policies, and Midas answers new leads and offers times to talk."
   points:
     - "Replies drafted in minutes"
     - "Open times from your calendar"

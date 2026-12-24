@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Typing emails after a day on the tools?"
-  text: "Estimates, permit updates and check-ins pile up while you're on job sites. Your AI team can turn your job notes into ready-to-send drafts that wait for your OK."
+  text: "Estimates, permit updates and check-ins pile up while you're on job sites. Your AI team can turn your job notes into ready-to-send drafts."
   link_text: "See how Midas chases open estimates"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
   title: "Electrician emails, drafted for you"
-  text: "Midas checks back on each open estimate, while Cyrus handles seasonal emails and notes to past customers. Each draft waits for your approval before it goes out."
+  text: "Midas checks back on each open estimate, while Cyrus handles seasonal emails and notes to past customers."
   points:
     - "Estimate follow-ups that go out on time"
     - "Seasonal emails to your past customers"
     - "Emails come from your usual inbox"
-    - "You approve every email first"
+    - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Panel and EV charger estimates often sit for a week before anyone follows up. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) keeps track of each open estimate and drafts the next email for your OK."
+promo: "Panel and EV charger estimates often sit for a week before anyone follows up. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) keeps track of each open estimate and drafts the next email."
 templates:
   service_calls:
     - title: "Service call booked"
@@ -474,7 +474,7 @@ faqs:
   - q: "How often should I email past customers?"
     a: "A few times a year is plenty for most electrical companies. Send emails tied to a real reason, like storm season, holiday lights or a new service, and include an unsubscribe link."
   - q: "Can AI write emails for my electrical business?"
-    a: "Yes. In Morning Telos, Midas drafts estimate follow-ups and Cyrus writes seasonal and past-customer emails, all from your own inbox. You approve each one before it's sent."
+    a: "Yes. In Morning Telos, Midas drafts estimate follow-ups and Cyrus writes seasonal and past-customer emails, all from your own inbox."
 ---
 
 > **Short answer:** A good electrician email names the job, gives the customer the one detail they need, and makes the next step easy. For example: "Hi [Name], your permit for the panel upgrade at [Address] is approved. We can start on [Date]. Reply 'confirmed' and we'll see you then."
@@ -550,7 +550,7 @@ Send these to people who have already hired you, and include an unsubscribe link
 
 Midas is the Morning Telos sales teammate. When a lead asks about a panel or a charger, he answers, finds a site visit slot in Google Calendar or Calendly, and later writes the estimate check-ins in Gmail or Outlook. Each open estimate stays up to date in HubSpot, Pipedrive or Salesforce. If you're still choosing a place to track estimates, here's a guide to the [best CRM for electricians](/blog/best-crm-for-electricians/).
 
-For storm season reminders, safety tips and past-customer notes, tag [Cyrus](/ai-employees/ai-email-marketing/), who handles email marketing. He sticks to customers and leads you already have, and never a bought list. Morning Telos isn't a field service app, so you'll keep your current tool for dispatch, invoices and payments. Nothing leaves the Approvals page until you click OK.
+For storm season reminders, safety tips and past-customer notes, tag [Cyrus](/ai-employees/ai-email-marketing/), who handles email marketing. He sticks to customers and leads you already have, and never a bought list. Morning Telos isn't a field service app, so you'll keep your current tool for dispatch, invoices and payments.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 

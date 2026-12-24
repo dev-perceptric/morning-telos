@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for the owner's review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Owner-run Shopify stores"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you a template to fill in, its AI employees write your launch, restock and win-back emails and draft answers to the shoppers who write back, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want regular emails without hiring or juggling several tools.
+      Of all the email marketing tools on this page, Morning Telos comes closest to hiring help. Its AI employees write your launch, restock and win-back emails and draft answers to the shoppers who write back. It's a good match for owners who want regular emails.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-shopify)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes launch, sale and win-back emails
       - [Irene](/ai-employees/ai-customer-support/) drafts replies to shipping and return questions
-      - You see a test and approve it before customers do
+      - Keeps going in the weeks you're fully booked
       - One team for email, [social posts](/ai-employees/ai-social-media-manager/) and support
       - Learns what you sell and how you sound from your store's website
 
@@ -462,19 +462,19 @@ faqs:
   - q: "How many marketing emails should a Shopify store send?"
     a: "For most small stores, one campaign a week or every two weeks is a comfortable pace, with automated emails running in the background. Send a little more around a launch or a holiday sale. Keep an eye on unsubscribes as you go, since a jump usually means people are hearing from you too often."
   - q: "Which tool is best for stores that need more than cart emails?"
-    a: "Morning Telos is a great fit here, because it's an AI team that does the work for your business, with your OK before anything goes out. It writes campaigns, drafts replies to shoppers and plans your social posts. Pair it with a free cart reminder app. If you want emails driven by detailed shopper data, choose Klaviyo."
+    a: "Morning Telos is a great fit here, because it's an AI team that learns your business and gets to work. It writes campaigns, drafts replies to shoppers and plans your social posts. Pair it with a free cart reminder app. If you want emails driven by detailed shopper data, choose Klaviyo."
 offer:
   kicker: "Morning Telos"
   title: "Your next store email, already written"
-  text: "Tell Cyrus what's new in the shop. He writes the email in your voice and sends you a test, and your customers only see it after you say yes."
+  text: "Tell Cyrus what's new in the shop. He writes the email in your voice and sends you a test, and your customers only see it."
   points:
     - "Launch, restock and win-back emails"
     - "Draft replies to order questions"
-    - "Nothing sends without your OK"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most owner-run Shopify stores is Morning Telos, because its AI team writes your launch, restock and win-back emails and waits for your OK. Keep Shopify's free app on for cart reminders, which Morning Telos doesn't send. For emails driven by detailed order and browsing data, Klaviyo is the stronger pick.
+> **Short answer:** The best email marketing tool for most owner-run Shopify stores is Morning Telos, because its AI team writes your launch, restock and win-back emails. Keep Shopify's free app on for cart reminders, which Morning Telos doesn't send. For emails driven by detailed order and browsing data, Klaviyo is the stronger pick.
 
 Shopify already writes to your customers. It sends the order confirmation, the shipping notice and maybe a nudge about a forgotten cart. Then the parcel arrives, the conversation stops, and you pay for another ad to find the next buyer.
 
@@ -575,4 +575,4 @@ An email list is one of the few audiences a Shopify store gets to keep. A free a
 
 The harder part is writing something fresh each week, then answering the people who reply.
 
-That is why [Morning Telos](/) stands out. Its AI team writes the campaigns and drafts the answers. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try telling Cyrus about your newest product and see what he writes. We hope it brings a few old friends back to your shop.
+That's the part [Morning Telos](/) takes off your hands. Its AI team writes the campaigns and drafts the answers. You bring the news and the offer, and the email gets written. Try telling Cyrus about your newest product and see what he writes. We hope it brings a few old friends back to your shop.

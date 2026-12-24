@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page showing a quote follow-up that Midas drafted for approval (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners with leads waiting on a reply"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant 11x alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only hunting for new accounts, its AI employees answer the people who already wrote to you and keep nudging every open quote, and nothing goes out until the owner approves it. Other teammates handle bookings and support. It's a strong fit for owners who want more yeses from the leads they have, without hiring a sales rep.
+      Of all the 11x alternatives on this page, Morning Telos comes closest to hiring help. Its AI employees answer the people who already wrote to you and keep nudging every open quote. Other teammates handle bookings and support. It's a strong fit for owners who want more yeses from the leads they have, without hiring a sales rep.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=11x-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) answers new leads and chases open quotes
       - [Cleo](/ai-employees/ai-scheduling-assistant/) puts meetings on your calendar
-      - Every message waits for your approval
+      - Works in the apps you already use
       - Flat price for eight AI employees
       - Learns your services from your website
 
@@ -349,7 +349,7 @@ entries:
     best_for: "Agencies and founders whose sales depend on cold email volume and good inbox placement."
 faqs:
   - q: "What is the best 11x alternative?"
-    a: "For most small businesses it's Morning Telos, because it works the inquiries and quotes you already have and waits for your OK before sending. If you sell to other businesses and need brand new contacts, Omniscient gives you lead data, email outreach and a CRM in one seat. Artisan is the closest match to 11x's AI rep model."
+    a: "For most small businesses it's Morning Telos, because it works the inquiries and quotes you already have. If you sell to other businesses and need brand new contacts, Omniscient gives you lead data, email outreach and a CRM in one seat. Artisan is the closest match to 11x's AI rep model."
   - q: "How much does 11x cost?"
     a: "11x sells through a live demo, so your quote depends on your use case and volume. If you'd like a number before you talk to anyone, several tools here publish theirs. Artisan's paid plans start at $250/month billed annually, Omniscient starts at $39 per seat a month billed yearly, and AiSDR charges $1.50 for each person it reaches."
   - q: "Can a small business use 11x?"
@@ -357,19 +357,19 @@ faqs:
   - q: "Is there a free 11x alternative?"
     a: "Apollo.io, Artisan, Clay, HubSpot and ElevenLabs all have free plans, and each one has limits. Artisan's covers lead lists, while the ElevenLabs plan includes 15 minutes of calls a month. AiSDR has no monthly fee, so you pay only for people it reaches. Morning Telos and Omniscient both offer a 14-day trial with no card."
   - q: "Which 11x alternative is best for businesses that need more than outbound sales?"
-    a: "Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so the same workspace covers lead replies, bookings, support email and marketing. If your need is narrower and you only want cold email sent at volume, Instantly does that one job well for a low monthly price."
+    a: "Morning Telos. It's an AI team that takes real work off your plate, so the same workspace covers lead replies, bookings, support email and marketing. If your need is narrower and you only want cold email sent at volume, Instantly does that one job well for a low monthly price."
 offer:
   kicker: "Morning Telos"
   title: "Give every lead a reply while it's warm"
-  text: "Midas drafts the answer to each new inquiry and follows up the quotes that went silent. You read it, tap approve, and it goes out from your own inbox."
+  text: "Midas drafts the answer to each new inquiry and follows up the quotes that went silent. It goes out from your own inbox."
   points:
     - "Replies to leads and chases quotes"
     - "Works in your email, calendar and CRM"
-    - "You approve every message"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best 11x alternative for most small businesses is Morning Telos, because its AI employees follow up the leads and quotes you already have, and nothing goes out without your OK. B2B teams that need fresh contacts will be better served by Omniscient or Artisan.
+> **Short answer:** The best 11x alternative for most small businesses is Morning Telos, because its AI employees follow up the leads and quotes you already have. B2B teams that need fresh contacts will be better served by Omniscient or Artisan.
 
 11x is made for companies with a sales floor. Its AI agents call back new leads and write to target accounts, and some even talk to existing customers about upgrades. If you have a small team, though, you may have watched the demo, liked it and still wondered whether you'd use half of it.
 
@@ -399,7 +399,7 @@ If you're new to these tools, start with the job you'd hand over first. The rest
 - **A price you can see:** Most tools below publish their plans, so you can compare a real monthly total before any sales call.
 - **A smaller first step:** Free plans and pay-per-person pricing let you test the idea with 50 contacts.
 - **People stay on the front line:** Some teams want AI to do the research while a human rep makes the call.
-- **Follow-up on leads you already paid for:** If inquiries sit unanswered on busy days, an AI team that drafts each reply and waits for your OK can win back sales you nearly had.
+- **Follow-up on leads you already paid for:** If inquiries sit unanswered on busy days, an AI team that drafts each reply.
 
 ## 11 Best 11x Alternatives in 2027!
 
@@ -417,7 +417,7 @@ Each entry covers the tool's main job and current price, along with what to watc
 
 11x covers three sales motions, and few small teams need them all. It helps to pick yours first, because the right alternative changes with it.
 
-- **Fast answers to new leads:** 11x's voice agents reach out within a minute or so. HubSpot Breeze does something similar if your forms live in HubSpot, and Morning Telos drafts replies to email inquiries for you to approve.
+- **Fast answers to new leads:** 11x's voice agents reach out within a minute or so. HubSpot Breeze does something similar if your forms live in HubSpot, and Morning Telos drafts replies to email inquiries.
 - **Finding new accounts:** Artisan and AiSDR act as the rep. Omniscient and Apollo.io give your own reps the contacts and the outreach tools.
 - **Growing current customers:** This one is mostly about remembering to ask. A CRM that updates itself, or a teammate who checks in after each job, usually covers it.
 - **Answering the phone at a local business:** 11x is priced and built for bigger sales teams. A salon or repair shop may prefer [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=11x-alternatives), a 24/7 AI phone agent from the same team. It answers in English or Spanish and books the customer. Morning Telos doesn't take calls, so the two sit well side by side.
@@ -471,4 +471,4 @@ A good 11x alternative gives you the piece of the sales job you need most, at a 
 
 For a small business, the bar is a little different. Every inquiry should get an answer, and you should see each message before your customer does.
 
-That is why [Morning Telos](/) stands out. Midas works your leads while [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, keeps the week on track. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on last week's unanswered leads and see how many write back.
+That's where [Morning Telos](/) comes in. Midas works your leads while [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, keeps the week on track. Every lead gets a reply and every quote gets a follow-up, even in your busiest week. Try it on last week's unanswered leads and see how many write back.

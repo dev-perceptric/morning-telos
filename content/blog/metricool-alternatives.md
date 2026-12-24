@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-reports.webp
     shot_alt: "Reports in Morning Telos, with new leads per week and plain-English notes on why the numbers moved (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "A week of posts, planned and written"
     best_for_short: "Owners who want results acted on"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Metricool alternatives for small businesses that want an AI team that does the work, with their OK first. Metricool is wonderful at showing you numbers, and then it's up to you to do something about them. Morning Telos closes that gap. Leo reports each Monday on what worked, drafts next week's posts around it and waits for your approval. It suits owners who read a report, nod and never find time to change the plan.
+      Morning Telos is for small businesses that like the idea of Metricool alternatives but don't have time to run another app. Metricool is wonderful at showing you numbers, and then it's up to you to do something about them. Morning Telos closes that gap. Leo reports each Monday on what worked and drafts next week's posts around it. It suits owners who read a report, nod and never find time to change the plan.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=metricool-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Leo](/ai-employees/ai-social-media-manager/) turns last week's results into next week's posts
       - Weekly reports explain why numbers moved
-      - Every post waits for your approval
+      - Picks up your tone from the edits you make
       - [Alexander](/ai-employees/ai-chief-of-staff/) reports on leads and email too
       - Picks up your services and tone from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=metricool-alternatives)
       - Pro: $149/month
-    best_for: "Small businesses that want someone to act on the numbers each week, with the owner approving every post."
+    best_for: "Small businesses that want someone to act on the numbers each week."
 
   - name: "Capybaroar"
     url: "https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=metricool-alternatives"
@@ -441,7 +441,7 @@ entries:
     best_for: "Marketing teams that study competitors closely and already have a separate tool for posting."
 faqs:
   - q: "What is the best Metricool alternative?"
-    a: "For a small business, Morning Telos is the best choice, since it reads last week's results and drafts next week's posts for you to approve. If your main need is measurement, look at Agorapulse for reports that link posts to sales, or Iconosquare for detailed Instagram charts at a lower starting price."
+    a: "For a small business, Morning Telos is the best choice, since it reads last week's results and drafts next week's posts. If your main need is measurement, look at Agorapulse for reports that link posts to sales, or Iconosquare for detailed Instagram charts at a lower starting price."
   - q: "Which Metricool alternatives don't charge extra for X?"
     a: "Buffer, Publer and Capybaroar treat X as a normal account on their paid plans. Iconosquare includes it from the Launch plan. Metricool charges $10 a month for each connected X account, Vista Social charges $29 per X profile, and Agorapulse sells X as an add-on, so ask about that before you sign up."
   - q: "Is there a free tool like Metricool?"
@@ -449,7 +449,7 @@ faqs:
   - q: "Will I lose my analytics history if I switch?"
     a: "Your new tool will usually start fresh, because it can only collect what each network shares. Download CSV files from Metricool's Analytics tab first, along with a PDF report for each of the past few months. That gives you a baseline, so you can tell whether your results improve after the move."
   - q: "What should I use if I want more than a dashboard?"
-    a: "Morning Telos is made for that. It's an AI team that does the work for your business, with your OK before anything goes out, so the numbers lead to new posts, emails and follow-ups. If you'd rather keep doing the work yourself and only want cleaner insights, Buffer's Takeaways are easy to read."
+    a: "Morning Telos is made for that. It's an AI team that shares the load, so the numbers lead to new posts, emails and follow-ups. If you'd rather keep doing the work yourself and only want cleaner insights, Buffer's Takeaways are easy to read."
 offer:
   kicker: "Morning Telos"
   title: "Reports that come with next week's posts"
@@ -457,11 +457,11 @@ offer:
   points:
     - "Plain-English weekly report"
     - "Posts drafted from real results"
-    - "You approve before anything is published"
+    - "Works in the apps you already use"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best Metricool alternative for most small businesses, because it goes past the chart: Leo reviews last week's results, drafts new posts around them and waits for your OK. If deep reporting is what you need, Agorapulse is a good pick for tying posts to leads and sales.
+> **Short answer:** Morning Telos is the best Metricool alternative for most small businesses, because it goes past the chart: Leo reviews last week's results and drafts new posts around them. If deep reporting is what you need, Agorapulse is a good pick for tying posts to leads and sales.
 
 Metricool gives you a lot of numbers for the money. You get reach, best times, competitors and ad results, all on one screen. Still, plenty of owners open it on a Monday, look at a graph that went down and close the tab, because knowing about the dip doesn't write a better post. Others hit a smaller snag, like paying extra for X or needing the bigger plan so a teammate can approve things.
 
@@ -556,6 +556,6 @@ If you're moving to Morning Telos, share that top five list with Leo in chat. It
 
 A new analytics tool should leave you with a clearer idea of what to do next. For some teams that means richer reports, and for others it means fewer of them.
 
-Before you decide, ask who will act on what the numbers say. The best tool explains the change in words you understand, prepares the next posts and leaves the final say to you.
+Before you decide, ask who will act on what the numbers say. The best tool explains the change in words you understand and prepares the next posts.
 
-That is why [Morning Telos](/) stands out. The weekly report and the next batch of posts arrive together. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it with one real week, and keep your Metricool export nearby so you can compare.
+[Morning Telos](/) is our pick for that job. The weekly report and the next batch of posts arrive together. Your feed keeps going even in the weeks you can't look at it. Try it with one real week, and keep your Metricool export nearby so you can compare.

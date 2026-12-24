@@ -8,13 +8,13 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, cyrus]
 manual:
   title: "Remembering Mother's Day on Mother's Day?"
-  text: "It happens to nearly every busy owner. Leo keeps the calendar, drafts the holiday post ahead of time and leaves it for you to approve while there's still time to change it."
+  text: "It happens to nearly every busy owner. Leo keeps the calendar, drafts the holiday post ahead of time and hands it over while there's still time to change it."
   link_text: "See what Leo handles"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Every holiday post, ready before the holiday"
-  text: "Leo writes your seasonal posts in advance and Cyrus drafts the email that goes with them. Both wait for you to say yes."
+  text: "Leo writes your seasonal posts in advance and Cyrus drafts the email that goes with them."
   points:
     - "Holidays you care about, planned early"
     - "Matching social posts and emails"
@@ -376,7 +376,7 @@ For step five, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_m
 
 ## Where Leo and Cyrus Come In
 
-Holiday posts work best when the email says the same thing. On the Morning Telos team, Leo drafts the social posts and Cyrus drafts the matching newsletter, so your order cutoff is the same date in both. Routines run on a schedule, which means planning can start weeks ahead even if you've forgotten. Everything stops at your approvals list first.
+Holiday posts work best when the email says the same thing. On the Morning Telos team, Leo drafts the social posts and Cyrus drafts the matching newsletter, so your order cutoff is the same date in both. Routines run on a schedule, which means planning can start weeks ahead even if you've forgotten.
 
 ![Routines in Morning Telos, with weekly posts and emails set to run on a schedule (example data)](/img/blog/shots/morning-telos-routines.webp)
 

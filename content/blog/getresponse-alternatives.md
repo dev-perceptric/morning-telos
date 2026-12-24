@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page, with one lead's history from first form to quote and the follow-up Midas drafted (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Service businesses with leads to follow up"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant GetResponse alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only handing you a flow builder and a blank email, its AI employees write the invitation, follow up with everyone who asked a question and book the calls that come from it, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want clients from their events without hiring or juggling several tools.
+      Good GetResponse alternatives save you a few clicks. Morning Telos takes on the whole job. Its AI employees write the invitation, follow up with everyone who asked a question and book the calls that come from it. It's made for owners who want clients from their events.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=getresponse-alternatives)**
 
@@ -452,11 +452,11 @@ faqs:
   - q: "What happens to my account when I cancel GetResponse?"
     a: "It stays open until the end of the period you've paid for, so you have time to download things. GetResponse doesn't give refunds for unused time, which makes the week before your renewal a good moment to finish. Save your contacts, your reports and any webinar recordings first, because those are the hardest to get back."
   - q: "Which GetResponse alternative is best for getting clients, beyond sending emails?"
-    a: "Morning Telos is the strongest option for that. It's an AI team that does the work for your business, with your OK before anything goes out, so the invitation, the follow-up and the booked call are handled together. If you want to design the automations yourself in great detail, ActiveCampaign is the better match."
+    a: "Morning Telos is the strongest option for that. It's an AI team that picks up the jobs you keep saving for tonight, so the invitation, the follow-up and the booked call are handled together. If you want to design the automations yourself in great detail, ActiveCampaign is the better match."
 offer:
   kicker: "Morning Telos"
   title: "Follow up while people still remember you"
-  text: "Your AI team writes the invitation, answers the questions that come back and books the calls. You check each message before it goes."
+  text: "Your AI team writes the invitation, answers the questions that come back and books the calls."
   points:
     - "Invitations and reminders written for you"
     - "Personal follow-up for each lead"
@@ -464,7 +464,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best GetResponse alternative for most service businesses is Morning Telos, because its AI team writes the emails, follows up with each lead and books the call after you approve. For deeper automation, pick ActiveCampaign. If you came for recorded webinars and courses, systeme.io covers both for less.
+> **Short answer:** The best GetResponse alternative for most service businesses is Morning Telos, because its AI team writes the emails, follows up with each lead and books the call. For deeper automation, pick ActiveCampaign. If you came for recorded webinars and courses, systeme.io covers both for less.
 
 GetResponse tries to be many things at once. It sends your newsletter, hosts your webinar, sells your course and rescues abandoned carts. That's handy until you notice you're using two of those and paying for all of them. Or you're on the Starter plan, you need a second automation, and the next plan up costs $40 more a month.
 
@@ -543,7 +543,7 @@ You can run this plan in any tool on the list. It has six short emails, and each
 5. **The replay, within a day.** Many people sign up knowing they'll miss it, so be kind about that and point them to the best ten minutes.
 6. **The personal follow-up, 2 or 3 days later.** Write to those who asked a question or stayed until the end, and mention what they asked. This one brings in the most work, and it's the easiest to skip when you're tired.
 
-That last email is why we suggest an AI team for service businesses. In Morning Telos, Midas can draft a separate note for each person, and you approve them over a coffee. If you'd like wording to start from, try our [event invitation templates](/blog/event-invitation-email-templates/) and these [meeting follow-up templates](/blog/meeting-follow-up-email-templates/).
+That last email is why we suggest an AI team for service businesses. In Morning Telos, Midas can draft a separate note for each person. If you'd like wording to start from, try our [event invitation templates](/blog/event-invitation-email-templates/) and these [meeting follow-up templates](/blog/meeting-follow-up-email-templates/).
 
 ## How to Move from GetResponse
 
@@ -563,4 +563,4 @@ GetResponse gives you a big toolbox, and leaving is easier when you only replace
 
 What many small businesses really miss is a free hour after the event to write back to everyone.
 
-That is why [Morning Telos](/) stands out. It writes those follow-ups, brings them to you for a yes and books the calls. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on the next event you run, and enjoy an inbox full of replies you've already answered.
+That's where [Morning Telos](/) comes in. It writes those follow-ups, brings them to you for a yes and books the calls. Give Cyrus your next offer and see how the first draft reads. Try it on the next event you run, and enjoy an inbox full of replies you've already answered.

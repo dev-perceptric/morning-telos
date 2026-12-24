@@ -13,15 +13,15 @@ manual:
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Six weeks of opening posts, ready to approve"
+  title: "Six weeks of opening posts"
   text: "Leo plans the countdown and Cyrus drafts the invitation email. If the date moves, tell them once and look over the new drafts."
   points:
     - "Teasers, countdown and thank-yous planned"
     - "Social posts and emails that agree"
-    - "You approve every word"
+    - "Works in the apps you already use"
     - "Free for your first 14 days"
   cta: "Start your free trial"
-promo: "Give [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos your opening date and the story behind the place. He'll draft the countdown posts and wait for your OK on each one."
+promo: "Give [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos your opening date and the story behind the place. He'll draft the countdown posts for you."
 templates:
   teasers:
     - title: "Paper on the windows"
@@ -428,7 +428,7 @@ You can do everything right and still miss one of these, because there's so much
 - **Your hours on Google.** Check them the night before, because that's the first place a driver looks.
 - **The link in your bio.** If your posts say "book here," make sure "here" goes to the right page.
 - **Who's answering comments.** "Are you open today?" will come in all day long, and a quick yes brings people through the door.
-- **Photos of customers.** Put up a small sign saying you're taking pictures, and ask before you post a face, especially a child's.
+- **Photos of customers.** Put up a small sign saying you're taking pictures, especially a child's.
 - **Asking for reviews the right way.** Please ask everyone, and leave gifts out of it. A free coffee in exchange for a five-star review [isn't allowed](https://www.law.cornell.edu/cfr/text/16/465.4) in the US.
 
 ## When the Phone Rings and Your Hands Are Full
@@ -449,7 +449,7 @@ If you're still building your team, some of these [hiring post templates](/blog/
 
 ## Let Leo Carry the Countdown
 
-A countdown only works if every post goes out, and the last two weeks before opening are when you'll have the least time. Leo, the AI social media manager at Morning Telos, takes your date and your notes and drafts the full run. Cyrus writes the invitation email to match. You approve each piece from your phone, maybe while waiting for the plumber.
+A countdown only works if every post goes out, and the last two weeks before opening are when you'll have the least time. Leo, the AI social media manager at Morning Telos, takes your date and your notes and drafts the full run. Cyrus writes the invitation email to match.
 
 ![The approvals list in Morning Telos, with a week of posts and a newsletter waiting for the owner (example data)](/img/blog/shots/morning-telos-approvals.webp)
 

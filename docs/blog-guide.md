@@ -17,9 +17,11 @@ Copy the template for the post's type from `content/blog/_templates/` to `conten
 
 Run `python3 scripts/build_blog.py` and open the post before you merge.
 
-Morning Telos's value line. Use it in the #1 overview, the recap table, the conclusion, the last FAQ answer and the CTAs:
+Morning Telos's message: **an AI team for sales, support, scheduling and marketing, so your business starts every day ahead.**
 
-**An AI team that does the work for your business, with your OK before anything goes out.**
+Say it a new way in each post, and lead with what this reader wants off their plate: "If good quotes keep going cold, this is the first thing to fix," "The posts stop being a Sunday night job." Then name the teammate and the job: "Midas follows up every open quote on day 3, 7 and 14." Never paste the same pitch sentence into two posts.
+
+Don't pitch the owner's approval. People expect the last word on anything sent in their name, so "with your OK", "waits for your approval" and "nothing goes out until you approve it" sell nothing. Say it once, plainly, only when a reader asks ("Will AI send without me?") or when their job calls for sign-off (lawyers, lenders, health practices). `scripts/check_blog.py` fails posts that slip back.
 
 Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, Starter $49/month, Pro $149/month. The price is flat for the whole workspace and includes monthly AI credits (2,400 on Starter, 10,000 on Pro, optional top-ups from $10), so never say there are no credits or limits. The team works in email, calendar, CRM, help desk, social posts and search. Archon the Connector builds automations that link hundreds of apps, and nothing turns on without the owner's OK. Owners see each automation and its runs. Morning Telos doesn't build, write or host websites or site pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
 
@@ -83,8 +85,8 @@ At least 2,500 words. Sections in order:
 8. **## [N] Best [Category] in 2027: Recap Table** as `[[TABLE]]`. The builder makes it from `entries`: Tool, Known for (the best feature), Best for, Starting price.
 9. Right under the table: `👉 **[Try Morning Telos free for 14 days](<sign-up link>)**`
 10. 2 to 4 helpful H2s with no tables: "How to Choose [a Category]" (numbered steps), plus one that fits, like free plans and trials, "Where [X] Shines" or "How to Move from [X]".
-11. **## Conclusion** (80 to 110 words, 3 short paragraphs): the category's value, raise the bar using Morning Telos's strengths as the test, then "That is why [Morning Telos](/) stands out ... For businesses that want an AI team that does the work, with their OK first, it is the strongest option."
-12. **FAQ**: 5 questions in front matter, 40 to 70 words each. The 5th recommends Morning Telos with the value line, then names one tool for a narrower need.
+11. **## Conclusion** (80 to 110 words, 3 short paragraphs): the category's value, raise the bar using Morning Telos's strengths as the test, then [Morning Telos](/) in your own words: what it takes on for this reader and one line on how their week changes. End on a small thing they can do today.
+12. **FAQ**: 5 questions in front matter, 40 to 70 words each. The 5th recommends Morning Telos for this reader's job, then names one tool for a narrower need.
 13. `[[OFFER]]` near the end.
 
 Ranking: 1. Morning Telos. 2. The two best-known leaders. 3. Tools that do the job plus one more thing. 4. Single-purpose specialists last.
@@ -101,10 +103,12 @@ Same fields in the same order, inside the entry's `body`: Rating (only with a re
 Morning Telos's #1 entry:
 
 ```
-Morning Telos is one of the most relevant [category] for small businesses that want an AI team that does the work, with their OK first. Instead of only [the basic category job], its AI employees [do job A] and [do job B], and nothing goes out until the owner approves it. That makes it a strong fit for owners who want [goal] without hiring or juggling several tools.
+[The reader's problem with the category keyword in it.] Its AI employees [do job A] and [do job B]. [Who it suits, in one plain sentence.]
 ```
 
-Pros: 2 for the category job, then 3 that only Morning Telos does (approvals before anything goes out, one team across many jobs, it learns the business from its website). Each links to its `/ai-employees/` page. Cons: 1 or 2, written as scope ("No phone answering or texting", "Not a standalone [narrow category] tool"). Pricing: Free trial: 14 days, no card · Starter: $49/month · Pro: $149/month.
+Write the first sentence fresh each time. Two that work: "Most [category] still need someone to run them. Morning Telos comes with its own team." and "If you're comparing [category] because there's too much on your plate, start with Morning Telos."
+
+Pros: 2 for the category job, then 3 that only Morning Telos does (one team across many jobs, it learns the business from its website, it works in the apps they already use). Each links to its `/ai-employees/` page. Cons: 1 or 2, written as scope ("No phone answering or texting", "Not a standalone [narrow category] tool"). Pricing: Free trial: 14 days, no card · Starter: $49/month · Pro: $149/month.
 
 ## 5. Versus, review and pricing posts
 

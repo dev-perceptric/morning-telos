@@ -16,11 +16,11 @@ faqs:
   - q: "Do Gemini and Microsoft Copilot have free plans?"
     a: "Yes, both do. Gemini is free with a Google Account and includes 15 GB of storage. Copilot's chat is free with a Microsoft account. The free versions are good for questions and first drafts. Help inside Gmail, Docs, Word or Outlook generally starts on a paid plan, and that's where most of the daily time savings are."
   - q: "Which is best for small businesses that need more than an assistant?"
-    a: "Morning Telos is worth a look when you'd like to hand jobs over completely. It's an AI team that does the work for your business, with your OK before anything goes out, and it connects to Gmail or Outlook, so you don't have to change suites. If you need help inside a big spreadsheet or a slide deck, Copilot fits better."
+    a: "Morning Telos is worth a look when you'd like to hand jobs over completely. It's an AI team that keeps things moving while you're busy, and it connects to Gmail or Outlook, so you don't have to change suites. If you need help inside a big spreadsheet or a slide deck, Copilot fits better."
 offer:
   kicker: "Morning Telos"
   title: "Works with Gmail and with Outlook"
-  text: "Keep the inbox you know. Irene drafts customer replies, Midas chases quotes and Alexander sums up your day, and nothing goes out without your OK."
+  text: "Keep the inbox you know. Irene drafts customer replies, Midas chases quotes and Alexander sums up your day."
   points:
     - "Connects to Gmail or Outlook"
     - "Answers with real numbers from your apps"
@@ -162,13 +162,13 @@ You'll notice it most with work that has several parts. Say you're planning a sp
 
 ![A report in Morning Telos showing new leads and why the number moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-Nothing is sent until you've said yes to it. Starter is $49/month for the whole workspace, with monthly AI credits included. It won't edit your spreadsheet or build your slides, so many owners will want to keep Gemini or Copilot for that and let Morning Telos look after the follow-up.
+ Starter is $49/month for the whole workspace, with monthly AI credits included. It won't edit your spreadsheet or build your slides, so many owners will want to keep Gemini or Copilot for that and let Morning Telos look after the follow-up.
 
 ## Which Should You Pick?
 
 - **Pick Gemini if** you use Gmail, share files in Drive or want strong research and image tools at a low price.
 - **Pick Microsoft Copilot if** your team lives in Outlook and Excel, and moving would cost more than the license.
-- **Pick Morning Telos if** the emails themselves are the problem, and you'd like replies and follow-ups ready to approve.
+- **Pick Morning Telos if** the emails themselves are the problem, and you'd like the replies and follow-ups written for you.
 - **Use the free versions if** you're only curious. Give one of them a real question each day for a week, and you'll soon know if a paid plan is worth it.
 
 If you're weighing up other assistants, see [ChatGPT vs Gemini](/blog/chatgpt-vs-gemini/), [ChatGPT vs Microsoft Copilot](/blog/chatgpt-vs-microsoft-copilot/) and [Claude vs Gemini](/blog/claude-vs-gemini/). To get more from the suite you have, try our lists for [Google Workspace](/blog/best-ai-tools-for-google-workspace/) and [Microsoft 365](/blog/best-ai-tools-for-microsoft-365/).
@@ -181,4 +181,4 @@ Your email decides this one more often than the AI does. Gemini is the natural f
 
 Try starting small. Turn on the one that matches your inbox for one or two people, and let them tell the rest of you what's good about it.
 
-If you'd like an inbox that's half answered by the time you sit down, Morning Telos is the strongest option here, because its team drafts the replies and you give the OK. Enjoy the quieter mornings.
+If you'd like an inbox that's half answered by the time you sit down, Morning Telos is the strongest option here, because its team drafts the replies. Enjoy the quieter mornings.

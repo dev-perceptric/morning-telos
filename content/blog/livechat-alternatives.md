@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-team.webp
     shot_alt: "Morning Telos Team page with its AI employees and the jobs each one does (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Irene, an AI support teammate"
     best_for_short: "Businesses without a chat team"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant LiveChat alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you a window that a person has to watch, its AI employees sort your inbox each day, write the answers and offer a time to people who want to talk, and nothing goes out until the owner approves it. That makes it a strong fit for owners who have nobody to put on chat duty.
+      Morning Telos tops this list of LiveChat alternatives because it does the part that usually lands back on you. Its AI employees sort your inbox each day, write the answers and offer a time to people who want to talk. It's a good match for owners who have nobody to put on chat duty.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=livechat-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Irene](/ai-employees/ai-customer-support/) sorts and drafts your support email every day
       - [Cleo](/ai-employees/ai-scheduling-assistant/) helps book the call or visit
-      - Nothing goes out until you approve it
+      - Picks up your tone from the edits you make
       - Asks you when an answer isn't in your notes
       - Price stays the same when your team grows
 
@@ -379,7 +379,7 @@ entries:
     best_for: "Online stores whose agents walk shoppers through sizes, bundles and checkout."
 faqs:
   - q: "What is the best LiveChat alternative?"
-    a: "If you don't have people to staff a chat window, Morning Telos is the best choice, since Irene writes your email replies and holds them for your OK. With a chat team in place, Olark is the simplest like-for-like swap, and Crisp usually costs less once four or more people chat."
+    a: "If you don't have people to staff a chat window, Morning Telos is the best choice, since Irene writes your email replies. With a chat team in place, Olark is the simplest like-for-like swap, and Crisp usually costs less once four or more people chat."
   - q: "Is LiveChat now called Text?"
     a: "Yes. The product is now sold as Text by LiveChat, from the same team that runs HelpDesk and ChatBot. New customers choose from the Text plans, which start at $19 per user a month billed annually. If you signed up for LiveChat earlier, your account may follow separate LiveChat pricing, so check your billing page before you compare."
   - q: "Is there a free alternative to LiveChat?"
@@ -387,7 +387,7 @@ faqs:
   - q: "How many people do you need to run live chat?"
     a: "One person can handle chat for a small site during office hours, as long as they have time to reply within a minute or two. For evenings and weekends you'll need shifts, an AI agent or an offline form. Many small businesses choose posted chat hours and answer the rest by email the next morning."
   - q: "What should I use if my team is too small for live chat?"
-    a: "Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene answers customer emails, Cleo helps people book a time, and Midas follows up on quotes. If you need a chat window with AI covering the late hours, MagpieReply is a good second choice."
+    a: "Morning Telos. It gives you an AI team that picks up the jobs you keep saving for tonight. Irene answers customer emails, Cleo helps people book a time, and Midas follows up on quotes. If you need a chat window with AI covering the late hours, MagpieReply is a good second choice."
 offer:
   kicker: "Morning Telos"
   title: "Good replies without anyone on chat duty"
@@ -399,7 +399,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best LiveChat alternative for a business with no one to staff the chat is Morning Telos, because Irene drafts every customer reply and you approve it when you have a minute. For a team that loves human chat, choose Olark. For chat, tickets and phone in one tool, try LiveAgent.
+> **Short answer:** The best LiveChat alternative for a business with no one to staff the chat is Morning Telos, because Irene drafts every customer reply. For a team that loves human chat, choose Olark. For chat, tickets and phone in one tool, try LiveAgent.
 
 Live chat is wonderful when someone is there to answer it. A visitor asks a question, and a friendly person answers before they've left the page. LiveChat has helped teams do that for years.
 
@@ -508,4 +508,4 @@ A LiveChat alternative should match the people you have. What works for a traine
 
 Start with the hours you can cover, then look at price. If you can be there, a good chat tool is a joy to use. If you can't, choose something that helps without you watching.
 
-That is why [Morning Telos](/) stands out. It gets every message answered while you do your real job, and it helps with bookings and leads too. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it with tomorrow morning's inbox, and take your time over the coffee.
+[Morning Telos](/) was made for that. It gets every message answered while you do your real job, and it helps with bookings and leads too. It's the closest thing here to a support person who has read every policy. Try it with tomorrow morning's inbox, and take your time over the coffee.

@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best Manus alternatives?"
     a: "Morning Telos suits owners who want daily sales, support and marketing work done by ready-made AI employees, with approvals first. Genspark is a close match for research, slides, docs and sheets. Lindy is built for inbox, meeting and phone work. Zapier Agents fits teams that already run their apps through Zapier."
   - q: "What is the best option for small businesses that need more than one-off projects?"
-    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to customer emails, social posts and app automations. If you mainly want research reports and slide decks, Genspark is worth a look."
+    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that keeps things moving while you're busy, from lead replies and quote follow-ups to customer emails, social posts and app automations. If you mainly want research reports and slide decks, Genspark is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "An AI team for the work that repeats"
-  text: "Morning Telos gives you 8 AI employees who answer leads, reply to customers and plan your posts week after week. Nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees who answer leads, reply to customers and plan your posts week after week."
   points:
     - "Ready-made roles, no prompts to write"
     - "One flat monthly price"
-    - "You approve before anything sends"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -139,7 +139,7 @@ Social media is a good example of work that comes back every week. An agent made
 
 Manus is great at finishing a project. Some owners find that their real bottleneck is the work that never ends: the lead that needs a reply today, the quote that needs a nudge, the customer email that needs an answer. Others want a flat price they can plan around. These are the tools they often compare next.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and hands jobs to the right teammate, while [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes from your own inbox. Starter is $49/month after a 14-day free trial with no card. It doesn't host websites or answer phones.
+1. **[Morning Telos](/)**: An AI team that picks up the jobs you keep saving for tonight. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and hands jobs to the right teammate, while [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes from your own inbox. Starter is $49/month after a 14-day free trial with no card. It doesn't host websites or answer phones.
 2. **[Genspark](https://www.genspark.ai/)**: An AI workspace with a Super Agent, AI Slides, Sheets and Docs, and meeting notes. Plus starts from [$19.99/month billed annually](https://www.genspark.ai/business/pricing). For a closer look, read the [Genspark review](/blog/genspark-review/).
 3. **[Lindy](https://www.lindy.ai/)**: An AI assistant for your inbox, meetings and phone calls. Team is [$49.99/month per active user](https://www.lindy.ai/pricing).
 4. **[Zapier Agents](https://zapier.com/agents)**: Build AI teammates that act across 10,000+ apps connected to Zapier, with a free plan to start.
@@ -156,4 +156,4 @@ Manus is a capable general AI agent for owners who think in projects. One reques
 
 The things to watch are credits, which reset each cycle, and refunds, which are rare. Start on Free or Pro, track what a normal week uses, then pick your credit level.
 
-If your bigger need is daily sales, support and marketing work, Morning Telos may suit you better. It is an AI team that does the work for your business, with your OK before anything goes out.
+If your bigger need is daily sales, support and marketing work, Morning Telos may suit you better. It is an AI team that handles sales, support, scheduling and marketing.

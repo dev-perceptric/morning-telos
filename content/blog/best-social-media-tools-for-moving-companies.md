@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo's page in Morning Telos, with five posts for next week waiting for the owner's review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Leo, an AI social media manager"
     best_for_short: "Movers with full trucks and empty feeds"
     price_short: "From $49/month"
     body: |
-      Morning Telos suits a moving company because the work around a post matters as much as the post. Leo writes the week's updates about packing, crews and open dates. When one of them brings in an email asking for a price, Midas drafts a reply and checks in again if the customer goes silent. Cyrus can tell past customers and agents about the same open dates. It's an AI team that does the work for your business, with your OK before anything goes out, so the dispatcher can stay on dispatch.
+      Morning Telos suits a moving company because the work around a post matters as much as the post. Leo writes the week's updates about packing, crews and open dates. When one of them brings in an email asking for a price, Midas drafts a reply and checks in again if the customer goes silent. Cyrus can tell past customers and agents about the same open dates. It's an AI team that learns your business and gets to work, so the dispatcher can stay on dispatch.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-moving-companies)**
 
@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) writes and schedules posts for eight networks
       - [Midas](/ai-employees/ai-sales-rep/) answers emailed quote requests and follows up
       - [Cyrus](/ai-employees/ai-email-marketing/) emails past customers and referral partners
-      - Every draft waits in one approval list
+      - Picks up your tone from the edits you make
       - Learns your towns and services from your website
 
       **Cons**
@@ -495,7 +495,7 @@ entries:
     best_for: "Movers whose best marketing is what customers say about the crew."
 faqs:
   - q: "What is the best social media tool for a small moving company?"
-    a: "For a crew of two or three with no office help, Morning Telos saves the most time because it writes the posts and the quote replies for your approval. If you'd rather write everything yourself and keep costs near zero, Meta Business Suite and a Google Business Profile are both free and cover the places most local customers look."
+    a: "For a crew of two or three with no office help, Morning Telos saves the most time because it writes the posts and the quote replies. If you'd rather write everything yourself and keep costs near zero, Meta Business Suite and a Google Business Profile are both free and cover the places most local customers look."
   - q: "How often should a moving company post on social media?"
     a: "Two or three times a week is a comfortable pace for most movers. What helps more is keeping it up in June and July, when customers are choosing and your crews are busiest. Write or approve a few weeks of posts in advance, then add one fresh photo from a real job whenever you have it."
   - q: "Can a mover post photos from inside a customer's home?"
@@ -503,11 +503,11 @@ faqs:
   - q: "Does a moving company need a U.S. DOT number on social media ads?"
     a: "For moves of household goods between states, federal rules ask for your company or trade name and 'U.S. DOT No.' with your number in every advertisement. Many movers add both to their profile bio and their graphics template so it's never forgotten. States may have their own rules for local moves, so check with your state's regulator as well."
   - q: "Which tool is best if I need more than scheduled posts?"
-    a: "Morning Telos is a strong choice for that. It gives you an AI team that does the work for your business, with your OK before anything goes out, so one post about open dates can also become an email to past customers and a prompt reply to each quote request. If your main worry is reviews across several branches, take a look at Vista Social."
+    a: "Morning Telos is a strong choice for that. It gives you an AI team that shares the load, so one post about open dates can also become an email to past customers and a prompt reply to each quote request. If your main worry is reviews across several branches, take a look at Vista Social."
 offer:
   kicker: "Morning Telos"
   title: "Fill the quiet Tuesdays without stopping the truck"
-  text: "Leo writes the posts about your open dates, and Midas replies when someone emails for a price. You read each one, tap OK and get back to the move."
+  text: "Leo writes the posts about your open dates, and Midas replies when someone emails for a price."
   points:
     - "Posts about real open dates"
     - "Quote replies drafted for you"
@@ -515,7 +515,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best social media tool for most moving companies is Morning Telos, because Leo writes your posts, Midas replies to the quote emails they bring in, and nothing goes out without your OK. If you run several branches and worry about reviews, Vista Social is a good pick.
+> **Short answer:** The best social media tool for most moving companies is Morning Telos, because Leo writes your posts and Midas replies to the quote emails they bring in. If you run several branches and worry about reviews, Vista Social is a good pick.
 
 Moving is a funny business to photograph. The hard part happens inside a stranger's home, the clever part is behind a closed truck door, and everything you handle belongs to somebody else.
 
@@ -616,4 +616,4 @@ People hand a mover everything they own, so trust does most of the selling. A st
 
 As you test a tool, watch what happens in a week when two trucks break down and the phone won't stop. The right one still has something good ready to go out.
 
-That is why [Morning Telos](/) stands out. It writes the post, answers the email that follows and checks with you both times. For moving companies that want an AI team that does the work, with their OK first, it is the strongest option. Start with next month's open dates, and we hope every one of them fills up.
+[Morning Telos](/) is a good place to start. It writes the post and answers the email that follows. For an owner who has plenty to say and no time to write it, it's the best pick here. Start with next month's open dates, and we hope every one of them fills up.

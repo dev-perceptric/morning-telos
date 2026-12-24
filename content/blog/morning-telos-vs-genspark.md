@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Genspark
 team: [alexander, theseus]
 faqs:
   - q: "Is Morning Telos better than Genspark?"
-    a: "It depends on the job. Owners who need daily customer work handled in their own inbox, CRM and social accounts will get more from Morning Telos, which asks for approval before anything is sent. People who want reports, slide decks, spreadsheets, images or video built from a prompt, or phone calls placed for them, will get more from Genspark."
+    a: "It depends on the job. Owners who need daily customer work handled in their own inbox, CRM and social accounts will get more from Morning Telos. People who want reports, slide decks, spreadsheets, images or video built from a prompt, or phone calls placed for them, will get more from Genspark."
   - q: "Which is cheaper, Morning Telos or Genspark?"
     a: "Genspark starts lower. It has a Free plan, and Plus starts at $19.99/month billed annually or $24.99/month billed monthly, with credits that reset each period. Morning Telos Starter is $49/month and Pro is $149/month, billed monthly. Every plan includes all 8 teammates, and you can try it free for 14 days."
   - q: "Can I switch from Genspark to Morning Telos?"
@@ -16,15 +16,15 @@ faqs:
   - q: "Does Morning Telos or Genspark have a free plan?"
     a: "Only Genspark does. Its Free plan needs no credit card and refills 100 credits daily until a lifetime cap runs out, though Free users can't download or export files and images carry a watermark. Morning Telos offers a 14-day free trial, no card needed, and after that you choose Starter or Pro."
   - q: "Which is best for small businesses that need more than decks and research?"
-    a: "For most small businesses, Morning Telos is the better choice. It is an AI team that does the work for your business, with your OK before anything goes out, covering lead replies, customer emails, social posts and app automations. If you need AI to place phone calls or make video, Genspark is the better fit for that job."
+    a: "For most small businesses, Morning Telos is the better choice. It is a whole AI team for one flat monthly price, covering lead replies, customer emails, social posts and app automations. If you need AI to place phone calls or make video, Genspark is the better fit for that job."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that works in your own apps"
-  text: "Eight AI employees learn your business from your website, then reply to leads, answer customers and plan your posts. Nothing goes out until you approve it."
+  text: "Eight AI employees learn your business from your website, then reply to leads, answer customers and plan your posts."
   points:
     - "Replies to leads from your inbox"
     - "Plans and schedules social posts"
-    - "You approve before anything sends"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -36,7 +36,7 @@ Genspark is an AI workspace that builds files, media and websites from a prompt.
 
 Ten minutes here can save you a month on the wrong plan. ⚖️
 
-**Morning Telos is an AI team that does daily sales, support and marketing work inside a small business's own apps with the owner's OK first, while Genspark is an AI workspace whose agents turn a prompt into reports, decks, spreadsheets, media and phone calls.**
+**Morning Telos is an AI team that does daily sales, support and marketing work inside a small business's own apps, while Genspark is an AI workspace whose agents turn a prompt into reports, decks, spreadsheets, media and phone calls.**
 
 ## Morning Telos vs Genspark at a Glance
 
@@ -70,7 +70,7 @@ How work leaves the app matters a lot when customers are on the other end.
 
 Genspark's Super Agent works through a job by itself. Close the browser and it carries on, so you return to finished files you can open, edit and share. Genspark also connects to Gmail, Outlook, Slack, HubSpot, Salesforce and many more apps. With Call For Me, it can even ring a business on your behalf and tell you how it went.
 
-Morning Telos puts every outgoing item in front of the owner first, whether it's an email, a social post, a web page or a booking. Cyrus sends campaigns from your own Gmail or Outlook, a few at a time, after you send yourself a test and approve. Irene passes refund requests, legal questions and angry customers back to you. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings and never books over another one. Once you trust a teammate, you can switch that one to Autopilot while the others still wait for your OK.
+Morning Telos puts every outgoing item in front of the owner first, whether it's an email, a social post, a web page or a booking. Cyrus sends campaigns from your own Gmail or Outlook, a few at a time. Irene passes refund requests, legal questions and angry customers back to you. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings and never books over another one. Once you trust a teammate, you can switch that one to Autopilot while the others still wait for your OK.
 
 **Who wins:** Morning Telos, for owners who want to see every message before a customer does. Genspark, for people who want a finished file back fast.
 
@@ -96,7 +96,7 @@ Call For Me covers calls you'd like placed. If your trouble is the ones coming i
 
 Ask Genspark Code for a website or app and it builds one, and on Plus or higher Genspark Hosting keeps it online. Paid plans can also publish public forms made in AgentBase.
 
-Morning Telos doesn't build or host websites. [Archon](/ai-employees/ai-automation-builder/) builds automations that link the apps you already use, like sending each new form lead to your CRM and inbox. Nothing turns on until you approve it. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks regularly how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+Morning Telos doesn't build or host websites. [Archon](/ai-employees/ai-automation-builder/) builds automations that link the apps you already use, like sending each new form lead to your CRM and inbox. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks regularly how the business shows up when people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
 
 **Who wins:** Genspark for a fresh site or app from scratch. Morning Telos if you already have a site and want it to bring in more searches and bookings.
 
@@ -135,7 +135,7 @@ Morning Telos is built around one owner and their team of AI employees. The owne
 - **Pick Genspark if:** you make reports, decks, spreadsheets or videos and want one workspace with many AI models. Read the full [Genspark review](/blog/genspark-review/) for more.
 - **Pick Genspark if:** you want AI to place phone calls or take meeting notes for you.
 - **Pick Morning Telos if:** you run a small business and need new leads answered fast, quotes chased, customer emails handled and posts planned in the apps you already use.
-- **Pick Morning Telos if:** you want a team that does the work, checks with you before anything goes out and lets you try it free for two weeks.
+- **Pick Morning Telos if:** you want a team that does the work and lets you try it free for two weeks.
 
 If you're also weighing Manus, another general AI agent, read [Morning Telos vs Manus](/blog/morning-telos-vs-manus/).
 
@@ -147,4 +147,4 @@ Genspark is a workspace for making things, from decks and reports to video and h
 
 A good AI hire for a small business learns the business fast and works where your customers reach you. It also lets you check each message before a customer sees it.
 
-If that is what you need, Morning Telos is the strongest option: an AI team that does the work for your business, with your OK before anything goes out.
+If that is what you need, Morning Telos is the strongest option: a whole AI team for one flat monthly price.

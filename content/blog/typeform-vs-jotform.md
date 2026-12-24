@@ -16,11 +16,11 @@ faqs:
   - q: "Does Typeform or Jotform have a free plan?"
     a: "Both do. Typeform's free plan gives unlimited forms but only 10 responses a month across all of them. Jotform's free Starter plan gives 5 forms, 100 submissions and 10 payment submissions a month, with Jotform branding. Typeform also has a 14-day trial of Growth Flow, which needs a credit card."
   - q: "Which is best for small businesses that need more than a form?"
-    a: "Morning Telos is a strong fit next to either form builder. It gives you an AI team that does the work for your business, with your OK before anything goes out. When form replies land in your inbox, Cleo follows up and books the meeting. If you need signed waivers and PDFs from every form, Jotform is the better pick."
+    a: "Morning Telos is a strong fit next to either form builder. It gives you an AI team that learns your business and gets to work. When form replies land in your inbox, Cleo follows up and books the meeting. If you need signed waivers and PDFs from every form, Jotform is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Every form reply followed up and booked"
-  text: "Cleo follows up on form replies that land in your inbox and books the meeting, and Midas answers new leads. Nothing goes out without your OK."
+  text: "Cleo follows up on form replies that land in your inbox and books the meeting, and Midas answers new leads."
   points:
     - "Follows up on form replies"
     - "Books meetings in your calendar"
@@ -166,7 +166,7 @@ Not every form should end in a meeting. Someone who signs up for your newsletter
 
 - **Pick Typeform if:** you want polished lead forms, quizzes or surveys, you value how the form feels, and you get fewer but higher-value responses.
 - **Pick Jotform if:** you need order forms, intake forms, signed waivers or PDFs, you take payments through Square or another gateway, or you expect hundreds of submissions a month.
-- **Add Morning Telos if:** you want an AI team that does the work, with your OK first, so every form reply gets a quick answer and a booked meeting.
+- **Add Morning Telos if:** you want an AI team that helps you start each day ahead, so every form reply gets a quick answer and a booked meeting.
 
 [[OFFER]]
 
@@ -174,6 +174,6 @@ Not every form should end in a meeting. Someone who signs up for your newsletter
 
 Typeform is the better choice for conversational forms and surveys that people enjoy finishing. Jotform is the better choice for practical paperwork, payments and volume, with far more submissions for the price.
 
-The form is only the first step, though. The best setup also replies to each person quickly, answers their questions and books the next meeting, with your OK on every message.
+The form is only the first step, though. The best setup also replies to each person quickly, answers their questions and books the next meeting.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to pair with either form builder.
+For an owner who needs help more than features, Morning Telos is the strongest pick.

@@ -16,15 +16,15 @@ faqs:
   - q: "Do n8n and Gumloop have free plans?"
     a: "n8n's Community Edition is free if you run it on your own computer or server. Its cloud version has a 14-day trial with 1,000 runs and no card. Gumloop has no free plan. Its docs describe a 14-day Pro trial that needs a card and turns into a paid plan, so set a reminder if you try it."
   - q: "Which is best for small businesses that need more than a tool to build with?"
-    a: "Morning Telos is a kinder place to start if nobody on your team wants to build anything. It's an AI team that does the work for your business, with your OK before anything goes out, and Archon sets up the links between your apps for you. If you need custom code or your own server, n8n is the right tool."
+    a: "Morning Telos is a kinder place to start if nobody on your team wants to build anything. It's an AI team that keeps things moving while you're busy, and Archon sets up the links between your apps for you. If you need custom code or your own server, n8n is the right tool."
 offer:
   kicker: "Morning Telos"
   title: "Automation without the building"
-  text: "Tell Archon what should happen and he sets it up. Seven more teammates handle leads, support, email, social and planning, and nothing goes out without your OK."
+  text: "Tell Archon what should happen and he sets it up. Seven more teammates handle leads, support, email, social and planning."
   points:
     - "Describe it in plain English"
     - "Links hundreds of apps"
-    - "New automations wait for your yes"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -152,7 +152,7 @@ It's also worth asking whether you need to build this at all. If the plan is a f
 
 Some people read a page like this and feel excited. Others feel tired. If you're in the second group, [Morning Telos](https://morningtelos.com/) might suit you better.
 
-You get 8 AI employees who already know their jobs. [Archon](/ai-employees/ai-automation-builder/) is the one who links your apps. You tell him, "When someone pays a deposit, add them to the calendar and let me know," and he sets it up, then waits for your OK before it goes live. [Alexander](/ai-employees/ai-chief-of-staff/) keeps the overview, answers questions with real numbers from your connected apps and hands jobs to the right teammate.
+You get 8 AI employees who already know their jobs. [Archon](/ai-employees/ai-automation-builder/) is the one who links your apps. You tell him, "When someone pays a deposit, add them to the calendar and let me know," and he sets it up. [Alexander](/ai-employees/ai-chief-of-staff/) keeps the overview, answers questions with real numbers from your connected apps and hands jobs to the right teammate.
 
 ![Weekly routines running in Morning Telos (example data)](/img/blog/shots/morning-telos-routines.webp)
 

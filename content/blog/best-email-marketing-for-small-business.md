@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "The Approvals page in Morning Telos with a December newsletter among four drafts waiting for a yes (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "Owners who wear every hat"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing options for small businesses that want an AI team that does the work, with their OK first. Instead of only storing your customers' addresses, it gives you a teammate who turns "we've got openings next week" into a finished email, and others who help with the bookings and questions that follow. Nothing is sent until the owner approves it. That makes it a strong fit for shops, trades and studios with no marketing person.
+      Morning Telos is one of the handiest email marketing options for small businesses. Instead of only storing your customers' addresses, it gives you a teammate who turns "we've got openings next week" into a finished email, and others who help with the bookings and questions that follow. It works best for shops, trades and studios with no marketing person.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-small-business)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) turns one line of news into an email
       - [Cleo](/ai-employees/ai-scheduling-assistant/) finds a time when someone wants to book
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to customer questions
-      - Every draft waits on one approvals page
+      - Works in the apps you already use
       - 14-day free trial with no card
 
       **Cons**
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-small-business)
       - Pro: $149/month
-    best_for: "Owner-run businesses that would happily approve an email on their phone but never find time to write one."
+    best_for: "Owner-run businesses that know they should email customers but never find time to write."
 
   - name: "Constant Contact"
     url: "https://www.constantcontact.com/"
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Seasonal pushes and grand openings"
     price_short: "$49/month"
     body: |
-      [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-small-business), from the team behind Morning Telos, is an AI marketing platform for small businesses planning something bigger than a newsletter. Tell it you're opening a second location, and it comes back with a dated plan: the emails, the posts for social media and a form for people to sign up. It picks up your colors and tone from your website, so the drafts already look like yours. You check each one, change what you like and approve it.
+      [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-small-business), from the team behind Morning Telos, is an AI marketing platform for small businesses planning something bigger than a newsletter. Tell it you're opening a second location, and it comes back with a dated plan: the emails, the posts for social media and a form for people to sign up. It picks up your colors and tone from your website, so the drafts already look like yours.
 
       **Pros**
 
@@ -507,12 +507,12 @@ faqs:
   - q: "Do I need a website to do email marketing?"
     a: "No. Most of these tools can host a simple signup page, and you can share that link on Facebook, on a receipt or as a printed QR code. You'll want an address at your own domain when you can manage it, though, since emails from a free Gmail address are more likely to be filtered when sent in bulk."
   - q: "Which email tool is best for a small business with no marketing person?"
-    a: "Morning Telos is the best fit for most owners in that spot. It gives you an AI team that does the work for your business, with your OK before anything goes out, from the newsletter to the replies and bookings that follow. If all you need is a low-cost newsletter, MailerLite is a lovely place to start."
+    a: "Morning Telos is the best fit for most owners in that spot. It gives you an AI team that keeps things moving while you're busy, from the newsletter to the replies and bookings that follow. If all you need is a low-cost newsletter, MailerLite is a lovely place to start."
 
 offer:
   kicker: "Morning Telos"
   title: "Your marketing person, without the hire"
-  text: "Cyrus writes the email, Irene helps with the questions it brings in, and Cleo finds a time to meet. You approve everything from one page."
+  text: "Cyrus writes the email, Irene helps with the questions it brings in, and Cleo finds a time to meet."
   points:
     - "A finished draft from one line of news"
     - "Customer replies and bookings handled too"
@@ -520,7 +520,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing for most small businesses is Morning Telos, because an AI team writes the email, sends it once you approve and helps with the replies. If you'd rather write your own newsletter and keep the cost down, MailerLite is a great choice.
+> **Short answer:** The best email marketing for most small businesses is Morning Telos, because an AI team writes the email, sends it and helps with the replies. If you'd rather write your own newsletter and keep the cost down, MailerLite is a great choice.
 
 You probably already have a list. It's in your booking app, your invoices and that notebook by the register. The people on it liked you enough to pay you once, and most of them would come back if something reminded them.
 
@@ -548,7 +548,7 @@ Word of mouth is wonderful, but you can't turn it up in a slow week. Paid ads ca
 - **Slow weeks get a lever:** A Tuesday email about open slots can bring in a few bookings by Thursday.
 - **Regulars stay regular:** People drift away without meaning to, and a nudge is usually welcome.
 - **News travels in one go:** New hours, a price change or a holiday closing reaches everyone at once.
-- **You don't do it alone:** Morning Telos writes the email and helps with the questions that come back, and you only have to approve.
+- **You don't do it alone:** Morning Telos writes the email and helps with the questions that come back.
 
 ## 16 Best Email Marketing Tools for Small Business in 2027!
 
@@ -616,4 +616,4 @@ Email works well for small businesses because the relationship is already there.
 
 So the right tool is the one that gets emails sent in your busiest month. It should take the writing off your list, help with whatever comes back and keep you in charge of what goes out.
 
-That is why [Morning Telos](/) stands out. It covers the email and the customer who answers it. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Why not start with one note to the customers you've missed the most?
+[Morning Telos](/) is the one to try first. It covers the email and the customer who answers it. For an owner who'd rather run the business than write about it, it's the best pick here. Why not start with one note to the customers you've missed the most?

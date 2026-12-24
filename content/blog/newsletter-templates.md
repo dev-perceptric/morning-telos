@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing a newsletter every month?"
-  text: "Finding something to say, writing it and checking every link can eat a whole afternoon. Cyrus can draft each issue in your voice and send it once you approve the test."
+  text: "Finding something to say, writing it and checking every link can eat a whole afternoon. Cyrus can draft each issue in your voice and send it."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Your newsletter, drafted every month"
-  text: "Cyrus plans and writes your newsletter in your voice, sends you a test, and sends it from your own Gmail or Outlook after you approve."
+  text: "Cyrus plans and writes your newsletter in your voice, sends you a test, and sends it from your own Gmail or Outlook."
   points:
     - "Ideas and drafts every month"
     - "Written in your own voice"
     - "A test email before it sends"
     - "Only to people who signed up"
   cta: "Start your free trial"
-promo: "Out of ideas this month? [Cyrus](/ai-employees/ai-email-marketing/), the Morning Telos email marketer, can draft your next issue from your notes and wait for your OK before it goes out."
+promo: "Out of ideas this month? [Cyrus](/ai-employees/ai-email-marketing/), the Morning Telos email marketer and can draft your next issue from your notes."
 templates:
   monthly:
     - title: "Classic monthly update"
@@ -839,7 +839,7 @@ Send these to people who haven't opened or booked in a while. A clean list helps
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-In Morning Telos, newsletters are a job for [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes each issue in your voice, sends you a test and waits for your OK. Then he sends it from your own Gmail or Outlook, a few emails at a time, so he suits small lists of customers better than very large ones.
+In Morning Telos, newsletters are a job for [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes each issue in your voice and sends you a test. Then he sends it from your own Gmail or Outlook, a few emails at a time, so he suits small lists of customers better than very large ones.
 
 [[MANUAL]]
 

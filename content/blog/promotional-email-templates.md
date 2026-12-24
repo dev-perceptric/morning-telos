@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing every promo by hand?"
-  text: "A sale needs an announcement, a reminder and a last call, and writing all three takes longer than planning the sale. Your AI team can draft the whole set in your voice and wait for your OK."
+  text: "A sale needs an announcement, a reminder and a last call, and writing all three takes longer than planning the sale. Your AI team can draft the whole set in your voice."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Promotional emails, drafted for you"
-  text: "Cyrus writes your promo emails in your voice, sends you a test and sends them from your own Gmail or Outlook once you approve. Nothing goes out without your OK."
+  text: "Cyrus writes your promo emails in your voice, sends you a test and sends them from your own Gmail or Outlook."
   points:
     - "Launch, reminder and last call"
     - "A test email before anything sends"
     - "Sent from your own inbox"
     - "Only to people who know you"
   cta: "Start your free trial"
-promo: "Running a sale next month? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the launch email and the reminders in your voice, and none of them send until you approve the test."
+promo: "Running a sale next month? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the launch email and the reminders in your voice."
 templates:
   sale:
     - title: "Seasonal sale"
@@ -542,9 +542,9 @@ Promo emails for a few common kinds of local business, ready to fill in.
 
 ## Who Drafts Promotional Emails in Morning Telos
 
-In Morning Telos, promo emails are the job of [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes campaigns, win-back emails and follow-ups in your voice. When you approve a campaign, he sends you a test first, then sends it from your own Gmail or Outlook a few emails at a time. That makes him a better fit for a list of past customers than a very large list. He emails only people who know your business, never a bought list.
+In Morning Telos, promo emails are the job of [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes campaigns, win-back emails and follow-ups in your voice. He sends you a test first, then sends the campaign from your own Gmail or Outlook a few emails at a time. That makes him a better fit for a list of past customers than a very large list. He emails only people who know your business, never a bought list.
 
-When a customer replies to a promo asking for a quote or a time, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can reply, book the call and follow up on the quote, again with your OK first.
+When a customer replies to a promo asking for a quote or a time, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can reply, book the call and follow up on the quote, again.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 

@@ -14,9 +14,9 @@ faqs:
   - q: "What is Constant Contact best for?"
     a: "It's best for organizations that bring people together. You can email an invitation, collect replies, sell tickets and send a survey afterward without leaving the account. It's also a comfortable choice for a first email tool, because trainers host live question sessions every weekday and there's a phone line for support."
   - q: "What are the best Constant Contact alternatives?"
-    a: "Mailchimp connects to more apps, MailerLite keeps things light and Brevo charges by emails sent. ActiveCampaign goes deeper on automation. If you'd like the emails written for you, Morning Telos does that and waits for your approval. You'll find prices for each one in the [Constant Contact alternatives](/blog/constant-contact-alternatives/) guide."
+    a: "Mailchimp connects to more apps, MailerLite keeps things light and Brevo charges by emails sent. ActiveCampaign goes deeper on automation. If you'd like the emails written for you, Morning Telos does that. You'll find prices for each one in the [Constant Contact alternatives](/blog/constant-contact-alternatives/) guide."
   - q: "What if I need help with more than email and events?"
-    a: "Consider Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Cyrus takes care of campaigns, Midas replies to new leads, Irene drafts answers to customer emails and Leo plans your posts. Keep Constant Contact if ticketed events or surveys are a big part of what you do."
+    a: "Consider Morning Telos, an AI team that helps you start each day ahead. Cyrus takes care of campaigns, Midas replies to new leads, Irene drafts answers to customer emails and Leo plans your posts. Keep Constant Contact if ticketed events or surveys are a big part of what you do."
 offer:
   kicker: "Morning Telos"
   title: "The monthly email that finally goes out"
@@ -145,7 +145,7 @@ It's less of a match for large online stores that want deep shopping data, or fo
 
 Maybe your list has grown and the bill has grown with it. Or maybe the newsletter hasn't gone out since spring, even though the tool works fine. These four options solve different problems, so start with yours.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Cyrus](/ai-employees/ai-email-marketing/) writes the newsletter, the seasonal offer and the "we miss you" note, then sends them from your own Gmail or Outlook. It costs $49/month on Starter after a free 14-day trial, no card needed. It has no event or survey tools.
+1. **[Morning Telos](/)**: A whole AI team for one flat monthly price. [Cyrus](/ai-employees/ai-email-marketing/) writes the newsletter, the seasonal offer and the "we miss you" note, then sends them from your own Gmail or Outlook. It costs $49/month on Starter after a free 14-day trial, no card needed. It has no event or survey tools.
 2. **[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=constant-contact-review)**: Made by the team behind Morning Telos for people who like to plan a whole campaign at once. It drafts the emails, posts and form for you to review, and everyone on your team can log in at no extra cost. Growth is $49/month after a 30-day trial.
 3. **[Mailchimp](https://mailchimp.com/)**: A good home if you rely on lots of connected apps, starting from [$13/month](https://mailchimp.com/pricing/marketing/). There's a [Mailchimp vs Constant Contact](/blog/mailchimp-vs-constant-contact/) comparison if you're deciding between them.
 4. **[Brevo](https://www.brevo.com/)**: Charges by emails sent, from [$9/month](https://www.brevo.com/pricing/), so a large list you write to now and then stays affordable.
@@ -160,6 +160,6 @@ Maybe your list has grown and the bill has grown with it. Or maybe the newslette
 
 Constant Contact is a warm, steady choice for people who want guidance along with their software. If you run events or you're new to email, start a trial, drop in on a trainer session and send one real newsletter before you decide on a plan.
 
-If you already know how to send emails and never find the time, support won't fix that part. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If you already know how to send emails and never find the time, support won't fix that part. Morning Telos is an AI team that keeps the follow-up and the marketing moving.
 
 Your supporters and customers would love to hear from you. Even one short, friendly note this month is a lovely place to start.

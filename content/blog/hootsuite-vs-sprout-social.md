@@ -16,14 +16,14 @@ faqs:
   - q: "Do Hootsuite and Sprout Social have free plans?"
     a: "Neither one does, though both let you try before you pay. Sprout Social gives you 30 days with no card, and it asks you to pick a plan when that ends. Hootsuite gives you 14 days with a daily limit on posts, and paid billing starts on its own unless you cancel first."
   - q: "What if my small business has nobody to write the posts?"
-    a: "Then a suite may leave you with an empty calendar, and Morning Telos is likely the better fit. It's an AI team that does the work for your business, with your OK before anything goes out. Leo writes and schedules the posts for a flat $49/month on Starter. If you need brand monitoring or review tracking, choose Hootsuite or Sprout Social."
+    a: "Then a suite may leave you with an empty calendar, and Morning Telos is likely the better fit. It's an AI team that helps you start each day ahead. Leo writes and schedules the posts for a flat $49/month on Starter. If you need brand monitoring or review tracking, choose Hootsuite or Sprout Social."
 offer:
   kicker: "Morning Telos"
   title: "Skip the seat math and get the posts written"
-  text: "Leo plans your week, drafts each post in your voice and books it for a good time. You read them, change what you like and tap approve."
+  text: "Leo plans your week, drafts each post in your voice and books it for a good time. You read them and change what you like."
   points:
     - "One flat price for the workspace"
-    - "Approvals built into every plan"
+    - "Runs on the days you choose"
     - "Posts to eight social networks"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
@@ -145,7 +145,7 @@ Both suites assume you have someone to feed them. In plenty of small businesses,
 
 ![Leo's page in Morning Telos with next week's five posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Morning Telos gives you eight AI employees for one flat price. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), plans the week around a goal you choose, writes the captions in your voice and schedules them to Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Threads and Pinterest. You approve, edit or skip each one. On Mondays he sends a short note on what worked.
+Morning Telos gives you eight AI employees for one flat price. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), plans the week around a goal you choose, writes the captions in your voice and schedules them to Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Threads and Pinterest. On Mondays he sends a short note on what worked.
 
 Starter is $49/month with 2,400 AI credits included, and Pro is $149/month with 10,000. He won't track brand mentions or gather Yelp reviews, so a team that needs those should stay with the two suites above.
 
@@ -166,6 +166,6 @@ If neither suite feels right, the [Hootsuite alternatives](/blog/hootsuite-alter
 
 Try to ignore the plan names and shop for the job. If you need an inbox, Hootsuite gets you there for about half the price. If you need sign-offs and polished reports, Sprout Social is the cheaper of the two, even though its first plan costs a little more.
 
-When the calendar itself is empty, the most useful help is someone who fills it, and that's what Leo does while you keep the final say.
+When the calendar itself is empty, the most useful help is someone who fills it, and that's what Leo does.
 
 Start with Sprout's 30 days, add Hootsuite's two weeks at the end, and let your own messages settle it. You'll know more by then than any table can tell you.

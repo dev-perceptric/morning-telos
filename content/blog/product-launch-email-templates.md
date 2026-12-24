@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Your launch emails, written before launch week"
-  text: "Tell Cyrus what you're selling and who it's for. He drafts each email and sends you a test, then waits. Your list hears nothing until you say go."
+  text: "Tell Cyrus what you're selling and who it's for. He drafts each email and sends you a test."
   points:
     - "Teaser, launch and follow-up drafts"
     - "A test email to you before each send"
@@ -511,7 +511,7 @@ Your email is one part of a launch. You'll likely want social posts to match it 
 
 ![Claritia homepage, where you describe a launch and get a campaign to review](/img/blog/shots/claritia.webp)
 
-If your list is small and you'd like the emails to come from your own Gmail or Outlook, Morning Telos may suit you better. Cyrus writes and sends the campaign, and [Leo](/ai-employees/ai-social-media-manager/) drafts the posts to go with it. You approve each piece.
+If your list is small and you'd like the emails to come from your own Gmail or Outlook, Morning Telos may suit you better. Cyrus writes and sends the campaign, and [Leo](/ai-employees/ai-social-media-manager/) drafts the posts to go with it.
 
 ## What to Look At on Day Eight
 

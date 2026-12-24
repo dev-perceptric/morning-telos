@@ -8,13 +8,13 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus]
 manual:
   title: "Putting off your list cleanup?"
-  text: "Sorting readers from non-readers is dull work, so it tends to wait until emails start landing in spam. Ask Cyrus for a short series to the people who've drifted, and he'll draft it for you to approve."
+  text: "Sorting readers from non-readers is dull work, so it tends to wait until emails start landing in spam. Ask Cyrus for a short series to the people who've drifted, and he'll draft it."
   link_text: "See what Cyrus can write"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "A re-engagement series in your own voice"
-  text: "Tell Cyrus who's gone silent and what you'd like to say. He drafts every step, sends you a test and holds the rest until you're happy."
+  text: "Tell Cyrus who's gone silent and what you'd like to say. He drafts every step and sends you a test."
   points:
     - "The full series drafted together"
     - "A test email to you first"

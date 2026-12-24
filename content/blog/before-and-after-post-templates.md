@@ -18,10 +18,10 @@ offer:
   points:
     - "Captions from your own job notes"
     - "Different wording for each network"
-    - "One tap to approve, edit or skip"
+    - "Learns your business from your website"
     - "Weekly report on which jobs got attention"
   cta: "Start your free trial"
-promo: "Hand the job notes to [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos (\"deck, 3 days, rotten joists, owner wanted gray\") and he'll write the caption for you to approve."
+promo: "Hand the job notes to [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos (\"deck, 3 days, rotten joists, owner wanted gray\") and he'll write the caption."
 templates:
   simple:
     - title: "Before. After."

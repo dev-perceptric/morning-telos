@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Proposal emails, written and followed up"
-  text: "Midas drafts the email that carries your proposal, then plans the check-ins that come after it. You read each one first, and it leaves your inbox once you say yes."
+  text: "Midas drafts the email that carries your proposal, then plans the check-ins that come after it. You read each one first, and it leaves your inbox."
   points:
     - "Cover emails based on your own notes"
     - "Check-ins drafted for every open proposal"
     - "One list showing who still owes you an answer"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Have a few proposals out at once? [Midas](/ai-employees/ai-sales-rep/) in Morning Telos keeps track of who has gone silent and drafts the next email for each one, ready for you to approve."
+promo: "Have a few proposals out at once? [Midas](/ai-employees/ai-sales-rep/) in Morning Telos keeps track of who has gone silent and drafts the next email for each one."
 templates:
   before:
     - title: "Ask for what you need to write it"

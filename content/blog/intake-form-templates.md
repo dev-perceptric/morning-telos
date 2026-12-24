@@ -8,20 +8,20 @@ image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
   title: "Chasing people for their forms?"
-  text: "Checking who has filled theirs out, nudging the rest and matching answers to the right appointment can take up a whole morning. Cleo follows up on form replies in your inbox and drafts each message for your OK."
+  text: "Checking who has filled theirs out, nudging the rest and matching answers to the right appointment can take up a whole morning. Cleo follows up on form replies in your inbox and drafts each message."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "From form reply to booked visit"
-  text: "When a finished form lands in your inbox, Cleo reads it, finds an open time and drafts the reply. You check it and approve it, so nothing reaches a client before you've seen it."
+  text: "When a finished form lands in your inbox, Cleo reads it, finds an open time and drafts the reply."
   points:
     - "Follow-ups on form replies by email"
     - "Open times from your real calendar"
     - "Prep notes for the week ahead"
     - "Works beside the form tool you have"
   cta: "Start your free trial"
-promo: "A finished form only helps if someone acts on it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) spots the form reply in your inbox and drafts a message offering a time that's open. It goes out once you say OK."
+promo: "A finished form only helps if someone acts on it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) spots the form reply in your inbox and drafts a message offering a time that's open."
 templates:
   short:
     - title: "Two-minute intake (any business)"
@@ -495,7 +495,7 @@ faqs:
   - q: "Can I make an intake form for free?"
     a: "Yes. Google Forms is free with a personal Google account and handles most of the templates here. One thing to know is that people have to sign in to Google to upload a file, so ask for photos by email if your clients may not have an account."
   - q: "Can AI help me follow up on intake forms?"
-    a: "It can take care of the back-and-forth. When a form reply reaches your inbox, Cleo in Morning Telos drafts the follow-up and offers a time that's open on your calendar. You approve each message before it's sent, and your form stays in whatever tool you use now."
+    a: "It can take care of the back-and-forth. When a form reply reaches your inbox, Cleo in Morning Telos drafts the follow-up and offers a time that's open on your calendar. Your form stays in whatever tool you use now."
 ---
 
 > **Short answer:** A good intake form asks for a name, contact details, the reason for the visit and the handful of facts that change how you prepare, such as allergies or deadlines. For most businesses that's 8 to 10 questions. A simple one looks like this: "Name. Best phone or email. What can we help you with? When do you need it? Anything we should know before we meet?"

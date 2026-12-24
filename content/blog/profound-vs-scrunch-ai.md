@@ -16,14 +16,14 @@ faqs:
   - q: "Does Scrunch AI or Profound offer a free trial?"
     a: "Scrunch has a 7-day free trial of Core. It asks for a card and turns into a paid plan unless you cancel, so set a reminder for day six. Its AI visibility audit is also free and needs no card. Profound starts with a demo, and you can ask the team about testing it on your brand."
   - q: "What can a small business use in place of Profound or Scrunch AI?"
-    a: "Morning Telos is a good match for a small business. You get an AI team that does the work for your business, with your OK before anything goes out, and daily AI answer checks are included from $49/month. It won't change how your site is served to AI bots, so choose Scrunch if that's the problem you need to solve."
+    a: "Morning Telos is a good match for a small business. You get an AI team that shares the load, and daily AI answer checks are included from $49/month. It won't change how your site is served to AI bots, so choose Scrunch if that's the problem you need to solve."
 offer:
   kicker: "Morning Telos"
   title: "Daily AI checks, sized for you"
   text: "You don't need a big marketing department to show up in AI answers. Theseus watches five AI tools for you and suggests what to publish next."
   points:
     - "Your customers' questions, checked daily"
-    - "Clear next steps to approve"
+    - "Runs on the days you choose"
     - "Rankings and keywords too"
     - "14-day trial, no card needed"
   cta: "Start your free trial"
@@ -128,7 +128,7 @@ If you're weighing the two at the Enterprise level, ask both for a price on the 
 
 A local business with a simple website rarely needs a second version of its pages. It usually needs clear answers on the site it has, and someone who remembers to check how AI is treating it.
 
-[Morning Telos](/) is sized for that. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, keeps watch on ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews using questions your customers would ask. Claude and Perplexity get a weekly check, and the rest are daily. He turns what he learns into a list of topics, and you say yes or no to each one.
+[Morning Telos](/) is sized for that. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, keeps watch on ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews using questions your customers would ask. Claude and Perplexity get a weekly check, and the rest are daily. He turns what he learns into a list of topics.
 
 ![Theseus showing planned SEO topics for approval in Morning Telos (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -140,7 +140,7 @@ You'd have 15 questions to track on Starter at $49/month, or 40 on Pro at $149/m
 
 - **Pick Profound if:** you have writers and a long list of topics, and you want better research behind each decision.
 - **Pick Scrunch if:** AI keeps getting your facts wrong, or your website is a puzzle for bots.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK, and checking AI answers is one task among many.
+- **Pick Morning Telos if:** you want an AI team that does the work, and checking AI answers is one task among many.
 
 To keep comparing, try [Profound vs AthenaHQ](/blog/profound-vs-athenahq/), which looks at a tool with a free plan, or [Profound vs Peec AI](/blog/profound-vs-peec-ai/). Our list of the [best AI SEO agents](/blog/best-ai-seo-agent/) covers tools that do more of the work.
 
@@ -152,4 +152,4 @@ Profound helps you decide what to say, and Scrunch helps AI understand what you'
 
 If you're still torn, run Scrunch's free audit and bring the results to a Profound demo. You'll ask better questions, and the answers will be about your own site.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is a comfortable place to start. Either way, you're looking at this early, and that gives you time to get it right.
+For businesses that want an AI team that learns their business and gets to work, Morning Telos is a comfortable place to start. Either way, you're looking at this early, and that gives you time to get it right.

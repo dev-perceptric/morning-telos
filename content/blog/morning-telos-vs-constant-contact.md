@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside screenshots of Constant Contact Knowledge Bas
 team: [cyrus, cleo, irene]
 faqs:
   - q: "Is Morning Telos better than Constant Contact?"
-    a: "It depends on the kind of help you're after. Constant Contact is better if you want live training, ticketed events, surveys and a phone line while you learn to do your own marketing. Morning Telos is better if you already know what to say and can't find time to say it, because Cyrus writes the draft and you check it."
+    a: "It depends on the kind of help you're after. Constant Contact is better if you want live training, ticketed events, surveys and a phone line while you learn to do your own marketing. Morning Telos is better if you already know what to say and can't find time to say it, because Cyrus writes the draft."
   - q: "Which is cheaper, Morning Telos or Constant Contact?"
     a: "Morning Telos is $49/month on Starter for the whole workspace. Constant Contact sets its price by plan and by how many contacts you have, so look up your own tier on its [pricing page](https://www.constantcontact.com/pricing). With a short list and one user, it may cost less. Add its done-for-you service, from $249/month, and it'll cost a good deal more."
   - q: "Can I switch from Constant Contact to Morning Telos?"
@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Constant Contact have a free plan?"
     a: "No, both offer a trial. Constant Contact's ends by itself if you don't choose a plan, and paying customers can ask for their money back within 30 days. Morning Telos gives you 14 days without a card. Try to send one real email to real customers in each trial, since that teaches you more than clicking around."
   - q: "Which is best for small businesses that need more than event emails?"
-    a: "Morning Telos covers a wider set of jobs. It's an AI team that does the work for your business, with your OK before anything goes out, so customer questions, bookings, quotes and social posts are looked after too. For a club or venue whose calendar is full of ticketed evenings, Constant Contact is still the better home."
+    a: "Morning Telos covers a wider set of jobs. It's an AI team that picks up the jobs you keep saving for tonight, so customer questions, bookings, quotes and social posts are looked after too. For a club or venue whose calendar is full of ticketed evenings, Constant Contact is still the better home."
 offer:
   kicker: "Morning Telos"
   title: "Help that hands you the finished email"
@@ -36,7 +36,7 @@ offer:
 
 We'll use a neighborhood wine shop that hosts Thursday tastings, because it needs a bit of both. Follow along with your own next event in mind, and you should know by the last section which kind of help you've been missing. 🍷
 
-**Constant Contact is an email and digital marketing service with events, surveys and live training for people who run their own marketing, while Morning Telos is an AI team that drafts your emails, replies and posts and sends them once you approve.**
+**Constant Contact is an email and digital marketing service with events, surveys and live training for people who run their own marketing, while Morning Telos is an AI team that drafts your emails, replies and posts and sends them.**
 
 ## Morning Telos vs Constant Contact at a Glance
 
@@ -148,4 +148,4 @@ Constant Contact teaches well, and it knows how to fill a room. For a venue, a c
 
 If you already know how to write an invitation, more training won't give you Tuesday evening back. What helps then is a finished draft in front of you and somebody keeping up with the guests who write back.
 
-[Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. For a gentle first step, borrow one of these [event invitation emails](/blog/event-invitation-email-templates/) for your next gathering, and see how many people reply. We hope it's a full table.
+[Morning Telos](/) is an AI team that helps you start each day ahead. For a gentle first step, borrow one of these [event invitation emails](/blog/event-invitation-email-templates/) for your next gathering, and see how many people reply. We hope it's a full table.

@@ -16,11 +16,11 @@ faqs:
   - q: "What are the best Jasper alternatives?"
     a: "It depends on what you want next. Morning Telos suits owners who want the email sent and the post scheduled after they approve it. Copy.ai gives five people a shared AI chat for one price, and ChatGPT has a free plan for general drafts. The [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) comparison goes deeper on that pair."
   - q: "What is the best option for small businesses that need more than AI writing?"
-    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes and sends your email campaigns, and Leo plans and schedules your posts. If you only need cleaner writing in the apps you already use, Grammarly is a good fit."
+    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that handles sales, support, scheduling and marketing. Cyrus writes and sends your email campaigns, and Leo plans and schedules your posts. If you only need cleaner writing in the apps you already use, Grammarly is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Marketing that gets written and sent"
-  text: "Cyrus writes your email campaigns and Leo plans and schedules your social posts, both in your voice. Nothing goes out without your OK."
+  text: "Cyrus writes your email campaigns and Leo plans and schedules your social posts, both in your voice."
   points:
     - "Learns your voice from your website"
     - "Emails sent from your own inbox"
@@ -133,7 +133,7 @@ Jasper does a fine job on the draft. For many small businesses, the harder part 
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Cyrus](/ai-employees/ai-email-marketing/) writes your campaigns and sends them from your own Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Theseus](/ai-employees/ai-seo-specialist/) checks every day how you show up in AI answers. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), hands each job to the right teammate. Starter is $49/month after a 14-day free trial with no card. It has no phone answering or texting, and its 8 teammates are ready-made, with no custom agent builder.
+1. **[Morning Telos](/)**: An AI team for the work that piles up while you're with customers. [Cyrus](/ai-employees/ai-email-marketing/) writes your campaigns and sends them from your own Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Theseus](/ai-employees/ai-seo-specialist/) checks every day how you show up in AI answers. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), hands each job to the right teammate. Starter is $49/month after a 14-day free trial with no card. It has no phone answering or texting, and its 8 teammates are ready-made, with no custom agent builder.
 2. **[Copy.ai](https://www.copy.ai/)**: An AI chat and workflow platform for sales and marketing. The Chat plan is [$29/month for 5 seats billed monthly](https://www.copy.ai/prices).
 3. **[ChatGPT](https://chatgpt.com/)**: A general AI assistant for drafts and research, with a free plan and Plus at [$20/month](https://chatgpt.com/pricing/).
 4. **[Grammarly](https://www.grammarly.com/)**: Writing help inside the apps you already use, with a free plan and Pro at [$12/member/month billed annually](https://www.grammarly.com/plans).
@@ -150,4 +150,4 @@ Jasper is a strong choice for marketing teams that make a lot of content and nee
 
 Before you commit, use the 7-day trial on your real work. Pro covers one person, and Business starts with a 12-month commitment.
 
-If your bigger need is getting campaigns sent and posts scheduled, Morning Telos may suit you better. It is an AI team that does the work for your business, with your OK before anything goes out.
+If your bigger need is getting campaigns sent and posts scheduled, Morning Telos may suit you better. It is an AI team that learns your business and gets to work.

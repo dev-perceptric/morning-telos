@@ -16,11 +16,11 @@ faqs:
   - q: "Do Zapier and Gumloop have free plans?"
     a: "Zapier does. Its free plan covers 100 tasks a month and two-step Zaps, with no end date. Gumloop has a 14-day free trial of Pro, which needs a card and turns into a paid plan unless you cancel. If you only want to test an idea this weekend, Zapier is the easier place to begin."
   - q: "Which is best for small businesses that need more than automations?"
-    a: "Morning Telos is worth a look if you'd rather not build anything. It gives you an AI team that does the work for your business, with your OK before anything goes out, so lead replies and bookings are ready from the first day. If you only need to pass data between two apps, Zapier's free plan will do it."
+    a: "Morning Telos is worth a look if you'd rather not build anything. It gives you an AI team that learns your business and gets to work, so lead replies and bookings are ready from the first day. If you only need to pass data between two apps, Zapier's free plan will do it."
 offer:
   kicker: "Morning Telos"
   title: "Automations you describe in one sentence"
-  text: "Tell Archon what should happen and he connects the apps you already use. Seven more teammates handle leads, support, bookings, email and posts. Nothing switches on without your OK."
+  text: "Tell Archon what should happen and he connects the apps you already use. Seven more teammates handle leads, support, bookings, email and posts."
   points:
     - "Links hundreds of apps"
     - "No builder to learn"
@@ -145,7 +145,7 @@ Both tools hand you a kit. Somebody still has to pick the triggers, write the in
 
 ![Morning Telos Routines page with jobs the team runs on a schedule (Example data)](/img/blog/shots/morning-telos-routines.webp)
 
-With Morning Telos, the jobs come ready-made. [Midas](/ai-employees/ai-sales-rep/) already knows how to answer a new lead and chase a quote. Irene knows how to handle a customer question. When you do want apps linked together, you tell [Archon, the AI automation builder](/ai-employees/ai-automation-builder/), what should happen, and he sets it up across hundreds of apps. He switches it on after you approve it. [Alexander](/ai-employees/ai-chief-of-staff/) keeps track of the lot and gives you real numbers when you ask how things are going.
+With Morning Telos, the jobs come ready-made. [Midas](/ai-employees/ai-sales-rep/) already knows how to answer a new lead and chase a quote. Irene knows how to handle a customer question. When you do want apps linked together, you tell [Archon, the AI automation builder](/ai-employees/ai-automation-builder/), what should happen, and he sets it up across hundreds of apps. He switches it on. [Alexander](/ai-employees/ai-chief-of-staff/) keeps track of the lot and gives you real numbers when you ask how things are going.
 
 If you love building and want control over every step, Zapier or Gumloop will suit you better, and Zapier connects to more apps. Morning Telos costs [$49/month](https://chat.morningtelos.com/#signup) for Starter, billed monthly for the whole workspace.
 
@@ -154,7 +154,7 @@ If you love building and want control over every step, Zapier or Gumloop will su
 - **Pick Zapier if:** your chores follow clear rules, you use smaller apps or you want to begin for free.
 - **Pick Gumloop if:** your chores involve reading and deciding, you work in sites with no connections, or many people will share the agents.
 - **Use both if:** you already have Zaps that run well. Let Zapier move the data and let Gumloop handle the few jobs that need thought.
-- **Pick Morning Telos if:** you want leads, customers, bookings and posts handled by a ready-made team, with your OK first.
+- **Pick Morning Telos if:** you want leads, customers, bookings and posts handled by a ready-made team.
 
 You can see more matchups in [Zapier vs Make](/blog/zapier-vs-make/) and in the roundup of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/). For a closer look at agents, there's [Morning Telos vs Gumloop](/blog/morning-telos-vs-gumloop/).
 
@@ -166,4 +166,4 @@ Zapier wins for most small businesses. It's affordable, dependable and connected
 
 A nice way to start is with the chore you complained about most recently. Build that one thing on Zapier's free plan and see how it feels to never do it again.
 
-If building isn't how you want to spend your evenings, Morning Telos is the strongest option. It's an AI team that already knows the work and asks for your OK before it acts. Enjoy getting that Sunday back.
+If building isn't how you want to spend your evenings, Morning Telos is the strongest option. Enjoy getting that Sunday back.

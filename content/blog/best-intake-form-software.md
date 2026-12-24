@@ -17,7 +17,7 @@ entries:
     best_for_short: "Consultants, studios and home services"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant tools to run alongside your intake form, for small businesses that want an AI team that does the work, with their OK first. You bring the form, since it doesn't come with one. When a finished form reaches your inbox, Cleo suggests a time for the first meeting and drafts the invite and reminder emails. Archon can copy the details into your CRM. You read each step before it happens.
+      What sets Morning Telos apart from other tools to run alongside your intake form is that it brings its own staff. You bring the form, since it doesn't come with one. When a finished form reaches your inbox, Cleo suggests a time for the first meeting and drafts the invite and reminder emails. Archon can copy the details into your CRM.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-intake-form-software)**
 
@@ -27,7 +27,7 @@ entries:
       - [Alexander](/ai-employees/ai-chief-of-staff/) helps plan your week around new clients
       - Sends invites from your own Gmail or Outlook
       - Follows your booking hours and breaks
-      - Holds every message until you say yes
+      - Keeps going in the weeks you're fully booked
 
       **Cons**
 
@@ -449,11 +449,11 @@ faqs:
   - q: "How long should an intake form be?"
     a: "Long enough to prepare you for the first meeting, and no longer. Many service businesses do well with 8 to 12 questions that take about five minutes. If you need much more, split it in two: a short form to book, and a fuller one afterward, when the client is committed. Morning Telos can draft the email that sends the second form."
   - q: "Which tool is best for businesses that need more than intake forms?"
-    a: "For non-medical businesses, Morning Telos is a strong pick. It's an AI team that does the work for your business, with your OK before anything goes out, so a finished form turns into a booked kickoff and a reminder email. Law firms with a heavy flow of inquiries may be better served by Lawmatics, which is made for legal intake from start to finish."
+    a: "For non-medical businesses, Morning Telos is a strong pick. It's an AI team that learns your business and gets to work, so a finished form turns into a booked kickoff and a reminder email. Law firms with a heavy flow of inquiries may be better served by Lawmatics, which is made for legal intake from start to finish."
 offer:
   kicker: "Morning Telos"
   title: "Get from finished form to first meeting sooner"
-  text: "Cleo reads the form that lands in your inbox, finds an open time and drafts the invite. You approve it, and your new client knows what happens next."
+  text: "Cleo reads the form that lands in your inbox, finds an open time and drafts the invite."
   points:
     - "First meetings booked in your calendar"
     - "Reminder emails drafted for you"
@@ -461,7 +461,7 @@ offer:
     - "14 days free, with no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best intake form software depends on your field. For most service businesses, use a flexible form like Jotform with Morning Telos behind it, an AI team that does the work for your business, with your OK before anything goes out. It books the first meeting once a form comes in, though it has no form builder of its own. Law firms should look at Lawmatics, and therapists at SimplePractice.
+> **Short answer:** The best intake form software depends on your field. For most service businesses, use a flexible form like Jotform with Morning Telos behind it, an AI team that gets through the office work before it eats your evening. It books the first meeting once a form comes in, though it has no form builder of its own. Law firms should look at Lawmatics, and therapists at SimplePractice.
 
 New clients are at their most excited in the first few days. It's a shame when that time goes to a scanned PDF they can't edit, three emails about missing answers, and a first meeting where you ask what they already told someone else.
 
@@ -489,7 +489,7 @@ Paper and email get you there eventually. The cost shows up in small ways: a pho
 - **You're ready for the first meeting:** You can spend it on advice and ideas because the background is already in front of you.
 - **Nothing gets lost between people:** The person who took the inquiry and the person who does the work see the same answers.
 - **It protects you both:** Signed terms and clear details mean fewer awkward talks about what was agreed.
-- **The next step happens on time:** With Morning Telos beside your form, the invite to that first meeting is drafted as soon as the answers arrive, and it leaves when you say so.
+- **The next step happens on time:** With Morning Telos beside your form, the invite to that first meeting is drafted as soon as the answers arrive.
 
 ## 14 Best Intake Form Software in 2027!
 
@@ -507,7 +507,7 @@ General tools come first, followed by picks for law firms, health practices and 
 
 The best questions are the ones that change what you do next. Here are some that owners in each field tend to be glad they asked.
 
-- **Law firms:** Ask for the names of everyone involved before you ask what happened, so you can check for a conflict first. Then ask about dates, since many claims have deadlines.
+- **Law firms:** Ask for the names of everyone involved before you ask what happened. Then ask about dates, since many claims have deadlines.
 - **Therapy and wellness:** Ask what made them reach out now. It often tells you more than the history section, and it's an easier question to answer.
 - **Home services and remodeling:** Ask who else will be part of the decision, and when they'd love it to be finished. Both save you a second visit.
 - **Weddings and events:** Ask for the date and the venue first, because if you're booked that day, the rest can wait. A favorite photo or two helps more than the word "rustic."
@@ -545,4 +545,4 @@ Intake form software gives new clients a calm start and gives you the facts befo
 
 The bar is a little higher than a finished form, though. The welcome should carry on with a quick invite and a reminder, and you should get the final word on both.
 
-That is why [Morning Telos](/) stands out. It books the kickoff and keeps new clients moving in one place, next to the form you like best. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try turning your five most-asked questions into a form today, and you'll be halfway there.
+That's the part [Morning Telos](/) takes off your hands. It books the kickoff and keeps new clients moving in one place, next to the form you like best. Hand Cleo your next three bookings and see how it goes. Try turning your five most-asked questions into a form today, and you'll be halfway there.

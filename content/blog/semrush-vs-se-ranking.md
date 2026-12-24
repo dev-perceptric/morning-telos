@@ -16,14 +16,14 @@ faqs:
   - q: "Does Semrush or SE Ranking have a free plan?"
     a: "Semrush does. Its free plan has 1 demo project and 10 reports a day, which is handy for a quick look at a competitor. It also has a 7-day free trial of the paid plans. SE Ranking has no free plan, but its 14-day trial needs no card and lets you track 750 keywords a day."
   - q: "What's best for a small business that needs more than an SEO tool?"
-    a: "Morning Telos is a good fit, because it's an AI team that does the work for your business, with your OK before anything goes out. Theseus handles keyword research and your content plan, while his teammates look after jobs like email and social posts. If you mainly need thousands of keywords tracked every day, SE Ranking will serve you better."
+    a: "Morning Telos is a good fit, because it's an AI team that helps you start each day ahead. Theseus handles keyword research and your content plan, while his teammates look after jobs like email and social posts. If you mainly need thousands of keywords tracked every day, SE Ranking will serve you better."
 offer:
   kicker: "Morning Telos"
   title: "SEO that comes with a teammate"
-  text: "Theseus finds the keywords worth your time, plans what to write next and checks AI answers daily. You approve the plan before anything happens."
+  text: "Theseus finds the keywords worth your time, plans what to write next and checks AI answers daily."
   points:
     - "Keyword research done for you"
-    - "A content plan you can approve"
+    - "Runs on the days you choose"
     - "AI answers checked every day"
     - "14 days free, no card needed"
   cta: "Start your free trial"
@@ -151,7 +151,7 @@ Semrush takes up to 17% off when you pay yearly, and SE Ranking takes 20% off.
 
 Both of these tools give you good numbers. You still have to decide what matters, then find the time to act on it. That's fine if you enjoy SEO, and it's a lot to ask if you're also running the shop.
 
-[Morning Telos](/) gives you an AI teammate for that part. [Theseus](/ai-employees/ai-seo-specialist/) researches keywords, turns them into a content plan and keeps an eye on your rankings. He also checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. Claude and Perplexity get a weekly check, and the rest are daily. You approve the plan before anything moves.
+[Morning Telos](/) gives you an AI teammate for that part. [Theseus](/ai-employees/ai-seo-specialist/) researches keywords, turns them into a content plan and keeps an eye on your rankings. He also checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer your customers' questions. Claude and Perplexity get a weekly check, and the rest are daily.
 
 ![Theseus in Morning Telos with a content plan ready to approve (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -165,7 +165,7 @@ Morning Telos costs $49/month for Starter or $149/month for Pro, and that covers
 
 - **Pick Semrush if:** you study large competitors, or a few people need to share a short keyword list.
 - **Pick SE Ranking if:** you track hundreds of keywords, or you'd like local tools and AI answer checks without moving up a plan.
-- **Pick Morning Telos if:** you want an AI team that does the work and waits for your OK, and SEO is only one of the jobs on your plate.
+- **Pick Morning Telos if:** you want an AI team that does the work, and SEO is only one of the jobs on your plate.
 
 Would you like to see a few more names first? Our guides to the [best SEO tools for small business](/blog/best-seo-tools-for-small-business/) and the [best Semrush alternatives](/blog/semrush-alternatives/) are good places to look, and [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) covers the other big rival.
 
@@ -177,4 +177,4 @@ Semrush gives you the deeper database, and many people will be glad of it. SE Ra
 
 Before you choose, count your keywords and the people who need a login. Those two numbers will point you to the right plan faster than any feature list.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the one to try. Whichever way you go, start with a free trial and one page you care about. You'll learn a lot from it.
+For businesses that want an AI team that picks up the work they never get to, Morning Telos is the one to try. Whichever way you go, start with a free trial and one page you care about. You'll learn a lot from it.

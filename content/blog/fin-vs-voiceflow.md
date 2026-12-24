@@ -16,11 +16,11 @@ faqs:
   - q: "Does Fin or Voiceflow have a free plan?"
     a: "Voiceflow gives new accounts a one-time batch of free credits with no card, so you can build and test at your own pace until they run out. Fin has a free trial that lasts 14 days, also with no card. Both are enough for a proper test if you prepare your questions and articles before you sign up."
   - q: "Which is best for small businesses that need more than a chatbot?"
-    a: "For a small business without a support team, Morning Telos is usually the better match. It's an AI team that does the work for your business, with your OK before anything goes out, so customer emails, bookings and follow-ups all get handled. It doesn't chat on your website or answer calls. For a custom phone agent, Voiceflow is the stronger tool."
+    a: "For a small business without a support team, Morning Telos is usually the better match. It's a whole AI team for one flat monthly price, so customer emails, bookings and follow-ups all get handled. It doesn't chat on your website or answer calls. For a custom phone agent, Voiceflow is the stronger tool."
 offer:
   kicker: "Morning Telos"
-  title: "Skip the build and approve the replies"
-  text: "Irene answers customer emails from what you've taught her, and Cleo books the visits. You check their work and give the OK before it goes out."
+  title: "Skip the build and get the replies"
+  text: "Irene answers customer emails from what you've taught her, and Cleo books the visits."
   points:
     - "Ready after you share your website"
     - "Bookings on your own calendar"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Fin if you want a support agent you can turn on, manage without developers and pay [$0.99 for each solved conversation](https://fin.ai/pricing). Pick Voiceflow if your team or agency wants to design its own chat and phone agents, step by step. A small business that mainly needs customer emails answered and visits booked may be happier with Morning Telos, which drafts that work for your OK.
+> **Short answer:** Pick Fin if you want a support agent you can turn on, manage without developers and pay [$0.99 for each solved conversation](https://fin.ai/pricing). Pick Voiceflow if your team or agency wants to design its own chat and phone agents, step by step. A small business that mainly needs customer emails answered and visits booked may be happier with Morning Telos, which does that work.
 
 You want an AI agent to take the repeat questions, and two very different tools ended up in your browser tabs. One promises results by this afternoon. The other hands you a studio full of parts and says you can make anything.
 
@@ -120,7 +120,7 @@ Plenty of owners who look at chatbots don't have a chat problem. They have 14 un
 
 ![Morning Telos Meetings page with upcoming visits and booking links (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts the replies from your own policies, and [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and sends the invite. You read their work and approve it, usually from the same screen. At sign-up the team reads your website, so there are no conversation maps to draw. It costs $49/month on Starter or $149/month on Pro, with a set amount of AI work included each month.
+In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts the replies from your own policies, and [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and sends the invite. At sign-up the team reads your website, so there are no conversation maps to draw. It costs $49/month on Starter or $149/month on Pro, with a set amount of AI work included each month.
 
 Where it stops: Morning Telos has no website chat and no phone or text answering. If you need an agent that talks to visitors in real time, one of the tools above is the right purchase.
 
@@ -130,7 +130,7 @@ Where it stops: Morning Telos has no website chat and no phone or text answering
 - **Pick Fin if:** you'd like a cost you can work out on a napkin.
 - **Pick Voiceflow if:** you're building phone agents, a custom app or something no ready-made bot can do.
 - **Pick Voiceflow if:** you're an agency with clients to serve.
-- **Pick Morning Telos if:** email and bookings are the real workload, and you want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** email and bookings are the real workload, and you want an AI team that handles sales, support, scheduling and marketing.
 
 You might also like our look at [no-code AI agent builders](/blog/best-no-code-ai-agent-builder/), or [Fin vs Botpress](/blog/fin-vs-botpress/) if you want a builder with public prices.
 
@@ -142,4 +142,4 @@ Fin asks for good help articles and very little building. Voiceflow asks for rea
 
 Whatever you buy, someone has to check that the answers stay right. So favor the tool that makes checking easy for the person who'll do it, even on a busy Tuesday.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option when the questions arrive by email. If you're still set on a chatbot, write down your 20 most common questions tonight, and use them to test either tool tomorrow.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work. If you're still set on a chatbot, write down your 20 most common questions tonight, and use them to test either tool tomorrow.

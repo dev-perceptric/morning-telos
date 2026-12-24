@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus's page in Morning Telos with a win-back segment built and a newsletter to review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Studios with a list and no time"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email tools for small businesses on Squarespace that want an AI team that does the work, with their OK first. Instead of only adding a form to your site, it writes to the people your site has already collected. Upload your exported contacts, and Cyrus drafts the note, shows you a test and mails it from your Gmail or Outlook once you approve. That makes it a strong fit for creative studios and local services.
+      Good email tools save you a few clicks. Morning Telos takes on the whole job. Instead of only adding a form to your site, it writes to the people your site has already collected. Upload your exported contacts, and Cyrus drafts the note, shows you a test and mails it from your Gmail or Outlook. It's an easy choice for creative studios and local services.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-squarespace)**
 
@@ -27,7 +27,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) turns the same news into social posts
       - [Midas](/ai-employees/ai-sales-rep/) follows up on project inquiries
       - Works on any Squarespace plan, with no code
-      - You see and approve each email first
+      - Runs regular jobs on the days you choose
 
       **Cons**
 
@@ -474,20 +474,20 @@ faqs:
   - q: "Do I need to know how to code to connect an email tool?"
     a: "Not really. Most of these connections come down to copying a snippet from one window and pasting it into another. The tool gives you the exact text. If that still makes you nervous, start with Squarespace Email Campaigns or a Mailchimp newsletter block, since neither one asks you to touch any code."
   - q: "Which email tool is best for Squarespace owners who never get around to writing?"
-    a: "For most of them, it's Morning Telos. You upload the contacts your site has gathered, and an AI team does the work for your business, with your OK before anything goes out. It also helps with inquiries and social posts. If you only need a pretty newsletter that matches your site, go with Squarespace Email Campaigns."
+    a: "For most of them, it's Morning Telos. You upload the contacts your site has gathered, and an AI team does the work for your business. It also helps with inquiries and social posts. If you only need a pretty newsletter that matches your site, go with Squarespace Email Campaigns."
 
 offer:
   kicker: "Morning Telos"
   title: "Your site collects names. Your AI team writes to them."
-  text: "Upload your Squarespace contacts and tell Cyrus what's new. He drafts the email and shows you a test, and it goes out from your own inbox after your OK."
+  text: "Upload your Squarespace contacts and tell Cyrus what's new. He drafts the email and shows you a test, and it goes out from your own inbox."
   points:
     - "Works alongside any Squarespace plan"
     - "Emails, inquiries and social posts covered"
-    - "You approve every send"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most Squarespace users is Morning Telos, because its AI team writes to the contacts your site has collected and waits for your OK. If you'd like something built in that matches your site from the first click, choose Squarespace Email Campaigns.
+> **Short answer:** The best email marketing tool for most Squarespace users is Morning Telos, because its AI team writes to the contacts your site has collected. If you'd like something built in that matches your site from the first click, choose Squarespace Email Campaigns.
 
 You picked Squarespace because you wanted a site that looks good without a fight. It would be nice if the emails could feel the same way. The good news is that they can, though the best tool depends on two things: the Squarespace plan you're on, and whether you sell products, services or your time.
 
@@ -554,7 +554,7 @@ These questions work best in this order, since the first answer often settles it
 
 1. **Is a plain monthly update enough?** Then start with the built-in tool. You can always export your contacts later, so nothing is locked in.
 2. **Do you sell physical products?** Look for order data. Mailchimp's extension and Flodesk's purchase trigger both use it, while a simple form can't tell a buyer from a browser.
-3. **Do clients inquire before they buy?** For studios and consultants, the reply matters more than the newsletter. HubSpot tracks those leads, and Morning Telos drafts the follow-ups for you to approve.
+3. **Do clients inquire before they buy?** For studios and consultants, the reply matters more than the newsletter. HubSpot tracks those leads, and Morning Telos drafts the follow-ups.
 4. **How much does design matter?** If your emails sit beside a portfolio, open a few templates from each tool on your phone. Flodesk and Squarespace's own tool tend to look the most at home.
 5. **Who'll keep it going?** Picture the third month. If you can't see yourself writing that email, choose a tool that writes a draft for you.
 
@@ -590,4 +590,4 @@ Your Squarespace site makes the first impression. Email is what turns that into 
 
 It helps to choose a tool that respects how you like to work. The best one should sound like you, look after the inquiries your site brings in and leave each send in your hands, whichever Squarespace plan you're on.
 
-That is why [Morning Telos](/) stands out. It writes to the people you've already met and follows up when they answer. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. As a first step, export your contacts and see how many familiar names are in there.
+That's how [Morning Telos](/) earned the top spot. It writes to the people you've already met and follows up when they answer. Give Cyrus your next offer and see how the first draft reads. As a first step, export your contacts and see how many familiar names are in there.

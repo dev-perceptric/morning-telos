@@ -18,10 +18,10 @@ offer:
   points:
     - "Personal notes from a few words"
     - "Sent from the address customers know"
-    - "You approve every one"
+    - "Works in the apps you already use"
     - "Two weeks free, no card"
   cta: "Start your free trial"
-promo: "If the note never gets written, [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can start it. Send him a line like \"Thank the Garcias, their dog kept us company all day,\" and he'll draft the email for you to approve."
+promo: "If the note never gets written, [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can start it. Send him a line like \"Thank the Garcias, their dog kept us company all day,\" and he'll draft the email."
 templates:
   order:
     - title: "Small shop, small order"

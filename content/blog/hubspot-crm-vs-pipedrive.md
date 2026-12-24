@@ -16,11 +16,11 @@ faqs:
   - q: "Does HubSpot CRM or Pipedrive have a free plan?"
     a: "HubSpot does. Its free tools cover up to 2 users with no credit card and include basic marketing, sales and service tools, with HubSpot branding. Pipedrive has no free plan. It offers a 14-day free trial with full access and no credit card, so you can test it before you pay."
   - q: "Which is best for small businesses that need more than a CRM?"
-    a: "Morning Telos is the strongest pick. It gives you an AI team that does the work for your business, with your OK before anything goes out. Midas replies to leads and follows up quotes inside HubSpot or Pipedrive. It doesn't replace a full CRM, so if you need help desk tickets on the same records, HubSpot is the better base."
+    a: "Morning Telos is the strongest pick. It gives you an AI team that handles sales, support, scheduling and marketing. Midas replies to leads and follows up quotes inside HubSpot or Pipedrive. It doesn't replace a full CRM, so if you need help desk tickets on the same records, HubSpot is the better base."
 offer:
   kicker: "Morning Telos"
   title: "An AI sales rep for your CRM"
-  text: "Midas replies to new leads, books calls and follows up quotes, then logs it all in HubSpot or Pipedrive. Nothing goes out without your OK."
+  text: "Midas replies to new leads, books calls and follows up quotes, then logs it all in HubSpot or Pipedrive."
   points:
     - "Works with HubSpot or Pipedrive"
     - "Replies to leads from your inbox"
@@ -138,7 +138,7 @@ Both CRMs track the work and help you send it. Yet most replies still start with
 
 ![Morning Telos Contacts page with leads and their next steps (sample data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Midas works from your Gmail or Outlook and your Google Calendar or Calendly. He connects to HubSpot or Pipedrive in one click and keeps your records current as he works. Every reply and follow-up waits for your OK before it sends. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions like "how many quotes went out this month?" with real numbers from your connected apps.
+Midas works from your Gmail or Outlook and your Google Calendar or Calendly. He connects to HubSpot or Pipedrive in one click and keeps your records current as he works. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions like "how many quotes went out this month?" with real numbers from your connected apps.
 
 Morning Telos isn't a CRM replacement. It works alongside your CRM, keeps a simple Leads list if you don't have one, and doesn't answer phones or send texts.
  It's the teammate who does the follow-up, whichever CRM you choose. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
@@ -151,7 +151,7 @@ Morning Telos isn't a CRM replacement. It works alongside your CRM, keeps a simp
 - **Pick HubSpot if:** you're a team of one or two and want to start free.
 - **Pick Pipedrive if:** your team only sells and wants a pipeline that's easy to read and drag.
 - **Pick Pipedrive if:** you want AI call notes and recaps on the cheapest plan.
-- **Add Morning Telos if:** you want an AI team that does the work, with your OK first, so leads get a reply and quotes get a follow-up in whichever CRM you use.
+- **Add Morning Telos if:** you want an AI team that learns your business and gets to work, so leads get a reply and quotes get a follow-up in whichever CRM you use.
 
 Still not sure either one is right? The [Pipedrive alternatives](/blog/pipedrive-alternatives/) and [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) lists cover other CRMs worth a look. There's one more name for B2B teams: [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-vs-pipedrive), from the team behind Morning Telos. Its CRM updates itself from email and calls, which helps when record keeping is the chore your reps put off.
 
@@ -163,4 +163,4 @@ HubSpot gives you one CRM for sales, marketing and service, with a free way in. 
 
 Either way, a CRM only helps if someone works it. The best setup answers new leads fast, follows up every quote and keeps records current without you typing at night.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to add to HubSpot or Pipedrive.
+If you'd like a team to go with your tools, start with Morning Telos.

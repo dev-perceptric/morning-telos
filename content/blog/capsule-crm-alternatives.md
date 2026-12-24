@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page with one customer's timeline and the next follow-up on it (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Small client practices"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Capsule CRM alternatives for small practices that keep lovely records and still forget to write back. Capsule will tell you it's been six weeks since you spoke to a client. Midas turns that into a short, friendly email in your own style. Irene does the same for everyday questions that land in your inbox. Each draft waits for your approval, so a two-person office can keep up with a hundred clients and still sound personal.
+      Morning Telos is the Capsule CRM alternative for small practices that keep lovely records and still forget to write back. Capsule will tell you it's been six weeks since you spoke to a client. Midas turns that into a short, friendly email in your own style. Irene does the same for everyday questions that land in your inbox. A two-person office can keep up with a hundred clients and still sound personal.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=capsule-crm-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) writes to clients who haven't heard from you
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to routine questions
-      - You approve each email before it leaves
+      - Picks up your tone from the edits you make
       - Learns your services and prices from your website
       - One bill for the office, whoever joins
 
@@ -374,7 +374,7 @@ entries:
     best_for: "Photographers, planners and designers who want to be booked and paid faster."
 faqs:
   - q: "What is the best Capsule CRM alternative?"
-    a: "It comes down to what you'd like less of. If it's writing follow-ups and answering the same client questions, Morning Telos is the best alternative, since it drafts both and lets you approve them. If it's cost, Bigin gives a small firm several pipelines and group email for $7 per user a month on yearly billing."
+    a: "It comes down to what you'd like less of. If it's writing follow-ups and answering the same client questions, Morning Telos is the best alternative, since it drafts both. If it's cost, Bigin gives a small firm several pipelines and group email for $7 per user a month on yearly billing."
   - q: "Is there a free Capsule CRM alternative?"
     a: "HubSpot has free tools for two people, the same number as Capsule's free plan. Bigin is free for one person with up to 500 records, and it even includes a booking page. Dubsado lets you begin for free, then upgrade when you're ready. The rest of this list offers free trials that run from two weeks to a month."
   - q: "Why do businesses look beyond Capsule CRM?"
@@ -382,11 +382,11 @@ faqs:
   - q: "Is Capsule CRM's free plan enough for a small firm?"
     a: "It can be. With two users, 250 contacts and one pipeline, it suits a new practice or a side business with a short client list. You'll probably outgrow it once you import everyone you've ever emailed. A sensible habit is to add only active clients, which keeps you under the limit for longer and makes the list more useful."
   - q: "Which Capsule CRM alternative is best for keeping in touch with clients?"
-    a: "Morning Telos suits this best. It's an AI team that does the work for your business, with your OK before anything goes out, so check-ins and answers are written for you to read and send. If you'd sooner write each one yourself and only need the reminder, OnePageCRM makes sure that every contact has a next step."
+    a: "Morning Telos suits this best. It's an AI team that shares the load, so check-ins and answers are written for you to read and send. If you'd sooner write each one yourself and only need the reminder, OnePageCRM makes sure that every contact has a next step."
 offer:
   kicker: "Morning Telos"
   title: "Stay in touch without staying late"
-  text: "Midas writes to the clients who haven't heard from you, and Irene drafts answers to the questions in your inbox. You look them over, change a word here and there, and approve what's ready."
+  text: "Midas writes to the clients who haven't heard from you, and Irene drafts answers to the questions in your inbox."
   points:
     - "Check-ins that sound like you"
     - "Routine questions answered in draft"
@@ -394,7 +394,7 @@ offer:
     - "14 days to try it, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** For most small practices, the best Capsule CRM alternative is Morning Telos, because it writes the check-ins and replies that a tidy contact list can only remind you about. You approve each one before it's sent. If your main goal is to pay less for pipelines and group email, take a look at Bigin.
+> **Short answer:** For most small practices, the best Capsule CRM alternative is Morning Telos, because it writes the check-ins and replies that a tidy contact list can only remind you about. If your main goal is to pay less for pipelines and group email, take a look at Bigin.
 
 Capsule is an easy CRM to like. It's calm and quick to learn, and a client's whole story sits on one page. The trouble shows up on a busy Thursday, when you open a record and your last three emails aren't there. Nobody stored them. And the check-in you meant to send last month is still only a task with a red date.
 
@@ -424,7 +424,7 @@ Capsule is happy to be small. That's a strength for as long as your needs stay s
 - **Records that fill themselves in:** Salesflare and Copper log emails and meetings from the first plan.
 - **More pipelines for less:** Bigin and Less Annoying CRM include several at a lower price than Capsule's Growth plan.
 - **Newsletters under the same roof:** Nutshell sends campaigns from the CRM, so your list stays in one place.
-- **Warm messages, ready to send:** Morning Telos drafts check-ins and answers for your clients, and nothing leaves without your OK.
+- **Warm messages, ready to send:** Morning Telos drafts check-ins and answers for your clients.
 
 ## 12 Best Capsule CRM Alternatives in 2027!
 
@@ -497,4 +497,4 @@ A good Capsule CRM alternative should feel as calm as Capsule does, while taking
 
 It's reasonable to ask for a bit more than storage in 2027. If a tool knows when you last spoke to a client, it can suggest what to say next and leave the final word to you.
 
-That is why [Morning Telos](/) stands out. It writes the check-ins and the everyday answers, so good clients don't drift away because you were busy. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is our pick for that job. It writes the check-ins and the everyday answers, so good clients don't drift away because you were busy. Hand Midas last month's open quotes and see who writes back.

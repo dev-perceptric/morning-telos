@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
     shot_alt: "Morning Telos Team page showing AI employees for marketing, sales and scheduling (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners short on time"
     price_short: "14 days free, then $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs to try for free if you want an AI team that does the work, with your OK first. We'll be upfront about the money: it's a 14-day free trial, and after that it costs $49 a month. It earns the top spot because the free tools below give you somewhere to write down a lead, and here Midas also drafts the reply, plans the follow-ups and keeps a list with the next step for each person. Two weeks is enough to see how many hours that hands back to you.
+      Morning Telos is a good CRM to try for free if you want an AI team that gets through the office work before it eats your evening. We'll be upfront about the money: it's a 14-day free trial, and after that it costs $49 a month. It earns the top spot because the free tools below give you somewhere to write down a lead, and here Midas also drafts the reply, plans the follow-ups and keeps a list with the next step for each person. Two weeks is enough to see how many hours that hands back to you.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-crm)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) drafts replies to new leads within minutes
       - A Leads tab with every next step and date
-      - Nothing goes out until you approve it
+      - Keeps going in the weeks you're fully booked
       - [Cyrus](/ai-employees/ai-email-marketing/) writes emails to past customers too
       - 14-day free trial, no card
 
@@ -514,16 +514,16 @@ faqs:
   - q: "Is Google Sheets good enough as a free CRM?"
     a: "It can be, for your first 30 or so contacts. A sheet stores names well, and it won't remind you to call anyone or show the last email you sent. When you notice yourself scrolling to remember who's waiting, a free CRM will feel like a kindness. Most of them import a sheet in a few minutes."
   - q: "Which CRM should I try if free tools haven't helped?"
-    a: "Try Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so leads get a drafted reply while you're busy. It's free for 14 days and $49 a month after that. If you'd rather stay at $0 and do the writing yourself, HubSpot is the one to open."
+    a: "Try Morning Telos. It's a whole AI team for one flat monthly price, so leads get a drafted reply while you're busy. It's free for 14 days and $49 a month after that. If you'd rather stay at $0 and do the writing yourself, HubSpot is the one to open."
 
 offer:
   kicker: "Morning Telos"
   title: "Two free weeks with someone to help you follow up"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Connect your email, approve the first few drafts and see what a week feels like with fewer loose ends."
+  text: "An AI team that picks up the jobs you keep saving for tonight. Connect your email, approve the first few drafts and see what a week feels like with fewer loose ends."
   points:
     - "Lead replies drafted within minutes"
     - "A next step for every person"
-    - "You approve each message"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -608,6 +608,6 @@ One gentle warning about waiting too long: moving 200 contacts takes an hour, an
 
 A free CRM is a good first step for almost any new business. It gets names out of your head and shows you who's waiting, and it doesn't ask for a card.
 
-Once that's in place, raise the bar a little. The best tool should help you act on the list, write in a voice that sounds like yours and check with you before a customer sees anything.
+Once that's in place, raise the bar a little. The best tool should help you act on the list and write in a voice that sounds like yours.
 
-That is why [Morning Telos](/) stands out, even among tools that cost nothing. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick a limit you can live with, add ten people tonight and see how it feels.
+That is why [Morning Telos](/) stands out, even among tools that cost nothing. Every lead gets a reply and every quote gets a follow-up, even in your busiest week. Pick a limit you can live with, add ten people tonight and see how it feels.

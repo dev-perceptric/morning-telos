@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page with leads and what happens next for each one (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Owners who want clients to come back"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Booksy alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only listing your chair in an app, its AI employees plan the week's posts, answer emails about bookings and write to clients who haven't been in for a while, and nothing goes out until the owner approves it. It's an AI team that does the work for your business, with your OK before anything goes out. You'd pair it with Google Calendar or Calendly, or run it beside the salon app you have.
+      Plenty of Booksy alternatives give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Its AI employees plan the week's posts, answer emails about bookings and write to clients who haven't been in for a while. It's an AI team that keeps the follow-up and the marketing moving. You'd pair it with Google Calendar or Calendly, or run it beside the salon app you have.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booksy-alternatives)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books visits and sends the reminder email
       - [Leo](/ai-employees/ai-social-media-manager/) plans and writes your social posts
       - [Cyrus](/ai-employees/ai-email-marketing/) writes win-back emails to past clients
-      - Nothing goes out until you approve it
+      - Works in the apps you already use
       - One team for posts, emails and booking replies
 
       **Cons**
@@ -470,19 +470,19 @@ faqs:
   - q: "Will I lose my clients if I leave Booksy?"
     a: "You shouldn't lose your regulars if you save their names and phone numbers and tell them where to book next. New clients who find you by browsing the app are harder to replace. Keep your profile open for a few weeks while the new link spreads, and ask people at the chair to save it before they go."
   - q: "What's the best Booksy alternative if I need more than a booking app?"
-    a: "That would be Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so your posts, emails and booking replies keep moving while you cut. If your need is narrower and it's all about commission splits and booth rent, go with Squire."
+    a: "That would be Morning Telos. It's an AI team that picks up the jobs you keep saving for tonight, so your posts, emails and booking replies keep moving while you cut. If your need is narrower and it's all about commission splits and booth rent, go with Squire."
 offer:
   kicker: "Morning Telos"
   title: "You cut. Your AI team fills the chair."
-  text: "Leo writes the posts, Cyrus invites past clients back and Cleo books the visit. You check each one between appointments, and it goes out when you say so."
+  text: "Leo writes the posts, Cyrus invites past clients back and Cleo books the visit. You check each one between appointments, and it goes out."
   points:
     - "A week of posts, ready to check"
     - "Win-back emails to quiet clients"
-    - "Booking replies you approve"
+    - "Learns your business from your website"
     - "14 days free, with no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Booksy alternative for most small businesses is Morning Telos, because its AI team writes your posts, brings past clients back by email and answers booking questions, with your OK every time. For a barbershop that wants to replace the calendar and payouts, Squire is a strong pick.
+> **Short answer:** The best Booksy alternative for most small businesses is Morning Telos, because its AI team writes your posts, brings past clients back by email and answers booking questions. For a barbershop that wants to replace the calendar and payouts, Squire is a strong pick.
 
 You're halfway through a skin fade and your phone lights up. Someone wants to know if you have anything at five. By the time you've dusted off the cape, they've booked with the shop down the street. Booksy helps a lot with moments like that, and plenty of barbers swear by it.
 
@@ -510,7 +510,7 @@ Booksy is a great fit for solo barbers and stylists who want every feature on on
 - **A flat price for the shop:** Each added team member on Booksy costs $20 a month. A few tools here charge the same whether you have two chairs or six.
 - **Barbershop payouts:** Commission splits and booth rent take time every week. Squire handles both without a spreadsheet.
 - **More control over new-client costs:** Booksy's optional Boost takes 30% of a new client's first visit, up to $100. Other apps charge a set fee or no fee at all.
-- **Marketing that doesn't wait for a slow Tuesday:** An AI team can draft the posts and the "we miss you" emails every week, then hold them until you approve.
+- **Marketing that doesn't wait for a slow Tuesday:** An AI team can draft the posts and the "we miss you" emails every week.
 
 ## 15 Best Booksy Alternatives in 2027!
 
@@ -590,4 +590,4 @@ A good Booksy alternative should fit the shop you're running this year. A solo b
 
 Whichever calendar you land on, the chair still needs filling. That takes regular posts and quick replies, and both are hard to do with clippers in your hand.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+It's also why [Morning Telos](/) leads this list. It's an AI team that gets through the office work before it eats your evening. Hand Cleo your next three bookings and see how it goes.

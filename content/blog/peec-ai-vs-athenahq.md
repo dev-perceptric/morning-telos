@@ -16,11 +16,11 @@ faqs:
   - q: "Which is better for a Shopify store, Peec AI or AthenaHQ?"
     a: "Both can help, in different ways. Peec AI can follow single products in ChatGPT's shopping answers, using your Shopify catalog. AthenaHQ connects to Shopify and can send finished content to it. If you want to know which products AI suggests, start with Peec AI. If you need more store content, look at AthenaHQ first."
   - q: "What if both Peec AI and AthenaHQ cost too much for my business?"
-    a: "Try Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Theseus tracks 15 customer questions from $49/month and plans topics around the gaps. For a brand that needs thousands of AI answers and charts for a marketing team, Peec AI is the better choice for that work."
+    a: "Try Morning Telos, an AI team for the work that piles up while you're with customers. Theseus tracks 15 customer questions from $49/month and plans topics around the gaps. For a brand that needs thousands of AI answers and charts for a marketing team, Peec AI is the better choice for that work."
 offer:
   kicker: "Morning Telos"
   title: "A smaller way to watch AI answers"
-  text: "Theseus follows the questions that matter most to your business and suggests what to write next. You have the final say."
+  text: "Theseus follows the questions that matter most to your business and suggests what to write next."
   points:
     - "From $49/month, flat"
     - "Your questions checked for you"
@@ -144,7 +144,7 @@ Unused AthenaHQ credits roll over for one month. That helps teams with a busy se
 
 Both of these were made for people with "marketing" in their job title. If you're also the one who locks up at night, you might want something that asks less of you.
 
-[Morning Telos](/) gives small businesses a team of AI employees, and [Theseus](/ai-employees/ai-seo-specialist/) is the one who watches search. He follows your most important customer questions, notices when AI leaves you out and adds a topic to your next content plan. You read the plan, change what you like and approve it.
+[Morning Telos](/) gives small businesses a team of AI employees, and [Theseus](/ai-employees/ai-seo-specialist/) is the one who watches search. He follows your most important customer questions, notices when AI leaves you out and adds a topic to your next content plan.
 
 ![A content plan and keyword numbers on Theseus's page in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -159,7 +159,7 @@ If you want AthenaHQ's write-and-publish idea at a small-business price, take a 
 - **Pick Peec AI if:** you want daily numbers you can chart, a bill that stays the same and control over each edit.
 - **Pick AthenaHQ if:** you publish often, want to hear from many AI engines and have about $300 a month for it.
 - **Start with AthenaHQ's free plan if:** you've never checked your AI visibility and only want a first look.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and a dashboard would just be one more tab.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, and a dashboard would just be one more tab.
 
 To see more of the field, try our [best AI visibility tools](/blog/best-ai-visibility-tools/) guide. If AthenaHQ is on your list next to a bigger name, [Profound vs AthenaHQ](/blog/profound-vs-athenahq/) covers that pair.
 
@@ -171,4 +171,4 @@ Peec AI suits teams that like a routine, and AthenaHQ suits teams that move thei
 
 Before you book any demos, use those free credits on your 20 questions. You'll walk into the call knowing where you stand, and that makes it much easier to ask for what you need.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is a gentle place to begin. Good luck with those first 20 questions.
+For businesses that want an AI team that takes real work off their plate, Morning Telos is a gentle place to begin. Good luck with those first 20 questions.

@@ -16,11 +16,11 @@ faqs:
   - q: "Do Peec AI and Otterly.AI have free trials?"
     a: "Yes. Otterly.AI gives you 7 days with no card and enough credits for 80 questions on three AI tools. Peec AI also has a free trial you can start from its website. Neither has a free plan that lasts forever, so have your list of questions ready before you sign up for either one."
   - q: "What if I only want to know whether AI recommends my small business?"
-    a: "You may not need a full tracking tool. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out, and Theseus checks 15 customer questions on the $49 plan. For a bigger list or a report for clients, Otterly.AI is a better fit for that job."
+    a: "You may not need a full tracking tool. Morning Telos is an AI team that learns your business and gets to work, and Theseus checks 15 customer questions on the $49 plan. For a bigger list or a report for clients, Otterly.AI is a better fit for that job."
 offer:
   kicker: "Morning Telos"
   title: "Find out what AI says about you"
-  text: "Theseus asks AI tools the questions your customers ask, then turns the gaps into a short content plan for you to approve."
+  text: "Theseus asks AI tools the questions your customers ask, then turns the gaps into a short content plan."
   points:
     - "15 or 40 customer questions tracked"
     - "Gaps turned into topics"
@@ -160,7 +160,7 @@ The jump from $29 to $189 is the one to watch. If you think you'll outgrow Lite 
 
 Reading AI answers is interesting for the first week. After that it's one more chore, and it tends to lose out to payroll.
 
-[Morning Telos](/) gives that chore to [Theseus](/ai-employees/ai-seo-specialist/), an AI SEO specialist. He puts your customers' questions to ChatGPT, Gemini, Google AI Overviews, Claude and Perplexity, checking the last two weekly and the others daily. When a rival turns up in your place, he suggests a topic that could help, and it waits in your approvals list.
+[Morning Telos](/) gives that chore to [Theseus](/ai-employees/ai-seo-specialist/), an AI SEO specialist. He puts your customers' questions to ChatGPT, Gemini, Google AI Overviews, Claude and Perplexity, checking the last two weekly and the others daily. When a rival turns up in your place, he suggests a topic that could help.
 
 ![The Morning Telos approvals list, with a content plan from Theseus among the drafts (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -174,7 +174,7 @@ For the writing as well, [Arrowsterr](https://arrowsterr.com?utm_source=morningt
 
 - **Pick Otterly.AI if:** you'd like a cheap first look, your buyers use Claude or Grok, or you report on many brands and want everything on one plan.
 - **Pick Peec AI if:** you have one brand, enough questions to fill 50 slots and a person who enjoys turning findings into better pages.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and AI answers are one of several jobs you'd love to hand over.
+- **Pick Morning Telos if:** you want an AI team that shares the load, and AI answers are one of several jobs you'd love to hand over.
 
 You can also see how each one compares with an enterprise tool in [Profound vs Peec AI](/blog/profound-vs-peec-ai/) and [Profound vs Otterly.AI](/blog/profound-vs-otterly-ai/).
 
@@ -186,4 +186,4 @@ Otterly.AI is the thriftier tracker, and Peec AI is the more patient teacher. Ne
 
 Begin with the 20 questions, because you'll need that list whichever way you go. Writing it often shows you something on its own, like a service your customers keep asking about that your website never mentions.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is ready to take the list off your hands. We hope the next answer has your name in it.
+For businesses that want an AI team that keeps things moving while they're busy, Morning Telos is ready to take the list off your hands. We hope the next answer has your name in it.

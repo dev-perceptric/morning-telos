@@ -415,7 +415,7 @@ faqs:
   - q: "How many times should I offer in a meeting request?"
     a: "Two or three works well for most people. One option is easy to turn down, and a list of eight makes the reader do homework. Try to mix them, with one morning and one afternoon on different days, so there's a fair chance one fits."
   - q: "Can AI write and send meeting requests for me?"
-    a: "Yes, with you in charge of the last step. In Morning Telos, Cleo checks your Google Calendar or Calendly, finds times that are open and writes the request in your Gmail or Outlook. You can edit it first, and it only goes out when you approve it."
+    a: "Yes, with you in charge of the last step. In Morning Telos, Cleo checks your Google Calendar or Calendly, finds times that are open and writes the request in your Gmail or Outlook. You can edit it first, and it only goes out."
 ---
 
 > **Short answer:** A good meeting request email says why you want to meet, how long it will take and two times that work, all in under 100 words. For example: "Hi [Name], could we take 20 minutes to go over the lease on Oak Street? I'm free Tuesday at 10 or Thursday at 2, Eastern. If neither works, send me a time that does."

@@ -16,11 +16,11 @@ faqs:
   - q: "Does Instantly or lemlist have a free plan?"
     a: "Neither has a free plan, but both offer a 14-day free trial. Instantly's trial needs no credit card and covers up to 2 email accounts, 250 leads and 1,000 emails. lemlist's trial includes Multichannel features, except in-app calls, plus 200 free credits."
   - q: "Which is best for small businesses that need more than cold email?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Midas replies to new leads, books the call and follows up every quote from your own inbox. If you need to send cold email at volume, Instantly is the better pick."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that helps you start each day ahead. Midas replies to new leads, books the call and follows up every quote from your own inbox. If you need to send cold email at volume, Instantly is the better pick."
 offer:
   kicker: "Morning Telos"
-  title: "Every lead answered, with your OK"
-  text: "Midas, your AI sales rep, replies to new leads, books the call and follows up every quote from your own inbox. Nothing goes out without your OK."
+  title: "Every lead answered"
+  text: "Midas, your AI sales rep, replies to new leads, books the call and follows up every quote from your own inbox."
   points:
     - "Fast replies to new leads"
     - "Calls booked on your calendar"
@@ -145,7 +145,7 @@ Keeping any CRM current takes time, though. [Omniscient](https://tryomniscient.c
 
 Instantly and lemlist are built for sending outreach at scale. Many small businesses don't need that. They need every lead that comes in answered fast and every quote followed up.
 
-Morning Telos gives a small business a team of 8 AI employees. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up every quote. He works from your own Gmail or Outlook, Google Calendar or Calendly, and HubSpot, Pipedrive or Salesforce, and keeps your CRM up to date. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns and win-back emails for people who already know your business, never a bought list. Every email waits for your OK.
+Morning Telos gives a small business a team of 8 AI employees. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up every quote. He works from your own Gmail or Outlook, Google Calendar or Calendly, and HubSpot, Pipedrive or Salesforce, and keeps your CRM up to date. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns and win-back emails for people who already know your business, never a bought list.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -159,7 +159,7 @@ If your outreach brings in calls, make sure no one hits a dead end after hours. 
 
 - **Pick Instantly if:** you send cold email to a carefully chosen list, want many inboxes with warmup on every plan and want a low starting price.
 - **Pick lemlist if:** your buyers answer on LinkedIn, by phone or by text as well as email, and you want a large lead database with research built in.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so new leads get a fast reply and every quote gets followed up.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, so new leads get a fast reply and every quote gets followed up.
 
 [[OFFER]]
 
@@ -169,4 +169,4 @@ Instantly is the simpler, lower-cost choice for email outreach from many inboxes
 
 Whatever you pick, the bar is higher than volume. Good outreach goes only to businesses your offer fits, makes opting out easy and answers every reply fast, with a person checking what goes out.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try.

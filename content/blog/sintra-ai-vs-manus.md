@@ -16,11 +16,11 @@ faqs:
   - q: "Do Sintra AI and Manus have free plans?"
     a: "Manus does. You get 1,000 credits at sign-up and 300 credits a day for its lighter model, up to 1,500 daily credits a month. Sintra has no free plan or trial, but it offers a 14-day money-back guarantee. If you'd like to try before you spend anything, start with Manus."
   - q: "Which is best for small businesses that need more than content or projects?"
-    a: "Morning Telos is a good fit for owners whose real backlog is people waiting for an answer. It's an AI team that does the work for your business, with your OK before anything goes out, and that covers leads, customers, bookings and posts. If you need an app or a website built, choose Manus."
+    a: "Morning Telos is a good fit for owners whose real backlog is people waiting for an answer. It's an AI team that helps you start each day ahead, and that covers leads, customers, bookings and posts. If you need an app or a website built, choose Manus."
 offer:
   kicker: "Morning Telos"
   title: "Eight teammates, each with a daily job"
-  text: "Irene answers customers, Midas follows up leads and Leo keeps your social pages active. Alexander runs the week and shows you the numbers. You sign off on every message."
+  text: "Irene answers customers, Midas follows up leads and Leo keeps your social pages active. Alexander runs the week and shows you the numbers."
   points:
     - "No prompts to write each morning"
     - "One monthly price for the workspace"
@@ -153,7 +153,7 @@ You approve before anything goes out. It won't build websites, apps or slide dec
 - **Pick Sintra AI if:** you want marketing that keeps going, you like working with named helpers and several people will share one account.
 - **Pick Manus if:** you have a project in mind with a clear end, like an app, a study or a pitch deck.
 - **Try Manus Free first if:** you're new to AI agents and want to see what they can do without spending money.
-- **Pick Morning Telos if:** your days fill up with replies, quotes and bookings, and you'd like them handled with your OK first.
+- **Pick Morning Telos if:** your days fill up with replies, quotes and bookings, and you'd like them handled.
 
 To go deeper, read the [Sintra AI review](/blog/sintra-ai-review/) or the [Manus review](/blog/manus-review/). If you like the idea of named helpers, [Sintra AI vs Lindy](/blog/sintra-ai-vs-lindy/) compares two more.
 
@@ -165,4 +165,4 @@ Sintra AI is the better buy for work that repeats, and Manus is the better buy f
 
 If you're unsure, try a small experiment. Give Manus one real project on its free plan this week. You'll learn a lot about what you want from AI, whichever way you go.
 
-For the everyday side of a small business, Morning Telos is the strongest option. It's an AI team that does the work and checks with you before it goes out. We hope you get home a little earlier.
+For the everyday side of a small business, Morning Telos is the strongest option. It's an AI team that does the work. We hope you get home a little earlier.

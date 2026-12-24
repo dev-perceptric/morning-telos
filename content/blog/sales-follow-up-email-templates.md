@@ -8,20 +8,20 @@ image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
   title: "Keeping track of every lead by hand?"
-  text: "Remembering who to email, and when, takes hours each week, and a few good leads always slip. Midas can draft each follow-up on time and wait for your OK."
+  text: "Remembering who to email, and when, takes hours each week, and a few good leads always slip. Midas can draft each follow-up on time."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
   title: "Sales follow-ups, drafted on time"
-  text: "Midas replies to new leads, books the call and follows up from your own Gmail or Outlook. He keeps your CRM or leads list current, and every email waits for your OK."
+  text: "Midas replies to new leads, books the call and follows up from your own Gmail or Outlook. He keeps your CRM or leads list current."
   points:
     - "Fast replies to new leads"
     - "Follow-ups that never slip"
     - "Works with HubSpot, Pipedrive or Salesforce"
-    - "Your OK before anything sends"
+    - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "Leads go cold when follow-ups wait. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts each follow-up on time from your own inbox and waits for your OK."
+promo: "Leads go cold when follow-ups wait. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts each follow-up on time from your own inbox."
 templates:
   inquiry:
     - title: "Reply to a website inquiry"
@@ -734,7 +734,7 @@ The sale is the start of the next one. Happy customers buy again and send friend
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-In Morning Telos, sales follow-ups belong to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. He replies to new leads, books calls on Google Calendar or Calendly and follows up from your Gmail or Outlook. Each draft waits on the Approvals page for your OK, and he keeps HubSpot, Pipedrive, Salesforce or his own leads list up to date.
+In Morning Telos, sales follow-ups belong to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. He replies to new leads, books calls on Google Calendar or Calendly and follows up from your Gmail or Outlook. He also keeps HubSpot, Pipedrive, Salesforce or his own leads list up to date.
 
 [[MANUAL]]
 

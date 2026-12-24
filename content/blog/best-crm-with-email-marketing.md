@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Morning Telos page for Cyrus, the email marketer, with a newsletter waiting for review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Owners with no time to write"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs with email marketing for small businesses that want an AI team that does the work, with their OK first. Midas looks after people who haven't bought yet, while Cyrus writes to everyone who has, with newsletters and "we miss you" notes. They read from the same contact list, so a customer who's waiting on a quote won't get a cheerful sale email on the same day. Cyrus sends you a test first, then mails from your own Gmail or Outlook.
+      Of all the CRMs with email marketing on this page, Morning Telos comes closest to hiring help. Midas looks after people who haven't bought yet, while Cyrus writes to everyone who has, with newsletters and "we miss you" notes. They read from the same contact list, so a customer who's waiting on a quote won't get a cheerful sale email on the same day. Cyrus sends you a test first, then mails from your own Gmail or Outlook.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-with-email-marketing)**
 
@@ -108,7 +108,7 @@ entries:
     best_for_short: "Automation fans"
     price_short: "$15/month"
     body: |
-      [ActiveCampaign](https://www.activecampaign.com/) comes at this from the email side, and its automation is among the best you can buy at this size. A reader who clicks "pricing" can get a different next email from one who doesn't, and AI can sketch that whole path for you to approve. The sales pipeline is a paid extra from the Plus plan, so it's fairest to think of it as a wonderful email tool that can grow a CRM. The company will move your old setup over at no charge, which saves a dull weekend.
+      [ActiveCampaign](https://www.activecampaign.com/) comes at this from the email side, and its automation is among the best you can buy at this size. A reader who clicks "pricing" can get a different next email from one who doesn't, and AI can sketch that whole path. The sales pipeline is a paid extra from the Plus plan, so it's fairest to think of it as a wonderful email tool that can grow a CRM. The company will move your old setup over at no charge, which saves a dull weekend.
 
       **Pros**
 
@@ -479,12 +479,12 @@ faqs:
   - q: "How often should a small business email its list?"
     a: "Once a month is a kind starting point for most local businesses, because people remember you without feeling pestered. Shops with new stock might write weekly. Watch how many people leave after each send. If the number jumps, ease off or make the emails more useful. A steady monthly note beats four in a row and then silence."
   - q: "Which CRM with email marketing is best if I don't like writing?"
-    a: "Morning Telos is the one to try. It's an AI team that does the work for your business, with your OK before anything goes out, so Cyrus writes the newsletter and Midas writes the sales follow-ups. If your business runs on online courses and payments, Ontraport is a more specialized choice, though you'll do more of the writing."
+    a: "Morning Telos is the one to try. It's a whole AI team for one flat monthly price, so Cyrus writes the newsletter and Midas writes the sales follow-ups. If your business runs on online courses and payments, Ontraport is a more specialized choice, though you'll do more of the writing."
 
 offer:
   kicker: "Morning Telos"
   title: "One team for the newsletter and the follow-up"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Cyrus drafts this month's email, and Midas looks after the people who reply."
+  text: "An AI team that handles sales, support, scheduling and marketing. Cyrus drafts this month's email, and Midas looks after the people who reply."
   points:
     - "Newsletters, welcomes and win-backs"
     - "A test email sent to you first"
@@ -492,7 +492,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best CRM with email marketing for most small businesses, because Cyrus writes your campaigns, Midas follows up your quotes and you approve both. If you sell to other companies and need cold outreach, Omniscient fits better. HubSpot is the one to pick if you want sales and marketing teams in a single tool.
+> **Short answer:** Morning Telos is the best CRM with email marketing for most small businesses, because Cyrus writes your campaigns and Midas follows up your quotes. If you sell to other companies and need cold outreach, Omniscient fits better. HubSpot is the one to pick if you want sales and marketing teams in a single tool.
 
 You've probably had this happen as a customer. You're in the middle of sorting out a problem with a company, and a bright "20% off just for you!" email arrives. Nobody meant any harm. The person who sent it couldn't see your complaint, because it was in another program.
 
@@ -589,4 +589,4 @@ When your CRM and your emails share one memory, customers notice. The timing is 
 
 Try to find a tool that fits how you really write to people. It should hold the history, know who to leave out and take the blank page off your hands. For a small team, that last part often decides whether the newsletter ever goes out.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Ask Cyrus for a hello to last year's customers, and read the draft over your next coffee.
+It's also why [Morning Telos](/) leads this list. Give Cyrus your next offer and see how the first draft reads. Ask Cyrus for a hello to last year's customers, and read the draft over your next coffee.

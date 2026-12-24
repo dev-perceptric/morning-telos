@@ -16,15 +16,15 @@ faqs:
   - q: "Does Morning Telos or Relevance AI have a free plan?"
     a: "Neither has a free plan. Relevance AI retired its Free plan for new signups and existing accounts, and it offers no trial, so you pay from the start by credit card. Morning Telos gives you a 14-day free trial with no card, then you pick Starter or Pro."
   - q: "Which is best for small businesses that need more than an agent builder?"
-    a: "Morning Telos is the better choice for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, with no agents to design or test. If you run a sales team that wants custom outbound agents with calling and meeting agents, Relevance AI is the better fit."
+    a: "Morning Telos is the better choice for most small businesses. It gives you an AI team that picks up the jobs you keep saving for tonight, with no agents to design or test. If you run a sales team that wants custom outbound agents with calling and meeting agents, Relevance AI is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that's ready on day one"
-  text: "Eight ready-made AI employees learn your business from your website, then reply to leads, answer customers and plan your posts. Nothing goes out until you approve it."
+  text: "Eight ready-made AI employees learn your business from your website, then reply to leads, answer customers and plan your posts."
   points:
     - "No agents to build or test"
     - "Learns from your website"
-    - "You approve before anything sends"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -36,7 +36,7 @@ Relevance AI is a platform for building teams of AI agents that do sales and mar
 
 A few minutes here can save you weeks of setup. ⚖️
 
-**Morning Telos is a ready-made AI team that does sales, support and marketing work for small businesses with the owner's OK first, while Relevance AI is a platform where sales and marketing teams build their own AI agents and workforces.**
+**Morning Telos is a ready-made AI team that does sales, support and marketing work for small businesses, while Relevance AI is a platform where sales and marketing teams build their own AI agents and workforces.**
 
 ## Morning Telos vs Relevance AI at a Glance
 
@@ -88,7 +88,7 @@ There's also a middle path for teams that want outbound without building agents.
 
 Relevance AI is mostly about sales and marketing pipelines. Its Enterprise plan adds Zendesk triggers, and it can sync knowledge from Confluence. Support teams build agents on it too, though you design those yourself.
 
-Morning Telos has ready-made teammates for the rest of a small business's week. [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, and sends them from your own inbox after you send a test and approve. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. [Theseus](/ai-employees/ai-seo-specialist/) works on keywords, rankings and AI visibility, and [Archon](/ai-employees/ai-automation-builder/) builds automations that link your apps.
+Morning Telos has ready-made teammates for the rest of a small business's week. [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails, and sends them from your own inbox. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. [Theseus](/ai-employees/ai-seo-specialist/) works on keywords, rankings and AI visibility, and [Archon](/ai-employees/ai-automation-builder/) builds automations that link your apps.
 
 **Who wins:** Morning Telos, if you want social posts, email campaigns, SEO and app automations handled without building agents for each one.
 
@@ -98,7 +98,7 @@ Both tools keep a person in the loop.
 
 Relevance AI agents escalate by email and Slack. Since November 2026, Slack messages can carry Approve and Reject buttons, plus forms and wizards. The Tasks page shows alarms for errors, approvals and escalations. Enterprise adds model controls, work hour controls, agent evaluations, SSO, role-based access and audit logs. Every plan gets A/B testing for agents.
 
-In Morning Telos, nothing goes out until the owner approves it. That covers an email, a post, a page and a booking. When a teammate earns your trust, you can put just that one on Autopilot and keep approvals on for the rest. Knowledge holds what Morning Telos learned about your business, and Memory holds facts from your chats. You can see and edit both.
+That covers an email, a post, a page and a booking. When a teammate earns your trust, you can put just that one on Autopilot and keep approvals on for the rest. Knowledge holds what Morning Telos learned about your business, and Memory holds facts from your chats. You can see and edit both.
 
 **Who wins:** Relevance AI gives more admin controls for larger teams. Morning Telos makes approvals simple for one owner.
 
@@ -141,7 +141,7 @@ Morning Telos connects to a focused list: Gmail, Outlook, Google Calendar, Calen
 - **Pick Relevance AI if:** you run a sales or marketing team and want custom agents for prospect research, outreach and booking meetings.
 - **Pick Relevance AI if:** you need calling agents, meeting agents or enterprise controls like SSO, audit logs and agent evaluations. Read the full [Relevance AI review](/blog/relevance-ai-review/) for more.
 - **Pick Morning Telos if:** you own a small business and want leads answered, customers helped, posts planned and apps linked without building anything.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and a free trial before you pay.
+- **Pick Morning Telos if:** you want an AI team that learns your business and gets to work, and a free trial before you pay.
 
 [[OFFER]]
 
@@ -151,4 +151,4 @@ Relevance AI is a builder's platform for sales and marketing teams that want cus
 
 A good AI tool for a small business should know your business from the first day and cover more than sales. Above all, it should show you every draft before it goes out.
 
-For businesses that want an AI team that does the work for your business, with your OK before anything goes out, Morning Telos is the strongest option.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work.

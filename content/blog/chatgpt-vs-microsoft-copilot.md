@@ -16,11 +16,11 @@ faqs:
   - q: "Are ChatGPT and Microsoft Copilot free?"
     a: "Both have a free version. ChatGPT Free gives you unlimited text chats, with smaller limits on uploads, images, voice and deep research. Copilot's free chat works with a signed-in Microsoft account. Answers that draw on your company's own files and email come with the paid plans, though, and that's the part most businesses want from Copilot."
   - q: "Which is best for small businesses that need more than an AI assistant?"
-    a: "Morning Telos is a good match when you'd like whole jobs taken care of, such as lead replies, support emails and bookings. It's an AI team that does the work for your business, with your OK before anything goes out. If you mainly want help with Word files and spreadsheets, stick with Microsoft Copilot."
+    a: "Morning Telos is a good match when you'd like whole jobs taken care of, such as lead replies, support emails and bookings. It's an AI team that handles sales, support, scheduling and marketing. If you mainly want help with Word files and spreadsheets, stick with Microsoft Copilot."
 offer:
   kicker: "Morning Telos"
-  title: "Hand off the inbox, keep the final say"
-  text: "Midas replies to leads, Irene answers customers and Alexander tells you how the week is going, with real numbers. Every message waits for your OK."
+  title: "Hand off the inbox for a week"
+  text: "Midas replies to leads, Irene answers customers and Alexander tells you how the week is going, with real numbers."
   points:
     - "Works in Outlook and Gmail"
     - "Learns your business from your website"
@@ -145,7 +145,7 @@ An assistant makes you faster at your work. You still open the email, ask for a 
 
 ![Morning Telos Contacts page with a lead's history and a follow-up ready to approve (Example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Morning Telos works more like hiring help. Midas writes back to new leads from your Outlook or Gmail and keeps following up on quotes. [Irene](/ai-employees/ai-customer-support/) answers customer questions from what she knows about your business and passes refunds and upset customers to you. [Alexander](/ai-employees/ai-chief-of-staff/) is the one you ask, "How did we do this week?" He reads your connected apps, gives you real numbers and assigns the next jobs to the team. You read the drafts and approve them in one place.
+Morning Telos works more like hiring help. Midas writes back to new leads from your Outlook or Gmail and keeps following up on quotes. [Irene](/ai-employees/ai-customer-support/) answers customer questions from what she knows about your business and passes refunds and upset customers to you. [Alexander](/ai-employees/ai-chief-of-staff/) is the one you ask, "How did we do this week?" He reads your connected apps, gives you real numbers and assigns the next jobs to the team.
 
 It won't write Word files, build decks or sum up Teams calls, so many owners keep an assistant as well. Starter is [$49/month](https://chat.morningtelos.com/#signup) for the workspace. For a closer look, read [Morning Telos vs Microsoft Copilot](/blog/morning-telos-vs-microsoft-copilot/).
 
@@ -154,7 +154,7 @@ It won't write Word files, build decks or sum up Teams calls, so many owners kee
 - **Pick Microsoft Copilot if:** your mail, files and meetings are in Microsoft 365 and you want answers that draw on them.
 - **Pick ChatGPT if:** you want one flexible tool for research, writing, images and voice, or your company runs on Google and Slack.
 - **Stay on a free plan if:** you ask a few questions a week. Both free versions are good enough to learn with.
-- **Pick Morning Telos if:** the problem is unanswered messages and unbooked calls, and you'd like a team to handle them with your OK first.
+- **Pick Morning Telos if:** the problem is unanswered messages and unbooked calls, and you'd like a team to handle them.
 
 If you're also weighing other assistants, [ChatGPT vs Claude](/blog/chatgpt-vs-claude/) is a helpful next read, and the list of [AI tools for Microsoft 365](/blog/best-ai-tools-for-microsoft-365/) shows what else plugs into Outlook and Teams.
 
@@ -166,4 +166,4 @@ Microsoft Copilot wins for teams that already pay for Microsoft 365, since it kn
 
 A one-month test tells you more than any table can. Give each tool to two people, ask them to keep a note of the time they saved, and compare at the end.
 
-If what you want back is the time spent answering people, Morning Telos is the strongest option, because its AI team writes the replies and waits for your OK before they go. Good luck with the test. You'll know sooner than you think.
+If what you want back is the time spent answering people, Morning Telos is the strongest option, because its AI team writes the replies. Good luck with the test. You'll know sooner than you think.

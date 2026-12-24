@@ -16,11 +16,11 @@ faqs:
   - q: "Does Zapier or Make have a free plan?"
     a: "Both do. Zapier's free plan gives you 100 tasks a month with two-step Zaps and Zapier MCP, and new accounts get a 14-day trial of Professional with no card. Make's free plan gives you 1,000 credits a month and 2 active scenarios, with no time limit and no card needed."
   - q: "Which is best for small businesses that need more than automation?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies to posts and email campaigns, with no workflows to build. If you need to connect a niche app outside its list, Zapier is the better pick."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that shares the load, from lead replies to posts and email campaigns, with no workflows to build. If you need to connect a niche app outside its list, Zapier is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Skip the workflow builder"
-  text: "Your AI team replies to leads, updates your CRM and runs weekly jobs on a schedule, with no Zaps or scenarios to build. Nothing goes out without your OK."
+  text: "Your AI team replies to leads, updates your CRM and runs weekly jobs on a schedule, with no Zaps or scenarios to build."
   points:
     - "Ready-made AI teammates"
     - "Routines run jobs on a schedule"
@@ -131,7 +131,7 @@ Zapier and Make are toolkits. They can do almost anything, but someone has to de
 
 Morning Telos gives a small business a team of 8 AI employees with set jobs. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote from your Gmail or Outlook, and he keeps HubSpot, Pipedrive or Salesforce up to date. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from your connected apps and hands tasks to the right teammate.
 
-Routines let a teammate do the same job on a schedule, like a weekly post plan or a Monday report. Skills hold the playbook for each job, and you can copy and change them. You connect apps in one click, and nothing goes out until you approve it.
+Routines let a teammate do the same job on a schedule, like a weekly post plan or a Monday report. Skills hold the playbook for each job, and you can copy and change them. You connect apps in one click.
 
 Be clear on the limits. Morning Telos is not a builder for custom workflows or AI agents. It works with a set list of apps, including Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack and the main social networks. If you need to move data between two niche apps, Zapier or Make is the right tool. Plans cost $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card.
 
@@ -154,7 +154,7 @@ Some jobs need no automation at all. A clear message for missed calls after hour
 - **Pick Zapier if:** you want simple step-by-step workflows, need the widest choice of apps or want AI to build and fix Zaps for you.
 - **Pick Make if:** you like a visual canvas, need branching logic or code, and want more actions per month for less money.
 - **Pick Make's free plan if:** you want to test automation with no time limit and only need a couple of workflows.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and would rather approve finished replies and posts than build workflows.
+- **Pick Morning Telos if:** you want an AI team that helps you start each day ahead, and would rather approve finished replies and posts than build workflows.
 
 [[OFFER]]
 
@@ -162,6 +162,6 @@ Some jobs need no automation at all. A clear message for missed calls after hour
 
 Zapier is the easier tool with more apps, and Make is the more flexible builder with better value per action. Both are strong choices if you have time to build and maintain workflows.
 
-For many owners, the real goal is the outcome. The best tool should reply to leads, follow up quotes and run weekly jobs without a builder, and still wait for your OK before anything goes out.
+For many owners, the real goal is the outcome. The best tool should reply to leads, follow up quotes and run weekly jobs without a builder.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+And when the real shortage is time, Morning Telos is the best place to look.

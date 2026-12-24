@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "The approvals page in Morning Telos, where a quote follow-up waits for the owner to say yes (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Owners who want to check each send"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email automation tools for small businesses that want an AI team that does the work, with their OK first. Instead of only firing off emails you wrote months ago, its AI employees notice who's due a message, write it fresh and link your apps so leads don't sit in a form, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want follow-up done without hiring or juggling several tools.
+      Morning Telos is for small businesses that like the idea of email automation tools but don't have time to run another app. Where many tools stop at firing off emails you wrote months ago, its AI employees notice who's due a message, write it fresh and link your apps so leads don't sit in a form. It's a comfortable fit for owners who want follow-up done.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-automation-tools)**
 
@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - No timers for long sequences yet, so later emails wait for your OK
+      - No timers for long email sequences yet
       - Doesn't react to abandoned carts or page visits
 
       **Pricing**
@@ -482,11 +482,11 @@ faqs:
   - q: "Can automated emails still sound personal?"
     a: "Yes, and small details do most of the work. Write as you'd write to one customer, use their first name once and mention the thing they did. Send from a real address so they can answer. It also helps to reread your automations every few months, because the wording ages faster than you'd think."
   - q: "Which tool is best if I don't want emails going out unchecked?"
-    a: "Morning Telos is made for that. It's an AI team that does the work for your business, with your OK before anything goes out, so you see every draft first. It also builds automations between your apps and tests them before you switch them on. If you want long timed sequences, ActiveCampaign is the better match."
+    a: "Morning Telos is made for that. It's an AI team that takes real work off your plate, so you see every draft first. It also builds automations between your apps and tests them before you switch them on. If you want long timed sequences, ActiveCampaign is the better match."
 offer:
   kicker: "Morning Telos"
-  title: "Follow-up that waits for your yes"
-  text: "Your AI team spots who needs an email, writes it and puts it in front of you. Approve it with a tap, and it goes out from your own address."
+  title: "Follow-up that sounds like you"
+  text: "Your AI team spots who needs an email, writes it and puts it in front of you."
   points:
     - "Welcome, quote and win-back emails drafted"
     - "Automations between the apps you already use"
@@ -494,7 +494,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email automation tool for most small businesses is Morning Telos, because its AI team notices who needs a message, writes it and waits for your OK. It doesn't run long timed sequences yet. If you want emails that go out on a schedule with nobody watching, choose ActiveCampaign, or Claritia for an easier setup.
+> **Short answer:** The best email automation tool for most small businesses is Morning Telos, because its AI team notices who needs a message and writes it. It doesn't run long timed sequences yet. If you want emails that go out on a schedule with nobody watching, choose ActiveCampaign, or Claritia for an easier setup.
 
 Someone fills in your contact form at 9 pm. By morning they've heard back from two other businesses, and you're reading their message over coffee.
 
@@ -506,7 +506,7 @@ Tonight's 9 pm message could already have an answer waiting. 🌙
 
 **An email automation tool is software that sends the right email by itself when something happens, such as a signup, a purchase or a quote that never got an answer.** The thing that starts it is called a trigger. The emails and waits that come after it are usually called a workflow, a flow or a journey, and all three words mean the same thing.
 
-There's more than one style of automation here. Platforms like ActiveCampaign run a fixed series on a timer. Connectors like Zapier pass information between apps. Morning Telos works more like a colleague who prepares each email and checks with you.
+There's more than one style of automation here. Platforms like ActiveCampaign run a fixed series on a timer. Connectors like Zapier pass information between apps. Morning Telos works more like a colleague who prepares each email.
 
 Most tools include:
 
@@ -524,7 +524,7 @@ Following up by memory works until you get busy, and busy weeks are when the mos
 - **A reply in minutes:** People hear from you while they're still thinking about their question.
 - **The same care for everyone:** Your tenth new customer of the week gets the same warm welcome as the first.
 - **Quiet customers noticed:** A tool can spot who hasn't been back in months, which is hard to do from memory.
-- **A person still in charge:** With Morning Telos, each message is written for you and waits for approval, so automation never means losing your voice.
+- **A person still in charge:** With Morning Telos, each message is written for you, so automation never means losing your voice.
 
 ## 15 Best Email Automation Tools in 2027!
 
@@ -591,4 +591,4 @@ Good automation feels like good manners. People get an answer quickly, and nobod
 
 If your worry is sending something you'd never say, you'll want a tool that checks with you.
 
-That is why [Morning Telos](/) stands out. It writes each email for the moment and shows it to you first. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try handing it the one follow-up you always forget. Here's to waking up with nothing left unanswered.
+That's how [Morning Telos](/) earned the top spot. It writes each email for the moment. It's the closest thing here to an email marketer on your team. Try handing it the one follow-up you always forget. Here's to waking up with nothing left unanswered.

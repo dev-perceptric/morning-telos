@@ -16,11 +16,11 @@ faqs:
   - q: "Do Sintra AI and Marblism offer a free trial?"
     a: "No, both ask you to pay first and give you a refund window instead. Sintra's is 14 days and Marblism's is 7 days. Set aside time in the first week to test your two most important jobs, because a refund window only helps if you've used the thing before it closes."
   - q: "Which is best for small businesses that need more than content and calls?"
-    a: "Morning Telos is a strong choice when leads and customer emails are what slip. It's an AI team that does the work for your business, with your OK before anything goes out, and it works inside the inbox, calendar and CRM you already have. If a ringing phone is your biggest worry, Marblism is the better tool for that."
+    a: "Morning Telos is a strong choice when leads and customer emails are what slip. It's an AI team that keeps things moving while you're busy, and it works inside the inbox, calendar and CRM you already have. If a ringing phone is your biggest worry, Marblism is the better tool for that."
 offer:
   kicker: "Morning Telos"
   title: "Eight teammates, one flat price"
-  text: "Midas answers new leads, Irene looks after customer emails and Alexander tells you what needs you today. You approve the work, and nothing goes out without your OK."
+  text: "Midas answers new leads, Irene looks after customer emails and Alexander tells you what needs you today."
   points:
     - "Works in the inbox and CRM you already use"
     - "Follows up every quote for you"

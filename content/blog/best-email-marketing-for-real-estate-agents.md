@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "The Contacts page in Morning Telos showing one lead's follow-up history (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "Solo agents who hate admin"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for real estate agents that want an AI team that does the work, with their OK first. Instead of only blasting a template, its AI employees write your monthly note, reply to buyer and seller questions and offer times for a showing, and nothing goes out until the owner approves it. That makes it a strong fit for agents who spend their days in the car and their evenings catching up on email.
+      What sets Morning Telos apart from other email marketing tools is that it brings its own staff. Its AI employees write your monthly note, reply to buyer and seller questions and offer times for a showing. It suits agents who spend their days in the car and their evenings catching up on email.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-real-estate-agents)**
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-real-estate-agents)
       - Pro: $149/month
-    best_for: "Solo agents and small teams that want follow-up and a monthly note handled, with a final say on both."
+    best_for: "Solo agents and small teams that want follow-up and a monthly note handled."
   - name: "Follow Up Boss"
     url: "https://www.followupboss.com/"
     shot: /img/blog/shots/followupboss.webp
@@ -339,13 +339,13 @@ faqs:
   - q: "Do I need a real estate CRM or an email tool?"
     a: "It depends on where your deals come from. If you buy leads or run ads, a CRM such as Follow Up Boss helps you reply fast and keep track. If most of your work comes from friends and past clients, an email tool with a tidy contact list may be enough for now. You can add the other later."
   - q: "What should a real estate email include?"
-    a: "Start with something the reader can use, like what homes on their side of town sold for. Add one photo, one link and your name, license details and brokerage. A clear way to unsubscribe is required too. Morning Telos can draft the note in your voice, then wait for you to check the numbers."
+    a: "Start with something the reader can use, like what homes on their side of town sold for. Add one photo, one link and your name, license details and brokerage. A clear way to unsubscribe is required too. Morning Telos can draft the note in your voice."
   - q: "Which tool is best for agents who need more than newsletters?"
-    a: "Morning Telos is a good match. It's an AI team that does the work for your business, with your OK before anything goes out, so your monthly note, lead replies and showing times are drafted while you're out with clients. If you only want homeowners to get a monthly value report, Homebot is a neat choice for that one job."
+    a: "Morning Telos is a good match. It's an AI team that shares the load, so your monthly note, lead replies and showing times are drafted while you're out with clients. If you only want homeowners to get a monthly value report, Homebot is a neat choice for that one job."
 offer:
   kicker: "Morning Telos"
   title: "Follow-up that happens while you're at a showing"
-  text: "Cyrus writes your monthly note, Midas drafts lead replies and Cleo finds a time that works. You approve each one from your phone, and nothing goes out without your OK."
+  text: "Cyrus writes your monthly note, Midas drafts lead replies and Cleo finds a time that works."
   points:
     - "A monthly update in your own voice"
     - "Lead replies ready to check"
@@ -353,7 +353,7 @@ offer:
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most solo real estate agents is Morning Telos, because its AI team writes your updates, drafts lead replies and offers showing times, with your OK first. For a team with leads coming in from many sources, Follow Up Boss is a good pick.
+> **Short answer:** The best email marketing tool for most solo real estate agents is Morning Telos, because its AI team writes your updates, drafts lead replies and offers showing times. For a team with leads coming in from many sources, Follow Up Boss is a good pick.
 
 The couple you helped buy their first place in 2019 just put it on the market. You found out from the sign in their yard, and it had someone else's name on it. They liked you. You had both lost touch, and the other agent had sent a postcard that week.
 
@@ -460,4 +460,4 @@ Real estate runs on memory. People hire the agent who comes to mind, and email i
 
 Follow Up Boss is hard to beat for heavy lead flow, and IXACT Contact takes good care of past clients. What most agents run out of is time to write and reply.
 
-That is why [Morning Telos](/) stands out. You get an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Why not write to one past client today?
+That's where [Morning Telos](/) comes in. You get an AI team that handles sales, support, scheduling and marketing. If the newsletter has been on your list since spring, hand it to Cyrus. Why not write to one past client today?

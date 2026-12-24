@@ -16,11 +16,11 @@ faqs:
   - q: "What are the best Mailchimp alternatives?"
     a: "MailerLite is lighter and costs less for most lists. Brevo suits people with many contacts and few emails, because it charges for what you send. Klaviyo is built for online stores. If you'd like the campaign written for you, try Morning Telos. Our [Mailchimp alternatives](/blog/mailchimp-alternatives/) guide covers 15 options in detail."
   - q: "Is there something easier than Mailchimp for a busy owner?"
-    a: "Yes, have a look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. You tell Cyrus your news in a chat, and he writes the email, sends a test and mails your customers once you approve. If you enjoy designing newsletters with photos and columns, Mailchimp gives you far more control."
+    a: "Yes, have a look at Morning Telos. It's an AI team that helps you start each day ahead. You tell Cyrus your news in a chat, and he writes the email, sends a test and mails your customers. If you enjoy designing newsletters with photos and columns, Mailchimp gives you far more control."
 offer:
   kicker: "Morning Telos"
   title: "Your news in, a finished email out"
-  text: "Type one line to Cyrus, like 'We have openings next week.' He writes the email in your voice and shows it to you before anyone else sees it."
+  text: "Type one line to Cyrus, like 'We have openings next week.' He writes the email in your voice."
   points:
     - "No templates to wrestle with"
     - "Welcome and win-back emails too"
@@ -138,7 +138,7 @@ It's a less natural fit if you have thousands of contacts and only a little to s
 
 Owners usually start looking around when the bill grows or the newsletters stop. Your best next step depends on which of those sounds like you.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-backs, then sends them from your own Gmail or Outlook once you've approved a test. It's $49/month after a 14-day free trial with no card. Emails go out a few at a time, so it's made for lists of people who know you. For a designed newsletter to 20,000 readers, stay with a bulk sender like Mailchimp.
+1. **[Morning Telos](/)**: A whole AI team for one flat monthly price. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-backs, then sends them from your own Gmail or Outlook. It's $49/month after a 14-day free trial with no card. Emails go out a few at a time, so it's made for lists of people who know you. For a designed newsletter to 20,000 readers, stay with a bulk sender like Mailchimp.
 2. **[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailchimp-review)**: Made by the team behind Morning Telos for people who run whole campaigns. Give it a goal, such as filling a spring workshop, and it drafts the emails, posts and form together for you to review. Growth is $49/month for 10,000 emails, and you can bring your list over from Mailchimp.
 3. **[MailerLite](https://www.mailerlite.com/)**: A calmer editor and lower prices, from [$12/month](https://www.mailerlite.com/pricing). It doesn't charge for people who've unsubscribed.
 4. **[Klaviyo](https://www.klaviyo.com/)**: The better choice for an online store that wants emails based on what people browse and buy, from [$20/month](https://www.klaviyo.com/pricing). See [Mailchimp vs Klaviyo](/blog/mailchimp-vs-klaviyo/) for a closer comparison.
@@ -153,6 +153,6 @@ Owners usually start looking around when the bill grows or the newsletters stop.
 
 Mailchimp has earned its place. It connects to nearly everything, and it's pleasant to design in. If you have a modest list and someone who'll write, Standard is a sensible place to begin.
 
-Follow the one-week plan and see how Friday goes. If the email went out, you've found your tool. If it didn't, the writing is what needs help. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+Follow the one-week plan and see how Friday goes. If the email went out, you've found your tool. If it didn't, the writing is what needs help. Morning Telos is an AI team that keeps the follow-up and the marketing moving.
 
 Your customers already like you. One short, friendly email this month is a lovely way to remind them.

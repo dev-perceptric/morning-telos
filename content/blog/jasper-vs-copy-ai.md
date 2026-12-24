@@ -16,11 +16,11 @@ faqs:
   - q: "Does Jasper or Copy.ai have a free plan?"
     a: "Neither tool has a free plan. Jasper offers a 7-day free trial of its Pro plan, so you can test Brand Voice and the agents before you pay. Copy.ai starts with its paid Chat plan at $29/month for 5 seats, and you can upgrade or downgrade at any time."
   - q: "Which is best for small businesses that need more than an AI writer?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, so emails get sent and posts get scheduled after you approve them. If you need one brand voice across a big marketing team in many languages, Jasper is the better pick."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that shares the load, so emails get sent and posts get scheduled. If you need one brand voice across a big marketing team in many languages, Jasper is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Get your marketing written and sent"
-  text: "Cyrus writes your email campaigns and Leo writes and schedules your posts, both in your voice. Nothing goes out without your OK."
+  text: "Cyrus writes your email campaigns and Leo writes and schedules your posts, both in your voice."
   points:
     - "Emails sent from your own inbox"
     - "Posts scheduled to 8 networks"
@@ -128,7 +128,7 @@ Jasper and Copy.ai both write drafts. You still copy each one into your email to
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos gives a small business a team of 8 AI employees that write the work and then do it. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns, welcome emails, win-back emails and follow-ups in your voice. He sends them from your own Gmail or Outlook, a few at a time, after you send yourself a test and approve. [Leo](/ai-employees/ai-social-media-manager/) writes and schedules your social posts. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations, and turns each one on only after you approve.
+Morning Telos gives a small business a team of 8 AI employees that write the work and then do it. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns, welcome emails, win-back emails and follow-ups in your voice. He sends them from your own Gmail or Outlook, a few at a time. [Leo](/ai-employees/ai-social-media-manager/) writes and schedules your social posts. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations, and turns each one on.
 
 You don't need to know which teammate to ask. Tell [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), what you need, and he hands it to the right one. At sign-up, Morning Telos reads your website to learn your services, prices and tone, and keeps it all in Knowledge, which you can edit.
 
@@ -141,7 +141,7 @@ If a page on your own site needs new words, these about us page templates show w
 - **Pick Jasper if:** you run a marketing team that needs strict brand rules, several audiences, image tools and content in 30+ languages.
 - **Pick Copy.ai if:** you want a low-cost AI chat that up to five people can share, with access to several AI models, and you may grow into sales workflows on Enterprise.
 - **Pick Jasper Pro if:** you are one marketer who wants ready-made agents and a browser extension.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so your emails get sent and your posts get scheduled after you approve them.
+- **Pick Morning Telos if:** you want an AI team that helps you start each day ahead, so your emails get sent and your posts get scheduled.
 
 [[OFFER]]
 
@@ -149,6 +149,6 @@ If a page on your own site needs new words, these about us page templates show w
 
 Jasper is the more complete marketing writer, with brand controls, agents and images. Copy.ai is the cheaper way to give a small team AI chat, with workflows on its larger plan.
 
-For a busy owner, the bar should be higher than a good draft. The best tool learns your business, writes in your voice and then sends the email or schedules the post, with your OK first.
+For a busy owner, the bar should be higher than a good draft. The best tool learns your business, writes in your voice and then sends the email or schedules the post.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+For an owner who needs help more than features, Morning Telos is the strongest pick.

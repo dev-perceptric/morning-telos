@@ -16,11 +16,11 @@ faqs:
   - q: "Does Jasper or Writesonic have a free plan?"
     a: "Neither has a free plan. Both give you a 7-day free trial, and both ask for a card. Writesonic may show a temporary $1 hold on your card. Each also offers a refund in the first 7 days. For Jasper, you email support to ask for it after you set your account to cancel."
   - q: "Which is best for small businesses that need more than an AI writer?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus checks how AI chatbots answer questions about your field and plans the content, and Cyrus sends your emails. If you want to track hundreds of AI questions with site audits, Writesonic goes deeper."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that works in the email, calendar and CRM you already use. Theseus checks how AI chatbots answer questions about your field and plans the content, and Cyrus sends your emails. If you want to track hundreds of AI questions with site audits, Writesonic goes deeper."
 offer:
   kicker: "Morning Telos"
   title: "Get found in AI answers, then get the work sent"
-  text: "Theseus tracks how AI chatbots answer questions about your field and plans the content, and Cyrus sends the emails. Nothing goes out without your OK."
+  text: "Theseus tracks how AI chatbots answer questions about your field and plans the content, and Cyrus sends the emails."
   points:
     - "AI answers checked for you"
     - "A content plan for search"
@@ -151,7 +151,7 @@ Jasper writes your content, and Writesonic tells you how AI chatbots see you. Ei
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos gives a small business a team of 8 AI employees. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, does keyword research, plans content, tracks rankings and checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions people ask about your field. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and follow-ups and sends them from your own Gmail or Outlook after you approve a test.
+Morning Telos gives a small business a team of 8 AI employees. [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, does keyword research, plans content, tracks rankings and checks how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews answer the questions people ask about your field. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and follow-ups and sends them from your own Gmail or Outlook.
 
 You don't have to know which teammate to ask. Tell [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), what you need this week, and he hands each task to the right one. At sign-up, Morning Telos reads your website to learn your services, prices and tone.
 
@@ -165,7 +165,7 @@ To get articles written as well, you could pair your AI team with [Arrowsterr](h
 - **Pick Jasper Pro if:** you're one marketer who wants ready-made agents and a browser extension at the lowest entry price.
 - **Pick Writesonic if:** AI chatbots rarely mention your brand and you want daily tracking, site audits and researched SEO articles in one tool.
 - **Pick Writesonic if:** you publish on WordPress or a headless CMS and want articles to land there directly.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from AI search tracking to app automations and sent emails.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, from AI search tracking to app automations and sent emails.
 
 Comparing Jasper with a different kind of writer? The [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) comparison looks at a tool built for shared chat and sales workflows.
 
@@ -175,6 +175,6 @@ Comparing Jasper with a different kind of writer? The [Jasper vs Copy.ai](/blog/
 
 Jasper and Writesonic used to compete on drafts. Today Jasper is a marketing content platform built around brand control, and Writesonic is an AI search visibility platform with an article writer inside.
 
-For a small business, the bar is higher than either job alone. The best tool learns your business, spots where you're missing from AI answers, plans the fix and then gets the emails and posts out, with your OK first.
+For a small business, the bar is higher than either job alone. The best tool learns your business, spots where you're missing from AI answers, plans the fix and then gets the emails and posts out.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If you'd like a team to go with your tools, start with Morning Telos.

@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Mailchimp have a free plan?"
     a: "Mailchimp does. It's free for up to 250 contacts and 500 emails a month, with Mailchimp branding on your messages. Morning Telos has a 14-day free trial with no card and no free plan after that. If you've only got a small list and enjoy writing, Mailchimp Free is a lovely place to begin."
   - q: "Which is best for small businesses that need more than newsletters?"
-    a: "Morning Telos is worth trying first. It's an AI team that does the work for your business, with your OK before anything goes out, so it covers quote follow-ups, customer questions, booking and social posts as well as email. If polished newsletters are the whole job, Mailchimp gives you better design tools for the money."
+    a: "Morning Telos is worth trying first. It's an AI team that shares the load, so it covers quote follow-ups, customer questions, booking and social posts as well as email. If polished newsletters are the whole job, Mailchimp gives you better design tools for the money."
 offer:
   kicker: "Morning Telos"
   title: "The note you'd write if you had an hour"
@@ -32,11 +32,11 @@ offer:
 
 Picture a small framing shop in May. Graduates are carrying their diplomas home in cardboard tubes, 620 past customers would love a reminder, and the owner is at the bench cutting mats. The email never goes out, and by July the tubes are in a closet.
 
-[Mailchimp](https://mailchimp.com/) would give that owner a good-looking template and a way to send it. Morning Telos would give her Cyrus, an AI email marketer who writes the message himself and waits for her to say yes.
+[Mailchimp](https://mailchimp.com/) would give that owner a good-looking template and a way to send it. Morning Telos would give her Cyrus, an AI email marketer who writes the message himself.
 
 Both can fill the shop. We'll follow the diploma email through each one, from the first idea to the replies the next morning, so you can see which half of the work you'd like off your plate. 🎓
 
-**Mailchimp is an email marketing platform for designing newsletters and automated emails that you write, while Morning Telos is an AI team that writes emails to your customers, sends them from your own inbox after you approve and helps you answer the people who write back.**
+**Mailchimp is an email marketing platform for designing newsletters and automated emails that you write, while Morning Telos is an AI team that writes emails to your customers, sends them from your own inbox and helps you answer the people who write back.**
 
 ## Morning Telos vs Mailchimp at a Glance
 
@@ -172,4 +172,4 @@ Mailchimp gives you a beautiful place to make an email. If you have the hour to 
 
 If the hour never comes, look for help that can write the email, send it from an address people recognize and stay around for the replies. Those replies are where the diploma turns into a framing job.
 
-[Morning Telos](/) was made for that kind of owner: an AI team that does the work for your business, with your OK before anything goes out. Try writing one line today about what your customers could use this month. It'll start a good email in either tool.
+[Morning Telos](/) was made for that kind of owner: an AI team for the work that piles up while you're with customers. Try writing one line today about what your customers could use this month. It'll start a good email in either tool.

@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Podium?"
     a: "Start on Core and add Phones only for the people who take calls. Count the phone numbers and bulk texts you really need. Ask whether paying yearly upfront lowers the price, and whether the $500 phones fee can be waived. Put your renewal date in your calendar so you can give 30 days' notice if you need to."
   - q: "What is a good option for small businesses that need more than lead texting?"
-    a: "Morning Telos is a strong option. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to emails and posts. Starter is $49/month after a 14-day free trial. If you only want review requests by text with no contract, NiceJob starts at $95/month."
+    a: "Morning Telos is a strong option. It gives you a whole AI team for one flat monthly price, from lead replies and quote follow-ups to emails and posts. Starter is $49/month after a 14-day free trial. If you only want review requests by text with no contract, NiceJob starts at $95/month."
 offer:
   kicker: "Morning Telos"
   title: "Know your price before you start"
-  text: "Morning Telos publishes its prices and bills monthly. Its AI team replies to leads, follows up quotes and writes your emails, and nothing goes out without your OK."
+  text: "Morning Telos publishes its prices and bills monthly. Its AI team replies to leads, follows up quotes and writes your emails."
   points:
     - "Starter $49/month, Pro $149/month"
     - "8 AI employees on every plan"
-    - "You approve before anything sends"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -211,4 +211,4 @@ Podium Core is $399/month and Pro is $599/month. Phone seats, the $500 Phones fe
 
 Before you sign, get an itemized quote, ask whether billing is monthly or yearly and note the date your 12-month term renews.
 
-If you'd rather see the full price upfront and pay month by month, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you'd rather see the full price upfront and pay month by month, Morning Telos is worth a look. It is an AI team that learns your business and gets to work.

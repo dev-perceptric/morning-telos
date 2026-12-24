@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas waiting for the owner's OK (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who also do the selling"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI sales assistants for small businesses that want an AI team that does the work, with their OK first. Instead of only reminding you to write back, its AI employees draft the reply to a new lead and the nudge on an old quote, then put the call on your calendar. Nothing goes out until the owner approves it. That makes it a strong fit for owners who sell between other jobs and want every conversation to keep moving.
+      Plenty of AI sales assistants give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Its AI employees draft the reply to a new lead and the nudge on an old quote, then put the call on your calendar. It works best for owners who sell between other jobs and want every conversation to keep moving.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-assistant)**
 
@@ -26,7 +26,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) drafts lead replies and quote follow-ups
       - [Cleo](/ai-employees/ai-scheduling-assistant/) finds a time and books the call
       - Your edits teach the team how you talk
-      - Every email waits for your yes
+      - Runs regular jobs on the days you choose
       - Six more AI employees come at the same price
 
       **Cons**
@@ -449,11 +449,11 @@ faqs:
   - q: "Will customers know that AI wrote my email?"
     a: "Usually it depends on how much you check. A draft with a wrong detail or a stiff opening gives itself away, while one you've read and touched up sounds like you. It helps to teach the tool with real emails you've sent. If a customer ever asks whether you use AI, an honest yes is the best answer."
   - q: "Which AI sales assistant is best for a business that needs more than call notes?"
-    a: "Morning Telos is a strong pick. It's an AI team that does the work for your business, with your OK before anything goes out, so lead replies, bookings, support and marketing are covered for one flat price. If all you want is notes from video calls, Fathom does that one job beautifully and has a free plan."
+    a: "Morning Telos is a strong pick. It's an AI team that picks up the jobs you keep saving for tonight, so lead replies, bookings, support and marketing are covered for one flat price. If all you want is notes from video calls, Fathom does that one job beautifully and has a free plan."
 offer:
   kicker: "Morning Telos"
   title: "A sales assistant who writes the next email"
-  text: "Midas drafts replies to new leads and follow-ups on open quotes, and Cleo books the call. You read, tweak and approve, and nothing goes out without your OK."
+  text: "Midas drafts replies to new leads and follow-ups on open quotes, and Cleo books the call."
   points:
     - "Lead replies drafted within minutes"
     - "Quote follow-ups planned for you"
@@ -461,7 +461,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** For most small business owners, the best AI sales assistant is Morning Telos, because it writes the reply, books the call and chases the quote, then waits for your OK. If you mainly need notes from video calls, start with Fathom's free plan. Teams that already keep everything in HubSpot will get the most from Breeze.
+> **Short answer:** For most small business owners, the best AI sales assistant is Morning Telos, because it writes the reply, books the call and chases the quote. If you mainly need notes from video calls, start with Fathom's free plan. Teams that already keep everything in HubSpot will get the most from Breeze.
 
 The call went well. She liked the idea, asked for numbers and said Friday would be fine. Then a delivery turned up, two people were off sick, and on Monday you found her name on the back of a receipt.
 
@@ -493,7 +493,7 @@ Selling is a small part of a seller's day. The rest is looking things up, typing
 - **Warm preparation:** Two lines on who you're meeting and what they asked last time can change how the first minute goes.
 - **Notes you can trust:** The budget, the deadline and the name of the business partner are written down, even if you forget.
 - **A reply while it's fresh:** A draft waiting for you after lunch is easier to send than a blank page at nine at night.
-- **Someone minding the open quotes:** In Morning Telos, Midas checks which quotes went silent and drafts a friendly nudge for each, so all you do is read and approve.
+- **Someone minding the open quotes:** In Morning Telos, Midas checks which quotes went silent and drafts a friendly nudge for each.
 
 ## 14 Best AI Sales Assistants in 2027!
 
@@ -514,7 +514,7 @@ It's tempting to compare features until your eyes hurt. A kinder way is to notic
 - **Before the call:** If you walk into meetings cold, look at LinkedIn Sales Navigator for research on business buyers, or HubSpot Breeze and Attio when the history is in your CRM.
 - **During the call:** If you can't listen and write at the same time, Fathom or Clarify will take the notes.
 - **Right after the call:** If follow-ups are your weak spot, Fyxer AI keeps the list of promises, and Lindy gets the recap ready.
-- **Between calls:** If leads and quotes cool off while you're busy, that's the gap Morning Telos fills. Midas drafts the message, and you approve it from wherever you are.
+- **Between calls:** If leads and quotes cool off while you're busy, that's the gap Morning Telos fills. Midas drafts the message.
 - **On the phone list:** If you call people all day, Close puts the assistant next to the dialer.
 
 A pair can work nicely too. For example, a free notetaker plus an assistant that writes to leads will cover most of a small company's sales day.
@@ -557,4 +557,4 @@ A good sales assistant leaves you with fewer things to remember, so customers he
 
 The best one should do more than remind you. It should write in your voice, book the time, know your real prices and wait for a yes before anyone hears from it.
 
-That is why [Morning Telos](/) stands out. It answers leads with [Midas](/ai-employees/ai-sales-rep/) and fills your calendar with Cleo in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try handing it one old quote today and see what comes back. We're cheering for you.
+That's where [Morning Telos](/) comes in. It answers leads with [Midas](/ai-employees/ai-sales-rep/) and fills your calendar with Cleo in one place. Every lead gets a reply and every quote gets a follow-up, even in your busiest week. Try handing it one old quote today and see what comes back. We're cheering for you.

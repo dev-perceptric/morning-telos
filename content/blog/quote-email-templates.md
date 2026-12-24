@@ -8,20 +8,20 @@ image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
   title: "Writing every quote email by hand?"
-  text: "Typing the same intro, scope and next steps for each quote adds up fast, and the email often waits until late at night. Midas can draft each one from your notes for your OK."
+  text: "Typing the same intro, scope and next steps for each quote adds up fast, and the email often waits until late at night. Midas can draft each one from your notes."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
   title: "Quote emails, drafted for you"
-  text: "Midas drafts the email that goes with each quote, in your voice, and follows up if the customer goes silent. Nothing is sent until you approve it."
+  text: "Midas drafts the email that goes with each quote, in your voice, and follows up if the customer goes silent."
   points:
     - "Drafts from your own notes"
     - "Sent from your own inbox"
     - "Follow-ups on open quotes"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "With Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts the email for each quote from your notes, then waits in your approvals list until you say it can go."
+promo: "With Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts the email for each quote from your notes."
 templates:
   first:
     - title: "Standard quote email"
@@ -971,4 +971,4 @@ If a customer doesn't reply within a couple of days, switch to a follow-up. Our 
 
 You already did the work to price the job. A clear email is how that price turns into a booked date.
 
-If you'd like help writing them, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=quote-email-templates). Midas drafts each quote email from your notes and waits for your OK. Home service businesses can see how the team fits on the [home services page](/solutions/home-services/).
+If you'd like help writing them, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=quote-email-templates). Midas drafts each quote email from your notes. Home service businesses can see how the team fits on the [home services page](/solutions/home-services/).

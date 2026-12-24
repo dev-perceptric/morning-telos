@@ -17,11 +17,11 @@ faqs:
   - q: "Does Podium or Birdeye have a free plan?"
     a: "Neither offers a free plan. Podium sells its Core and Pro plans through its sales team, and Signature is custom priced. Birdeye asks for a business email to show prices, or you can schedule a quote. Ask either team about a demo so you can see the inbox and review tools before you sign."
   - q: "Which is best for small businesses that need more than review requests?"
-    a: "Morning Telos is a strong pick when you want the work done. It gives you an AI team that does the work for your business, with your OK before anything goes out, from review request emails to lead replies and quote follow-ups. It doesn't send texts or post replies on Google, so for text review requests and a shared phone inbox, Podium fits better."
+    a: "Morning Telos is a strong pick when you want the work done. It gives you an AI team that picks up the jobs you keep saving for tonight, from review request emails to lead replies and quote follow-ups. It doesn't send texts or post replies on Google, so for text review requests and a shared phone inbox, Podium fits better."
 offer:
   kicker: "Morning Telos"
   title: "Reviews and follow-ups, done by your AI team"
-  text: "Your AI team writes review request emails, drafts replies for you to post and follows up every lead and quote. Nothing goes out without your OK."
+  text: "Your AI team writes review request emails, drafts replies for you to post and follows up every lead and quote."
   points:
     - "Review request emails from your inbox"
     - "Reply drafts in your voice"
@@ -137,11 +137,11 @@ Podium shows base prices, though it says pricing can vary by industry, partnersh
 
 ## Where Morning Telos Fits
 
-Both tools are built around texting and inboxes. Morning Telos takes a different job: it does the follow-up work by email, with your approval on every message.
+Both tools are built around texting and inboxes. Morning Telos takes a different job: it does the follow-up work by email.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Its AI team can write review request emails to recent customers and draft replies to reviews for you to post yourself. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook. [Irene](/ai-employees/ai-customer-support/) answers customer emails from your own knowledge and hands upset customers to you. Nothing goes out until you approve it.
+Its AI team can write review request emails to recent customers and draft replies to reviews for you to post yourself. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook. [Irene](/ai-employees/ai-customer-support/) answers customer emails from your own knowledge and hands upset customers to you.
 
 Be clear on the limits. Morning Telos doesn't send texts, answer phone calls or add a chat bubble to your website. It doesn't post replies on Google, Yelp or other review sites, and it doesn't manage listings. If those are the jobs you need done, Podium or Birdeye is the right tool. Morning Telos costs $49/month for Starter and $149/month for Pro, with a 14-day free trial and no card.
 
@@ -153,7 +153,7 @@ Be clear on the limits. Morning Telos doesn't send texts, answer phone calls or 
 - **Pick Podium if:** you want review requests, payments and a shared inbox in the same app.
 - **Pick Birdeye if:** you manage many locations and need reviews, listings and search kept in line at each one.
 - **Pick Birdeye if:** you want social posting and a website chatbot across branches.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from review request emails to lead and quote follow-ups, at a small business price.
+- **Pick Morning Telos if:** you want an AI team that learns your business and gets to work, from review request emails to lead and quote follow-ups, at a small business price.
 
 For a wider look at review tools for one trade, the [best review management for HVAC companies](/blog/best-review-management-for-hvac-companies/) list compares more options.
 
@@ -165,4 +165,4 @@ Podium wins for local businesses that run on calls and texts and want reviews an
 
 Either way, the best review setup does more than send a link. It asks every customer, helps you answer every review and makes sure the leads those reviews bring get a fast reply.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for the email side of reviews and follow-up.
+If what you need is the work done, take a look at Morning Telos. Its eight AI employees cover sales, support, scheduling and marketing.

@@ -16,15 +16,15 @@ faqs:
   - q: "Does Mailchimp or Klaviyo have a free plan?"
     a: "Both do. Mailchimp's free plan covers under 250 contacts with core features. Klaviyo's free plan covers 250 active profiles and 500 emails a month, plus small allowances of its AI agent, mobile messages and reviews. Mailchimp also offers a 14-day trial of Essentials or Standard, though it asks for payment details."
   - q: "Which is best for small businesses that need more than an email editor?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes and sends your campaigns from your own inbox, and Midas follows up leads and quotes. For a large online store with big shopping campaigns, Klaviyo is the stronger choice."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team for the work that piles up while you're with customers. Cyrus writes and sends your campaigns from your own inbox, and Midas follows up leads and quotes. For a large online store with big shopping campaigns, Klaviyo is the stronger choice."
 offer:
   kicker: "Morning Telos"
-  title: "Email that writes itself, with your OK"
-  text: "Cyrus, your AI email marketer, writes campaigns and win-back emails in your voice and sends them from your own inbox. Nothing goes out without your OK."
+  title: "Email that writes itself"
+  text: "Cyrus, your AI email marketer, writes campaigns and win-back emails in your voice and sends them from your own inbox."
   points:
     - "Campaigns drafted for you"
     - "Sends from your own inbox"
-    - "You approve every email"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -134,7 +134,7 @@ Klaviyo's free plan lets you start without paying, and free accounts get email s
 
 Both tools give you a strong place to build and send email. Both still expect you to plan the campaign and write most of it. For a service business, that writing time is often the real reason email slips.
 
-Morning Telos takes a different path. It gives a small business a team of 8 AI employees. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns, welcome emails, win-back emails and follow-ups in your voice. He sends them from your own Gmail or Outlook, a few at a time, after you send yourself a test and approve. He emails only people who know your business, never a bought list. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads and follows up every quote.
+Morning Telos takes a different path. It gives a small business a team of 8 AI employees. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns, welcome emails, win-back emails and follow-ups in your voice. He sends them from your own Gmail or Outlook, a few at a time. He emails only people who know your business, never a bought list. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads and follows up every quote.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -146,7 +146,7 @@ It has honest limits. Morning Telos sends from your own inbox a few at a time, s
 
 - **Pick Mailchimp if:** you run a small business of almost any kind, want a low starting price and need integrations with tools like QuickBooks Online or Calendly.
 - **Pick Klaviyo if:** you run an online store on Shopify or WooCommerce and want email, texts and flows built on what your shoppers buy.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so your campaigns and quote follow-ups get written and sent without you starting from a blank page.
+- **Pick Morning Telos if:** you want an AI team that shares the load, so your campaigns and quote follow-ups get written and sent without you starting from a blank page.
 
 Still weighing other tools? See the full list of [Mailchimp alternatives](/blog/mailchimp-alternatives/), from flat-price tools to newsletter platforms.
 
@@ -156,6 +156,6 @@ Still weighing other tools? See the full list of [Mailchimp alternatives](/blog/
 
 Mailchimp is the flexible choice for small businesses of many kinds. Klaviyo is the specialist for online stores that want every message tied to store data.
 
-The bar for email is rising. The best tool should write your campaigns in your voice, send them from an address your customers know and follow up with leads, all while waiting for your OK.
+The bar for email is rising. The best tool should write your campaigns in your voice, send them from an address your customers know and follow up with leads, all while waiting.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try.

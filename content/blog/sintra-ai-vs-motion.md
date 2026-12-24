@@ -16,11 +16,11 @@ faqs:
   - q: "Do Sintra AI or Motion have a free plan?"
     a: "Neither one has a free plan. Motion gives you a free trial that asks for billing details and places a $1 hold on your card. Sintra has no trial, but you can ask for your money back within 14 days of your first purchase. Set a reminder either way, because both renew on their own."
   - q: "Which is best for small businesses that need more than posts or a planner?"
-    a: "Morning Telos suits owners who also want leads answered, quotes chased and meetings booked. It's an AI team that does the work for your business, with your OK before anything goes out, and Starter is $49/month after a free trial. If all you want is a calendar that plans itself, Motion is the better buy."
+    a: "Morning Telos suits owners who also want leads answered, quotes chased and meetings booked. It's a whole AI team for one flat monthly price, and Starter is $49/month after a free trial. If all you want is a calendar that plans itself, Motion is the better buy."
 offer:
   kicker: "Morning Telos"
   title: "Posts made, leads answered, week planned"
-  text: "Alexander plans your week and hands each job to the right teammate. Leo writes the posts, Midas answers new leads and Cleo books the calls. You approve before anything goes out."
+  text: "Alexander plans your week and hands each job to the right teammate. Leo writes the posts, Midas answers new leads and Cleo books the calls."
   points:
     - "8 AI employees in one plan"
     - "Works in your Gmail or Outlook"
@@ -147,7 +147,7 @@ Plenty of owners read a comparison like this one and think, "I need a bit of bot
 
 ![Morning Telos Approvals page where drafts wait for the owner's OK (Example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos is built around that. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans your week, answers questions with numbers from your connected apps and hands tasks to seven teammates. [Leo](/ai-employees/ai-social-media-manager/) writes and schedules posts on eight networks. Midas replies to new leads and follows up every quote from your own Gmail or Outlook. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar or Calendly and never books over another one. Drafts wait on one Approvals page until you say go.
+Morning Telos is built around that. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans your week, answers questions with numbers from your connected apps and hands tasks to seven teammates. [Leo](/ai-employees/ai-social-media-manager/) writes and schedules posts on eight networks. Midas replies to new leads and follows up every quote from your own Gmail or Outlook. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar or Calendly and never books over another one.
 
 There are things it leaves to other tools. It doesn't build websites, plan projects on a Gantt chart or reshuffle your tasks through the day. Starter is [$49/month](https://chat.morningtelos.com/#signup) for the workspace, billed monthly, after a 14-day trial with no card.
 
@@ -156,7 +156,7 @@ There are things it leaves to other tools. It doesn't build websites, plan proje
 - **Pick Sintra AI if:** you're a solo owner or small team that needs a steady flow of posts, emails, images and short videos, and you like one price for everyone.
 - **Pick Motion if:** you have more tasks than hours, deadlines depend on several people and you want your calendar to sort itself out.
 - **Pick both if:** you run a content-heavy business with a real production schedule. They don't overlap much.
-- **Pick Morning Telos if:** replies, quotes, bookings and posts all need doing, and you'd like them done with your OK first.
+- **Pick Morning Telos if:** replies, quotes, bookings and posts all need doing, and you'd like them done.
 
 Still deciding? See how each one compares directly: [Morning Telos vs Sintra AI](/blog/morning-telos-vs-sintra-ai/) and [Morning Telos vs Motion](/blog/morning-telos-vs-motion/).
 
@@ -168,4 +168,4 @@ Sintra AI is the better pick when content is what's missing, and its price stays
 
 Before you pay for either, jot down the five things that slipped last week. If most of them are posts, lean toward Sintra. If most are late tasks, lean toward Motion.
 
-If the list is mostly people waiting to hear from you, Morning Telos is the strongest option. It gives your business an AI team that does the work, with your OK first. Here's to a calmer week.
+If the list is mostly people waiting to hear from you, Morning Telos is the strongest option. It gives your business an AI team that works in the email, calendar and CRM you already use. Here's to a calmer week.

@@ -8,13 +8,13 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, theseus, leo]
 manual:
   title: "Brushes cleaned, reviews still waiting?"
-  text: "Copy a new review into the chat and Irene drafts a thank-you that mentions the room, the color or the crew. Unhappy ones come to you with a summary, so the owner always has the final say."
+  text: "Copy a new review into the chat and Irene drafts a thank-you that mentions the room, the color or the crew. Unhappy ones come to you with a summary."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Keep your painting reviews warm and answered"
-  text: "Irene drafts replies in your voice, Leo turns a great review and an after photo into a post, and Midas follows up on the quotes those reviews bring in. You approve everything first."
+  text: "Irene drafts replies in your voice, Leo turns a great review and an after photo into a post, and Midas follows up on the quotes those reviews bring in."
   points:
     - "Reply drafts in minutes"
     - "Reviews turned into social posts"
@@ -143,7 +143,7 @@ faqs:
   - q: "Should I mention a discount or another service in my reply?"
     a: "It's better to leave offers out. The person reading has already hired you, and a sales line can make a thank-you feel less sincere. If you'd like the next job, send a personal email a few weeks later asking how the paint is holding up."
   - q: "Can AI help painters answer reviews?"
-    a: "Yes. Irene in Morning Telos can turn a review into a reply draft in your own tone, and she passes complaints to you with a short summary. You approve the wording and post it on Google, Yelp or Facebook yourself, because the team doesn't post to review sites."
+    a: "Yes. Irene in Morning Telos can turn a review into a reply draft in your own tone, and she passes complaints to you with a short summary. You post it on Google, Yelp or Facebook yourself, because the team doesn't post to review sites."
 sources:
   - title: "Google Business Profile Help: tips to write better review replies"
     url: "https://support.google.com/business/answer/3474122"
@@ -245,7 +245,7 @@ One case needs extra care. If the complaint is about dust or scraping in a house
 
 ## Making Good Reviews Work Harder
 
-A kind review can do more than sit on your profile. Leo, the social media teammate in Morning Telos, can pair it with an after photo and draft a post for you to approve. The whole team also shares one list of contacts, so when someone leaves five stars, you can see it next to their job history and remember to say hello in the spring.
+A kind review can do more than sit on your profile. Leo, the social media teammate in Morning Telos, can pair it with an after photo and draft a post. The whole team also shares one list of contacts, so when someone leaves five stars, you can see it next to their job history and remember to say hello in the spring.
 
 ![Contacts in Morning Telos, including a customer who left a 5-star review (example data)](/img/blog/shots/morning-telos-contacts.webp)
 

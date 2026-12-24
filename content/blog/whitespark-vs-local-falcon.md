@@ -16,11 +16,11 @@ faqs:
   - q: "How often should I run a map scan?"
     a: "Every two weeks suits most small businesses. Map rankings move slowly after you make a change, so daily scans mostly use up credits. It helps to keep the same grid size, distance and time of day, because then any change you see is more likely to be real. Scan more often in the month before your busy season."
   - q: "What helps with the rest of my local marketing?"
-    a: "Morning Telos can. It's an AI team that does the work for your business, with your OK before anything goes out, and it covers emails, social posts and content ideas in one place. It doesn't scan maps, so for tracking your rank street by street, keep Whitespark or Local Falcon."
+    a: "Morning Telos can. It's an AI team that learns your business and gets to work, and it covers emails, social posts and content ideas in one place. It doesn't scan maps, so for tracking your rank street by street, keep Whitespark or Local Falcon."
 offer:
   kicker: "Morning Telos"
   title: "Help with what the map can't do"
-  text: "Your AI team writes the emails, plans the posts and suggests local topics. Everything waits for your OK first."
+  text: "Your AI team writes the emails, plans the posts and suggests local topics."
   points:
     - "Review request emails from Cyrus"
     - "Post ideas and drafts from Leo"
@@ -164,7 +164,7 @@ Local Falcon also sells single credits for 5 cents each, and those never expire.
 
 A grid can show you the weak spot. What usually helps is steady, slightly dull work, such as asking for reviews on that side of town and writing about the places you serve.
 
-[Morning Telos](/) can share that load with you. Cyrus drafts review request emails to recent customers. Leo writes post ideas you can paste into your Google profile. [Theseus](/ai-employees/ai-seo-specialist/) looks up what people nearby search for and puts topics in a monthly plan. You read each one and approve it before it goes anywhere.
+[Morning Telos](/) can share that load with you. Cyrus drafts review request emails to recent customers. Leo writes post ideas you can paste into your Google profile. [Theseus](/ai-employees/ai-seo-specialist/) looks up what people nearby search for and puts topics in a monthly plan.
 
 ![Drafts from the Morning Telos team, including a newsletter and social posts, waiting for approval (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -178,7 +178,7 @@ There's one more leak to check. When your map improves, the phone rings more, an
 
 - **Pick Whitespark if:** you have a few locations, care most about Google Maps or want your logo on every report from the start.
 - **Pick Local Falcon if:** you want to see Apple Maps and AI answers too, or you'd like an assistant that makes the edits when you ask.
-- **Pick Morning Telos if:** you want an AI team that does the work between scans, with your OK first.
+- **Pick Morning Telos if:** you want an AI team that does the work between scans.
 
 Want to see how each one does against an all-in-one tool? We've also compared [BrightLocal vs Whitespark](/blog/brightlocal-vs-whitespark/) and [BrightLocal vs Local Falcon](/blog/brightlocal-vs-local-falcon/).
 
@@ -190,4 +190,4 @@ You'd do well with either of these. Whitespark is the thrifty, tidy choice for G
 
 Start with the free scans and pick one red corner of your map. Ask your next few customers from that side of town for a review, then check again in a month. Small, local steps like that are how most maps change color.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos can help you keep up the habit. We hope your next map is a green one.
+For businesses that want an AI team that keeps things moving while they're busy, Morning Telos can help you keep up the habit. We hope your next map is a green one.

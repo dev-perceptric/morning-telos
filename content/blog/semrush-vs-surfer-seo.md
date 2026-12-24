@@ -16,7 +16,7 @@ faqs:
   - q: "Do Semrush and Surfer SEO have free plans?"
     a: "Semrush has a free plan with 10 reports a day and 1 demo project, plus a 7-day trial of its paid plans. Surfer lets you create an account through its Start for Free button, and it has free extras such as an AI detector and a browser extension. Check what your Surfer account includes before you add a card."
   - q: "Which is best for a small business that doesn't have a writer or an SEO person?"
-    a: "Morning Telos is a strong fit, because it gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus picks the topics and plans your content. It doesn't write the finished articles, so if polished drafts are your biggest need, Surfer is the better choice for that part."
+    a: "Morning Telos is a strong fit, because it gives you a whole AI team for one flat monthly price. Theseus picks the topics and plans your content. It doesn't write the finished articles, so if polished drafts are your biggest need, Surfer is the better choice for that part."
 offer:
   kicker: "Morning Telos"
   title: "Always know what to write next"
@@ -143,7 +143,7 @@ A clear outline helps with either one, because both tools work better when your 
 
 Even with great tools, somebody has to choose the topics every week. For a lot of small businesses, that's the step that never quite happens.
 
-[Morning Telos](/) hands it to [Theseus](/ai-employees/ai-seo-specialist/), an AI SEO specialist. He looks at what your customers search for and what AI tools say about you, then sets out a content plan for you to approve. He tracks your rankings afterward so the next plan is a little smarter.
+[Morning Telos](/) hands it to [Theseus](/ai-employees/ai-seo-specialist/), an AI SEO specialist. He looks at what your customers search for and what AI tools say about you, then sets out a content plan. He tracks your rankings afterward so the next plan is a little smarter.
 
 ![A content plan from Theseus waiting for the owner's OK in Morning Telos (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -157,7 +157,7 @@ Morning Telos is $49/month on Starter and $149/month on Pro. That includes seven
 
 - **Pick Semrush if:** you're still finding your topics, or you need rank tracking and site checks as well as writing help.
 - **Pick Surfer if:** you write often and have older pages worth reviving, or $49/month fits your budget better than $117.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK, and you'd rather approve a plan than make one.
+- **Pick Morning Telos if:** you'd rather be handed a plan than make one.
 
 If neither feels quite right, have a look at the [best Surfer SEO alternatives](/blog/surfer-seo-alternatives/) or at [Semrush vs SE Ranking](/blog/semrush-vs-se-ranking/), which compares a lower-cost all-in-one.
 
@@ -169,4 +169,4 @@ Semrush helps you choose the right page to write, and Surfer helps you write it 
 
 It's fine to start with the smaller plan of either one. One page that you research well and refresh with care will teach you more than a month of clicking around.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is a lovely way to keep the plan moving while you run everything else.
+For businesses that want an AI team that learns their business and gets to work, Morning Telos is a lovely way to keep the plan moving while you run everything else.

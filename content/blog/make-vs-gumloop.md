@@ -16,7 +16,7 @@ faqs:
   - q: "Is Gumloop good for beginners?"
     a: "It can be. You describe an agent in plain language, and Gumloop University has lessons to get you going. The harder part is deciding what the agent may do alone and checking its work for the first few weeks. If you've never automated anything, a short Make scenario is a gentler first project, because it does the same thing each time."
   - q: "What if I don't want to build automations or agents at all?"
-    a: "Then Morning Telos may suit you better. It's an AI team that does the work for your business, with your OK before anything goes out, and the roles for sales, support, email and social are ready when you sign up. A larger company that wants to design its own agents, or choose which AI model runs each one, will get more from Gumloop."
+    a: "Then Morning Telos may suit you better. It's an AI team that keeps things moving while you're busy, and the roles for sales, support, email and social are ready when you sign up. A larger company that wants to design its own agents, or choose which AI model runs each one, will get more from Gumloop."
 offer:
   kicker: "Morning Telos"
   title: "Agents that already know their job"
@@ -158,7 +158,7 @@ You start by approving their work and give each one more freedom as you come to 
 - **Pick an AI agent inside Make if:** just one step needs judgment and the rest is routine.
 - **Pick Gumloop if:** several teams want agents, and you have a person who'll own them.
 - **Pick Gumloop if:** the work happens on websites that don't connect to other apps.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and nobody on staff wants to build it.
+- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price, and nobody on staff wants to build it.
 
 You might also like [Zapier vs Gumloop](/blog/zapier-vs-gumloop/), or this list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/) if price is what's holding you back.
 

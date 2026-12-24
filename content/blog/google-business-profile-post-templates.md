@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Posting to Google when you remember?"
-  text: "The post itself takes ten minutes. Remembering it every week is the hard part. Leo can draft it alongside your other social posts and have it waiting for your OK."
+  text: "The post itself takes ten minutes. Remembering it every week is the hard part. Leo can draft it alongside your other social posts and have it waiting."
   link_text: "See how Leo plans a week"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Your weekly local post, already drafted"
-  text: "Leo writes posts from the work you did this week and lines them up on a calendar. You read each one, change what you like and approve it. For Google, you paste the approved text into your profile."
+  text: "Leo writes posts from the work you did this week and lines them up on a calendar. For Google, you paste the approved text into your profile."
   points:
     - "Posts drawn from real jobs and offers"
     - "Written the way you talk"
-    - "One list to approve or skip"
+    - "Runs on the days you choose"
     - "A Monday report on what worked"
   cta: "Start your free trial"
-promo: "If you'd rather check a draft than write one, [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos turns this week's jobs and offers into posts and holds each one until you approve it."
+promo: "If you'd rather check a draft than write one, [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos turns this week's jobs and offers into posts."
 templates:
   updates:
     - title: "Openings this week"
@@ -379,7 +379,7 @@ Reviews help here too, because they sit right beside your posts. Our [review req
 
 ## How Leo Handles Local Posts in Morning Telos
 
-Leo is the AI social media manager on the Morning Telos team. He drafts a batch of posts each week, using what's going on in your business, and puts them in an approvals list. You can fix a price, swap a photo or skip one you don't like. Leo doesn't publish to Google Business Profile himself, so once you're happy with a Google post, you copy the text and paste it into your profile. Theseus, the AI SEO specialist, looks up the phrases people type into Google, which is handy for service posts that name a trade and a town.
+Leo is the AI social media manager on the Morning Telos team. He drafts a batch of posts each week, using what's going on in your business. You can fix a price, swap a photo or skip one you don't like. Leo doesn't publish to Google Business Profile himself, so once you're happy with a Google post, you copy the text and paste it into your profile. Theseus, the AI SEO specialist, looks up the phrases people type into Google, which is handy for service posts that name a trade and a town.
 
 ![The Routines page in Morning Telos, with a week of planned posts and Leo's Monday planning job switched on (example data)](/img/blog/shots/morning-telos-routines.webp)
 

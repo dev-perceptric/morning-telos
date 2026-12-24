@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Photos stuck on the crew's phones?"
-  text: "Most roofers have months of good job photos and no time to write the captions. Send Leo the photos with a line about each roof, and he drafts the week's posts for you to approve."
+  text: "Most roofers have months of good job photos and no time to write the captions. Send Leo the photos with a line about each roof, and he drafts the week's posts."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Roofing posts drafted from your job photos"
-  text: "Leo plans your week, writes each caption in your voice and schedules it to Facebook, Instagram and the other networks you connect. You approve or skip every post first."
+  text: "Leo plans your week, writes each caption in your voice and schedules it to Facebook, Instagram and the other networks you connect."
   points:
     - "A week of roofing posts at a time"
     - "Captions built around your real jobs"
     - "A Monday report on what worked"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "On a roof all day? [Leo](/ai-employees/ai-social-media-manager/), the social media teammate at Morning Telos, turns your job notes and photos into a week of drafts, and you can approve them from the truck."
+promo: "On a roof all day? [Leo](/ai-employees/ai-social-media-manager/), the social media teammate at Morning Telos, turns your job notes and photos into a week of drafts."
 templates:
   tearoff:
     - title: "Classic before and after"
@@ -354,7 +354,7 @@ faqs:
   - q: "What should roofers avoid saying after a storm?"
     a: "Stay away from scare lines, promises that insurance will pay for the roof, and offers to cover the deductible. Coverage is the insurer's decision, and rules about deductibles vary by state. Share what to look for from the ground, how your waiting list works and how to reach you in an emergency."
   - q: "Can AI write posts for a roofing company?"
-    a: "Yes. Leo, the social media teammate in Morning Telos, plans the week and drafts each caption from your job notes, photos and service area. Every post waits for your OK before it's scheduled. You can edit a draft or skip it, and he learns your style from the ones you approve."
+    a: "Yes. Leo, the social media teammate in Morning Telos, plans the week and drafts each caption from your job notes, photos and service area. You can edit a draft or skip it, and he learns your style from the ones you keep."
 sources:
   - title: "OSHA fall protection rule, 29 CFR 1926.501"
     url: "https://www.law.cornell.edu/cfr/text/29/1926.501"
@@ -450,7 +450,7 @@ One more thing to check before you post a crew photo is the safety gear. Federal
 
 ## Getting the Posts Out the Door
 
-Writing is one half of the job, and remembering to post is the other. In Morning Telos, Leo handles both. Tell him which roofs you finished, add the photos, and he plans the week, writes the captions and schedules them once you say yes. Theseus, who covers search, can tell him what homeowners near you are typing into Google, so your care tips match real questions.
+Writing is one half of the job, and remembering to post is the other. In Morning Telos, Leo handles both. Tell him which roofs you finished, add the photos, and he plans the week, writes the captions and schedules them. Theseus, who covers search, can tell him what homeowners near you are typing into Google, so your care tips match real questions.
 
 ![Leo's page in Morning Telos with next week's posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

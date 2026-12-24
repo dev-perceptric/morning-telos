@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo's page in Morning Telos, with a week of posts waiting for review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that keeps your marketing moving"
     best_for_short: "Practices with little time to post"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only storing ideas in a calendar, its AI employees plan skin health posts and find the questions people nearby search for, and nothing goes out until the owner approves it. A dermatologist can check a week of sunscreen, acne and laser posts between patients and fix any line that isn't medically right. Keep it on the public side of the practice, where the topics are general and nobody's chart is involved.
+      Of all the marketing tools on this page, Morning Telos comes closest to hiring help. Its AI employees plan skin health posts and find the questions people nearby search for. A dermatologist can check a week of sunscreen, acne and laser posts between patients and fix any line that isn't medically right. Keep it on the public side of the practice, where the topics are general and nobody's chart is involved.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-dermatologists)**
 
@@ -373,7 +373,7 @@ faqs:
   - q: "How do I market cosmetic treatments without looking pushy?"
     a: "Teach first and mention the treatment second. Explain what causes brown spots, list a few ways to treat them, including sunscreen, and say who should wait. People trust a doctor who tells them they don't need something. Share honest price ranges and healing times as well, since those are the two things patients feel shy about asking."
   - q: "Which marketing tool is best for a dermatologist who'd rather be with patients?"
-    a: "Morning Telos suits that well. It's an AI team that does the work for your business, with your OK before anything goes out, so posts and topic ideas keep coming while you see patients. If your main need is booking, forms and charting in one dermatology system, take a look at ModMed or Ezderm."
+    a: "Morning Telos suits that well. It's an AI team that picks up the jobs you keep saving for tonight, so posts and topic ideas keep coming while you see patients. If your main need is booking, forms and charting in one dermatology system, take a look at ModMed or Ezderm."
 offer:
   kicker: "Morning Telos"
   title: "Share what you know about skin, without losing your evenings"
@@ -381,11 +381,11 @@ offer:
   points:
     - "Posts on medical and cosmetic topics"
     - "Local search questions to answer"
-    - "Your approval on every draft"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best marketing tool for most dermatologists is Morning Telos, because its AI employees plan skin health posts and find what locals search for, with your OK first. For booking and patient messages inside a dermatology record system, ModMed is a good pick.
+> **Short answer:** The best marketing tool for most dermatologists is Morning Telos, because its AI employees plan skin health posts and find what locals search for. For booking and patient messages inside a dermatology record system, ModMed is a good pick.
 
 You trained for more than a decade to read skin. Meanwhile, someone with a ring light and a bathroom mirror is telling your future patients to put lemon juice on their dark spots, and it's going well for them.
 
@@ -484,4 +484,4 @@ People want good advice about their skin, and you're one of the few in town who 
 
 Look for help that respects both your time and your license. It should do the writing and planning, then wait while a clinician checks the facts.
 
-That is why [Morning Telos](/) stands out. It keeps your public pages lively and never posts a word you haven't seen. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Think of the question you answered most this week and give it to Leo. That's your first post, and somebody nearby will be glad you wrote it.
+[Morning Telos](/) was made for that. It keeps your public pages lively and never posts a word you haven't seen. It keeps your name in front of new people while you look after the ones in the room. Think of the question you answered most this week and give it to Leo. That's your first post, and somebody nearby will be glad you wrote it.

@@ -16,11 +16,11 @@ faqs:
   - q: "Does Vagaro or Booksy have a free plan?"
     a: "Neither has a free plan. Vagaro offers a 30-day free trial with no credit card, though email marketing, text marketing and the branded app aren't part of it. Booksy offers a 14-day free trial with no credit card or commitment. Both list you on their client marketplace with no booking fees (in the US, for Vagaro)."
   - q: "Which is best for salons that also need help with email and social posts?"
-    a: "Keep Vagaro or Booksy for the chair calendar, and add Morning Telos for the work around it. It gives you an AI team that does the work for your business, with your OK before anything goes out, from client emails to Instagram posts. If you only want an AI receptionist on the phone, Booksy has one on the way, and its current customers can ask to join the beta."
+    a: "Keep Vagaro or Booksy for the chair calendar, and add Morning Telos for the work around it. It gives you an AI team that learns your business and gets to work, from client emails to Instagram posts. If you only want an AI receptionist on the phone, Booksy has one on the way, and its current customers can ask to join the beta."
 offer:
   kicker: "Morning Telos"
   title: "Client emails and posts handled for your salon"
-  text: "Irene answers client questions by email, Cyrus writes win-back emails and Leo plans your Instagram posts. Nothing goes out without your OK."
+  text: "Irene answers client questions by email, Cyrus writes win-back emails and Leo plans your Instagram posts."
   points:
     - "Answers from your own salon info"
     - "Win-back emails to past clients"
@@ -155,13 +155,13 @@ Booksy's 14-day trial needs no card or commitment, and you can bring your calend
 
 Morning Telos is not a salon booking app. It has no chair calendar, client marketplace, card reader or payments, and it doesn't send texts or answer the phone. For booking and checkout, pick Vagaro or Booksy.
 
-It can help with the email and marketing work that piles up around the chair. Its 8 AI employees each take a job, and the owner approves their work before anything is sent. [Irene, the AI customer support agent](/ai-employees/ai-customer-support/), answers client emails in Gmail or Outlook from your own salon info, like prices, parking and aftercare. She hands refunds and upset clients to you. [Cyrus](/ai-employees/ai-email-marketing/) writes win-back emails to past clients from your own inbox, and [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Instagram, Facebook and TikTok. For consults and vendor meetings, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books time in Google Calendar or Calendly.
+It can help with the email and marketing work that piles up around the chair. Its 8 AI employees each take a job. [Irene, the AI customer support agent](/ai-employees/ai-customer-support/), answers client emails in Gmail or Outlook from your own salon info, like prices, parking and aftercare. She hands refunds and upset clients to you. [Cyrus](/ai-employees/ai-email-marketing/) writes win-back emails to past clients from your own inbox, and [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts to Instagram, Facebook and TikTok. For consults and vendor meetings, [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books time in Google Calendar or Calendly.
 
 ## Which Should You Pick?
 
 - **Pick Vagaro if:** you have three or more staff, run a spa, gym or med spa, or need inventory, payroll, SOAP notes or live stream classes.
 - **Pick Booksy if:** you're a solo barber, stylist, nail or lash pro or a booth renter, and you want forms, waivers and text marketing included in one price.
-- **Add Morning Telos if:** you want an AI team that does the work, with your OK first, on client emails, win-back campaigns and social posts next to your booking app.
+- **Add Morning Telos if:** you want an AI team that shares the load, on client emails, win-back campaigns and social posts next to your booking app.
 
 [[OFFER]]
 
@@ -169,6 +169,6 @@ It can help with the email and marketing work that piles up around the chair. It
 
 Vagaro is the better pick for growing salons, spas and studios, since its price stops at seven calendars and its business tools go deep. Booksy is the better pick for solo pros who want one simple price with marketing and forms included.
 
-A booking app fills the chair, but the work around it still lands on you. The best setup also replies to client emails, brings back regulars who drift away and keeps your posts coming, with your sign-off on each one.
+A booking app fills the chair, but the work around it still lands on you. The best setup also replies to client emails, brings back regulars who drift away and keeps your posts coming.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to run next to either app.
+If you'd like a team to go with your tools, start with Morning Telos.

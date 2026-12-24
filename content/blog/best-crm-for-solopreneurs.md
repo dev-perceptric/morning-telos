@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a quote follow-up waiting for the owner's yes (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Solo owners who need backup"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for solopreneurs who want an AI team that does the work, with their OK first. While you're deep in client work, Midas drafts replies to new inquiries and Cyrus writes a note to the people you haven't spoken to since winter. The drafts wait on one page, so you can clear them over coffee. That makes it a strong fit for anyone who's good at the craft and a little behind on the inbox.
+      What sets Morning Telos apart from other CRMs is that it brings its own staff. While you're deep in client work, Midas drafts replies to new inquiries and Cyrus writes a note to the people you haven't spoken to since winter. The drafts wait on one page. It's a good match for anyone who's good at the craft and a little behind on the inbox.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solopreneurs)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) replies to leads during your busy weeks
       - [Cyrus](/ai-employees/ai-email-marketing/) writes to past clients in your voice
-      - Approve everything from a single page
+      - Works in the apps you already use
       - [Cleo](/ai-employees/ai-scheduling-assistant/) handles the "does Tuesday work?" emails
       - Gives one person the backup of a team
 
@@ -383,12 +383,12 @@ faqs:
   - q: "Can a CRM help me avoid slow months?"
     a: "It can soften them. Slow months often begin when you're too busy to stay in touch, and you feel the gap several weeks later. A CRM shows who you haven't spoken to lately, and an AI tool can draft the hello while you finish a project. Even two messages a week makes a difference over a season."
   - q: "What is the best CRM for a solopreneur who has no time for admin?"
-    a: "Morning Telos is the one we'd suggest. It's an AI team that does the work for your business, with your OK before anything goes out, so inquiries and check-ins are written while you're with a client. If your admin is mostly contracts, hours and invoices, Moxie is a cheerful and affordable choice."
+    a: "Morning Telos is the one we'd suggest. It's an AI team that helps you start each day ahead, so inquiries and check-ins are written while you're with a client. If your admin is mostly contracts, hours and invoices, Moxie is a cheerful and affordable choice."
 
 offer:
   kicker: "Morning Telos"
   title: "Go on working alone, with a team behind you"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Clear your approvals over coffee, then get back to the part you love."
+  text: "An AI team that picks up the jobs you keep saving for tonight."
   points:
     - "Inquiries answered on your busiest days"
     - "Past clients hear from you again"
@@ -396,7 +396,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for solopreneurs is Morning Telos if follow-up is the thing you never get to, because its AI team drafts lead replies and check-ins and you approve them in a few minutes. If you mainly need proposals, contracts and payments in one flow, HoneyBook is a wonderful choice.
+> **Short answer:** The best CRM for solopreneurs is Morning Telos if follow-up is the thing you never get to, because its AI team drafts lead replies and check-ins. If you mainly need proposals, contracts and payments in one flow, HoneyBook is a wonderful choice.
 
 If you work for yourself, you may know this pattern. A big project lands, you give it everything for six weeks, and when it ends you look up and find there's nothing booked behind it. The people who asked about working with you in week two have moved on.
 
@@ -484,4 +484,4 @@ Working alone gives you a lot of freedom, and it also means nobody reminds you t
 
 Ask yourself what would help most on a hard week. For many solo owners, it's having the message already written, with a chance to change a word or two before it goes.
 
-That is why [Morning Telos](/) stands out. It drafts the replies, the check-ins and the booking emails, and it leaves every decision with you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. You've carried all of this by yourself for a while, and it's okay to have some help.
+[Morning Telos](/) was made for that. It drafts the replies, the check-ins and the booking emails, and it leaves every decision with you. For an owner who sells between jobs, it's the best pick here. You've carried all of this by yourself for a while, and it's okay to have some help.

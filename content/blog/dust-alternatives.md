@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-reports.webp
     shot_alt: "Morning Telos Reports page with new leads by week and Alexander's notes on why the numbers moved (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that starts your day ahead"
     best_for_short: "Small teams who need action too"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Dust alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only finding answers in your files, its AI employees use what they know about your business to write to leads and customers, and nothing goes out until the owner approves it. Alexander also reads your connected apps and explains on Monday what changed and why. That makes it a strong fit for owners who want answers and follow-through without hiring or juggling several tools.
+      Among Dust alternatives, Morning Telos is the one that takes jobs off your list. Its AI employees use what they know about your business to write to leads and customers. Alexander also reads your connected apps and explains on Monday what changed and why. It's made for owners who want answers and follow-through.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=dust-alternatives)**
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=dust-alternatives)
       - Pro: $149/month
-    best_for: "Small businesses that want AI to know the company and then act on it, with the owner's approval."
+    best_for: "Small businesses that want AI to know the company and then act on it."
 
   - name: "Glean"
     url: "https://www.glean.com/"
@@ -342,7 +342,7 @@ entries:
     best_for: "Insurance, consulting and industrial firms with repeat paperwork."
 faqs:
   - q: "What is the best Dust alternative?"
-    a: "It depends on what happens after you get the answer. Morning Telos is the best fit for small businesses, since its AI employees go on to write the reply or the follow-up and wait for your OK. Glean is a strong choice for large companies that need search across every app, and Langdock comes closest to Dust itself."
+    a: "It depends on what happens after you get the answer. Morning Telos is the best fit for small businesses, since its AI employees go on to write the reply or the follow-up. Glean is a strong choice for large companies that need search across every app, and Langdock comes closest to Dust itself."
   - q: "Is there a free Dust alternative?"
     a: "Onyx is free if you host it on your own server, and it includes agents and 40+ connectors. Claude, ChatGPT and Notion have free plans, though their company-wide search needs a paid one. Dust also has a Free seat with 500 credits, which don't refill, so it's handy for a colleague who only asks now and then."
   - q: "Which Dust alternative works best with Slack?"
@@ -350,7 +350,7 @@ faqs:
   - q: "How much does Dust cost for a small team?"
     a: "Dust charges by seat. A Pro seat is $24 a month billed annually or $30 billed monthly, with 8,000 credits, and a Max seat is $120 or $150. Ten people on yearly Pro would pay $240 a month before tax. You can mix seat types, so people who rarely ask can stay on Free seats."
   - q: "Which Dust alternative is best for businesses that need more than company search?"
-    a: "Morning Telos is the one we'd start with. It's an AI team that does the work for your business, with your OK before anything goes out, so a question about late quotes can end with the follow-ups written. It's one flat price for the workspace. If you only need to search SharePoint and Outlook, Microsoft 365 Copilot is the better narrow choice."
+    a: "Morning Telos is the one we'd start with. It's an AI team that shares the load, so a question about late quotes can end with the follow-ups written. It's one flat price for the workspace. If you only need to search SharePoint and Outlook, Microsoft 365 Copilot is the better narrow choice."
 offer:
   kicker: "Morning Telos"
   title: "Ask Alexander how things stand, then hand off the next step"
@@ -362,7 +362,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Dust alternative for most small businesses is Morning Telos, because its AI employees answer from your own apps and then write the follow-up for you to approve. Glean is the stronger choice for company-wide search in a large firm, and Onyx suits teams that must host everything themselves.
+> **Short answer:** The best Dust alternative for most small businesses is Morning Telos, because its AI employees answer from your own apps and then write the follow-up. Glean is the stronger choice for company-wide search in a large firm, and Onyx suits teams that must host everything themselves.
 
 "Where's the latest price list?" Somebody asks it every week, and somebody stops what they're doing to look. Dust was built for moments like that. It connects to your documents and chats, and your team builds agents that know what's in them.
 
@@ -481,4 +481,4 @@ Dust is good at finding the right piece of information at the right moment. So a
 
 Start with where your knowledge lives, run the 20 questions, and be honest about what happens once you have the answer.
 
-That is why [Morning Telos](/) stands out. It can tell you a quote has gone cold, and then hand you the message that brings it back. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Ask it one question about your week and see where that leads.
+[Morning Telos](/) was made for that. It can tell you a quote has gone cold, and then hand you the message that brings it back. If your to-do list grows faster than you can clear it, start here. Ask it one question about your week and see where that leads.

@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners with a full inbox"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant booking apps for service businesses that want an AI team that does the work, with their OK first. Instead of only putting a calendar online, its AI employees read the "can you come Friday?" emails and draft the answer. Midas replies to the new lead, Cleo finds the opening and Irene handles questions from people who already booked. You approve each message, so it suits owners who do their office work after dinner.
+      If you're comparing booking apps because there's too much on your plate, start with Morning Telos. Its AI employees read the "can you come Friday?" emails and draft the answer. Midas replies to the new lead, Cleo finds the opening and Irene handles questions from people who already booked.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-booking-app-for-service-business)**
 
@@ -476,19 +476,19 @@ faqs:
   - q: "Do booking apps help with no-shows?"
     a: "They usually do, because reminders catch people who forgot. Deposits help even more, since a customer who has paid $25 tends to call when plans change. Start with one reminder the day before and add a second one a few hours ahead if missed visits are still costing you."
   - q: "Which booking app should most small service businesses choose?"
-    a: "Morning Telos is a great fit for most owners, because it works on the inquiry as well as the calendar. It's an AI team that does the work for your business, with your OK before anything goes out. If you mainly want walk-up customers to book and pay at a chair or counter, Square Appointments is the simpler pick."
+    a: "Morning Telos is a great fit for most owners, because it works on the inquiry as well as the calendar. It's an AI team that works in the email, calendar and CRM you already use. If you mainly want walk-up customers to book and pay at a chair or counter, Square Appointments is the simpler pick."
 offer:
   kicker: "Morning Telos"
   title: "Turn the inquiry into a visit"
-  text: "Midas replies to the new lead, Cleo finds an open time and you approve the message from your phone. The job is booked before you've cleaned up from the last one."
+  text: "Midas replies to the new lead and Cleo finds an open time. The job is booked before you've cleaned up from the last one."
   points:
     - "Replies to quote requests by email"
     - "Visits added to your Google Calendar"
-    - "Email reminders ready for your OK"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best booking app for most service businesses is Morning Telos, because its AI employees reply to the inquiry, find an open time and book the visit once you approve. If you want customers to book and pay at a chair or counter, Square Appointments is a good pick.
+> **Short answer:** The best booking app for most service businesses is Morning Telos, because its AI employees reply to the inquiry, find an open time and book the visit. If you want customers to book and pay at a chair or counter, Square Appointments is a good pick.
 
 You're halfway up a ladder when someone decides they want to hire you. By the time you've climbed down, they may have already found someone else. That's the everyday puzzle of running a service business: the hands that do the work also answer the phone.
 
@@ -574,4 +574,4 @@ A good booking app takes the scheduling off your hands while they're busy doing 
 
 Choose by the shape of your day. A shop needs an app that works at the counter, while a crew on the road needs one that knows the map. Nearly everyone could use a hand with the questions that come first.
 
-That is why [Morning Telos](/) stands out for small teams. Midas answers the inquiry, and Cleo books the visit once you say yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with your five most common jobs, and you'll have a working setup by the weekend.
+That's why [Morning Telos](/) is such a good match for small teams. Midas answers the inquiry, and Cleo books the visit. The back-and-forth over times gets handled, and your day stays yours. Start with your five most common jobs, and you'll have a working setup by the weekend.

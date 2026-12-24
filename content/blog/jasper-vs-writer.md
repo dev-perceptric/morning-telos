@@ -16,11 +16,11 @@ faqs:
   - q: "Does Jasper or Writer train AI on my content?"
     a: "Writer doesn't train its models on customer data and offers zero data retention, so your text isn't stored by the AI model. Jasper meets SOC 2, GDPR and ISO 27001, which are common security standards. If you handle sensitive client material, ask either company for its current data terms in writing, so you have an answer ready when a client asks you."
   - q: "What should I use if I write mostly emails and social posts?"
-    a: "Give Morning Telos a try. It's an AI team that does the work for your business, with your OK before anything goes out, so the reply gets sent and the post gets scheduled once you say yes. It doesn't write blog posts or website pages, though, so keep Jasper or Writer for longer pieces."
+    a: "Give Morning Telos a try. It's a whole AI team for one flat monthly price, so the reply gets sent and the post gets scheduled. It doesn't write blog posts or website pages, though, so keep Jasper or Writer for longer pieces."
 offer:
   kicker: "Morning Telos"
   title: "Posts and emails that actually go out"
-  text: "Leo drafts your week of social posts and Cyrus writes the newsletter. You make your changes, say yes, and they publish on time."
+  text: "Leo drafts your week of social posts and Cyrus writes the newsletter. You make your changes, and they publish on time."
   points:
     - "Learns your voice from your edits"
     - "Posts to 8 social networks"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Jasper if you're one marketer who writes ads, pages and campaigns, because Pro has a set price and makes images too. Choose Writer if two to five people keep producing the same kinds of documents, or if you work somewhere with strict rules on what can be published. If your writing is mostly emails and social posts, Morning Telos will draft them and send them after your OK.
+> **Short answer:** Choose Jasper if you're one marketer who writes ads, pages and campaigns, because Pro has a set price and makes images too. Choose Writer if two to five people keep producing the same kinds of documents, or if you work somewhere with strict rules on what can be published. If your writing is mostly emails and social posts, Morning Telos will draft them and send them.
 
 A few years ago, picking between these two was easy. You'd paste the same brief into both, see which paragraph you liked more and get on with your day.
 
@@ -132,7 +132,7 @@ Think about the last thing you wrote with AI. Did it go out? For many small busi
 
 ![Leo, the Morning Telos social media manager, with next week's posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Morning Telos is made for that second half. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), drafts a week of posts and schedules them once you approve. Cyrus does the same for newsletters. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reads across your apps and points out what's gone quiet, like a list you haven't emailed since October. There are 8 AI employees in all, for [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jasper-vs-writer) on Starter or $149/month on Pro, with a monthly allowance of AI credits.
+Morning Telos is made for that second half. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), drafts a week of posts and schedules them. Cyrus does the same for newsletters. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reads across your apps and points out what's gone quiet, like a list you haven't emailed since October. There are 8 AI employees in all, for [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jasper-vs-writer) on Starter or $149/month on Pro, with a monthly allowance of AI credits.
 
 It leaves long writing alone. Blog posts, web pages and white papers are still a job for Jasper or Writer.
 
@@ -142,7 +142,7 @@ It leaves long writing alone. Blog posts, web pages and white papers are still a
 - **Pick Jasper Business if:** a marketing department has to turn out hundreds of on-brand pieces in several languages.
 - **Pick Writer Starter if:** up to five of you repeat the same documents and you'd like them to come out the same each time.
 - **Pick Writer Enterprise if:** legal, IT or compliance needs a say in how AI is used.
-- **Pick Morning Telos if:** you want an AI team that sends the emails and publishes the posts, with your OK first.
+- **Pick Morning Telos if:** you want an AI team that sends the emails and publishes the posts.
 
 You can read more on the first one in the [Jasper review](/blog/jasper-review/), which goes into its brand tools in detail.
 

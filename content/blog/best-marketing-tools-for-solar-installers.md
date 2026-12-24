@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page showing where each homeowner stands and the next step (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Installers with long sales cycles"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant marketing tools for small businesses that want an AI team that does the work, with their OK first. Instead of only listing your open proposals, its AI employees write the follow-ups and the nurture emails, and nothing goes out until the owner approves it. Solar buyers can think it over for months. Having someone draft the friendly check-in for homeowner number 43 is what keeps your name in the running when they're finally ready.
+      Plenty of marketing tools give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Its AI employees write the follow-ups and the nurture emails. Solar buyers can think it over for months. Having someone draft the friendly check-in for homeowner number 43 is what keeps your name in the running when they're finally ready.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-solar-installers)**
 
@@ -26,7 +26,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) writes a follow-up for every open proposal
       - [Cyrus](/ai-employees/ai-email-marketing/) drafts emails for homeowners who said "maybe later"
       - [Leo](/ai-employees/ai-social-media-manager/) turns install photos into planned posts
-      - Every draft waits for your OK
+      - Runs regular jobs on the days you choose
       - One price for the whole team, with monthly AI credits
 
       **Cons**
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-solar-installers)
       - Pro: $149/month
-    best_for: "Solar installers who want proposals followed up and undecided homeowners kept warm, with the owner's OK first."
+    best_for: "Solar installers who want proposals followed up and undecided homeowners kept warm."
 
   - name: "Google Business Profile"
     url: "https://business.google.com/us/business-profile/"
@@ -495,11 +495,11 @@ faqs:
   - q: "What should a small solar company buy first?"
     a: "Begin with what's free: a full Google Business Profile and proposal software such as OpenSolar. After that, spend on follow-up, because an unanswered proposal is your most expensive leak. Add ads or a marketplace once you can reply to each lead the same day, and add call tracking when you run two or more ads."
   - q: "Which tool should solar installers choose if they need help with several jobs?"
-    a: "Morning Telos fits most installers well. It's an AI team that does the work for your business, with your OK before anything goes out, so proposals get followed up, emails get written and posts get planned. If you mainly want an instant price on your website, Demand IQ is made for that."
+    a: "Morning Telos fits most installers well. It's an AI team that helps you start each day ahead, so proposals get followed up, emails get written and posts get planned. If you mainly want an instant price on your website, Demand IQ is made for that."
 offer:
   kicker: "Morning Telos"
   title: "Stay in touch until the homeowner is ready"
-  text: "Midas checks in on each open proposal, and Cyrus writes helpful emails for people who need more time. You approve every one, and you keep selling."
+  text: "Midas checks in on each open proposal, and Cyrus writes helpful emails for people who need more time."
   points:
     - "Proposal follow-ups in your voice"
     - "Emails for leads who said later"
@@ -507,7 +507,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best marketing tool for most solar installers is Morning Telos, because its AI employees follow up proposals, write nurture emails and plan posts, with your OK first. For instant estimates on your website, Demand IQ is a good pick.
+> **Short answer:** The best marketing tool for most solar installers is Morning Telos, because its AI employees follow up proposals, write nurture emails and plan posts. For instant estimates on your website, Demand IQ is a good pick.
 
 A homeowner loves your proposal in January. In March they're "still talking about it." In May they sign with someone else, and you find out from the yard sign.
 
@@ -535,7 +535,7 @@ A solar sale has a lot of waiting in it. Homeowners compare quotes, talk to a ne
 - **Your ad money goes further:** When each lead gets a same-day reply, fewer of them drift to the next installer.
 - **Clear numbers build trust:** A visual proposal or short video helps people understand the bill, which calms the fear of being oversold.
 - **Past roofs sell new ones:** Photos and reviews from the same zip code answer doubts a brochure can't.
-- **Nobody gets forgotten:** An AI team can draft the check-in for someone who went silent in spring, then hold it until you say yes.
+- **Nobody gets forgotten:** An AI team can draft the check-in for someone who went silent in spring.
 
 ## 16 Best Marketing Tools for Solar Installers in 2027!
 
@@ -583,7 +583,7 @@ Most installers stop after two or three tries, often because it feels pushy. A p
 - **Week 4:** Ask if anything has changed. A short, friendly question often gets the most replies.
 - **Monthly after that:** Send one helpful note, like how to read a summer electric bill or what cleaning panels really involves.
 
-Someone has to write all of this, of course. Midas and Cyrus in Morning Telos can draft the messages and leave them in your approval queue, so you can read them with your coffee. For more on how the team helps trades, visit the [home services page](/solutions/home-services/).
+Someone has to write all of this, of course. Midas and Cyrus in Morning Telos can draft the messages, so you can read them with your coffee. For more on how the team helps trades, visit the [home services page](/solutions/home-services/).
 
 [[OFFER]]
 
@@ -593,4 +593,4 @@ Solar has always asked people to make a long-term choice, and that takes trust. 
 
 Most installers can begin with a free listing and a free proposal tool, then add something that keeps talking to people who weren't ready.
 
-That is why [Morning Telos](/) stands out. It writes the follow-ups and emails that tend to slip when installs pile up. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on last spring's unsigned proposals. We hope a few say yes.
+That's how [Morning Telos](/) earned the top spot. It writes the follow-ups and emails that tend to slip when installs pile up. The customers you already have hear from you again, without a late night at the keyboard. Try it on last spring's unsigned proposals. We hope a few say yes.

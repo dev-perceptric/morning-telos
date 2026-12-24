@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or MailerLite have a free plan?"
     a: "MailerLite is free for up to 250 subscribers and 2,500 emails a month, and that includes a website, a landing page and three short automations. Morning Telos has no free plan. You get a 14-day trial without entering a card, so it's best to start it in a week when real inquiries are coming in."
   - q: "Which is best for small businesses that need more than newsletters?"
-    a: "Morning Telos would suit you. It's an AI team that does the work for your business, with your OK before anything goes out, and that covers inquiries, quotes, scheduling and social posts beside your email. If you'd like to sell a paid newsletter or a digital guide, MailerLite is the one with those tools built in."
+    a: "Morning Telos would suit you. It's an AI team that helps you start each day ahead, and that covers inquiries, quotes, scheduling and social posts beside your email. If you'd like to sell a paid newsletter or a digital guide, MailerLite is the one with those tools built in."
 offer:
   kicker: "Morning Telos"
   title: "Someone to write back while you're working"
-  text: "Midas drafts a reply to each new inquiry, Cleo offers a time from your calendar and Cyrus keeps past clients close. You approve it all from your phone."
+  text: "Midas drafts a reply to each new inquiry, Cleo offers a time from your calendar and Cyrus keeps past clients close."
   points:
     - "Every inquiry gets a thoughtful draft"
     - "Notes to past clients in your own voice"
@@ -36,7 +36,7 @@ A wedding photographer has two kinds of people to write to. There are couples wh
 
 We'll look at both from her side of the camera. By the end you should know which group has been waiting longest for a word from you, and what it would cost to fix that. 💍
 
-**MailerLite is a low-cost email marketing tool with sign-up forms, landing pages and simple websites, while Morning Telos is an AI team that writes to your past clients, answers inquiries and handles daily business tasks after you approve them.**
+**MailerLite is a low-cost email marketing tool with sign-up forms, landing pages and simple websites, while Morning Telos is an AI team that writes to your past clients, answers inquiries and handles daily business tasks.**
 
 ## Morning Telos vs MailerLite at a Glance
 
@@ -97,7 +97,7 @@ Now for the email that arrives at 9 p.m. on Friday:
 
 You're shooting all day Saturday and asleep for most of Sunday. By Monday lunch, they may have booked somebody else.
 
-In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts the reply while you're packing your bags. He uses the packages you've told him about, says something kind about the mill and suggests a call. [Cleo](/ai-employees/ai-scheduling-assistant/) checks October 9 on your calendar and finds two openings on Sunday evening. You read it on your phone between the vows and the cake, change one word and approve.
+In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts the reply while you're packing your bags. He uses the packages you've told him about, says something kind about the mill and suggests a call. [Cleo](/ai-employees/ai-scheduling-assistant/) checks October 9 on your calendar and finds two openings on Sunday evening.
 
 ![Morning Telos Meetings page with booking links and upcoming calls (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -168,4 +168,4 @@ MailerLite gives a new business a lot for a little. If you're still collecting y
 
 As the work grows, the harder emails tend to be the ones with a person waiting at the other end: the couple with a deadline, the client who'd book you again if you asked. Those are hard to get to when you've got a camera in your hands.
 
-[Morning Telos](/) can help with them. It's an AI team that does the work for your business, with your OK before anything goes out. This week, pick three past clients and send each one a short hello. We bet they'll be glad you did.
+[Morning Telos](/) can help with them. It's an AI team that learns your business and gets to work. This week, pick three past clients and send each one a short hello. We bet they'll be glad you did.

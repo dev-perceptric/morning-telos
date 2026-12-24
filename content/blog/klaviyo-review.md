@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Klaviyo alternatives?"
     a: "Omnisend is the closest match for stores that want to spend less, and Mailchimp is a comfortable all-rounder. ActiveCampaign suits people who love detailed automation. Morning Telos is a fit for service businesses that want the emails written for them. The [Klaviyo alternatives](/blog/klaviyo-alternatives/) guide compares them all with prices."
   - q: "What should a service business use in place of Klaviyo?"
-    a: "Morning Telos is made for that. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes to past customers from your own inbox, and Midas follows up on quotes and new leads. If you'd rather write a simple monthly newsletter yourself, MailerLite is an easy, low-cost place to do it."
+    a: "Morning Telos is made for that. It's an AI team that helps you start each day ahead. Cyrus writes to past customers from your own inbox, and Midas follows up on quotes and new leads. If you'd rather write a simple monthly newsletter yourself, MailerLite is an easy, low-cost place to do it."
 offer:
   kicker: "Morning Telos"
   title: "Past customers who hear from you again"
@@ -131,7 +131,7 @@ It's a harder sell for plumbers, accountants, consultants and local studios. If 
 
 The two common reasons are money and time. Some stores find their list has grown faster than their sales. Others realize they own a wonderful machine and never get an hour to run it. Here are four different ways forward.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. It's built with service businesses in mind. [Cyrus](/ai-employees/ai-email-marketing/) writes seasonal offers and win-back notes, sends you a test, then mails your past customers from your own inbox. Starter is $49/month with a 14-day free trial and no card. It doesn't do cart flows or texts.
+1. **[Morning Telos](/)**: A whole AI team for one flat monthly price. It's built with service businesses in mind. [Cyrus](/ai-employees/ai-email-marketing/) writes seasonal offers and win-back notes, sends you a test, then mails your past customers from your own inbox. Starter is $49/month with a 14-day free trial and no card. It doesn't do cart flows or texts.
 2. **[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=klaviyo-review)**: Comes from the team behind Morning Telos and suits teams that plan whole campaigns. You describe the goal, and it drafts the emails, posts and sign-up form together. Plans start at $49/month after a 30-day trial with no card.
 3. **[Omnisend](https://www.omnisend.com/)**: Covers email and texts for online stores at a lower price, from [$16/month](https://www.omnisend.com/pricing/). They'll move your account over for free.
 4. **[Mailchimp](https://mailchimp.com/)**: A familiar choice for plain newsletters, from [$13/month](https://mailchimp.com/pricing/marketing/). The [Mailchimp vs Klaviyo](/blog/mailchimp-vs-klaviyo/) comparison can help you decide.
@@ -146,6 +146,6 @@ The two common reasons are money and time. Some stores find their list has grown
 
 Klaviyo deserves its good name among online stores. If you sell products people come back for, start on the free plan, switch on a welcome email and a cart reminder, and watch what they bring in before you add anything else.
 
-If your business runs on appointments, quotes or word of mouth, you can keep things simpler. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If your business runs on appointments, quotes or word of mouth, you can keep things simpler. Morning Telos is an AI team that keeps the follow-up and the marketing moving.
 
 Pick the one that matches how your customers buy, and send that first friendly email this week. They'll be glad to hear from you.

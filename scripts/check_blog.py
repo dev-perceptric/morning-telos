@@ -12,16 +12,41 @@ SISTERS = {"arrowsterr.com", "capybaroar.com", "tryclaritia.com", "tryomniscient
 BANNED = r"\b(quietly|delve|unlock\w*|leverag\w+|seamless\w*|robust|game-chang\w+|supercharg\w+|revolutionary|cutting-edge|elevate\w*|obviously|simply|furthermore|moreover|interestingly|thankfully|notably|importantly|essentially|ultimately)\b"
 SOURCEY = r"homepage (says|opens)|pricing page (lists|shows|says)|according to its|didn't load|we didn't see|we couldn't|not listed on|falls short|we build|we built|\bour product|as an ai (language )?model|\[(tool|category|slug|n|x|y)\]"
 NO_CREDITS = r"\b(no|without|zero) ((seats|limits|caps) or )?(AI |usage )?(credits?|limits?|caps?)\b|unlimited (AI|work|tasks|use)\b"
-# Things Morning Telos doesn't do, wherever a post says them (see section 9 of docs/blog-guide.md).
+# Things Morning Telos doesn't do, wherever a post says them (see "message" in section 0 of docs/blog-guide.md).
 FALSE_ANYWHERE = [
     (r"Pages built on your own site|sales rep to website builder|\d site builders|Help Scout, Slack, Framer", "says Morning Telos builds or connects to websites"),
     (r"(no|No) (seats or |Actions or )?credits (or agents )?to (track|count|manage)|Flat monthly price, no credits", "says Morning Telos has no credits"),
     (r"(reach|message|tag|send work to) the team[^.\n]{0,90}(in|or|from|and) Slack|and Slack give you more ways", "says you can hand Morning Telos work from Slack"),
 ]
 FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts (your |a )?(web)?site)"
+# Owners take it for granted that they get the last word, so the pitch talks about the work (see "message" in section 0 of docs/blog-guide.md).
+# Posts for lawyers, lenders and health practices can say who signs off, because their rules call for it.
+RETIRED = re.compile(
+    r"AI team that does the work\b(?=[^.\n]*(?:\bOK\b|approv))|\bwith (?:your|their|the owner's) (?:OK|okay|approval)\b"
+    r"|\b(?:nothing|none of (?:it|them)) (?:goes out|is sent|sends|posts|gets sent|goes live|leaves|switches on|turns on)\b[^.\n]*\b(?:until|without|unless)\b"
+    r"|\b(?:wait|waits|waiting|asks?|holds? (?:it|them|each \w+)) for (?:your|their|the owner's) (?:OK|okay|approval|yes|sign-off)\b"
+    r"|\bfor you to approve\b|\bready to approve\b|\b(?:tap|press) approve\b")
+SIGN_OFF_OK = re.compile(r"law|dent|therap|chiro|med-spa|medical|optom|surgeon|dermat|veterin|mortgage|loomly|planable")
+OURS = re.compile(r"\b(?:Morning Telos|Alexander|Midas|Irene|Cleo|Cyrus|Leo|Theseus|Archon)\b|AI team\b")
 N_OK = {11, 12, 14, 15, 16}
 
 PAGES_MADE = r"(?i)\b(?:writes?|builds?|publish(?:es)?) (?:and (?:writes?|builds?) )?(?:the|your|those|a|missing|new) (?:\w+ ){0,3}pages?\b(?! (?:you|yourself))"
+
+def retired(slug, raw):
+    """Sentences that pitch Morning Telos on the owner's approval. Screenshot captions describe the picture, so they don't count."""
+    if SIGN_OFF_OK.search(slug): return []
+    others = {str(n) for n in re.findall(r'(?m)^  - name: "?([^"\n]+)', raw)} - {"Morning Telos"}
+    out, ours = [], False
+    for line in raw.split("\n"):
+        if line == "---": ours = False
+        elif line.startswith("  - name: "): ours = "Morning Telos" in line
+        elif re.match(r"[a-z_]+:", line): ours = line.startswith(("offer", "promo", "manual"))
+        if re.match(r"\s*(?:shot|image|url)|!\[|\|", line): continue
+        for s in re.split(r'(?<=[.!?]) (?=[A-Z\["])', line):
+            m = RETIRED.search(s)
+            if m and (ours or OURS.search(s)) and not re.search(r"default|[Aa]utopilot", s) and not any(o in s for o in others): out.append(m.group(0))
+    return out
+
 
 def split(slug):
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", (CONTENT / f"{slug}.md").read_text(), re.S)
@@ -58,6 +83,7 @@ def check(slug, typ):
             near = " ".join(parts[max(0, k - 1):k + 1])
             if re.search(r"Claude|Perplexity", x) and re.search(r"\b(daily|every day|each day|every morning)\b", near, re.I) and not re.search(r"week|most of them", near):
                 out.append("may say Claude or Perplexity answers are checked daily (it's weekly)"); break
+    for m in retired(slug, raw): out.append(f"pitches Morning Telos on approval: {m}")
     if "**Short answer:**" not in body: out.append("no short answer")
     if len(fm.get("faqs") or []) != 5: out.append(f"{len(fm.get('faqs') or [])} FAQs, needs 5")
     if not fm.get("team"): out.append("no team")

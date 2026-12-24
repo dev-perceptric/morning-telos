@@ -16,11 +16,11 @@ faqs:
   - q: "Do Thryv and Keap have free trials?"
     a: "Both do, and neither asks for a card. Thryv gives you 30 days with limited access to its Signature plan. Keap gives you 14 days, during which you can send up to 25 emails but no texts, and you can't take payments. Keap's trial is short, so have a list of things to test ready before you start."
   - q: "What's a lower-cost option for following up with leads?"
-    a: "Morning Telos starts at $49 a month. It's an AI team that does the work for your business, with your OK before anything goes out, so each lead gets a reply written for them and past customers hear from you regularly. It doesn't manage directory listings, send texts or take payments, so for those jobs you'd want Thryv or Keap."
+    a: "Morning Telos starts at $49 a month. It's an AI team that picks up the jobs you keep saving for tonight, so each lead gets a reply written for them and past customers hear from you regularly. It doesn't manage directory listings, send texts or take payments, so for those jobs you'd want Thryv or Keap."
 offer:
   kicker: "Morning Telos"
   title: "Follow up with everyone, without a campaign builder"
-  text: "Midas replies to new leads and Cyrus writes to past customers. You read the drafts over coffee, and they go out when you say yes."
+  text: "Midas replies to new leads and Cyrus writes to past customers. You read the drafts over coffee, and they go out."
   points:
     - "No setup package to buy"
     - "Sends from your Gmail or Outlook"
@@ -150,7 +150,7 @@ It costs [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&ut
 - **Pick Thryv Signature if:** you want someone else to look after social posts and your website.
 - **Pick Keap if:** you have more than a few hundred contacts, you sell by follow-up and you want texts, quotes and payments in the same tool.
 - **Hold off on both if:** you haven't replied to last week's enquiries yet. Fix that first, since it's the cheapest growth you'll find.
-- **Pick Morning Telos if:** you'd like an AI team to do that replying, with your OK first, at a price a small shop can carry.
+- **Pick Morning Telos if:** you'd like an AI team to do that replying, at a price a small shop can carry.
 
 [[OFFER]]
 
@@ -160,4 +160,4 @@ Thryv brings new people to your door, and Keap keeps up with the ones who've alr
 
 You can find it in five minutes. Count how many new enquiries you had last month, and how many got a second message from you. If the first number is low, book a Thryv demo. If the second is low, look at follow-up.
 
-For that second gap, Morning Telos is the strongest option for a small team, because the messages get written and you only have to say yes. Go and make someone's day with a reply they'd given up on.
+For that second gap, Morning Telos is the strongest option for a small team, because the messages get written. Go and make someone's day with a reply they'd given up on.

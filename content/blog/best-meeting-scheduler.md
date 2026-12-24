@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-meetings.webp
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (example data)"
-    known_for: "Meetings booked for you, with your OK"
+    known_for: "Meetings booked for you"
     best_for_short: "Owners who book by email"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant meeting schedulers for small businesses that want an AI team that does the work, with their OK first. Instead of only handing people a link, Cleo reads your calendar, offers a few open times in the email reply and books the one they choose. She drafts the reminder and the note after the call too. Every invite waits for your approval, which makes it a good fit for owners who lose hours to "does Tuesday work?" emails.
+      Morning Telos is for small businesses that like the idea of meeting schedulers but don't have time to run another app. Instead of only handing people a link, Cleo reads your calendar, offers a few open times in the email reply and books the one they choose. She drafts the reminder and the note after the call too. It's a good fit for owners who lose hours to "does Tuesday work?" emails.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-meeting-scheduler)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books from your Google Calendar or Calendly
       - Every time she offers includes its time zone
-      - Invites and reminders wait for your approval
+      - One flat price covers the whole team
       - [Midas](/ai-employees/ai-sales-rep/) answers the lead who asked for the meeting
       - Learns your business from your website
 
@@ -356,13 +356,13 @@ faqs:
   - q: "Is it rude to send someone a booking link?"
     a: "Usually no, as long as you leave them a choice. Try offering two times in the message and adding the link as a backup. That way the person can answer in five words or pick for themselves. With a senior client or someone doing you a favor, it's kinder to ask for their times first."
   - q: "What features should a meeting scheduler include?"
-    a: "Look for calendar sync, buffers between calls, reminders and a way to limit how many meetings land in one day. If your meetings start as questions in your inbox, you'll also want help with the reply. Morning Telos covers that part, since Cleo offers times and books the meeting once you approve."
+    a: "Look for calendar sync, buffers between calls, reminders and a way to limit how many meetings land in one day. If your meetings start as questions in your inbox, you'll also want help with the reply. Morning Telos covers that part, since Cleo offers times and books the meeting."
   - q: "Which meeting scheduler is best for a busy small business owner?"
-    a: "Morning Telos is a great fit for most owners. It's an AI team that does the work for your business, with your OK before anything goes out, so replies, invites and reminders are drafted for you. If your main headache is getting a big group to agree on one time, Doodle is the better pick."
+    a: "Morning Telos is a great fit for most owners. It's an AI team that keeps things moving while you're busy, so replies, invites and reminders are drafted for you. If your main headache is getting a big group to agree on one time, Doodle is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Let Cleo find the time"
-  text: "Cleo offers open times from your calendar, books the meeting and drafts the reminder. You approve each invite before it goes out."
+  text: "Cleo offers open times from your calendar, books the meeting and drafts the reminder."
   points:
     - "Reads Google Calendar and Calendly"
     - "Time zone on every offer"
@@ -370,7 +370,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best meeting scheduler for most small businesses is Morning Telos, because Cleo, its AI scheduling assistant, offers times by email, books the meeting and drafts the reminder, all with your approval. For getting a whole group to agree on one time, Doodle is a good pick.
+> **Short answer:** The best meeting scheduler for most small businesses is Morning Telos, because Cleo, its AI scheduling assistant, offers times by email, books the meeting and drafts the reminder. For getting a whole group to agree on one time, Doodle is a good pick.
 
 Booking one meeting can take six emails. You offer Tuesday, they counter with Thursday, someone forgets the time zone, and a 30-minute chat has already cost you a chunk of the morning. It rarely feels like a big deal, which is why it goes on for years.
 
@@ -400,7 +400,7 @@ Clients judge you a little on how easy you are to reach. A slow exchange about d
 - **Faster yes:** A person who's ready to talk can lock in a time while they're still thinking about you.
 - **Fewer mix-ups:** Invites carry the right time zone and link, so nobody waits alone in an empty video room.
 - **A calmer calendar:** Buffers and daily limits leave room to prepare for the next call and still eat lunch.
-- **Help before the booking:** An AI team can answer the client's question and offer times in the same reply, then wait for your OK.
+- **Help before the booking:** An AI team can answer the client's question and offer times in the same reply.
 
 ## 11 Best Meeting Scheduling Tools in 2027!
 
@@ -458,4 +458,4 @@ A meeting scheduler gives you back the small pockets of time that date-swapping 
 
 As you compare, look at whether a tool helps with the message around the meeting as well as the time slot. The best one should answer the person first, then book.
 
-That is why [Morning Telos](/) stands out. It replies to the lead and books the call in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on one meeting this week, and enjoy the shorter thread.
+[Morning Telos](/) was made for that. It replies to the lead and books the call in one place. The back-and-forth over times gets handled, and your day stays yours. Try it on one meeting this week, and enjoy the shorter thread.

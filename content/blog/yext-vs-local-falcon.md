@@ -16,11 +16,11 @@ faqs:
   - q: "Do Yext and Local Falcon have free trials?"
     a: "Local Falcon gives you 100 free credits when you sign up, with no card, which is enough for four small 5x5 scans. Yext starts with a demo and doesn't have a free plan. Try asking its team to show you two of your own locations during the demo, since that tells you more than a sample brand would."
   - q: "What if I need more customers and already have enough reports?"
-    a: "Have a look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, from local topic ideas to review request emails. It has no map grid and can't sync your listings, so keep Local Falcon for checking where you rank."
+    a: "Have a look at Morning Telos. It's an AI team that keeps things moving while you're busy, from local topic ideas to review request emails. It has no map grid and can't sync your listings, so keep Local Falcon for checking where you rank."
 offer:
   kicker: "Morning Telos"
   title: "Once customers can find you"
-  text: "Your AI team can answer their emails, ask for reviews and plan what to write about next. You approve what goes out."
+  text: "Your AI team can answer their emails, ask for reviews and plan what to write about next."
   points:
     - "Local topics from Theseus"
     - "Email replies drafted by Irene"
@@ -148,7 +148,7 @@ The yearly Starter plan costs the same per month as the monthly one, and it incl
 
 Correct details and a greener map both lead to the same happy problem, which is more people getting in touch.
 
-[Morning Telos](/) helps with that part. It's a team of eight AI employees that works in your email, calendar and customer list. Irene drafts answers to customer questions, and she can ask for a review once a job is done. [Theseus](/ai-employees/ai-seo-specialist/) can plan topics for the neighborhoods you'd like to reach. Everything waits for your OK.
+[Morning Telos](/) helps with that part. It's a team of eight AI employees that works in your email, calendar and customer list. Irene drafts answers to customer questions, and she can ask for a review once a job is done. [Theseus](/ai-employees/ai-seo-specialist/) can plan topics for the neighborhoods you'd like to reach.
 
 ![The Morning Telos routines page, with review requests and a weekly rankings check switched on (example data)](/img/blog/shots/morning-telos-routines.webp)
 
@@ -163,7 +163,7 @@ It doesn't answer the phone either. If calls go unanswered while you're busy wit
 - **Pick Yext if:** you have dozens of locations, someone on staff to run it and details that change most weeks.
 - **Pick Local Falcon if:** you'd like to see your rank street by street, or check what AI says about you in different parts of town, for a small monthly cost.
 - **Pick neither yet if:** you haven't claimed your free profiles. They're a good first step, and they may be all you need for now.
-- **Pick Morning Telos if:** you want an AI team that does the work once customers find you, with your OK first.
+- **Pick Morning Telos if:** you want an AI team that does the work once customers find you.
 
 For a tool that sits between these two on price, have a look at [Yext vs Whitespark](/blog/yext-vs-whitespark/). Our list of [local rank trackers](/blog/best-local-rank-tracker/) covers more map grids.
 
@@ -175,4 +175,4 @@ Yext makes sure people read the right details about you, and Local Falcon shows 
 
 A nice first step is to ask five friends in different neighborhoods to search for what you sell and send you a screenshot. It costs nothing, and you'll know by dinner whether you have a details problem or a distance problem.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is there for everything that happens after the search. Here's to a fuller parking lot.
+For businesses that want an AI team that picks up the work they never get to, Morning Telos is there for everything that happens after the search. Here's to a fuller parking lot.

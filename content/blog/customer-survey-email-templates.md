@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
   title: "Asking is easy. Answering takes the time."
-  text: "A good survey email brings in replies that deserve a reply of their own. Cyrus can draft the question and Irene can draft an answer to everyone who writes back, and you approve both."
+  text: "A good survey email brings in replies that deserve a reply of their own. Cyrus can draft the question and Irene can draft an answer to everyone who writes back."
   link_text: "See how Cyrus writes emails"
   link: "/ai-employees/ai-email-marketing/"
 offer:
@@ -21,7 +21,7 @@ offer:
     - "A calm first draft when someone's unhappy"
     - "Free 14-day trial, no card"
   cta: "Start your free trial"
-promo: "Survey emails are a good first job for [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos. Tell him what you'd like to find out, and he'll draft the email and one polite reminder for you to approve."
+promo: "Survey emails are a good first job for [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos. Tell him what you'd like to find out, and he'll draft the email and one polite reminder."
 templates:
   single:
     - title: "How did we do? (reply with a number)"

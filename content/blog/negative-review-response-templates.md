@@ -18,7 +18,7 @@ offer:
   points:
     - "Upset customers flagged for you"
     - "Calm drafts in your own voice"
-    - "Every reply waits for your OK"
+    - "Works in the apps you already use"
     - "Try it for 14 days without a card"
   cta: "Start your free trial"
 promo: "It's easier to write a kind reply when someone else goes first. In Morning Telos, you can hand [Irene](/ai-employees/ai-customer-support/) a review with a line about what happened. She drafts the reply, you change what you like, then you post it yourself on Google or Yelp."

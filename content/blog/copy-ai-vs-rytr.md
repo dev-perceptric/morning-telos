@@ -16,11 +16,11 @@ faqs:
   - q: "Do Copy.ai and Rytr have free plans?"
     a: "Rytr does. It's free for as long as you like, with 1 connected source, 25 active relationships and 25 actions a month. Copy.ai doesn't have a free plan at the moment. It offers a 5-day money-back window instead, so have a few real writing jobs ready before you pay."
   - q: "Which is best for small businesses that need more than drafts?"
-    a: "Morning Telos is a good next step when you're tired of copying, pasting and pressing send. It's an AI team that does the work for your business, with your OK before anything goes out, so campaigns, posts and lead replies leave from your own accounts. For a shared place to brainstorm copy with colleagues, Copy.ai is the better tool."
+    a: "Morning Telos is a good next step when you're tired of copying, pasting and pressing send. It's an AI team that picks up the jobs you keep saving for tonight, so campaigns, posts and lead replies leave from your own accounts. For a shared place to brainstorm copy with colleagues, Copy.ai is the better tool."
 offer:
   kicker: "Morning Telos"
   title: "Newsletters and replies, both looked after"
-  text: "Cyrus writes to your whole list and Midas writes to the person who asked for a price. You approve each one, and nothing goes out without your OK."
+  text: "Cyrus writes to your whole list and Midas writes to the person who asked for a price."
   points:
     - "Uses your own Gmail or Outlook"
     - "Keeps a Leads list if you don't have a CRM"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Copy.ai is the better AI writer for marketing copy, and five people can share its $29/month plan. Rytr is better for keeping up with clients, because it now watches your inbox, reminds you what you promised and drafts the follow-up. If you want both kinds of message written and sent once you approve them, Morning Telos is a third option.
+> **Short answer:** Copy.ai is the better AI writer for marketing copy, and five people can share its $29/month plan. Rytr is better for keeping up with clients, because it now watches your inbox, reminds you what you promised and drafts the follow-up. If you want both kinds of message written and sent, Morning Telos is a third option.
 
 Think of the last thing you wrote that made you stare at the screen. Was it a post meant for everybody, or an email to one person whose name you know? They can feel equally hard, and they need different help.
 
@@ -155,7 +155,7 @@ Most small businesses write to the crowd and to the person, often before lunch. 
 
 ![The Morning Telos team page with its AI employees (example data)](/img/blog/shots/morning-telos-team.webp)
 
-There are 8 AI employees in all, for $49/month across the whole workspace, with AI credits included. You approve the messages before they leave. It isn't a blank page for free writing, though. If you love playing with twelve versions of a headline, you'll have more fun in Copy.ai.
+There are 8 AI employees in all, for $49/month across the whole workspace, with AI credits included. It isn't a blank page for free writing, though. If you love playing with twelve versions of a headline, you'll have more fun in Copy.ai.
 
 ## Which Should You Pick?
 
@@ -174,4 +174,4 @@ Copy.ai and Rytr have ended up on two sides of the same desk. One helps you spea
 
 A nice first step is Rytr's free plan, since it costs nothing and you'll know within a week if the briefings help. If you find yourself wishing it wrote more captions, Copy.ai is waiting.
 
-When you'd like someone to handle the crowd and the person together, Morning Telos is the strongest option, with your OK on every message. Now go and answer Tom. He'll be pleased to hear from you.
+When you'd like someone to handle the crowd and the person together, Morning Telos is the strongest option. Now go and answer Tom. He'll be pleased to hear from you.

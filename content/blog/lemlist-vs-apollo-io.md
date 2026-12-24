@@ -16,11 +16,11 @@ faqs:
   - q: "Can I try both for free before choosing?"
     a: "Yes. lemlist has a 14-day trial with 200 credits, which is enough for about 40 email addresses. Apollo.io has a free plan with 900 credits, plus a 14-day trial of its paid plans with 75 credits. Use the same short list in both tools, so you're comparing them fairly."
   - q: "What if I'm a small service business and not a sales team?"
-    a: "Then Morning Telos may be closer to what you need. It's an AI team that does the work for your business, with your OK before anything goes out. Midas answers new inquiries and follows up on estimates, and Cyrus keeps in touch with past customers. If you truly need a database of business contacts, go with Apollo.io."
+    a: "Then Morning Telos may be closer to what you need. It's an AI team that helps you start each day ahead. Midas answers new inquiries and follows up on estimates, and Cyrus keeps in touch with past customers. If you truly need a database of business contacts, go with Apollo.io."
 offer:
   kicker: "Morning Telos"
   title: "Every inquiry gets a kind, quick answer"
-  text: "Midas reads the new lead, looks at what you've told him about prices and jobs, and drafts a helpful reply. You read it, say yes, and it's on its way."
+  text: "Midas reads the new lead, looks at what you've told him about prices and jobs, and drafts a helpful reply. A quick read, and it's on its way."
   points:
     - "New inquiries answered fast"
     - "Estimates followed up for you"
@@ -143,7 +143,7 @@ Before you send, add your postal address and an easy way to opt out. US law [ask
 
 lemlist and Apollo.io both assume that someone's job is to open them each morning. In a lot of small businesses, there's no such person. There's you, a full calendar, and a few inquiries you haven't got to yet.
 
-[Morning Telos](/) helps with that side of things. [Midas](/ai-employees/ai-sales-rep/) drafts replies to new leads and checks back on open estimates. [Cyrus](/ai-employees/ai-email-marketing/) writes to customers you haven't heard from in a while. You can set these up as routines, so they happen each week, and you still approve each email before it's sent.
+[Morning Telos](/) helps with that side of things. [Midas](/ai-employees/ai-sales-rep/) drafts replies to new leads and checks back on open estimates. [Cyrus](/ai-employees/ai-email-marketing/) writes to customers you haven't heard from in a while. You can set these up as routines, so they happen each week.
 
 ![Routines in Morning Telos, listing regular jobs such as weekly follow-ups (example data)](/img/blog/shots/morning-telos-routines.webp)
 
@@ -158,7 +158,7 @@ Do you sell to other companies and like the idea of AI keeping the CRM tidy? The
 - **Pick lemlist if:** LinkedIn is where your buyers spend time, or you have several people who only need to send email.
 - **Pick Apollo.io if:** you want to search for new companies every week, call them, and track the deal in one place.
 - **Start on Apollo.io's free plan if:** your budget is tight and you'd like to learn how outreach works first.
-- **Pick Morning Telos if:** you don't have a sales team, and you'd like an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** you don't have a sales team, and you'd like a whole AI team for one flat monthly price.
 
 Already leaning toward Apollo.io? Our [Instantly vs Apollo.io](/blog/instantly-vs-apollo-io/) comparison shows how it does against a high-volume sender.
 
@@ -170,4 +170,4 @@ lemlist gives you more ways to start a conversation. Apollo.io gives you a low-c
 
 Both are good tools, so if you're torn, let the two-week test decide.
 
-If you've realized along the way that you don't need more strangers in your inbox, Morning Telos is the strongest option. Its AI team does the work of looking after people who've already found you, and you give the OK first. Pick one inquiry from this week and answer it today. That's a good start, and it might be your next customer.
+If you've realized along the way that you don't need more strangers in your inbox, Morning Telos is the strongest option. Its AI team does the work of looking after people who've already found you. Pick one inquiry from this week and answer it today. That's a good start, and it might be your next customer.

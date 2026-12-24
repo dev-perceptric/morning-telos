@@ -16,7 +16,7 @@ faqs:
   - q: "Does Morning Telos or Make have a free plan?"
     a: "Make has a free plan with no time limit. It includes 1,000 credits a month and 2 active scenarios, so it's a good place to learn. Morning Telos doesn't have a free plan, but you can use the full 14-day trial without entering a card, which is enough time to see real drafts for your business."
   - q: "Which is best for small businesses that need more than a workflow builder?"
-    a: "We'd point most of them to Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. It covers customer replies, campaigns, social posts and SEO planning as well as automations. Make is the better buy if a detailed, visual data workflow is the one thing you need."
+    a: "We'd point most of them to Morning Telos, an AI team that works in the email, calendar and CRM you already use. It covers customer replies, campaigns, social posts and SEO planning as well as automations. Make is the better buy if a detailed, visual data workflow is the one thing you need."
 offer:
   kicker: "Morning Telos"
   title: "Skip the canvas, keep the result"
@@ -117,7 +117,7 @@ If you compare only the prices, Make wins easily. The fuller picture includes yo
 
 A scenario starts when something happens. Plenty of the work in a small business has no trigger at all. Nobody fills in a form that says "it's been a month since your last newsletter."
 
-This is where a team helps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), lays out your week on Monday, tells you which invoice or lead has slipped and suggests who should deal with it. He only reads your tools and never changes them. Cyrus, the email marketer, drafts the newsletter and sends you a test copy. It then goes out from your own Gmail or Outlook in small batches once you approve it.
+This is where a team helps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), lays out your week on Monday, tells you which invoice or lead has slipped and suggests who should deal with it. He only reads your tools and never changes them. Cyrus, the email marketer, drafts the newsletter and sends you a test copy. It then goes out from your own Gmail or Outlook in small batches.
 
 ![Cyrus, the Morning Telos email marketer, with a newsletter waiting for review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -146,7 +146,7 @@ Morning Telos has no phone answering or texting, and it won't build or host a we
 - **Pick Make if:** you like building, you have clean data to move and you want the lowest price for a high volume of steps.
 - **Pick Make if:** a process has so many branches that you need to see it drawn out to trust it.
 - **Pick Morning Telos if:** the backlog is mostly messages, posts and follow-ups that somebody has to write.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and you'd like it running this week.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, and you'd like it running this week.
 
 Running both is reasonable too. Make can keep your stock sheet in order while Morning Telos looks after the people. If you're still exploring, the guide to [marketing automation for small business](/blog/best-marketing-automation-for-small-business/) covers tools that sit between the two.
 
@@ -154,8 +154,8 @@ Running both is reasonable too. Make can keep your stock sheet in order while Mo
 
 ## Conclusion
 
-Make turns a process into a picture you can build, watch and improve. Morning Telos turns a request into finished work that waits for your approval.
+Make turns a process into a picture you can build, watch and improve. Morning Telos turns a request into finished work.
 
 A good tool should fit the hours you really have. It should also cope with a customer who asks two things in one email, and let you see what's about to be sent in your name.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option. Try the two-week test with one job this month, and trust what you find.
+If you want a whole AI team for one flat monthly price, [Morning Telos](/) is the strongest option. Try the two-week test with one job this month, and trust what you find.

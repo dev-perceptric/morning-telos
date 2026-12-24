@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Onboarding emails that arrive on the right day"
-  text: "Cyrus drafts each step, and Cleo books the kickoff call on your calendar. Every message waits for your yes before a new customer sees it."
+  text: "Cyrus drafts each step, and Cleo books the kickoff call on your calendar."
   points:
     - "A first-week series in your voice"
     - "Kickoff calls booked around your day"
     - "Nudges for people who've stalled"
     - "Try it for 14 days, no card"
   cta: "Start your free trial"
-promo: "A good first week takes four or five emails, and it's easy to lose track of who's had which. With Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the next one for each new customer and leaves it for you to approve."
+promo: "A good first week takes four or five emails, and it's easy to lose track of who's had which. With Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the next one for each new customer."
 templates:
   users:
     - title: "The first email"

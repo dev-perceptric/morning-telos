@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "A steady voice in your community"
-  text: "Cyrus drafts newsletter copy, Leo turns the same tips into posts, and Midas helps you stay in touch with gyms and local employers. You read everything first, and it only goes out with your yes."
+  text: "Cyrus drafts newsletter copy, Leo turns the same tips into posts, and Midas helps you stay in touch with gyms and local employers. You read everything first, and it only goes out."
   points:
     - "Seasonal newsletter drafts"
     - "Workshop and event invitations"
     - "Follow-ups with local partners"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "For the emails that go to the wider community, [Cyrus](/ai-employees/ai-email-marketing/) can write the first draft. He's the email teammate at Morning Telos, and he's a good fit for newsletter tips, workshop invitations and notes to local gyms, all held for your approval."
+promo: "For the emails that go to the wider community, [Cyrus](/ai-employees/ai-email-marketing/) can write the first draft. He's the email teammate at Morning Telos, and he's a good fit for newsletter tips, workshop invitations and notes to local gyms, all held."
 templates:
   first:
     - title: "First visit confirmed"
@@ -638,7 +638,7 @@ faqs:
   - q: "Can I thank a patient by email for referring a friend?"
     a: "You can thank them for telling people about you. Try not to mention that the friend booked or came in, even if it seems harmless, because that's private information about someone else. Rewards for referrals can also run into state and federal rules, so ask your state board or a lawyer before you offer one."
   - q: "Which AI tool can write emails for a chiropractor?"
-    a: "Morning Telos can draft the public-facing ones, like newsletter tips, workshop invitations and partner emails, with your OK before anything goes out. Emails about someone's visits are better kept in your practice software. Ask the company about a HIPAA agreement before any patient information goes in."
+    a: "Morning Telos can draft the public-facing ones, like newsletter tips, workshop invitations and partner emails. Emails about someone's visits are better kept in your practice software. Ask the company about a HIPAA agreement before any patient information goes in."
 sources:
   - title: "American Dental Association: emailing patient information under HIPAA"
     url: "https://www.ada.org/resources/practice/legal-and-regulatory/hipaa/emailing-patient-information"

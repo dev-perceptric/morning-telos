@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "The email page in Morning Telos, where Cyrus has drafts ready for the owner to review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Getting the series written"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant drip email tools for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you empty boxes labeled "Email 1" and "Email 2," its AI employees write the whole series, suggest the days and chase each quote until someone answers, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want steady follow-up without hiring or juggling several tools.
+      Among drip email tools, Morning Telos is the one that takes jobs off your list. Instead of only giving you empty boxes labeled "Email 1" and "Email 2," its AI employees write the whole series, suggest the days and chase each quote until someone answers. It's an easy choice for owners who want steady follow-up.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-drip-campaign-software)**
 
@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - You approve each email in turn, because there's no timer yet
+      - Each email goes out in turn, because there's no timer yet
       - Best for small lists, since it sends a few at a time
 
       **Pricing**
@@ -512,11 +512,11 @@ faqs:
   - q: "Is a drip campaign the same as spam?"
     a: "It isn't, as long as people asked to hear from you. Write to those who signed up, bought something or requested a quote, and tell them what's coming. Include your address and an easy way to unsubscribe in every email. If someone wouldn't be surprised to see your name, you're on solid ground."
   - q: "Which drip tool is best if I haven't written the emails yet?"
-    a: "Morning Telos is the one to try, because it's an AI team that does the work for your business, with your OK before anything goes out. It writes the series in your voice and suggests the days. If you'd like a finished series to run on timers without you, ActiveCampaign is the stronger pick."
+    a: "Morning Telos is the one to try, because it's an AI team that learns your business and gets to work. It writes the series in your voice and suggests the days. If you'd like a finished series to run on timers without you, ActiveCampaign is the stronger pick."
 offer:
   kicker: "Morning Telos"
   title: "Your follow-up series, written today"
-  text: "Tell Cyrus who the emails are for and what you'd like them to do. He writes the whole series, and you approve each one when the time is right."
+  text: "Tell Cyrus who the emails are for and what you'd like them to do. He writes the whole series."
   points:
     - "A full series drafted in your voice"
     - "Quote follow-ups that stop at a reply"
@@ -524,7 +524,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best drip email tool for most small businesses is Morning Telos, because its AI team writes the whole series and follows up on quotes, and you approve each email before it leaves. That approval is also its limit, since it won't run a series on a timer yet. For hands-off timing, choose ActiveCampaign for control or Claritia for speed.
+> **Short answer:** The best drip email tool for most small businesses is Morning Telos, because its AI team writes the whole series and follows up on quotes. That approval is also its limit, since it won't run a series on a timer yet. For hands-off timing, choose ActiveCampaign for control or Claritia for speed.
 
 Very few people buy the first time they hear from you. They're comparing, or saving up, or waiting for the kitchen to be finished. A week later they've forgotten your name, even though they liked you.
 
@@ -624,4 +624,4 @@ A drip campaign is a patient way to sell. You help a little, wait a little and s
 
 For most owners, though, the series never gets written, or the replies pile up once it is.
 
-That is why [Morning Telos](/) stands out. It writes every email, then helps you answer the people who respond. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Ask Cyrus for the first three emails and see how they read. Wishing you a full calendar and a very green garden.
+That's the part [Morning Telos](/) takes off your hands. It writes every email, then helps you answer the people who respond. The customers you already have hear from you again, without a late night at the keyboard. Ask Cyrus for the first three emails and see how they read. Wishing you a full calendar and a very green garden.

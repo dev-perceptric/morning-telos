@@ -16,11 +16,11 @@ faqs:
   - q: "Does Instantly or Smartlead have a free plan?"
     a: "Neither has a free plan. Both offer a 14-day free trial with no credit card. Instantly's trial covers up to 2 email accounts, 250 leads and 1,000 emails. Smartlead has no long-term contract, but fees you've already paid aren't refunded, so cancel before a renewal you don't want."
   - q: "Which is best for small businesses that need more than cold email?"
-    a: "Most small businesses will get more from Morning Telos. You get an AI team that does the work for your business, with your OK before anything goes out. Midas answers new leads and follows up quotes, and Cyrus emails people who already know you. If cold outreach at volume is your main job, Smartlead or Instantly fits better."
+    a: "Most small businesses will get more from Morning Telos. You get a whole AI team for one flat monthly price. Midas answers new leads and follows up quotes, and Cyrus emails people who already know you. If cold outreach at volume is your main job, Smartlead or Instantly fits better."
 offer:
   kicker: "Morning Telos"
-  title: "Follow-ups sent, with your OK"
-  text: "Midas answers new leads and chases every quote, and Cyrus writes emails for people who already know you. Every email goes from your own inbox after you approve it."
+  title: "Follow-ups sent"
+  text: "Midas answers new leads and chases every quote, and Cyrus writes emails for people who already know you. Every email goes from your own inbox."
   points:
     - "Fast replies to new leads"
     - "Every quote followed up"
@@ -154,7 +154,7 @@ Morning Telos is a team of 8 AI employees for small businesses, and two of them 
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Be clear on what it can't do. Morning Telos won't find leads for you, since it has no lead database, and it won't warm up inboxes. Midas and Cyrus send from the owner's own inbox, a few emails at a time, after the owner approves. That suits a small list of real contacts and won't replace a cold email tool for outreach at scale. Phone calls and texting are outside its scope too. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card.
+Be clear on what it can't do. Morning Telos won't find leads for you, since it has no lead database, and it won't warm up inboxes. Midas and Cyrus send from the owner's own inbox, a few emails at a time. That suits a small list of real contacts and won't replace a cold email tool for outreach at scale. Phone calls and texting are outside its scope too. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card.
 
 For the follow-up side, the [lead follow-up email templates](/blog/lead-follow-up-email-templates/) show what a good next note looks like after a first reply.
 
@@ -165,7 +165,7 @@ For the follow-up side, the [lead follow-up email templates](/blog/lead-follow-u
 - **Pick Instantly if:** you run your own outbound, want an AI agent that answers replies and expect to send heavily on a middle plan.
 - **Pick Smartlead if:** you run an agency or a lead generation team and want client workspaces, white label, API access and a dialer.
 - **Pick Smartlead Base if:** you're testing cold email on a small, hand-picked list and want the lowest starting price.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so every lead that comes in gets an answer and every quote gets a follow-up.
+- **Pick Morning Telos if:** you want an AI team that learns your business and gets to work, so every lead that comes in gets an answer and every quote gets a follow-up.
 
 [[OFFER]]
 
@@ -175,4 +175,4 @@ Instantly is the simpler sender, with an AI that answers replies and strong valu
 
 Volume alone doesn't make outreach work. The right setup writes only to businesses that fit, stops the moment someone opts out and gets back to every reply quickly, with a human reading each email before it sends.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work.

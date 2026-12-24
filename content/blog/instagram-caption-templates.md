@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Writing captions by hand?"
-  text: "Coming up with a fresh caption for every photo can eat an hour a day, and posts get skipped on busy weeks. Your AI team can draft a full week of captions from your own photos and notes, ready for your OK."
+  text: "Coming up with a fresh caption for every photo can eat an hour a day, and posts get skipped on busy weeks. Your AI team can draft a full week of captions from your own photos and notes."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Instagram captions, drafted for you"
-  text: "Leo plans your week of posts, writes each caption in your voice and schedules it to Instagram. Nothing posts until you approve it."
+  text: "Leo plans your week of posts, writes each caption in your voice and schedules it to Instagram."
   points:
     - "A week of posts planned at once"
     - "Captions in your own voice"
     - "Scheduled to Instagram and more"
-    - "Nothing posts without your OK"
+    - "Gets to know your tone as you edit"
   cta: "Start your free trial"
-promo: "Out of ideas by Wednesday? [Leo](/ai-employees/ai-social-media-manager/) plans your posts for the week at Morning Telos, writes the captions and waits for your OK before anything goes live."
+promo: "Out of ideas by Wednesday? [Leo](/ai-employees/ai-social-media-manager/) plans your posts for the week at Morning Telos and writes the captions."
 templates:
   services:
     - title: "Meet a service"
@@ -434,7 +434,7 @@ Short versions for the most common kinds of small business. Mix them with the gr
 
 ## Who Drafts Instagram Captions in Morning Telos
 
-In Morning Telos, captions are a job for [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans a week of posts at a time, writes each caption from what he knows about your business, and schedules it to Instagram, Facebook and the other networks you connect. Every post waits in a list for your OK. You can edit a caption, ask for a new one or approve it as is.
+In Morning Telos, captions are a job for [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans a week of posts at a time, writes each caption from what he knows about your business, and schedules it to Instagram, Facebook and the other networks you connect. You can edit a caption, ask for a new one or approve it as is.
 
 Theseus, the AI SEO specialist, does keyword research. That helps you pick the words people in your area use when they search for your kind of business, which is handy for captions and your bio too.
 

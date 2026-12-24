@@ -16,15 +16,15 @@ faqs:
   - q: "Can I run classes and one-to-one appointments together?"
     a: "Both let you do that. Vagaro handles classes, live streams and appointments in one calendar, which suits a salon with a small yoga room. Mindbody goes further for studios, with room management and a map where members choose their mat or bike on its Accelerate plan. If classes fill most of your week, that extra depth is worth paying for."
   - q: "What can I add if I need help with marketing too?"
-    a: "Try Morning Telos beside either one. It's an AI team that does the work for your business, with your OK before anything goes out, so win-back emails, social posts and replies to questions get drafted for you. It can't run your class schedule. If you'd like texts and lead tracking inside the same system as your bookings, Mindbody's Ultimate plan has them."
+    a: "Try Morning Telos beside either one. It's an AI team that keeps things moving while you're busy, so win-back emails, social posts and replies to questions get drafted for you. It can't run your class schedule. If you'd like texts and lead tracking inside the same system as your bookings, Mindbody's Ultimate plan has them."
 offer:
   kicker: "Morning Telos"
   title: "Bring back the members who drifted off"
-  text: "Cyrus drafts a kind note to people who haven't visited lately, and Leo keeps your page lively between classes. You approve everything first."
+  text: "Cyrus drafts a kind note to people who haven't visited lately, and Leo keeps your page lively between classes."
   points:
     - "Win-back emails sent from your own inbox"
     - "Posts about new classes and staff"
-    - "Replies to \"Is this okay for beginners?\""
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -155,14 +155,14 @@ Every studio and salon knows the feeling. Someone came every Tuesday, and then i
 
 ![Cyrus the AI email marketer in Morning Telos, with a campaign ready to review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-You read each one and give the OK. Morning Telos doesn't manage class schedules, sell memberships or answer your phone, so it sits next to Vagaro or Mindbody and leaves the bookings to them. The first 14 days are free, and it's $49 a month after that for your whole workspace.
+Morning Telos doesn't manage class schedules, sell memberships or answer your phone, so it sits next to Vagaro or Mindbody and leaves the bookings to them. The first 14 days are free, and it's $49 a month after that for your whole workspace.
 
 ## Which Should You Pick?
 
 - **Pick Vagaro if:** you run a salon, barbershop or small spa, you have up to five people, or you want to test everything before you talk to sales.
 - **Pick Mindbody if:** classes fill your calendar, you want members to choose their spot, or a second location is on the way.
 - **Get a quote from Mindbody and try Vagaro anyway if:** you're a day spa with a real class schedule. You're right on the line, and your own numbers will settle it.
-- **Add Morning Telos if:** the bookings are fine and the marketing isn't, and you'd like an AI team that does the work, with your OK first.
+- **Add Morning Telos if:** the bookings are fine and the marketing isn't, and you'd like an AI team that handles sales, support, scheduling and marketing.
 
 [[OFFER]]
 
@@ -172,4 +172,4 @@ Vagaro keeps things affordable and easy to test, and it understands how a salon 
 
 Your next step could be a small one. Count last week's appointments and last week's class spots, and see which number is bigger. Start with the tool made for that one.
 
-And for the Tuesday regular you've been meaning to write to, Morning Telos is an AI team that does the work, with your OK first. We hope they're back on the mat, or in the chair, very soon.
+And for the Tuesday regular you've been meaning to write to, Morning Telos is an AI team for the work that piles up while you're with customers. We hope they're back on the mat, or in the chair, very soon.

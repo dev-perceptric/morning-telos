@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo, the AI social media manager in Morning Telos, with his posts for the coming week (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Posts that keep going in busy weeks"
     best_for_short: "Route owners in peak season"
     price_short: "From $49/month"
     body: |
-      Morning Telos is a natural fit for a pool company, because the weeks when posting pays off most are the weeks you're out the door at six. Leo plans posts around openings, algae season and closings, and you clear a week of them over breakfast. Irene drafts answers when customers email to ask if they can swim after a shock treatment. Cyrus writes the spring note that fills your opening calendar. Together they're an AI team that does the work for your business, with your OK before anything goes out.
+      Morning Telos is a natural fit for a pool company, because the weeks when posting pays off most are the weeks you're out the door at six. Leo plans posts around openings, algae season and closings. Irene drafts answers when customers email to ask if they can swim after a shock treatment. Cyrus writes the spring note that fills your opening calendar. Together they're an AI team for the work that piles up while you're with customers.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-pool-service)**
 
@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) plans posts by pool season
       - [Irene](/ai-employees/ai-customer-support/) drafts replies to water questions
       - [Cyrus](/ai-employees/ai-email-marketing/) emails customers before opening season
-      - You approve posts and emails from one list
+      - Picks up your tone from the edits you make
       - The trial is long enough to see two weeks of posts
 
       **Cons**
@@ -504,11 +504,11 @@ faqs:
   - q: "Can I use drone photos of pools in my posts?"
     a: "You can, with some preparation. In the US, flying a drone for your business generally falls under the FAA's Part 107 rules, so the person at the controls needs a remote pilot certificate or direct supervision by someone who has one. Ask your customer first, and try to keep neighbors' yards out of the picture."
   - q: "Which tool is best if I want more than post scheduling?"
-    a: "Morning Telos is the one to try. Its AI team writes your posts, drafts replies to customer emails and sends seasonal campaigns, with your OK before anything goes out. If scheduling is all you're after, SocialBee gives you a nice structure and Publer keeps the cost very low."
+    a: "Morning Telos is the one to try. Its AI team writes your posts, drafts replies to customer emails and sends seasonal campaigns. If scheduling is all you're after, SocialBee gives you a nice structure and Publer keeps the cost very low."
 offer:
   kicker: "Morning Telos"
   title: "Keep your page as clear as your pools"
-  text: "Leo writes posts for every part of the season. Irene helps with water questions by email, and you have the final say on it all."
+  text: "Leo writes posts for every part of the season. Irene helps with water questions by email."
   points:
     - "Posts for openings, algae and closings"
     - "Reply drafts for customer emails"
@@ -516,7 +516,7 @@ offer:
     - "14 days free, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best social media tool for most pool service companies is Morning Telos, because Leo writes and schedules your posts through the busy season while the AI team helps with customer emails and spring campaigns, all with your OK. If you only want a scheduler with a clear structure, SocialBee is a good pick.
+> **Short answer:** The best social media tool for most pool service companies is Morning Telos, because Leo writes and schedules your posts through the busy season while the AI team helps with customer emails and spring campaigns. If you only want a scheduler with a clear structure, SocialBee is a good pick.
 
 The first hot weekend of the year is when everyone remembers they own a pool. It's also when your phone won't stop, two pumps have failed, and nobody on your team has a spare minute to write a post.
 
@@ -546,7 +546,7 @@ Demand in this trade comes in waves, and the best time to be visible is just bef
 - **Getting ahead of the rush:** Posts about openings can go out weeks early and spread the bookings over a longer stretch.
 - **Fewer worried messages:** A short post about cloudy water after a storm answers forty people at once.
 - **Shorter drives:** Posts aimed at the areas you already serve can bring in stops that are close together.
-- **Company for the whole season:** Morning Telos writes the posts, helps with the emails they lead to and asks for your OK on each.
+- **Company for the whole season:** Morning Telos writes the posts and helps with the emails they lead to.
 
 ## 16 Best Social Media Tools for Pool Service Companies in 2027!
 
@@ -613,4 +613,4 @@ Pool service is a race against the weather, and your page shouldn't be one more 
 
 As you compare tools, picture the second week of June. Will there be a helpful post up on Tuesday? Will someone have answered the emails it brought in? If you can say yes to both without adding an hour to your day, you've found a good one.
 
-That is why [Morning Telos](/) stands out. Leo, Irene and Cyrus carry that load together, and you check their work over coffee. For pool companies that want an AI team that does the work, with their OK first, it is the strongest option. Here's to clear water and a full route this season.
+[Morning Telos](/) is the one to try first. Leo, Irene and Cyrus carry that load together. Your feed keeps going even in the weeks you can't look at it. Here's to clear water and a full route this season.

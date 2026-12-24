@@ -16,11 +16,11 @@ faqs:
   - q: "Does Podium or NiceJob have a free plan?"
     a: "Neither has a free plan. NiceJob gives you a 14-day free trial with no credit card, which is long enough to send requests for two weeks of finished jobs. Podium starts with a demo and a sales call, so ask during that call whether a short pilot is possible before the yearly term begins."
   - q: "Which is best for small businesses that want more than review requests?"
-    a: "Morning Telos suits owners who want the office work around the job handled too. It's an AI team that does the work for your business, with your OK before anything goes out, from quote follow-ups to emails asking for a review. It doesn't text customers, so if text requests are the part you care about most, choose NiceJob."
+    a: "Morning Telos suits owners who want the office work around the job handled too. It's an AI team that keeps things moving while you're busy, from quote follow-ups to emails asking for a review. It doesn't text customers, so if text requests are the part you care about most, choose NiceJob."
 offer:
   kicker: "Morning Telos"
   title: "Ask for the review, chase the quote"
-  text: "Irene emails a review request after each finished job, and Midas follows up every open quote. You read each message and approve it first."
+  text: "Irene emails a review request after each finished job, and Midas follows up every open quote."
   points:
     - "Review requests by email after each job"
     - "Replies drafted for new inquiries"
@@ -139,7 +139,7 @@ There are limits to know about. It sends email only, so there are no text reques
 - **Pick NiceJob if:** your work is seasonal and a yearly contract makes you nervous.
 - **Pick Podium if:** three or more people handle customer messages and things fall between them.
 - **Pick Podium if:** you want to text a payment link in the same thread as the estimate.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, across quotes, email and review requests.
+- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price, across quotes, email and review requests.
 
 Comparing Podium with a tool for bigger brands? Read [Podium vs Birdeye](/blog/podium-vs-birdeye/) next.
 
@@ -151,4 +151,4 @@ NiceJob is the easy choice for a service business that wants a steady flow of re
 
 Before you sign up for either, count last month's finished jobs and last month's new reviews. The gap between those two numbers is what you're paying to close.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for the email side of it.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work.

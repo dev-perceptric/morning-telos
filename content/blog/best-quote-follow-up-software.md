@@ -13,19 +13,19 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with Midas's day 3 follow-up on a $4,800 AC quote ready to approve (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Owners who quote by email"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant quote follow-up tools for small businesses that want an AI team that does the work, with their OK first. Instead of only reminding you that a quote is open, its AI employees find the ones with no reply, write a nudge that fits each customer and book the call when someone says yes, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want an answer on every quote without hiring a salesperson.
+      Of all the quote follow-up tools on this page, Morning Telos comes closest to hiring help. Its AI employees find the quotes with no reply, write a nudge that fits each customer and book the call when someone says yes. It works best for owners who want an answer on every quote without hiring a salesperson.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-quote-follow-up-software)**
 
       **Pros**
 
       - [Midas](/ai-employees/ai-sales-rep/) finds quiet quotes in your sent mail or CRM
-      - [Cleo](/ai-employees/ai-scheduling-assistant/) books the visit once they say yes
-      - Every follow-up waits for your approval
+      - Keeps going in the weeks you're fully booked
+      - Works in the apps you already use
       - Uses the prices in your quote and never invents a discount
       - The same team also answers customers and posts on social
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-quote-follow-up-software) for the whole workspace
       - Pro: $149/month, with a bigger monthly pool of AI credits
-    best_for: "Owners who send quotes from Gmail or Outlook and want each follow-up written for them, ready to approve."
+    best_for: "Owners who send quotes from Gmail or Outlook and want each follow-up written for them."
 
   - name: "Jobber"
     url: "https://www.getjobber.com/"
@@ -383,11 +383,11 @@ faqs:
   - q: "What features should quote follow-up software include?"
     a: "Look for a list of open quotes, timing you control, a hard stop when the customer replies and a record of what was said. Open tracking helps too. Morning Telos goes further, because it writes a different message for each quote and holds it until you've read it and said yes."
   - q: "Which tool is best for businesses that need more than quote reminders?"
-    a: "Morning Telos is the best fit for most small businesses. It's an AI team that does the work for your business, with your OK before anything goes out, so new leads, booked calls and customer emails get the same care as quotes. If you want text reminders inside a job scheduling app, Jobber is a good choice."
+    a: "Morning Telos is the best fit for most small businesses. It's an AI team that picks up the jobs you keep saving for tonight, so new leads, booked calls and customer emails get the same care as quotes. If you want text reminders inside a job scheduling app, Jobber is a good choice."
 offer:
   kicker: "Morning Telos"
   title: "An answer on every quote you send"
-  text: "Midas finds the quotes that have gone silent, writes a kind nudge for each one and waits for your OK. When a customer replies, he stops and lets you know."
+  text: "Midas finds the quotes that have gone silent and writes a kind nudge for each one. When a customer replies, he stops and lets you know."
   points:
     - "Quiet quotes found for you"
     - "A message written for each customer"
@@ -395,7 +395,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best quote follow-up software for most small businesses is Morning Telos, because Midas finds the quotes with no reply, writes each follow-up from your own inbox and waits for your OK. For automatic text reminders inside a job scheduling app, Jobber is a good pick.
+> **Short answer:** The best quote follow-up software for most small businesses is Morning Telos, because Midas finds the quotes with no reply and writes each follow-up from your own inbox. For automatic text reminders inside a job scheduling app, Jobber is a good pick.
 
 Open your sent folder and look back three weeks. There's probably a quote in there you worked hard on, sent on time and never heard about again. The customer may still want the job. They got busy, had one small question, or liked you and forgot to say so.
 
@@ -447,7 +447,7 @@ Two apps can both promise "follow-ups" and feel completely different on a Tuesda
 
 **They remind you, and you send.** Quotient, Better Proposals and Followup CRM build a to-do list. You stay close to every customer, which is lovely at ten quotes a week and tiring at fifty.
 
-**They write the message for you.** Morning Telos drafts each follow-up and holds it for approval, which gives you a personal note without the typing. DripJobs does this for single deals through Jobi AI. Hatch goes furthest and lets AI agents hold the conversation by phone or text. HubSpot and Omniscient sit between the groups, with planned email sequences that a rep sets up and that stop on a reply.
+**They write the message for you.** Morning Telos drafts each follow-up, which gives you a personal note without the typing. DripJobs does this for single deals through Jobi AI. Hatch goes furthest and lets AI agents hold the conversation by phone or text. HubSpot and Omniscient sit between the groups, with planned email sequences that a rep sets up and that stop on a reply.
 
 If you're unsure, think about the last quote you lost to silence. Would a standard reminder have saved it, or did it need a real answer to a real question? Your reply points to the right group.
 
@@ -479,6 +479,6 @@ One more thing to look at is your phone. Plenty of customers answer a follow-up 
 
 Quote follow-up software gives every price you send a fair chance. It remembers the date, so checking in starts to feel normal.
 
-A reminder alone still leaves you with the hard part, which is knowing what to say. The best tool writes something that fits the customer and lets you see it first.
+A reminder alone still leaves you with the hard part, which is knowing what to say. The best tool writes something that fits the customer.
 
-That is why [Morning Telos](/) stands out. It finds your open quotes and drafts each follow-up, then books the visit when the answer is yes. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it on ten old quotes, and see who writes back.
+[Morning Telos](/) was made for that. It finds your open quotes and drafts each follow-up, then books the visit when the answer is yes. Hand Midas last month's open quotes and see who writes back. Try it on ten old quotes, and see who writes back.

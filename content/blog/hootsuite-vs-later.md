@@ -16,15 +16,15 @@ faqs:
   - q: "Does Hootsuite or Later have a free plan?"
     a: "Hootsuite doesn't. Later has a [limited free plan](https://help.later.com/en/articles/14681473), though its pricing page doesn't show it. Both give you a 14-day free trial of the paid plans. Hootsuite's trial has daily posting limits and no bulk scheduling, and billing starts when it ends unless you cancel. Use Later's trial to test the calendar, Link in Bio page and AI caption tools before you pay for Starter, Growth or Scale."
   - q: "Which is best for small businesses that need more than a scheduler?"
-    a: "Morning Telos is the strongest pick for that. It gives you an AI team that does the work for your business, with your OK before anything goes out, from planning and writing posts to scheduling them and reporting what works. If your main need is running influencer campaigns with creators, Later is the better fit."
+    a: "Morning Telos is the strongest pick for that. It gives you a whole AI team for one flat monthly price, from planning and writing posts to scheduling them and reporting what works. If your main need is running influencer campaigns with creators, Later is the better fit."
 offer:
   kicker: "Morning Telos"
-  title: "Next week's posts, written and ready to approve"
-  text: "Leo plans your posts, writes them in your voice and schedules them to the networks you use. Each one waits for your OK before it goes out."
+  title: "Next week's posts, already written"
+  text: "Leo plans your posts, writes them in your voice and schedules them to the networks you use."
   points:
     - "A full week planned for you"
     - "Captions that sound like you"
-    - "You approve every post"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -163,7 +163,7 @@ Hootsuite and Later both help you publish, and their AI helps with drafts. But s
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Morning Telos is a team of 8 AI employees for small businesses. Its [AI social media manager](/ai-employees/ai-social-media-manager/), Leo, plans next week's posts, writes them in your voice and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. He also reports what works. Each post waits for your approval, and you can put Leo on Autopilot once you trust his work.
+Morning Telos is a team of 8 AI employees for small businesses. Its [AI social media manager](/ai-employees/ai-social-media-manager/), Leo, plans next week's posts, writes them in your voice and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. He also reports what works. Each post waits, and you can put Leo on Autopilot once you trust his work.
 
 Be clear about the limits. Leo's job is planning, writing, scheduling and reporting. If you need social listening, a Link in Bio page, Snapchat posting or creator campaigns, Hootsuite or Later is the better fit for those jobs. Morning Telos starts at $49/month on Starter or $149/month on Pro, after a 14-day free trial with no card. The same team includes Theseus for SEO and other teammates for email and lead replies.
 
@@ -173,7 +173,7 @@ There's also a middle path if you like Later's bio link and still want help fill
 
 - **Pick Hootsuite if:** several people share your social work, you answer a lot of DMs and comments, or you need listening, sentiment, trend forecasts and custom reports. It also suits agencies and larger companies.
 - **Pick Later if:** you sell through photos and video, you want a Link in Bio page, you post to Pinterest or Snapchat, or you work with creators. It also suits small teams that want approvals without a big bill.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so the week's posts are planned and written before you even open the calendar.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, so the week's posts are planned and written before you even open the calendar.
 
 Still weighing other options? The [Hootsuite alternatives](/blog/hootsuite-alternatives/) list covers tools for teams leaving Hootsuite over price, and the [Later alternatives](/blog/later-alternatives/) list covers visual schedulers with different limits. If a simpler per-channel tool sounds right, see how Hootsuite compares with Buffer in [Hootsuite vs Buffer](/blog/hootsuite-vs-buffer/).
 
@@ -183,6 +183,6 @@ Still weighing other options? The [Hootsuite alternatives](/blog/hootsuite-alter
 
 Hootsuite and Later both get posts out on time. Hootsuite gives teams listening, a strong inbox and deep reports, and Later gives visual brands a friendly calendar, a Link in Bio page and creator tools at a much lower price.
 
-The bar for a social tool is rising, though. The best one should also plan the week and write posts that sound like you, then wait for your OK before anything goes out.
+The bar for a social tool is rising, though. The best one should also plan the week and write posts that sound like you.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If what you need is the work done, take a look at Morning Telos. Its eight AI employees cover sales, support, scheduling and marketing.

@@ -16,11 +16,11 @@ faqs:
   - q: "Do Yext and Whitespark have free plans?"
     a: "Whitespark has a free starter version of its Local Citation Finder, with one campaign and three searches a day, plus free tools such as a Google review link maker. Its rank tracker comes with a 14-day trial. Yext doesn't have a free plan, so you'd book a demo and ask what testing options are open to you."
   - q: "What's best for a small business that wants more than listings?"
-    a: "Morning Telos can help with the work around your listings. It's an AI team that does the work for your business, with your OK before anything goes out, so it can draft review requests, answer emails and plan local content. It doesn't update directories, which makes Whitespark a good partner for that side of things."
+    a: "Morning Telos can help with the work around your listings. It's a whole AI team for one flat monthly price, so it can draft review requests, answer emails and plan local content. It doesn't update directories, which makes Whitespark a good partner for that side of things."
 offer:
   kicker: "Morning Telos"
   title: "More than a correct address"
-  text: "Once your listings are right, your AI team can plan local content, draft review requests and keep up with email. You approve what goes out."
+  text: "Once your listings are right, your AI team can plan local content, draft review requests and keep up with email."
   points:
     - "Local topics planned by Theseus"
     - "Review request emails by Cyrus"
@@ -131,7 +131,7 @@ Buying piece by piece keeps the bill small at first. It can also creep up on you
 
 Once your details are right everywhere, the next jobs look different. You need fresh reviews, and something useful to say about each area you serve.
 
-That's where [Morning Telos](/) comes in. Cyrus drafts review request emails, Irene helps with customer questions, and [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, plans local topics and keeps checking what five AI tools say about businesses like yours. Each draft waits for your approval.
+That's where [Morning Telos](/) comes in. Cyrus drafts review request emails, Irene helps with customer questions, and [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist, plans local topics and keeps checking what five AI tools say about businesses like yours.
 
 ![Theseus with a local content plan in Morning Telos (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -145,7 +145,7 @@ Some owners would sooner pass all of it to people. Whitespark's own SEO service 
 
 - **Pick Yext if:** you manage dozens of locations and something changes every week, or you want listings and AI tracking under one contract.
 - **Pick Whitespark if:** you have a few steady locations, and you'd like to own your logins for a price you know up front.
-- **Pick Morning Telos if:** you want an AI team that does the work around your listings, from review emails to local topics, with your OK first.
+- **Pick Morning Telos if:** you want an AI team that does the work around your listings, from review emails to local topics.
 
 Not sure either one fits? [BrightLocal vs Yext](/blog/brightlocal-vs-yext/) looks at a middle option with set prices, and [BrightLocal vs Local Falcon](/blog/brightlocal-vs-local-falcon/) goes deeper on map rankings.
 
@@ -157,4 +157,4 @@ Yext suits a brand that's always changing something. Whitespark suits a business
 
 Whatever you choose, search for your own phone number tonight. The first wrong listing you find is a good place to begin, and fixing it yourself is usually free.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is a helpful next step once those listings are in order.
+For businesses that want an AI team that learns their business and gets to work, Morning Telos is a helpful next step once those listings are in order.

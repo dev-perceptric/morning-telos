@@ -8,7 +8,7 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, irene]
 manual:
   title: "Kind words sitting in your inbox?"
-  text: "Most owners have a dozen lovely messages they've never shared. Leo can turn the ones you pick into posts and hold each one until you've checked it with the customer."
+  text: "Most owners have a dozen lovely messages they've never shared. Leo can turn the ones you pick into posts."
   link_text: "See how Leo writes posts"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
@@ -18,10 +18,10 @@ offer:
   points:
     - "Drafts that keep the customer's own words"
     - "Versions for each network"
-    - "Nothing shared until you approve"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Paste a customer's message to [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos and he'll draft the post around it, leaving their words as they wrote them. You approve it before anyone else sees it."
+promo: "Paste a customer's message to [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos and he'll draft the post around it, leaving their words as they wrote them."
 templates:
   ask:
     - title: "Ask by text or DM"
@@ -448,7 +448,7 @@ When you're ready to collect more, these [review request templates](/blog/review
 
 ## How Morning Telos Fits In
 
-Irene, the AI customer support teammate, reads the messages that come into your inbox, so happy ones don't sink under the invoices. Leo takes the ones you choose and drafts a post for each network. On the Routines page, you can also have Irene ask for a Google review after each finished job. Every draft sits in your approvals list until you've read it, which gives you time to check with the customer.
+Irene, the AI customer support teammate, reads the messages that come into your inbox, so happy ones don't sink under the invoices. Leo takes the ones you choose and drafts a post for each network. On the Routines page, you can also have Irene ask for a Google review after each finished job.
 
 ![Routines in Morning Telos, including a Google review request after each completed job (example data)](/img/blog/shots/morning-telos-routines.webp)
 

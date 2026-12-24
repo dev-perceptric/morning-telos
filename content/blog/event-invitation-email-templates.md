@@ -21,7 +21,7 @@ offer:
     - "Replies sorted in your inbox"
     - "14-day trial, no card required"
   cta: "Start your free trial"
-promo: "With Morning Telos, you can ask [Cyrus](/ai-employees/ai-email-marketing/) for \"an invitation to our May open house, plus two reminders,\" and get all three as drafts. They stay in your approvals list until you've checked the date."
+promo: "With Morning Telos, you can ask [Cyrus](/ai-employees/ai-email-marketing/) for \"an invitation to our May open house, plus two reminders,\" and get all three as drafts."
 templates:
   save:
     - title: "Simple save-the-date"

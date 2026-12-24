@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Agentfor
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Agentforce?"
-    a: "They fit different companies. Agentforce suits mid-size and large businesses that run on Salesforce and want agents for sales, service and HR, including phone and web chat agents. Morning Telos suits small businesses that want 8 ready-made AI employees for leads, customer email, bookings, campaigns, social posts, SEO and app automations, with the owner's OK first."
+    a: "They fit different companies. Agentforce suits mid-size and large businesses that run on Salesforce and want agents for sales, service and HR, including phone and web chat agents. Morning Telos suits small businesses that want 8 ready-made AI employees for leads, customer email, bookings, campaigns, social posts, SEO and app automations."
   - q: "Which is cheaper, Morning Telos or Agentforce?"
     a: "It depends on how much work the agents do. Agentforce starts at $5/user/month plus Flex Credits, and customer-facing agents cost $2 per conversation. Flex Credits cost $500 per 100,000. Morning Telos has two flat monthly prices for the whole workspace: Starter at $49/month and Pro at $149/month, with monthly AI credits included (2,400 on Starter, 10,000 on Pro)."
   - q: "Can I use Morning Telos with Salesforce?"
@@ -16,15 +16,15 @@ faqs:
   - q: "Does Morning Telos or Agentforce have a free plan?"
     a: "Salesforce Foundations lets you get started with Agentforce for $0, with tools like Agentforce Builder, Prompt Builder and Agent Script. Salesforce also offers free trials. Morning Telos has no free plan, but it has a 14-day free trial with no card, then you choose Starter or Pro."
   - q: "Which is best for small businesses that need more than a CRM agent?"
-    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies to social posts and app automations. If you run a large Salesforce org and need phone agents at scale, Agentforce is the better fit."
+    a: "Morning Telos is the better pick for most small businesses. It gives you an AI team that picks up the jobs you keep saving for tonight, from lead replies to social posts and app automations. If you run a large Salesforce org and need phone agents at scale, Agentforce is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "A ready-made AI team, no build step"
-  text: "Eight AI employees answer leads, help customers, book meetings and plan your marketing in the apps you already use. Nothing goes out until you approve it."
+  text: "Eight AI employees answer leads, help customers, book meetings and plan your marketing in the apps you already use."
   points:
     - "Works with Salesforce, HubSpot or Pipedrive"
     - "One flat monthly price"
-    - "You approve before anything sends"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -36,7 +36,7 @@ Agentforce is Salesforce's platform for AI agents that serve customers and help 
 
 Here's how they stack up on jobs, setup, control and price. ⚖️
 
-**Agentforce is an AI agent platform that runs on Salesforce CRM data for mid-size and large companies, while Morning Telos is a ready-made AI team that does a small business's sales, support and marketing work after the owner approves it.**
+**Agentforce is an AI agent platform that runs on Salesforce CRM data for mid-size and large companies, while Morning Telos is a ready-made AI team that does a small business's sales, support and marketing work.**
 
 ## Morning Telos vs Agentforce at a Glance
 
@@ -78,7 +78,7 @@ This is where Agentforce does things Morning Telos doesn't.
 
 Agentforce service agents answer customers 24/7 on the web, by phone and in apps. Agentforce Voice handles phone calls. The agents answer questions, resolve cases, update records and schedule appointments, then hand off to a person when needed. For a company with a busy support line, that can take real load off the team.
 
-Morning Telos works on the email side of support. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge in Gmail, Outlook, Zendesk or Help Scout, and every reply waits for your OK. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. Morning Telos has no phone answering, no texting and no chat bubble for your website.
+Morning Telos works on the email side of support. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge in Gmail, Outlook and Zendesk or Help Scout. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. Morning Telos has no phone answering, no texting and no chat bubble for your website.
 
 **The edge:** Agentforce, clearly, if calls and live chat are where your customers reach you. Morning Telos, if most questions arrive by email or through a help desk.
 
@@ -98,7 +98,7 @@ That means a small business on Salesforce doesn't have to choose one or the othe
 
 Agentforce centers on sales and service work inside Salesforce. Morning Telos adds ready-made roles for the marketing a small business has to keep up with every week.
 
-[Leo](/ai-employees/ai-social-media-manager/) plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails in your voice. He sends them from your own Gmail or Outlook, a few at a time, after you send a test and approve, and he only emails people who know your business. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every week, most of them daily. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations and turns each one on only after your OK.
+[Leo](/ai-employees/ai-social-media-manager/) plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails and win-back emails in your voice. He sends them from your own Gmail or Outlook, a few at a time, and he only emails people who know your business. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan and rankings. He also checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews every week, most of them daily. [Archon](/ai-employees/ai-automation-builder/) links the apps you already use into automations and turns each one on.
 
 Routines let any teammate do the same job on a schedule, like a weekly post plan or a Monday report. If marketing is the main job you want covered, the list of [best AI marketing agents](/blog/best-ai-marketing-agents/) compares more options.
 
@@ -108,7 +108,7 @@ Routines let any teammate do the same job on a schedule, like a weekly post plan
 
 Agentforce agents hand off to people when a case needs a human. Salesforce gives you tools to monitor and tune agent performance, so a team can watch what agents do and adjust them over time. This suits a company that has someone whose job is to manage the agents.
 
-In Morning Telos, nothing goes out until the owner approves it. That covers an email, a post, a page and a booking. When one teammate gets it right again and again, you can put just that teammate on Autopilot and keep approvals on for the rest. Knowledge holds what the team learned from your website, and Memory holds facts from your chats. You can see and edit both.
+That covers an email, a post, a page and a booking. When one teammate gets it right again and again, you can put just that teammate on Autopilot and keep approvals on for the rest. Knowledge holds what the team learned from your website, and Memory holds facts from your chats. You can see and edit both.
 
 **The edge:** Agentforce, for teams that want detailed monitoring across many agents. Morning Telos, for an owner who wants to read every draft before a customer does.
 
@@ -163,7 +163,7 @@ If you're also comparing AI inside office apps, the [Morning Telos vs Microsoft 
 - **Pick Agentforce if:** your company runs on Salesforce, has a team to set up and tune agents, and needs service agents on the web, by phone and in apps.
 - **Pick Agentforce if:** you want ready-made agents for HR or field service, or you want to pay per action across many employees.
 - **Pick Morning Telos if:** you run a small business and want leads answered, quotes followed up, customers helped and meetings booked in the apps you already use.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, for one flat monthly price and with nothing to build.
+- **Pick Morning Telos if:** you want an AI team that learns your business and gets to work, for one flat monthly price and with nothing to build.
 
 [[OFFER]]
 
@@ -173,4 +173,4 @@ Agentforce gives Salesforce companies a deep platform for agents across sales, s
 
 For a small business, the best AI tool should learn the business from day one and cover the jobs that repeat each week. It should also show you every draft before a customer sees it.
 
-For businesses that want an AI team that does the work for your business, with your OK before anything goes out, Morning Telos is the strongest option.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work.

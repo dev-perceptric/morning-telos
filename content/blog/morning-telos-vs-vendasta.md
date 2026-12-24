@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Vendasta have a free plan?"
     a: "Vendasta lets partners sign up free with no card, which is a good way to look around before choosing a paid plan. Morning Telos has no free plan. It gives you 14 days free without a card, then $49/month for Starter or $149/month for Pro if you decide to keep your AI team."
   - q: "Which is best for small businesses that need more than an agency portal?"
-    a: "Morning Telos suits most of them. It's an AI team that does the work for your business, with your OK before anything goes out, from lead replies to weekly posts. If you need reviews answered and business listings kept in sync across many directories, buying Vendasta's products through a local agency is the better route."
+    a: "Morning Telos suits most of them. It's an AI team that picks up the jobs you keep saving for tonight, from lead replies to weekly posts. If you need reviews answered and business listings kept in sync across many directories, buying Vendasta's products through a local agency is the better route."
 offer:
   kicker: "Morning Telos"
   title: "AI employees who answer to you"
-  text: "Leo writes the posts, Midas follows up the quotes and Alexander tells you how the week went. You approve the work, and it goes out under your name."
+  text: "Leo writes the posts, Midas follows up the quotes and Alexander tells you how the week went."
   points:
     - "8 AI employees for one flat price"
     - "Works in the inbox and calendar you have now"
@@ -144,7 +144,7 @@ Here's a pattern many agency people will recognize. Client posts go out on time 
 
 Vendasta is the right engine for client work. It has the accounts, the billing, the Snapshot Reports that help you win new business and a marketplace of 250+ products to sell. Keep it for that.
 
-Your own firm is a small business too, though, and it could use a team of its own. Midas can chase the proposals you've sent. Leo can turn last month's client win into posts for your LinkedIn Page, and Cyrus can write to the clients who left on good terms. You approve it all between meetings. It won't replace anything you sell, and at $49/month you can start without waiting for the next client to sign.
+Your own firm is a small business too, though, and it could use a team of its own. Midas can chase the proposals you've sent. Leo can turn last month's client win into posts for your LinkedIn Page, and Cyrus can write to the clients who left on good terms. It won't replace anything you sell, and at $49/month you can start without waiting for the next client to sign.
 
 If you're still choosing your agency platform, [GoHighLevel vs Vendasta](/blog/gohighlevel-vs-vendasta/) compares the two that come up most. The [Vendasta review](/blog/vendasta-review/) looks at the products in more detail.
 
@@ -163,4 +163,4 @@ Vendasta helps partners deliver AI and marketing to hundreds of local businesses
 
 So the best choice depends on whose name is on the account. Whoever it is should be able to see what the AI wrote, know what it costs in a busy month, and stop it when something looks off.
 
-If the name on the account is yours, and you'd like an AI team that does the work with your OK before anything goes out, [Morning Telos](/) is the strongest option. If an agency's proposal is on your desk right now, start by asking them about the labor part. You'll learn a lot from the answer.
+If the name on the account is yours, and you'd like an AI team that does the work, [Morning Telos](/) is the strongest option. If an agency's proposal is on your desk right now, start by asking them about the labor part. You'll learn a lot from the answer.

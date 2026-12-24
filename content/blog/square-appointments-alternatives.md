@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-meetings.webp
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Meetings booked without the back-and-forth"
     best_for_short: "Owners who want inquiries turned into visits"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Square Appointments alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only showing open times and waiting for a click, its AI employees read the email that asks about Saturday, reply with times that are free in Google Calendar or Calendly and book the visit, and nothing goes out until the owner approves it. Square can stay at the counter. What you add is an AI team that does the work for your business, with your OK before anything goes out.
+      What sets Morning Telos apart from other Square Appointments alternatives is that it brings its own staff. Its AI employees read the email that asks about Saturday, reply with times that are free in Google Calendar or Calendly and book the visit. Square can stay at the counter. What you add is an AI team that keeps the follow-up and the marketing moving.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=square-appointments-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time, books it and sends the reminder
       - [Midas](/ai-employees/ai-sales-rep/) follows up with people who asked but never booked
-      - Nothing goes out until you approve it
+      - Works in the apps you already use
       - One team for email, support, posts and SEO too
       - Learns your services and prices from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=square-appointments-alternatives)
       - Pro: $149/month
-    best_for: "Service businesses that are happy with their card reader and want an AI team to answer inquiries, book visits and follow up, with the owner's OK first."
+    best_for: "Service businesses that are happy with their card reader and want an AI team to answer inquiries, book visits and follow up."
 
   - name: "Acuity Scheduling"
     url: "https://acuityscheduling.com/"
@@ -468,7 +468,7 @@ entries:
     best_for: "Studios and clinics that share rooms or equipment and want a small monthly bill."
 faqs:
   - q: "What is the best Square Appointments alternative?"
-    a: "For most small businesses it's Morning Telos, because its AI team answers the inquiry, books the visit and sends the reminder, and you approve each message first. It works next to Square, so your card reader can stay. If you'd rather have a richer booking page that still runs payments through Square, Acuity Scheduling is a good second choice."
+    a: "For most small businesses it's Morning Telos, because its AI team answers the inquiry, books the visit and sends the reminder. It works next to Square, so your card reader can stay. If you'd rather have a richer booking page that still runs payments through Square, Acuity Scheduling is a good second choice."
   - q: "Can I leave Square Appointments and still use Square for payments?"
     a: "Yes, in many cases. Acuity Scheduling, Setmore and Picktime can all take payments through a Square account, and Fresha can run without its own card processing. RiseLocale sends phone orders to Square as well. It helps to book and refund one test visit before you switch, so you can see how the sale shows up in your reports."
   - q: "Is there a free alternative to Square Appointments?"
@@ -476,11 +476,11 @@ faqs:
   - q: "What should I check before I switch from Square Appointments?"
     a: "Start with how each tool charges. Square charges by location, while others charge by person, calendar or number of bookings, and that changes your total a lot. Then look at card fees, text reminders and how your client list moves over. It also helps to ask who will answer inquiries, since most booking tools leave those to you."
   - q: "Which Square Appointments alternative is best if I need more than a calendar?"
-    a: "Morning Telos is the best fit. It's an AI team that does the work for your business, with your OK before anything goes out, and that includes inquiries, reminders, follow-ups and social posts. If what you need is narrower, such as treatment notes and a client marketplace for a salon, take a look at Vagaro."
+    a: "Morning Telos is the best fit. It's an AI team that shares the load, and that includes inquiries, reminders, follow-ups and social posts. If what you need is narrower, such as treatment notes and a client marketplace for a salon, take a look at Vagaro."
 offer:
   kicker: "Morning Telos"
   title: "Keep your till. Hand over the inbox."
-  text: "Cleo replies to booking questions, finds a time and sets the reminder. Each message waits for your OK, so you stay in charge of every word."
+  text: "Cleo replies to booking questions, finds a time and sets the reminder."
   points:
     - "Replies ready for each inquiry"
     - "Visits booked on your own calendar"
@@ -488,7 +488,7 @@ offer:
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Square Appointments alternative for most small businesses is Morning Telos, because its AI team answers each inquiry, books the visit and sends the reminder, and nothing goes out until you approve it. If you mainly want a more detailed booking page that still takes Square payments, Acuity Scheduling is a good pick.
+> **Short answer:** The best Square Appointments alternative for most small businesses is Morning Telos, because its AI team answers each inquiry, books the visit and sends the reminder. If you mainly want a more detailed booking page that still takes Square payments, Acuity Scheduling is a good pick.
 
 Square Appointments makes a lot of sense when every sale already goes through Square. The calendar and the card reader share one account, and a single shop can start without a monthly fee. Then things grow. You open a second location and pay for that one too, or you notice that the emails asking about Saturday sit unread until closing time.
 
@@ -516,7 +516,7 @@ Square Appointments is a great fit for a shop that wants booking and checkout in
 - **A price that suits several locations:** Square's paid plans are charged for each location. Paying by calendar, user or booking can work out lower for a team that's spread across small sites.
 - **New clients, as well as new bookings:** Marketplaces such as Vagaro, Fresha and Booksy put you in front of people who are looking for an open slot nearby.
 - **Tools made for your trade:** Treatment notes, class timetables, quotes and tour tickets each have their own kind of software, and it shows in the small details.
-- **Someone to handle the conversation:** Many clients ask a question before they book. An AI team can answer them and offer a time, while you approve what goes out.
+- **Someone to handle the conversation:** Many clients ask a question before they book. An AI team can answer them and offer a time.
 
 ## 15 Best Square Appointments Alternatives in 2027!
 
@@ -594,4 +594,4 @@ Choosing a Square Appointments alternative comes down to what you'd like to stop
 
 If it's the endless back and forth before a booking, more calendar features won't help much. You'll want something that answers people and offers them a time, and that checks with you before it sends.
 
-That is why [Morning Telos](/) stands out for growing service businesses. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's why [Morning Telos](/) is such a good match for growing service businesses. It's an AI team that gets through the office work before it eats your evening. For an owner who books appointments between appointments, it's the best pick here.

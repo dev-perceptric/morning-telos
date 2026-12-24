@@ -16,14 +16,14 @@ faqs:
   - q: "Can I get a refund from Later?"
     a: "Later doesn't refund its plans, so it's worth deciding before the trial ends. When you cancel, you keep what you've paid for until the billing period is over. That makes a yearly plan a bigger promise than a monthly one. Try a month or two first, then switch to yearly once you know you'll keep using it."
   - q: "What's a better value than Later if I need the posts written?"
-    a: "Look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. For $49 a month, Leo plans and writes your posts while his teammates help with email, leads and more. If your captions come easily and the grid is what you care about, Later Starter costs less and suits you well."
+    a: "Look at Morning Telos. It's an AI team that picks up the jobs you keep saving for tonight. For $49 a month, Leo plans and writes your posts while his teammates help with email, leads and more. If your captions come easily and the grid is what you care about, Later Starter costs less and suits you well."
 offer:
   kicker: "Morning Telos"
   title: "One flat price, posts included"
-  text: "Leo writes next week's posts and Cyrus can turn the best one into an email. You approve both, and the price covers your whole workspace."
+  text: "Leo writes next week's posts and Cyrus can turn the best one into an email. The price covers your whole workspace."
   points:
     - "Eight AI employees on one plan"
-    - "Nothing is posted without your OK"
+    - "Learns your business from your website"
     - "Monthly AI credits included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -179,4 +179,4 @@ Most small businesses will land on Starter or Growth. Count your posts for a nor
 
 Start the trial when you have two clear weeks, and cancel on day two so you can test in peace.
 
-If you find that the hard part is filling the calendar, Morning Telos can take that on. It's an AI team that does the work for your business, with your OK before anything goes out. We hope the numbers here make your choice a little easier.
+If you find that the hard part is filling the calendar, Morning Telos can take that on. It's an AI team that handles sales, support, scheduling and marketing. We hope the numbers here make your choice a little easier.

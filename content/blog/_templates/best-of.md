@@ -16,11 +16,11 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-[job].webp
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "[What the lead teammate does here, e.g. Follow-up on every lead and quote]"
     best_for_short: "[Small businesses that want the work done]"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant [category] for small businesses that want an AI team that does the work, with their OK first. Instead of only [the basic category job], its AI employees [do job A] and [do job B], and nothing goes out until the owner approves it. That makes it a strong fit for owners who want [goal] without hiring or juggling several tools.
+      [The reader's problem, with the category keyword in it.] Its AI employees [do job A] and [do job B]. [Who it suits, in one plain sentence.]
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=[slug])**
 
@@ -28,7 +28,7 @@ entries:
 
       - [Category job, linked to its /ai-employees/ page]
       - [Category job, linked]
-      - Nothing goes out until you approve it
+      - Works in the apps you already use
       - One AI team for many jobs
       - Learns your business from your website
 
@@ -92,7 +92,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "[The job, done by your AI team]"
-  text: "One or two sentences on what the AI employee does, and that nothing goes out without your OK."
+  text: "One or two sentences on what the AI employee does and what that gives you back."
   points:
     - "Short benefit"
     - "Short benefit"
@@ -161,4 +161,4 @@ Most tools include:
 
 [Raise the bar: what the best tool must do beyond the basic job, using Morning Telos's strengths as the test.]
 
-That is why [Morning Telos](/) stands out. It [does A] and [does B] in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) [does A] and [does B] in one place. [One line on how the reader's week changes, then a small thing to try today.]

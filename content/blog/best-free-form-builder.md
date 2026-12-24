@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners slow to answer form replies"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant tools to pair with a free form builder, for small businesses that want an AI team that does the work, with their OK first. It has no form builder of its own, so you'd keep a free form from this list and let the team take over once someone hits submit. Midas drafts the reply, and Cleo offers a time to talk. It isn't free forever either: after 14 days it's a paid plan.
+      What sets Morning Telos apart from other tools to pair with a free form builder is that it brings its own staff. It has no form builder of its own, so you'd keep a free form from this list and let the team take over once someone hits submit. Midas drafts the reply, and Cleo offers a time to talk. It isn't free forever either: after 14 days it's a paid plan.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-form-builder)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cleo](/ai-employees/ai-scheduling-assistant/) turns a form reply into a booked call
       - [Archon](/ai-employees/ai-automation-builder/) copies new form leads into your CRM
-      - You approve each message before it's sent
+      - Works in the apps you already use
       - One team also covers email, social and support
       - Reads your website to learn what you offer
 
@@ -356,11 +356,11 @@ faqs:
   - q: "What should I look for in a free form builder?"
     a: "Start with the monthly reply limit, since it's the one that stops a form in the middle of a busy week. After that, check for conditional logic, file uploads, an email alert for each reply and an easy way to export your data. It also helps to know who will answer the replies, which is the part Morning Telos is made for."
   - q: "Which tool is best for businesses that need more than a free form?"
-    a: "Morning Telos is a good match, because it picks up where the form ends. It's an AI team that does the work for your business, with your OK before anything goes out, so new inquiries get a reply and a time to meet. If all you need is a free form that never runs out, Tally is the simplest place to start."
+    a: "Morning Telos is a good match, because it picks up where the form ends. It's an AI team that picks up the jobs you keep saving for tonight, so new inquiries get a reply and a time to meet. If all you need is a free form that never runs out, Tally is the simplest place to start."
 offer:
   kicker: "Morning Telos"
   title: "Your form is free. Let your AI team do the follow-up."
-  text: "Midas drafts a reply to each new form lead and Cleo finds a time to meet. You read it, tap approve, and it goes out from your own inbox."
+  text: "Midas drafts a reply to each new form lead and Cleo finds a time to meet. It goes out from your own inbox."
   points:
     - "Works with the form you already use"
     - "Replies drafted in your voice"
@@ -368,7 +368,7 @@ offer:
     - "14 days free, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best free form builder setup for most small businesses is a free form from Tally or Google Forms, with Morning Telos handling what comes in. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out. It's free for 14 days and has no form builder of its own. If you only need the form, Tally gives you the most for $0, and Google Forms is the quickest to start.
+> **Short answer:** The best free form builder setup for most small businesses is a free form from Tally or Google Forms, with Morning Telos handling what comes in. Morning Telos is an AI team that handles sales, support, scheduling and marketing. It's free for 14 days and has no form builder of its own. If you only need the form, Tally gives you the most for $0, and Google Forms is the quickest to start.
 
 A free form is a small joy until the week it stops working. You share the link, people start filling it in, and then a notice says you've used this month's replies. Nobody tells you which limit is coming until you've hit it.
 
@@ -396,7 +396,7 @@ Asking for details by email works, but people forget half of what you asked. You
 - **Complete answers the first time:** A required field politely holds the form until the phone number is in there.
 - **One place to look:** Every reply sits in the same list, so nothing hides in a text thread or a voicemail.
 - **A test that costs nothing:** You can find out if customers will use a form at all before you spend a dollar on it.
-- **A faster yes:** When Morning Telos reads the reply as it lands in your inbox, a drafted answer and a suggested time can be waiting for your approval while the person still remembers you.
+- **A faster yes:** When Morning Telos reads the reply as it lands in your inbox, a drafted answer and a suggested time can be waiting while the person still remembers you.
 
 ## 11 Best Free Form Builders in 2027!
 
@@ -449,4 +449,4 @@ A free form builder saves you from chasing details, and a good free plan can car
 
 Then think about the moment after someone presses submit. The setup worth having gives each person a warm answer and a time to meet, and lets you see every word before it leaves.
 
-That is why [Morning Telos](/) stands out. It answers form leads and books the calls in one place, next to whichever free form you choose. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try one form this week, and enjoy the quieter inbox.
+It's also why [Morning Telos](/) leads this list. It answers form leads and books the calls in one place, next to whichever free form you choose. For an owner who books appointments between appointments, it's the best pick here. Try one form this week, and enjoy the quieter inbox.

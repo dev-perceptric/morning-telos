@@ -16,11 +16,11 @@ faqs:
   - q: "What are the best Birdeye alternatives?"
     a: "Podium is a good choice if texting with customers matters most. Reputation suits large brands that want published per-location prices. NiceJob is a simple review tool with no contract, and RiseLocale answers missed calls. Morning Telos fits owners who want leads, quotes and review request emails handled by an AI team. The right one depends on how many locations you run."
   - q: "What is the best option for a small business that needs more than reviews?"
-    a: "Morning Telos is a good fit for a small business. It's an AI team that does the work for your business, with your OK before anything goes out, so new leads get a reply, quotes get followed up and happy customers get a review request email. If you only want automatic review requests by text and email, NiceJob is a simpler match."
+    a: "Morning Telos is a good fit for a small business. It's an AI team that learns your business and gets to work, so new leads get a reply, quotes get followed up and happy customers get a review request email. If you only want automatic review requests by text and email, NiceJob is a simpler match."
 offer:
   kicker: "Morning Telos"
   title: "Happy customers, asked at the right time"
-  text: "Your AI team follows up each lead, checks in after the job and writes the review request email. You read it, tap approve and get on with your day."
+  text: "Your AI team follows up each lead, checks in after the job and writes the review request email. You get on with your day."
   points:
     - "Review requests in your own voice"
     - "Every new lead gets a reply"
@@ -143,7 +143,7 @@ Plenty of excellent businesses fit the second list, and they'll often get better
 
 Businesses often compare options because of the price per location or the length of the contract. Some only need help with one part of what Birdeye covers.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes, and [Irene](/ai-employees/ai-customer-support/) answers customer emails. The team also writes review request emails and drafts replies for you to post. It costs [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=birdeye-review) for Starter. It doesn't text customers, manage listings or answer the phone.
+1. **[Morning Telos](/)**: A whole AI team for one flat monthly price. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes, and [Irene](/ai-employees/ai-customer-support/) answers customer emails. The team also writes review request emails and drafts replies for you to post. It costs [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=birdeye-review) for Starter. It doesn't text customers, manage listings or answer the phone.
 2. **[Podium](https://www.podium.com/)**: Texting, calls, reviews and payments in one inbox, from [$399/month](https://www.podium.com/pricing). It's a good fit for local businesses that talk to customers by text all day. Here's [how Podium and Birdeye compare](/blog/podium-vs-birdeye/).
 3. **[Reputation](https://reputation.com/)**: The closest match for big brands, with [prices from $80/month per location](https://reputation.com/pricing) that you can see before a call.
 4. **[NiceJob](https://get.nicejob.com/)**: Automatic review requests from [$95/month](https://get.nicejob.com/pricing), with no contract and a 14-day trial.
@@ -151,7 +151,7 @@ Businesses often compare options because of the price per location or the length
 
 ![Podium homepage](/img/blog/shots/podium.webp)
 
-For a smaller business, the review itself is often the easy part. Remembering to ask is harder. In Morning Telos, asking for a review can be a routine that runs after each finished job, and the email waits for your approval.
+For a smaller business, the review itself is often the easy part. Remembering to ask is harder. In Morning Telos, asking for a review can be a routine that runs after each finished job.
 
 ![Morning Telos Routines page with review requests and quote follow-ups running on a schedule (example data)](/img/blog/shots/morning-telos-routines.webp)
 
@@ -165,4 +165,4 @@ Birdeye makes sense at scale. If you're answerable for the reputation of 10, 50 
 
 If your business is one location and a busy phone, start smaller. Ask each happy customer for a review, and get some help with the follow-up.
 
-Morning Telos can be that help. It's an AI team that does the work for your business, with your OK before anything goes out, and two free weeks is plenty of time to see if it suits you.
+Morning Telos can be that help. It's an AI team that shares the load, and two free weeks is plenty of time to see if it suits you.

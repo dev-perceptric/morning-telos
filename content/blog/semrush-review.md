@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Semrush alternatives?"
     a: "Ahrefs is the closest match for depth, and SE Ranking covers most everyday needs for less. Mangools and Ubersuggest are friendlier for beginners. You can compare them side by side in the list of [Semrush alternatives](/blog/semrush-alternatives/), which sorts each tool by price, by strength and by the kind of business it suits."
   - q: "What is the best option for more than SEO research?"
-    a: "Morning Telos is a strong choice if you'd like the next steps handed to you. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus researches keywords and plans content, while his teammates cover email, social media and support. For deep competitor data and link research, Semrush is still the one to use."
+    a: "Morning Telos is a strong choice if you'd like the next steps handed to you. It's an AI team for the work that piles up while you're with customers. Theseus researches keywords and plans content, while his teammates cover email, social media and support. For deep competitor data and link research, Semrush is still the one to use."
 offer:
   kicker: "Morning Telos"
   title: "SEO advice you can act on by lunch"
@@ -172,6 +172,6 @@ If you have ten other jobs waiting, think it over for a day or two. A powerful t
 
 Semrush has earned its good name. If search brings in a large share of your customers and someone can give it regular time, it will show you things you'd never spot alone.
 
-If you'd rather skip the dashboards, Morning Telos may suit you better. It's an AI team that does the work for your business, with your OK before anything goes out, and Theseus can have a first list of ideas ready for you to read.
+If you'd rather skip the dashboards, Morning Telos may suit you better. It's an AI team that learns your business and gets to work, and Theseus can have a first list of ideas ready for you to read.
 
 To begin, open a free Semrush account and look up one competitor. Ten minutes with that report will tell you a lot about whether this is your kind of tool. Happy exploring.

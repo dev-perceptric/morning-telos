@@ -16,11 +16,11 @@ faqs:
   - q: "Is there a free version of Vagaro or GlossGenius?"
     a: "There isn't, but both let you try everything out without a credit card. GlossGenius gives you 14 days and Vagaro gives you 30. A good way to use the time is to load your five most popular services, book a few friends in, and take one small payment so you can see when the money arrives."
   - q: "What's the best way for a salon to bring back clients who drifted away?"
-    a: "GlossGenius Gold sends automatic rebooking reminders, which catches many of them. For a warmer, more personal note, try Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, and one teammate writes win-back emails. It can't see inside your salon app by itself, so you'd share the client list you want to reach."
+    a: "GlossGenius Gold sends automatic rebooking reminders, which catches many of them. For a warmer, more personal note, try Morning Telos. It's an AI team that helps you start each day ahead, and one teammate writes win-back emails. It can't see inside your salon app by itself, so you'd share the client list you want to reach."
 offer:
   kicker: "Morning Telos"
   title: "Bring back the clients you haven't seen since spring"
-  text: "Cyrus writes a friendly note to clients who've gone quiet, and Leo keeps your page active between appointments. Nothing goes out without your OK."
+  text: "Cyrus writes a friendly note to clients who've gone quiet, and Leo keeps your page active between appointments."
   points:
     - "Win-back emails that sound like you"
     - "Posts planned a week at a time"
@@ -144,7 +144,7 @@ Still looking around? [Vagaro vs Fresha](/blog/vagaro-vs-fresha/) compares anoth
 
 Dana, Marcus and Priya all have the same Sunday night: emails to answer, posts to plan and a list of clients they've been meaning to check in on.
 
-Morning Telos can carry some of that. It gives you 8 AI employees who draft the work and wait for your yes. [Cyrus](/ai-employees/ai-email-marketing/) writes to clients who haven't been in for a while. [Leo](/ai-employees/ai-social-media-manager/) plans your posts. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books the meetings that don't belong in a chair calendar, like a supplier visit or an interview with a new stylist.
+Morning Telos can carry some of that. It gives you 8 AI employees who draft the work. [Cyrus](/ai-employees/ai-email-marketing/) writes to clients who haven't been in for a while. [Leo](/ai-employees/ai-social-media-manager/) plans your posts. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books the meetings that don't belong in a chair calendar, like a supplier visit or an interview with a new stylist.
 
 ![Cyrus the AI email marketer in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -154,7 +154,7 @@ Your salon app still does the bookings and checkout. Morning Telos has no treatm
 
 - **Pick Vagaro if:** you have ten or more people, you want marketplace clients, or support at 9 p.m. on a Sunday matters to you.
 - **Pick GlossGenius if:** you're on your own or have up to nine people, you want one predictable price, or you run a medspa that needs charting.
-- **Add Morning Telos if:** the evenings are the hard part, and you want an AI team that does the work on emails and posts, with your OK first.
+- **Add Morning Telos if:** the evenings are the hard part, and you want an AI team that does the work on emails and posts.
 
 [[OFFER]]
 
@@ -164,4 +164,4 @@ For most small salons, GlossGenius offers a calm setup, with a bill you can pred
 
 If you saw yourself in Dana, Marcus or Priya, start with the trial for their pick and give it one normal week. You'll know by Friday if it fits.
 
-And when Sunday night comes around, Morning Telos can be the AI team that does the work, with your OK first. We hope it gives you a little of your weekend back.
+And when Sunday night comes around, Morning Telos can be the AI team that does the work. We hope it gives you a little of your weekend back.

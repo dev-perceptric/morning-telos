@@ -16,7 +16,7 @@ faqs:
   - q: "Do both have a free plan?"
     a: "Yes, and both cover up to 250 people. MailerLite's allows 2,500 emails a month and three automations. Mailchimp's allows 500 emails a month, with no automations and no scheduling. For a weekly newsletter to 200 readers, MailerLite's free plan has room, and Mailchimp's would run out after two sends."
   - q: "Which is best if I don't have time to write emails?"
-    a: "Neither editor will write your whole campaign, so look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus drafts the email and sends it from your inbox once you approve. If you enjoy writing and want a friendly place to do it, MailerLite is the better match."
+    a: "Neither editor will write your whole campaign, so look at Morning Telos. It's an AI team that learns your business and gets to work. Cyrus drafts the email and sends it from your inbox. If you enjoy writing and want a friendly place to do it, MailerLite is the better match."
 offer:
   kicker: "Morning Telos"
   title: "Your next newsletter could already be drafted"
@@ -152,7 +152,7 @@ If you'd like something fresh for that first send, borrow a layout from our [new
 
 Plenty of owners sign up for a lovely email tool and then never send anything. There's no shame in it. Writing takes time, and customers come first.
 
-[Morning Telos](/) is made for that situation. [Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/), picks up how you talk from your website and drafts the newsletter for you. Once you've read it and said yes, he sends it from your usual Gmail or Outlook address. [Leo](/ai-employees/ai-social-media-manager/) can share the same news on Instagram or Facebook. Nothing leaves until you say so.
+[Morning Telos](/) is made for that situation. [Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/), picks up how you talk from your website and drafts the newsletter for you. Once you've read it and said yes, he sends it from your usual Gmail or Outlook address. [Leo](/ai-employees/ai-social-media-manager/) can share the same news on Instagram or Facebook.
 
 ![Morning Telos Approvals page with a newsletter in the list of drafts to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -167,7 +167,7 @@ And if you like the idea of AI help but still want forms and longer email series
 - **Pick MailerLite if:** you're new to email, you watch your costs, or you'd like a simple website and a paid guide in the same place.
 - **Pick Mailchimp if:** you run a shop, you need a certain app connection, or live chat would make you feel safer.
 - **Pick MailerLite Power if:** you publish often. Unlimited sends for $25/month is hard to beat at 500 subscribers.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and your list is a few hundred customers.
+- **Pick Morning Telos if:** you want an AI team that helps you start each day ahead, and your list is a few hundred customers.
 
 Want to see who else is out there? Browse the [MailerLite alternatives](/blog/mailerlite-alternatives/) we've compared.
 
@@ -179,4 +179,4 @@ For most people starting out, MailerLite is the kinder choice. Its free plan doe
 
 Still, the tool matters less than the habit. One helpful email a month, sent every month, will do more for you than a perfect setup you never use.
 
-If keeping that habit is the hard part, Morning Telos is the strongest option. Its AI team does the work and the draft is waiting for your OK when you sit down. Otherwise, open a free MailerLite account tonight and write a short hello to ten people you know. That's a lovely way to begin.
+If keeping that habit is the hard part, Morning Telos is the strongest option. Its AI team does the work and the draft is ready when you sit down. Otherwise, open a free MailerLite account tonight and write a short hello to ten people you know. That's a lovely way to begin.
