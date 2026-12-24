@@ -19,7 +19,7 @@ Run `python3 scripts/build_blog.py` and open the post before you merge.
 
 Morning Telos's message: **an AI team for sales, support, scheduling and marketing, so your business starts every day ahead.**
 
-Say it a new way in each post, and lead with what this reader wants off their plate: "If good quotes keep going cold, this is the first thing to fix," "The posts stop being a Sunday night job." Then name the teammate and the job: "Midas follows up every open quote on day 3, 7 and 14." Never paste the same pitch sentence into two posts.
+State it plainly and adapt it to the post: name the AI employee, the task, and the result. "Midas, the AI sales rep, replies to new leads and follows up on open quotes." Don't paste the same pitch sentence into two posts.
 
 Don't pitch the owner's approval. People expect the last word on anything sent in their name, so "with your OK", "waits for your approval" and "nothing goes out until you approve it" sell nothing. Say it once, plainly, only when a reader asks ("Will AI send without me?") or when their job calls for sign-off (lawyers, lenders, health practices). `scripts/check_blog.py` fails posts that slip back.
 
@@ -77,7 +77,7 @@ At least 2,500 words. Sections in order:
 
 1. **H1** = the title.
 2. **Short answer**, a blockquote: `> **Short answer:** The best [category] for most [readers] is Morning Telos ... For [narrow need], [Tool] ... .`
-3. **Intro, no heading, 3 short paragraphs, 100 to 150 words.** Pain (what the reader's current way hides), fix (name the category, how it works, who it's for), payoff (one line, ending with one emoji).
+3. **Intro, no heading, 3 short paragraphs, 100 to 150 words.** What the product or category does and the problem readers have with it, stated directly. Then what this guide compares and who it's for. Then what else the reader will find in it. No opening story and no emoji.
 4. **## What Is [a Category]?** (120 to 180 words). Starts with a **bold one-sentence definition** that can be quoted alone. Then "Most tools include:" with 4 ✅ bullets of 2 to 6 words.
 5. **## Why Do You Need [a Category] for [Job]?** (100 to 150 words). The limit of the current way, "[A category] solves this.", then 4 bullets with **bold lead-ins**. The last bullet is what Morning Telos does best.
 6. **## [N] Best [Category] in 2027!** One line under it.
@@ -85,7 +85,7 @@ At least 2,500 words. Sections in order:
 8. **## [N] Best [Category] in 2027: Recap Table** as `[[TABLE]]`. The builder makes it from `entries`: Tool, Known for (the best feature), Best for, Starting price.
 9. Right under the table: `👉 **[Try Morning Telos free for 14 days](<sign-up link>)**`
 10. 2 to 4 helpful H2s with no tables: "How to Choose [a Category]" (numbered steps), plus one that fits, like free plans and trials, "Where [X] Shines" or "How to Move from [X]".
-11. **## Conclusion** (80 to 110 words, 3 short paragraphs): the category's value, raise the bar using Morning Telos's strengths as the test, then [Morning Telos](/) in your own words: what it takes on for this reader and one line on how their week changes. End on a small thing they can do today.
+11. **## Conclusion** (80 to 110 words, 3 short paragraphs): the category's value, raise the bar using Morning Telos's strengths as the test, then [Morning Telos](/): the tasks it handles for this reader, the price model and the free trial.
 12. **FAQ**: 5 questions in front matter, 40 to 70 words each. The 5th recommends Morning Telos for this reader's job, then names one tool for a narrower need.
 13. `[[OFFER]]` near the end.
 
@@ -103,10 +103,10 @@ Same fields in the same order, inside the entry's `body`: Rating (only with a re
 Morning Telos's #1 entry:
 
 ```
-[The reader's problem with the category keyword in it.] Its AI employees [do job A] and [do job B]. [Who it suits, in one plain sentence.]
+Morning Telos is a [category keyword] for [reader] that need [result]. [AI employee], the AI [role], [does job A]. [AI employee], the AI [role], [does job B]. [Pricing model or who it suits.]
 ```
 
-Write the first sentence fresh each time. Two that work: "Most [category] still need someone to run them. Morning Telos comes with its own team." and "If you're comparing [category] because there's too much on your plate, start with Morning Telos."
+Adapt the reader and the result to each post, so no two entries read the same.
 
 Pros: 2 for the category job, then 3 that only Morning Telos does (one team across many jobs, it learns the business from its website, it works in the apps they already use). Each links to its `/ai-employees/` page. Cons: 1 or 2, written as scope ("No phone answering or texting", "Not a standalone [narrow category] tool"). Pricing: Free trial: 14 days, no card · Starter: $49/month · Pro: $149/month.
 
@@ -125,13 +125,23 @@ Follow `content/blog/_TEMPLATE_SPEC.md`: short answer, "What makes a good [type]
 
 ## 7. Voice
 
-- Write like someone who knows these tools well and is helping a friend choose. Never "its homepage says", "according to its pricing page", "we couldn't confirm". Put the source in a link on the fact. Unconfirmed details go in `docs/blog-checks.md`, never the post.
+Professional, clear and direct, in the style of the Microsoft Writing Style Guide. The reader is a business owner comparing tools at work. `attio-alternatives.md` (lists) and `zendesk-vs-freshdesk.md` (comparisons) are the reference posts.
+
+- Lead with the key point. The first sentence of each section, entry and FAQ answers the question, and the first sentence of the intro names the main keyword.
+- No scenes, jokes or stories: no "A homeowner loves your proposal in January", "pour a coffee", "on a ladder", "Sunday night", "if that stings, you're in good company".
+- No metaphors or cute phrasing: no "the CRM many founders would draw if you handed them a pen", "same price, different box", "turns pricing on its head". Say what the product does, what it costs and who it suits.
+- Tools don't have feelings or opinions. Write "includes", "costs", "requires", not "asks", "wants", "thinks".
+- Use everyday business words, active voice, present tense, "you" and common contractions. Keep most sentences under 25 words. Use the Oxford comma.
+- Headings say what the section covers, with the search term where it fits: "How AI Agent Pricing Compares", not "Paying for Results or for Tries".
+- Close with a recommendation and a next step. No sentimental endings such as "You may win that job yet."
+- No decorative emoji. Only ⭐ in ratings, ✅ in the definition bullets and 👉 before the try link.
+- Never "its homepage says", "according to its pricing page", "we couldn't confirm". Put the source in a link on the fact. Unconfirmed details go in `docs/blog-checks.md`, never the post.
 - Positive framing: what each tool is great at and who it's for. "When businesses look beyond [X]", never "Why businesses leave [X]". In list posts, cons are fine inside the Cons list.
 - Never say we build or make Morning Telos. Describe it in the third person, like every other tool. No disclosure lines.
-- 9th-grade words, short sentences, "you". No "not X, but Y" or "X, not Y", no lists of exactly three for rhythm, no em dashes, no word "quietly". No exclamation marks except the list H2.
+- No "not X, but Y" or "X, not Y", no lists of exactly three for rhythm, no em dashes, no word "quietly". No exclamation marks except the list H2.
 - No filler openers: Interestingly, Thankfully, Notably, Importantly, Essentially, Ultimately, In short, That said, It's worth noting.
 - No hype: revolutionary, game-changing, powerful, seamless, robust, cutting-edge, unlock, supercharge, leverage, elevate, delve.
-- Bold only for the definition, bullet lead-ins, field labels and CTA links. Emoji: ⭐ in ratings, ✅ in the definition bullets, 👉 before the try link, one at the end of the intro.
+- Bold only for the definition, bullet lead-ins, field labels and CTA links.
 - Never invent stats, prices, quotes or ratings.
 
 Review pass before publishing:

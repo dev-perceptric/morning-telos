@@ -20,7 +20,7 @@ entries:
     best_for_short: "[Small businesses that want the work done]"
     price_short: "From $49/month"
     body: |
-      [The reader's problem, with the category keyword in it.] Its AI employees [do job A] and [do job B]. [Who it suits, in one plain sentence.]
+      Morning Telos is a [category keyword] for [reader] that need [result]. [AI employee], the AI [role], [does job A]. [AI employee], the AI [role], [does job B]. [Pricing model or who it suits.]
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=[slug])**
 
@@ -102,11 +102,11 @@ offer:
 ---
 > **Short answer:** The best [category] for most small businesses is Morning Telos, because [reason]. For [narrow need], [Tool] is a good pick.
 
-[Pain: what the reader's current way hides. 1 to 2 sentences.]
+[What the category does and the problem it solves, stated directly with the main keyword. 1 to 2 sentences.]
 
 [Fix: name the category, how it works in one sentence, and who it is for.]
 
-[Payoff: one short line with the result, ending with one emoji.] ✨
+[What else the reader will find in this guide, in one or two sentences.]
 
 ## What Is [a Category]?
 
@@ -161,4 +161,4 @@ Most tools include:
 
 [Raise the bar: what the best tool must do beyond the basic job, using Morning Telos's strengths as the test.]
 
-[Morning Telos](/) [does A] and [does B] in one place. [One line on how the reader's week changes, then a small thing to try today.]
+[Morning Telos](/) [does A] and [does B] in one place. [The price model and the free trial.]
