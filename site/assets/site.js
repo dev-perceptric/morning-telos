@@ -185,37 +185,96 @@
     }), { threshold: .5 }).observe(quote);
   }
 
-  /* lead-response demo */
-  const demo = $('#demo'), app = $('#app');
-  if (demo && app) {
-    const clock = $('#clock'), reply = $('#reply'), secsEl = $('#secs'), unread = $('#unread'), agentState = $('#agentState');
-    const lis = $$('.tasks li', demo);
-    const msg = "Hi Dana, thanks for reaching out! We have openings Tuesday at 10:00 and Thursday at 2:00. I've held Tuesday 10:00 for you. Reply to confirm or pick another time.";
-    let timers = [], running = false, inView = false;
-    const at = (ms, fn) => timers.push(setTimeout(fn, ms));
-    const fmt = s => `2:00:${String(s).padStart(2, '0')} AM`;
-    const base = demo.className.replace(/\bs\d\b/g, '').trim();
-    function reset() {
-      timers.forEach(clearTimeout); timers = [];
-      demo.className = base; lis.forEach(l => l.classList.remove('done'));
-      reply.innerHTML = ''; clock.textContent = fmt(0); secsEl.textContent = '0'; unread.textContent = '0 new'; agentState.textContent = 'Waiting for messages';
+  /* AI team demo: tabs that play one job each. It tours on its own until someone picks a tab, presses a button or
+     edits the text. After that the visitor runs each job. */
+  const td = $('#td');
+  if (td) {
+    const tabs = $$('[role="tab"]', td), panels = $$('.td-panel', td), list = $('.td-tabs', td), win = $('.td-win', td);
+    const playB = $('#tdPlay'), replayB = $('#tdReplay');
+    let at = 0, run = 0, auto = !reduce, seen = false, held = false;
+    /* The tour waits while the demo is off screen or the pointer is over it. A new run cancels the old one. */
+    const wait = ms => new Promise(done => {
+      const id = run; let t = 0, last = performance.now();
+      (function f(now) {
+        if (id !== run) return;
+        if (!auto || (seen && !held)) t += Math.min(now - last, 100);
+        last = now;
+        if (t >= ms) done(); else requestAnimationFrame(f);
+      })(last);
+    });
+    const label = () => { playB.textContent = auto ? 'Pause' : 'Play all'; };
+    const progress = p => tabs[at].style.setProperty('--p', auto ? p + '%' : '0%');
+    const takeOver = () => { if (auto) { auto = false; progress(0); label(); } };
+    const post = (p, n) => {
+      $$('article', p).forEach((a, i) => a.classList.toggle('on', i === n));
+      $$('.td-slot', p).forEach((s, i) => s.classList.toggle('on', i < n));
+      const c = $('.td-n', p); if (c) c.textContent = n + 1;
+    };
+    function reset(p) {
+      p.classList.remove('done'); p.dataset.n = 0;
+      $$('.on', p).forEach(e => e.classList.remove('on'));
+      $$('button', p).forEach(b => { b.disabled = false; b.classList.remove('cue', 'press'); });
+      if ($('article', p)) post(p, 0);
     }
-    function play() {
-      reset(); running = true;
-      let sec = 0; const tick = setInterval(() => { if (sec < 44) { sec++; clock.textContent = fmt(sec); secsEl.textContent = sec; } }, 160);
-      timers.push(tick);
-      at(600, () => { demo.classList.add('s1'); unread.textContent = '1 new'; agentState.innerHTML = 'Working<span class="think"><i></i><i></i><i></i></span>'; });
-      at(1500, () => lis[0].classList.add('done'));
-      at(2400, () => lis[1].classList.add('done'));
-      at(2900, () => { let i = 0; (function t() { reply.innerHTML = msg.slice(0, i) + '<span class="cur"></span>'; if (i++ < msg.length) timers.push(setTimeout(t, 14)); })(); });
-      at(5600, () => { lis[2].classList.add('done'); reply.innerHTML = msg; });
-      at(6600, () => { lis[3].classList.add('done'); demo.classList.add('s5'); unread.textContent = '0 new'; });
-      at(7400, () => { demo.classList.add('s6'); agentState.textContent = 'Done · waiting for the next one'; clearInterval(tick); clock.textContent = fmt(44); secsEl.textContent = '44'; });
-      at(13500, () => { if (inView) play(); else running = false; });
+    async function finish(p) {
+      p.classList.add('done'); $$('.td-act, .td-time', p).forEach(b => { b.disabled = true; });
+      for (const e of $$('[data-out]', p)) { if (!reduce) await wait(450); e.classList.add('on'); }
     }
-    new IntersectionObserver(es => es.forEach(e => { inView = e.isIntersecting; if (inView && !running && !reduce) play(); }), { threshold: .2 }).observe(app);
-    const rp = $('#replay'); if (rp) rp.addEventListener('click', play);
-    if (reduce) { demo.classList.add('s1', 's5', 's6'); lis.forEach(l => l.classList.add('done')); reply.textContent = msg; secsEl.textContent = '44'; clock.textContent = fmt(44); }
+    function act(p, b) {
+      if (p.classList.contains('done')) return;
+      if (b.dataset.i) { b.classList.add('on'); $(`[data-slot="${b.dataset.i}"]`, p).classList.add('on'); $('.td-picked', p).textContent = b.textContent; }
+      const posts = $$('article', p).length;
+      if (posts) {
+        const n = +p.dataset.n + 1; p.dataset.n = n;
+        if (n < posts) return post(p, n);
+        $$('.td-slot', p).forEach(s => s.classList.add('on'));
+      }
+      return finish(p);
+    }
+    async function play(i) {
+      run++; at = i;
+      const p = panels[i];
+      tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === i); t.tabIndex = j === i ? 0 : -1; t.style.setProperty('--p', '0%'); });
+      panels.forEach((x, j) => x.classList.toggle('on', j === i));
+      if (list.scrollWidth > list.clientWidth) list.scrollTo({ left: tabs[i].offsetLeft - 16, behavior: reduce ? 'auto' : 'smooth' });
+      reset(p);
+      const chat = $$('.td-chat [data-in]', p), rows = $$('.td-side [data-in]', p), main = $('.td-act', p) || $$('.td-time', p)[2];
+      if (reduce) { [...chat, ...rows].forEach(e => e.classList.add('on')); return; }
+      for (let k = 0; k < chat.length; k++) {
+        await wait(k === 0 ? 350 : chat[k].matches('li') ? 650 : 800);
+        chat[k].classList.add('on'); rows.filter(r => +r.dataset.in === k).forEach(r => r.classList.add('on'));
+        progress((k + 1) / chat.length * 50);
+      }
+      if (main.matches('.td-act')) main.classList.add('cue');
+      const clicks = $$('article', p).length || 1;
+      for (let k = 0; k < clicks; k++) {
+        await wait(k ? 1700 : 3200);
+        if (!auto) return;
+        main.classList.add('press'); await wait(160); main.classList.remove('press');
+        progress(50 + (k + 1) / clicks * 25);
+        await act(p, main);
+      }
+      progress(100);
+      await wait(3600);
+      /* On a phone each job has its own height, so moving on by itself would shift the page. */
+      if (auto && matchMedia('(min-width: 761px)').matches) play((i + 1) % panels.length); else takeOver();
+    }
+    td.classList.add('js'); $$('article', td).forEach((a, i) => { if (i) a.classList.remove('on'); });
+    tabs.forEach((t, i) => t.addEventListener('click', () => { takeOver(); play(i); }));
+    list.addEventListener('keydown', e => {
+      const n = { ArrowDown: at + 1, ArrowRight: at + 1, ArrowUp: at - 1, ArrowLeft: at - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (n === undefined) return;
+      e.preventDefault(); takeOver(); const j = (n + tabs.length) % tabs.length; play(j); tabs[j].focus({ preventScroll: true });
+    });
+    win.addEventListener('click', e => { const b = e.target.closest('.td-act, .td-time'); if (b) { takeOver(); act(panels[at], b); } });
+    win.addEventListener('focusin', takeOver);
+    win.addEventListener('pointerenter', e => { held = e.pointerType === 'mouse'; });
+    win.addEventListener('pointerleave', () => { held = false; });
+    playB.addEventListener('click', () => { if (auto) takeOver(); else { auto = true; label(); play(panels[at].classList.contains('done') ? (at + 1) % panels.length : at); } });
+    replayB.addEventListener('click', () => play(at));
+    playB.hidden = reduce; replayB.hidden = false; label();
+    new IntersectionObserver(es => { seen = es[es.length - 1].isIntersecting; }, { threshold: .15 }).observe(td);
+    play(0);
   }
 
   /* team wheel (AI employee pages): the statues sit on a ring. Scrolling the page spins it one teammate at a time,
