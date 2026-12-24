@@ -118,7 +118,7 @@
 .pcard.big b { font-size: clamp(28px, 3vw, 38px); }
 
 @media (max-width: 1080px) {
-  .post-grid { grid-template-columns: 1fr; gap: 0; }
+  .post-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .post-side { position: static; margin-top: 40px; }
   .toc { display: none; }
 }
@@ -137,6 +137,9 @@
   .post-cta { margin: 64px auto 40px; }
   .prose { font-size: 17px; }
   .shares { margin-left: 0; }
+  .actions { position: relative; }
+  .act.ai { position: static; }
+  .ai-menu { right: 0; }
   .pgrid { grid-template-columns: 1fr; }
   .post-cta { padding: 28px 22px; }
   .pcard.big .pbody { padding: 22px; }

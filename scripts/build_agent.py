@@ -70,7 +70,7 @@ LINES = dict(
     cyrus="Carries your news to every inbox. He writes your emails and sends them at the right moment.",
     leo="Tells your story every day. He plans your posts and writes captions people stop for.",
     theseus="The diligent librarian. He learns what your customers search for and maps the way to the top of Google and AI answers.",
-    archon="Links the apps you already use. Say what should happen and he builds the automation, ready for your OK.",
+    archon="Links the apps you already use. Say what should happen and he builds and tests the automation for you.",
 )
 IMG_H = dict(alexander=974, midas=955, irene=926, cleo=924, cyrus=910, leo=890, theseus=912, archon=900)
 
