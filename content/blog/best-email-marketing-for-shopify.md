@@ -4,7 +4,7 @@ description: "Compare the 14 best email marketing tools for Shopify in 2027, inc
 category: best-tools
 date: 2027-03-19
 image: /img/blog/best-email-marketing-for-shopify.webp
-image_alt: "Statue of Cyrus beside screenshots of Klaviyo, Claritia and Omnisend"
+image_alt: "Statue of Cyrus beside screenshots of Klaviyo, Claritia, and Omnisend"
 team: [cyrus, irene]
 list_heading: "14 Best Email Marketing Tools for Shopify in 2027!"
 entry_label: "Tool"

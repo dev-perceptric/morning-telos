@@ -334,7 +334,7 @@ Followers often share tip posts, which puts your name in front of their friends 
 
 [[TPL tips]]
 
-### Your Team, Trucks and Offers
+### Your Team, Trucks, and Offers
 
 Show the people who will visit the customer's home. Post offers once or twice a month at most.
 

@@ -4,7 +4,7 @@ description: "Compare the 12 best Later alternatives in 2027, from Morning Telos
 category: alternatives
 date: 2027-02-19
 image: /img/blog/later-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Sprout Social"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite, and Sprout Social"
 team: [leo, theseus]
 list_heading: "12 Best Later Alternatives in 2027!"
 entry_label: "Tool"
@@ -203,11 +203,11 @@ entries:
     best_for_short: "Creators adding accounts"
     price_short: "$4/month"
     body: |
-      [Publer](https://publer.com/) is a low-cost social media scheduler for creators, small businesses, and agencies. It posts to more than a dozen networks, from Instagram and TikTok to Telegram, Bluesky, and WordPress. You add social accounts one at a time, and every tenth account is free. AI Assist writes posts, makes images, and drafts comment replies, and Linkie is a link-in-bio page that updates with your posts. Canva is built in. Reports and suggested posting times require the Business plan.
+      [Publer](https://publer.com/) is a low-cost social media scheduler for creators, small businesses, and agencies. It posts to 13 networks, from Instagram and TikTok to Telegram, Bluesky, and WordPress. You add social accounts one at a time, and every tenth account is free. AI Assist writes posts, makes images, and drafts comment replies, and Linkie is a link-in-bio page that updates with your posts. Canva is built in. Reports and suggested posting times require the Business plan.
 
       **Pros**
 
-      - Posts to a dozen networks, including WordPress
+      - Posts to 13 networks, including WordPress
       - Pay per account, with every tenth free
       - Linkie link-in-bio page updates automatically
       - Bulk uploads and reusable posts
@@ -265,7 +265,7 @@ entries:
     best_for_short: "Multi-location brands"
     price_short: "$80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) is a social media suite for small teams, agencies, and brands with several locations. Publishing, an inbox, and reports come on every plan. The lowest paid plan adds review management for Google, Yelp, and Facebook, plus DM automations. Ask Vista and ready-made AI agents run recurring tasks like morning briefings, draft replies, and monitoring review changes. Vista Page is its link-in-bio tool. X profiles cost extra each month, and the number of tools can take time to set up.
+      [Vista Social](https://vistasocial.com/) is a social media suite for small teams, agencies, and brands with several locations. Publishing, an inbox, and reports come on every plan. The lowest paid plan adds review management for Google and Facebook, plus DM automations. Yelp reviews start on Advanced. Ask Vista and ready-made AI agents run recurring tasks like morning briefings, draft replies, and monitoring review changes. Vista Page is its link-in-bio tool. X profiles cost extra each month, and the number of tools can take time to set up.
 
       **Pros**
 

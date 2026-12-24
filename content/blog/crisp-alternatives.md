@@ -4,7 +4,7 @@ description: "Compare the 16 best Crisp alternatives in 2027 for startups and sm
 category: alternatives
 date: 2027-03-01
 image: /img/blog/crisp-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Intercom, MagpieReply and Help Scout"
+image_alt: "Statue of Irene beside screenshots of Intercom, MagpieReply, and Help Scout"
 team: [irene, alexander]
 list_heading: "16 Best Crisp Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page with a weekly plan of follow-ups, posts and briefings (example data)"
+    shot_alt: "Morning Telos Routines page with a weekly plan of follow-ups, posts, and briefings (example data)"
     known_for: "AI-written replies to customer emails"
     best_for_short: "Founders who handle support alone"
     price_short: "From $49/month"

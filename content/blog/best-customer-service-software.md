@@ -4,7 +4,7 @@ description: "Compare the 16 best customer service software tools for 2027 by co
 category: best-tools
 date: 2026-12-24
 image: /img/blog/best-customer-service-software.webp
-image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply and HubSpot Service Hub"
+image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply, and HubSpot Service Hub"
 team: [irene, cleo, midas]
 list_heading: "16 Best Customer Service Software in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-reports.webp
-    shot_alt: "Morning Telos Reports page with questions resolved by AI, a customer rating and new leads (example data)"
+    shot_alt: "Morning Telos Reports page with questions resolved by AI, a customer rating, and new leads (example data)"
     known_for: "Replies based on your own policies"
     best_for_short: "Owners with no support team"
     price_short: "From $49/month"
@@ -344,7 +344,7 @@ entries:
 
       - Assessment: [short online form](https://www.kustomer.com/pricing/) before a quote
       - Platform: Custom pricing, contact sales
-      - Voice, texts and WhatsApp: pay as you go
+      - Voice, texts, and WhatsApp: pay as you go
     best_for: "Mid-size teams that need service software built around their own data."
 
   - name: "Dixa"

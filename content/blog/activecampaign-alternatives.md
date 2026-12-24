@@ -4,7 +4,7 @@ description: "Compare the 11 best ActiveCampaign alternatives in 2027, including
 category: alternatives
 date: 2027-02-07
 image: /img/blog/activecampaign-alternatives.webp
-image_alt: "Statue of Cyrus beside screenshots of HubSpot, Claritia and Brevo"
+image_alt: "Statue of Cyrus beside screenshots of HubSpot, Claritia, and Brevo"
 team: [cyrus, midas, archon]
 list_heading: "11 Best ActiveCampaign Alternatives in 2027!"
 entry_label: "Tool"

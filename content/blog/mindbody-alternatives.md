@@ -4,7 +4,7 @@ description: "Compare the 12 best Mindbody alternatives in 2027 for studios, gym
 category: alternatives
 date: 2027-03-30
 image: /img/blog/mindbody-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of WellnessLiving, Momence and ABC Glofox"
+image_alt: "Statue of Cleo beside screenshots of WellnessLiving, Momence, and ABC Glofox"
 team: [cleo, cyrus]
 list_heading: "12 Best Mindbody Alternatives in 2027!"
 entry_label: "Tool"

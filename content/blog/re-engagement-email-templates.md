@@ -510,7 +510,7 @@ This message separates the people who want to stay from the rest. Send it to eve
 
 [[TPL goodbye]]
 
-### Users, students, donors and members
+### Users, students, donors, and members
 
 These six templates cover people who have stopped using a product, course, or membership, along with inactive donors.
 
@@ -561,7 +561,7 @@ If your inactive group has thousands of people, split it into smaller groups and
 
 Emails that offer a choice need a form where people can pick topics or switch to monthly. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=re-engagement-email-templates), from the team behind Morning Telos, includes the form and the email in one place. It can also write a few versions of an email, test them on part of your list, and send the winner to everyone else, which helps you choose between subject lines. The trial runs for 30 days without a card, and plans start at [$49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=re-engagement-email-templates).
 
-![Claritia homepage, an agentic marketing platform for email, forms and social posts](/img/blog/shots/claritia.webp)
+![Claritia homepage, an agentic marketing platform for email, forms, and social posts](/img/blog/shots/claritia.webp)
 
 Morning Telos suits smaller lists. Cyrus sends from your own Gmail or Outlook, a few at a time, so he's a good match for a few hundred customers who already know you. For a newsletter with tens of thousands of readers, use a sending platform.
 

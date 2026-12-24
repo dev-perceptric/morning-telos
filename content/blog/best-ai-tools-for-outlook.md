@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for Outlook users in 2027, from Morni
 category: best-tools
 date: 2027-02-23
 image: /img/blog/best-ai-tools-for-outlook.webp
-image_alt: "Statue of Alexander beside screenshots of Microsoft 365 Copilot, ChatGPT and Claude"
+image_alt: "Statue of Alexander beside screenshots of Microsoft 365 Copilot, ChatGPT, and Claude"
 team: [alexander, cyrus]
 list_heading: "14 Best AI Tools for Outlook Users in 2027!"
 entry_label: "Tool"
@@ -312,7 +312,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.grammarly.com/plans) with spelling, grammar and tone fixes
+      - Free: [$0](https://www.grammarly.com/plans) with spelling, grammar, and tone fixes
       - Pro: $12/member/month billed annually or $30/member/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Teams that write a lot in Microsoft Office and want clear, on-brand messages."

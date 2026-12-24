@@ -626,7 +626,7 @@ With clients you know well, one email can start a conversation that you continue
 
 [[TPL industry]]
 
-### Replies, Second Tries and a Smaller Plan
+### Replies, Second Tries, and a Smaller Plan
 
 [[TPL replies]]
 

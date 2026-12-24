@@ -4,7 +4,7 @@ description: "Compare the 16 best marketing tools for solar installers in 2027, 
 category: best-tools
 date: 2027-01-23
 image: /img/blog/best-marketing-tools-for-solar-installers.webp
-image_alt: "Statue of Cyrus beside screenshots of Google Business Profile, Arrowsterr and EnergySage"
+image_alt: "Statue of Cyrus beside screenshots of Google Business Profile, Arrowsterr, and EnergySage"
 team: [cyrus, midas]
 list_heading: "16 Best Marketing Tools for Solar Installers in 2027!"
 entry_label: "Tool"

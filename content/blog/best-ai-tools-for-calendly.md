@@ -97,7 +97,7 @@ entries:
 
       **Pricing**
 
-      - Lite: [Free](https://reclaim.ai/pricing) forever, 1 calendar sync and 1 scheduling link
+      - Lite: [Free](https://reclaim.ai/pricing) forever, 1 calendar sync, and 1 scheduling link
       - Starter: $10/month per seat billed yearly or $12/month per seat billed monthly
       - Business: $15/month per seat billed yearly or $18/month per seat billed monthly
       - Enterprise: $22/month per seat billed yearly, for over 100 seats

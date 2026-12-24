@@ -4,7 +4,7 @@ description: "Compare the 14 best Motion alternatives in 2027, including Morning
 category: alternatives
 date: 2027-03-04
 image: /img/blog/motion-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, ClickUp and Sunsama"
+image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, ClickUp, and Sunsama"
 team: [cleo, alexander]
 list_heading: "14 Best Motion Alternatives in 2027!"
 entry_label: "Tool"

@@ -23,7 +23,7 @@ offer:
   text: "Theseus finds the searches worth targeting and checks whether AI tools name you. When a lead writes in, Midas drafts a reply."
   points:
     - "Google rankings checked every week"
-    - "AI answers checked every day"
+    - "AI answers tracked for you"
     - "Lead replies, support, and social on the same plan"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -108,7 +108,7 @@ If you reply quickly but don't get many inquiries, you need more people to find 
 
 ## Morning Telos and Writesonic Pricing
 
-![Writesonic pricing page with Essentials, Pro and Scale plans](/img/blog/shots/writesonic-plans.webp)
+![Writesonic pricing page with Essentials, Pro, and Scale plans](/img/blog/shots/writesonic-plans.webp)
 
 | Plan | Billed yearly | Billed monthly | Main limits |
 |---|---|---|---|

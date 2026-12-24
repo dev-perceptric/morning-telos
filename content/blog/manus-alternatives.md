@@ -4,7 +4,7 @@ description: "Compare the 16 best Manus alternatives in 2027, including ChatGPT,
 category: alternatives
 date: 2027-03-20
 image: /img/blog/manus-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude and Genspark"
+image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude, and Genspark"
 team: [alexander, archon]
 list_heading: "16 Best Manus Alternatives in 2027!"
 entry_label: "Tool"

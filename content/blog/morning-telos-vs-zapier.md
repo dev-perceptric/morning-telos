@@ -96,7 +96,7 @@ Archon links hundreds of apps, including common forms, CRMs, calendars, spreadsh
 
 ## Morning Telos vs Zapier Pricing
 
-![Zapier plans page with Free, Professional, Team and Enterprise](/img/blog/shots/zapier-plans.webp)
+![Zapier plans page with Free, Professional, Team, and Enterprise](/img/blog/shots/zapier-plans.webp)
 
 **Zapier plans**
 

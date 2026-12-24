@@ -4,7 +4,7 @@ description: "Compare the 14 best free email marketing software options for 2027
 category: best-tools
 date: 2027-03-11
 image: /img/blog/best-free-email-marketing-software.webp
-image_alt: "Statue of Cyrus beside screenshots of Sender, beehiiv and EmailOctopus"
+image_alt: "Statue of Cyrus beside screenshots of Sender, beehiiv, and EmailOctopus"
 team: [cyrus, alexander]
 list_heading: "14 Best Free Email Marketing Software in 2027!"
 entry_label: "Tool"

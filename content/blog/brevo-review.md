@@ -123,7 +123,7 @@ Step two shows you where you need help. If writing the email took several hours,
 | Professional | From $499 | From $449.08 | 150,000 emails, 10 seats, WhatsApp, phone support |
 | Enterprise | From $2,499 | Quote | Several brands, dedicated IP, single sign-on |
 
-![Brevo pricing page with Starter, Standard and Professional plans](/img/blog/shots/brevo-pricing.webp)
+![Brevo pricing page with Starter, Standard, and Professional plans](/img/blog/shots/brevo-pricing.webp)
 
 Two things can raise your cost. The first is the Brevo logo. Removing it costs $12/month on Starter, which brings the total to $21, and that's more than Standard at $18 with no logo. If you want the logo removed, choose Standard. The second is the move to Professional, since there's no plan between Standard and $499.
 

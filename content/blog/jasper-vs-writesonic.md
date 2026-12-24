@@ -128,7 +128,7 @@ Jasper works with Google Docs, Microsoft Word, SharePoint, Slack, Webflow, Asana
 
 Pro is a single-user plan, so you need Business if you have more users. Nonprofits can get 20% off.
 
-![Writesonic plans page with the Essentials, Pro and Scale prices](/img/blog/shots/writesonic-plans.webp)
+![Writesonic plans page with the Essentials, Pro, and Scale prices](/img/blog/shots/writesonic-plans.webp)
 
 **Writesonic** has four plans:
 

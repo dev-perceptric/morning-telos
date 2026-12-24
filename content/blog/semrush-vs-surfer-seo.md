@@ -117,7 +117,7 @@ Surfer starts at a lower price than Semrush, and both companies charge less if y
 - Pro+: $248.17/month billed annually or $299/month billed monthly
 - Advanced: $455.67/month billed annually or $549/month billed monthly
 
-![Semrush pricing with the SEO, Starter, Pro+ and Advanced plans](/img/blog/shots/semrush-pricing-2027.webp)
+![Semrush pricing with the SEO, Starter, Pro+, and Advanced plans](/img/blog/shots/semrush-pricing-2027.webp)
 
 **Surfer** ([plans and limits](https://surfer.ai/pricing/)):
 

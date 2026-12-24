@@ -131,7 +131,7 @@ You pay for each channel you connect. Buffer has three plans:
 - **Essentials:** [$6/month per channel](https://buffer.com/pricing), or $5 with yearly billing, for 1 user
 - **Team:** $12/month per channel, or $10 with yearly billing, for unlimited users
 
-![Buffer pricing page with yearly prices for Free, Essentials and Team](/img/blog/shots/buffer-pricing.webp)
+![Buffer pricing page with yearly prices for Free, Essentials, and Team](/img/blog/shots/buffer-pricing.webp)
 
 When you upgrade, your first 3 channels stop being free, so moving from 3 channels to 4 on Essentials takes you from $0 to $24 a month. It's still a fair price, but include it in your budget before you upgrade.
 

@@ -134,7 +134,7 @@ If you don't have time to write, a better editor probably won't help. You may ge
 
 ## When to Consider a Surfer SEO Alternative
 
-- **You need help choosing topics.** [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=surfer-seo-review) can help before you start writing. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist on its team, finds keywords, prioritizes your content plan, and checks AI answers daily. It doesn't write blog posts or score drafts, so it works well with an editor. Starter is $49/month with AI credits included, and it comes with seven other AI employees.
+- **You need help choosing topics.** [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=surfer-seo-review) can help before you start writing. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist on its team, finds keywords, prioritizes your content plan, and tracks AI answers. It doesn't write blog posts or score drafts, so it works well with an editor. Starter is $49/month with AI credits included, and it comes with seven other AI employees.
 
 - **You want articles written and published.** Arrowsterr, from the team behind Morning Telos, takes a topic from your content plan and writes it with sources and internal links. After you check it, one click publishes it to WordPress, Webflow, or Shopify. [Starter is $29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=surfer-seo-review) for about 6 articles, with a 7-day trial and no card.
 

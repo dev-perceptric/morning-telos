@@ -827,7 +827,7 @@ No reply usually means the client is busy. Each of these templates gives them a 
 
 [[TPL waiting]]
 
-### Changes, Budgets and Terms
+### Changes, Budgets, and Terms
 
 [[TPL changes]]
 

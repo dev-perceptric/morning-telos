@@ -4,7 +4,7 @@ description: "Compare the 15 best scheduling software options for cleaning busin
 category: best-tools
 date: 2027-01-01
 image: /img/blog/best-scheduling-software-for-cleaning-business.webp
-image_alt: "Statue of Cleo beside screenshots of ZenMaid, Jobber and Housecall Pro"
+image_alt: "Statue of Cleo beside screenshots of ZenMaid, Jobber, and Housecall Pro"
 team: [cleo, midas]
 list_heading: "15 Best Scheduling Software for Cleaning Businesses in 2027!"
 entry_label: "Tool"

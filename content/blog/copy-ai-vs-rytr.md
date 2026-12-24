@@ -125,7 +125,7 @@ If you only need occasional low-cost copy, a general chatbot with a free plan is
 - **Chat:** $29/month billed monthly or $24/month billed yearly, with 5 seats
 - **Enterprise:** Custom pricing, with workflows and integrations with your sales tools
 
-![Rytr plans page with Free, Personal and Pro](/img/blog/shots/rytr-pricing.webp)
+![Rytr plans page with Free, Personal, and Pro](/img/blog/shots/rytr-pricing.webp)
 
 [Rytr](https://rytr.me/pricing) has three, and yearly billing takes 20% off:
 

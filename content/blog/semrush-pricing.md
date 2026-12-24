@@ -16,7 +16,7 @@ faqs:
   - q: "Can I get a refund from Semrush?"
     a: "Only in some cases. There's a one-time 7-day money-back guarantee on your first yearly plan or your first add-on, paid by card. Monthly plans don't qualify. You need to ask in writing within 7 calendar days, and Semrush wants the refund request written in the comment box of its cancellation form."
   - q: "What can I use if Semrush is more than my business needs?"
-    a: "Morning Telos is a good option if Semrush is more than you need. It's an AI team that handles sales, support, scheduling, and marketing. Theseus picks the keywords, plans your content, and checks AI answers daily, for $49/month with seven other AI employees included. If you need backlink data on competitors, Mangools is a cheaper way to get it."
+    a: "Morning Telos is a good option if Semrush is more than you need. It's an AI team that handles sales, support, scheduling, and marketing. Theseus picks the keywords, plans your content, and tracks AI answers, for $49/month with seven other AI employees included. If you need backlink data on competitors, Mangools is a cheaper way to get it."
 offer:
   kicker: "Morning Telos"
   title: "SEO Help for Small Budgets"
@@ -49,7 +49,7 @@ You'll also find the costs outside each plan, three sample bills, the trial and 
 | Advanced | $549 | $455.67/month | 40 | 5,000 | 200 |
 | Enterprise | Custom | Custom | Unlimited | Custom | Custom |
 
-![Semrush plans and pricing page showing yearly rates for SEO, Starter, Pro+ and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
+![Semrush plans and pricing page showing yearly rates for SEO, Starter, Pro+, and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
 
 A prompt is a question that Semrush asks an AI tool for you, such as "best family dentist in Tucson." It repeats the question each day and records if your business is mentioned.
 

@@ -4,7 +4,7 @@ description: "Compare the 11 best LinkedIn schedulers in 2027, including Morning
 category: best-tools
 date: 2026-12-31
 image: /img/blog/best-linkedin-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and Taplio"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and Taplio"
 team: [leo, midas]
 list_heading: "11 Best LinkedIn Schedulers in 2027!"
 entry_label: "Tool"

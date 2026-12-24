@@ -4,7 +4,7 @@ description: "Compare the 12 best Gladly alternatives in 2027, including Morning
 category: alternatives
 date: 2027-04-03
 image: /img/blog/gladly-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Kustomer, MagpieReply and Zendesk"
+image_alt: "Statue of Irene beside screenshots of Kustomer, MagpieReply, and Zendesk"
 team: [irene, cyrus]
 list_heading: "12 Best Gladly Alternatives in 2027!"
 entry_label: "Tool"
@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - All plans: [Custom pricing, contact sales](https://www.kustomer.com/pricing/)
-      - Voice, texts and WhatsApp: Pay as you go
+      - Voice, texts, and WhatsApp: Pay as you go
     best_for: "Mid-size and larger brands that want a customer timeline and have someone to set it up."
 
   - name: "MagpieReply"

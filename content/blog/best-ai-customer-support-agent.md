@@ -4,7 +4,7 @@ description: "Compare the 12 best AI customer support agents in 2027, including 
 category: best-tools
 date: 2026-12-26
 image: /img/blog/best-ai-customer-support-agent.webp
-image_alt: "Statue of Irene beside screenshots of Fin, MagpieReply and Zendesk AI agents"
+image_alt: "Statue of Irene beside screenshots of Fin, MagpieReply, and Zendesk AI agents"
 team: [irene, alexander]
 list_heading: "12 Best AI Customer Support Agents in 2027!"
 entry_label: "Agent"

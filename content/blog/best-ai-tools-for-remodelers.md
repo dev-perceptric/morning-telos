@@ -4,7 +4,7 @@ description: "Compare the 15 best AI tools for remodelers in 2027, including Mor
 category: best-tools
 date: 2027-04-08
 image: /img/blog/best-ai-tools-for-remodelers.webp
-image_alt: "Statue of Alexander beside screenshots of Capybaroar, Buildertrend and JobTread"
+image_alt: "Statue of Alexander beside screenshots of Capybaroar, Buildertrend, and JobTread"
 team: [alexander, leo]
 list_heading: "15 Best AI Tools for Remodelers in 2027!"
 entry_label: "Tool"

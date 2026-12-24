@@ -4,7 +4,7 @@ description: "Compare the 15 best AI social media post generators in 2027 for ca
 category: best-tools
 date: 2027-04-05
 image: /img/blog/best-ai-social-media-post-generator.webp
-image_alt: "Statue of Leo beside screenshots of Predis.ai, Ocoya and Flick"
+image_alt: "Statue of Leo beside screenshots of Predis.ai, Ocoya, and Flick"
 team: [leo, cyrus]
 list_heading: "15 Best AI Social Media Post Generators in 2027!"
 entry_label: "Tool"

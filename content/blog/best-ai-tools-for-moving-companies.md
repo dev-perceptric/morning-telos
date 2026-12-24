@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for moving companies in 2027, includi
 category: best-tools
 date: 2027-03-24
 image: /img/blog/best-ai-tools-for-moving-companies.webp
-image_alt: "Statue of Midas beside screenshots of RiseLocale, SmartMoving and MoveBoard by Elromco"
+image_alt: "Statue of Midas beside screenshots of RiseLocale, SmartMoving, and MoveBoard by Elromco"
 team: [midas, cleo]
 list_heading: "12 Best AI Tools for Moving Companies in 2027!"
 entry_label: "Tool"

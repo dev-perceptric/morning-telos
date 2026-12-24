@@ -4,7 +4,7 @@ description: "Compare the 11 best Planoly alternatives in 2027, from Morning Tel
 category: alternatives
 date: 2027-02-18
 image: /img/blog/planoly-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Later, Capybaroar and Buffer"
+image_alt: "Statue of Leo beside screenshots of Later, Capybaroar, and Buffer"
 team: [leo]
 list_heading: "11 Best Planoly Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best SEO tools for Shopify in 2027, including Morni
 category: best-tools
 date: 2027-04-05
 image: /img/blog/best-seo-tools-for-shopify.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, TinySEO and Yoast SEO for Shopify"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, TinySEO, and Yoast SEO for Shopify"
 team: [theseus, irene, cyrus]
 list_heading: "11 Best SEO Tools for Shopify in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "The Team page in Morning Telos, with cards for Leo, Theseus, Cyrus and Archon (example data)"
+    shot_alt: "The Team page in Morning Telos, with cards for Leo, Theseus, Cyrus, and Archon (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "SEO planning plus sales and support"
     price_short: "From $49/month"

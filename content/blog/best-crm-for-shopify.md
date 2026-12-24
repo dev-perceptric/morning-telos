@@ -4,7 +4,7 @@ description: "Compare the 11 best CRMs for Shopify in 2027, including Morning Te
 category: best-tools
 date: 2027-02-15
 image: /img/blog/best-crm-for-shopify.webp
-image_alt: "Statue of Midas beside screenshots of Klaviyo, Claritia and HubSpot"
+image_alt: "Statue of Midas beside screenshots of Klaviyo, Claritia, and HubSpot"
 team: [midas, cyrus, irene]
 list_heading: "11 Best CRMs for Shopify Users in 2027!"
 entry_label: "Tool"

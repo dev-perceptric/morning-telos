@@ -4,7 +4,7 @@ description: "Compare the 12 best marketing tools for painters in 2027, from Mor
 category: best-tools
 date: 2027-03-31
 image: /img/blog/best-marketing-tools-for-painters.webp
-image_alt: "Statue of Leo beside screenshots of Canva, Mailchimp and Google Business Profile"
+image_alt: "Statue of Leo beside screenshots of Canva, Mailchimp, and Google Business Profile"
 team: [leo, midas]
 list_heading: "12 Best Marketing Tools for Painters in 2027!"
 entry_label: "Tool"
@@ -188,7 +188,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Painting franchises and multi-branch companies that want reviews and listings managed the same way in every city."
@@ -343,7 +343,7 @@ entries:
 
       **Pricing**
 
-      - Pay per lead: [Varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type and lead type
+      - Pay per lead: [Varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, and lead type
       - Budget: You set it
       - Lead types: A message lead usually costs less than a call
     best_for: "Painters in eligible areas who want extra leads from Google and prefer to pay only when one comes in."

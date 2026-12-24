@@ -4,7 +4,7 @@ description: "Compare the 14 best Google Business Profile post tools in 2027, in
 category: best-tools
 date: 2027-01-08
 image: /img/blog/best-google-business-profile-post-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, Localo and Paige by Merchynt"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Localo, and Paige by Merchynt"
 team: [leo, cyrus]
 list_heading: "14 Best Google Business Profile Post Tools in 2027!"
 entry_label: "Tool"
@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free: [$0 with your Business Profile](https://support.google.com/business/answer/7342169?hl=en)
-      - Works for updates, offers and events
+      - Works for updates, offers, and events
       - No trial or card needed
     best_for: "Owners with one or two locations who have ten minutes a week to write their own post."
 

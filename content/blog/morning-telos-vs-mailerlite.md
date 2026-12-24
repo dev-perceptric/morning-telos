@@ -133,7 +133,7 @@ MailerLite only counts active subscribers, so you don't pay for people who have 
 | 5,000 | $49 | $69 | $49 |
 | 10,000 | $89 | $129 | $49 |
 
-![MailerLite pricing page with its Free, Comfort and Power plans](/img/blog/shots/mailerlite-pricing.webp)
+![MailerLite pricing page with its Free, Comfort, and Power plans](/img/blog/shots/mailerlite-pricing.webp)
 
 Comfort and Morning Telos cost the same at 5,000 subscribers. A one-person studio may never have a list that long, so MailerLite could remain the cheaper option. Paying yearly takes off another 10%, and nonprofits get 30% off.
 

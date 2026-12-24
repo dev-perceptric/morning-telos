@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for dentists in 2027, including bo
 category: best-tools
 date: 2027-02-20
 image: /img/blog/best-ai-chatbot-for-dentists.webp
-image_alt: "Statue of Leo beside screenshots of MagpieReply, Adit and RevenueWell"
+image_alt: "Statue of Leo beside screenshots of MagpieReply, Adit, and RevenueWell"
 team: [leo, irene]
 list_heading: "15 Best AI Chatbots for Dentists in 2027!"
 entry_label: "Tool"

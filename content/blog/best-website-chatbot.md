@@ -4,7 +4,7 @@ description: "Compare the 14 best website chatbots in 2027, including Tidio, Cha
 category: best-tools
 date: 2027-03-07
 image: /img/blog/best-website-chatbot.webp
-image_alt: "Statue of Irene beside screenshots of MagpieReply, Tidio and Intercom"
+image_alt: "Statue of Irene beside screenshots of MagpieReply, Tidio, and Intercom"
 team: [irene, midas]
 list_heading: "14 Best Website Chatbots in 2027!"
 entry_label: "Tool"

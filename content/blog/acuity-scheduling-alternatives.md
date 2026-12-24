@@ -343,7 +343,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://doodle.com/en/premium) with one poll, one booking page and one sign-up sheet
+      - Free: [$0](https://doodle.com/en/premium) with one poll, one booking page, and one sign-up sheet
       - Pro: $11/month billed annually or $17/month billed monthly
       - Team: $16/seat/month billed annually or $21/seat/month billed monthly
       - Enterprise: Custom pricing, contact sales

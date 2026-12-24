@@ -4,7 +4,7 @@ description: "Compare the 12 best Vagaro alternatives in 2027 for salons, spas, 
 category: alternatives
 date: 2027-02-26
 image: /img/blog/vagaro-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Mindbody, GlossGenius and Mangomint"
+image_alt: "Statue of Cleo beside screenshots of Mindbody, GlossGenius, and Mangomint"
 team: [cleo, cyrus]
 list_heading: "12 Best Vagaro Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page with follow-ups, review requests and win-back emails on a weekly schedule (example data)"
+    shot_alt: "Morning Telos Routines page with follow-ups, review requests, and win-back emails on a weekly schedule (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Owners who handle front desk and marketing"
     price_short: "From $49/month"
@@ -250,7 +250,7 @@ entries:
       **Pricing**
 
       - Starter: [request a quote](https://www.phorest.com/us/pricing/)
-      - Grow, Complete Advantage and Elite: request a quote
+      - Grow, Complete Advantage, and Elite: request a quote
     best_for: "Salons with a front desk and at least three stylists that want built-in rebooking and marketing."
 
   - name: "WellnessLiving"

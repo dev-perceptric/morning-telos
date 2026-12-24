@@ -4,7 +4,7 @@ description: "Compare the 11 best AI employees in 2027, from Morning Telos and S
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-employees.webp
-image_alt: "Statue of Alexander beside screenshots of Sintra AI, Artisan and 11x"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Artisan, and 11x"
 team: [alexander, leo]
 list_heading: "11 Best AI Employees in 2027!"
 entry_label: "Tool"
@@ -283,7 +283,7 @@ entries:
 
       - Free trial: None, but a 7-day money-back guarantee
       - All AI employees: [$24/month billed yearly](https://www.marblism.com/pricing) or $44/month billed monthly
-      - Includes: all 7 workers, 50 hours of work and unlimited businesses
+      - Includes: all 7 workers, 50 hours of work, and unlimited businesses
     best_for: "Solo founders and small shops that want an AI phone receptionist plus inbox and lead help."
 
   - name: "Motion"

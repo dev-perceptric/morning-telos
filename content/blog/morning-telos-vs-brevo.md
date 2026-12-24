@@ -136,7 +136,7 @@ These examples use Brevo's monthly prices for its Starter plan, with the tier ba
 | Kayak rental | 1,400 people | $204 ($17 a month) | $588 |
 | Lakeside campground | 6,200 people | $384 ($32 a month) | $588, mainly for replies |
 
-![Brevo pricing page with Starter, Standard, Professional and Enterprise plans](/img/blog/shots/brevo-pricing.webp)
+![Brevo pricing page with Starter, Standard, Professional, and Enterprise plans](/img/blog/shots/brevo-pricing.webp)
 
 For the campground, using both comes to $972 a year, or $81 a month. That covers a season announcement to the whole list and help with the hundreds of questions that follow. Whether it's worth the cost depends on how much time you spend on replies in peak season.
 

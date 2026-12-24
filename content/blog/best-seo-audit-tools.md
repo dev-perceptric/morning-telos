@@ -4,7 +4,7 @@ description: "Compare the 11 best SEO audit tools in 2027, from free Google chec
 category: best-tools
 date: 2027-01-29
 image: /img/blog/best-seo-audit-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Sitebulb"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Sitebulb"
 team: [theseus]
 list_heading: "11 Best SEO Audit Tools in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus, the SEO agent in Morning Telos, with keyword counts, AI mentions and a content plan waiting for review (example data)"
+    shot_alt: "Theseus, the SEO agent in Morning Telos, with keyword counts, AI mentions, and a content plan waiting for review (example data)"
     known_for: "Google rankings and AI answers"
     best_for_short: "SEO work after the audit"
     price_short: "From $49/month"
@@ -313,7 +313,7 @@ entries:
 
       **Pricing**
 
-      - Free tools: Domain Analysis, Keyword Explorer and MozBar
+      - Free tools: Domain Analysis, Keyword Explorer, and MozBar
       - Starter: [$49/month](https://moz.com/products/pro/pricing) for 1 website
       - Standard: $79/month billed yearly or $99/month billed monthly
       - Enterprise: Custom pricing, contact sales

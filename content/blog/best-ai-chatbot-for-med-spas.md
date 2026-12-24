@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for med spas in 2027, with prices,
 category: best-tools
 date: 2027-03-04
 image: /img/blog/best-ai-chatbot-for-med-spas.webp
-image_alt: "Statue of Leo beside screenshots of RiseLocale, Boulevard and Zenoti"
+image_alt: "Statue of Leo beside screenshots of RiseLocale, Boulevard, and Zenoti"
 team: [leo, theseus]
 list_heading: "15 Best AI Chatbots for Med Spas in 2027!"
 entry_label: "Tool"

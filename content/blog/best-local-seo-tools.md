@@ -4,7 +4,7 @@ description: "The 11 best local SEO tools in 2027 compared by price, features, a
 category: best-tools
 date: 2027-01-22
 image: /img/blog/best-local-seo-tools.webp
-image_alt: "Statue of Theseus beside screenshots of BrightLocal, Google Business Profile and Semrush Local"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal, Google Business Profile, and Semrush Local"
 team: [theseus, irene]
 list_heading: "11 Best Local SEO Tools in 2027!"
 entry_label: "Tool"

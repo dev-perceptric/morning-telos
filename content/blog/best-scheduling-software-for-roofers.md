@@ -4,7 +4,7 @@ description: "Compare the 11 best scheduling software for roofers in 2027, inclu
 category: best-tools
 date: 2027-03-16
 image: /img/blog/best-scheduling-software-for-roofers.webp
-image_alt: "Statue of Cleo beside screenshots of AccuLynx, JobNimbus and Roofr"
+image_alt: "Statue of Cleo beside screenshots of AccuLynx, JobNimbus, and Roofr"
 team: [cleo, midas]
 list_heading: "11 Best Scheduling Software for Roofers in 2027!"
 entry_label: "Tool"
@@ -160,7 +160,7 @@ entries:
 
       - Custom: [Custom pricing, contact sales](https://www.zuper.co/)
       - Demo: Book one for a quote
-      - Other products: Zuper Fleet, Zuper Pay and Zuper Connect
+      - Other products: Zuper Fleet, Zuper Pay, and Zuper Connect
     best_for: "Growing roofing and exterior contractors who want AI to match crews to jobs and book inspections."
 
   - name: "ServiceTitan"
@@ -311,7 +311,7 @@ entries:
       **Pricing**
 
       - Base Plan: [Custom pricing, contact sales](https://www.simprogroup.com/pricing)
-      - Add-ons: SimTrac GPS, SMS, Digital Forms and more
+      - Add-ons: SimTrac GPS, SMS, Digital Forms, and more
       - Setup: One-time onboarding fee
     best_for: "Roofers who schedule their own crews and subcontractors across repair calls and commercial projects."
 

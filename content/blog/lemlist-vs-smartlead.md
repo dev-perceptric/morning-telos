@@ -151,7 +151,7 @@ Most local businesses don't need high-volume cold email. A roofer in a town of 4
 
 [Morning Telos](/) does that work. [Midas](/ai-employees/ai-sales-rep/) follows up on new leads and open quotes, and [Cyrus](/ai-employees/ai-email-marketing/) writes to people who've bought from you before. They draft from what they've learned about your business.
 
-![Contacts in Morning Telos, showing a lead's quote and follow-ups in one timeline (example data)](/img/blog/shots/morning-telos-contacts.webp)
+![Contacts in Morning Telos, showing a lead's quote, and follow-ups in one timeline (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
 It won't replace lemlist or Smartlead for cold outreach. It has no lead database, warmup, or LinkedIn connection, and it sends a few emails at a time. Starter is $49/month and Pro is $149/month, after a 14-day free trial.
 

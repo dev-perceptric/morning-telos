@@ -587,17 +587,17 @@ If you only have a few long-time clients, phone them first. The email can follow
 
 [[TPL longtime]]
 
-### Memberships, subscriptions and lessons
+### Memberships, subscriptions, and lessons
 
 [[TPL members]]
 
 [[PROMO]]
 
-### Contracts, retainers and quotes
+### Contracts, retainers, and quotes
 
 [[TPL contracts]]
 
-### Products, menus and wholesale
+### Products, menus, and wholesale
 
 [[TPL products]]
 

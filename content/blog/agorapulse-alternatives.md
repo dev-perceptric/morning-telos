@@ -4,7 +4,7 @@ description: "Compare the 16 best Agorapulse alternatives in 2027, including Spr
 category: alternatives
 date: 2027-03-21
 image: /img/blog/agorapulse-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Sprout Social and Hootsuite"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Sprout Social, and Hootsuite"
 team: [leo, irene]
 list_heading: "16 Best Agorapulse Alternatives in 2027!"
 entry_label: "Tool"
@@ -497,7 +497,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posts, inbox and insights
+      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posts, inbox, and insights
       - Ads and boosts: You choose the budget
       - Paid plans: None
     best_for: "Local businesses whose customers message them only on Facebook and Instagram."

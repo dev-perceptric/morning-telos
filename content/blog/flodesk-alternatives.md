@@ -4,7 +4,7 @@ description: "The 14 best Flodesk alternatives in 2027 for photographers, makers
 category: alternatives
 date: 2027-03-29
 image: /img/blog/flodesk-alternatives.webp
-image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia and MailerLite"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia, and MailerLite"
 team: [cyrus, midas]
 list_heading: "14 Best Flodesk Alternatives in 2027!"
 entry_label: "Tool"

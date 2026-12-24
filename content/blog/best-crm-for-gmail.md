@@ -4,7 +4,7 @@ description: "Find the best CRM for Gmail in 2027. Compare 15 tools, including S
 category: best-tools
 date: 2027-02-06
 image: /img/blog/best-crm-for-gmail.webp
-image_alt: "Statue of Midas beside screenshots of Streak, Omniscient and HubSpot"
+image_alt: "Statue of Midas beside screenshots of Streak, Omniscient, and HubSpot"
 team: [midas, cleo]
 list_heading: "15 Best CRMs for Gmail Users in 2027!"
 entry_label: "Tool"
@@ -284,7 +284,7 @@ entries:
 
       **Pricing**
 
-      - Lite, Growth, Premium and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), billed per seat
+      - Lite, Growth, Premium, and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), billed per seat
       - Free trial: 14 days, no card
     best_for: "Sales teams that want a visual board and deal details beside each email."
 

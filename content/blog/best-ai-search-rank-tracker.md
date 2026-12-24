@@ -4,7 +4,7 @@ description: "Compare the 11 best AI search rank trackers of 2027 by engines, pr
 category: best-tools
 date: 2027-02-07
 image: /img/blog/best-ai-search-rank-tracker.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Peec AI and Nightwatch"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Peec AI, and Nightwatch"
 team: [theseus, alexander]
 list_heading: "11 Best AI Search Rank Trackers in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus's page in Morning Telos with keywords in the top 10, AI mentions and a content plan to review (example data)"
+    shot_alt: "Theseus's page in Morning Telos with keywords in the top 10, AI mentions, and a content plan to review (example data)"
     known_for: "Google rankings and AI answers together"
     best_for_short: "Owners who want tracking and a plan"
     price_short: "From $49/month"

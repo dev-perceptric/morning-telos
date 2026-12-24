@@ -4,7 +4,7 @@ description: "Compare the 11 best free keyword research tools in 2027, including
 category: best-tools
 date: 2027-01-20
 image: /img/blog/best-free-keyword-research-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr Free Keyword Tool, Google Keyword Planner and Google Search Console"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr Free Keyword Tool, Google Keyword Planner, and Google Search Console"
 team: [theseus, leo]
 list_heading: "11 Best Free Keyword Research Tools in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 16 best Front alternatives in 2027 for client email, i
 category: alternatives
 date: 2027-03-17
 image: /img/blog/front-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Help Scout, MagpieReply and Missive"
+image_alt: "Statue of Irene beside screenshots of Help Scout, MagpieReply, and Missive"
 team: [irene, midas]
 list_heading: "16 Best Front Alternatives in 2027!"
 entry_label: "Tool"

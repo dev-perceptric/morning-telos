@@ -4,7 +4,7 @@ description: "Compare the 12 best LiveChat alternatives in 2027, including Morni
 category: alternatives
 date: 2027-02-13
 image: /img/blog/livechat-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Intercom, MagpieReply and Zendesk"
+image_alt: "Statue of Irene beside screenshots of Intercom, MagpieReply, and Zendesk"
 team: [irene, cleo]
 list_heading: "12 Best LiveChat Alternatives in 2027!"
 entry_label: "Tool"
@@ -219,7 +219,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.tawk.to/add-ons/) for chat, inbox, contacts and tickets
+      - Free: [$0](https://www.tawk.to/add-ons/) for chat, inbox, contacts, and tickets
       - AI Assist: Free tier, then from $29/month
       - Whitelabel (no badge): $29/month
       - Data Enrichment: From $59/month

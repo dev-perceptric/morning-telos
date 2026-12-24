@@ -4,7 +4,7 @@ description: "Compare the 16 best social media tools for contractors in 2027, fr
 category: best-tools
 date: 2027-02-16
 image: /img/blog/best-social-media-tools-for-contractors.webp
-image_alt: "Statue of Leo beside screenshots of Hootsuite, Capybaroar and Buffer"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Capybaroar, and Buffer"
 team: [leo, midas, alexander]
 list_heading: "16 Best Social Media Tools for Contractors in 2027!"
 entry_label: "Tool"
@@ -467,7 +467,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for scheduling, inbox and insights
+      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for scheduling, inbox, and insights
       - Ads: extra, at a budget you choose
     best_for: "Small residential contractors whose clients come through Facebook and Instagram."
 
@@ -497,7 +497,7 @@ entries:
       **Pricing**
 
       - Profile: [Free](https://business.google.com/us/business-profile/)
-      - Posts, photos and Insights: Included
+      - Posts, photos, and Insights: Included
     best_for: "Every contractor, since referrals often look you up here before they call."
 faqs:
   - q: "What is social media software for contractors?"
@@ -590,7 +590,7 @@ Treat each project as a series of posts, one for each stage. Followers have a re
 
 That's eight posts from one job, spread over several months. With three projects running, you have something new to post nearly every week. In Morning Telos, you can tell Leo what stage each job is at, and he plans the coming week around it. Alexander's Monday report then shows how posts are doing alongside leads and bids, so you can see whether they help.
 
-![Morning Telos Reports page with leads, quotes won and notes on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
+![Morning Telos Reports page with leads, quotes won, and notes on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
 ## What to Check Before a Jobsite Photo Goes Public
 

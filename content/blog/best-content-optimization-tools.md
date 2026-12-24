@@ -4,7 +4,7 @@ description: "Compare the 11 best content optimization tools in 2027 for improvi
 category: best-tools
 date: 2027-01-31
 image: /img/blog/best-content-optimization-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Surfer and Clearscope"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Surfer, and Clearscope"
 team: [theseus, leo]
 list_heading: "11 Best Content Optimization Tools in 2027!"
 entry_label: "Tool"

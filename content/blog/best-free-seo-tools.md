@@ -4,7 +4,7 @@ description: "The 11 best free SEO tools in 2027, including Google Search Consol
 category: best-tools
 date: 2027-01-14
 image: /img/blog/best-free-seo-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr Free Tools, Google Search Console and Ahrefs Free"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr Free Tools, Google Search Console, and Ahrefs Free"
 team: [theseus, archon]
 list_heading: "11 Best Free SEO Tools in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "The SEO specialist page in Morning Telos, showing keyword positions, AI mentions and site visits for a sample business (example data)"
+    shot_alt: "The SEO specialist page in Morning Telos, showing keyword positions, AI mentions, and site visits for a sample business (example data)"
     known_for: "Google and AI answer tracking"
     best_for_short: "Owners who want help with SEO"
     price_short: "14-day free trial"

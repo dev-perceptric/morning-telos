@@ -4,7 +4,7 @@ description: "Compare the 12 best YouTube Shorts schedulers in 2027, including M
 category: best-tools
 date: 2027-01-07
 image: /img/blog/best-youtube-shorts-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of YouTube Studio, Capybaroar and Buffer"
+image_alt: "Statue of Leo beside screenshots of YouTube Studio, Capybaroar, and Buffer"
 team: [leo, cyrus]
 list_heading: "12 Best YouTube Shorts Schedulers in 2027!"
 entry_label: "Tool"

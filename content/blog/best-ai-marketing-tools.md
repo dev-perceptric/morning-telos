@@ -504,7 +504,7 @@ faqs:
   - q: "What is an AI marketing tool?"
     a: "An AI marketing tool is software that uses AI to plan, create, or run marketing work, such as writing copy, designing graphics, editing video, finding keywords, or sending email. Some tools specialize in one job. Others work like an AI team and cover several channels."
   - q: "Which AI marketing tools are best for SEO?"
-    a: "Semrush is the best choice for keyword research, rank tracking, and site audits, with AI search tracking from its Starter plan up. Surfer is better if you want a live score while you write each page. Morning Telos includes Theseus, an AI SEO specialist who plans content topics and checks daily which AI answers name you."
+    a: "Semrush is the best choice for keyword research, rank tracking, and site audits, with AI search tracking from its Starter plan up. Surfer is better if you want a live score while you write each page. Morning Telos includes Theseus, an AI SEO specialist who plans content topics and checks which AI answers name you."
   - q: "Can one AI marketing tool replace several?"
     a: "Yes, one AI marketing tool can replace several if you need broad coverage more than depth. An all-in-one team covers social posts, email, SEO, and app automations in one place, which saves money and logins. A specialist tool does more for one job, such as video clips or product descriptions. Most businesses do well with one team tool plus one or two specialists."
   - q: "What features should AI marketing tools include?"

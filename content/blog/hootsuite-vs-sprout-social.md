@@ -70,7 +70,7 @@ This table shows what each plan includes. The Standard plans differ the most.
 
 ![Hootsuite plans page with five plans from Essentials to Enterprise](/img/blog/shots/hootsuite-plans.webp)
 
-![Sprout Social plans page showing Standard, Professional, Advanced and Enterprise](/img/blog/shots/sprout-pricing.webp)
+![Sprout Social plans page showing Standard, Professional, Advanced, and Enterprise](/img/blog/shots/sprout-pricing.webp)
 
 On Standard, Sprout Social costs about twice as much and connects half as many accounts. The main extra feature is review management. At the Professional level, Sprout Social has the advantage for approvals, which Hootsuite only includes on Advanced, its top self-serve plan.
 

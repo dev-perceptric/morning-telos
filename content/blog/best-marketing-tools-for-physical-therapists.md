@@ -4,7 +4,7 @@ description: "Compare the 16 best marketing tools for physical therapists in 202
 category: best-tools
 date: 2027-03-05
 image: /img/blog/best-marketing-tools-for-physical-therapists.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Google Business Profile and WebPT"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Google Business Profile, and WebPT"
 team: [theseus, leo]
 list_heading: "16 Best Marketing Tools for Physical Therapists in 2027!"
 entry_label: "Tool"
@@ -126,7 +126,7 @@ entries:
 
       **Pricing**
 
-      - Starter, Enhanced and Ultimate: [$79 to $249/month per provider](https://www.webpt.com/pricing)
+      - Starter, Enhanced, and Ultimate: [$79 to $249/month per provider](https://www.webpt.com/pricing)
     best_for: "Clinics that chart in WebPT and want to run past-patient campaigns from the same records."
 
   - name: "Prompt"

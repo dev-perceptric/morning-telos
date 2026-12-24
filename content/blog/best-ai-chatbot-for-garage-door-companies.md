@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for garage door companies in 2027,
 category: best-tools
 date: 2027-02-05
 image: /img/blog/best-ai-chatbot-for-garage-door-companies.webp
-image_alt: "Statue of Cleo beside screenshots of RiseLocale, Sameday and Avoca"
+image_alt: "Statue of Cleo beside screenshots of RiseLocale, Sameday, and Avoca"
 team: [cleo, midas]
 list_heading: "15 Best AI Chatbots for Garage Door Companies in 2027!"
 entry_label: "Tool"
@@ -242,7 +242,7 @@ entries:
       **Pricing**
 
       - Professional: [$49/month](https://heyrosie.com/pricing), 250 minutes
-      - Scale: $149/month, 1,000 minutes, booking and transfers
+      - Scale: $149/month, 1,000 minutes, booking, and transfers
       - Growth: $299/month, 2,000 minutes
     best_for: "Solo garage door technicians who need calls answered while they work."
 

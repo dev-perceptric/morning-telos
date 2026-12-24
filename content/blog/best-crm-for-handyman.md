@@ -4,7 +4,7 @@ description: "Compare the 11 best CRMs for handymen in 2027, including Morning T
 category: best-tools
 date: 2027-02-26
 image: /img/blog/best-crm-for-handyman.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, Housecall Pro and Workiz"
+image_alt: "Statue of Midas beside screenshots of Jobber, Housecall Pro, and Workiz"
 team: [midas, cleo]
 list_heading: "11 Best CRMs for Handymen in 2027!"
 entry_label: "Tool"

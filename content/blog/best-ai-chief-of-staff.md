@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chief of staff tools in 2027, from Morning 
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-chief-of-staff.webp
-image_alt: "Statue of Alexander beside screenshots of Lindy, Motion and ChatGPT"
+image_alt: "Statue of Alexander beside screenshots of Lindy, Motion, and ChatGPT"
 team: [alexander, cleo]
 list_heading: "15 Best AI Chief of Staff Tools in 2027!"
 entry_label: "Tool"
@@ -312,7 +312,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://fireflies.ai/pricing) forever, unlimited transcription and limited AI summaries
+      - Free: [$0](https://fireflies.ai/pricing) forever, unlimited transcription, and limited AI summaries
       - Pro: $10/month per seat billed annually or $18/month billed monthly
       - Business: $19/month per seat billed annually or $29/month billed monthly
       - Enterprise: $39/month per seat billed annually only
@@ -435,7 +435,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps and 1 AI agent
+      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps, and 1 AI agent
       - Starter: $6/month billed yearly, 3 users included
       - Pro: $10/month billed yearly, 10 users included
       - Business: $25/month billed yearly, unlimited users

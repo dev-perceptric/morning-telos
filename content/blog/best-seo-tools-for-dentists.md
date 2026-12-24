@@ -4,7 +4,7 @@ description: "Compare the 15 best SEO tools for dentists in 2027, from Morning T
 category: best-tools
 date: 2027-02-22
 image: /img/blog/best-seo-tools-for-dentists.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr and BrightLocal"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr, and BrightLocal"
 team: [theseus, irene]
 list_heading: "15 Best SEO Tools for Dentists in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus in Morning Telos with top 10 keywords, AI mentions and a content plan waiting for sign-off (example data)"
+    shot_alt: "Theseus in Morning Telos with top 10 keywords, AI mentions, and a content plan waiting for sign-off (example data)"
     known_for: "AI planning for treatment topics"
     best_for_short: "Private practices with a busy front desk"
     price_short: "From $49/month"
@@ -221,8 +221,8 @@ entries:
       **Pricing**
 
       - Base plan: [From $199/month](https://www.getweave.com/pricing/)
-      - Attract bundle: Add $149/month for reviews, email marketing and bulk texting
-      - Coordinate bundle: Add $149/month for scheduling, forms and reminders
+      - Attract bundle: Add $149/month for reviews, email marketing, and bulk texting
+      - Coordinate bundle: Add $149/month for scheduling, forms, and reminders
       - AI Receptionist: Priced with sales
     best_for: "Dental offices that want phones, texting, and reviews from a single provider."
 
@@ -251,7 +251,7 @@ entries:
 
       **Pricing**
 
-      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/), per location each month
+      - Jay (reviews, listings, and marketing): [Custom pricing](https://birdeye.com/pricing/), per location each month
       - Myna (front desk): Custom pricing, per location each month
       - Robin (patient feedback): Custom pricing, per location each month
     best_for: "Dental groups that need one view of reviews and listings for every office."

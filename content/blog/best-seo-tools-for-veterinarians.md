@@ -4,7 +4,7 @@ description: "Compare the 11 best SEO tools for veterinarians in 2027, including
 category: best-tools
 date: 2027-04-04
 image: /img/blog/best-seo-tools-for-veterinarians.webp
-image_alt: "Statue of Theseus beside screenshots of BrightLocal, Arrowsterr and Google Business Profile"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal, Arrowsterr, and Google Business Profile"
 team: [theseus, irene]
 list_heading: "11 Best SEO Tools for Veterinarians in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus in Morning Telos showing planned topics, AI mentions and site visits for the week (example data)"
+    shot_alt: "Theseus in Morning Telos showing planned topics, AI mentions, and site visits for the week (example data)"
     known_for: "Local topic plans and social posts"
     best_for_short: "Independent clinics without a marketing person"
     price_short: "From $49/month"

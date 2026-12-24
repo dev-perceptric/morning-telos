@@ -4,7 +4,7 @@ description: "The 15 best AI tools for Etsy sellers in 2027, from Morning Telos 
 category: best-tools
 date: 2027-01-24
 image: /img/blog/best-ai-tools-for-etsy.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, eRank and Marmalead"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, eRank, and Marmalead"
 team: [leo, cyrus]
 list_heading: "15 Best AI Tools for Etsy Users in 2027!"
 entry_label: "Tool"

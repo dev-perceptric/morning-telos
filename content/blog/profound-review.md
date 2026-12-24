@@ -164,4 +164,4 @@ Profound is a strong choice for large brands. If AI answers already influence yo
 
 If you're a smaller company, start with the free 20-minute test. It may show that two or three good pages would close most of the gap.
 
-Morning Telos can help with that work. Theseus checks the AI answers each day and plans what to write next, and you or your writer create the pages. You can test it with the 14-day free trial, which doesn't require a card.
+Morning Telos can help with that work. Theseus checks the AI answers and plans what to write next, and you or your writer create the pages. You can test it with the 14-day free trial, which doesn't require a card.

@@ -4,7 +4,7 @@ description: "Compare the 12 best online booking systems for small business in 2
 category: best-tools
 date: 2027-04-04
 image: /img/blog/best-online-booking-system-for-small-business.webp
-image_alt: "Statue of Cleo beside screenshots of Square Appointments, RiseLocale and Setmore"
+image_alt: "Statue of Cleo beside screenshots of Square Appointments, RiseLocale, and Setmore"
 team: [cleo, alexander]
 list_heading: "12 Best Online Booking Systems for Small Business in 2027!"
 entry_label: "System"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page with the week's follow-ups, review requests and briefings (example data)"
+    shot_alt: "Morning Telos Routines page with the week's follow-ups, review requests, and briefings (example data)"
     known_for: "AI employees for office work"
     best_for_short: "Owners who handle the admin alone"
     price_short: "From $49/month"

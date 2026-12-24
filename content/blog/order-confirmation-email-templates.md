@@ -679,7 +679,7 @@ Lead with the order, and keep any extras to a line or two at the bottom. A care 
 
 If you'd like to send more after the purchase, use a separate email. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), from the team behind Morning Telos, can send a series of emails that begins with a Shopify order or a Stripe payment. You might send care tips on day three, then a check-in two weeks later. It drafts the emails for you to review, and the first 30 days are free without a card. After that, plans [start at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), or $39 when you pay yearly. If you only send receipts and an occasional newsletter, your store's built-in emails will probably be enough.
 
-![Claritia homepage, an agentic marketing platform for emails, forms and social posts](/img/blog/shots/claritia.webp)
+![Claritia homepage, an agentic marketing platform for emails, forms, and social posts](/img/blog/shots/claritia.webp)
 
 ## How to Test Your Order Confirmation Email
 

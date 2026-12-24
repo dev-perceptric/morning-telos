@@ -4,7 +4,7 @@ description: "Compare the 11 best Dust alternatives in 2027, from Morning Telos 
 category: alternatives
 date: 2026-12-26
 image: /img/blog/dust-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of Glean, Claude and ChatGPT"
+image_alt: "Statue of Alexander beside screenshots of Glean, Claude, and ChatGPT"
 team: [alexander, irene]
 list_heading: "11 Best Dust Alternatives in 2027!"
 entry_label: "Tool"

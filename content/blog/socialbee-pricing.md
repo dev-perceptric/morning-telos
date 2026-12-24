@@ -51,7 +51,7 @@ You'll also find ways to reduce the cost and a price comparison with similar too
 | Pro100 | $329/month | About $274.20/month | 100 | 5 users in each of 20 workspaces |
 | Pro150 | $449/month | About $374.20/month | 150 | 5 users in each of 30 workspaces |
 
-![SocialBee plans page with Bootstrap, Accelerate and Pro on yearly billing](/img/blog/shots/socialbee-pricing.webp)
+![SocialBee plans page with Bootstrap, Accelerate, and Pro on yearly billing](/img/blog/shots/socialbee-pricing.webp)
 
 Two terms affect the price. A **profile** is one connected account, so your Facebook Page and your Instagram count as two. A **workspace** is a separate area with its own profiles and posts, and you'd normally use one for each brand or client.
 

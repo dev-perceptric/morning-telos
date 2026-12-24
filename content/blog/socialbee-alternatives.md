@@ -4,7 +4,7 @@ description: "Compare the 12 best SocialBee alternatives in 2027 by evergreen re
 category: alternatives
 date: 2026-12-28
 image: /img/blog/socialbee-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Buffer and Hootsuite"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Buffer, and Hootsuite"
 team: [leo]
 list_heading: "12 Best SocialBee Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 14 best email marketing tools for dentists in 2027, fr
 category: best-tools
 date: 2027-02-18
 image: /img/blog/best-email-marketing-for-dentists.webp
-image_alt: "Statue of Cyrus beside screenshots of Weave, Claritia and RevenueWell"
+image_alt: "Statue of Cyrus beside screenshots of Weave, Claritia, and RevenueWell"
 team: [cyrus, leo, irene]
 list_heading: "14 Best Email Marketing Tools for Dentists in 2027!"
 entry_label: "Tool"
@@ -67,7 +67,7 @@ entries:
 
       - Base plan: [From $199/month](https://www.getweave.com/plans/)
       - Attract bundle: $149/month, includes email marketing and reviews
-      - Coordinate bundle: $149/month, includes scheduling, reminders and recall
+      - Coordinate bundle: $149/month, includes scheduling, reminders, and recall
     best_for: "Practices that want phones, texts, reviews, and patient email from one company."
   - name: "Claritia"
     url: "https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-dentists"

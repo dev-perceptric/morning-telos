@@ -4,7 +4,7 @@ description: "Compare the 15 best Sendible alternatives in 2027 for agencies, fr
 category: alternatives
 date: 2027-04-08
 image: /img/blog/sendible-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Hootsuite and Sprout Social"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Hootsuite, and Sprout Social"
 team: [leo, alexander]
 list_heading: "15 Best Sendible Alternatives in 2027!"
 entry_label: "Tool"

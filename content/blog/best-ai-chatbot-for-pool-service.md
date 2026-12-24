@@ -4,7 +4,7 @@ description: "Compare the 11 best AI chatbots for pool service companies in 2027
 category: best-tools
 date: 2027-01-07
 image: /img/blog/best-ai-chatbot-for-pool-service.webp
-image_alt: "Statue of Irene beside screenshots of MagpieReply, Skimmer and Rosie"
+image_alt: "Statue of Irene beside screenshots of MagpieReply, Skimmer, and Rosie"
 team: [irene, cleo]
 list_heading: "11 Best AI Chatbots for Pool Service Companies in 2027!"
 entry_label: "Tool"
@@ -128,7 +128,7 @@ entries:
       **Pricing**
 
       - Professional: [$49/month](https://heyrosie.com/pricing), 250 minutes
-      - Scale: $149/month, 1,000 minutes, booking and transfers
+      - Scale: $149/month, 1,000 minutes, booking, and transfers
       - Growth: $299/month, 2,000 minutes
     best_for: "Solo pool techs who want calls and website questions handled by one low-cost tool."
 

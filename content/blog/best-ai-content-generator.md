@@ -128,7 +128,7 @@ entries:
 
       - Free: [$0](https://www.canva.com/pricing/) for every individual
       - Pro: [See pricing](https://www.canva.com/pricing/), with 10x the AI allowance of Free
-      - Business: 20x the AI allowance of Free, Canva Grow and a shared team workspace
+      - Business: 20x the AI allowance of Free, Canva Grow, and a shared team workspace
       - Enterprise: Custom pricing, contact sales
     best_for: "Owners and small teams who design their own social graphics, slides, and short videos."
 

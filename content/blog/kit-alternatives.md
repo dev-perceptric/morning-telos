@@ -4,7 +4,7 @@ description: "Compare the 14 best Kit alternatives in 2027 for creators, coaches
 category: alternatives
 date: 2027-01-21
 image: /img/blog/kit-alternatives.webp
-image_alt: "Statue of Cyrus beside screenshots of beehiiv, Claritia and Substack"
+image_alt: "Statue of Cyrus beside screenshots of beehiiv, Claritia, and Substack"
 team: [cyrus, leo]
 list_heading: "14 Best Kit Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "Morning Telos Approvals page, with a newsletter, a quote follow-up and next week's posts waiting for the owner (example data)"
+    shot_alt: "Morning Telos Approvals page, with a newsletter, a quote follow-up, and next week's posts waiting for the owner (example data)"
     known_for: "AI email campaigns from your own inbox"
     best_for_short: "Coaches and consultants with clients"
     price_short: "From $49/month"
@@ -250,7 +250,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://flodesk.com/pricing) for forms, landing pages and link in bio
+      - Free: [$0](https://flodesk.com/pricing) for forms, landing pages, and link in bio
       - Email: $38/month billed annually or $46/month billed monthly
       - Everything: $79/month billed annually or $99/month billed monthly
     best_for: "Photographers, designers, and stylists who sell with images first."
@@ -313,7 +313,7 @@ entries:
 
       - Free: [$0](https://buttondown.com/pricing) for your first 100 subscribers
       - Larger lists: Priced by active subscribers
-      - Tags, analytics or paid subscriptions: $9/month each
+      - Tags, analytics, or paid subscriptions: $9/month each
       - Automations: $29/month
     best_for: "Essayists and developers who want a basic newsletter without extra features."
 
@@ -423,7 +423,7 @@ entries:
       - Free for up to 2,500 subscribers
       - Tags and segments similar to Kit's
       - Automations for welcome emails
-      - Lifetime discount of one-fifth for nonprofits
+      - 20% lifetime discount for nonprofits
       - No card needed to start
 
       **Cons**

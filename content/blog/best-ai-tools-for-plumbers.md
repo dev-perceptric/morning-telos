@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for plumbers in 2027, including Morni
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-plumbers.webp
-image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro and Jobber"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro, and Jobber"
 team: [midas, irene]
 list_heading: "16 Best AI Tools for Plumbers in 2027!"
 entry_label: "Tool"
@@ -251,7 +251,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Plumbing brands with several locations that want reviews and listings managed in one place."
@@ -407,7 +407,7 @@ entries:
 
       - Free trial: None, but you can book a demo
       - Plans: [Custom pricing, contact sales](https://www.fieldpulse.com/pricing), priced by seat
-      - Add-ons: Operator AI, Chat AI and Engage, priced separately
+      - Add-ons: Operator AI, Chat AI, and Engage, priced separately
     best_for: "Growing plumbing businesses that want an AI office assistant and an optional AI dispatcher."
 
   - name: "Tidio"
@@ -499,7 +499,7 @@ entries:
 
       - Plans: Custom pricing, contact sales
       - Demo: Book a demo or talk to its AI on the [Avoca site](https://www.avoca.ai/)
-      - Products: AI voice and chat agents, Simple Scheduler and Coach
+      - Products: AI voice and chat agents, Simple Scheduler, and Coach
     best_for: "Plumbing shops that miss emergency calls after hours and want an AI receptionist built for the trades."
 faqs:
   - q: "What is an AI tool for plumbers?"

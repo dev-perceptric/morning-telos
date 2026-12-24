@@ -4,7 +4,7 @@ description: "Compare the 16 best AI caption generators in 2027 for each platfor
 category: best-tools
 date: 2027-04-07
 image: /img/blog/best-ai-caption-generator.webp
-image_alt: "Statue of Leo beside screenshots of Predis.ai, Ocoya and Flick"
+image_alt: "Statue of Leo beside screenshots of Predis.ai, Ocoya, and Flick"
 team: [leo, theseus]
 list_heading: "16 Best AI Caption Generators in 2027!"
 entry_label: "Tool"
@@ -406,7 +406,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://buffer.com/pricing), 3 channels, 1 user and the AI Assistant
+      - Free: [$0](https://buffer.com/pricing), 3 channels, 1 user, and the AI Assistant
       - Essentials: $5/month per channel billed yearly or $6/month per channel billed monthly
       - Team: $10/month per channel billed yearly or $12/month per channel billed monthly, with approval workflows
     best_for: "Small businesses that post one message to several networks and want each version to suit the platform."

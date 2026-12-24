@@ -4,7 +4,7 @@ description: "Compare the 16 best Setmore alternatives in 2027, including Mornin
 category: alternatives
 date: 2027-01-22
 image: /img/blog/setmore-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Calendly, Square Appointments and Acuity Scheduling"
+image_alt: "Statue of Cleo beside screenshots of Calendly, Square Appointments, and Acuity Scheduling"
 team: [cleo, irene]
 list_heading: "16 Best Setmore Alternatives in 2027!"
 entry_label: "Tool"

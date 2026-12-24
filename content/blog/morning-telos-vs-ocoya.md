@@ -112,7 +112,7 @@ If you want articles and prefer Morning Telos for everything else, [Arrowsterr](
 
 ## Morning Telos vs Ocoya Pricing and Credits
 
-![Ocoya pricing page with the Starter, Team and Agency plans](/img/blog/shots/ocoya-pricing.webp)
+![Ocoya pricing page with the Starter, Team, and Agency plans](/img/blog/shots/ocoya-pricing.webp)
 
 | Plan | Regular price | Holiday sale price | What's included |
 |---|---|---|---|

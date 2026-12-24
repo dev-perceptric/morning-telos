@@ -66,7 +66,7 @@ Follow these rules before you send a campaign:
 - **Send slowly at first:** Both tools warm up new inboxes before you send at volume. Use that feature, and keep daily sends modest.
 - **Be ready when they reply:** People who write back expect a fast answer. Have your calendar link and prices ready.
 
-Businesses you email will often look you up before they reply. A clear About page helps, and our About Us page templates can help you write one.
+Businesses you email will often look you up before they reply. A clear About page helps.
 
 ## Instantly vs lemlist Pricing
 
@@ -151,7 +151,7 @@ Morning Telos gives a small business a team of 8 AI employees. [Midas](/ai-emplo
 
 Morning Telos is not a cold email tool. It has no lead database and no inbox warmup, and it sends from your own inbox a few at a time. It doesn't make calls or send texts either. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card.
 
-If your outreach brings in phone calls, set up a clear greeting for the hours you're closed. Our after-hours voicemail scripts can help.
+If your outreach brings in phone calls, set up a clear greeting for the hours you're closed. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=instantly-vs-lemlist)**
 

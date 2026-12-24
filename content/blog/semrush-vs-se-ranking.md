@@ -20,11 +20,11 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Get an AI employee for your SEO"
-  text: "Theseus finds keywords worth targeting, plans what to write next, and checks AI answers daily."
+  text: "Theseus finds keywords worth targeting, plans what to write next, and tracks AI answers."
   points:
     - "Keyword research done for you"
     - "Runs on the days you choose"
-    - "AI answers checked every day"
+    - "AI answers tracked for you"
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---

@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for cleaning businesses in 
 category: best-tools
 date: 2027-01-03
 image: /img/blog/best-social-media-tools-for-cleaning-business.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and Canva"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and Canva"
 team: [leo, cyrus]
 list_heading: "11 Best Social Media Tools for Cleaning Businesses in 2027!"
 entry_label: "Tool"
@@ -335,7 +335,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posting, messages and insights
+      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posting, messages, and insights
       - Ads and boosts: extra, only if you run them
     best_for: "Cleaners whose clients are all on Facebook and Instagram and who want a free tool."
 faqs:

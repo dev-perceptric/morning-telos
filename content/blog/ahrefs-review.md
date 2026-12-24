@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Get an SEO Plan in Plain English"
-  text: "Theseus finds what your customers search for and tells you what to write next. He also checks every day whether AI tools name your business."
+  text: "Theseus finds what your customers search for and tells you what to write next. He also checks whether AI tools name your business."
   points:
     - "A content plan in priority order"
     - "Weekly rankings in plain English"
@@ -142,7 +142,7 @@ If you have one location, one website, and no time for SEO each week, you probab
 
 Business owners often consider other tools when they want help with the work itself, or when their customers come from Google Maps. These five are good options.
 
-1. **[Morning Telos](/)**: An AI team for small businesses. [Theseus](/ai-employees/ai-seo-specialist/) picks the keywords, builds a content plan, and checks daily whether AI tools name you. The same subscription includes help with email, leads, support, and social posts. Starter is $49/month. It has no backlink index, and it won't write or publish pages on your website.
+1. **[Morning Telos](/)**: An AI team for small businesses. [Theseus](/ai-employees/ai-seo-specialist/) picks the keywords, builds a content plan, and checks whether AI tools name you. The same subscription includes help with email, leads, support, and social posts. Starter is $49/month. It has no backlink index, and it won't write or publish pages on your website.
 2. **[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=ahrefs-review)**: An SEO and AI search platform from the team behind Morning Telos. It shows what ChatGPT, Claude, Gemini, Perplexity, and Google's AI say about your brand, then writes and publishes articles to fill the gaps. Plans start at [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=ahrefs-review) after a 7-day free trial.
 3. **[Semrush](https://www.semrush.com/)**: The closest competitor to Ahrefs in size, with daily rank tracking and a free plan. The SEO plan is [$139/month](https://www.semrush.com/pricing/seo-ai-search/). See [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) for a full comparison.
 4. **[Mangools](https://mangools.com/)**: Beginner-friendly keyword research from [$61/month](https://mangools.com/plans-and-pricing), or $37.70/month when billed annually.

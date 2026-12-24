@@ -4,7 +4,7 @@ description: "Compare the 15 best marketing tools for handymen in 2027, includin
 category: best-tools
 date: 2027-02-25
 image: /img/blog/best-marketing-tools-for-handyman.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, Jobber and Housecall Pro"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Jobber, and Housecall Pro"
 team: [leo, cyrus]
 list_heading: "15 Best Marketing Tools for Handymen in 2027!"
 entry_label: "Tool"
@@ -215,7 +215,7 @@ entries:
 
       **Pricing**
 
-      - Pay per lead: [Price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, lead type and bidding mode
+      - Pay per lead: [Price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, lead type, and bidding mode
       - Message leads: Usually cheaper than phone leads
       - Repeat contacts: The same customer within 15 days isn't charged again
     best_for: "Handymen who want ads at the top of Google and prefer to pay per lead instead of per click."

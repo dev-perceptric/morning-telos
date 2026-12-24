@@ -4,7 +4,7 @@ description: "Compare the 12 best Tidio alternatives in 2027, including tawk.to,
 category: alternatives
 date: 2027-01-26
 image: /img/blog/tidio-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of MagpieReply, Intercom and tawk.to"
+image_alt: "Statue of Irene beside screenshots of MagpieReply, Intercom, and tawk.to"
 team: [irene, midas]
 list_heading: "12 Best Tidio Alternatives in 2027!"
 entry_label: "Tool"

@@ -133,7 +133,7 @@ Hootsuite charges per user, and Morning Telos charges per workspace, so the numb
 | Four people on social | $4,752 (Standard) | $588 to $1,788, depending on how much AI work you need |
 | Two people, one approving the other's posts | $9,576 (Advanced) | $588 (Starter) |
 
-![Hootsuite plans page with Essentials, Standard, Professional, Advanced and Enterprise](/img/blog/shots/hootsuite-plans.webp)
+![Hootsuite plans page with Essentials, Standard, Professional, Advanced, and Enterprise](/img/blog/shots/hootsuite-plans.webp)
 
 **Hootsuite plans, billed yearly:**
 

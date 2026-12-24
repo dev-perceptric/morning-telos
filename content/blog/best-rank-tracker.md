@@ -4,7 +4,7 @@ description: "Compare the 14 best rank tracking tools of 2027 on price, daily or
 category: best-tools
 date: 2027-01-21
 image: /img/blog/best-rank-tracker.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Ahrefs"
 team: [theseus, archon]
 list_heading: "14 Best Rank Tracking Tools in 2027!"
 entry_label: "Tool"

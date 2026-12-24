@@ -4,7 +4,7 @@ description: "Compare the 14 best CRMs for Slack in 2027, from Morning Telos and
 category: best-tools
 date: 2027-02-23
 image: /img/blog/best-crm-for-slack.webp
-image_alt: "Statue of Midas beside screenshots of Slack CRM, Omniscient and HubSpot"
+image_alt: "Statue of Midas beside screenshots of Slack CRM, Omniscient, and HubSpot"
 team: [midas, alexander]
 list_heading: "14 Best CRMs for Slack Users in 2027!"
 entry_label: "Tool"

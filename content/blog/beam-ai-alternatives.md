@@ -4,7 +4,7 @@ description: "Compare the 12 best Beam AI alternatives in 2027, from Morning Tel
 category: alternatives
 date: 2027-02-17
 image: /img/blog/beam-ai-alternatives.webp
-image_alt: "Statue of Archon beside screenshots of UiPath, Microsoft Power Automate and n8n"
+image_alt: "Statue of Archon beside screenshots of UiPath, Microsoft Power Automate, and n8n"
 team: [archon, alexander]
 list_heading: "12 Best Beam AI Alternatives in 2027!"
 entry_label: "Tool"
@@ -369,7 +369,7 @@ entries:
 
       **Pricing**
 
-      - Sandbox: Free, 200 message credits and 5 apps
+      - Sandbox: Free, 200 message credits, and 5 apps
       - Professional: [$59/month per workspace billed monthly](https://dify.ai/pricing) or $590/year per workspace billed yearly
       - Team: $159/month per workspace billed monthly or $1,590/year per workspace billed yearly
       - Enterprise: Custom pricing, contact sales

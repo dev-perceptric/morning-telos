@@ -4,7 +4,7 @@ description: "Compare the 12 best brand monitoring tools of 2027 by coverage, al
 category: best-tools
 date: 2027-02-12
 image: /img/blog/best-brand-monitoring-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Brand24 and Mention"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Brand24, and Mention"
 team: [theseus, irene]
 list_heading: "12 Best Brand Monitoring Tools in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "Approvals in Morning Telos with a drafted message to a customer waiting for the owner to approve, edit or skip it (example data)"
+    shot_alt: "Approvals in Morning Telos with a drafted message to a customer waiting for the owner to approve, edit, or skip it (example data)"
     known_for: "Tracks AI answers and Google rankings"
     best_for_short: "Owners who need help with replies"
     price_short: "From $49/month"

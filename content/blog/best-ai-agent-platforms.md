@@ -4,7 +4,7 @@ description: "Compare the 12 best AI agent platforms in 2027, from Morning Telos
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-agent-platforms.webp
-image_alt: "Statue of Alexander beside screenshots of Relevance AI, Lindy and Microsoft Copilot Studio"
+image_alt: "Statue of Alexander beside screenshots of Relevance AI, Lindy, and Microsoft Copilot Studio"
 team: [alexander, midas]
 list_heading: "12 Best AI Agent Platforms in 2027!"
 entry_label: "Tool"
@@ -159,7 +159,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://botpress.com/pricing), 100 conversations, 3 seats and 3 AI agents
+      - Free: [$0](https://botpress.com/pricing), 100 conversations, 3 seats, and 3 AI agents
       - Plus: $150/month billed annually or $189/month billed monthly, for 250 conversations a month
       - Team: $750/month billed annually or $939/month billed monthly, for 1,500 conversations a month
       - Enterprise: Custom pricing, contact sales
@@ -312,7 +312,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0/month](https://www.stackai.com/pricing), 500 runs a month, 2 projects and 1 seat
+      - Free: [$0/month](https://www.stackai.com/pricing), 500 runs a month, 2 projects, and 1 seat
       - Enterprise: Custom pricing, contact sales
       - Enterprise adds: on-prem and private cloud setup, SSO, custom runs and seats
     best_for: "Large companies in regulated fields that need agents with private deployment and strict compliance."
@@ -373,7 +373,7 @@ entries:
 
       **Pricing**
 
-      - Sandbox: Free, 200 message credits and 5 apps
+      - Sandbox: Free, 200 message credits, and 5 apps
       - Professional: [$59/month per workspace billed monthly](https://dify.ai/pricing) or $590/year per workspace billed yearly
       - Team: $159/month per workspace billed monthly or $1,590/year per workspace billed yearly
       - Enterprise: Custom pricing, contact sales

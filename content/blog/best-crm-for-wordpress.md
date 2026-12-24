@@ -4,7 +4,7 @@ description: "Compare the 15 best CRMs for WordPress in 2027, from Morning Telos
 category: best-tools
 date: 2027-02-20
 image: /img/blog/best-crm-for-wordpress.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, FluentCRM and Jetpack CRM"
+image_alt: "Statue of Midas beside screenshots of HubSpot, FluentCRM, and Jetpack CRM"
 team: [midas, archon]
 list_heading: "15 Best CRMs for WordPress Users in 2027!"
 entry_label: "Tool"
@@ -428,7 +428,7 @@ entries:
 
       **Pricing**
 
-      - Lite, Growth, Premium and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), priced per seat
+      - Lite, Growth, Premium, and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), priced per seat
       - Free trial: 14 days, no card
     best_for: "Sales teams that want chat visitors added directly to a deals board."
 

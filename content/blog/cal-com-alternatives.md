@@ -4,7 +4,7 @@ description: "Compare the 12 best Cal.com alternatives in 2027, including Mornin
 category: alternatives
 date: 2027-03-12
 image: /img/blog/cal-com-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Calendly, SavvyCal and TidyCal"
+image_alt: "Statue of Cleo beside screenshots of Calendly, SavvyCal, and TidyCal"
 team: [cleo, midas]
 list_heading: "12 Best Cal.com Alternatives in 2027!"
 entry_label: "Tool"
@@ -100,7 +100,7 @@ entries:
       - Free: build your links for free, then upgrade to take bookings
       - Basic: [$10/month per user billed yearly](https://savvycal.com/pricing) or $12/month per user billed monthly
       - Premium: $17/month per user billed yearly or $20/month per user billed monthly
-      - Discounts: 25% off for students, educators and non-profits
+      - Discounts: 25% off for students, educators, and non-profits
     best_for: "Consultants and founders who book many calls and want an easy booking page for guests."
 
   - name: "TidyCal"

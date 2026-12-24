@@ -127,7 +127,7 @@ Social stats also can't show if your business appears when people ask ChatGPT or
 
 ## Morning Telos and Metricool Pricing
 
-![Metricool plans page showing Free, Starter, Advanced and Custom](/img/blog/shots/metricool-pricing.webp)
+![Metricool plans page showing Free, Starter, Advanced, and Custom](/img/blog/shots/metricool-pricing.webp)
 
 **Metricool:**
 

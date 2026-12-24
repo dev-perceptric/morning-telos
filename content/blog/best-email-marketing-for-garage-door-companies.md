@@ -4,7 +4,7 @@ description: "Compare the 14 best email marketing tools for garage door companie
 category: best-tools
 date: 2027-02-02
 image: /img/blog/best-email-marketing-for-garage-door-companies.webp
-image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia and Workiz"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia, and Workiz"
 team: [cyrus, midas]
 list_heading: "14 Best Email Marketing Tools for Garage Door Companies in 2027!"
 entry_label: "Tool"

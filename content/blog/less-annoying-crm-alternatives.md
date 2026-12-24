@@ -4,7 +4,7 @@ description: "Compare the 15 best Less Annoying CRM alternatives for 2027, inclu
 category: alternatives
 date: 2027-02-28
 image: /img/blog/less-annoying-crm-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Pipedrive"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Pipedrive"
 team: [midas, cleo]
 list_heading: "15 Best Less Annoying CRM Alternatives in 2027!"
 entry_label: "Tool"
@@ -310,7 +310,7 @@ entries:
 
       **Pricing**
 
-      - Free: [Tracking, snippets and mail merge](https://www.streak.com/pricing), 50 a day
+      - Free: [Tracking, snippets, and mail merge](https://www.streak.com/pricing), 50 a day
       - Pro: $49/month per user billed annually or $59/month billed monthly
       - Pro+: $69/month per user billed annually or $89/month billed monthly
       - Enterprise: $129/month per user billed annually or $159/month billed monthly

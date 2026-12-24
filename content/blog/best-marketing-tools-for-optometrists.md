@@ -4,7 +4,7 @@ description: "Compare the 15 best marketing tools for optometrists in 2027, incl
 category: best-tools
 date: 2027-03-19
 image: /img/blog/best-marketing-tools-for-optometrists.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, Capybaroar and EyeCarePro"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Capybaroar, and EyeCarePro"
 team: [leo, irene]
 list_heading: "15 Best Marketing Tools for Optometrists in 2027!"
 entry_label: "Tool"
@@ -188,7 +188,7 @@ entries:
       **Pricing**
 
       - Exam-only or optical-only locations: [starting at $319](https://www.revolutionehr.com/pricing/)
-      - Core, Advanced and Premium: custom pricing
+      - Core, Advanced, and Premium: custom pricing
     best_for: "Practices ready for a new EHR that want recall and reminders in the same system."
 
   - name: "Aloha"
@@ -246,7 +246,7 @@ entries:
 
       **Pricing**
 
-      - Launch, Build and Scale: [custom pricing](https://www.doctible.com/plans)
+      - Launch, Build, and Scale: [custom pricing](https://www.doctible.com/plans)
     best_for: "Practices with a full patient list and an EHR they want to keep."
 
   - name: "Birdeye"
@@ -392,7 +392,7 @@ entries:
 
       **Pricing**
 
-      - Posting, inbox and insights: [$0](https://www.facebook.com/business/tools/meta-business-suite)
+      - Posting, inbox, and insights: [$0](https://www.facebook.com/business/tools/meta-business-suite)
       - Ads: only if you choose to run them
     best_for: "Small practices that only use Facebook and Instagram and want a free tool."
 

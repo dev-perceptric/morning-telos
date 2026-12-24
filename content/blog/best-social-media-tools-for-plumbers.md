@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for plumbers in 2027, inclu
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-social-media-tools-for-plumbers.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Canva"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite, and Canva"
 team: [leo, theseus]
 list_heading: "11 Best Social Media Tools for Plumbers in 2027!"
 entry_label: "Tool"
@@ -265,11 +265,11 @@ entries:
     best_for_short: "Multi-location plumbers"
     price_short: "$80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) is a social media management tool for small teams and multi-location brands. Every plan includes publishing, an inbox, and DM automations. The lowest paid plan adds review management, which monitors sites like Google and Yelp. Ask Vista and its ready-made AI agents can run recurring work on a schedule, such as a morning briefing or a weekly report. It suits plumbing companies with more than one location or a team that shares the work.
+      [Vista Social](https://vistasocial.com/) is a social media management tool for small teams and multi-location brands. Every plan includes publishing, an inbox, and DM automations. The lowest paid plan adds review management, which monitors Google and Facebook. Yelp reviews start on Advanced. Ask Vista and its ready-made AI agents can run recurring work on a schedule, such as a morning briefing or a weekly report. It suits plumbing companies with more than one location or a team that shares the work.
 
       **Pros**
 
-      - Monitors your Google and Yelp reviews
+      - Monitors your Google and Facebook reviews
       - DM automations on every plan
       - AI agents run tasks on a schedule
       - Link in bio page and project tools

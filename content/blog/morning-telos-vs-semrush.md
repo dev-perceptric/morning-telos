@@ -52,7 +52,7 @@ You'll see who does each SEO task, how AI answer tracking compares, what a full 
 | Backlink data | No | Yes |
 | Leads, email, and social posts | Yes, handled by other AI employees | Social and local tools are sold separately |
 
-![Theseus's page in Morning Telos, with rankings, AI mentions and a content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
+![Theseus's page in Morning Telos, with rankings, AI mentions, and a content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 ![Semrush homepage with a box to enter your website](/img/blog/shots/semrush.webp)
 
@@ -111,7 +111,7 @@ Fifteen questions are enough for most small companies if you choose them careful
 
 ## Morning Telos vs Semrush Pricing for a Year
 
-![Semrush plans page with yearly prices for SEO, Starter, Pro+ and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
+![Semrush plans page with yearly prices for SEO, Starter, Pro+, and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
 
 | Plan | Monthly price | Total for 12 months |
 |---|---|---|

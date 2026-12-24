@@ -117,7 +117,7 @@ Morning Telos doesn't answer phone calls. [RiseLocale](https://riselocale.com?ut
 
 ## Morning Telos vs Publer Pricing by Number of Accounts
 
-![Publer plans page with Free, Professional, Business and Enterprise](/img/blog/shots/publer-pricing.webp)
+![Publer plans page with Free, Professional, Business, and Enterprise](/img/blog/shots/publer-pricing.webp)
 
 Publer charges per account. These are [month-to-month totals](https://publer.com/plans) for one person.
 

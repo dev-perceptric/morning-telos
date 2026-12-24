@@ -4,7 +4,7 @@ description: "Compare the 15 best backlink checkers in 2027 by features, pros, c
 category: best-tools
 date: 2027-02-16
 image: /img/blog/best-backlink-checker.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Ahrefs and Semrush"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Ahrefs, and Semrush"
 team: [theseus, midas]
 list_heading: "15 Best Backlink Checkers in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus, the SEO Specialist in Morning Telos, with AI mentions, site visits and a December content plan (example data)"
+    shot_alt: "Theseus, the SEO Specialist in Morning Telos, with AI mentions, site visits, and a December content plan (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Earning new links"
     price_short: "From $49/month"

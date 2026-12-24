@@ -640,7 +640,7 @@ If you don't know a customer's birthday, you can use the date they first bought 
 
 [[TPL places]]
 
-![Routines in Morning Telos, showing emails and posts set to run through the week (example data)](/img/blog/shots/morning-telos-routines.webp)
+![Routines in Morning Telos, showing emails, and posts set to run through the week (example data)](/img/blog/shots/morning-telos-routines.webp)
 
 [[MANUAL]]
 

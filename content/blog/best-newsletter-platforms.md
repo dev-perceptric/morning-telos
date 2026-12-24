@@ -4,7 +4,7 @@ description: "Compare the 12 best newsletter platforms in 2027, including beehii
 category: best-tools
 date: 2027-03-20
 image: /img/blog/best-newsletter-platforms.webp
-image_alt: "Statue of Cyrus beside screenshots of beehiiv, Claritia and Substack"
+image_alt: "Statue of Cyrus beside screenshots of beehiiv, Claritia, and Substack"
 team: [cyrus, leo]
 list_heading: "12 Best Newsletter Platforms in 2027!"
 entry_label: "Platform"

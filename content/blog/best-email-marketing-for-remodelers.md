@@ -4,7 +4,7 @@ description: "Compare the 12 best email marketing tools for remodelers in 2027, 
 category: best-tools
 date: 2027-01-18
 image: /img/blog/best-email-marketing-for-remodelers.webp
-image_alt: "Statue of Cyrus beside screenshots of HubSpot, Claritia and Mailchimp"
+image_alt: "Statue of Cyrus beside screenshots of HubSpot, Claritia, and Mailchimp"
 team: [cyrus, midas, cleo]
 list_heading: "12 Best Email Marketing Tools for Remodelers in 2027!"
 entry_label: "Tool"

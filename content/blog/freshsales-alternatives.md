@@ -4,7 +4,7 @@ description: "Compare the 14 best Freshsales alternatives in 2027, including Mor
 category: alternatives
 date: 2027-01-25
 image: /img/blog/freshsales-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Zoho CRM"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Zoho CRM"
 team: [midas, irene]
 list_heading: "14 Best Freshsales Alternatives in 2027!"
 entry_label: "Tool"

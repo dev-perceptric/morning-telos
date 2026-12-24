@@ -128,7 +128,7 @@ Morning Telos bills monthly, and every plan includes all 8 AI employees. Each pl
 
 ## Setup, Integrations, and Support
 
-Relevance AI connects to 2,000+ apps and offers 1,000+ app triggers. Those include Salesforce, HubSpot, Gong, Slack, Gmail, Microsoft Teams, and WhatsApp. Premium triggers for WhatsApp, LinkedIn, and Telegram work on every plan, and Enterprise adds Salesforce, Snowflake, and Zendesk triggers. You choose where your data is stored at signup, in the US, the EU (London), or Australia, and you can't change it later. Support runs 9am to 5pm Sydney time on weekdays, with a first reply in 3 business days on Pro, 2 on Team, and 1 on Enterprise.
+Relevance AI connects to 2,000+ apps and offers 1,000+ app triggers. Those include Salesforce, HubSpot, Gong, Slack, Gmail, Microsoft Teams, and WhatsApp. Premium triggers for WhatsApp, LinkedIn, and Telegram work on every plan, and Enterprise adds Salesforce, Snowflake, and Zendesk triggers. You choose where your data is stored at signup, in the US, the EU/UK region (hosted in London), or Australia, and you can't change it later. Support runs 9am to 5pm Sydney time on weekdays, with a first reply in 3 business days on Pro, 2 on Team, and 1 on Enterprise.
 
 Morning Telos connects to a smaller set of apps: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Notion, Google Drive, and QuickBooks, plus the social networks Leo posts to. You connect each one in one click, without API keys. You can also contact the team through its own email address or a Chrome extension.
 

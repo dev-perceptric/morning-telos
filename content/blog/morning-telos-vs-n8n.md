@@ -109,7 +109,7 @@ If a freelancer builds your n8n agents, ask to see the approval step working bef
 
 ## Pricing and Execution Limits
 
-![n8n plans page with Starter, Pro, Business and Enterprise](/img/blog/shots/n8n-pricing.webp)
+![n8n plans page with Starter, Pro, Business, and Enterprise](/img/blog/shots/n8n-pricing.webp)
 
 n8n counts executions. One execution is one run of a workflow from start to finish, no matter how many steps it takes, so long workflows are good value.
 

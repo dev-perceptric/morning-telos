@@ -48,7 +48,7 @@ You'll also find ways to reduce the cost and a price comparison with other socia
 | Advanced | $399/month per user | Unlimited | 1 or more | Teams that approve posts before they're published |
 | Enterprise | Custom quote | Unlimited | Custom | Large companies with security and compliance needs |
 
-![Hootsuite plans page with Essentials, Standard, Professional, Advanced and Enterprise](/img/blog/shots/hootsuite-plans.webp)
+![Hootsuite plans page with Essentials, Standard, Professional, Advanced, and Enterprise](/img/blog/shots/hootsuite-plans.webp)
 
 Essentials is the newest of the five plans. Before it launched, Hootsuite's lowest price was $99, so older reviews may list a higher starting price.
 

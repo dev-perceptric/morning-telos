@@ -4,7 +4,7 @@ description: "Compare the 11 best Serpstat alternatives in 2027, with daily sear
 category: alternatives
 date: 2027-04-10
 image: /img/blog/serpstat-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of SE Ranking, Arrowsterr and Semrush"
+image_alt: "Statue of Theseus beside screenshots of SE Ranking, Arrowsterr, and Semrush"
 team: [theseus, midas]
 list_heading: "11 Best Serpstat Alternatives in 2027!"
 entry_label: "Tool"
@@ -260,7 +260,7 @@ entries:
 
       **Pricing**
 
-      - Free tools: Keyword Explorer, Link Explorer, MozBar and others
+      - Free tools: Keyword Explorer, Link Explorer, MozBar, and others
       - Starter: [$49/month](https://moz.com/products/pro/pricing) for 1 website
       - Standard: $79/month billed yearly or $99/month billed monthly
       - Enterprise: Custom pricing, contact sales

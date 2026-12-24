@@ -141,7 +141,7 @@ If you only need a single campaign, such as a spring offer with matching emails,
 
 Content tools can help you write a reply to a lead, but only after you notice the message. If a contact form goes unseen for several days, the lead may have gone elsewhere.
 
-![Morning Telos Approvals page with a lead reply, social posts and a newsletter to review (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![Morning Telos Approvals page with a lead reply, social posts, and a newsletter to review (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 Morning Telos covers that part of the work. Its 8 AI employees connect to your email, calendar, and CRM. Midas drafts a reply to the new lead, Cleo offers times, and Irene handles support questions. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), monitors all of it and sends you a short morning briefing. Social posts and newsletters are covered as well.
 

@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for painters in 2027, inclu
 category: best-tools
 date: 2027-01-31
 image: /img/blog/best-social-media-tools-for-painters.webp
-image_alt: "Statue of Leo beside screenshots of Later, Capybaroar and Planoly"
+image_alt: "Statue of Leo beside screenshots of Later, Capybaroar, and Planoly"
 team: [leo, midas]
 list_heading: "11 Best Social Media Tools for Painters in 2027!"
 entry_label: "Tool"
@@ -341,7 +341,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posts, messages and insights
+      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posts, messages, and insights
       - Boosts: you set the amount for each one
     best_for: "Painters who get most of their work through Facebook and want to try a small paid boost."
 faqs:

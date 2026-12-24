@@ -53,7 +53,7 @@ This guide compares their features, AI answer tracking, and prices for small bus
 
 ![Surfer homepage at surfer.ai](/img/blog/shots/surfer-home.webp)
 
-![Morning Telos Approvals page with a content plan, a newsletter and social posts waiting for the owner (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![Morning Telos Approvals page with a content plan, a newsletter, and social posts waiting for the owner (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 ## Which Tool Solves Your Content Problem?
 
@@ -125,7 +125,7 @@ In Morning Telos, Theseus tracks 15 questions on Starter and 40 on Pro. He check
 
 ## Morning Telos vs Surfer SEO Pricing
 
-![Surfer pricing page with AI Search Analytics, Standard, Pro and Peace of Mind on yearly billing](/img/blog/shots/surfer-pricing.webp)
+![Surfer pricing page with AI Search Analytics, Standard, Pro, and Peace of Mind on yearly billing](/img/blog/shots/surfer-pricing.webp)
 
 This table shows what the music school would pay to publish two articles a month.
 

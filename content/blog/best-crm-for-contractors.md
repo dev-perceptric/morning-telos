@@ -4,7 +4,7 @@ description: "Find the best CRM for contractors in 2027. Compare 14 tools, inclu
 category: best-tools
 date: 2027-02-13
 image: /img/blog/best-crm-for-contractors.webp
-image_alt: "Statue of Midas beside screenshots of Buildertrend, JobTread and JobNimbus"
+image_alt: "Statue of Midas beside screenshots of Buildertrend, JobTread, and JobNimbus"
 team: [midas, alexander]
 list_heading: "14 Best CRMs for Contractors in 2027!"
 entry_label: "Tool"

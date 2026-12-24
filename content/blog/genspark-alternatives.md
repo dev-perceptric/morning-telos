@@ -4,7 +4,7 @@ description: "Compare the 15 best Genspark alternatives in 2027, including Morni
 category: alternatives
 date: 2027-04-07
 image: /img/blog/genspark-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of Manus, ChatGPT and Claude"
+image_alt: "Statue of Alexander beside screenshots of Manus, ChatGPT, and Claude"
 team: [alexander, midas]
 list_heading: "15 Best Genspark Alternatives in 2027!"
 entry_label: "Tool"

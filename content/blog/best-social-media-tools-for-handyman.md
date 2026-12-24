@@ -4,7 +4,7 @@ description: "Compare the 12 best social media tools for handymen in 2027, inclu
 category: best-tools
 date: 2027-03-01
 image: /img/blog/best-social-media-tools-for-handyman.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and Nextdoor"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and Nextdoor"
 team: [leo, cleo]
 list_heading: "12 Best Social Media Tools for Handymen in 2027!"
 entry_label: "Tool"

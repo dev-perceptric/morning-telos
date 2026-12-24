@@ -93,7 +93,7 @@ SocialBee charges by the plan, with extra people as an add-on. Hootsuite charges
 
 Approvals account for the large difference in the last row. Hootsuite includes them only on Advanced at $399 a month per user, and you'd need two users. SocialBee includes them on Accelerate at $490 a year, and a second login adds $100.
 
-![SocialBee plans page with Bootstrap, Accelerate and Pro](/img/blog/shots/socialbee-pricing.webp)
+![SocialBee plans page with Bootstrap, Accelerate, and Pro](/img/blog/shots/socialbee-pricing.webp)
 
 **SocialBee plans:**
 

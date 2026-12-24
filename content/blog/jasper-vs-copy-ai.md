@@ -134,7 +134,7 @@ If you're not sure which AI employee to ask, tell [Alexander, the AI chief of st
 
 Morning Telos has some limits. Its AI employees have set roles, so it isn't a general AI editor for any type of writing, and it has no image tools like Jasper's. Cyrus sends from your own inbox a few at a time, so it suits small lists better than very large ones. Plans cost $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card.
 
-If you need new text for your own site, these about us page templates give you a starting point. If your goal is search traffic, compare the Ahrefs alternatives before you start writing. You can also use [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-vs-copy-ai), from the team behind Morning Telos, for full articles. It finds the searches your site is missing, then writes and publishes the post.
+ If your goal is search traffic, compare the Ahrefs alternatives before you start writing. You can also use [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-vs-copy-ai), from the team behind Morning Telos, for full articles. It finds the searches your site is missing, then writes and publishes the post.
 
 ## Jasper or Copy.ai: Which Should You Choose?
 

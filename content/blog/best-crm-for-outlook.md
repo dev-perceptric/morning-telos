@@ -4,7 +4,7 @@ description: "Compare the 16 best CRMs for Outlook in 2027, including Morning Te
 category: best-tools
 date: 2027-02-11
 image: /img/blog/best-crm-for-outlook.webp
-image_alt: "Statue of Midas beside screenshots of Microsoft Dynamics 365 Sales, Omniscient and HubSpot"
+image_alt: "Statue of Midas beside screenshots of Microsoft Dynamics 365 Sales, Omniscient, and HubSpot"
 team: [midas, irene]
 list_heading: "16 Best CRMs for Outlook Users in 2027!"
 entry_label: "Tool"
@@ -344,7 +344,7 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Lite, Growth, Premium and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), charged per seat
+      - Lite, Growth, Premium, and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), charged per seat
     best_for: "Sales teams with an Exchange or mixed mail setup that want a visual pipeline."
 
   - name: "OnePageCRM"

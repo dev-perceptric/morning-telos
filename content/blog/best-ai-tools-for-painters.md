@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for painters in 2027, including Paint
 category: best-tools
 date: 2027-01-27
 image: /img/blog/best-ai-tools-for-painters.webp
-image_alt: "Statue of Midas beside screenshots of Capybaroar, PaintScout and DripJobs"
+image_alt: "Statue of Midas beside screenshots of Capybaroar, PaintScout, and DripJobs"
 team: [midas, leo]
 list_heading: "14 Best AI Tools for Painters in 2027!"
 entry_label: "Tool"
@@ -109,7 +109,7 @@ entries:
     best_for_short: "Painters who forget to follow up"
     price_short: "$97/month"
     body: |
-      [DripJobs](https://www.dripjobs.com/) is a CRM that's popular with painters because it automates follow-up. As a lead moves from "new" to "estimate sent," it sends the right text or email from a set of more than 40 prewritten messages. Its AI helper, Jobi, reads the notes and past messages on a job, gives the lead a score, and suggests what to say next. Proposals, invoices, and the job calendar are included too.
+      [DripJobs](https://www.dripjobs.com/) is a CRM that's popular with painters because it automates follow-up. As a lead moves from "new" to "estimate sent," it sends the right text or email from a set of more than 40 prewritten messages. Its AI helper, Jobi, which may cost extra depending on your plan, reads the notes and past messages on a job, gives the lead a score, and suggests what to say next. Proposals, invoices, and the job calendar are included too.
 
       **Pros**
 

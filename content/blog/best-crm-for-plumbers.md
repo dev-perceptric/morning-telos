@@ -4,7 +4,7 @@ description: "Compare the 14 best CRMs for plumbers in 2027, including Morning T
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-crm-for-plumbers.webp
-image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro and Jobber"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro, and Jobber"
 team: [midas, alexander]
 list_heading: "14 Best CRMs for Plumbers in 2027!"
 entry_label: "Tool"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Core: [Custom pricing, contact sales](https://www.servicetitan.com/pricing), with dispatch, pricebook and memberships
+      - Core: [Custom pricing, contact sales](https://www.servicetitan.com/pricing), with dispatch, pricebook, and memberships
       - Demand AI: Custom pricing, adds voice and SMS agents and online scheduling
       - Field AI: Custom pricing, adds AI estimates and AI job prep
       - MAX: Custom pricing, adds AI payment collections and owner analytics
@@ -162,7 +162,7 @@ entries:
       - Free trial: 7 days, no card needed
       - Standard: [Custom pricing, contact sales](https://www.workiz.com/pricing-plans/), with 5 automations
       - Pro: Custom pricing, adds Genius scheduling and 10 automations
-      - Ultimate: Custom pricing, adds service plans, sales proposals and 30 automations
+      - Ultimate: Custom pricing, adds service plans, sales proposals, and 30 automations
     best_for: "Plumbing companies that take many emergency calls and want phone tools and lead sources inside their job software."
 
   - name: "FieldEdge"
@@ -222,8 +222,8 @@ entries:
       **Pricing**
 
       - Starter: [Custom pricing, contact sales](https://www.servicefusion.com/pricing), unlimited users
-      - Plus: Custom pricing, adds job photos, inventory and service agreements
-      - Pro: Custom pricing, adds eSign, a customer portal and recurring billing
+      - Plus: Custom pricing, adds job photos, inventory, and service agreements
+      - Pro: Custom pricing, adds eSign, a customer portal, and recurring billing
       - Billing: month-to-month, with 15% off yearly plans
     best_for: "Plumbing companies that keep adding techs and office staff and want one price for unlimited users."
 
@@ -255,7 +255,7 @@ entries:
       - Free trial: None, but a demo built around your trade
       - Plans: [Custom pricing, contact sales](https://www.fieldpulse.com/pricing), priced by seat
       - Seats: full-access office seats and lighter field seats
-      - Premium products: Engage, Operator AI, Chat AI and more
+      - Premium products: Engage, Operator AI, Chat AI, and more
     best_for: "Growing plumbing businesses that want an AI office assistant and every customer call logged in one place."
 
   - name: "Kickserv"
@@ -409,8 +409,8 @@ entries:
 
       - Free trial: 14 days, no payment details needed
       - Lite: [See pricing](https://www.pipedrive.com/en/pricing), billed per seat
-      - Growth: Adds automations, sequences and forecasting
-      - Premium and Ultimate: Add LeadBooster, Projects and Smart Docs
+      - Growth: Adds automations, sequences, and forecasting
+      - Premium and Ultimate: Add LeadBooster, Projects, and Smart Docs
     best_for: "Plumbing companies that sell larger jobs and want a simple visual pipeline with AI call notes."
 
   - name: "Zuper"

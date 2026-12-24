@@ -4,7 +4,7 @@ description: "Compare the 15 best AI scheduling assistants in 2027: which ones e
 category: best-tools
 date: 2027-04-06
 image: /img/blog/best-ai-scheduling-assistant.webp
-image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, RiseLocale and Howie"
+image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, RiseLocale, and Howie"
 team: [cleo, midas]
 list_heading: "15 Best AI Scheduling Assistants in 2027!"
 entry_label: "Assistant"

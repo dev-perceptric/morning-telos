@@ -48,7 +48,7 @@ Birdeye groups its tools under three AI "coworkers." Each has its own price per 
 | Myna (front desk) | Phone answering, appointments, reminders, waitlist, insurance checks | Custom, per location per month | Clinics and dental groups |
 | Robin (customer experience) | Surveys, insights, competitor tracking, ticketing, reporting | Custom, per location per month | Larger brands that track service quality |
 
-![Birdeye pricing page with the Jay, Myna and Robin plans](/img/blog/shots/birdeye-plans.webp)
+![Birdeye pricing page with the Jay, Myna, and Robin plans](/img/blog/shots/birdeye-plans.webp)
 
 Some older guides mention plans named Starter, Growth, and Dominate. If you're renewing an older deal, ask your sales contact how those map to the three coworkers.
 

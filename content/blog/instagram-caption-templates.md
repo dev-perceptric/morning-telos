@@ -408,7 +408,7 @@ People save and share tip posts, which helps new people find you. Keep each post
 
 [[TPL tips]]
 
-### Offers, Launches and Booking Pushes
+### Offers, Launches, and Booking Pushes
 
 Use these sparingly. If every post is a sale, followers start to ignore them.
 
@@ -456,7 +456,7 @@ A steady schedule works better than daily posting you can't keep up. This plan f
 
 Replace one of these with a holiday post when needed. If you only have time for one post a week, choose a before and after or a review, because both show real work for real customers.
 
-Your Instagram bio should match the message on your website. If yours needs an update, these about us page templates can help you write both.
+Your Instagram bio should match the message on your website.
 
 ## Instagram Caption Mistakes to Avoid
 
@@ -465,7 +465,7 @@ Your Instagram bio should match the message on your website. If yours needs an u
 - **Only selling.** Include tips, people, and stories. Offers work best when they're a small share of your posts.
 - **Leaving out the next step.** Every caption should tell people what to do, even if it's only "save this for later."
 - **Posting faces or homes without asking.** Get clear permission from the customer first, in writing if you can.
-- **Ignoring DMs and comments.** Check messages daily, and set up an auto reply for nights and weekends. For calls that come in after you close, use these after-hours voicemail scripts.
+- **Ignoring DMs and comments.** Check messages daily, and set up an auto reply for nights and weekends. For calls that come in after you close, use these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/).
 
 [[OFFER]]
 

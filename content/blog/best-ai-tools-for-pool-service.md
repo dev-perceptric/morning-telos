@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for pool service companies in 2027, i
 category: best-tools
 date: 2027-03-09
 image: /img/blog/best-ai-tools-for-pool-service.webp
-image_alt: "Statue of Cyrus beside screenshots of RiseLocale, Skimmer and GorillaDesk"
+image_alt: "Statue of Cyrus beside screenshots of RiseLocale, Skimmer, and GorillaDesk"
 team: [cyrus, irene]
 list_heading: "16 Best AI Tools for Pool Service Companies in 2027!"
 entry_label: "Tool"

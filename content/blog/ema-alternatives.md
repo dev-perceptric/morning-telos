@@ -4,7 +4,7 @@ description: "Compare the 11 best Ema alternatives in 2027, including Microsoft 
 category: alternatives
 date: 2027-01-30
 image: /img/blog/ema-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of Microsoft Copilot Studio, Glean and Kore.ai"
+image_alt: "Statue of Alexander beside screenshots of Microsoft Copilot Studio, Glean, and Kore.ai"
 team: [alexander, irene]
 list_heading: "11 Best Ema Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "Morning Telos Approvals page with drafts from Midas, Leo, Cyrus and Theseus waiting for the owner (example data)"
+    shot_alt: "Morning Telos Approvals page with drafts from Midas, Leo, Cyrus, and Theseus waiting for the owner (example data)"
     known_for: "Ready-made AI team for customer work"
     best_for_short: "Small businesses with no IT team"
     price_short: "From $49/month"
@@ -246,7 +246,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0/month](https://www.stackai.com/pricing), 500 runs a month, 2 projects and 1 seat
+      - Free: [$0/month](https://www.stackai.com/pricing), 500 runs a month, 2 projects, and 1 seat
       - Enterprise: Custom pricing, contact sales
     best_for: "IT teams in healthcare, finance, or insurance that want to build agents within strict rules."
 

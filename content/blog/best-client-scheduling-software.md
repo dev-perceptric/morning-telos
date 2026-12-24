@@ -4,7 +4,7 @@ description: "Compare the 15 best client scheduling software tools in 2027, incl
 category: best-tools
 date: 2027-04-11
 image: /img/blog/best-client-scheduling-software.webp
-image_alt: "Statue of Cleo beside screenshots of Acuity Scheduling, Calendly and HoneyBook"
+image_alt: "Statue of Cleo beside screenshots of Acuity Scheduling, Calendly, and HoneyBook"
 team: [cleo, cyrus]
 list_heading: "15 Best Client Scheduling Software in 2027!"
 entry_label: "Software"

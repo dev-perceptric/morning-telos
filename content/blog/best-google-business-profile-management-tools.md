@@ -4,7 +4,7 @@ description: "Compare the 12 best Google Business Profile management tools in 20
 category: best-tools
 date: 2027-01-26
 image: /img/blog/best-google-business-profile-management-tools.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, Semrush Local and Localo"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Semrush Local, and Localo"
 team: [leo, irene]
 list_heading: "12 Best Google Business Profile Tools in 2027!"
 entry_label: "Tool"

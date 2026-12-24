@@ -4,7 +4,7 @@ description: "Compare the 11 best Yext alternatives in 2027 by features, number 
 category: alternatives
 date: 2026-12-27
 image: /img/blog/yext-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of BrightLocal, Uberall and Moz Local"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal, Uberall, and Moz Local"
 team: [theseus, alexander]
 list_heading: "11 Best Yext Alternatives in 2027!"
 entry_label: "Tool"

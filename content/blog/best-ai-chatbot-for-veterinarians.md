@@ -4,7 +4,7 @@ description: "Compare the 12 best AI chatbots for veterinarians in 2027, from Mo
 category: best-tools
 date: 2027-04-01
 image: /img/blog/best-ai-chatbot-for-veterinarians.webp
-image_alt: "Statue of Irene beside screenshots of MagpieReply, RiseLocale and PupPilot"
+image_alt: "Statue of Irene beside screenshots of MagpieReply, RiseLocale, and PupPilot"
 team: [irene, cyrus]
 list_heading: "12 Best AI Chatbots for Veterinarians in 2027!"
 entry_label: "Tool"
@@ -267,7 +267,7 @@ entries:
       **Pricing**
 
       - Base: [From $199/month](https://www.getweave.com/pricing/)
-      - Coordinate: $149/month add-on for scheduling, forms and reminders
+      - Coordinate: $149/month add-on for scheduling, forms, and reminders
       - AI Receptionist: Custom pricing, contact sales
     best_for: "Clinics that are ready to change phone systems and want texting and payments included."
 

@@ -4,7 +4,7 @@ description: "Compare the 16 best SEO tools for garage door companies in 2027, i
 category: best-tools
 date: 2027-02-08
 image: /img/blog/best-seo-tools-for-garage-door-companies.webp
-image_alt: "Statue of Theseus beside screenshots of BrightLocal, Arrowsterr and Local Falcon"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal, Arrowsterr, and Local Falcon"
 team: [theseus, cleo]
 list_heading: "16 Best SEO Tools for Garage Door Companies in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus's overview in Morning Telos listing keyword moves, AI mentions and a content plan awaiting review (example data)"
+    shot_alt: "Theseus's overview in Morning Telos listing keyword moves, AI mentions, and a content plan awaiting review (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Family-run door companies"
     price_short: "From $49/month"

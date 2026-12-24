@@ -76,7 +76,7 @@ Every plan includes A/B testing for agents. Team and Enterprise add an analytics
 
 ## Relevance AI Security
 
-Relevance AI is SOC 2 Type II and GDPR compliant. Data is encrypted with TLS 1.2+ in transit and AES-256 at rest. You choose where your data is stored at signup, in the US (N. Virginia), the EU (London), or Australia (Sydney), and you can't change it later. Your data isn't used to train models, you can export it anytime, and deletion happens within 60 days. SSO, role-based access, audit logs, and data retention controls come with Enterprise.
+Relevance AI is SOC 2 Type II and GDPR compliant. Data is encrypted with TLS 1.2+ in transit and AES-256 at rest. You choose where your data is stored at signup, in the US (N. Virginia), the EU/UK region (hosted in London), or Australia (Sydney), and you can't change it later. Your data isn't used to train models, you can export it anytime, and deletion happens within 60 days. SSO, role-based access, audit logs, and data retention controls come with Enterprise.
 
 ## Relevance AI Pricing
 

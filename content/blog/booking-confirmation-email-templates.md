@@ -536,7 +536,7 @@ Keep health details out of email. Use a secure link for forms.
 
 ### Calls and consultations
 
-For a new client, a link to your team or About page helps them prepare for the call. If your page needs an update, use these about us page templates.
+For a new client, a link to your team or About page helps them prepare for the call.
 
 [[TPL consult]]
 
@@ -550,7 +550,7 @@ For a new client, a link to your team or About page helps them prepare for the c
 
 ### Reschedules, cancellations, and waitlists
 
-Some customers call to change a booking after you close. Use these after-hours voicemail scripts to direct them to your reschedule link.
+Some customers call to change a booking after you close. Use these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) to direct them to your reschedule link.
 
 [[TPL changes]]
 

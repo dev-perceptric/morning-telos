@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for small business in 2027, from f
 category: best-tools
 date: 2026-12-23
 image: /img/blog/best-ai-chatbot-for-small-business.webp
-image_alt: "Statue of Irene beside screenshots of Tidio, MagpieReply and ChatGPT"
+image_alt: "Statue of Irene beside screenshots of Tidio, MagpieReply, and ChatGPT"
 team: [irene, midas, cleo]
 list_heading: "15 Best AI Chatbots for Small Business in 2027!"
 entry_label: "Chatbot"

@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for handymen in 2027, including Morni
 category: best-tools
 date: 2027-02-25
 image: /img/blog/best-ai-tools-for-handyman.webp
-image_alt: "Statue of Cleo beside screenshots of RiseLocale, Joist and Jobber"
+image_alt: "Statue of Cleo beside screenshots of RiseLocale, Joist, and Jobber"
 team: [cleo, midas]
 list_heading: "14 Best AI Tools for Handymen in 2027!"
 entry_label: "Tool"

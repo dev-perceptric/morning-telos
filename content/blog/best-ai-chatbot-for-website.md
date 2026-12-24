@@ -4,7 +4,7 @@ description: "Compare the 16 best AI chatbots for websites in 2027, from Fin and
 category: best-tools
 date: 2026-12-25
 image: /img/blog/best-ai-chatbot-for-website.webp
-image_alt: "Statue of Irene beside screenshots of Fin, MagpieReply and Chatbase"
+image_alt: "Statue of Irene beside screenshots of Fin, MagpieReply, and Chatbase"
 team: [irene, midas]
 list_heading: "16 Best AI Chatbots for Websites in 2027!"
 entry_label: "Tool"
@@ -435,7 +435,7 @@ entries:
 
       **Pricing**
 
-      - Free trial: [no card needed](https://www.voiceflow.com/pricing)
+      - Free: [$0](https://www.voiceflow.com/pricing), with one-time credits and no card needed
       - Agencies and partners: usage-based billing with optional top-ups
       - Businesses: Custom pricing, contact sales
     best_for: "Agencies building bots for clients, or teams with their own designer."

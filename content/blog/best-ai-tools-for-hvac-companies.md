@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for HVAC companies in 2027, including
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-tools-for-hvac-companies.webp
-image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro and FieldEdge"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Housecall Pro, and FieldEdge"
 team: [midas, leo]
 list_heading: "16 Best AI Tools for HVAC Companies in 2027!"
 entry_label: "Tool"
@@ -131,7 +131,7 @@ entries:
 
       - Select: [Custom pricing, contact sales](https://fieldedge.com/pricing/), with basic dispatching
       - Premier: Custom pricing, adds advanced dispatching and multi-option quotes
-      - Elite: Custom pricing, adds Proposal Pro, MarketingEdge, call recording and a consumer portal
+      - Elite: Custom pricing, adds Proposal Pro, MarketingEdge, call recording, and a consumer portal
     best_for: "Established multi-truck HVAC shops that rely on service agreements and QuickBooks."
 
   - name: "Zuper"
@@ -161,7 +161,7 @@ entries:
 
       - Plans: Custom pricing, contact sales
       - Demo: Schedule one on the [Zuper site](https://www.zuper.co/)
-      - Add-on products: Pay, Fleet, Connect and Glass
+      - Add-on products: Pay, Fleet, Connect, and Glass
     best_for: "Contractors who do HVAC alongside roofing or exterior work and want AI agents at every job stage."
 
   - name: "Jobber"
@@ -311,7 +311,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "HVAC companies with several branches that want consistent reviews and listings at every location."

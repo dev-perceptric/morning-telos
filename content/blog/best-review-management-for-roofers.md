@@ -4,7 +4,7 @@ description: "Compare the 14 best review tools for roofers in 2027, from Morning
 category: best-tools
 date: 2026-12-26
 image: /img/blog/best-review-management-for-roofers.webp
-image_alt: "Statue of Irene beside screenshots of NiceJob, Podium and Birdeye"
+image_alt: "Statue of Irene beside screenshots of NiceJob, Podium, and Birdeye"
 team: [irene, midas]
 list_heading: "14 Best Review Tools for Roofers in 2027!"
 entry_label: "Tool"
@@ -68,7 +68,7 @@ entries:
 
       - Free trial: 14 days, no contract
       - Starter: [$95/month](https://get.nicejob.com/pricing)
-      - Pro: $135/month, adds referrals, AI replies and NPS surveys
+      - Pro: $135/month, adds referrals, AI replies, and NPS surveys
       - Enterprise and multi-location: Custom pricing, contact sales
     best_for: "Roofers who use a job app and want automatic review requests and referral campaigns."
 
@@ -127,7 +127,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing companies with offices in several markets that want reviews and listings managed by location."
@@ -406,7 +406,7 @@ entries:
 
       - Free: $0, creating and managing a profile is free
       - Paid plans: None
-      - What's included: review replies, posts and insights
+      - What's included: review replies, posts, and insights
     best_for: "Every roofing company, because homeowners often check Google reviews before they call."
 
   - name: "Trustpilot"

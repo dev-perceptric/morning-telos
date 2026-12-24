@@ -4,7 +4,7 @@ description: "Compare the 15 best AI tools for contractors in 2027, including Mo
 category: best-tools
 date: 2027-02-11
 image: /img/blog/best-ai-tools-for-contractors.webp
-image_alt: "Statue of Alexander beside screenshots of RiseLocale, Buildertrend and JobTread"
+image_alt: "Statue of Alexander beside screenshots of RiseLocale, Buildertrend, and JobTread"
 team: [alexander, midas]
 list_heading: "15 Best AI Tools for Contractors in 2027!"
 entry_label: "Tool"

@@ -150,7 +150,7 @@ Businesses often look for an alternative when their list grows and the bill rise
 3. **[Mailchimp](https://mailchimp.com/)**: A good option if you rely on many connected apps, starting from [$13/month](https://mailchimp.com/pricing/marketing/). Our [Mailchimp vs Constant Contact](/blog/mailchimp-vs-constant-contact/) comparison covers the differences.
 4. **[Brevo](https://www.brevo.com/)**: Charges by emails sent, from [$9/month](https://www.brevo.com/pricing/), so it stays affordable if you have a large list and email it occasionally.
 
-![The contacts page in Morning Telos, showing each customer and what happened last (example data)](/img/blog/shots/morning-telos-contacts.webp)
+![The contacts page in Morning Telos, showing each customer, and what happened last (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=constant-contact-review)**
 

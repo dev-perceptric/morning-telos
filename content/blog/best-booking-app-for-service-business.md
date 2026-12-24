@@ -4,7 +4,7 @@ description: "Compare the 15 best booking apps for service businesses in 2027, i
 category: best-tools
 date: 2027-04-10
 image: /img/blog/best-booking-app-for-service-business.webp
-image_alt: "Statue of Cleo beside screenshots of RiseLocale, Square Appointments and Setmore"
+image_alt: "Statue of Cleo beside screenshots of RiseLocale, Square Appointments, and Setmore"
 team: [cleo, irene]
 list_heading: "15 Best Booking Apps for Service Businesses in 2027!"
 entry_label: "App"
@@ -280,7 +280,7 @@ entries:
       - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
       - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
       - Max: $299/month billed annually or $329/month billed monthly, 8 users
-      - HVAC, plumbing and electrical: From $79/month
+      - HVAC, plumbing, and electrical: From $79/month
     best_for: "Cleaning, repair, and HVAC companies with a few crews out each day."
 
   - name: "Jobber"

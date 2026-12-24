@@ -4,7 +4,7 @@ description: "Compare the 12 best Ubersuggest alternatives in 2027, including Mo
 category: alternatives
 date: 2027-01-17
 image: /img/blog/ubersuggest-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr, and Ahrefs"
 team: [theseus, midas]
 list_heading: "12 Best Ubersuggest Alternatives in 2027!"
 entry_label: "Tool"

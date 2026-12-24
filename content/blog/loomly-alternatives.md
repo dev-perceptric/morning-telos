@@ -4,7 +4,7 @@ description: "Compare the 15 best Loomly alternatives in 2027, including Morning
 category: alternatives
 date: 2027-03-05
 image: /img/blog/loomly-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Buffer and Hootsuite"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Buffer, and Hootsuite"
 team: [leo]
 list_heading: "15 Best Loomly Alternatives in 2027!"
 entry_label: "Tool"

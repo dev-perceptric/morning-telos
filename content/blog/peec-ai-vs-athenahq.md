@@ -136,7 +136,7 @@ Both companies list SOC 2 Type II, an independent audit of how a company handles
 - Starter: $295/month, 3,600 credits
 - Enterprise: Custom pricing, with more regions and single sign-on
 
-![AthenaHQ pricing for Essential, Starter and Enterprise](/img/blog/shots/athenahq-pricing.webp)
+![AthenaHQ pricing for Essential, Starter, and Enterprise](/img/blog/shots/athenahq-pricing.webp)
 
 Unused AthenaHQ credits roll over for one month. That helps teams with seasonal demand, because credits you don't use in a slow April are available in May.
 

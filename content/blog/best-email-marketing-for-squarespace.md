@@ -4,7 +4,7 @@ description: "Compare the 15 best email marketing tools for Squarespace users in
 category: best-tools
 date: 2027-03-10
 image: /img/blog/best-email-marketing-for-squarespace.webp
-image_alt: "Statue of Cyrus beside screenshots of Squarespace Email Campaigns, Claritia and Mailchimp"
+image_alt: "Statue of Cyrus beside screenshots of Squarespace Email Campaigns, Claritia, and Mailchimp"
 team: [cyrus, leo]
 list_heading: "15 Best Email Marketing Tools for Squarespace Users in 2027!"
 entry_label: "Tool"

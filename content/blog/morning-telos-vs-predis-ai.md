@@ -113,7 +113,7 @@ If you mainly need email marketing, a dedicated tool is another option. [Clariti
 
 ## Morning Telos vs Predis.ai Pricing
 
-![Predis.ai pricing page with the Core, Rise and Enterprise+ plans during a holiday sale](/img/blog/shots/predis-pricing.webp)
+![Predis.ai pricing page with the Core, Rise, and Enterprise+ plans during a holiday sale](/img/blog/shots/predis-pricing.webp)
 
 | Plan | Paid monthly | What you get |
 |---|---|---|

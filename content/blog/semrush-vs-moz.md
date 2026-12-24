@@ -16,14 +16,14 @@ faqs:
   - q: "Does Semrush or Moz have a free plan?"
     a: "Semrush has a free plan with 1 demo project and 10 reports a day, plus a 7-day free trial of SEO, Starter, and Pro+. Moz has no free Moz Pro plan, but it offers a free trial and many free SEO tools, including Domain Analysis, Keyword Explorer, Link Explorer, and the MozBar browser extension."
   - q: "Which is best for small businesses that need more than keyword data?"
-    a: "Morning Telos fits best if you want the SEO work planned for you. It's an AI team that works in the email, calendar, and CRM you already use. Theseus, its SEO specialist, plans content and checks AI answers daily. If you mainly want Domain Authority and backlink research on a small budget, Moz is the better fit."
+    a: "Morning Telos fits best if you want the SEO work planned for you. It's an AI team that works in the email, calendar, and CRM you already use. Theseus, its SEO specialist, plans content and tracks AI answers. If you mainly want Domain Authority and backlink research on a small budget, Moz is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "A content plan from your SEO data"
   text: "Theseus finds the searches to target and checks what AI answers say about your business."
   points:
     - "A content plan based on real searches"
-    - "AI answers checked every day"
+    - "AI answers tracked for you"
     - "Pages ranked by value"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -117,7 +117,7 @@ Moz starts at $49/month, and Semrush's paid plans start at $117.33/month billed 
 - Advanced (SEO + AI Search): $455.67/month billed yearly or $549/month billed monthly
 - Semrush for Enterprise: Custom pricing, contact sales
 
-![Semrush plans page with prices for SEO, Starter, Pro+ and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
+![Semrush plans page with prices for SEO, Starter, Pro+, and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
 
 **Moz Pro** ([see plans](https://moz.com/products/pro/pricing)):
 

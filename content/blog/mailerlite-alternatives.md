@@ -4,7 +4,7 @@ description: "Compare the 11 best MailerLite alternatives in 2027, from Morning 
 category: alternatives
 date: 2027-01-03
 image: /img/blog/mailerlite-alternatives.webp
-image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia and Brevo"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia, and Brevo"
 team: [cyrus, irene]
 list_heading: "11 Best MailerLite Alternatives in 2027!"
 entry_label: "Tool"

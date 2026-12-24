@@ -4,7 +4,7 @@ description: "Compare the 16 best CRMs for pool service companies in 2027, inclu
 category: best-tools
 date: 2027-03-11
 image: /img/blog/best-crm-for-pool-service.webp
-image_alt: "Statue of Midas beside screenshots of Skimmer, Jobber and Pool Brain"
+image_alt: "Statue of Midas beside screenshots of Skimmer, Jobber, and Pool Brain"
 team: [midas, cleo]
 list_heading: "16 Best CRMs for Pool Service Companies in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best TikTok schedulers in 2027 by price, auto-posti
 category: best-tools
 date: 2026-12-28
 image: /img/blog/best-tiktok-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Later, Capybaroar and Buffer"
+image_alt: "Statue of Leo beside screenshots of Later, Capybaroar, and Buffer"
 team: [leo, cyrus]
 list_heading: "11 Best TikTok Schedulers in 2027!"
 entry_label: "Tool"

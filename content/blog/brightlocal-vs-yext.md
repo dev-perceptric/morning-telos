@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Plan your local SEO content"
-  text: "Theseus finds what people near you search for, plans your service pages, and checks AI answers daily."
+  text: "Theseus finds what people near you search for, plans your service pages, and tracks AI answers."
   points:
     - "Local keyword research"
     - "Daily AI answer checks"

@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for LinkedIn in 2027 for writing post
 category: best-tools
 date: 2026-12-29
 image: /img/blog/best-ai-tools-for-linkedin.webp
-image_alt: "Statue of Leo beside screenshots of Taplio, Capybaroar and MagicPost"
+image_alt: "Statue of Leo beside screenshots of Taplio, Capybaroar, and MagicPost"
 team: [leo, midas]
 list_heading: "16 Best AI Tools for LinkedIn Users in 2027!"
 entry_label: "Tool"

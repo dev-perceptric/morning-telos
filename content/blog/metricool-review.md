@@ -147,7 +147,7 @@ Businesses usually leave Metricool because they've outgrown its inbox or don't h
 3. **[Agorapulse](https://www.agorapulse.com/)**: A more advanced inbox for teams that share the replies, from [$99/month per user](https://www.agorapulse.com/pricing/), or $79 with yearly billing.
 4. **[Buffer](https://buffer.com/)**: A simpler scheduler, with a free plan for 3 channels and paid plans from [$6/month per channel](https://buffer.com/pricing). It's a good option if you don't use most of Metricool's features.
 
-![Next week's posts from Leo, ready for a yes or a skip in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-social.webp)
+![Next week's posts from Leo, ready for a yes, or a skip in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
 If analytics are your top priority, our list of the [best social media analytics tools](/blog/best-social-media-analytics-tools/) compares more options.
 

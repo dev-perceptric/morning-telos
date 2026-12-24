@@ -4,7 +4,7 @@ description: "Compare the 14 best Metricool alternatives in 2027, including Morn
 category: alternatives
 date: 2027-01-13
 image: /img/blog/metricool-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Hootsuite and Buffer"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Hootsuite, and Buffer"
 team: [leo, alexander]
 list_heading: "14 Best Metricool Alternatives in 2027!"
 entry_label: "Tool"

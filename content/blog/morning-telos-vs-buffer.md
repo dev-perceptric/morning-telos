@@ -96,7 +96,7 @@ The comparison also changes if you'd use the other AI employees, which are inclu
 
 ## Buffer vs Morning Telos Pricing by Number of Channels
 
-![Buffer plans page showing Free, Essentials and Team prices per channel](/img/blog/shots/buffer-plans.webp)
+![Buffer plans page showing Free, Essentials, and Team prices per channel](/img/blog/shots/buffer-plans.webp)
 
 | Channels | Buffer Essentials | Buffer Team | Morning Telos Starter |
 |---|---|---|---|

@@ -4,7 +4,7 @@ description: "Compare the 15 best email automation tools in 2027, including Acti
 category: best-tools
 date: 2027-03-21
 image: /img/blog/best-email-automation-tools.webp
-image_alt: "Statue of Cyrus beside screenshots of ActiveCampaign, Claritia and HubSpot"
+image_alt: "Statue of Cyrus beside screenshots of ActiveCampaign, Claritia, and HubSpot"
 team: [cyrus, archon]
 list_heading: "15 Best Email Automation Tools in 2027!"
 entry_label: "Tool"

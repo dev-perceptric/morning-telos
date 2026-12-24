@@ -4,7 +4,7 @@ description: "Compare the 16 best CRMs for cleaning businesses in 2027, includin
 category: best-tools
 date: 2026-12-31
 image: /img/blog/best-crm-for-cleaning-business.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, ZenMaid and Housecall Pro"
+image_alt: "Statue of Midas beside screenshots of Jobber, ZenMaid, and Housecall Pro"
 team: [midas, cleo]
 list_heading: "16 Best CRMs for Cleaning Businesses in 2027!"
 entry_label: "Tool"
@@ -99,7 +99,7 @@ entries:
 
       - Starter: [From $19/month](https://get.zenmaid.com/pricing), up to 40 appointments a month
       - Pro: From $39/month, adds unlimited appointments and booking forms
-      - Pro Max: From $49/month, adds ratings, Mailchimp and Zapier
+      - Pro Max: From $49/month, adds ratings, Mailchimp, and Zapier
       - Each price rises as you add team members
     best_for: "Maid services that want a simple calendar and client reminders without learning a large system."
 

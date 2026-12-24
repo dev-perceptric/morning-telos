@@ -4,7 +4,7 @@ description: "Compare the 16 best CRMs for electricians in 2027, including Morni
 category: best-tools
 date: 2027-02-09
 image: /img/blog/best-crm-for-electricians.webp
-image_alt: "Statue of Midas beside screenshots of ServiceTitan, Jobber and Housecall Pro"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, Jobber, and Housecall Pro"
 team: [midas, cleo]
 list_heading: "16 Best CRMs for Electricians in 2027!"
 entry_label: "Tool"
@@ -220,7 +220,7 @@ entries:
       **Pricing**
 
       - Starter: [Custom pricing, contact sales](https://www.servicefusion.com/pricing), unlimited users
-      - Plus: Custom pricing, adds job photos, inventory and service agreements
+      - Plus: Custom pricing, adds job photos, inventory, and service agreements
       - Pro: Custom pricing, adds eSign documents and a customer portal
       - Annual plans: 15% off month-to-month
     best_for: "Growing electrical companies that plan to add technicians and office staff without paying per seat."
@@ -283,7 +283,7 @@ entries:
       - Custom: [Custom pricing, contact sales](https://www.fieldpulse.com/pricing), billed per seat
       - Office seats: Full access for your office staff
       - Field seats: Lighter access for techs
-      - Optional extras: Operator AI, Chat AI, Engage and fleet tracking
+      - Optional extras: Operator AI, Chat AI, Engage, and fleet tracking
     best_for: "Growing electrical shops that want guided job steps for technicians and an AI assistant for the office."
 
   - name: "Simpro"
@@ -313,8 +313,8 @@ entries:
 
       - Base Plan: [Custom pricing, contact sales](https://www.simprogroup.com/pricing), by office and field team size
       - Billing: Monthly or annual
-      - Setup: One-time fee for onboarding, training and data migration
-      - Add-ons: Takeoffs, Maintenance Planner, GPS fleet tracking and more
+      - Setup: One-time fee for onboarding, training, and data migration
+      - Add-ons: Takeoffs, Maintenance Planner, GPS fleet tracking, and more
     best_for: "Electrical contractors who mix service calls with commercial projects that need tenders and takeoffs."
 
   - name: "ServiceM8"

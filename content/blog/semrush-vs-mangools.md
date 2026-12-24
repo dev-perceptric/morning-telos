@@ -131,7 +131,7 @@ You can also test both with a free plan. Mangools gives you 5 keyword lookups a 
 - Premium: $52.70/month billed yearly or $81/month billed monthly
 - Agency: $97.70/month billed yearly or $141/month billed monthly
 
-![Mangools yearly prices for Basic, Premium and Agency](/img/blog/shots/mangools-pricing.webp)
+![Mangools yearly prices for Basic, Premium, and Agency](/img/blog/shots/mangools-pricing.webp)
 
 **Semrush** ([see its plans](https://www.semrush.com/pricing/seo-ai-search/)):
 

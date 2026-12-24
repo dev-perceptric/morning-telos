@@ -4,7 +4,7 @@ description: "Compare the 15 best AI tools for pest control companies in 2027, f
 category: best-tools
 date: 2027-01-13
 image: /img/blog/best-ai-tools-for-pest-control.webp
-image_alt: "Statue of Midas beside screenshots of RiseLocale, GorillaDesk and PestPac"
+image_alt: "Statue of Midas beside screenshots of RiseLocale, GorillaDesk, and PestPac"
 team: [midas, irene]
 list_heading: "15 Best AI Tools for Pest Control Companies in 2027!"
 entry_label: "Tool"

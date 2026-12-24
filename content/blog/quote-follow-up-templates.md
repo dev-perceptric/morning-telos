@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Your AI team at Morning Telos"
   title: "AI sales rep for quote follow-ups"
-  text: "Midas follows up on every open quote from your own inbox: first on day 3, then on day 7 and day 14. When a customer replies, he stops and tells you."
+  text: "Midas follows up on every open quote from your own inbox: on days 3, 7, and 14. When a customer replies, he stops and tells you."
   points:
     - "Follow-ups on every open quote"
     - "Stops as soon as the customer replies"

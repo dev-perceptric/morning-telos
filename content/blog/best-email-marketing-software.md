@@ -4,7 +4,7 @@ description: "Compare the 11 best email marketing software options for 2027, inc
 category: best-tools
 date: 2027-03-08
 image: /img/blog/best-email-marketing-software.webp
-image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia and Klaviyo"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Claritia, and Klaviyo"
 team: [cyrus, midas]
 list_heading: "11 Best Email Marketing Software in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 14 best review management tools for chiropractors in 2
 category: best-tools
 date: 2027-02-24
 image: /img/blog/best-review-management-for-chiropractors.webp
-image_alt: "Statue of Irene beside screenshots of ChiroTouch, SKED and Aloha"
+image_alt: "Statue of Irene beside screenshots of ChiroTouch, SKED, and Aloha"
 team: [irene, cyrus]
 list_heading: "14 Best Review Tools for Chiropractors in 2027!"
 entry_label: "Tool"

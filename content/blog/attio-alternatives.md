@@ -4,7 +4,7 @@ description: "Compare the 14 best Attio alternatives for 2027 by price, features
 category: alternatives
 date: 2026-12-23
 image: /img/blog/attio-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Clarify"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Clarify"
 team: [midas, alexander]
 list_heading: "14 Best Attio Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page showing AI employees for social media, SEO, email and automations (example data)"
+    shot_alt: "Morning Telos Team page showing AI employees for social media, SEO, email, and automations (example data)"
     known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Founders without a sales team"
     price_short: "From $49/month"

@@ -4,7 +4,7 @@ description: "Compare the 16 best competitor analysis tools in 2027, including M
 category: best-tools
 date: 2027-02-14
 image: /img/blog/best-competitor-analysis-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Ahrefs"
 team: [theseus, alexander]
 list_heading: "16 Best Competitor Analysis Tools in 2027!"
 entry_label: "Tool"
@@ -161,7 +161,7 @@ entries:
 
       - Competitive Intelligence: [$125/month billed annually](https://www.similarweb.com/packages/web/) or $199/month billed monthly
       - With SEO and AEO: $333/month billed annually or $399/month billed monthly
-      - With SEO, AEO and Ads: $542/month billed annually or $649/month billed monthly
+      - With SEO, AEO, and Ads: $542/month billed annually or $649/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Teams comparing whole markets, new regions, or fast-growing online competitors."
 

@@ -4,7 +4,7 @@ description: "Compare the 15 best review management tools for dermatologists in 
 category: best-tools
 date: 2027-04-06
 image: /img/blog/best-review-management-for-dermatologists.webp
-image_alt: "Statue of Theseus beside screenshots of rater8, RepuGen and Swell"
+image_alt: "Statue of Theseus beside screenshots of rater8, RepuGen, and Swell"
 team: [theseus, leo, irene]
 list_heading: "15 Best Review Tools for Dermatologists in 2027!"
 entry_label: "Tool"
@@ -181,7 +181,7 @@ entries:
 
       **Pricing**
 
-      - Standard, Amplify and Catalyst: [Custom quote](https://www.patientnow.com/pricing)
+      - Standard, Amplify, and Catalyst: [Custom quote](https://www.patientnow.com/pricing)
     best_for: "Dermatologists who grow mainly through cosmetic patients."
 
   - name: "Tebra"
@@ -322,7 +322,7 @@ entries:
 
       **Pricing**
 
-      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
+      - Jay (reviews, listings, and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
       - Myna (front desk): Custom pricing per location
       - Robin (customer feedback): Custom pricing per location
     best_for: "Growing dermatology networks with a marketing lead."

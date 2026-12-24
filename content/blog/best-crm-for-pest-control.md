@@ -4,7 +4,7 @@ description: "Compare the 15 best CRMs for pest control companies in 2027, inclu
 category: best-tools
 date: 2027-01-14
 image: /img/blog/best-crm-for-pest-control.webp
-image_alt: "Statue of Midas beside screenshots of PestPac, FieldRoutes and GorillaDesk"
+image_alt: "Statue of Midas beside screenshots of PestPac, FieldRoutes, and GorillaDesk"
 team: [midas, cleo]
 list_heading: "15 Best CRMs for Pest Control Companies in 2027!"
 entry_label: "Tool"

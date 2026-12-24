@@ -4,7 +4,7 @@ description: "Compare the 16 best social media tools for pool service companies 
 category: best-tools
 date: 2027-03-14
 image: /img/blog/best-social-media-tools-for-pool-service.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and SocialBee"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and SocialBee"
 team: [leo, irene, cyrus]
 list_heading: "16 Best Social Media Tools for Pool Service Companies in 2027!"
 entry_label: "Tool"
@@ -402,7 +402,7 @@ entries:
       **Pricing**
 
       - Profile: [Free](https://business.google.com/us/business-profile/)
-      - Posts, photos and reviews: Included
+      - Posts, photos, and reviews: Included
     best_for: "All pool companies, especially those that offer repairs and green pool cleanups."
 
   - name: "Meta Business Suite"

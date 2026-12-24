@@ -102,7 +102,7 @@ The commitment differs too. Copilot's business plans run for a year and renew au
 
 ### All plans and prices
 
-![Claude pricing page with Free, Pro, Max and Ultra](/img/blog/shots/claude-pricing.webp)
+![Claude pricing page with Free, Pro, Max, and Ultra](/img/blog/shots/claude-pricing.webp)
 
 **Claude**
 

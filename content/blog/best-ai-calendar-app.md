@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page with a week view of briefings, follow-ups and reports (example data)"
+    shot_alt: "Morning Telos Routines page with a week view of briefings, follow-ups, and reports (example data)"
     known_for: "AI employees that work with your calendar"
     best_for_short: "Owners who want help with bookings and tasks"
     price_short: "From $49/month"

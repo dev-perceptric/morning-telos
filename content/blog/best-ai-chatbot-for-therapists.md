@@ -4,7 +4,7 @@ description: "Compare the 11 best AI chatbots for therapists in 2027 for clinica
 category: best-tools
 date: 2027-03-18
 image: /img/blog/best-ai-chatbot-for-therapists.webp
-image_alt: "Statue of Theseus beside screenshots of MagpieReply, BastionGPT and Upheal"
+image_alt: "Statue of Theseus beside screenshots of MagpieReply, BastionGPT, and Upheal"
 team: [theseus, leo]
 list_heading: "11 Best AI Chatbots for Therapists in 2027!"
 entry_label: "Tool"

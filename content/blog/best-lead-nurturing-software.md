@@ -4,7 +4,7 @@ description: "Compare the 12 best lead nurturing software tools in 2027 by price
 category: best-tools
 date: 2027-03-29
 image: /img/blog/best-lead-nurturing-software.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Claritia and ActiveCampaign"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Claritia, and ActiveCampaign"
 team: [midas, cyrus]
 list_heading: "12 Best Lead Nurturing Tools in 2027!"
 entry_label: "Tool"

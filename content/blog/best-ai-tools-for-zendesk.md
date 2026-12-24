@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for Zendesk in 2027, including Mornin
 category: best-tools
 date: 2027-01-16
 image: /img/blog/best-ai-tools-for-zendesk.webp
-image_alt: "Statue of Irene beside screenshots of Zendesk AI, Fin and eesel AI"
+image_alt: "Statue of Irene beside screenshots of Zendesk AI, Fin, and eesel AI"
 team: [irene, alexander]
 list_heading: "16 Best AI Tools for Zendesk Users in 2027!"
 entry_label: "Tool"

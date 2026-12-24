@@ -4,7 +4,7 @@ description: "Compare the 15 best Mangools alternatives in 2027 to replace KWFin
 category: alternatives
 date: 2027-02-03
 image: /img/blog/mangools-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Ahrefs, Arrowsterr and Semrush"
+image_alt: "Statue of Theseus beside screenshots of Ahrefs, Arrowsterr, and Semrush"
 team: [theseus, alexander]
 list_heading: "15 Best Mangools Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus, the AI SEO specialist in Morning Telos, sharing topics and rankings in chat (example data)"
+    shot_alt: "Theseus, the AI SEO specialist in Morning Telos, sharing topics, and rankings in chat (example data)"
     known_for: "Keyword research with a content plan"
     best_for_short: "Owners who want research done for them"
     price_short: "From $49/month"
@@ -190,7 +190,7 @@ entries:
 
       **Pricing**
 
-      - Free tools: $0 for Keyword Explorer, Link Explorer and MozBar
+      - Free tools: $0 for Keyword Explorer, Link Explorer, and MozBar
       - Starter: [$49/month](https://moz.com/products/pro/pricing) for 1 website
       - Standard: $79/month billed yearly or $99/month billed monthly
       - Large: $239/month billed yearly or $299/month billed monthly

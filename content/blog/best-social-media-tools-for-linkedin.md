@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for LinkedIn in 2027, inclu
 category: best-tools
 date: 2027-03-06
 image: /img/blog/best-social-media-tools-for-linkedin.webp
-image_alt: "Statue of Leo beside screenshots of Taplio, Capybaroar and LinkedIn's own tools"
+image_alt: "Statue of Leo beside screenshots of Taplio, Capybaroar, and LinkedIn's own tools"
 team: [leo, midas]
 list_heading: "11 Best Social Media Tools for LinkedIn Users in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best X (Twitter) schedulers in 2027, including Morn
 category: best-tools
 date: 2027-01-04
 image: /img/blog/best-twitter-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and Typefully"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and Typefully"
 team: [leo, cyrus]
 list_heading: "11 Best X (Twitter) Schedulers in 2027!"
 entry_label: "Tool"

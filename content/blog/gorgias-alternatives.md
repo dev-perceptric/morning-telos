@@ -4,7 +4,7 @@ description: "Compare the 16 best Gorgias alternatives in 2027 for online stores
 category: alternatives
 date: 2027-01-09
 image: /img/blog/gorgias-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply and Re:amaze"
+image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply, and Re:amaze"
 team: [irene, cyrus]
 list_heading: "16 Best Gorgias Alternatives in 2027!"
 entry_label: "Tool"

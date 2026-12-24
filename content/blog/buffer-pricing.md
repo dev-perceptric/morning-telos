@@ -46,7 +46,7 @@ It also covers extra costs, ways to lower your bill, and how Buffer's prices com
 | Essentials | $6/month per channel | $5/month per channel | 1 | One person running several accounts |
 | Team | $12/month per channel | $10/month per channel | Unlimited | Two or more people sharing the work |
 
-![Buffer pricing page with the Free, Essentials and Team plans](/img/blog/shots/buffer-plans.webp)
+![Buffer pricing page with the Free, Essentials, and Team plans](/img/blog/shots/buffer-plans.webp)
 
 A channel is one social account. Your Instagram profile is one, your Facebook page is another, and your Google Business Profile is a third. Two Instagram accounts count as two channels.
 

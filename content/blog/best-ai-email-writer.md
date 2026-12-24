@@ -4,7 +4,7 @@ description: "Compare the 15 best AI email writers in 2027, including Morning Te
 category: best-tools
 date: 2027-03-14
 image: /img/blog/best-ai-email-writer.webp
-image_alt: "Statue of Cyrus beside screenshots of ChatGPT, Claritia and Claude"
+image_alt: "Statue of Cyrus beside screenshots of ChatGPT, Claritia, and Claude"
 team: [cyrus, irene]
 list_heading: "15 Best AI Email Writers in 2027!"
 entry_label: "Tool"

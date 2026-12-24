@@ -136,7 +136,7 @@ Relevance AI builds approvals into its agents. An agent can ask a person for a d
 
 ## Security and Support
 
-Relevance AI holds SOC 2 Type II and meets GDPR rules. It encrypts data in transit with TLS 1.2+ and at rest with AES-256. At sign-up, you choose to store your data in the US, the EU (London), or Australia, and you can't move it later. Your data isn't used to train models, and deletion happens within 60 days. Support runs 9am to 5pm Sydney time on weekdays. Expect a first answer within 3 business days on Pro, 2 on Team, or 1 on Enterprise. The [Relevance AI review](/blog/relevance-ai-review/) covers its plans and support in full.
+Relevance AI holds SOC 2 Type II and meets GDPR rules. It encrypts data in transit with TLS 1.2+ and at rest with AES-256. At sign-up, you choose to store your data in the US, the EU/UK region (hosted in London), or Australia, and you can't move it later. Your data isn't used to train models, and deletion happens within 60 days. Support runs 9am to 5pm Sydney time on weekdays. Expect a first answer within 3 business days on Pro, 2 on Team, or 1 on Enterprise. The [Relevance AI review](/blog/relevance-ai-review/) covers its plans and support in full.
 
 Sintra AI doesn't train models on your data, and it encrypts chats in transit and at rest. It offers a GDPR data export on request, publishes a Data Processing Agreement, and deletes data within 30 days of a request. Data is processed in the United States and in the countries of its AI providers, which include OpenAI, Google, and Anthropic. Sintra offers 24/7 live chat in the app, plus email at help@sintra.ai and a help center with about 120 articles.
 

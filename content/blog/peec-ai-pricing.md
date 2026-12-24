@@ -20,7 +20,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Track the 15 questions that matter most"
-  text: "Give Theseus the questions your best customers ask. He checks the AI answers daily and tells you which gap to work on first."
+  text: "Give Theseus the questions your best customers ask. He checks the AI answers and tells you which gap to work on first."
   points:
     - "15 questions a day on Starter, 40 on Pro"
     - "A clear next step for each gap"
@@ -47,7 +47,7 @@ It also covers add-on fees, agency plans, four sample bills, and how Peec's pric
 | Advanced | $495 | 350 | 5 | 3 | 1,000 |
 | Enterprise | Custom, billed yearly | Unlimited | Unlimited | Unlimited | Custom |
 
-![Peec AI pricing for brands with Starter, Pro, Advanced and Enterprise](/img/blog/shots/peec-ai-pricing-2027.webp)
+![Peec AI pricing for brands with Starter, Pro, Advanced, and Enterprise](/img/blog/shots/peec-ai-pricing-2027.webp)
 
 A project is one brand or website. A model is one AI tool, such as ChatGPT or Gemini. Peec asks each of your prompts on each of your models once a day.
 
@@ -100,7 +100,7 @@ Agencies buy credits instead of prompts. One prompt on one model for one day use
 | Scale | $795 | $675/month | 65,000 |
 | Comprehensive | Custom | Custom | Custom |
 
-![Peec AI agency pricing with Essential, Growth, Scale and Comprehensive](/img/blog/shots/peec-ai-agency-pricing.webp)
+![Peec AI agency pricing with Essential, Growth, Scale, and Comprehensive](/img/blog/shots/peec-ai-agency-pricing.webp)
 
 You can also raise the credits inside a plan. For example, Scale costs $1,195/month at 85,000 credits. Client logins are free, and so are short pitch projects that run for 7 days, which let you show a prospect their current AI visibility before they sign.
 

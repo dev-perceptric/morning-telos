@@ -4,7 +4,7 @@ description: "Compare the 11 best AI employees for small business in 2027, from 
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-employees-for-small-business.webp
-image_alt: "Statue of Alexander beside screenshots of Sintra AI, Marblism and Lindy"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Marblism, and Lindy"
 team: [alexander, leo]
 list_heading: "11 Best AI Employees for Small Business in 2027!"
 entry_label: "Tool"
@@ -343,7 +343,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps and 1 AI agent
+      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps, and 1 AI agent
       - Starter: $6/month billed yearly, 3 users included
       - Pro: $10/month billed yearly, 10 users included
       - Enterprise: Custom pricing, contact sales

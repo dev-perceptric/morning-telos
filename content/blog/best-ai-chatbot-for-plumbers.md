@@ -4,7 +4,7 @@ description: "Compare the 14 best AI chatbots for plumbers in 2027, from Morning
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-chatbot-for-plumbers.webp
-image_alt: "Statue of Irene beside screenshots of Tidio, Intercom and Chatbase"
+image_alt: "Statue of Irene beside screenshots of Tidio, Intercom, and Chatbase"
 team: [irene, midas]
 list_heading: "14 Best AI Chatbots for Plumbers in 2027!"
 entry_label: "Tool"
@@ -189,7 +189,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Plumbing brands with several locations that want chat, reviews, and listings in one dashboard."

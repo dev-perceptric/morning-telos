@@ -4,7 +4,7 @@ description: "Compare the 16 best marketing software tools for small business in
 category: best-tools
 date: 2027-03-09
 image: /img/blog/best-marketing-software-for-small-business.webp
-image_alt: "Statue of Leo beside screenshots of HubSpot, Mailchimp and Canva"
+image_alt: "Statue of Leo beside screenshots of HubSpot, Mailchimp, and Canva"
 team: [leo, cyrus]
 list_heading: "16 Best Marketing Software for Small Business in 2027!"
 entry_label: "Tool"
@@ -130,7 +130,7 @@ entries:
 
       - Free: [$0](https://www.canva.com/pricing/) for every individual
       - Pro: See the plans page for today's price; adds premium templates and 10x the AI use of Free
-      - Business: Adds a shared team workspace, Canva Grow for ads and 20x the AI use of Free
+      - Business: Adds a shared team workspace, Canva Grow for ads, and 20x the AI use of Free
       - Enterprise: Custom pricing, contact sales
     best_for: "Owners and small teams that design their own posts, flyers, and short videos and want consistent branding."
 

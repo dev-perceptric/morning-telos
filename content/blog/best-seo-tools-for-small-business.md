@@ -4,7 +4,7 @@ description: "The 11 best SEO tools for small business in 2027, including Mornin
 category: best-tools
 date: 2027-01-13
 image: /img/blog/best-seo-tools-for-small-business.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Ubersuggest and Mangools"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Ubersuggest, and Mangools"
 team: [theseus, archon]
 list_heading: "11 Best SEO Tools for Small Business in 2027!"
 entry_label: "Tool"
@@ -201,14 +201,14 @@ entries:
     best_for_short: "Single-location shops"
     price_short: "$39/month"
     body: |
-      [Localo](https://localo.com/) is a local SEO tool that gives owners clear tasks for improving their Google Business Profile. It compares your profile with nearby competitors and lists a few tasks each week, with the aim of raising your position on Google Maps over time. It can also draft Google posts and warn you if someone edits your profile. It takes little time to learn, but it does less for your website.
+      [Localo](https://localo.com/) is a local SEO tool that gives owners clear tasks for improving their Google Business Profile. It compares your profile with nearby competitors and lists a few tasks each week, with the aim of raising your position on Google Maps over time. It can also draft Google posts and reverse unwanted edits to your profile. It takes little time to learn, but it does less for your website.
 
       **Pros**
 
       - A short task list each week
       - Compares you with nearby competitors
       - Drafts posts for your profile
-      - Alerts you to unexpected edits
+      - Catches and reverses unwanted edits
       - 14-day free trial, no card to start
 
       **Cons**

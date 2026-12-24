@@ -4,7 +4,7 @@ description: "Compare the 11 best Marblism alternatives in 2027, from Morning Te
 category: alternatives
 date: 2027-01-23
 image: /img/blog/marblism-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of Sintra AI, Lindy and Motion"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Lindy, and Motion"
 team: [alexander, midas]
 list_heading: "11 Best Marblism Alternatives in 2027!"
 entry_label: "Tool"
@@ -282,7 +282,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps and 1 AI agent
+      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps, and 1 AI agent
       - Starter: $6/month billed yearly, 3 users included
       - Pro: $10/month billed yearly, 10 users included
       - Enterprise: Custom pricing, contact sales

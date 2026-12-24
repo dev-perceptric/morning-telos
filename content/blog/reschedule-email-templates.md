@@ -1,27 +1,27 @@
 ---
 title: "30+ Reschedule Email Templates (Copy & Paste)"
-description: "Copy-and-paste reschedule emails for when you need to move a visit, when a client asks for a new time, same-day changes, repeat reschedules and meetings."
+description: "Copy and paste 38 reschedule email templates for moving a visit, answering client requests, same-day changes, repeat reschedules, and business meetings."
 category: templates
 date: 2027-04-14
 image: /img/blog/reschedule-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
-  title: "Moving appointments by hand?"
-  text: "Every reschedule means checking the calendar, writing to the client and updating the invite. Your AI team can find the new time and draft the email."
+  title: "Rescheduling appointments by hand?"
+  text: "Every reschedule means checking the calendar, writing to the client, and updating the invite. Your AI team can find the new time and draft the email."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "Reschedules, drafted for you"
-  text: "Cleo looks for a free slot in your calendar and writes the updated invite. Irene answers reschedule requests that land in your support inbox."
+  title: "Reschedule emails drafted for you"
+  text: "Cleo finds a free slot in your calendar and writes the updated invite. Irene answers reschedule requests that arrive in your support inbox."
   points:
-    - "New times pulled from your calendar"
-    - "Never books over another meeting"
+    - "New times taken from your calendar"
+    - "Never double-books a meeting"
     - "Sent from the inbox you already use"
     - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Finding a new slot is the slow part of any reschedule. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) looks at your Google Calendar or Calendly, picks open times and drafts the email."
+promo: "Finding a new time is often the slowest part of a reschedule. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) checks your Google Calendar or Calendly, picks open times, and drafts the email."
 templates:
   you_move:
     - title: "Move to another day this week"
@@ -444,31 +444,31 @@ templates:
         [Your name]
 faqs:
   - q: "How do you politely ask to reschedule by email?"
-    a: "Say sorry once, give a short reason if you can, and offer two or three new times. Make it easy to say yes with a one-word reply or a booking link."
+    a: "Apologize once, give a short reason if you can, and offer two or three new times. Let the client confirm with a one-word reply or a booking link. Name the old date and time in the subject or first line, so it's clear which appointment is moving."
   - q: "How far ahead should a business reschedule a client?"
-    a: "Give at least a day for most appointments, and more for big jobs. If it has to be same day, email as soon as you know and offer the earliest open slot."
+    a: "Give at least a day's notice for most appointments, and more for big jobs. If the change has to be the same day, email as soon as you know and offer the earliest open slot."
   - q: "What should a reschedule confirmation email include?"
-    a: "The new date and time, the place or video link, who they'll see and a note that the old time is cancelled. Put the new date in the subject line."
+    a: "A reschedule confirmation should include the new date and time, the place or video link, who the client will see, and a note that the old time is cancelled. Put the new date in the subject line."
   - q: "What if a client keeps rescheduling?"
-    a: "Stay kind, but ask them for times they're sure about. Some businesses ask for a deposit after repeat changes. Write that rule down and apply it to everyone."
+    a: "Stay polite, and ask them for times they're sure about. Some businesses ask for a deposit after repeat changes. Write that rule down and apply it to everyone."
   - q: "Can AI handle reschedule emails for me?"
-    a: "It can draft them. Cleo, the Morning Telos scheduling teammate, picks free slots from your calendar and writes the updated invite. Irene drafts replies to reschedule requests in your support inbox."
+    a: "Yes, AI can draft them. In Morning Telos, Cleo, who handles scheduling, picks free slots from your calendar and writes the updated invite. Irene, who handles customer support, drafts replies to reschedule requests in your support inbox."
 ---
 
-> **Short answer:** A good reschedule email says sorry once, names the old time, offers two or three new times and makes it easy to pick one. For example: "Hi [Name], something came up and your [Date] visit has to move. I have [Day] at [Time] or [Day] at [Time] open. Which is better for you?"
+> **Short answer:** A good reschedule email apologizes once, names the old time, offers two or three new times, and makes it easy to pick one. For example: "Hi [Name], something came up and your [Date] visit has to move. I have [Day] at [Time] or [Day] at [Time] open. Which is better for you?"
 
-Plans change on both sides. A job runs long, a tech wakes up with the flu, or a customer's week goes sideways. The way you handle the change decides whether the appointment happens at all.
+Reschedule email templates help you move an appointment without losing the booking. Changes happen on both sides, when a job runs long, an employee is sick, or a customer's plans change. A quick message with specific new times makes it more likely that the appointment still happens.
 
-These templates are for any business that books time with people: clinics, salons, trades, consultants, coaches and agents. They also cover the meetings you set up with suppliers, partners and job candidates.
+These templates are for any business that books time with people: clinics, salons, trades, consultants, coaches, and agents. They also cover meetings with suppliers, partners, and job candidates.
 
-There are 38 reschedule email templates below, in 8 groups. You'll find emails for when you need to move a visit, when a client asks, when you're the one asking someone else, confirmations, same-day changes, repeat reschedules, business meetings and versions by industry.
+Below are 38 reschedule email templates in 8 groups. They cover visits you need to move, client requests, requests to other people, confirmations, same-day changes, repeat reschedules, business meetings, and versions by industry.
 
 ## What Makes a Good Reschedule Email?
 
-- **The old time up front:** name the date and time that's moving in the subject or first line, so nobody is confused.
-- **Real options:** offer two or three specific times. "When are you free?" starts a long back-and-forth.
+- **The old time first:** name the date and time that's moving in the subject or first line, so nobody is confused.
+- **Specific options:** offer two or three times. "When are you free?" leads to more emails.
 - **A one-word reply:** ask them to reply with the time they want, or send a booking link.
-- **One short apology:** when your business caused the change, say sorry once and move on to the fix.
+- **One short apology:** when your business caused the change, apologize once, then offer the new times.
 - **A clear confirmation:** once the new time is set, send the full details in a separate email.
 - **The same rules for everyone:** if you charge a fee or ask for a deposit, apply it the same way each time.
 
@@ -478,13 +478,13 @@ Change anything in [brackets] to fit your business. [Link] is your booking page 
 
 ### When You Need to Move a Client
 
-Put the new options in the very first email. If you have to call the visit off with no new date, use these [appointment cancellation email templates](/blog/appointment-cancellation-email-templates/) instead.
+Put the new options in the first email. If you have to cancel the visit with no new date, use these [appointment cancellation email templates](/blog/appointment-cancellation-email-templates/) instead.
 
 [[TPL you_move]]
 
 ### When a Client Asks to Reschedule
 
-Reply fast. The sooner you answer, the more open slots you can offer.
+Reply quickly. The sooner you answer, the more open slots you can offer.
 
 [[TPL client_asks]]
 
@@ -498,25 +498,25 @@ Use these when you need to move a meeting someone else set up, or one with a bus
 
 ### Confirming the New Time
 
-A clear confirmation stops people from showing up at the old time.
+A clear confirmation helps prevent people from arriving at the old time.
 
 [[TPL confirm]]
 
 ### Same-Day Changes
 
-Keep these short. People read them on the go.
+Keep these short, because people often read them on a phone.
 
-Plenty of same-day changes come in by phone, often while you're busy with someone else. For a salon or a repair crew, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=reschedule-email-templates), from the team behind Morning Telos, picks up day and night. It can book the caller and text a confirmation, so a missed call doesn't turn into an empty slot.
+Many same-day changes come in by phone while you're busy with another customer. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=reschedule-email-templates), from the team behind Morning Telos, answers calls day and night for businesses such as salons and repair crews. It can book the caller and text a confirmation, so a missed call doesn't become an empty slot.
 
 [[TPL same_day]]
 
-### Clients Who Reschedule Again and Again
+### Clients Who Reschedule Repeatedly
 
-Most repeat reschedules come from busy weeks. Stay kind, and ask for a time they can commit to. If a client never shows up, these [no-show follow-up email templates](/blog/no-show-follow-up-email-templates/) fit better.
+Most repeat reschedules happen because clients are busy. Stay polite, and ask for a time they can commit to. If a client never shows up, these [no-show follow-up email templates](/blog/no-show-follow-up-email-templates/) fit better.
 
 [[TPL repeat]]
 
-### Sales Calls, Interviews and Meetings
+### Sales Calls, Interviews, and Meetings
 
 [[TPL meetings]]
 
@@ -524,11 +524,11 @@ Most repeat reschedules come from busy weeks. Stay kind, and ask for a time they
 
 [[TPL industry]]
 
-## Which AI Employee Handles Reschedules
+## Which AI Employee Handles Reschedule Emails
 
-Cleo is the Morning Telos teammate for forms and scheduling. Ask her in chat to move a meeting, and she checks your Google Calendar or Calendly for open times, then drafts the email and the new invite from your Gmail or Outlook. She never books over another meeting.
+Cleo is the Morning Telos AI employee for forms and scheduling. Ask her in chat to move a meeting, and she checks your Google Calendar or Calendly for open times, then drafts the email and the new invite from your Gmail or Outlook. She never double-books.
 
-When a customer writes in asking for a new time, [Irene](/ai-employees/ai-customer-support/), who handles customer support, writes a reply in Gmail, Outlook, Zendesk or Help Scout.
+When a customer emails to ask for a new time, [Irene](/ai-employees/ai-customer-support/), who handles customer support, writes a reply in Gmail, Outlook, Zendesk, or Help Scout.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -543,21 +543,21 @@ When a customer writes in asking for a new time, [Irene](/ai-employees/ai-custom
 | The new time is agreed | Right away | Confirming the New Time |
 | The new time is coming up | The day before | Confirming the New Time |
 | You're running late today | The moment you know | Same-Day Changes |
-| A client has moved twice or more | With the next reschedule | Clients Who Reschedule Again and Again |
+| A client has moved twice or more | With the next reschedule | Clients Who Reschedule Repeatedly |
 
-After a rescheduled meeting happens, send a short recap. These [meeting follow-up email templates](/blog/meeting-follow-up-email-templates/) cover what to write.
+After a rescheduled meeting, send a short recap. These [meeting follow-up email templates](/blog/meeting-follow-up-email-templates/) cover what to write.
 
-## Mistakes to Avoid
+## Reschedule Email Mistakes to Avoid
 
-- **Asking "when works for you?"** Offer specific times. It saves three or four emails.
-- **Hiding the change.** Put the new date in the subject line so it stands out in a busy inbox.
-- **Forgetting the calendar.** Update or resend the invite, or the old time stays on their calendar.
-- **Over-explaining.** One short reason is enough. Long stories sound like excuses.
-- **Different rules for different people.** If you have a late-change fee, apply it fairly and say so up front.
+- **Asking "when works for you?"** Offer specific times instead. It saves three or four emails.
+- **Hiding the change.** Put the new date in the subject line so it's easy to see in a busy inbox.
+- **Forgetting the calendar.** Update or resend the invite, or the old time stays on the client's calendar.
+- **Over-explaining.** One short reason is enough. Long explanations can sound like excuses.
+- **Applying rules unevenly.** If you have a late-change fee, apply it the same way each time and tell clients in advance.
 - **No confirmation.** Always send the final details once the new time is set.
 
 [[OFFER]]
 
-## Keep the Booking When Plans Change
+## Reschedule Appointments Without Losing the Booking
 
-A reschedule is a second chance to keep the appointment. Offer real times, confirm clearly and stay kind when it happens again. If you'd like help with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=reschedule-email-templates), and your AI team will draft them. Trades with crews on the road can learn more about Morning Telos for [home services](/solutions/home-services/).
+To keep a booking when plans change, offer specific times, confirm the new one clearly, and stay polite if it happens again. If you'd like help with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=reschedule-email-templates), and your AI team will draft them. Trades with field crews can learn more about Morning Telos for [home services](/solutions/home-services/).

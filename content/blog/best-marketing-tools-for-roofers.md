@@ -4,7 +4,7 @@ description: "Compare the 16 best marketing tools for roofers in 2027, including
 category: best-tools
 date: 2026-12-21
 image: /img/blog/best-marketing-tools-for-roofers.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, Google Local Services Ads and Canva"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Google Local Services Ads, and Canva"
 team: [leo, cyrus]
 list_heading: "16 Best Marketing Tools for Roofers in 2027!"
 entry_label: "Tool"
@@ -95,7 +95,7 @@ entries:
 
       **Pricing**
 
-      - Pay per lead: [Price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, lead type and bidding mode
+      - Pay per lead: [Price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, lead type, and bidding mode
       - Message leads: Usually cheaper than phone leads
       - Repeat contacts: The same customer within 15 days isn't charged again
     best_for: "Roofers who want a verified ad at the top of Google and prefer to pay per lead."
@@ -280,7 +280,7 @@ entries:
 
       **Pricing**
 
-      - Pro: Core CRM, estimates, invoicing and supplier ordering, [request pricing](https://acculynx.com/pricing-request/)
+      - Pro: Core CRM, estimates, invoicing, and supplier ordering, [request pricing](https://acculynx.com/pricing-request/)
       - Elite: Adds custom workflows, multiple locations and permit tracking, custom pricing
       - Billing: Monthly subscription option with no contract
     best_for: "Roofing companies that want one roofing-specific system and reports on which marketing brings in profitable jobs."
@@ -372,7 +372,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing companies with several offices that want reviews, listings, and chat priced per location."

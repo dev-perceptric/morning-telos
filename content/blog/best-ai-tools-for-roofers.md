@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for roofers in 2027, including Roofr,
 category: best-tools
 date: 2027-03-11
 image: /img/blog/best-ai-tools-for-roofers.webp
-image_alt: "Statue of Alexander beside screenshots of Roofr, Hover and CompanyCam"
+image_alt: "Statue of Alexander beside screenshots of Roofr, Hover, and CompanyCam"
 team: [alexander, midas]
 list_heading: "16 Best AI Tools for Roofers in 2027!"
 entry_label: "Tool"
@@ -159,7 +159,7 @@ entries:
 
       **Pricing**
 
-      - Pro: [Custom pricing, contact sales](https://acculynx.com/pricing-request/), with the core CRM, estimates and supplier ordering
+      - Pro: [Custom pricing, contact sales](https://acculynx.com/pricing-request/), with the core CRM, estimates, and supplier ordering
       - Elite: Custom pricing, adds a production calendar plus supplement and permit tracking
       - Billing: Monthly option with no contract
     best_for: "Roofing companies with sales reps that want AI lead scoring inside a roofing CRM."
@@ -222,7 +222,7 @@ entries:
 
       - Custom: [Custom pricing, contact sales](https://www.zuper.co/)
       - Demo: Schedule a demo to get a quote
-      - Other products: Zuper Pay, Zuper Fleet and Zuper Connect
+      - Other products: Zuper Pay, Zuper Fleet, and Zuper Connect
     best_for: "Growing roofing and exterior contractors who want AI agents for calls, field notes, quotes, and dispatch."
 
   - name: "ServiceTitan"
@@ -435,7 +435,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Roofing brands with several offices that want AI to help manage reviews, listings, and messaging."
@@ -498,7 +498,7 @@ entries:
 
       - Custom: [Custom pricing, contact sales](https://www.avoca.ai/)
       - Demo: Book a demo or talk to its AI
-      - Products: Voice, text and chat agents, plus Coach
+      - Products: Voice, text, and chat agents, plus Coach
     best_for: "Larger roofing companies on ServiceTitan that want AI to answer and book every call, text, and chat."
 faqs:
   - q: "What is an AI tool for roofers?"

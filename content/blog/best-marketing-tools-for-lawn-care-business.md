@@ -4,7 +4,7 @@ description: "Compare the 12 best marketing tools for a lawn care business in 20
 category: best-tools
 date: 2027-02-06
 image: /img/blog/best-marketing-tools-for-lawn-care-business.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, Capybaroar and Jobber"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Capybaroar, and Jobber"
 team: [leo, cyrus]
 list_heading: "12 Best Marketing Tools for Lawn Care Businesses in 2027!"
 entry_label: "Tool"

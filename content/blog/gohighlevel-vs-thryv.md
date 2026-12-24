@@ -142,7 +142,7 @@ Morning Telos gives a small business 8 AI employees who do marketing, sales, and
 
 Morning Telos has clear limits. It doesn't text, answer calls, or send missed call text-backs. It doesn't take payments, send invoices, or manage listings, and it doesn't post to Google Business Profile. GoHighLevel or Thryv covers those needs better. Morning Telos fits if you want the follow-up and marketing done for you. Plans start at $49/month after a 14-day free trial with no card.
 
-You also need a plan for missed calls. These after-hours voicemail scripts give you a message to use until you can call back.
+You also need a plan for missed calls. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) give you a message to use until you can call back.
 
 ## GoHighLevel or Thryv: Which Should You Choose?
 

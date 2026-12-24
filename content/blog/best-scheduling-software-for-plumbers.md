@@ -4,7 +4,7 @@ description: "Compare the 11 best scheduling software for plumbers in 2027, incl
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-scheduling-software-for-plumbers.webp
-image_alt: "Statue of Cleo beside screenshots of Housecall Pro, Jobber and ServiceTitan"
+image_alt: "Statue of Cleo beside screenshots of Housecall Pro, Jobber, and ServiceTitan"
 team: [cleo, midas]
 list_heading: "11 Best Scheduling Software for Plumbers in 2027!"
 entry_label: "Tool"
@@ -128,7 +128,7 @@ entries:
 
       **Pricing**
 
-      - Core: [Custom pricing, contact sales](https://www.servicetitan.com/pricing), with scheduling, dispatch and call booking
+      - Core: [Custom pricing, contact sales](https://www.servicetitan.com/pricing), with scheduling, dispatch, and call booking
       - Demand AI: Custom pricing, adds online scheduling and smart dispatching
       - Field AI: Custom pricing, adds AI estimates and AI job prep
       - MAX: Custom pricing, adds AI payment collections and owner analytics
@@ -162,7 +162,7 @@ entries:
       - Free trial: 7 days, no card needed
       - Standard: [Custom pricing, contact sales](https://www.workiz.com/pricing-plans/), with 5 automations
       - Pro: Custom pricing, adds Genius scheduling and 10 automations
-      - Ultimate: Custom pricing, adds service plans, inventory and 30 automations
+      - Ultimate: Custom pricing, adds service plans, inventory, and 30 automations
     best_for: "Plumbing shops that want drag-and-drop dispatch, online booking, and AI phone help in one app."
 
   - name: "ServiceM8"
@@ -224,7 +224,7 @@ entries:
       - Free trial: None, but a demo built around your trade
       - Plans: [Custom pricing, contact sales](https://www.fieldpulse.com/pricing), priced by seat
       - Seats: full-access office seats and lighter field seats
-      - Premium products: Operator AI, Fleet Tracking, Engage and more
+      - Premium products: Operator AI, Fleet Tracking, Engage, and more
     best_for: "Growing plumbing businesses that want an AI dispatcher for night calls and a booking portal for customers."
 
   - name: "Kickserv"

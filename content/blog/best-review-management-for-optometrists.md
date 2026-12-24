@@ -4,7 +4,7 @@ description: "Compare the 14 best review management tools for optometrists in 20
 category: best-tools
 date: 2027-03-22
 image: /img/blog/best-review-management-for-optometrists.webp
-image_alt: "Statue of Leo beside screenshots of Weave, RevolutionEHR and EyeCarePro"
+image_alt: "Statue of Leo beside screenshots of Weave, RevolutionEHR, and EyeCarePro"
 team: [leo, irene, theseus]
 list_heading: "14 Best Review Tools for Optometrists in 2027!"
 entry_label: "Tool"
@@ -67,8 +67,8 @@ entries:
       **Pricing**
 
       - Base plan: [From $199/month](https://www.getweave.com/pricing/)
-      - Attract bundle: Add $149/month for reviews, email marketing and bulk texting
-      - Coordinate bundle: Add $149/month for online scheduling, forms and reminders
+      - Attract bundle: Add $149/month for reviews, email marketing, and bulk texting
+      - Coordinate bundle: Add $149/month for online scheduling, forms, and reminders
     best_for: "Optometry offices that want pickup texts, phones, and review requests from one company."
 
   - name: "RevolutionEHR"
@@ -97,7 +97,7 @@ entries:
       **Pricing**
 
       - Exam-only or optical-only locations: [Starting at $319](https://www.revolutionehr.com/pricing/)
-      - Core, Advanced and Premium: Custom pricing
+      - Core, Advanced, and Premium: Custom pricing
       - Setup and data conversion: One-time fees
     best_for: "Practices already on RevolutionEHR, or those replacing an old system."
 
@@ -215,7 +215,7 @@ entries:
 
       **Pricing**
 
-      - Launch, Build and Scale: [Custom pricing](https://www.doctible.com/plans), book a demo
+      - Launch, Build, and Scale: [Custom pricing](https://www.doctible.com/plans), book a demo
     best_for: "Optometry offices replacing their reminder system that also want more reviews."
 
   - name: "Swell"
@@ -302,7 +302,7 @@ entries:
 
       **Pricing**
 
-      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
+      - Jay (reviews, listings, and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
       - Myna (front desk): Custom pricing per location
       - Robin (customer feedback): Custom pricing per location
     best_for: "Vision groups with a marketing person and several storefronts."

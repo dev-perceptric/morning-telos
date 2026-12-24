@@ -4,7 +4,7 @@ description: "Compare the 16 best Relevance AI alternatives for 2027, from Morni
 category: alternatives
 date: 2027-03-27
 image: /img/blog/relevance-ai-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of Sintra AI, Marblism and Lindy"
+image_alt: "Statue of Alexander beside screenshots of Sintra AI, Marblism, and Lindy"
 team: [alexander, midas]
 list_heading: "16 Best Relevance AI Alternatives in 2027!"
 entry_label: "Tool"
@@ -313,7 +313,7 @@ entries:
       **Pricing**
 
       - Pro: [$37/month](https://www.gumloop.com/pricing), with 20k credits a month
-      - Includes: unlimited agents, seats and teams, plus 1 hosted MCP server
+      - Includes: unlimited agents, seats, and teams, plus 1 hosted MCP server
       - Enterprise: Custom pricing, contact sales
     best_for: "Companies that want to share AI agents across teams and track the spend in one place."
 

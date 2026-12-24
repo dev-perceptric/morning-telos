@@ -4,7 +4,7 @@ description: "Compare the 16 best Sintra AI alternatives in 2027, from Morning T
 category: alternatives
 date: 2027-01-01
 image: /img/blog/sintra-ai-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of Marblism, Lindy and Motion"
+image_alt: "Statue of Alexander beside screenshots of Marblism, Lindy, and Motion"
 team: [alexander, midas]
 list_heading: "16 Best Sintra AI Alternatives in 2027!"
 entry_label: "Tool"
@@ -312,7 +312,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps and 1 AI agent
+      - Free: [$0](https://www.taskade.com/pricing) forever, 2 users, 3 AI apps, and 1 AI agent
       - Starter: $6/month billed annually, 3 users included
       - Pro: $10/month billed annually, 10 users included
       - Enterprise: Custom pricing, contact sales

@@ -4,7 +4,7 @@ description: "Compare the 11 best AI chatbots for customer service in 2027 on an
 category: best-tools
 date: 2026-12-27
 image: /img/blog/best-ai-chatbot-for-customer-service.webp
-image_alt: "Statue of Irene beside screenshots of MagpieReply, Fin and Tidio"
+image_alt: "Statue of Irene beside screenshots of MagpieReply, Fin, and Tidio"
 team: [irene, cleo]
 list_heading: "11 Best AI Chatbots for Customer Service in 2027!"
 entry_label: "Chatbot"

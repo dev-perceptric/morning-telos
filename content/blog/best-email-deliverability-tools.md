@@ -4,7 +4,7 @@ description: "Compare the 14 best email deliverability tools in 2027, including 
 category: best-tools
 date: 2027-03-25
 image: /img/blog/best-email-deliverability-tools.webp
-image_alt: "Statue of Cyrus beside screenshots of Google Postmaster Tools, MXToolbox and Mailgun Optimize"
+image_alt: "Statue of Cyrus beside screenshots of Google Postmaster Tools, MXToolbox, and Mailgun Optimize"
 team: [cyrus, irene]
 list_heading: "14 Best Email Deliverability Tools in 2027!"
 entry_label: "Tool"

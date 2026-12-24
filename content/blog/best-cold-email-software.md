@@ -4,7 +4,7 @@ description: "Compare the 14 best cold email software tools in 2027, with prices
 category: best-tools
 date: 2027-03-24
 image: /img/blog/best-cold-email-software.webp
-image_alt: "Statue of Midas beside screenshots of Omniscient, Instantly and Smartlead"
+image_alt: "Statue of Midas beside screenshots of Omniscient, Instantly, and Smartlead"
 team: [midas, cyrus]
 list_heading: "14 Best Cold Email Software in 2027!"
 entry_label: "Tool"

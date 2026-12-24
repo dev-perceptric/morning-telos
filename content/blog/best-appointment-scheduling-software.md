@@ -4,7 +4,7 @@ description: "Compare the 16 best appointment scheduling software tools in 2027 
 category: best-tools
 date: 2027-03-31
 image: /img/blog/best-appointment-scheduling-software.webp
-image_alt: "Statue of Cleo beside screenshots of Calendly, RiseLocale and Acuity Scheduling"
+image_alt: "Statue of Cleo beside screenshots of Calendly, RiseLocale, and Acuity Scheduling"
 team: [cleo, midas]
 list_heading: "16 Best Appointment Scheduling Software in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-meetings.webp
-    shot_alt: "Morning Telos Meetings page with booking links, upcoming visits and past meetings (example data)"
+    shot_alt: "Morning Telos Meetings page with booking links, upcoming visits, and past meetings (example data)"
     known_for: "AI employees that book for you"
     best_for_short: "Owners who want booking handled"
     price_short: "From $49/month"

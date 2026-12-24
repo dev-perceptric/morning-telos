@@ -690,7 +690,7 @@ Replace the brackets with your own details. [Price] is your actual price or pric
 
 ### Following up on a new lead or inquiry
 
-Reply to new leads the same day if you can, because a fast response matters most at this stage. If leads often call after you close, these after-hours voicemail scripts can help you capture their details.
+Reply to new leads the same day if you can, because a fast response matters most at this stage. If leads often call after you close, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help you capture their details.
 
 [[TPL inquiry]]
 

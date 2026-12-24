@@ -4,7 +4,7 @@ description: "Compare the 14 best AI email assistants in 2027, including Morning
 category: best-tools
 date: 2027-03-16
 image: /img/blog/best-ai-email-assistant.webp
-image_alt: "Statue of Irene beside screenshots of Superhuman, MagpieReply and Fyxer AI"
+image_alt: "Statue of Irene beside screenshots of Superhuman, MagpieReply, and Fyxer AI"
 team: [irene, cyrus]
 list_heading: "14 Best AI Email Assistants in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page showing AI employees for marketing, sales and scheduling (example data)"
+    shot_alt: "Morning Telos Team page showing AI employees for marketing, sales, and scheduling (example data)"
     known_for: "AI employees for customer email"
     best_for_short: "Owners who handle all the email"
     price_short: "From $49/month"

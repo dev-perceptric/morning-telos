@@ -4,7 +4,7 @@ description: "Compare the 16 best SEO content writing tools in 2027 by price, pr
 category: best-tools
 date: 2027-02-03
 image: /img/blog/best-seo-content-writing-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Frase and Koala AI"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Frase, and Koala AI"
 team: [theseus, cyrus]
 list_heading: "16 Best SEO Content Writing Tools in 2027!"
 entry_label: "Tool"

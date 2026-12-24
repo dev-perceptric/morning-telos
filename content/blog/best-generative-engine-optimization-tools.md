@@ -4,7 +4,7 @@ description: "Compare the 16 best generative engine optimization tools in 2027, 
 category: best-tools
 date: 2027-02-04
 image: /img/blog/best-generative-engine-optimization-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Scrunch and AthenaHQ"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Scrunch, and AthenaHQ"
 team: [theseus, irene]
 list_heading: "16 Best Generative Engine Optimization Tools in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best SEO tools for therapists in 2027, including Si
 category: best-tools
 date: 2027-03-21
 image: /img/blog/best-seo-tools-for-therapists.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Google Business Profile"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Google Business Profile"
 team: [theseus, leo]
 list_heading: "11 Best SEO Tools for Therapists in 2027!"
 entry_label: "Tool"

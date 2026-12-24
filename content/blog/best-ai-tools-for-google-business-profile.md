@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for Google Business Profile in 2027, 
 category: best-tools
 date: 2027-01-06
 image: /img/blog/best-ai-tools-for-google-business-profile.webp
-image_alt: "Statue of Theseus beside screenshots of Localo, Paige by Merchynt and Semrush Local"
+image_alt: "Statue of Theseus beside screenshots of Localo, Paige by Merchynt, and Semrush Local"
 team: [theseus, irene]
 list_heading: "12 Best AI Tools for Google Business Profile Users in 2027!"
 entry_label: "Tool"

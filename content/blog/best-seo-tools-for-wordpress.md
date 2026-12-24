@@ -4,7 +4,7 @@ description: "The 12 best SEO tools for WordPress in 2027, from Morning Telos an
 category: best-tools
 date: 2027-04-01
 image: /img/blog/best-seo-tools-for-wordpress.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Yoast SEO and Rank Math"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Yoast SEO, and Rank Math"
 team: [theseus, archon]
 list_heading: "12 Best SEO Tools for WordPress in 2027!"
 entry_label: "Tool"

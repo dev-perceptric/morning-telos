@@ -4,7 +4,7 @@ description: "Compare the 14 best AI marketing agents in 2027, including Morning
 category: best-tools
 date: 2027-03-04
 image: /img/blog/best-ai-marketing-agents.webp
-image_alt: "Statue of Leo beside screenshots of Sintra AI, Relevance AI and Jasper"
+image_alt: "Statue of Leo beside screenshots of Sintra AI, Relevance AI, and Jasper"
 team: [leo, midas]
 list_heading: "14 Best AI Marketing Agents in 2027!"
 entry_label: "Tool"
@@ -221,7 +221,7 @@ entries:
       - Salesforce Foundations: [$0](https://www.salesforce.com/agentforce/pricing/) to get started
       - Agentforce User License: $5/user/month plus Flex Credits
       - Flex Credits: $500 per 100,000 credits, with 20 credits per action
-      - Agentforce add-ons: $150/user/month for Sales, Service or Field Service
+      - Agentforce add-ons: $150/user/month for Sales, Service, or Field Service
     best_for: "Mid-size and larger companies on Salesforce that want agents for leads, meetings, and service."
 
   - name: "Zapier Agents"

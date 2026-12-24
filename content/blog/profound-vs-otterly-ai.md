@@ -16,13 +16,13 @@ faqs:
   - q: "Does Profound or Otterly.AI have a free plan?"
     a: "Neither Profound nor Otterly.AI has a free plan. Otterly.AI gives you a 7-day free trial with 7,440 credits and no credit card, which covers about 60 prompts on 4 engines checked daily. Profound doesn't list a trial, so ask its sales team about a pilot when you request a quote."
   - q: "Which is best for small businesses that need more than AI visibility tracking?"
-    a: "Morning Telos is the better fit for most small businesses that need more than AI visibility tracking. It's an AI team that also covers sales, support, and marketing work. Theseus, its SEO specialist, checks AI answers daily and plans content. If you only want low-cost tracking across many brands and engines, choose Otterly.AI."
+    a: "Morning Telos is the better fit for most small businesses that need more than AI visibility tracking. It's an AI team that also covers sales, support, and marketing work. Theseus, its SEO specialist, tracks AI answers and plans content. If you only want low-cost tracking across many brands and engines, choose Otterly.AI."
 offer:
   kicker: "Morning Telos"
   title: "Track your business in AI answers"
-  text: "Theseus checks what AI chatbots say about your field every day and turns the gaps into a content plan."
+  text: "Theseus checks what AI chatbots say about your field and turns the gaps into a content plan."
   points:
-    - "AI answers checked daily"
+    - "AI answers tracked for you"
     - "Keyword research and rankings"
     - "Pages ranked by value"
     - "14-day free trial, no card"

@@ -4,7 +4,7 @@ description: "Compare the 14 best SEO tools for med spas in 2027, including Morn
 category: best-tools
 date: 2027-03-06
 image: /img/blog/best-seo-tools-for-med-spas.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Google Business Profile"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Google Business Profile"
 team: [theseus, leo]
 list_heading: "14 Best SEO Tools for Med Spas in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Morning Telos view of Theseus with keywords in the top 10, AI mentions and a December content plan to review (example data)"
+    shot_alt: "Morning Telos view of Theseus with keywords in the top 10, AI mentions, and a December content plan to review (example data)"
     known_for: "Treatment research, page plans, and social posts"
     best_for_short: "Small, owner-led med spas"
     price_short: "From $49/month"

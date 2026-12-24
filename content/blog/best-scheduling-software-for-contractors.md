@@ -4,7 +4,7 @@ description: "Compare the 15 best scheduling software for contractors in 2027, i
 category: best-tools
 date: 2027-02-14
 image: /img/blog/best-scheduling-software-for-contractors.webp
-image_alt: "Statue of Cleo beside screenshots of Buildertrend, Procore and JobTread"
+image_alt: "Statue of Cleo beside screenshots of Buildertrend, Procore, and JobTread"
 team: [cleo, midas]
 list_heading: "15 Best Scheduling Software for Contractors in 2027!"
 entry_label: "Tool"

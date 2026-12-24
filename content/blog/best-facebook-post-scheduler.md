@@ -4,7 +4,7 @@ description: "Compare the 16 best Facebook post schedulers in 2027 by price, fea
 category: best-tools
 date: 2026-12-30
 image: /img/blog/best-facebook-post-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Meta Business Suite, Capybaroar and Buffer"
+image_alt: "Statue of Leo beside screenshots of Meta Business Suite, Capybaroar, and Buffer"
 team: [leo, irene]
 list_heading: "16 Best Facebook Post Schedulers in 2027!"
 entry_label: "Tool"

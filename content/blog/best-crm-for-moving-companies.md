@@ -4,7 +4,7 @@ description: "Compare the 16 best CRMs for moving companies in 2027, including M
 category: best-tools
 date: 2027-03-26
 image: /img/blog/best-crm-for-moving-companies.webp
-image_alt: "Statue of Midas beside screenshots of SmartMoving, MoveBoard by Elromco and Supermove"
+image_alt: "Statue of Midas beside screenshots of SmartMoving, MoveBoard by Elromco, and Supermove"
 team: [midas, cleo]
 list_heading: "16 Best CRMs for Moving Companies in 2027!"
 entry_label: "Tool"
@@ -214,7 +214,7 @@ entries:
       **Pricing**
 
       - Growth: [from $275/month](https://moverstech.com/pricing/), for one location
-      - Professional: from $375/month, adds storage, branches and payroll
+      - Professional: from $375/month, adds storage, branches, and payroll
     best_for: "Moving companies that buy leads and need the first message sent within minutes."
 
   - name: "Movegistics"
@@ -305,7 +305,7 @@ entries:
       **Pricing**
 
       - Custom: [Book a demo](https://www.moverssuite.com/) for a quote
-      - Extras: Crew app, survey tools and accounting links priced separately
+      - Extras: Crew app, survey tools, and accounting links priced separately
     best_for: "Van line agents and storage companies with corporate accounts and complex accounting."
 
   - name: "Workiz"

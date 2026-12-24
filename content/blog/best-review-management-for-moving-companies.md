@@ -4,7 +4,7 @@ description: "Compare the 14 best review management tools for moving companies i
 category: best-tools
 date: 2027-01-11
 image: /img/blog/best-review-management-for-moving-companies.webp
-image_alt: "Statue of Cyrus beside screenshots of SmartMoving, MoveBoard by Elromco and Podium"
+image_alt: "Statue of Cyrus beside screenshots of SmartMoving, MoveBoard by Elromco, and Podium"
 team: [cyrus, irene, midas]
 list_heading: "14 Best Review Tools for Moving Companies in 2027!"
 entry_label: "Tool"

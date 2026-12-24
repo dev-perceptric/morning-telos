@@ -4,7 +4,7 @@ description: "Compare the 14 best scheduling software for handymen in 2027, incl
 category: best-tools
 date: 2027-02-27
 image: /img/blog/best-scheduling-software-for-handyman.webp
-image_alt: "Statue of Cleo beside screenshots of Jobber, RiseLocale and Housecall Pro"
+image_alt: "Statue of Cleo beside screenshots of Jobber, RiseLocale, and Housecall Pro"
 team: [cleo, midas]
 list_heading: "14 Best Scheduling Software for Handymen in 2027!"
 entry_label: "Tool"
@@ -198,7 +198,7 @@ entries:
   - name: "Markate"
     url: "https://www.markate.com/"
     shot: /img/blog/shots/markate.webp
-    known_for: "Most features in one plan"
+    known_for: "One base plan with add-ons"
     best_for_short: "Handymen adding a helper"
     price_short: "$45.95/month"
     body: |

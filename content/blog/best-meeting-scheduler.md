@@ -4,7 +4,7 @@ description: "Compare the 11 best meeting schedulers in 2027, including Morning 
 category: best-tools
 date: 2027-04-08
 image: /img/blog/best-meeting-scheduler.webp
-image_alt: "Statue of Cleo beside screenshots of Calendly, Doodle and Cal.com"
+image_alt: "Statue of Cleo beside screenshots of Calendly, Doodle, and Cal.com"
 team: [cleo, midas]
 list_heading: "11 Best Meeting Scheduling Tools in 2027!"
 entry_label: "Tool"
@@ -97,7 +97,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://doodle.com/en/premium), one poll, one booking page and one sign-up sheet
+      - Free: [$0](https://doodle.com/en/premium), one poll, one booking page, and one sign-up sheet
       - Pro: $11/month billed annually or $17/month billed monthly
       - Team: $16/seat/month billed annually or $21/seat/month billed monthly
       - Enterprise: Custom pricing for 50+ employees

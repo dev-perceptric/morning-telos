@@ -799,7 +799,7 @@ Tips give readers something useful, even in months when you have no news to shar
 
 ### Seasonal and holiday newsletters
 
-If you close for the holidays, update your phone greeting too. These after-hours voicemail scripts include holiday versions.
+If you close for the holidays, update your phone greeting too. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) include holiday versions.
 
 [[TPL seasonal]]
 
@@ -817,7 +817,7 @@ Limit offers to one or two issues a quarter. If every email includes a deal, peo
 
 ### Stories and behind the scenes
 
-Stories help readers get to know the people behind your business. You can reuse the story from your website here, and these about us page templates can help you write it.
+Stories help readers get to know the people behind your business. You can reuse the story from your website here.
 
 [[TPL stories]]
 

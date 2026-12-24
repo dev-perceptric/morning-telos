@@ -4,7 +4,7 @@ description: "Compare the 12 best social media management tools in 2027 for publ
 category: best-tools
 date: 2027-04-09
 image: /img/blog/best-social-media-management-tools.webp
-image_alt: "Statue of Leo beside screenshots of Hootsuite, Sprout Social and Buffer"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Sprout Social, and Buffer"
 team: [leo, theseus]
 list_heading: "12 Best Social Media Management Tools in 2027!"
 entry_label: "Tool"

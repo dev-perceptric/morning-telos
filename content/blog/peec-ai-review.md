@@ -38,7 +38,7 @@ You'll also find an example of how to act on the data, a plan for your free tria
 
 **Peec AI is an AI search tool that asks AI models your chosen questions each day, measures how often and how well your brand is mentioned, and suggests what to improve.**
 
-![Peec AI homepage with a sample dashboard showing visibility, sentiment, position and win rate](/img/blog/shots/peec-ai-home.webp)
+![Peec AI homepage with a sample dashboard showing visibility, sentiment, position, and win rate](/img/blog/shots/peec-ai-home.webp)
 
 ## What Peec AI Is Best At
 

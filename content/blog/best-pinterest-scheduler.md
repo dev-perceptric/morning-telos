@@ -4,7 +4,7 @@ description: "Compare the 16 best Pinterest schedulers in 2027, including Mornin
 category: best-tools
 date: 2027-01-03
 image: /img/blog/best-pinterest-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Tailwind, Capybaroar and Later"
+image_alt: "Statue of Leo beside screenshots of Tailwind, Capybaroar, and Later"
 team: [leo, theseus]
 list_heading: "16 Best Pinterest Schedulers in 2027!"
 entry_label: "Tool"

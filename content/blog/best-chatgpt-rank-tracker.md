@@ -4,7 +4,7 @@ description: "Compare the 12 best ChatGPT rank trackers of 2027 by prompts, chec
 category: best-tools
 date: 2027-02-08
 image: /img/blog/best-chatgpt-rank-tracker.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Ahrefs"
 team: [theseus, leo]
 list_heading: "12 Best ChatGPT Rank Trackers in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 15 best keyword research tools in 2027, including Morn
 category: best-tools
 date: 2027-01-18
 image: /img/blog/best-keyword-research-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Ahrefs"
 team: [theseus, archon]
 list_heading: "15 Best Keyword Research Tools in 2027!"
 entry_label: "Tool"

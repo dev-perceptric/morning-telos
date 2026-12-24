@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for landscapers in 2027, including Mo
 category: best-tools
 date: 2027-04-10
 image: /img/blog/best-ai-tools-for-landscapers.webp
-image_alt: "Statue of Alexander beside screenshots of Jobber, Housecall Pro and Workiz"
+image_alt: "Statue of Alexander beside screenshots of Jobber, Housecall Pro, and Workiz"
 team: [alexander, midas]
 list_heading: "16 Best AI Tools for Landscapers in 2027!"
 entry_label: "Tool"
@@ -344,7 +344,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Landscaping companies with several branches that want AI help with reviews, listings, and messages."
@@ -407,7 +407,7 @@ entries:
 
       - Custom: [Custom pricing, contact sales](https://www.avoca.ai/)
       - Demo: Book a demo or talk to its AI first
-      - Includes: Voice, text and chat agents
+      - Includes: Voice, text, and chat agents
     best_for: "Larger service companies with high call volume that want AI agents to book jobs in ServiceTitan."
 
   - name: "NiceJob"
@@ -466,7 +466,7 @@ entries:
       **Pricing**
 
       - Profile: [Free](https://business.google.com/us/business-profile/) to create and manage
-      - Reviews, posts and Insights: Included at no cost
+      - Reviews, posts, and Insights: Included at no cost
       - Paid tiers: None
     best_for: "Every local landscaper who wants to be found on Google Maps and Search for free."
 

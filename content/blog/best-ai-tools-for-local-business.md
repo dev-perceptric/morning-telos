@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for local businesses in 2027, includi
 category: best-tools
 date: 2026-12-22
 image: /img/blog/best-ai-tools-for-local-business.webp
-image_alt: "Statue of Leo beside screenshots of ChatGPT, Google Gemini and Canva"
+image_alt: "Statue of Leo beside screenshots of ChatGPT, Google Gemini, and Canva"
 team: [leo, irene]
 list_heading: "12 Best AI Tools for Local Businesses in 2027!"
 entry_label: "Tool"
@@ -160,7 +160,7 @@ entries:
       **Pricing**
 
       - Core: [$399/month](https://www.podium.com/pricing), reviews with AI replies and 5 phone numbers
-      - Pro: $599/month, adds AI Concierge, AI call summaries and lead routing
+      - Pro: $599/month, adds AI Concierge, AI call summaries, and lead routing
       - Signature: Custom pricing, contact sales
     best_for: "Busy local businesses that rely on texts and calls and want reviews and payments in the same inbox."
 
@@ -189,7 +189,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Brands with several locations that want to manage reviews, listings, and messages in one place."
@@ -252,7 +252,7 @@ entries:
 
       - Free trial: 14 days
       - Starter: [$95/month](https://get.nicejob.com/pricing), no contract
-      - Pro: $135/month, adds AI replies, referrals and rebooking reminders
+      - Pro: $135/month, adds AI replies, referrals, and rebooking reminders
       - Enterprise: Custom pricing, contact sales
     best_for: "Service businesses that want a review request sent automatically after every finished job."
 

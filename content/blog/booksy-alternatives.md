@@ -4,7 +4,7 @@ description: "Compare the 15 best Booksy alternatives in 2027 for barbers and be
 category: alternatives
 date: 2027-02-09
 image: /img/blog/booksy-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Squire, RiseLocale and theCut"
+image_alt: "Statue of Cleo beside screenshots of Squire, RiseLocale, and theCut"
 team: [cleo, leo]
 list_heading: "15 Best Booksy Alternatives in 2027!"
 entry_label: "Tool"

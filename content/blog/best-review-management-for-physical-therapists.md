@@ -4,7 +4,7 @@ description: "Compare the 11 best review management tools for physical therapist
 category: best-tools
 date: 2027-03-09
 image: /img/blog/best-review-management-for-physical-therapists.webp
-image_alt: "Statue of Cyrus beside screenshots of WebPT, Prompt and Swell"
+image_alt: "Statue of Cyrus beside screenshots of WebPT, Prompt, and Swell"
 team: [cyrus, irene, cleo]
 list_heading: "11 Best Review Tools for Physical Therapists in 2027!"
 entry_label: "Tool"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Starter, Enhanced and Ultimate: [$79 to $249/month per provider](https://www.webpt.com/pricing)
+      - Starter, Enhanced, and Ultimate: [$79 to $249/month per provider](https://www.webpt.com/pricing)
       - Marketing tools: Ask which plan or add-on includes them
     best_for: "Therapy clinics on WebPT that want to add reviews to their EMR instead of buying another app."
 

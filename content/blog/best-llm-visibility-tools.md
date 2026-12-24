@@ -4,7 +4,7 @@ description: "Compare the 16 best LLM visibility tools of 2027 by team size, AI 
 category: best-tools
 date: 2027-02-09
 image: /img/blog/best-llm-visibility-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Profound and Peec AI"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Profound, and Peec AI"
 team: [theseus, alexander]
 list_heading: "16 Best LLM Visibility Tools in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus in Morning Telos with weekly counts for keywords, topics and AI mentions, plus a December content plan (example data)"
+    shot_alt: "Theseus in Morning Telos with weekly counts for keywords, topics, and AI mentions, plus a December content plan (example data)"
     known_for: "Google and AI answer tracking"
     best_for_short: "Businesses without a marketing team"
     price_short: "From $49/month"

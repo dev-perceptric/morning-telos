@@ -4,7 +4,7 @@ description: "Compare the 12 best AI writing tools in 2027 for emails, customer 
 category: best-tools
 date: 2027-03-12
 image: /img/blog/best-ai-writing-tools.webp
-image_alt: "Statue of Cyrus beside screenshots of ChatGPT, Claude and Jasper"
+image_alt: "Statue of Cyrus beside screenshots of ChatGPT, Claude, and Jasper"
 team: [cyrus, theseus]
 list_heading: "12 Best AI Writing Tools in 2027!"
 entry_label: "Tool"
@@ -188,7 +188,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.grammarly.com/plans), with spelling, grammar and tone detection
+      - Free: [$0](https://www.grammarly.com/plans), with spelling, grammar, and tone detection
       - Pro: $12/member/month billed annually or $30/member/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Anyone who writes their own emails and documents and wants to correct them before they send."
@@ -466,7 +466,7 @@ You may need more than one AI writing tool, because each suits a different type 
 - **Client follow-ups:** Rytr tracks what you promised each person and drafts the follow-up. In Morning Telos, Midas follows up on every open quote.
 - **Newsletters and win-back emails:** In Morning Telos, Cyrus writes the campaign in your voice, and it goes out from your own Gmail or Outlook.
 - **Product listings:** Hypotenuse AI writes them in bulk for online stores.
-- **Website and blog pages:** Surfer and Writesonic help you write pages for Google and AI search. For long posts built to rank, see the guide to AI content writing tools.
+- **Website and blog pages:** Surfer and Writesonic help you write pages for Google and AI search.
 - **Final checks:** Grammarly checks tone and typos on anything you wrote yourself.
 
 In Morning Telos, you don't have to choose who writes each piece. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), assigns each task to the right teammate.

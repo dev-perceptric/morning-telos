@@ -4,7 +4,7 @@ description: "Compare the 15 best Frase alternatives in 2027, including Morning 
 category: alternatives
 date: 2027-02-21
 image: /img/blog/frase-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Surfer, Arrowsterr and Jasper"
+image_alt: "Statue of Theseus beside screenshots of Surfer, Arrowsterr, and Jasper"
 team: [theseus, cyrus]
 list_heading: "15 Best Frase Alternatives in 2027!"
 entry_label: "Tool"

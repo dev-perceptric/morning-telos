@@ -4,7 +4,7 @@ description: "Compare the 15 best AI email marketing tools in 2027, including Mo
 category: best-tools
 date: 2027-03-12
 image: /img/blog/best-ai-email-marketing-tools.webp
-image_alt: "Statue of Cyrus beside screenshots of Claritia, Klaviyo and ActiveCampaign"
+image_alt: "Statue of Cyrus beside screenshots of Claritia, Klaviyo, and ActiveCampaign"
 team: [cyrus, midas]
 list_heading: "15 Best AI Email Marketing Tools in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "The Team page in Morning Telos, where Cyrus the email marketer sits beside the social, SEO and automation teammates (example data)"
+    shot_alt: "The Team page in Morning Telos, where Cyrus the email marketer sits beside the social, SEO, and automation teammates (example data)"
     known_for: "Cyrus, an AI email marketing employee"
     best_for_short: "Done-for-you email campaigns"
     price_short: "From $49/month"

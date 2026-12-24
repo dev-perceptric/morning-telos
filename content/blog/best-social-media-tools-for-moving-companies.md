@@ -4,7 +4,7 @@ description: "The 16 best social media tools for moving companies in 2027, from 
 category: best-tools
 date: 2027-03-28
 image: /img/blog/best-social-media-tools-for-moving-companies.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and Vista Social"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and Vista Social"
 team: [leo, midas, cyrus]
 list_heading: "16 Best Social Media Tools for Moving Companies in 2027!"
 entry_label: "Tool"
@@ -279,7 +279,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posting, messages and insights
+      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posting, messages, and insights
       - Boosts and ads: optional, you set the budget
       - Paid plans: none
     best_for: "Local movers whose customers mostly use Facebook."

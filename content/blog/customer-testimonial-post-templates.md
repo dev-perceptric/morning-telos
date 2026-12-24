@@ -433,7 +433,7 @@ Keep a record of what each customer agreed to, such as whether you can use their
 
 If you want the customer to see the finished post before it's published, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-testimonial-post-templates), from the team behind Morning Telos, has an approval link for that. The person opens it, sees the post as it will look, and approves it or sends it back with a note. It was designed for agencies and their clients, but it also works for customers who want to check their own words.
 
-![Capybaroar homepage, a tool for planning and approving social posts](/img/blog/shots/capybaroar.webp)
+![Capybaroar homepage, a tool for planning, and approving social posts](/img/blog/shots/capybaroar.webp)
 
 ## Where to Find Testimonials You Already Have
 

@@ -4,7 +4,7 @@ description: "Compare the 15 best AI Overview tracking tools of 2027 by features
 category: best-tools
 date: 2027-02-12
 image: /img/blog/best-ai-overview-tracking-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, SE Ranking and Semrush"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, SE Ranking, and Semrush"
 team: [theseus, alexander]
 list_heading: "15 Best AI Overview Tracking Tools in 2027!"
 entry_label: "Tool"

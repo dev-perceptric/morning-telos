@@ -30,7 +30,7 @@ offer:
 ---
 > **Short answer:** Choose Zendesk if you want email ticketing at a low starting price and the option to add chat, phone, and IVR later. Choose Intercom if you want an AI agent answering first on chat, email, and phone, paid per resolved conversation. For small businesses that answer customers by email and want each reply drafted, Morning Telos works inside Zendesk.
 
-Zendesk and Intercom are help desks that combine a shared support queue, live chat, and AI agents, and both charge per person. Zendesk is a customer service platform built around tickets, with chat, phone, and AI agents in its Suite plans. Intercom is built around Fin, an AI agent that answers customers first. The company behind it took the name Fin, and [Salesforce bought it in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/).
+Zendesk and Intercom are help desks that combine a shared support queue, live chat, and AI agents, and both charge per person. Zendesk is a customer service platform built around tickets, with AI agents in every plan and chat and phone in its Suite plans. Intercom is built around Fin, an AI agent that answers customers first. The company behind it took the name Fin, and [Salesforce bought it in September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/).
 
 This comparison is for business owners and support leads choosing between the two. It covers AI agent billing, channels, help centers, routing, integrations, and pricing, with a recommendation for each.
 
@@ -109,7 +109,7 @@ Intercom connects to Slack, Shopify, GitHub, Salesforce, HubSpot, and Freshdesk.
 **Zendesk** (paid yearly; monthly billing costs more):
 
 - Support Team: [$19/agent/month](https://www.zendesk.com/pricing/), email ticketing, routing, dashboards, and automations
-- Suite Team: $55/agent/month, adds AI agents, an AI knowledge base, messaging, live chat, and telephony
+- Suite Team: $55/agent/month, adds an AI knowledge base, messaging, live chat, and telephony
 - Suite Professional: $115/agent/month, adds Admin Copilot, AI writing tools, skills-based routing, and IVR
 - Suite Enterprise + Copilot: Custom pricing, contact sales
 

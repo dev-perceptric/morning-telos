@@ -4,7 +4,7 @@ description: "Compare the 14 best email marketing tools for veterinarians in 202
 category: best-tools
 date: 2027-03-30
 image: /img/blog/best-email-marketing-for-veterinarians.webp
-image_alt: "Statue of Cyrus beside screenshots of PetDesk, Claritia and AllyDVM"
+image_alt: "Statue of Cyrus beside screenshots of PetDesk, Claritia, and AllyDVM"
 team: [cyrus, irene, leo]
 list_heading: "14 Best Email Marketing Tools for Veterinarians in 2027!"
 entry_label: "Tool"

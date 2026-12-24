@@ -4,7 +4,7 @@ description: "Compare 12 Strikingly alternatives for 2027 on price, sales fees, 
 category: alternatives
 date: 2026-12-24
 image: /img/blog/strikingly-alternatives.webp
-image_alt: "Statue of Archon beside screenshots of Squarespace, Claritia and Carrd"
+image_alt: "Statue of Archon beside screenshots of Squarespace, Claritia, and Carrd"
 team: [archon, midas, cyrus]
 list_heading: "12 Best Strikingly Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "The Approvals page in Morning Telos, where a quote follow-up from Midas waits for Approve, Edit or Skip (example data)"
+    shot_alt: "The Approvals page in Morning Telos, where a quote follow-up from Midas waits for Approve, Edit, or Skip (example data)"
     known_for: "Archon, who connects your apps"
     best_for_short: "Owners who need help with sign-ups"
     price_short: "From $49/month"
@@ -449,7 +449,7 @@ Plan prices don't show the full cost of selling online. These figures add the mo
 - **Strikingly VIP:** $49, with no fee.
 - **Podia Shaker:** $84. Mover comes to $92, because its 5% fee adds $50.
 
-![Strikingly's pricing page, comparing the Free, Pro and VIP plans](/img/blog/shots/strikingly-pricing.webp)
+![Strikingly's pricing page, comparing the Free, Pro, and VIP plans](/img/blog/shots/strikingly-pricing.webp)
 
 If you want to stay on Strikingly, compare Pro and VIP. VIP costs $33 a month more than Pro, and 2% of $1,650 is $33. If you usually sell more than that in a month, VIP is the cheaper plan.
 

@@ -4,7 +4,7 @@ description: "Compare the 14 best review management tools for handymen in 2027 b
 category: best-tools
 date: 2026-12-28
 image: /img/blog/best-review-management-for-handyman.webp
-image_alt: "Statue of Cyrus beside screenshots of NiceJob, Cloutly and Housecall Pro"
+image_alt: "Statue of Cyrus beside screenshots of NiceJob, Cloutly, and Housecall Pro"
 team: [cyrus, irene]
 list_heading: "14 Best Review Tools for Handymen in 2027!"
 entry_label: "Tool"

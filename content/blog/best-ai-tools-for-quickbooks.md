@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for QuickBooks in 2027, including Mor
 category: best-tools
 date: 2027-01-20
 image: /img/blog/best-ai-tools-for-quickbooks.webp
-image_alt: "Statue of Alexander beside screenshots of Intuit AI in QuickBooks, Claude and ChatGPT"
+image_alt: "Statue of Alexander beside screenshots of Intuit AI in QuickBooks, Claude, and ChatGPT"
 team: [alexander, midas]
 list_heading: "14 Best AI Tools for QuickBooks Users in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-reports.webp
-    shot_alt: "Morning Telos Reports page with revenue, quotes won and new leads (example data)"
+    shot_alt: "Morning Telos Reports page with revenue, quotes won, and new leads (example data)"
     known_for: "AI follow-up based on your QuickBooks data"
     best_for_short: "Following up on unpaid invoices"
     price_short: "From $49/month"

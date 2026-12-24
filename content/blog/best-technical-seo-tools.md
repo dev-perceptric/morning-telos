@@ -4,7 +4,7 @@ description: "Compare the 12 best technical SEO tools in 2027 for crawling, page
 category: best-tools
 date: 2027-01-30
 image: /img/blog/best-technical-seo-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Sitebulb, Arrowsterr and JetOctopus"
+image_alt: "Statue of Theseus beside screenshots of Sitebulb, Arrowsterr, and JetOctopus"
 team: [theseus, archon]
 list_heading: "12 Best Technical SEO Tools in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 15 best AI email assistants for Gmail in 2027, includi
 category: best-tools
 date: 2027-03-17
 image: /img/blog/best-ai-email-assistant-for-gmail.webp
-image_alt: "Statue of Irene beside screenshots of Gemini in Gmail, Superhuman and Fyxer AI"
+image_alt: "Statue of Irene beside screenshots of Gemini in Gmail, Superhuman, and Fyxer AI"
 team: [irene, midas]
 list_heading: "15 Best AI Email Assistants for Gmail in 2027!"
 entry_label: "Assistant"

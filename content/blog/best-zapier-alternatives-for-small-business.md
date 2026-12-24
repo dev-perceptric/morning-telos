@@ -4,7 +4,7 @@ description: "Compare the 12 best Zapier alternatives for small business in 2027
 category: best-tools
 date: 2027-02-11
 image: /img/blog/best-zapier-alternatives-for-small-business.webp
-image_alt: "Statue of Alexander beside screenshots of Make, n8n and Zapier Agents"
+image_alt: "Statue of Alexander beside screenshots of Make, n8n, and Zapier Agents"
 team: [alexander, midas]
 list_heading: "12 Best Zapier Alternatives for Small Business in 2027!"
 entry_label: "Tool"

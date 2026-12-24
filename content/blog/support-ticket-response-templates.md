@@ -668,7 +668,7 @@ Send yourself a test ticket for each template. If a code is missing a bracket, c
 
 If you run support from a shared Gmail login and don't have a help desk, consider [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=support-ticket-response-templates), from the team behind Morning Telos. It keeps email, website chat, and WhatsApp in one shared inbox, with macros for templates like these and AI answers written from your help center. The [Starter plan is $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=support-ticket-response-templates) for three seats and 300 AI conversations. If you work alone and get only a few tickets a week, a labeled inbox is enough.
 
-![MagpieReply homepage, a shared inbox and AI helpdesk for small teams](/img/blog/shots/magpiereply.webp)
+![MagpieReply homepage, a shared inbox, and AI helpdesk for small teams](/img/blog/shots/magpiereply.webp)
 
 ## Support Ticket Response Times by Priority
 

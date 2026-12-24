@@ -4,7 +4,7 @@ description: "Compare the 11 best Clearscope alternatives in 2027 for editors, f
 category: alternatives
 date: 2027-03-08
 image: /img/blog/clearscope-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Surfer, Arrowsterr and MarketMuse"
+image_alt: "Statue of Theseus beside screenshots of Surfer, Arrowsterr, and MarketMuse"
 team: [theseus, irene]
 list_heading: "11 Best Clearscope Alternatives in 2027!"
 entry_label: "Tool"

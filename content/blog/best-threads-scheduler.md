@@ -4,7 +4,7 @@ description: "Compare the 16 best Threads schedulers in 2027, including Morning 
 category: best-tools
 date: 2027-01-05
 image: /img/blog/best-threads-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and Later"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and Later"
 team: [leo, cyrus]
 list_heading: "16 Best Threads Schedulers in 2027!"
 entry_label: "Tool"

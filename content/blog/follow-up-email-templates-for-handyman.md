@@ -704,7 +704,7 @@ Some customers will read your email and call you, often while you're working at 
 
 For the written follow-ups, Morning Telos has a Contacts page with every customer, their history, and the next step. Midas uses it when he drafts a check-in. Morning Telos doesn't take calls or send texts, so you can use the two together.
 
-![The Contacts page in Morning Telos, showing a customer's history and the next follow-up (example data)](/img/blog/shots/morning-telos-contacts.webp)
+![The Contacts page in Morning Telos, showing a customer's history, and the next follow-up (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
 If you want a better way to track customers, our guide to the [best CRMs for handymen](/blog/best-crm-for-handyman/) compares the options, including simple ones. If you also follow up by text, use these [quote follow-up templates](/blog/quote-follow-up-templates/).
 

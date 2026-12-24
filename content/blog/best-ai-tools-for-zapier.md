@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for Zapier users in 2027, including Z
 category: best-tools
 date: 2027-02-02
 image: /img/blog/best-ai-tools-for-zapier.webp
-image_alt: "Statue of Archon beside screenshots of Zapier Agents, Claude and ChatGPT"
+image_alt: "Statue of Archon beside screenshots of Zapier Agents, Claude, and ChatGPT"
 team: [archon, alexander]
 list_heading: "16 Best AI Tools for Zapier Users in 2027!"
 entry_label: "Tool"

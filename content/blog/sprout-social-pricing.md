@@ -48,7 +48,7 @@ You'll also find the add-on charges, the nonprofit rates, ways to reduce your bi
 | Advanced | $399/month | $499/month | Unlimited | Support teams and bigger marketing departments |
 | Enterprise | Custom quote | Custom quote | Unlimited | Large companies that need setup help and single sign-on |
 
-![Sprout Social plans page showing Standard, Professional, Advanced and Enterprise](/img/blog/shots/sprout-pricing.webp)
+![Sprout Social plans page showing Standard, Professional, Advanced, and Enterprise](/img/blog/shots/sprout-pricing.webp)
 
 Essentials is easy to miss, because it's listed apart from the other four plans on Sprout's page. A profile is one account on one network. Your Google Business Profile, Yelp page, and WhatsApp number each count as one too, so a restaurant can reach the five-profile limit quickly.
 

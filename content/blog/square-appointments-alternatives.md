@@ -4,7 +4,7 @@ description: "Compare the 15 best Square Appointments alternatives in 2027, incl
 category: alternatives
 date: 2027-01-05
 image: /img/blog/square-appointments-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Acuity Scheduling, RiseLocale and Vagaro"
+image_alt: "Statue of Cleo beside screenshots of Acuity Scheduling, RiseLocale, and Vagaro"
 team: [cleo, midas]
 list_heading: "15 Best Square Appointments Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for Microsoft 365 users in 2027, incl
 category: best-tools
 date: 2027-03-07
 image: /img/blog/best-ai-tools-for-microsoft-365.webp
-image_alt: "Statue of Alexander beside screenshots of Microsoft 365 Copilot, Microsoft Copilot Studio and Microsoft Power Automate"
+image_alt: "Statue of Alexander beside screenshots of Microsoft 365 Copilot, Microsoft Copilot Studio, and Microsoft Power Automate"
 team: [alexander, cleo]
 list_heading: "14 Best AI Tools for Microsoft 365 Users in 2027!"
 entry_label: "Tool"
@@ -343,7 +343,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.grammarly.com/plans), spelling, grammar and tone checks
+      - Free: [$0](https://www.grammarly.com/plans), spelling, grammar, and tone checks
       - Pro: $12/member/month billed annually or $30/member/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Teams that write in Microsoft Office every day and want consistent, error-free copy."

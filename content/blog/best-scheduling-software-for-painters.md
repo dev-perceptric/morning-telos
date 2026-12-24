@@ -4,7 +4,7 @@ description: "Compare the 16 best scheduling software for painters in 2027, incl
 category: best-tools
 date: 2027-01-31
 image: /img/blog/best-scheduling-software-for-painters.webp
-image_alt: "Statue of Cleo beside screenshots of Jobber, PaintScout and Housecall Pro"
+image_alt: "Statue of Cleo beside screenshots of Jobber, PaintScout, and Housecall Pro"
 team: [cleo, midas]
 list_heading: "16 Best Scheduling Software for Painters in 2027!"
 entry_label: "Tool"

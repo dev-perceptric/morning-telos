@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Ahrefs?"
     a: "Start with Ahrefs Free on your own site, because it may already answer your questions. If you need competitor data for one project, buy a single month of Starter or Lite, export what you need, and cancel. If you'll use it all year, annual billing saves $258 on Lite and $498 on Standard."
   - q: "What is a good option for small businesses that need more than SEO data?"
-    a: "Morning Telos is a strong option for small businesses that need more than SEO data. It's an AI team that handles sales, support, scheduling, and marketing. Theseus finds keywords, builds a content plan, and checks AI answers daily, while the other AI employees handle email, leads, and social posts. If deep backlink research is all you need, stay with Ahrefs."
+    a: "Morning Telos is a strong option for small businesses that need more than SEO data. It's an AI team that handles sales, support, scheduling, and marketing. Theseus finds keywords, builds a content plan, and tracks AI answers, while the other AI employees handle email, leads, and social posts. If deep backlink research is all you need, stay with Ahrefs."
 offer:
   kicker: "Morning Telos"
   title: "Turn Keyword Data into a Content Plan"
@@ -51,7 +51,7 @@ It also covers ways to pay less and compares Ahrefs with lower-cost tools, inclu
 
 These prices don't include tax. There's no setup fee or contract, and you can cancel from your account settings at any time.
 
-![Ahrefs plans page showing Lite, Standard and Advanced prices](/img/blog/shots/ahrefs-plans.webp)
+![Ahrefs plans page showing Lite, Standard, and Advanced prices](/img/blog/shots/ahrefs-plans.webp)
 
 ## How Ahrefs Credits Work
 

@@ -676,7 +676,7 @@ Most customer emails repeat a few common questions. Save these templates and fil
 
 [[TPL questions]]
 
-### Order, Booking and Delivery Updates
+### Order, Booking, and Delivery Updates
 
 Use these to tell customers about changes before they have to ask.
 
@@ -690,7 +690,7 @@ Keep apologies short and pair each one with a fix and a date.
 
 [[PROMO]]
 
-### Refunds, Returns and Billing
+### Refunds, Returns, and Billing
 
 Billing questions need clear amounts and dates. Check the amount twice before you send.
 

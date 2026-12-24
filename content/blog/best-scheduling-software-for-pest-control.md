@@ -4,7 +4,7 @@ description: "Compare the 14 best scheduling software for pest control companies
 category: best-tools
 date: 2027-01-16
 image: /img/blog/best-scheduling-software-for-pest-control.webp
-image_alt: "Statue of Cleo beside screenshots of FieldRoutes, RiseLocale and PestPac"
+image_alt: "Statue of Cleo beside screenshots of FieldRoutes, RiseLocale, and PestPac"
 team: [cleo, midas]
 list_heading: "14 Best Scheduling Software for Pest Control Companies in 2027!"
 entry_label: "Tool"

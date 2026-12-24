@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for landscapers in 2027, from Morn
 category: best-tools
 date: 2027-02-23
 image: /img/blog/best-ai-chatbot-for-landscapers.webp
-image_alt: "Statue of Irene beside screenshots of Tidio, Chatbase and Botpress"
+image_alt: "Statue of Irene beside screenshots of Tidio, Chatbase, and Botpress"
 team: [irene, cleo]
 list_heading: "15 Best AI Chatbots for Landscapers in 2027!"
 entry_label: "Tool"
@@ -438,7 +438,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Landscaping brands with several branches that want reviews, listings, and website chat by location."

@@ -24,7 +24,7 @@ entries:
       **Pros**
 
       - Tag [Leo](/ai-employees/ai-social-media-manager/) with @ to plan a week of posts
-      - [Theseus](/ai-employees/ai-seo-specialist/) finds keywords and checks AI answers daily
+      - [Theseus](/ai-employees/ai-seo-specialist/) finds keywords and tracks AI answers
       - Picks up your tone from the edits you make
       - 8 AI employees share what they know about you
       - Memory of past chats that you can see and delete
@@ -465,7 +465,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.grammarly.com/plans), spelling, grammar and tone detection
+      - Free: [$0](https://www.grammarly.com/plans), spelling, grammar, and tone detection
       - Pro: $12/member/month billed annually or $30/member/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Marketers who want every AI draft checked for errors, tone, and copied text before it's published."

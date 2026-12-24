@@ -4,7 +4,7 @@ description: "Compare the 16 best all-in-one marketing platforms in 2027, from M
 category: best-tools
 date: 2027-02-17
 image: /img/blog/best-all-in-one-marketing-platform.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, GoHighLevel and Thryv"
+image_alt: "Statue of Midas beside screenshots of HubSpot, GoHighLevel, and Thryv"
 team: [midas, leo]
 list_heading: "16 Best All-in-One Marketing Platforms in 2027!"
 entry_label: "Tool"
@@ -285,7 +285,7 @@ entries:
       **Pricing**
 
       - Free plan: Not stated
-      - Lite, Standard and Premium: [See pricing](https://www.constantcontact.com/pricing), priced by contact tier
+      - Lite, Standard, and Premium: [See pricing](https://www.constantcontact.com/pricing), priced by contact tier
       - Prepay: 10% off for 6 months or 15% off for 12 months
       - Extra sends: $2 per 1,000 over your allowance
     best_for: "Businesses that want email and text campaigns in one account, with basic welcome automations."
@@ -473,7 +473,7 @@ entries:
 
       - Free: [$0](https://www.canva.com/pricing/) for every individual
       - Pro: See pricing, with 10x the AI use of Free
-      - Business: Team workspace, Canva Grow and 20x the AI use of Free
+      - Business: Team workspace, Canva Grow, and 20x the AI use of Free
       - Enterprise: Custom pricing, contact sales
     best_for: "Owners who design their own posts, flyers, and ads and want consistent branding."
 
@@ -502,7 +502,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Brands with many locations that want reviews, listings, and messaging managed in one place."

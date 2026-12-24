@@ -4,7 +4,7 @@ description: "Compare the 12 best Copper alternatives in 2027, from Morning Telo
 category: alternatives
 date: 2027-04-02
 image: /img/blog/copper-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Streak"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Streak"
 team: [midas, cyrus]
 list_heading: "12 Best Copper Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "A drafted quote follow-up in Morning Telos waiting for the owner to approve, edit or skip it (example data)"
+    shot_alt: "A drafted quote follow-up in Morning Telos waiting for the owner to approve, edit, or skip it (example data)"
     known_for: "Follow-up emails for leads and quotes"
     best_for_short: "Firms with many open proposals"
     price_short: "From $49/month"

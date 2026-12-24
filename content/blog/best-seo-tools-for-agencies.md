@@ -4,7 +4,7 @@ description: "Compare the 11 best SEO tools for agencies in 2027, including Morn
 category: best-tools
 date: 2027-02-17
 image: /img/blog/best-seo-tools-for-agencies.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Ahrefs"
 team: [theseus, midas, alexander]
 list_heading: "11 Best SEO Tools for Agencies in 2027!"
 entry_label: "Tool"

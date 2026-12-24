@@ -4,7 +4,7 @@ description: "Compare the 14 best review tools for cleaning businesses in 2027, 
 category: best-tools
 date: 2027-03-08
 image: /img/blog/best-review-management-for-cleaning-business.webp
-image_alt: "Statue of Midas beside screenshots of Birdeye, Podium and NiceJob"
+image_alt: "Statue of Midas beside screenshots of Birdeye, Podium, and NiceJob"
 team: [midas, irene]
 list_heading: "14 Best Review Tools for Cleaning Businesses in 2027!"
 entry_label: "Tool"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Multi-city cleaning companies and franchises that need to manage every location's reviews and listings the same way."

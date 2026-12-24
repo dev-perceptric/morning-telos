@@ -4,7 +4,7 @@ description: "Compare the 14 best SEO tools in 2027, from Morning Telos to Semru
 category: best-tools
 date: 2027-01-12
 image: /img/blog/best-seo-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Semrush, and Ahrefs"
 team: [theseus, archon]
 list_heading: "14 Best SEO Tools in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus, the SEO specialist in Morning Telos, showing keywords, AI mentions and a content plan to review (example data)"
+    shot_alt: "Theseus, the SEO specialist in Morning Telos, showing keywords, AI mentions, and a content plan to review (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Owners without an SEO specialist"
     price_short: "From $49/month"
@@ -190,7 +190,7 @@ entries:
 
       **Pricing**
 
-      - Free tools: [Keyword Explorer, Link Explorer and MozBar](https://moz.com/free-seo-tools)
+      - Free tools: [Keyword Explorer, Link Explorer, and MozBar](https://moz.com/free-seo-tools)
       - Starter: [$49/month](https://moz.com/products/pro/pricing) for 1 site
       - Standard: $79/month billed annually or $99/month billed monthly
       - Large: $239/month billed annually or $299/month billed monthly

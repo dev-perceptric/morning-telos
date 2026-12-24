@@ -4,7 +4,7 @@ description: "Compare the 11 best AI virtual assistants in 2027, including Morni
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-virtual-assistant.webp
-image_alt: "Statue of Alexander beside screenshots of Lindy, ChatGPT and Google Gemini"
+image_alt: "Statue of Alexander beside screenshots of Lindy, ChatGPT, and Google Gemini"
 team: [alexander, cleo]
 list_heading: "11 Best AI Virtual Assistants in 2027!"
 entry_label: "Tool"
@@ -96,7 +96,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://chatgpt.com/pricing/), unlimited text chats with limited uploads, images and voice
+      - Free: [$0](https://chatgpt.com/pricing/), unlimited text chats with limited uploads, images, and voice
       - Plus: $20/month billed monthly
       - Business: $20/user/month billed annually or $25/user/month billed monthly
       - Enterprise: Custom pricing, contact sales

@@ -4,7 +4,7 @@ description: "Compare the 12 best CRMs for painters in 2027, including Jobber, P
 category: best-tools
 date: 2027-01-29
 image: /img/blog/best-crm-for-painters.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, PaintScout and DripJobs"
+image_alt: "Statue of Midas beside screenshots of Jobber, PaintScout, and DripJobs"
 team: [midas, cleo]
 list_heading: "12 Best CRMs for Painters in 2027!"
 entry_label: "Tool"
@@ -108,7 +108,7 @@ entries:
     best_for_short: "Painters with steady lead flow"
     price_short: "$97/month"
     body: |
-      [DripJobs](https://www.dripjobs.com/) is a CRM for painters and other home service contractors that focuses on automatic follow-up. It includes more than 40 prewritten texts and emails, and moving a lead to a new stage starts the right series. You can edit each message to match your business. An add-on called Jobi AI reads the notes on a deal and suggests the next message. It also handles proposals, deposits, and invoices.
+      [DripJobs](https://www.dripjobs.com/) is a CRM for painters and other home service contractors that focuses on automatic follow-up. It includes more than 40 prewritten texts and emails, and moving a lead to a new stage starts the right series. You can edit each message to match your business. Jobi AI, which may cost extra depending on your plan, reads the notes on a deal and suggests the next message. It also handles proposals, deposits, and invoices.
 
       **Pros**
 

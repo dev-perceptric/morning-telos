@@ -4,7 +4,7 @@ description: "Compare the 11 best email marketing tools for WordPress in 2027, i
 category: best-tools
 date: 2027-03-24
 image: /img/blog/best-email-marketing-for-wordpress.webp
-image_alt: "Statue of Cyrus beside screenshots of MailPoet, Claritia and FluentCRM"
+image_alt: "Statue of Cyrus beside screenshots of MailPoet, Claritia, and FluentCRM"
 team: [cyrus, archon]
 list_heading: "11 Best Email Marketing Tools for WordPress in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
-    shot_alt: "The contacts page in Morning Telos, showing each lead and customer with what happens next (example data)"
+    shot_alt: "The contacts page in Morning Telos, showing each lead, and customer with what happens next (example data)"
     known_for: "Emails written in your voice"
     best_for_short: "Site owners who need emails written"
     price_short: "From $49/month"

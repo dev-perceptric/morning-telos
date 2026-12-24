@@ -4,7 +4,7 @@ description: "The 14 best social media tools for Shopify in 2027, from Morning T
 category: best-tools
 date: 2027-03-28
 image: /img/blog/best-social-media-tools-for-shopify.webp
-image_alt: "Statue of Leo beside screenshots of Facebook & Instagram by Meta, Capybaroar and Later"
+image_alt: "Statue of Leo beside screenshots of Facebook & Instagram by Meta, Capybaroar, and Later"
 team: [leo, irene]
 list_heading: "14 Best Social Media Tools for Shopify Users in 2027!"
 entry_label: "Tool"

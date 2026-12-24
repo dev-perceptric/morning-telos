@@ -4,7 +4,7 @@ description: "Compare the 14 best scheduling software for moving companies in 20
 category: best-tools
 date: 2027-03-26
 image: /img/blog/best-scheduling-software-for-moving-companies.webp
-image_alt: "Statue of Cleo beside screenshots of SmartMoving, RiseLocale and MoveBoard by Elromco"
+image_alt: "Statue of Cleo beside screenshots of SmartMoving, RiseLocale, and MoveBoard by Elromco"
 team: [cleo, midas]
 list_heading: "14 Best Scheduling Software for Moving Companies in 2027!"
 entry_label: "Tool"

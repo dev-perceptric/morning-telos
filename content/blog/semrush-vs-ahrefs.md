@@ -99,7 +99,7 @@ Semrush and Ahrefs both offer monthly and annual billing. Semrush saves up to 17
 - Advanced (SEO + AI Search): $455.67/month billed annually or $549/month billed monthly
 - Semrush for Enterprise: Custom pricing, talk to sales
 
-![Semrush plans page with prices for SEO, Starter, Pro+ and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
+![Semrush plans page with prices for SEO, Starter, Pro+, and Advanced](/img/blog/shots/semrush-pricing-2027.webp)
 
 **Ahrefs** ([see plans](https://ahrefs.com/pricing)):
 

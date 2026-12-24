@@ -506,13 +506,13 @@ The first visit shapes how a client sees your business. These four emails tell n
 
 [[PROMO]]
 
-### Keys, Lockouts, Pets and Products
+### Keys, Lockouts, Pets, and Products
 
 Put your rules in writing early and in a polite tone. You'll have fewer disagreements about them later.
 
 [[TPL access]]
 
-### Move-Outs, Remodels, Rentals and Parties
+### Move-Outs, Remodels, Rentals, and Parties
 
 [[TPL special]]
 
@@ -528,7 +528,7 @@ Mistakes happen in every cleaning business. An email that takes responsibility w
 
 [[TPL fixes]]
 
-### Prices, Referrals, Reviews and Win-Backs
+### Prices, Referrals, Reviews, and Win-Backs
 
 Win-back emails count as marketing, so [the law asks for](https://www.law.cornell.edu/uscode/text/15/7704) your mailing address and a way to opt out.
 

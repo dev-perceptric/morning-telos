@@ -51,7 +51,7 @@ It also explains the trial and refund rules, ways to pay less, and how Later com
 | AI credits a month | 5 | 50 | 100 |
 | Stats history | 3 months | 1 year | 2 years |
 
-![Later pricing page with yearly prices for Starter, Growth and Scale](/img/blog/shots/later-pricing.webp)
+![Later pricing page with yearly prices for Starter, Growth, and Scale](/img/blog/shots/later-pricing.webp)
 
 A social set is one profile on each of the eight networks: Instagram, Facebook, Threads, Pinterest, TikTok, LinkedIn, YouTube, and Snapchat. You can leave slots empty, but the price stays the same.
 

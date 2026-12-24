@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for pest control in 2027, i
 category: best-tools
 date: 2027-01-18
 image: /img/blog/best-social-media-tools-for-pest-control.webp
-image_alt: "Statue of Leo beside screenshots of Hootsuite, Capybaroar and Metricool"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Capybaroar, and Metricool"
 team: [leo, irene]
 list_heading: "11 Best Social Media Tools for Pest Control Companies in 2027!"
 entry_label: "Tool"

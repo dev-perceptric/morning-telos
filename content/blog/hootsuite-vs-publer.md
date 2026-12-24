@@ -43,7 +43,7 @@ You'll also find a two-hour plan for preparing a month of posts, which works wit
 | | Hootsuite | Publer |
 |---|---|---|
 | Best for | Businesses with a busy inbox, ads, or a brand to monitor | Owners, creators, and small teams who schedule posts in bulk |
-| Starting price | [$69/month billed yearly](https://www.hootsuite.com/plans) for 5 accounts | [$5/month](https://publer.com/plans) for 1 account, or $4 billed yearly |
+| Starting price | [$69/month billed yearly](https://www.hootsuite.com/plans) for 5 accounts | [$5/month](https://publer.com/plans) for 1 account, or $4 billed yearly, with a lower rate per account as you add more |
 | Free plan | No | Yes, 3 accounts and 10 scheduled posts for each |
 | Trial | 14 days | 7 days on Professional, 14 on Business |
 | Adding a person | Another seat, from $99/month | $2/month on Professional, $3 on Business |
@@ -122,7 +122,7 @@ Hootsuite's approval step is part of Advanced, at $399/month for each user. That
 
 ## Hootsuite and Publer Plans Compared
 
-![Publer plans page showing Free, Professional, Business and Enterprise](/img/blog/shots/publer-pricing.webp)
+![Publer plans page showing Free, Professional, Business, and Enterprise](/img/blog/shots/publer-pricing.webp)
 
 **Publer, for one account:**
 

@@ -119,7 +119,7 @@ In Morning Telos, a post, an email, or an invite waits in Approvals by default. 
 
 ## Morning Telos vs Vendasta Pricing
 
-![Vendasta plans page with Starter, Professional, Premium and Custom Enterprise](/img/blog/shots/vendasta-plans.webp)
+![Vendasta plans page with Starter, Professional, Premium, and Custom Enterprise](/img/blog/shots/vendasta-plans.webp)
 
 | Plan | Price | Comes with |
 |---|---|---|

@@ -693,7 +693,7 @@ In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/), the AI email marke
 | New customer after a purchase | Within minutes | Thanks, what happens next, how to reach you |
 | New customer after a booking | Within minutes | Date, time, address, and prep notes |
 | New email subscriber | Right after sign-up | Thanks, what to expect, any promised guide or code |
-| Welcome series | Day 0, 2, 5, then 9 and 14 | One idea per email, stop when they act |
+| Welcome series | Days 0, 2, 5, 9, and 14 | One idea per email, stop when they act |
 | New client (agency or consultant) | The day they sign | Kickoff date, contacts, and what you need from them |
 | New patient | When the first visit is booked | Forms link, what to bring, how to reschedule |
 

@@ -119,7 +119,7 @@ A human specialist can use judgment and ask questions an AI might miss. They als
 
 ## Morning Telos vs SocialBee Pricing
 
-![SocialBee plans page with yearly prices for Bootstrap, Accelerate and Pro](/img/blog/shots/socialbee-pricing.webp)
+![SocialBee plans page with yearly prices for Bootstrap, Accelerate, and Pro](/img/blog/shots/socialbee-pricing.webp)
 
 | Plan | Monthly billing | Yearly billing | Who it covers |
 |---|---|---|---|

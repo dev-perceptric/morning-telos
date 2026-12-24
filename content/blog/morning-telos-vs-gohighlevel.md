@@ -101,7 +101,7 @@ With GoHighLevel, you manage a system. With Morning Telos, you review completed 
 
 ## Morning Telos vs GoHighLevel Pricing
 
-![GoHighLevel plans page with Starter, Founder and Unlimited](/img/blog/shots/gohighlevel-plans.webp)
+![GoHighLevel plans page with Starter, Founder, and Unlimited](/img/blog/shots/gohighlevel-plans.webp)
 
 | Plan | Monthly price | Who it's for |
 |---|---|---|

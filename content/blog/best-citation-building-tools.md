@@ -4,7 +4,7 @@ description: "Compare the 12 best citation building tools and services of 2027, 
 category: best-tools
 date: 2027-01-27
 image: /img/blog/best-citation-building-tools.webp
-image_alt: "Statue of Theseus beside screenshots of BrightLocal Citation Builder, Whitespark and Loganix"
+image_alt: "Statue of Theseus beside screenshots of BrightLocal Citation Builder, Whitespark, and Loganix"
 team: [theseus, archon]
 list_heading: "12 Best Citation Building Tools in 2027!"
 entry_label: "Tool"
@@ -131,7 +131,7 @@ entries:
       **Pricing**
 
       - A La Carte: [$40 one-time](https://loganix.com/local-citation-building-service/) for 10 listings
-      - Citations: $249 one-time for 90 listings, including photo, video and social sites
+      - Citations: $249 one-time for 90 listings, including photo, video, and social sites
       - Citations+: $349 one-time for 130 listings
       - Monthly: $79/month for 30 listings a month
     best_for: "Owners who want to place one order, answer a few questions, and have the listings built for them."

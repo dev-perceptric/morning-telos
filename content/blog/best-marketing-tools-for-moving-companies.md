@@ -4,7 +4,7 @@ description: "Compare the 12 best marketing tools for moving companies in 2027, 
 category: best-tools
 date: 2027-01-08
 image: /img/blog/best-marketing-tools-for-moving-companies.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, RiseLocale and Google Local Services Ads"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, RiseLocale, and Google Local Services Ads"
 team: [leo, midas]
 list_heading: "12 Best Marketing Tools for Moving Companies in 2027!"
 entry_label: "Tool"
@@ -17,13 +17,13 @@ entries:
     best_for_short: "Movers who need help with quote follow-up"
     price_short: "From $49/month"
     body: |
-      Morning Telos is an AI marketing and sales tool for moving companies that send many quotes and don't have time to follow up. Midas writes follow-ups on day 3, then on day 7 and day 14. Leo plans social posts from your crew's photos, and Irene drafts review requests after each move. The price is one flat monthly fee for the office. It doesn't answer phones, send texts, or replace your dispatch software.
+      Morning Telos is an AI marketing and sales tool for moving companies that send many quotes and don't have time to follow up. Midas writes follow-ups on days 3, 7, and 14. Leo plans social posts from your crew's photos, and Irene drafts review requests after each move. The price is one flat monthly fee for the office. It doesn't answer phones, send texts, or replace your dispatch software.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-moving-companies)**
 
       **Pros**
 
-      - [Midas](/ai-employees/ai-sales-rep/) follows up on open quotes on day 3, then day 7 and day 14
+      - [Midas](/ai-employees/ai-sales-rep/) follows up on open quotes on days 3, 7, and 14
       - [Leo](/ai-employees/ai-social-media-manager/) plans posts from your crew's truck and packing photos
       - [Irene](/ai-employees/ai-customer-support/) drafts review requests after each finished move
       - 14-day free trial, no card
@@ -125,7 +125,7 @@ entries:
 
       **Pricing**
 
-      - Leads: [price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job and lead type
+      - Leads: [price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job, and lead type
       - Budget: you choose it, and you can pause any time
     best_for: "Movers with open trucks who want calls from people already searching for a mover."
 
@@ -379,7 +379,7 @@ offer:
   title: "Follow Up on Every Moving Quote"
   text: "Midas writes a follow-up for each open estimate, and Leo keeps your social pages active while your crews are working."
   points:
-    - "Quote follow-ups on day 3, then day 7 and day 14"
+    - "Quote follow-ups on days 3, 7, and 14"
     - "Review requests after each move"
     - "Social posts planned for you"
     - "14-day free trial, no card"

@@ -4,7 +4,7 @@ description: "Compare the 14 best email marketing tools for med spas in 2027, in
 category: best-tools
 date: 2027-03-02
 image: /img/blog/best-email-marketing-for-med-spas.webp
-image_alt: "Statue of Cyrus beside screenshots of Boulevard, Claritia and Mangomint"
+image_alt: "Statue of Cyrus beside screenshots of Boulevard, Claritia, and Mangomint"
 team: [cyrus, leo, theseus]
 list_heading: "14 Best Email Marketing Tools for Med Spas in 2027!"
 entry_label: "Tool"
@@ -215,8 +215,8 @@ entries:
       **Pricing**
 
       - Base plan: [From $199/month](https://www.getweave.com/plans/)
-      - Attract bundle: $149/month for reviews, email and bulk texts
-      - Coordinate bundle: $149/month for scheduling, forms and reminders
+      - Attract bundle: $149/month for reviews, email, and bulk texts
+      - Coordinate bundle: $149/month for scheduling, forms, and reminders
     best_for: "Med spas inside a medical practice that handle most bookings by phone and text."
   - name: "Paubox"
     url: "https://www.paubox.com/"

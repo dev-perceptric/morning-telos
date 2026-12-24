@@ -4,7 +4,7 @@ description: "Compare the 11 best 11x alternatives in 2027, from Morning Telos t
 category: alternatives
 date: 2027-01-12
 image: /img/blog/11x-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of Omniscient, Artisan and Apollo.io"
+image_alt: "Statue of Midas beside screenshots of Omniscient, Artisan, and Apollo.io"
 team: [midas, alexander]
 list_heading: "11 Best 11x Alternatives in 2027!"
 entry_label: "Tool"

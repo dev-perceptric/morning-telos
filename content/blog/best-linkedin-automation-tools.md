@@ -4,7 +4,7 @@ description: "Compare the 16 best LinkedIn automation tools in 2027, including M
 category: best-tools
 date: 2026-12-31
 image: /img/blog/best-linkedin-automation-tools.webp
-image_alt: "Statue of Leo beside screenshots of HeyReach, Omniscient and Expandi"
+image_alt: "Statue of Leo beside screenshots of HeyReach, Omniscient, and Expandi"
 team: [leo, midas, cyrus]
 list_heading: "16 Best LinkedIn Automation Tools in 2027!"
 entry_label: "Tool"

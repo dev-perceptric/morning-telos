@@ -146,7 +146,7 @@ If you want an agent to answer customer questions, you may not need to build one
 
 Building an AI agent means defining its role, giving it the right information, and checking its work. That takes time, and many agent projects never get finished.
 
-![Morning Telos Team page with AI employees for marketing, sales and scheduling (example data)](/img/blog/shots/morning-telos-team.webp)
+![Morning Telos Team page with AI employees for marketing, sales, and scheduling (example data)](/img/blog/shots/morning-telos-team.webp)
 
 Morning Telos comes with the roles already set up. Irene answers support questions, Midas follows up with leads, Cleo books meetings, and Cyrus writes your emails. [Archon, the AI automation builder](/ai-employees/ai-automation-builder/), connects your other apps when you describe what you want. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reviews information from across your tools and suggests who should handle each task. He only reads and reports, so he never changes anything in your tools himself.
 

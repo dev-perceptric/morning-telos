@@ -4,7 +4,7 @@ description: "Compare the 15 best email marketing tools for Wix users in 2027, i
 category: best-tools
 date: 2027-03-15
 image: /img/blog/best-email-marketing-for-wix.webp
-image_alt: "Statue of Cyrus beside screenshots of Wix Email Marketing, Claritia and Mailchimp"
+image_alt: "Statue of Cyrus beside screenshots of Wix Email Marketing, Claritia, and Mailchimp"
 team: [cyrus, midas]
 list_heading: "15 Best Email Marketing Tools for Wix Users in 2027!"
 entry_label: "Tool"
@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Free: 200 emails a month
-      - Essentials, Core and Advanced: See prices in your Wix dashboard, under [Email Marketing](https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan)
+      - Essentials, Core, and Advanced: See prices in your Wix dashboard, under [Email Marketing](https://support.wix.com/en/article/email-marketing-upgrading-your-email-marketing-plan)
     best_for: "New Wix sites with a short list and a basic newsletter to send."
 
   - name: "Claritia"

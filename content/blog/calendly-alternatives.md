@@ -250,7 +250,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://doodle.com/en/premium) with one poll, one booking page and one sign-up sheet
+      - Free: [$0](https://doodle.com/en/premium) with one poll, one booking page, and one sign-up sheet
       - Pro: $11/month billed annually or $17/month billed monthly
       - Team: $16/seat/month billed annually or $21/seat/month billed monthly
       - Enterprise: Custom pricing, contact sales (from USD 15k a year)
@@ -473,7 +473,7 @@ You can move from Calendly in an afternoon if you follow these steps.
 
 1. **List your event types.** Write down each meeting type, its length, its buffer times, and any intake questions. Note any payments you collect.
 2. **Set up the new tool.** Recreate your event types and connect your calendars. TidyCal has a built-in importer from Calendly that can save time.
-3. **Update every place you share your link.** Change the link on your website, email signature, social profiles, and any automated emails. Check your voicemail greeting too, if it mentions the link. These after-hours voicemail scripts show how to direct callers to a booking link.
+3. **Update every place you share your link.** Change the link on your website, email signature, social profiles, and any automated emails. Check your voicemail greeting too, if it mentions the link. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) show how to direct callers to a booking link.
 4. **Test with one booking.** Book yourself, check the invite and reminders, then cancel and reschedule to see what the client sees.
 5. **Run both tools for a week.** Keep Calendly open for meetings already booked, then close it once the new tool works.
 

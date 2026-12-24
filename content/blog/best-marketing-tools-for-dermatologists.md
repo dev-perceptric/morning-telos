@@ -4,7 +4,7 @@ description: "Compare the 12 best marketing tools for dermatologists in 2027, wi
 category: best-tools
 date: 2027-04-03
 image: /img/blog/best-marketing-tools-for-dermatologists.webp
-image_alt: "Statue of Leo beside screenshots of Google Business Profile, Arrowsterr and ModMed"
+image_alt: "Statue of Leo beside screenshots of Google Business Profile, Arrowsterr, and ModMed"
 team: [leo, theseus]
 list_heading: "12 Best Marketing Tools for Dermatologists in 2027!"
 entry_label: "Tool"

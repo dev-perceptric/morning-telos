@@ -4,7 +4,7 @@ description: "Compare the 16 best MarketMuse alternatives in 2027 for topic plan
 category: alternatives
 date: 2027-03-25
 image: /img/blog/marketmuse-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Clearscope, Arrowsterr and Surfer"
+image_alt: "Statue of Theseus beside screenshots of Clearscope, Arrowsterr, and Surfer"
 team: [theseus, alexander]
 list_heading: "16 Best MarketMuse Alternatives in 2027!"
 entry_label: "Tool"

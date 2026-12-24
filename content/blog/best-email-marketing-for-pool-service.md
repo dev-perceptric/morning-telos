@@ -4,7 +4,7 @@ description: "Compare the 12 best email marketing tools for pool service compani
 category: best-tools
 date: 2027-01-04
 image: /img/blog/best-email-marketing-for-pool-service.webp
-image_alt: "Statue of Cyrus beside screenshots of Skimmer, Claritia and Mailchimp"
+image_alt: "Statue of Cyrus beside screenshots of Skimmer, Claritia, and Mailchimp"
 team: [cyrus, midas]
 list_heading: "12 Best Email Marketing Tools for Pool Service Companies in 2027!"
 entry_label: "Tool"

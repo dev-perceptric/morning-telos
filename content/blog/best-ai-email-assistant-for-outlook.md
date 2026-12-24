@@ -4,7 +4,7 @@ description: "Compare the 16 best AI email assistants for Outlook in 2027, inclu
 category: best-tools
 date: 2027-03-18
 image: /img/blog/best-ai-email-assistant-for-outlook.webp
-image_alt: "Statue of Irene beside screenshots of Microsoft 365 Copilot, MailMaestro and Fyxer AI"
+image_alt: "Statue of Irene beside screenshots of Microsoft 365 Copilot, MailMaestro, and Fyxer AI"
 team: [irene, cleo]
 list_heading: "16 Best AI Email Assistants for Outlook in 2027!"
 entry_label: "Assistant"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page with a weekly plan of briefings, quote follow-ups and newsletters (example data)"
+    shot_alt: "Morning Telos Routines page with a weekly plan of briefings, quote follow-ups, and newsletters (example data)"
     known_for: "AI employees that handle customer email"
     best_for_short: "Small firms without office staff"
     price_short: "From $49/month"

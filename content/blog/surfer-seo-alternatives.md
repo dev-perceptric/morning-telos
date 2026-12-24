@@ -4,7 +4,7 @@ description: "Compare the 12 best Surfer SEO alternatives in 2027 by content sco
 category: alternatives
 date: 2026-12-30
 image: /img/blog/surfer-seo-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Clearscope, Arrowsterr and Frase"
+image_alt: "Statue of Theseus beside screenshots of Clearscope, Arrowsterr, and Frase"
 team: [theseus, leo]
 list_heading: "12 Best Surfer SEO Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best scheduling software for remodelers in 2027, in
 category: best-tools
 date: 2027-04-09
 image: /img/blog/best-scheduling-software-for-remodelers.webp
-image_alt: "Statue of Cleo beside screenshots of Buildertrend, JobTread and Buildern"
+image_alt: "Statue of Cleo beside screenshots of Buildertrend, JobTread, and Buildern"
 team: [cleo, midas]
 list_heading: "11 Best Scheduling Software for Remodelers in 2027!"
 entry_label: "Tool"

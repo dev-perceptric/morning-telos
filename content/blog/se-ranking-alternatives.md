@@ -4,7 +4,7 @@ description: "Compare the 12 best SE Ranking alternatives in 2027, including Mor
 category: alternatives
 date: 2027-04-06
 image: /img/blog/se-ranking-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs and Moz"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Ahrefs, and Moz"
 team: [theseus, archon]
 list_heading: "12 Best SE Ranking Alternatives in 2027!"
 entry_label: "Tool"
@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners without time for SEO"
     price_short: "From $49/month"
     body: |
-      Morning Telos is an SE Ranking alternative for small businesses that want SEO planning without hiring an agency. Theseus researches what your customers search for, plans the content, and checks what AI answers say about your business every day. Other AI employees handle work such as email, social posts, and leads. It isn't a standalone rank tracking suite, and it doesn't post to your Google Business Profile.
+      Morning Telos is an SE Ranking alternative for small businesses that want SEO planning without hiring an agency. Theseus researches what your customers search for, plans the content, and checks what AI answers say about your business. Other AI employees handle work such as email, social posts, and leads. It isn't a standalone rank tracking suite, and it doesn't post to your Google Business Profile.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=se-ranking-alternatives)**
 
@@ -128,7 +128,7 @@ entries:
 
       **Pricing**
 
-      - Free tools: Keyword Explorer, Link Explorer, Domain Analysis and MozBar
+      - Free tools: Keyword Explorer, Link Explorer, Domain Analysis, and MozBar
       - Starter: [$49/month](https://moz.com/products/pro/pricing) for 1 website
       - Standard: $79/month billed yearly or $99/month billed monthly
       - Enterprise: Custom pricing, contact sales
@@ -391,7 +391,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "Turn keyword research into a content plan"
-  text: "Theseus researches your keywords, checks AI answers daily, and lists the pages your site is missing."
+  text: "Theseus researches your keywords, tracks AI answers, and lists the pages your site is missing."
   points:
     - "Content plan from keyword research"
     - "Daily checks of AI answers"

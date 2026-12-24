@@ -127,7 +127,7 @@ Morning Telos is better suited to a clinic's public-facing work, such as social 
 
 ## Morning Telos vs Birdeye Pricing
 
-![Birdeye pricing page with Jay, Myna and Robin, where the amounts appear after you enter a business email](/img/blog/shots/birdeye-plans.webp)
+![Birdeye pricing page with Jay, Myna, and Robin, where the amounts appear after you enter a business email](/img/blog/shots/birdeye-plans.webp)
 
 Morning Telos publishes its prices, while Birdeye gives a custom quote per location. This is what each company states publicly.
 

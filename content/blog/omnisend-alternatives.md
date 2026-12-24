@@ -4,7 +4,7 @@ description: "Compare the 12 best Omnisend alternatives in 2027 for online store
 category: alternatives
 date: 2027-03-12
 image: /img/blog/omnisend-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Klaviyo, Claritia and Shopify Messaging"
+image_alt: "Statue of Irene beside screenshots of Klaviyo, Claritia, and Shopify Messaging"
 team: [irene, cyrus, leo]
 list_heading: "12 Best Omnisend Alternatives in 2027!"
 entry_label: "Tool"

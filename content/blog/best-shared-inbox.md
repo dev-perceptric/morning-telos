@@ -4,7 +4,7 @@ description: "Compare the 12 best shared inbox tools in 2027, including Front, M
 category: best-tools
 date: 2026-12-23
 image: /img/blog/best-shared-inbox.webp
-image_alt: "Statue of Irene beside screenshots of Front, MagpieReply and Missive"
+image_alt: "Statue of Irene beside screenshots of Front, MagpieReply, and Missive"
 team: [irene, midas]
 list_heading: "12 Best Shared Inbox Tools in 2027!"
 entry_label: "Tool"

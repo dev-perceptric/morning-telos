@@ -4,7 +4,7 @@ description: "Compare the 12 best AI tools for Mailchimp in 2027, including Mail
 category: best-tools
 date: 2027-01-29
 image: /img/blog/best-ai-tools-for-mailchimp.webp
-image_alt: "Statue of Cyrus beside screenshots of Mailchimp's own AI, Claritia and Claude"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp's own AI, Claritia, and Claude"
 team: [cyrus, midas]
 list_heading: "12 Best AI Tools for Mailchimp Users in 2027!"
 entry_label: "Tool"

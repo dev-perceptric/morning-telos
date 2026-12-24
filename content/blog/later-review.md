@@ -127,7 +127,7 @@ There are three paid plans, and each comes with a set number of profiles and use
 - **Growth:** $50/month, or $37.50 yearly, for 2 users, two profiles on each network, the inbox, and approvals
 - **Scale:** $110/month, or $82.50 yearly, for 4 users, six profiles on each network, and two years of stats
 
-![Later pricing page with the Starter, Growth and Scale plans](/img/blog/shots/later-pricing.webp)
+![Later pricing page with the Starter, Growth, and Scale plans](/img/blog/shots/later-pricing.webp)
 
 Starter also has a cap of 30 posts per profile each month, which is about one a day. You get 14 days to try a paid plan first. There's a [limited free plan](https://help.later.com/en/articles/14681473) as well, mainly useful for a Link in Bio page and a small calendar.
 

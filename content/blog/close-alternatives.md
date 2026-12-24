@@ -4,7 +4,7 @@ description: "Compare the 15 best Close alternatives in 2027, including Morning 
 category: alternatives
 date: 2027-01-08
 image: /img/blog/close-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Pipedrive"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Pipedrive"
 team: [midas, cleo]
 list_heading: "15 Best Close Alternatives in 2027!"
 entry_label: "Tool"
@@ -128,7 +128,7 @@ entries:
       **Pricing**
 
       - Lite: [See pricing](https://www.pipedrive.com/en/pricing), billed per seat
-      - Growth: Per seat, with email sync, sequences and automations
+      - Growth: Per seat, with email sync, sequences, and automations
       - Premium: Per seat, with the LeadBooster chatbot and web forms
       - Ultimate: Per seat, with data enrichment and extra security
     best_for: "Small sales teams with longer deals that want to see every stage in one view."
@@ -486,7 +486,7 @@ offer:
   points:
     - "New leads answered in writing"
     - "Calls booked on your calendar"
-    - "Quote follow-ups on day 3, then day 7 and day 14"
+    - "Quote follow-ups on days 3, 7, and 14"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---

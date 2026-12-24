@@ -4,7 +4,7 @@ description: "Compare the 16 best Nutshell alternatives for 2027 by price, suppo
 category: alternatives
 date: 2027-02-12
 image: /img/blog/nutshell-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Pipedrive"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Pipedrive"
 team: [midas, cyrus]
 list_heading: "16 Best Nutshell Alternatives in 2027!"
 entry_label: "Tool"
@@ -130,7 +130,7 @@ entries:
       - Lite: [See pricing](https://www.pipedrive.com/en/pricing), per seat
       - Growth: Per seat, adds two-way email and automations
       - Premium: Per seat, adds LeadBooster and phone support
-      - Ultimate: Per seat, highest lead limits and enrichment
+      - Ultimate: Per seat, highest lead limits, and enrichment
     best_for: "Sales teams that work mainly from a pipeline and don't need marketing in the same tool."
 
   - name: "Zoho CRM"

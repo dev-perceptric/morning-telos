@@ -4,7 +4,7 @@ description: "Compare the 14 best marketing tools for HVAC companies in 2027, in
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-marketing-tools-for-hvac-companies.webp
-image_alt: "Statue of Leo beside screenshots of ServiceTitan, Housecall Pro and Google Business Profile"
+image_alt: "Statue of Leo beside screenshots of ServiceTitan, Housecall Pro, and Google Business Profile"
 team: [leo, cyrus]
 list_heading: "14 Best Marketing Tools for HVAC Companies in 2027!"
 entry_label: "Tool"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Core: Scheduling, dispatch, invoicing and memberships, [see pricing](https://www.servicetitan.com/pricing)
+      - Core: Scheduling, dispatch, invoicing, and memberships, [see pricing](https://www.servicetitan.com/pricing)
       - Demand AI: Adds AI ad targeting and campaign automation, custom pricing
       - Field AI: Adds AI estimates and sales coaching, custom pricing
       - MAX: Adds AI payment collections, custom pricing, contact sales
@@ -158,7 +158,7 @@ entries:
 
       **Pricing**
 
-      - Pay per lead: [Price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type and lead type
+      - Pay per lead: [Price varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, and lead type
       - Budget: You set a daily budget in Google Ads, and monthly spend caps at 30.4 times that amount
       - Repeat contacts: Follow-ups from the same customer within 15 days aren't charged again
     best_for: "HVAC companies that want ads at the top of Google and prefer to pay per lead instead of per click."
@@ -312,7 +312,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "HVAC companies with several branches that want reviews, listings, and social posts managed per location."
@@ -437,7 +437,7 @@ entries:
 
       - Free trial: 14 days
       - Starter: [$95/month](https://get.nicejob.com/pricing), no contract
-      - Pro: $135/month, adding referrals, rebooking reminders and AI review replies
+      - Pro: $135/month, adding referrals, rebooking reminders, and AI review replies
       - Enterprise: Custom pricing, contact sales
     best_for: "HVAC shops on ServiceTitan or Housecall Pro that want review requests sent after every job."
 faqs:

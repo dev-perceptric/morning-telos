@@ -4,7 +4,7 @@ description: "Compare the 11 best review management tools for solar installers i
 category: best-tools
 date: 2027-01-26
 image: /img/blog/best-review-management-for-solar-installers.webp
-image_alt: "Statue of Cyrus beside screenshots of SolarReviews, EnergySage and GuildQuality"
+image_alt: "Statue of Cyrus beside screenshots of SolarReviews, EnergySage, and GuildQuality"
 team: [cyrus, midas]
 list_heading: "11 Best Review Tools for Solar Installers in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 12 best free appointment scheduling apps in 2027, incl
 category: best-tools
 date: 2027-04-02
 image: /img/blog/best-free-appointment-scheduling-app.webp
-image_alt: "Statue of Cleo beside screenshots of Setmore, Square Appointments and Cal.com"
+image_alt: "Statue of Cleo beside screenshots of Setmore, Square Appointments, and Cal.com"
 team: [cleo, midas]
 list_heading: "12 Best Free Appointment Scheduling Apps in 2027!"
 entry_label: "App"

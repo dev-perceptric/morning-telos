@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for HVAC companies in 2027,
 category: best-tools
 date: 2026-12-10
 image: /img/blog/best-social-media-tools-for-hvac-companies.webp
-image_alt: "Statue of Leo beside screenshots of Hootsuite, Buffer and Sprout Social"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Buffer, and Sprout Social"
 team: [leo, theseus]
 list_heading: "11 Best Social Media Tools for HVAC Companies in 2027!"
 entry_label: "Tool"
@@ -160,7 +160,7 @@ entries:
 
       - Free trial: No card needed
       - Essentials: [$30/month](https://www.socialpilot.co/plans), 7 social accounts
-      - Standard: $50/month, 15 social accounts, 3 users and an inbox
+      - Standard: $50/month, 15 social accounts, 3 users, and an inbox
       - Premium: $100/month, 25 social accounts and bulk scheduling
     best_for: "HVAC offices that want to schedule a whole season of posts in one upload."
 

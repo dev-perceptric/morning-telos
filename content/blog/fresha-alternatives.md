@@ -4,7 +4,7 @@ description: "Compare the 14 best Fresha alternatives in 2027, including Booksy,
 category: alternatives
 date: 2027-03-13
 image: /img/blog/fresha-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Booksy, Vagaro and Treatwell"
+image_alt: "Statue of Cleo beside screenshots of Booksy, Vagaro, and Treatwell"
 team: [cleo, leo]
 list_heading: "14 Best Fresha Alternatives in 2027!"
 entry_label: "Tool"
@@ -189,7 +189,7 @@ entries:
       **Pricing**
 
       - All plans: [request a quote](https://www.phorest.com/us/pricing/)
-      - Plan names: Starter, Grow, Complete Advantage and Elite
+      - Plan names: Starter, Grow, Complete Advantage, and Elite
     best_for: "Salons with three or more staff that have a full client list and want clients to visit more often."
 
   - name: "GlossGenius"

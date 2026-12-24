@@ -4,7 +4,7 @@ description: "The 11 best link in bio tools in 2027 compared, including Linktree
 category: best-tools
 date: 2027-01-09
 image: /img/blog/best-link-in-bio-tools.webp
-image_alt: "Statue of Leo beside screenshots of Linktree, Capybaroar and Later"
+image_alt: "Statue of Leo beside screenshots of Linktree, Capybaroar, and Later"
 team: [leo, archon]
 list_heading: "11 Best Link in Bio Tools in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 11 best AI chatbots for electricians in 2027, includin
 category: best-tools
 date: 2026-12-18
 image: /img/blog/best-ai-chatbot-for-electricians.webp
-image_alt: "Statue of Irene beside screenshots of Tidio, Podium and Intercom"
+image_alt: "Statue of Irene beside screenshots of Tidio, Podium, and Intercom"
 team: [irene, midas]
 list_heading: "11 Best AI Chatbots for Electricians in 2027!"
 entry_label: "Tool"
@@ -220,7 +220,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Electrical franchises and contractors with several branches that want chat and reviews priced per location."
@@ -250,7 +250,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://botpress.com/pricing) with 100 conversations, 3 seats and 3 AI agents
+      - Free: [$0](https://botpress.com/pricing) with 100 conversations, 3 seats, and 3 AI agents
       - Plus: $150/month billed annually or $189/month billed monthly, for 250 conversations
       - Team: $750/month billed annually or $939/month billed monthly, for 1,500 conversations
       - Enterprise: Custom pricing, contact sales

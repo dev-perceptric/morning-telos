@@ -4,7 +4,7 @@ description: "Compare the 11 best Zendesk alternatives in 2027, including Mornin
 category: alternatives
 date: 2027-01-19
 image: /img/blog/zendesk-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Intercom, Freshdesk and Help Scout"
+image_alt: "Statue of Irene beside screenshots of Intercom, Freshdesk, and Help Scout"
 team: [irene, midas]
 list_heading: "11 Best Zendesk Alternatives in 2027!"
 entry_label: "Tool"
@@ -128,7 +128,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.helpscout.com/pricing/) for up to 5 users, 1 Inbox and 1 Docs site
+      - Free: [$0](https://www.helpscout.com/pricing/) for up to 5 users, 1 Inbox, and 1 Docs site
       - Standard: $25/user/month billed annually or $30/user/month billed monthly
       - Plus: $45/user/month billed annually or $54/user/month billed monthly
       - Pro: $75/user/month billed annually or $90/user/month billed monthly, minimum 10 users

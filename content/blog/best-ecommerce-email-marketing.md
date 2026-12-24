@@ -4,7 +4,7 @@ description: "Compare the 15 best ecommerce email marketing tools in 2027 by pri
 category: best-tools
 date: 2027-03-29
 image: /img/blog/best-ecommerce-email-marketing.webp
-image_alt: "Statue of Cyrus beside screenshots of Klaviyo, Claritia and Omnisend"
+image_alt: "Statue of Cyrus beside screenshots of Klaviyo, Claritia, and Omnisend"
 team: [cyrus, irene]
 list_heading: "15 Best Ecommerce Email Marketing Tools in 2027!"
 entry_label: "Tool"

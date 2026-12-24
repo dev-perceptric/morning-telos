@@ -50,7 +50,7 @@ These are the prices for one location.
 | Citation Builder | From $3.20 per citation | One-time charge | Getting listed on more sites |
 | Managed SEO | From $499/month per location | Billed monthly | Having specialists do the work |
 
-![BrightLocal pricing page with the Track, Manage and Grow plans](/img/blog/shots/brightlocal-plans.webp)
+![BrightLocal pricing page with the Track, Manage, and Grow plans](/img/blog/shots/brightlocal-plans.webp)
 
 All three plans come with a 14-day trial, and you don't enter a card to start.
 

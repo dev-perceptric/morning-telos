@@ -4,7 +4,7 @@ description: "Compare the 14 best AI tools for HubSpot users in 2027, including 
 category: best-tools
 date: 2027-03-24
 image: /img/blog/best-ai-tools-for-hubspot.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, ChatGPT and Claude"
+image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, ChatGPT, and Claude"
 team: [midas, alexander]
 list_heading: "14 Best AI Tools for HubSpot Users in 2027!"
 entry_label: "Tool"
@@ -344,7 +344,7 @@ entries:
       **Pricing**
 
       - Pro: [$37/month](https://www.gumloop.com/pricing), with 20k credits a month
-      - Includes: unlimited agents, seats and teams
+      - Includes: unlimited agents, seats, and teams
       - Enterprise: Custom pricing, contact sales
     best_for: "Operations and revenue teams that want shared AI agents for CRM updates and research, with spend tracking."
 

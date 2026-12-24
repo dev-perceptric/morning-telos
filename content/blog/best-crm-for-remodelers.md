@@ -4,7 +4,7 @@ description: "Compare the 12 best CRMs for remodelers in 2027, including Morning
 category: best-tools
 date: 2027-04-08
 image: /img/blog/best-crm-for-remodelers.webp
-image_alt: "Statue of Midas beside screenshots of Buildertrend, JobTread and Builder Prime"
+image_alt: "Statue of Midas beside screenshots of Buildertrend, JobTread, and Builder Prime"
 team: [midas, cleo]
 list_heading: "12 Best CRMs for Remodelers in 2027!"
 entry_label: "Tool"

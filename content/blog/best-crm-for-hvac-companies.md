@@ -4,7 +4,7 @@ description: "Compare the 11 best CRMs for HVAC companies in 2027, including Mor
 category: best-tools
 date: 2026-12-04
 image: /img/blog/best-crm-for-hvac-companies.webp
-image_alt: "Statue of Midas beside screenshots of ServiceTitan, FieldEdge and FieldPulse"
+image_alt: "Statue of Midas beside screenshots of ServiceTitan, FieldEdge, and FieldPulse"
 team: [midas, alexander]
 list_heading: "11 Best CRMs for HVAC Companies in 2027!"
 entry_label: "Tool"
@@ -131,7 +131,7 @@ entries:
       - Free trial: None, but a demo built around your trade
       - Plans: [Custom pricing, contact sales](https://www.fieldpulse.com/pricing), billed by seat
       - Seats: full-access office seats and lighter field seats
-      - Premium add-ons: Engage, Operator AI, Chat AI, Fleet Tracking and more
+      - Premium add-ons: Engage, Operator AI, Chat AI, Fleet Tracking, and more
     best_for: "Growing HVAC businesses that want guided job steps for techs and an AI assistant for the office."
 
   - name: "Housecall Pro"
@@ -223,7 +223,7 @@ entries:
       **Pricing**
 
       - Starter: [Custom pricing, contact sales](https://www.servicefusion.com/pricing), unlimited users
-      - Plus: Custom pricing, adds job costing, voice and text, and service agreements
+      - Plus: Custom pricing, adds job costing, voice, and text, and service agreements
       - Pro: Custom pricing, adds a customer web portal and recurring billing
       - Billing: month-to-month, with 15% off annual plans
     best_for: "HVAC companies that are adding techs and office staff and want a price that doesn't change with the number of users."
@@ -256,7 +256,7 @@ entries:
       - Free trial: 7 days, no card needed
       - Standard: [Custom pricing, contact sales](https://www.workiz.com/pricing-plans/), with 5 automations
       - Pro: Custom pricing, with 10 automations and Genius scheduling
-      - Ultimate: Custom pricing, with 30 automations, service plans and franchise tools
+      - Ultimate: Custom pricing, with 30 automations, service plans, and franchise tools
     best_for: "HVAC teams with high call volume that want call tracking, texting, and AI answering inside their job software."
 
   - name: "HubSpot"
@@ -348,7 +348,7 @@ entries:
 
       - Plans: Custom pricing, contact sales
       - Demo: book one on the [Zuper site](https://www.zuper.co/) to get a quote
-      - Products: Zuper Pay, Zuper Fleet, Zuper Connect and Zuper Glass
+      - Products: Zuper Pay, Zuper Fleet, Zuper Connect, and Zuper Glass
     best_for: "Contractors who work across roofing, exteriors, and HVAC and want AI agents for each stage of a job."
 faqs:
   - q: "What is an HVAC CRM?"

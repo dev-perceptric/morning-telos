@@ -47,7 +47,7 @@ You'll also find sample bills, refund rules, ways to pay less, and a warning abo
 | Business | From $10/month | From $8/month | 1 account, 1 user | Teams that want AI and reports |
 | Enterprise | Custom | Custom, billed yearly | Set with sales | Agencies with many accounts |
 
-![Publer plans page with Free, Professional, Business and Enterprise side by side](/img/blog/shots/publer-pricing.webp)
+![Publer plans page with Free, Professional, Business, and Enterprise side by side](/img/blog/shots/publer-pricing.webp)
 
 A "social account" means one profile or Page. For example, a Facebook Page and an Instagram account for the same bakery count as two.
 

@@ -4,7 +4,7 @@ description: "Compare the 16 best Pipedrive alternatives for 2027, including Mor
 category: alternatives
 date: 2027-02-08
 image: /img/blog/pipedrive-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Zoho CRM and Close"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Zoho CRM, and Close"
 team: [midas, alexander]
 list_heading: "16 Best Pipedrive Alternatives in 2027!"
 entry_label: "Tool"
@@ -280,7 +280,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://capsulecrm.com/signup/) for up to 2 users, 250 contacts and 1 pipeline
+      - Free: [$0](https://capsulecrm.com/signup/) for up to 2 users, 250 contacts, and 1 pipeline
       - Starter: $18/user/month billed annually or $22/user/month billed monthly
       - Growth: $36/user/month billed annually or $40/user/month billed monthly
       - Advanced: $54/user/month billed annually or $60/user/month billed monthly

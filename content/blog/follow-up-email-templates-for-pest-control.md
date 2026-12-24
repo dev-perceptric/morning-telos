@@ -547,7 +547,7 @@ A help desk with AI can answer common questions if customers contact you on your
 
 Morning Telos handles the follow-up emails you send first. Midas follows up on termite quotes, and Cyrus invites repeat customers to join a plan. The example pictured is for a heating company, and yours would use your own services and treatment notes.
 
-![A follow-up email on the Approvals page in Morning Telos, ready to approve or edit (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![A follow-up email on the Approvals page in Morning Telos, ready to approve, or edit (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 To send seasonal emails to a larger list, compare the options in our guide to [email marketing tools for pest control](/blog/best-email-marketing-for-pest-control/). For new leads who've stopped replying, use these [lead follow-up email templates](/blog/lead-follow-up-email-templates/).
 

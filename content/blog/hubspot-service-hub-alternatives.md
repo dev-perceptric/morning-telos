@@ -4,7 +4,7 @@ description: "Compare the 11 best HubSpot Service Hub alternatives in 2027, from
 category: alternatives
 date: 2026-12-25
 image: /img/blog/hubspot-service-hub-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply and Help Scout"
+image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply, and Help Scout"
 team: [irene, midas]
 list_heading: "11 Best HubSpot Service Hub Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-contacts.webp
-    shot_alt: "Morning Telos Contacts page showing one customer's timeline with HubSpot, Gmail and calendar steps (example data)"
+    shot_alt: "Morning Telos Contacts page showing one customer's timeline with HubSpot, Gmail, and calendar steps (example data)"
     known_for: "Drafted replies to customer emails"
     best_for_short: "Small teams keeping HubSpot as their CRM"
     price_short: "From $49/month"
@@ -415,7 +415,7 @@ If a tool connects to HubSpot, its review explains how. If no connection is ment
 
 HubSpot has some advantages that a separate help desk can't fully match.
 
-![HubSpot Service Hub pricing with the Starter, Professional and Enterprise plans](/img/blog/shots/hubspot-service-pricing.webp)
+![HubSpot Service Hub pricing with the Starter, Professional, and Enterprise plans](/img/blog/shots/hubspot-service-pricing.webp)
 
 - **Shared customer history:** Marketing, sales, and support work from the same contact record, with no sync to maintain.
 - **Customer success tools:** [Professional](https://www.hubspot.com/products/service) has a workspace for watching account health, which many help desks lack.

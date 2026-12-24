@@ -352,7 +352,7 @@ entries:
     best_for_short: "Owners who want one simple list"
     price_short: "$15/user/month"
     body: |
-      [Less Annoying CRM](https://lessannoyingcrm.com/) is a contact manager for small shops that only need to track customers and follow-ups. You can create fields for door size, spring type, and install year, then set a task to call when a tune-up is due. A daily email lists the customers to contact that day. There's one plan and no contract, and support staff can help if you have questions. It doesn't create invoices, so use it alongside your invoicing app.
+      [Less Annoying CRM](https://lessannoyingcrm.com/) is a contact manager for small shops that only need to track customers and follow-ups. You can create fields for door size, spring type, and install year, then set a task to call when a tune-up is due. A daily email lists the customers to contact that day. There's one plan and no contract, and support staff can help if you have questions. Use it alongside your invoicing app.
 
       **Pros**
 

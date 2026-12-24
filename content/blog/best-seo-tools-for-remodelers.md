@@ -4,7 +4,7 @@ description: "Compare the 16 best SEO tools for remodelers in 2027, from Morning
 category: best-tools
 date: 2027-01-24
 image: /img/blog/best-seo-tools-for-remodelers.webp
-image_alt: "Statue of Theseus beside screenshots of Ahrefs, Arrowsterr and Semrush"
+image_alt: "Statue of Theseus beside screenshots of Ahrefs, Arrowsterr, and Semrush"
 team: [theseus, midas]
 list_heading: "16 Best SEO Tools for Remodelers in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Morning Telos SEO specialist page with keyword positions, site visits and a monthly content plan to approve (example data)"
+    shot_alt: "Morning Telos SEO specialist page with keyword positions, site visits, and a monthly content plan to approve (example data)"
     known_for: "SEO planning with lead follow-up"
     best_for_short: "Design-build owners with limited time"
     price_short: "From $49/month"

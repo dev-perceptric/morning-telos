@@ -4,7 +4,7 @@ description: "The 11 best AI tools for Notion in 2027, from Morning Telos and No
 category: best-tools
 date: 2027-01-11
 image: /img/blog/best-ai-tools-for-notion.webp
-image_alt: "Statue of Alexander beside screenshots of Notion AI, Claritia and Claude"
+image_alt: "Statue of Alexander beside screenshots of Notion AI, Claritia, and Claude"
 team: [alexander, irene]
 list_heading: "11 Best AI Tools for Notion Users in 2027!"
 entry_label: "Tool"

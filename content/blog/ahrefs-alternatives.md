@@ -4,7 +4,7 @@ description: "Compare the 14 best Ahrefs alternatives in 2027, including Semrush
 category: alternatives
 date: 2027-01-29
 image: /img/blog/ahrefs-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, SE Ranking and Moz"
+image_alt: "Statue of Theseus beside screenshots of Semrush, SE Ranking, and Moz"
 team: [theseus, archon]
 list_heading: "14 Best Ahrefs Alternatives in 2027!"
 entry_label: "Tool"

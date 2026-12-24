@@ -4,7 +4,7 @@ description: "Compare the 15 best review management tools for lawn care business
 category: best-tools
 date: 2027-02-09
 image: /img/blog/best-review-management-for-lawn-care-business.webp
-image_alt: "Statue of Cyrus beside screenshots of GorillaDesk, Service Autopilot and Jobber"
+image_alt: "Statue of Cyrus beside screenshots of GorillaDesk, Service Autopilot, and Jobber"
 team: [cyrus, leo]
 list_heading: "15 Best Review Tools for Lawn Care Businesses in 2027!"
 entry_label: "Tool"
@@ -101,7 +101,7 @@ entries:
       - Pro: $199/month billed annually, for lead tracking and job costing
       - Pro Plus: $499/month billed annually, the first plan with automations
       - Elite: Custom pricing, with two-way texting
-      - Sign-up fee: Charged on top of Startup, Pro and Pro Plus
+      - Sign-up fee: Charged on top of Startup, Pro, and Pro Plus
     best_for: "Lawn companies with several crews that want automatic review requests, billing, and service offers."
 
   - name: "Jobber"
@@ -463,7 +463,7 @@ entries:
       **Pricing**
 
       - Profile: [Free](https://business.google.com/us/business-profile/)
-      - Photos, updates and replies: Included
+      - Photos, updates, and replies: Included
     best_for: "Any lawn care business, starting with the first customer."
 
 faqs:

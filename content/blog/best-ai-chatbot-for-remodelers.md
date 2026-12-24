@@ -4,7 +4,7 @@ description: "Compare the 16 best AI chatbots for remodelers in 2027, including 
 category: best-tools
 date: 2027-01-22
 image: /img/blog/best-ai-chatbot-for-remodelers.webp
-image_alt: "Statue of Midas beside screenshots of MagpieReply, Hatch and Podium"
+image_alt: "Statue of Midas beside screenshots of MagpieReply, Hatch, and Podium"
 team: [midas, irene]
 list_heading: "16 Best AI Chatbots for Remodelers in 2027!"
 entry_label: "Tool"

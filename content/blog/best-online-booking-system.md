@@ -4,7 +4,7 @@ description: "Compare the 15 best online booking systems in 2027 for appointment
 category: best-tools
 date: 2027-04-03
 image: /img/blog/best-online-booking-system.webp
-image_alt: "Statue of Cleo beside screenshots of SimplyBook.me, RiseLocale and Square Appointments"
+image_alt: "Statue of Cleo beside screenshots of SimplyBook.me, RiseLocale, and Square Appointments"
 team: [cleo, irene]
 list_heading: "15 Best Online Booking Systems in 2027!"
 entry_label: "System"

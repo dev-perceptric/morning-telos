@@ -50,7 +50,7 @@ This guide explains how to count your brands, what each Metricool plan costs, an
 | Advanced | Up to 50 | $210 | $159 |
 | Custom | More than 50 | Talk to sales | Talk to sales |
 
-![Metricool pricing page with the Free, Starter, Advanced and Custom plans](/img/blog/shots/metricool-pricing.webp)
+![Metricool pricing page with the Free, Starter, Advanced, and Custom plans](/img/blog/shots/metricool-pricing.webp)
 
 The Metricool website shows yearly prices first, so the $20 and $53 rates require paying for 12 months at once. VAT is added where it applies.
 

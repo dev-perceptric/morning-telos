@@ -4,7 +4,7 @@ description: "Compare the 14 best scheduling software options for pool service c
 category: best-tools
 date: 2027-03-13
 image: /img/blog/best-scheduling-software-for-pool-service.webp
-image_alt: "Statue of Cleo beside screenshots of Skimmer, Pool Brain and Jobber"
+image_alt: "Statue of Cleo beside screenshots of Skimmer, Pool Brain, and Jobber"
 team: [cleo, midas]
 list_heading: "14 Best Scheduling Software for Pool Service Companies in 2027!"
 entry_label: "Tool"

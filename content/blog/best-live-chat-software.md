@@ -4,7 +4,7 @@ description: "Compare the 11 best live chat software options for 2027, from Text
 category: best-tools
 date: 2026-12-26
 image: /img/blog/best-live-chat-software.webp
-image_alt: "Statue of Irene beside screenshots of Text by LiveChat, MagpieReply and Intercom"
+image_alt: "Statue of Irene beside screenshots of Text by LiveChat, MagpieReply, and Intercom"
 team: [irene, alexander]
 list_heading: "11 Best Live Chat Software in 2027!"
 entry_label: "Tool"
@@ -249,7 +249,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.tawk.to/add-ons/) for chat, tickets and help center
+      - Free: [$0](https://www.tawk.to/add-ons/) for chat, tickets, and help center
       - AI Assist: free for low use, then from $29/month
       - Badge removal: $29/month
       - Voice: from $29/month

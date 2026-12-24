@@ -4,7 +4,7 @@ description: "Compare the 11 best AI tools for TikTok in 2027, including Morning
 category: best-tools
 date: 2027-01-02
 image: /img/blog/best-ai-tools-for-tiktok.webp
-image_alt: "Statue of Leo beside screenshots of CapCut, Capybaroar and OpusClip"
+image_alt: "Statue of Leo beside screenshots of CapCut, Capybaroar, and OpusClip"
 team: [leo, archon]
 list_heading: "11 Best AI Tools for TikTok Users in 2027!"
 entry_label: "Tool"

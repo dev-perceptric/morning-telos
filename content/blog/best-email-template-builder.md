@@ -4,7 +4,7 @@ description: "Compare the 12 best email template builders in 2027, with export l
 category: best-tools
 date: 2027-03-26
 image: /img/blog/best-email-template-builder.webp
-image_alt: "Statue of Cyrus beside screenshots of Claritia, Stripo and Beefree"
+image_alt: "Statue of Cyrus beside screenshots of Claritia, Stripo, and Beefree"
 team: [cyrus, leo]
 list_heading: "12 Best Email Template Builders in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Team page in Morning Telos with Cyrus, who writes and sends email campaigns, next to Leo and Theseus (example data)"
+    shot_alt: "Team page in Morning Telos with Cyrus, who writes, and sends email campaigns, next to Leo and Theseus (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Owners who want finished emails"
     price_short: "From $49/month"

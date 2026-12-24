@@ -115,7 +115,7 @@ You can buy more from Ahrefs. Packages for your own questions start at $50/month
 
 ## Morning Telos vs Ahrefs Pricing
 
-![Ahrefs plans page with Lite, Standard and Advanced](/img/blog/shots/ahrefs-plans.webp)
+![Ahrefs plans page with Lite, Standard, and Advanced](/img/blog/shots/ahrefs-plans.webp)
 
 | Plan | Monthly | Paid yearly | Good to know |
 |---|---|---|---|

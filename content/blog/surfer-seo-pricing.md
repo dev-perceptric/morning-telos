@@ -141,13 +141,13 @@ Refunds are limited. Surfer doesn't refund a month that has started, and yearly 
 
 The best value depends on which part of the process you need help with.
 
-**Choosing topics:** [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist at Morning Telos, researches what your customers search for and gives you a content plan in order of value. Theseus also checks AI answers every day. It doesn't write articles or score drafts, so use it with a writer or an editor like Surfer.
+**Choosing topics:** [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist at Morning Telos, researches what your customers search for and gives you a content plan in order of value. Theseus also tracks AI answers. It doesn't write articles or score drafts, so use it with a writer or an editor like Surfer.
 
 **Writing and publishing:** Arrowsterr plans articles, writes them in your brand's voice, and posts them to WordPress, Shopify, or Webflow once you approve them. Its AI tracking covers Claude, which Surfer's doesn't.
 
 **Improving drafts:** Surfer, NEURONwriter, and Clearscope are strongest here. NEURONwriter gives you the most documents for the lowest price. Clearscope costs more, but its unlimited logins make it easy to share with a group of writers.
 
-![Arrowsterr pricing page with Starter, Pro and Agency plans](/img/blog/shots/arrowsterr-pricing.webp)
+![Arrowsterr pricing page with Starter, Pro, and Agency plans](/img/blog/shots/arrowsterr-pricing.webp)
 
 For more options, see this list of [Surfer SEO alternatives](/blog/surfer-seo-alternatives/). For a closer look at the editor and Content Score, read the [Surfer SEO review](/blog/surfer-seo-review/).
 

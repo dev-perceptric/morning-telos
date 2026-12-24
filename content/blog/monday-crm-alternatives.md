@@ -4,7 +4,7 @@ description: "Compare the 14 best monday CRM alternatives for 2027, including Mo
 category: alternatives
 date: 2027-03-16
 image: /img/blog/monday-crm-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Pipedrive"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Pipedrive"
 team: [midas, archon]
 list_heading: "14 Best monday CRM Alternatives in 2027!"
 entry_label: "Tool"

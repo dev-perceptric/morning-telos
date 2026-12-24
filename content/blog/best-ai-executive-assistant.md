@@ -4,7 +4,7 @@ description: "Compare the 16 best AI executive assistants in 2027 for inbox, cal
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-executive-assistant.webp
-image_alt: "Statue of Alexander beside screenshots of Lindy, Fyxer AI and Superhuman"
+image_alt: "Statue of Alexander beside screenshots of Lindy, Fyxer AI, and Superhuman"
 team: [alexander, cleo]
 list_heading: "16 Best AI Executive Assistants in 2027!"
 entry_label: "Tool"
@@ -344,7 +344,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://fireflies.ai/pricing) forever, unlimited transcription and limited AI summaries
+      - Free: [$0](https://fireflies.ai/pricing) forever, unlimited transcription, and limited AI summaries
       - Pro: $10/month per seat billed annually or $18/month billed monthly
       - Business: $19/month per seat billed annually or $29/month billed monthly
       - Enterprise: $39/month per seat billed annually only

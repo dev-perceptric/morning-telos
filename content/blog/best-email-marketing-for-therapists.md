@@ -4,7 +4,7 @@ description: "Compare the 16 best email marketing tools for therapists in 2027, 
 category: best-tools
 date: 2027-03-15
 image: /img/blog/best-email-marketing-for-therapists.webp
-image_alt: "Statue of Cyrus beside screenshots of Paubox, Claritia and MailerLite"
+image_alt: "Statue of Cyrus beside screenshots of Paubox, Claritia, and MailerLite"
 team: [cyrus, irene, theseus]
 list_heading: "16 Best Email Marketing Tools for Therapists in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 14 best marketing tools for cleaning businesses in 202
 category: best-tools
 date: 2027-03-03
 image: /img/blog/best-marketing-tools-for-cleaning-business.webp
-image_alt: "Statue of Leo beside screenshots of Canva, Mailchimp and Constant Contact"
+image_alt: "Statue of Leo beside screenshots of Canva, Mailchimp, and Constant Contact"
 team: [leo, midas]
 list_heading: "14 Best Marketing Tools for Cleaning Businesses in 2027!"
 entry_label: "Tool"
@@ -219,7 +219,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Cleaning franchises and multi-city companies that need reviews and listings managed for every location."
@@ -435,7 +435,7 @@ entries:
 
       **Pricing**
 
-      - Pay per lead: [Varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, lead type and bidding mode
+      - Pay per lead: [Varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, job type, lead type, and bidding mode
       - Message leads: Usually cost less than phone leads
       - Repeat contacts: The same customer within 15 days isn't charged again
     best_for: "Cleaning businesses that want to buy leads at the top of Google and pay per lead instead of per click."
