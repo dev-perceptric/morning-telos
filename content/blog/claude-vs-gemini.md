@@ -55,7 +55,7 @@ You'll also find usage limits, privacy settings, storage, and prices for individ
 
 ![Gemini homepage](/img/blog/shots/gemini.webp)
 
-## 9 A.M.: Your Inbox
+## Claude vs Gemini for Email
 
 Gemini has the advantage for email if you use Gmail. It can summarize a long thread, draft a reply, and answer questions like "Did Karen ever send the measurements?" On paid plans in the U.S., an AI Inbox lists your to-dos. Daily Brief, also U.S. only, reads your mail, calendar, and tasks and tells you what matters today.
 
@@ -63,7 +63,7 @@ Claude helps with email through its connectors, and it has an add-on for Outlook
 
 **Who wins:** Gemini for Gmail. Claude for Outlook.
 
-## 11 A.M.: The Proposal
+## Claude vs Gemini for Proposals and Documents
 
 Claude is strongest at finished documents such as proposals. Give it your call notes and last year's proposal, and it creates a new document with a logical structure and wording that needs less editing. It makes slides, sheets, and basic designs in the same way. You can also keep a client's files together in a project so it remembers the background.
 
@@ -75,7 +75,7 @@ To test both, take one proposal you were happy with, remove the client's name, a
 
 **Who wins:** Claude for the finished document. Gemini for finding facts to include in it.
 
-## 2 P.M.: Something for Social Media
+## Claude vs Gemini for Social Media Content
 
 Gemini is the better choice for social media images and video. For example, it can create a picture of your new patio set at sunset and a short clip for Instagram. Its image tool is good at editing real product photos, its video tool turns a prompt or picture into a clip, and it can also create background music.
 
@@ -83,7 +83,7 @@ Claude is stronger at designs built from text and shapes, like a flyer layout, a
 
 **Who wins:** Gemini, by a clear margin.
 
-## 4 P.M.: The Jobs That Repeat
+## Claude vs Gemini for Repeating Tasks
 
 Both assistants can now handle repeating office tasks such as invoices, follow-ups, and reports.
 
@@ -141,7 +141,7 @@ When you buy Gemini's Team plan online, you can also choose Claude models inside
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=claude-vs-gemini)**
 
-## 6 P.M.: What's Still Waiting: Morning Telos
+## Morning Telos: An Option for Lead Replies and Bookings
 
 Claude and Gemini work when you ask them to, so tasks such as lead replies and booking confirmations can still be left at the end of the day.
 

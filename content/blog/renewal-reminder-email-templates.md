@@ -1,27 +1,27 @@
 ---
 title: "25+ Renewal Reminder Email Templates (Copy & Paste)"
-description: "Copy-and-paste renewal reminder email templates for memberships, contracts, policies and subscriptions, with a send schedule and auto-renewal notice tips."
+description: "Copy and paste 30 renewal reminder email templates for memberships, contracts, policies, and subscriptions, plus a send schedule and auto-renewal notice tips."
 category: templates
 date: 2027-03-03
 image: /img/blog/renewal-reminder-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, archon]
 manual:
-  title: "Watching renewal dates in a spreadsheet?"
-  text: "A sheet works until the week you're too busy to open it, and then a good customer lapses without a word from you. Midas can draft each reminder as its date comes up, so all you do is check it."
+  title: "Automate your renewal reminders"
+  text: "A spreadsheet of renewal dates only works if someone checks it. Midas drafts each reminder as its date comes up, so fewer customers lapse without hearing from you."
   link_text: "See how Midas keeps follow-ups on time"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Renewal reminders that turn up on time"
-  text: "Give your team the dates once. Midas drafts each reminder on schedule, and Archon can link the sheet or CRM where your end dates live."
+  title: "Send every renewal reminder on time"
+  text: "Give your AI team the renewal dates once. Midas drafts each reminder on schedule, and Archon can connect the sheet or CRM where you keep your end dates."
   points:
     - "Reminders planned weeks ahead"
-    - "A personal note for bigger accounts"
+    - "Personal notes for larger accounts"
     - "Works with the apps you already use"
     - "Cancel the trial any time in 14 days"
   cta: "Start your free trial"
-promo: "Dates are easy to lose track of. In Morning Telos, you can set up a routine so [Midas](/ai-employees/ai-sales-rep/) drafts a reminder ahead of each renewal and puts it in front of you to approve."
+promo: "In Morning Telos, you can set up a routine so [Midas](/ai-employees/ai-sales-rep/) drafts a reminder ahead of each renewal date. You don't have to track the dates yourself."
 templates:
   early:
     - title: "60 days out: a friendly heads-up"
@@ -470,33 +470,35 @@ templates:
         [Business]
 faqs:
   - q: "How do you write a renewal reminder email?"
-    a: "Put the end date in the subject line. In the body, give the price, the length of the next term, how to renew and what happens if they don't. Add a way to say no, then finish with your name and phone number so people can reach a person."
+    a: "Write a renewal reminder email with the end date in the subject line. In the body, give the price, the length of the next term, how to renew, and what happens if they don't. Explain how to cancel, then finish with your name and phone number so people can contact you directly."
   - q: "When should you send a renewal reminder?"
-    a: "For a yearly plan, a common rhythm is 60, 30, 14 and 3 days before it ends, then once more after it lapses. Monthly plans need far fewer emails. For contracts with a notice period, count back from the notice deadline instead of the end date."
+    a: "Send renewal reminders for a yearly plan 60, 30, 14, and 3 days before it ends, then once more after it lapses. Monthly plans need far fewer emails. For contracts with a notice period, count back from the notice deadline instead of the end date."
   - q: "Do I have to send a reminder before an automatic renewal?"
-    a: "In some places, yes. California, for example, requires a notice 15 to 45 days before many yearly consumer plans renew on their own. Other states and countries have different rules, so check the ones where your customers live or ask a lawyer who knows this area."
+    a: "In some places, yes. California, for example, requires a notice 15 to 45 days before many yearly consumer plans renew automatically. Other states and countries have different rules, so check the ones where your customers live, or ask a lawyer who knows this area."
   - q: "What should the subject line of a renewal email say?"
-    a: "The plan and the date, like \"Your membership is up on March 31.\" Use the words a customer would type if they went looking for it later. If the plan renews on its own, say so in the subject to avoid an angry surprise on their bank statement."
+    a: "The subject line of a renewal email should include the plan and the date, such as \"Your membership is up on March 31.\" Use words a customer would search for later. If the plan renews automatically, say so in the subject line, so the charge on their bank statement isn't a surprise."
   - q: "What if a customer doesn't answer any of the reminders?"
-    a: "Try a phone call for your bigger accounts, since the email may have gone to someone who's left. For everyone else, send a short note after the end date with two or three choices they can answer in one word. Then close the account politely and let them be."
+    a: "Call your larger accounts if they don't answer any reminders, since the email may have gone to someone who has left the company. For everyone else, send a short note after the end date with two or three choices they can answer in one word. If they still don't reply, close the account politely and stop sending reminders."
 ---
 
-> **Short answer:** A good renewal reminder email gives the end date, the price, how to renew and what happens if they don't. For example: "Hi [Name], your [plan] ends on [Date]. To keep it going, renew here for [Amount]: [Link]. If you'd rather stop, reply and tell me, and I'll cancel the reminders."
+> **Short answer:** A good renewal reminder email gives the end date, the price, how to renew, and what happens if they don't. For example: "Hi [Name], your [plan] ends on [Date]. To keep it going, renew here for [Amount]: [Link]. If you'd rather stop, reply and tell me, and I'll cancel the reminders."
 
-Often, people who let a plan lapse never decided to leave. The date slipped past them during a busy month, and by the time they noticed, starting again felt like a chore. A well-timed email prevents that, and customers are often thankful for it.
+Renewal reminder emails tell customers when a plan ends, what it costs, and how to renew. Many customers who lapse didn't decide to leave. They missed the date, and signing up again took more effort than renewing would have.
 
-This page has 30 renewal reminder email templates, from the first gentle notice to the thank-you once they've renewed. There are versions for plans that renew on their own, failed payments and contracts between businesses, plus six written for gyms, insurance agencies, landlords and other trades that deal with end dates all year.
+This guide has 30 renewal reminder email templates for memberships, contracts, policies, and subscriptions. They cover early notices, final reminders, automatic renewals, failed payments, business contracts, and thank-you messages. There are also versions for gyms, insurance agencies, landlords, and other businesses that manage end dates.
+
+You'll also find a reminder schedule by plan length, a summary of California's automatic renewal rules, and common mistakes to avoid.
 
 ## What Makes a Good Renewal Reminder Email?
 
-- **The date is in the subject line.** It's the one fact everyone needs, and it helps them find the email again when they're ready.
-- **It says what they'd lose.** "Your Tuesday 6 p.m. spot" means more to someone than "uninterrupted service."
-- **It shows what they got.** A year is a long time, and people forget. Two or three facts about what you did for them will remind them why they signed up.
-- **Leaving is as clear as staying.** When someone can see how to cancel, they relax. It also saves you from chargebacks, where a customer asks the bank to take the money back.
+- **The date is in the subject line.** It's the most important detail, and it helps customers find the email again later.
+- **It says what the customer would lose.** Specific details, such as "Your Tuesday 6 p.m. spot," work better than general phrases like "uninterrupted service."
+- **It shows what the customer received.** Include two or three facts about what you did for them during the term, because people forget over a year.
+- **It explains how to cancel.** Clear cancellation steps build trust. They also help you avoid chargebacks, where a customer asks the bank to take the money back.
 
-## A Reminder Schedule by Length of Plan
+## Renewal Reminder Schedule by Plan Length
 
-You don't need every email on this list for every customer. A monthly plan with four reminders would drive anyone up the wall, so match the number to the size of the decision.
+Match the number of reminders to the length and cost of the plan. Four reminders for a monthly plan would be too many, while a business contract needs more time and a personal conversation.
 
 | Type of plan | First reminder | Next | Final | After it ends |
 |---|---|---|---|---|
@@ -509,11 +511,11 @@ You don't need every email on this list for every customer. A monthly plan with 
 
 ## 30 Renewal Reminder Email Templates
 
-Replace the brackets with your details, and check the dates twice. A wrong date in a renewal email causes more trouble than a typo anywhere else.
+Replace the brackets with your details, and check every date twice, because a wrong date in a renewal email can cause real problems for the customer.
 
 ### Early Reminders
 
-These go out while there's still time to fix a problem, so they're the best place to ask how things have been.
+Send these while there's still time to fix a problem. They're also a good place to ask customers how the service has been.
 
 [[TPL early]]
 
@@ -521,15 +523,15 @@ These go out while there's still time to fix a problem, so they're the best plac
 
 [[TPL close]]
 
-### Plans That Renew on Their Own
+### Plans That Renew Automatically
 
-Here the customer doesn't have to act, which is exactly why they need to be told. Keep the amount, the date and the cancel link easy to see. There's more on the rules further down.
+Customers don't have to act on these renewals, so clear notice is especially important. Make the amount, the date, and the cancel link easy to see. The section on automatic renewal rules below has more detail.
 
 [[TPL auto]]
 
 [[PROMO]]
 
-### Cards, Failed Payments and Invoices
+### Cards, Failed Payments, and Invoices
 
 [[TPL payment]]
 
@@ -541,55 +543,55 @@ Here the customer doesn't have to act, which is exactly why they need to be told
 
 [[TPL lapsed]]
 
-If it's been several months, these won't fit as well. Our [win-back email templates](/blog/win-back-email-templates/) are written for customers who've been gone a while.
+Use these templates soon after a plan ends. For customers who left several months ago, use our [win-back email templates](/blog/win-back-email-templates/).
 
 ### Renewal Reminders by Industry
 
 [[TPL industry]]
 
-### Replies to Send Once They've Decided
+### Replies to Send After Customers Decide
 
 [[TPL replies]]
 
-Reminders bring questions, too, such as "Which card do you have?" or "Can I pause for a month?" If you get a lot of them, [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=renewal-reminder-email-templates), from the team behind Morning Telos, is an AI help desk that answers on chat, email and WhatsApp from help articles you've written, and it passes the tricky ones to your team.
+Reminders also bring questions, such as "Which card do you have?" or "Can I pause for a month?" If you get many of them, consider [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=renewal-reminder-email-templates), from the team behind Morning Telos. It's an AI help desk that answers on chat, email, and WhatsApp from your help articles, and it passes difficult questions to your team.
 
-## If Your Plan Renews Automatically
+## Automatic Renewal Notice Rules
 
-Several places have laws about automatic renewals, and they usually protect customers from being charged by surprise. California's is a helpful one to know, since it covers any business with consumers there. According to the [state's attorney general](https://oag.ca.gov/node/608083):
+Several places have laws about automatic renewals, which usually protect customers from unexpected charges. California's law is a useful example, since it covers any business with consumers there. According to the [state's attorney general](https://oag.ca.gov/node/608083):
 
-- When a plan's first term is a year or longer, you need to send a notice 15 to 45 days before it renews. It has to cover the length of the new term, the charges, how often they're billed and how to cancel.
+- When a plan's first term is a year or longer, you need to send a notice 15 to 45 days before it renews. It has to cover the length of the new term, the charges, how often they're billed, and how to cancel.
 - For free or discounted trials that last more than 31 days, the notice goes out 3 to 21 days before the trial ends.
-- If the price is changing, customers need to hear about it 7 to 30 days ahead, along with how to cancel.
-- Everyone on a renewing plan has to get a yearly reminder of what they're paying for and how to stop.
+- If the price is changing, you need to tell customers 7 to 30 days ahead and explain how to cancel.
+- Everyone on a renewing plan has to get a yearly reminder of what they're paying for and how to cancel.
 
-The four templates under "Plans That Renew on Their Own" have places for those details. Laws differ and they do change, so please have a lawyer look over your wording if a lot of your income depends on renewals.
+The four templates for plans that renew automatically have places for those details. Laws differ and can change, so ask a lawyer to review your wording if a lot of your income depends on renewals.
 
-## Let the Dates Take Care of Themselves
+## How to Automate Renewal Reminders
 
-The writing is only half the work. Someone has to notice that it's 30 days before Mr. Okoye's plan ends, and that's the half people drop.
+Templates save writing time, but someone still has to track each date and send the reminder. You can automate that part.
 
-In Morning Telos, regular jobs live on the Routines page. You might ask Midas to check your list each Monday for plans ending in the next month and draft a reminder for each one. If the dates sit in a Google Sheet or a CRM, Archon can connect it, and he'll run a test for you before anything is switched on.
+In Morning Telos, you set up recurring jobs on the Routines page. For example, you can ask Midas to check your list each Monday for plans ending in the next month and draft a reminder for each one. If the dates are in a Google Sheet or a CRM, Archon can connect it and run a test before anything is switched on.
 
 ![Morning Telos Routines page with follow-ups planned across the week (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-Each reminder then stops at your approvals list. A quick read is enough to catch the customer who told you last week that they're moving to Denver.
+You can check each reminder before it goes out, for example to remove a customer who has already told you they're moving away.
 
 ![A Midas draft in the Morning Telos approvals list, waiting for the owner to read it (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 
-## Common Slips With Renewal Emails
+## Common Renewal Email Mistakes
 
-- **Starting too late.** A first reminder three days before the end leaves no time to ask a question or find the money. A month's notice feels far more considerate.
-- **Hiding a price rise.** If the renewal costs more, put both numbers side by side. People take the increase better than the feeling that they had to find it themselves.
-- **Reminding people who've already renewed.** It happens when two lists don't match. Update your list the same day someone pays.
-- **Sending from an address nobody reads.** A renewal email gets replies like "yes, go ahead," so make sure they land in a real inbox.
-- **Making it hard to leave.** It might keep a few people for another month, but they'll tell their friends about it for years.
+- **Starting too late.** A first reminder three days before the end leaves no time to ask a question or arrange payment. Give a month's notice.
+- **Hiding a price increase.** If the renewal costs more, show the old and new prices side by side. Customers react worse when they find the increase themselves.
+- **Reminding people who've already renewed.** This happens when two lists don't match. Update your list the same day someone pays.
+- **Sending from an unmonitored address.** Customers often reply to renewal emails with answers like "yes, go ahead," so send them from an inbox someone checks.
+- **Making it hard to cancel.** This may keep a few people for another month, but it can damage your reputation.
 
 [[OFFER]]
 
 ## Start With the Next 30 Days
 
-Open your calendar or your customer list and look for anyone whose plan ends within the month. Send those people the 30-day reminder today. With that done, the rest of the schedule is much easier to set up, because you're no longer racing the clock.
+Check your calendar or customer list for anyone whose plan ends within the next month, and send them the 30-day reminder today. Then set up the rest of the schedule for later renewals.
 
-If you'd like some company in keeping it going, you can [use Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=renewal-reminder-email-templates) without giving a card. Gyms and studios can see what the team does for members on our [fitness page](/solutions/fitness/). May your regulars stay a long, long time.
+If you want help keeping the schedule running, you can [use Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=renewal-reminder-email-templates) without a card. Gyms and studios can see how the AI team helps with member communication on our [fitness page](/solutions/fitness/).
