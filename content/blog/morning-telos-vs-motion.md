@@ -77,7 +77,7 @@ You can also turn on Autopilot for each AI employee separately.
 
 ## Calendar and Meetings
 
-Motion is stronger for calendars and meetings. It combines your work and personal calendars into one view and connects to Google Calendar, Microsoft Outlook 365 and iCloud Calendar. Its booking links show your free times and your teammates' free times. It connects to Zoom, Google Meet, and Microsoft Teams, and the AI Meeting Notetaker records meetings and writes a summary.
+Motion is stronger for calendars and meetings. It combines your work and personal calendars into one view and connects to Google Calendar, iCloud Calendar, and Microsoft Outlook 365. Its booking links show your free times and your teammates' free times. It connects to Zoom, Google Meet, and Microsoft Teams, and the AI Meeting Notetaker records meetings and writes a summary.
 
 Morning Telos handles meetings through [Cleo](/ai-employees/ai-scheduling-assistant/). She finds open times in Google Calendar or Calendly, books meetings, and sends invites and reminders from Gmail or Outlook. She doesn't double-book meetings, and she follows up on form replies that arrive in your inbox. Morning Telos has no meeting notetaker and doesn't plan your own tasks onto your calendar.
 

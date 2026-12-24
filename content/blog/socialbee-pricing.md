@@ -81,7 +81,7 @@ Pro is the first plan designed for a team. Each of your 5 workspaces can hold 3 
 
 Pro suits a freelancer with four or five clients, since each client gets a separate workspace. For one business with one brand, you may be paying for four workspaces you don't use.
 
-## Pro50, Pro100 and Pro150: From $179/month
+## Pro50, Pro100, and Pro150: From $179/month
 
 These three plans have the same tools as Pro with higher limits. An agency on Pro50 pays about $3.58 per profile each month, compared with $3.96 on Pro when every profile is used. On Pro150, that drops to about $2.99.
 

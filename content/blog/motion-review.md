@@ -62,7 +62,7 @@ The AI Project Manager builds a project from a description and any related docs,
 
 The notetaker records your meetings with full transcripts. It writes a summary with action items and drafts the follow-up email. Motion connects to Zoom, Google Meet, and Microsoft Teams, so it works with the calls you already take. It saves the most time for people with many meetings.
 
-### AI Docs, Wiki and Notes
+### AI Docs, Wiki, and Notes
 
 Motion includes docs with version history, a wiki, and notes. The AI drafts and proofreads documents, and it can turn rough meeting notes into tasks and projects. Your plans and documents stay in the same app.
 

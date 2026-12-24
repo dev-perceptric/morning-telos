@@ -1,27 +1,27 @@
 ---
 title: "50+ Complaint Response Templates (Copy & Paste)"
-description: "Copy-and-paste complaint response templates for small businesses: late service, poor work, billing, staff, damage, refunds you can't give and public reviews."
+description: "Copy and paste 54 complaint response templates for small businesses, covering late service, poor work, billing, staff, damage, refunds, and public reviews."
 category: templates
 date: 2027-03-08
 image: /img/blog/complaint-response-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
-  title: "Answering complaints by hand?"
-  text: "A good complaint reply can take 20 minutes to get right, and it's the email you least want to write after a long day. Your AI team can pull up the details and draft a first version."
+  title: "Get help with complaint replies"
+  text: "A good complaint reply can take 20 minutes to write. Your AI employees can pull up the details and draft a first version for you."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Complaints answered fast, with you in charge"
-  text: "Irene answers routine customer emails from your own policies and hands complaints, refunds and legal questions to you. Ask her for a draft."
+  title: "Faster complaint replies, with you in control"
+  text: "Irene answers routine customer emails from your own policies and passes complaints, refunds, and legal questions to you. You can ask her for a draft."
   points:
-    - "Complaints sent to you first"
+    - "Complaints passed to you"
     - "Drafts from your own policies"
-    - "Works in Gmail, Outlook and help desks"
+    - "Works in Gmail, Outlook, and help desks"
     - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Complaints are the emails that sit longest in most inboxes. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) spots them, hands them to you, and can draft a calm first reply."
+promo: "In Morning Telos, [Irene](/ai-employees/ai-customer-support/) spots complaint emails, passes them to you, and can draft a polite first reply."
 templates:
   first_reply:
     - title: "We got it, and we're on it"
@@ -605,58 +605,58 @@ templates:
         [Business]
 faqs:
   - q: "How do you respond to a customer complaint?"
-    a: "Reply the same day, thank them for telling you, and say sorry for what went wrong. Then give one clear next step with a date, like a return visit, a refund or a call. Keep it short and calm."
+    a: "Reply to a customer complaint the same day, thank them for telling you, and apologize for what went wrong. Then give one clear next step with a date, such as a return visit, a refund, or a call. Keep the message short and polite."
   - q: "What should I never say in a complaint response?"
-    a: "Avoid blaming the customer, long excuses and phrases like \"per our policy\" on their own. Don't promise something you can't deliver. Never share private details about a staff member or another customer."
+    a: "Never blame the customer, give long excuses, or use a phrase like \"per our policy\" as your only explanation. Don't promise something you can't deliver. Never share private details about a staff member or another customer."
   - q: "Should I apologize if the complaint isn't my fault?"
-    a: "You can say you're sorry for how they feel without admitting fault. For example: \"I'm sorry this has been so frustrating.\" Then explain the facts kindly and offer what you can do."
+    a: "You can say you're sorry for how the customer feels without admitting fault. For example: \"I'm sorry this has been so frustrating.\" Then explain the facts politely and offer what you can do."
   - q: "How fast should I respond to a complaint?"
-    a: "Within a few hours if you can, and the same business day at the latest. If you need time to look into it, send a short first reply that says when you'll get back to them, then keep that promise."
+    a: "Respond to a complaint within a few hours if you can, and the same business day at the latest. If you need time to look into it, send a short first reply that says when you'll get back to them. Then follow up by that time."
   - q: "Can AI help me answer customer complaints?"
-    a: "Yes, with you in charge. Morning Telos's Irene answers routine customer emails from your own policies and hands complaints to you. You can ask her to draft a reply."
+    a: "Yes, AI can help you answer customer complaints while you stay in control. In Morning Telos, Irene answers routine customer emails from your own policies and passes complaints to you. You can ask her to draft a reply."
 ---
-> **Short answer:** A good complaint response thanks the customer, says sorry in plain words and gives one clear next step with a date. For example: "Hi [Name], thank you for telling us. I'm sorry the [Service] wasn't done right. We'll come back on [Day] to fix it at no charge."
+> **Short answer:** A good complaint response thanks the customer, apologizes in plain words, and gives one clear next step with a date. For example: "Hi [Name], thank you for telling us. I'm sorry the [Service] wasn't done right. We'll come back on [Day] to fix it at no charge."
 
-Every small business gets complaints. A tech shows up late, a bill is higher than the quote, a part arrives broken. How you answer often matters more than the mistake itself. A calm, fast reply can turn an angry customer into one who tells friends you made it right.
+Complaint response templates give you wording for the replies that are hardest to write, such as a late arrival, a bill higher than the quote, or a broken part. How you answer often matters more than the mistake itself, and a fast, polite reply can keep the customer.
 
-The hard part is the writing. Complaint emails feel personal, so it's easy to get defensive or wait too long. This guide gives you a starting point for the most common complaints, so you can reply in minutes and spend your energy on the fix.
+This guide is for small businesses that want to reply in minutes instead of writing each email from scratch. It includes 54 templates in 9 groups: first replies, late or missed service, poor work, billing and refunds, staff behavior, damage, saying no, public review replies, and follow-ups after the fix.
 
-Inside are 54 complaint response templates in 9 groups. They cover first replies, late or missed service, poor work, billing and refunds, staff behavior, damage, saying no, public review replies and follow-ups after the fix.
+You'll also find advice on what to include in a reply, when to send each one, and which mistakes to avoid.
 
 ## What Makes a Good Complaint Response?
 
-- **Speed:** reply within a few hours, even if the full answer takes longer. Silence makes people angrier.
+- **Speed:** Reply within a few hours, even if the full answer takes longer. A long wait makes people angrier.
 - **A real apology:** "I'm sorry we were late" works. "We apologize for any inconvenience" sounds like a form letter.
-- **The facts, kept short:** explain what happened in a line or two. Long explanations read like excuses.
-- **One next step with a date:** a return visit on Thursday, a refund by Friday, a call at 2 p.m. Vague promises keep the complaint open.
-- **A name at the bottom:** sign it yourself. A person's name tells the customer someone owns the problem.
-- **Calm words, even when they aren't calm:** you're writing for the customer and for anyone who sees the thread later.
+- **Short facts:** Explain what happened in a line or two. Long explanations sound like excuses.
+- **One next step with a date:** Offer a return visit on Thursday, a refund by Friday, or a call at 2 p.m. Vague promises keep the complaint open.
+- **A name at the bottom:** Sign it yourself, so the customer knows who's responsible for fixing the problem.
+- **A polite tone, even if the customer is angry:** Other people may read the thread later.
 
 ## 54 Complaint Response Templates
 
-Swap anything in [brackets] for your own details. Change at least one line in each so it speaks to the exact problem the customer raised.
+Replace anything in [brackets] with your own details. Change at least one line in each template so it addresses the exact problem the customer raised.
 
 ### First Replies to Any Complaint
 
-Send one of these as soon as the complaint lands. It buys you time to look into it, and it tells the customer a person has read it.
+Send one of these as soon as the complaint arrives. It gives you time to look into the problem, and it tells the customer a person has read their message.
 
 [[TPL first_reply]]
 
-### Late, Missed or Slow Service
+### Late, Missed, or Slow Service
 
-Time complaints are the most common kind for service businesses. Own the delay and give a firm new time.
+Complaints about time are the most common kind for service businesses. Take responsibility for the delay and give a firm new time.
 
 [[TPL service]]
 
 ### Poor Work or a Job Done Wrong
 
-Ask for photos when you can, then offer to come back. A free fix often costs less than losing the customer.
+Ask for photos when you can, then offer to come back. A free repair often costs less than losing the customer.
 
 [[TPL quality]]
 
-### Price, Billing and Refund Complaints
+### Price, Billing, and Refund Complaints
 
-Check every number twice before you send these. A second billing mistake in a reply about a billing mistake is hard to come back from. For general refund and return emails that aren't complaints, see these [customer service email templates](/blog/customer-service-email-templates/).
+Check every number twice before you send these, because a second billing error will damage trust further. For general refund and return emails that aren't complaints, see these [customer service email templates](/blog/customer-service-email-templates/).
 
 [[TPL billing]]
 
@@ -664,39 +664,39 @@ Check every number twice before you send these. A second billing mistake in a re
 
 ### Complaints About Staff Behavior
 
-Thank the customer, take it seriously and keep what you say about your team member private.
+Thank the customer, take the complaint seriously, and keep what you say about your team member private.
 
 [[TPL staff]]
 
-### Damaged Property, Products or Orders
+### Damaged Property, Products, or Orders
 
-Damage complaints need a quick, careful reply. Look at the evidence before you agree to a cost, and say when you'll do that.
+Damage complaints need a quick, careful reply. Review the evidence before you agree to a cost, and tell the customer when you'll do that.
 
 [[TPL damage]]
 
 ### When You Can't Give Them What They Want
 
-Sometimes the answer is no. These replies say it kindly and offer something you can do.
+Use these replies when the answer is no. They explain the decision politely and offer something you can do.
 
 [[TPL saying_no]]
 
 ### Replying to a Complaint in a Public Review or Comment
 
-Keep public replies short. Apologize, skip the details and move the talk to email. If you run a heating and cooling company, these [review response templates for HVAC companies](/blog/review-response-templates-for-hvac-companies/) cover no-heat calls, tune-ups and install reviews.
+Keep public replies short. Apologize, leave out the details, and move the conversation to email. If you run a heating and cooling company, these [review response templates for HVAC companies](/blog/review-response-templates-for-hvac-companies/) cover no-heat calls, tune-ups, and install reviews.
 
 [[TPL public]]
 
 ### After the Fix: Follow-Ups and Win-Backs
 
-Most businesses stop once the problem is solved. A short check-in a week later is what customers remember.
+Many businesses stop once the problem is solved. A short message a week later shows the customer you care whether the fix worked.
 
 [[TPL after]]
 
-## Who Drafts Complaint Replies in Morning Telos
+## How Morning Telos Helps with Complaint Replies
 
-In Morning Telos, customer email belongs to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. She answers routine questions in Gmail, Outlook, Zendesk or Help Scout from what she knows about your business. Complaints, refunds and legal questions go to you, because those replies need a person's judgment. When you want help, tag @Irene in the chat and she drafts a reply from the thread and your policies.
+[Irene](/ai-employees/ai-customer-support/), the AI customer support employee in Morning Telos, handles your customer email. She answers routine questions in Gmail, Outlook, Zendesk, or Help Scout from what she knows about your business. Complaints, refunds, and legal questions go to you, because those replies need a person's judgment. When you want help, tag @Irene in the chat, and she drafts a reply from the thread and your policies.
 
-If the complaint is about a quote, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, keeps the deal up to date in your CRM and can draft the follow-up. Irene and Midas work by email. They don't make calls or send texts, and they don't post replies on Google or Yelp. For public reviews, they write the reply and you paste it in.
+If the complaint is about a quote, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, keeps the deal up to date in your CRM and can draft the follow-up. Irene and Midas work by email. They don't make calls, send texts, or post replies on Google or Yelp. For public reviews, they write the reply and you paste it in.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -708,26 +708,26 @@ If the complaint is about a quote, [Midas](/ai-employees/ai-sales-rep/), the AI 
 |---|---|---|
 | A complaint arrives | Within a few hours, even if it's only a first reply | First Replies |
 | You know what went wrong | Same day or next morning | The group that fits the problem |
-| The bill or a charge is wrong | After you check the numbers, same day | Price, Billing and Refunds |
+| The bill or a charge is wrong | After you check the numbers, same day | Price, Billing, and Refunds |
 | Something was damaged | Same day, with a plan to see it | Damaged Property |
-| The answer is no | After you've looked at it closely, within a day or two | When You Can't Give Them What They Want |
-| A bad public review | Within a day, after you've read your records | Public Review or Comment |
+| The answer is no | After you've reviewed it closely, within a day or two | When You Can't Give Them What They Want |
+| A bad public review | Within a day, after you've checked your records | Public Review or Comment |
 | The fix is done | One week later | After the Fix |
 
-Saved replies work well for everyday questions. Complaints are different, and they need a fresh line or two each time. For the quick, repeat answers, keep a set of [canned response templates](/blog/canned-response-templates/) and write complaint replies with more care. Those everyday questions can also go to [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=complaint-response-templates), from the team behind Morning Telos. It's an AI helpdesk that answers them on chat, email and WhatsApp from your help content. The hard ones come to you, which leaves more of your day for the complaints.
+Saved replies work well for everyday questions, but complaints need a new line or two each time. For quick, repeat answers, keep a set of [canned response templates](/blog/canned-response-templates/). You can also pass everyday questions to [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=complaint-response-templates), from the team behind Morning Telos. It's an AI helpdesk that answers them on chat, email, and WhatsApp from your help content, and sends the harder ones to you.
 
-## Mistakes to Avoid
+## Complaint Response Mistakes to Avoid
 
-- **Replying while you're angry.** Write the draft, wait 20 minutes and read it again before you send.
-- **Arguing over details in public.** Thank them, apologize and take it to email. Nobody wins a fight in a review thread.
-- **Blaming a team member by name.** The customer wants the problem fixed. Handle the staff side in private.
-- **Promising a refund before you check.** Look at the job notes and photos first, then reply with a clear answer.
+- **Replying while you're angry.** Write the draft, wait 20 minutes, and read it again before you send it.
+- **Arguing over details in public.** Thank them, apologize, and move the conversation to email. A public argument makes your business look worse.
+- **Blaming a team member by name.** The customer wants the problem fixed. Handle staff issues in private.
+- **Promising a refund before you check.** Review the job notes and photos first, then reply with a clear answer.
 - **Using "per our policy" as the whole answer.** Explain the reason in plain words and offer what you can do.
-- **Closing the complaint too early.** Check back a week later. Problems that come back are worse the second time.
+- **Closing the complaint too early.** Check back a week later. Customers are usually more upset when the same problem returns.
 - **Forgetting to fix the cause.** If three customers complain about the same thing, change the process.
 
 [[OFFER]]
 
-## Turn Complaints Into Second Chances
+## Next Steps After a Complaint
 
-A complaint is a customer telling you how to keep them. Answer fast, own the problem and follow up after the fix. If complaints keep landing when you're busiest, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=complaint-response-templates) and let Irene answer the routine emails so the hard ones reach you first. Running a trade business? See how it works for [home services](/solutions/home-services/).
+Answer complaints quickly, take responsibility for the problem, and follow up after the fix. If complaints wait too long because your inbox is full, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=complaint-response-templates). Irene answers the routine emails and passes the difficult ones to you. If you run a trade business, see how it works for [home services](/solutions/home-services/).

@@ -47,8 +47,8 @@ The two charge in very different ways, so this guide compares monthly plans, min
 | Contract | None, month to month | None on Starter, one year on Professional and Premium |
 | Try it first | 14-day trial of any plan | Free sign-up, no card |
 | Client accounts | 3 on Starter, unlimited from $297/month | Unlimited on every plan |
-| Team seats | Unlimited users | 1, 5 or 10 by plan |
-| Extra costs | Texts, calls, email and AI usage | Products you activate for clients |
+| Team seats | Unlimited users | 1 on Starter, 5 on Professional, and 10 on Premium |
+| Extra costs | Texts, calls, email, and AI usage | Products you activate for clients |
 | Done-for-you services | No, your team does the work | Yes, sold under your brand |
 | AI features | Chat, voice, and review agents, priced per client | AI Receptionist, Reputation Specialist, and more, resold under your brand |
 

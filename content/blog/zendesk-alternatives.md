@@ -24,7 +24,7 @@ entries:
       **Pros**
 
       - [Irene](/ai-employees/ai-customer-support/) answers customers from your own knowledge
-      - Works in Gmail, Outlook, Zendesk or Help Scout
+      - Works in Gmail, Outlook, Zendesk, or Help Scout
       - Learns your tone from the edits you make
       - AI team of 8, including [Midas](/ai-employees/ai-sales-rep/) for new leads
       - Learns your business from your website

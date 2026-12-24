@@ -821,7 +821,7 @@ Stories help readers get to know the people behind your business. You can reuse 
 
 [[TPL stories]]
 
-### Events, classes and open houses
+### Events, classes, and open houses
 
 An event usually needs more than one email, plus a sign-up form. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=newsletter-templates), from the team behind Morning Telos, plans the whole campaign and then drafts the emails and the form together, so your date and details match everywhere.
 

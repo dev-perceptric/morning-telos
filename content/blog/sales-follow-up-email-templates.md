@@ -694,7 +694,7 @@ Reply to new leads the same day if you can, because a fast response matters most
 
 [[TPL inquiry]]
 
-### After a call, consult or demo
+### After a call, consult, or demo
 
 [[TPL after_call]]
 
@@ -714,7 +714,7 @@ If you work from written quotes, these [quote follow-up templates](/blog/quote-f
 
 [[TPL objections]]
 
-### After events, networking and referrals
+### After events, networking, and referrals
 
 [[TPL networking]]
 
