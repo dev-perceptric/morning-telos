@@ -178,7 +178,7 @@ You can't cancel or downgrade a Vendasta plan with a button in Partner Center. T
 
 - **Starter:** send the cancellation form at least 48 hours before renewal. Vendasta processes it within 2 business days.
 - **Professional, Premium, and Custom:** contact your account manager or support. You're charged for the full committed term.
-- **After you cancel:** paid apps, billing automations and extra seats keep billing until you turn them off or delete them.
+- **After you cancel:** paid apps, billing automations, and extra seats keep billing until you turn them off or delete them.
 - **Your partner account:** you can't delete it yourself.
 
 Vendasta makes no general refund promise. Billing disputes and refund requests go to the Finance form at billingrequests.vendasta.com. Finance replies within 2 business days, or up to 5 when it's busy, and decides each case individually. Canceled services can turn into credit memos for future purchases.

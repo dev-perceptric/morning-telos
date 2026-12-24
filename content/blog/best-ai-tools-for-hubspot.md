@@ -382,7 +382,7 @@ entries:
   - name: "Read AI"
     url: "https://www.read.ai/"
     shot: /img/blog/shots/read.webp
-    known_for: "Briefs from meetings, email and CRM"
+    known_for: "Briefs from meetings, email, and CRM"
     best_for_short: "Reps who prep before calls"
     price_short: "$15/user/month"
     body: |

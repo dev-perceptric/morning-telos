@@ -52,10 +52,10 @@ entries:
 
       **Pros**
 
-      - Deals, contacts and tickets linked from the start
+      - Deals, contacts, and tickets linked from the start
       - Reports that work without setup
       - One paid seat is allowed
-      - Email, forms and chat in the same system
+      - Email, forms, and chat in the same system
       - Free for up to two users
 
       **Cons**
@@ -116,7 +116,7 @@ entries:
       - Familiar cards and columns for monday users
       - Activity reminders tied to each deal
       - Nova's meeting notes on every plan
-      - Goals, forecasts and rep reports
+      - Goals, forecasts, and rep reports
       - 14-day trial with all features
 
       **Cons**
@@ -421,7 +421,7 @@ entries:
 
       **Pros**
 
-      - Call, text or email from the lead's page
+      - Call, text, or email from the lead's page
       - Activity is saved automatically
       - AI agents that qualify and book meetings
       - A low-cost plan for one person

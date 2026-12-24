@@ -1,27 +1,27 @@
 ---
 title: "45+ Onboarding Email Templates (Copy & Paste)"
-description: "Onboarding email templates for software users, clients, members and new hires, each with one next step. Includes rescue emails for people who've gone silent."
+description: "Copy 48 onboarding email templates for software users, clients, members, and new hires. Each email gives one next step, with rescue emails for slow starts."
 category: templates
 date: 2027-04-22
 image: /img/blog/onboarding-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, cleo]
 manual:
-  title: "Starting from scratch with each new customer?"
-  text: "If you retype the same getting-started email every time, small things fall out of it. Tell Cyrus what each customer bought and he'll draft the right email from your own notes, so the parking code never gets forgotten."
+  title: "Onboarding emails for each new customer"
+  text: "Tell Cyrus what each customer bought, and he drafts the right email from your own notes, including details such as parking codes."
   link_text: "See Cyrus at work"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Onboarding emails that arrive on the right day"
+  title: "Onboarding emails sent on schedule"
   text: "Cyrus drafts each step, and Cleo books the kickoff call on your calendar."
   points:
     - "A first-week series in your voice"
     - "Kickoff calls booked around your day"
-    - "Nudges for people who've stalled"
-    - "Try it for 14 days, no card"
+    - "Reminders for customers who've stalled"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "A good first week takes four or five emails, and it's easy to lose track of who's had which. With Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the next one for each new customer."
+promo: "A good first week takes four or five emails, and it's hard to track who has received each one. With Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the next email for each new customer."
 templates:
   users:
     - title: "The first email"
@@ -691,29 +691,29 @@ templates:
         [Your name]
 faqs:
   - q: "What is an onboarding email?"
-    a: "It's an email that helps someone new get started, whether they've bought software, hired you, joined a gym or taken a job with you. A welcome email says hello. Onboarding emails carry on from there and walk the person to their first good result."
+    a: "An onboarding email helps someone new get started, whether they've bought software, hired you, joined a gym, or taken a job with you. A welcome email greets the person. Onboarding emails follow it and guide the person to their first good result, one step at a time."
   - q: "How many onboarding emails should I send?"
-    a: "Four to six over the first month suits most small businesses. Space them by what the person needs next, and skip any they no longer need. If someone finishes setup on day one, they don't need the reminder about it on day three."
+    a: "Four to six emails over the first month suit most small businesses. Space them by what the person needs next, and skip any they no longer need. For example, if someone finishes setup on day one, they don't need the reminder about it on day three."
   - q: "What should the first onboarding email include?"
-    a: "Give them one thing to do, how long it'll take and who to ask for help. It's natural to want to include everything, but a long list tends to be put off until later. The rest can go in the next few emails."
+    a: "The first onboarding email should include one thing to do, how long it takes, and who to ask for help. Avoid including everything at once, because people tend to put off a long list. Cover the remaining steps in the next few emails."
   - q: "What's the difference between onboarding emails for clients and for software users?"
-    a: "Clients need to know what you'll do, what you need from them and when they'll see something. Software users need to do the work themselves, so their emails point to the next step in the product. In both cases, one email should carry one step."
+    a: "Client emails explain what you'll do, what you need from them, and when they'll see something. Software users do the work themselves, so their emails point to the next step in the product. In both cases, each email should cover one step."
   - q: "How do I onboard a customer who doesn't reply?"
-    a: "Try a different kind of message before you send another reminder. Offer to do the step for them, ask if the timing's wrong, or pick up the phone. If they still don't answer, pause the emails and tell them how to restart when they're ready."
+    a: "Try a different type of message before you send another reminder. Offer to do the step for them, ask if the timing is wrong, or call them. If they still don't answer, pause the emails and tell them how to restart when they're ready."
 ---
-> **Short answer:** A good onboarding email gives a new customer one thing to do, tells them how long it takes and says who to ask for help. For example: "Hi Dev, welcome. Today, please add your first client. It takes about 4 minutes, and the rest makes sense after that. If you get stuck, reply to this and I'll help. Maria."
+> **Short answer:** A good onboarding email gives a new customer one thing to do, tells them how long it takes, and says who to ask for help. For example: "Hi Dev, welcome. Today, please add your first client. It takes about 4 minutes, and the rest makes sense after that. If you get stuck, reply to this and I'll help. Maria."
 
-Somebody has said yes to you. They're keen, they're a little unsure, and they're wondering whether they chose well. What you send in the next few days will help settle that for them.
+Onboarding emails help new customers, clients, and employees get started after they say yes. They work best when each one covers a single step. A first email with nine links and a PDF often goes unread, because new customers don't know where to begin.
 
-It's tempting to tell them everything at once. Most of us have had that email, with nine links and a PDF, and most of us closed it. A person who's new can take in one step at a time, so it's kinder to give them the first one and hold the rest.
+This guide includes 48 onboarding email templates you can copy and adapt. They cover software users and trials, clients, product buyers, members, students, and new employees. The last group covers situations where onboarding has gone wrong.
 
-You'll find 48 onboarding emails below. They're for software users and trials, clients, buyers of physical things, members, students and new staff. The last group is for the times when a good start has gone wrong.
+You'll also find advice on choosing the first step, a 30-day schedule, and a list of common mistakes.
 
-## Find the First Win
+## Identify the Customer's First Win
 
-Before you write anything, finish this sentence: "A new customer will be glad they chose us the moment they..." Whatever you put there is the first win, and each onboarding email has one job, which is to move them closer to it.
+The first win is the moment a new customer sees that they made a good choice. To define it, finish this sentence: "A new customer will be glad they chose us the moment they..." Each onboarding email should move them closer to that result.
 
-| You run | Their first win | What usually gets in the way |
+| Your business | Their first win | What usually delays it |
 |---|---|---|
 | An invoicing app | They send an invoice and get paid | Typing in their customers |
 | A design studio | They see a first draft they like | Waiting for logos and logins |
@@ -722,19 +722,19 @@ Before you write anything, finish this sentence: "A new customer will be glad th
 | An online shop | They use the thing and it works | Skipping the first-use step |
 | A growing team | The new hire does one real task alone | Missing passwords |
 
-The third column is where your emails earn their keep. If customers tend to stall on a missing logo, then an email about finding the logo is worth more than another hello.
+Use the third column to plan your emails. If customers often stall on a missing logo, an email about finding the logo is more useful than another greeting.
 
 ## What Makes a Good Onboarding Email?
 
-- **It asks for one step.** If you have a second one in mind, it can go in the next email.
-- **It says how long the step takes.** People will do a four-minute job right now and put off one of unknown length.
-- **It knows what they've done already.** Being told to "finish your setup" when you finished yesterday makes a company look careless.
-- **It answers the shy question.** Where do I park? Will everyone else be better at this? Say it, so they don't have to ask.
-- **It comes from somebody.** Use a name and an inbox that gets read.
+- **It asks for one step.** If you have a second step in mind, put it in the next email.
+- **It says how long the step takes.** People often do a four-minute task right away and put off one of unknown length.
+- **It reflects what they've already done.** A reminder to "finish your setup" looks careless if they finished yesterday.
+- **It answers questions people may not ask.** Examples include where to park and whether other members are beginners too.
+- **It comes from a person.** Use a name and an inbox that someone reads.
 
 ## 48 Onboarding Email Templates
 
-Take one group and make it yours before you look at the others. For a client business, that's the fourth. For an app, begin with the first two.
+Choose one group and adapt it before you look at the others. For a client business, start with the fourth group. For an app, start with the first two.
 
 ### Software: the first two weeks
 
@@ -752,7 +752,7 @@ Take one group and make it yours before you look at the others. For a client bus
 
 [[TPL clients]]
 
-### Handing over from sales, and larger accounts
+### Handover from sales, and larger accounts
 
 [[TPL handover]]
 
@@ -762,7 +762,7 @@ Take one group and make it yours before you look at the others. For a client bus
 
 [[TPL products]]
 
-### Members, students and volunteers
+### Members, students, and volunteers
 
 [[TPL members]]
 
@@ -770,11 +770,11 @@ Take one group and make it yours before you look at the others. For a client bus
 
 [[TPL hires]]
 
-### Four services with their own first-day questions
+### Four services with specific first-day questions
 
 [[TPL fields]]
 
-### When the start hasn't gone well
+### When onboarding has gone wrong
 
 [[TPL rescue]]
 
@@ -782,41 +782,41 @@ Take one group and make it yours before you look at the others. For a client bus
 
 [[MANUAL]]
 
-## The First 30 Days, Side by Side
+## A 30-Day Onboarding Email Schedule
 
 | When | Software user | Client | New employee |
 |---|---|---|---|
-| Straight away | The first step | What happens next | The first-day schedule |
+| Immediately | The first step | What happens next | The first-day schedule |
 | Days 2 to 3 | Help if they've stalled | The list of what you need | Watching someone else do the job |
 | End of week one | Bring your data over | Kickoff call and notes | A Friday check-in |
 | Second week | One shortcut | First draft, and a short update | First task done alone |
 | Day 30 | Ask how it's going | Ask what to change | Sit down together for half an hour |
 
-Think of each email as having a condition attached. "Send this on day three if they haven't added a client." If they've done it, drop that email and send the next one. You can keep track of this in a spreadsheet when you have ten new customers a month, and it's worth automating once you have fifty.
+Attach a condition to each email, such as "Send this on day three if they haven't added a client." If they've already done the step, skip that email and send the next one. You can track this in a spreadsheet with ten new customers a month. Consider automation once you have fifty.
 
-## Don't Make Them Explain Everything Twice
+## Hand Over Customer Details From Sales
 
-Here's a small thing that upsets new customers more than owners expect. They spend an hour telling the salesperson about their business. Then they meet the person who'll do the work, and the first question is, "So, what does your company do?"
+New customers get frustrated when they have to repeat information. They may spend an hour telling the salesperson about their business, then hear the person who'll do the work ask, "So, what does your company do?"
 
-The fix is a handover note, written on the day they sign. Put down why they bought, what they were promised, what they're nervous about and any date that can't move. Then mention one of those details in your first email, so they know it was passed on.
+To prevent this, write a handover note on the day they sign. Record why they bought, what they were promised, what concerns they have, and any date that can't move. Then mention one of those details in your first email, so they know it was passed on.
 
-If you sell to other businesses, [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=onboarding-email-templates), from the team behind Morning Telos, can save you some of that writing. It's a CRM (the software where you keep customer details) that reads your sales emails and calls, then suggests what to update, and someone on your team confirms it. When a deal closes, the history is already there for whoever takes over. It's made for B2B sales teams and priced per person, so a salon or a cleaning company would find it more than they need.
+If you sell to other businesses, [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=onboarding-email-templates), from the team behind Morning Telos, can reduce that writing. It's a CRM (the software where you keep customer details) that reads your sales emails and calls, then suggests updates for someone on your team to confirm. When a deal closes, the next person already has the history. It's made for B2B sales teams and priced per person, so it has more than a salon or a cleaning company needs.
 
 ![Omniscient homepage, a CRM for B2B sales teams](/img/blog/shots/omniscient.webp)
 
-## Small Things That Trip People Up
+## Common Onboarding Email Mistakes
 
-- **Too many senders.** A new customer can get a receipt, a welcome, a survey and a newsletter within an hour. Hold the newsletter back for a couple of weeks.
-- **Emails nobody can answer.** New people have questions, so a "do not reply" address closes the door at the worst time.
-- **Old screenshots.** If your product changes, the pictures in your emails go out of date. Check them every few months.
-- **Forgetting the end.** Onboarding should finish. Tell people when they're set, and what they can expect to hear from you after that.
+- **Too many emails at once.** A new customer can get a receipt, a welcome, a survey, and a newsletter within an hour. Delay the newsletter for a couple of weeks.
+- **No way to reply.** New customers have questions, so don't send from a "do not reply" address.
+- **Old screenshots.** When your product changes, the pictures in your emails go out of date. Check them every few months.
+- **No clear end.** Tell people when onboarding is complete and what they can expect to hear from you after that.
 
-If you collect details at the start, our [client onboarding form templates](/blog/client-onboarding-form-templates/) list the questions to ask. For the friendly hello that comes before all this, see the [welcome email templates](/blog/welcome-email-templates/).
+If you collect details at the start, our [client onboarding form templates](/blog/client-onboarding-form-templates/) list the questions to ask. For the first greeting, see the [welcome email templates](/blog/welcome-email-templates/).
 
 [[OFFER]]
 
-## Write to Your Newest Customer
+## Start With Your Newest Customer
 
-Think of the last person who bought from you. Do they know what to do next? If you're not certain, choose the email that fits and send it this afternoon. Even if they're fine, they'll be glad you thought of them.
+Begin with the last person who bought from you. If you're not certain they know what to do next, choose the template that fits and send it today. Then build the rest of the series around your customers' first win.
 
-When you'd like help keeping it up, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=onboarding-email-templates). [Cleo](/ai-employees/ai-scheduling-assistant/) can book the kickoff while Cyrus drafts what comes before and after it. Software companies can read more on the [SaaS page](/solutions/saas/). We hope your new people settle in nicely.
+For help with the full series, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=onboarding-email-templates). [Cleo](/ai-employees/ai-scheduling-assistant/) can book the kickoff call, and Cyrus drafts the emails before and after it. Software companies can read more on the [SaaS page](/solutions/saas/).

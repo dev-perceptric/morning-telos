@@ -45,7 +45,7 @@ It shows which plan each feature starts on, what four common forms would cost, a
 | Best for | Surveys, quizzes, and customer research | Inquiries, bookings, orders, and paperwork |
 | First paid plan | [$28/month billed yearly](https://www.typeform.com/pricing) | [$15/month billed yearly](https://www.fillout.com/pricing) |
 | Free responses a month | 10 | 1,000 |
-| Team seats | 1, 3 or 5 | Unlimited |
+| Team seats | 1, 3, or 5 | Unlimited |
 | Booking a meeting | Add your Calendly to a form | Built in, with calendar sync |
 | At the monthly limit | Forms go private | Forms keep collecting |
 | Ways to build with AI | Describe it, or use Claude or ChatGPT | Describe it, or drag and drop |

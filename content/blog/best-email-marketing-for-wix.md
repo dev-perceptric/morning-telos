@@ -73,7 +73,7 @@ entries:
   - name: "Claritia"
     url: "https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-wix"
     shot: /img/blog/shots/claritia.webp
-    known_for: "Campaign, form and posts from one goal"
+    known_for: "Campaign, form, and posts from one goal"
     best_for_short: "Launches and events"
     price_short: "$39/month"
     body: |
@@ -113,7 +113,7 @@ entries:
       **Pros**
 
       - Official app in the Wix App Market
-      - Big library of email templates
+      - Large library of email templates
       - Easy welcome emails for new sign-ups
       - AI writing help on Standard
       - Free plan for under 250 contacts

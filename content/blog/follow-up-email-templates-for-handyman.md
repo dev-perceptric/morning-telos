@@ -1,27 +1,27 @@
 ---
 title: "40+ Follow-Up Email Templates for Handymen (Copy & Paste)"
-description: "Copy-and-paste follow-up emails for handymen: small quotes, return trips, the jobs you didn't get to, landlords, older parents, unpaid invoices and reviews."
+description: "Follow-up email templates for handymen to copy and paste, covering small quotes, return trips, unfinished lists, landlords, unpaid invoices, and reviews."
 category: templates
 date: 2027-04-09
 image: /img/blog/follow-up-email-templates-for-handyman.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
-  title: "Doing your paperwork at the kitchen table?"
-  text: "A one-person business has a one-person office. Tell Midas what you quoted this week and he drafts each check-in when it's due, so all that's left for you is a quick read and a yes."
+  title: "Quote follow-ups drafted for you"
+  text: "Tell Midas what you quoted this week, and he drafts each check-in when it's due. You spend less time on office work after hours."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "An office helper for a one-person business"
-  text: "Midas follows up your open quotes and Cyrus writes to past customers when a season changes. The emails sound like you and come from your own inbox."
+  title: "Office help for a one-person business"
+  text: "Midas follows up on your open quotes, and Cyrus writes to past customers when the season changes. The emails match your tone and come from your own inbox."
   points:
     - "Every small quote gets a check-in"
-    - "Old customers hear from you again"
+    - "Regular emails to past customers"
     - "One flat price, no per-user fees"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Most handymen are better with a drill than a keyboard, and that's fine. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, turns a line like \"quoted Pat for the gate and two shelves\" into a ready-to-send email while you're still in the truck."
+promo: "[Midas](/ai-employees/ai-sales-rep/), the AI sales rep at Morning Telos, turns a line such as \"quoted Pat for the gate and two shelves\" into a ready-to-send email, so you don't have to write it yourself."
 templates:
   quotes:
     - title: "Price for a short list"
@@ -587,44 +587,44 @@ templates:
         [Your name]
 faqs:
   - q: "How soon should a handyman follow up on a quote?"
-    a: "Two days is a good rule for small jobs. People ask for a price while the problem is annoying them, and that feeling fades quickly. If you hear nothing, send one more note about a week later and then let it rest. They'll remember you were polite about it."
+    a: "A handyman should follow up on a small quote after about two days. People ask for a price while the problem is bothering them, and they lose interest quickly. If you hear nothing, send one more note about a week later, then stop. A polite tone leaves a good impression for future work."
   - q: "Do I need to follow up after a tiny job?"
-    a: "It's worth it, even for a 20-minute fix. A two-line email the week after tells people you stand by small work, and it often brings a reply that starts with \"while I have you...\" For most handymen, that second visit is where the better-paying day comes from."
+    a: "Yes, follow up after small jobs, even a 20-minute fix. A two-line email the week after shows people that you stand behind small work, and it often leads to a reply about another job. For most handymen, that second visit is where the better-paying work comes from."
   - q: "How do I ask for payment without sounding pushy?"
-    a: "Start by assuming they forgot, because most people did. Attach the invoice again, name the job and the amount, and give a day. In a second note, ask if anything was wrong with the work. That question is fair to them, and it usually gets you either a reason or a payment."
+    a: "Assume the customer forgot, because most people did. Attach the invoice again, name the job and the amount, and give a due date. In a second note, ask if anything was wrong with the work. That question is fair to them, and it usually gets you either a reason or a payment."
   - q: "Can I email old customers to drum up work?"
-    a: "Yes, in the US you can write to people who've hired you, as long as you follow the email rules. A note that promotes your services needs your mailing address and an easy way to say stop. Two or four a year is plenty, and mentioning their house by name keeps it personal."
+    a: "Yes, in the US you can email people who have hired you, as long as you follow the email rules. A note that promotes your services needs your mailing address and an easy way to opt out. Two to four a year is enough, and mentioning a detail about their house keeps it personal."
   - q: "Can AI handle follow-up emails for a one-person handyman business?"
-    a: "It can take care of the drafting. In Morning Telos, Midas writes quote check-ins and Cyrus writes to past customers. Starter is $49 a month for the whole workspace, after a 14-day trial without a card."
+    a: "Yes, AI can draft follow-up emails for a one-person handyman business. In Morning Telos, Midas writes quote check-ins and Cyrus writes to past customers. Starter is $49 a month for the whole workspace, after a 14-day trial with no card."
 sources:
   - title: "CSLB: Handyperson exemption to increase to $1,000 in 2025"
     url: "https://www.cslb.ca.gov/Resources/PressReleases/2024/AB2622.FINAL.pdf"
   - title: "15 U.S. Code 7704: rules for commercial email"
     url: "https://www.law.cornell.edu/uscode/text/15/7704"
 ---
-> **Short answer:** A good handyman follow-up email mentions the one thing you fixed and opens the door to the next one. For example: "Hi [Name], it's been a week. Is the back gate still latching? If it is, great. We also had two jobs left on your list, and I have Thursday morning free."
+> **Short answer:** A good handyman follow-up email mentions the job you did and offers a time for the next one. For example: "Hi [Name], it's been a week. Is the back gate still latching? If it is, great. We also had two jobs left on your list, and I have Thursday morning free."
 
-Nobody hires a handyman for one job and then runs out of jobs. There's always a drawer that sticks or a light that flickers. The trouble is that people forget to ask, and you're too busy on the next house to remind them.
+Follow-up emails help a handyman win small quotes, book return visits, and get paid on time. Most customers have more than one job that needs doing, but they forget to ask, and it's hard to remind them when you're busy at the next house.
 
-That's what these emails are for. You'll find 45 of them here, written in the first person for someone who does the work and the office job too. They cover small quotes, return trips, unfinished lists, landlords, grown children looking after a parent, late invoices and the customers you haven't heard from in a year.
+This page has 45 templates written in the first person for someone who does both the work and the office tasks. They cover small quotes, return trips, unfinished lists, landlords, adult children who help a parent, late invoices, and customers you haven't heard from in a year.
 
-Most take less than a minute to fill in. If you work with a helper or a crew, change "I" to "we" and you're set.
+Most take less than a minute to fill in. If you work with a helper or a crew, change "I" to "we." You'll also find a simple way to keep notes on each house and advice on license limits.
 
 ## What Makes a Good Handyman Follow-Up Email?
 
-- **It names a real thing in their house.** "The back gate" or "your upstairs bathroom fan" tells them you remember. It's also what gets the email opened.
-- **It gives a time and a price where you can.** Small jobs get a yes when people can picture the cost, and "about 40 minutes, [Price]" does that nicely.
-- **It fits on one phone screen.** Your customer is probably reading it in a checkout line.
-- **It sounds like you did at the door.** If you were friendly in person and stiff in writing, people notice the gap.
-- **It leaves room for a no.** You'll meet these folks at the hardware store, so an easy way out is good manners and good business.
+- **It names something specific in the house.** "The back gate" or "your upstairs bathroom fan" shows that you remember the job. It also helps get the email opened.
+- **It gives a time and a price where you can.** Customers approve small jobs more easily when they know the cost, for example "about 40 minutes, [Price]."
+- **It fits on one phone screen.** Many customers will read it on their phone.
+- **It matches how you speak in person.** If you're friendly at the house and stiff in writing, people notice the difference.
+- **It makes it easy to say no.** You may meet the customer again, so don't pressure them.
 
 ## 45 Follow-Up Email Templates for Handymen
 
-Fill in the brackets, read it once and send. If you only want to begin with two, "The evening after" and "What we didn't get to" tend to earn the most work for the least typing.
+Fill in the brackets, read the email once, and send it. If you only want to start with two, use "The evening after" and "What we didn't get to." They tend to bring in the most work for the least typing.
 
 ### Small Quotes
 
-When a job costs less than a nice dinner out, a long proposal feels strange. A few lines with a number in them works better.
+A small job doesn't need a long proposal. A few lines with a price work better.
 
 [[TPL quotes]]
 
@@ -632,35 +632,35 @@ When a job costs less than a nice dinner out, a long proposal feels strange. A f
 
 [[TPL after]]
 
-### The Rest of the List
+### Unfinished Items on the List
 
-These are the emails with the most money in them. You've already met the customer, seen the house and earned some trust, so the second visit is far easier to book than the first.
+These emails can bring in the most money. You've already met the customer, seen the house, and earned some trust, so the second visit is far easier to book than the first.
 
 [[TPL leftover]]
 
 [[PROMO]]
 
-### Grown Children and Their Parents
+### Adult Children and Their Parents
 
-The person paying you may live two states away. Photos and a kind word about how things are going at the house mean a great deal to them.
+The person who pays you may live two states away. Photos and a short update on the house help them see that the work is done.
 
 [[TPL parents]]
 
-### Landlords, Agents and Shops
+### Landlords, Agents, and Shops
 
-Business customers read fast, so put the result in the first line and the details in a short list below it.
+Business customers read quickly, so put the result in the first line and the details in a short list below it.
 
 [[TPL rentals]]
 
 ### Invoices and Late Payments
 
-It's awkward to chase money from someone who made you a sandwich. Having the words ready makes it a little easier.
+Asking for late payment can be uncomfortable, especially with a customer you know. These emails keep the message polite and clear.
 
 [[TPL money]]
 
-### Notes for Each Season
+### Seasonal Emails
 
-These go to past customers as marketing, so the sign-off has your mailing address and a way to opt out, which [US email law asks for](https://www.law.cornell.edu/uscode/text/15/7704).
+These are marketing emails to past customers, so the sign-off includes your mailing address and a way to opt out, which [US email law asks for](https://www.law.cornell.edu/uscode/text/15/7704).
 
 [[TPL seasons]]
 
@@ -668,17 +668,17 @@ These go to past customers as marketing, so the sign-off has your mailing addres
 
 [[TPL word_of_mouth]]
 
-### Customers You Haven't Seen in a While
+### Customers You Haven't Heard From
 
 [[TPL returning]]
 
 [[MANUAL]]
 
-## Write One Line About Every House
+## Keep a Note on Every House
 
-The best follow-ups come from things you saw while you were there, and it's surprisingly hard to remember them three weeks later. So before you start the truck, write one line about the house. A notes app or the back of the invoice is fine.
+Good follow-ups mention things you saw during the visit, and those details are hard to remember three weeks later. Before you leave, write one line about the house in a notes app or on the back of the invoice.
 
-Here's how one line turns into the next job:
+This table shows how one note leads to the next job:
 
 | What you did | The line you wrote down | The email it becomes | When to send it |
 |---|---|---|---|
@@ -688,30 +688,30 @@ Here's how one line turns into the next job:
 | Patched drywall | "Drafty back door, they'll wait" | Drafts and storm doors | Early fall |
 | Turned over a rental | "Owner has 5 more units" | A regular day each month | After the second job |
 
-One honest line per house, five houses a week, and by summer you'll have a list of work that nobody else in town knows about.
+With one note per house and five houses a week, you'll have a long list of possible work within a few months.
 
-## When a List Gets Too Big for You to Take
+## Check License Limits Before You Take a Bigger Job
 
-Follow-ups can grow a job. Someone adds the deck stairs, then the railing, and your two-hour visit has become a project. That's lovely, but it's a good moment to check your state's rules before you say yes.
+Follow-ups can make a job larger. For example, a customer may add the deck stairs, then the railing, and a two-hour visit becomes a project. Check your state's rules before you agree.
 
-Many states let a handyman do small jobs without a contractor license and set a ceiling on them. In California, for example, the total for labor and materials [has to stay within $1,000](https://www.cslb.ca.gov/Resources/PressReleases/2024/AB2622.FINAL.pdf), the job can't need a permit, and you can't bring in hired help. Other states draw the line somewhere else, so your state's licensing board is the place to ask. If the job is over the line, "This one needs a licensed trade" gives you a friendly way to say so and keep the rest of the list.
+Many states let a handyman do small jobs without a contractor license, up to a limit. In California, for example, the total for labor and materials [has to stay within $1,000](https://www.cslb.ca.gov/Resources/PressReleases/2024/AB2622.FINAL.pdf), the job can't need a permit, and you can't bring in hired help. Other states set different limits, so ask your state's licensing board. If the job is over the limit, use the "This one needs a licensed trade" template to say so and keep the rest of the list.
 
-## When They Call Back Instead of Writing
+## When Customers Call Instead of Replying
 
-Some people will read your email and reach for the phone, and you'll be under someone's sink when it rings. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-handyman), from the team behind Morning Telos, is an AI phone agent for that moment. It picks up day or night, answers in English or Spanish, books the visit and texts the customer to confirm, all on the number you already have. The trial is free for 14 days.
+Some customers will read your email and call you, often while you're working at another house. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-handyman), from the team behind Morning Telos, is an AI phone agent for handling those calls. It answers day or night in English or Spanish, books the visit, and texts the customer to confirm, all on the number you already have. The free trial lasts 14 days.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-For the writing, Morning Telos keeps a Contacts page with every customer, what's happened so far and what comes next. That's where Midas works from when he drafts a check-in. It doesn't take calls or send texts, so the two sit side by side without getting in each other's way.
+For the written follow-ups, Morning Telos has a Contacts page with every customer, their history, and the next step. Midas uses it when he drafts a check-in. Morning Telos doesn't take calls or send texts, so you can use the two together.
 
 ![The Contacts page in Morning Telos, showing a customer's history and the next follow-up (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-If you'd like something sturdier than a notebook for keeping track of people, our guide to the [best CRMs for handymen](/blog/best-crm-for-handyman/) compares the options, including simple ones. And if you like to follow up by text as well, these [quote follow-up templates](/blog/quote-follow-up-templates/) have you covered.
+If you want a better way to track customers, our guide to the [best CRMs for handymen](/blog/best-crm-for-handyman/) compares the options, including simple ones. If you also follow up by text, use these [quote follow-up templates](/blog/quote-follow-up-templates/).
 
 [[OFFER]]
 
-## One Email for Tonight
+## Send Your First Follow-Up Email
 
-Think of the last three houses you visited. Was there something you noticed and didn't mention, or a job you didn't get to? Write to one of them tonight, while it's still fresh. If it turns into a morning's work, you'll know the habit pays.
+Think of the last three houses you visited. Choose one where you noticed a problem you didn't mention, or a job you didn't get to, and write to that customer today.
 
-And when you'd like the drafting done for you, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-handyman) or see how it fits into a [small home service business](/solutions/home-services/). Good luck out there, and mind your knees.
+If you want help with the drafting, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-handyman) or see how it works for a [small home service business](/solutions/home-services/).

@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who want replies written"
     price_short: "From $49/month"
     body: |
-      Morning Telos is a Zoho CRM alternative for owners who need leads answered and quotes followed up, not only tracked. Midas, the AI sales rep, writes the first reply to each new inquiry and follows up on open quotes. Cleo, the AI scheduling assistant, books calls on your calendar. Midas can track leads on his own list or update HubSpot, Pipedrive, or Salesforce. Morning Telos doesn't connect to Zoho CRM.
+      Morning Telos is a Zoho CRM alternative for owners who need leads answered quickly and quotes followed up. Midas, the AI sales rep, writes the first reply to each new inquiry and follows up on open quotes. Cleo, the AI scheduling assistant, books calls on your calendar. Midas can track leads on his own list or update HubSpot, Pipedrive, or Salesforce. Morning Telos doesn't connect to Zoho CRM.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zoho-crm-alternatives)**
 
@@ -543,8 +543,8 @@ Zoho CRM has several advantages that you'd give up if you switch, so check which
 
 - **A free edition for three people:** You can use Zoho's [free edition](https://www.zoho.com/en-us/crm/zohocrm-pricing.html) with up to 3 people for as long as you like, and it needs no card.
 - **Low paid prices:** Standard costs US$14/user/month billed yearly or US$20/user/month billed monthly. Professional, the most popular plan, costs US$23/user/month billed yearly or US$35/user/month billed monthly.
-- **Many pipelines at once:** You can run more than one sales pipeline, with workflow rules and follow-up reminders.
-- **Calls and mass email built in:** Phone calls, inbox links and bulk email are part of the CRM, along with sales forecasts and reports.
+- **Several pipelines at once:** You can run more than one sales pipeline, with workflow rules and follow-up reminders.
+- **Calls and mass email built in:** Phone calls, inbox links, and bulk email are part of the CRM, along with sales forecasts and reports.
 - **Zia on the higher plans:** Zia rewrites emails, identifies unusual changes in your numbers, and gives predictions. Zia Agents are included with Professional and up.
 - **A large app marketplace:** It works with Gmail, Outlook, Slack, Zoom, and Microsoft Teams, and Zoho Marketplace lists 1,000+ apps.
 - **No contracts:** You can pay monthly or yearly and change plans any time. Yearly plans save up to 34%.

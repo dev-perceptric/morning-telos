@@ -552,7 +552,7 @@ Front suits a team that emails clients all day. If email is only part of the job
 
 ## 16 Best Front Alternatives in 2027!
 
-Each entry covers whether the tool shares an inbox, works inside Gmail, or manages your own mail, along with its pros, cons, and prices.
+Each entry says if the tool shares an inbox, works inside Gmail, or manages your own mail, along with its pros, cons, and prices.
 
 [[ENTRIES]]
 
@@ -578,7 +578,7 @@ If your team handles hundreds of client emails a day, the time Front saves can c
 
 Check your current email service before you add another subscription. Google Workspace and Microsoft 365 both include a basic shared inbox.
 
-**Google Workspace** has [Collaborative Inbox](https://support.google.com/a/users/answer/167430), a setting inside Google Groups. People in the group can take a conversation, assign it to someone else and mark it as done. Ask whoever manages your Google account to turn on Groups for Business first.
+**Google Workspace** has [Collaborative Inbox](https://support.google.com/a/users/answer/167430), a setting inside Google Groups. People in the group can take a conversation, assign it to someone else, and mark it as done. Ask whoever manages your Google account to turn on Groups for Business first.
 
 **Microsoft 365** has [shared mailboxes](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes). Several people can read and send from one address, and a mailbox of up to 50 GB doesn't need its own license.
 

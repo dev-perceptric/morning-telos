@@ -1,27 +1,27 @@
 ---
 title: "25+ Meeting Follow-Up Email Templates (Copy & Paste)"
-description: "Copy-and-paste meeting follow-up emails: recaps with action items, first meetings, booking the next one, sending what you promised and nudging on next steps."
+description: "Meeting follow-up email templates to copy and paste: recaps with action items, first meetings, booking the next meeting, sending files, and polite reminders."
 category: templates
 date: 2027-04-01
 image: /img/blog/meeting-follow-up-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas]
 manual:
-  title: "Writing recaps after every meeting?"
-  text: "Typing up notes, chasing action items and finding a time for the next call can eat the hour after each meeting. Your AI team can draft the recap and the next invite."
+  title: "AI-Written Meeting Recaps"
+  text: "After each meeting, you may need to type up notes, follow up on action items, and find a time for the next call. Your AI employees can draft the recap and the next invite."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Meeting follow-ups, drafted for you"
-  text: "After a sales meeting, Midas writes the recap and the next step, and Cleo looks for a free time for the next meeting."
+  title: "AI Help With Meeting Follow-Ups"
+  text: "After a sales meeting, Midas writes the recap and the next step, and Cleo finds a free time for the next meeting."
   points:
     - "Recaps drafted from your notes"
     - "Next meeting times from your calendar"
     - "Sent from your own Gmail or Outlook"
     - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "The follow-up is the part that slips when the next meeting starts. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds a free slot in your calendar and drafts the invite for the next meeting."
+promo: "Follow-ups are easy to miss when you have several meetings in a row. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds a free slot in your calendar and drafts the invite for the next meeting."
 templates:
   recap:
     - title: "Recap with owners and dates"
@@ -409,37 +409,37 @@ templates:
         [Your name]
 faqs:
   - q: "How soon should I send a meeting follow-up email?"
-    a: "Send it the same day, ideally within a few hours. People remember the details best right after the meeting, and a fast recap keeps action items from drifting."
+    a: "Send a meeting follow-up email the same day, ideally within a few hours. People remember the details best right after the meeting, and a fast recap helps everyone complete their action items on time. If you promised to send a file or an answer, include it in the same email or send it that day."
   - q: "What should a meeting follow-up email include?"
-    a: "A thank-you, a short list of what was agreed, who owns each task and by when, and the date of the next meeting or the next step. Aim for something a person can read on a phone in under a minute."
+    a: "A meeting follow-up email should include a thank-you, a short list of what was agreed, who owns each task and by when, and the date of the next meeting or the next step. Keep it short enough to read on a phone in under a minute."
   - q: "How do I follow up after a meeting with no response?"
-    a: "Wait three or four business days, then reply to your own recap with one short question. If that gets no answer, send one more polite note and then close it out."
+    a: "Wait three or four business days, then reply to your own recap with one short question. If that gets no answer, send one more polite note, and then close it out. Replying to the original email keeps the recap in the same thread, so the person can see what you agreed."
   - q: "Should I send meeting notes to everyone who attended?"
-    a: "Yes, send one recap to everyone who was there and anyone who owns a task. Use reply-all on one email so the whole group sees the same version."
+    a: "Yes, send one recap to everyone who was there and anyone who owns a task. Use reply-all on one email so the whole group sees the same version. Leave out private details, such as prices or personal matters, when only one person needs them."
   - q: "Can AI write meeting follow-up emails for me?"
-    a: "Yes. In Morning Telos, you share your notes in chat, Midas drafts the recap after a sales meeting and Cleo drafts the invite for the next meeting."
+    a: "Yes, AI can write meeting follow-up emails from your notes. In Morning Telos, you share your notes in chat, and Midas drafts the recap after a sales meeting. Cleo drafts the invite for the next meeting, using the free times in your calendar."
 ---
 
-> **Short answer:** A good meeting follow-up email goes out the same day, thanks the person, lists what you agreed and names the next step. For example: "Hi [Name], thanks for meeting today. We agreed that I'll send the plan by [Date] and you'll check the budget by [Date]. Our next call is [Date] at [Time]."
+> **Short answer:** A good meeting follow-up email goes out the same day, thanks the person, lists what you agreed, and names the next step. For example: "Hi [Name], thanks for meeting today. We agreed that I'll send the plan by [Date] and you'll check the budget by [Date]. Our next call is [Date] at [Time]."
 
-Most meetings end with good intentions and no written record. A week later, two people remember the plan two different ways, and nobody is sure who was supposed to do what. A short email sent that afternoon fixes that.
+A meeting follow-up email is a short written record of what was agreed, who owns each task, and what happens next. Without one, people often remember the plan differently and tasks get missed.
 
-It's written for owners and staff at small businesses who meet with customers, prospects, partners and suppliers. It works for in-person meetings, video calls and phone calls.
+These templates are for owners and staff at small businesses who meet with customers, prospects, partners, and suppliers. They work for in-person meetings, video calls, and phone calls.
 
-You'll find 33 meeting follow-up email templates below, sorted into 7 groups: recaps, first meetings, booking the next meeting, sending what you promised, nudges, client meetings and a few other meetings most owners have.
+You'll find 33 meeting follow-up email templates below, sorted into 7 groups: recaps, first meetings, booking the next meeting, sending what you promised, reminders, client meetings, and other common meetings. You'll also find advice on when to send each one and which mistakes to avoid.
 
 ## What Makes a Good Meeting Follow-Up Email?
 
-- **Same-day timing:** send it before the end of the day, while the details are still fresh for everyone.
-- **A clear subject line:** name the meeting or the date, so the email is easy to find later.
-- **Names and dates on every task:** "We'll look into it" gets lost. "Sam sends the plan by Friday" gets done.
-- **One next step:** end with the next meeting time or the one thing you need from them.
-- **Room to correct you:** invite people to reply if your notes are off. It catches mix-ups early.
-- **Short enough to scan:** use a few bullets for tasks and skip the minute-by-minute story.
+- **Same-day timing:** Send it before the end of the day, while everyone still remembers the details.
+- **A clear subject line:** Name the meeting or the date, so the email is easy to find later.
+- **Names and dates on every task:** "Sam sends the plan by Friday" is clearer than "We'll look into it," because it says who is responsible and when.
+- **One next step:** End with the next meeting time or the one thing you need from them.
+- **An invitation to correct your notes:** Ask people to reply if anything is wrong, so you can fix mistakes early.
+- **Short enough to scan:** Use a few bullets for tasks, and leave out a full account of the meeting.
 
 ## 33 Meeting Follow-Up Email Templates
 
-Fill in the parts in [brackets] before you send. [Link] can be your notes, a file, a recording or your booking page.
+Fill in the parts in [brackets] before you send. [Link] can be your notes, a file, a recording, or your booking page.
 
 ### Recaps and Action Items
 
@@ -449,13 +449,13 @@ Send one of these within a few hours. Use bullets for tasks so each one has an o
 
 ### After a First Meeting
 
-A first meeting is about building trust. Mention something they said, and do what you promised on time.
+Use these emails to build trust after a first meeting. Mention something the person said, and do what you promised on time.
 
 [[TPL first_meeting]]
 
 ### Booking the Next Meeting
 
-The best time to book the next meeting is in the follow-up email, before calendars fill up.
+Suggest the next meeting in the follow-up email, before calendars fill up.
 
 [[TPL next_meeting]]
 
@@ -463,29 +463,29 @@ The best time to book the next meeting is in the follow-up email, before calenda
 
 ### Sending What You Promised
 
-If you said you'd send something, send it the same day. It shows you keep your word.
+If you said you'd send something, send it the same day. It shows that you're reliable.
 
 [[TPL send_promised]]
 
 ### When They Don't Reply
 
-Give it three or four business days before the first nudge. If a prospect missed the meeting itself, these [no-show follow-up email templates](/blog/no-show-follow-up-email-templates/) are a better fit.
+Wait three or four business days before the first reminder. If a prospect missed the meeting itself, use these [no-show follow-up email templates](/blog/no-show-follow-up-email-templates/) instead.
 
 [[TPL nudge]]
 
 ### Meetings With Current Clients
 
-Clients notice when you write things down. A recap after each check-in also gives you a record if plans change later.
+A recap after each client check-in shows that you've noted what the client asked for. It also gives you a record if plans change later.
 
 [[TPL clients]]
 
-### Interviews, Suppliers and Partners
+### Interviews, Suppliers, and Partners
 
 [[TPL other]]
 
-## Which AI Employee Drafts Meeting Follow-Ups
+## AI Employees That Draft Meeting Follow-Ups
 
-After a sales meeting, you can tag [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, in chat and paste your notes. He turns them into a recap email in your Gmail or Outlook and logs the next step on the deal in HubSpot, Pipedrive or Salesforce. With no CRM connected, he keeps it on his Leads list.
+Two AI employees in Morning Telos help with meeting follow-ups. After a sales meeting, you can tag [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, in chat and paste your notes. He turns them into a recap email in your Gmail or Outlook and logs the next step on the deal in HubSpot, Pipedrive, or Salesforce. With no CRM connected, he keeps it on his Leads list.
 
 When the next step is another meeting, Cleo checks your Google Calendar or Calendly for a free slot and writes up the invite. She never books over another meeting.
 
@@ -497,28 +497,28 @@ When the next step is another meeting, Cleo checks your Google Calendar or Calen
 
 | When | What to send | Template group |
 |---|---|---|
-| Within a few hours | Thanks, recap and action items | Recaps and Action Items |
-| Same day | Files, slides or answers you promised | Sending What You Promised |
+| Within a few hours | Thanks, recap, and action items | Recaps and Action Items |
+| Same day | Files, slides, or answers you promised | Sending What You Promised |
 | Same email or next day | Two times or a booking link for the next meeting | Booking the Next Meeting |
 | 3 to 4 business days later | A short reply to your own recap | When They Don't Reply |
 | A few days before a task is due | A friendly reminder of the date | When They Don't Reply |
 | About two weeks with no answer | A polite note that you're closing it out | When They Don't Reply |
 
-If the meeting was a sales call and you've now sent a price or proposal, move on to these [sales follow-up email templates](/blog/sales-follow-up-email-templates/), which cover proposals and objections in more depth.
+If the meeting was a sales call and you've already sent a price or proposal, use these [sales follow-up email templates](/blog/sales-follow-up-email-templates/), which cover proposals and objections in more detail.
 
-B2B sales teams often lose time on the step after the email, which is logging it all. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=meeting-follow-up-email-templates), from the team behind Morning Telos, keeps your meeting notes and updates the CRM from your emails and calls, so the deal record matches what you promised in the recap.
+B2B sales teams also need to log each meeting in their CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=meeting-follow-up-email-templates), from the team behind Morning Telos, keeps your meeting notes and updates the CRM from your emails and calls, so the deal record matches what you promised in the recap.
 
-## Mistakes to Avoid
+## Meeting Follow-Up Mistakes to Avoid
 
-- **Waiting until next week.** By then, people have moved on and the notes feel stale.
-- **Writing the whole meeting down.** Readers want decisions and tasks. Long notes can go in a linked doc.
+- **Waiting until next week.** By then, people have moved on to other work and remember less of the meeting.
+- **Writing down the whole meeting.** Readers want decisions and tasks. Put long notes in a linked doc.
 - **Tasks with no owner.** Every action item needs one name and one date.
 - **Ending with "let me know."** Close with a clear question or a booked time.
 - **Sending to the wrong list.** Leave out people who weren't there unless they own a task.
-- **Pasting private details.** Keep prices, health details or personal matters out of group emails when only one person needs them.
+- **Including private details.** Keep prices, health details, or personal matters out of group emails when only one person needs them.
 
 [[OFFER]]
 
-## Make Every Meeting Count
+## Start With Your Next Meeting
 
-A meeting only pays off when the follow-up happens. Send the recap the same day, book the next step and nudge kindly when things go quiet. If you'd like a hand with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-follow-up-email-templates) and let your AI team draft them. Contractors and other trades who meet clients on site can read more about Morning Telos for [home services](/solutions/home-services/).
+Send the recap the same day, book the next step, and send a polite reminder if you don't get a reply. If you'd like help with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-follow-up-email-templates) and let its AI employees draft them. If you're a contractor or work in another trade where you meet clients on site, see how Morning Telos works for [home services](/solutions/home-services/).

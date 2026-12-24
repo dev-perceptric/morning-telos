@@ -201,7 +201,7 @@ entries:
 
       **Pros**
 
-      - Self-filmed, live video and in-person surveys
+      - Self-filmed, live video, and in-person surveys
       - Yembo's surveyors can run the visit for you
       - Photos numbered by item
       - Packing list made from the video

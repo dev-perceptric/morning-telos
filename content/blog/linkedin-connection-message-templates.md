@@ -247,7 +247,7 @@ faqs:
 
 > **Short answer:** A good LinkedIn connection message says where you found the person and why you'd like to connect, in under 200 characters. For example: "Hi [Name], your post on [topic] was helpful, especially the part about [detail]. I tried it this week and it worked. I'd like to see more of what you share."
 
-A LinkedIn connection message is a short note you send with a connection request. It tells the person who you are and why you want to connect. The 200-character limit leaves room for about two or three short sentences, so each one needs a clear purpose.
+A LinkedIn connection message is a short note you send with a connection request. It tells the person who you are and why you want to connect. A note can't be longer than 200 characters, so it helps to know what to include and what to leave out.
 
 This page has 57 LinkedIn connection message templates to copy and paste. The first 43 are notes to send with a request, and each one is under 200 characters as written. The other 14 are for later messages: a first message after someone accepts, a follow-up when they don't reply, and responses to requests you receive.
 

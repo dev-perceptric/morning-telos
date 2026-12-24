@@ -99,7 +99,7 @@ entries:
       - Growth: [$49/month, or $39/month with yearly billing](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-therapists)
       - Pro: $149/month, or $119/month with yearly billing
       - Enterprise: Custom pricing
-    best_for: "Therapists who run public talks, parent nights or classes."
+    best_for: "Therapists who run public talks, parent nights, or classes."
   - name: "MailerLite"
     url: "https://www.mailerlite.com/"
     shot: /img/blog/shots/mailerlite.webp
@@ -258,7 +258,7 @@ entries:
 
       **Pros**
 
-      - Site, forms and email in one place
+      - Site, forms, and email in one place
       - Useful when you're setting up from scratch
       - Automatic welcome emails
       - AI tools for text and layout

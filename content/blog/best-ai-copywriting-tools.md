@@ -17,7 +17,7 @@ entries:
     best_for_short: "Owners who sell by email and online"
     price_short: "From $49/month"
     body: |
-      Morning Telos is an AI marketing and sales team for small businesses that need sales copy written and sent, not only drafted. Cyrus, the AI email marketer, writes campaigns and win-back emails. Midas, the AI sales rep, replies to new leads, and Leo, the AI social media manager, writes and schedules posts. It learns your prices and tone from your website. It doesn't write landing pages, so you'll need another tool for those.
+      Morning Telos is an AI marketing and sales team for small businesses that need sales copy written and sent for them. Cyrus, the AI email marketer, writes campaigns and win-back emails. Midas, the AI sales rep, replies to new leads, and Leo, the AI social media manager, writes and schedules posts. It learns your prices and tone from your website. It doesn't write landing pages, so you'll need another tool for those.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-copywriting-tools)**
 

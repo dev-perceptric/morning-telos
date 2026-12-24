@@ -1,27 +1,27 @@
 ---
 title: "50+ Invoice Email Templates (Copy & Paste)"
-description: "Invoice email templates for first bills, deposits, retainers, purchase orders, corrections and receipts, with subject lines and file names people can find."
+description: "52 invoice email templates for first bills, deposits, retainers, purchase orders, corrections, and receipts, with subject lines and file naming tips."
 category: templates
 date: 2027-04-29
 image: /img/blog/invoice-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, archon]
 manual:
-  title: "Is invoicing a Sunday night job?"
-  text: "When bills go out in a batch, the emails get shorter and the mistakes creep in. Tell Cyrus what you finished today and he'll draft the note that goes with each invoice, so it can leave while the job's still fresh."
+  title: "Send each invoice email the day the job is done"
+  text: "Sending invoices in one batch often leads to rushed emails and mistakes. Tell Cyrus what you finished today, and he drafts the email that goes with each invoice, so you can bill while the job is recent."
   link_text: "Find out about Cyrus"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "The email that goes with every invoice"
-  text: "Your accounting app makes the invoice. Cyrus drafts the message around it, and Archon can link the apps you use so new jobs don't get missed."
+  title: "Drafted emails for every invoice"
+  text: "Your accounting app creates the invoice. Cyrus drafts the email that goes with it, and Archon can link the apps you use so new jobs don't get missed."
   points:
-    - "Notes written from the job's details"
+    - "Emails written from the job's details"
     - "Clear answers to billing questions"
     - "Learns your business from your website"
     - "Free 14-day trial, no card"
   cta: "Start your free trial"
-promo: "The invoice comes from your accounting app, and the words around it can come from someone else. [Cyrus](/ai-employees/ai-email-marketing/), who works in Morning Telos, drafts the email from what you tell him about the job, and it's yours to change before it's sent."
+promo: "Your accounting app creates the invoice, and [Cyrus](/ai-employees/ai-email-marketing/), the email marketer at Morning Telos, can draft the email that goes with it. He writes it from what you tell him about the job, and you can change it before it's sent."
 templates:
   standard:
     - title: "Everyday invoice email"
@@ -695,56 +695,56 @@ templates:
         [Your name]
 faqs:
   - q: "What do you write in an email when sending an invoice?"
-    a: "Say what the invoice is for, how much it is and when it's due, then add a link or instructions for paying. Attach the invoice as a PDF. One friendly line about the job is a nice touch, and the whole email can fit on a phone screen."
+    a: "An invoice email should say what the invoice is for, how much it is, and when it's due, then give a link or instructions for paying. Attach the invoice as a PDF. You can add one friendly line about the job, but keep the whole email short enough to fit on a phone screen."
   - q: "What's a good subject line for an invoice email?"
-    a: "Put the invoice number, your business name and the due date in it, such as \"Invoice 214 from Hill Plumbing, due May 14.\" People search their inbox for these later, sometimes months later, so plain beats clever here."
+    a: "A good invoice subject line includes the invoice number, your business name, and the due date, such as \"Invoice 214 from Hill Plumbing, due May 14.\" Customers search their inbox for invoices later, sometimes months later, so use plain, specific wording."
   - q: "Should an invoice be a PDF or in the body of the email?"
-    a: "Do both. Put the total, the due date and the payment link in the email so it can be paid from a phone, and attach the PDF for the records. An accounts department will almost always want the PDF."
+    a: "Do both. Put the total, the due date, and the payment link in the email so the customer can pay from a phone, and attach the PDF for their records. An accounts department will almost always want the PDF."
   - q: "When should I send an invoice?"
-    a: "Send it the day the work is finished, or the next morning. The customer remembers the job and is usually happy with it. For long projects, agree on stages at the start so you aren't waiting months for money."
+    a: "Send the invoice the day the work is finished, or the next morning. The customer remembers the job and is usually happy with it. For long projects, agree on billing stages at the start so you aren't waiting months for payment."
   - q: "What's the difference between an invoice and a receipt?"
     a: "An invoice asks for payment, and a receipt confirms it's been made. Send the invoice when the work or a stage is done, then a receipt when the money arrives. Customers often need both for their taxes."
 ---
-> **Short answer:** A good invoice email says what the bill is for, the total, the due date and how to pay, with the PDF attached. For example: "Hi Omar, here's invoice 214 for Tuesday's water heater repair. It's $385, due May 14, and you can pay here: [Link]. Thanks for having us out. Dana, Hill Plumbing."
+> **Short answer:** A good invoice email says what the bill is for, the total, the due date, and how to pay, with the PDF attached. For example: "Hi Omar, here's invoice 214 for Tuesday's water heater repair. It's $385, due May 14, and you can pay here: [Link]. Thanks for having us out. Dana, Hill Plumbing."
 
-An invoice email is a small thing to write, and it decides how soon you get paid. If the amount is hidden in an attachment, or the subject line says "Invoice" and nothing else, a busy customer will leave it for later.
+An invoice email tells the customer what the bill is for, how much they owe, and when to pay. The wording affects how soon you get paid. If the amount is only in an attachment, or the subject line just says "Invoice," a busy customer may leave it for later.
 
-The good news is that a clear one takes about a minute once you have the wording. You can say what it's for, how much and by when, then thank them and go home.
+With a template, a clear invoice email takes about a minute to write. State what the invoice is for, the amount, and the due date, then thank the customer.
 
-These 52 emails cover the bills most small businesses send in a year. You'll find deposits, monthly retainers, invoices for big companies, corrections, replies to billing questions and receipts, along with eight written for certain trades.
+These 52 templates cover the bills most small businesses send in a year: deposits, monthly retainers, invoices for larger companies, corrections, replies to billing questions, and receipts. Eight are written for specific trades. The guide also explains file names, payment terms, and how to protect customers from invoice fraud.
 
-## What Goes Where
+## What to Put in the Email and What to Put on the Invoice
 
-A lot of invoice emails try to repeat the whole bill. Others say "see attached" and stop. The easiest ones to pay split the job in two.
+The email should contain what the customer needs to pay, and the invoice should contain the full details. Repeating the whole bill makes the email long, and writing only "see attached" makes it harder to pay.
 
 | In the email | On the invoice |
 |---|---|
 | What it's for, in a few words | Each item, with quantity and price |
-| The total | Subtotal, tax, discount and total |
+| The total | Subtotal, tax, discount, and total |
 | The due date, as a real date | Invoice number, invoice date and due date |
 | A link to pay | All the ways to pay, with bank details |
-| A line about the job or a thank-you | Your legal business name, address and tax details |
-| Who to ask | The customer's billing name, address and PO number |
+| A line about the job or a thank-you | Your legal business name, address, and tax details |
+| Who to ask | The customer's billing name, address, and PO number |
 
-If your customer reads only the left side, they can still pay you. The right side is for the person who does the books.
+A customer who reads only the email can still pay you. The invoice has the details their bookkeeper needs.
 
 ## What Makes a Good Invoice Email?
 
-- **It works on a small screen.** Someone in a parking lot should be able to read it and pay without zooming in on a PDF.
-- **It gives a date.** "Due May 14" needs no arithmetic. "Due in 30 days" makes them look up when you sent it.
-- **It goes to the person who pays.** Your contact may love your work and have no idea how bills get approved.
-- **It's about one bill.** If you're sending three, put them in three emails or list all three totals clearly.
-- **It sounds like you.** You've been friendly for the whole job, so there's no need to turn stiff at the end.
+- **It works on a small screen.** Customers should be able to read it and pay from a phone without opening a PDF.
+- **It gives a date.** "Due May 14" is clear. "Due in 30 days" makes customers check when you sent the invoice.
+- **It goes to the person who pays.** Your contact may not know how bills get approved.
+- **It covers one bill.** If you're sending three, use three emails or list all three totals clearly.
+- **It matches your usual tone.** If you've been friendly throughout the job, keep the same tone in the invoice email.
 
 ## 52 Invoice Email Templates
 
-"Everyday invoice email" will cover most of what you send. The rest are for days when the bill needs a bit more explaining.
+"Everyday invoice email" covers most of what you'll send. Use the others when a bill needs more explanation.
 
 ### Standard invoice emails
 
 [[TPL standard]]
 
-### Deposits, stages and final bills
+### Deposits, stages, and final bills
 
 [[TPL stages]]
 
@@ -758,11 +758,11 @@ If your customer reads only the left side, they can still pay you. The right sid
 
 [[PROMO]]
 
-### Invoices that need a little explaining
+### Invoices that need a short explanation
 
 [[TPL tricky]]
 
-### Corrections, credits and copies
+### Corrections, credits, and copies
 
 [[TPL fixes]]
 
@@ -770,11 +770,11 @@ If your customer reads only the left side, they can still pay you. The right sid
 
 [[TPL answers]]
 
-### Once they've paid
+### After the customer pays
 
 [[TPL receipts]]
 
-### Eight trades and services
+### Invoice emails for eight trades and services
 
 [[TPL trades]]
 
@@ -782,17 +782,17 @@ If your customer reads only the left side, they can still pay you. The right sid
 
 [[MANUAL]]
 
-## Name the File So They Can Find It
+## How to Name an Invoice File
 
-Your customer's downloads folder is full of files called "invoice.pdf." When they sit down to do their books, or their accountant asks for yours, a good name saves everybody a hunt.
+Give each invoice file a specific name, because many businesses send files called "invoice.pdf." A clear name helps your customer and their accountant find yours when they do the books.
 
-Try this pattern: **your business, the invoice number, then the month.** So you'd have "Hill-Plumbing-214-2027-05.pdf." Use the same number in the subject line, the file name and the payment reference, and it can be found from any of the three.
+Use this pattern: **your business, the invoice number, then the month.** For example, "Hill-Plumbing-214-2027-05.pdf." Use the same number in the subject line, the file name, and the payment reference, so the customer can find the invoice from any of the three.
 
-Keep your own copies in order, too. In the US, the IRS counts invoices among the [records that support your income and expenses](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep), and suggests sorting them by year and type.
+Keep your own copies organized, too. In the US, the IRS counts invoices among the [records that support your income and expenses](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep), and suggests sorting them by year and type.
 
-## Payment Terms, Translated
+## Invoice Payment Terms Explained
 
-Customers don't always know what these mean, and some won't like to ask. If you use one, put the plain version beside it.
+Customers don't always know what payment terms mean, and some won't ask. If you use one of these terms, put the plain-language version beside it.
 
 | On the invoice | What it means | When it suits |
 |---|---|---|
@@ -802,36 +802,36 @@ Customers don't always know what these mean, and some won't like to ask. If you 
 | 50% deposit | Half before the work starts | New clients and custom work |
 | End of month | Pay by the last day of this month | Regular accounts |
 
-## Protect Your Customers From Fake Invoices
+## How to Protect Your Customers From Fake Invoices
 
-There's a scam that works like this. A criminal gets into someone's email, or makes an address that looks almost the same, and writes to say "our bank details have changed." The customer pays, and the money's gone.
+In a common invoice scam, a criminal gets into someone's email, or creates an address that looks almost the same, and writes to say "our bank details have changed." The customer then pays the criminal's account.
 
-The FBI calls it [business email compromise](https://www.ic3.gov/CrimeInfo/BEC), and its first piece of advice is to confirm any change in account details through a second channel, such as a phone call. You can help your customers do that with three habits:
+The FBI calls this [business email compromise](https://www.ic3.gov/CrimeInfo/BEC), and its first piece of advice is to confirm any change in account details through a second channel, such as a phone call. You can help your customers do that with three habits:
 
 - Put a line on every invoice that says, "We'll never change our bank details by email. If you get a message like that, call us."
 - Tell new customers the same thing in person or on your first call.
-- If you do change banks, phone each customer first, and let the email be the follow-up.
+- If you do change banks, phone each customer first, then follow up by email.
 
-## Give Them a Page to Pay On
+## Add an Online Payment Page
 
-Every step between "I should pay this" and "done" is a chance for the doorbell to ring. If your invoices still ask people to post a check or type in a long account number, a payment page is a kind thing to add.
+An online payment page makes invoices easier to pay, because customers don't have to mail a check or type in a long account number.
 
-Most accounting apps have one built in, so look there first. If yours doesn't, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates), from the team behind Morning Telos, has an [invoice payment form](https://tryclaritia.com/templates/general-invoice-payment?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates) with seven questions. The customer types in the invoice number and amount and pays by card, and the money goes [straight to your own Stripe account](https://tryclaritia.com/integrations/stripe?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates). It doesn't create the invoice for you, and Stripe charges its usual fees. You can try it free for 30 days.
+Most accounting apps have a payment page built in, so check yours first. If it doesn't, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates), from the team behind Morning Telos, has an [invoice payment form](https://tryclaritia.com/templates/general-invoice-payment?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates) with seven questions. The customer enters the invoice number and amount and pays by card, and the money goes [straight to your own Stripe account](https://tryclaritia.com/integrations/stripe?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates). Claritia doesn't create the invoice for you, and Stripe charges its usual fees. You can try it free for 30 days.
 
 ![Claritia homepage, for forms, payments and emails](/img/blog/shots/claritia.webp)
 
-Morning Telos doesn't make invoices either. It can help around them: Cyrus with the emails, and [Archon](/ai-employees/ai-automation-builder/) with links between your apps, such as adding a row to your spreadsheet when a job is marked finished.
+Morning Telos doesn't create invoices either, but it can help with the work around them. Cyrus drafts the emails, and [Archon](/ai-employees/ai-automation-builder/) links your apps, such as adding a row to your spreadsheet when a job is marked finished.
 
-## If the Due Date Passes
+## What to Do When an Invoice Is Overdue
 
-Give it a day or two, since payments and emails often cross. After that, a short and friendly note is all you need. We've written [37 payment reminders](/blog/payment-reminder-email-templates/) for that, from a light nudge to a final notice.
+Wait a day or two after the due date, since payments and emails often cross. Then send a short, friendly note. Our [37 payment reminders](/blog/payment-reminder-email-templates/) range from a first reminder to a final notice.
 
-If the price itself comes as a shock to people, look at what they saw before the job. A clear [quote email](/blog/quote-email-templates/) at the start prevents most of the awkward questions at the end.
+If customers are often surprised by the price, review what they received before the job. A clear [quote email](/blog/quote-email-templates/) at the start prevents most billing questions at the end.
 
 [[OFFER]]
 
-## Finish One Job Today
+## Send Your First Invoice Email Today
 
-Is there something you completed this week and haven't billed for? Copy the first template, fill in five brackets and send it before dinner. It's the best-paid minute of your day.
+Start with a job you finished this week but haven't billed. Copy the first template, fill in the five brackets, and send it today.
 
-When you'd like the next ones drafted for you, [start your free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=invoice-email-templates). Contractors and trades can see how the team works on the [home services page](/solutions/home-services/). May they all be paid on time.
+If you'd like help drafting the next ones, [start your free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=invoice-email-templates). Cyrus writes invoice emails from the job details you give him. Contractors and trades can see how the team works on the [home services page](/solutions/home-services/).
