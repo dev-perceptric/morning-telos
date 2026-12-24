@@ -23,7 +23,7 @@ entries:
 
       **Pros**
 
-      - [Cyrus](/ai-employees/ai-email-marketing/) writes arrivals, sale and win-back emails
+      - [Cyrus](/ai-employees/ai-email-marketing/) writes arrivals, sale, and win-back emails
       - [Irene](/ai-employees/ai-customer-support/) drafts answers about orders and returns
       - Sends you a test before each campaign
       - [Leo](/ai-employees/ai-social-media-manager/) posts about the same products

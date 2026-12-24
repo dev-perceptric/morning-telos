@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - No truck board, inventory list or bill of lading
+      - No truck board, inventory list, or bill of lading
       - Doesn't answer phones or send texts
 
       **Pricing**
