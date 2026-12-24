@@ -143,7 +143,7 @@ entries:
 
       **Pros**
 
-      - Package, contract and deposit in one step
+      - Package, contract, and deposit in one step
       - Automatic payment reminders
       - AI notes from client calls
       - Live support on weekends
@@ -489,7 +489,7 @@ New requests often arrive when you're busiest, because seasonal demand affects m
 - **Consistent estimate follow-up:** Each open quote has a date for the next reminder, so undecided customers get a second message.
 - **Fewer empty slots:** When someone cancels, you can see who's waiting nearby or who's nearly due.
 - **Better information for new staff:** Gate codes, pets, and past problems are on the record, so new employees arrive prepared.
-- **Faster replies:** With an AI team, a new request can have a draft reply within minutes, even while you're on a job.
+- **Faster replies:** With an AI team, a request that arrives while you're on a job can have a draft reply waiting when you check your email.
 
 ## 14 Best CRMs for Service Businesses in 2027!
 

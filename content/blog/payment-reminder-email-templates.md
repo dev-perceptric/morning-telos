@@ -1,27 +1,27 @@
 ---
 title: "35+ Payment Reminder Email Templates (Copy & Paste)"
-description: "Payment reminder email templates from a friendly nudge to a final notice, plus payment plans, late fees and awkward cases like friends and long-time clients."
+description: "Copy 37 payment reminder email templates, from a friendly reminder before the due date to a final notice, plus payment plans, late fees, and a schedule."
 category: templates
 date: 2027-04-25
 image: /img/blog/payment-reminder-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, alexander]
 manual:
-  title: "Putting off the awkward ones?"
-  text: "Chasing money is the email that gets left until tomorrow, for weeks. Ask Cyrus to draft it and the hard part's done. You read it, soften or firm up a line, and send."
+  title: "Payment reminders, drafted for you"
+  text: "Ask Cyrus to draft a reminder for any overdue invoice. He matches the tone you want, and you can edit a line before it's sent."
   link_text: "See how Cyrus helps"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Payment reminders you don't have to dread"
-  text: "Alexander spots the unpaid invoice in the tools you've connected. Cyrus drafts a reminder in the right tone. You decide whether it goes."
+  title: "Follow-up on unpaid invoices"
+  text: "Alexander identifies unpaid invoices in the tools you've connected, and Cyrus drafts a reminder in the right tone."
   points:
-    - "Overdue invoices pointed out to you"
-    - "Friendly, firm and final versions"
+    - "Overdue invoices identified for you"
+    - "Friendly, firm, and final versions"
     - "Sent from your own Gmail or Outlook"
-    - "14 days free, no card"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "It's easier to approve a reminder than to write one. In Morning Telos, you can ask [Cyrus](/ai-employees/ai-email-marketing/) for \"something kind to the Hendersons, they're ten days late,\" and check his draft before it leaves your outbox."
+promo: "Payment reminders are easier to edit than to write. In Morning Telos, you can ask [Cyrus](/ai-employees/ai-email-marketing/) for \"something kind to the Hendersons, they're ten days late,\" and he drafts the email for you."
 templates:
   before:
     - title: "A week before it's due"
@@ -490,35 +490,35 @@ templates:
         [Your name]
 faqs:
   - q: "How do you politely remind someone to pay an invoice?"
-    a: "Give the invoice number, the amount and the due date, then ask a question they can answer, such as \"What day should I expect it?\" Assume it was missed, because it often was. Attach the invoice again so they don't have to look for it."
+    a: "Give the invoice number, the amount, and the due date, then ask a question they can answer, such as \"What day should I expect it?\" Assume the customer missed the invoice, because that's often the case. Attach it again so they don't have to look for it."
   - q: "When should I send the first payment reminder?"
-    a: "A friendly note a few days before the due date catches a lot of late payments before they happen. If the date passes, write within a day or two. Waiting weeks makes the email harder to write and tells the customer the date didn't matter much."
+    a: "Send the first payment reminder a few days before the due date, which prevents many late payments. If the date passes, write within a day or two. Waiting weeks makes the email harder to write and suggests to the customer that the date wasn't important."
   - q: "How many payment reminders should I send before a final notice?"
-    a: "Three or four over about a month is reasonable, with a phone call somewhere in the middle. After that, send a final notice with a clear date and the step you'll take. Only name a step you're ready to follow through on."
+    a: "Three or four reminders over about a month is reasonable, with a phone call around the middle. After that, send a final notice with a clear date and the step you'll take. Only name a step you're prepared to follow through on."
   - q: "Can I charge a late fee on an unpaid invoice?"
-    a: "Often yes, if the customer agreed to it before the work began, so put it in your contract and on the invoice. Limits differ by state and country. Check the rules where you are, or ask an accountant or lawyer, before you add one."
+    a: "Often yes, if the customer agreed to it before the work began, so include it in your contract and on the invoice. Limits differ by state and country. Check the rules where you are, or ask an accountant or lawyer, before you add one."
   - q: "What should I do if a customer ignores every email?"
-    a: "Change the channel. Call them, then send a letter you can prove was delivered. If that doesn't work, small claims court is an option for smaller amounts, and a collection agency is another. Weigh the cost and the stress against what you're owed."
+    a: "If a customer ignores every email, call them, then send a letter with proof of delivery. If that doesn't work, small claims court is an option for smaller amounts, and a collection agency is another. Compare the cost and effort with the amount you're owed."
 ---
-> **Short answer:** A good payment reminder gives the invoice number, the amount and the date it was due, then asks when payment will come. For example: "Hi Ruth, invoice 214 for $480 was due on Friday and I haven't seen it yet. Could you tell me what day to expect it? I've attached it again in case it got buried."
+> **Short answer:** A good payment reminder gives the invoice number, the amount, and the date it was due, then asks when payment will come. For example: "Hi Ruth, invoice 214 for $480 was due on Friday and I haven't seen it yet. Could you tell me what day to expect it? I've attached it again in case it got buried."
 
-You did the work, they liked it, and now you have to ask for the money a second time. Plenty of owners find this harder than the job itself. It feels rude, so it gets put off, and an invoice that was three days late is suddenly six weeks late.
+Payment reminder emails help you collect unpaid invoices without damaging the customer relationship. Many owners delay them because asking for money feels uncomfortable, and an invoice that was three days late can become six weeks late.
 
-Try to remember that most late payers aren't avoiding you. The invoice went to the wrong inbox, or it's waiting for a signature, or they meant to do it on Sunday and forgot. A short, plain email is a favor to those people.
+Most late payers aren't avoiding you. The invoice may have gone to the wrong inbox, or it may be waiting for a signature. A short, clear email is often enough to get it paid.
 
-These 37 reminders go from a week before the due date to a final notice. There are some for payment plans too, and for the people it's hardest to write to: old clients, friends, and somebody who's having a terrible month.
+This guide includes 37 templates, from a week before the due date to a final notice. They also cover payment plans and difficult situations, such as old clients, friends, and customers in financial trouble. You'll also find a reminder schedule and a summary of late fee rules in the US and UK.
 
-## What Makes a Good Payment Reminder?
+## What Makes a Good Payment Reminder Email?
 
-- **All the facts in one place.** With the number, the amount, the date and a link to pay, they can deal with it on the spot.
+- **All the facts in one place.** Include the invoice number, the amount, the date, and a link to pay, so the customer can pay right away.
 - **A question at the end.** "What day should I expect it?" gets an answer more often than "Please advise."
-- **The same tone you'd use in person.** You can be friendly and still be clear that the money's due.
-- **No apology.** "Sorry to bother you" suggests you're asking for a favor. You're asking for what was agreed.
-- **One message at a time.** Leave the newsletter, the upsell and the survey out of it.
+- **A polite, direct tone.** You can be friendly and still be clear that the payment is due.
+- **No apology.** "Sorry to bother you" suggests you're asking for a favor, when you're asking for the agreed payment.
+- **One topic.** Leave out newsletters, upsells, and surveys.
 
 ## 37 Payment Reminder Email Templates
 
-They run in order, so find the place that matches how late the invoice is and start there. If you've gone months without writing, begin with "A week late" all the same. It gives them a fair chance to put it right.
+The templates run in order, so choose the one that matches how late the invoice is. If you haven't written for months, still begin with "A week late." It gives the customer a fair chance to pay.
 
 ### Before it's due
 
@@ -534,7 +534,7 @@ They run in order, so find the place that matches how late the invoice is and st
 
 [[PROMO]]
 
-### When there's a reason behind it
+### When the customer has a reason
 
 [[TPL why]]
 
@@ -542,7 +542,7 @@ They run in order, so find the place that matches how late the invoice is and st
 
 [[TPL plans]]
 
-### People who are hard to chase
+### Difficult customers to remind
 
 [[TPL people]]
 
@@ -550,7 +550,7 @@ They run in order, so find the place that matches how late the invoice is and st
 
 [[TPL trades]]
 
-### Once it's settled
+### After payment
 
 [[TPL after]]
 
@@ -558,57 +558,57 @@ They run in order, so find the place that matches how late the invoice is and st
 
 [[MANUAL]]
 
-## A Reminder Schedule You Can Stick To
+## A Payment Reminder Email Schedule
 
-Decide on the dates once, write them down and follow them for everybody. That way, no single customer can feel picked on, and you don't have to work up the nerve each time.
+Set the dates once and use them for every customer. A consistent schedule treats everyone the same, and you don't have to decide each time.
 
 | When | What to send | How it should sound |
 |---|---|---|
 | 3 to 7 days before | A heads-up | Helpful |
-| 1 to 2 days after | Did this one get buried? | Light |
+| 1 to 2 days after | Did this one get buried? | Casual |
 | 7 days after | Now a week past due | Friendly and direct |
-| 14 days after | A phone call, then an email to confirm what was said | Curious |
+| 14 days after | A phone call, then an email to confirm what was said | Interested in the reason |
 | 30 days after | 30 days overdue | Firm |
 | 45 days after | Final notice | Formal and calm |
 
-The phone call at two weeks is worth a little courage. People who've been ducking emails will often tell you the real reason in the first minute, and you can fix it there and then.
+Don't skip the phone call at two weeks. Customers who haven't answered emails will often explain the real reason by phone, and you can agree on a next step during the call.
 
-## Late Fees and the Law, in Plain Words
+## Late Fee and Collection Rules in the US and UK
 
-This part depends on where you live, so treat it as a starting point and check your own rules.
+These rules depend on where you live, so use this section as a starting point and check your local requirements.
 
-**In the US,** late fees generally need to be in the agreement before the work starts, and many states limit how much you can charge. A federal law called the FDCPA sets strict rules for debt collectors. It mostly covers [personal and household debts](https://www.consumerfinance.gov/ask-cfpb/what-is-the-fair-debt-collection-practices-act-fdcpa-en-329/) chased by collection companies, so it usually doesn't apply when you're asking for your own money. There's one trap: if you collect under [a different name that sounds like a third party](https://www.law.cornell.edu/uscode/text/15/1692a), you can be treated as a debt collector yourself. So write as your own business, and skip the made-up "accounts recovery department."
+**In the US,** late fees generally need to be in the agreement before the work starts, and many states limit how much you can charge. A federal law called the FDCPA sets strict rules for debt collectors. It mostly covers [personal and household debts](https://www.consumerfinance.gov/ask-cfpb/what-is-the-fair-debt-collection-practices-act-fdcpa-en-329/) pursued by collection companies, so it usually doesn't apply when you're asking for your own money. There's one exception to watch for. If you collect under [a different name that sounds like a third party](https://www.law.cornell.edu/uscode/text/15/1692a), you can be treated as a debt collector yourself. Write as your own business, and don't use an invented name such as "accounts recovery department."
 
 **In the UK,** if another business is late paying you, you can charge [interest at 8% plus the Bank of England base rate](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt), unless your contract sets a different rate. If you never agreed on a date, payment is [late after 30 days](https://www.gov.uk/late-commercial-payments-interest-debt-recovery).
 
-Wherever you are, keep the final notice factual. State what's owed and what you'll do next, and leave out anything you don't intend to do.
+In any country, keep the final notice factual. State what's owed and what you'll do next, and leave out anything you don't intend to do.
 
-## Reminders Make the Phone Ring
+## Prepare for Calls About Invoices
 
-Send ten of these on a Monday morning and a few people will call instead of clicking. They want to know if you take checks, or they've lost the invoice, or they'd rather read out a card number to a person. If nobody picks up, that payment goes back to the bottom of the pile.
+Some customers respond to a payment reminder by phone. They may ask whether you take checks, say they've lost the invoice, or want to give a card number to a person. If nobody answers, the payment may be delayed again.
 
-If your phone often goes unanswered, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=payment-reminder-email-templates), from the team behind Morning Telos, is an AI phone agent that picks up day and night, in English or Spanish. It can explain your payment options from the policies you give it and put the caller through to someone on your team when they need a person. Your phone number stays the same, and you can try it free for 14 days.
+If you often miss calls, consider [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=payment-reminder-email-templates), from the team behind Morning Telos. It's an AI phone agent that answers day and night, in English or Spanish. It can explain your payment options from the policies you give it and transfer the caller to someone on your team. You keep your phone number, and you can try it free for 14 days.
 
 ![RiseLocale homepage, an AI phone agent that picks up day and night](/img/blog/shots/riselocale.webp)
 
-Morning Telos handles the written half and leaves the calls to you. Once you've connected something like Stripe, [Alexander](/ai-employees/ai-chief-of-staff/) can tell you which invoices have slipped, and Cyrus can draft the notes.
+Morning Telos handles the written reminders and doesn't answer calls. Once you've connected a tool such as Stripe, [Alexander](/ai-employees/ai-chief-of-staff/) can tell you which invoices are overdue, and Cyrus can draft the emails.
 
-## Fewer Late Payers Next Time
+## How to Prevent Late Payments
 
-A few small changes at the start of a job will save you more time than any email here.
+A few changes at the start of a job can reduce the number of reminders you need to send:
 
-- **Take a deposit.** It shows they're serious, and it leaves you less to chase at the end.
-- **Send the bill the day you finish,** while they're still pleased with the result. Our [invoice email templates](/blog/invoice-email-templates/) can help you get it out quickly.
-- **Put a real date on it.** "Due May 14" is easier to act on than "Net 30."
-- **Ask who pays the bills** before you start, along with whether they need a purchase order number.
+- **Take a deposit.** It shows the customer is serious and leaves a smaller balance to collect at the end.
+- **Send the invoice the day you finish,** while the customer is still pleased with the result. Our [invoice email templates](/blog/invoice-email-templates/) can help you send it quickly.
+- **Include a specific due date.** "Due May 14" is easier to act on than "Net 30."
+- **Ask who pays the bills** before you start, and whether they need a purchase order number.
 - **Offer a card on file** to anyone you bill every month.
 
-If a price change is what's behind the delay, these [price increase emails](/blog/price-increase-email-templates/) may help you explain it.
+If the delay is related to a price change, these [price increase emails](/blog/price-increase-email-templates/) can help you explain it.
 
 [[OFFER]]
 
-## Send the Oldest One Today
+## Start With Your Oldest Unpaid Invoice
 
-Open your list of unpaid invoices and find the one that's been sitting there longest. You probably know which it is without looking. Pick a template, fill in the number, and send it before you have time to talk yourself out of it.
+Open your list of unpaid invoices and find the oldest one. Choose the template that fits, fill in the details, and send it today. Then add the reminder schedule to your calendar for the rest.
 
-For the ones after that, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=payment-reminder-email-templates) and have the drafts ready each week. If you keep the books for other people, the [accounting page](/solutions/accounting/) shows how the team fits in. You earned that money, and it's fine to ask for it.
+For regular help with reminders, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=payment-reminder-email-templates). Alexander identifies the overdue invoices, and Cyrus drafts the emails. If you manage the books for other people, the [accounting page](/solutions/accounting/) shows how the team can help.

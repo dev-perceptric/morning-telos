@@ -4,7 +4,7 @@ description: "Compare the best lead follow-up software of 2027 for small teams. 
 category: best-tools
 date: 2027-04-28
 image: /img/blog/best-lead-follow-up-software.webp
-image_alt: "Statue of Midas beside screenshots of GoHighLevel, Omniscient and Follow Up Boss"
+image_alt: "Statue of Midas beside screenshots of GoHighLevel, Omniscient, and Follow Up Boss"
 team: [midas, theseus]
 list_heading: "12 Best Lead Follow-Up Tools in 2027!"
 entry_label: "Tool"
@@ -187,7 +187,7 @@ entries:
 
       **Pricing**
 
-      - Standard, Pro and Enterprise: [Custom pricing](https://www.usehatchapp.com/pricing), with a platform fee plus usage
+      - Standard, Pro, and Enterprise: [Custom pricing](https://www.usehatchapp.com/pricing), with a platform fee plus usage
     best_for: "HVAC, roofing, and window companies with hundreds of open estimates."
 
   - name: "Keap"

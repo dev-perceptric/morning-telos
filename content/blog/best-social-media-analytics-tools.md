@@ -4,7 +4,7 @@ description: "Compare the 11 best social media analytics tools in 2027, includin
 category: best-tools
 date: 2027-04-26
 image: /img/blog/best-social-media-analytics-tools.webp
-image_alt: "Statue of Leo beside screenshots of Sprout Social, Hootsuite and Metricool"
+image_alt: "Statue of Leo beside screenshots of Sprout Social, Hootsuite, and Metricool"
 team: [leo, theseus]
 list_heading: "11 Best Social Media Analytics Tools in 2027!"
 entry_label: "Tool"

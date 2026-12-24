@@ -4,7 +4,7 @@ description: "Compare the 15 best Jobber alternatives in 2027 for lawn care, cle
 category: alternatives
 date: 2027-04-27
 image: /img/blog/jobber-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of Housecall Pro, RiseLocale and ServiceTitan"
+image_alt: "Statue of Midas beside screenshots of Housecall Pro, RiseLocale, and ServiceTitan"
 team: [midas, cleo]
 list_heading: "15 Best Jobber Alternatives in 2027!"
 entry_label: "Tool"
@@ -69,7 +69,7 @@ entries:
       - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
       - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
       - Max: $299/month billed annually or $329/month billed monthly, 8 users
-      - HVAC, plumbing and electrical: From $79/month, 1 user
+      - HVAC, plumbing, and electrical: From $79/month, 1 user
     best_for: "Cleaning, lawn, and repair teams of about five who want one app for booking, billing, and reviews."
 
   - name: "RiseLocale"
@@ -127,7 +127,7 @@ entries:
       **Pricing**
 
       - Core: [Custom pricing, contact sales](https://www.servicetitan.com/pricing)
-      - Demand AI, Field AI and MAX: Custom pricing
+      - Demand AI, Field AI, and MAX: Custom pricing
     best_for: "Trade companies with an office team that need advanced features and can manage a complex system."
 
   - name: "Workiz"
@@ -156,7 +156,7 @@ entries:
       **Pricing**
 
       - Free trial: 7 days
-      - Standard, Pro and Ultimate: [Request pricing](https://www.workiz.com/pricing-plans/)
+      - Standard, Pro, and Ultimate: [Request pricing](https://www.workiz.com/pricing-plans/)
     best_for: "Service teams that take many short jobs and often change the schedule during the day."
 
   - name: "Service Autopilot"

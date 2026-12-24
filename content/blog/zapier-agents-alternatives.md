@@ -245,7 +245,7 @@ entries:
 
       **Cons**
 
-      - No free plan for new users
+      - The free plan is no longer available
       - Focused on sales, with fewer features for daily support
       - Two kinds of usage take time to track
 
@@ -488,7 +488,7 @@ entries:
 
       **Cons**
 
-      - Paid plans need a sales call
+      - Paid plans are sold through the sales team
       - No ready-made business roles
       - Made mainly for people who write code
 

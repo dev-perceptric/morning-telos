@@ -450,7 +450,7 @@ entries:
       - Reminders to keep in touch
       - Alerts when a contact changes jobs
       - Notes on birthdays and how you met
-      - Apps for phone, web and desktop
+      - Apps for phone, web, and desktop
       - 7-day free trial
 
       **Cons**

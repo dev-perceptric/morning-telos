@@ -4,7 +4,7 @@ description: "Compare the 16 best Help Scout alternatives in 2027, including Mor
 category: alternatives
 date: 2027-04-28
 image: /img/blog/help-scout-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Zendesk, Freshdesk and Intercom"
+image_alt: "Statue of Irene beside screenshots of Zendesk, Freshdesk, and Intercom"
 team: [irene, midas]
 list_heading: "16 Best Help Scout Alternatives in 2027!"
 entry_label: "Tool"

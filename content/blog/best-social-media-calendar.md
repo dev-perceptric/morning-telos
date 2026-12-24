@@ -4,7 +4,7 @@ description: "Compare the 14 best social media calendar tools in 2027, including
 category: best-tools
 date: 2027-04-28
 image: /img/blog/best-social-media-calendar.webp
-image_alt: "Statue of Leo beside screenshots of Loomly, Planoly and Later"
+image_alt: "Statue of Leo beside screenshots of Loomly, Planoly, and Later"
 team: [leo, theseus]
 list_heading: "14 Best Social Media Calendar Tools in 2027!"
 entry_label: "Tool"
@@ -221,7 +221,7 @@ entries:
 
       - Free trial: 7 days, no card
       - Standard: [$29/month billed monthly](https://contentstudio.io/pricing), 5 social accounts and 1 user
-      - Advanced: $69/month billed monthly, 10 social accounts, 2 users and approvals
+      - Advanced: $69/month billed monthly, 10 social accounts, 2 users, and approvals
       - Agency Unlimited: $139/month billed monthly, unlimited users and workspaces
     best_for: "Teams and small agencies that want custom calendar views and a plan clients can review from a link."
 

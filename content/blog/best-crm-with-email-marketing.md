@@ -4,7 +4,7 @@ description: "Find the best CRM with email marketing in 2027. We compare 15 tool
 category: best-tools
 date: 2027-04-26
 image: /img/blog/best-crm-with-email-marketing.webp
-image_alt: "Statue of Cyrus beside screenshots of HubSpot, Omniscient and ActiveCampaign"
+image_alt: "Statue of Cyrus beside screenshots of HubSpot, Omniscient, and ActiveCampaign"
 team: [cyrus, midas]
 list_heading: "15 Best CRMs With Email Marketing in 2027!"
 entry_label: "Tool"

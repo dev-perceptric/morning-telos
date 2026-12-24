@@ -433,15 +433,15 @@ entries:
     best_for_short: "Consultants who sell by video"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a booking page for the first conversation, the one where a homeowner asks if their roof is even any good. A routing form can ask for the power bill range and whether they own the home, then send the call to the right consultant. Reminders go out by email or text. It's a light and friendly choice for companies that do design reviews over video and keep installs in a different system.
+      [Calendly](https://calendly.com/) is an online booking tool that solar companies can use for first consultations. A routing form can ask for the power bill range and whether the person owns the home, then send the call to the right consultant. Reminders go out by email or text. It suits companies that review designs over video and manage installs in a different system. It has no crew or permit features.
 
       **Pros**
 
       - Homeowners book their own consultation
-      - [Calendly](https://calendly.com/) is an online booking tool that solar companies can use for first consultations. A routing form can ask for the power bill range and whether the person owns the home, then send the call to the right consultant. Reminders go out by email or text. It suits companies that review designs over video and manage installs in a different system. It has no crew or permit features.
-      - Spreads calls across consultants on Teams
-      - Checks every calendar you connect
+      - Routing forms sort leads by their answers
       - Distributes calls across consultants on Teams
+      - Checks every calendar you connect
+      - Free plan for one event type
 
       **Cons**
 

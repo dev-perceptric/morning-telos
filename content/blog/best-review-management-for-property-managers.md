@@ -4,7 +4,7 @@ description: "See the 16 best review management tools for property managers in 2
 category: best-tools
 date: 2027-04-28
 image: /img/blog/best-review-management-for-property-managers.webp
-image_alt: "Statue of Irene beside screenshots of Respage, J Turner Research and RealPage Reputation Management"
+image_alt: "Statue of Irene beside screenshots of Respage, J Turner Research, and RealPage Reputation Management"
 team: [irene, midas, leo]
 list_heading: "16 Best Review Tools for Property Managers in 2027!"
 entry_label: "Tool"
@@ -181,7 +181,7 @@ entries:
 
       **Pricing**
 
-      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
+      - Jay (reviews, listings, and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
       - Myna (front desk): Custom pricing per location
       - Robin (customer feedback): Custom pricing per location
     best_for: "Regional operators who want automation with approval controls."

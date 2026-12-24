@@ -476,7 +476,7 @@ entries:
     best_for: "Anyone who wants a flexible AI writing assistant for captions, scripts, and post ideas."
 faqs:
   - q: "What is an AI tool for Instagram?"
-    a: "An AI tool for Instagram is software that uses AI to help with one or more Instagram jobs, such as writing captions, picking hashtags, editing Reels, planning the grid, replying to DMs or explaining your results. Some tools handle one job very well, while others plan and schedule the whole week for you."
+    a: "An AI tool for Instagram is software that uses AI to help with one or more Instagram tasks, such as writing captions, choosing hashtags, editing Reels, planning the grid, replying to DMs, or explaining your results. Some tools handle one task, while others plan and schedule the whole week for you."
   - q: "Can AI write Instagram captions and hashtags?"
     a: "Yes. Most tools on this list write captions, and several suggest hashtags too. Flick and Iconosquare also track how your hashtags perform. For better drafts, give the AI your business details and a few past posts, then edit each caption to match your voice. Short, specific captions with one clear request tend to work best."
   - q: "Which AI tools help with Instagram Reels?"

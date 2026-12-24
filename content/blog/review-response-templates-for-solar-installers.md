@@ -249,7 +249,7 @@ Homeowners research a solar company several times before they sign, and more of 
 
 Morning Telos also covers part of this work. Theseus, its AI SEO specialist, checks your rankings and AI mentions and suggests topics to write about, while Irene drafts the review replies.
 
-![Theseus's page in Morning Telos with search rankings, AI mentions and a content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
+![Theseus's page in Morning Telos with search rankings, AI mentions, and a content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 To collect reviews from every site in one place, compare the [best review management tools for solar installers](/blog/best-review-management-for-solar-installers/). For complaints that arrive by email, use the longer [complaint response templates](/blog/complaint-response-templates/).
 

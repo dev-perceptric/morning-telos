@@ -4,7 +4,7 @@ description: "See the 11 best marketing tools for property managers in 2027, wit
 category: best-tools
 date: 2027-04-26
 image: /img/blog/best-marketing-tools-for-property-managers.webp
-image_alt: "Statue of Midas beside screenshots of Buildium, RiseLocale and LeadSimple"
+image_alt: "Statue of Midas beside screenshots of Buildium, RiseLocale, and LeadSimple"
 team: [midas, leo]
 list_heading: "11 Best Marketing Tools for Property Managers in 2027!"
 entry_label: "Tool"

@@ -54,7 +54,7 @@ entries:
 
       - Cancel an order without leaving the message
       - AI Agent follows your return rules
-      - Unlimited team members at no extra charge
+      - Extra team members at no additional charge
       - Instagram and Facebook messages become tickets
       - One-week trial without payment details
 

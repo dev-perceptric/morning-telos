@@ -4,7 +4,7 @@ description: "Compare the 15 best Salesforce alternatives in 2027, including Mor
 category: alternatives
 date: 2027-04-25
 image: /img/blog/salesforce-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Pipedrive and Zoho CRM"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Pipedrive, and Zoho CRM"
 team: [midas, alexander]
 list_heading: "15 Best Salesforce Alternatives in 2027!"
 entry_label: "Tool"
@@ -98,7 +98,7 @@ entries:
       **Pricing**
 
       - Lite: [See pricing](https://www.pipedrive.com/en/pricing), billed per seat
-      - Growth: Per seat, adds email sync, sequences and automations
+      - Growth: Per seat, adds email sync, sequences, and automations
       - Premium: Per seat, includes LeadBooster and phone support
       - Ultimate: Per seat, adds data enrichment and security rules
     best_for: "Small sales teams that want a simple, visual pipeline."

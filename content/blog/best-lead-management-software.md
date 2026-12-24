@@ -4,7 +4,7 @@ description: "Compare the 15 best lead management software tools of 2027 for sma
 category: best-tools
 date: 2027-04-27
 image: /img/blog/best-lead-management-software.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Pipedrive"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Pipedrive"
 team: [midas, archon]
 list_heading: "15 Best Lead Management Software in 2027!"
 entry_label: "Tool"
@@ -127,7 +127,7 @@ entries:
       **Pricing**
 
       - Lite: [See its pricing page](https://www.pipedrive.com/en/pricing), billed per seat
-      - Growth: Per seat, adds email sync, sequences and automations
+      - Growth: Per seat, adds email sync, sequences, and automations
       - Premium: Per seat, adds LeadBooster and phone support
       - Ultimate: Per seat, adds data enrichment and security rules
     best_for: "Sales teams of two to ten that want clear stages and next steps."
@@ -158,7 +158,7 @@ entries:
       **Pricing**
 
       - Starter Suite: [See its pricing page](https://www.salesforce.com/sales/pricing/), billed per user
-      - Pro Suite: Per user, adds automation, quotes and forecasts
+      - Pro Suite: Per user, adds automation, quotes, and forecasts
       - Free trial: 30 days
     best_for: "Companies that are building a sales department and have someone to manage the system."
 

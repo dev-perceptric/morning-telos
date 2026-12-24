@@ -4,7 +4,7 @@ description: "Compare the 14 best GetResponse alternatives in 2027 for email, we
 category: alternatives
 date: 2027-04-27
 image: /img/blog/getresponse-alternatives.webp
-image_alt: "Statue of Cyrus beside screenshots of ActiveCampaign, Claritia and Mailchimp"
+image_alt: "Statue of Cyrus beside screenshots of ActiveCampaign, Claritia, and Mailchimp"
 team: [cyrus, midas, cleo]
 list_heading: "14 Best GetResponse Alternatives in 2027!"
 entry_label: "Tool"

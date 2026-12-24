@@ -4,7 +4,7 @@ description: "The 16 best SEO tools for real estate agents in 2027, including Mo
 category: best-tools
 date: 2027-04-27
 image: /img/blog/best-seo-tools-for-real-estate-agents.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr, and Ahrefs"
 team: [theseus, leo]
 list_heading: "16 Best SEO Tools for Real Estate Agents in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page with Leo for social media, Theseus for SEO, Cyrus for email and Archon for connecting apps (example data)"
+    shot_alt: "Morning Telos Team page with Leo for social media, Theseus for SEO, Cyrus for email, and Archon for connecting apps (example data)"
     known_for: "SEO planning, posts, and lead follow-up"
     best_for_short: "Agents who work alone or in small teams"
     price_short: "From $49/month"
