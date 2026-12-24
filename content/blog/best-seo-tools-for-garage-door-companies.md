@@ -83,7 +83,7 @@ entries:
 
       **Pros**
 
-      - Daily answers saved from ChatGPT, Claude and Gemini
+      - Daily answers saved from ChatGPT, Claude, and Gemini
       - Shows the directories AI tools cite
       - Writes repair and buying guides
       - Works inside ChatGPT and Claude too

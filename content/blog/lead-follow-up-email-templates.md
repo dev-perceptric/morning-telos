@@ -1,27 +1,27 @@
 ---
 title: "21+ Lead Follow-Up Email Templates (Copy & Paste)"
-description: "Copy-and-paste lead follow-up emails for small businesses: the first reply, emails by lead source, a 5-step sequence, booking the call and reviving old leads."
+description: "Copy 33 lead follow-up email templates for small businesses: first replies, emails by lead source, a 5-step sequence, call booking, and reviving old leads."
 category: templates
 date: 2027-02-26
 image: /img/blog/lead-follow-up-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
-  title: "Chasing every lead by hand?"
-  text: "Replying fast, tracking who's due for a nudge and finding call times can take an hour a day. Your AI team can draft each follow-up on time."
+  title: "Writing every lead follow-up by hand?"
+  text: "Replying to leads, tracking who needs a follow-up, and finding call times can take an hour a day. Your AI team can draft each follow-up on time."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Every lead followed up, on time"
-  text: "Midas replies to new leads, offers times from your calendar and drafts each follow-up from your own inbox. He keeps your CRM or leads list current."
+  title: "Follow Up With Every Lead on Time"
+  text: "Midas replies to new leads, offers times from your calendar, and drafts each follow-up from your own inbox. He keeps your CRM or leads list current."
   points:
     - "Fast first replies to new leads"
     - "Call times from your own calendar"
-    - "Works with HubSpot, Pipedrive or Salesforce"
-    - "All eight AI employees included"
+    - "Works with HubSpot, Pipedrive, or Salesforce"
+    - "All 8 AI employees included"
   cta: "Start your free trial"
-promo: "The hard part of lead follow-up is remembering who's next. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) keeps track of every lead and drafts the next email on time."
+promo: "Lead follow-up depends on knowing who to contact next. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) tracks every lead and drafts the next email on time."
 templates:
   first_reply:
     - title: "Web form, fast reply"
@@ -427,52 +427,52 @@ templates:
         [Business]
 faqs:
   - q: "How fast should I follow up with a new lead?"
-    a: "As fast as you can, ideally within the hour during business hours. A quick reply with a booking link often wins the job before the lead hears back from anyone else."
+    a: "Follow up as fast as you can, ideally within the hour during business hours. A quick reply with a booking link often wins the job before the lead hears back from anyone else."
   - q: "How many times should I follow up with a lead?"
     a: "Four or five emails over about two weeks works for most small businesses. Give each one a new reason to reply, then send a polite closing email and stop."
   - q: "What's the difference between a lead follow-up and a sales follow-up?"
-    a: "A lead follow-up happens before the first real conversation. Its job is to get a reply and book a call. Sales follow-ups come later, after the call, the proposal or the quote."
+    a: "A lead follow-up happens before the first real conversation, and its goal is to get a reply and book a call. A sales follow-up comes later, after the call, the proposal, or the quote."
   - q: "What do I do with leads who say not right now?"
-    a: "Ask when a better time would be, note it, and email them then. In between, send one useful resource with no ask. Many leads who say later do come back."
+    a: "Ask when a better time would be, record the date, and email them then. In between, send one useful resource without asking for anything. Many leads who say \"later\" do come back."
   - q: "Can AI follow up with leads for me?"
-    a: "Yes. In Morning Telos, Midas replies to new leads, offers call times from your calendar and drafts each follow-up from your own inbox."
+    a: "Yes. In Morning Telos, Midas replies to new leads, offers call times from your calendar, and drafts each follow-up from your own inbox."
 ---
-> **Short answer:** A good lead follow-up email is fast, short and asks for one next step, usually a call. For example: "Hi [Name], thanks for reaching out about [Service]. The quickest next step is a short call so I can understand what you need. Grab any open time here: [Link]"
+> **Short answer:** A good lead follow-up email is fast, short, and asks for one next step, usually a call. For example: "Hi [Name], thanks for reaching out about [Service]. The quickest next step is a short call so I can understand what you need. Grab any open time here: [Link]"
 
-A new lead is worth the most in the first hour. After that, they fill out the form on the next website, and whoever replies first usually gets the call. The rest of the work is staying in touch without becoming a pest.
+Lead follow-up email templates help you reply quickly to new inquiries and keep in contact until the lead books a call. Speed matters most in the first hour, because many leads contact several businesses and the first one to reply usually gets the call.
 
-This guide is for small business owners and sales staff who get leads from web forms, ads, referrals and directories. It covers the stretch from the first reply to a booked call, and what to send when a lead goes cold.
+This guide is for small business owners and sales staff who get leads from web forms, ads, referrals, and directories. It covers each step from the first reply to a booked call, and what to send when a lead stops responding.
 
-Inside are 33 lead follow-up email templates in 7 groups. They cover the first reply, emails by lead source, a 5-step follow-up sequence, booking the call, sorting out poor fits, leads who aren't ready yet and old leads worth another try.
+You'll find 33 templates in 7 groups. They cover the first reply, emails by lead source, a 5-step follow-up sequence, booking the call, declining poor fits, leads who aren't ready yet, and old leads.
 
 ## What Makes a Good Lead Follow-Up Email?
 
-- **Speed:** reply within the hour if you can. A short reply now beats a perfect one tomorrow.
-- **One clear ask:** a booking link or a single question. More than one ask slows people down.
-- **A new reason each time:** an example, an answer or an opening on your schedule. "Just checking in" wears thin.
-- **Easy to say no:** a "close your file" option gets more replies, and some of them are yeses.
-- **Short enough for a phone:** most leads read on the go. Keep it under 100 words when you can.
-- **A clear end:** after four or five tries, close the loop politely and stop.
+- **Speed:** Reply within the hour if you can. A short reply now works better than a perfect one tomorrow.
+- **One clear request:** Include a booking link or a single question. Several requests in one email slow people down.
+- **A new reason each time:** Share an example, an answer, or an opening on your schedule. Repeated "just checking in" emails give the lead no reason to reply.
+- **An easy way to decline:** A "close your file" option gets more replies, and some of them are yeses.
+- **Short enough for a phone:** Most leads read email on their phones. Keep it under 100 words when you can.
+- **A clear end:** After four or five tries, send a polite closing email and stop.
 
 ## 33 Lead Follow-Up Email Templates
 
-Swap anything in [brackets] for your own details. [Link] is your booking page or calendar link.
+Replace anything in [brackets] with your own details. [Link] is your booking page or calendar link.
 
 ### The First Reply
 
-Send one of these within the hour. The goal is a reply or a booked call, so skip the long pitch.
+Send one of these within the hour. The goal is a reply or a booked call, so leave out the long sales pitch.
 
 [[TPL first_reply]]
 
 ### By Lead Source
 
-Where a lead came from tells you what they already know. Use it in the first line.
+The lead source tells you what the person already knows about your business. Mention it in the first line.
 
 [[TPL by_source]]
 
 ### A 5-Step Follow-Up Sequence
 
-When a lead goes quiet after the first reply, send these on days 1, 3, 6, 10 and 14. Stop as soon as they answer.
+If a lead doesn't respond after the first reply, send these on days 1, 3, 6, 10, and 14. Stop as soon as they answer.
 
 [[TPL sequence]]
 
@@ -484,13 +484,13 @@ When a lead goes quiet after the first reply, send these on days 1, 3, 6, 10 and
 
 ### Sorting Out Poor Fits
 
-Some leads aren't a match. A kind, quick no saves both of you time and keeps your name good.
+Some leads aren't a match. A quick, polite reply saves time for both of you and protects your reputation.
 
 [[TPL qualify]]
 
 ### Leads Who Aren't Ready Yet
 
-A lead who says "not now" may still buy later. Write down when they said to check back, then do it.
+A lead who says "not now" may still buy later. Record the date they asked you to check back, then email them on that date.
 
 [[TPL nurture]]
 
@@ -498,11 +498,11 @@ A lead who says "not now" may still buy later. Write down when they said to chec
 
 [[TPL old_leads]]
 
-## Who Drafts These Emails in Morning Telos
+## How Morning Telos Drafts Lead Follow-Ups
 
-In Morning Telos, new leads go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. He replies to each new lead, finds open call times in Google Calendar or Calendly and drafts the next follow-up from your Gmail or Outlook. He keeps HubSpot, Pipedrive or Salesforce up to date, or his own Leads list if you don't use a CRM. If your current CRM feels like too much for a small team, these [Pipedrive alternatives](/blog/pipedrive-alternatives/) compare simpler options.
+In Morning Telos, new leads go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. He replies to each new lead, finds open call times in Google Calendar or Calendly, and drafts the next follow-up from your Gmail or Outlook. He keeps HubSpot, Pipedrive, or Salesforce up to date, or his own Leads list if you don't use a CRM. If your current CRM is too complex for a small team, these [Pipedrive alternatives](/blog/pipedrive-alternatives/) compare simpler options.
 
-Longer nurture emails for leads who aren't ready yet can go to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He only emails people who already know your business.
+[Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, can write longer nurture emails for leads who aren't ready yet. He only emails people who already know your business.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -513,27 +513,27 @@ Longer nurture emails for leads who aren't ready yet can go to [Cyrus](/ai-emplo
 | Day | What to send | Template group |
 |---|---|---|
 | Day 0, within an hour | A fast reply with a booking link or two questions | The First Reply |
-| Day 1 | A short bump back to the top of the inbox | 5-Step Sequence |
+| Day 1 | A short reminder about your first email | 5-Step Sequence |
 | Day 3 | An example of a similar job | 5-Step Sequence |
 | Day 6 | The answer to a common question | 5-Step Sequence |
-| Day 10 | A yes, later or no question | 5-Step Sequence |
+| Day 10 | A yes, later, or no question | 5-Step Sequence |
 | Day 14 | A polite closing email | 5-Step Sequence |
 | When they said to check back | A check-in with a calendar link | Leads Who Aren't Ready Yet |
 | 6 months or more later | One friendly note about what's new | Reviving Old Leads |
 
-Once you've had the call and sent a price, switch to these [sales follow-up email templates](/blog/sales-follow-up-email-templates/). If you work from written estimates, these [quote follow-up templates](/blog/quote-follow-up-templates/) go deeper on that step.
+After the call, when you've sent a price, switch to these [sales follow-up email templates](/blog/sales-follow-up-email-templates/). If you work from written estimates, these [quote follow-up templates](/blog/quote-follow-up-templates/) cover that step in more detail.
 
-## Mistakes to Avoid
+## Common Lead Follow-Up Mistakes
 
-- **Replying the next day.** By then, many leads have already booked with someone faster.
-- **Sending a wall of text.** Your first reply should fit on one phone screen.
-- **Asking for too much up front.** Get the call booked first. Save the long form for later.
-- **Losing track of who's next.** Keep every lead in a CRM or a simple list with the next follow-up date. A B2B sales team can hand that job to [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=lead-follow-up-email-templates), from the team behind Morning Telos, because its CRM updates itself from email and calls.
-- **Following up forever.** After the closing email, stop. Check back in a few months with a real reason.
-- **Guilt trips.** Never write "I've emailed you three times." It makes people less likely to reply.
+- **Replying the next day.** By then, many leads have already booked with another business.
+- **Sending a long first email.** Your first reply should fit on one phone screen.
+- **Asking for too much information.** Book the call first, and send the long form later.
+- **Not tracking the next follow-up.** Keep every lead in a CRM or a basic list with the next follow-up date. For B2B sales teams, [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=lead-follow-up-email-templates), from the team behind Morning Telos, is a CRM that updates itself from email and calls.
+- **Following up indefinitely.** After the closing email, stop. Contact them again in a few months if you have a real reason.
+- **Using guilt.** Don't write "I've emailed you three times." It makes people less likely to reply.
 
 [[OFFER]]
 
-## Win More of the Leads You Already Get
+## Start Following Up With Your Leads
 
-The leads you already get are often enough. Answer them faster and keep in touch until the timing is right, and more of them turn into jobs. If you'd like help with that, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=lead-follow-up-email-templates) and let Midas draft your next follow-ups. Running a trade business? See how it works for [home services](/solutions/home-services/).
+Many small businesses can win more jobs from the leads they already have by replying faster and staying in contact. Start with the first-reply template, then schedule the 5-step sequence for anyone who doesn't answer. If you want help, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=lead-follow-up-email-templates), and Midas will draft your next follow-ups. Trade businesses can see how it works for [home services](/solutions/home-services/).

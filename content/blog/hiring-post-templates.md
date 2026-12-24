@@ -408,7 +408,7 @@ Applicants trust the people they'd work with. Ask a team member to write the pos
 
 [[PROMO]]
 
-### First jobs, fresh starts and career changes
+### First jobs, fresh starts, and career changes
 
 [[TPL first_jobs]]
 

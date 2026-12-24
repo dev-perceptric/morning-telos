@@ -32,7 +32,7 @@ entries:
       **Cons**
 
       - No phone answering or texting
-      - Doesn't cover takeoffs, job costing or project schedules
+      - Doesn't cover takeoffs, job costing, or project schedules
 
       **Pricing**
 

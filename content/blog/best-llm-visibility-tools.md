@@ -389,7 +389,7 @@ entries:
       **Pros**
 
       - Links AI visits to sales
-      - Writing, technical and outreach agents
+      - Writing, technical, and outreach agents
       - Tracks shopping assistants on Pro
       - Strategist support included
       - 7-day free trial on Core

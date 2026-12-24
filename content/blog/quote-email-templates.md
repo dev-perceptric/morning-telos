@@ -1,6 +1,6 @@
 ---
 title: "50+ Quote Email Templates (Copy & Paste)"
-description: "Copy-and-paste quote email templates for sending a price to a customer: first quotes, revised quotes, options, rush jobs, business clients and trades."
+description: "Copy 55 quote email templates for sending prices to customers: first quotes, quotes with options, revised quotes, rush jobs, business clients, and trades."
 category: templates
 date: 2027-02-26
 image: /img/blog/quote-email-templates.webp
@@ -8,13 +8,13 @@ image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
   title: "Writing every quote email by hand?"
-  text: "Typing the same intro, scope and next steps for each quote adds up fast, and the email often waits until late at night. Midas can draft each one from your notes."
+  text: "Typing the same introduction, scope, and next steps for each quote takes time and can delay the email. Midas can draft each one from your notes."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Quote emails, drafted for you"
-  text: "Midas drafts the email that goes with each quote, in your voice, and follows up if the customer goes silent."
+  title: "Get Your Quote Emails Drafted for You"
+  text: "Midas drafts the email that goes with each quote, in your voice, and follows up if the customer doesn't reply."
   points:
     - "Drafts from your own notes"
     - "Sent from your own inbox"
@@ -872,32 +872,32 @@ templates:
         [Business]
 faqs:
   - q: "How do you write a quote email?"
-    a: "Use a clear subject line with the service and your business name. Thank the customer, give the total, say what's included and give the earliest start date. Attach the full quote or add a link to it. End with one easy next step, like replying \"Yes\" to book."
+    a: "Start with a clear subject line that includes the service and your business name. Thank the customer, give the total, say what's included, and give the earliest start date. Attach the full quote or add a link to it. End with one easy next step, like replying \"Yes\" to book."
   - q: "What should I put in the subject line of a quote email?"
-    a: "Say what it is and who it's from, like \"Your quote for [Service] from [Business].\" Add the price or a quote number when it helps. Customers search their inbox later, so plain subject lines are easier to find than clever ones."
+    a: "Say what the email is and who it's from, like \"Your quote for [Service] from [Business].\" Add the price or a quote number when it helps. Customers search their inbox later, so plain subject lines are easier to find than clever ones."
   - q: "Should I put the price in the email or only in the attachment?"
-    a: "Put the total in the email body. Many people read on their phone and won't open an attachment right away. Keep the full breakdown and terms in the attached quote or online link."
+    a: "Put the total in the email body. Many people read on their phone and won't open an attachment right away. Include the full breakdown and terms in the attached quote or online link."
   - q: "How fast should I send a quote after an estimate visit?"
-    a: "Send it the same day if you can, or by the next morning. The visit is still fresh, and the customer may be getting other quotes. If you need longer, send a short note saying when it will arrive."
+    a: "Send it the same day if you can, or by the next morning. The customer still remembers the visit and may be getting other quotes. If you need longer, send a short note saying when the quote will arrive."
   - q: "What do I send if the customer doesn't reply to the quote?"
-    a: "Send a short, friendly follow-up a couple of days later. See our [quote follow-up templates](/blog/quote-follow-up-templates/) for texts and emails for every stage after the quote goes out."
+    a: "Send a short, friendly follow-up a couple of days later. These [quote follow-up templates](/blog/quote-follow-up-templates/) include texts and emails for every stage after the quote goes out."
 ---
-> **Short answer:** A good quote email has a clear subject line, the total price in the body, what's included, the earliest start date and one easy next step. For example: "Hi [Name], thanks for asking us to price your [Service]. Your quote is attached. Total: [Amount]. Earliest start: [Date]. Reply 'Yes' and I'll send a booking link."
+> **Short answer:** A good quote email has a clear subject line, the total price in the body, what's included, the earliest start date, and one easy next step. For example: "Hi [Name], thanks for asking us to price your [Service]. Your quote is attached. Total: [Amount]. Earliest start: [Date]. Reply 'Yes' and I'll send a booking link."
 
-This guide is for anyone who sends prices to customers by email: contractors, cleaners, agencies, caterers and other service businesses.
+Quote email templates help you send a price to a customer quickly and include the details they need to decide. The quote email is often the first written message a customer gets from you, and an unclear one is easy to put aside and forget.
 
-The quote email is often the first thing in writing a customer gets from you. A clear one makes it easy to say yes. A vague one gets set aside for later and then forgotten.
+This guide is for contractors, cleaners, agencies, caterers, and other service businesses that send prices by email. It includes 55 templates grouped by situation, so you can copy one, add your details, and send it.
 
-Below you'll find 55 quote email templates, grouped by situation. Copy one, swap in your details and send. If you need what comes after, see our [quote follow-up templates](/blog/quote-follow-up-templates/).
+You'll also find what to include in a quote email, when to send it, and which mistakes to avoid. For messages after the quote goes out, use these [quote follow-up templates](/blog/quote-follow-up-templates/).
 
 ## What Makes a Good Quote Email?
 
-- **A subject line people can find:** Name the service and your business. Customers search for it days later.
-- **The total in the body:** Many people read on their phone. Don't make them open a PDF to see the price.
-- **What's included:** A short list of the work stops "does that include...?" emails before they start.
-- **A date:** Give the earliest start date and how long the price is good for.
-- **One next step:** Ask them to reply "Yes," click a link or pick a time. One clear action beats several.
-- **Your name and number:** People say yes to a person. Sign as yourself and make it easy to call.
+- **A searchable subject line:** Name the service and your business. Customers often search for the email days later.
+- **The total in the body:** Many people read on their phone, so don't make them open a PDF to see the price.
+- **What's included:** A short list of the work prevents "does that include...?" emails.
+- **Dates:** Give the earliest start date and how long the price is valid.
+- **One next step:** Ask them to reply "Yes," click a link, or pick a time. One clear action works better than several.
+- **Your name and number:** Sign with your own name and make it easy to call you.
 
 ## 55 Quote Email Templates
 
@@ -952,23 +952,23 @@ Each group covers a different situation. Replace anything in [brackets] with you
 | Scope or price change | As soon as you know | Old total, new total, what changed |
 | Rush job | Right away | Price, rush fee, arrival time |
 
-You can skip a round of questions by asking for details up front with a quote form. With 1,000 form templates to start from, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=quote-email-templates), from the team behind Morning Telos, makes that a short job, and each request can arrive with the address and rough size already filled in.
+A quote form collects the details you need up front and saves a round of questions. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=quote-email-templates), from the team behind Morning Telos, has 1,000 form templates to start from, and each request can arrive with the address and rough size already filled in.
 
-If a customer doesn't reply within a couple of days, switch to a follow-up. Our [quote follow-up templates](/blog/quote-follow-up-templates/) cover each step after the quote goes out.
+If a customer doesn't reply within a couple of days, send a follow-up. These [quote follow-up templates](/blog/quote-follow-up-templates/) cover each step after the quote goes out.
 
-## Mistakes to Avoid
+## Common Quote Email Mistakes
 
 - **Hiding the price in an attachment.** Put the total in the email itself.
 - **Vague subject lines.** "Quote" alone is hard to find later. Add the service and your business name.
-- **No expiry date.** Material prices change. Say how long the price is good for.
-- **Too many next steps.** Pick one action and make it easy.
-- **Sending it days later.** A quote that arrives a week after the visit may lose to one that came that night.
-- **Surprises on the day.** If the price might change, say why in the email before the job starts.
+- **No expiry date.** Material prices change, so say how long the price is valid.
+- **Too many next steps.** Choose one action and make it easy.
+- **Sending it days later.** A quote that arrives a week after the visit may lose to one that arrived the same day.
+- **Unexpected costs.** If the price might change, say why in the email before the job starts.
 
 [[OFFER]]
 
-## Send Every Quote on Time
+## Start Sending Better Quote Emails
 
-You already did the work to price the job. A clear email is how that price turns into a booked date.
+Choose the template that matches your next quote, add the total and the earliest start date, and send it the same day. Save the version that works best so you can use it again.
 
-If you'd like help writing them, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=quote-email-templates). Midas drafts each quote email from your notes. Home service businesses can see how the team fits on the [home services page](/solutions/home-services/).
+If you want help writing them, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=quote-email-templates). Midas drafts each quote email from your notes and follows up on open quotes. Home service businesses can see how the team works on the [home services page](/solutions/home-services/).

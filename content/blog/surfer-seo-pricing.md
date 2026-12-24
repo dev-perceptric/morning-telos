@@ -85,7 +85,7 @@ AI tracking is limited on this plan. Surfer checks 25 prompts once a week, and o
 
 Pro has the same 30 documents as Standard. The higher price pays for these extra features:
 
-- Daily AI checks in ChatGPT, Gemini, Perplexity, AI Overviews and AI Mode
+- Daily AI checks in ChatGPT, Gemini, Perplexity, AI Overviews, and AI Mode
 - A topical map, which shows the subjects your site covers and the gaps between them
 - Internal link suggestions between your pages
 - Your own writing voices and templates
