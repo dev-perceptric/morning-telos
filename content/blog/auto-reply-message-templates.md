@@ -322,7 +322,7 @@ Meta Business Suite lets you set an instant reply and an away message for both i
 
 [[TPL social]]
 
-### Google, Yelp and other listing messages
+### Google, Yelp, and other listing messages
 
 Google Business Profile no longer has its own chat inbox, so most Google leads reach you by phone, website, or text. Yelp and other directories still have message inboxes. Use these templates for leads from any listing.
 

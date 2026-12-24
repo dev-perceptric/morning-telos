@@ -279,7 +279,7 @@ entries:
 
       - No public prices or stated free trial
       - Little help with email campaigns or SEO
-      - Some tools are designed for roofing, not HVAC jobs
+      - Roofing-focused tools may not fit every HVAC job
 
       **Pricing**
 
@@ -388,7 +388,7 @@ entries:
     best_for_short: "Tune-up and estimate links"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a meeting scheduler that HVAC offices can use to share booking links. You can send plan members a tune-up link in early spring. Each booking is checked against your connected calendars, with email and text reminders after. Routing forms ask a few questions and send each lead to the right person, and round-robin scheduling on the Teams plan divides estimate visits among your comfort advisors. Calendly is built for meetings, so it has no job management tools.
+      [Calendly](https://calendly.com/) is a meeting scheduler that HVAC offices can use to share booking links. You can send plan members a tune-up link in early spring. Each booking is checked against your connected calendars, with email and text reminders after. Routing forms ask a few questions and send each lead to the right person, and round-robin scheduling on the Teams plan divides estimate visits among your comfort advisors. Calendly is built for meetings, so managing jobs in it needs workarounds.
 
       **Pros**
 

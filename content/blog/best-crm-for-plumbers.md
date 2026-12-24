@@ -365,7 +365,7 @@ entries:
       - Separate pipelines for different job types
       - Workflow rules and follow-up reminders
       - Built-in calling and mass email
-      - Gmail, Outlook and 1,000+ marketplace apps
+      - Gmail, Outlook, and 1,000+ marketplace apps
       - Free edition for up to 3 users
 
       **Cons**

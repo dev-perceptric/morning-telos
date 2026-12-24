@@ -266,7 +266,7 @@ entries:
     best_for_short: "HVAC offices with sales staff"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a CRM platform that keeps leads and customers in one place and adds marketing and sales tools. The free tools cover up to 2 users, so a small HVAC office can start without paying. Features include email marketing, pipelines, meeting links, and help desk tickets. AI agents such as Customer Agent run on HubSpot Credits, which are included with paid plans. It suits HVAC companies with an office or sales team, but it has no dispatch board for techs.
+      [HubSpot](https://www.hubspot.com/) is a CRM platform that keeps leads and customers in one place and adds marketing and sales tools. The free tools cover up to 2 users, so a small HVAC office can start without paying. Features include email marketing, pipelines, meeting links, and help desk tickets. AI agents such as Customer Agent run on HubSpot Credits, which are included with paid plans. It suits HVAC companies with an office or sales team that want a traditional CRM. Costs rise as you add seats and hubs.
 
       **Pros**
 
@@ -304,7 +304,7 @@ entries:
       - Lead and deal tracking with several pipelines
       - Follow-up reminders and workflow automation
       - Built-in calling and mass email
-      - Works with Gmail, Outlook and 1,000+ apps
+      - Works with Gmail, Outlook, and 1,000+ apps
       - Free edition for up to 3 users
 
       **Cons**
@@ -328,7 +328,7 @@ entries:
     best_for_short: "Multi-trade contractors"
     price_short: "Custom"
     body: |
-      [Zuper](https://www.zuper.co/) is a field service platform with AI agents for each step of a job. It focuses on roofing and exterior contractors, and it also serves HVAC, plumbing, and solar companies. The CSR Agent answers calls and books jobs, including outside office hours, and the Dispatch Assistant suggests the best crew by skill and drive time. Intelligent Quoting builds good-better-best proposals on site, and Zuper Pay accepts card taps and ACH links.
+      [Zuper](https://www.zuper.co/) is a field service platform with AI agents for each step of a job. It focuses on roofing and exterior contractors, and it also serves HVAC, plumbing, and solar companies. The CSR Agent answers calls and books jobs, including before office hours, and the Dispatch Assistant suggests the best crew by skill and drive time. Intelligent Quoting builds good-better-best proposals on site, and Zuper Pay accepts card taps and ACH links.
 
       **Pros**
 

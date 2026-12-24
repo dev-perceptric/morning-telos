@@ -302,7 +302,7 @@ entries:
       - Books meetings from email or text threads
       - Follows up when people don't reply
       - Handles group scheduling
-      - Adds holds, buffers and travel time
+      - Adds holds, buffers, and travel time
       - $25 in free credits to start
 
       **Cons**

@@ -1,27 +1,27 @@
 ---
 title: "21+ Meeting Request Email Templates (Copy & Paste)"
-description: "Copy-and-paste meeting request email templates for prospects, clients, your boss, suppliers and busy executives, plus polite nudges for when nobody replies."
+description: "Copy and paste 28 meeting request email templates for prospects, clients, your manager, suppliers, and executives, plus follow-ups for when nobody replies."
 category: templates
 date: 2027-01-01
 image: /img/blog/meeting-request-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas]
 manual:
-  title: "Trading emails to find one time?"
-  text: "Checking your calendar, typing out open slots and fixing the time zone takes longer than the meeting request itself. Cleo can do that part and hand you a finished draft to approve."
+  title: "Let AI write your meeting requests"
+  text: "Checking your calendar, listing open slots, and converting time zones can take longer than writing the request. Cleo does that part and drafts the email for you."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "Meeting requests with real open times"
-  text: "Tell Cleo who you want to meet. She looks at your calendar, picks times that are truly free and drafts the request. It leaves your inbox after you say OK."
+  text: "Tell Cleo who you want to meet. Cleo checks your calendar, picks times that are free, and drafts the request."
   points:
     - "Open times from Google Calendar or Calendly"
-    - "Time zones written out for the guest"
+    - "Time zones included in every offer"
     - "Drafts in your own Gmail or Outlook"
     - "Reminder emails before the meeting"
   cta: "Start your free trial"
-promo: "Not sure which slots to offer? Ask [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos for a 30-minute call with someone next week, and she writes the request with times your calendar can really keep."
+promo: "Not sure which slots to offer? Ask [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos for a 30-minute call with someone next week, and Cleo writes the request with open times from your calendar."
 templates:
   newpeople:
     - title: "First email to someone you've never met"
@@ -407,46 +407,46 @@ templates:
         [Your name]
 faqs:
   - q: "How do you politely ask for a meeting by email?"
-    a: "Say who you are, give one reason the meeting is worth their time and offer two specific slots with a length. Add an easy way out, such as \"a quick no is fine.\" People often answer faster when saying no feels safe."
+    a: "Say who you are, give one reason the meeting is worth their time, and offer two specific slots with a length. Add an easy way to decline, such as \"a quick no is fine.\" People often answer faster when they know they can say no."
   - q: "What is a good subject line for a meeting request?"
-    a: "Put the topic and the time you need in it, like \"20 minutes on the Oak Street lease?\" The reader can then judge the size of the ask before opening the email. Skip vague lines such as \"Quick chat,\" since they could be about anything."
+    a: "A good subject line includes the topic and the time you need, such as \"20 minutes on the Oak Street lease?\" The reader can then judge the size of the request before opening the email. Avoid vague lines such as \"Quick chat,\" because they don't say what the meeting is about."
   - q: "Should I send a calendar invite or an email first?"
-    a: "Send an email first when the person doesn't know you or hasn't agreed to meet. An invite that shows up without warning can feel pushy. For teammates and current clients who already said yes, going straight to the invite saves everyone a step."
+    a: "Send an email first when the person doesn't know you or hasn't agreed to meet. An unexpected invite can seem pushy. For teammates and current clients who have already agreed, you can send the invite directly."
   - q: "How many times should I offer in a meeting request?"
-    a: "Two or three works well for most people. One option is easy to turn down, and a list of eight makes the reader do homework. Try to mix them, with one morning and one afternoon on different days, so there's a fair chance one fits."
+    a: "Two or three times work well for most people. One option is easy to turn down, and a list of eight takes too long to check. Offer one morning and one afternoon on different days, so there's a better chance that one fits."
   - q: "Can AI write and send meeting requests for me?"
-    a: "Yes, with you in charge of the last step. In Morning Telos, Cleo checks your Google Calendar or Calendly, finds times that are open and writes the request in your Gmail or Outlook. You can edit it first, and it only goes out."
+    a: "Yes. In Morning Telos, Cleo checks your Google Calendar or Calendly, finds open times, and writes the request in your Gmail or Outlook. You can edit the request before it's sent. Cleo can also draft the calendar invite and a reminder email once the time is agreed."
 ---
 
 > **Short answer:** A good meeting request email says why you want to meet, how long it will take and two times that work, all in under 100 words. For example: "Hi [Name], could we take 20 minutes to go over the lease on Oak Street? I'm free Tuesday at 10 or Thursday at 2, Eastern. If neither works, send me a time that does."
 
-Getting a yes to a meeting mostly comes down to how much work your email leaves for the other person. If they have to guess the topic and then hunt for a free hour themselves, your message waits until "later." When everything they need is on one phone screen, they can answer from the parking lot.
+A meeting request email asks someone to meet and gives them enough information to say yes in one reply. If the reader has to guess the topic or suggest a time, the reply is often delayed. A clear subject, a stated length, and two specific times solve most of that.
 
-You'll find 28 meeting request email templates below, sorted by who you're writing to. They cover strangers, prospects, current clients, your own team, suppliers and lenders, plus the harder asks like an executive's assistant or the city permit desk. The last group is for what happens next: no reply, a clash, or five people who can't agree on a slot.
+You'll find 28 meeting request email templates below, sorted by who you're writing to: new contacts, prospects, current clients, your own team, suppliers, and lenders. There are also templates for executives' assistants and public offices. The last group covers follow-ups, such as no reply, a scheduling conflict, or five people who can't agree on a slot.
 
 ## What Makes a Good Meeting Request Email?
 
-Think of it as answering the questions a busy person asks before they commit.
+A good meeting request answers the questions a busy person asks before they accept.
 
-- **Why me?** Mention something true about them or their business in the first two lines. It shows the email wasn't sent to a hundred people.
-- **What will we talk about?** One topic is enough. When you list four, the meeting starts to sound long.
-- **How long will it take?** Name a number of minutes. "A quick call" could mean anything, so people assume the worst.
+- **Why me?** Mention something specific about them or their business in the first two lines, so it's clear the email wasn't sent to a hundred people.
+- **What will we talk about?** Stick to one topic. A list of four makes the meeting sound long.
+- **How long will it take?** Give a number of minutes. "A quick call" is too vague to plan around.
 - **When?** Offer two or three real times, with the time zone if they might be somewhere else.
-- **What if I can't?** Give a graceful way to say no or suggest another time. That small bit of kindness keeps the door open for later.
+- **What if I can't?** Offer a polite way to decline or suggest another time, so you can stay in touch.
 
-If you're writing to someone new, your first ask should be small. Fifteen minutes is easier to give a stranger than an hour, and you can always book more time once you've met.
+If you're writing to someone new, ask for a short meeting. A stranger is more likely to agree to fifteen minutes than an hour, and you can book more time after you've met.
 
 ## 28 Meeting Request Email Templates
 
-Anything in [brackets] is yours to fill in. Wherever you see [Time zone], write it the way your reader would say it, such as "Eastern" or "Pacific."
+Replace the text in [brackets] with your own details. For [Time zone], use the name your reader would use, such as "Eastern" or "Pacific."
 
 ### For People Who Don't Know You Yet
 
-The specific detail in the first lines does most of the work here, so take two minutes to find a real one.
+The specific detail in the first lines matters most in these emails, so take two minutes to find an accurate one.
 
 [[TPL newpeople]]
 
-If you send requests like these to other companies every week, the research can take longer than the writing. [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=meeting-request-email-templates), from the team behind Morning Telos, is a CRM for B2B sales teams that finds lead details, sends the outreach and logs replies on its own. For the occasional email to a neighbor or a new contact, the templates above are all you need.
+If you send requests like these to other companies every week, the research can take longer than the writing. [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=meeting-request-email-templates), from the team behind Morning Telos, is a CRM for B2B sales teams that finds lead details, sends the outreach, and logs replies automatically. For an occasional email to a new contact, the templates above are enough.
 
 ### For Leads and Prospects
 
@@ -454,7 +454,7 @@ If you send requests like these to other companies every week, the research can 
 
 ### For Current Clients
 
-You've already earned some trust here, so you can be more direct about what the meeting is for.
+Current clients already know you, so you can be more direct about the purpose of the meeting.
 
 [[TPL clients]]
 
@@ -464,15 +464,15 @@ You've already earned some trust here, so you can be more direct about what the 
 
 [[TPL team]]
 
-### For Suppliers, Lenders and Advisors
+### For Suppliers, Lenders, and Advisors
 
-These people meet with a lot of business owners. Bringing the right papers, and saying so in the email, makes you an easy yes.
+Suppliers, lenders, and advisors meet with many business owners. Say in the email which documents you'll bring, so they know you're prepared.
 
 [[TPL partners]]
 
 ### For Executives and Public Offices
 
-Keep these a little more formal. An assistant or clerk may read your email first, and they'll often forward it as is.
+Keep these slightly more formal. An assistant or clerk may read your email first and forward it as is.
 
 [[TPL formal]]
 
@@ -482,21 +482,21 @@ Keep these a little more formal. An assistant or clerk may read your email first
 
 ## How Cleo Helps With Meeting Requests
 
-Cleo is the scheduling teammate in Morning Telos. You might type, "Set up 30 minutes with Priya about the spring order," and she looks at your calendar for open times and writes the email around them. Every offer includes the time zone, and she checks for clashes before she suggests anything.
+Cleo is the AI scheduling assistant in Morning Telos. You can type, "Set up 30 minutes with Priya about the spring order," and Cleo checks your calendar for open times and writes the email around them. Every offer includes the time zone, and Cleo checks for conflicts before suggesting a time.
 
-The draft then waits in your approvals list. You can change a word, skip it or let it go out. Once the time is agreed, she drafts the invite and a reminder email.
+You can edit the draft before it's sent. Once the time is agreed, Cleo drafts the invite and a reminder email.
 
 ![Morning Telos approvals screen with email drafts waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Your booking links and upcoming visits sit together on the Meetings page, so you can see the week at a glance.
+The Meetings page lists your booking links and upcoming visits in one place, so you can see the whole week.
 
 ![Morning Telos Meetings page showing booking links and upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
 [[MANUAL]]
 
-## How Long to Ask For, and How Far Ahead
+## How Long Should a Meeting Be, and How Far Ahead Should You Ask?
 
-These are starting points. A client you talk to daily won't need a week's notice, while a public office may need more.
+Use these as starting points. A client you talk to daily won't need a week's notice, while a public office may need more.
 
 | Who you're meeting | Length to ask for | Offer times that are |
 |---|---|---|
@@ -508,11 +508,11 @@ These are starting points. A client you talk to daily won't need a week's notice
 | Executive or public official | 20 minutes | A range of 2 to 3 weeks |
 | Unhappy client | 10 to 15 minutes | Same day |
 
-Notice how the angry client and the new lead both want speed. If your calendar is packed, those are the two worth moving something for.
+New leads and unhappy clients both need a fast response. If your calendar is full, move something else to make time for them.
 
-## Subject Lines You Can Borrow
+## Subject Lines for Meeting Request Emails
 
-A clear subject line also helps you find the thread again next month.
+A clear subject line gets the email opened and makes the thread easier to find later.
 
 - [Project]: 20 minutes on [Day]?
 - [Mutual contact] suggested we meet
@@ -522,18 +522,18 @@ A clear subject line also helps you find the thread again next month.
 - [Business] + [Company]: intro call
 - Coffee near [Area] next week?
 
-## Small Fixes That Get More Replies
+## Tips for Getting More Replies
 
-- **Send it when you can answer back.** If they reply within five minutes and you're on a job until 6, the slot may be gone by the time you see it.
-- **Hold the times you offer.** Put a placeholder on your calendar, because it's awkward to take back a slot you suggested yourself.
-- **Move the ask up.** It's easy to spend three paragraphs on background first. Try putting the request in the opening lines and the history underneath.
-- **Use a booking link with care.** Some people love one, and others feel it hands them a chore. Offering two times and the link covers both.
-- **Send a reminder.** A meeting set two weeks out is easy to forget. These [appointment reminder email templates](/blog/appointment-reminder-email-templates/) work well the day before.
+- **Send it when you can respond.** If they reply within five minutes and you're on a job until 6, the slot may be gone by the time you see it.
+- **Hold the times you offer.** Add a placeholder to your calendar, so you don't have to withdraw a slot you suggested.
+- **Put the request first.** State what you're asking for in the opening lines, then add the background below it.
+- **Offer an alternative to your booking link.** Some people prefer a link, and others would rather reply to an email. Offer two times and the link so they can choose.
+- **Send a reminder.** A meeting set two weeks ahead is easy to forget. These [appointment reminder email templates](/blog/appointment-reminder-email-templates/) work well the day before.
 
 [[OFFER]]
 
-## Send the First One Today
+## Send Your First Meeting Request
 
-Think of the person you've been meaning to meet, then take the closest template and add one detail that only fits them. That's usually enough to get an answer.
+Choose one person you need to meet, pick the closest template, and add one detail that's specific to them.
 
-If you'd like the calendar part handled, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-request-email-templates), with no card needed. Agencies and consultants who live in client meetings can also see how the team fits [agency work](/solutions/agencies/). We hope the meeting goes well.
+If you'd like help with the calendar work, Cleo in Morning Telos finds open times, writes the request, and drafts the reminder. You can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-request-email-templates), with no card needed. Agencies and consultants with many client meetings can also see how the team supports [agency work](/solutions/agencies/).

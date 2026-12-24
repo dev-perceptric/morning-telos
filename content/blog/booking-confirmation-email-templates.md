@@ -1,27 +1,27 @@
 ---
 title: "25+ Booking Confirmation Email Templates (Copy & Paste)"
-description: "32 booking confirmation email templates for appointments, visits, classes and calls, plus reschedule and cancel emails for salons, clinics and home services."
+description: "32 booking confirmation email templates for appointments, visits, classes, and calls, plus reschedule and cancel emails for salons, clinics, and home services."
 category: templates
 date: 2027-01-15
 image: /img/blog/booking-confirmation-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas]
 manual:
-  title: "Typing every confirmation by hand?"
-  text: "Copying the right date, time, address and prep notes into every email adds up, and one wrong time can mean a no-show. Cleo can draft each confirmation from your calendar."
+  title: "Write Booking Confirmations Faster"
+  text: "Copying the date, time, address, and prep notes into every email takes time, and one wrong detail can mean a no-show. Cleo can draft each confirmation from your calendar."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "Booking confirmations, handled"
-  text: "Cleo finds open times in Google Calendar or Calendly, books the visit and sends the invite and reminders from your own inbox."
+  title: "AI Scheduling and Booking Confirmations"
+  text: "Cleo finds open times in Google Calendar or Calendly, books the visit, and sends the invite and reminders from your own inbox."
   points:
-    - "Right date and time, every time"
-    - "Never books over another meeting"
+    - "Correct dates and times from your calendar"
+    - "Prevents double bookings"
     - "Invites and reminders by email"
-    - "Gets to know your tone as you edit"
+    - "Learns your tone from your edits"
   cta: "Start your free trial"
-promo: "Want confirmations without the copy and paste? [Cleo](/ai-employees/ai-scheduling-assistant/), the Morning Telos scheduling assistant, drafts them from your calendar and sends them from your inbox."
+promo: "[Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling assistant at Morning Telos, drafts booking confirmations from your calendar and sends them from your inbox."
 templates:
   general:
     - title: "Standard booking confirmation"
@@ -478,37 +478,37 @@ templates:
         [Business]
 faqs:
   - q: "What should a booking confirmation email include?"
-    a: "The service, date, time, address or call link, and who they're meeting. Add a calendar link, any prep notes and an easy way to reschedule or cancel. If you have a cancellation policy, mention it."
+    a: "A booking confirmation email should include the service, date, time, address or call link, and who the customer is meeting. Add a calendar link, any prep notes, and an easy way to reschedule or cancel. If you have a cancellation policy, mention it."
   - q: "When should I send a booking confirmation?"
-    a: "Right away, within a few minutes of the booking. A fast confirmation tells the customer the booking worked and gives them the details while they're still thinking about it."
+    a: "Send a booking confirmation right away, within a few minutes of the booking. A fast confirmation tells the customer that the booking worked and gives them the details while they're still thinking about it."
   - q: "Should a booking confirmation be different from a reminder?"
-    a: "Yes. The confirmation goes out when they book and has all the details. A reminder goes out a day or two before the visit and is shorter, with the time, the place and a way to reschedule."
+    a: "Yes. The booking confirmation goes out when the customer books and includes all the details. A reminder goes out a day or two before the visit and is shorter, with the time, the place, and a way to reschedule."
   - q: "How do I lower no-shows with confirmation emails?"
-    a: "Make the time and place easy to spot, add a calendar link and ask people to confirm. Make rescheduling easy, so people move their visit instead of skipping it. Send a short reminder the day before."
+    a: "Make the time and place easy to find, add a calendar link, and ask people to confirm. Include an easy way to reschedule, so customers move their visit instead of missing it. Then send a short reminder the day before."
   - q: "Can I include my cancellation policy in a booking confirmation?"
-    a: "Yes, and you should if you charge for late cancellations or keep deposits. Put it in plain words near the booking details, so nobody is surprised later."
+    a: "Yes, and you should if you charge for late cancellations or keep deposits. State the policy in plain language near the booking details, so customers know about it before the visit."
 ---
 
-> **Short answer:** A good booking confirmation shows the service, date, time and place at a glance, plus an easy way to change it. For example: "Hi [Name], you're booked for [Service] on [Date] at [Time] at [Address]. Need to change it? Use this link: [Link]"
+> **Short answer:** A good booking confirmation shows the service, date, time, and place at a glance, plus an easy way to change it. For example: "Hi [Name], you're booked for [Service] on [Date] at [Time] at [Address]. Need to change it? Use this link: [Link]"
 
-A booking confirmation is the email people go back to when they forget the time or need to move their visit. When it's clear, you get fewer calls and fewer no-shows.
+A booking confirmation email gives customers the details of their appointment and a way to change it. It's the message they look for when they forget the time or need to reschedule, so a clear one means fewer calls and fewer no-shows.
 
-This guide gives you 32 booking confirmation email templates for small businesses. You'll find standard confirmations, deposit and prep emails, and emails for rescheduled or cancelled bookings.
+This guide includes 32 booking confirmation email templates for small businesses. It covers standard confirmations, deposit and prep emails, and emails for rescheduled or canceled bookings.
 
-There are versions for home services, clinics, salons, spas, consultants, agencies, classes and events. Copy one, fill in the brackets and add it to your booking tool or inbox.
+There are versions for home services, clinics, salons, spas, consultants, agencies, classes, and events. Copy one, fill in the brackets, and add it to your booking tool or inbox. You'll also find a sending schedule and a list of common mistakes.
 
 ## What Makes a Good Booking Confirmation Email?
 
-- **The details up top:** service, date, time and place in the first few lines, each on its own line.
-- **A clear subject line:** put the date in it, so people can find the email later.
-- **A calendar link:** one tap to add it to their phone.
-- **An easy way to change it:** a reschedule link or a phone number. People who can move a booking easily are less likely to skip it.
-- **Prep notes that matter:** what to bring, where to park, what to wear. Leave out the rest.
-- **Your policy in plain words:** if you charge for late cancellations, say so here.
+- **Key details first:** Put the service, date, time, and place in the first few lines, each on its own line.
+- **A clear subject line:** Include the date, so people can find the email later.
+- **A calendar link:** Let customers add the booking to their phone in one tap.
+- **An easy way to change it:** Add a reschedule link or a phone number. People who can move a booking easily are less likely to miss it.
+- **Relevant prep notes:** Tell customers what to bring, where to park, and what to wear. Leave out anything else.
+- **Your cancellation policy:** If you charge for late cancellations, say so in plain language.
 
 ## 32 Booking Confirmation Email Templates
 
-Change the brackets to your own details. [Link] can be your calendar link, booking page or reschedule link.
+Replace the brackets with your own details. [Link] can be your calendar link, booking page, or reschedule link.
 
 ### Standard booking confirmations
 
@@ -516,19 +516,19 @@ Change the brackets to your own details. [Link] can be your calendar link, booki
 
 ### Home service visits
 
-Arrival windows work better than exact times for most home service jobs. Say how you'll let the customer know when the tech is on the way.
+Arrival windows work better than exact times for most home service jobs. Explain how you'll let the customer know when the tech is on the way.
 
-Plenty of these jobs start with a phone call you can't take in the middle of a repair. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=booking-confirmation-email-templates), from the team behind Morning Telos, can answer it and book the visit while you work. The customer gets a text confirmation, and the email below becomes their easy-to-find copy.
+Many of these jobs start with a phone call that you can't answer during a repair. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=booking-confirmation-email-templates), from the team behind Morning Telos, can answer the call and book the visit while you work. The customer gets a text confirmation, and you can send the email below as a written record.
 
 [[TPL home_services]]
 
-### Clinics, dental offices and vets
+### Clinics, dental offices, and vets
 
 Keep health details out of email. Use a secure link for forms.
 
 [[TPL clinic]]
 
-### Salons, spas and barbershops
+### Salons, spas, and barbershops
 
 [[TPL salon]]
 
@@ -536,11 +536,11 @@ Keep health details out of email. Use a secure link for forms.
 
 ### Calls and consultations
 
-For a new client, a link to your team or About page helps them feel ready. These about us page templates can help if yours needs work.
+For a new client, a link to your team or About page helps them prepare for the call. If your page needs an update, use these about us page templates.
 
 [[TPL consult]]
 
-### Classes, workshops and events
+### Classes, workshops, and events
 
 [[TPL classes]]
 
@@ -548,15 +548,15 @@ For a new client, a link to your team or About page helps them feel ready. These
 
 [[TPL deposit]]
 
-### Reschedules, cancellations and waitlists
+### Reschedules, cancellations, and waitlists
 
-Some customers will call to change a booking after you close. These after-hours voicemail scripts can point them to your reschedule link.
+Some customers call to change a booking after you close. Use these after-hours voicemail scripts to direct them to your reschedule link.
 
 [[TPL changes]]
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
-In Morning Telos, booking confirmations are a job for [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling assistant. She finds open times in Google Calendar or Calendly, books the visit without double-booking you and drafts the invite and reminders. They go out from your Gmail or Outlook. She works by email and calendar, so she doesn't send text messages.
+In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling assistant, handles booking confirmations. Cleo finds open times in Google Calendar or Calendly, books the visit without double-booking you, and drafts the invite and reminders. They go out from your Gmail or Outlook. Cleo works by email and calendar and doesn't send text messages.
 
 [[MANUAL]]
 
@@ -565,24 +565,24 @@ In Morning Telos, booking confirmations are a job for [Cleo](/ai-employees/ai-sc
 | Email | When to send | What it covers |
 |---|---|---|
 | Booking confirmation | Within minutes of booking | All the details, calendar link, how to change it |
-| Deposit request | Right away, if you need one | Amount, deadline and payment link |
-| Prep instructions | 2 to 3 days before | What to bring, wear or do first |
-| Reminder | 1 day before | Time, place and a reschedule link |
+| Deposit request | Right away, if you need one | Amount, deadline, and payment link |
+| Prep instructions | 2 to 3 days before | What to bring, wear, or do first |
+| Reminder | 1 day before | Time, place, and a reschedule link |
 | Reschedule or cancel confirmation | Right after the change | The new time, or how to book again |
 | Waitlist offer | As soon as a spot opens | The time and how long you'll hold it |
 
-## Mistakes to Avoid
+## Booking Confirmation Mistakes to Avoid
 
-- **Burying the time.** If people have to scroll to find it, move it up.
-- **Leaving out the time zone.** For calls with people in other areas, always add it.
-- **Sending from a no-reply address.** People reply to confirmations with questions. Make sure someone sees them.
-- **Making changes hard.** If moving a booking takes a phone call during work hours, more people just won't show.
-- **Old details.** Check your address, parking notes and policy once a quarter.
-- **Too much text.** A confirmation is a reference, so keep it to what people need on the day.
-- **Forgetting the change email.** Every reschedule or cancel needs its own confirmation, so nobody shows up at the old time.
+- **Hiding the time.** If people have to scroll to find it, move it up.
+- **Leaving out the time zone.** Always include it for calls with people in other areas.
+- **Sending from a no-reply address.** People reply to confirmations with questions, so use an inbox that someone checks.
+- **Making changes difficult.** If customers have to call during work hours to move a booking, more of them will miss it.
+- **Using old details.** Check your address, parking notes, and policy once a quarter.
+- **Adding too much text.** Include only what people need on the day.
+- **Skipping the change email.** Send a new confirmation for every reschedule or cancellation, so nobody arrives at the old time.
 
 [[OFFER]]
 
-## Make Every Booking Easy to Keep
+## Send Booking Confirmations with Morning Telos
 
-Clear confirmations save you calls and save customers from mix-ups. If you'd like help booking visits and sending confirmations from your own calendar, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booking-confirmation-email-templates). You can also see how it works for [home service businesses](/solutions/home-services/).
+Clear confirmations reduce calls and prevent mix-ups. If you want help booking visits and sending confirmations from your own calendar, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booking-confirmation-email-templates). You can also see how it works for [home service businesses](/solutions/home-services/).

@@ -249,7 +249,7 @@ faqs:
   - q: "How soon should you follow up on a quote?"
     a: "Send a short text the same day you send the quote, or the next morning at the latest. Then check in again about 2 days later and once more after a week. Stop as soon as the customer replies."
   - q: "How many times should you follow up on a quote?"
-    a: "Three to five follow-ups over two to four weeks is a good range. Each one should add something new, like an answer, an option or a reason to book now. End with a polite final message so the customer can give you a clear yes or no."
+    a: "Three to five follow-ups over two to four weeks is a good range. Each one should add something new, like an answer, an option, or a reason to book now. End with a polite final message so the customer can give you a clear yes or no."
   - q: "Should I follow up on a quote by text or email?"
     a: "Use both. Texts work well for quick check-ins and yes or no questions. Email is better for details, like options, prices, and next steps."
   - q: "What do you say when a customer says your quote is too high?"

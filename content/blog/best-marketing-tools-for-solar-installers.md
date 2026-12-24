@@ -1,6 +1,6 @@
 ---
 title: "16 Best Marketing Tools for Solar Installers in 2027"
-description: "Compare the 16 best marketing tools for solar installers in 2027, from Morning Telos to EnergySage, OpenSolar and Demand IQ, with pros, cons and pricing."
+description: "Compare the 16 best marketing tools for solar installers in 2027, from Morning Telos to EnergySage, OpenSolar, and Demand IQ, with pros, cons, and pricing."
 category: best-tools
 date: 2027-01-23
 image: /img/blog/best-marketing-tools-for-solar-installers.webp
@@ -13,17 +13,17 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page showing where each homeowner stands and the next step (example data)"
-    known_for: "Campaigns sent from your own inbox"
+    known_for: "AI follow-up from your own inbox"
     best_for_short: "Installers with long sales cycles"
     price_short: "From $49/month"
     body: |
-      Plenty of marketing tools give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Its AI employees write the follow-ups and the nurture emails. Solar buyers can think it over for months. Having someone draft the friendly check-in for homeowner number 43 is what keeps your name in the running when they're finally ready.
+      Morning Telos is a marketing tool for solar installers that need regular follow-up over a long sales cycle. [Midas](/ai-employees/ai-sales-rep/), its AI sales rep, writes a follow-up for every open proposal. [Cyrus](/ai-employees/ai-email-marketing/) drafts nurture emails for homeowners who need months to decide, and [Leo](/ai-employees/ai-social-media-manager/) turns install photos into planned posts. You pay one price for all of the AI employees, with monthly AI credits. It doesn't include roof design, shading, or savings tools.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-solar-installers)**
 
       **Pros**
 
-      - [Midas](/ai-employees/ai-sales-rep/) writes a follow-up for every open proposal
+      - [Midas](/ai-employees/ai-sales-rep/) follows up on every open proposal
       - [Cyrus](/ai-employees/ai-email-marketing/) drafts emails for homeowners who said "maybe later"
       - [Leo](/ai-employees/ai-social-media-manager/) turns install photos into planned posts
       - Runs regular jobs on the days you choose
@@ -31,7 +31,7 @@ entries:
 
       **Cons**
 
-      - It has no roof design, shading or savings tools
+      - No roof design, shading, or savings tools
       - Calls and texts need another app
 
       **Pricing**
@@ -39,16 +39,16 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-solar-installers)
       - Pro: $149/month
-    best_for: "Solar installers who want proposals followed up and undecided homeowners kept warm."
+    best_for: "Solar installers that want follow-up on every proposal and regular contact with undecided homeowners."
 
   - name: "Google Business Profile"
     url: "https://business.google.com/us/business-profile/"
     shot: /img/blog/shots/google-business-profile.webp
-    known_for: "Free listing next to your reviews"
+    known_for: "Free local listing with reviews"
     best_for_short: "Local installers of any size"
     price_short: "Free"
     body: |
-      [Google Business Profile](https://business.google.com/us/business-profile/) is where many homeowners go to check that a solar company is real and nearby. It shows your address or service area, your reviews and photos of your arrays. That local proof counts for a lot after a stranger with a tablet has knocked on their door. You can answer questions in your review replies, post updates about batteries or EV chargers, and see how many people called from the listing.
+      [Google Business Profile](https://business.google.com/us/business-profile/) is a free listing where many homeowners check that a solar company is real and local. It shows your address or service area, your reviews, and photos of your installations. This local proof is especially useful after a door-to-door visit. You can reply to reviews, post updates about batteries or EV chargers, and see how many people called from the listing.
 
       **Pros**
 
@@ -60,38 +60,38 @@ entries:
 
       **Cons**
 
-      - Free to use, while the ads around it cost money
-      - It takes steady care to keep photos and posts fresh
-      - It won't follow up with people who looked and left
+      - The listing is free, but ads cost money
+      - Photos and posts need regular updates
+      - Doesn't follow up with people who viewed your listing
 
       **Pricing**
 
       - Listing: [$0](https://business.google.com/us/business-profile/)
       - Google Ads and Local Services Ads: optional extras
-    best_for: "Installers who want nearby homeowners to see real reviews and real roofs before they call."
+    best_for: "Installers that want nearby homeowners to see real reviews and local installations before they call."
 
   - name: "Arrowsterr"
     url: "https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-solar-installers"
     shot: /img/blog/shots/arrowsterr.webp
-    known_for: "Getting found on Google and in AI answers"
+    known_for: "Visibility on Google and in AI answers"
     best_for_short: "Installers who want search leads"
     price_short: "From $29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-solar-installers), from the team behind Morning Telos, helps with the research stage that comes before a solar quote. Homeowners type long questions, like how many panels they need or whether solar still pays off in their state. More of them now ask ChatGPT or Gemini too. Arrowsterr finds those questions, shows which companies the AI tools name, and writes articles that answer them in your voice. It publishes to your site once you're happy with a piece.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-solar-installers), from the team behind Morning Telos, is an SEO tool that helps solar companies reach homeowners during the research stage. Homeowners search detailed questions, such as how many panels they need or whether solar still makes financial sense in their state, and more of them now ask ChatGPT or Gemini. Arrowsterr finds those questions, shows which companies the AI tools name, and writes articles that answer them in your voice. You review each article before it publishes to your site.
 
       **Pros**
 
       - Checks 6 AI answer tools every day
-      - Finds questions your rivals rank for and you don't
+      - Finds questions your competitors rank for and you don't
       - Writes articles with sources and FAQs
-      - Publishes to WordPress, Webflow, Wix and more
+      - Publishes to WordPress, Webflow, Wix, and more
       - 7-day free trial, no card
 
       **Cons**
 
       - Each article uses part of a monthly allowance
-      - It builds search traffic, so proposals need another tool
-      - Search results take months, so start before you need them
+      - Builds search traffic only, so proposals need another tool
+      - Search results take months, so you need to start early
 
       **Pricing**
 
@@ -99,7 +99,7 @@ entries:
       - Starter: [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-solar-installers)
       - Pro: $89/month
       - Agency: $249/month
-    best_for: "Solar companies that want to rely less on bought leads and more on homeowners who find them."
+    best_for: "Solar companies that want fewer bought leads and more homeowners who find them through search."
 
   - name: "EnergySage"
     url: "https://www.energysage.com/"
@@ -108,12 +108,12 @@ entries:
     best_for_short: "Established, licensed installers"
     price_short: "Ask EnergySage"
     body: |
-      [EnergySage](https://www.energysage.com/) is a marketplace where homeowners ask for solar quotes and compare them in one place. By the time they see yours, they've usually read about panels and prices, so the first call goes faster. There's a screening step before you can quote. Installers apply, and they need at least two years of solar work along with licenses, insurance and a good name. If you're accepted, a partner manager helps you improve your profile.
+      [EnergySage](https://www.energysage.com/) is a marketplace where homeowners request solar quotes and compare them in one place. By the time they see yours, they've usually read about panels and prices, so the first call goes faster. Installers must apply before they can quote. They need at least two years of solar work, along with licenses, insurance, and a good reputation. If you're accepted, a partner manager helps you improve your profile.
 
       **Pros**
 
       - Shoppers arrive already interested in solar
-      - Screening keeps out fly-by-night companies
+      - Screening limits the marketplace to qualified companies
       - Reviews sit beside your quote
       - Partner manager for profile help
       - Shoppers can read your profile before they choose
@@ -127,49 +127,49 @@ entries:
       **Pricing**
 
       - Installers: [apply and ask for terms](https://www.energysage.com/installers/)
-    best_for: "Installers with a track record who can win on quality when quotes are side by side."
+    best_for: "Installers with a track record that can win on quality when quotes are compared directly."
 
   - name: "SolarReviews"
     url: "https://www.solarreviews.com/"
     shot: /img/blog/shots/solarreviews.webp
     known_for: "Reviews of almost every US solar company"
-    best_for_short: "Installers proud of their reviews"
+    best_for_short: "Installers with strong reviews"
     price_short: "Pay per lead"
     body: |
-      [SolarReviews](https://www.solarreviews.com/) is a site homeowners use to look up solar companies by name. There's a fair chance you already have a page there. Reviews are checked, newer ones count for more, and a company can't pay to hide a bad one, so a good score means something. Visitors can also ask for quotes from up to four installers. It helps to read your own page twice a year, because your next customer probably will.
+      [SolarReviews](https://www.solarreviews.com/) is a review site that homeowners use to look up solar companies by name, and many installers already have a page there. Reviews are checked, newer ones count for more, and a company can't pay to hide a bad one, so a good score carries weight. Visitors can also ask for quotes from up to four installers. Check your own page twice a year, because potential customers are likely to read it.
 
       **Pros**
 
-      - Trusted by people comparing installers
+      - Used by people comparing installers
       - Recent reviews carry extra weight
-      - Bad reviews can't be bought away
+      - Companies can't pay to remove bad reviews
       - Quote requests in your area
       - Many installers already have a page there
 
       **Cons**
 
       - Every quote lead has a price
-      - A shared lead means a race to reply
+      - Shared leads require a fast reply
       - Reviews there don't add to your Google rating
 
       **Pricing**
 
       - Quote leads: [usually $18 to $98 each](https://www.solarreviews.com/faqs), depending on location
-    best_for: "Installers with happy customers who want that goodwill to show up where shoppers compare."
+    best_for: "Installers with satisfied customers that want strong reviews where shoppers compare companies."
 
   - name: "OpenSolar"
     url: "https://www.opensolar.com/"
     shot: /img/blog/shots/opensolar.webp
     known_for: "Free design and proposal software"
-    best_for_short: "Small teams watching costs"
+    best_for_short: "Small teams with limited budgets"
     price_short: "Free"
     body: |
-      [OpenSolar](https://www.opensolar.com/) gives you design, proposals and a CRM without a software bill. The proposal is the marketing piece here. Homeowners swipe through their own roof in 3D, see the numbers, choose how to pay and accept on the spot. You can also quote batteries and EV chargers, and there's a quick version for service jobs. The company makes its money from hardware and finance partners, which is how the software stays free for installers.
+      [OpenSolar](https://www.opensolar.com/) is free software for solar design, proposals, and customer management. Its interactive proposals help with marketing. Homeowners can view their own roof in 3D, see the numbers, choose how to pay, and accept online. You can also quote batteries and EV chargers, and there's a quick version for service jobs. The company makes its money from hardware and finance partners, which keeps the software free for installers.
 
       **Pros**
 
       - Interactive proposals with your branding
-      - Solar, battery and EV charger in one quote
+      - Solar, battery, and EV charger in one quote
       - Homeowners can accept and pay in the proposal
       - CRM and project tracking included
       - No monthly fee
@@ -178,13 +178,13 @@ entries:
 
       - Custom proposal designs are a paid extra
       - It doesn't run email newsletters or social posts
-      - Learning the design side takes a few practice roofs
+      - The design tools take a few practice roofs to learn
 
       **Pricing**
 
       - Software: [free](https://www.opensolar.com/why-opensolar/)
       - Bespoke proposals: priced with OpenSolar
-    best_for: "Small solar teams that want a polished proposal and don't want another subscription."
+    best_for: "Small solar teams that want professional proposals without another subscription."
 
   - name: "Demand IQ"
     url: "https://www.demand-iq.com/"
@@ -193,7 +193,7 @@ entries:
     best_for_short: "Companies with steady web traffic"
     price_short: "From $495/month"
     body: |
-      [Demand IQ](https://www.demand-iq.com/) puts an instant estimate on your website. A homeowner types an address, gets a price range and can book a visit while they're still curious. That matters because plenty of people want a ballpark number before they'll talk to a salesperson. Leads flow into your CRM. The Convert plan adds an AI presenter that walks someone through the pitch, which can help when one spouse missed the kitchen table meeting.
+      [Demand IQ](https://www.demand-iq.com/) is a lead capture tool that puts an instant solar estimate on your website. A homeowner enters an address, gets a price range, and can book a visit. This helps because many people want a rough price before they talk to a salesperson. Leads go into your CRM. The Convert plan adds an AI presenter that explains the proposal, which can help when one homeowner missed the sales meeting.
 
       **Pros**
 
@@ -205,39 +205,39 @@ entries:
 
       **Cons**
 
-      - A big yearly commitment for a small crew
-      - It needs website visitors to work on
-      - There's a demo, but no free trial
+      - The yearly commitment is large for a small crew
+      - Requires existing website traffic
+      - Offers a demo, but no free trial
 
       **Pricing**
 
       - Capture: [$495/month, paid annually](https://www.demand-iq.com/pricing)
       - Convert: $775/month, paid annually
       - Presentation Agent alone: $495/month, paid annually
-    best_for: "Solar companies that already pay for traffic and want more visitors to leave a name."
+    best_for: "Solar companies that already pay for traffic and want more visitors to share their contact details."
 
   - name: "HubSpot"
     url: "https://www.hubspot.com/"
     shot: /img/blog/shots/hubspot.webp
-    known_for: "A CRM that remembers every touch"
+    known_for: "CRM with full contact history"
     best_for_short: "Teams with several salespeople"
     price_short: "Free, then $20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) keeps the whole story of a homeowner on one record: the form they filled in, the emails they opened and the visit your rep made. When a rep leaves, the history stays. You can add chat and forms to your website and move each lead through stages such as site survey, proposal and signed. The free tools suit a two-person office, and you can grow into paid plans as the sales team does.
+      [HubSpot](https://www.hubspot.com/) is a CRM that keeps each homeowner's history on one record, including the forms they filled in, the emails they opened, and the visits your reps made. The history stays when a rep leaves. You can add chat and forms to your website and move each lead through stages such as site survey, proposal, and signed. The free tools suit a two-person office, and paid plans are available as the sales team grows.
 
       **Pros**
 
       - Full history on each homeowner
       - Website forms and live chat
       - Deal stages you can name yourself
-      - Connects to a very long list of apps
+      - Connects to a large number of apps
       - Free tools for up to 2 users
 
       **Cons**
 
       - Costs climb quickly on the higher plans
       - Your team still writes most of the follow-up
-      - Setting up stages and reports takes patience
+      - Stages and reports take time to set up
 
       **Pricing**
 
@@ -249,32 +249,32 @@ entries:
   - name: "GoHighLevel"
     url: "https://www.gohighlevel.com/"
     shot: /img/blog/shots/gohighlevel.webp
-    known_for: "Funnels, texts and CRM in one login"
-    best_for_short: "Owners who like building systems"
+    known_for: "Funnels, texts, and CRM in one login"
+    best_for_short: "Owners who build their own systems"
     price_short: "$97/month"
     body: |
-      [GoHighLevel](https://www.gohighlevel.com/) bundles landing pages, a CRM, booking calendars, texting and email. It was made for marketing agencies, and lots of solar marketers use it to run paid ads into a booked appointment. An installer can use it directly too. Build a page for one town, connect an ad, and set a text to go out when someone fills in the form. It rewards people who enjoy tinkering, so be honest with yourself about whether that's you.
+      [GoHighLevel](https://www.gohighlevel.com/) is a marketing platform that combines landing pages, a CRM, booking calendars, texting, and email. It was made for marketing agencies, and many solar marketers use it to turn paid ads into booked appointments. Installers can also use it directly. For example, you can build a page for one town, connect an ad, and send a text when someone fills in the form. It requires more setup than most tools here, so it suits people with time to configure it.
 
       **Pros**
 
       - No limit on contacts or users
       - Landing pages and booking calendars
-      - Text, email and calls in one inbox
+      - Text, email, and calls in one inbox
       - Automated replies to new leads
       - 14-day free trial
 
       **Cons**
 
-      - Texts, calls and emails are billed on top
-      - Made for agencies, so some parts won't apply to you
-      - Expect a few weekends of setup
+      - Texts, calls, and emails are billed separately
+      - Made for agencies, so some features won't apply to you
+      - Setup can take a few weekends
 
       **Pricing**
 
       - Starter: [$97/month](https://www.gohighlevel.com/pricing)
       - Unlimited: $297/month
       - Founder: $497/month
-    best_for: "Hands-on owners, or their marketing person, who want to build ad funnels in-house."
+    best_for: "Hands-on owners, or their marketing staff, who want to build ad funnels in-house."
 
   - name: "Podium"
     url: "https://www.podium.com/"
@@ -283,11 +283,11 @@ entries:
     best_for_short: "Busy offices with many leads"
     price_short: "$399/month"
     body: |
-      [Podium](https://www.podium.com/) pulls texts, calls, web chat and social messages into one inbox. Homeowners often prefer a text over a call from a salesperson, so this can lift your reply rate. Its AI Employee add-on can answer new leads at night and book a visit. After the system is switched on, you can text a review request while the homeowner is still watching the app show their first sunny day.
+      [Podium](https://www.podium.com/) is a messaging platform that brings texts, calls, web chat, and social messages into one inbox. Homeowners often prefer a text over a sales call, so it can raise your reply rate. Its AI Employee add-on can answer new leads at night and book a visit. You can also text a review request soon after the system is switched on, while the homeowner is seeing the first results in the app.
 
       **Pros**
 
-      - Texts, calls and chat land together
+      - Texts, calls, and chat in one place
       - Review requests by text
       - AI Employee can answer after hours
       - Payments by text message
@@ -295,25 +295,25 @@ entries:
 
       **Cons**
 
-      - A large bill for a small installer
-      - Longer nurture emails aren't its strength
-      - The AI add-on's price takes a sales call
+      - High monthly cost for a small installer
+      - Limited support for longer nurture emails
+      - You need a sales call to price the AI add-on
 
       **Pricing**
 
       - Core: [$399/month](https://www.podium.com/pricing)
       - Pro: $599/month
       - Signature: custom
-    best_for: "Installers with a full-time office who handle many leads by text each day."
+    best_for: "Installers with a full-time office that handle many leads by text each day."
 
   - name: "ActiveCampaign"
     url: "https://www.activecampaign.com/"
     shot: /img/blog/shots/activecampaign.webp
-    known_for: "Email paths that react to clicks"
+    known_for: "Emails based on customer behavior"
     best_for_short: "Long nurture campaigns"
     price_short: "From $15/month"
     body: |
-      [ActiveCampaign](https://www.activecampaign.com/) sends emails based on what someone does. A homeowner who clicks on battery backup can get a story about a neighbor who kept the lights on in a storm. Someone who only cares about the monthly bill gets a different email. You draw these paths on a screen, and AI can help build and check them. It takes an afternoon or two to learn, and it pays you back over a sales cycle that lasts for months.
+      [ActiveCampaign](https://www.activecampaign.com/) is an email marketing tool that sends messages based on what each person does. A homeowner who clicks on battery backup can get a story about a neighbor who had power during a storm, while someone interested in the monthly bill gets a different email. You build these paths in a visual editor, and AI can help create and check them. It takes an afternoon or two to learn, and it's well suited to a sales cycle that lasts for months.
 
       **Pros**
 
@@ -325,9 +325,9 @@ entries:
 
       **Cons**
 
-      - Bigger lists move you to a higher price
-      - It sends well but won't answer the replies
-      - Good paths need planning before you build
+      - Larger lists cost more
+      - Sends emails but doesn't answer the replies
+      - Automations need planning before you build them
 
       **Pricing**
 
@@ -335,16 +335,16 @@ entries:
       - Plus: $49/month billed yearly
       - Pro: $79/month billed yearly
       - Enterprise: $145/month billed yearly
-    best_for: "Installers with a big list of old leads who want email that adapts to each person."
+    best_for: "Installers with a large list of old leads that want email tailored to each person."
 
   - name: "Nextdoor"
     url: "https://business.nextdoor.com/"
     shot: /img/blog/shots/nextdoor.webp
-    known_for: "Recommendations from actual neighbors"
-    best_for_short: "Installers working street by street"
+    known_for: "Recommendations from neighbors"
+    best_for_short: "Installers focused on neighborhoods"
     price_short: "Free page, paid ads"
     body: |
-      [Nextdoor](https://business.nextdoor.com/) is where people ask the street who put up those panels. Solar spreads by sight, since a neighbor can see the array from the driveway, so a recommendation here has real weight. Set up a free business page, then ask happy customers to mention you when the topic comes up. You can also run ads in chosen neighborhoods, for example right after you finish the first install on a new block.
+      [Nextdoor](https://business.nextdoor.com/) is a neighborhood network where residents ask each other for local recommendations. Solar panels are visible from the street, so a neighbor's recommendation carries weight. Set up a free business page, then ask satisfied customers to mention you when the topic comes up. You can also run ads in chosen neighborhoods, such as after your first install on a new block.
 
       **Pros**
 
@@ -352,19 +352,19 @@ entries:
       - Free page with unlimited posts
       - Ads by neighborhood
       - Local deals you can post for free
-      - Costs nothing to begin
+      - Free to start
 
       **Cons**
 
-      - Ads across many areas add up
+      - Ads across many areas can get expensive
       - Someone has to write posts and answer comments
-      - Solar threads can turn into heated debates
+      - Solar discussions can become heated debates
 
       **Pricing**
 
       - Business page: [free](https://business.nextdoor.com/en-us/getting-started/business-page)
       - Ads: you set the budget
-    best_for: "Local installers who want one finished roof to lead to the next one on the same street."
+    best_for: "Local installers that want one finished roof to lead to more work on the same street."
 
   - name: "CompanyCam"
     url: "https://companycam.com/"
@@ -373,7 +373,7 @@ entries:
     best_for_short: "Crews that document installs"
     price_short: "From $63/month"
     body: |
-      [CompanyCam](https://companycam.com/) saves every photo your crew takes and files it under the right address. For solar, that covers the roof before, the wiring nobody sees later and the finished array at golden hour. Those pictures help with inspections and warranty questions, and they're also your best marketing. AI can write captions on the Crew plan and up, and a Marketing Suite add-on sends review requests and social posts from the same photos.
+      [CompanyCam](https://companycam.com/) is a photo app that saves every picture your crew takes and files it under the right address. For solar, that can include the roof before work starts, the wiring, and the finished array. The photos help with inspections, warranty questions, and marketing. AI can write captions on the Crew plan and up, and a Marketing Suite add-on sends review requests and social posts from the same photos.
 
       **Pros**
 
@@ -385,9 +385,9 @@ entries:
 
       **Cons**
 
-      - The most useful AI sits on pricier plans
-      - It starts from photos, so other campaigns need help
-      - Crews need a gentle reminder to shoot every stage
+      - Most AI features require higher plans
+      - Built around photos, so other campaigns need another tool
+      - Crews may need reminders to photograph every stage
 
       **Pricing**
 
@@ -395,7 +395,7 @@ entries:
       - Crew: $119/month billed yearly or $149 month to month
       - Scale: $249/month billed yearly or $299 month to month
       - Enterprise: custom
-    best_for: "Installers whose crews take good photos that never leave their phones."
+    best_for: "Installers whose crews take good photos that aren't used in marketing."
 
   - name: "GuildQuality"
     url: "https://www.guildquality.com/"
@@ -404,11 +404,11 @@ entries:
     best_for_short: "Companies focused on service"
     price_short: "Custom"
     body: |
-      [GuildQuality](https://www.guildquality.com/) surveys your customers after a job by text, email or phone. The answers appear on a public profile as verified reviews, and customers can be invited to post on Google as well. For solar, the timing is interesting. You could survey once after install and again after the utility gives the green light, because the wait in between is where many homeowners get frustrated. You'd learn about a problem while there's still time to fix it.
+      [GuildQuality](https://www.guildquality.com/) is a customer survey service that contacts your customers after a job by text, email, or phone. The answers appear on a public profile as verified reviews, and customers can be invited to post on Google as well. Solar companies could survey once after install and again after the utility approves the system. Many homeowners get frustrated during that wait, so an early survey gives you time to fix problems.
 
       **Pros**
 
-      - Surveys by text, email or phone
+      - Surveys by text, email, or phone
       - Verified reviews on a public page
       - Google Review Boost invites
       - Compare your scores with similar companies
@@ -416,23 +416,23 @@ entries:
 
       **Cons**
 
-      - You need a quote to learn the price
-      - It measures service more than it brings in leads
-      - Survey habits take a season to settle in
+      - Pricing requires a quote
+      - Measures service more than it generates leads
+      - It can take a season to build a regular survey process
 
       **Pricing**
 
       - Flat rate: [custom pricing](https://www.guildquality.com/pricing)
-    best_for: "Installers who want honest feedback at each stage and proof they can show the next homeowner."
+    best_for: "Installers that want honest feedback at each stage and verified reviews to show new homeowners."
 
   - name: "CallRail"
     url: "https://www.callrail.com/"
     shot: /img/blog/shots/callrail.webp
-    known_for: "Knowing which ad led to the call"
-    best_for_short: "Installers with a real ad budget"
+    known_for: "Call tracking for ads"
+    best_for_short: "Installers with a larger ad budget"
     price_short: "From $50/month"
     body: |
-      [CallRail](https://www.callrail.com/) ties phone calls, texts and forms to the ad behind them. Solar ads can be expensive, so guessing is costly. Give your radio spot, your yard signs and your search ads separate numbers, then compare how many signed contracts each one produced over a full quarter. On higher plans, AI sums up the calls and marks the good ones, which makes it easier to see that one source brings renters who can't say yes.
+      [CallRail](https://www.callrail.com/) is a call tracking tool that links phone calls, texts, and forms to the ads that produced them. Solar ads can be expensive, so it helps to know which ones work. Give your radio, sign, and search ads separate numbers, then compare how many signed contracts each one produced over a full quarter. On higher plans, AI summarizes calls and marks the qualified ones, which helps you spot sources that bring renters who can't buy.
 
       **Pros**
 
@@ -444,25 +444,25 @@ entries:
 
       **Cons**
 
-      - Minutes and numbers are charged on top
-      - It reports on ads and doesn't write them
-      - You'll want a few months of data before you judge
+      - Minutes and numbers cost extra
+      - Reports on ads but doesn't write them
+      - Needs a few months of data before you can judge results
 
       **Pricing**
 
       - Lead Tracking: [$50/month billed yearly](https://www.callrail.com/pricing) or $55 month to month, plus usage
       - Lead Tracking Complete: $95/month billed yearly or $105 month to month
       - Lead Conversion: $150/month billed yearly or $165 month to month
-    best_for: "Solar companies spending on several channels that want to put money where contracts come from."
+    best_for: "Solar companies that advertise on several channels and want to fund the ones that produce contracts."
 
   - name: "Loom"
     url: "https://www.loom.com/"
     shot: /img/blog/shots/loom.webp
-    known_for: "Quick videos that explain a proposal"
-    best_for_short: "Reps who sell to couples"
+    known_for: "Short videos that explain proposals"
+    best_for_short: "Reps who sell to two decision makers"
     price_short: "Free plan"
     body: |
-      [Loom](https://www.loom.com/) records your screen and your face at once, then gives you a link to share. It's a lovely fit for solar proposals, which are full of numbers that are hard to read alone. Record two minutes on what the homeowner's bill looks like before and after, and send it with the PDF. The person who missed the meeting can watch it after dinner. You'll also see whether they opened it, so you know when to call.
+      [Loom](https://www.loom.com/) is a video tool that records your screen and your face at once, then gives you a link to share. It suits solar proposals, which contain many numbers that are hard to understand alone. Record two minutes on what the homeowner's bill looks like before and after, and send it with the PDF. Anyone who missed the meeting can watch it later. You can also see whether they opened it, so you know when to call.
 
       **Pros**
 
@@ -470,12 +470,12 @@ entries:
       - Shows who watched
       - Captions in many languages
       - Homeowners can leave a comment
-      - Free plan to begin with
+      - Free plan available
 
       **Cons**
 
       - AI features cost more for each user
-      - The email around the video is still yours to write
+      - You still write the email that goes with the video
       - Free recordings have a short time limit
 
       **Pricing**
@@ -484,40 +484,40 @@ entries:
       - Business: $18/user/month, or $180/user/year
       - Business + AI: $24/user/month, or $240/user/year
       - Enterprise: custom
-    best_for: "Solar reps who want to explain a proposal in their own voice when both owners can't meet."
+    best_for: "Solar reps who want to explain a proposal by video when both owners can't meet."
 faqs:
   - q: "How do solar installers get customers without buying leads?"
-    a: "Start with homes you've already done. Ask each owner for a review, a photo and an introduction to a neighbor, since panels are easy to spot from the street. Then answer common solar questions on your website and in posts. It takes longer than buying leads, and the people who find you this way usually trust you sooner."
+    a: "Solar installers can get customers without buying leads by starting with completed jobs. Ask each owner for a review, a photo, and an introduction to a neighbor, since panels are easy to see from the street. Then answer common solar questions on your website and in posts. It takes longer than buying leads, but people who find you this way usually trust you sooner."
   - q: "Can installers still advertise the 30% federal solar tax credit?"
-    a: "For homeowners who buy a system now, no. The IRS says the Residential Clean Energy Credit isn't available for property placed in service after December 31, 2025. Check your old pages, flyers and scheduled posts for the 30% line and take it out. State and utility programs may still help, so point people to their tax adviser."
+    a: "No, not for homeowners who buy a system now. The IRS says the Residential Clean Energy Credit isn't available for property placed in service after December 31, 2025. Check your old pages, flyers, and scheduled posts for the 30% claim and remove it. State and utility programs may still help, so refer people to their tax adviser."
   - q: "How long should a solar company follow up with a lead?"
-    a: "Longer than feels natural. Many homeowners need months, since they're waiting on a new roof, a bonus or a spouse. Try a few close check-ins in the first two weeks, then one helpful email a month for up to a year. Give people an easy way to stop, and thank them if they do."
+    a: "A solar company should follow up for up to a year, because many homeowners need months to decide. They may be waiting on a new roof, a bonus, or a spouse. Try a few check-ins in the first two weeks, then one helpful email a month. Give people an easy way to opt out, and thank them if they do."
   - q: "What should a small solar company buy first?"
-    a: "Begin with what's free: a full Google Business Profile and proposal software such as OpenSolar. After that, spend on follow-up, because an unanswered proposal is your most expensive leak. Add ads or a marketplace once you can reply to each lead the same day, and add call tracking when you run two or more ads."
+    a: "A small solar company should start with free tools: a complete Google Business Profile and proposal software such as OpenSolar. After that, spend on follow-up, because unanswered proposals are often the most expensive loss. Add ads or a marketplace once you can reply to each lead the same day, and add call tracking when you run two or more ads."
   - q: "Which tool should solar installers choose if they need help with several jobs?"
-    a: "Morning Telos fits most installers well. It's an AI team that helps you start each day ahead, so proposals get followed up, emails get written and posts get planned. If you mainly want an instant price on your website, Demand IQ is made for that."
+    a: "Morning Telos fits most installers that need help with several jobs. Its AI employees follow up on proposals, write emails, and plan social posts for one monthly price. If you mainly want an instant price on your website, Demand IQ is made for that."
 offer:
   kicker: "Morning Telos"
-  title: "Stay in touch until the homeowner is ready"
+  title: "Follow up until the homeowner is ready"
   text: "Midas checks in on each open proposal, and Cyrus writes helpful emails for people who need more time."
   points:
     - "Proposal follow-ups in your voice"
-    - "Emails for leads who said later"
+    - "Emails for leads who aren't ready yet"
     - "Posts from your install photos"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best marketing tool for most solar installers is Morning Telos, because its AI employees follow up proposals, write nurture emails and plan posts. For instant estimates on your website, Demand IQ is a good pick.
+> **Short answer:** The best marketing tool for most solar installers is Morning Telos, because its AI employees follow up on proposals, write nurture emails, and plan posts. For instant estimates on your website, Demand IQ is a good pick.
 
-A homeowner loves your proposal in January. In March they're "still talking about it." In May they sign with someone else, and you find out from the yard sign.
+Marketing tools for solar installers help you find homeowners, explain the savings, and stay in contact until they sign. Homeowners often take months to decide on solar, and installers lose sales when follow-up stops during that time.
 
-If that stings, you're in good company. Solar is a big, careful purchase, and it got harder to pitch when the federal credit for homeowners ended after 2025. The installers who do well now tend to be patient and easy to find. They explain the savings clearly, show roofs down the road, and stay in touch without becoming a pest.
+Solar also became harder to sell when the federal credit for homeowners ended after 2025. Installers now need to explain savings clearly, show local installations, and follow up regularly without pressuring people.
 
-This guide walks through 16 tools that help with those jobs. Some are made for solar, some work for any local business, and a couple won't cost you a cent. ☀️
+This guide compares 16 marketing tools for solar companies by features, pricing, and limits. Some are made for solar, some work for any local business, and a few are free. It also includes advice on selling solar without the 30% credit and a follow-up schedule for homeowners who need more time.
 
 ## What Are Marketing Tools for Solar Installers?
 
-**Marketing tools for solar installers are software and websites that help a solar company attract homeowners, explain the savings and stay in touch until the contract is signed.** Solar needs more explaining than most home projects, so proposals and calculators count as marketing here too.
+**Marketing tools for solar installers are software and websites that help a solar company attract homeowners, explain the savings, and stay in touch until the contract is signed.** Solar needs more explaining than most home projects, so proposals and calculators count as marketing here too.
 
 Most tools include:
 
@@ -526,20 +526,20 @@ Most tools include:
 - ✅ Follow-up by email or text
 - ✅ Proof from past customers
 
-A good set covers the time from first search to final signature, which is often a season or more.
+A complete set covers the time from first search to final signature, which is often a season or more.
 
 ## Why Do You Need Marketing Tools for a Solar Business?
 
-A solar sale has a lot of waiting in it. Homeowners compare quotes, talk to a neighbor, check the roof's age and ask a relative who "knows about electricity." Meanwhile, your team is busy with permits and installs, and the lead you paid for sits untouched. The right marketing tools solve this.
+Solar sales take time. Homeowners compare quotes, talk to neighbors, check the age of the roof, and ask relatives for advice. Meanwhile, your team is busy with permits and installs, and leads you paid for may get no follow-up. The right marketing tools help in four ways:
 
-- **Your ad money goes further:** When each lead gets a same-day reply, fewer of them drift to the next installer.
-- **Clear numbers build trust:** A visual proposal or short video helps people understand the bill, which calms the fear of being oversold.
-- **Past roofs sell new ones:** Photos and reviews from the same zip code answer doubts a brochure can't.
-- **Nobody gets forgotten:** An AI team can draft the check-in for someone who went silent in spring.
+- **Better return on ads:** When each lead gets a same-day reply, fewer of them choose another installer.
+- **Clear numbers build trust:** A visual proposal or short video helps people understand the bill and reduces concerns about being oversold.
+- **Local proof:** Photos and reviews from the same zip code answer doubts that a brochure can't.
+- **Regular follow-up:** An AI employee can draft the check-in for someone who stopped replying in spring.
 
 ## 16 Best Marketing Tools for Solar Installers in 2027!
 
-They're ordered by how many installers each one can help, starting with the widest fit.
+The tools are ordered by how many installers each one can help, starting with the widest fit.
 
 [[ENTRIES]]
 
@@ -549,48 +549,48 @@ They're ordered by how many installers each one can help, starting with the wide
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-solar-installers)**
 
-## How to Choose Solar Marketing Tools That Pay Off
+## How to Choose Solar Marketing Tools
 
-Sixteen tools is a long list, and you'll likely need four or five. This order works well for most installers.
+Most installers need four or five of these sixteen tools. Follow these steps to choose them.
 
-1. **Look at where deals stall.** Pull up your last twenty lost proposals. If people stopped answering, work on follow-up. If they picked a cheaper quote, your proposal may need to explain the value better.
-2. **Add up the full cost of a signed job.** Include leads, ads, software and the rep's time. It's common to find that a cheap lead source costs more per contract than a pricey one.
-3. **Ask lead sellers two questions.** How many installers get the same lead, and how did the homeowner agree to be called? The answers tell you how fast you'll need to be, and whether the calls are welcome.
-4. **Match the tool to your headcount.** A CRM with ten deal stages helps a team of eight. For a couple who run the business from home, a contact list and good follow-up will do more.
-5. **Check that batteries fit.** More homeowners now ask about backup power, so your proposal and website tools should handle storage without a workaround.
-6. **Test it on old leads first.** Before you buy new ones, send a kind note to people who said no last year. It's a cheap way to see if a follow-up tool earns its place.
+1. **Find where deals stall.** Review your last twenty lost proposals. If people stopped answering, work on follow-up. If they picked a cheaper quote, your proposal may need to explain the value better.
+2. **Add up the full cost of a signed job.** Include leads, ads, software, and the rep's time. A cheap lead source often costs more per contract than an expensive one.
+3. **Ask lead sellers two questions.** Ask how many installers get the same lead, and how the homeowner agreed to be called. The answers tell you how fast you need to reply and whether the calls are welcome.
+4. **Match the tool to your headcount.** A CRM with ten deal stages helps a team of eight. A two-person company will get more from a contact list and good follow-up.
+5. **Check battery support.** More homeowners now ask about backup power, so your proposal and website tools should handle storage without a workaround.
+6. **Test it on old leads first.** Before you buy new ones, send a polite message to people who said no last year. It's a low-cost way to test a follow-up tool.
 
-## How to Talk About Solar Without the 30% Credit
+## How to Sell Solar Without the 30% Federal Tax Credit
 
-For years, the federal credit did a lot of the selling. According to the [IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit), it covers property installed from 2022 through December 31, 2025, and it isn't available for anything placed in service after that date. Outdated ads are easy to miss, so it's worth an hour to search your website, PDFs, email templates and scheduled posts for "30%."
+The federal solar tax credit is no longer available for new homeowner installations. According to the [IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit), it covers property installed from 2022 through December 31, 2025, and it isn't available for anything placed in service after that date. Search your website, PDFs, email templates, and scheduled posts for "30%" and remove outdated claims.
 
-Then give people other honest reasons to go solar:
+Then focus on other reasons to go solar:
 
-- **Their own bill:** Show the last twelve months next to the estimate. Personal numbers feel more real than a national average.
-- **Backup power:** In areas with storms or shutoffs, batteries may matter more than savings. Ask about the last outage before you talk about kilowatts.
+- **Their own bill:** Show the last twelve months next to the estimate. Personal numbers are more convincing than a national average.
+- **Backup power:** In areas with storms or shutoffs, batteries may matter more than savings. Ask about the last outage before you discuss kilowatts.
 - **Local help:** Some states and utilities have their own programs. Keep one page up to date, and suggest a tax adviser for anything about taxes.
-- **Timing with other work:** A roof that's due for replacement or a new electric car is often what makes solar worth doing this year.
+- **Timing with other work:** A roof that's due for replacement or a new electric car often makes this a good year to add solar.
 
-If the numbers don't work for a home, say so. People remember that kindness, and they'll send you the cousin with the sunny roof.
+If the numbers don't work for a home, say so. People remember honest advice, and they may refer someone whose home is a better fit.
 
-## A Simple Follow-Up Calendar for Slow Deciders
+## Solar Lead Follow-Up Schedule
 
-Most installers stop after two or three tries, often because it feels pushy. A plan makes it easier, since each message has something useful in it.
+Most installers stop after two or three attempts, often because more contact feels pushy. A schedule makes follow-up easier, since each message includes something useful.
 
 - **Day 1:** Thank them for their time and send a two-minute video on the page they had questions about.
-- **Day 4:** Answer the worry they raised, whether that's roof leaks, resale or what happens if they move.
-- **Day 10:** Share a finished job near them, with a photo and a line from the owner.
+- **Day 4:** Answer the concern they raised, such as roof leaks, resale, or what happens if they move.
+- **Day 10:** Share a finished job near them, with a photo and a quote from the owner.
 - **Week 4:** Ask if anything has changed. A short, friendly question often gets the most replies.
-- **Monthly after that:** Send one helpful note, like how to read a summer electric bill or what cleaning panels really involves.
+- **Monthly after that:** Send one helpful message, such as how to read a summer electric bill or what cleaning panels involves.
 
-Someone has to write all of this, of course. Midas and Cyrus in Morning Telos can draft the messages, so you can read them with your coffee. For more on how the team helps trades, visit the [home services page](/solutions/home-services/).
+Midas and Cyrus in Morning Telos can draft these messages for you. For more on how Morning Telos helps trades, visit the [home services page](/solutions/home-services/).
 
 [[OFFER]]
 
 ## Conclusion
 
-Solar has always asked people to make a long-term choice, and that takes trust. Now that the credit is gone for homeowners, clear answers and steady contact carry even more of the sale.
+The best marketing tools for solar installers explain costs clearly and keep you in contact with homeowners while they decide. Both matter more now that the federal credit for homeowners has ended.
 
-Most installers can begin with a free listing and a free proposal tool, then add something that keeps talking to people who weren't ready.
+Most installers can start with a free Google Business Profile and free proposal software such as OpenSolar, then add a tool for follow-up.
 
-That's how [Morning Telos](/) earned the top spot. It writes the follow-ups and emails that tend to slip when installs pile up. The customers you already have hear from you again, without a late night at the keyboard. Try it on last spring's unsigned proposals. We hope a few say yes.
+[Morning Telos](/) is a good choice for that follow-up. Its AI employees follow up on open proposals, email homeowners who need more time, and plan posts from your install photos, even when installs fill your schedule. Start the 14-day free trial with last spring's unsigned proposals.

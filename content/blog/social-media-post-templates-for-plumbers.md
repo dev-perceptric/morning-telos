@@ -1,27 +1,27 @@
 ---
 title: "30+ Social Media Post Templates for Plumbers (Copy & Paste)"
-description: "Copy-and-paste social media posts for plumbers: emergency calls, drains, water heaters, winter pipe care, before-and-after jobs, reviews, tips and offers."
+description: "40 social media post templates for plumbers to copy and paste: emergency calls, drains, water heaters, winter pipe care, reviews, tips, and offers."
 category: templates
 date: 2027-01-22
 image: /img/blog/social-media-post-templates-for-plumbers.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
-  title: "Posting between jobs?"
-  text: "Writing posts in the truck at the end of a long day is how most plumbing pages go quiet for months. Your AI team can plan and draft a week of posts from your job photos."
+  title: "Need help writing plumbing posts?"
+  text: "Many plumbing pages go months without a new post because nobody has time to write one after work. Leo can plan and draft a week of posts from your job photos."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Plumbing posts, planned and drafted for you"
-  text: "Leo plans a week of posts for your plumbing business, writes each one in your voice and schedules it to Facebook, Instagram and more."
+  title: "Plan and schedule your plumbing posts"
+  text: "Leo plans a week of posts for your plumbing business, writes each one in your voice, and schedules it to Facebook, Instagram, and more."
   points:
     - "A week of posts planned at once"
-    - "Seasonal posts before the rush"
+    - "Seasonal posts planned ahead"
     - "Scheduled to the networks you use"
     - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "Too busy on jobs to post? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) plans your plumbing posts for the week and writes them in your voice."
+promo: "No time to post between jobs? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) plans your plumbing posts for the week and writes them in your voice."
 templates:
   emergency:
     - title: "We answer at night"
@@ -259,52 +259,52 @@ templates:
         Thank you, [City], for trusting [Business]. See you in [next year].
 faqs:
   - q: "What should a plumber post on social media?"
-    a: "Mix useful tips, before and after photos, reviews and seasonal reminders like winter pipe care. Add an emergency post now and then so people remember who to call when a pipe bursts."
+    a: "A plumber should post a mix of useful tips, before and after photos, reviews, and seasonal reminders such as winter pipe care. Add an emergency service post now and then so people know who to call when a pipe bursts."
   - q: "How often should a plumbing company post?"
-    a: "Two to four posts a week is a pace most small plumbing companies can keep. Plan seasonal posts a few weeks ahead so they go up before the first freeze or the spring rains."
+    a: "A plumbing company should aim for two to four posts a week, a pace most small companies can keep. Plan seasonal posts a few weeks ahead so they go up before the first freeze or the spring rains."
   - q: "Which social networks work best for plumbers?"
     a: "Facebook and your Google Business Profile are where many homeowners look for local plumbers. Instagram works well for before and after photos. Nextdoor and YouTube can help too if you have time for them."
   - q: "Can I post photos of a customer's home?"
-    a: "Ask first, and get the OK in writing if you can. Leave out house numbers, street signs and anything personal. Close-ups of pipes and fixtures are usually safe and still show off your work."
+    a: "Yes, if the customer agrees. Ask first, and get permission in writing if you can. Leave out house numbers, street signs, and anything personal. Close-ups of pipes and fixtures are usually safe and still show the quality of your work."
   - q: "Can AI write social media posts for my plumbing business?"
-    a: "Yes. Morning Telos has an AI social media manager named Leo who plans and writes a week of posts from what he knows about your business."
+    a: "Yes, AI can write social media posts for a plumbing business. Morning Telos has an AI social media manager named Leo who plans and writes a week of posts from what he knows about your business."
 ---
-> **Short answer:** The best social media posts for plumbers are short, local and useful: a tip, a before and after photo, a review or a reminder about emergency service. For example: "A cold snap is coming to [City]. Disconnect your garden hoses and let a faucet drip tonight. Pipe trouble? Call [Business] at [Phone]."
+> **Short answer:** The best social media posts for plumbers are short, local, and useful: a tip, a before and after photo, a review, or a reminder about emergency service. For example: "A cold snap is coming to [City]. Disconnect your garden hoses and let a faucet drip tonight. Pipe trouble? Call [Business] at [Phone]."
 
-Most plumbing companies know they should post more. Then the phone rings, the day fills up with service calls, and the Facebook page sits untouched for a month. When a homeowner finally checks it, the last post is from last winter.
+Social media posts help plumbers stay visible to local homeowners and show that the business is active. Posting often stops when service calls fill the day, and homeowners who check the page may find that the last post is from last winter.
 
-This guide is for owners and office managers at plumbing companies who want an active page without spending their evenings on it. Every post is short, written in plain words and easy to make your own.
+These templates are for owners and office managers at plumbing companies who want an active page without spending much time on it. Every post is short, written in plain language, and easy to customize.
 
-Inside you'll find 40 social media post templates in 8 groups. They cover emergency calls, drains, water heaters, winter pipe care, before-and-after jobs, reviews, tips and posts about your team and offers.
+The guide includes 40 social media post templates in 8 groups: emergency calls, drains, water heaters, winter pipe care, before-and-after jobs, reviews, tips, and posts about your team and offers. You'll also find a seasonal posting calendar and common mistakes to avoid.
 
 ## What Makes a Good Plumbing Social Media Post?
 
-- **Local first:** name your town, neighborhoods and service area. Homeowners want a plumber who's close.
-- **Real photos:** a phone photo of your tech, your truck or a finished job beats any stock image.
-- **Useful before salesy:** tips and warnings earn trust. People remember the plumber who saved them from a frozen pipe.
-- **Seasonal timing:** post about freezes before the cold snap and sump pumps before the spring rain.
-- **Your number, every time:** end emergency and service posts with your phone number or booking link.
-- **Short and clear:** most people read posts on a phone between other things. Two to five lines is plenty.
+- **Local details:** Name your town, neighborhoods, and service area. Homeowners want a plumber who's close.
+- **Real photos:** Use a phone photo of your tech, your truck, or a finished job. It works better than a stock image.
+- **Useful information:** Share tips and warnings, not only offers. Practical advice, such as how to prevent a frozen pipe, builds trust.
+- **Seasonal timing:** Post about freezes before the cold snap and sump pumps before the spring rain.
+- **Contact details:** End emergency and service posts with your phone number or booking link.
+- **Short and clear text:** Most people read posts on a phone, so keep them to two to five lines.
 
 ## 40 Social Media Post Templates for Plumbers
 
-Replace anything in square brackets. Add a photo to every post, even a simple one.
+Replace anything in square brackets. Add a photo to every post, even a basic one.
 
 ### Emergency and After-Hours Calls
 
-Pin one of these to the top of your page so people find your emergency number fast. It's safest to promise night calls only if someone will pick up, since a homeowner with water on the floor won't wait for voicemail. If that isn't always you, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-plumbers), from the team behind Morning Telos, can take the 2 a.m. call and book the visit.
+Pin one of these posts to the top of your page so people find your emergency number fast. Only promise night calls if someone will answer, since a homeowner with a leak won't wait for voicemail. If you can't always answer, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-plumbers), from the team behind Morning Telos, can take the 2 a.m. call and book the visit.
 
 [[TPL emergency]]
 
 ### Drains and Clogs
 
-Drain posts work all year. Pair them with a photo of what you pulled out of a pipe, if your followers can stomach it.
+Drain posts work all year. Pair them with a photo of the job, such as what you removed from the pipe.
 
 [[TPL drains]]
 
 ### Water Heaters
 
-Water heater posts do well in fall and winter, when people notice their hot water running out.
+Water heater posts do well in fall and winter, when people notice that their hot water runs out.
 
 [[TPL water_heaters]]
 
@@ -318,7 +318,7 @@ Schedule these before the first hard freeze in your area, then repost them befor
 
 ### Before and After Jobs
 
-Take the before photo first, before you touch anything. Shoot the after from the same spot.
+Take the before photo before you start work, and take the after photo from the same spot.
 
 [[TPL before_after]]
 
@@ -330,29 +330,29 @@ Always ask before you share a customer's name or photo. First names and a town a
 
 ### Plumbing Tips and Myths
 
-Tip posts get shared, which puts your name in front of your followers' friends and neighbors.
+Followers often share tip posts, which puts your name in front of their friends and neighbors.
 
 [[TPL tips]]
 
 ### Your Team, Trucks and Offers
 
-Show the people who will knock on the door. Use offers once or twice a month at most.
+Show the people who will visit the customer's home. Post offers once or twice a month at most.
 
 [[TPL team_offers]]
 
-## Who Drafts These Posts in Morning Telos
+## How Morning Telos Drafts Plumbing Posts
 
-In Morning Telos, social posts are the job of [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans a week of posts at a time, writes each one from what he knows about your plumbing business, and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. He also reports which posts do best.
+In Morning Telos, [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager, handles social posts. He plans a week of posts at a time, writes each one from what he knows about your plumbing business, and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X, and YouTube. He also reports which posts perform best.
 
-Morning Telos doesn't post to Google Business Profile, so you'd add those posts yourself. Theseus, the AI SEO specialist, does keyword research, which helps you use the words local homeowners search for, like "water heater repair in [City]."
+Morning Telos doesn't post to Google Business Profile, so you need to add those posts yourself. Theseus, the AI SEO specialist, does keyword research, which helps you use the words local homeowners search for, such as "water heater repair in [City]."
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-social.webp)
 
 [[MANUAL]]
 
-## A Year of Plumbing Posts
+## Seasonal Social Media Calendar for Plumbers
 
-Plumbing work follows the seasons. Plan your posts the same way.
+Plumbing demand changes with the seasons, so plan your posts around the work homeowners need each month.
 
 | When | What to post | Template group |
 |---|---|---|
@@ -363,19 +363,19 @@ Plumbing work follows the seasons. Plan your posts the same way.
 | November and December | Kitchen grease, holiday travel, year-end thanks | Drains and Clogs, Your Team and Offers |
 | All year | Emergency number, reviews, team posts | Emergency, Reviews, Your Team |
 
-Want help picking a scheduling tool? See this list of the [best social media tools for plumbers](/blog/best-social-media-tools-for-plumbers/). If you also run heating and cooling, these [social media tools for HVAC companies](/blog/best-social-media-tools-for-hvac-companies/) cover the same ground for that side of the business.
+To compare scheduling tools, see this list of the [best social media tools for plumbers](/blog/best-social-media-tools-for-plumbers/). If you also offer heating and cooling, these [social media tools for HVAC companies](/blog/best-social-media-tools-for-hvac-companies/) cover that side of the business.
 
-## Mistakes to Avoid
+## Social Media Mistakes Plumbers Should Avoid
 
 - **Going months without a post.** An old last post makes people wonder if you're still in business.
-- **Only posting ads.** Mix in tips, jobs and people. Offers work better when they're rare.
+- **Only posting ads.** Mix in tips, jobs, and people. Offers work better when you post them less often.
 - **No phone number.** Every emergency and service post should tell people how to reach you.
-- **Showing addresses.** Crop out house numbers, street signs and license plates in job photos.
-- **Ignoring comments and messages.** Someone asking "do you service [Town]?" is a lead. Reply the same day. If messages come in after hours, a chat tool can help; see this guide to the [best AI chatbots for plumbers](/blog/best-ai-chatbot-for-plumbers/).
-- **Posting winter tips in spring.** Timing matters. Plan seasonal posts a few weeks ahead.
+- **Showing addresses.** Crop out house numbers, street signs, and license plates in job photos.
+- **Ignoring comments and messages.** Someone asking "do you service [Town]?" is a lead. Reply the same day. If messages come in after hours, a chat tool can help. See this guide to the [best AI chatbots for plumbers](/blog/best-ai-chatbot-for-plumbers/).
+- **Posting winter tips in spring.** Plan seasonal posts a few weeks ahead so they're still relevant.
 
 [[OFFER]]
 
-## Keep Your Plumbing Page Busy All Year
+## Start Posting for Your Plumbing Business
 
-A steady page full of real jobs and helpful tips tells homeowners you're local and good at what you do. If posting keeps falling to the bottom of the list, let an AI teammate draft the week for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-plumbers) and see how it works for [home services](/solutions/home-services/) like plumbing.
+Regular posts about real jobs, with helpful tips, show homeowners that you're local and experienced. Start with one template from each group, add your own photos, and schedule them for the next few weeks. If you don't have time to write posts, Leo can plan and draft them for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-plumbers) and see how it works for [home services](/solutions/home-services/) such as plumbing.

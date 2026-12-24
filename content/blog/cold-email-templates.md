@@ -1,27 +1,27 @@
 ---
 title: "21+ Cold Email Templates (Copy & Paste)"
-description: "29 cold email templates for small businesses pitching other businesses, with follow-ups, a clear opt-out line and versions for agencies, clinics and shops."
+description: "Copy and paste 29 cold email templates for pitching other businesses, with follow-ups, a clear opt-out line, and versions for agencies, clinics, and shops."
 category: templates
 date: 2027-01-05
 image: /img/blog/cold-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
-  title: "Writing every note by hand?"
-  text: "A good cold email needs a real reason to write to each business, and the follow-ups add up fast. Midas can draft them, then reply and book the call when someone writes back."
+  title: "Need Help With Outreach and Follow-Ups?"
+  text: "Each cold email needs a specific reason for writing, plus several follow-ups. Midas, the AI sales rep in Morning Telos, can draft them, then reply and book the call when someone writes back."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Sales emails, drafted"
-  text: "Midas drafts notes to businesses you choose, replies when they write back, books the call and keeps your leads up to date."
+  title: "Get Your Sales Emails Written"
+  text: "Midas drafts emails to businesses you choose, replies when they write back, books the call, and keeps your leads up to date."
   points:
     - "Replies to new leads fast"
     - "Books calls on your calendar"
     - "Keeps your CRM up to date"
-    - "Gets to know your tone as you edit"
+    - "Learns your tone from your edits"
   cta: "Start your free trial"
-promo: "When a business writes back, speed matters. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts the reply and offers times from your calendar."
+promo: "When a business writes back, reply quickly. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep in Morning Telos, drafts the reply and offers times from your calendar."
 templates:
   first_touch:
     - title: "The short and direct intro"
@@ -471,33 +471,33 @@ templates:
         [Your name]
 faqs:
   - q: "Is cold email legal for small businesses?"
-    a: "In the US, yes, when you follow the CAN-SPAM Act. Use an honest subject line, include your mailing address, give a clear way to opt out and stop emailing anyone who asks. Canada, the UK and the EU have stricter rules, so check before you email businesses there."
+    a: "Yes, cold email is legal in the US when you follow the CAN-SPAM Act. Use an honest subject line, include your mailing address, give a clear way to opt out, and stop emailing anyone who asks. Canada, the UK, and the EU have stricter rules, so check them before you email businesses there."
   - q: "Can I buy an email list for cold outreach?"
-    a: "Don't. Bought lists are full of people who never heard of you and often have bad addresses. They hurt your sender reputation and can land your emails in spam. Pick each business yourself, based on a real reason your offer fits them."
+    a: "No, don't buy an email list. Bought lists contain people who have never heard of you, and they often include bad addresses. They hurt your sender reputation and can send your emails to spam. Pick each business yourself, based on a real reason your offer fits them."
   - q: "How many follow-ups should I send after a cold email?"
-    a: "Two to four follow-ups over about three weeks is plenty. Space them out, add something new each time and end with a short last note. Stop right away if someone asks you to."
+    a: "Two to four follow-ups over about three weeks is enough. Space them out, add something new each time, and end with a short last note. Stop right away if someone asks you to."
   - q: "How long should a cold email be?"
-    a: "Short enough to read on a phone in under 30 seconds. Aim for 50 to 125 words: who you are, why you're writing to this business, one idea and one small ask."
+    a: "A cold email should be short enough to read on a phone in under 30 seconds. Aim for 50 to 125 words that cover who you are, why you're writing to this business, one idea, and one small request."
   - q: "What's a good subject line for a cold email?"
-    a: "A plain one that tells the truth, like \"Cleaning for [Their business]'s office\" or \"Quick question about [Service].\" Avoid fake \"Re:\" or \"Fwd:\" lines on a first email. They break trust and can break the law."
+    a: "A good subject line is plain and accurate, like \"Cleaning for [Their business]'s office\" or \"Quick question about [Service].\" Avoid fake \"Re:\" or \"Fwd:\" lines on a first email. They damage trust and can break the law."
 ---
 
-> **Short answer:** A good cold email goes to a business your offer truly fits, explains why you picked them, makes one small ask and gives a clear way to opt out. For example: "Hi [Name], I'm [Your name] from [Business]. We clean offices in [Area] after hours. Could I stop by for a free quote? If not, reply 'no thanks' and I won't email again."
+> **Short answer:** A good cold email goes to a business that your offer fits, explains why you picked them, makes one small request, and gives a clear way to opt out. For example: "Hi [Name], I'm [Your name] from [Business]. We clean offices in [Area] after hours. Could I stop by for a free quote? If not, reply 'no thanks' and I won't email again."
 
-Cold email still works for small businesses that sell to other businesses. A cleaning company can win an office contract. A bakery can land a cafe. A physical therapist can team up with a gym. A web studio can find its next client down the street.
+Cold email is a direct way for small businesses to reach other businesses that could become customers or partners. A cleaning company can win an office contract, a bakery can supply a cafe, and a physical therapist can partner with a gym.
 
 It only works when you write to the right people. Every template here is for business-to-business outreach, sent one at a time to businesses you picked for a reason. Never use bought consumer lists, and always give people an easy way to say no.
 
-Inside you'll find 29 templates: first emails for home services, agencies, clinics, salons and shops, plus follow-ups, replies and a polite last note.
+This guide has 29 templates. They include first emails for home services, agencies, clinics, salons, and shops, plus follow-ups, replies, and a polite last note.
 
 ## What Makes a Good Cold Email?
 
-- **The right fit:** only email businesses that need what you sell. If you can't name a reason, don't send.
-- **A real reason:** mention something specific about their business, like their location, a recent change or a gap you spotted.
-- **One small ask:** a short call, a free quote or a sample. Never ask for a big decision in the first email.
-- **An honest subject line:** say what the email is about. No fake "Re:" on a first message.
-- **An easy way out:** every email tells people how to opt out, and you honor it right away.
-- **Your real details:** your name, business and mailing address at the bottom.
+- **The right fit:** Only email businesses that need what you sell. If you can't name a reason, don't send the email.
+- **A specific reason:** Mention something about their business, like their location, a recent change, or a gap you noticed.
+- **One small request:** Ask for a short call, a free quote, or a sample. Don't ask for a big decision in the first email.
+- **An honest subject line:** Say what the email is about. Don't use a fake "Re:" on a first message.
+- **An easy opt-out:** Tell people how to opt out in every email, and act on it right away.
+- **Your real details:** Include your name, business, and mailing address at the bottom.
 
 ## 29 Cold Email Templates
 
@@ -509,19 +509,19 @@ Fill in the brackets with your own details. [Their business] is the business you
 
 ### Home services pitching commercial clients
 
-Offices, property managers, HOAs and restaurants all buy home services. These templates fit cleaners, HVAC companies, landscapers and plumbers.
+Offices, property managers, HOAs, and restaurants all buy home services. These templates suit cleaners, HVAC companies, landscapers, and plumbers.
 
 [[TPL home_services]]
 
 ### Agencies and freelancers pitching local businesses
 
-Lead with something you noticed. If you sell SEO, a site audit tool helps you research before you write. The [Ahrefs alternatives](/blog/ahrefs-alternatives/) guide covers several options.
+Start with something you noticed about the business. If you sell SEO, a site audit tool helps you research before you write. Our [Ahrefs alternatives](/blog/ahrefs-alternatives/) guide covers several options.
 
 [[TPL agency]]
 
 ### Clinics reaching referral partners
 
-Clinics should write to other businesses, like gyms and employers, never to patients they don't know. Keep health details out of every email.
+Clinics should write to other businesses, like gyms and employers, and never to patients they don't know. Keep health details out of every email.
 
 [[TPL clinic]]
 
@@ -537,7 +537,7 @@ Clinics should write to other businesses, like gyms and employers, never to pati
 
 ### Follow-ups when there's no reply
 
-Busy owners miss emails, so a follow-up often gets the reply. Space them out and add something new each time.
+Busy owners miss emails, so a follow-up often gets the reply. Space follow-ups out and add something new each time.
 
 [[TPL follow_up]]
 
@@ -547,7 +547,7 @@ Busy owners miss emails, so a follow-up often gets the reply. Space them out and
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-In Morning Telos, sales emails go through [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. You can ask him to draft a note to a business you chose. When they write back, he replies, books the call on your calendar and keeps your leads list or CRM current.
+In Morning Telos, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, handles sales emails. You can ask Midas to draft an email to a business you chose. When they write back, Midas replies, books the call on your calendar, and keeps your leads list or CRM up to date.
 
 [[MANUAL]]
 
@@ -555,38 +555,38 @@ In Morning Telos, sales emails go through [Midas](/ai-employees/ai-sales-rep/), 
 
 | Step | When | What to send |
 |---|---|---|
-| First email | Day 1 | Who you are, why them, one small ask, opt-out line |
-| Follow-up 1 | Day 4 | A short bump with the same ask |
+| First email | Day 1 | Who you are, why them, one small request, opt-out line |
+| Follow-up 1 | Day 4 | A short reminder with the same request |
 | Follow-up 2 | Day 9 | A useful tip they can use either way |
 | Follow-up 3 | Day 15 | A short result from a similar business |
 | Last note | Day 22 | Say this is your last email, then stop |
 | Opt-out reply | Same day | Confirm you removed them, and never email again |
 
-Send during their working hours, from your own inbox, a few at a time. Big blasts from a new address are more likely to land in spam.
+Send during their working hours, from your own inbox, a few at a time. Large sends from a new address are more likely to go to spam.
 
-Dates like these are easy to lose track of once a few people on your team are writing. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=cold-email-templates), from the team behind Morning Telos, is a CRM for B2B sales teams that updates itself from your email and calls, so everyone can see who has already heard from you.
+These dates are hard to track when several people on your team send emails. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=cold-email-templates), from the team behind Morning Telos, is a CRM for B2B sales teams that updates itself from your email and calls, so everyone can see who has already heard from you.
 
 ## Cold Email Rules to Follow
 
-In the US, commercial email falls under the CAN-SPAM Act. These are the basics:
+In the US, commercial email falls under the CAN-SPAM Act. These are the basic requirements:
 
-- **Tell the truth in the subject and "From" lines.** No tricks.
+- **Tell the truth in the subject and "From" lines.** Don't mislead people about who you are or what the email covers.
 - **Include your physical mailing address** in every email.
 - **Give a clear way to opt out**, like "reply 'no thanks'" or an unsubscribe link.
-- **Honor opt-outs fast.** The law allows up to 10 business days, but same day is better.
-- **Check other countries' rules.** Canada, the UK and the EU are stricter, and some require consent before you email.
+- **Act on opt-outs quickly.** The law allows up to 10 business days, but same day is better.
+- **Check other countries' rules.** Canada, the UK, and the EU are stricter, and some require consent before you email.
 
-## Mistakes to Avoid
+## Cold Email Mistakes to Avoid
 
-- **Buying a list.** Pick each business yourself. Bought lists, and any list of consumers, don't belong in cold outreach.
-- **Writing about yourself for five paragraphs.** Talk about their business first.
-- **Sending the same email to everyone.** One line that shows you looked them up makes a big difference.
-- **Asking for an hour-long meeting.** Ask for 15 minutes, a quote or a sample.
-- **Following up forever.** Four or five emails in total is the limit. Then stop.
-- **Skipping your online presence.** Prospects will check you out. A clear About page helps, and these about us page templates can get you started.
+- **Buying a list.** Pick each business yourself. Don't use bought lists, or any list of consumers, for cold outreach.
+- **Writing about yourself for five paragraphs.** Write about their business first.
+- **Sending the same email to everyone.** One line that shows you researched the business makes a big difference.
+- **Asking for an hour-long meeting.** Ask for 15 minutes, a quote, or a sample instead.
+- **Following up too many times.** Send four or five emails in total, then stop.
+- **Neglecting your website.** Prospects will look you up, and a clear About page helps them see who you are.
 
 [[OFFER]]
 
-## Win More Business Customers
+## Reply Quickly When a Prospect Answers
 
-Cold email works best when every reply gets a fast, friendly answer. If you'd like help with replies, follow-ups and booking calls, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=cold-email-templates). You can also see how it works for [home service businesses](/solutions/home-services/).
+Cold email works best when every reply gets a quick, helpful answer. Pick one template, choose a few businesses that fit your offer, and send the emails from your own inbox. If you'd like help with replies, follow-ups, and booking calls, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=cold-email-templates). You can also see how it works for [home service businesses](/solutions/home-services/).
