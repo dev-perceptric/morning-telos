@@ -500,7 +500,7 @@ Sendible is a social media tool for agencies that includes unlimited users on ev
 
 This guide compares 15 Sendible alternatives for agencies, freelancers, franchises, and small businesses. For each one, you'll see how it charges for clients, users, and accounts.
 
-You'll also find the cost of the same five clients in ten of these tools, advice on white label, and steps for moving clients from Sendible.
+You'll also find the cost of the same five clients in ten tools, including Sendible, advice on white label, and steps for moving clients from Sendible.
 
 ## What Is a Sendible Alternative?
 
