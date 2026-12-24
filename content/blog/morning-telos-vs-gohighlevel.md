@@ -70,7 +70,7 @@ GoHighLevel includes several features that Morning Telos doesn't have. If two or
 
 - Sending and receiving text messages, including an automatic text after a missed call
 - Making and taking phone calls inside the platform
-- Building landing pages, funnels and websites
+- Building landing pages, funnels, and websites
 - Taking payments, sending invoices, and selling courses
 - Rebranding the software and selling it to your own clients
 

@@ -23,7 +23,7 @@ offer:
   text: "Teach Irene your policies once, and she drafts replies to customer emails in your inbox or help desk."
   points:
     - "No flows to design"
-    - "Gmail, Outlook, Zendesk or Help Scout"
+    - "Gmail, Outlook, Zendesk, or Help Scout"
     - "Archon connects your other apps"
     - "14-day free trial, no card"
   cta: "Start your free trial"

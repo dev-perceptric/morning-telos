@@ -444,7 +444,7 @@ entries:
 
       **Pros**
 
-      - WhatsApp, email and calls in one inbox
+      - WhatsApp, email, and calls in one inbox
       - Fedda answers questions and recommends products
       - Yearly conversation pool covers busy months
       - European-owned company

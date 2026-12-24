@@ -1,6 +1,6 @@
 ---
 title: "25+ TikTok Script Templates (Copy & Paste)"
-description: "Fill-in-the-blank TikTok script templates for small businesses, with the hook, the shots, the words to say and the on-screen text written out for each one."
+description: "Fill-in-the-blank TikTok script templates for small businesses, with the hook, the shots, the words to say, and the on-screen text written out for each one."
 category: templates
 date: 2027-01-11
 image: /img/blog/tiktok-script-templates.webp

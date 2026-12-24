@@ -45,7 +45,7 @@ It also covers where Morning Telos fits if you want AI employees to do the follo
 | Best for | Marketing agencies and growth-focused small businesses | Local service businesses |
 | Starting price | [$97/month](https://www.gohighlevel.com/pricing) (Starter) | [$99/month](https://www.thryv.com/pricing/), or $85/month billed annually (Starter) |
 | Free plan or trial | No free plan; 14-day free trial on any plan | No free plan; 30-day free trial, no card |
-| CRM and inbox | CRM with unlimited contacts and users, unified conversations inbox | CRM, shared inbox and client portal |
+| CRM and inbox | CRM with unlimited contacts and users, unified conversations inbox | CRM, shared inbox, and client portal |
 | Texting and calls | Two-way SMS, missed call text-back, Voice AI | Lead tracking and shared inbox |
 | Payments | Payments, invoicing, courses, and communities | ThryvPay, estimates, invoices, and consumer financing |
 | Listings and reviews | Reviews and reputation management | Listings, review management, and Google Business Profile help |
