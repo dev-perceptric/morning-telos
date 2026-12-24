@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-handyman)
       - Pro: $149/month
-    best_for: "Handymen who want review requests, quote follow-ups and customer emails drafted for them."
+    best_for: "Handymen who want review requests, quote follow-ups, and customer emails drafted for them."
 
   - name: "NiceJob"
     url: "https://get.nicejob.com/"

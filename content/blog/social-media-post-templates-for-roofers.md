@@ -1,27 +1,27 @@
 ---
 title: "50+ Social Media Post Templates for Roofers (Copy & Paste)"
-description: "Copy-and-paste social media posts for roofers: tear-offs, storm and hail tips, leaks, shingle and metal options, insurance questions, crew, reviews and hiring."
+description: "Copy and paste 53 social media posts for roofers: tear-offs, storm and hail tips, leaks, shingle and metal options, insurance, crew, reviews, and hiring."
 category: templates
 date: 2027-01-06
 image: /img/blog/social-media-post-templates-for-roofers.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
-  title: "Photos stuck on the crew's phones?"
-  text: "Most roofers have months of good job photos and no time to write the captions. Send Leo the photos with a line about each roof, and he drafts the week's posts."
+  title: "Need Captions for Your Job Photos?"
+  text: "Many roofers have months of job photos and no time to write the captions. Send Leo the photos with a line about each roof, and Leo drafts the week's posts."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Roofing posts drafted from your job photos"
-  text: "Leo plans your week, writes each caption in your voice and schedules it to Facebook, Instagram and the other networks you connect."
+  title: "Roofing Posts Written From Your Job Photos"
+  text: "Leo plans your week, writes each caption in your voice, and schedules it to Facebook, Instagram, and the other networks you connect."
   points:
-    - "A week of roofing posts at a time"
-    - "Captions built around your real jobs"
-    - "A Monday report on what worked"
+    - "A week of roofing posts planned at a time"
+    - "Captions based on your real jobs"
+    - "A report every Monday on what worked"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "On a roof all day? [Leo](/ai-employees/ai-social-media-manager/), the social media teammate at Morning Telos, turns your job notes and photos into a week of drafts."
+promo: "No time to write captions? [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in Morning Telos, turns your job notes and photos into a week of drafts."
 templates:
   tearoff:
     - title: "Classic before and after"
@@ -346,74 +346,74 @@ templates:
         We're still here all winter for leaks and inspections: [Phone]. See you in spring, [City].
 faqs:
   - q: "What should a roofing company post on social media?"
-    a: "Post the work itself: tear-offs, new flashing, finished roofs and cleanups. Mix in ground-level tips for checking storm damage, short answers to price and insurance questions, and posts about your crew. Most homeowners don't hire a roofer often, so clear proof and plain answers help them feel sure about you."
+    a: "A roofing company should post its own work: tear-offs, new flashing, finished roofs, and cleanups. Add ground-level tips for checking storm damage, short answers to price and insurance questions, and posts about your crew. Most homeowners don't hire a roofer often, so clear proof and plain answers help them trust your company."
   - q: "How often should roofers post?"
-    a: "Two or three posts a week is a good pace for most roofing companies, and one finished roof can fill that week. After a big storm, post daily for a few days, since people are looking for updates and answers. In the slow months, one solid post a week keeps the page looking alive."
+    a: "Two or three posts a week is a good pace for most roofing companies, and one finished roof can provide that week's posts. After a big storm, post daily for a few days, since people are looking for updates and answers. In slow months, one useful post a week keeps the page active."
   - q: "Can I post a photo of a customer's roof?"
-    a: "Ask first and get a yes in writing, even if it's a quick reply to a text or email. Then crop out the house number, license plates and anyone's face. Naming the neighborhood instead of the street address still shows you work nearby and keeps the homeowner's privacy safe."
+    a: "Yes, if you ask first and get permission in writing, even as a quick reply to a text or email. Then crop out the house number, license plates, and anyone's face. Name the neighborhood instead of the street address, which shows you work nearby and protects the homeowner's privacy."
   - q: "What should roofers avoid saying after a storm?"
-    a: "Stay away from scare lines, promises that insurance will pay for the roof, and offers to cover the deductible. Coverage is the insurer's decision, and rules about deductibles vary by state. Share what to look for from the ground, how your waiting list works and how to reach you in an emergency."
+    a: "Avoid scare tactics, promises that insurance will pay for the roof, and offers to cover the deductible. Coverage is the insurer's decision, and rules about deductibles vary by state. Share what to look for from the ground, how your waiting list works, and how to reach you in an emergency."
   - q: "Can AI write posts for a roofing company?"
-    a: "Yes. Leo, the social media teammate in Morning Telos, plans the week and drafts each caption from your job notes, photos and service area. You can edit a draft or skip it, and he learns your style from the ones you keep."
+    a: "Yes. Leo, the AI social media manager in Morning Telos, plans the week and drafts each caption from your job notes, photos, and service area. You can edit or skip a draft, and Leo learns your style from the ones you keep."
 sources:
   - title: "OSHA fall protection rule, 29 CFR 1926.501"
     url: "https://www.law.cornell.edu/cfr/text/29/1926.501"
 ---
-> **Short answer:** The best social media posts for roofers show one real roof and say one useful thing about it. For example: "When we pulled the shingles off this [City] home, two sheets of decking were soft from a slow leak. We replaced them before the new roof went on. It's why we check every board."
+> **Short answer:** The best social media posts for roofers show one real roof and make one useful point about it. For example: "When we pulled the shingles off this [City] home, two sheets of decking were soft from a slow leak. We replaced them before the new roof went on. It's why we check every board."
 
-Your best marketing is probably sitting in a crew lead's camera roll right now. The tear-off shots are there, and so are the new valleys and the clean driveway at the end of the day. What's missing is someone with ten minutes to write the caption.
+Social media posts help roofing companies show their work to homeowners who rarely hire a roofer. Most crews already take the photos, including tear-offs, new valleys, and clean driveways. Writing the captions is the part that often doesn't get done.
 
-These templates take care of that part. You'll find 53 posts in 9 groups, written for the way roofing really goes: a rush after hail, rain days, homeowners who are nervous about price and long stretches when nobody thinks about their roof at all.
+This guide has 53 templates in 9 groups, written for common roofing situations. They cover the rush after hail, rain days, questions about price, and slow periods when few homeowners are thinking about their roof.
 
-Pick one, fill in the brackets and add a photo from the job. If you only have time for one this week, start with "What we found under the shingles," because it shows homeowners something they'd never see on their own.
+Pick one, fill in the brackets, and add a photo from the job. If you only have time for one this week, start with "What we found under the shingles," because it shows homeowners something they don't normally see.
 
 ## What Makes a Good Roofing Post?
 
-- **A roof people can place.** Name the neighborhood or subdivision, so readers think "that's near me." Leave out the house number to protect the homeowner.
-- **One idea.** A post about flashing should stay on flashing. That gives you something left to say next week.
-- **Words a homeowner knows.** Terms like "decking" and "drip edge" are fine if you explain them in the same sentence.
-- **A calm voice after a storm.** People are already worried, so a helpful checklist earns more trust than a warning.
-- **A way to reach you.** Add your number to storm and leak posts, since those readers may need help tonight.
+- **A specific location:** Name the neighborhood or subdivision, so readers know you work near them. Leave out the house number to protect the homeowner.
+- **One idea:** Cover one topic per post. If a post is about flashing, save other topics for next week.
+- **Words a homeowner knows:** Terms like "decking" and "drip edge" are fine if you explain them in the same sentence.
+- **A calm tone after a storm:** People are already worried, so a helpful checklist earns more trust than a warning.
+- **Contact details:** Add your number to storm and leak posts, since those readers may need help right away.
 
 ## 53 Social Media Post Templates for Roofers
 
-Most of these work on Facebook, Instagram and Nextdoor without changes. For short video, read the caption out loud while you film the roof.
+Most of these work on Facebook, Instagram, and Nextdoor without changes. For short video, read the caption out loud while you film the roof.
 
 ### Tear-Offs and Finished Roofs
 
-These are your bread and butter. Shoot the "before" from the same spot you'll use for the "after," and the pair will look much better side by side.
+Finished jobs are the main content for most roofing pages. Take the "before" photo from the same spot you'll use for the "after," so the pair is easy to compare.
 
 [[TPL tearoff]]
 
-### Hail, Wind and Storm Damage
+### Hail, Wind, and Storm Damage
 
-Save two or three of these as drafts now, because the day after a storm is the hardest day of the year to write anything.
+Save two or three of these as drafts now, because you won't have much time to write the day after a storm.
 
 [[TPL storm]]
 
-### Leaks, Ice and Roof Care
+### Leaks, Ice, and Roof Care
 
-Care tips give you something to say in the months when you have fewer jobs to show.
+Care tips give you something to post in the months when you have fewer jobs to show.
 
 [[TPL care]]
 
-### Shingles, Metal and How Roofs Work
+### Shingles, Metal, and How Roofs Work
 
-Homeowners spend a lot of money on something they know very little about. A short, plain explanation helps them feel ready to ask for a quote.
+Homeowners spend a lot of money on a roof and often know little about it. A short, plain explanation helps them feel ready to ask for a quote.
 
 [[TPL materials]]
 
 [[PROMO]]
 
-### Prices, Permits and Insurance Questions
+### Prices, Permits, and Insurance Questions
 
-You probably answer these on every estimate visit, so it makes sense to answer them once in public too.
+You probably answer these questions on every estimate visit. Posting the answers lets homeowners read them before they call.
 
 [[TPL money]]
 
 ### Posts for the Neighbors
 
-Roofing is loud, and the whole street knows you're there. A friendly heads-up turns that into good will, and often into another inspection.
+Roofing is loud, so neighbors notice when you're on the street. A friendly notice builds goodwill and can lead to another inspection.
 
 [[TPL neighbors]]
 
@@ -423,52 +423,52 @@ Roofing is loud, and the whole street knows you're there. A friendly heads-up tu
 
 ### Reviews and Roofs That Lasted
 
-Use the customer's exact words when you quote a review, and trim it instead of rewording it.
+Use the customer's exact words when you quote a review. Shorten it if you need to, but don't reword it.
 
 [[TPL proof]]
 
-### Hiring, Referrals and the End of the Season
+### Hiring, Referrals, and the End of the Season
 
 [[TPL hiring]]
 
 [[MANUAL]]
 
-## One Roof, a Full Week of Posts
+## How to Get a Week of Posts From One Roof
 
-You don't need a new job for every post. A single replacement can cover the week if someone takes a photo at each stage. Try giving this list to your crew lead.
+You don't need a new job for every post. A single replacement can cover the week if someone takes a photo at each stage. Share this list with your crew lead.
 
 | Job stage | Photo to take | Post it becomes |
 |---|---|---|
 | Before the tear-off | The whole front of the house from across the street | We'll be on your street |
-| Shingles off | Bad decking, old flashing or extra layers, up close | What we found under the shingles |
-| Halfway | Underlayment, ice barrier and drip edge | What's under the shingles |
+| Shingles off | Bad decking, old flashing, or extra layers, up close | What we found under the shingles |
+| Halfway | Underlayment, ice barrier, and drip edge | What's under the shingles |
 | Ridge cap on | Same angle as the first photo | Classic before and after |
 | Cleanup | Magnet roller on the lawn, then the empty driveway | Cleanup photo |
 | A week or two later | A screenshot of the customer's review | Review with the roof |
 
-One more thing to check before you post a crew photo is the safety gear. Federal rules generally call for [fall protection at 6 feet or more above a lower level](https://www.law.cornell.edu/cfr/text/29/1926.501), and homeowners do notice when a worker near the edge isn't clipped in.
+Check the safety gear before you post a crew photo. Federal rules generally call for [fall protection at 6 feet or more above a lower level](https://www.law.cornell.edu/cfr/text/29/1926.501), and homeowners do notice when a worker near the edge isn't clipped in.
 
-## Getting the Posts Out the Door
+## How to Schedule Your Roofing Posts
 
-Writing is one half of the job, and remembering to post is the other. In Morning Telos, Leo handles both. Tell him which roofs you finished, add the photos, and he plans the week, writes the captions and schedules them. Theseus, who covers search, can tell him what homeowners near you are typing into Google, so your care tips match real questions.
+In Morning Telos, Leo handles both writing and scheduling. Tell Leo which roofs you finished, add the photos, and Leo plans the week, writes the captions, and schedules them. Theseus, the AI employee for SEO, can find what homeowners near you search for on Google, so your care tips match real questions.
 
 ![Leo's page in Morning Telos with next week's posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-If you'd rather write your own posts and want one place to schedule them, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-roofers), from the team behind Morning Telos, sends a post to up to 14 networks from one calendar. Comments land in one inbox too, which helps after a storm when questions come in on several pages at once. Plans [start at $15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-roofers) after a 14-day free trial.
+If you prefer to write your own posts and want one place to schedule them, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-roofers), from the team behind Morning Telos, sends a post to up to 14 networks from one calendar. Comments arrive in one inbox too, which helps after a storm when questions come in on several pages at once. Plans [start at $15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-roofers) after a 14-day free trial.
 
 ![Capybaroar homepage](/img/blog/shots/capybaroar.webp)
 
-Still choosing a tool? Our guide to the [best social media tools for roofers](/blog/best-social-media-tools-for-roofers/) compares the main ones. For your Google listing, these [Google Business Profile post templates](/blog/google-business-profile-post-templates/) are written to fit that format.
+To compare more tools, see our guide to the [best social media tools for roofers](/blog/best-social-media-tools-for-roofers/). For your Google listing, use these [Google Business Profile post templates](/blog/google-business-profile-post-templates/), which are written for that format.
 
-## Small Slips That Cost Roofers Trust
+## Social Media Mistakes Roofers Should Avoid
 
-- **Stock photos of someone else's roof.** Homeowners can often tell, and a slightly crooked phone photo of your own work does more for you.
-- **A storm post that never gets an update.** If you say you're taking calls, tell people two days later how the list is moving, so nobody feels forgotten.
-- **Too many "free inspection" posts in a row.** Try to put three or four useful posts between offers, so the offer still stands out.
-- **Comments left hanging.** Someone asking "do you do metal?" under a photo is close to being a lead. A reply the same day keeps the conversation going.
+- **Using stock photos of someone else's roof.** Homeowners can often tell. A phone photo of your own work builds more trust.
+- **Not updating a storm post.** If you say you're taking calls, tell people two days later how the waiting list is moving.
+- **Posting too many "free inspection" offers in a row.** Publish three or four useful posts between offers, so the offer still stands out.
+- **Leaving comments unanswered.** Someone who asks "do you do metal?" under a photo is close to being a lead. Reply the same day.
 
 [[OFFER]]
 
-## Your Next Post Is Already on Your Phone
+## Start With Last Week's Best Roof
 
-Open your camera roll, find last week's best roof and match it to a template above. It should take about five minutes, and your page will look like the busy, local company you are. When you'd like a hand keeping it going, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-roofers) or see how the whole team supports [roofers and other home service companies](/solutions/home-services/).
+Find a photo of last week's best roof and match it to a template above. It should take about five minutes. If you'd like help posting every week, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-roofers) or see how it supports [roofers and other home service companies](/solutions/home-services/).

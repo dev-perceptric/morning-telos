@@ -8,7 +8,7 @@ image_alt: "Statue of Midas beside screenshots of Birdeye"
 team: [midas, irene]
 faqs:
   - q: "How much does Birdeye cost?"
-    a: "Birdeye quotes each business its own price, charged per location per month. You enter a business email on the pricing page to see yours. The total depends on how many locations you have, which AI coworkers you choose and any add-ons. To judge a quote, compare it with Reputation, which publishes a starting price of $80/month per location."
+    a: "Birdeye quotes each business its own price, charged per location per month. You enter a business email on the pricing page to see yours. The total depends on how many locations you have, which AI coworkers you choose, and any add-ons. To judge a quote, compare it with Reputation, which publishes a starting price of $80/month per location."
   - q: "Is Birdeye free?"
     a: "No, Birdeye is a paid platform with no free plan. You can watch a demo before you buy, and you can call Myna, its AI phone agent, to hear how it sounds. If you'd like to test a review tool with your own customers first, NiceJob, GatherUp, and Cloutly each offer a 14-day free trial."
   - q: "Which Birdeye plan is best?"
@@ -96,7 +96,7 @@ Two of these terms can cost you the most: the notice period and the renewal fee.
 
 ### The 90-Day Notice
 
-The 90-day notice period is easy to miss. For example, a one-year contract that starts on March 1, 2027. It renews on March 1, 2028, so your written notice needs to arrive by December 2, 2027. That date falls in the holiday season.
+The 90-day notice period is easy to miss. As an example, your one-year contract starts on March 1, 2027. It renews on March 1, 2028, so your written notice needs to arrive by December 2, 2027. That date falls in the holiday season.
 
 Set a calendar reminder for four months before the renewal date. That gives you a month to check your results and get other quotes before the deadline.
 

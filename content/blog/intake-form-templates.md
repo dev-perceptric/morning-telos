@@ -1,27 +1,27 @@
 ---
 title: "25+ Intake Form Templates (Copy & Paste)"
-description: "Copy-and-paste intake form templates with ready questions for clinics, law firms, tax pros, salons, home services, creatives and pet care, plus reminders."
+description: "Copy-and-paste intake form templates for clinics, law firms, tax pros, salons, home services, creatives, and pet care, with sample questions and reminders."
 category: templates
 date: 2027-01-16
 image: /img/blog/intake-form-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
-  title: "Chasing people for their forms?"
-  text: "Checking who has filled theirs out, nudging the rest and matching answers to the right appointment can take up a whole morning. Cleo follows up on form replies in your inbox and drafts each message."
+  title: "Follow Up on Missing Intake Forms"
+  text: "Checking who has completed a form, reminding everyone else, and matching answers to the right appointment can take hours. Cleo follows up on form replies in your inbox and drafts each message."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "From form reply to booked visit"
-  text: "When a finished form lands in your inbox, Cleo reads it, finds an open time and drafts the reply."
+  title: "AI Scheduling for New Clients"
+  text: "When a completed form reaches your inbox, Cleo reads it, finds an open time, and drafts the reply."
   points:
     - "Follow-ups on form replies by email"
-    - "Open times from your real calendar"
+    - "Open times from your calendar"
     - "Prep notes for the week ahead"
-    - "Works beside the form tool you have"
+    - "Works with your current form tool"
   cta: "Start your free trial"
-promo: "A finished form only helps if someone acts on it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) spots the form reply in your inbox and drafts a message offering a time that's open."
+promo: "In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds intake form replies in your inbox and drafts a message offering an open time."
 templates:
   short:
     - title: "Two-minute intake (any business)"
@@ -487,37 +487,37 @@ templates:
         Hi [Name], it's [Business]. We don't have your intake form yet for [Day] at [Time]. It takes about 5 minutes: [Link]. Prefer paper? Come 10 minutes early and we'll have one ready.
 faqs:
   - q: "What should an intake form include?"
-    a: "Start with a name, the best way to reach the person and why they're coming in. Then add the few questions that would change how you prepare, such as allergies for a massage or a court date for a law firm. Finish with any consent line you need."
+    a: "An intake form should include a name, the best way to reach the person, and the reason for the visit. Then add the few questions that would change how you prepare, such as allergies for a massage or a court date for a law firm. Finish with any consent line you need."
   - q: "How long should an intake form be?"
-    a: "For most service businesses, 8 to 10 questions is plenty. Health, legal and tax forms often run longer because the details matter. If yours takes more than about 10 minutes, try splitting it, with the basics now and the rest after the first visit."
+    a: "For most service businesses, 8 to 10 questions are enough. Health, legal, and tax forms often run longer because the details matter. If yours takes more than about 10 minutes, split it, with the basics now and the rest after the first visit."
   - q: "What is the difference between an intake form and a contact form?"
-    a: "A contact form helps a stranger start a conversation, so it asks for very little. An intake form comes after someone has booked or asked to book. It collects what you need to prepare for them, so people are more willing to answer extra questions."
+    a: "A contact form helps a new visitor start a conversation, so it asks for very little. An intake form comes after someone has booked or asked to book. It collects what you need to prepare for the visit, so people are more willing to answer extra questions."
   - q: "Can I make an intake form for free?"
-    a: "Yes. Google Forms is free with a personal Google account and handles most of the templates here. One thing to know is that people have to sign in to Google to upload a file, so ask for photos by email if your clients may not have an account."
+    a: "Yes. Google Forms is free with a personal Google account and handles most of the templates here. However, people have to sign in to Google to upload a file, so ask for photos by email if your clients may not have an account."
   - q: "Can AI help me follow up on intake forms?"
-    a: "It can take care of the back-and-forth. When a form reply reaches your inbox, Cleo in Morning Telos drafts the follow-up and offers a time that's open on your calendar. Your form stays in whatever tool you use now."
+    a: "Yes. When a form reply reaches your inbox, Cleo in Morning Telos drafts the follow-up and offers a time that's open on your calendar. Your form stays in whatever tool you use now."
 ---
 
-> **Short answer:** A good intake form asks for a name, contact details, the reason for the visit and the handful of facts that change how you prepare, such as allergies or deadlines. For most businesses that's 8 to 10 questions. A simple one looks like this: "Name. Best phone or email. What can we help you with? When do you need it? Anything we should know before we meet?"
+> **Short answer:** A good intake form asks for a name, contact details, the reason for the visit, and the few facts that change how you prepare, such as allergies or deadlines. For most businesses, that's 8 to 10 questions. A simple one looks like this: "Name. Best phone or email. What can we help you with? When do you need it? Anything we should know before we meet?"
 
-The first ten minutes with a new client often go to things they could have told you from their couch. An intake form moves those questions to before the visit, so you walk in already knowing about the bad knee, or the dog that hates strangers.
+An intake form collects the information you need from a client before the first visit. Without one, you spend the first ten minutes of the appointment on questions the client could have answered in advance, such as an old injury or a pet's behavior with strangers.
 
-Below are 32 intake form templates you can copy into any form tool, a document or a printed sheet. They're grouped by type of business, and each question is there because someone in that line of work acts on the answer. The last group has the messages that get people to fill the form out.
+This guide includes 32 intake form templates you can copy into any form tool, a document, or a printed sheet. They're grouped by type of business, and each question collects something you can act on. The last group includes the messages that ask people to fill out the form.
 
-One quick note on names. If you only want website visitors to say hello, you need a shorter contact form. If the person has already signed and you're setting up their account, that's client onboarding. Intake sits between the two, once someone wants an appointment and you need to get ready.
+You'll also find where to host your form, what to leave off it, and when to send it. An intake form is for people who want an appointment. If you only want website visitors to get in touch, use a shorter contact form. If the client has already signed and you're setting up their account, use a client onboarding form.
 
 ## What Makes a Good Intake Form?
 
-- **Every question earns its place:** Ask yourself what you'd do differently if the answer were yes. If nothing would change, you can leave it out or save it for later.
-- **Easy things first:** Names and tick boxes at the top help people get going before the questions that take thought.
-- **Their words, their way:** Clients say "my back went out," so ask "Where does it hurt?" and translate it to your own terms afterward.
-- **A clear time estimate:** "About 5 minutes" at the top is a small courtesy, and it keeps people from putting it off.
-- **Choices where you can:** Tapping "This week" on a phone is far easier than typing it. Save open boxes for the one or two answers you want in full sentences.
-- **An honest reason for personal questions:** A short note such as "so we can check for conflicts" helps people feel safe answering.
+- **Only useful questions:** Ask what you'd do differently based on the answer. If nothing would change, leave the question out or save it for later.
+- **Easy questions first:** Put names and checkboxes at the top, before the questions that take more thought.
+- **Plain language:** Clients say "my back went out," so ask "Where does it hurt?" and translate the answer to your own terms afterward.
+- **A time estimate:** Add "About 5 minutes" at the top, so people are less likely to put it off.
+- **Multiple choice where possible:** Tapping "This week" on a phone is easier than typing it. Use open text boxes only for the one or two answers you want in full sentences.
+- **A reason for personal questions:** A short note such as "so we can check for conflicts" makes people more comfortable answering.
 
 ## 32 Intake Form Templates
 
-A star (*) marks the questions people should have to answer. Try to keep those few, because every required box is a place someone can give up. Replace the [brackets] and cut any line that doesn't fit your business.
+A star (*) marks the questions people should have to answer. Keep the number of required questions low, because each one gives people a reason to stop. Replace the [brackets] and delete any line that doesn't fit your business.
 
 ### Short Forms for Any Business
 
@@ -525,13 +525,13 @@ A star (*) marks the questions people should have to answer. Try to keep those f
 
 ### Health and Wellness
 
-Health questions deserve extra care, so please read the section on what to leave off before you put one of these online. It's also wise to have your clinician look over the wording.
+Health questions need extra care, so read the section on what to leave off before you put one of these online. Have your clinician review the wording as well.
 
 [[TPL health]]
 
-### Law, Tax and Bookkeeping
+### Law, Tax, and Bookkeeping
 
-Dates matter most here. A missed deadline is hard to undo, so each legal form asks about them directly.
+Dates matter most for these forms. A missed deadline is hard to fix, so each legal form asks about them directly.
 
 [[TPL legalmoney]]
 
@@ -543,7 +543,7 @@ Dates matter most here. A missed deadline is hard to undo, so each legal form as
 
 ### Home Services
 
-Photos save trips. When a customer sends a picture of the water heater label, your tech can load the right part before leaving the shop.
+Photos can prevent a second trip. When a customer sends a picture of the water heater label, your tech can load the right part before leaving the shop.
 
 [[TPL home]]
 
@@ -555,78 +555,78 @@ Photos save trips. When a customer sends a picture of the water heater label, yo
 
 [[TPL family]]
 
-### Messages to Send With the Form
+### Messages to Send with the Form
 
 [[TPL messages]]
 
 ## Where to Put Your Form Online
 
-You have a few good choices, and the right one depends on how the answers get used.
+You have a few good options, and the right one depends on how you'll use the answers.
 
-[Google Forms](https://workspace.google.com/products/forms/) is a friendly place to start. It's quick to set up, and answers can flow into a spreadsheet. The one catch is file uploads, since [responders need to sign in to a Google Account](https://support.google.com/docs/answer/7322334) to send you a file.
+[Google Forms](https://workspace.google.com/products/forms/) is a good starting point. It's quick to set up, and answers can go into a spreadsheet. The main limit is file uploads, since [responders need to sign in to a Google Account](https://support.google.com/docs/answer/7322334) to send you a file.
 
-[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=intake-form-templates), from the team behind Morning Telos, has intake templates you can try in your browser, including law firm, tax, coaching and agency versions. You can hide questions that don't apply, and it sends a follow-up email when someone finishes. There's a 30-day free trial with no card, then plans [start at $49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=intake-form-templates).
+[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=intake-form-templates), from the team behind Morning Telos, has intake templates you can try in your browser, including law firm, tax, coaching, and agency versions. You can hide questions that don't apply, and it sends a follow-up email when someone finishes. There's a 30-day free trial with no card, then plans [start at $49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=intake-form-templates).
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
-Many booking tools can also ask a few questions at the moment someone picks a time. If you're choosing one, our guide to [Calendly alternatives](/blog/calendly-alternatives/) compares several. For a longer health or legal form, a tool made for that field is usually the better home.
+Many booking tools can also ask a few questions when someone picks a time. If you're choosing one, our guide to [Calendly alternatives](/blog/calendly-alternatives/) compares several. For a longer health or legal form, a tool made for that field is usually the better choice.
 
-## What to Leave Off Your Form
+## What to Leave Off Your Intake Form
 
-Some details carry real risk if they leak, and they rarely help you prepare for a first visit.
+Some details create a risk if they leak, and they rarely help you prepare for a first visit.
 
-- **Social Security numbers and card numbers.** Collect these later through a secure portal or your payment system. A plain form that emails you the answers isn't the place for them.
-- **Passwords.** Nobody should type one into a form, even for a tech project.
-- **Health details in a general form tool.** If your practice is covered by HIPAA, the US health privacy law, a company that stores patient information for you usually has to sign a business associate agreement first. The Department of Health and Human Services explains it in its [guidance on cloud services](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html). Ask any form company about this before you collect a single answer.
-- **Questions you're only curious about.** "Household income" on a dog grooming form makes people wonder why you're asking.
+- **Social Security numbers and card numbers.** Collect these later through a secure portal or your payment system. Don't use a plain form that emails you the answers.
+- **Passwords.** Never ask for a password in a form, even for a tech project.
+- **Health details in a general form tool.** If your practice is covered by HIPAA, the US health privacy law, a company that stores patient information for you usually has to sign a business associate agreement first. The Department of Health and Human Services explains it in its [guidance on cloud services](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html). Ask any form company about this before you collect any answers.
+- **Questions you don't need.** For example, a question about household income on a dog grooming form makes people wonder why you're asking.
 
-## Answers That Should Change Your Day
+## Intake Form Answers That Need Quick Action
 
-A form is most useful when certain replies trigger an action. It helps to agree on these with your team, so the warning signs don't sit unread until the appointment.
+Some answers need a response before the appointment. Agree on these with your team, so urgent details are read in time.
 
 | If someone writes... | What to do | How soon |
 |---|---|---|
 | A court date or filing deadline | Move the consult up and tell the attorney | Same day |
 | "A lot" of pain | Call them and offer the next open slot | Within the hour |
-| Gas, sparks or running water | Phone them with safety steps | Right away |
-| An allergy to something you use | Swap the product and note it on the file | Before the visit |
-| A budget far below your price | Send a smaller option before you both spend an hour | Within a day |
+| Gas, sparks, or running water | Phone them with safety steps | Right away |
+| An allergy to something you use | Change the product and note it on the file | Before the visit |
+| A budget far below your price | Send a smaller option before the meeting | Within a day |
 | A renter with no landlord approval | Ask for the approval in writing | Before you book |
 
 ## When to Send an Intake Form
 
-Timing has a lot to do with whether you get it back. Right after booking is best, because the person is still thinking about you.
+Send the form right after booking, when the person is most likely to complete it. Use this schedule for forms and reminders.
 
 | Moment | What to send |
 |---|---|
 | Minutes after they book | Your confirmation, with the form link near the top |
-| Two or three days before | A nudge, only if the form isn't in |
-| The morning of the visit | A paper copy ready at the desk, just in case |
+| Two or three days before | A reminder, only if the form isn't in |
+| The morning of the visit | A paper copy at the desk as a backup |
 | A yearly or seasonal return | The short "what's changed" version |
 
 You can add the link to any of these [booking confirmation email templates](/blog/booking-confirmation-email-templates/), so people get one message instead of two.
 
-## What Happens After They Hit Send
+## What to Do After Someone Submits an Intake Form
 
-This is where forms often stall. The answers arrive on a busy day, and nobody replies until the appointment.
+Reply to each form soon after it arrives. Delays are common at this stage, because answers can arrive on a busy day and sit unread until the appointment.
 
-Cleo, the scheduling teammate in Morning Telos, watches your inbox for form replies and drafts the next step, such as "Thanks for the photos. I can come Tuesday at 10 or Thursday at 2." She checks your calendar first so the times are real. Each Monday she also gives you a look at the week ahead with what to prepare. She doesn't replace your form tool, and she doesn't send anything you haven't approved.
+Cleo, the AI scheduling assistant in Morning Telos, checks your inbox for form replies and drafts the next step, such as "Thanks for the photos. I can come Tuesday at 10 or Thursday at 2." Cleo checks your calendar first, so the times are available. Each Monday, you also get a summary of the week ahead with what to prepare. Cleo works with your existing form tool and doesn't replace it.
 
 ![Morning Telos Meetings page with upcoming visits and briefs that are ready to read (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
 [[MANUAL]]
 
-## Easy Slips to Watch For
+## Common Intake Form Mistakes
 
-- **Asking again in person.** If they typed it, try opening with "I saw your knee has been bothering you since March." People notice when you've read their answers.
-- **Making every box required.** Someone who doesn't know the age of their furnace will leave, or make something up.
-- **Never testing it on a phone.** Fill out your own form while standing in line somewhere. You'll find the annoying question fast.
-- **Letting it grow.** Forms gain a question a year and rarely lose one. A yearly trim keeps yours short.
+- **Asking the same questions in person.** Show that you've read the answers. For example, open with "I saw your knee has been bothering you since March."
+- **Making every question required.** Someone who doesn't know the age of their furnace will leave the form or guess.
+- **Not testing it on a phone.** Fill out your own form on your phone to find questions that are hard to answer.
+- **Adding questions without removing any.** Review the form once a year and cut the questions you no longer use.
 
 [[OFFER]]
 
-## Start With Five Questions
+## Start with Five Questions
 
-If you don't have a form today, begin with the two-minute version and use it for a week or two. You'll soon know which question is missing, because you'll keep asking it out loud.
+If you don't have an intake form yet, start with the two-minute version and use it for a week or two. Note the questions you still have to ask in person, and add those to the form.
 
-When you'd like help with the replies, you can [give Morning Telos a try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=intake-form-templates). Clinics can see how scheduling and follow-ups fit together on the [clinics page](/solutions/clinics/), and there's a [law firm page](/solutions/law-firms/) too. We hope your next first visit starts with "I've read your form, let's get to it."
+If you want help with the replies, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=intake-form-templates). To see how scheduling and follow-ups work for your field, visit the [clinics page](/solutions/clinics/) or the [law firm page](/solutions/law-firms/).

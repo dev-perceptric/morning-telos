@@ -10,7 +10,7 @@ faqs:
   - q: "Is Vagaro better than Fresha?"
     a: "Vagaro is usually better for salons with five or more bookable staff, because its monthly price stops at $90, and for owners who want a marketplace listing with no booking fee. Fresha is usually better for smaller shops. It costs less with one to four people, and it includes things like consultation forms in the plan."
   - q: "Which is cheaper, Vagaro or Fresha?"
-    a: "Fresha is cheaper for small shops. One person pays $19.95 a month there and $30 on Vagaro, and three people pay $44.85 against $50. At five people the order flips, with Vagaro at $70 and Fresha at $74.75. Remember to add Fresha's 20% fee on brand new marketplace clients if you expect many of them."
+    a: "Fresha is cheaper for small shops. One person pays $19.95 a month there and $30 on Vagaro, and three people pay $44.85 against $50. At five people, Vagaro becomes cheaper, at $70 compared with $74.75 for Fresha. Remember to add Fresha's 20% fee on brand new marketplace clients if you expect many of them."
   - q: "Can I switch from Fresha to Vagaro?"
     a: "Yes, and Vagaro will move your data for free. Before you start, download a copy of your client list and note any unused packages, gift cards, and memberships, since clients will expect those balances to carry over. Run both calendars for a week or two, so nobody's appointment gets lost."
   - q: "Does Vagaro or Fresha have a free plan?"

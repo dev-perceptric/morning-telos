@@ -359,7 +359,7 @@ faqs:
   - q: "What is the best Yext alternative?"
     a: "The best Yext alternative depends on how many locations you have. For a chain with hundreds of stores, Uberall is the closest match. For one shop, Moz Local covers the basics at $199 a year. If your listings are already right and you're short of time for the rest, Morning Telos is the best choice, since it drafts replies to inquiries and plans your content."
   - q: "How much does Yext cost?"
-    a: "Yext doesn't publish prices, so you'll need a quote based on your locations and the products you choose. When you ask, get the yearly total, the setup fee and the renewal terms in writing. For scale, Reputation lists $80 a month per location and Synup's 25-location plan works out at about $16 each with annual billing."
+    a: "Yext doesn't publish prices, so you'll need a quote based on your locations and the products you choose. When you ask, get the yearly total, the setup fee, and the renewal terms in writing. For comparison, Reputation lists $80 a month per location and Synup's 25-location plan works out at about $16 each with annual billing."
   - q: "Do my listings disappear if I cancel Yext?"
     a: "Some listings may disappear, and most should stay. Whitespark puts the loss at [about 30%](https://whitespark.ca/yext-replacement-service/), but keep in mind that it sells a replacement service. The syncing stops as well, so old details can return. Before you cancel, save a list of every live listing and make sure the main accounts, such as Google and Apple, are under your own email."
   - q: "Can I manage my business listings myself for free?"
