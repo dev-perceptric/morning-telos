@@ -4,7 +4,7 @@ description: "Compare the 11 best CRMs for landscapers in 2027, including Jobber
 category: best-tools
 date: 2027-04-13
 image: /img/blog/best-crm-for-landscapers.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, Housecall Pro and Workiz"
+image_alt: "Statue of Midas beside screenshots of Jobber, Housecall Pro, and Workiz"
 team: [midas, cleo]
 list_heading: "11 Best CRMs for Landscapers in 2027!"
 entry_label: "Tool"
@@ -192,7 +192,7 @@ entries:
 
       - Custom: [Custom pricing, contact sales](https://www.fieldpulse.com/pricing), per seat
       - Seats: Full office seats and lighter field seats
-      - Extras: Engage, Operator AI and Chat AI cost more
+      - Extras: Engage, Operator AI, and Chat AI cost more
       - Demo: Built around your trade and team
     best_for: "Growing landscaping companies that manage many maintenance agreements and want an AI office assistant."
 

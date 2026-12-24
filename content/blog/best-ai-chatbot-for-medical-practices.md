@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for medical practices in 2027, inc
 category: best-tools
 date: 2027-04-15
 image: /img/blog/best-ai-chatbot-for-medical-practices.webp
-image_alt: "Statue of Theseus beside screenshots of MagpieReply, OhMD and Luma Health"
+image_alt: "Statue of Theseus beside screenshots of MagpieReply, OhMD, and Luma Health"
 team: [theseus, leo]
 list_heading: "15 Best AI Chatbots for Medical Practices in 2027!"
 entry_label: "Tool"

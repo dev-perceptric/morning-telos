@@ -4,7 +4,7 @@ description: "Find the best online form builder in 2027. Compare 15 tools, inclu
 category: best-tools
 date: 2027-04-13
 image: /img/blog/best-online-form-builder.webp
-image_alt: "Statue of Midas beside screenshots of Claritia, Jotform and Typeform"
+image_alt: "Statue of Midas beside screenshots of Claritia, Jotform, and Typeform"
 team: [midas, cleo]
 list_heading: "15 Best Online Form Builders in 2027!"
 entry_label: "Form tool"

@@ -4,7 +4,7 @@ description: "Compare 16 free Calendly alternatives for small business in 2027, 
 category: best-tools
 date: 2027-04-12
 image: /img/blog/free-calendly-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Cal.com, Setmore and Zcal"
+image_alt: "Statue of Cleo beside screenshots of Cal.com, Setmore, and Zcal"
 team: [cleo, midas]
 list_heading: "16 Best Calendly Alternatives for Small Business in 2027!"
 entry_label: "Alternative"

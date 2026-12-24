@@ -780,7 +780,7 @@ A form can work better than email for customers who don't reply. It also keeps t
 
 [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=testimonial-request-email-templates), from the team behind Morning Telos, has a [testimonial request form](https://tryclaritia.com/templates/general-testimonial-request?utm_source=morningtelos&utm_medium=blog&utm_campaign=testimonial-request-email-templates) you can start from. It asks "What would you tell a friend about us?", lets people add a photo, and has a checkbox that gives you permission to use their words and name. You can change any question. It has a 30-day free trial but no free plan afterward, so it works best if you'll use it for other forms and emails too.
 
-![Claritia homepage, for forms, emails and campaigns](/img/blog/shots/claritia.webp)
+![Claritia homepage, for forms, emails, and campaigns](/img/blog/shots/claritia.webp)
 
 ## Ask for Testimonials Every Week
 

@@ -4,7 +4,7 @@ description: "Compare the 14 best social media management tools for small busine
 category: best-tools
 date: 2027-04-14
 image: /img/blog/best-social-media-management-for-small-business.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite, and Later"
 team: [leo, midas]
 list_heading: "14 Best Social Media Management Tools for Small Business in 2027!"
 entry_label: "Tool"
@@ -346,7 +346,7 @@ entries:
 
       - Free trial: Yes, no card needed
       - Essentials: [$30/month list price](https://www.socialpilot.co/plans), 7 social accounts and 1 user
-      - Standard: $50/month list price, 15 accounts, 3 users and the inbox
+      - Standard: $50/month list price, 15 accounts, 3 users, and the inbox
       - Premium: $100/month list price, 25 accounts and bulk scheduling
     best_for: "Businesses that schedule a month of posts at once and may want to add review management later."
 

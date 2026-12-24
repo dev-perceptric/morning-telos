@@ -110,7 +110,7 @@ Copy.ai plans:
 - **Chat:** [$29/month billed monthly or $24/month billed yearly](https://www.copy.ai/prices), with 5 seats and unlimited words
 - **Enterprise:** Custom pricing, with workflows, API access, and unlimited users
 
-![Writesonic plans page showing Essentials, Pro and Scale](/img/blog/shots/writesonic-plans.webp)
+![Writesonic plans page showing Essentials, Pro, and Scale](/img/blog/shots/writesonic-plans.webp)
 
 Writesonic plans:
 

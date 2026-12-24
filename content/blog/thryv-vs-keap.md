@@ -50,7 +50,7 @@ This guide compares what each platform does well, what the first year costs, and
 | Automated emails and texts | Email campaigns in its Business Center | Its main strength, with ready-made templates |
 | Booking, invoices, payments | In Business Center, priced by sales | Included |
 | Done-for-you marketing | Yes, as paid extras | Setup help and a success manager |
-| Where it's sold or limited | US, Canada, Australia and New Zealand | Bulk and automated texts are US only |
+| Where it's sold or limited | US, Canada, Australia, and New Zealand | Bulk and automated texts are US only |
 
 ![Thryv investor relations website](/img/blog/shots/thryv.webp)
 

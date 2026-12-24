@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Writesonic?"
     a: "Choose yearly billing, which saves 20% on every plan. Essentials drops from $99 to $79 a month, but you pay 12 months up front. Use the 7-day trial on real prompts first, and ask for a refund within 7 days of your first purchase if it isn't a fit. Writesonic doesn't publish a startup or nonprofit discount."
   - q: "What is a good option for small businesses that need more than AI search tracking?"
-    a: "Morning Telos is a good option for small businesses that need more than AI search tracking. Its 8 AI employees cover SEO planning, sales, support, and email. Starter is $49/month after a 14-day free trial with no card. Theseus checks AI answers daily and plans the content. If you only want low-cost tracking across many AI engines, consider Otterly.AI."
+    a: "Morning Telos is a good option for small businesses that need more than AI search tracking. Its 8 AI employees cover SEO planning, sales, support, and email. Starter is $49/month after a 14-day free trial with no card. Theseus tracks AI answers and plans the content. If you only want low-cost tracking across many AI engines, consider Otterly.AI."
 offer:
   kicker: "Morning Telos"
   title: "AI search and SEO at one flat price"
@@ -48,7 +48,7 @@ Read it before you start the 7-day trial, so you know which plan to test.
 | Scale | $399/month | $499/month | Teams that want shopping, ads, and fact checks |
 | Enterprise | Custom pricing, contact sales | Custom pricing, contact sales | Large brands that want all 13 AI platforms |
 
-![Writesonic plans page with Essentials, Pro, Scale and Enterprise](/img/blog/shots/writesonic-plans.webp)
+![Writesonic plans page with Essentials, Pro, Scale, and Enterprise](/img/blog/shots/writesonic-plans.webp)
 
 Yearly billing cuts the price by 20%, but the whole year is charged at once.
 

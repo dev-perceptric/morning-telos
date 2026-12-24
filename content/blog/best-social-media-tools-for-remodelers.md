@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for remodelers in 2027, inc
 category: best-tools
 date: 2027-04-11
 image: /img/blog/best-social-media-tools-for-remodelers.webp
-image_alt: "Statue of Leo beside screenshots of Later, Capybaroar and CompanyCam"
+image_alt: "Statue of Leo beside screenshots of Later, Capybaroar, and CompanyCam"
 team: [leo, cleo, midas]
 list_heading: "11 Best Social Media Tools for Remodelers in 2027!"
 entry_label: "Tool"
@@ -337,12 +337,12 @@ entries:
       **Cons**
 
       - Boosted posts cost extra
-      - Pinterest, LinkedIn and YouTube aren't covered
+      - Doesn't cover Pinterest, LinkedIn, or YouTube
       - You need a Facebook Page first
 
       **Pricing**
 
-      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posts, inbox and insights
+      - Free: [$0](https://www.facebook.com/business/tools/meta-business-suite) for posts, inbox, and insights
       - Ads and boosts: only if you choose to run them
       - Paid plans: none
     best_for: "Smaller remodelers that want to start posting regularly before they pay for a tool."
@@ -449,7 +449,7 @@ Check the age of the house, the owner of the photo, and the client's permission 
 
 An approval step helps you catch mistakes. In Morning Telos, you see each draft first, so you can spot details such as a house number on a mailbox before the photo is public.
 
-![The Approvals page in Morning Telos, where the owner can approve, edit or skip a draft (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![The Approvals page in Morning Telos, where the owner can approve, edit, or skip a draft (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 ## Tag Your Partners to Reach More Homeowners
 

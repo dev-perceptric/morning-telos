@@ -55,7 +55,7 @@ It also compares monthly prices for one location and two, and explains when it m
 
 ![BrightLocal homepage](/img/blog/shots/brightlocal.webp)
 
-![Morning Telos Routines page with a weekly rankings check, quote follow-ups and review requests (example data)](/img/blog/shots/morning-telos-routines.webp)
+![Morning Telos Routines page with a weekly rankings check, quote follow-ups, and review requests (example data)](/img/blog/shots/morning-telos-routines.webp)
 
 ## Local Ranking Factors: What Each Tool Covers
 
@@ -103,7 +103,7 @@ Morning Telos is the stronger tool after a customer finds your business. The two
 
 ## Morning Telos vs BrightLocal Pricing
 
-![BrightLocal plans page showing Track, Manage and Grow for one location](/img/blog/shots/brightlocal-plans.webp)
+![BrightLocal plans page showing Track, Manage, and Grow for one location](/img/blog/shots/brightlocal-plans.webp)
 
 BrightLocal charges by the number of locations, and Morning Telos charges by workspace, so the comparison changes when you add a second location.
 

@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for Google Calendar users in 2027, in
 category: best-tools
 date: 2027-04-13
 image: /img/blog/best-ai-tools-for-google-calendar.webp
-image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, Motion and Akiflow"
+image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, Motion, and Akiflow"
 team: [cleo, alexander]
 list_heading: "16 Best AI Tools for Google Calendar Users in 2027!"
 entry_label: "Tool"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Lite: [Free](https://reclaim.ai/pricing) forever, 5 AI agents and 1 calendar sync
+      - Lite: [Free](https://reclaim.ai/pricing) forever, 5 AI agents, and 1 calendar sync
       - Starter: $10/month per seat billed yearly or $12/month per seat billed monthly
       - Business: $15/month per seat billed yearly or $18/month per seat billed monthly
       - Enterprise: $22/month per seat billed yearly, over 100 seats

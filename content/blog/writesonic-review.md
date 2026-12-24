@@ -12,11 +12,11 @@ faqs:
   - q: "Is Writesonic free?"
     a: "No, Writesonic has no free plan. Essentials, Pro, and Scale each come with a 7-day free trial, and you need a card to start it. The card isn't charged until the trial ends, though your bank may show a temporary $1 hold. Essentials then costs $79/month billed yearly or $99/month billed monthly."
   - q: "What is Writesonic best for?"
-    a: "Writesonic is best for tracking your brand in AI answers and fixing the gaps it finds. It runs your chosen prompts every day, shows which competitors get named and which pages get cited, and ranks what to fix. Its AI Article Writer, site audits and WordPress publishing help you close those gaps in one place."
+    a: "Writesonic is best for tracking your brand in AI answers and fixing the gaps it finds. It runs your chosen prompts every day, shows which competitors get named and which pages get cited, and ranks what to fix. Its AI Article Writer, site audits, and WordPress publishing help you close those gaps in one place."
   - q: "What are the best Writesonic alternatives?"
     a: "The best Writesonic alternative depends on what you need. Morning Telos suits owners who want a content plan made for them, plus emails and social posts. Otterly.AI is a lower-cost tracker that watches many AI engines. Semrush covers classic SEO plus AI search, and Frase focuses on audits and content briefs that rank in Google and AI answers."
   - q: "What is the best option for small businesses that need more than AI search tracking?"
-    a: "Morning Telos is the better choice for most small businesses that need more than tracking. Its AI employees handle sales, support, scheduling, and marketing. Theseus checks AI answers every day and plans the content, and Cyrus sends your emails. If you only need daily tracking of a few hundred prompts, Writesonic goes deeper."
+    a: "Morning Telos is the better choice for most small businesses that need more than tracking. Its AI employees handle sales, support, scheduling, and marketing. Theseus tracks AI answers and plans the content, and Cyrus sends your emails. If you only need daily tracking of a few hundred prompts, Writesonic goes deeper."
 offer:
   kicker: "Morning Telos"
   title: "Show up in Google and AI answers"
@@ -110,7 +110,7 @@ Writesonic pricing starts at $79 a month billed yearly, with three self-serve pl
 | Scale | $399/month | $499/month | 350 | 5 | Top 50 weekly |
 | Enterprise | Custom | Custom | 350 and up | Custom | All |
 
-![Writesonic plans page showing Essentials, Pro, Scale and Enterprise](/img/blog/shots/writesonic-plans.webp)
+![Writesonic plans page showing Essentials, Pro, Scale, and Enterprise](/img/blog/shots/writesonic-plans.webp)
 
 Teammates are unlimited on every plan, and 50 more prompts cost $85/month. Agencies have [separate plans](https://writesonic.com/pricing/agencies): Launch from $120/month and Studio from $200/month billed yearly, plus a custom Partner plan.
 

@@ -4,7 +4,7 @@ description: "Compare the 11 best free form builders in 2027, including Tally, G
 category: best-tools
 date: 2027-04-14
 image: /img/blog/best-free-form-builder.webp
-image_alt: "Statue of Cleo beside screenshots of Tally, Google Forms and Fillout"
+image_alt: "Statue of Cleo beside screenshots of Tally, Google Forms, and Fillout"
 team: [cleo, archon, midas]
 list_heading: "11 Best Free Form Builders in 2027!"
 entry_label: "Tool"

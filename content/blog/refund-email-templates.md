@@ -536,7 +536,7 @@ Below are 45 refund email templates in 9 groups. They cover new requests, full a
 
 ## 45 Refund Email Templates
 
-Fill in every [bracket] with your own details. [Price] is the real amount and [Link] is a receipt, invoice or label.
+Fill in every [bracket] with your own details. [Price] is the real amount, and [Link] is a receipt, invoice, or label.
 
 ### Acknowledging a Refund Request
 

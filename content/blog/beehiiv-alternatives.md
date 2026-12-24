@@ -4,7 +4,7 @@ description: "Compare the 11 best beehiiv alternatives in 2027, including Substa
 category: alternatives
 date: 2027-04-14
 image: /img/blog/beehiiv-alternatives.webp
-image_alt: "Statue of Cyrus beside screenshots of Substack, Claritia and Ghost"
+image_alt: "Statue of Cyrus beside screenshots of Substack, Claritia, and Ghost"
 team: [cyrus, leo]
 list_heading: "11 Best beehiiv Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page, with a Tuesday newsletter, win-back emails and next week's posts on a weekly schedule (example data)"
+    shot_alt: "Morning Telos Routines page, with a Tuesday newsletter, win-back emails, and next week's posts on a weekly schedule (example data)"
     known_for: "Email campaigns sent from your own inbox"
     best_for_short: "Businesses that use a newsletter to win customers"
     price_short: "From $49/month"

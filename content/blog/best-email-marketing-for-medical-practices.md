@@ -4,7 +4,7 @@ description: "Compare the 12 best email marketing tools for medical practices in
 category: best-tools
 date: 2027-04-12
 image: /img/blog/best-email-marketing-for-medical-practices.webp
-image_alt: "Statue of Cyrus beside screenshots of Paubox, Claritia and NexHealth"
+image_alt: "Statue of Cyrus beside screenshots of Paubox, Claritia, and NexHealth"
 team: [cyrus, leo, irene]
 list_heading: "12 Best Email Marketing Tools for Medical Practices in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "The Team page in Morning Telos with AI employees for social media, SEO and email (example data)"
+    shot_alt: "The Team page in Morning Telos with AI employees for social media, SEO, and email (example data)"
     known_for: "Public newsletters and social posts"
     best_for_short: "Community newsletters"
     price_short: "From $49/month"
