@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Sintra A
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Sintra AI?"
-    a: "It depends on the work you want off your plate. Sintra AI is a great fit for solo owners who want help making content, images, short video ads and slide decks from one chat. Morning Telos fits owners who want lead replies, quote follow-ups, support emails and bookings handled in their own inbox, calendar and CRM, with their OK first."
+    a: "It depends on the work you want off your plate. Sintra AI is a great fit for solo owners who want help making content, images, short video ads and slide decks from one chat. Morning Telos fits owners who want lead replies, quote follow-ups, support emails and bookings handled in their own inbox, calendar and CRM."
   - q: "Which is cheaper, Morning Telos or Sintra AI?"
     a: "It depends on whether Sintra has a sale on. Its list prices are $52/month on the 12-month plan, paid upfront, or $97 month to month. In December 2026 a sale cut those to $15.60 and $48.50, which makes Sintra cheaper if you prepay a year. Morning Telos is $49/month for Starter or $149/month for Pro, billed monthly, so month to month the two are about even during the sale."
   - q: "Can I switch from Sintra AI to Morning Telos?"
@@ -16,15 +16,15 @@ faqs:
   - q: "Does Morning Telos or Sintra AI have a free plan?"
     a: "Neither has a free plan to sign up for. Sintra AI has no free trial, but it offers a 14-day money-back guarantee on web purchases. Morning Telos has a 14-day free trial with no card needed. When a paid Sintra plan ends, the workspace drops to a Free plan with 20 credits a month."
   - q: "Which is best for small businesses that need more than content help?"
-    a: "Morning Telos is the better fit for most small businesses that need sales, support and booking work done. It gives you an AI team that does the work for your business, with your OK before anything goes out. If your main need is short video ads and images for social media, Sintra AI is the better pick."
+    a: "Morning Telos is the better fit for most small businesses that need sales, support and booking work done. It gives you an AI team that handles sales, support, scheduling and marketing. If your main need is short video ads and images for social media, Sintra AI is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that runs your follow-ups"
-  text: "Eight AI employees reply to leads, answer customers and keep your posts on schedule from your own apps. Nothing goes out without your OK."
+  text: "Eight AI employees reply to leads, answer customers and keep your posts on schedule from your own apps."
   points:
     - "8 AI employees in one plan"
     - "Works in your inbox and CRM"
-    - "You approve before anything sends"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -32,11 +32,11 @@ offer:
 
 Sintra AI and Morning Telos both sell the same idea: a team of AI helpers with names and jobs, for a monthly price. So which one should run your business while you're on a job site or with a client?
 
-Sintra AI gives solo owners and small teams 12 AI helpers for content, social media, SEO, email, sales and support. Morning Telos gives a small business 8 AI employees who do sales, support, booking and marketing work in the apps the owner already uses, and wait for the owner's OK before anything goes out. This post is for owners who are choosing between the two.
+Sintra AI gives solo owners and small teams 12 AI helpers for content, social media, SEO, email, sales and support. Morning Telos gives a small business 8 AI employees who do sales, support, booking and marketing work in the apps the owner already uses. This post is for owners who are choosing between the two.
 
 By the end, you'll know which one fits the work you actually need done. ⚖️
 
-**Sintra AI is an AI helper app that writes content, makes media and plans posts for solo owners, while Morning Telos is an AI team that does sales, support and marketing work in your own apps and waits for your OK before anything goes out.**
+**Sintra AI is an AI helper app that writes content, makes media and plans posts for solo owners, while Morning Telos is an AI team that does sales, support and marketing work in your own apps.**
 
 ## Morning Telos vs Sintra AI at a Glance
 
@@ -81,7 +81,7 @@ Morning Telos also has a chief of staff. [Alexander](/ai-employees/ai-chief-of-s
 
 This is where Sintra AI shines. It writes copy, makes images and builds slide decks in chat. It makes short on-brand video ads with audio from a prompt, in 5, 10 or 15 second lengths. It can build and edit websites and write SEO blog posts. A built-in text editor lets you polish anything it writes before you use it. Soshie plans, writes and publishes social posts, and a Facebook Commenter automation can answer comments.
 
-Morning Telos focuses on the writing and the schedule. Leo plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. Cyrus writes campaigns, welcome emails and win-back emails in your voice and sends them from your own inbox after you send a test and approve. Archon links the apps you already use into automations, with nothing turned on until you approve. Theseus does keyword research, plans content and checks how your business shows up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews week after week.
+Morning Telos focuses on the writing and the schedule. Leo plans, writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube, then reports what works. Cyrus writes campaigns, welcome emails and win-back emails in your voice and sends them from your own inbox. Archon links the apps you already use into automations. Theseus does keyword research, plans content and checks how your business shows up in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews week after week.
 
 Morning Telos is not a video or image studio. If short video ads are a big part of your marketing, Sintra does more of that job. Morning Telos doesn't write blog posts either. For those, there's [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-sintra-ai), from the team behind Morning Telos, which finds searches you're missing and writes articles in your brand's voice.
 
@@ -155,4 +155,4 @@ Sintra AI is a strong content partner. It suits owners who want posts, images an
 
 The best AI team does more than draft. It should answer your leads in your own inbox, keep your CRM current, book meetings without double-booking, and show you every email and post before it goes out. It should also let you try it on real work before you pay.
 
-Morning Telos meets that bar. It is an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+Morning Telos meets that bar. It is an AI team for the work that piles up while you're with customers. If you'd like a team to go with your tools, start with Morning Telos.

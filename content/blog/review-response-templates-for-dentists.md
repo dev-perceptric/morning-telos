@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Help with your practice's public side"
-  text: "Leo drafts posts about your team and your tips, Theseus finds what people nearby search for, and Irene helps with wording for general questions like hours, parking and plans accepted. Nothing is posted or sent until you approve it."
+  text: "Leo drafts posts about your team and your tips, Theseus finds what people nearby search for, and Irene helps with wording for general questions like hours, parking and plans accepted."
   points:
     - "Social posts for families in your area"
     - "Answers to everyday office questions"

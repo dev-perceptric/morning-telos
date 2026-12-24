@@ -13,18 +13,18 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Approvals page in Morning Telos with a sales follow-up from Midas waiting for the owner (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Short, hand-picked outreach"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant outreach tools for small businesses that want an AI team that does the work, with their OK first. Instead of only sending a sequence you wrote, its AI employees draft a note to each business you choose, answer whoever writes back and book the call. Nothing goes out until the owner approves it. That makes it a strong fit for owners who contact a few dozen companies at a time and want every reply handled.
+      Morning Telos is for small businesses that like the idea of outreach tools but don't have time to run another app. Its AI employees draft a note to each business you choose, answer whoever writes back and book the call. It suits owners who contact a few dozen companies at a time and want every reply handled.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-cold-email-software)**
 
       **Pros**
 
       - [Midas](/ai-employees/ai-sales-rep/) drafts a note for each business you pick
-      - Follow-ups and replies drafted, then held for approval
+      - Picks up your tone from the edits you make
       - Books calls from your real calendar openings
       - [Cyrus](/ai-employees/ai-email-marketing/) keeps in touch once people know you
       - Learns your services and tone from your website
@@ -446,7 +446,7 @@ faqs:
   - q: "Do I need a separate domain for cold email?"
     a: "It's a wise precaution once you're sending more than a few emails a day. A second domain, close to your real one, keeps your invoices and customer replies safe if a campaign gets complaints. For ten hand-written notes a week, your normal address is usually fine, and it looks more familiar to the person reading."
   - q: "Which cold email tool is best for a small business that needs more than outreach?"
-    a: "Morning Telos is the best fit for most small businesses, because it's an AI team that does the work for your business, with your OK before anything goes out. It drafts outreach to companies you choose, answers replies, books calls and handles email and social posts too. If you need to send thousands of cold emails a month, Instantly is the better pick."
+    a: "Morning Telos is the best fit for most small businesses, because it's an AI team that helps you start each day ahead. It drafts outreach to companies you choose, answers replies, books calls and handles email and social posts too. If you need to send thousands of cold emails a month, Instantly is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Outreach that gets a proper reply"
@@ -454,11 +454,11 @@ offer:
   points:
     - "A note written for each business"
     - "Follow-ups and replies drafted for you"
-    - "Every email waits for your OK"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best cold email software for most small businesses is Morning Telos, because its AI team drafts a note to each company you pick, follows up and answers the replies, all with your OK. To send at volume from many inboxes, choose Instantly. For a B2B sales team that wants leads, sequences and a CRM together, Omniscient is the stronger pick.
+> **Short answer:** The best cold email software for most small businesses is Morning Telos, because its AI team drafts a note to each company you pick, follows up and answers the replies. To send at volume from many inboxes, choose Instantly. For a B2B sales team that wants leads, sequences and a CRM together, Omniscient is the stronger pick.
 
 You found thirty businesses that would be happier with your help. So you wrote to them from Gmail, one by one, and it went fine until about the twelfth. By then you'd lost track of who had answered, and the second round of emails never got written.
 
@@ -545,6 +545,6 @@ When someone does become a customer, move them out of your outreach tool. From t
 
 Good cold email software makes it easier to introduce yourself, remember the follow-up and stop at the right moment. The tool can handle the timing, while the reason for writing still comes from you.
 
-So look for help that goes past the send button. It should draft words that sound like you, answer people quickly and check with you first.
+So look for help that goes past the send button. It should draft words that sound like you and answer people quickly.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. To begin, give Midas five companies you'd love to work with and see what he drafts. We hope one of them writes back this week.
+That's the part [Morning Telos](/) takes off your hands. For an owner who sells between jobs, it's the best pick here. To begin, give Midas five companies you'd love to work with and see what he drafts. We hope one of them writes back this week.

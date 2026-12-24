@@ -16,11 +16,11 @@ faqs:
   - q: "Does Fin or Tidio have a free plan?"
     a: "Tidio does, with 50 conversations a month for your team and a one-time set of 50 chats handled by Lyro. Fin has a free 14-day trial without a card. A nice way to use both: try Lyro on the quiet pages of your site first, learn which questions come up, then give Fin the same questions during its trial."
   - q: "Which is best for small businesses that need more than a chatbot?"
-    a: "Morning Telos, if written questions are only part of your day. It's an AI team that does the work for your business, with your OK before anything goes out, from support emails to bookings and social posts. Visitors can't chat with it on your site, though. Tidio does that well, and its free plan pairs nicely with an AI team behind the scenes."
+    a: "Morning Telos, if written questions are only part of your day. It's an AI team that keeps things moving while you're busy, from support emails to bookings and social posts. Visitors can't chat with it on your site, though. Tidio does that well, and its free plan pairs nicely with an AI team behind the scenes."
 offer:
   kicker: "Morning Telos"
   title: "An AI team for the work behind the chat"
-  text: "Irene drafts the email answers, and Alexander sends you a short morning briefing on what needs you. Nothing leaves your business without your OK."
+  text: "Irene drafts the email answers, and Alexander sends you a short morning briefing on what needs you."
   points:
     - "Drafts from your own knowledge"
     - "A clear list of what needs you"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Tidio if you don't have a support tool yet and want chat, an inbox and an AI agent together, free to start or [$33/month billed yearly with AI](https://www.tidio.com/pricing/). Pick Fin if you already have a help desk and need an AI that can handle bigger tasks and phone calls, at [$0.99 per solved conversation](https://fin.ai/pricing). For the email side of support, Morning Telos drafts replies for you to approve.
+> **Short answer:** Pick Tidio if you don't have a support tool yet and want chat, an inbox and an AI agent together, free to start or [$33/month billed yearly with AI](https://www.tidio.com/pricing/). Pick Fin if you already have a help desk and need an AI that can handle bigger tasks and phone calls, at [$0.99 per solved conversation](https://fin.ai/pricing). For the email side of support, Morning Telos drafts the replies for you.
 
 Fin and Tidio both promise the same lovely thing: customers get an answer at 11 p.m., and you get to sleep. They're priced for different sleepers, though. One is aimed at companies with a support team, and the other at small businesses where support is whoever is closest to the laptop.
 
@@ -124,7 +124,7 @@ Chat takes care of quick questions. The long ones still come by email, along wit
 
 ![Morning Telos Routines page with weekly jobs like follow-ups and a daily briefing (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-That's where an AI team helps. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts answers to customer emails and turns the questions you hear over and over into an FAQ, which any chatbot will be glad to read. [Alexander](/ai-employees/ai-chief-of-staff/) gathers what needs you into a morning briefing. You approve the work, and then it goes out. Plans are $49 or $149 a month for the whole workspace, each with AI credits for the month.
+That's where an AI team helps. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts answers to customer emails and turns the questions you hear over and over into an FAQ, which any chatbot will be glad to read. [Alexander](/ai-employees/ai-chief-of-staff/) gathers what needs you into a morning briefing. Plans are $49 or $149 a month for the whole workspace, each with AI credits for the month.
 
 It has no chat bubble, no phone line and no link to Tidio, so think of it as the teammate in the back room while a chat tool minds the door.
 
@@ -136,7 +136,7 @@ Want your chat answers checked before customers see them? [MagpieReply](https://
 - **Pick Tidio if:** several people share support and you don't want to pay for each of them.
 - **Pick Fin if:** your help desk is staying and you want a stronger AI on top.
 - **Pick Fin if:** customers ask for refunds, changes and other tasks with several steps.
-- **Pick Morning Telos if:** the inbox and follow-ups wear you out, and you want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** the inbox and follow-ups wear you out, and you want an AI team that picks up the jobs you keep saving for tonight.
 
 To compare further, read [Fin vs Chatbase](/blog/fin-vs-chatbase/) for another simple website bot, or [Zendesk vs Tidio](/blog/zendesk-vs-tidio/) if you're weighing a full help desk. If your site gets lots of job requests, the [chatbots for contractors](/blog/best-ai-chatbot-for-contractors/) guide may suit you better.
 
@@ -148,4 +148,4 @@ Tidio gives a small business everything it needs to start chatting, and the pric
 
 Good answers come from good source material. Spend an hour on your FAQ first, then pick the tool whose replies you'd be happy to sign.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for everything beyond the chat box. For the chat box itself, turn on Lyro's 50 free conversations tonight and read what it says in the morning.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try. For the chat box itself, turn on Lyro's 50 free conversations tonight and read what it says in the morning.

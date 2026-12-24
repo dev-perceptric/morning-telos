@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
     shot_alt: "The Team page in Morning Telos with AI employees for social media, SEO and email (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "A week of posts, planned and written"
     best_for_short: "Community newsletters"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for medical practices that want an AI team that does the work, with their OK first. Instead of only sending what you've typed, its AI employees suggest topics, write a newsletter for people who signed up on your website and prepare matching social posts, and nothing goes out until the owner approves it. That makes it a strong fit for offices that want to reach the community while patient messages stay in the EHR.
+      Plenty of email marketing tools give you a better place to do the work. Morning Telos gives medical practices a team to do it with. Its AI employees suggest topics, write a newsletter for people who signed up on your website and prepare matching social posts. It's made for offices that want to reach the community while patient messages stay in the EHR.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-medical-practices)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) drafts newsletters for your public list
       - [Leo](/ai-employees/ai-social-media-manager/) prepares posts about flu clinics and new doctors
       - [Irene](/ai-employees/ai-customer-support/) drafts answers on parking, hours and plans accepted
-      - A physician can read every draft before it's approved
+      - Picks up your tone from the edits you make
       - 14-day free trial, no card
 
       **Cons**
@@ -370,11 +370,11 @@ faqs:
   - q: "What should a medical practice newsletter include?"
     a: "Helpful, general things work best: flu shot dates, a new doctor's introduction, school physical times and which insurance plans you accept. Leave out anything that hints at a reader's own health. One idea per issue is plenty. Morning Telos can draft these public newsletters, and your team approves each one before it goes."
   - q: "Which tool is best for practices that need more than a newsletter?"
-    a: "For public marketing, Morning Telos is a strong choice. You get an AI team that does the work for your business, with your OK before anything goes out, including newsletters, social posts and drafts for general questions. For email to your current patients, Paubox is the better narrow pick, because a BAA comes with every plan."
+    a: "For public marketing, Morning Telos is a strong choice. You get a whole AI team for one flat monthly price, including newsletters, social posts and drafts for general questions. For email to your current patients, Paubox is the better narrow pick, because a BAA comes with every plan."
 offer:
   kicker: "Morning Telos"
   title: "Community news your office can approve in minutes"
-  text: "Cyrus writes the public newsletter and Leo turns it into social posts. Your team reads each draft, and nothing goes out without your OK."
+  text: "Cyrus writes the public newsletter and Leo turns it into social posts. Your team reads each draft."
   points:
     - "Topics that fit the season"
     - "Drafts a physician can check first"
@@ -497,4 +497,4 @@ The right email tool depends on who's on the list. Patients deserve a system wit
 
 Your neighbors only need a friendly note now and then, but that's the job most often skipped.
 
-That is why [Morning Telos](/) stands out for the public side. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. We hope your next newsletter is an easy one.
+That's why [Morning Telos](/) is such a good match for the public side. It's an AI team that keeps your marketing moving. It keeps your name in front of new people while you look after the ones in the room. We hope your next newsletter is an easy one.

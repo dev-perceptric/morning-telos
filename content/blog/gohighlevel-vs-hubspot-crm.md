@@ -16,7 +16,7 @@ faqs:
   - q: "Does GoHighLevel charge extra for texts and calls?"
     a: "Yes. Texts, calls, emails and AI replies come out of a prepaid balance on top of your plan. The amounts are small one by one, at under a cent per text segment before carrier fees, but they add up with a big list. It's a good idea to estimate a month of messages before you choose a plan."
   - q: "What if I want help with the follow-up as well as the CRM?"
-    a: "Look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, and its sales teammate drafts replies and updates HubSpot for you. If you need to send texts, build a website or run client accounts under your own brand, GoHighLevel is the one that covers those."
+    a: "Look at Morning Telos. It's an AI team that helps you start each day ahead, and its sales teammate drafts replies and updates HubSpot for you. If you need to send texts, build a website or run client accounts under your own brand, GoHighLevel is the one that covers those."
 offer:
   kicker: "Morning Telos"
   title: "Let Midas chase the leads you already have"
@@ -141,7 +141,7 @@ A CRM remembers that Dana asked for a quote on Tuesday. Someone still has to wri
 
 ![Morning Telos Approvals page with a quote follow-up from Midas waiting for a yes (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos comes at it from the other end. It gives you 8 AI employees who do jobs, and [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), is the one to know here. He connects to your email and HubSpot, drafts a reply to each new lead and remembers to follow up when it goes quiet. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), looks across your connected tools and tells you each morning what needs a decision. You approve messages before they leave.
+Morning Telos comes at it from the other end. It gives you 8 AI employees who do jobs, and [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), is the one to know here. He connects to your email and HubSpot, drafts a reply to each new lead and remembers to follow up when it goes quiet. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), looks across your connected tools and tells you each morning what needs a decision.
 
 It's [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gohighlevel-vs-hubspot-crm) on Starter or $149/month on Pro for everyone in the business, and each plan includes monthly AI credits. A sensible pairing for a very small team is HubSpot's free CRM plus Morning Telos. For texting, funnels or a website, you'd still want GoHighLevel.
 
@@ -151,7 +151,7 @@ It's [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_me
 - **Pick GoHighLevel if:** your team is five or more people and a per-seat price would sting.
 - **Pick HubSpot's free plan if:** it's you and maybe one other person, and today your customers live in a spreadsheet.
 - **Pick HubSpot Starter if:** you sell by email, you value a short learning curve and 1,000 marketing contacts is plenty.
-- **Pick Morning Telos if:** the records are fine and the follow-up is what slips. It's an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** the records are fine and the follow-up is what slips. It's an AI team that helps you start each day ahead.
 
 [[OFFER]]
 
@@ -161,4 +161,4 @@ GoHighLevel gives an agency or a busy local business a lot of tools for one flat
 
 To decide, enter one real lead in both and see which gets you to a booked job with less fuss.
 
-And when the follow-up itself is the job you'd love to hand over, Morning Telos is the strongest option here. It writes the messages, you say yes, and no lead waits until Friday. Wishing you a full calendar.
+And when the follow-up itself is the job you'd love to hand over, Morning Telos is the strongest option here. It writes the messages, so no lead waits until Friday. Wishing you a full calendar.

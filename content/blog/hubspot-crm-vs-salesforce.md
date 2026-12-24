@@ -16,11 +16,11 @@ faqs:
   - q: "Does HubSpot CRM or Salesforce have a free trial?"
     a: "HubSpot gives you free tools with no end date for up to 2 users, so you can test with real leads for as long as you like. Salesforce offers a 30-day free trial of Starter Suite. Thirty days goes quickly, so have your contact list cleaned and your sales stages written down before you start the clock."
   - q: "Which is best for small businesses without a CRM admin?"
-    a: "HubSpot is the easier CRM to run yourself. If the bigger problem is that nobody updates it, add Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Midas works inside HubSpot or Salesforce. For a sales floor with its own operations person, Salesforce is still the deeper system."
+    a: "HubSpot is the easier CRM to run yourself. If the bigger problem is that nobody updates it, add Morning Telos, an AI team for the work that piles up while you're with customers. Midas works inside HubSpot or Salesforce. For a sales floor with its own operations person, Salesforce is still the deeper system."
 offer:
   kicker: "Morning Telos"
   title: "A CRM that stays up to date"
-  text: "Midas answers leads, follows up quotes and logs it in HubSpot or Salesforce. Each message waits for your OK before it sends."
+  text: "Midas answers leads, follows up quotes and logs it in HubSpot or Salesforce."
   points:
     - "Works with HubSpot and Salesforce"
     - "Quotes only the prices you gave him"
@@ -147,7 +147,7 @@ Picture a company that spends the winter moving from one CRM to the other. By su
 
 ![Morning Telos weekly report with new leads and a plain note on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-Morning Telos works on that part, and it connects to HubSpot and Salesforce alike. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads, follows up quotes and updates the record as he goes. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions such as "which quotes are older than two weeks?" from your connected tools. You approve each message before it's sent.
+Morning Telos works on that part, and it connects to HubSpot and Salesforce alike. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to new leads, follows up quotes and updates the record as he goes. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions such as "which quotes are older than two weeks?" from your connected tools.
 
 It isn't a replacement for either system. There's no forecasting engine or approval chain inside it, and it doesn't make phone calls. Starter is $49/month for the whole business.
 
@@ -159,7 +159,7 @@ If you sell to other companies and want one tool for finding leads, reaching out
 - **Pick HubSpot CRM if:** marketing brings in most of your leads and you want to see which ones turned into money.
 - **Pick Salesforce if:** you ticked three or more of the signs above and can name the person who'll own it.
 - **Pick Salesforce if:** you expect to go from 10 salespeople to 50 and want to move only once.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, inside the CRM you already pay for.
+- **Pick Morning Telos if:** you want an AI team that shares the load, inside the CRM you already pay for.
 
 For lighter choices than either one, see these [Salesforce alternatives](/blog/salesforce-alternatives/).
 
@@ -171,4 +171,4 @@ HubSpot wins for most small companies, because the people who sell can also look
 
 A helpful next step is to write your sales process on one sheet of paper. If it fits, start with HubSpot's free tools this week. If it runs onto the back, book the Salesforce demo and bring the paper with you.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to add to either CRM.
+And when the real shortage is time, Morning Telos is the best place to look.

@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Office help for contractors who are never in the office"
-  text: "Midas answers new inquiries and follows up on estimates, Cleo books site visits on your calendar, and Cyrus keeps past clients warm. Every email waits for your approval."
+  text: "Midas answers new inquiries and follows up on estimates, Cleo books site visits on your calendar, and Cyrus keeps past clients warm."
   points:
     - "Fast replies to new inquiries"
     - "Site visits booked on your calendar"
     - "Estimates followed up on time"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "The first reply to a new inquiry often waits until you're off the job site. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, drafts it within minutes, using the prices and service area you've given him, and you approve it from your phone."
+promo: "The first reply to a new inquiry often waits until you're off the job site. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, drafts it within minutes, using the prices and service area you've given him."
 templates:
   inquiry:
     - title: "First reply to a project inquiry"
@@ -404,7 +404,7 @@ faqs:
   - q: "How do I email a client about a delay?"
     a: "Tell them the same day you find out. Give the old date, the new date and the reason, then say what you'll do in the meantime. Offer a choice if there is one, like a similar product that's in stock. Bad news with a plan attached is much easier to take."
   - q: "Can AI handle emails for a contracting business?"
-    a: "It can do a good share of the writing. In Morning Telos, Midas drafts replies to inquiries and estimate follow-ups, Cleo books site visits, and Cyrus writes to past clients. You approve each email first. Decisions about price, scope and problems on site still belong with you."
+    a: "It can do a good share of the writing. In Morning Telos, Midas drafts replies to inquiries and estimate follow-ups, Cleo books site visits, and Cyrus writes to past clients. Decisions about price, scope and problems on site still belong with you."
 ---
 > **Short answer:** A good contractor email tells the client what happened, what's next and what you need from them. For example: "Done this week: framing and rough plumbing. Coming next week: inspection on Tuesday. Need from you: a tile choice by Friday. Schedule: on track. Photos are here: [Link]."
 
@@ -487,7 +487,7 @@ If you talk it through by phone, send a two-line recap right after: "Thanks for 
 
 A little sorting at the start of each job will save you hours at the end of it. Try one label or folder per project, named by street or client, and use the same name at the front of each subject line. Send change orders and payment emails to both homeowners when two people are paying. And at closeout, export the folder to PDF and keep it with the contract, because warranty questions can turn up years later.
 
-For site visits, a booking link stops the "does Tuesday work?" chain. In Morning Telos, Cleo runs yours: she offers only the times that are open on your calendar, sends the invite once you approve it and emails a reminder before you drive over.
+For site visits, a booking link stops the "does Tuesday work?" chain. In Morning Telos, Cleo runs yours: she offers only the times that are open on your calendar, sends the invite and emails a reminder before you drive over.
 
 ![The Meetings page in Morning Telos with booking links for estimate visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 

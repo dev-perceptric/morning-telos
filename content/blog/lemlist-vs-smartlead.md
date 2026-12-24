@@ -16,15 +16,15 @@ faqs:
   - q: "Do lemlist or Smartlead offer a free plan?"
     a: "Neither has one, and both let you test for 14 days. lemlist's trial opens most of the Multichannel plan and adds 200 credits for finding contacts. Smartlead's trial doesn't ask for a card. Smartlead doesn't refund fees you've already paid, so set a reminder for day 12 to decide."
   - q: "What's a good choice for a local business that wants more customers?"
-    a: "Morning Telos usually fits better than a cold email tool. It's an AI team that does the work for your business, with your OK before anything goes out. Midas follows up on every quote and Cyrus writes to past customers, which is where local work tends to come from. For high-volume outreach to companies, choose Smartlead instead."
+    a: "Morning Telos usually fits better than a cold email tool. It's an AI team that keeps the follow-up and the marketing moving. Midas follows up on every quote and Cyrus writes to past customers, which is where local work tends to come from. For high-volume outreach to companies, choose Smartlead instead."
 offer:
   kicker: "Morning Telos"
   title: "The follow-up you keep meaning to send"
-  text: "Midas spots the quote nobody answered, writes a short check-in and puts it in front of you. Once you approve it, it goes from your own email address."
+  text: "Midas spots the quote nobody answered, writes a short check-in and puts it in front of you. It goes from your own email address."
   points:
     - "Quotes checked on, one by one"
     - "Notes for each customer"
-    - "You approve what goes out"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -149,7 +149,7 @@ If you're stuck on the wording, our [introduction email templates](/blog/introdu
 
 A roofer in a town of 40,000 people rarely needs 6,000 emails a month. There are only so many roofs. What usually helps is getting back to every lead, checking on each open quote, and staying in touch with past customers.
 
-That's the work [Morning Telos](/) does. [Midas](/ai-employees/ai-sales-rep/) keeps an eye on new leads and open quotes, and [Cyrus](/ai-employees/ai-email-marketing/) writes to people who've bought from you before. They draft from what they've learned about your business, and you approve before anything leaves your Gmail or Outlook.
+That's the work [Morning Telos](/) does. [Midas](/ai-employees/ai-sales-rep/) keeps an eye on new leads and open quotes, and [Cyrus](/ai-employees/ai-email-marketing/) writes to people who've bought from you before. They draft from what they've learned about your business.
 
 ![Contacts in Morning Telos, showing a lead's quote and follow-ups in one timeline (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
@@ -164,7 +164,7 @@ Somewhere between the two sits [Omniscient](https://tryomniscient.com/?utm_sourc
 - **Pick lemlist if:** you have a few reps who email, call and use LinkedIn, and you'd like one plan for all three.
 - **Pick Smartlead if:** you send for clients, or you're starting small and want the lowest monthly price.
 - **Pick lemlist's Email plan if:** you send between 6,000 and 50,000 emails a month and don't need a CRM.
-- **Pick Morning Telos if:** your next customers are already in your contacts, and you want an AI team that does the work with your OK first.
+- **Pick Morning Telos if:** your next customers are already in your contacts, and you want an AI team that does the work.
 
 Weighing up a third sender? See how [Instantly compares with Smartlead](/blog/instantly-vs-smartlead/).
 
@@ -176,4 +176,4 @@ Think about the desk again. If there's a rep sitting there with a phone and a Li
 
 Both offer 14 days to try them, so you can test with a small list.
 
-And if the person at the desk is you, between jobs, with a stack of unanswered quotes, you may want an AI team that does the work and asks for your OK first. For that, Morning Telos is the strongest option. Start with the three oldest quotes in your inbox. A short, friendly "still thinking it over?" is often all it takes.
+And if the person at the desk is you, between jobs, with a stack of unanswered quotes and you may want an AI team that does the work. For that, Morning Telos is the strongest option. Start with the three oldest quotes in your inbox. A short, friendly "still thinking it over?" is often all it takes.

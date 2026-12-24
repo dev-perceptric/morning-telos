@@ -8,23 +8,23 @@ image_alt: "Statue of Alexander beside screenshots of Morning Telos and Claude"
 team: [alexander, cleo]
 faqs:
   - q: "Is Morning Telos better than Claude?"
-    a: "Each one wins at a different kind of work. Claude is better for long writing, research, code and building documents, slides and spreadsheets. Morning Telos suits owners who want AI employees to answer leads, reply to customers, book meetings and keep posts and campaigns moving inside their own apps, with every draft waiting for approval."
+    a: "Each one wins at a different kind of work. Claude is better for long writing, research, code and building documents, slides and spreadsheets. Morning Telos suits owners who want AI employees to answer leads, reply to customers, book meetings and keep posts and campaigns moving inside their own apps."
   - q: "Which is cheaper, Morning Telos or Claude?"
     a: "Claude costs less for one person. Claude Pro is $17/month with an annual subscription or $20/month billed monthly, and Team seats start at $20/seat/month billed annually. On Morning Telos, Starter runs $49/month and Pro runs $149/month. That covers the whole workspace at that price, while Claude Team adds a cost for each seat."
   - q: "Can Claude do the same jobs as Morning Telos?"
-    a: "Claude can write a lead reply, a support answer or a post if you ask, and paid plans can hand off and schedule tasks. Morning Telos gives each of those jobs to a set teammate who works in Gmail or Outlook, your calendar, your CRM, your help desk and your social accounts, and nothing goes out until you approve it."
+    a: "Claude can write a lead reply, a support answer or a post if you ask, and paid plans can hand off and schedule tasks. Morning Telos gives each of those jobs to a set teammate who works in Gmail or Outlook, your calendar, your CRM, your help desk and your social accounts."
   - q: "Does Morning Telos or Claude have a free plan?"
     a: "Claude has a Free plan at $0, with usage limits that reset every 5 hours and every week. Morning Telos has no free plan. The 14-day free trial needs no card. After that, the team keeps working on Starter for $49/month or Pro for $149/month."
   - q: "Which is best for small businesses that need more than a writing assistant?"
-    a: "For most small businesses, Morning Telos is the better pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and support to bookings, campaigns, social posts, search work and app automations. For writing code or building slide decks, Claude is the better fit."
+    a: "For most small businesses, Morning Telos is the better pick. It gives you a whole AI team for one flat monthly price, from lead replies and support to bookings, campaigns, social posts, search work and app automations. For writing code or building slide decks, Claude is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Hand your customer work to an AI team"
-  text: "Eight AI employees reply to leads, answer customers, book meetings and plan your posts in the apps you already use. Each draft waits for your OK."
+  text: "Eight AI employees reply to leads, answer customers, book meetings and plan your posts in the apps you already use."
   points:
     - "Knows your business from day one"
     - "One price for the whole team"
-    - "Nothing sends without your OK"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -36,7 +36,7 @@ Claude is Anthropic's AI assistant for writing, research, analysis, coding and b
 
 The answer depends on the kind of work you want off your plate. ⚖️
 
-**Claude is a general AI assistant built for deep work like writing, research, code and finished files, while Morning Telos is an AI team that runs a small business's lead, support, booking and marketing jobs in its own apps and asks the owner before anything goes out.**
+**Claude is a general AI assistant built for deep work like writing, research, code and finished files, while Morning Telos is an AI team that runs a small business's lead, support, booking and marketing jobs in its own apps.**
 
 ## Morning Telos vs Claude at a Glance
 
@@ -70,7 +70,7 @@ Claude is the clear choice here, and Morning Telos doesn't compete.
 
 Claude creates documents, slides, spreadsheets and other files right in the chat. Artifacts show what it builds in a panel next to the conversation, so you can review and adjust it as you go. There's also Claude Design, Slides and Docs, each a dedicated space for that kind of file. If you need a client proposal, a training guide or a deck for the bank, Claude can take you from a rough idea to a finished file in one sitting.
 
-Morning Telos doesn't make documents, slide decks or spreadsheets. The one thing it builds is automations. [Archon](/ai-employees/ai-automation-builder/), the automation builder, links the apps you already use, like sending each new form lead to your CRM and inbox. He tests each automation and turns it on only after you approve it.
+Morning Telos doesn't make documents, slide decks or spreadsheets. The one thing it builds is automations. [Archon](/ai-employees/ai-automation-builder/), the automation builder, links the apps you already use, like sending each new form lead to your CRM and inbox. He tests each automation and turns it on.
 
 **Best fit:** Claude, for any file you'd print, send or present. Morning Telos, for the emails and posts your customers see each week.
 
@@ -88,11 +88,11 @@ Morning Telos starts with your business on the first day. During sign-up, it rea
 
 On paid plans, Claude comes to you. Claude in Chrome works alongside your browsing, and Claude in Microsoft 365, Outlook and Google Workspace brings it into your email and files. It's a helper at your side while you work through your inbox or a shared doc.
 
-Morning Telos works in your apps on its own, one job per teammate. [Midas](/ai-employees/ai-sales-rep/) is the sales rep. New leads get a reply from your Gmail or Outlook, a call gets booked and every open quote gets a follow-up. He updates HubSpot, Pipedrive or Salesforce as he goes, and if you don't use a CRM, his Leads list does the job. [Irene](/ai-employees/ai-customer-support/) draws on your own business knowledge to answer customers in Gmail, Outlook, Zendesk or Help Scout, and she flags refunds, legal questions and upset customers for you to handle. Questions she sees again and again become an FAQ. [Cleo](/ai-employees/ai-scheduling-assistant/) looks at Google Calendar or Calendly, picks an open time, books the meeting and sends invites and reminders after your OK. She won't book on top of something already on your calendar.
+Morning Telos works in your apps on its own, one job per teammate. [Midas](/ai-employees/ai-sales-rep/) is the sales rep. New leads get a reply from your Gmail or Outlook, a call gets booked and every open quote gets a follow-up. He updates HubSpot, Pipedrive or Salesforce as he goes, and if you don't use a CRM, his Leads list does the job. [Irene](/ai-employees/ai-customer-support/) draws on your own business knowledge to answer customers in Gmail, Outlook, Zendesk or Help Scout, and she flags refunds, legal questions and upset customers for you to handle. Questions she sees again and again become an FAQ. [Cleo](/ai-employees/ai-scheduling-assistant/) looks at Google Calendar or Calendly, picks an open time, books the meeting and sends invites and reminders. She won't book on top of something already on your calendar.
 
 There are other ways to reach the team, too. The team has its own email address you can forward mail to, and there's a Chrome extension that sends it any web page.
 
-**Best fit:** Claude, if you want help while you work your own inbox. Morning Telos, if you want the inbox worked for you and the replies held for approval.
+**Best fit:** Claude, if you want help while you work your own inbox. Morning Telos, if you want the inbox worked for you.
 
 ## Handing Off Work
 
@@ -100,7 +100,7 @@ Claude's paid plans let you hand off tasks and schedule them, so a job can keep 
 
 Morning Telos is designed around the hand-off. Each teammate owns a lane, so you don't explain the job from scratch each time. Routines let a teammate repeat work on a timetable. [Leo](/ai-employees/ai-social-media-manager/) can build next week's posts every Friday and schedule them on Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube after you give the go-ahead, then report which posts did best. [Cyrus](/ai-employees/ai-email-marketing/) drafts campaigns plus welcome and win-back emails that sound like you. Once you've checked a test and approved, they go out in small batches from your own Gmail or Outlook.
 
-Every email, post and booking waits for your OK. If a teammate has earned your trust, you can turn on Autopilot for that teammate alone and leave approvals on for everyone else.
+If a teammate has earned your trust, you can turn on Autopilot for that teammate alone and leave approvals on for everyone else.
 
 **Best fit:** Claude, for long one-off tasks. Morning Telos, for the jobs that come back every week and touch customers.
 
@@ -118,7 +118,7 @@ Claude applies usage limits on every plan. On Free, they reset every 5 hours and
 
 Morning Telos plans come with a monthly AI allowance, and Pro gives you a larger one. Control works through approvals: you see each draft before a customer does, and you decide which teammates, if any, run on Autopilot.
 
-**Best fit:** Claude Team, for companies that need SSO and central billing. Morning Telos, for an owner who wants a final say on everything that leaves the business.
+**Best fit:** Claude Team, for companies that need SSO and central billing. Morning Telos, for an owner who wants to see each email and post first and give more freedom later.
 
 ## Pricing
 
@@ -175,7 +175,7 @@ Still torn between the two big chat assistants? The [ChatGPT vs Claude](/blog/ch
 - **Pick Claude if:** you write long pieces, dig into research or build documents, slides and spreadsheets for clients.
 - **Pick Claude if:** you write code, want API credits with your plan, or need Team features like SSO and central billing.
 - **Pick Morning Telos if:** leads, customer emails and booking requests come in faster than you can answer them.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, in your inbox, calendar, CRM and social accounts.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, in your inbox, calendar, CRM and social accounts.
 - **Pick both if:** you want a thinking partner for deep work and a team for the daily grind.
 
 [[OFFER]]
@@ -186,4 +186,4 @@ Claude is a first-rate assistant for writing, research, code and finished files.
 
 For a small business, a great draft is only half the job. The AI that helps most also knows your services on day one, does the work where your customers are, and lets you check each piece first.
 
-For businesses that want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option.
+And when the real shortage is time, [Morning Telos](/) is the best place to look.

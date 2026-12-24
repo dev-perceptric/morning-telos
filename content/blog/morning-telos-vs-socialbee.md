@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or SocialBee have a free plan?"
     a: "Neither keeps a free plan, and both have a 14-day trial that doesn't ask for a card. SocialBee's trial opens its full Pro plan, and there's a 30-day money-back guarantee once you pay. That makes it low risk to run them at the same time and see which one still has your attention on day ten."
   - q: "Which is best for small businesses that need more than recycled posts?"
-    a: "Morning Telos is the stronger pick there. It's an AI team that does the work for your business, with your OK before anything goes out, so new posts, client emails and lead replies all get drafted for you. If you already have a big library of timeless posts and want it to keep earning, choose SocialBee."
+    a: "Morning Telos is the stronger pick there. It's an AI team that keeps things moving while you're busy, so new posts, client emails and lead replies all get drafted for you. If you already have a big library of timeless posts and want it to keep earning, choose SocialBee."
 offer:
   kicker: "Morning Telos"
   title: "This week's news, written up by Leo"
-  text: "Tell Leo what changed this week. He writes the posts, finds a good time for each and keeps them on hold until you approve."
+  text: "Tell Leo what changed this week. He writes the posts and finds a good time for each."
   points:
     - "Posts based on what's new with you"
     - "Client emails drafted by Irene"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** SocialBee is the better choice if most of your posts stay true all year, because it sorts them into categories and repeats the good ones for you. It starts at [$29/month](https://socialbee.com/pricing/). Morning Telos, from $49/month, is better if your posts depend on what's happening this week, or if emails and leads need help too. Leo writes fresh posts, and you approve each one.
+> **Short answer:** SocialBee is the better choice if most of your posts stay true all year, because it sorts them into categories and repeats the good ones for you. It starts at [$29/month](https://socialbee.com/pricing/). Morning Telos, from $49/month, is better if your posts depend on what's happening this week, or if emails and leads need help too. Leo writes fresh posts.
 
 Think about the best tip you ever posted. It took a while to write, a few dozen people saw it, and then it slid down the feed and was gone. Should you post it again, or write something new?
 
@@ -36,7 +36,7 @@ SocialBee and Morning Telos give different answers. [SocialBee](https://socialbe
 
 We'll look at both through the eyes of a bookkeeper in the middle of tax season, because her posts come in both kinds. 🐝
 
-**SocialBee is a category-based social media scheduler that keeps a balanced feed going with evergreen posts and AI drafts, while Morning Telos is an AI team that writes new social posts each week for the owner's approval and also works on email, leads, support and scheduling.**
+**SocialBee is a category-based social media scheduler that keeps a balanced feed going with evergreen posts and AI drafts, while Morning Telos is an AI team that writes new social posts each week and also works on email, leads, support and scheduling.**
 
 ## Morning Telos vs SocialBee at a Glance
 
@@ -163,4 +163,4 @@ SocialBee respects the work you've already done. A tip that took you an hour to 
 
 New posts are the harder half for most owners, though, especially in a month when there's no time to think about them.
 
-If that's the help you're missing, [Morning Telos](/) is an AI team that does the work for your business, with your OK before anything goes out. Do the twelve-post count tonight. It only takes a few minutes, and it'll point you to the right one.
+If that's the help you're missing, [Morning Telos](/) is an AI team that learns your business and gets to work. Do the twelve-post count tonight. It only takes a few minutes, and it'll point you to the right one.

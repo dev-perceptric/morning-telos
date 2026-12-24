@@ -16,14 +16,14 @@ faqs:
   - q: "Does Publer give refunds?"
     a: "It does. You can get a full refund within 14 days of any payment, which is generous for software at this price. After that, Publer works out a partial refund for the time you haven't used. On a yearly plan, the partial refund is figured without the 20% yearly discount, so expect a smaller number back."
   - q: "What should I use if I don't have time to write the posts?"
-    a: "Take a look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. Leo plans and writes your week of posts, and seven teammates cover jobs like email and support. If you enjoy writing and only need a cheap calendar, Publer Professional is the better buy."
+    a: "Take a look at Morning Telos. It's an AI team that learns your business and gets to work. Leo plans and writes your week of posts, and seven teammates cover jobs like email and support. If you enjoy writing and only need a cheap calendar, Publer Professional is the better buy."
 offer:
   kicker: "Morning Telos"
   title: "Fill the calendar, even in a busy week"
   text: "A scheduler waits for you to write something. Leo drafts next week's posts in your voice and brings them to you for a yes, while the rest of the team looks after email, leads and support."
   points:
     - "A week of posts drafted for you"
-    - "You approve before it's published"
+    - "Works in the apps you already use"
     - "$49/month for the whole workspace"
     - "14 days free, no card needed"
   cta: "Start your free trial"
@@ -147,7 +147,7 @@ If comments pile up faster than you can answer them, try [Capybaroar](https://ca
 
 ![Capybaroar homepage](/img/blog/shots/capybaroar.webp)
 
-[Morning Telos](/) costs more because it covers more of the job. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, plans the week, writes each post and waits for your OK. The same $49 includes seven other AI employees for work like email, support and sales follow-up. Like Capybaroar, it doesn't publish to Google Business Profile, so you'd paste those posts in yourself.
+[Morning Telos](/) costs more because it covers more of the job. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, plans the week and writes each post. The same $49 includes seven other AI employees for work like email, support and sales follow-up. Like Capybaroar, it doesn't publish to Google Business Profile, so you'd paste those posts in yourself.
 
 ![Leo's page in Morning Telos with next week's posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

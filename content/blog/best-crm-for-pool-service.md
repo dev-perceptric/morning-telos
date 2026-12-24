@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with quote follow-ups and win-back emails on a schedule (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that chases your quotes"
     best_for_short: "Owners who still run a route"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for pool service companies that want an AI team that does the work, with their OK first. Instead of only keeping a list of pools, its AI employees reply to people asking about weekly service, book the first visit and follow up last Tuesday's heater quote, and nothing goes out until the owner approves it. That makes it a strong fit for owners who are poolside until five and still want the inbox answered.
+      Of all the CRMs on this page, Morning Telos comes closest to hiring help. Its AI employees reply to people asking about weekly service, book the first visit and follow up last Tuesday's heater quote. It's an easy choice for owners who are poolside until five and still want the inbox answered.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-pool-service)**
 
@@ -498,7 +498,7 @@ entries:
 
 faqs:
   - q: "What is the best CRM for a pool service company?"
-    a: "If new inquiries and repair quotes slip while you're on the route, Morning Telos is a strong first pick, since it writes the replies for you to approve. For weekly routes and water readings, Skimmer is a safe and popular choice from $49 a month. Many owners will be happiest with one of each, because they cover different halves of the day."
+    a: "If new inquiries and repair quotes slip while you're on the route, Morning Telos is a strong first pick, since it writes the replies. For weekly routes and water readings, Skimmer is a safe and popular choice from $49 a month. Many owners will be happiest with one of each, because they cover different halves of the day."
   - q: "How much does pool service software cost?"
     a: "It depends on how each company counts. PoolTrac charges $1 per visited location with a $30 minimum, and Skimmer starts at $49 a month for up to 49 locations. Pool Brain is $50 plus $65 per tech, while Paythepoolman is $50 plus $15 per tech. Pool Office Manager starts at $125. Work out the total for your own route before you decide."
   - q: "Can pool software track chemical readings?"
@@ -506,20 +506,20 @@ faqs:
   - q: "Is a CRM useful if I only have 40 pools?"
     a: "Yes, and it may be the easiest time to start, because there's less to move over. At 40 pools you can still remember most names, but quotes for repairs and calls from new neighbors begin to pile up. A low-cost pool app for the route plus a simple way to follow up on leads is usually plenty at this size."
   - q: "What should pool companies choose for 2027?"
-    a: "Begin with the part of the business that's leaking. If it's messages, Morning Telos is an AI team that does the work for your business, with your OK before anything goes out, and it can have opening-season emails ready before the rush. If your worry is what techs do at each pool, Pool Brain is a smart pick with its guided steps and alerts."
+    a: "Begin with the part of the business that's leaking. If it's messages, Morning Telos is an AI team that shares the load, and it can have opening-season emails ready before the rush. If your worry is what techs do at each pool, Pool Brain is a smart pick with its guided steps and alerts."
 
 offer:
   kicker: "Morning Telos"
   title: "Openings booked before the covers come off"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. You keep the water clear, and the inbox stays clear too."
+  text: "An AI team that works in the email, calendar and CRM you already use. You keep the water clear, and the inbox stays clear too."
   points:
     - "Midas replies to service requests and follows up repair quotes"
     - "Cleo books first visits between your stops"
     - "Cyrus emails past customers ahead of opening season"
-    - "Nothing is sent without your yes"
+    - "One price for the whole team"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for most pool service companies is Morning Telos, because its AI team answers new inquiries, books first visits and follows up repair quotes, and you approve every message. For routes, water readings and service emails in one pool app, Skimmer is the popular choice.
+> **Short answer:** The best CRM for most pool service companies is Morning Telos, because its AI team answers new inquiries, books first visits and follows up repair quotes. For routes, water readings and service emails in one pool app, Skimmer is the popular choice.
 
 It's the first hot Saturday of the year, and somebody has just pulled back the cover on a swamp. They want help today. You're on your ninth stop with wet shoes, there's a heater quote you meant to send on Thursday, and three neighbors of your best customer have asked what weekly service costs.
 
@@ -579,7 +579,7 @@ At the next visit to each pool, have your tech take one clear photo of the equip
 
 Then sort the list by age. Anything near the end of its usual life gets a kind heads-up: "Your heater is about 11 years old. It's working fine today, and I'd love to give you a price now so there's no surprise next spring." People appreciate the warning, and you get to do the job on a cool October morning.
 
-When a repair quote goes out, give it a follow-up date the same day. Midas can write that check-in from your inbox after three days, and you approve it before it's sent. If you'd rather do it by hand, these [quote follow-up templates](/blog/quote-follow-up-templates/) are a good starting point.
+When a repair quote goes out, give it a follow-up date the same day. Midas can write that check-in from your inbox after three days. If you'd rather do it by hand, these [quote follow-up templates](/blog/quote-follow-up-templates/) are a good starting point.
 
 ## Getting Ready for Opening Season
 
@@ -600,6 +600,6 @@ If you'd also like more neighbors to find you before the season starts, see the 
 
 People stay with a pool company they can count on. A good CRM makes that easier, because it holds the history of each pool and the promises you've made to the family that swims in it.
 
-As you decide, look past the route map for a moment. Who writes back to the new neighbor? Who asks about the heater quote? The right helper does those things and checks with you first.
+As you decide, look past the route map for a moment. Who writes back to the new neighbor? Who asks about the heater quote? The right helper does those things.
 
-That is why [Morning Telos](/) stands out. Midas, Cleo and Cyrus handle the replies, the visits and the seasonal emails, and you keep the final say. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it before the covers come off, and have a wonderful season.
+That's how [Morning Telos](/) earned the top spot. Midas, Cleo and Cyrus handle the replies, the visits and the seasonal emails. Hand Midas last month's open quotes and see who writes back. Try it before the covers come off, and have a wonderful season.

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page with one lead's history and what happens next (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "People who dislike CRMs"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant simple CRMs for owners who want an AI team that does the work, with their OK first. The simplest screen is the one you barely need to open. You connect your email, and Midas keeps the list of leads, logs what was said and notes what happens next. When it's time to write to someone, a draft is waiting with two buttons that matter: approve and edit. If you'd like something changed, you say so in chat, the way you'd ask a coworker.
+      Among simple CRMs, Morning Telos is the one that takes jobs off your list. The simplest screen is the one you barely need to open. You connect your email, and Midas keeps the list of leads, logs what was said and notes what happens next. When it's time to write to someone, a draft is waiting with two buttons that matter: approve and edit. If you'd like something changed, you say so in chat, the way you'd ask a coworker.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-simple-crm)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) keeps the lead list for you
       - [Cleo](/ai-employees/ai-scheduling-assistant/) finds times and books the meeting
-      - Approve a day's messages in one sitting
+      - Works in the apps you already use
       - Ask for changes in plain words
       - Learns your business from your website
 
@@ -468,7 +468,7 @@ entries:
 
 faqs:
   - q: "What is the easiest CRM to use?"
-    a: "For most beginners, Less Annoying CRM is the gentlest start, because it has one plan, plain labels and people you can phone. If you like seeing things laid out, Pipedrive or Trello will click right away. If you'd rather not run a CRM at all, Morning Telos keeps the list for you and asks for your OK on messages."
+    a: "For most beginners, Less Annoying CRM is the gentlest start, because it has one plan, plain labels and people you can phone. If you like seeing things laid out, Pipedrive or Trello will click right away. If you'd rather not run a CRM at all, Morning Telos keeps the list for you."
   - q: "How long does it take to set up a simple CRM?"
     a: "Allow about an hour for the first version. That covers signing up, importing one list and naming four or five sales steps. Connecting your email usually takes another ten minutes. If you're still reading setup guides on day three, the tool may be bigger than you need, and it's fine to switch."
   - q: "Can a simple CRM grow with my business?"
@@ -476,16 +476,16 @@ faqs:
   - q: "Is a spreadsheet simpler than a CRM?"
     a: "On the first day, yes. By the third month it often isn't, because you have to remember to open it, sort it and update it. A simple CRM reminds you, keeps the email history and works on your phone. If you have fewer than 20 customers and see them often, a spreadsheet is still a perfectly good answer."
   - q: "Which simple CRM should I choose if I never keep one updated?"
-    a: "Choose one that updates itself. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out, so the notes and follow-ups happen even in a busy week. If you only want automatic contact details and prefer writing your own emails, Salesflare is a tidy pick for B2B teams."
+    a: "Choose one that updates itself. Morning Telos is an AI team that learns your business and gets to work, so the notes and follow-ups happen even in a busy week. If you only want automatic contact details and prefer writing your own emails, Salesflare is a tidy pick for B2B teams."
 
 offer:
   kicker: "Morning Telos"
   title: "The simplest CRM is one you don't have to fill in"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Connect your inbox, and Midas starts the list for you."
+  text: "An AI team for the work that piles up while you're with customers. Connect your inbox, and Midas starts the list for you."
   points:
     - "Leads logged for you"
     - "Next steps set and remembered"
-    - "One page of drafts to approve"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -574,6 +574,6 @@ When your needs do grow, you can compare bigger options in our guide to the [bes
 
 A simple CRM works because it respects your time. It keeps the names, reminds you gently and lets you get back to the customers themselves.
 
-So hold every option to one standard: will it still be up to date in three months? The best tool keeps itself current, gives you words you can send and lets you say yes or no from one page.
+So hold every option to one standard: will it still be up to date in three months? The best tool keeps itself current, and gives you words you can send.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Set a timer for ten minutes, try your favorite from this list and trust how it feels.
+That's the part [Morning Telos](/) takes off your hands. If good quotes keep going cold, this is the first thing to fix. Set a timer for ten minutes, try your favorite from this list and trust how it feels.

@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Lindy?"
     a: "Use the free week to measure how many credits a normal day takes, then pick the smallest pack that covers it. Set a credit cap for each person, pause routines you no longer need and remove seats nobody uses. Remember that anyone who @mentions Lindy in Slack takes a seat. Ask about annual terms if you are a larger team."
   - q: "What is a good option for small businesses that need more than an inbox assistant?"
-    a: "Morning Telos is a strong pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, for $49/month on Starter or $149/month on Pro, with no per-user fee. If you only want email drafts and meeting notes, Fyxer AI is worth a look."
+    a: "Morning Telos is a strong pick for most small businesses. It gives you an AI team that shares the load, for $49/month on Starter or $149/month on Pro, with no per-user fee. If you only want email drafts and meeting notes, Fyxer AI is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "One flat price for a whole AI team"
-  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps for one monthly price. Nothing goes out until you approve it."
+  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps for one monthly price."
   points:
     - "8 AI employees in every plan"
     - "No per-user fees"
-    - "You approve before anything sends"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -154,7 +154,7 @@ Lindy charges per active user plus credits. Here is how that compares with other
 
 The biggest difference is how the price grows. Lindy, Fyxer AI and Motion all charge per person, so a team of four pays four times. Morning Telos, Sintra AI and Marblism charge one price for the workspace.
 
-Morning Telos is the closest match if you want more than an inbox helper. Its 8 AI employees cover leads, support, email campaigns, social posts, SEO and app automations. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions with real numbers from your connected apps and hands each job to the right teammate, and [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes. Nothing goes out until you approve it. Morning Telos has no phone answering or texting, so Lindy is the better pick if calls are the main job.
+Morning Telos is the closest match if you want more than an inbox helper. Its 8 AI employees cover leads, support, email campaigns, social posts, SEO and app automations. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions with real numbers from your connected apps and hands each job to the right teammate, and [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes. Morning Telos has no phone answering or texting, so Lindy is the better pick if calls are the main job.
 
 If you're weighing the two side by side, see [Morning Telos vs Lindy](/blog/morning-telos-vs-lindy/).
 
@@ -168,4 +168,4 @@ Lindy's pricing is simple on the surface. You get a free week with $50 in credit
 
 The real cost depends on how many people use it and how many credits your routines, calls and browser tasks burn. Measure a normal week first, set caps and remove idle seats.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, and one flat price however many people log in, Morning Telos is a strong option.
+If you want an AI team that helps you start each day ahead, and one flat price however many people log in, Morning Telos is a strong option.

@@ -22,7 +22,7 @@ offer:
     - "Every lead saved with a next step"
   cta: "Start your free trial"
   side_title: "Still losing leads to slow replies?"
-  side_text: "Midas answers every email and form lead, with your OK."
+  side_text: "Midas answers every email and form lead."
 promo: "Texts catch the caller. The next step is a real reply: [Midas](/ai-employees/ai-sales-rep/) at Morning Telos answers every email and web form lead and follows up until the call is booked. Here's [what an AI receptionist costs](/blog/ai-receptionist-cost/)."
 stats:
   - n: "78%"

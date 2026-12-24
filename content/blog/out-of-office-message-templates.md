@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Go away without the inbox piling up"
-  text: "Irene sorts new customer emails and drafts replies. Cleo handles bookings for the week you're back. You approve what matters from wherever you are."
+  text: "Irene sorts new customer emails and drafts replies. Cleo handles bookings for the week you're back."
   points:
     - "Customer emails sorted each morning"
     - "Drafted answers to common questions"
@@ -650,7 +650,7 @@ If you'd rather record a greeting, we've written some [after-hours voicemail scr
 
 Some owners can't close the laptop for a week because the auto-reply only buys time. Customers still need answers, and there's nobody else to give them.
 
-This is where a little help changes things. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) goes through new customer emails each morning, works out which ones she can answer from what you've taught her, and drafts those. [Cleo](/ai-employees/ai-scheduling-assistant/) can book people in for when you're home. Their drafts wait for an OK, so you'd still spend ten minutes a day on your phone with a coffee, or you could ask someone you trust to do it. That's a lot lighter than 200 unread emails.
+This is where a little help changes things. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) goes through new customer emails each morning, works out which ones she can answer from what you've taught her, and drafts those. [Cleo](/ai-employees/ai-scheduling-assistant/) can book people in for when you're home. Their drafts wait, so you'd still spend ten minutes a day on your phone with a coffee, or you could ask someone you trust to do it. That's a lot lighter than 200 unread emails.
 
 [[OFFER]]
 

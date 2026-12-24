@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Podium have a free plan?"
     a: "Neither one does. Morning Telos has a 14-day free trial, and you can start it without a card. Podium shows you the product in a demo and sells its plans through its sales team. If you'd like more time to look around, ask the rep whether a short pilot is possible before the 12-month term begins."
   - q: "Which is best for small businesses that need more than review requests?"
-    a: "Morning Telos is a strong fit. It's an AI team that does the work for your business, with your OK before anything goes out, so new inquiries get a reply, quotes get a follow-up and customers get a newsletter. If your customers would rather text than email, Podium is the better home for those conversations."
+    a: "Morning Telos is a strong fit. It's an AI team that helps you start each day ahead, so new inquiries get a reply, quotes get a follow-up and customers get a newsletter. If your customers would rather text than email, Podium is the better home for those conversations."
 offer:
   kicker: "Morning Telos"
   title: "Turn good reviews into booked jobs"
-  text: "Midas answers the people your reviews bring in and keeps in touch about their quotes. You read each email first, change what you like and tap approve."
+  text: "Midas answers the people your reviews bring in and keeps in touch about their quotes. You read each email first and change what you like."
   points:
     - "Replies to email and web form leads"
     - "Follow-ups on days 3, 7 and 14"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Podium if your customers text and call all day, and you want review requests, messages and payments in one inbox. Pick Morning Telos if most of your work arrives by email or web form, and you'd like the replies, quote follow-ups and review request emails written for you to approve. As a pure review tool, Podium does more. For a small shop on a small budget, Morning Telos is the easier place to start.
+> **Short answer:** Pick Podium if your customers text and call all day, and you want review requests, messages and payments in one inbox. Pick Morning Telos if most of your work arrives by email or web form, and you'd like the replies, quote follow-ups and review request emails written. As a pure review tool, Podium does more. For a small shop on a small budget, Morning Telos is the easier place to start.
 
 Two owners can have the same 4.8 stars and very different weeks. One has a front desk that texts customers from morning to night. The other does the work, prices the jobs and answers email at the kitchen table.
 
@@ -36,7 +36,7 @@ Podium was made for the first owner, and Morning Telos was made for the second. 
 
 This guide shows what each one does with a review, what a year costs and what to ask before you sign anything. By the end, you'll know which of those two weeks looks more like yours. ⭐
 
-**Podium is a texting and lead platform for local businesses that collects reviews and takes payments from one inbox, while Morning Telos is a team of 8 AI employees that drafts a small business's emails, follow-ups and posts for the owner to approve.**
+**Podium is a texting and lead platform for local businesses that collects reviews and takes payments from one inbox, while Morning Telos is a team of 8 AI employees that drafts a small business's emails, follow-ups and posts.**
 
 ## Morning Telos vs Podium at a Glance
 
@@ -110,7 +110,7 @@ Elena leaves five stars, and her neighbor Paul sees them on a Sunday evening. Wh
 
 Podium is at its best when there are people around to use it. Every plan comes with unlimited team members and unlimited one-to-one texts, so a receptionist, a manager and a couple of techs can all work from the same threads. On Pro, each new lead goes to the right person automatically. After hours, the AI Employee can take over, using playbooks about your services and prices. You also set the rules for when a person should step in.
 
-Morning Telos is made for the desk with nobody at it. The AI employees do the writing, and each draft sits in Approvals until you've read it. You can approve it, change a line or skip it, and your edits teach the team how you like to sound. Once Midas has earned your trust, you can let him send some emails without waiting for you.
+Morning Telos is made for the desk with nobody at it. The AI employees do the writing, and each draft sits in Approvals until you've read it. You can change a line or skip it, and your edits teach the team how you like to sound. Once Midas has earned your trust, you can let him send some emails without waiting for you.
 
 Try picturing a normal Tuesday. If three people would have the inbox open by 9 a.m., Podium gives them somewhere to work together. If it's only you, and you're already on a job, a short stack of drafts to read over coffee is probably more use.
 
@@ -178,7 +178,7 @@ Some businesses will want a little of both, and that can work well.
 - **Pick Podium if:** several people answer customers and messages keep falling between them.
 - **Pick Podium if:** a payment link in the same thread as the estimate would get you paid sooner.
 - **Pick Morning Telos if:** your reviews are already good, and it's the emails and quotes that wait until late at night.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and you'd like to try it before you pay.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, and you'd like to try it before you pay.
 
 Want a closer look at Podium by itself? The [Podium review](/blog/podium-review/) covers each feature. If you only need review requests, [Podium vs NiceJob](/blog/podium-vs-nicejob/) compares it with a simpler tool.
 
@@ -190,4 +190,4 @@ Podium earns its price in a busy shop where the phone never stops buzzing. It as
 
 A great review still needs someone to answer the person it brings in. Whatever you choose should reply while they're interested, and let you see what's being said in your name.
 
-For owners who want an AI team that does the work for the business, with their OK before anything goes out, [Morning Telos](/) is the strongest option. To get a feel for it, start the trial, give Midas the last inquiry you didn't get to, and see what he writes. You might like coming home to an empty inbox.
+For owners who want an AI team that does the work for the business, [Morning Telos](/) is the strongest option. To get a feel for it, start the trial, give Midas the last inquiry you didn't get to, and see what he writes. You might like coming home to an empty inbox.

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a December newsletter ready for the owner to review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "Studios and shops short on writing time"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Flodesk alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you a pretty canvas to fill, its AI employees write the email about your spring mini sessions and answer the inquiries that come back, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want steady bookings without hiring or juggling several tools.
+      Morning Telos is for small businesses that like the idea of Flodesk alternatives but don't have time to run another app. Its AI employees write the email about your spring mini sessions and answer the inquiries that come back. It's a good match for owners who want steady bookings.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=flodesk-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns and sends them from your own inbox
       - [Midas](/ai-employees/ai-sales-rep/) drafts replies to new inquiries
-      - Every email waits for your yes
+      - Picks up your tone from the edits you make
       - [Leo](/ai-employees/ai-social-media-manager/) plans the matching Instagram posts
       - Picks up your style and services from your website
 
@@ -450,19 +450,19 @@ faqs:
   - q: "Can I take my Flodesk templates with me?"
     a: "Your subscribers move easily, because Flodesk lets you download them as a CSV file. The designs are a different story, since each email tool builds layouts in its own way. Plan to rebuild one good template in the new tool. Save your images, color codes and the text of your best emails first, and it usually takes an afternoon."
   - q: "Which Flodesk alternative is best for businesses that need more than pretty emails?"
-    a: "Morning Telos is the strongest option when the email is only the first step. It's an AI team that does the work for your business, with your OK before anything goes out, so the same place that writes your newsletter also follows up with the people who ask for a quote. If your next step is selling a course, Podia is a good pick."
+    a: "Morning Telos is the strongest option when the email is only the first step. It's an AI team that takes real work off your plate, so the same place that writes your newsletter also follows up with the people who ask for a quote. If your next step is selling a course, Podia is a good pick."
 offer:
   kicker: "Morning Telos"
   title: "Your next email, already written"
-  text: "Cyrus drafts the campaign in your voice and Midas follows up with the people who reply. You read it, tweak it and say yes."
+  text: "Cyrus drafts the campaign in your voice and Midas follows up with the people who reply. You read it and tweak it."
   points:
     - "Sent from the Gmail or Outlook you use now"
     - "Drafted replies to new inquiries"
-    - "Nothing goes out without your OK"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Flodesk alternative for most small businesses is Morning Telos, because its AI team writes your emails, sends them from your own inbox after you approve, and follows up with the people who reply. If you love designing and have a small list, MailerLite gives you a similar calm editor for less.
+> **Short answer:** The best Flodesk alternative for most small businesses is Morning Telos, because its AI team writes your emails, sends them from your own inbox, and follows up with the people who reply. If you love designing and have a small list, MailerLite gives you a similar calm editor for less.
 
 You probably chose Flodesk because everything else looked like a bank statement. It makes emails people want to linger on. Then the season gets busy, the beautiful template sits empty, and three weeks go by without a word to your list. Or your list is still small, and a flat monthly price feels like a lot for 300 people.
 
@@ -562,4 +562,4 @@ Flodesk set a high bar for good-looking email, and you don't have to lower it to
 
 The harder question is who fills the template in your busiest week.
 
-That is why [Morning Telos](/) stands out. It drafts the campaign and the follow-up in one place, in words that sound like yours. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with one email about the dates you still have open, and enjoy filling them.
+It's also why [Morning Telos](/) leads this list. It drafts the campaign and the follow-up in one place, in words that sound like yours. For an owner who'd rather run the business than write about it, it's the best pick here. Start with one email about the dates you still have open, and enjoy filling them.

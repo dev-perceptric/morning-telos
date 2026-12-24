@@ -8,20 +8,20 @@ image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
   title: "Moving appointments by hand?"
-  text: "Every reschedule means checking the calendar, writing to the client and updating the invite. Your AI team can find the new time and draft the email for your OK."
+  text: "Every reschedule means checking the calendar, writing to the client and updating the invite. Your AI team can find the new time and draft the email."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "Reschedules, drafted for you"
-  text: "Cleo looks for a free slot in your calendar and writes the updated invite. Irene answers reschedule requests that land in your support inbox. Nothing goes out until you approve it."
+  text: "Cleo looks for a free slot in your calendar and writes the updated invite. Irene answers reschedule requests that land in your support inbox."
   points:
     - "New times pulled from your calendar"
     - "Never books over another meeting"
     - "Sent from the inbox you already use"
-    - "Your OK on every email"
+    - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Finding a new slot is the slow part of any reschedule. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) looks at your Google Calendar or Calendly, picks open times and drafts the email for you to approve."
+promo: "Finding a new slot is the slow part of any reschedule. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) looks at your Google Calendar or Calendly, picks open times and drafts the email."
 templates:
   you_move:
     - title: "Move to another day this week"
@@ -452,7 +452,7 @@ faqs:
   - q: "What if a client keeps rescheduling?"
     a: "Stay kind, but ask them for times they're sure about. Some businesses ask for a deposit after repeat changes. Write that rule down and apply it to everyone."
   - q: "Can AI handle reschedule emails for me?"
-    a: "It can draft them. Cleo, the Morning Telos scheduling teammate, picks free slots from your calendar and writes the updated invite. Irene drafts replies to reschedule requests in your support inbox. You approve each one first."
+    a: "It can draft them. Cleo, the Morning Telos scheduling teammate, picks free slots from your calendar and writes the updated invite. Irene drafts replies to reschedule requests in your support inbox."
 ---
 
 > **Short answer:** A good reschedule email says sorry once, names the old time, offers two or three new times and makes it easy to pick one. For example: "Hi [Name], something came up and your [Date] visit has to move. I have [Day] at [Time] or [Day] at [Time] open. Which is better for you?"
@@ -528,7 +528,7 @@ Most repeat reschedules come from busy weeks. Stay kind, and ask for a time they
 
 Cleo is the Morning Telos teammate for forms and scheduling. Ask her in chat to move a meeting, and she checks your Google Calendar or Calendly for open times, then drafts the email and the new invite from your Gmail or Outlook. She never books over another meeting.
 
-When a customer writes in asking for a new time, [Irene](/ai-employees/ai-customer-support/), who handles customer support, writes a reply in Gmail, Outlook, Zendesk or Help Scout. Both wait for your OK before anything is sent.
+When a customer writes in asking for a new time, [Irene](/ai-employees/ai-customer-support/), who handles customer support, writes a reply in Gmail, Outlook, Zendesk or Help Scout.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -560,4 +560,4 @@ After a rescheduled meeting happens, send a short recap. These [meeting follow-u
 
 ## Keep the Booking When Plans Change
 
-A reschedule is a second chance to keep the appointment. Offer real times, confirm clearly and stay kind when it happens again. If you'd like help with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=reschedule-email-templates), and your AI team will draft them for your OK. Trades with crews on the road can learn more about Morning Telos for [home services](/solutions/home-services/).
+A reschedule is a second chance to keep the appointment. Offer real times, confirm clearly and stay kind when it happens again. If you'd like help with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=reschedule-email-templates), and your AI team will draft them. Trades with crews on the road can learn more about Morning Telos for [home services](/solutions/home-services/).

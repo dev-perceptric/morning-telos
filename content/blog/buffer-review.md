@@ -16,11 +16,11 @@ faqs:
   - q: "What are the best Buffer alternatives?"
     a: "Metricool is a good choice if you plan from your numbers, and Later suits photo-heavy brands. Hootsuite adds an inbox for private messages and social listening. Morning Telos fits owners who want the posts written as well as scheduled. The full [Buffer alternatives](/blog/buffer-alternatives/) list compares 14 options with prices."
   - q: "What works better than Buffer if I don't have time to write posts?"
-    a: "Morning Telos would be a better match. It's an AI team that does the work for your business, with your OK before anything goes out. Leo plans the topics and writes each caption, so your part is reading and approving. If you enjoy the writing and only need a reliable scheduler, stay with Buffer and keep the savings."
+    a: "Morning Telos would be a better match. It's an AI team that handles sales, support, scheduling and marketing. Leo plans the topics and writes each caption, so your part is reading and approving. If you enjoy the writing and only need a reliable scheduler, stay with Buffer and keep the savings."
 offer:
   kicker: "Morning Telos"
   title: "For weeks when you have nothing to post"
-  text: "Leo turns your jobs, photos and news into a week of posts, then waits for you to say yes. No blank box, and nothing goes live without your OK."
+  text: "Leo turns your jobs, photos and news into a week of posts."
   points:
     - "Ideas and captions done for you"
     - "Learns your business from your website"
@@ -150,7 +150,7 @@ It's a looser fit if you run ads, need to track what strangers say about your br
 
 You can like Buffer and still need something else. Maybe your inbox got busy, or you found out that scheduling was never the hard part. Here are four places to look, depending on what's missing.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Leo](/ai-employees/ai-social-media-manager/) decides what next week should cover and writes it, so you're left with a quick read and a yes. It's $49/month on Starter after a 14-day free trial with no card. It doesn't post to Google Business Profile, so you'd keep Buffer's free plan for that.
+1. **[Morning Telos](/)**: An AI team for the work that piles up while you're with customers. [Leo](/ai-employees/ai-social-media-manager/) decides what next week should cover and writes it, so you're left with a quick read and a yes. It's $49/month on Starter after a 14-day free trial with no card. It doesn't post to Google Business Profile, so you'd keep Buffer's free plan for that.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=buffer-review)**: A scheduler from the team behind Morning Telos that covers 14 networks. An agent can draft a week of posts for you to check, and Solo is $15/month for 5 channels, which is half of what 5 channels cost on Essentials.
 3. **[Metricool](https://metricool.com/)**: Puts your calendar next to your results and has a [free plan](https://metricool.com/pricing/) for one brand. Paid plans start from $25/month.
 4. **[Hootsuite](https://www.hootsuite.com/)**: Adds social listening and an inbox that handles private messages on its Standard plan, at [$99/month per user billed annually](https://www.hootsuite.com/plans). Essentials, its smaller plan for one person, is $69/month. There's a full [Hootsuite vs Buffer](/blog/hootsuite-vs-buffer/) comparison if you're torn.
@@ -165,6 +165,6 @@ You can like Buffer and still need something else. Maybe your inbox got busy, or
 
 Buffer is one of the easiest tools to recommend, mostly because trying it costs nothing. Set up the free plan with your three busiest accounts, fill the queue once and see whether your posting gets steadier over the next month.
 
-If the queue keeps running dry, the scheduler isn't to blame. You may be ready for help with the ideas and the writing. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If the queue keeps running dry, the scheduler isn't to blame. You may be ready for help with the ideas and the writing. Morning Telos is an AI team that learns your business and gets to work.
 
 Whichever way you go, a few steady posts a week will do more than a perfect plan you never start.

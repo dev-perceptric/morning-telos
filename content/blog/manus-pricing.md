@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Manus?"
     a: "Pay yearly to save about 17%. Pick the smallest credit level that covers a normal month, since unused credits don't roll over. A 1-year Pro gift card costs the same as 10 months. Paid users can plug in their own model API key with Manus Flex. Startups backed by partner VCs may get 6 months of Team."
   - q: "What is a good option for small businesses that need more than one-off projects?"
-    a: "Morning Telos is a strong option. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies to customer emails and social posts. Starter costs $49/month with a 14-day free trial and no card. If you mostly want slides, docs and research, Genspark is worth a look."
+    a: "Morning Telos is a strong option. It gives you an AI team that helps you start each day ahead, from lead replies to customer emails and social posts. Starter costs $49/month with a 14-day free trial and no card. If you mostly want slides, docs and research, Genspark is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "One monthly price for a whole AI team"
-  text: "Morning Telos gives you 8 AI employees on two simple plans. They answer leads, reply to customers and plan your posts, and nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees on two simple plans. They answer leads, reply to customers and plan your posts."
   points:
     - "Starter $49/month, Pro $149/month"
     - "All 8 AI employees on both plans"
-    - "You approve before anything sends"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -216,7 +216,7 @@ Manus charges by monthly credit level. Other AI tools charge per seat, per works
 What this means for a small business:
 
 - **For big one-off projects,** Manus Pro gives you a lot for $20 a month, as long as your credits last.
-- **For daily sales and support work,** Morning Telos costs more than Manus Pro at its base level. In return, you get 8 ready-made AI employees who answer leads, follow up quotes, reply to customers and plan your posts, with your OK before anything goes out. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business with real numbers from your connected apps. Morning Telos doesn't host websites, make videos or answer phones.
+- **For daily sales and support work,** Morning Telos costs more than Manus Pro at its base level. In return, you get 8 ready-made AI employees who answer leads, follow up quotes, reply to customers and plan your posts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business with real numbers from your connected apps. Morning Telos doesn't host websites, make videos or answer phones.
 - **For slides, docs and sheets,** Genspark is the closest match on price. Its paid plans include a weekly Free Quota that saves credits on Standard-mode work. The [Genspark pricing guide](/blog/genspark-pricing/) has the details.
 - **For an inbox and meeting assistant,** Lindy costs more per person and bills every active user.
 
@@ -232,4 +232,4 @@ Manus is free to start, and paid use begins at $17/month billed yearly or $20/mo
 
 Your real cost depends on your credit level. Credits reset each cycle, refunds are rare, and top-ups only open at $200 a month. Track a few weeks on Free or base Pro before you move up.
 
-If you'd rather pay one flat monthly price for daily sales, support and marketing work, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you'd rather pay one flat monthly price for daily sales, support and marketing work, Morning Telos is worth a look. It is an AI team that gets through the office work before it eats your evening.

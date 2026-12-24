@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "One remodel, a month of posts"
-  text: "Leo plans the week, writes each caption from your job notes and schedules it for a good time of day. Midas drafts the reply when somebody asks about their own kitchen. Both wait for your OK."
+  text: "Leo plans the week, writes each caption from your job notes and schedules it for a good time of day. Midas drafts the reply when somebody asks about their own kitchen."
   points:
     - "Captions about your real projects"
     - "Instagram, Facebook, Pinterest and more"
     - "Replies to new inquiries drafted"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If the photos are ready and the words aren't, [Leo](/ai-employees/ai-social-media-manager/) can help. He's the social media teammate at Morning Telos. Give him a few lines about the project, and he'll write the posts and hold them until you've had a look."
+promo: "If the photos are ready and the words aren't, [Leo](/ai-employees/ai-social-media-manager/) can help. He's the social media teammate at Morning Telos. Give him a few lines about the project, and he'll write the posts."
 templates:
   start:
     - title: "The \"before\" photo"
@@ -222,7 +222,7 @@ faqs:
   - q: "Should I put prices in my posts?"
     a: "A range with a reason works well for many remodelers: what you spent on, what changed the total and what a smaller version might cost. It answers the first question everyone has and gently filters out projects that wouldn't fit. If a number belongs to one client, ask them before you share it."
   - q: "Can AI write social posts for my remodeling company?"
-    a: "It can, once you've told it about the project. In Morning Telos, Leo plans a week at a time, writes captions from your notes and photos and publishes the ones you approve. You still decide what's true and what's private. It's $49 a month on Starter after a 14-day free trial."
+    a: "It can, once you've told it about the project. In Morning Telos, Leo plans a week at a time, writes captions from your notes and photos and publishes the ones you like. You still decide what's true and what's private. It's $49 a month on Starter after a 14-day free trial."
 sources:
   - title: "EPA: Lead Renovation, Repair and Painting Program"
     url: "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
@@ -321,7 +321,7 @@ Keeping up with comments across several apps is a chore of its own. [Capybaroar]
 
 ![Capybaroar homepage](/img/blog/shots/capybaroar.webp)
 
-If you'd rather hand over the writing too, that's Leo's job in Morning Telos. He drafts the week, you approve or skip each post, and his page shows what's planned next to how the last batch did.
+If you'd rather hand over the writing too, that's Leo's job in Morning Telos. He drafts the week, and his page shows what's planned next to how the last batch did.
 
 ![Leo's page in Morning Telos with next week's posts waiting for review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

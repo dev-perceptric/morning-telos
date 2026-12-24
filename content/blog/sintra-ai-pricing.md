@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Sintra AI?"
     a: "Pick a longer billing term, since 12 months costs $52/month against $97 month to month. Buy on the website, because App Store and Google Play purchases get no discounts. Start a new chat for each task, since long threads use more credits. Use the built-in automations that don't use credits at all."
   - q: "What is a good option for small businesses that need more than content help?"
-    a: "Morning Telos is a strong option. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies to support emails and bookings. Starter costs $49/month with a 14-day free trial. If you mainly want an AI phone receptionist, Marblism is worth a look."
+    a: "Morning Telos is a strong option. It gives you a whole AI team for one flat monthly price, from lead replies to support emails and bookings. Starter costs $49/month with a 14-day free trial. If you mainly want an AI phone receptionist, Marblism is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "A flat price for a full AI team"
-  text: "Morning Telos gives you 8 AI employees for one monthly price, with AI credits included each month. They answer leads, reply to customers and plan your posts, and nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees for one monthly price, with AI credits included each month. They answer leads, reply to customers and plan your posts."
   points:
     - "Starter $49/month, Pro $149/month"
     - "8 AI employees on every plan"
-    - "You approve before anything sends"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -150,7 +150,7 @@ Sintra charges per workspace with monthly credits. Other AI tools for small busi
 
 A few takeaways:
 
-- **For month-to-month billing,** Morning Telos Starter costs about half of Sintra's 1-month plan, and you can try it free for 14 days first. Its 8 AI employees answer leads, follow up quotes, reply to customers and plan posts, with your OK before anything goes out. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. Morning Telos doesn't answer phones or send texts.
+- **For month-to-month billing,** Morning Telos Starter costs about half of Sintra's 1-month plan, and you can try it free for 14 days first. Its 8 AI employees answer leads, follow up quotes, reply to customers and plan posts. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. Morning Telos doesn't answer phones or send texts.
 - **For the lowest yearly price,** Marblism costs less than Sintra and adds an AI phone receptionist. It counts hours of work instead of credits.
 - **For a bigger team,** Sintra's unlimited team members can beat per-seat tools like Lindy and Jasper once you have several people using AI.
 - **For writing help only,** ChatGPT Plus costs much less, though you'll copy and send the work yourself.
@@ -167,4 +167,4 @@ Sintra AI lists the 12-month plan at $52/month, the 3-month plan at $59/month an
 
 The real cost depends on how you use credits. Posts are cheap, while videos and websites use them fast. Check the usage log in your first two weeks, while you can still get a refund.
 
-If you'd rather pay a flat monthly price with a free trial first, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you'd rather pay a flat monthly price with a free trial first, Morning Telos is worth a look. It is an AI team that picks up the jobs you keep saving for tonight.

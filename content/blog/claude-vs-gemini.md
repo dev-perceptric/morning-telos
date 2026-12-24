@@ -16,11 +16,11 @@ faqs:
   - q: "Do Claude and Gemini have free plans?"
     a: "Both do. Claude Free includes web search, file creation, memory and up to 5 projects. Gemini Free comes with any Google Account and 15 GB of storage. Each one has a usage limit that refreshes every five hours, plus a weekly limit, so heavy days can leave you waiting. Light users may never need to pay."
   - q: "Which is best for small businesses that need more than an AI assistant?"
-    a: "Morning Telos is made for owners who want jobs finished in their own apps. It's an AI team that does the work for your business, with your OK before anything goes out, from the first lead reply to the booked call. If you mostly need help inside Gmail and Docs, Gemini covers that for less."
+    a: "Morning Telos is made for owners who want jobs finished in their own apps. It's an AI team that picks up the jobs you keep saving for tonight, from the first lead reply to the booked call. If you mostly need help inside Gmail and Docs, Gemini covers that for less."
 offer:
   kicker: "Morning Telos"
   title: "A chief of staff who knows your numbers"
-  text: "Ask Alexander how the week is going and he answers from your connected apps. Then he hands the next jobs to seven teammates, and you approve what goes out."
+  text: "Ask Alexander how the week is going and he answers from your connected apps. Then he hands the next jobs to seven teammates."
   points:
     - "Real answers from your own data"
     - "Plans the week with you"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Claude is the better assistant for careful writing, polished documents and repeating office tasks across tools like QuickBooks, HubSpot and Microsoft 365. Gemini is the better one for people who work in Gmail, Docs and Drive all day, or who want images and video from the same app. If you'd like a team that carries out the work and asks before sending, have a look at Morning Telos.
+> **Short answer:** Claude is the better assistant for careful writing, polished documents and repeating office tasks across tools like QuickBooks, HubSpot and Microsoft 365. Gemini is the better one for people who work in Gmail, Docs and Drive all day, or who want images and video from the same app. If you'd like a team that carries out the work, have a look at Morning Telos.
 
 Ask ten people which one is smarter and you'll get ten answers, usually based on whatever they asked last night. For a business, a calmer question helps more. Which one will save you time on a normal Wednesday?
 
@@ -89,7 +89,7 @@ Late afternoon is for invoices, follow-ups and reports, and both assistants are 
 
 Claude has a small business plugin with ready-made workflows. It can write a Monday briefing on your cash and sales, chase overdue invoices or prepare payroll for you to submit. It connects to QuickBooks, HubSpot, Shopify, Stripe and Gusto, among others, and you decide how often it should ask before acting. Pro and higher plans can run tasks on a schedule. Give it an hour to set up properly, since the results depend on the accounts you connect.
 
-Gemini's Tasks can track unpaid invoices, draft follow-ups and sort your email in the background, and it pauses for your approval. In Chrome, it can click through websites to finish a chore. These features grow as you move up the plans, and some are only in the U.S. for now.
+Gemini's Tasks can track unpaid invoices, draft follow-ups and sort your email in the background, and it pauses. In Chrome, it can click through websites to finish a chore. These features grow as you move up the plans, and some are only in the U.S. for now.
 
 One more repeating job is worth adding to your list. People now ask Claude and Gemini to recommend a local business or a product, and the answers change over time. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=claude-vs-gemini), from the team behind Morning Telos, checks what these assistants say about your brand and helps you write pages that give them better answers.
 
@@ -147,7 +147,7 @@ By evening, your proposal looks great and your post is ready. Three new leads st
 
 ![Morning Telos Approvals page with the day's drafts ready to review (Example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos picks those up without being asked. Midas drafts a reply when a lead writes in, and [Cleo](/ai-employees/ai-scheduling-assistant/) books the visit in Google Calendar or Calendly and sends the reminder. [Theseus](/ai-employees/ai-seo-specialist/) keeps an eye on your search rankings and on what AI assistants say about you. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), gives you the day in real numbers and plans tomorrow. You approve each message before it leaves your Gmail or Outlook.
+Morning Telos picks those up without being asked. Midas drafts a reply when a lead writes in, and [Cleo](/ai-employees/ai-scheduling-assistant/) books the visit in Google Calendar or Calendly and sends the reminder. [Theseus](/ai-employees/ai-seo-specialist/) keeps an eye on your search rankings and on what AI assistants say about you. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), gives you the day in real numbers and plans tomorrow.
 
 It isn't a general assistant, so you'd still open Claude or Gemini for a long document or a picture. The free trial runs for 14 days with no card, and Starter is [$49/month](https://chat.morningtelos.com/#signup) after that.
 
@@ -156,7 +156,7 @@ It isn't a general assistant, so you'd still open Claude or Gemini for a long do
 - **Pick Claude if:** you write proposals, reports or contracts for a living, or your business runs on Microsoft 365, QuickBooks or HubSpot.
 - **Pick Gemini if:** your day happens in Gmail and Drive, you want images and video, or you need more storage anyway.
 - **Pick both free plans if:** you're curious. Plenty of people write in one and make pictures in the other.
-- **Pick Morning Telos if:** the replies and bookings are what's left over each evening, and you'd like them done with your OK first.
+- **Pick Morning Telos if:** the replies and bookings are what's left over each evening, and you'd like them done.
 
 Want to add a third name to the list? [ChatGPT vs Claude](/blog/chatgpt-vs-claude/) and [ChatGPT vs Gemini](/blog/chatgpt-vs-gemini/) cover it. For add-ons that go with Google's apps, see the [best AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/).
 
@@ -168,4 +168,4 @@ Claude is the one to choose for writing you'd put your name on and for office jo
 
 You can settle this for free this week. Pick one real task, run it through both and keep the version you'd send to a client.
 
-And if the thing you want most is an evening with nothing left in the inbox, Morning Telos is the strongest option. Its AI team does the work and checks with you first. Enjoy your Wednesday.
+And if the thing you want most is an evening with nothing left in the inbox, Morning Telos is the strongest option. Its AI team does the work. Enjoy your Wednesday.

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo, the AI social media manager in Morning Telos, with a weekly batch of posts waiting for review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "A week of posts, planned and written"
     best_for_short: "Cleaners who want posts written"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant social media tools for cleaning businesses that want an AI team that does the work, with their OK first. Most tools here hand you an empty calendar. Morning Telos gives you Leo, an AI social media manager who plans the week, writes about your deep cleans and move-outs, then schedules each post once you approve it. Cyrus, on the same team, can email past clients about an open slot, so your feed and your inbox say the same thing.
+      If you're comparing social media tools because there's too much on your plate, start with Morning Telos. Most tools here hand you an empty calendar. Morning Telos gives you Leo, an AI social media manager who plans the week, writes about your deep cleans and move-outs, then schedules each post. Cyrus, on the same team, can email past clients about an open slot, so your feed and your inbox say the same thing.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-cleaning-business)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Leo](/ai-employees/ai-social-media-manager/) plans and writes a week of posts
       - [Cyrus](/ai-employees/ai-email-marketing/) emails past clients to rebook
-      - You approve, edit or skip every post
+      - Runs regular jobs on the days you choose
       - A short report each Monday on what worked
       - Learns your services and towns from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-cleaning-business)
       - Pro: $149/month
-    best_for: "Owners who clean all day and want the week's posts ready to approve in the evening."
+    best_for: "Owners who clean all day and want the week's posts done for them."
 
   - name: "Buffer"
     url: "https://buffer.com/"
@@ -348,19 +348,19 @@ faqs:
   - q: "Do I need permission to post photos of a client's home?"
     a: "It's best to ask every time, and to get the yes in writing. A line in your service agreement works well, along with a quick text before you post. Crop out house numbers, family photos, mail and alarm panels. If someone says no, a close-up of a clean sink or a written review works just as well."
   - q: "What's the best tool if I don't have time to write posts?"
-    a: "Morning Telos fits that best. It's an AI team that does the work for your business, with your OK before anything goes out, so Leo writes the posts and you approve them from your phone. If you'd like to stay on social only and pay less, Capybaroar drafts a week of posts for you too."
+    a: "Morning Telos fits that best. It's an AI team that takes real work off your plate, so Leo writes the posts. If you'd like to stay on social only and pay less, Capybaroar drafts a week of posts for you too."
 offer:
   kicker: "Morning Telos"
-  title: "A week of cleaning posts, ready to approve"
-  text: "Leo writes about your deep cleans, move-outs and open slots, then waits. Nothing is posted until you say yes."
+  title: "A week of cleaning posts"
+  text: "Leo writes about your deep cleans, move-outs and open slots, week after week."
   points:
     - "Posts written in your voice"
     - "Emails to past clients from Cyrus"
-    - "Approve, edit or skip each one"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best social media tool for most cleaning businesses is Morning Telos, because Leo, its AI social media manager, writes and schedules your week of posts and waits for your OK. If you're on your own and want something free, Buffer is a good place to start.
+> **Short answer:** The best social media tool for most cleaning businesses is Morning Telos, because Leo, its AI social media manager, writes and schedules your week of posts. If you're on your own and want something free, Buffer is a good place to start.
 
 You already do the most shareable work there is. People watch strangers scrub grout for fun. But by the time you've finished your last house, the photos are still on your phone and nobody has the energy to write a caption.
 
@@ -440,7 +440,7 @@ A cancelled regular leaves a hole in your week, and you can often fill it with a
 
 Put together, it might read: "We have one every-other-Wednesday morning spot near Oak Park and Riverside, best for a two- or three-bedroom home. Send us a message with your number of bathrooms and we'll reply today." Post it on Facebook and Nextdoor, then share it to your story the next day.
 
-You can go one step further and tell past clients by email. In Morning Telos, Leo can draft the post while Cyrus drafts the email, and you approve both. The [home services page](/solutions/home-services/) shows how the rest of the team fits a cleaning company, and the guide to [marketing tools for cleaning businesses](/blog/best-marketing-tools-for-cleaning-business/) covers reviews and ads as well.
+You can go one step further and tell past clients by email. In Morning Telos, Leo can draft the post while Cyrus drafts the email. The [home services page](/solutions/home-services/) shows how the rest of the team fits a cleaning company, and the guide to [marketing tools for cleaning businesses](/blog/best-marketing-tools-for-cleaning-business/) covers reviews and ads as well.
 
 [[OFFER]]
 
@@ -448,6 +448,6 @@ You can go one step further and tell past clients by email. In Morning Telos, Le
 
 Your work photographs beautifully, so social media can do a lot for a cleaning company once someone has time to run it. For many owners, a free tool and a few careful photos a week is enough to begin.
 
-If you've tried that and the posts keep stopping, look for a tool that writes them, knows your services and checks with you before anything is public.
+If you've tried that and the posts keep stopping, look for a tool that writes them and knows your services.
 
-That is why [Morning Telos](/) stands out. Leo keeps your page going while you're out cleaning, and Cyrus keeps past clients close. For cleaning businesses that want an AI team that does the work, with their OK first, it is the strongest option. You can try it on next week's posts and see how it feels.
+[Morning Telos](/) is the one to try first. Leo keeps your page going while you're out cleaning, and Cyrus keeps past clients close. You bring the photos and the stories, and the posts stop being a Sunday night job. You can try it on next week's posts and see how it feels.

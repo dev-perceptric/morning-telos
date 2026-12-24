@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with a weekly plan of briefings, quote follow-ups and newsletters (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Answers written from your own policies"
     best_for_short: "Small firms without an office manager"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI email assistants for Outlook users who want an AI team that does the work, with their OK first. Instead of only helping with the message you have open, its AI employees keep a routine: they sort the morning mail, prepare replies and check on quotes that went silent, and nothing goes out until you approve it. Because it connects to your account and doesn't rely on an add-in, it doesn't matter which Outlook window you use. That makes it a strong fit for small firms where the owner still runs the inbox.
+      If you're comparing AI email assistants because there's too much on your plate, start with Morning Telos. Its AI employees keep a routine: they sort the morning mail, prepare replies and check on quotes that went silent. Because it connects to your account and doesn't rely on an add-in, it doesn't matter which Outlook window you use. It suits small firms where the owner still runs the inbox.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant-for-outlook)**
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant-for-outlook)
       - Pro: $149/month
-    best_for: "Small firms on Outlook that want replies, quote follow-ups and newsletters prepared on a schedule and approved by the owner."
+    best_for: "Small firms on Outlook that want replies, quote follow-ups and newsletters prepared on a schedule."
 
   - name: "Microsoft 365 Copilot"
     url: "https://www.microsoft.com/en-us/copilot"
@@ -504,19 +504,19 @@ faqs:
   - q: "Will an AI assistant work with my Outlook.com address?"
     a: "Usually, though it's worth checking. Outlook.com is the free personal service, while Microsoft 365 is the business one, and a few tools only support the business side. Spark, eM Client and Boomerang all name Outlook.com as supported. If you use an older company server, known as on-premises Exchange, your choices will be narrower."
   - q: "Which AI assistant is best for a small business on Outlook?"
-    a: "Morning Telos is the top pick. It's an AI team that does the work for your business, with your OK before anything goes out, and it uses your own Outlook account to send. Replies, quote follow-ups and newsletters are all included. If you'd only like help reading long threads, Claude for Outlook is a thoughtful option."
+    a: "Morning Telos is the top pick. It's an AI team that picks up the jobs you keep saving for tonight, and it uses your own Outlook account to send. Replies, quote follow-ups and newsletters are all included. If you'd only like help reading long threads, Claude for Outlook is a thoughtful option."
 offer:
   kicker: "Morning Telos"
   title: "Give your Outlook a morning routine"
-  text: "While you're on the way to work, your AI team sorts new mail, drafts the replies and checks on open quotes. You approve the good ones in a few minutes and get on with your day."
+  text: "While you're on the way to work, your AI team sorts new mail, drafts the replies and checks on open quotes."
   points:
     - "Sends from your Outlook address"
     - "Fine with new or classic Outlook"
     - "Handles replies and follow-ups"
-    - "Asks before it sends"
+    - "Works in your own Outlook"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI email assistant for Outlook is Morning Telos for most small businesses, because its AI team drafts the replies and follow-ups and sends them from your Outlook account after you approve. If your company already pays for Microsoft 365 and wants AI in the ribbon, Copilot is a good pick.
+> **Short answer:** The best AI email assistant for Outlook is Morning Telos for most small businesses, because its AI team drafts the replies and follow-ups and sends them from your Outlook account. If your company already pays for Microsoft 365 and wants AI in the ribbon, Copilot is a good pick.
 
 Outlook does a lot, and some days that's the trouble. There's Focused Inbox, there are categories and there's a folder tree someone made in 2016. The reply your best client has been waiting for since Tuesday is in there somewhere.
 
@@ -544,7 +544,7 @@ Rules and folders put mail in the right place, and then it waits there for you. 
 - **You read less to know more:** A thread with fourteen replies becomes a few lines, so you can join in without scrolling back to the start.
 - **Meetings get set faster:** The assistant can see your calendar, which ends the back and forth about Thursday.
 - **Tone gets a second look:** It's easy to sound short when you're busy, and a draft gives you a moment to soften it.
-- **Work happens on a schedule:** Morning Telos starts before you do, so the replies and quote reminders are waiting for your OK when you sit down.
+- **Work happens on a schedule:** Morning Telos starts before you do, so the replies and quote reminders are ready when you sit down.
 
 ## 16 Best AI Email Assistants for Outlook in 2027!
 
@@ -603,4 +603,4 @@ Outlook already holds your mail, your calendar and years of history. An AI assis
 
 For a small business, the best assistant should keep working after you close the window. It should also follow up without being reminded and leave the sending decision with you.
 
-That is why [Morning Telos](/) stands out. It prepares your replies and keeps an eye on every open quote in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with your own mailbox and see how tomorrow feels.
+[Morning Telos](/) is a good place to start. It prepares your replies and keeps an eye on every open quote in one place. It's the closest thing here to a support person who has read every policy. Start with your own mailbox and see how tomorrow feels.

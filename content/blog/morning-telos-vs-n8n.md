@@ -16,14 +16,14 @@ faqs:
   - q: "Does Morning Telos or n8n have a free plan?"
     a: "n8n's Community Edition is free for as long as you like if you host it yourself. Its hosted version comes with a 14-day trial instead. Morning Telos also offers 14 days free, without a card, and moves to a paid plan after that. There's no self-hosted version of Morning Telos."
   - q: "Which is best for small businesses that need more than workflows and code?"
-    a: "Morning Telos fits most small businesses better. It's an AI team that does the work for your business, with your OK before anything goes out, and you can run it without knowing what a server is. Choose n8n if keeping data on your own machines or writing custom code is a firm requirement."
+    a: "Morning Telos fits most small businesses better. It's an AI team that picks up the jobs you keep saving for tonight, and you can run it without knowing what a server is. Choose n8n if keeping data on your own machines or writing custom code is a firm requirement."
 offer:
   kicker: "Morning Telos"
   title: "No server, no nodes, no weekend project"
   text: "Eight AI employees learn your business from your website and get to work in the apps you already use. You see and approve everything first."
   points:
     - "Nothing to install or update"
-    - "Approvals are on from day one"
+    - "Works in the apps you already use"
     - "Ask for changes in plain English"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -152,7 +152,7 @@ For another angle on n8n, the [Zapier vs n8n comparison](/blog/zapier-vs-n8n/) s
 - **Pick n8n if:** someone on your payroll writes code, or you must keep customer data on machines you control.
 - **Pick n8n if:** you have long workflows with many steps and want to pay per run.
 - **Pick Morning Telos if:** the person who'd have to fix it at 7 a.m. is you, and you have customers to see.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, using apps you already know.
+- **Pick Morning Telos if:** you want an AI team that learns your business and gets to work, using apps you already know.
 
 [[OFFER]]
 
@@ -162,4 +162,4 @@ n8n rewards technical skill with control, low running costs and your own server 
 
 Think a year ahead as you choose. The right tool should still be running after the person who set it up has moved on, and you should be able to change it yourself on an ordinary weekday.
 
-For owners who want an AI team that does the work for the business, with their OK before anything goes out, [Morning Telos](/) is the strongest option. If a proposal is already sitting in your inbox, send back those seven questions first. You'll feel a lot surer either way.
+For owners who want an AI team that does the work for the business, [Morning Telos](/) is the strongest option. If a proposal is already sitting in your inbox, send back those seven questions first. You'll feel a lot surer either way.

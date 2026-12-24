@@ -16,19 +16,19 @@ faqs:
   - q: "Does Morning Telos or Birdeye have a free plan?"
     a: "No, neither has one. With Morning Telos you get 14 days free without entering a card, which is enough time to try it on real customer emails. Birdeye offers a guided demo, and its site has a free scan of how your business shows up online. You give your contact details to get the scorecard, so expect a sales call afterward."
   - q: "What should a small business choose if reviews are only part of the problem?"
-    a: "Morning Telos is a good place to start. It's an AI team that does the work for your business, with your OK before anything goes out, and that includes lead replies, quotes, newsletters and posts. If you run a clinic and unanswered patient calls are the bigger worry, look at Birdeye's Myna, which was built for medical and dental front desks."
+    a: "Morning Telos is a good place to start. It's a whole AI team for one flat monthly price, and that includes lead replies, quotes, newsletters and posts. If you run a clinic and unanswered patient calls are the bigger worry, look at Birdeye's Myna, which was built for medical and dental front desks."
 offer:
   kicker: "Morning Telos"
   title: "Your Friday review habit, half done already"
   text: "Your AI team writes the review request emails and drafts replies in your voice. Leo turns a kind review into next week's post. You check everything before it leaves."
   points:
     - "8 AI employees in one workspace"
-    - "Review requests ready to approve"
+    - "Works in the apps you already use"
     - "Posts planned and scheduled"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Birdeye if someone at your company looks after reviews and listings for a lot of branches, or if you run a clinic group that needs its calls answered. Pick Morning Telos if you own one or two locations and want an AI team to write your review emails, lead replies and social posts, with your OK first. Birdeye is the stronger review platform. Morning Telos is a lighter, lower-cost way to get the writing done.
+> **Short answer:** Pick Birdeye if someone at your company looks after reviews and listings for a lot of branches, or if you run a clinic group that needs its calls answered. Pick Morning Telos if you own one or two locations and want an AI team to write your review emails, lead replies and social posts. Birdeye is the stronger review platform. Morning Telos is a lighter, lower-cost way to get the writing done.
 
 Birdeye has three AI coworkers called Jay, Myna and Robin. Morning Telos has eight AI employees, from Alexander to Theseus. With so many first names around, it's easy to think you're looking at two versions of the same product.
 
@@ -172,7 +172,7 @@ You won't have to start over if you move. The reviews you've earned belong to yo
 - **Pick Birdeye if:** your patients call at all hours and your front desk can't keep up.
 - **Pick Birdeye if:** wrong or missing listings are costing you customers in several towns.
 - **Pick Morning Telos if:** you know most of your customers by name, and the writing is what never gets done.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, at a price you can see today.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, at a price you can see today.
 
 If you're leaning toward Birdeye, our [Birdeye review](/blog/birdeye-review/) explains what to try in the demo. If your customers mostly text, [Morning Telos vs Podium](/blog/morning-telos-vs-podium/) may be the more useful comparison.
 
@@ -182,6 +182,6 @@ If you're leaning toward Birdeye, our [Birdeye review](/blog/birdeye-review/) ex
 
 Birdeye gives a growing brand one place to see every review and fix every listing. The more branches you add, the more sense it makes.
 
-With one or two locations, you probably know what your customers think already. You need time to answer them. The right tool should learn how you talk to people, and still leave the final word to you.
+With one or two locations, you probably know what your customers think already. You need time to answer them. The right tool should learn how you talk to people.
 
-For a small business that wants an AI team that does the work, with your OK before anything goes out, [Morning Telos](/) is the strongest option. Whatever you decide, give the Friday habit a try this week. All it takes is 20 minutes and a warm drink, and the next person who looks you up will see that somebody cares.
+For a small business that wants an AI team that picks up the jobs you keep saving for tonight, [Morning Telos](/) is the strongest option. Whatever you decide, give the Friday habit a try this week. All it takes is 20 minutes and a warm drink, and the next person who looks you up will see that somebody cares.

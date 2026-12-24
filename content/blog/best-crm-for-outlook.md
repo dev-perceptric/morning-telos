@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a quote follow-up waiting for a yes (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Offices short on time to follow up"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for Outlook users who want an AI team that does the work, with their OK first. Midas connects to your Outlook mail, spots the message that's really a sales inquiry and prepares an answer using your services and prices. Each lead gets a row with a next step, so there's a simple record even if you've never owned a CRM. If you already use Salesforce, HubSpot or Pipedrive, he can keep it current.
+      Morning Telos is a natural pick among CRMs for Outlook users with more work than hours. Midas connects to your Outlook mail, spots the message that's really a sales inquiry and prepares an answer using your services and prices. Each lead gets a row with a next step, so there's a simple record even if you've never owned a CRM. If you already use Salesforce, HubSpot or Pipedrive, he can keep it current.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-outlook)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) answers sales email from your Outlook
       - [Irene](/ai-employees/ai-customer-support/) drafts replies to customer questions
-      - Each draft waits on one approvals page
+      - Picks up your tone from the edits you make
       - Updates HubSpot, Pipedrive or Salesforce for you
       - One price covers the whole office
 
@@ -509,11 +509,11 @@ faqs:
   - q: "Can I use an Outlook CRM without Microsoft 365?"
     a: "Sometimes, but your choices get smaller. Add-ins from HubSpot, Capsule and OnePageCRM need a mailbox hosted by Microsoft 365. With another email host, look at Pipedrive, which also connects through IMAP, or at eWay-CRM's desktop version for classic Outlook on Windows. It's worth asking your email provider what you have."
   - q: "Which CRM should an Outlook office choose if nobody has time to follow up?"
-    a: "Go with Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so replies and quote follow-ups are drafted from Outlook and ready for a quick read. If your office mostly wants shared contacts and projects inside Outlook, eWay-CRM is a strong choice for that."
+    a: "Go with Morning Telos. It's an AI team that picks up the jobs you keep saving for tonight, so replies and quote follow-ups are drafted from Outlook and ready for a quick read. If your office mostly wants shared contacts and projects inside Outlook, eWay-CRM is a strong choice for that."
 offer:
   kicker: "Morning Telos"
   title: "Outlook inquiries, answered while they're warm"
-  text: "Midas and Irene draft replies to the sales and support email in your Outlook. You approve each one from a single page, and it goes out only after your yes."
+  text: "Midas and Irene draft replies to the sales and support email in your Outlook."
   points:
     - "Replies that use your real prices"
     - "Quote follow-ups you don't have to remember"
@@ -521,7 +521,7 @@ offer:
     - "14 days free, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** For most small offices on Outlook, Morning Telos is the best CRM pick, because it drafts the replies and quote follow-ups and waits for your approval. If you'd like shared contacts and deals to open right inside Outlook, eWay-CRM is a very good choice.
+> **Short answer:** For most small offices on Outlook, Morning Telos is the best CRM pick, because it drafts the replies and quote follow-ups. If you'd like shared contacts and deals to open right inside Outlook, eWay-CRM is a very good choice.
 
 Plenty of offices run on Outlook and a shared memory. Someone knows the Hendersons asked for a revised price, someone else has the attachment, and the reminder is a yellow sticky note on a monitor.
 
@@ -549,7 +549,7 @@ Outlook has folders, flags and categories, and careful people can get far with t
 - **One shared history:** The person answering the phone can see last week's email, even if it went to a coworker.
 - **Quotes that don't go stale:** You can sort open quotes by age and call the oldest ones first, which is where easy wins often hide.
 - **Meetings with context:** Before a call, you'll have the last emails and notes together, so you can skip the "remind me where we were" part.
-- **Follow-up that gets done:** With Morning Telos, the reply or check-in is already drafted from your Outlook mail and only needs your approval.
+- **Follow-up that gets done:** With Morning Telos, the reply or check-in is already drafted from your Outlook mail.
 
 ## 16 Best CRMs for Outlook Users in 2027!
 
@@ -603,4 +603,4 @@ The right CRM lets your office share what it knows about each customer while eve
 
 Still, a shared record doesn't answer an email. For a small office, the more useful tool is one that also prepares the reply and remembers the check-in.
 
-That is why [Morning Telos](/) stands out. It works from your Outlook mail and handles sales replies and customer questions in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick two tools from this list, try both on the same three customers, and trust the one your team opens without being asked.
+That's where [Morning Telos](/) comes in. It works from your Outlook mail and handles sales replies and customer questions in one place. For an owner who sells between jobs, it's the best pick here. Pick two tools from this list, try both on the same three customers, and trust the one your team opens without being asked.

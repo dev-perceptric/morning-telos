@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Genspark?"
     a: "Pay yearly to save about 20%. Use the weekly Free Quota and the core chat and image models, which don't cost credits. Start tasks in Standard mode, skip Auto-select for audio and music, and compress long chats. If you run short, a $20 credit pack may cost less than moving to a bigger tier."
   - q: "What is a good option for small businesses that need more than an AI workspace?"
-    a: "Morning Telos fits that need. It is an AI team that does the work for your business, with your OK before anything goes out, from answering leads and customers to planning posts, SEO and app automations. Starter is $49/month with a 14-day free trial. If you only want a lower-cost general AI agent, Manus Pro starts at $17/month billed yearly."
+    a: "Morning Telos fits that need. It is an AI team that takes real work off your plate, from answering leads and customers to planning posts, SEO and app automations. Starter is $49/month with a 14-day free trial. If you only want a lower-cost general AI agent, Manus Pro starts at $17/month billed yearly."
 offer:
   kicker: "Morning Telos"
   title: "An AI team at one flat monthly price"
-  text: "Morning Telos gives you 8 AI employees who reply to leads, answer customers and plan your posts in your own apps. Nothing goes out until you approve it."
+  text: "Morning Telos gives you 8 AI employees who reply to leads, answer customers and plan your posts in your own apps."
   points:
     - "One flat monthly price"
     - "8 ready-made AI employees"
-    - "You approve before anything sends"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -199,7 +199,7 @@ Genspark sits among general AI agents and AI assistants. Here is how its entry p
 | Claude | [$17/month with an annual subscription](https://claude.com/pricing) (Pro) | Free plan | Plan usage limits |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) (Team) | Free plan with $50 in credits for 7 days | Credits per user |
 
-**Morning Telos** costs $49/month for Starter or $149/month for Pro, billed monthly, after a 14-day trial that needs no card. It does a different job from Genspark. Its 8 AI employees work inside your own Gmail or Outlook, calendar, CRM, help desk, social accounts and website. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), can tell you how the business is doing using real numbers from the apps you connect, then passes tasks to the right teammate. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes. You approve every message before it is sent. It has no free plan after the trial and doesn't make phone calls, which Genspark's Call For Me does on Plus and Pro. For the full comparison, read [Morning Telos vs Genspark](/blog/morning-telos-vs-genspark/).
+**Morning Telos** costs $49/month for Starter or $149/month for Pro, billed monthly, after a 14-day trial that needs no card. It does a different job from Genspark. Its 8 AI employees work inside your own Gmail or Outlook, calendar, CRM, help desk, social accounts and website. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), can tell you how the business is doing using real numbers from the apps you connect, then passes tasks to the right teammate. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes. It has no free plan after the trial and doesn't make phone calls, which Genspark's Call For Me does on Plus and Pro. For the full comparison, read [Morning Telos vs Genspark](/blog/morning-telos-vs-genspark/).
 
 **Manus** is the closest match to Genspark. Pro costs $17/month billed yearly or $20/month billed monthly for 4,000 credits a month.
 
@@ -221,4 +221,4 @@ Genspark's pricing is fair for what you get. Plus at $19.99/month billed annuall
 
 Test on the Free plan, then a month of Plus, before you pay for a year. The refund window is short, and you only get one.
 
-If you want help with leads, customers and posts at one flat price, [Morning Telos](/) gives you an AI team that does the work for your business, with your OK before anything goes out.
+If you want help with leads, customers and posts at one flat price, [Morning Telos](/) gives you a whole AI team for one flat monthly price.

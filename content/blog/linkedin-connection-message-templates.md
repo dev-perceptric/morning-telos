@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Help with what comes after the connect"
-  text: "You make the connection on LinkedIn. When the chat moves to email, Midas drafts the replies, books the call and keeps your contact list current, with your OK on every message."
+  text: "You make the connection on LinkedIn. When the chat moves to email, Midas drafts the replies, books the call and keeps your contact list current."
   points:
     - "Email replies drafted in your voice"
     - "Calls booked around your calendar"

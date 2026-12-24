@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Your AI team at Morning Telos"
   title: "Reminder emails, handled"
-  text: "Cleo checks your calendar and drafts reminder emails with the right date, time and prep notes. You approve them, or let her send them on her own."
+  text: "Cleo checks your calendar and drafts reminder emails with the right date, time and prep notes. You can check them first, or let her send them on her own."
   points:
     - "Reminders before every visit"
     - "Prep notes for each service"
@@ -23,7 +23,7 @@ offer:
   cta: "Start your free trial"
   side_title: "Want reminders that send themselves?"
   side_text: "Cleo sends them from your own calendar and inbox."
-promo: "Want these sent for you? [Cleo](/ai-employees/ai-scheduling-assistant/), the Morning Telos scheduling assistant, sends reminder emails from your own calendar and inbox after you approve."
+promo: "Want these sent for you? [Cleo](/ai-employees/ai-scheduling-assistant/), the Morning Telos scheduling assistant, sends reminder emails from your own calendar and inbox."
 stats:
   - n: "$38,010"
     text: "Median yearly pay for a US receptionist ($18.27 an hour)."

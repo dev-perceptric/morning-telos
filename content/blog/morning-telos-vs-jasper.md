@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Jasper and Morning Telos"
 team: [alexander, cyrus]
 faqs:
   - q: "Is Morning Telos better than Jasper?"
-    a: "For long content, no. Jasper is the better writer for blog posts, ads and product pages, and it gives you far more control over style. Morning Telos is better when your writing is mostly emails, replies and social posts that need to go out this week, because the AI team drafts them, gets your OK and then sends or schedules them."
+    a: "For long content, no. Jasper is the better writer for blog posts, ads and product pages, and it gives you far more control over style. Morning Telos is better when your writing is mostly emails, replies and social posts that need to go out this week, because the AI team drafts them and then sends or schedules them."
   - q: "Which is cheaper, Morning Telos or Jasper?"
     a: "Morning Telos starts lower at $49/month, and that covers the whole workspace. Jasper Pro is $59/month per seat billed yearly or $69/month billed monthly, for one person. If two or more people need Jasper, you move to the Business plan, which is priced by the sales team and starts with a 12-month commitment."
   - q: "Can I switch from Jasper to Morning Telos?"
@@ -16,10 +16,10 @@ faqs:
   - q: "Does Morning Telos or Jasper have a free plan?"
     a: "No, both offer a free trial. Jasper's lasts 7 days and asks for a card when you start, so set a reminder for day six. Morning Telos runs for 14 days with no card. Try to start each one in a week when you have real writing to do, because made-up tasks won't tell you much."
   - q: "Which is best for small businesses that need more than an AI writer?"
-    a: "Morning Telos fits best. It's an AI team that does the work for your business, with your OK before anything goes out, so the writing comes with sending, scheduling and follow-up. If you publish articles every week and care most about strict brand rules on each one, Jasper is the tool to choose."
+    a: "Morning Telos fits best. It's an AI team that learns your business and gets to work, so the writing comes with sending, scheduling and follow-up. If you publish articles every week and care most about strict brand rules on each one, Jasper is the tool to choose."
 offer:
   kicker: "Morning Telos"
-  title: "From first draft to sent, with your OK"
+  title: "From first draft to sent"
   text: "Cyrus writes the newsletter, sends you a test and mails it from your own inbox. Leo does the same for your social posts."
   points:
     - "Emails and posts in your own voice"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Jasper is the better AI writer for blog posts, ads, product pages and other published content, especially when it has to follow a brand guide. Morning Telos is the better choice when most of your writing is emails, customer replies and social posts, because it drafts them and then sends or schedules them once you approve. Morning Telos doesn't write blog posts or website pages, so if that's the job, go with Jasper.
+> **Short answer:** Jasper is the better AI writer for blog posts, ads, product pages and other published content, especially when it has to follow a brand guide. Morning Telos is the better choice when most of your writing is emails, customer replies and social posts, because it drafts them and then sends or schedules them. Morning Telos doesn't write blog posts or website pages, so if that's the job, go with Jasper.
 
 How much did you write for your business last month? The blog post comes to mind first, if there was one. Then you remember the newsletter you meant to send, the captions, and all those emails you answered with your thumbs in a parking lot.
 
@@ -36,7 +36,7 @@ How much did you write for your business last month? The blog post comes to mind
 
 So "which AI writer is best" depends on what you write. We'll sort that out first, then compare voice, price and what happens once a draft is finished. ✍️
 
-**Jasper is an AI content platform that writes and designs marketing material under your brand rules, while Morning Telos is an AI team that writes a small business's emails, replies and social posts and sends them after the owner's OK.**
+**Jasper is an AI content platform that writes and designs marketing material under your brand rules, while Morning Telos is an AI team that writes a small business's emails, replies and social posts and sends them.**
 
 ## Morning Telos vs Jasper at a Glance
 
@@ -108,7 +108,7 @@ A Jasper draft is finished when you like it. Then you copy it into your email to
 
 For a florist on her own, the handover is often where things stop. The newsletter is written, it's sitting in a tab, and it's now 11 PM.
 
-In Morning Telos, the draft and the delivery belong to the same teammate. [Cyrus](/ai-employees/ai-email-marketing/) writes the newsletter and sends you a test. When you approve it, he mails your list from your own Gmail or Outlook, a few at a time. Leo does the same with captions and puts them on your calendar. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), is the one you can ask, "What did we send this week, and did anyone reply?"
+In Morning Telos, the draft and the delivery belong to the same teammate. [Cyrus](/ai-employees/ai-email-marketing/) writes the newsletter and sends you a test. He mails your list from your own Gmail or Outlook, a few at a time. Leo does the same with captions and puts them on your calendar. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), is the one you can ask, "What did we send this week, and did anyone reply?"
 
 ![Cyrus's page in Morning Telos with a December newsletter waiting for review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -154,7 +154,7 @@ If you'd like more options for the published side, our roundup of the [best AI w
 - **Pick Jasper if:** articles, ads and product copy fill most of your list, and you already have a way to publish them.
 - **Pick Jasper if:** a client, a franchise or a brand team checks your work against written rules.
 - **Pick Morning Telos if:** you're the owner, your list is mostly emails and captions, and half of them never got sent.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and writing is only part of what you need help with.
+- **Pick Morning Telos if:** you want an AI team that shares the load, and writing is only part of what you need help with.
 
 [[OFFER]]
 
@@ -164,4 +164,4 @@ Jasper makes better published content than Morning Telos, and it isn't close, be
 
 A useful measure is how many finished drafts are sitting unsent in your tabs and folders. If there are plenty, a better writer won't fix that. You need the last step taken care of as well.
 
-When you'd like an AI team that does the work and waits for your OK before anything goes out, [Morning Telos](/) is the strongest option. Make that list of last month's writing before you try either one. Whichever pile is taller will tell you where to start.
+When you'd like an AI team that does the work, [Morning Telos](/) is the strongest option. Make that list of last month's writing before you try either one. Whichever pile is taller will tell you where to start.

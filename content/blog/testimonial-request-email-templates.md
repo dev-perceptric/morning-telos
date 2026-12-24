@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
   title: "Already have a few lovely emails?"
-  text: "Most owners have some thank-you notes they never asked to share. Tell Cyrus who wrote them, and he'll draft the permission request for each one so you can read it and say yes."
+  text: "Most owners have some thank-you notes they never asked to share. Tell Cyrus who wrote them, and he'll draft the permission request for each one."
   link_text: "Meet Cyrus"
   link: "/ai-employees/ai-email-marketing/"
 offer:
@@ -786,7 +786,7 @@ Some people will never reply to an email and will fill in a form at once. It als
 
 Good quotes get lost because nobody writes them down. Try spending five minutes each Friday on two questions: who finished with us this week, and did anyone say something kind? Send one email from the answer.
 
-If you'd rather have a reminder, set up a routine in Morning Telos and Cyrus will draft the asks for you to look over. [Irene](/ai-employees/ai-customer-support/) reads new customer emails too, so tell her to let you know when a happy one comes in. Neither of them will send anything until you've approved it.
+If you'd rather have a reminder, set up a routine in Morning Telos and Cyrus will draft the asks for you to look over. [Irene](/ai-employees/ai-customer-support/) reads new customer emails too, so tell her to let you know when a happy one comes in.
 
 Keep a simple record as you go, with the person's exact words, the date and what they agreed to. When a customer has a longer story to tell, it may be worth turning into one of these [case studies](/blog/case-study-templates/).
 

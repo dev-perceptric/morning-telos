@@ -8,20 +8,20 @@ image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas, irene]
 manual:
   title: "Typing the same packing advice for every family?"
-  text: "Each move needs a dozen emails, and most of them are nearly the same as last week's. Your AI team can draft the survey invite, the countdown and the check-in for each booking, then leave them for you to approve."
+  text: "Each move needs a dozen emails, and most of them are nearly the same as last week's. Your AI team can draft the survey invite, the countdown and the check-in for each booking."
   link_text: "See how Cleo schedules"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "Every family kept in the loop, without the typing"
-  text: "Midas follows up open quotes, Cleo books surveys and emails reminders, and Irene drafts answers to the \"what time will you be here?\" emails. You approve what goes out."
+  text: "Midas follows up open quotes, Cleo books surveys and emails reminders, and Irene drafts answers to the \"what time will you be here?\" emails."
   points:
     - "Surveys booked around your calendar"
     - "Quote check-ins that don't get forgotten"
     - "Answers drafted from your own policies"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Booking a survey can take five emails when one would do. [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling teammate at Morning Telos, checks your calendar, offers times that are free and sends the invite once you've approved it."
+promo: "Booking a survey can take five emails when one would do. [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling teammate at Morning Telos, checks your calendar, offers times that are free and sends the invite."
 templates:
   quotes:
     - title: "First reply to a quote request"
@@ -562,7 +562,7 @@ faqs:
   - q: "How do I tell a customer their delivery is late?"
     a: "Tell them the same day you find out, with the reason and a new date range. Movers crossing state lines have to notify customers as soon as a delay is clear, and email is one of the allowed ways. Following it with a phone call is kind, since their beds are on your truck."
   - q: "Can AI write these emails for my moving company?"
-    a: "Yes. In Morning Telos, Cleo books surveys and sends reminder emails, Midas follows up quotes and Irene drafts answers to customer questions. You approve what goes out from your own inbox. It doesn't plan truck routes or answer phones, so keep your dispatch tool. Starter is $49 a month after a 14-day trial."
+    a: "Yes. In Morning Telos, Cleo books surveys and sends reminder emails, Midas follows up quotes and Irene drafts answers to customer questions. It doesn't plan truck routes or answer phones, so keep your dispatch tool. Starter is $49 a month after a 14-day trial."
 sources:
   - title: "49 CFR 375, appendix A: Your Rights and Responsibilities When You Move"
     url: "https://www.law.cornell.edu/cfr/text/49/appendix-A_to_part_375"

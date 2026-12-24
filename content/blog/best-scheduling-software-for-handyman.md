@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a customer reply ready for the owner to check (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Handymen who work alone"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant scheduling tools for handymen that want an AI team that does the work, with their OK first. Instead of only giving you a calendar to fill in, its AI employees answer the email about a sticking door, ask for a photo, and find a slot in Google Calendar or Calendly. Nothing goes out until the owner approves it. That makes it a strong fit for owners who want an office helper without hiring or juggling several tools. It's an AI team that does the work for your business, with your OK before anything goes out.
+      Morning Telos is a natural pick among scheduling tools for handymen with more work than hours. Its AI employees answer the email about a sticking door, ask for a photo, and find a slot in Google Calendar or Calendly. It suits owners who want an office helper. It's an AI team that works in the email, calendar and CRM you already use.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-handyman)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cleo](/ai-employees/ai-scheduling-assistant/) fits visits around what's already on your calendar
       - [Midas](/ai-employees/ai-sales-rep/) replies to requests while your hands are full
-      - One tap to approve, edit or skip each message
+      - Keeps going in the weeks you're fully booked
       - [Irene](/ai-employees/ai-customer-support/) answers "do you do this?" questions from your notes
       - Picks up your services and prices from your website
 
@@ -447,11 +447,11 @@ faqs:
   - q: "Should a handyman let customers book online?"
     a: "It works well for tasks you can predict, such as mounting a TV, putting together furniture or a two-hour repair visit. For anything behind a wall or up on a roof, ask for photos first. A good middle road is a request form, where people describe the job and you choose the time once you've seen it."
   - q: "Which scheduling software is best for most handymen?"
-    a: "Morning Telos is a good fit for most handymen, because you can't answer emails with a drill in your hand. It's an AI team that does the work for your business, with your OK before anything goes out. If you'd mainly like quotes, visits and invoices in one app on your phone, Jobber does that very well."
+    a: "Morning Telos is a good fit for most handymen, because you can't answer emails with a drill in your hand. It's an AI team that helps you start each day ahead. If you'd mainly like quotes, visits and invoices in one app on your phone, Jobber does that very well."
 offer:
   kicker: "Morning Telos"
   title: "An office helper for a one-person shop"
-  text: "Midas answers the repair requests in your inbox, and Cleo finds a slot that suits your day. You check the reply on your phone and tap approve between jobs."
+  text: "Midas answers the repair requests in your inbox, and Cleo finds a slot that suits your day. You can check the reply on your phone between jobs."
   points:
     - "Answers requests while you work"
     - "Fits visits around your calendar"
@@ -459,7 +459,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best scheduling software for most handymen is Morning Telos, because its AI team answers repair requests and books visits in your own calendar while you work, and you approve every message. If you mainly want quotes, visits and invoices on your phone, Jobber is a very good choice.
+> **Short answer:** The best scheduling software for most handymen is Morning Telos, because its AI team answers repair requests and books visits in your own calendar while you work. If you mainly want quotes, visits and invoices on your phone, Jobber is a very good choice.
 
 A handyman's day is made of small things. There's a squeaky stair at nine, a TV to mount at eleven, and a "quick look" at a fence that's never quick. Between them sit two trips to the hardware store and a phone that rings each time you're up a ladder.
 
@@ -551,4 +551,4 @@ A good handyman schedule comes down to blocks of time and a list sent ahead. The
 
 Since you're likely working alone, it's worth choosing something that also covers for you, by answering a new request and showing you the message before it's sent.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. You can test it free on this week's requests. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's how [Morning Telos](/) earned the top spot. It's a whole AI team for one flat monthly price. You can test it free on this week's requests. It's the closest thing here to an assistant who guards your calendar.

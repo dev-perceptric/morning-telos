@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Hootsuite?"
     a: "Count your logins first, because seats move the price more than anything else. If one person does all the posting, Essentials saves $360 a year over Standard. Annual billing has a lower monthly rate than paying month to month, and eligible nonprofits can save up to 60% on some plans after they apply."
   - q: "What is a good option for small businesses that need more than a social scheduler?"
-    a: "Morning Telos is worth a look. It's an AI team that does the work for your business, with your OK before anything goes out. Leo writes and schedules the posts, and his teammates handle leads, support emails and campaigns for $49/month on Starter. If you only want a place to schedule posts you've already written, Buffer costs less."
+    a: "Morning Telos is worth a look. It's an AI team that gets through the office work before it eats your evening. Leo writes and schedules the posts, and his teammates handle leads, support emails and campaigns for $49/month on Starter. If you only want a place to schedule posts you've already written, Buffer costs less."
 offer:
   kicker: "Morning Telos"
   title: "One flat price, and the posts come written"
-  text: "Leo plans your week, writes each caption in your voice and picks a good time to post. Everything waits for your OK, and there's no charge per seat to work out."
+  text: "Leo plans your week, writes each caption in your voice and picks a good time to post. There's no charge per seat to work out."
   points:
     - "Starter is $49/month, Pro is $149/month"
     - "A week of posts planned around your goal"
@@ -154,7 +154,7 @@ Hootsuite sits toward the upper end for social tools, partly because it folds li
 
 A few of these are worth a closer look:
 
-- **To have the posts written for you:** [Leo](/ai-employees/ai-social-media-manager/), the social media manager on the Morning Telos team, plans the week and drafts every caption. You approve or skip each one. Starter's monthly AI credits cover the work, and you can top up from $10 if you run low. He won't do social listening or manage ads, so Hootsuite is still the stronger tool for that.
+- **To have the posts written for you:** [Leo](/ai-employees/ai-social-media-manager/), the social media manager on the Morning Telos team, plans the week and drafts every caption. Starter's monthly AI credits cover the work, and you can top up from $10 if you run low. He won't do social listening or manage ads, so Hootsuite is still the stronger tool for that.
 - **To run lots of networks from one calendar:** [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-pricing) schedules to 14 networks and has an inbox for comments. Its agent can draft a week of posts for you to check.
 - **To keep costs tiny:** Buffer has a free plan for 3 channels. The [Hootsuite vs Buffer](/blog/hootsuite-vs-buffer/) comparison goes through the trade-offs.
 - **To report to a boss or a client:** Sprout Social is known for polished reports, though a second seat adds up there as well.
@@ -171,6 +171,6 @@ If you'd like to see more choices, the [Hootsuite alternatives](/blog/hootsuite-
 
 Start with a head count. One person with 5 accounts can stay on Essentials for $69/month, and anyone who needs the inbox or a second login is looking at $99/month per user. Approvals are the expensive step, so be sure you need them inside the tool before you pay for Advanced.
 
-If the real problem is that nobody has time to write the posts, another scheduler won't fix it. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If the real problem is that nobody has time to write the posts, another scheduler won't fix it. Morning Telos is an AI team that picks up the jobs you keep saving for tonight.
 
 Either way, run the free trial during an ordinary week and see how it feels. Good luck with it.

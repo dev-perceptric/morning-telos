@@ -16,7 +16,7 @@ faqs:
   - q: "What do I miss on Metricool's free plan?"
     a: "The free plan covers one brand, 20 scheduled posts a month and 30 days of data, which is plenty for a small shop getting started. LinkedIn, X, downloadable reports and the link in bio page all need a paid plan. Hootsuite has no free plan, so its 14-day trial is the only way to test it at no cost."
   - q: "Which tool helps if I read the reports but never act on them?"
-    a: "That's a good match for Morning Telos, an AI team that does the work for your business and waits for your OK before anything goes out. Leo looks at what worked last week and drafts the next batch of posts around it. If you mainly want charts to study or share with a client, Metricool will serve you better."
+    a: "That's a good match for Morning Telos and an AI team that does the work for your business. Leo looks at what worked last week and drafts the next batch of posts around it. If you mainly want charts to study or share with a client, Metricool will serve you better."
 offer:
   kicker: "Morning Telos"
   title: "Turn last week's numbers into next week's posts"
@@ -24,7 +24,7 @@ offer:
   points:
     - "A short report you'll actually read"
     - "New drafts based on real results"
-    - "Nothing published without your yes"
+    - "Learns your business from your website"
     - "14 days free, and no card to start"
   cta: "Start your free trial"
 ---
@@ -143,7 +143,7 @@ The slow part comes after the ten minutes. You know short videos did well, and n
 
 ![Morning Telos Reports page with a chart of new leads and short notes on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-Morning Telos is built around that step. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, sends a Monday report in plain words and drafts the next week of posts to go with it. If reach was flat, he might suggest testing short videos and have the captions ready. You approve what you like, and it's scheduled to any of eight networks.
+Morning Telos is built around that step. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, sends a Monday report in plain words and drafts the next week of posts to go with it. If reach was flat, he might suggest testing short videos and have the captions ready. He schedules them to any of eight networks.
 
 He works alongside seven other AI employees for one price, $49/month on Starter or $149/month on Pro, and each plan includes a set number of AI credits a month. There are gaps to know about. You won't find competitor charts or ad management here, and Leo doesn't publish to Google Business Profile. You could always keep Metricool's free plan open for the graphs and let Leo handle the posts.
 

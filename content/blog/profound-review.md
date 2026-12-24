@@ -16,7 +16,7 @@ faqs:
   - q: "Does Profound replace a tool like Semrush or Ahrefs?"
     a: "Not completely. Profound concentrates on AI answers, AI crawlers and content work. It doesn't have the large backlink index or the classic keyword database that SEO teams use each day. Many bigger teams will keep an SEO suite next to it. If you want both in a single subscription, look at the Semrush plans with AI search."
   - q: "What is the best Profound alternative for small teams?"
-    a: "For most owners, we'd suggest Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus checks how AI tools answer your key questions and plans what to do next, starting at $49/month. If you're a marketing team that wants deeper charts and sources, Peec AI is a great fit."
+    a: "For most owners, we'd suggest Morning Telos. It's an AI team that keeps the follow-up and the marketing moving. Theseus checks how AI tools answer your key questions and plans what to do next, starting at $49/month. If you're a marketing team that wants deeper charts and sources, Peec AI is a great fit."
 offer:
   kicker: "Morning Telos"
   title: "Find out if AI recommends you"
@@ -147,7 +147,7 @@ It's probably not your tool if you have one location, or if marketing is somethi
 
 ## When Businesses Look Beyond Profound
 
-1. **[Morning Telos](/)**: For small businesses that want the checking and the planning handled. [Theseus](/ai-employees/ai-seo-specialist/) asks AI tools 15 questions a day on the $49 plan, or 40 on the $149 plan, and turns the gaps into a content plan. It's an AI team that does the work for your business, with your OK before anything goes out. It doesn't have Profound's prompt demand data or crawler records.
+1. **[Morning Telos](/)**: For small businesses that want the checking and the planning handled. [Theseus](/ai-employees/ai-seo-specialist/) asks AI tools 15 questions a day on the $49 plan, or 40 on the $149 plan, and turns the gaps into a content plan. It's an AI team that gets through the office work before it eats your evening. It doesn't have Profound's prompt demand data or crawler records.
 2. **[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-review)**: From the team behind Morning Telos, for people who want to publish. It tracks AI answers, finds keywords and writes articles in your voice, from [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-review).
 3. **[Peec AI](https://peec.ai/)**: For marketing teams that like good charts and a clear price. Plans begin at [$95/month](https://peec.ai/pricing), with unlimited users. See how they differ in [Profound vs Peec AI](/blog/profound-vs-peec-ai/).
 4. **[Semrush](https://www.semrush.com/)**: For SEO teams that want AI tracking next to keywords and backlinks. That starts at [$199/month](https://www.semrush.com/pricing/seo-ai-search/), and the [Semrush pricing guide](/blog/semrush-pricing/) breaks it down.

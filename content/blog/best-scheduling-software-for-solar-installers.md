@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with a week of planned AI team tasks (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Meetings booked without the back-and-forth"
     best_for_short: "Survey bookings and customer updates"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant scheduling tools for solar installers that want an AI team that does the work, with their OK first. Instead of only holding dates, its AI employees write to the homeowner who asked for a quote, find a time for the consultation and follow up on the proposal weeks later, and nothing goes out until the owner approves it. That makes it a strong fit for local installers whose office is one or two people with a very full inbox.
+      What sets Morning Telos apart from other scheduling tools is that it brings its own staff. Its AI employees write to the homeowner who asked for a quote, find a time for the consultation and follow up on the proposal weeks later. It's an easy choice for local installers whose office is one or two people with a very full inbox.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-solar-installers)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books consultations and never double-books you
       - [Midas](/ai-employees/ai-sales-rep/) keeps up with slow proposals
       - [Irene](/ai-employees/ai-customer-support/) answers "what happens next?" emails
-      - Every message waits for your approval
+      - Picks up your tone from the edits you make
       - Posts and email campaigns come with the same plan
 
       **Cons**
@@ -466,11 +466,11 @@ faqs:
   - q: "Do small solar companies need solar-specific software?"
     a: "Only if permits and handoffs keep slipping. A company with three or four active projects can do well with OpenSolar, a shared calendar and a clear checklist. Once you can't say from memory where each project stands, a stage-based tool such as Scoop Solar, Projul or Enerflo starts to pay for its keep."
   - q: "Which scheduling tool is best for solar installers who need more than project stages?"
-    a: "Try Morning Telos first. You get an AI team that does the work for your business, with your OK before anything goes out, so leads get a consultation time and waiting customers get an answer. If your main need is strict steps from survey to final approval, choose Scoop Solar and let the two work side by side."
+    a: "Try Morning Telos first. You get a whole AI team for one flat monthly price, so leads get a consultation time and waiting customers get an answer. If your main need is strict steps from survey to final approval, choose Scoop Solar and let the two work side by side."
 offer:
   kicker: "Morning Telos"
   title: "Keep homeowners warm while the permit is pending"
-  text: "Cleo books the consultation, Midas follows up on the proposal and Irene answers the questions in between. You approve each message first."
+  text: "Cleo books the consultation, Midas follows up on the proposal and Irene answers the questions in between."
   points:
     - "Consultations on your calendar"
     - "Proposal follow-ups over weeks"
@@ -478,7 +478,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best scheduling software for most solar installers is Morning Telos, because it books consultations, follows up on proposals and answers waiting customers, with your OK first. To manage every step from survey to utility approval, Scoop Solar is a strong pick, and Arrivy is good for crews.
+> **Short answer:** The best scheduling software for most solar installers is Morning Telos, because it books consultations, follows up on proposals and answers waiting customers. To manage every step from survey to utility approval, Scoop Solar is a strong pick, and Arrivy is good for crews.
 
 A solar install might take your crew two days. Getting to those two days can take two months. There's a survey, a design, a permit, perhaps a new electrical panel, an inspection and then a utility that answers when it's ready.
 
@@ -508,7 +508,7 @@ Picture a crew of four on a driveway at 7 a.m. with the ladders off the truck, a
 - **Crews go only where the job is ready:** Gates and checklists catch the missing permit, panel upgrade or shipment before you book the day.
 - **Good weather gets used well:** When you can see which projects are fully cleared, you can fill a dry week quickly.
 - **Surveys are complete the first time:** Guided photo lists save the second trip, and the design team can start the same afternoon.
-- **Quiet weeks don't feel like silence:** An AI teammate can draft a short note to each waiting customer and answer their questions once you approve, so fewer people get cold feet.
+- **Quiet weeks don't feel like silence:** An AI teammate can draft a short note to each waiting customer and answer their questions, so fewer people get cold feet.
 
 ## 15 Best Scheduling Software for Solar Installers in 2027!
 
@@ -568,4 +568,4 @@ Solar asks people to be patient, and that goes for homeowners and installers ali
 
 Project tools make sure the crew arrives on the right day. Your future customers also need someone to answer them this evening.
 
-That is why [Morning Telos](/) stands out. It offers the consultation, follows the proposal and explains the next step in plain words. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick one waiting customer and send them a kind update today. Wishing you clear skies and quick permits.
+That's where [Morning Telos](/) comes in. It offers the consultation, follows the proposal and explains the next step in plain words. For an owner who books appointments between appointments, it's the best pick here. Pick one waiting customer and send them a kind update today. Wishing you clear skies and quick permits.

@@ -117,4 +117,4 @@ Off-the-shelf tools are a great place to start. Bring in help when:
 - You bought a tool but never finished setting it up.
 - Volume is high enough that per-resolution fees add up to more than a custom build.
 
-That's what [Irene](/ai-employees/ai-customer-support/), the Morning Telos support agent, does. She answers customer emails from your own policies, hands the hard cases to you and waits for your OK before anything goes out. [Start a free trial](https://chat.morningtelos.com/#signup) to try her on your inbox.
+That's what [Irene](/ai-employees/ai-customer-support/), the Morning Telos support agent, does. She answers customer emails from your own policies and hands the hard cases to you. [Start a free trial](https://chat.morningtelos.com/#signup) to try her on your inbox.

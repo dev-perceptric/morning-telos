@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Sprout Social?"
     a: "Look at your seats first, since they drive the total. Give logins to the people who publish or reply every day, and send reports to everyone else as PDFs. Yearly billing takes $240 to $1,200 off each seat a year. US nonprofits with 501(c)(3) status can also get lower rates on Professional and Advanced with two or more seats."
   - q: "What is a good option for small businesses that need more than social media management?"
-    a: "Morning Telos is a good place to look. It's an AI team that does the work for your business, with your OK before anything goes out. Leo writes and schedules your posts, and his teammates cover leads, support emails and campaigns, all for a flat $49/month on Starter. If you only need a shared calendar and reports, Agorapulse is a closer match to Sprout."
+    a: "Morning Telos is a good place to look. It's an AI team for the work that piles up while you're with customers. Leo writes and schedules your posts, and his teammates cover leads, support emails and campaigns, all for a flat $49/month on Starter. If you only need a shared calendar and reports, Agorapulse is a closer match to Sprout."
 offer:
   kicker: "Morning Telos"
   title: "Posts written for you, at one flat price"
-  text: "Leo plans the week, writes every caption and lines posts up for a good time of day. You read them, change what you like and approve. Nothing goes out without your OK."
+  text: "Leo plans the week, writes every caption and lines posts up for a good time of day."
   points:
     - "$49/month on Starter for the whole workspace"
     - "A full week of posts, drafted in your voice"
-    - "Approvals are part of every plan"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -155,7 +155,7 @@ Comparing starting prices can be misleading here, since Sprout charges per perso
 
 These tools do different jobs, so the cheapest one won't always be right for you. Here's how to read the list:
 
-- **You want the posts written, too.** [Leo](/ai-employees/ai-social-media-manager/) is the social media manager on the Morning Telos team. He drafts a week of posts around your goal, and you approve each one before it's published. He doesn't offer social listening or answer reviews on Google and Yelp, so Sprout stays ahead there.
+- **You want the posts written, too.** [Leo](/ai-employees/ai-social-media-manager/) is the social media manager on the Morning Telos team. He drafts a week of posts around your goal. He doesn't offer social listening or answer reviews on Google and Yelp, so Sprout stays ahead there.
 - **You like running the calendar yourself.** Capybaroar posts to 14 networks and gathers comments in one inbox. An AI agent can draft a week for you to check, and Pro at $49/month adds client approvals.
 - **You post mostly photos and short videos.** Later shows how your feed will look and includes approvals from Growth up.
 - **You report to a boss or a budget.** Agorapulse has reports you can brand and export on every plan, and its Advanced plan ($149 a user) adds ROI and competitor reports.
@@ -175,6 +175,6 @@ Still deciding whether Sprout is the right tool in the first place? The [Sprout 
 
 Sprout Social is a premium tool with a premium price, and for a busy social team it can be money well spent. Start with two questions: who needs a login, and do you need the inbox or approvals? Your answers will point you to Standard or Professional, and the table above will give you the yearly total.
 
-For a smaller business, the harder part is often finding time to post at all. That's where Morning Telos can help. It's an AI team that does the work for your business, with your OK before anything goes out.
+For a smaller business, the harder part is often finding time to post at all. That's where Morning Telos can help. It's an AI team that learns your business and gets to work.
 
 A good next step is to list the people who'd log in every week. It takes a minute, and it makes the choice much clearer.

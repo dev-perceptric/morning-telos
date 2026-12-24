@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Constant Contact?"
     a: "Prepaying saves 10% for 6 months or 15% for 12, and nonprofits get 20% or 30%. Next, clean your list before you grow it, since a bigger contact tier raises every bill after that. If you only send for part of the year, ask the billing team about pausing the account for a small monthly fee."
   - q: "What is a good option for small businesses that need more than newsletters?"
-    a: "Have a look at Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes your campaigns, and other AI employees answer leads, book meetings and plan your social posts. If a simple newsletter is all you need, MailerLite is a low-cost pick with a free plan."
+    a: "Have a look at Morning Telos, an AI team that learns your business and gets to work. Cyrus writes your campaigns, and other AI employees answer leads, book meetings and plan your social posts. If a simple newsletter is all you need, MailerLite is a low-cost pick with a free plan."
 offer:
   kicker: "Morning Telos"
   title: "One monthly price for your whole workspace"
-  text: "Cyrus writes the email and you check a test copy. Once you approve, it goes out in small batches from your own Gmail or Outlook. Monthly AI credits are included."
+  text: "Cyrus writes the email. It goes out in small batches from your own Gmail or Outlook. Monthly AI credits are included."
   points:
     - "Starter is $49/month, Pro is $149/month"
     - "The writing is part of the job"
@@ -132,7 +132,7 @@ Most email tools charge by contact, and a few do it differently. Here's how the 
 
 A few pointers, depending on what you need:
 
-- **The writing is what holds you up:** [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer at Morning Telos, drafts each campaign and sends it from your own inbox after you approve. He's a great match for a list of past customers, and he won't run events, surveys or texts.
+- **The writing is what holds you up:** [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer at Morning Telos, drafts each campaign and sends it from your own inbox. He's a great match for a list of past customers, and he won't run events, surveys or texts.
 - **You need logins for lots of people:** [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=constant-contact-pricing) includes unlimited teammates on every plan, along with forms, social posts and emails that send themselves.
 - **You want to start free:** AWeber's free plan covers 500 subscribers and it has phone support around the clock. MailerLite is simple and pleasant to learn.
 - **You'd like to compare the two big names:** Our [Mailchimp vs Constant Contact](/blog/mailchimp-vs-constant-contact/) guide puts them side by side.
@@ -149,6 +149,6 @@ To see whether the tool itself is a good fit, read the [Constant Contact review]
 
 To plan for Constant Contact, count your contacts first, then ask whether you need to schedule emails or share the login. A yes to either one points to Standard. Tidy your list before you upload it, and wait a month or two before you prepay.
 
-If writing the emails is what never gets done, a cheaper plan won't change that. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If writing the emails is what never gets done, a cheaper plan won't change that. Morning Telos is an AI team that works in the email, calendar and CRM you already use.
 
 Take a look at your contact count today. It's a two-minute job, and it'll make the choice much easier.

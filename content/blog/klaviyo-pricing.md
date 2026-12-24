@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Klaviyo?"
     a: "Suppress people who haven't opened or bought in a long time, because every active profile counts toward your bill. Then turn on the setting that lowers your plan by itself when your list shrinks. If your list sits just above 10,000 profiles, cleaning it matters most, since each extra 500 people there adds $25 a month."
   - q: "What is a good option for small businesses that need more than email software?"
-    a: "Look at Morning Telos if you run a service business. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes the campaigns and sends them from your own inbox, and Midas follows up new leads. For an online store that lives on cart emails, Omnisend is a good lower-cost choice."
+    a: "Look at Morning Telos if you run a service business. It's an AI team that learns your business and gets to work. Cyrus writes the campaigns and sends them from your own inbox, and Midas follows up new leads. For an online store that lives on cart emails, Omnisend is a good lower-cost choice."
 offer:
   kicker: "Morning Telos"
   title: "Emails written for you, at a flat price"
-  text: "Cyrus learns your services from your website, drafts the campaign and sends you a test. Once you say yes, it goes to your past customers from your own Gmail or Outlook."
+  text: "Cyrus learns your services from your website, drafts the campaign and sends you a test. It goes to your past customers from your own Gmail or Outlook."
   points:
     - "Campaigns, welcome and win-back emails"
     - "A test email before every send"
@@ -182,6 +182,6 @@ To see how the tool feels in daily use, read the [Klaviyo review](/blog/klaviyo-
 
 Your list size sets your Klaviyo price, so start by checking how many active profiles you have today. Match that to the table, add texts only if you'll send them, and look closely if you're anywhere between 10,000 and 15,000.
 
-If you run a service business and mostly want past customers to hear from you, there's a lighter way to do it. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If you run a service business and mostly want past customers to hear from you, there's a lighter way to do it. Morning Telos is an AI team that works in the email, calendar and CRM you already use.
 
 A quick list tidy this week is a great place to begin, whichever tool you use. Happy sending.

@@ -16,15 +16,15 @@ faqs:
   - q: "Does Hootsuite or Buffer have a free plan?"
     a: "Buffer has a free forever plan for up to 3 channels, 10 scheduled posts per channel and 1 user, with the AI Assistant included. Hootsuite has no free plan. It offers a 14-day free trial, with daily posting limits and no bulk scheduling, and billing starts when the trial ends unless you cancel."
   - q: "Which is best for small businesses that need more than scheduling?"
-    a: "Morning Telos is the best fit for most. It gives you an AI team that does the work for your business, with your OK before anything goes out. Leo plans and writes your posts, and other teammates handle leads, email and SEO. If you need social listening and trend forecasts for a brand team, Hootsuite is the better choice."
+    a: "Morning Telos is the best fit for most. It gives you an AI team that works in the email, calendar and CRM you already use. Leo plans and writes your posts, and other teammates handle leads, email and SEO. If you need social listening and trend forecasts for a brand team, Hootsuite is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "Get next week's posts written for you"
-  text: "Leo, your AI social media manager, plans the week, writes each post in your voice and schedules it to your networks. Nothing goes out without your OK."
+  text: "Leo, your AI social media manager, plans the week, writes each post in your voice and schedules it to your networks."
   points:
     - "Writes and schedules your posts"
     - "Posts to 8 social networks"
-    - "Approve every post first"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -162,7 +162,7 @@ If you'd like to compare more tools, see the lists of [Buffer alternatives](/blo
 - **Pick Hootsuite if:** you run a social team or agency that needs listening, competitor tracking, trend forecasts and an automated inbox, and the per-user price fits your budget.
 - **Pick Buffer if:** you are a solo owner, creator or small team that wants to schedule posts to a few channels at a low price, including Google Business Profile.
 - **Pick Buffer's free plan if:** you post to three channels or fewer and are just getting started.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so your posts get planned and written for you along with your leads and email.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, so your posts get planned and written for you along with your leads and email.
 
 [[OFFER]]
 
@@ -170,6 +170,6 @@ If you'd like to compare more tools, see the lists of [Buffer alternatives](/blo
 
 Hootsuite and Buffer solve the same problem at very different sizes. Hootsuite covers every social job for a team, and Buffer keeps scheduling cheap and simple for a small business.
 
-The bigger question is who does the writing. The best tool for a busy owner should plan the week, write the posts in your voice and wait for your OK before anything goes out.
+The bigger question is who does the writing. The best tool for a busy owner should plan the week and write the posts in your voice.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+And when the real shortage is time, Morning Telos is the best place to look.

@@ -8,7 +8,7 @@ image_alt: "Statue of Leo beside screenshots of Morning Telos and Hootsuite"
 team: [leo, midas]
 faqs:
   - q: "Is Morning Telos better than Hootsuite?"
-    a: "It's better for an owner who doesn't have anyone to run social media, because Leo plans and writes the posts and you only check them. Hootsuite is better for a company with a social media person on staff. That person can put its shared inbox, brand monitoring, ad tools and trend forecasts to good use every day."
+    a: "It's better for an owner who doesn't have anyone to run social media, because Leo plans and writes the posts. Hootsuite is better for a company with a social media person on staff. That person can put its shared inbox, brand monitoring, ad tools and trend forecasts to good use every day."
   - q: "Which is cheaper, Morning Telos or Hootsuite?"
     a: "Morning Telos is cheaper on its entry plan, at $49/month for the whole workspace. Hootsuite Essentials is $69/month for one user on yearly billing, and Standard is $99/month per user. The gap grows as you add people, since every extra Hootsuite login is another seat. Morning Telos Pro, at $149/month, still covers your team."
   - q: "Can I switch from Hootsuite to Morning Telos?"
@@ -16,19 +16,19 @@ faqs:
   - q: "Does Morning Telos or Hootsuite have a free plan?"
     a: "Neither one has a free plan, and both let you try before you pay. Each trial lasts 14 days. Hootsuite starts billing when the trial ends unless you cancel, so put the date in your calendar. Morning Telos doesn't ask for a card, which means nothing is charged if you forget about it."
   - q: "Which is best for small businesses that need more than social media?"
-    a: "Morning Telos, because social is one job out of many for it. You get an AI team that does the work for your business, with your OK before anything goes out, including lead replies, customer emails and quote follow-ups. If all you want is a deep social suite with listening and ads, Hootsuite is the stronger tool."
+    a: "Morning Telos, because social is one job out of many for it. You get a whole AI team for one flat monthly price, including lead replies, customer emails and quote follow-ups. If all you want is a deep social suite with listening and ads, Hootsuite is the stronger tool."
 offer:
   kicker: "Morning Telos"
   title: "Give the Tuesday post to Leo"
-  text: "Leo plans the week, writes each post in your voice and picks the times. You read them over coffee and tap approve."
+  text: "Leo plans the week, writes each post in your voice and picks the times. You can read them over coffee."
   points:
     - "A week of posts, planned for you"
-    - "Nothing is published without your OK"
+    - "Gets to know your tone as you edit"
     - "A plain report every Monday"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Hootsuite if somebody at your company is paid to run social media and needs an inbox, brand monitoring and ad tools in one place. Pick Morning Telos if that somebody is you, squeezed in after closing time. Its AI social media manager, Leo, writes and schedules the posts, and you approve them. It starts at $49/month for the workspace, while Hootsuite starts at [$69/month for one user](https://www.hootsuite.com/plans).
+> **Short answer:** Pick Hootsuite if somebody at your company is paid to run social media and needs an inbox, brand monitoring and ad tools in one place. Pick Morning Telos if that somebody is you, squeezed in after closing time. Its AI social media manager, Leo, writes and schedules the posts. It starts at $49/month for the workspace, while Hootsuite starts at [$69/month for one user](https://www.hootsuite.com/plans).
 
 It's Tuesday afternoon at a furniture store. A delivery is late, a couple is trying out recliners, and the store's Instagram hasn't moved since the holiday sale. Would better software fix that?
 
@@ -36,7 +36,7 @@ It depends on what's missing. [Hootsuite](https://www.hootsuite.com/) gives a so
 
 We'll go through the job task by task, so you can see which of those two your business is short of. 🛋️
 
-**Morning Telos is an AI team whose social media employee plans, writes and schedules your posts for approval, while Hootsuite is a social media suite where your own staff plan posts, answer messages and track what people say about the brand.**
+**Morning Telos is an AI team whose social media employee plans, writes and schedules your posts, while Hootsuite is a social media suite where your own staff plan posts, answer messages and track what people say about the brand.**
 
 ## Morning Telos vs Hootsuite at a Glance
 
@@ -92,7 +92,7 @@ Local customers often warm to the second kind, because nobody else could have po
 
 Plenty of owners are happy to hand off the writing and would lose sleep over handing off the publish button. That's a sensible place to draw the line.
 
-With Morning Telos, the check is built in at every price. Each post lands in your approvals with the picture, the words and the time, and you can approve it, edit it or skip it. Your edits teach Leo how you talk. If you reach the point where you approve everything unchanged, you can switch him to autopilot. It's also perfectly fine if you never do.
+With Morning Telos, the check is built in at every price. Each post lands in your approvals with the picture, the words and the time, edit it or skip it. Your edits teach Leo how you talk. If you reach the point where you approve everything unchanged, you can switch him to autopilot. It's also perfectly fine if you never do.
 
 ![The Approvals page in Morning Telos, where drafts wait for a yes (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -118,7 +118,7 @@ Say the stairwell post does well. A woman sees it, checks her own stairs, and em
 
 In Hootsuite, the social part of that story is finished. It did its job, and the email is waiting in your regular inbox with forty others.
 
-In Morning Telos, the same team picks it up. [Midas](/ai-employees/ai-sales-rep/) drafts a reply from what he knows about your delivery areas and prices, and it waits for your OK like the posts do. If she asks for a quote and goes silent, he'll remind you with a friendly follow-up ready to send. When she becomes a customer, [Irene](/ai-employees/ai-customer-support/) can help with the "where's my order" emails.
+In Morning Telos, the same team picks it up. [Midas](/ai-employees/ai-sales-rep/) drafts a reply from what he knows about your delivery areas and prices. If she asks for a quote and goes silent, he'll remind you with a friendly follow-up ready to send. When she becomes a customer, [Irene](/ai-employees/ai-customer-support/) can help with the "where's my order" emails.
 
 You'll still answer her comment or her phone call yourself, since Morning Telos doesn't handle calls or texts.
 
@@ -181,4 +181,4 @@ Hootsuite is excellent equipment for a person who already has the time and the j
 
 If you don't, a better dashboard will probably go as empty as the feed. You'd be better served by help that shows up with the posts already written, and then looks after the customers who email you because of them.
 
-That's what [Morning Telos](/) is for: an AI team that does the work for your business, with your OK before anything goes out. A nice first step is to walk through your store or workshop today and take five photos. Whichever tool you choose, you'll be glad to have them.
+That's what [Morning Telos](/) is for: an AI team that keeps the follow-up and the marketing moving. A nice first step is to walk through your store or workshop today and take five photos. Whichever tool you choose, you'll be glad to have them.

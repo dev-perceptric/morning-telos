@@ -8,20 +8,20 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Answering complaints by hand?"
-  text: "A good complaint reply can take 20 minutes to get right, and it's the email you least want to write after a long day. Your AI team can pull up the details and draft a first version for your OK."
+  text: "A good complaint reply can take 20 minutes to get right, and it's the email you least want to write after a long day. Your AI team can pull up the details and draft a first version."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Complaints answered fast, with you in charge"
-  text: "Irene answers routine customer emails from your own policies and hands complaints, refunds and legal questions to you. Ask her for a draft and it waits for your OK before anything is sent."
+  text: "Irene answers routine customer emails from your own policies and hands complaints, refunds and legal questions to you. Ask her for a draft."
   points:
     - "Complaints sent to you first"
     - "Drafts from your own policies"
     - "Works in Gmail, Outlook and help desks"
-    - "Nothing sent without your OK"
+    - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Complaints are the emails that sit longest in most inboxes. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) spots them, hands them to you, and can draft a calm first reply that waits for your OK."
+promo: "Complaints are the emails that sit longest in most inboxes. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) spots them, hands them to you, and can draft a calm first reply."
 templates:
   first_reply:
     - title: "We got it, and we're on it"
@@ -613,7 +613,7 @@ faqs:
   - q: "How fast should I respond to a complaint?"
     a: "Within a few hours if you can, and the same business day at the latest. If you need time to look into it, send a short first reply that says when you'll get back to them, then keep that promise."
   - q: "Can AI help me answer customer complaints?"
-    a: "Yes, with you in charge. Morning Telos's Irene answers routine customer emails from your own policies and hands complaints to you. You can ask her to draft a reply, and nothing is sent until you approve it."
+    a: "Yes, with you in charge. Morning Telos's Irene answers routine customer emails from your own policies and hands complaints to you. You can ask her to draft a reply."
 ---
 > **Short answer:** A good complaint response thanks the customer, says sorry in plain words and gives one clear next step with a date. For example: "Hi [Name], thank you for telling us. I'm sorry the [Service] wasn't done right. We'll come back on [Day] to fix it at no charge."
 
@@ -694,7 +694,7 @@ Most businesses stop once the problem is solved. A short check-in a week later i
 
 ## Who Drafts Complaint Replies in Morning Telos
 
-In Morning Telos, customer email belongs to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. She answers routine questions in Gmail, Outlook, Zendesk or Help Scout from what she knows about your business. Complaints, refunds and legal questions go to you, because those replies need a person's judgment. When you want help, tag @Irene in the chat and she drafts a reply from the thread and your policies. It waits on the Approvals page until you approve it.
+In Morning Telos, customer email belongs to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. She answers routine questions in Gmail, Outlook, Zendesk or Help Scout from what she knows about your business. Complaints, refunds and legal questions go to you, because those replies need a person's judgment. When you want help, tag @Irene in the chat and she drafts a reply from the thread and your policies.
 
 If the complaint is about a quote, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, keeps the deal up to date in your CRM and can draft the follow-up. Irene and Midas work by email. They don't make calls or send texts, and they don't post replies on Google or Yelp. For public reviews, they write the reply and you paste it in.
 

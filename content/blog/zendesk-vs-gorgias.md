@@ -16,11 +16,11 @@ faqs:
   - q: "Does Zendesk or Gorgias have a free plan?"
     a: "Both offer free trials. Gorgias gives you seven days with no payment details, and its smallest plan with AI Agent is $40/month for 50 tickets. Zendesk gives you 14 days of Suite Professional with no card. If your store gets only a handful of questions a week, a regular inbox with good saved replies may be plenty for now."
   - q: "Which is best for small businesses that need more than a store help desk?"
-    a: "Morning Telos is the strongest pick for owners who run the shop and everything around it. It's an AI team that does the work for your business, with your OK before anything goes out: support drafts, email campaigns, social posts and lead follow-up. It can't cancel or refund an order for you, though, so Gorgias wins if order changes fill your day."
+    a: "Morning Telos is the strongest pick for owners who run the shop and everything around it. It's an AI team that gets through the office work before it eats your evening: support drafts, email campaigns, social posts and lead follow-up. It can't cancel or refund an order for you, though, so Gorgias wins if order changes fill your day."
 offer:
   kicker: "Morning Telos"
   title: "Clear the shop inbox before you pack orders"
-  text: "Irene drafts answers to shipping and return questions from your own policies. Cyrus gets your next email campaign ready. You give the OK on both."
+  text: "Irene drafts answers to shipping and return questions from your own policies. Cyrus gets your next email campaign ready."
   points:
     - "Answers drafted from your return policy"
     - "Refund requests come to you"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Gorgias if you run an online store and want orders, returns and discounts inside each ticket, from [$40/month for 50 tickets](https://www.gorgias.com/pricing). Pick Zendesk if you need one help desk for a store and other parts of the business, from [$19/agent/month billed yearly](https://www.zendesk.com/pricing/). If you're a small shop answering email yourself, Morning Telos can draft those replies and leave them for your OK.
+> **Short answer:** Pick Gorgias if you run an online store and want orders, returns and discounts inside each ticket, from [$40/month for 50 tickets](https://www.gorgias.com/pricing). Pick Zendesk if you need one help desk for a store and other parts of the business, from [$19/agent/month billed yearly](https://www.zendesk.com/pricing/). If you're a small shop answering email yourself, Morning Telos can draft those replies.
 
 "Where's my order?" If you sell online, you've read that sentence more times than your own product pages. The right help desk turns it into a ten-second job. The wrong one has you copying order numbers between tabs all afternoon.
 
@@ -136,7 +136,7 @@ For chat, email and WhatsApp in one shared inbox, you could also look at [Magpie
 - **Pick Gorgias if:** lots of people help with support, but each one only answers a little.
 - **Pick Zendesk if:** two or three people handle a very high number of tickets.
 - **Pick Zendesk if:** the store is one part of a business that also takes calls, bookings or repairs.
-- **Pick Morning Telos if:** you run the shop yourself and want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** you run the shop yourself and want an AI team that picks up the jobs you keep saving for tonight.
 
 Whichever tool you use, good wording saves time. These [refund email templates](/blog/refund-email-templates/) and [complaint response templates](/blog/complaint-response-templates/) work in both. For more general help desks, see the [Zendesk alternatives](/blog/zendesk-alternatives/) list.
 
@@ -148,4 +148,4 @@ Gorgias knows what an order is, and it lets the whole shop log in for one price.
 
 Before you choose, pull two numbers from last month: tickets answered and people answering. Then check that the tool gets answers from your real policies, so a customer never hears a promise you didn't make.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option. If orders are your main headache, start the seven-day Gorgias trial on a Monday, connect your store and see how your week feels.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work. If orders are your main headache, start the seven-day Gorgias trial on a Monday, connect your store and see how your week feels.

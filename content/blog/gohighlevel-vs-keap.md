@@ -16,15 +16,15 @@ faqs:
   - q: "Does GoHighLevel or Keap have a free plan?"
     a: "Neither has a free plan. Both offer a 14-day free trial. GoHighLevel's trial gives full access to the plan you pick, and billing starts on its own when it ends. Keap's trial needs no credit card, but it caps email at 25 sends and blocks texts and payments, so you can test the tools but not a real campaign."
   - q: "Which is best for small businesses that need more than a CRM?"
-    a: "Morning Telos is the best fit when you want the follow-up written and sent for you. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies to email campaigns. It doesn't text or take calls, so if two-way texting and missed call text-back matter most, GoHighLevel is the better pick."
+    a: "Morning Telos is the best fit when you want the follow-up written and sent for you. It gives you an AI team that keeps things moving while you're busy, from lead replies to email campaigns. It doesn't text or take calls, so if two-way texting and missed call text-back matter most, GoHighLevel is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Lead replies and campaigns, written for you"
-  text: "Midas answers new leads and follows up quotes from your own inbox, and Cyrus writes email campaigns in your voice. Nothing goes out without your OK."
+  text: "Midas answers new leads and follows up quotes from your own inbox, and Cyrus writes email campaigns in your voice."
   points:
     - "Works in your Gmail or Outlook"
     - "Keeps your CRM up to date"
-    - "Approve every message first"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -149,11 +149,11 @@ Keap is now owned by Thryv. Keap says its products, logins, subscriptions and bi
 
 ## Where Morning Telos Fits
 
-GoHighLevel and Keap both give you tools for follow-up. Someone still has to write the emails, decide who gets them and keep the CRM current. Morning Telos takes on that part. It gives a small business a team of 8 AI employees who do the work in the apps you already use, and nothing goes out until you approve it.
+GoHighLevel and Keap both give you tools for follow-up. Someone still has to write the emails, decide who gets them and keep the CRM current. Morning Telos takes on that part. It gives a small business a team of 8 AI employees who do the work in the apps you already use.
 
 ![Morning Telos Reports page with new leads and what moved them (sample data)](/img/blog/shots/morning-telos-reports.webp)
 
-[Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook. He keeps HubSpot, Pipedrive or Salesforce up to date, or keeps a Leads list if you have no CRM. [Cyrus](/ai-employees/ai-email-marketing/) writes welcome emails, campaigns and win-back emails in your voice and sends them from your own inbox after you send a test and approve. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about the business with real numbers from your connected apps.
+[Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook. He keeps HubSpot, Pipedrive or Salesforce up to date, or keeps a Leads list if you have no CRM. [Cyrus](/ai-employees/ai-email-marketing/) writes welcome emails, campaigns and win-back emails in your voice and sends them from your own inbox. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about the business with real numbers from your connected apps.
 
 Know the limits. Morning Telos doesn't text, answer calls or send missed call text-backs. It doesn't take payments, send invoices or build funnels, and bulk email goes out from your own inbox a few at a time, so it suits small lists better than very large ones. If those jobs are the center of your day, GoHighLevel or Keap covers them better. Plans start at $49/month after a 14-day free trial with no card.
 
@@ -161,7 +161,7 @@ Know the limits. Morning Telos doesn't text, answer calls or send missed call te
 
 - **Pick GoHighLevel if:** you run an agency, manage several locations, want to resell software under your brand, or need two-way texting and missed call text-back with no limit on contacts or users.
 - **Pick Keap if:** you run a growing service business, sell through quotes, invoices and online offers, and want ready-made campaigns with a Customer Success Manager to help set them up.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, like replying to leads, following up quotes and writing email campaigns in the apps you already use.
+- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price, like replying to leads, following up quotes and writing email campaigns in the apps you already use.
 
 For deeper looks at each tool, read the [GoHighLevel review](/blog/gohighlevel-review/) and the [Keap review](/blog/keap-review/).
 
@@ -171,6 +171,6 @@ For deeper looks at each tool, read the [GoHighLevel review](/blog/gohighlevel-r
 
 GoHighLevel is a flexible platform for agencies and fast-texting businesses, with unlimited contacts and users and usage billed on top. Keap is a guided CRM for service businesses, priced by list size, with setup help built in.
 
-Both still leave the writing and the daily follow-up to you. The best tool also drafts the replies and chases the quotes, then checks with you before anything goes out.
+Both still leave the writing and the daily follow-up to you. The best tool also drafts the replies and chases the quotes.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+For an owner who needs help more than features, Morning Telos is the strongest pick.

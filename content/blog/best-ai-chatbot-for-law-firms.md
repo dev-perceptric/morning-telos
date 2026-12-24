@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-meetings.webp
     shot_alt: "Meetings in Morning Telos with booking links, upcoming visits and briefs that are ready to read (example data)"
-    known_for: "An AI team that does the work"
+    known_for: "Bookings, invites and reminders handled"
     best_for_short: "Email inquiries and consults"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI chatbots for law firms that want an AI team that does the work, with their OK first. When someone emails about a divorce or a car crash, Midas drafts a kind reply with your intake questions. Cleo offers consult times that fit your court days. Any question that calls for legal advice is left for a lawyer. You read each draft before it leaves the firm, which suits a profession where words carry weight.
+      Of all the AI chatbots on this page, Morning Telos comes closest to hiring help. When someone emails about a divorce or a car crash, Midas drafts a kind reply with your intake questions. Cleo offers consult times that fit your court days. Any question that calls for legal advice is left for a lawyer.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-law-firms)**
 
@@ -26,7 +26,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) answers new inquiries with your own questions
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books consults around hearings
       - [Archon](/ai-employees/ai-automation-builder/) sends intake forms to your CRM
-      - A lawyer can approve each reply before it's sent
+      - Works in the apps you already use
       - Flat pricing for partners and staff
 
       **Cons**
@@ -376,7 +376,7 @@ faqs:
   - q: "How many intake questions should a chatbot ask?"
     a: "Five or six is plenty for most firms. Ask for a name, a way to reach them, the other side's name, the type of problem, where it happened and any date they're worried about. A long form can push away someone who's already stressed. Your staff can collect the rest during the call."
   - q: "Which tool is best for firms that need more than intake?"
-    a: "Morning Telos is a strong choice, because it's an AI team that does the work for your business, with your OK before anything goes out. It drafts replies, books consults, plans posts and keeps former clients in touch. If you mainly want a video chat that signs clients from paid ads, look at Intaker."
+    a: "Morning Telos is a strong choice, because it's an AI team that picks up the jobs you keep saving for tonight. It drafts replies, books consults, plans posts and keeps former clients in touch. If you mainly want a video chat that signs clients from paid ads, look at Intaker."
 offer:
   kicker: "Morning Telos"
   title: "New inquiries answered, consults on the calendar"
@@ -416,7 +416,7 @@ Small firms sometimes lose a good client for a small reason, such as a full voic
 - **The hours you can't answer:** Hearings, depositions and client meetings eat the workday. A bot keeps the door open while yours is closed.
 - **People who are embarrassed to call:** Bankruptcy, custody and criminal matters are hard to say out loud. Typing can feel safer as a first step.
 - **Time spent on wrong-fit cases:** If you only do estate planning, a gentle "we don't handle that, but here's the state bar's referral line" helps the caller and saves you ten minutes.
-- **A follow-up that really happens:** Morning Telos drafts the note after a missed consult and the check-in a week later. You approve them, so nobody is forgotten during trial prep.
+- **A follow-up that really happens:** Morning Telos drafts the note after a missed consult and the check-in a week later.
 
 ## 12 Best AI Chatbots for Law Firms in 2027!
 
@@ -477,4 +477,4 @@ People rarely call a lawyer on a good day. A chatbot that's patient, honest and 
 
 Begin with your notice and your five questions. Have a partner read them aloud, and if they sound cold, soften them. You'll be ready for any tool on this list.
 
-That is why [Morning Telos](/) stands out for small firms. It drafts the first reply, books the consult and remembers to follow up, and a lawyer stays in charge of every word. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. May your voicemail light stay off tonight.
+That's why [Morning Telos](/) is such a good match for small firms. It drafts the first reply, books the consult and remembers to follow up, and a lawyer stays in charge of every word. For an owner who books appointments between appointments, it's the best pick here. May your voicemail light stay off tonight.

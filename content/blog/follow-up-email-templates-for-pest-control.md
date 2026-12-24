@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Follow-ups that go out while you're on the route"
-  text: "Midas follows up on termite and bed bug quotes, Irene drafts answers to worried customers, and Cyrus writes plan invites and seasonal notes. You approve them all from one list."
+  text: "Midas follows up on termite and bed bug quotes, Irene drafts answers to worried customers, and Cyrus writes plan invites and seasonal notes."
   points:
     - "Quote check-ins on day 3, 7 and 14"
     - "Answers drawn from your own notes"
@@ -457,7 +457,7 @@ faqs:
   - q: "How do I follow up on a termite quote without scaring people?"
     a: "Explain the choices in plain words and say which one you'd pick for their house. Termites usually do damage slowly, so you can be truthful that they have time to compare quotes. A calm email with one clear recommendation will do more for you than photos of ruined beams."
   - q: "Can AI write follow-up emails for a pest control company?"
-    a: "Yes. In Morning Telos, Midas follows up on open quotes, Irene drafts replies to customer questions from your own notes, and Cyrus writes plan and seasonal emails. Every draft waits for your approval, and questions about health or anything sensitive come to you instead of getting an automatic answer."
+    a: "Yes. In Morning Telos, Midas follows up on open quotes, Irene drafts replies to customer questions from your own notes, and Cyrus writes plan and seasonal emails. Questions about health or anything sensitive come to you instead of getting an automatic answer."
 sources:
   - title: "EPA: controlling bed bugs using integrated pest management"
     url: "https://www.epa.gov/bedbugs/controlling-bed-bugs-using-integrated-pest-management-ipm"
@@ -545,7 +545,7 @@ If customers ask you these things on your website or on WhatsApp as often as by 
 
 ![MagpieReply homepage](/img/blog/shots/magpiereply.webp)
 
-Morning Telos comes at it from the other side: the emails you'd like to send and never get around to. Midas chases the termite quote, Cyrus invites two-time customers onto a plan, and both leave the draft on your Approvals page. The one pictured is for a heating company, and yours would talk about bait stations.
+Morning Telos comes at it from the other side: the emails you'd like to send and never get around to. Midas chases the termite quote, Cyrus invites two-time customers onto a plan. The one pictured is for a heating company, and yours would talk about bait stations.
 
 ![A follow-up email on the Approvals page in Morning Telos, ready to approve or edit (example data)](/img/blog/shots/morning-telos-approvals.webp)
 

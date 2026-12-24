@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of Keap and Morning Telos"
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than Keap?"
-    a: "It's better for owners whose leads write in with questions and expect a personal answer, because the AI team drafts each reply for approval. Keap is better for businesses that send planned campaigns to a list of a thousand or more, or that need texting, checkout forms and recurring payments in one account. Plenty of service businesses sit clearly on one side."
+    a: "It's better for owners whose leads write in with questions and expect a personal answer, because the AI team drafts each reply. Keap is better for businesses that send planned campaigns to a list of a thousand or more, or that need texting, checkout forms and recurring payments in one account. Plenty of service businesses sit clearly on one side."
   - q: "Which is cheaper, Morning Telos or Keap?"
     a: "Morning Telos costs much less. Starter is $49/month and Pro is $149/month. Keap starts at $299/month for 2 users and 1,500 contacts, and new customers also buy a setup package, currently $500. Keap includes texting and payment tools in that price, so compare the totals only after you've listed which of those you'd really use."
   - q: "Can I switch from Keap to Morning Telos?"
@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Keap have a free plan?"
     a: "Neither has one, but both offer 14 days free without a card. Keap's trial stops at 25 emails and leaves out texts and payments, so it's mainly a chance to try the builder. During the Morning Telos trial, you can connect your inbox and approve real replies to real people, which gives you a fair picture of a normal week."
   - q: "Which is best for small businesses that need more than marketing automation?"
-    a: "Morning Telos is the stronger choice. It's an AI team that does the work for your business, with your OK before anything goes out, across leads, customer email, scheduling, campaigns, social posts and SEO planning. If your income depends on selling courses or memberships through checkout pages, Keap is the better fit, since Morning Telos doesn't take payments."
+    a: "Morning Telos is the stronger choice. It's an AI team that helps you start each day ahead, across leads, customer email, scheduling, campaigns, social posts and SEO planning. If your income depends on selling courses or memberships through checkout pages, Keap is the better fit, since Morning Telos doesn't take payments."
 offer:
   kicker: "Morning Telos"
   title: "Every lead gets a reply that sounds like you"
-  text: "Midas drafts the answer, books the call and follows up the quote. You read it, change what you like and approve."
+  text: "Midas drafts the answer, books the call and follows up the quote."
   points:
     - "Replies drafted from your own prices and services"
     - "Quotes followed up on days 3, 7 and 14"
@@ -28,15 +28,15 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Keap is the better pick if you sell to a big list through planned campaigns and want texting, checkout forms and payments in the same account. Morning Telos is the better pick if each lead asks something different and you'd like the reply written for you, ready to approve. At today's prices, the first year of Keap comes to about $4,088 with setup, and a year of Morning Telos Starter is $588.
+> **Short answer:** Keap is the better pick if you sell to a big list through planned campaigns and want texting, checkout forms and payments in the same account. Morning Telos is the better pick if each lead asks something different and you'd like the reply written for you. At today's prices, the first year of Keap comes to about $4,088 with setup, and a year of Morning Telos Starter is $588.
 
 Nine hundred people sign up for your webinar. On the same day, one person sends an email that starts, "This might be an odd one, but..." All of them are leads, and they need completely different handling.
 
-[Keap](https://keap.com/) is a CRM with marketing automation, built to send a well-planned message to many people at the right moment. Morning Telos is a team of 8 AI employees who draft the personal reply, the quote follow-up or the newsletter, then wait for your OK.
+[Keap](https://keap.com/) is a CRM with marketing automation, built to send a well-planned message to many people at the right moment. Morning Telos is a team of 8 AI employees who draft the personal reply, the quote follow-up or the newsletter.
 
 If you're a coach, consultant, bookkeeper or any other service owner, you'll leave this page knowing which kind of lead fills your week and what each tool would cost over a full year. 📬
 
-**Keap is a small business CRM that runs automated email and text campaigns, bookings and payments, while Morning Telos is an AI team that drafts the individual replies, follow-ups and posts a small business needs and sends them after the owner approves.**
+**Keap is a small business CRM that runs automated email and text campaigns, bookings and payments, while Morning Telos is an AI team that drafts the individual replies, follow-ups and posts a small business needs and sends them.**
 
 ## Morning Telos vs Keap at a Glance
 
@@ -147,7 +147,7 @@ You may also want to know that Thryv now owns Keap. If its software is on your l
 - **Pick Keap if:** you run launches, classes or memberships, and most of your messages passed the swap test.
 - **Pick Keap if:** you want a person to plan your first automations with you, and you have a budget for it.
 - **Pick Morning Telos if:** you win work through conversations, and good leads go cold because the reply takes thought you don't have at 6 PM.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, across more than sales.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, across more than sales.
 
 [[OFFER]]
 
@@ -157,4 +157,4 @@ Keap is excellent at sending the right prepared message to a lot of people. Morn
 
 A good follow-up tool should leave you with fewer unanswered people at the end of the week. It should also cost an amount you'd happily pay in a slow month.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option here. Try the swap test on your Sent folder tonight. It takes about ten minutes, and you'll know which way to lean.
+If you want a whole AI team for one flat monthly price, [Morning Telos](/) is the strongest option here. Try the swap test on your Sent folder tonight. It takes about ten minutes, and you'll know which way to lean.

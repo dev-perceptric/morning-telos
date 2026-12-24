@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best Brevo alternatives?"
     a: "MailerLite is easier for beginners, Klaviyo goes deeper for online stores and ActiveCampaign has stronger automation. Claritia plans whole campaigns across email and social. Morning Telos suits owners who want an AI team to write the emails and handle replies too. You'll find all 16, with prices, in the [Brevo alternatives](/blog/brevo-alternatives/) guide."
   - q: "What should a small business use if it needs more than email software?"
-    a: "Try Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes and sends the campaign, and Midas answers the leads it brings in. For large lists that need high sending volume or text campaigns, Brevo is the better tool, and some owners will be happy using both."
+    a: "Try Morning Telos. It's an AI team that picks up the jobs you keep saving for tonight. Cyrus writes and sends the campaign, and Midas answers the leads it brings in. For large lists that need high sending volume or text campaigns, Brevo is the better tool, and some owners will be happy using both."
 offer:
   kicker: "Morning Telos"
   title: "The newsletter you keep meaning to send"
-  text: "Cyrus plans the campaign, writes it in your voice and sends you a test. You approve it, and he sends it from your own Gmail or Outlook in small batches."
+  text: "Cyrus plans the campaign, writes it in your voice and sends you a test."
   points:
     - "Newsletters, welcome emails and win-backs"
     - "Sent from the address people know"
-    - "You approve every campaign"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -151,7 +151,7 @@ Before you import a list anywhere, take ten minutes to clean it. Remove old addr
 
 Some owners outgrow Brevo. Others find that the tool works fine and the empty page is what stops them.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Cyrus](/ai-employees/ai-email-marketing/) plans campaigns, writes them in your voice, sends you a test and then sends the approved version from your own Gmail or Outlook, a few at a time. He handles welcome series and win-backs too. Starter is [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brevo-review). It's meant for smaller opted-in lists, and it doesn't send SMS campaigns.
+1. **[Morning Telos](/)**: An AI team that handles sales, support, scheduling and marketing. [Cyrus](/ai-employees/ai-email-marketing/) plans campaigns, writes them in your voice, sends you a test and then sends the approved version from your own Gmail or Outlook, a few at a time. He handles welcome series and win-backs too. Starter is [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brevo-review). It's meant for smaller opted-in lists, and it doesn't send SMS campaigns.
 2. **[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=brevo-review)**: From the team behind Morning Telos, a marketing platform that turns one goal into a full campaign, with emails, social posts and a sign-up form ready for review. Growth is $49/month with 10,000 emails and unlimited teammates, after a 30-day free trial.
 3. **[MailerLite](https://www.mailerlite.com/)**: A calm, simple editor that's easy to learn in an evening, from [$12/month](https://www.mailerlite.com/pricing) for 500 subscribers.
 4. **[ActiveCampaign](https://www.activecampaign.com/)**: Better for detailed automation with many branches, from [$15/month billed yearly](https://www.activecampaign.com/pricing) for 1,000 contacts.
@@ -175,4 +175,4 @@ Brevo packs a lot into a small bill. Look up your contact count in the table abo
 
 Start on the free plan and send one honest newsletter. If you enjoyed it, move to Starter or Standard and keep the habit going.
 
-If the writing keeps slipping to next month, let Cyrus take the first draft. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out, and the trial is free for 14 days.
+If the writing keeps slipping to next month, let Cyrus take the first draft. Morning Telos is an AI team that shares the load, and the trial is free for 14 days.

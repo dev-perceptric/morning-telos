@@ -8,20 +8,20 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
   title: "Answering every email by hand?"
-  text: "Typing the same answers to the same questions can take an hour or more a day, and replies slip when you're on a job. Your AI team can draft each reply from your own policies and wait for your OK."
+  text: "Typing the same answers to the same questions can take an hour or more a day, and replies slip when you're on a job. Your AI team can draft each reply from your own policies."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Customer emails, answered for you"
-  text: "Irene drafts replies to customer emails from your own policies and prices, and hands refunds and upset customers to you. Nothing is sent until you approve it."
+  text: "Irene drafts replies to customer emails from your own policies and prices, and hands refunds and upset customers to you."
   points:
     - "Replies drafted in your voice"
     - "Answers from your own policies"
     - "Tricky cases passed to you"
     - "Works in Gmail, Outlook and help desks"
   cta: "Start your free trial"
-promo: "Tired of typing the same answer for the tenth time this week? At Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts replies like these from your own policies, and you approve each one before it goes out."
+promo: "Tired of typing the same answer for the tenth time this week? At Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts replies like these from your own policies."
 templates:
   first_reply:
     - title: "We got your message"
@@ -641,7 +641,7 @@ faqs:
   - q: "Should I use the same template for every customer?"
     a: "Use templates as a starting point and change one or two lines for each person. Mention their order, their service or the problem they raised so the email doesn't feel copied."
   - q: "Can AI write customer service emails for my business?"
-    a: "Yes. Tools like Morning Telos can draft replies from your own policies and prices, then wait for you to approve each one. You stay in charge of what goes out, and refunds and upset customers come to you."
+    a: "Yes. Tools like Morning Telos can draft replies from your own policies and prices. Refunds and upset customers come straight to you."
 ---
 > **Short answer:** A good customer service email answers the question in the first two lines, uses the customer's name and says what happens next. For example: "Hi [Name], thanks for reaching out. We got your message and a real person will reply by [Time]. If it's urgent, call us at [Phone]."
 
@@ -724,7 +724,7 @@ Ready-made versions for common kinds of small business.
 
 In Morning Telos, customer emails go to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. She drafts replies in Gmail, Outlook, Zendesk or Help Scout from what she knows about your business, like your hours, prices and policies. Refunds, legal questions and upset customers go to you instead of getting a canned answer. When the same question keeps coming up, she turns it into an FAQ.
 
-Quote follow-ups and new leads go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, who replies and follows up from your own inbox. Every draft from either of them lands on the Approvals page and waits for your OK.
+Quote follow-ups and new leads go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, who replies and follows up from your own inbox.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 

@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Writesonic?"
     a: "Choose yearly billing when you're confident, since it saves 20% on every plan. Essentials drops from $99 to $79 a month, but you pay 12 months up front. Use the 7-day trial on real prompts, and ask for a refund within 7 days of your first purchase if it isn't a fit. Writesonic doesn't publish a startup or nonprofit discount."
   - q: "What is a good option for small businesses that need more than AI search tracking?"
-    a: "Morning Telos is a good fit. It gives you an AI team that does the work for your business, with your OK before anything goes out. Starter is $49/month after a 14-day free trial with no card. Theseus checks AI answers daily and plans the content. If you only want low-cost tracking across many AI engines, Otterly.AI is worth a look."
+    a: "Morning Telos is a good fit. It gives you an AI team that picks up the jobs you keep saving for tonight. Starter is $49/month after a 14-day free trial with no card. Theseus checks AI answers daily and plans the content. If you only want low-cost tracking across many AI engines, Otterly.AI is worth a look."
 offer:
   kicker: "Morning Telos"
   title: "AI search and SEO at one flat price"
-  text: "Theseus checks what AI tools say about your field, most of them every day, and plans the content to win them. Nothing goes out until you approve."
+  text: "Theseus checks what AI tools say about your field, most of them every day, and plans the content to win them."
   points:
     - "Starter $49/month, Pro $149/month"
     - "AI answers checked for you"
@@ -199,7 +199,7 @@ Otterly.AI and Peec AI focus on tracking, and Otterly.AI is the cheapest way in.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos costs less than Writesonic's Essentials plan and covers more jobs, though with lighter tracking. [Theseus](/ai-employees/ai-seo-specialist/) runs keyword research, a content plan and rankings, and reviews the answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews on the topics you care about. [Midas](/ai-employees/ai-sales-rep/) replies to the leads your site brings in, and [Archon](/ai-employees/ai-automation-builder/) links your apps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), keeps the plan moving and hands each job to the right teammate. Nothing goes live until you approve it. The catch is volume. Starter covers 15 AI questions and Pro covers 40, so a team watching hundreds of prompts is better served by Writesonic.
+Morning Telos costs less than Writesonic's Essentials plan and covers more jobs, though with lighter tracking. [Theseus](/ai-employees/ai-seo-specialist/) runs keyword research, a content plan and rankings, and reviews the answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews on the topics you care about. [Midas](/ai-employees/ai-sales-rep/) replies to the leads your site brings in, and [Archon](/ai-employees/ai-automation-builder/) links your apps. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), keeps the plan moving and hands each job to the right teammate. The catch is volume. Starter covers 15 AI questions and Pro covers 40, so a team watching hundreds of prompts is better served by Writesonic.
 
 Want to know what each feature does before you pick a tier? The [Writesonic review](/blog/writesonic-review/) walks through them.
 
@@ -213,4 +213,4 @@ Writesonic's plans run from $79/month billed yearly for Essentials to $399/month
 
 The costs to watch are extra prompts and the up-front yearly payment, and it helps to ask about article limits if writing is why you're buying. Use the 7-day trial and the 7-day refund window before you commit, and remember that order form contracts can't be refunded.
 
-If you want an AI team that does the work for your business, with your OK before anything goes out, Morning Telos covers SEO planning, leads and email, and its Starter plan costs less than Writesonic's Essentials.
+If you want an AI team that shares the load, Morning Telos covers SEO planning, leads and email, and its Starter plan costs less than Writesonic's Essentials.

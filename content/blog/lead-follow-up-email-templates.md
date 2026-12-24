@@ -8,20 +8,20 @@ image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
   title: "Chasing every lead by hand?"
-  text: "Replying fast, tracking who's due for a nudge and finding call times can take an hour a day. Your AI team can draft each follow-up on time and wait for your OK."
+  text: "Replying fast, tracking who's due for a nudge and finding call times can take an hour a day. Your AI team can draft each follow-up on time."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
   title: "Every lead followed up, on time"
-  text: "Midas replies to new leads, offers times from your calendar and drafts each follow-up from your own inbox. He keeps your CRM or leads list current, and nothing is sent until you approve it."
+  text: "Midas replies to new leads, offers times from your calendar and drafts each follow-up from your own inbox. He keeps your CRM or leads list current."
   points:
     - "Fast first replies to new leads"
     - "Call times from your own calendar"
     - "Works with HubSpot, Pipedrive or Salesforce"
-    - "Your OK before anything sends"
+    - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "The hard part of lead follow-up is remembering who's next. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) keeps track of every lead and drafts the next email on time for your OK."
+promo: "The hard part of lead follow-up is remembering who's next. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) keeps track of every lead and drafts the next email on time."
 templates:
   first_reply:
     - title: "Web form, fast reply"
@@ -435,7 +435,7 @@ faqs:
   - q: "What do I do with leads who say not right now?"
     a: "Ask when a better time would be, note it, and email them then. In between, send one useful resource with no ask. Many leads who say later do come back."
   - q: "Can AI follow up with leads for me?"
-    a: "Yes. In Morning Telos, Midas replies to new leads, offers call times from your calendar and drafts each follow-up from your own inbox. Every email waits for your OK before it goes out."
+    a: "Yes. In Morning Telos, Midas replies to new leads, offers call times from your calendar and drafts each follow-up from your own inbox."
 ---
 > **Short answer:** A good lead follow-up email is fast, short and asks for one next step, usually a call. For example: "Hi [Name], thanks for reaching out about [Service]. The quickest next step is a short call so I can understand what you need. Grab any open time here: [Link]"
 
@@ -502,7 +502,7 @@ A lead who says "not now" may still buy later. Write down when they said to chec
 
 In Morning Telos, new leads go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. He replies to each new lead, finds open call times in Google Calendar or Calendly and drafts the next follow-up from your Gmail or Outlook. He keeps HubSpot, Pipedrive or Salesforce up to date, or his own Leads list if you don't use a CRM. If your current CRM feels like too much for a small team, these [Pipedrive alternatives](/blog/pipedrive-alternatives/) compare simpler options.
 
-Longer nurture emails for leads who aren't ready yet can go to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He only emails people who already know your business. Every draft waits on the Approvals page until you say OK.
+Longer nurture emails for leads who aren't ready yet can go to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He only emails people who already know your business.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 

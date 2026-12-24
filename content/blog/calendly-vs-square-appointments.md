@@ -16,11 +16,11 @@ faqs:
   - q: "Can I use Calendly and Square Appointments together?"
     a: "Yes, and some businesses are happier that way. A photographer might use Calendly for the planning call and Square for the paid session. Connect both to the same Google Calendar so each one can see when you're busy. Then put one link on each page of your website, because two booking buttons side by side can confuse a new client."
   - q: "What if people keep emailing me instead of booking online?"
-    a: "That's a good job for Morning Telos, an AI team that does the work for your business, with your OK before anything goes out. It answers the email, offers times that are free and sends the invite. It doesn't take payments, so keep Square for the counter. If all you want is a simple free link for one kind of call, Calendly's free plan is plenty."
+    a: "That's a good job for Morning Telos, an AI team that keeps the follow-up and the marketing moving. It answers the email, offers times that are free and sends the invite. It doesn't take payments, so keep Square for the counter. If all you want is a simple free link for one kind of call, Calendly's free plan is plenty."
 offer:
   kicker: "Morning Telos"
   title: "For the clients who email instead of clicking"
-  text: "Cleo reads the message, checks your calendar and drafts a reply with real open times. You approve it, and the visit is booked."
+  text: "Cleo reads the message, checks your calendar and drafts a reply with real open times."
   points:
     - "Works with Google Calendar and Calendly"
     - "Offers times that are really free"
@@ -141,7 +141,7 @@ It's a bit more to look after, so if one kind of booking makes up nearly all of 
 
 You'll always have a few people who skip the booking page. Some write "Any chance you're free Saturday?" and some pick up the phone.
 
-For the emails, there's Morning Telos. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), looks at your Google Calendar or Calendly, drafts a reply with times you can keep, and sends the invite when you say yes. [Irene](/ai-employees/ai-customer-support/) takes the questions that come before a booking, like how long a treatment lasts or where to park. Square can sync with Google Calendar, so appointments there show up as busy when Cleo looks.
+For the emails, there's Morning Telos. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), looks at your Google Calendar or Calendly, drafts a reply with times you can keep, and sends the invite. [Irene](/ai-employees/ai-customer-support/) takes the questions that come before a booking, like how long a treatment lasts or where to park. Square can sync with Google Calendar, so appointments there show up as busy when Cleo looks.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -154,7 +154,7 @@ Morning Telos works in email and calendars, so it has no checkout, card reader o
 - **Pick Calendly if:** you sell advice or run sales calls, you juggle several calendars, or you want each new lead passed to the right teammate.
 - **Pick Square Appointments if:** clients visit you, you sell services and products together, or you want one free account for a whole shop.
 - **Use both if:** your paid work starts with a proper conversation.
-- **Add Morning Telos if:** bookings still arrive by email, and you want an AI team that does the work of answering, with your OK first.
+- **Add Morning Telos if:** bookings still arrive by email, and you want an AI team that does the work of answering.
 
 [[OFFER]]
 
@@ -164,4 +164,4 @@ Calendly makes meetings easy to arrange, and Square Appointments makes visits ea
 
 If you're still on the fence, open a free account on each and book yourself in as a client. Try paying, then try canceling. Ten minutes on the other side of the screen will show you which one your clients would enjoy.
 
-And for everybody who'd still like to write to you, Morning Telos is an AI team that does the work of getting them booked, with your OK first. Here's to a full calendar and a quieter inbox.
+And for everybody who'd still like to write to you, Morning Telos is an AI team that does the work of getting them booked. Here's to a full calendar and a quieter inbox.

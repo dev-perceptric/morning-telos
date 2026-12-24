@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Vendasta?"
     a: "Pick a plan whose minimum your client orders will cover. Ask about seat-based wholesale discounts and volume commitments, which show under My billing. Partners with very high volume can get Stairstep billing, which lowers the wholesale cost per unit. vCash credits and credit memos apply to later purchases on their own. CRM AI has unlimited seats."
   - q: "What is a good option for small businesses that need more than a reseller platform?"
-    a: "Morning Telos is a strong option for a business buying for itself. It is an AI team that does the work for your business, with your OK before anything goes out, from lead replies to posts and weekly numbers. Starter is $49/month and Pro is $149/month after a 14-day free trial. For agency website work only, look at Duda."
+    a: "Morning Telos is a strong option for a business buying for itself. It is a whole AI team for one flat monthly price, from lead replies to posts and weekly numbers. Starter is $49/month and Pro is $149/month after a 14-day free trial. For agency website work only, look at Duda."
 offer:
   kicker: "Morning Telos"
   title: "One flat price for an AI team that works for you"
-  text: "Midas follows up your leads and Alexander answers questions about the business with real numbers. Nothing goes out without your OK."
+  text: "Midas follows up your leads and Alexander answers questions about the business with real numbers."
   points:
     - "Starter $49/month, Pro $149/month"
     - "Billed monthly, no sales call"
-    - "You approve before anything sends"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -230,7 +230,7 @@ What stands out:
 - **For agencies that want a full catalog to resell,** Vendasta is the broadest of these. Plan prices are public, and you'll see each product's wholesale price inside Partner Center.
 - **For agencies that don't want a yearly contract,** GoHighLevel runs month to month, with Starter at $97/month, Unlimited at $297/month and Founder at $497/month. The [GoHighLevel pricing guide](/blog/gohighlevel-pricing/) breaks down its usage charges.
 - **For agencies that mainly build client sites,** Duda's White Label plan is $149/month billed annually.
-- **For a single business buying for itself,** Morning Telos skips the reseller layer. Its AI employees reply to leads, follow up quotes, write emails and plan posts, with your OK before anything goes out. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about the business with real numbers from your connected apps. It doesn't take phone calls or send texts, and it can't be resold.
+- **For a single business buying for itself,** Morning Telos skips the reseller layer. Its AI employees reply to leads, follow up quotes, write emails and plan posts. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about the business with real numbers from your connected apps. It doesn't take phone calls or send texts, and it can't be resold.
 
 ![Morning Telos Reports page with new leads and what moved them (sample data)](/img/blog/shots/morning-telos-reports.webp)
 
@@ -246,4 +246,4 @@ Vendasta's paid plans start at a $99/month minimum on Starter. Professional is $
 
 Plan for the change on January 1, 2027, when Conversations AI moves to AI Credits. Then ask for every wholesale price and card rate in writing.
 
-If you'd rather pay one flat price for an AI team that works for your own business, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you'd rather pay one flat price for an AI team that works for your own business, Morning Telos is worth a look. It is an AI team that learns your business and gets to work.

@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Motion?"
     a: "Pay annually to save 33%. Choose a Teams plan if you work with others, since a Pro AI seat costs $19 on Teams and $29 on the Individuals plan, billed annually. If you buy a lot of extra AI credits, Business AI may cost less overall because its extra credits are cheaper."
   - q: "What is a good option for small businesses that need more than task planning?"
-    a: "Morning Telos is a strong choice. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. It costs $49/month for Starter. If you only want a simple daily planner for one person, Sunsama is a good fit."
+    a: "Morning Telos is a strong choice. It gives you an AI team that learns your business and gets to work, across sales, support, email, social posts, SEO and app automations. It costs $49/month for Starter. If you only want a simple daily planner for one person, Sunsama is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Get the work done for one monthly price"
-  text: "Morning Telos's AI employees reply to leads, answer customers and write your emails and posts. Nothing goes out until you approve it."
+  text: "Morning Telos's AI employees reply to leads, answer customers and write your emails and posts."
   points:
     - "Two simple monthly plans"
     - "8 ready-made AI employees"
-    - "You approve before anything sends"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -161,7 +161,7 @@ Motion sits in the middle of the planning app market on price. Here is how it co
 | ClickUp | [$9/user/month billed yearly](https://clickup.com/pricing) | Free Forever plan | Tasks, docs, chat and AI |
 | Notion AI | [$20/month per seat billed yearly](https://www.notion.com/pricing) (Business) | Free plan with an AI trial | Docs, projects and AI agents |
 
-**Morning Telos** costs $49/month for Starter or $149/month for Pro, billed monthly, with a 14-day free trial and no card. It does a different job from Motion. Its 8 AI employees draft and send the work after you approve it. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar or Calendly and sends invites and reminders. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate. Morning Telos has no task planner or project boards, and it does not answer phone calls or send texts. For a full side-by-side look, see [Morning Telos vs Motion](/blog/morning-telos-vs-motion/).
+**Morning Telos** costs $49/month for Starter or $149/month for Pro, billed monthly, with a 14-day free trial and no card. It does a different job from Motion. Its 8 AI employees draft and send the work. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar or Calendly and sends invites and reminders. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate. Morning Telos has no task planner or project boards, and it does not answer phone calls or send texts. For a full side-by-side look, see [Morning Telos vs Motion](/blog/morning-telos-vs-motion/).
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 
@@ -185,4 +185,4 @@ Motion's pricing is simple once you see the two choices. Pick Pro AI or Business
 
 Test on monthly billing first, since purchases are non-refundable.
 
-If your real backlog is lead replies, customer emails and posts, [Morning Telos](/) is worth a look. It gives you an AI team that does the work for your business, with your OK before anything goes out.
+If your real backlog is lead replies, customer emails and posts, [Morning Telos](/) is worth a look. It gives you an AI team that helps you start each day ahead.

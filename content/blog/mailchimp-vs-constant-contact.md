@@ -16,11 +16,11 @@ faqs:
   - q: "Does Mailchimp or Constant Contact have a free plan?"
     a: "Mailchimp has a free plan for under 250 contacts with its core features, and two weeks of Essentials or Standard to try, which asks for payment details. For Constant Contact, check its site for current trial options before you sign up, and remember that its bill keeps coming in months with no campaigns."
   - q: "Which is best for small businesses that need more than an email editor?"
-    a: "Most small businesses should start with Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out. Cyrus drafts each campaign and mails it from your Gmail or Outlook, while Midas chases the replies. If texting customers matters most, Constant Contact is the better choice."
+    a: "Most small businesses should start with Morning Telos. It gives you an AI team that picks up the jobs you keep saving for tonight. Cyrus drafts each campaign and mails it from your Gmail or Outlook, while Midas chases the replies. If texting customers matters most, Constant Contact is the better choice."
 offer:
   kicker: "Morning Telos"
-  title: "Newsletters written in your voice, sent with your OK"
-  text: "Cyrus plans and writes your campaigns, then sends them from your own Gmail or Outlook after you approve a test. Nothing goes out without your OK."
+  title: "Newsletters written in your voice, sent"
+  text: "Cyrus plans and writes your campaigns, then sends them from your own Gmail or Outlook."
   points:
     - "Campaigns written for you"
     - "Sent from your own inbox"
@@ -130,7 +130,7 @@ A Pay As You Go option sells email credits to rare senders, and Custom Premium c
 
 Mailchimp and Constant Contact both hand you the tools. Neither one sits down and writes next month's newsletter. If that job keeps landing at the bottom of your list, the editor isn't the problem.
 
-Morning Telos gives a small business 8 AI employees that take on real jobs. Its email marketer, [Cyrus](/ai-employees/ai-email-marketing/), learns your services and tone from your website, then drafts campaigns, welcome emails and win-back emails for you. You get a test copy first. Once you approve, he mails the campaign in small batches from your own Gmail or Outlook, and only to people who already know you. Its sales rep, Midas, picks up the replies, answers new leads and keeps after open quotes.
+Morning Telos gives a small business 8 AI employees that take on real jobs. Its email marketer, [Cyrus](/ai-employees/ai-email-marketing/), learns your services and tone from your website, then drafts campaigns, welcome emails and win-back emails for you. You get a test copy first. He mails the campaign in small batches from your own Gmail or Outlook, and only to people who already know you. Its sales rep, Midas, picks up the replies, answers new leads and keeps after open quotes.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -142,7 +142,7 @@ There are trade-offs. Morning Telos can't text, so it won't stand in for Constan
 
 - **Pick Mailchimp if:** you have a small list, want to start free and need your email tool to connect with apps like QuickBooks Online, Canva or Calendly.
 - **Pick Constant Contact if:** you text customers as often as you email them, rely on welcome automations and are happy to prepay for a discount.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and would rather approve a finished newsletter than write one.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, and would rather approve a finished newsletter than write one.
 
 Want to see more options from either side? Browse the full lists of [Mailchimp alternatives](/blog/mailchimp-alternatives/) and [Constant Contact alternatives](/blog/constant-contact-alternatives/). If you sell online, the [Mailchimp vs Klaviyo](/blog/mailchimp-vs-klaviyo/) comparison covers the store-focused side.
 
@@ -152,6 +152,6 @@ Want to see more options from either side? Browse the full lists of [Mailchimp a
 
 Mailchimp is the easy, flexible start for most small businesses, with a free plan and hundreds of app links. Constant Contact is the better home for owners who want texts and simple automations in one account.
 
-The bar for email keeps rising. The best tool now drafts the campaign for you, mails it from an inbox your customers trust, answers the leads who write back and asks before anything goes out.
+The bar for email keeps rising. The best tool now drafts the campaign for you, mails it from an inbox your customers trust and answers the leads who write back.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If what you need is the work done, take a look at Morning Telos. Its eight AI employees cover sales, support, scheduling and marketing.

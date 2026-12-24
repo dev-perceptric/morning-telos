@@ -13,15 +13,15 @@ manual:
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Sales emails, drafted for your OK"
-  text: "Midas drafts notes to businesses you choose, replies when they write back, books the call and keeps your leads up to date. Every email waits for your approval."
+  title: "Sales emails, drafted"
+  text: "Midas drafts notes to businesses you choose, replies when they write back, books the call and keeps your leads up to date."
   points:
     - "Replies to new leads fast"
     - "Books calls on your calendar"
     - "Keeps your CRM up to date"
-    - "Your OK before anything sends"
+    - "Gets to know your tone as you edit"
   cta: "Start your free trial"
-promo: "When a business writes back, speed matters. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts the reply, offers times from your calendar and waits for your OK."
+promo: "When a business writes back, speed matters. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts the reply and offers times from your calendar."
 templates:
   first_touch:
     - title: "The short and direct intro"
@@ -547,7 +547,7 @@ Busy owners miss emails, so a follow-up often gets the reply. Space them out and
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-In Morning Telos, sales emails go through [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. You can ask him to draft a note to a business you chose. When they write back, he replies, books the call on your calendar and keeps your leads list or CRM current. Every email waits on the Approvals page until you OK it.
+In Morning Telos, sales emails go through [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. You can ask him to draft a note to a business you chose. When they write back, he replies, books the call on your calendar and keeps your leads list or CRM current.
 
 [[MANUAL]]
 

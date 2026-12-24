@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Ahrefs alternatives?"
     a: "Semrush is the closest match in size and adds daily rank tracking. Mangools is easier for beginners, and Arrowsterr focuses on AI answers and written articles. For map rankings, BrightLocal is a better fit. Morning Telos suits owners who want an AI team to handle the planning. See all 14 in the [Ahrefs alternatives](/blog/ahrefs-alternatives/) guide."
   - q: "What is the best option for small businesses that need more than keyword data?"
-    a: "Morning Telos is a good fit for most small businesses. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus plans your content from real searches, and the rest of the team covers email, leads and social posts. If your job is link building for clients, Ahrefs is the right tool."
+    a: "Morning Telos is a good fit for most small businesses. It's an AI team for the work that piles up while you're with customers. Theseus plans your content from real searches, and the rest of the team covers email, leads and social posts. If your job is link building for clients, Ahrefs is the right tool."
 offer:
   kicker: "Morning Telos"
   title: "SEO advice you can read over coffee"
@@ -24,7 +24,7 @@ offer:
   points:
     - "A content plan in order of value"
     - "Weekly rankings in plain English"
-    - "You approve the plan first"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -142,7 +142,7 @@ If you have one location, one website and no spare hour each week, a full Ahrefs
 
 Owners tend to look around when they want fewer numbers and more finished work, or when their customers come from Google Maps. These are good places to start.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Theseus](/ai-employees/ai-seo-specialist/) picks the keywords, builds a content plan and checks daily whether AI tools name you. The same subscription includes help with email, leads, support and social posts. Starter is $49/month. It has no backlink index, and it won't write or publish pages on your website.
+1. **[Morning Telos](/)**: An AI team that learns your business and gets to work. [Theseus](/ai-employees/ai-seo-specialist/) picks the keywords, builds a content plan and checks daily whether AI tools name you. The same subscription includes help with email, leads, support and social posts. Starter is $49/month. It has no backlink index, and it won't write or publish pages on your website.
 2. **[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=ahrefs-review)**: An SEO and AI search platform from the team behind Morning Telos. It shows what ChatGPT, Claude, Gemini, Perplexity and Google's AI say about your brand, then writes and publishes articles to fill the gaps. Plans start at [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=ahrefs-review) after a 7-day free trial.
 3. **[Semrush](https://www.semrush.com/)**: The other giant in SEO, with daily rank tracking and a free plan. The SEO plan is [$139/month](https://www.semrush.com/pricing/seo-ai-search/). See [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) for a full comparison.
 4. **[Mangools](https://mangools.com/)**: Clean screens and simple keyword research from [$61/month](https://mangools.com/plans-and-pricing), or $37.70/month when billed annually.
@@ -164,4 +164,4 @@ If you want to understand how other websites win traffic, few tools show you as 
 
 Before you pay, think about who will use it each week. If you can name that person, try a month of Lite. If you can't, set up Ahrefs Free today and leave it running.
 
-For owners who'd like the research turned into a plan for them, Morning Telos is an AI team that does the work for your business, with your OK before anything goes out. You can meet Theseus during the free trial and see what he finds.
+For owners who'd like the research turned into a plan for them, Morning Telos is an AI team that works in the email, calendar and CRM you already use. You can meet Theseus during the free trial and see what he finds.

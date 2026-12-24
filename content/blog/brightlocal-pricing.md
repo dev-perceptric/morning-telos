@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for BrightLocal?"
     a: "Annual billing takes 25% off, and it pays for itself once you've used the plan for about nine months. If you only need your business listed on more sites, skip the subscription and buy citations one at a time from $3.20 each. Try to fit your locations inside a price band too, since going from 5 to 6 moves you up."
   - q: "What is a good option for small businesses that need more than local SEO tools?"
-    a: "Morning Telos is worth trying. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus plans which pages to write and checks AI answers, and his teammates answer leads and email customers. If you want map grids, citation tools or review widgets, BrightLocal is the right place to spend your money."
+    a: "Morning Telos is worth trying. It's an AI team for the work that piles up while you're with customers. Theseus plans which pages to write and checks AI answers, and his teammates answer leads and email customers. If you want map grids, citation tools or review widgets, BrightLocal is the right place to spend your money."
 offer:
   kicker: "Morning Telos"
   title: "Know what to fix, and get help with the rest"
@@ -24,7 +24,7 @@ offer:
   points:
     - "Weekly rank tracking"
     - "Daily AI answer checks"
-    - "Review request emails, ready to approve"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -144,7 +144,7 @@ Whitespark can start cheaper, though its review tool is a separate $79/month per
 
 [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=brightlocal-pricing), from the team behind Morning Telos, looks at a different kind of visibility. It checks what ChatGPT, Claude, Gemini, Perplexity and Google's AI say when people ask for a business like yours, and writes articles that help you get named. Its focus is AI answers and articles, so you may still want a local tool for map rankings.
 
-[Morning Telos](/) is for owners who'd like some of this taken off their plate. [Theseus](/ai-employees/ai-seo-specialist/) follows your rankings, watches AI answers and gives you a content plan in plain English, and the other AI employees reply to leads and write review request emails for you to approve. It doesn't sync listings or post to your Google Business Profile, which BrightLocal does well.
+[Morning Telos](/) is for owners who'd like some of this taken off their plate. [Theseus](/ai-employees/ai-seo-specialist/) follows your rankings, watches AI answers and gives you a content plan in plain English, and the other AI employees reply to leads and write review request emails. It doesn't sync listings or post to your Google Business Profile, which BrightLocal does well.
 
 ![Theseus in Morning Telos showing weekly SEO results and one item to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -160,4 +160,4 @@ BrightLocal is fairly priced for what it covers, and it gets cheaper per shop as
 
 Start the free trial with a clear question, such as "Where in town do we disappear from the map?" If the answer helps, choose Track or Grow and pay monthly until you're sure.
 
-If you'd like help with the follow-up as well as the findings, have a look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out.
+If you'd like help with the follow-up as well as the findings, have a look at Morning Telos. It's an AI team that learns your business and gets to work.

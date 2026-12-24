@@ -14,11 +14,11 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "The email that goes with every invoice"
-  text: "Your accounting app makes the invoice. Cyrus drafts the message around it, and Archon can link the apps you use so new jobs don't get missed. You approve what goes out."
+  text: "Your accounting app makes the invoice. Cyrus drafts the message around it, and Archon can link the apps you use so new jobs don't get missed."
   points:
     - "Notes written from the job's details"
     - "Clear answers to billing questions"
-    - "Apps connected with your OK"
+    - "Learns your business from your website"
     - "Free 14-day trial, no card"
   cta: "Start your free trial"
 promo: "The invoice comes from your accounting app, and the words around it can come from someone else. [Cyrus](/ai-employees/ai-email-marketing/), who works in Morning Telos, drafts the email from what you tell him about the job, and it's yours to change before it's sent."

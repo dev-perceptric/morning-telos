@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with a daily briefing sent to Slack and email (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Small teams that talk in Slack"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for Slack users who want an AI team that does the work, with their OK first. Your team talks in Slack while customers write by email, and things get lost between the two. Midas covers the email side by drafting replies and quote follow-ups. In Slack, the team can read the channels you connect and post updates you've approved, and Alexander's morning briefing can arrive there too. You start the day knowing who's waiting.
+      Most CRMs still need someone to run them. Morning Telos comes with its own team. Your team talks in Slack while customers write by email, and things get lost between the two. Midas covers the email side by drafting replies and quote follow-ups. In Slack, the team can read the channels you connect and post updates, and Alexander's morning briefing can arrive there too. You start the day knowing who's waiting.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-slack)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) writes to leads while your team chats
       - [Alexander](/ai-employees/ai-chief-of-staff/) sums up the day each morning
-      - Updates post to Slack after your approval
+      - Picks up your tone from the edits you make
       - Reads and updates HubSpot, Pipedrive or Salesforce
       - Price stays flat as the team grows
 
@@ -454,14 +454,14 @@ faqs:
   - q: "How do I stop CRM alerts from flooding a channel?"
     a: "Start with two alerts only: a new lead and a won deal. Give them their own channel, so they don't interrupt other work, and send personal reminders by direct message. After two weeks, ask the team what they missed. Add one alert at a time from that list, and remove any that nobody reacts to."
   - q: "Which CRM is best when alerts alone don't get customers answered?"
-    a: "Morning Telos helps most there. It's an AI team that does the work for your business, with your OK before anything goes out, so a new lead comes with a drafted reply. If your customers and deals should live entirely in Slack, and you're on Business+, Slack CRM is the more focused tool."
+    a: "Morning Telos helps most there. It's an AI team that picks up the jobs you keep saving for tonight, so a new lead comes with a drafted reply. If your customers and deals should live entirely in Slack, and you're on Business+, Slack CRM is the more focused tool."
 offer:
   kicker: "Morning Telos"
   title: "Your team chats, and your leads get answered"
-  text: "Midas drafts replies and follow-ups for the leads in your email, and Alexander sums up each morning what needs you. Customers hear from you only after you've approved the message."
+  text: "Midas drafts replies and follow-ups for the leads in your email, and Alexander sums up each morning what needs you."
   points:
     - "A morning summary of what needs you"
-    - "Lead replies ready for your OK"
+    - "Gets to know your tone as you edit"
     - "Works with HubSpot, Pipedrive and Salesforce"
     - "Flat price per workspace"
   cta: "Start your free trial"
@@ -494,7 +494,7 @@ Slack is where decisions get made, but it's a poor place to store them. A promis
 - **Clear owners:** An alert with a rep's name on it ends the "I thought you had it" problem on day one.
 - **Shared wins:** When a deal closes in front of everyone, the people who'll do the work can plan for it, and it's good for morale too.
 - **Quick answers:** Checking a deal's stage takes one line in the chat, so nobody has to interrupt the rep who's on a call.
-- **Action after the alert:** Morning Telos adds the part that comes next, with a reply drafted and waiting for approval.
+- **Action after the alert:** Morning Telos adds the part that comes next, with a reply already drafted.
 
 ## 14 Best CRMs for Slack Users in 2027!
 
@@ -562,4 +562,4 @@ Connecting a CRM to Slack puts customers in front of the people who can help the
 
 An alert is still only a nudge. For a small team, the real test is whether the customer hears back that day.
 
-That is why [Morning Telos](/) stands out. It drafts the replies and follow-ups from your email and can post updates to Slack once you approve them. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it alongside one new-leads channel for two weeks, and see how often someone still has to ask who's got it.
+That's the part [Morning Telos](/) takes off your hands. It drafts the replies and follow-ups from your email and can post updates to Slack. If good quotes keep going cold, this is the first thing to fix. Try it alongside one new-leads channel for two weeks, and see how often someone still has to ask who's got it.

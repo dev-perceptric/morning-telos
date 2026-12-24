@@ -16,11 +16,11 @@ faqs:
   - q: "Does Fin or ManyChat have a free plan?"
     a: "ManyChat lets you start free, which is a gentle way to test one comment campaign before you pay. Check its pricing page for what the free level includes today, since that can change. Fin has a trial of 14 days and doesn't ask for a card. Plan your Fin trial for a normal, busy stretch so you see real questions."
   - q: "Which is best for small businesses that need more than a chatbot?"
-    a: "Morning Telos is a strong pick if posting and answering customers both land on you. It's an AI team that does the work for your business, with your OK before anything goes out: Leo drafts social posts and Irene drafts support replies. It won't send automatic DMs to people who comment, so keep ManyChat if those campaigns bring you sales."
+    a: "Morning Telos is a strong pick if posting and answering customers both land on you. It's an AI team that gets through the office work before it eats your evening: Leo drafts social posts and Irene drafts support replies. It won't send automatic DMs to people who comment, so keep ManyChat if those campaigns bring you sales."
 offer:
   kicker: "Morning Telos"
-  title: "Posts and replies, ready for your OK"
-  text: "Leo plans your social posts and Irene drafts answers to customer emails. You look over both with your morning coffee, and nothing goes out before you approve it."
+  title: "Posts and replies"
+  text: "Leo plans your social posts and Irene drafts answers to customer emails. You look over both with your morning coffee."
   points:
     - "Social posts drafted for you"
     - "Customer emails answered from your policies"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Fin if customers come to you with problems to solve by chat, email or phone, at [$0.99 per solved conversation](https://fin.ai/pricing). Pick ManyChat if your leads come from Instagram comments, stories and DMs, and see [its pricing page](https://manychat.com/pricing) for current rates. If you're the one writing the posts and answering the emails, Morning Telos can draft both for you to approve.
+> **Short answer:** Pick Fin if customers come to you with problems to solve by chat, email or phone, at [$0.99 per solved conversation](https://fin.ai/pricing). Pick ManyChat if your leads come from Instagram comments, stories and DMs, and see [its pricing page](https://manychat.com/pricing) for current rates. If you're the one writing the posts and answering the emails, Morning Telos can draft both.
 
 Someone comments "price?" under your reel. Someone else emails to say their order arrived broken. Both of them want a quick reply, and a chatbot could help with either one. It just won't be the same chatbot.
 
@@ -117,7 +117,7 @@ Automatic DMs need posts to hang on, and somebody has to write those. For many o
 
 ![Morning Telos chat with Leo planning social posts (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-[Leo](/ai-employees/ai-social-media-manager/), the social teammate in Morning Telos, drafts posts for your channels and waits for your OK. [Irene](/ai-employees/ai-customer-support/) does the same for customer emails, using answers you've approved before and policies you've shared. The rest of the team can follow up leads and book calls. It's $49/month for Starter or $149/month for Pro, a flat price for your workspace with AI credits included each month.
+[Leo](/ai-employees/ai-social-media-manager/), the social teammate in Morning Telos, drafts posts for your channels. [Irene](/ai-employees/ai-customer-support/) does the same for customer emails, using answers you've approved before and policies you've shared. The rest of the team can follow up leads and book calls. It's $49/month for Starter or $149/month for Pro, a flat price for your workspace with AI credits included each month.
 
 Morning Telos doesn't send instant DMs to commenters, and it has no chat window for your website. If those are your must-haves, choose from the two tools above and let Leo handle the posts.
 
@@ -129,7 +129,7 @@ For a tool that's all about social, there's [Capybaroar](https://capybaroar.com/
 - **Pick Fin if:** you have a help desk and want answers by email and phone as well as chat.
 - **Pick ManyChat if:** Instagram or TikTok brings in your customers and comments go unanswered.
 - **Pick ManyChat if:** you want to grow an email list from your posts.
-- **Pick Morning Telos if:** you want an AI team that does the work on both posts and emails, with your OK first.
+- **Pick Morning Telos if:** you want an AI team that does the work on both posts and emails.
 
 If you lean toward support, see how [Fin compares with Botpress](/blog/fin-vs-botpress/). If you lean toward social, our [AI tools for Instagram](/blog/best-ai-tools-for-instagram/) list and [Instagram caption templates](/blog/instagram-caption-templates/) will give you plenty to work with.
 
@@ -141,4 +141,4 @@ Fin helps people who have a problem. ManyChat greets people who are only curious
 
 Keep an eye on tone in both. A bot that sounds like you, and that steps aside when someone is upset, will do more for your name than one that's merely fast.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option. And if comments are your gold mine, set up a single ManyChat keyword on your next post. You'll learn a lot from one small test.
+If what you need is the work done, take a look at Morning Telos. Its eight AI employees cover sales, support, scheduling and marketing. And if comments are your gold mine, set up a single ManyChat keyword on your next post. You'll learn a lot from one small test.

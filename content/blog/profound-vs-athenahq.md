@@ -16,13 +16,13 @@ faqs:
   - q: "Do Profound and AthenaHQ have free plans?"
     a: "AthenaHQ does. Its Essential plan is free and comes with $25 in credits, or 300 AI answers from ChatGPT, Perplexity, Google AI Overviews, Gemini and Copilot. Profound has no free plan. It sells through demos, so ask the sales team whether they can set up a short pilot with your own prompts."
   - q: "What should a small business use to check AI answers?"
-    a: "Morning Telos suits most small businesses. It's an AI team that does the work for your business, with your OK before anything goes out, and Theseus checks AI answers daily as one part of that. Plans start at $49/month. If you only want a quick look at what AI says about you, AthenaHQ's free plan is a kind place to begin."
+    a: "Morning Telos suits most small businesses. It's an AI team that takes real work off your plate, and Theseus checks AI answers as one part of that. Plans start at $49/month. If you only want a quick look at what AI says about you, AthenaHQ's free plan is a kind place to begin."
 offer:
   kicker: "Morning Telos"
   title: "Know what AI says about you"
-  text: "Theseus asks ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews your customers' questions, then plans what to fix. You give the final OK."
+  text: "Theseus asks ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews your customers' questions, then plans what to fix."
   points:
-    - "5 AI answer tools checked daily"
+    - "5 AI answer tools checked for you"
     - "Gaps turned into a content plan"
     - "One price for your whole team"
     - "14-day trial without a card"
@@ -137,7 +137,7 @@ Sales calls feel easier when you've got a list in front of you. These work for e
 
 If you own a shop or a local service company, $295 a month is a lot to spend on finding out what AI says about you. You might also not have a marketing team to act on the results.
 
-[Morning Telos](/) covers this as part of a wider job. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, puts your customers' questions to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. When a competitor shows up and you don't, the gap goes into a content plan for you to approve.
+[Morning Telos](/) covers this as part of a wider job. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, puts your customers' questions to ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. When a competitor shows up and you don't, the gap goes into a content plan.
 
 ![Theseus reviewing SEO topics in Morning Telos before the owner approves them (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -149,7 +149,7 @@ It tracks 15 questions on Starter ($49/month) or 40 on Pro ($149/month), so a bi
 
 - **Pick Profound if:** you're a large brand or agency, and drafted page updates would save your team real time.
 - **Pick AthenaHQ if:** you'd like to test for free first, or you sell online and like where the Bloomreach deal is heading.
-- **Pick Morning Telos if:** you want an AI team that does the work with your OK, and AI answers are one of several things you'd love some help with.
+- **Pick Morning Telos if:** you want an AI team that does the work, and AI answers are one of several things you'd love some help with.
 
 You can also read [Profound vs Peec AI](/blog/profound-vs-peec-ai/) if you want another tool with public prices, or browse the [best AI SEO tools](/blog/best-ai-seo-tools/).
 
@@ -161,4 +161,4 @@ Profound and AthenaHQ measure much the same thing, and they sell it in very diff
 
 If you're unsure, run your 10 most common customer questions through AthenaHQ's free plan first. You'll go into any sales call knowing how you're doing already.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the friendlier size. It'll check the answers each day and bring you a plan, so you can get back to your customers.
+For businesses that want an AI team that picks up the work they never get to, Morning Telos is the friendlier size. It'll keep checking the answers and bring you a plan, so you can get back to your customers.

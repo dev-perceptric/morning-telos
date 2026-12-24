@@ -16,11 +16,11 @@ faqs:
   - q: "What are the limits on the free versions?"
     a: "Typeform's free plan stops at 10 responses a month across all your forms. Google Forms is far more generous. Since September 2026, a single form can hold up to 500,000 responses and 1 GB of storage, and it can have up to 300 questions and other items. Very few small businesses will ever reach that."
   - q: "What's the best way to handle form replies that need a personal answer?"
-    a: "Pick whichever form you like, then let Morning Telos help with the replies. It's an AI team that does the work for your business, with your OK before anything goes out. For a survey where nobody expects to hear back, you don't need it. A Google Sheet and ten quiet minutes on a Friday will do nicely."
+    a: "Pick whichever form you like, then let Morning Telos help with the replies. It's an AI team that handles sales, support, scheduling and marketing. For a survey where nobody expects to hear back, you don't need it. A Google Sheet and ten quiet minutes on a Friday will do nicely."
 offer:
   kicker: "Morning Telos"
   title: "Your form is done, now answer the people who filled it in"
-  text: "Archon moves each new entry where it belongs, and Cleo writes back with a time to talk. Nothing goes out without your OK."
+  text: "Archon moves each new entry where it belongs, and Cleo writes back with a time to talk."
   points:
     - "New entries added to your CRM or sheet"
     - "A friendly reply drafted for each person"
@@ -135,7 +135,7 @@ You can also compare Typeform with other builders in [Typeform vs Tally](/blog/t
 
 This is the moment that decides whether your form was worth making. A new row appears in the sheet, and the person who typed it is hoping you'll write back today.
 
-Morning Telos is built for that gap. [Archon](/ai-employees/ai-automation-builder/) connects your apps, so a new entry can go to your CRM and send you a note without any copying. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), follows up on form replies that reach your inbox and offers a time that's open on your calendar. Each message waits for your approval.
+Morning Telos is built for that gap. [Archon](/ai-employees/ai-automation-builder/) connects your apps, so a new entry can go to your CRM and send you a note without any copying. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), follows up on form replies that reach your inbox and offers a time that's open on your calendar.
 
 ![Morning Telos Reports page showing new leads by week (example data)](/img/blog/shots/morning-telos-reports.webp)
 
@@ -145,7 +145,7 @@ What it doesn't do is make the form. It has no form builder and no web pages, an
 
 - **Pick Typeform if:** new customers fill in the form, you take payments or uploads from the public, and you get fewer replies that are each worth more.
 - **Pick Google Forms if:** the people answering are staff, students, members or friends, or you want a big survey without a bill.
-- **Add Morning Telos if:** replies pile up in a sheet, and you want an AI team that does the work of answering them, with your OK first.
+- **Add Morning Telos if:** replies pile up in a sheet, and you want an AI team that does the work of answering them.
 
 [[OFFER]]
 
@@ -155,4 +155,4 @@ Start with Google Forms, since it's free and you may already have it. Move a for
 
 An easy next step is to list the forms you use now and mark each one "inside" or "outside." The inside ones can stay in Google. Then pick your most valuable outside form and try it on Typeform's free plan this week.
 
-When the replies start coming in, Morning Telos gives you an AI team that does the work, with your OK first. Thanks for reading, and we hope your next form brings good news.
+When the replies start coming in, Morning Telos gives you an AI team for the work that piles up while you're with customers. Thanks for reading, and we hope your next form brings good news.

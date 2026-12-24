@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Landscapers losing track of leads"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRM options for landscaping companies that want an AI team that does the work, with their OK first. Instead of only storing names and notes, its AI employees reply to new estimate requests, book the walk-through and follow up every open quote, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want a client list that keeps moving without hiring or juggling several tools.
+      Morning Telos is one of the handiest CRM options for landscaping companies. Its AI employees reply to new estimate requests, book the walk-through and follow up every open quote. It's an easy choice for owners who want a client list that keeps moving.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-landscapers)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) keeps your Leads list or CRM up to date
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books estimate walk-throughs in your calendar
-      - Nothing goes out until you approve it
+      - Picks up your tone from the edits you make
       - One team, from [client replies](/ai-employees/ai-customer-support/) to email campaigns
       - Learns your services and towns from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-landscapers)
       - Pro: $149/month, with a larger monthly AI allowance
-    best_for: "Landscaping companies that want leads, walk-throughs and quote follow-ups handled by AI, with the owner's OK first."
+    best_for: "Landscaping companies that want leads, walk-throughs and quote follow-ups handled by AI."
 
   - name: "Jobber"
     url: "https://www.getjobber.com/"
@@ -356,13 +356,13 @@ faqs:
   - q: "How does a CRM help keep maintenance contracts?"
     a: "A CRM stores each contract's end date and reminds you before it lapses. You can sort clients by service, like weekly mowing or snow removal, and reach each group with the right note. Without it, renewals depend on your memory in the busiest months of the year, which is when most of them slip."
   - q: "What features should a CRM for landscapers include?"
-    a: "Look for client and property records, custom fields for things like lot size and gate codes, contract dates, quote tracking and automatic reminders. A link to your email and calendar saves typing. AI that drafts follow-ups saves even more. Morning Telos is strong here because Midas follows up every open quote and keeps your CRM current, with your OK first."
+    a: "Look for client and property records, custom fields for things like lot size and gate codes, contract dates, quote tracking and automatic reminders. A link to your email and calendar saves typing. AI that drafts follow-ups saves even more. Morning Telos is strong here because Midas follows up every open quote and keeps your CRM current."
   - q: "Which CRM is best for landscapers who need more than a contact list?"
-    a: "Morning Telos is the best fit for most landscaping companies. It gives you an AI team that does the work for your business, with your OK before anything goes out, from answering estimate requests and booking walk-throughs to following up every quote. If you want a simple field service CRM with several users on its first plan, look at Kickserv."
+    a: "Morning Telos is the best fit for most landscaping companies. It gives you a whole AI team for one flat monthly price, from answering estimate requests and booking walk-throughs to following up every quote. If you want a simple field service CRM with several users on its first plan, look at Kickserv."
 offer:
   kicker: "Morning Telos"
   title: "A client list that follows up on its own"
-  text: "Midas replies to estimate requests and keeps after every open quote, and Cleo books the walk-through. Nothing goes out without your OK."
+  text: "Midas replies to estimate requests and keeps after every open quote, and Cleo books the walk-through."
   points:
     - "Replies to new estimate requests"
     - "Books walk-throughs for you"
@@ -370,11 +370,11 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for most landscaping companies is Morning Telos, because Midas replies to estimate requests and follows up every open quote from your own inbox, and Cleo books the walk-through, with your OK before anything goes out. For a field service CRM that names landscaping and includes several users on its first plan, Kickserv is a good pick.
+> **Short answer:** The best CRM for most landscaping companies is Morning Telos, because Midas replies to estimate requests and follows up every open quote from your own inbox, and Cleo books the walk-through. For a field service CRM that names landscaping and includes several users on its first plan, Kickserv is a good pick.
 
 A landscaping client list gets messy fast. One homeowner has a weekly mow and a spring cleanup. The neighbor wants a quote on a patio. A property manager has three sites, two gate codes and a snow contract that ends in March. When all of that lives in a spreadsheet, a notebook and your memory, something gets missed.
 
-A CRM for landscapers keeps every client, property and contract in one list and shows what needs to happen next. Field service apps add the schedule and invoices. Sales CRMs keep things simple and cheap. The newest kind writes the follow-up for you and waits for your OK. Solo operators and multi-crew firms both use them.
+A CRM for landscapers keeps every client, property and contract in one list and shows what needs to happen next. Field service apps add the schedule and invoices. Sales CRMs keep things simple and cheap. The newest kind writes the follow-up for you. Solo operators and multi-crew firms both use them.
 
 Get your clients in one place, and fewer renewals and quotes fall through the cracks. 📋
 
@@ -400,7 +400,7 @@ Many landscapers lose more jobs to forgotten follow-ups than to high bids. A quo
 - **Every quote gets a second touch:** Open estimates show up on a list until someone follows up or closes them.
 - **Contracts renew on time:** End dates trigger a reminder weeks ahead, before your competitors knock on the door.
 - **Property details stay with the property:** Gate codes, pets, irrigation zones and parking notes are there for whoever goes out next.
-- **Follow-ups happen without you:** The best tools draft the follow-up and book the walk-through themselves, and nothing goes out until you approve it.
+- **Follow-ups happen without you:** The best tools draft the follow-up and book the walk-through themselves.
 
 ## 11 Best CRMs for Landscapers in 2027!
 
@@ -463,4 +463,4 @@ A CRM keeps a landscaping company's clients, properties and contracts in one pla
 
 Storing records is the easy part. The best CRM also answers each new request, books the walk-through, keeps after every open quote and knows your services from your website, and it shows you each message before a client sees it.
 
-That is why [Morning Telos](/) stands out. Midas keeps leads and quotes moving and Cleo fills the calendar with walk-throughs, all in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) was made for that. Midas keeps leads and quotes moving and Cleo fills the calendar with walk-throughs, all in one place. If good quotes keep going cold, this is the first thing to fix.

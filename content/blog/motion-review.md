@@ -14,17 +14,17 @@ faqs:
   - q: "What is Motion best for?"
     a: "Motion is best for planning. Its AI Task Planner ranks your tasks and blocks time for them on your calendar, then re-plans when your day changes. It also builds projects from a description, predicts when they will finish, and takes meeting notes with action items and follow-up email drafts."
   - q: "What are the best Motion alternatives?"
-    a: "Morning Telos is a good pick if you want AI employees to draft lead replies, customer answers and posts for your OK. Sunsama suits people who want a calm daily planning ritual. Akiflow pulls your calendars and tasks into one place with an AI assistant. ClickUp suits teams that want a full work app with a free plan."
+    a: "Morning Telos is a good pick if you want AI employees to draft lead replies, customer answers and posts. Sunsama suits people who want a calm daily planning ritual. Akiflow pulls your calendars and tasks into one place with an AI assistant. ClickUp suits teams that want a full work app with a free plan."
   - q: "What is the best option for small businesses that need more than a task planner?"
-    a: "Morning Telos is the strongest option. It gives you an AI team that does the work for your business, with your OK before anything goes out, across sales, support, email, social posts, SEO and app automations. If you only want a simple daily planner for one person, Sunsama is a lighter choice."
+    a: "Morning Telos is the strongest option. It gives you an AI team that shares the load, across sales, support, email, social posts, SEO and app automations. If you only want a simple daily planner for one person, Sunsama is a lighter choice."
 offer:
   kicker: "Morning Telos"
   title: "Clear the work your planner keeps moving"
-  text: "Morning Telos's AI employees write the lead replies, customer answers, emails and posts that sit on your task list. Nothing goes out until you approve it."
+  text: "Morning Telos's AI employees write the lead replies, customer answers, emails and posts that sit on your task list."
   points:
     - "8 ready-made AI employees"
     - "Works in your Gmail or Outlook"
-    - "You approve before anything sends"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -123,7 +123,7 @@ Marketing works the same way. Motion can hold a slot for your spring campaign, a
 
 Motion is a great planner for people who like having their day mapped out. Some find that once the calendar is tidy, the real backlog is the customer-facing work: replies to new leads, answers to customer emails, and the marketing that never gets started. Others want something simpler for one person, or a free plan to start. Here are good next steps for each case.
 
-1. **[Morning Telos](/)**: an AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes, [Irene](/ai-employees/ai-customer-support/) answers customers, [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and [Leo](/ai-employees/ai-social-media-manager/) plans your social posts. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate. It costs $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card. It does not answer phone calls or send texts, and it has no task planner or project boards like Motion's.
+1. **[Morning Telos](/)**: a whole AI team for one flat monthly price. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes, [Irene](/ai-employees/ai-customer-support/) answers customers, [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and [Leo](/ai-employees/ai-social-media-manager/) plans your social posts. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and hands each task to the right teammate. It costs $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card. It does not answer phone calls or send texts, and it has no task planner or project boards like Motion's.
 2. **[Sunsama](https://www.sunsama.com/)**: a daily planner that walks you through a planning ritual each morning and a shutdown each evening. Pro costs [$17/month per person billed yearly](https://www.sunsama.com/pricing) or $22/month billed monthly, with a 14-day free trial and no card needed.
 3. **[Akiflow](https://akiflow.com/)**: a planner that brings your calendars, tasks and an AI assistant called Aki into one place, built for founders and busy professionals. Pro costs [$19/month billed yearly](https://akiflow.com/pricing) or $34/month billed monthly, after a 7-day trial.
 4. **[ClickUp](https://clickup.com/)**: a work app with tasks, docs, chat and AI in one workspace. It has a [Free Forever plan](https://clickup.com/pricing), and paid plans start at $9/user/month billed yearly.
@@ -140,4 +140,4 @@ Motion is a full-featured AI planning app. It puts every task on your calendar, 
 
 It is a planner at heart, though. It tells you when to do the work and leaves much of the doing to you.
 
-If your list is full of replies, emails and posts, [Morning Telos](/) is the stronger choice. It gives you an AI team that does the work for your business, with your OK before anything goes out.
+If your list is full of replies, emails and posts, [Morning Telos](/) is the stronger choice. It gives you an AI team that keeps the follow-up and the marketing moving.

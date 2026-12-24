@@ -8,7 +8,7 @@ image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cleo, irene, cyrus]
 manual:
   title: "Typing these after the last house of the day?"
-  text: "Between quotes, reminders and schedule changes, a cleaning business sends a lot of small emails. Your AI team drafts them from your own notes, and you approve each one between jobs."
+  text: "Between quotes, reminders and schedule changes, a cleaning business sends a lot of small emails. Your AI team drafts them from your own notes."
   link_text: "See how it works for home services"
   link: "/solutions/home-services/"
 offer:
@@ -21,7 +21,7 @@ offer:
     - "Win-back notes to past clients"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If your inbox fills up while your hands are in rubber gloves, the [Morning Telos](/) team can help. [Midas](/ai-employees/ai-sales-rep/) drafts a reply to each new quote request, and it waits for your OK until you're back in the car."
+promo: "If your inbox fills up while your hands are in rubber gloves, the [Morning Telos](/) team can help. [Midas](/ai-employees/ai-sales-rep/) drafts a reply to each new quote request."
 templates:
   quotes:
     - title: "Reply to a quote request"
@@ -463,7 +463,7 @@ faqs:
   - q: "How many emails should a new cleaning client get?"
     a: "Around five over the first two weeks works well: the quote, a booking confirmation, a reminder the day before, a check-in after the clean and an invitation to regular visits. Each one answers a question they'd otherwise have to ask, so it feels helpful instead of heavy."
   - q: "Can AI write emails for my cleaning business?"
-    a: "Yes. With Morning Telos, Midas drafts quote replies, Cleo handles booking and reminder emails, Irene answers client questions and Cyrus writes win-back notes. They work in your own Gmail or Outlook, and every email waits for your OK. Phone calls and texts still come to you."
+    a: "Yes. With Morning Telos, Midas drafts quote replies, Cleo handles booking and reminder emails, Irene answers client questions and Cyrus writes win-back notes. They work in your own Gmail or Outlook. Phone calls and texts still come to you."
 sources:
   - title: "CAN-SPAM Act rules for commercial email, 15 U.S.C. 7704"
     url: "https://www.law.cornell.edu/uscode/text/15/7704"

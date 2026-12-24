@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas ready to approve, edit or skip (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Owners who want jobs finished"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI CRMs for small businesses that want an AI team that does the work, with their OK first. Most AI in this category sums up a call or scores a lead. Here, Midas writes the reply to a new inquiry, offers a time from your calendar and comes back on days 3, 7 and 14 if the quote goes quiet. He only uses prices you've given him, so he won't invent a discount to please someone.
+      Most AI CRMs still need someone to run them. Morning Telos comes with its own team. Most AI in this category sums up a call or scores a lead. Here, Midas writes the reply to a new inquiry, offers a time from your calendar and comes back on days 3, 7 and 14 if the quote goes quiet. He only uses prices you've given him, so he won't invent a discount to please someone.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-crm-for-small-business)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) answers leads and follows up each quote
       - Works with HubSpot, Pipedrive and Salesforce, or with no CRM
-      - You approve, edit or skip every draft
+      - Runs regular jobs on the days you choose
       - [Irene](/ai-employees/ai-customer-support/) handles customer questions by email
       - Your edits teach it how you write
 
@@ -512,12 +512,12 @@ faqs:
   - q: "Do I need clean data before I start using an AI CRM?"
     a: "It helps, and it doesn't have to be perfect. Merge the obvious duplicates and remove people you'll never contact again. Tools that read your inbox can fill in a surprising amount by themselves. Predictions and lead scores are the exception, since they need a good stretch of past deals before they're worth trusting."
   - q: "Which AI CRM is best if I want the work done for me?"
-    a: "Morning Telos fits that wish best. It's an AI team that does the work for your business, with your OK before anything goes out, and it covers sales, support, scheduling and email for one price. If your sales happen on the phone and you want AI beside the dialer, have a look at Close."
+    a: "Morning Telos fits that wish best. It's an AI team that keeps things moving while you're busy, and it covers sales, support, scheduling and email for one price. If your sales happen on the phone and you want AI beside the dialer, have a look at Close."
 
 offer:
   kicker: "Morning Telos"
-  title: "Read the draft, tap approve, get on with your day"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Midas starts with your next inquiry, and you'll see exactly what he plans to say."
+  title: "Every lead answered, every quote chased"
+  text: "An AI team that works in the email, calendar and CRM you already use. Midas starts with your next inquiry, and you'll see exactly what he plans to say."
   points:
     - "Replies written in your voice"
     - "Quote follow-ups on days 3, 7 and 14"
@@ -525,7 +525,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** For most small businesses, the best AI CRM is Morning Telos, because its AI drafts the replies and follow-ups and you approve them before they're sent. If you sell to other companies and need new buyers, try Omniscient. If you'd like lots of tools from one big vendor, HubSpot is a safe choice.
+> **Short answer:** For most small businesses, the best AI CRM is Morning Telos, because its AI drafts the replies and follow-ups. If you sell to other companies and need new buyers, try Omniscient. If you'd like lots of tools from one big vendor, HubSpot is a safe choice.
 
 Nearly every CRM now has "AI" somewhere on the front page. Behind that word, you might find a button that shortens your notes, or you might find something that can answer a customer while you're on a ladder. The price can be the same for both.
 
@@ -555,7 +555,7 @@ Big companies have someone to update the CRM and someone else to chase it. In a 
 - **The typing goes away:** Notes, job titles and dates land where they belong, so the record is right even after a hectic week.
 - **You know who to call first:** Scores and alerts pull the warm people to the top, which helps when you only have half an hour.
 - **Nothing depends on your memory:** The detail about her sister's wedding is there when you need it, six months later.
-- **Messages get written:** The strongest AI goes past advice and hands you the finished email, ready to approve.
+- **Messages get written:** The strongest AI goes past advice and hands you the finished email.
 
 ## 16 Best AI CRMs for Small Business in 2027!
 
@@ -619,4 +619,4 @@ AI has made the CRM worth another look, even if the last one you tried ended up 
 
 Ask for a little more than that. The right one should write in your voice, stick to facts you've given it and pause before a customer sees anything. It should also cover the rest of your week, since sales is only part of it.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Give it one real inquiry this week and see what it writes.
+That's the part [Morning Telos](/) takes off your hands. For an owner who sells between jobs, it's the best pick here. Give it one real inquiry this week and see what it writes.

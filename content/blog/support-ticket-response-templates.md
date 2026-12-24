@@ -21,7 +21,7 @@ offer:
     - "Hard tickets handed to a person"
     - "Free 14-day trial, no card"
   cta: "Start your free trial"
-promo: "If you use Zendesk or Help Scout, [Irene](/ai-employees/ai-customer-support/) from Morning Telos can draft ticket replies right where your team already works. [Archon](/ai-employees/ai-automation-builder/) can pass new form entries into your help desk, too, once you've approved the automation."
+promo: "If you use Zendesk or Help Scout, [Irene](/ai-employees/ai-customer-support/) from Morning Telos can draft ticket replies right where your team already works. [Archon](/ai-employees/ai-automation-builder/) can pass new form entries into your help desk, too."
 templates:
   new:
     - title: "Urgent: we've dropped everything"
@@ -563,7 +563,7 @@ faqs:
   - q: "Should I send the same reply to everyone during an outage?"
     a: "Yes, for the updates. People mostly want to know that you know, and when they'll hear more. Save the personal notes for afterward, especially for anyone who missed a deadline because of it."
   - q: "Can AI write support ticket replies?"
-    a: "It can, and it works best when it has your real policies to draw on. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out. Irene drafts replies in Zendesk, Help Scout or your inbox, asks you when she isn't sure and sends refunds and complaints your way."
+    a: "It can, and it works best when it has your real policies to draw on. Morning Telos is an AI team that handles sales, support, scheduling and marketing. Irene drafts replies in Zendesk, Help Scout or your inbox, asks you when she isn't sure and sends refunds and complaints your way."
 ---
 > **Short answer:** A good support ticket response says who has the ticket and what's happening now, then gives a time for the next update. For example: "Hi [Name], I'm Priya and your ticket is mine now. I've read everything you sent. I'll write to you by 3 p.m. with what I find."
 

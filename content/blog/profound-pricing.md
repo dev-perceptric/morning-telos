@@ -16,7 +16,7 @@ faqs:
   - q: "How many users can you have on Profound?"
     a: "As many as you like, since seats are unlimited. That's helpful if marketing, PR and product people all want to look at the same numbers. Keep in mind that they'll share one pool of credits. An admin can set a credit limit for each person, so one busy week from a teammate won't use up the month."
   - q: "What can a small business use when Profound is too big?"
-    a: "Morning Telos is a comfortable fit for most owners. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus checks 15 AI questions a day on the $49 plan and plans your content around the gaps. If you only want a tracker for a short prompt list, Otterly.AI starts at $29."
+    a: "Morning Telos is a comfortable fit for most owners. It's a whole AI team for one flat monthly price. Theseus checks 15 AI questions a day on the $49 plan and plans your content around the gaps. If you only want a tracker for a short prompt list, Otterly.AI starts at $29."
 offer:
   kicker: "Morning Telos"
   title: "AI search help with a price you can see"

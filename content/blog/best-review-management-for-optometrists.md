@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo's Social Media page in Morning Telos with next week's posts waiting for review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that keeps your marketing moving"
     best_for_short: "Independent optometry offices"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant review tools for optometrists that want an AI team that does the work, with their OK first. Instead of only counting stars, its AI employees turn what patients praise into social posts, draft privacy-safe wording you can reuse for replies, and answer general questions about hours and the vision plans you accept, and nothing goes out until the owner approves it. That makes it a strong fit for offices where the doctor is also the marketing department.
+      Good review tools save you a few clicks. Morning Telos takes on the whole job. Its AI employees turn what patients praise into social posts, draft privacy-safe wording you can reuse for replies, and answer general questions about hours and the vision plans you accept. It's a good match for offices where the doctor is also the marketing department.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-optometrists)**
 
@@ -26,7 +26,7 @@ entries:
       - [Leo](/ai-employees/ai-social-media-manager/) plans posts about frames, kids' exams and dry eye
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to general questions about your office
       - [Theseus](/ai-employees/ai-seo-specialist/) finds the eye care questions people search nearby
-      - You approve everything first
+      - Runs regular jobs on the days you choose
       - 14-day free trial, no card
 
       **Cons**
@@ -436,11 +436,11 @@ faqs:
   - q: "How do I respond to a patient who says their new glasses don't work?"
     a: "Reply within a day or two, stay warm and leave out the details. You could say that you want everyone to see comfortably and that your optical manager would like to help, then give a phone number. Avoid mentioning their order or prescription. Once you're talking privately, offer a recheck, because many of these are fixed in one visit."
   - q: "Which tool is best for an optometry office that needs more than reviews?"
-    a: "Morning Telos is a good match for independent offices. It's an AI team that does the work for your business, with your OK before anything goes out, so your social posts, search topics and answers to general questions get drafted for you. If you mainly want review texts tied to eyewear pickup and phone calls, Weave is the better fit."
+    a: "Morning Telos is a good match for independent offices. It's an AI team that learns your business and gets to work, so your social posts, search topics and answers to general questions get drafted for you. If you mainly want review texts tied to eyewear pickup and phone calls, Weave is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "See patients all day and still show up online"
-  text: "Leo plans your posts, Theseus finds the questions people search and Irene drafts answers about hours and vision plans. You approve each one."
+  text: "Leo plans your posts, Theseus finds the questions people search and Irene drafts answers about hours and vision plans."
   points:
     - "Posts about frames and kids' exams"
     - "Reply wording that protects privacy"
@@ -448,7 +448,7 @@ offer:
     - "14 days free, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best review management tool for most independent optometrists is Morning Telos, because its AI team turns good feedback into posts, drafts careful reply wording and answers general questions, all with your OK. To text review requests from your schedule, pair it with a health tool such as Weave, or use the review tools in RevolutionEHR if that's your EHR.
+> **Short answer:** The best review management tool for most independent optometrists is Morning Telos, because its AI team turns good feedback into posts, drafts careful reply wording and answers general questions. To text review requests from your schedule, pair it with a health tool such as Weave, or use the review tools in RevolutionEHR if that's your EHR.
 
 A patient puts on her first pair of progressives, looks out your front window and reads the license plate across the street. She laughs. Then she pays, thanks the optician and drives home, and nobody else ever hears about it.
 
@@ -537,4 +537,4 @@ You help people see their kids' faces, their screens and the road at night. A go
 
 Look for one that respects the difference between an exam and a pickup, keeps private details private and leaves the last word to you. Then keep the routine small enough that your team can manage it in August.
 
-That is why [Morning Telos](/) stands out. It turns patient praise into posts and drafts careful replies in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's the part [Morning Telos](/) takes off your hands. It turns patient praise into posts and drafts careful replies in one place. Give it one week of posts and see how it feels to have that done.

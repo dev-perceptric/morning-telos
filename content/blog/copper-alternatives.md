@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "A drafted quote follow-up in Morning Telos waiting for the owner to approve, edit or skip it (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "Firms with proposals out"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Copper alternatives for small firms that send good proposals and then lose track of them. Copper can show you that a proposal has been sitting for nine days. Midas reads the thread, drafts a friendly nudge in your voice and lets you approve, edit or skip it. His teammates look after meetings, client questions and social posts in the same workspace. One price covers everyone, so a studio of seven pays the same as a pair.
+      Morning Telos is the Copper alternative for small firms that send good proposals and then lose track of them. Copper can show you that a proposal has been sitting for nine days. Midas reads the thread and drafts a friendly nudge in your voice. His teammates look after meetings, client questions and social posts in the same workspace. One price covers everyone, so a studio of seven pays the same as a pair.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=copper-alternatives)**
 
@@ -376,7 +376,7 @@ entries:
     best_for: "Freelancers and small studios that bill by the hour or the project."
 faqs:
   - q: "What is the best Copper alternative?"
-    a: "For most small agencies and consultants, it's Morning Telos, because it writes the follow-ups that win projects and waits for your approval before sending. If you want to keep working from a panel inside Gmail, NetHunt CRM feels the most familiar and costs about the same to start. Capsule CRM is a good choice when you only need more contacts."
+    a: "For most small agencies and consultants, it's Morning Telos, because it writes the follow-ups that win projects. If you want to keep working from a panel inside Gmail, NetHunt CRM feels the most familiar and costs about the same to start. Capsule CRM is a good choice when you only need more contacts."
   - q: "Is there a free Copper alternative?"
     a: "Yes, a few. HubSpot has free tools for two users, and they even include some marketing email. Capsule CRM is free for two users with up to 250 contacts. Streak keeps its Gmail tracking and mail merge free, although its pipeline is paid. Copper has a 14-day trial with no card, and you pick a plan when it ends."
   - q: "Why do businesses look beyond Copper?"
@@ -384,7 +384,7 @@ faqs:
   - q: "Which Copper alternatives work with Outlook?"
     a: "HubSpot, Nimble, Salesflare and Capsule CRM all work with Outlook as well as Gmail, so they suit an office that's moving to Microsoft or shares clients across both. Streak and NetHunt CRM are made for Gmail, much like Copper. If your whole company uses Microsoft 365, our guide to the best CRM for Outlook goes into more detail."
   - q: "Which Copper alternative is best for a small agency with no salesperson?"
-    a: "Morning Telos is the strongest fit here. It's an AI team that does the work for your business, with your OK before anything goes out, so follow-ups get written even in a week full of client deadlines. If contracts, hours and invoices are the bigger headache, Bonsai is the more focused choice."
+    a: "Morning Telos is the strongest fit here. It's a whole AI team for one flat monthly price, so follow-ups get written even in a week full of client deadlines. If contracts, hours and invoices are the bigger headache, Bonsai is the more focused choice."
 offer:
   kicker: "Morning Telos"
   title: "Every open proposal gets a follow-up"
@@ -392,11 +392,11 @@ offer:
   points:
     - "Follow-ups drafted in your voice"
     - "One flat price for the whole studio"
-    - "Your OK before anything is sent"
+    - "All eight AI employees included"
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Copper alternative for most small agencies and consultants is Morning Telos. It drafts the follow-up for each open proposal and waits for your OK before sending. If you'd like another CRM that lives in the Gmail sidebar, NetHunt CRM is the closest swap.
+> **Short answer:** The best Copper alternative for most small agencies and consultants is Morning Telos. It drafts the follow-up for each open proposal. If you'd like another CRM that lives in the Gmail sidebar, NetHunt CRM is the closest swap.
 
 Copper feels lovely in the first month. You open an email, the client's record is sitting right beside it, and nobody had to type a thing. Then you add contact number 2,501. Or you want to send one update to forty clients, and you find that the plan with bulk email costs more than twice as much per person.
 
@@ -499,4 +499,4 @@ A good Copper alternative keeps the best thing about Copper, which is that nobod
 
 It's fair to hope for more than storage, too. When a tool can see that a client hasn't answered in nine days, it's well placed to write the next message and hand it to you for a quick look.
 
-That is why [Morning Telos](/) stands out. Midas and his teammates turn a list of quiet clients into messages that are ready to go. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is the one to try first. Midas and his teammates turn a list of quiet clients into messages that are ready to go. For an owner who sells between jobs, it's the best pick here.

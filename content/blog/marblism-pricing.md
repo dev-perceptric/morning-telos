@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Marblism?"
     a: "Pay yearly, which is 45% off the monthly price, or quarterly, which is 25% off. Pick the smallest plan that fits a normal month, since hours can't be topped up but you can move up later. Use the free tasks, like chat and edits, and enter any discount code you have at checkout."
   - q: "What is a good option for small businesses that need more than an AI receptionist?"
-    a: "Morning Telos is a strong fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to support emails and social posts. It starts at $49/month after a 14-day free trial. If you want live people answering your phone, look at Smith.ai."
+    a: "Morning Telos is a strong fit for most small businesses. It gives you an AI team that takes real work off your plate, from lead replies and quote follow-ups to support emails and social posts. It starts at $49/month after a 14-day free trial. If you want live people answering your phone, look at Smith.ai."
 offer:
   kicker: "Morning Telos"
   title: "Try an AI team before you pay"
-  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps. Nothing goes out without your OK, and the first 14 days are free."
+  text: "Eight AI employees reply to leads, answer customers, plan your posts and link your apps. The first 14 days are free."
   points:
     - "Two simple monthly plans"
     - "No card to start the trial"
-    - "You approve before anything sends"
+    - "Gets to know your tone as you edit"
     - "Learns your business from your website"
   cta: "Start your free trial"
 ---
@@ -158,7 +158,7 @@ Marblism is one of the cheapest AI teams on paper. Here is how its entry price l
 
 A few things stand out. Marblism is the only tool here that bundles phone answering with social posts, SEO and lead finding, which is why its price looks so low. Smith.ai costs more but adds live human receptionists. Artisan is built for B2B sales teams and charges for credits upfront.
 
-Morning Telos costs more than Marblism's yearly rate, and it does not answer phone calls. In return you get two flat monthly plans, a free trial with no card and eight AI employees who work in your own apps. [Midas](/ai-employees/ai-sales-rep/) replies to leads and chases quotes in your Gmail or Outlook and CRM. [Irene](/ai-employees/ai-customer-support/) answers customers in Zendesk or Help Scout. [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers. Nothing goes out until you approve it. For a job-by-job look, read [Morning Telos vs Marblism](/blog/morning-telos-vs-marblism/), or browse more [Marblism alternatives](/blog/marblism-alternatives/).
+Morning Telos costs more than Marblism's yearly rate, and it does not answer phone calls. In return you get two flat monthly plans, a free trial with no card and eight AI employees who work in your own apps. [Midas](/ai-employees/ai-sales-rep/) replies to leads and chases quotes in your Gmail or Outlook and CRM. [Irene](/ai-employees/ai-customer-support/) answers customers in Zendesk or Help Scout. [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers. For a job-by-job look, read [Morning Telos vs Marblism](/blog/morning-telos-vs-marblism/), or browse more [Marblism alternatives](/blog/marblism-alternatives/).
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-pricing)**
 
@@ -170,4 +170,4 @@ Marblism's base plan is $24/month billed yearly or $44/month billed monthly for 
 
 Before you buy, add up your calls, email drafts, contracts and videos for a normal month. That tells you which plan you need. Remember there's no free trial, so use the 7-day refund window to test it hard.
 
-If you want a flat price, a free trial and an AI team that does the work with your OK first, Morning Telos is worth a look.
+If you want a flat price, a free trial and an AI team that does the work, Morning Telos is worth a look.

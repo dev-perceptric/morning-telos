@@ -23,7 +23,7 @@ faqs:
 offer:
   kicker: "Morning Telos"
   title: "[The job, done by your AI team]"
-  text: "One or two sentences on what the AI employee does, and that nothing goes out without your OK."
+  text: "One or two sentences on what the AI employee does and what that gives you back."
   points:
     - "Short benefit"
     - "Short benefit"

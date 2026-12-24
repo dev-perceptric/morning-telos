@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, who handles email marketing in Morning Telos, with a newsletter that needs the owner's review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Installers with slow, careful buyers"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI tools for solar installers that want an AI team that does the work, with their OK first. Instead of only keeping a list of open proposals, its AI employees write the next email to each homeowner, answer questions about timing and stay in touch with people whose panels went up years ago, and nothing goes out until the owner approves it. That makes it a strong fit for installers who want steady contact through a long sale without hiring or juggling several tools.
+      Morning Telos is a natural pick among AI tools for solar installers with more work than hours. Its AI employees write the next email to each homeowner, answer questions about timing and stay in touch with people whose panels went up years ago. It's a good match for installers who want steady contact through a long sale.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-solar-installers)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes emails for homeowners who need more time
       - [Midas](/ai-employees/ai-sales-rep/) picks up the thread on open proposals
       - [Irene](/ai-employees/ai-customer-support/) drafts answers for customers waiting on a permit
-      - Savings claims never leave without your approval
+      - One flat price covers the whole team
       - One flat price covers the whole workspace
 
       **Cons**
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-solar-installers)
       - Pro: $149/month
-    best_for: "Solar companies that want an AI team to keep homeowners informed from first question to final switch-on, with the owner's OK."
+    best_for: "Solar companies that want an AI team to keep homeowners informed from first question to final switch-on."
 
   - name: "MagpieReply"
     url: "https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-solar-installers"
@@ -469,11 +469,11 @@ faqs:
   - q: "Do solar customers want to talk to AI?"
     a: "For quick things, most are happy to. Nobody minds a fast answer about panel cleaning at 9 p.m. For money, delays or a leak, they'll want a human voice, and they should be able to get one easily. A simple test is to ask how you'd feel getting that same message if it were your roof."
   - q: "What is the best AI tool for solar installers?"
-    a: "Morning Telos is the best choice for most solar installers. It's an AI team that does the work for your business, with your OK before anything goes out, so proposals get followed up and waiting customers hear from you. If you mainly need roof designs and permit drawings, Solargraf is the better fit for that narrower job."
+    a: "Morning Telos is the best choice for most solar installers. It's an AI team that keeps things moving while you're busy, so proposals get followed up and waiting customers hear from you. If you mainly need roof designs and permit drawings, Solargraf is the better fit for that narrower job."
 offer:
   kicker: "Morning Telos"
   title: "Stay in touch from first quote to switch-on"
-  text: "Cyrus writes the emails, Midas keeps up with open proposals and Irene answers people who are waiting on the utility. You read each one and say yes."
+  text: "Cyrus writes the emails, Midas keeps up with open proposals and Irene answers people who are waiting on the utility."
   points:
     - "Emails for homeowners who need time"
     - "Open proposals kept warm"
@@ -482,7 +482,7 @@ offer:
   cta: "Start your free trial"
 ---
 
-> **Short answer:** The best AI tool for most solar installers is Morning Telos, because its AI employees follow up proposals and keep waiting customers informed by email, with your OK first. For roof designs, proposals and permit drawings, Solargraf is a very good option.
+> **Short answer:** The best AI tool for most solar installers is Morning Telos, because its AI employees follow up proposals and keep waiting customers informed by email. For roof designs, proposals and permit drawings, Solargraf is a very good option.
 
 Selling solar means explaining things. In one afternoon you might cover shade, batteries, a utility rate with four time slots and why the credit a neighbor got isn't there anymore. Then you go home and explain it all again by email, because the husband was at work.
 
@@ -510,7 +510,7 @@ A solar sale can take months, and a finished system can stay in your care for 25
 - **Quicker first designs:** You can show a homeowner their own roof with panels on it before they lose interest.
 - **Honest answers at any hour:** With approved content behind it, AI gives the same clear reply to the tenth person as it gave the first.
 - **Fewer missing photos:** Automatic checks catch a skipped shot while the crew is still on site.
-- **Contact that keeps going:** An AI team writes the next message for you to approve, so a slow buyer in March still hears from you in June.
+- **Contact that keeps going:** An AI team writes the next message, so a slow buyer in March still hears from you in June.
 
 ## 15 Best AI Tools for Solar Installers in 2027!
 
@@ -569,4 +569,4 @@ AI gives solar installers faster designs and a friendlier wait for customers. It
 
 When you weigh your options, ask whether the tool keeps the conversation going. A beautiful proposal can still go cold if nobody writes again.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick three proposals that have gone silent and see who writes back.
+[Morning Telos](/) is a good place to start. It's an AI team that works in the email, calendar and CRM you already use. You bring the news and the offer, and the email gets written. Pick three proposals that have gone silent and see who writes back.

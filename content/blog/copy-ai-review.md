@@ -16,11 +16,11 @@ faqs:
   - q: "What are the best Copy.ai alternatives?"
     a: "It depends on the job you need done. Morning Telos suits owners who want campaigns sent and leads followed up after they approve. Jasper suits marketing teams that care most about brand rules and images. ChatGPT is a general assistant with a free plan, and Apollo.io suits sales teams that need contact data and email sequences."
   - q: "What is the best option for small businesses that need more than AI writing?"
-    a: "For most small businesses, Morning Telos is the stronger pick. You get an AI team that does the work for your business, with your OK before anything goes out. Cyrus mails your campaigns from your own inbox, and Midas chases every lead and quote. If you only need a shared AI chat for a small team, Copy.ai's Chat plan is enough."
+    a: "For most small businesses, Morning Telos is the stronger pick. You get an AI team that picks up the jobs you keep saving for tonight. Cyrus mails your campaigns from your own inbox, and Midas chases every lead and quote. If you only need a shared AI chat for a small team, Copy.ai's Chat plan is enough."
 offer:
   kicker: "Morning Telos"
   title: "Your sales and marketing, written and sent"
-  text: "Cyrus writes your email campaigns and Midas follows up your leads, both in your voice. Nothing goes out without your OK."
+  text: "Cyrus writes your email campaigns and Midas follows up your leads, both in your voice."
   points:
     - "Learns your business from your website"
     - "Emails sent from your own Gmail or Outlook"
@@ -122,7 +122,7 @@ Copy.ai gives a team plenty of words. For many small businesses, the harder part
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Cyrus](/ai-employees/ai-email-marketing/) drafts each campaign in your voice and mails it from your Gmail or Outlook once you approve, and [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions with real numbers from your connected apps and passes work to whoever should do it. Plans run $49/month for Starter or $149/month for Pro, and you can test it for 14 days without a card. Know the limits: it doesn't answer phones or send texts, and you can't build custom agents, since the 8 roles come ready-made.
+1. **[Morning Telos](/)**: An AI team that handles sales, support, scheduling and marketing. [Cyrus](/ai-employees/ai-email-marketing/) drafts each campaign in your voice and mails it from your Gmail or Outlook, and [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions with real numbers from your connected apps and passes work to whoever should do it. Plans run $49/month for Starter or $149/month for Pro, and you can test it for 14 days without a card. Know the limits: it doesn't answer phones or send texts, and you can't build custom agents, since the 8 roles come ready-made.
 2. **[Jasper](https://www.jasper.ai/)**: An AI marketing platform for on-brand content, with brand rules, 100+ marketing agents and image tools. Pro is [$59/month per seat billed yearly](https://www.jasper.ai/pricing). The [Jasper review](/blog/jasper-review/) covers it in full.
 3. **[ChatGPT](https://chatgpt.com/)**: OpenAI's all-purpose assistant for writing, research and file work. You can start on the free plan, and Plus costs [$20/month](https://chatgpt.com/pricing/).
 4. **[Apollo.io](https://www.apollo.io/)**: A sales platform with a large contact database, email sequences and a dialer, with a free plan and Basic at [$49/seat/month billed annually](https://www.apollo.io/pricing).
@@ -141,4 +141,4 @@ Copy.ai is a good deal for a small team that wants shared AI chat with several m
 
 Before you pay, know what has changed. Fullcast owns it now, the free plan is gone, and the product changelog has been quiet since mid-2025. Use the 5-day refund window to test it on real work.
 
-When the real gap is sending campaigns and chasing leads, Morning Telos is worth a trial. Think of it as an AI team that does the work for your business, with your OK before anything goes out.
+When the real gap is sending campaigns and chasing leads, Morning Telos is worth a trial. Think of it as an AI team for the work that piles up while you're with customers.

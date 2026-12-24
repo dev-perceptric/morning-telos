@@ -17,7 +17,7 @@ offer:
   text: "Once a client signs, your AI team keeps things moving. Cleo books the kickoff and follows up on form replies, while Archon can link your form to the apps where the work happens."
   points:
     - "Kickoff calls booked from your calendar"
-    - "Follow-up emails drafted for your OK"
+    - "One price for the whole team"
     - "Automations between the apps you use"
     - "14 days free to try it with one client"
   cta: "Start your free trial"
@@ -579,7 +579,7 @@ faqs:
   - q: "How do I collect passwords from a new client?"
     a: "It's safer not to collect them at all. Most business tools let the owner invite you as a user with your own login, and they can remove you later. When a tool has no such option, use a password manager that can share a login securely."
   - q: "Can onboarding be automated for a small business?"
-    a: "Much of the routine can. In Morning Telos, Cleo handles the form follow-ups and the kickoff invite, and Archon can build an automation that passes answers to your other apps. You approve what gets sent and what gets switched on, which keeps the personal touch in your hands."
+    a: "Much of the routine can. In Morning Telos, Cleo handles the form follow-ups and the kickoff invite, and Archon can build an automation that passes answers to your other apps."
 ---
 
 > **Short answer:** A client onboarding form collects what you need to start work after someone signs: contacts, billing details, goals, files, access and who approves things. For a small job, six questions will do: "Name for invoices. Main contact. What does success look like in 90 days? Any date we must hit? Who else gets updates? How do you like to work?"
@@ -698,7 +698,7 @@ Another option is [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm
 
 A form can't notice that a client went on vacation halfway through. That's where a helper is useful.
 
-Cleo is the Morning Telos teammate for scheduling. When a client's answers land in your inbox, she drafts a friendly follow-up and suggests a kickoff time from your calendar. [Archon](/ai-employees/ai-automation-builder/) builds automations between your apps, so for example a finished form could add the client to your CRM and let the project lead know. He shows you the automation first and it stays off until you say yes. Morning Telos doesn't host the form itself, so you'd keep using the form tool you like.
+Cleo is the Morning Telos teammate for scheduling. When a client's answers land in your inbox, she drafts a friendly follow-up and suggests a kickoff time from your calendar. [Archon](/ai-employees/ai-automation-builder/) builds automations between your apps, so for example a finished form could add the client to your CRM and let the project lead know. He shows you the automation before it goes live. Morning Telos doesn't host the form itself, so you'd keep using the form tool you like.
 
 Follow-ups that repeat can run on a schedule, and you can see all of them on one page.
 

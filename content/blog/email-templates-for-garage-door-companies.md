@@ -8,20 +8,20 @@ image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, irene, cyrus]
 manual:
   title: "Answering the same spring question all day?"
-  text: "\"Do I need one or two?\" \"How long will the new door take?\" Teach Irene your answers once and she drafts the replies, while Midas follows up the new-door quotes that are still open. You read, tweak and approve."
+  text: "\"Do I need one or two?\" \"How long will the new door take?\" Teach Irene your answers once and she drafts the replies, while Midas follows up the new-door quotes that are still open."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Quotes chased and questions answered"
-  text: "Midas follows up new-door quotes, Irene drafts answers to customer emails and Cyrus writes the yearly tune-up reminder. It all goes out from your own inbox once you've said yes."
+  text: "Midas follows up new-door quotes, Irene drafts answers to customer emails and Cyrus writes the yearly tune-up reminder. It all goes out from your own inbox."
   points:
     - "New-door quotes followed up on time"
     - "Answers drafted from your own policies"
     - "Tune-up reminders for past customers"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "New-door quotes are worth the most and tend to get forgotten first, because the next broken spring is always louder. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, drafts a check-in for each open quote and leaves it for your approval."
+promo: "New-door quotes are worth the most and tend to get forgotten first, because the next broken spring is always louder. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, drafts a check-in for each open quote and leaves it."
 templates:
   stuck:
     - title: "Car trapped inside"
@@ -497,7 +497,7 @@ faqs:
   - q: "What do I send while a customer waits weeks for a new door?"
     a: "Send three emails: the order details to double-check, a halfway update and the arrival note with install dates. The halfway one matters more than you'd think, even when there's no news. People who hear from you once in the middle rarely write to ask where their door is."
   - q: "Can AI answer emails for my garage door company?"
-    a: "Yes, for quotes, common questions and reminders. In Morning Telos, Midas follows up open quotes, Irene drafts answers from what you've taught her and Cyrus writes the tune-up emails. You approve them first. Emergencies usually come by phone, which it doesn't answer, so pair it with a phone service. Starter is $49 a month."
+    a: "Yes, for quotes, common questions and reminders. In Morning Telos, Midas follows up open quotes, Irene drafts answers from what you've taught her and Cyrus writes the tune-up emails. Emergencies usually come by phone, which it doesn't answer, so pair it with a phone service. Starter is $49 a month."
 sources:
   - title: "US Consumer Product Safety Commission: garage door opener safety (Pub. 523)"
     url: "https://www.cpsc.gov/s3fs-public/garage.pdf"
@@ -588,7 +588,7 @@ A long wait feels shorter when people know what's happening. Here's a pattern th
 7. **Install day:** Care tips and the keypad email.
 8. **A week later:** The review request, once the shine has had time to sink in.
 
-Morning Telos can help with the first two steps. Midas writes the check-ins and they wait for you on the Approvals page, like the $4,800 quote in this example from a heating company.
+Morning Telos can help with the first two steps. Midas writes the check-ins and keeps them together on one page, like the $4,800 quote in this example from a heating company.
 
 ![A follow-up on a $4,800 quote waiting for the owner's approval in Morning Telos (example data)](/img/blog/shots/morning-telos-approvals.webp)
 

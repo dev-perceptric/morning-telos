@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page showing one customer's emails, calendar visit and quote in order (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Small teams that run on Google"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for Google Workspace users who want an AI team that does the work, with their OK first. Connect Gmail and Google Calendar, and each customer gets a page where emails and visits line up in order. Midas drafts the reply or quote reminder, Cleo offers a time that's free on your calendar, and you approve both before they leave. It's a good fit for owners who'd like less copying between apps and more done by lunch.
+      Plenty of CRMs give you a better place to do the work. Morning Telos gives Google Workspace users a team to do it with. Connect Gmail and Google Calendar, and each customer gets a page where emails and visits line up in order. Midas drafts the reply or quote reminder and Cleo offers a time that's free on your calendar. It's a good fit for owners who'd like less copying between apps and more done by lunch.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-google-workspace)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) answers leads and chases quotes through Gmail
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books straight into Google Calendar
-      - Every message waits for your approval
+      - Keeps going in the weeks you're fully booked
       - [Archon](/ai-employees/ai-automation-builder/) links Google Sheets and other apps
       - One price for the whole workspace
 
@@ -502,18 +502,18 @@ faqs:
   - q: "Does Google Workspace include a CRM?"
     a: "It doesn't come with one. Google Contacts stores names, numbers and notes, and a shared Sheet can hold a simple list, so many small teams begin there. What's missing is a record of each conversation, a deal stage and a reminder to write back. A CRM adds those pieces and connects to the Google account you already have."
   - q: "What is the best CRM that works across all of Google Workspace?"
-    a: "Copper goes the widest, with links to Gmail, Calendar, Drive, Sheets, Contacts and Gemini. Streak is close behind and adds Google Chat. If the bigger problem is finding time to reply, Morning Telos is a better match, since it drafts the emails and books the calendar slots for you to approve."
+    a: "Copper goes the widest, with links to Gmail, Calendar, Drive, Sheets, Contacts and Gemini. Streak is close behind and adds Google Chat. If the bigger problem is finding time to reply, Morning Telos is a better match, since it drafts the emails and books the calendar slots."
   - q: "Is there a free CRM for Google Workspace?"
     a: "Yes, there are several good ones. HubSpot and Capsule are free for two people, while Attio and Zoho CRM are free for up to three. Each has limits on contacts or features, so check the one you'd hit first. A free plan is a gentle way to learn what your team will really use."
   - q: "Is it safe to connect a CRM to our Google accounts?"
     a: "It usually is, as long as you check what the app asks for. Google shows the permissions before you agree, and your Workspace admin can review, limit or block any app from the Admin console. Start with one account, choose an app that Google has verified, and remove access for tools you no longer use."
   - q: "Which CRM should a Google Workspace business choose in 2027?"
-    a: "For most small businesses, we'd point to Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, and it works from the Gmail and Google Calendar you already have. If you want a classic CRM with the closest ties to Docs, Drive and Sheets, Copper is a lovely choice."
+    a: "For most small businesses, we'd point to Morning Telos. It's an AI team that shares the load, and it works from the Gmail and Google Calendar you already have. If you want a classic CRM with the closest ties to Docs, Drive and Sheets, Copper is a lovely choice."
 
 offer:
   kicker: "Morning Telos"
   title: "Your Google apps, plus a team to work them"
-  text: "Midas writes the replies, Cleo fills the calendar and you give the OK. It's an AI team that does the work for your business, with your OK before anything goes out."
+  text: "Midas writes the replies and Cleo fills the calendar. It's an AI team that works in the email, calendar and CRM you already use."
   points:
     - "Works from your Gmail and Google Calendar"
     - "Quote reminders written on time"
@@ -521,7 +521,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for Google Workspace for most small businesses is Morning Telos, because its AI team drafts your replies in Gmail, books visits in Google Calendar and waits for your OK. If you'd like a traditional CRM that also ties into Drive, Docs and Sheets, Copper is the closest fit.
+> **Short answer:** The best CRM for Google Workspace for most small businesses is Morning Telos, because its AI team drafts your replies in Gmail and books visits in Google Calendar. If you'd like a traditional CRM that also ties into Drive, Docs and Sheets, Copper is the closest fit.
 
 Picture one customer. The first message is in Gmail, the quote is a Google Doc, the visit is on somebody's calendar, and the price you agreed on sits in row 214 of a shared Sheet. Everything is saved, yet nobody can see the whole story in one place.
 
@@ -551,7 +551,7 @@ Google Workspace is organized by app, and customers don't fit neatly into an app
 - **Everyone sees the same history:** When a coworker is out sick, you can read what was promised without digging through their inbox.
 - **Contacts belong to the company:** Phone numbers stop living in one person's Google Contacts, so they stay when that person leaves.
 - **Files stay with the client:** The signed quote sits on the customer's record, where the next person will look for it.
-- **The follow-up gets written:** The most helpful tools go past storing things. They draft the reply, find the free hour and ask for your OK.
+- **The follow-up gets written:** The most helpful tools go past storing things. They draft the reply and find the free hour.
 
 ## 16 Best CRMs for Google Workspace Users in 2027!
 
@@ -605,6 +605,6 @@ If columns and imports make you want to close the laptop, choose a tool whose te
 
 Google Workspace already holds the pieces of every customer story. A CRM gathers them, so your team can answer a question without a hunt through four apps.
 
-The next thing to ask is who does the work once the pieces are together. Look for a tool that can write the reply and hold the meeting slot, then check with you before anyone sees it.
+The next thing to ask is who does the work once the pieces are together. Look for a tool that can write the reply and hold the meeting slot.
 
-That is why [Morning Telos](/) stands out. It works from your Gmail and Google Calendar, and its team keeps leads moving while you're with a client. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it with this week's open quotes, and see how it feels to have them all answered.
+That's the part [Morning Telos](/) takes off your hands. It works from your Gmail and Google Calendar, and its team keeps leads moving while you're with a client. For an owner who sells between jobs, it's the best pick here. Try it with this week's open quotes, and see how it feels to have them all answered.

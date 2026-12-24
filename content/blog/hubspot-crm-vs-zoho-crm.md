@@ -16,11 +16,11 @@ faqs:
   - q: "Does HubSpot CRM or Zoho CRM have a free plan?"
     a: "Both do, and neither expires. HubSpot's free tools cover 2 users and lean toward marketing, with forms, live chat and 2,000 marketing emails a month. Zoho's free edition covers 3 users and leans toward sales admin, with follow-up reminders, workflow automation and custom email templates. Neither asks for a credit card."
   - q: "Which is best for small businesses that want the follow-up done too?"
-    a: "Morning Telos is a strong pick, since it gives you an AI team that does the work for your business, with your OK before anything goes out. Midas writes replies to leads and chases quotes, and he connects directly to HubSpot. If you mainly need a low-cost place to store records for a growing sales team, Zoho CRM is the better buy."
+    a: "Morning Telos is a strong pick, since it gives you an AI team that learns your business and gets to work. Midas writes replies to leads and chases quotes, and he connects directly to HubSpot. If you mainly need a low-cost place to store records for a growing sales team, Zoho CRM is the better buy."
 offer:
   kicker: "Morning Telos"
   title: "Your CRM, with someone working it"
-  text: "Midas answers new leads, follows up quotes and keeps HubSpot current while you get on with the job. You approve every message first."
+  text: "Midas answers new leads, follows up quotes and keeps HubSpot current while you get on with the job."
   points:
     - "Drafts replies in your own voice"
     - "Connects to HubSpot in one click"
@@ -150,7 +150,7 @@ A CRM can remind you that Dana's quote has been open for three days. Someone sti
 
 ![Morning Telos Contacts page with a lead's full history and next step (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-[Midas, the AI sales rep](/ai-employees/ai-sales-rep/) in Morning Telos, takes that part. He reads new inquiries in your Gmail or Outlook, drafts a reply with your own prices, books the call and follows up each quote. You approve every message before it leaves. He connects directly to HubSpot and updates records as he goes. Zoho CRM isn't one of his direct connections, so with Zoho he'd work from your inbox and keep his own Leads tab.
+[Midas, the AI sales rep](/ai-employees/ai-sales-rep/) in Morning Telos, takes that part. He reads new inquiries in your Gmail or Outlook, drafts a reply with your own prices, books the call and follows up each quote. He connects directly to HubSpot and updates records as he goes. Zoho CRM isn't one of his direct connections, so with Zoho he'd work from your inbox and keep his own Leads tab.
 
 Starter is $49/month. It doesn't replace either CRM's reports or forecasting, and it won't call or text anyone.
 
@@ -162,7 +162,7 @@ There's one more option for teams that sell to other companies. [Omniscient](htt
 - **Pick HubSpot CRM if:** there are two of you and free tools will do for now.
 - **Pick Zoho CRM if:** you have three to ten people and every seat has to earn its cost.
 - **Pick Zoho CRM if:** your business tracks something unusual and you like building things your way.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so leads hear back while you're busy.
+- **Pick Morning Telos if:** you want an AI team that helps you start each day ahead, so leads hear back while you're busy.
 
 Still torn? Look at [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) or [Zoho CRM alternatives](/blog/zoho-crm-alternatives/) for tools that sit between the two. A free trial week with ten real leads will teach you more than another comparison chart, too.
 
@@ -174,4 +174,4 @@ Zoho CRM gives a growing sales team more features for less money, as long as som
 
 Whichever you choose, check in after a month and see whether every new lead got an answer. That tells you more than any feature list.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option to add. Try it with this week's leads and see how your evenings feel.
+If what you need is the work done, take a look at Morning Telos. Its eight AI employees cover sales, support, scheduling and marketing. Try it with this week's leads and see how your evenings feel.

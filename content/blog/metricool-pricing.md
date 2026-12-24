@@ -16,11 +16,11 @@ faqs:
   - q: "Can I cancel Metricool and get my money back?"
     a: "You can ask for a refund within 15 days of your first purchase. Renewals aren't refunded. After you cancel, the plan runs until the end of the period you paid for, then becomes a free account. Be sure to cancel the subscription itself, since deleting your account doesn't stop the billing."
   - q: "What should I pick if I'd rather have help than more charts?"
-    a: "Morning Telos would suit you well. It's an AI team that does the work for your business, with your OK before anything goes out. Leo plans and writes a week of posts, then sends a short Monday note on what worked. If you love digging into numbers and already write your own posts, Metricool Starter gives you far more data for less."
+    a: "Morning Telos would suit you well. It's an AI team that learns your business and gets to work. Leo plans and writes a week of posts, then sends a short Monday note on what worked. If you love digging into numbers and already write your own posts, Metricool Starter gives you far more data for less."
 offer:
   kicker: "Morning Telos"
   title: "From last week's numbers to next week's posts"
-  text: "Leo reads your results, tells you what worked and drafts the follow-up. You get a short report on Monday and a week of posts to approve."
+  text: "Leo reads your results, tells you what worked and drafts the follow-up. You get a short report on Monday and a week of posts."
   points:
     - "Results explained in plain words"
     - "Next week drafted for you"
@@ -90,7 +90,7 @@ Starter is a solo plan. If you have an assistant or a client who should log in w
 
 ## Metricool Advanced: From $67/month
 
-Advanced adds the people. You can invite as many teammates as you need, give each a role and ask for approval before a post goes live. You can also build report templates with a client's logo, connect Data Studio dashboards and link other tools through Zapier, Make or the API.
+Advanced adds the people. You can invite as many teammates as you need and give each a role. You can also build report templates with a client's logo, connect Data Studio dashboards and link other tools through Zapier, Make or the API.
 
 The gap between Starter 10 and Advanced 15 is $22 a month. A freelancer with eight clients could stay on Starter for years, sending drafts by email. It's worth moving up when that back-and-forth eats more than an hour or two a month, or when a client asks for a login.
 
@@ -156,7 +156,7 @@ If X is important to you, compare totals with [Capybaroar](https://capybaroar.co
 
 A dashboard can tell you that Tuesday's before-and-after photo did twice as well as Friday's quote. It's then up to you to find another before-and-after, write about it and get it out next Tuesday. In a busy month, that second part is the bit that slips.
 
-[Leo](/ai-employees/ai-social-media-manager/) handles that part in [Morning Telos](/). His Monday report says what people liked, and the drafts for the coming week build on it. You approve what you like and skip the rest. It costs $49 a month and has fewer charts than Metricool, so you could keep Metricool Free for the numbers and let Leo do the writing.
+[Leo](/ai-employees/ai-social-media-manager/) handles that part in [Morning Telos](/). His Monday report says what people liked, and the drafts for the coming week build on it. It costs $49 a month and has fewer charts than Metricool, so you could keep Metricool Free for the numbers and let Leo do the writing.
 
 ![The Morning Telos Reports page, with new leads by week and notes on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
@@ -172,4 +172,4 @@ Count your brands, and most of the work is done. One business with one profile p
 
 Add $10 for each X account before you compare totals, since it's an easy one to forget.
 
-And if you already know what your numbers say but never get to the next post, Morning Telos can help. It's an AI team that does the work for your business, with your OK before anything goes out. Good luck with the counting.
+And if you already know what your numbers say but never get to the next post, Morning Telos can help. It's an AI team that works in the email, calendar and CRM you already use. Good luck with the counting.

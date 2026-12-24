@@ -16,11 +16,11 @@ faqs:
   - q: "Can I take a deposit with either one?"
     a: "Setmore Pro has deposits built in, so a client can pay part of the price when booking and the rest on the day. Calendly's paid plans can charge the full amount at booking, or you can send a payment link for a deposit. For services that cost a few hundred dollars, Setmore's way usually feels easier on the client and on you."
   - q: "Which is best if I'm too busy to answer booking questions?"
-    a: "Morning Telos can carry that part. It's an AI team that does the work for your business, with your OK before anything goes out, and it answers booking emails with times from your Google Calendar or Calendly. It isn't a booking page, though. If a free page that clients can use on their own is what you're missing, Setmore is a lovely place to begin."
+    a: "Morning Telos can carry that part. It's an AI team that picks up the jobs you keep saving for tonight, and it answers booking emails with times from your Google Calendar or Calendly. It isn't a booking page, though. If a free page that clients can use on their own is what you're missing, Setmore is a lovely place to begin."
 offer:
   kicker: "Morning Telos"
   title: "Booking emails answered while you're with a client"
-  text: "Cleo drafts a reply with times that suit your calendar, and Midas follows up with anyone who goes silent. You approve each message before it's sent."
+  text: "Cleo drafts a reply with times that suit your calendar, and Midas follows up with anyone who goes silent."
   points:
     - "Times checked against your calendar"
     - "Invites and reminders by email"
@@ -151,7 +151,7 @@ She doesn't connect to Setmore directly, so you'd use Setmore Pro's Google Calen
 - **Pick Setmore if:** you offer several services, you have up to four people and a tight budget, or you want deposits and classes.
 - **Pick Calendly if:** you meet clients by video, your personal calendar is packed, or leads need to reach the right person on a team.
 - **Use both if:** lessons and sales calls are two separate parts of your week.
-- **Add Morning Telos if:** the emails are what's slowing you down, and you want an AI team that does the work, with your OK first.
+- **Add Morning Telos if:** the emails are what's slowing you down, and you want an AI team that helps you start each day ahead.
 
 [[OFFER]]
 
@@ -161,4 +161,4 @@ For most local businesses, Setmore is the friendlier start and stays affordable 
 
 Find the month that sounds like your business today, and set up the tool that fits it. If you're between two, start with Setmore Free, since you can try it with your whole team before you spend a cent. There are more ideas in our list of [Setmore alternatives](/blog/setmore-alternatives/) as well.
 
-And on the days you're out in the field, Morning Telos is an AI team that does the work of answering, with your OK first. Good luck with year one. You've got this.
+And on the days you're out in the field, Morning Telos is an AI team that does the work of answering. Good luck with year one. You've got this.

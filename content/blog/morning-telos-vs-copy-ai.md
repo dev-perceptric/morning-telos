@@ -10,33 +10,33 @@ faqs:
   - q: "Is Morning Telos better than Copy.ai?"
     a: "It depends on who does the last mile. Copy.ai is better for a small team that enjoys working in a chat window and wants lots of drafts for little money. Morning Telos is better for an owner who'd like the lead answered, the newsletter mailed and the post scheduled after a quick yes. Copy.ai also handles blog drafts, which Morning Telos doesn't."
   - q: "Which is cheaper, Morning Telos or Copy.ai?"
-    a: "Copy.ai is cheaper. Its Chat plan is $29/month billed monthly, or $24/month billed as $288 for the year, and five people can share it. Morning Telos is $49/month on Starter and $149/month on Pro. You pay more with Morning Telos because it connects to your inbox, calendar and social accounts and carries out the work you approve."
+    a: "Copy.ai is cheaper. Its Chat plan is $29/month billed monthly, or $24/month billed as $288 for the year, and five people can share it. Morning Telos is $49/month on Starter and $149/month on Pro. You pay more with Morning Telos because it connects to your inbox, calendar and social accounts and carries out the work."
   - q: "Can I switch from Copy.ai to Morning Telos?"
     a: "Yes, and the most valuable thing to bring is your prompts. Look through your chat history for requests you've made three times or more, then hand each one to the right teammate as a regular job. Copy your brand voice notes and product facts across as well. Do this before your plan ends, so you still have access to everything."
   - q: "Does Morning Telos or Copy.ai have a free plan?"
     a: "Neither has a free plan today. Morning Telos gives you a 14-day trial without a card. Copy.ai lets you cancel within five days of your first purchase for a full refund, so treat those five days as your test and put the date in your calendar. After that window, the terms say the purchase is final."
   - q: "Which is best for small businesses that need more than AI writing?"
-    a: "Morning Telos, for most owners. It's an AI team that does the work for your business, with your OK before anything goes out, so replies, campaigns and posts leave the building. If all you need is a shared chat for a handful of people who write their own content, Copy.ai gives you that for less."
+    a: "Morning Telos, for most owners. It's an AI team that learns your business and gets to work, so replies, campaigns and posts leave the building. If all you need is a shared chat for a handful of people who write their own content, Copy.ai gives you that for less."
 offer:
   kicker: "Morning Telos"
   title: "Stop retyping the same prompt every week"
-  text: "Give the job to a teammate once. The draft turns up when it's needed, and it goes out after you say yes."
+  text: "Give the job to a teammate once. The draft turns up when it's needed, and it goes out."
   points:
     - "New leads answered from your own inbox"
     - "Weekly jobs that run on a schedule"
-    - "Your staff can review and approve too"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Copy.ai is the better buy if a few of you want a shared AI chat for writing and brainstorming, since five seats cost $29/month in total. Morning Telos is the better buy if you want the writing carried out as well, with leads answered, campaigns mailed and posts scheduled after you approve them. It costs from $49/month, and it leaves blog posts and web pages to other tools.
+> **Short answer:** Copy.ai is the better buy if a few of you want a shared AI chat for writing and brainstorming, since five seats cost $29/month in total. Morning Telos is the better buy if you want the writing carried out as well, with leads answered, campaigns mailed and posts scheduled. It costs from $49/month, and it leaves blog posts and web pages to other tools.
 
 There's a small moment that decides which of these you need. You've asked an AI for a follow-up email, and it's good. Now you have to copy it, find the thread, paste it in, fix the name and send it. Do you do that right away, or does it wait?
 
-[Copy.ai](https://www.copy.ai/) gives sales and marketing teams an AI chat to write with, plus bigger automated workflows for companies that buy its Enterprise plan. Morning Telos gives a small business 8 AI employees who write the message and also take care of delivering it, once you've said yes.
+[Copy.ai](https://www.copy.ai/) gives sales and marketing teams an AI chat to write with, plus bigger automated workflows for companies that buy its Enterprise plan. Morning Telos gives a small business 8 AI employees who write the message and also take care of delivering it.
 
 If you always paste it right away, you'll probably be happy with Copy.ai and the money you save. If it tends to wait, read on, because that gap is what this comparison is about. 📋
 
-**Copy.ai is an AI platform that helps sales and marketing teams draft content in a shared chat and automate larger processes on Enterprise, while Morning Telos is an AI team that drafts, sends and schedules a small business's everyday messages with the owner's approval.**
+**Copy.ai is an AI platform that helps sales and marketing teams draft content in a shared chat and automate larger processes on Enterprise, while Morning Telos is an AI team that drafts, sends and schedules a small business's everyday messages.**
 
 ## Morning Telos vs Copy.ai at a Glance
 
@@ -68,7 +68,7 @@ Let's follow a single message through both. It's Thursday, and a restaurant owne
 
 **With Morning Telos:**
 
-1. [Midas](/ai-employees/ai-sales-rep/) spots the email, drafts a reply using the prices you've given him and puts it in Approvals.
+1. [Midas](/ai-employees/ai-sales-rep/) spots the email and drafts a reply using the prices you've given him.
 2. You read it, change a line if needed and approve.
 3. He sends it from your address, and drafts the follow-up when it's due.
 
@@ -158,7 +158,7 @@ If the winner is "a chat tool, but maybe a different one," [Jasper vs Copy.ai](/
 - **Pick Copy.ai if:** two to five of you write every day, and you're happy to do the copying and sending yourselves.
 - **Pick Copy.ai Enterprise if:** you have a sales operation big enough to need custom workflows and somebody to look after them.
 - **Pick Morning Telos if:** you keep finding good drafts you never sent.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, in the inbox and calendar you already have.
+- **Pick Morning Telos if:** you want an AI team that shares the load, in the inbox and calendar you already have.
 
 [[OFFER]]
 
@@ -168,4 +168,4 @@ Copy.ai is a generous, low-cost chat for people who like to write with AI. Morni
 
 When you test them, pay less attention to how clever each draft is, because both write well. Look at what had reached a customer by Friday.
 
-For owners who want an AI team that does the work for their business, with their OK before anything goes out, [Morning Telos](/) is the strongest option. Your chat history is the best place to begin. Pick the prompt you've typed most often, and give that job away first.
+If what you need is the work done, take a look at [Morning Telos](/). Its eight AI employees cover sales, support, scheduling and marketing. Your chat history is the best place to begin. Pick the prompt you've typed most often, and give that job away first.

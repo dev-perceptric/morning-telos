@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Sprout Social have a free plan?"
     a: "No, but Sprout Social has one of the longest trials around, at 30 days with no card. Morning Telos gives you 14 days, also with no card. A month is enough to see a full reporting cycle in Sprout, and two weeks is enough to see two batches of posts from Leo."
   - q: "Which is best for small businesses that need more than social reports?"
-    a: "We'd point you to Morning Telos. Reports tell you what happened, and an AI team that does the work for your business, with your OK before anything goes out, helps you act on it across posts, email and leads. If you have a boss, a board or clients who expect detailed social reporting, Sprout Social is worth its price."
+    a: "We'd point you to Morning Telos. Reports tell you what happened, and a whole AI team for one flat monthly price, helps you act on it across posts, email and leads. If you have a boss, a board or clients who expect detailed social reporting, Sprout Social is worth its price."
 offer:
   kicker: "Morning Telos"
   title: "A marketing team that fits in a taproom budget"
-  text: "Leo writes the posts, Midas answers event inquiries and Alexander tells you on Monday how it went. You approve what goes out."
+  text: "Leo writes the posts, Midas answers event inquiries and Alexander tells you on Monday how it went."
   points:
     - "One flat price for everyone on staff"
     - "Posts, emails and leads in one place"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Sprout Social is the better tool for a real social media department, with several people, a heavy message load and somebody senior who wants monthly reports. It runs from [$79 per seat a month](https://sproutsocial.com/pricing/), and the inbox starts at $199. Morning Telos is the better fit for a small, owner-run business. It's $49/month for everyone, and its AI team writes the posts, answers the leads and waits for your OK.
+> **Short answer:** Sprout Social is the better tool for a real social media department, with several people, a heavy message load and somebody senior who wants monthly reports. It runs from [$79 per seat a month](https://sproutsocial.com/pricing/), and the inbox starts at $199. Morning Telos is the better fit for a small, owner-run business. It's $49/month for everyone, and its AI team writes the posts and answers the leads.
 
 Sprout Social has a way of making you feel like you should be more organized. The reports are handsome, the inbox is tidy, and you can picture yourself with a coffee, looking at graphs.
 
@@ -161,4 +161,4 @@ Sprout Social earns its good name with teams that have a lot of conversations to
 
 Most small businesses need something humbler first. They need the posts to happen even in a busy week, and they need the inquiries answered before those people book somewhere else.
 
-[Morning Telos](/) covers that ground as an AI team that does the work for your business, with your OK before anything goes out. For your next step, try the tally mark behind the counter for a week. You'll learn how many people your posts bring through the door.
+[Morning Telos](/) covers that ground as an AI team that works in the email, calendar and CRM you already use. For your next step, try the tally mark behind the counter for a week. You'll learn how many people your posts bring through the door.

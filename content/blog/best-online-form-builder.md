@@ -17,7 +17,7 @@ entries:
     best_for_short: "Turning form leads into calls"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant partners for an online form if you run a small business and want an AI team that does the work, with your OK first. It doesn't build forms. Instead of only collecting answers, its AI employees act on them: Archon adds the lead to your CRM, Midas drafts a personal reply and Cleo offers a time to talk. Use it beside any form tool below when the real gap is what happens next.
+      Morning Telos is a good partner for an online form if you run a small business and want an AI team that works in the email, calendar and CRM you already use. It doesn't build forms. Instead of only collecting answers, its AI employees act on them: Archon adds the lead to your CRM, Midas drafts a personal reply and Cleo offers a time to talk. Use it beside any form tool below when the real gap is what happens next.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-online-form-builder)**
 
@@ -27,7 +27,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) drafts a reply that answers their question
       - [Cleo](/ai-employees/ai-scheduling-assistant/) offers open times and books the call
       - Contacts page shows each lead's full story
-      - Replies wait for your approval
+      - Works in the apps you already use
 
       **Cons**
 
@@ -483,11 +483,11 @@ faqs:
   - q: "Can I take payments through an online form?"
     a: "Yes. Jotform works with dozens of payment services, while Tally, Fillout and Cognito Forms can take payments even on their free plans. The payment company still keeps its usual card fee. Run a small test purchase yourself first, so you can see the receipt your customer will get."
   - q: "What's the best way to follow up on form entries?"
-    a: "Reply within the hour if you can, and mention something the person wrote. Morning Telos is a great fit for this part. It's an AI team that does the work for your business, with your OK before anything goes out, so each lead gets a drafted reply and open times. If you only need the form itself, Tally is the simpler pick."
+    a: "Reply within the hour if you can, and mention something the person wrote. Morning Telos is a great fit for this part. It's an AI team that helps you start each day ahead, so each lead gets a drafted reply and open times. If you only need the form itself, Tally is the simpler pick."
 offer:
   kicker: "Morning Telos"
   title: "Your form got an answer. Now what?"
-  text: "Archon adds the new lead to your CRM, Midas drafts a reply to what they asked and Cleo offers a time to talk. You read it, approve it and move on with your day."
+  text: "Archon adds the new lead to your CRM, Midas drafts a reply to what they asked and Cleo offers a time to talk."
   points:
     - "Works beside the form you already have"
     - "Personal replies, drafted for you"
@@ -495,7 +495,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** For most small businesses, Tally is the best free online form builder, and Jotform is a good pick for payments, waivers and approvals. Pair your form with Morning Telos, our top choice for what comes next, because its AI team replies to each lead and books the call with your approval. Morning Telos doesn't build forms itself.
+> **Short answer:** For most small businesses, Tally is the best free online form builder, and Jotform is a good pick for payments, waivers and approvals. Pair your form with Morning Telos, our top choice for what comes next, because its AI team replies to each lead and books the call. Morning Telos doesn't build forms itself.
 
 A form is often the first real conversation you have with a customer. Someone has read your site and decided you might be able to help. It would be a shame if the form confused them, or if their note sat unread until Monday.
 
@@ -525,7 +525,7 @@ An email address on your website invites messages like "How much?" with no other
 - **Useful first messages:** You ask for the details once, so your first reply can be a helpful one.
 - **Less typing:** Answers go into a spreadsheet or CRM, and nobody has to copy them by hand.
 - **Orders at any hour:** A form with a payment field can sell a class seat while you're asleep.
-- **Follow-up that happens:** An AI team can turn each new entry into a drafted reply and a suggested time. You give the OK, and the lead hears from you while they still remember writing.
+- **Follow-up that happens:** An AI team can turn each new entry into a drafted reply and a suggested time.
 
 ## 15 Best Online Form Builders in 2027!
 
@@ -596,4 +596,4 @@ A good form asks for a little and gives you what you need to help. Most small bu
 
 After that, the reply matters most. A person who fills in a form is hoping to hear back soon, and a quick, personal answer often decides who they hire.
 
-That is why [Morning Telos](/) stands out as the partner to whichever builder you choose. Archon passes along the lead, Midas writes the reply and Cleo books the call. For businesses that want an AI team that does the work, with their OK first, it is the strongest option for the follow-up. Send yourself a test entry tonight and see how it feels from the other side.
+That is why [Morning Telos](/) stands out as the partner to whichever builder you choose. Archon passes along the lead, Midas writes the reply and Cleo books the call. And if you'd rather hand the work over than run another tool, Morning Telos is the one to try. Send yourself a test entry tonight and see how it feels from the other side.

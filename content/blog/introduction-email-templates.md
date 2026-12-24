@@ -21,7 +21,7 @@ offer:
     - "Call times taken from your calendar"
     - "Each new contact added to your list"
   cta: "Start your free trial"
-promo: "New leads are introductions too. When one arrives, [Midas](/ai-employees/ai-sales-rep/) in Morning Telos drafts a hello from your business and offers a time to talk, and you check it before it's sent."
+promo: "New leads are introductions too. When one arrives, [Midas](/ai-employees/ai-sales-rep/) in Morning Telos drafts a hello from your business and offers a time to talk."
 templates:
   customers:
     - title: "Hello to a new client"
@@ -455,7 +455,7 @@ You'll see each draft on the Approvals page, where you can add a personal touch 
 
 ![Email draft from Midas on the Morning Telos approvals page, ready for the owner to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-When they'd like to talk, Cleo finds a free time and books it once you say yes, and the visit shows up on your Meetings page.
+When they'd like to talk, Cleo finds a free time and books it, and the visit shows up on your Meetings page.
 
 ![Morning Telos Meetings page with booking links and this week's upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 

@@ -16,11 +16,11 @@ faqs:
   - q: "Does HubSpot CRM or Freshsales have a free plan?"
     a: "HubSpot has free tools for up to 2 users, with no end date and no card. Freshsales gives you a 14-day trial of the full CRM, and after that you choose a paid plan or the account is suspended. If you need longer to decide, begin with HubSpot's free tools and trial Freshsales when your team grows."
   - q: "Which is best for small businesses that get more leads than they can answer?"
-    a: "Morning Telos was made for that. It's an AI team that does the work for your business, with your OK before anything goes out, so a new inquiry gets a written reply and a follow-up without you starting from a blank page. If you have several reps and want scores to tell them who to call, Freshsales Pro is the better fit."
+    a: "Morning Telos was made for that. It's an AI team that takes real work off your plate, so a new inquiry gets a written reply and a follow-up without you starting from a blank page. If you have several reps and want scores to tell them who to call, Freshsales Pro is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Every lead gets an answer"
-  text: "A score tells you who to write to. Midas writes the email. He replies, follows up and logs it in HubSpot once you approve."
+  text: "A score tells you who to write to. Midas writes the email. He replies, follows up and logs it in HubSpot."
   points:
     - "Replies written from your own services and prices"
     - "Open quotes followed up until they decide"
@@ -137,7 +137,7 @@ Imagine a lead scored 94 at 4:50 on a Friday. The number is right, and by Monday
 
 ![Morning Telos Contacts page showing a lead, the quote sent and the next follow-up (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Morning Telos works on that gap. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), reads the inquiry when it lands in your Gmail or Outlook and drafts an answer from your services and prices. You approve it from wherever you are, and he keeps following up until there's an answer. If you use HubSpot, he logs it there. With Freshsales he'd keep his own Leads tab, because the two aren't directly connected.
+Morning Telos works on that gap. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), reads the inquiry when it lands in your Gmail or Outlook and drafts an answer from your services and prices. He keeps following up until there's an answer. If you use HubSpot, he logs it there. With Freshsales he'd keep his own Leads tab, because the two aren't directly connected.
 
 For a business with one to three people selling, that may be all the CRM help you need, at $49/month for everyone. A team of eight will still want a proper CRM for reports, territories and forecasts, and Midas doesn't call or chat with anyone.
 
@@ -147,7 +147,7 @@ For a business with one to three people selling, that may be all the CRM help yo
 - **Pick Freshsales if:** your reps call, email and chat with the same people in one afternoon.
 - **Pick HubSpot CRM if:** one or two of you sell, and free is the right price for this year.
 - **Pick HubSpot CRM if:** you spend on ads or content and want to know what it brings in.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, so good leads don't wait for Monday.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, so good leads don't wait for Monday.
 
 If you're weighing HubSpot against a wider field, start with these [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
 
@@ -159,4 +159,4 @@ Freshsales gives a sales team of three or more the tools they'll use each day, f
 
 Do the 20-lead exercise before you book a demo. You'll walk in knowing what you need from a score, and you'll ask much better questions.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for getting every lead answered.
+For an owner who needs help more than features, Morning Telos is the strongest pick.

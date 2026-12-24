@@ -8,20 +8,20 @@ image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
   title: "Chasing no-shows by hand?"
-  text: "Checking who didn't show, finding new times and writing each email can eat the end of every day. Your AI team can draft the follow-up with open times from your calendar and wait for your OK."
+  text: "Checking who didn't show, finding new times and writing each email can eat the end of every day. Your AI team can draft the follow-up with open times from your calendar."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "No-show follow-ups, drafted for you"
-  text: "Cleo finds open times in Google Calendar or Calendly and drafts a friendly follow-up with new slots. It goes out from your own inbox once you approve it."
+  text: "Cleo finds open times in Google Calendar or Calendly and drafts a friendly follow-up with new slots. It goes out from your own inbox."
   points:
     - "New times pulled from your calendar"
     - "Sent from your Gmail or Outlook"
     - "Never books over another meeting"
-    - "Nothing sent without your OK"
+    - "One price for the whole team"
   cta: "Start your free trial"
-promo: "Most no-shows never get a second email because nobody has time to write it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) drafts the follow-up with real open times from your calendar and waits for your OK."
+promo: "Most no-shows never get a second email because nobody has time to write it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) drafts the follow-up with real open times from your calendar."
 templates:
   same_day:
     - title: "Kind check-in, same day"
@@ -516,7 +516,7 @@ faqs:
   - q: "How do I reduce no-shows in the first place?"
     a: "Send a reminder email a few days before and the day before, with an easy way to reschedule. Clients who can move a visit with one click are less likely to skip it."
   - q: "Can AI send no-show follow-up emails for me?"
-    a: "Yes. Morning Telos's Cleo finds open times in Google Calendar or Calendly and drafts the follow-up email with new slots. It goes out from your Gmail or Outlook after you approve it."
+    a: "Yes. Morning Telos's Cleo finds open times in Google Calendar or Calendly and drafts the follow-up email with new slots. It goes out from your Gmail or Outlook."
 ---
 > **Short answer:** A good no-show follow-up email is kind, goes out the same day and makes rebooking easy. For example: "Hi [Name], we had you booked for [Time] today and didn't see you. I hope everything's okay. Here are two new times: [Day] at [Time] or [Day] at [Time]."
 
@@ -595,7 +595,7 @@ Most clients who reply have a fair reason. A warm answer here is often what deci
 
 ## Who Drafts These Emails in Morning Telos
 
-In Morning Telos, scheduling belongs to [Cleo](/ai-employees/ai-scheduling-assistant/), the forms and scheduling teammate. When a visit is missed, she finds open times in Google Calendar or Calendly and drafts the follow-up with new slots. She never books over another meeting, and the email goes out from your Gmail or Outlook only after you approve it.
+In Morning Telos, scheduling belongs to [Cleo](/ai-employees/ai-scheduling-assistant/), the forms and scheduling teammate. When a visit is missed, she finds open times in Google Calendar or Calendly and drafts the follow-up with new slots. She never books over another meeting, and the email goes out from your own Gmail or Outlook.
 
 When the client writes back with a reason or a question about a fee, [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate, drafts the reply from your own policies. Fee disputes and upset clients come to you. Both work by email and calendar, so they don't call or text clients.
 

@@ -16,7 +16,7 @@ faqs:
   - q: "Does Zendesk or Tidio have a free plan?"
     a: "Tidio has one. It covers 50 conversations a month handled by people, plus 50 AI conversations in total to try out Lyro. That's enough to learn if visitors want to chat at all. Zendesk gives you two weeks of its Suite Professional plan without a card, and after that you'd choose a paid plan."
   - q: "Which is best for small businesses that need more than website chat?"
-    a: "Look at Morning Telos if the chats are fine and the follow-up is what slips. It's an AI team that does the work for your business, with your OK before anything goes out. Midas follows up quotes, and Irene drafts customer emails. For greeting visitors live on your site, Tidio is the better tool, and it's a friendly one to learn."
+    a: "Look at Morning Telos if the chats are fine and the follow-up is what slips. It's an AI team that learns your business and gets to work. Midas follows up quotes, and Irene drafts customer emails. For greeting visitors live on your site, Tidio is the better tool, and it's a friendly one to learn."
 offer:
   kicker: "Morning Telos"
   title: "Follow up every visitor who left an email"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Tidio if your website is where customers reach you and you want live chat with an AI helper, from [$24/month billed yearly](https://www.tidio.com/pricing/) or free for light use. Pick Zendesk if you're running a real support team across email, phone and chat, with live chat from [$55/agent/month](https://www.zendesk.com/pricing/). If chats go well and the emails afterward pile up, Morning Telos can draft those for your approval.
+> **Short answer:** Pick Tidio if your website is where customers reach you and you want live chat with an AI helper, from [$24/month billed yearly](https://www.tidio.com/pricing/) or free for light use. Pick Zendesk if you're running a real support team across email, phone and chat, with live chat from [$55/agent/month](https://www.zendesk.com/pricing/). If chats go well and the emails afterward pile up, Morning Telos can draft those.
 
 A visitor is on your pricing page right now. They have one small question, and if nobody answers, they'll close the tab. That's the moment Tidio was made for.
 
@@ -122,7 +122,7 @@ Here's something neither chat tool fully solves. A visitor asks for a quote at 4
 
 ![Morning Telos Contacts page with a lead's history and the next follow-up (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-[Midas](/ai-employees/ai-sales-rep/) takes care of that gap in Morning Telos. He drafts the follow-up emails for each quote, while [Irene](/ai-employees/ai-customer-support/) drafts answers to support questions in Gmail, Outlook or Zendesk. Everything waits for your OK. A workspace costs $49 a month on Starter or $149 on Pro, with eight AI employees and a monthly amount of AI work included.
+[Midas](/ai-employees/ai-sales-rep/) takes care of that gap in Morning Telos. He drafts the follow-up emails for each quote, while [Irene](/ai-employees/ai-customer-support/) drafts answers to support questions in Gmail, Outlook or Zendesk. A workspace costs $49 a month on Starter or $149 on Pro, with eight AI employees and a monthly amount of AI work included.
 
 You'd still want a chat tool beside it, since Morning Telos has no chat bubble and doesn't connect to Tidio. It leaves calls and texts to other tools as well.
 
@@ -134,7 +134,7 @@ If you'd like a chat bubble, a help center and WhatsApp in a single plan, try co
 - **Pick Tidio's free plan if:** you aren't sure people want to chat with you yet.
 - **Pick Zendesk if:** you have agents on shifts, phone queues or a manager who needs reports.
 - **Pick Zendesk if:** two or three people handle well over 1,000 conversations a month.
-- **Pick Morning Telos if:** follow-ups and support emails are what slip, and you want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** follow-ups and support emails are what slip, and you want an AI team that works in the email, calendar and CRM you already use.
 
 Still looking around? [Zendesk vs Freshdesk](/blog/zendesk-vs-freshdesk/) compares two full help desks, and [Zendesk vs Help Scout](/blog/zendesk-vs-help-scout/) is a good read for small teams that live in email. If you'd like quick wording for busy hours, try these [auto-reply templates](/blog/auto-reply-message-templates/).
 
@@ -146,4 +146,4 @@ Tidio is a warm welcome at the door for a price a small shop can live with. Zend
 
 Chat only pays off if someone keeps the promise made in it. Look for a setup where answers come from your own policies and the follow-up doesn't depend on memory.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option. To test the waters with chat, put Tidio's free plan on your busiest page for two weeks and see who says hello.
+And when the real shortage is time, Morning Telos is the best place to look. To test the waters with chat, put Tidio's free plan on your busiest page for two weeks and see who says hello.

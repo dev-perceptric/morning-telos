@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page where a quote follow-up can be approved, edited or skipped (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Answers written from your own policies"
     best_for_short: "Teams short on time to write back"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant shared inbox helpers for small businesses that want an AI team that does the work, with their OK first. Instead of only showing the same emails to several people, its AI employees draft the replies in your Gmail or Outlook and check back on quotes nobody has answered, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want an empty info@ inbox without hiring or juggling several tools.
+      Good shared inbox helpers save you a few clicks. Morning Telos takes on the whole job. Its AI employees draft the replies in your Gmail or Outlook and check back on quotes nobody has answered. It works best for owners who want an empty info@ inbox.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-shared-inbox)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Irene](/ai-employees/ai-customer-support/) has a draft ready for each customer email
       - Refunds and upset customers are set aside for you
-      - Approve, edit or skip each message
+      - Keeps going in the weeks you're fully booked
       - [Midas](/ai-employees/ai-sales-rep/) remembers the quotes your team forgot
       - Invite teammates without a fee per person
 
@@ -387,7 +387,7 @@ faqs:
   - q: "Do customers know they're writing to a shared inbox?"
     a: "Usually not. They write to your normal address and get a normal email back. You can sign with your own first name, which feels friendlier than \"The Support Team\". It's kind to mention when you're picking up from a coworker, so the customer doesn't wonder why a new name has appeared."
   - q: "Which shared inbox tool writes the replies for you?"
-    a: "Morning Telos is our pick. You get an AI team that does the work for your business, with your OK before anything goes out, so Irene drafts the customer replies and Midas follows up on open quotes. If you mainly want people to share and assign messages, with some AI on the side, choose Missive for a small team."
+    a: "Morning Telos is our pick. You get an AI team that picks up the jobs you keep saving for tonight, so Irene drafts the customer replies and Midas follows up on open quotes. If you mainly want people to share and assign messages, with some AI on the side, choose Missive for a small team."
 offer:
   kicker: "Morning Telos"
   title: "An info@ inbox that's already half done"
@@ -399,7 +399,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best shared inbox for teams who live in email is Front, and Missive does much of the same for less. If you're on Google Workspace or Microsoft 365, try the shared inbox you already have first. If the trouble is finding time to answer, Morning Telos fits best, because it drafts the replies in Gmail or Outlook and waits for your OK.
+> **Short answer:** The best shared inbox for teams who live in email is Front, and Missive does much of the same for less. If you're on Google Workspace or Microsoft 365, try the shared inbox you already have first. If the trouble is finding time to answer, Morning Telos fits best, because it drafts the replies in Gmail or Outlook.
 
 A customer calls to ask why she got two different prices this morning. You open the sent folder and find out. Sam wrote back at 9:04 and Priya at 9:11, and both of them were being helpful. Neither could see the other typing.
 
@@ -500,6 +500,6 @@ If you've used Front already and want to see what else is out there, our list of
 
 A shared inbox gives each email an owner, and that alone ends most of the double replies and awkward silences. Add a few house rules, and the whole team can breathe out.
 
-Sorting is only half of the work, though. Someone still has to write the answers and remember the quotes, and the best help does that part while leaving the final say to you.
+Sorting is only half of the work, though. Someone still has to write the answers and remember the quotes, and the best help does that part.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Whatever you choose, print those six rules today and see how tomorrow feels.
+That's where [Morning Telos](/) comes in. It's the closest thing here to a support person who has read every policy. Whatever you choose, print those six rules today and see how tomorrow feels.

@@ -16,11 +16,11 @@ faqs:
   - q: "Can I try Jobber and ServiceTitan before paying?"
     a: "Jobber gives you 14 days with its Plus features and doesn't ask for a card, so you can run real jobs through it. ServiceTitan shows you around in a live demo instead. To get the most from it, bring your dispatcher along, since they'll ask about the small daily things an owner might not think of."
   - q: "Which is best for crews who send quotes but forget to follow up?"
-    a: "Jobber's Connect plan sends automatic quote reminders, and that's a great start. If you'd like follow-ups that respond to what each customer said, add Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. Those notes go by email, so for text reminders you'd still lean on Jobber."
+    a: "Jobber's Connect plan sends automatic quote reminders, and that's a great start. If you'd like follow-ups that respond to what each customer said, add Morning Telos. It's a whole AI team for one flat monthly price. Those notes go by email, so for text reminders you'd still lean on Jobber."
 offer:
   kicker: "Morning Telos"
   title: "Quotes followed up while you're out on the job"
-  text: "Midas checks in on every open quote by email, and Cleo sets up the estimate visit when they say yes. Nothing goes out without your OK."
+  text: "Midas checks in on every open quote by email, and Cleo sets up the estimate visit when they say yes."
   points:
     - "Follow-ups that mention the actual job"
     - "Estimate visits booked around your day"
@@ -146,7 +146,7 @@ It's a helper for your inbox, so Jobber or ServiceTitan would still hold your jo
 
 - **Pick Jobber if:** you work alone or with a small crew, you do frequent short jobs, and you want to send your first quote today.
 - **Pick ServiceTitan if:** you have an office team, a stocked shop and enough trucks that nobody can keep the day in their head.
-- **Add Morning Telos if:** good quotes go cold in your inbox, and you want an AI team that does the work of following up, with your OK first.
+- **Add Morning Telos if:** good quotes go cold in your inbox, and you want an AI team that does the work of following up.
 
 [[OFFER]]
 
@@ -156,4 +156,4 @@ Jobber is a friendly, capable home for a small service business, and many crews 
 
 Not sure which side you're on? Count the signs above with whoever runs your schedule. If you land on "stay," Jobber's trial is an easy place to start, and if you land on "move," ask ServiceTitan for a demo during a slow week.
 
-Either way, Morning Telos can look after your open quotes as an AI team that does the work, with your OK first. Wishing you steady work and short drives between jobs.
+Either way, Morning Telos can look after your open quotes as an AI team that keeps the follow-up and the marketing moving. Wishing you steady work and short drives between jobs.

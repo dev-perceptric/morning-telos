@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing holiday emails by hand?"
-  text: "A holiday sale needs a preview, a launch, two reminders and a thank-you, all during your busiest weeks of the year. An AI teammate can write the full set from one note about your offer and hold each email for your OK."
+  text: "A holiday sale needs a preview, a launch, two reminders and a thank-you, all during your busiest weeks of the year. An AI teammate can write the full set from one note about your offer."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Holiday sale emails, drafted for you"
-  text: "Cyrus plans and writes every email in your holiday sale, from the first preview to the thank-you. You get a test copy first, and he only sends after you approve it."
+  text: "Cyrus plans and writes every email in your holiday sale, from the first preview to the thank-you. You get a test copy first, and he only sends."
   points:
     - "The whole series from one note"
     - "Real dates and deadlines in every email"
     - "Goes out from your Gmail or Outlook"
     - "Your customers only, never bought lists"
   cta: "Start your free trial"
-promo: "Already behind on your holiday emails? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the whole holiday sale series in your voice and holds every email until you approve the test."
+promo: "Already behind on your holiday emails? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts the whole holiday sale series in your voice."
 templates:
   early:
     - title: "Save the date"
@@ -747,9 +747,9 @@ You don't need a product to run a holiday sale. These fit trades, clinics, salon
 
 ## How Cyrus Drafts Holiday Sale Emails in Morning Telos
 
-Morning Telos gives email campaigns to [Cyrus](/ai-employees/ai-email-marketing/), its AI email marketer. Tell him your offer, start date and end date in chat, and he drafts the preview, the launch, the reminders and the thank-you to sound like you. Each one lands in your test inbox first. After you approve, he sends from your own Gmail or Outlook in small batches, which fits a small list of past customers better than a huge one. He only writes to people who already know your business.
+Morning Telos gives email campaigns to [Cyrus](/ai-employees/ai-email-marketing/), its AI email marketer. Tell him your offer, start date and end date in chat, and he drafts the preview, the launch, the reminders and the thank-you to sound like you. Each one lands in your test inbox first. He sends from your own Gmail or Outlook in small batches, which fits a small list of past customers better than a huge one. He only writes to people who already know your business.
 
-Holiday emails often bring replies like "Can you fit me in before the 20th?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the time and follow up on any quote, and he also waits for your OK first.
+Holiday emails often bring replies like "Can you fit me in before the 20th?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the time and follow up on any quote.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 

@@ -16,15 +16,15 @@ faqs:
   - q: "Does Birdeye or NiceJob have a free trial?"
     a: "NiceJob has a 14-day free trial with no credit card. Time it for a busy stretch, so you have plenty of finished jobs to send requests for. Birdeye offers a guided demo and a price quote. Ask to see it with one of your own locations loaded, since sample data always looks tidy."
   - q: "Which is best for a small business that has no time for reviews at all?"
-    a: "Morning Telos is worth a look. It's an AI team that does the work for your business, with your OK before anything goes out, so review requests, inquiry replies and quote follow-ups are written for you by email. It has no text requests, website widgets or referral campaigns. If those matter to you, NiceJob is the better choice."
+    a: "Morning Telos is worth a look. It's a whole AI team for one flat monthly price, so review requests, inquiry replies and quote follow-ups are written for you by email. It has no text requests, website widgets or referral campaigns. If those matter to you, NiceJob is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "Small team? Borrow some help"
-  text: "Irene asks happy and unhappy customers alike for feedback by email, and Midas answers the inquiries your reviews bring in. You approve first."
+  text: "Irene asks happy and unhappy customers alike for feedback by email, and Midas answers the inquiries your reviews bring in."
   points:
     - "One price for the whole business"
     - "Review requests from your own inbox"
-    - "Replies to new inquiries, ready to approve"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -148,7 +148,7 @@ Say you're the carpet cleaner from the start of this post. You don't have a mark
 
 ![Morning Telos Approvals page with a drafted customer email waiting for a yes, an edit or a skip (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos gives you a small AI team for that pile. Irene writes to customers after a job to ask how it went and invite a review. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to the people who found you through those reviews and follows up their quotes. You read each email and tap approve, edit or skip. It costs $49/month on Starter, whatever the size of your crew.
+Morning Telos gives you a small AI team for that pile. Irene writes to customers after a job to ask how it went and invite a review. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to the people who found you through those reviews and follows up their quotes. It costs $49/month on Starter, whatever the size of your crew.
 
 It's a different kind of tool, so be clear on the gaps. There are no texts, website widgets or listing checks. When it drafts an answer to a review, you post it yourself. Plenty of owners would use NiceJob for the reviews and Morning Telos for the inbox.
 
@@ -158,7 +158,7 @@ It's a different kind of tool, so be clear on the gaps. There are no texts, webs
 - **Pick NiceJob if:** referrals and repeat bookings are how you grow.
 - **Pick Birdeye if:** you answer for six or more locations and need them to look and sound alike.
 - **Pick Birdeye if:** you work in healthcare or dental and need careful replies and call handling.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, for the emails around each job.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, for the emails around each job.
 
 Cleaning companies can compare more tools in the [best review management for a cleaning business](/blog/best-review-management-for-cleaning-business/).
 
@@ -170,4 +170,4 @@ NiceJob fits the business with one name on the van. It's quick to start, easy to
 
 If you're still between the two, take the NiceJob trial first. Two weeks of real requests will show you what you're missing, if anything.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for the inbox side.
+For an owner who needs help more than features, Morning Telos is the strongest pick.

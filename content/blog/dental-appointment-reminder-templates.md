@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Your AI team at Morning Telos"
   title: "Fewer empty chairs for dental practices"
-  text: "Cleo sends reminder emails and offers new times when patients need to move. Cyrus reminds patients when a checkup is due. You approve everything first."
+  text: "Cleo sends reminder emails and offers new times when patients need to move. Cyrus reminds patients when a checkup is due."
   points:
     - "Reminder emails before each visit"
     - "New times offered from your calendar"
@@ -22,7 +22,7 @@ offer:
     - "Recall emails for overdue patients"
   cta: "Start your free trial"
   side_title: "Want fewer empty chairs?"
-  side_text: "Cleo and Cyrus handle reminders and recalls, with your OK."
+  side_text: "Cleo and Cyrus handle reminders and recalls."
 promo: "If your front desk can't keep up with confirmations, [Cleo](/ai-employees/ai-scheduling-assistant/) and [Irene](/ai-employees/ai-customer-support/) from Morning Telos handle the reminder emails and patient questions while your team is busy."
 templates:
   new-patient:

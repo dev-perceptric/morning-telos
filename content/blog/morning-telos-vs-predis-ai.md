@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Predis.ai have a free plan?"
     a: "Not at the moment. Predis.ai has a 3-day trial that takes your card and charges it once the third day ends, so gather links to your bestsellers before you begin. Morning Telos has a 14-day trial with no card. That's long enough to go through two weekly batches of posts and a real run of customer emails."
   - q: "Which is best for small businesses that need more than video ads?"
-    a: "Morning Telos would be our choice. An ad can bring a shopper to your store, and an AI team that does the work for your business, with your OK before anything goes out, helps look after them once they arrive. If you already have the emails and planning covered and need fresh footage every week, choose Predis.ai."
+    a: "Morning Telos would be our choice. An ad can bring a shopper to your store, and a whole AI team for one flat monthly price, helps look after them once they arrive. If you already have the emails and planning covered and need fresh footage every week, choose Predis.ai."
 offer:
   kicker: "Morning Telos"
   title: "You sell the tea. We'll help with the rest"
-  text: "Leo plans the posts, Cyrus writes to past customers and Irene drafts answers about shipping and returns. You say yes to each."
+  text: "Leo plans the posts, Cyrus writes to past customers and Irene drafts answers about shipping and returns."
   points:
     - "A weekly plan built from your own photos"
     - "Campaign emails with a test sent to you first"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Predis.ai is the better tool if you're short on footage. Give it a product link, and it makes video ads, carousels and images. Core is [$32/month](https://predis.ai/pricing/), and auto posting starts on Rise at $79/month. Morning Telos is the better tool if you're short on hours. At $49/month, its AI team plans and writes your posts around your own photos, emails past customers and drafts replies to order questions, all for your approval.
+> **Short answer:** Predis.ai is the better tool if you're short on footage. Give it a product link, and it makes video ads, carousels and images. Core is [$32/month](https://predis.ai/pricing/), and auto posting starts on Rise at $79/month. Morning Telos is the better tool if you're short on hours. At $49/month, its AI team plans and writes your posts around your own photos, emails past customers and drafts replies to order questions.
 
 You sell something people love once they try it. Getting them to try it is the hard part, and the internet keeps telling you to make more videos.
 
@@ -36,7 +36,7 @@ You sell something people love once they try it. Getting them to try it is the h
 
 We'll weigh them up for a two-person tea company with an online shop and Mother's Day on the way. You'll see what each tool does with a single tin of tea, and how to write a brief that gets better ads from any AI. 🫖
 
-**Predis.ai is an AI ad maker that turns product links, prompts and photos into videos, images and carousels for social media, while Morning Telos is an AI team that plans and writes social posts from your own photos and also handles email campaigns, customer support and leads with your approval.**
+**Predis.ai is an AI ad maker that turns product links, prompts and photos into videos, images and carousels for social media, while Morning Telos is an AI team that plans and writes social posts from your own photos and also handles email campaigns, customer support and leads.**
 
 ## Morning Telos vs Predis.ai at a Glance
 
@@ -133,7 +133,7 @@ With Morning Telos, credits go toward everything the team writes, plans and look
 
 ## Using the Two Together
 
-Some shops will want both, and they fit together without much fuss. Make the videos in Predis.ai on Core, where you don't need auto posting. Download them, then share them with Leo in chat with a line about each. He writes the captions, spaces the clips out between your everyday photos and schedules them after you approve.
+Some shops will want both, and they fit together without much fuss. Make the videos in Predis.ai on Core, where you don't need auto posting. Download them, then share them with Leo in chat with a line about each. He writes the captions, spaces the clips out between your everyday photos and schedules them.
 
 That comes to $81 a month, close to the price of Rise by itself, and it includes the email and support help. If your ads are your main engine and you're testing a dozen versions a week, though, Rise on its own is the tidier setup.
 
@@ -156,4 +156,4 @@ Predis.ai hands a small shop something that used to take a studio and a budget. 
 
 Pictures bring people in, and what keeps them is the note that arrives on time and the quick answer about shipping.
 
-That's the side [Morning Telos](/) helps with, as an AI team that does the work for your business, with your OK before anything goes out. This week, try sorting those last ten orders into piles. It takes one cup of tea, and you'll know which tool to try first.
+That's the side [Morning Telos](/) helps with, as an AI team that gets through the office work before it eats your evening. This week, try sorting those last ten orders into piles. It takes one cup of tea, and you'll know which tool to try first.

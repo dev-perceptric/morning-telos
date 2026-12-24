@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Ahrefs?"
     a: "Start with Ahrefs Free on your own site, because it may already answer your questions. If you need competitor data for one project, take a single month of Starter or Lite, export what you need and cancel. If you'll use it all year, annual billing saves $258 on Lite and $498 on Standard."
   - q: "What is a good option for small businesses that need more than SEO data?"
-    a: "Morning Telos is a strong option. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus finds keywords, builds a content plan and checks AI answers daily, while his teammates handle email, leads and social posts. If deep backlink research is the one thing you need, stay with Ahrefs."
+    a: "Morning Telos is a strong option. It's an AI team that handles sales, support, scheduling and marketing. Theseus finds keywords, builds a content plan and checks AI answers daily, while his teammates handle email, leads and social posts. If deep backlink research is the one thing you need, stay with Ahrefs."
 offer:
   kicker: "Morning Telos"
   title: "Get the plan, along with the people to act on it"
-  text: "Theseus turns keyword data into a short list of what to write next, in plain English. Seven more AI employees handle email, leads, support and social, and nothing goes out without your OK."
+  text: "Theseus turns keyword data into a short list of what to write next, in plain English. Seven more AI employees handle email, leads, support and social."
   points:
     - "Keywords and a content plan"
     - "Daily checks of AI answers"
@@ -184,4 +184,4 @@ Begin with Ahrefs Free. It costs nothing, and it'll tell you within a week or tw
 
 If you want to look at competitors, Starter covers light use at $29/month. Lite is the better buy once SEO is on your calendar every week, and Standard pays off when credits start slowing you down.
 
-And if the real gap is finding time to act on the data, Morning Telos may suit you more. It's an AI team that does the work for your business, with your OK before anything goes out, and the 14-day trial doesn't need a card.
+And if the real gap is finding time to act on the data, Morning Telos may suit you more. It's an AI team that helps you start each day ahead, and the 14-day trial doesn't need a card.

@@ -16,7 +16,7 @@ faqs:
   - q: "What happens when Peec AI agent credits run out?"
     a: "The Peec Agent stops for the month, apart from three messages a day for each person. You won't be charged extra by surprise, because more credits only come if the account owner buys them. Your prompt tracking carries on as normal, since it has its own separate allowance. Unused agent credits don't roll over."
   - q: "What is a lower-cost option than Peec AI for a small business?"
-    a: "Morning Telos starts at $49/month and does more than tracking. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus checks 15 AI questions a day and builds a content plan, while teammates help with email and leads. If you need 50 prompts and rich charts, Peec AI is the better value."
+    a: "Morning Telos starts at $49/month and does more than tracking. It's an AI team that picks up the jobs you keep saving for tonight. Theseus checks 15 AI questions a day and builds a content plan, while teammates help with email and leads. If you need 50 prompts and rich charts, Peec AI is the better value."
 offer:
   kicker: "Morning Telos"
   title: "Start with the 15 questions that matter most"

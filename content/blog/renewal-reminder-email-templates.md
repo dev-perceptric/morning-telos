@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Renewal reminders that turn up on time"
-  text: "Give your team the dates once. Midas drafts each reminder on schedule, and Archon can link the sheet or CRM where your end dates live. Every email waits for your approval."
+  text: "Give your team the dates once. Midas drafts each reminder on schedule, and Archon can link the sheet or CRM where your end dates live."
   points:
     - "Reminders planned weeks ahead"
     - "A personal note for bigger accounts"

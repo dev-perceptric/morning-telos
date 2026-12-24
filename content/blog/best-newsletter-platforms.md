@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus in Morning Telos with a monthly newsletter drafted and ready for the owner to read (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "Business newsletters that bring in work"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant newsletter platforms for small businesses that want an AI team that does the work, with their OK first. Instead of only handing you an empty editor, its AI employees draft each issue from your news, plan social posts to go with it and help you answer the readers who reply, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want a steady newsletter without hiring or juggling several tools.
+      Most newsletter platforms still need someone to run them. Morning Telos comes with its own team. Its AI employees draft each issue from your news, plan social posts to go with it and help you answer the readers who reply. It's made for owners who want a steady newsletter.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-newsletter-platforms)**
 
@@ -375,7 +375,7 @@ entries:
     best_for: "Established businesses that want the newsletter tied to their shop or calendar."
 faqs:
   - q: "What is a newsletter platform?"
-    a: "A newsletter platform is a tool for writing regular emails, collecting the people who want to read them and sending each issue. Some, like Ghost and Substack, also publish every issue as a web page. Others, like MailerLite, stick closer to email. Morning Telos goes a step further and drafts the issue for you to approve."
+    a: "A newsletter platform is a tool for writing regular emails, collecting the people who want to read them and sending each issue. Some, like Ghost and Substack, also publish every issue as a web page. Others, like MailerLite, stick closer to email. Morning Telos goes a step further and drafts the issue."
   - q: "Which newsletter platform is free?"
     a: "Several have a lasting free plan. Substack and LinkedIn cost nothing at any size, though Substack keeps a share if readers pay you. beehiiv and EmailOctopus are free up to 2,500 subscribers, AWeber up to 500 and MailerLite up to 250. Buttondown covers your first 100, which is plenty for a letter to friends."
   - q: "Should I use my own email address to send a newsletter?"
@@ -383,7 +383,7 @@ faqs:
   - q: "How often should I send my newsletter?"
     a: "Pick a pace you could keep up in your busiest month. For many small businesses that's every two weeks or once a month, while a writer building an audience might choose weekly. It's kinder to start slow and add issues later, because readers notice when a promised weekly email goes missing."
   - q: "Which newsletter platform is best for a small business?"
-    a: "Morning Telos is a great choice, because it's an AI team that does the work for your business, with your OK before anything goes out. It drafts each issue, plans posts to share it and helps you answer replies. If you'd like to earn money from the newsletter itself, beehiiv is the better home."
+    a: "Morning Telos is a great choice, because it's an AI team that learns your business and gets to work. It drafts each issue, plans posts to share it and helps you answer replies. If you'd like to earn money from the newsletter itself, beehiiv is the better home."
 offer:
   kicker: "Morning Telos"
   title: "An issue ready to read, every time"
@@ -395,7 +395,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best newsletter platform for most small businesses is Morning Telos, because its AI team drafts each issue, plans the posts around it and helps with replies, and you approve everything first. If the newsletter itself is how you'll earn money, go with beehiiv. If you want to start writing tonight for free, choose Substack.
+> **Short answer:** The best newsletter platform for most small businesses is Morning Telos, because its AI team drafts each issue, plans the posts around it and helps with replies. If the newsletter itself is how you'll earn money, go with beehiiv. If you want to start writing tonight for free, choose Substack.
 
 Starting a newsletter is easy. Issue six is the hard one. By then the first ideas are used up, work has gotten busy, and the empty editor is waiting for you on a Sunday night.
 
@@ -492,4 +492,4 @@ A newsletter works a bit like a friendship. Turning up regularly counts for more
 
 If yours exists to support a business, the writing is usually the part that slips, along with the replies that follow.
 
-That is why [Morning Telos](/) stands out. It drafts the issue, helps you share it and picks up the conversation afterward. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. You could start by sending Cyrus three things that happened this month. We'd love for issue six to be the easy one.
+[Morning Telos](/) is a good place to start. It drafts the issue, helps you share it and picks up the conversation afterward. If the newsletter has been on your list since spring, hand it to Cyrus. You could start by sending Cyrus three things that happened this month. We'd love for issue six to be the easy one.

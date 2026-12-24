@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Buffer?"
     a: "Disconnect channels you rarely use, since each one adds to the bill. Paying yearly gives you two months free. Registered nonprofits and charities get 50% off paid plans. If you only post now and then, plan your posts in batches of 10 per channel and you may be able to stay on the free plan for good."
   - q: "What is a good option for small businesses that need more than a scheduler?"
-    a: "Morning Telos is a good next step. It's an AI team that does the work for your business, with your OK before anything goes out. Leo plans the week and writes each caption, and other AI employees handle email and leads. If you like writing your own posts and only need to schedule them, Buffer does that well for much less."
+    a: "Morning Telos is a good next step. It's an AI team that gets through the office work before it eats your evening. Leo plans the week and writes each caption, and other AI employees handle email and leads. If you like writing your own posts and only need to schedule them, Buffer does that well for much less."
 offer:
   kicker: "Morning Telos"
-  title: "A week of posts, waiting for your yes"
-  text: "Leo comes up with the ideas, writes the captions and picks the times. You approve or skip each post, and on Monday he tells you what worked."
+  title: "A week of posts, waiting"
+  text: "Leo comes up with the ideas, writes the captions and picks the times. On Monday he tells you what worked."
   points:
     - "Instagram, Facebook, TikTok, LinkedIn and YouTube"
     - "Captions in your own voice"
@@ -145,7 +145,7 @@ For one to three channels, Buffer is very hard to beat on price. Things get clos
 
 Plenty of owners sign up for a scheduler, fill it for two weeks and then stop. That's very common. Setting a time for a post is quick, and thinking up the next ten takes much longer.
 
-If that sounds familiar, look at what [Leo](/ai-employees/ai-social-media-manager/) does in [Morning Telos](/). He plans a week of posts, writes the captions in your voice and suggests a time for each. You approve or skip them one by one. Then he sends a short report on Mondays about what people responded to. At $49/month it costs more than Buffer, and the price also covers seven other AI employees for jobs like email, lead replies and SEO planning.
+If that sounds familiar, look at what [Leo](/ai-employees/ai-social-media-manager/) does in [Morning Telos](/). He plans a week of posts, writes the captions in your voice and suggests a time for each. Then he sends a short report on Mondays about what people responded to. At $49/month it costs more than Buffer, and the price also covers seven other AI employees for jobs like email, lead replies and SEO planning.
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts ready for review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
@@ -161,4 +161,4 @@ Count your channels and you'll have your answer. Three or fewer, and Buffer Free
 
 Open the free plan this week and schedule five posts. You'll learn more from that than from any pricing table.
 
-And if coming up with those five posts is the hard bit, Leo would be glad to help. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+And if coming up with those five posts is the hard bit, Leo would be glad to help. Morning Telos is an AI team that picks up the jobs you keep saving for tonight.

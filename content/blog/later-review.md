@@ -16,11 +16,11 @@ faqs:
   - q: "What are good alternatives to Later?"
     a: "Buffer is a gentle, low-cost choice with a free plan for 3 channels, and it posts to Google Business Profile. Metricool leans toward numbers and reports. Planoly has a similar love of the Instagram grid. If you want someone to come up with the posts, look at Morning Telos. Our guide to [Later alternatives](/blog/later-alternatives/) compares many more."
   - q: "What should I use if I have photos but no time for captions?"
-    a: "Try Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. Leo turns your photos and news into a week of posts with captions, and you approve or skip each one. If you enjoy arranging your feed by hand and want to see the grid first, Later is the nicer fit."
+    a: "Try Morning Telos. It's an AI team for the work that piles up while you're with customers. Leo turns your photos and news into a week of posts with captions. If you enjoy arranging your feed by hand and want to see the grid first, Later is the nicer fit."
 offer:
   kicker: "Morning Telos"
   title: "Hand Leo the camera roll"
-  text: "Tell Leo what happened in your business this week. He plans the posts, writes the captions and lines them up for your OK."
+  text: "Tell Leo what happened in your business this week. He plans the posts, writes the captions and lines them up."
   points:
     - "A full week of posts to review at once"
     - "Captions that sound like you"
@@ -146,7 +146,7 @@ You may feel cramped if you're a plumber or a dentist who relies on Google, if y
 
 Some businesses outgrow Later. Others find that a pretty calendar with nothing in it doesn't help much. These are good places to go next, depending on what you're missing.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Leo](/ai-employees/ai-social-media-manager/) suggests what to post, writes it in your voice and schedules it once you approve. Plans start at $49/month after a 14-day free trial with no card. It suits owners who'd rather check a week of posts than create one. For fine-tuning a grid by eye, Later has the better tools.
+1. **[Morning Telos](/)**: An AI team that learns your business and gets to work. [Leo](/ai-employees/ai-social-media-manager/) suggests what to post, writes it in your voice and schedules it. Plans start at $49/month after a 14-day free trial with no card. It suits owners who'd rather check a week of posts than create one. For fine-tuning a grid by eye, Later has the better tools.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=later-review)**: A social calendar from the team behind Morning Telos. It posts to 14 networks, including X and Bluesky, and has a link in bio page on every plan. Solo is $15/month for 5 channels.
 3. **[Buffer](https://buffer.com/)**: Easy to learn, with a free plan for 3 channels and posting to Google Business Profile. Paid plans start at [$6/month per channel](https://buffer.com/pricing).
 4. **[Planoly](https://www.planoly.com/)**: Another grid-first planner, with plans from [$29/month](https://www.planoly.com/pricing) and a free plan with 10 posts a month.
@@ -163,6 +163,6 @@ If a bigger team is part of your plans, [Hootsuite vs Later](/blog/hootsuite-vs-
 
 Later makes a visual feed easier to plan, and the Link in Bio page gives your followers somewhere to go. If you run a small shop or studio and you're never short of photos, $25 a month is a fair price for both.
 
-Try it with one real week of posts before you decide. If you're still staring at empty captions on Sunday night, you may want a hand with the words too. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+Try it with one real week of posts before you decide. If you're still staring at empty captions on Sunday night, you may want a hand with the words too. Morning Telos is an AI team that works in the email, calendar and CRM you already use.
 
 Your photos deserve to be seen, so pick four good ones and start there.

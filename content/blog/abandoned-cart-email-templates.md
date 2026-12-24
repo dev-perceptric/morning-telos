@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Cart emails in your shop's own voice"
-  text: "Cyrus drafts the reminder, the follow-up and the last note. Irene drafts answers when shoppers write back with a question. You check each one before it's used."
+  text: "Cyrus drafts the reminder, the follow-up and the last note. Irene drafts answers when shoppers write back with a question."
   points:
     - "Drafts that answer real shopper questions"
     - "Replies to sizing and shipping emails"

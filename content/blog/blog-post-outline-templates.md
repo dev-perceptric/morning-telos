@@ -8,20 +8,20 @@ image_alt: "Statue of Theseus beside sample templates from this post"
 team: [theseus, leo]
 manual:
   title: "Planning every post yourself?"
-  text: "Picking topics, checking what people search for and outlining each post can take longer than writing it. Your AI team can research the keywords and plan the posts for your OK."
+  text: "Picking topics, checking what people search for and outlining each post can take longer than writing it. Your AI team can research the keywords and plan the posts."
   link_text: "See how Theseus works"
   link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
   title: "Blog posts, planned for you"
-  text: "Theseus finds what your customers search for and builds a content plan. Leo and Cyrus share each post once it's live. Nothing goes out until you approve it."
+  text: "Theseus finds what your customers search for and builds a content plan. Leo and Cyrus share each post once it's live."
   points:
     - "Topics based on real searches"
-    - "A content plan you approve"
+    - "Works in the apps you already use"
     - "Posts shared on social and by email"
-    - "Nothing published without your OK"
+    - "One price for the whole team"
   cta: "Start your free trial"
-promo: "Not sure what to write about next? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) builds a content plan from what people in your area search for, and every topic waits for your OK."
+promo: "Not sure what to write about next? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) builds a content plan from what people in your area search for."
 templates:
   howto:
     - title: "Step-by-step how-to"
@@ -620,9 +620,9 @@ Ready-made outlines for a few common trades, clinics and shops.
 
 ## Who Plans Blog Posts in Morning Telos
 
-In Morning Telos, the content plan belongs to [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist. He does keyword research, turns it into a list of post ideas and tracks your rankings. He also checks regularly how your business shows up in AI answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, which helps you see which questions are worth a post. His content plan waits for your OK before anyone writes a word.
+In Morning Telos, the content plan belongs to [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist. He does keyword research, turns it into a list of post ideas and tracks your rankings. He also checks regularly how your business shows up in AI answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, which helps you see which questions are worth a post.
 
-You or your writer then write each post from the outline. Once a post is live, [Leo](/ai-employees/ai-social-media-manager/) can share it on social and [Cyrus](/ai-employees/ai-email-marketing/) can send it to your list, both after your OK.
+You or your writer then write each post from the outline. Once a post is live, [Leo](/ai-employees/ai-social-media-manager/) can share it on social and [Cyrus](/ai-employees/ai-email-marketing/) can send it to your list.
 
 No writer on the team? You can take the topic to [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=blog-post-outline-templates), from the team behind Morning Telos, which writes the article in your brand's voice and can publish it for you. Read it over first and add an example from a real job, because that's the part only you know.
 

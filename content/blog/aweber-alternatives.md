@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page, with a quote follow-up from Midas open and a newsletter and social posts waiting for a yes (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Owners with a list and no time"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AWeber alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only sending the messages you finally sat down to write, its AI employees bring you a finished newsletter and drafted answers to customer questions, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want to stay in touch with past customers without hiring or juggling several tools.
+      Morning Telos tops this list of AWeber alternatives because it does the part that usually lands back on you. Its AI employees bring you a finished newsletter and drafted answers to customer questions. It's an easy choice for owners who want to stay in touch with past customers.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=aweber-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes the newsletter and the "we miss you" note
       - [Irene](/ai-employees/ai-customer-support/) drafts answers to customer questions
-      - One approvals page for everything waiting on you
+      - Runs regular jobs on the days you choose
       - Customers see your usual Gmail or Outlook address
       - One price, however many customers you have
 
@@ -474,7 +474,7 @@ entries:
     best_for: "WordPress site owners with a big list and a helpful web person."
 faqs:
   - q: "What is the best alternative to AWeber?"
-    a: "For a small business that struggles to find writing time, it's Morning Telos, since the emails arrive drafted and ready for your OK. For a like-for-like swap, MailerLite has a fresher editor and a lower price at most list sizes. If you'd miss the phone line, look at Constant Contact or Benchmark Email before the others."
+    a: "For a small business that struggles to find writing time, it's Morning Telos, since the emails arrive already written. For a like-for-like swap, MailerLite has a fresher editor and a lower price at most list sizes. If you'd miss the phone line, look at Constant Contact or Benchmark Email before the others."
   - q: "Which free plan is bigger than AWeber's?"
     a: "Several are. AWeber's free plan covers 500 subscribers and 3,000 emails a month. Sender and EmailOctopus both hold 2,500 people, and systeme.io holds 2,000 with no send limit. SendPulse matches AWeber's 500 subscribers and lets you send far more emails to them. All of them ask for something in return, usually their logo on your emails."
   - q: "Does AWeber charge for people who unsubscribed?"
@@ -482,11 +482,11 @@ faqs:
   - q: "Can I take my old AWeber messages with me?"
     a: "Yes. AWeber has a Backup Data feature that gathers all your lists and messages into one zip file, then emails you when it's ready. The words come with you, though the layouts won't open in another tool as they are. Think of it as a good moment to retire the messages that mention an old address or price."
   - q: "Is there an AWeber alternative that writes and sends the emails for me?"
-    a: "Morning Telos is the best match for that. You get an AI team that does the work for your business, with your OK before anything goes out, and that includes the newsletter, the win-back note and the replies to customers. If you only want a modern follow-up series written and automated, Claritia is a more focused choice."
+    a: "Morning Telos is the best match for that. You get a whole AI team for one flat monthly price, and that includes the newsletter, the win-back note and the replies to customers. If you only want a modern follow-up series written and automated, Claritia is a more focused choice."
 offer:
   kicker: "Morning Telos"
   title: "Say hello to your old customers again"
-  text: "Cyrus writes the email you've been meaning to send, and Irene drafts replies to the people who answer. You approve both."
+  text: "Cyrus writes the email you've been meaning to send, and Irene drafts replies to the people who answer."
   points:
     - "A newsletter drafted from your own news"
     - "Win-back notes for past customers"
@@ -494,7 +494,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AWeber alternative for busy small businesses is Morning Telos, because its AI team writes your newsletters and customer replies and waits for your approval before sending. MailerLite is the best simple swap, and Benchmark Email is a good pick if you want to keep a phone number to call.
+> **Short answer:** The best AWeber alternative for busy small businesses is Morning Telos, because its AI team writes your newsletters and customer replies. MailerLite is the best simple swap, and Benchmark Email is a good pick if you want to keep a phone number to call.
 
 There's a good chance you've had your AWeber account for longer than your current phone. It has been sending email for small businesses since 1998, and it still picks up when you call. So leaving can feel a bit like changing dentists. Nothing's terribly wrong. Maybe the screens feel old, or your bill has grown with your list. Maybe your welcome series still mentions a shop you closed in 2019.
 
@@ -601,4 +601,4 @@ AWeber earned its loyal customers by being there when they called. If that matte
 
 Often, though, a list goes quiet because nobody had time to write.
 
-That is why [Morning Telos](/) stands out. It writes the email, drafts the replies and leaves the final say with you. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with one note to the customers you miss. A few of them have probably been wondering how you are.
+That's where [Morning Telos](/) comes in. It writes the email and drafts the replies. If the newsletter has been on your list since spring, hand it to Cyrus. Start with one note to the customers you miss. A few of them have probably been wondering how you are.

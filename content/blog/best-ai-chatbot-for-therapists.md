@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo's page in Morning Telos with drafted posts waiting for review (example data)"
-    known_for: "An AI team that does the work"
+    known_for: "A week of posts, planned and written"
     best_for_short: "Filling your caseload gently"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI chatbots for therapists that want an AI team that does the work, with their OK first. It looks after the public face of your practice, which is often the part that slides when your week is full of sessions. Theseus finds what people nearby search for, like couples counseling or help with panic attacks. Leo turns those topics into calm, useful posts. Client messages, notes and records should stay in your EHR.
+      Of all the AI chatbots on this page, Morning Telos comes closest to hiring help. It looks after the public face of your practice, which is often the part that slides when your week is full of sessions. Theseus finds what people nearby search for, like couples counseling or help with panic attacks. Leo turns those topics into calm, useful posts. Client messages, notes and records should stay in your EHR.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-therapists)**
 
@@ -354,11 +354,11 @@ faqs:
   - q: "Is AI allowed in a therapy practice?"
     a: "Usually yes for office work, with care around privacy and consent. Rules on using AI in therapy itself are changing. Illinois, for example, bars AI from providing therapy or making treatment decisions, while allowing help with administrative tasks. Look at your own state's law and your licensing board's advice before you begin."
   - q: "What's a good first AI tool for a small therapy practice?"
-    a: "If you have open slots, Morning Telos is the best fit for most small practices. It's an AI team that does the work for your business, with your OK before anything goes out, from search topics to social posts. If notes are what keep you up late, begin with Upheal, since its free plan costs nothing."
+    a: "If you have open slots, Morning Telos is the best fit for most small practices. It's a whole AI team for one flat monthly price, from search topics to social posts. If notes are what keep you up late, begin with Upheal, since its free plan costs nothing."
 offer:
   kicker: "Morning Telos"
   title: "Help the right people find you"
-  text: "Theseus finds what people nearby search for, Leo drafts thoughtful posts, and Irene drafts answers to general questions about fees and openings. You approve every word before it's public."
+  text: "Theseus finds what people nearby search for, Leo drafts thoughtful posts, and Irene drafts answers to general questions about fees and openings."
   points:
     - "Post ideas for the topics you treat"
     - "Search terms from your own area"
@@ -366,7 +366,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI chatbot for growing a therapy practice is Morning Telos, because its AI employees find local search topics, draft your posts and answer general questions, with your OK each time. It stays on the public side, so client details belong in your EHR. For session notes, try Upheal or BastionGPT, and for intake at a group practice, look at Emitrr.
+> **Short answer:** The best AI chatbot for growing a therapy practice is Morning Telos, because its AI employees find local search topics, draft your posts and answer general questions. It stays on the public side, so client details belong in your EHR. For session notes, try Upheal or BastionGPT, and for intake at a group practice, look at Emitrr.
 
 It often takes someone weeks to work up the nerve to contact a therapist. When they finally do, it might be a two-line form at midnight that says, "Hi, do you have any openings?"
 
@@ -378,7 +378,7 @@ Let's take it one step at a time. 🌿
 
 ## What Is an AI Chatbot for Therapists?
 
-**An AI chatbot for therapists is an AI tool you or your website visitors can talk to, which helps with the work around therapy.** It might answer a question about insurance, draft a progress note or suggest a topic for your next post. In every case, you stay responsible for the care and the final wording.
+**An AI chatbot for therapists is an AI tool you or your website visitors can talk to, which helps with the work around therapy.** It might answer a question about insurance, draft a progress note or suggest a topic for your next post. In every case, you stay responsible for the care.
 
 This list leaves out apps that act as a therapist. Those are a different kind of product, with serious open questions about safety. We've picked tools that support a licensed professional and the people who run the office.
 
@@ -396,7 +396,7 @@ Most therapists didn't train for years to chase paperwork. Still, the unpaid hou
 - **Notes finished sooner:** A draft that's ready when the session ends means you can edit while the details are fresh.
 - **A kind reply for new people:** Practical questions get answered at midnight, so a nervous person isn't left wondering.
 - **Clearer boundaries:** When a tool handles routine questions, you can put the phone away after hours with less guilt.
-- **Gentle marketing you approve:** The best growth tools draft posts and topics for the public, and nothing is shared until you've read it.
+- **Gentle marketing done for you:** The best growth tools draft posts and topics for the public, and nothing is shared until you've read it.
 
 ## 11 Best AI Chatbots for Therapists in 2027!
 
@@ -464,4 +464,4 @@ AI won't do the part of your job that matters most, and it shouldn't try. It can
 
 Go slowly and put safety first. Pick one job, choose a tool with privacy terms that match it, and tell your clients what you're doing.
 
-That is why [Morning Telos](/) stands out for the public side of a practice. It keeps topics, posts and general answers moving, while client care stays private in your EHR. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Take good care of yourself too.
+That's why [Morning Telos](/) is such a good match for the public side of a practice. It keeps topics, posts and general answers moving, while client care stays private in your EHR. Give it one week of posts and see how it feels to have that done. Take good care of yourself too.

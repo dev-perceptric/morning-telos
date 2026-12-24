@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Posting between jobs?"
-  text: "Writing posts in the truck at the end of a long day is how most plumbing pages go quiet for months. Your AI team can plan and draft a week of posts from your job photos and wait for your OK."
+  text: "Writing posts in the truck at the end of a long day is how most plumbing pages go quiet for months. Your AI team can plan and draft a week of posts from your job photos."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Plumbing posts, planned and drafted for you"
-  text: "Leo plans a week of posts for your plumbing business, writes each one in your voice and schedules it to Facebook, Instagram and more. Nothing posts until you approve it."
+  text: "Leo plans a week of posts for your plumbing business, writes each one in your voice and schedules it to Facebook, Instagram and more."
   points:
     - "A week of posts planned at once"
     - "Seasonal posts before the rush"
     - "Scheduled to the networks you use"
-    - "Nothing posts without your OK"
+    - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "Too busy on jobs to post? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) plans your plumbing posts for the week, writes them in your voice and waits for your OK before anything goes out."
+promo: "Too busy on jobs to post? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) plans your plumbing posts for the week and writes them in your voice."
 templates:
   emergency:
     - title: "We answer at night"
@@ -267,7 +267,7 @@ faqs:
   - q: "Can I post photos of a customer's home?"
     a: "Ask first, and get the OK in writing if you can. Leave out house numbers, street signs and anything personal. Close-ups of pipes and fixtures are usually safe and still show off your work."
   - q: "Can AI write social media posts for my plumbing business?"
-    a: "Yes. Morning Telos has an AI social media manager named Leo who plans and writes a week of posts from what he knows about your business. Each post waits for your OK before it's scheduled."
+    a: "Yes. Morning Telos has an AI social media manager named Leo who plans and writes a week of posts from what he knows about your business."
 ---
 > **Short answer:** The best social media posts for plumbers are short, local and useful: a tip, a before and after photo, a review or a reminder about emergency service. For example: "A cold snap is coming to [City]. Disconnect your garden hoses and let a faucet drip tonight. Pipe trouble? Call [Business] at [Phone]."
 
@@ -342,7 +342,7 @@ Show the people who will knock on the door. Use offers once or twice a month at 
 
 ## Who Drafts These Posts in Morning Telos
 
-In Morning Telos, social posts are the job of [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans a week of posts at a time, writes each one from what he knows about your plumbing business, and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. Each post waits for your OK, and he reports which posts do best.
+In Morning Telos, social posts are the job of [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans a week of posts at a time, writes each one from what he knows about your plumbing business, and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. He also reports which posts do best.
 
 Morning Telos doesn't post to Google Business Profile, so you'd add those posts yourself. Theseus, the AI SEO specialist, does keyword research, which helps you use the words local homeowners search for, like "water heater repair in [City]."
 

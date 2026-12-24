@@ -8,20 +8,20 @@ image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo]
 manual:
   title: "Playing referee with your own calendar?"
-  text: "Checking for clashes, chasing deposits and moving people around takes patience you may not have at 6 PM. Cleo checks every request against your calendar and drafts an answer for you to approve."
+  text: "Checking for clashes, chasing deposits and moving people around takes patience you may not have at 6 PM. Cleo checks every request against your calendar and drafts an answer."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "Bookings that follow your rules"
-  text: "Tell Cleo how you like to book: your hours, the gap you need and who should come when. She offers times that fit, writes the invite and drafts the reminder, then waits for your OK."
+  text: "Tell Cleo how you like to book: your hours, the gap you need and who should come when. She offers times that fit, writes the invite and drafts the reminder."
   points:
     - "Checks your calendar before every offer"
     - "Works with Google Calendar and Calendly"
     - "Reminder emails ahead of each visit"
     - "A look at your week every Monday"
   cta: "Start your free trial"
-promo: "Rules are easier to keep when someone checks them for you. Before [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos offers a time, she looks at your calendar for clashes, and each invite waits until you approve it."
+promo: "Rules are easier to keep when someone checks them for you. Before [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos offers a time, she looks at your calendar for clashes."
 templates:
   full:
     - title: "Short booking policy (fits on a phone screen)"
@@ -289,7 +289,7 @@ faqs:
   - q: "How do I tell clients about my booking policy without sounding strict?"
     a: "Lead with what's free and easy, like moving a visit the day before. Then give the reason behind each limit, such as keeping the next client from waiting. Reading it aloud helps, because anything you'd be embarrassed to say in person probably needs softer words."
   - q: "Can AI manage bookings and still follow my rules?"
-    a: "Yes, for the calendar and email side. In Morning Telos, Cleo offers times that are open, never books over another meeting and drafts the invite and reminders. You approve them before they go out, so you can make an exception whenever you want to."
+    a: "Yes, for the calendar and email side. In Morning Telos, Cleo offers times that are open, never books over another meeting and drafts the invite and reminders."
 ---
 
 > **Short answer:** A booking policy tells people how to reserve a time, what they pay up front, what happens if they're late and how to change it. A short one might read: "Book at least 4 hours ahead. A $20 deposit saves your spot and comes off your bill. After 15 minutes we may need to rebook you. Move your booking free until 24 hours before."

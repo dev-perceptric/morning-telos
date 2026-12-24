@@ -16,19 +16,19 @@ faqs:
   - q: "Does Sintra AI or Lindy have a free plan?"
     a: "Lindy has a Free plan with $50 in credits that last 7 days, and you don't need a card to start. Sintra AI has no free plan or free trial, but it gives a full refund if you ask within 14 days of your first web purchase. After a paid Sintra plan ends, you keep a Free plan with 20 credits a month."
   - q: "Which is best for small businesses that need more than content and inbox help?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, across lead replies, quote follow-ups, support, bookings, social posts and app automations. If you need an AI to answer your business phone, Lindy is the better choice for that one job."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that learns your business and gets to work, across lead replies, quote follow-ups, support, bookings, social posts and app automations. If you need an AI to answer your business phone, Lindy is the better choice for that one job."
 offer:
   kicker: "Morning Telos"
   title: "One AI team for leads, support and posts"
-  text: "Morning Telos gives you 8 AI employees who answer leads, reply to customers and plan your social posts from your own apps. Nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees who answer leads, reply to customers and plan your social posts from your own apps."
   points:
     - "8 AI employees, one monthly price"
     - "Works in your inbox, CRM and help desk"
-    - "You approve before anything sends"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Sintra AI if you want a team of 12 AI helpers that make social posts, images, short video ads and blog content. Pick Lindy if you want one AI assistant that runs your inbox, takes meeting notes and can make and answer phone calls. For small businesses that want leads, support and posts handled with their OK first, Morning Telos is a strong third option.
+> **Short answer:** Pick Sintra AI if you want a team of 12 AI helpers that make social posts, images, short video ads and blog content. Pick Lindy if you want one AI assistant that runs your inbox, takes meeting notes and can make and answer phone calls. For small businesses that want leads, support and posts handled, Morning Telos is a strong third option.
 
 Sintra AI and Lindy both promise to take work off your plate. They come at it from opposite ends. One is a content studio with a team of named helpers. The other is an assistant that lives in your email, calendar and Slack.
 
@@ -144,9 +144,9 @@ Top-ups cost $10 per 1,000 credits and never expire. Anyone who uses Lindy count
 - **Pick Sintra AI if:** you're a solo owner, coach, agent or consultant who wants social posts, images, video ads and blog content made for you, or you run a few businesses and want a workspace for each.
 - **Pick Lindy if:** your day disappears into email and meetings, your team works in Slack, or you want an AI that can make and answer phone calls.
 - **Pick Lindy if:** you need a SOC 2 report or a HIPAA agreement for your clients.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, across sales, support and marketing.
+- **Pick Morning Telos if:** you want an AI team that shares the load, across sales, support and marketing.
 
-Morning Telos sits between the two. Like Sintra, it gives you a team with names and jobs. Like Lindy, it works in your inbox, calendar and CRM. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote from your Gmail or Outlook, and keeps HubSpot, Pipedrive or Salesforce up to date. [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts on eight social networks. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers and hands each task to the right teammate. Nothing goes out until you approve it.
+Morning Telos sits between the two. Like Sintra, it gives you a team with names and jobs. Like Lindy, it works in your inbox, calendar and CRM. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call and follows up every quote from your Gmail or Outlook, and keeps HubSpot, Pipedrive or Salesforce up to date. [Irene](/ai-employees/ai-customer-support/) answers customers in Gmail, Outlook, Zendesk or Help Scout. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules posts on eight social networks. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers and hands each task to the right teammate.
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 
@@ -158,6 +158,6 @@ Morning Telos has limits of its own. It doesn't answer phones or send texts, so 
 
 Sintra AI and Lindy solve different problems. Sintra is the stronger content tool, with 12 helpers, images and video ads for one workspace price. Lindy is the stronger assistant for email, meetings and phone calls, billed per user.
 
-The best AI tool for a small business should go further than either one alone. It should answer leads and customers in your own apps, keep your CRM current, plan your posts and wait for your OK before anything goes out.
+The best AI tool for a small business should go further than either one alone. It should answer leads and customers in your own apps, keep your CRM current and plan your posts.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try.

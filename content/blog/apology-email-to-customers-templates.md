@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "A calm first draft on a bad day"
-  text: "Irene brings upset customers straight to you and drafts a reply. Cyrus drafts the note to your whole list. Neither goes out until you've read it and said yes."
+  text: "Irene brings upset customers straight to you and drafts a reply. Cyrus drafts the note to your whole list."
   points:
     - "Upset emails flagged for you"
     - "Drafts that own the mistake"
@@ -654,7 +654,7 @@ faqs:
   - q: "Should I send an apology to every customer or only those affected?"
     a: "Write only to the people it touched, as closely as you can work out. A mass apology alarms customers who hadn't noticed anything. If you can't tell who was affected, or safety is involved, tell everyone."
   - q: "Can an AI write an apology email for me?"
-    a: "It can give you a calm first draft, which helps when you're upset. In Morning Telos, Irene drafts the reply and waits for your OK. Always check the facts yourself and add a detail only you would know, because people can tell when an apology is generic."
+    a: "It can give you a calm first draft, which helps when you're upset. In Morning Telos, Irene drafts the reply. Always check the facts yourself and add a detail only you would know, because people can tell when an apology is generic."
 ---
 > **Short answer:** A good apology email to a customer says what went wrong, says sorry without an excuse and explains what you've done to fix it. For example: "Hi Lena, we were due at 9 and didn't get to you until 11, and nobody called. I'm sorry. I've taken $40 off the bill, and from now on we ring before the slot starts."
 

@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, leo]
 manual:
   title: "One launch, eight places to post it?"
-  text: "The email is only the beginning, since the same news needs a social post, a reminder and an answer for people who write in. Tell your AI team about the service once and they'll draft the pieces for you to approve."
+  text: "The email is only the beginning, since the same news needs a social post, a reminder and an answer for people who write in. Tell your AI team about the service once and they'll draft the pieces."
   link_text: "See how Cyrus writes a launch email"
   link: "/ai-employees/ai-email-marketing/"
 offer:
@@ -21,7 +21,7 @@ offer:
     - "Quote requests answered by Midas"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
-promo: "In Morning Telos you can tell the team \"We're adding gutter cleaning in April\" and get two sets of drafts back. [Cyrus](/ai-employees/ai-email-marketing/) handles the emails and [Leo](/ai-employees/ai-social-media-manager/) handles the posts, and you approve both."
+promo: "In Morning Telos you can tell the team \"We're adding gutter cleaning in April\" and get two sets of drafts back. [Cyrus](/ai-employees/ai-email-marketing/) handles the emails and [Leo](/ai-employees/ai-social-media-manager/) handles the posts."
 templates:
   email:
     - title: "The main announcement"

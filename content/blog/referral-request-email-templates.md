@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Referral requests that sound like you"
-  text: "Cyrus drafts the ask, and Midas drafts the reply when a referred friend writes in. You approve both before they're sent."
+  text: "Cyrus drafts the ask, and Midas drafts the reply when a referred friend writes in."
   points:
     - "Requests tied to the job you just finished"
     - "Quick replies to referred leads"

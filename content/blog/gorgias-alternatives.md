@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a customer email waiting for the owner's OK (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Answers written from your own policies"
     best_for_short: "Owners who run the shop alone"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Gorgias alternatives for small shops that want an AI team that does the work, with their OK first. Instead of only sorting tickets into a queue, its AI employees write the reply to a sizing or shipping question from your own policies and plan the win-back email for last season's buyers, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want customers looked after without hiring or juggling several tools.
+      Plenty of Gorgias alternatives give you a better place to do the work. Morning Telos gives small shops a team to do it with. Its AI employees write the reply to a sizing or shipping question from your own policies and plan the win-back email for last season's buyers. It works best for owners who want customers looked after.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gorgias-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Irene](/ai-employees/ai-customer-support/) answers from your shipping and return policies
       - [Cyrus](/ai-employees/ai-email-marketing/) plans win-back and launch emails
-      - Nothing goes out until you approve it
+      - Works in the apps you already use
       - Refund requests and upset buyers come straight to you
       - One flat price for the whole workspace
 
@@ -496,7 +496,7 @@ entries:
     best_for: "Stores with many repeat tickets that want AI at cost and a phone line in the same tool."
 faqs:
   - q: "What is the best Gorgias alternative?"
-    a: "It depends on who answers your customers. If that's you, Morning Telos is the best choice, because Irene writes each reply from your shipping and return policies and waits for your OK. A small team that needs order history beside each chat should try Re:amaze, which charges per person."
+    a: "It depends on who answers your customers. If that's you, Morning Telos is the best choice, because Irene writes each reply from your shipping and return policies. A small team that needs order history beside each chat should try Re:amaze, which charges per person."
   - q: "Is there a free Gorgias alternative for Shopify?"
     a: "Yes. Shopify Inbox is free on any Shopify store and comes with an AI agent that knows your catalog. Tidio gives you 50 human conversations a month at no cost, and Help Scout lets five people help up to 25 contacts a month free. Those limits suit a store that gets a few questions a day."
   - q: "Why do stores look beyond Gorgias?"
@@ -504,11 +504,11 @@ faqs:
   - q: "Which Gorgias alternative works with Amazon and eBay?"
     a: "eDesk is the closest fit. It pulls messages from Amazon, eBay, Walmart, TikTok Shop and Shopify into one queue with the order attached, and its timers track the reply deadlines marketplaces set. Plans start at $45 per seat a month for one store or marketplace, and AI outcomes cost $0.99 each."
   - q: "Which Gorgias alternative is best for stores that need more than ticket replies?"
-    a: "Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene answers customers, Cyrus plans win-back emails, Leo drafts social posts and Theseus helps shoppers find you in search. If you need refunds issued inside a high-volume help desk, look at Richpanel."
+    a: "Morning Telos. It gives you a whole AI team for one flat monthly price. Irene answers customers, Cyrus plans win-back emails, Leo drafts social posts and Theseus helps shoppers find you in search. If you need refunds issued inside a high-volume help desk, look at Richpanel."
 offer:
   kicker: "Morning Telos"
   title: "Customer emails answered while you pack orders"
-  text: "Irene writes replies from your own shipping, sizing and return policies in Gmail, Outlook, Zendesk or Help Scout. You read each one and approve it before it sends."
+  text: "Irene writes replies from your own shipping, sizing and return policies in Gmail, Outlook, Zendesk or Help Scout."
   points:
     - "Answers built from your store policies"
     - "Refund requests go to you"
@@ -516,7 +516,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Gorgias alternative for most small shops is Morning Telos, because Irene writes each customer reply from your own store policies and you approve it before it sends. If your team needs order history beside every chat, Re:amaze is a good pick. If you sell on Amazon or eBay too, look at eDesk.
+> **Short answer:** The best Gorgias alternative for most small shops is Morning Telos, because Irene writes each customer reply from your own store policies. If your team needs order history beside every chat, Re:amaze is a good pick. If you sell on Amazon or eBay too, look at eDesk.
 
 You packed forty orders today, and the inbox still has a dozen people asking where theirs is. Gorgias handles that well for many Shopify brands. Its plans count tickets, though, so one great sale can also mean a bigger support bill.
 
@@ -546,7 +546,7 @@ Gorgias is a great match for Shopify brands with steady ticket volume and people
 - **A bill that ignores ticket spikes:** Per-person and flat plans stay the same in a week when everyone asks about delivery dates.
 - **Room for other sales channels:** Marketplace sellers can bring Amazon, eBay and Walmart messages into the same queue.
 - **Fewer tickets to begin with:** A self-service portal or an Order Bot can answer tracking questions before they reach you.
-- **Replies written for you:** Morning Telos drafts each answer from your own policies and holds it until you say yes.
+- **Replies written for you:** Morning Telos drafts each answer from your own policies.
 
 ## 16 Best Gorgias Alternatives in 2027!
 
@@ -628,4 +628,4 @@ The right Gorgias alternative matches how your store sells. A marketplace seller
 
 Whichever you try, hold it to a high bar. It should answer from your real policies and let you check the wording while trust builds.
 
-That is why [Morning Telos](/) stands out. It answers customer email and plans your next campaign in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick one real question from today's inbox and see how Irene answers it. Happy selling.
+[Morning Telos](/) is the one to try first. It answers customer email and plans your next campaign in one place. For an owner who is also the help desk, it's the best pick here. Pick one real question from today's inbox and see how Irene answers it. Happy selling.

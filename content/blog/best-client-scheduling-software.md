@@ -17,7 +17,7 @@ entries:
     best_for_short: "Consultants and coaches"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant client scheduling tools for small businesses that want an AI team that does the work, with their OK first. Instead of only holding a time slot, its AI employees look after the client on both sides of it. Cleo finds the hour and drafts the reminder, then writes a follow-up from your notes once the session ends. Cyrus can prepare the check-in email for people you haven't seen in a while. You read everything before it leaves.
+      Plenty of client scheduling tools give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Where many tools stop at holding a time slot, its AI employees look after the client on both sides of it. Cleo finds the hour and drafts the reminder, then writes a follow-up from your notes once the session ends. Cyrus can prepare the check-in email for people you haven't seen in a while. You read everything before it leaves.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-client-scheduling-software)**
 
@@ -27,7 +27,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes check-ins for past clients
       - Works with Google Calendar and Calendly
       - Can put follow-up tasks into Asana or Trello
-      - Nothing reaches a client without your approval
+      - Runs regular jobs on the days you choose
 
       **Cons**
 
@@ -478,7 +478,7 @@ faqs:
   - q: "Which scheduling software should therapists use?"
     a: "Start with one that signs a HIPAA business associate agreement, since even an appointment can count as private health information. SimplePractice lists one, and Acuity offers one on Premium. Ask any other vendor for theirs in writing before you add a client's name, and check with your licensing board if you're unsure."
   - q: "Which client scheduling software is best for a small business?"
-    a: "Morning Telos is a great fit for consultants, coaches and agencies. It's an AI team that does the work for your business, with your OK before anything goes out, so the booking, the reminder and the follow-up are all prepared for you. If you mainly sell session packs that clients book by themselves, Acuity Scheduling is the narrower pick."
+    a: "Morning Telos is a great fit for consultants, coaches and agencies. It's a whole AI team for one flat monthly price, so the booking, the reminder and the follow-up are all prepared for you. If you mainly sell session packs that clients book by themselves, Acuity Scheduling is the narrower pick."
 offer:
   kicker: "Morning Telos"
   title: "Give every client session a good follow-up"
@@ -490,7 +490,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best client scheduling software for most consultants, coaches and small agencies is Morning Telos, because its AI team books the session, drafts the reminder and writes the follow-up for you to approve. If you sell packs of sessions that clients book on their own, Acuity Scheduling is a good pick.
+> **Short answer:** The best client scheduling software for most consultants, coaches and small agencies is Morning Telos, because its AI team books the session, drafts the reminder and writes the follow-up. If you sell packs of sessions that clients book on their own, Acuity Scheduling is a good pick.
 
 Working with clients is mostly a string of small promises. You'll send the notes by Tuesday, and you'll remember they have three sessions left. Each promise takes a minute to keep, but with 20 clients those minutes turn into a second job.
 
@@ -520,7 +520,7 @@ When everything about a client lives in your head and your inbox, it's easy to f
 - **One place to look:** Sessions, forms and payments share a page, so you can prepare in two minutes.
 - **A smoother first week:** New clients get the form and the details right after they book, while they're still excited.
 - **Less chasing:** Paying at booking saves you from sending a polite reminder about an unpaid invoice.
-- **Care between sessions:** An AI team can draft the recap or a check-in, so clients feel looked after even in a busy month. You approve it before it goes.
+- **Care between sessions:** An AI team can draft the recap or a check-in, so clients feel looked after even in a busy month.
 
 ## 15 Best Client Scheduling Software in 2027!
 
@@ -544,7 +544,7 @@ A booking is a small moment of trust. What you do in the next few days decides w
 4. **Within a day after: the recap.** Thank them, list what you agreed on and offer the next time. Cleo can draft this from your notes, which helps on days with back-to-back sessions.
 5. **A month later: the check-in.** If they haven't booked again, a kind note often brings them back.
 
-If you want that rhythm to run as a longer email series, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-client-scheduling-software), from the team behind Morning Telos, can start one when somebody books a call. It drafts the emails, and you approve them before they go live. The Growth plan is [$39/month billed yearly](https://tryclaritia.com/pricing), and it comes with a 30-day trial.
+If you want that rhythm to run as a longer email series, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-client-scheduling-software), from the team behind Morning Telos, can start one when somebody books a call. It drafts the emails for you. The Growth plan is [$39/month billed yearly](https://tryclaritia.com/pricing), and it comes with a 30-day trial.
 
 ## How to Choose Client Scheduling Software
 
@@ -578,4 +578,4 @@ Client scheduling software helps you keep your small promises without carrying t
 
 Pick for the way you work. A therapist needs a private record, and a photographer needs the contract close by. If you advise or coach, look for help with the emails around each session.
 
-That is why [Morning Telos](/) stands out. Cleo books the session and drafts the recap, while Cyrus writes to the people you haven't seen in a while. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Try it with your next new client, and let us know how it goes.
+That's where [Morning Telos](/) comes in. Cleo books the session and drafts the recap, while Cyrus writes to the people you haven't seen in a while. If booking one meeting takes six emails, let Cleo send them. Try it with your next new client, and let us know how it goes.

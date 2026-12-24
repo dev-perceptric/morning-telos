@@ -22,7 +22,7 @@ offer:
     - "Works with your CRM or his leads list"
   cta: "Start your free trial"
   side_title: "Want quotes that never go quiet?"
-  side_text: "Midas follows up on every one, with your OK."
+  side_text: "Midas follows up on every one."
 promo: "With Morning Telos, [Midas](/ai-employees/ai-sales-rep/) follows up on every open quote on time from your own inbox, so nobody has to keep a list."
 templates:
   same-day:

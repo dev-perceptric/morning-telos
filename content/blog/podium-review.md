@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best Podium alternatives?"
     a: "Morning Telos suits owners who want lead replies, quote follow-ups and review request emails written for them, with an OK step first. NiceJob is a lower-cost review tool with no contract. GatherUp suits owners who want reviews and feedback without phones. Birdeye suits brands with many locations. The [Podium vs Birdeye](/blog/podium-vs-birdeye/) guide compares those two in depth."
   - q: "What is the best option for small businesses that need more than lead texting?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns and posts. It doesn't text or answer calls, so if a texting inbox matters most, Podium fits better."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that takes real work off your plate, from lead replies and quote follow-ups to email campaigns and posts. It doesn't text or answer calls, so if a texting inbox matters most, Podium fits better."
 offer:
   kicker: "Morning Telos"
   title: "Lead replies and follow-ups, done by your AI team"
-  text: "Midas replies to new leads and follows up every quote from your inbox, and Irene answers customer emails. Nothing goes out without your OK."
+  text: "Midas replies to new leads and follows up every quote from your inbox, and Irene answers customer emails."
   points:
     - "Replies to leads from Gmail or Outlook"
     - "Quote follow-ups that never slip"
-    - "You approve before anything sends"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -159,7 +159,7 @@ Teams that mostly answer questions from existing customers may want a help desk,
 
 Podium covers a lot. Some owners want a lower monthly price or a shorter term. Others get most leads by email and want help with the follow-up itself: the quote nobody chased, the customer who never got asked for a review. These are the tools they often compare.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook. [Irene](/ai-employees/ai-customer-support/) answers customer emails from your own knowledge, and the team can write review request emails to recent customers. Starter is $49/month with a 14-day free trial and no card. It doesn't text, answer calls or take payments.
+1. **[Morning Telos](/)**: An AI team that works in the email, calendar and CRM you already use. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook. [Irene](/ai-employees/ai-customer-support/) answers customer emails from your own knowledge, and the team can write review request emails to recent customers. Starter is $49/month with a 14-day free trial and no card. It doesn't text, answer calls or take payments.
 2. **[NiceJob](https://get.nicejob.com/)**: A review tool that asks for reviews by text and email. Starter is [$95/month](https://get.nicejob.com/pricing) with no contract and a 14-day free trial.
 3. **[GatherUp](https://gatherup.com/)**: Reviews and customer feedback for one location or many, from [$99/month billed annually](https://gatherup.com/pricing/) for one location, with a 14-day free trial and no card.
 4. **[Birdeye](https://birdeye.com/)**: A reputation platform for brands with many locations, [priced per location](https://birdeye.com/pricing/) once you enter a business email. Read [Podium vs Birdeye](/blog/podium-vs-birdeye/) for a side-by-side look.
@@ -178,4 +178,4 @@ Podium is a strong choice for local businesses that run on calls and texts. The 
 
 Go in with the full cost in mind. Core is $399/month, phone seats and fees cost extra, and the default term is 12 months that renews unless you give 30 days' notice.
 
-If your leads come by email and your gap is the follow-up, Morning Telos may fit better. It is an AI team that does the work for your business, with your OK before anything goes out.
+If your leads come by email and your gap is the follow-up, Morning Telos may fit better. It is an AI team that helps you start each day ahead.

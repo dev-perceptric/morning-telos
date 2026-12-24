@@ -16,11 +16,11 @@ faqs:
   - q: "Does Calendly or Acuity Scheduling have a free plan?"
     a: "Calendly has a free forever plan with one event type and one calendar connection. It also gives a 14-day trial of paid features, then moves you to Free. Acuity has no free plan. It offers a 7-day free trial with no credit card, and after that you pick Starter, Standard or Premium."
   - q: "Which is best for small businesses that need more than a booking link?"
-    a: "Morning Telos is the best fit for most. It gives you an AI team that does the work for your business, with your OK before anything goes out. Cleo books meetings and Midas answers new leads, and it works with your Calendly account. If you mainly need client intake forms, packages and a HIPAA BAA, Acuity is the better choice."
+    a: "Morning Telos is the best fit for most. It gives you an AI team that works in the email, calendar and CRM you already use. Cleo books meetings and Midas answers new leads, and it works with your Calendly account. If you mainly need client intake forms, packages and a HIPAA BAA, Acuity is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "Meetings booked from the first email"
-  text: "Midas answers new leads, and Cleo finds an open time in Google Calendar or Calendly, books it and sends the invite. Nothing goes out without your OK."
+  text: "Midas answers new leads, and Cleo finds an open time in Google Calendar or Calendly, books it and sends the invite."
   points:
     - "Works with your Calendly account"
     - "Never books over another meeting"
@@ -157,7 +157,7 @@ Calendly and Acuity both wait for the client to click the link. Before that, som
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
-Morning Telos gives a small business a team of 8 AI employees. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), finds open times in Google Calendar or Calendly, puts the meeting on the calendar and emails the invite and reminders from your Gmail or Outlook. She never books over another meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers new leads, books the call and follows up every quote. The Meetings page shows your booking links and upcoming visits in one place. Nothing goes out until you approve it.
+Morning Telos gives a small business a team of 8 AI employees. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), finds open times in Google Calendar or Calendly, puts the meeting on the calendar and emails the invite and reminders from your Gmail or Outlook. She never books over another meeting. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers new leads, books the call and follows up every quote. The Meetings page shows your booking links and upcoming visits in one place.
 
 Because it connects to Calendly, you don't have to give up your booking link to use it. Its limits are real, though. Morning Telos doesn't take payments or deposits, and it doesn't send text reminders or answer the phone. A business that sells packages or needs a HIPAA BAA still needs a tool like Acuity for the booking page.
 
@@ -165,7 +165,7 @@ Because it connects to Calendly, you don't have to give up your booking link to 
 
 - **Pick Calendly if:** you book sales calls, demos or consults, you want a free plan to start, or your team needs routing and round-robin booking.
 - **Pick Acuity Scheduling if:** you run a wellness, beauty, fitness or coaching business, you sell packages or memberships, or you need a HIPAA BAA.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from the first reply to the booked meeting.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, from the first reply to the booked meeting.
 
 Still not sold on either? The list of [Calendly alternatives](/blog/calendly-alternatives/) covers more tools for meetings and client calls. If Acuity is the one you're leaving, the roundup of [Acuity Scheduling alternatives](/blog/acuity-scheduling-alternatives/) covers salon apps, flat-price tools and free plans.
 
@@ -175,6 +175,6 @@ Still not sold on either? The list of [Calendly alternatives](/blog/calendly-alt
 
 Calendly is the better meeting scheduler, with a free plan, routing and team booking. Acuity is the better appointment tool for service businesses, with intake forms, packages, memberships and HIPAA support.
 
-A booking page is only half the job, though. The best setup also replies to the first message, suggests times that are truly free and nudges anyone who went quiet. It should ask for your OK before it sends a thing.
+A booking page is only half the job, though. The best setup also replies to the first message, suggests times that are truly free and nudges anyone who went quiet.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If what you need is the work done, take a look at Morning Telos. Its eight AI employees cover sales, support, scheduling and marketing.

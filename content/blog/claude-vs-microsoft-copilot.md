@@ -16,11 +16,11 @@ faqs:
   - q: "How much do Claude and Copilot cost for a small team?"
     a: "Claude Team is $20 a month for each seat billed annually, or $25 billed monthly, from two people. Copilot Business has a regular price of $21 a month per person, paid yearly, and it sits on top of a Microsoft 365 business plan. For five people that's about $100 against $105 a month, before the cost of Office."
   - q: "Is there an AI that answers customers without me asking each time?"
-    a: "Morning Telos does that. It's an AI team that does the work for your business, with your OK before anything goes out, so new leads and support emails get a drafted answer whether you open the app or not. For thinking through a contract or fixing a spreadsheet, Claude or Copilot will serve you better."
+    a: "Morning Telos does that. It's an AI team that learns your business and gets to work, so new leads and support emails get a drafted answer whether you open the app or not. For thinking through a contract or fixing a spreadsheet, Claude or Copilot will serve you better."
 offer:
   kicker: "Morning Telos"
   title: "Some work shouldn't need a prompt"
-  text: "New leads, support emails and bookings turn up on their own schedule. Your AI team drafts the answer as they arrive and waits for your OK."
+  text: "New leads, support emails and bookings turn up on their own schedule. Your AI team drafts the answer as they arrive."
   points:
     - "Works with Gmail and Outlook"
     - "Learns your prices and policies"
@@ -144,7 +144,7 @@ Both assistants are at their best with you in the chair. You ask, they help, and
 
 ![Morning Telos Routines page with Alexander's morning briefing and quote follow-ups (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-Morning Telos is made for those moments. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reads your connected apps and sends a briefing each morning on what changed and who's waiting. Irene drafts answers to customer questions, Midas follows up on quotes, and five more teammates cover bookings, email campaigns, social posts, search and app links. It works with Gmail and Outlook, and you approve each message before it goes.
+Morning Telos is made for those moments. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reads your connected apps and sends a briefing each morning on what changed and who's waiting. Irene drafts answers to customer questions, Midas follows up on quotes, and five more teammates cover bookings, email campaigns, social posts, search and app links. It works with Gmail and Outlook.
 
 One plan covers your whole business, at [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=claude-vs-microsoft-copilot) for Starter or $149/month for Pro, with AI credits included each month. It won't rewrite your contract or untangle a spreadsheet, so many owners would happily keep Claude or Copilot for desk work.
 
@@ -154,7 +154,7 @@ One plan covers your whole business, at [$49/month](https://chat.morningtelos.co
 - **Pick Claude Free if:** you only need help now and then, and you'd like to learn what you'd use it for.
 - **Pick Microsoft Copilot if:** your company runs on Outlook and Teams, and finding things eats your day.
 - **Pick Microsoft 365 Personal if:** it's only you, and you want the Office apps with some AI in the price.
-- **Pick Morning Telos if:** customers are the ones waiting. It's an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** customers are the ones waiting. It's an AI team for the work that piles up while you're with customers.
 
 If you're weighing up other assistants, [ChatGPT vs Claude](/blog/chatgpt-vs-claude/) and [ChatGPT vs Microsoft Copilot](/blog/chatgpt-vs-microsoft-copilot/) fill in the rest of the picture.
 
@@ -166,4 +166,4 @@ Claude and Microsoft Copilot have borrowed so much from each other that the old 
 
 If you're torn, spend this week noticing which of those you do more. Then take the free plan or the one-month trial and give it a real piece of work.
 
-And for the emails that arrive when you've gone home, Morning Telos is the strongest option, because it drafts the reply without being asked and leaves the last word to you. Have a good evening. You've earned a calm one.
+And for the emails that arrive when you've gone home, Morning Telos is the strongest option, because it drafts the reply without being asked. Have a good evening. You've earned a calm one.

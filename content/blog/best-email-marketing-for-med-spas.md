@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "Leo, the AI social media manager in Morning Telos, with posts waiting for approval (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Local topics and posts, planned for you"
     best_for_short: "VIP lists and social media"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for med spas that want an AI team that does the work, with their OK first. Instead of only scheduling a promotion, its AI employees plan the month's topics, write to the VIP list people joined on your website and turn each idea into Instagram captions, and nothing goes out until the owner approves it. That makes it a strong fit for spas that need fresh faces and have no one free to write between appointments.
+      Among email marketing tools, Morning Telos is the one that takes jobs off your list. Its AI employees plan the month's topics, write to the VIP list people joined on your website and turn each idea into Instagram captions. It suits spas that need fresh faces and have no one free to write between appointments.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-med-spas)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes to your public VIP list
       - [Leo](/ai-employees/ai-social-media-manager/) drafts captions on the same theme
       - Theseus finds topics people search for nearby
-      - Your medical director can read drafts before you approve
+      - Runs regular jobs on the days you choose
       - 14-day free trial, no card
 
       **Cons**
@@ -433,9 +433,9 @@ faqs:
   - q: "How often should a med spa send emails?"
     a: "Two emails a month is comfortable for most spas. Make one helpful, with a skincare tip or an answer to a common worry, and let the other mention an event or an offer. Rebooking invitations are separate, since they follow each person's own visit. If unsubscribes climb, try fewer discounts before you try fewer emails."
   - q: "What features should med spas look for?"
-    a: "Look for visit-based rebooking, membership filters and gift card links in your booking system, plus a clear answer about HIPAA. For new clients, look for help with topics, writing and social posts. Morning Telos is strong there, because Cyrus and Leo prepare the email and captions together and hold them until you've approved the wording."
+    a: "Look for visit-based rebooking, membership filters and gift card links in your booking system, plus a clear answer about HIPAA. For new clients, look for help with topics, writing and social posts. Morning Telos is strong there, because Cyrus and Leo prepare the email and captions together."
   - q: "Which email marketing tool is best for a med spa?"
-    a: "Morning Telos is the best fit for marketing to the public. Think of it as an AI team that does the work for your business, with your OK before anything goes out, so your VIP emails and posts keep going in a packed week. For inviting existing clients back based on their visits, use your booking platform. Boulevard is especially good at that."
+    a: "Morning Telos is the best fit for marketing to the public. Think of it as an AI team that learns your business and gets to work, so your VIP emails and posts keep going in a packed week. For inviting existing clients back based on their visits, use your booking platform. Boulevard is especially good at that."
 offer:
   kicker: "Morning Telos"
   title: "Keep your VIP list and your feed fresh"
@@ -447,7 +447,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** For reaching new people, the best email marketing tool for most med spas is Morning Telos, because its AI team writes your VIP emails and social captions and waits for your approval. For bringing current clients back at the right time, use a booking platform with campaigns inside, such as Boulevard or Mangomint.
+> **Short answer:** For reaching new people, the best email marketing tool for most med spas is Morning Telos, because its AI team writes your VIP emails and social captions. For bringing current clients back at the right time, use a booking platform with campaigns inside, such as Boulevard or Mangomint.
 
 A client leaves glowing after her first visit and says she'll book again soon. Four months later she's still meaning to, and a new spa across town has just offered her a deal. She wasn't unhappy. She only needed a friendly reminder and never got one.
 
@@ -475,7 +475,7 @@ Results fade on a schedule, and clients don't always notice until they see an ol
 - **More second visits:** An invitation that arrives when results usually soften feels thoughtful, and it's easy to say yes to.
 - **Members who stay:** People keep a membership when they remember the perks, so a short monthly note can protect that income.
 - **Calmer slow seasons:** Late summer and the weeks after the holidays are easier when you've planned something to say ahead of time.
-- **A brand voice that never goes silent:** With an AI team drafting, your public emails and posts keep coming, and you still approve each word.
+- **A brand voice that never goes silent:** With an AI team drafting, your public emails and posts keep coming.
 
 ## 14 Best Email Marketing Tools for Med Spas in 2027!
 
@@ -533,4 +533,4 @@ Clients rarely leave a med spa because they're unhappy. Life gets busy, and the 
 
 Let your booking platform look after current clients. Boulevard and Mangomint do that well, and GlossGenius is a kind choice for a solo injector's budget. For new clients, you need fresh ideas and careful wording each month.
 
-That is why [Morning Telos](/) stands out for the public side. Your spa gets an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's why [Morning Telos](/) is such a good match for the public side. Your spa gets an AI team that helps you start each day ahead. If posting and planning keep slipping, this is a kind place to start.

@@ -16,15 +16,15 @@ faqs:
   - q: "Is Publer good for agencies?"
     a: "It's a good match for small ones. Each client gets a separate workspace with its own accounts, and clients can preview and approve posts before they're published. Reports download as PDFs. Agencies that promise clients quick replies to private messages will want a tool with a full inbox next to it."
   - q: "What is a good Publer alternative for a busy owner?"
-    a: "Morning Telos is a strong choice when time is the problem. It's an AI team that does the work for your business, with your OK before anything goes out. Leo comes up with the week's posts, writes them and waits for your approval. If you mostly want to load hundreds of ready-made posts from a spreadsheet, stay with Publer."
+    a: "Morning Telos is a strong choice when time is the problem. It's an AI team that works in the email, calendar and CRM you already use. Leo comes up with the week's posts and writes them. If you mostly want to load hundreds of ready-made posts from a spreadsheet, stay with Publer."
 offer:
   kicker: "Morning Telos"
   title: "What if the posts were already written?"
-  text: "Leo looks at what your business has going on and drafts the week for you. You read it over coffee, change what you like and approve it. His seven teammates help with the inbox, leads and more."
+  text: "Leo looks at what your business has going on and drafts the week for you. His seven teammates help with the inbox, leads and more."
   points:
     - "Ideas and captions from Leo"
     - "Posts to 8 social networks"
-    - "Nothing goes live without you"
+    - "One price for the whole team"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---
@@ -153,7 +153,7 @@ You may outgrow it if you have a support team working through hundreds of messag
 
 Usually it's one of two things. Either the messages have become too much, or nobody has time to write. Here's where to look for each.
 
-1. **[Morning Telos](/)**: Best when writing is the hold-up. [Leo](/ai-employees/ai-social-media-manager/) plans and drafts your posts for Instagram, Facebook, LinkedIn, TikTok and more, and they wait for your approval. It's $49/month and includes seven other AI employees. It doesn't publish to Google Business Profile, and Publer's bulk upload is hard to beat if your posts are already written.
+1. **[Morning Telos](/)**: Best when writing is the hold-up. [Leo](/ai-employees/ai-social-media-manager/) plans and drafts your posts for Instagram, Facebook, LinkedIn, TikTok and more. It's $49/month and includes seven other AI employees. It doesn't publish to Google Business Profile, and Publer's bulk upload is hard to beat if your posts are already written.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=publer-review)**: A social platform from the team behind Morning Telos. It keeps comments in one inbox, so you don't have to open posts one at a time. It costs from [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=publer-review) after a 14-day trial with no card.
 3. **[Vista Social](https://vistasocial.com/)**: Suits a team that needs a shared inbox with messages and reviews. The Professional plan is [$99/month](https://vistasocial.com/pricing/), or $80/month when billed yearly.
 4. **[Buffer](https://buffer.com/)**: Has fewer buttons and a gentler first day. Paid plans start at [$6/month per channel](https://buffer.com/pricing), and the [Buffer review](/blog/buffer-review/) covers what you get.
@@ -170,4 +170,4 @@ Publer gives you a lot for a small bill. If you have the photos and the words, a
 
 Begin with the free plan this week, connect your two busiest accounts and queue up five posts. You'll know fairly soon whether it fits the way you work.
 
-And if those five posts are still blank by Friday, please don't be hard on yourself. Running a business fills the day. Morning Telos can write the drafts for you, and you'll still have the final say on each one.
+And if those five posts are still blank by Friday, please don't be hard on yourself. Running a business fills the day. Morning Telos can write the drafts for you.

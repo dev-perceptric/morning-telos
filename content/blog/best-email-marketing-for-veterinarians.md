@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Local topics and posts, planned for you"
     best_for_short: "Clinics with no time to write"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for veterinarians that want an AI team that does the work, with their OK first. Instead of only storing templates, its AI employees pick this month's topic, write the newsletter and draft answers when pet owners write back, and nothing goes out until the owner approves it. That makes it a strong fit for clinics where the newsletter keeps losing out to a full lobby.
+      Plenty of email marketing tools give you a better place to do the work. Morning Telos gives veterinarians a team to do it with. Its AI employees pick this month's topic, write the newsletter and draft answers when pet owners write back. It suits clinics where the newsletter keeps losing out to a full lobby.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-veterinarians)**
 
@@ -421,13 +421,13 @@ faqs:
   - q: "How often should a vet clinic send a newsletter?"
     a: "Once a month is a comfortable pace for most clinics. It keeps your name familiar, and it leaves you enough time to write something useful. Reminders and visit follow-ups are separate, because they go to one owner about one pet. If a month gets away from you, a short note with one tip still counts."
   - q: "What should a vet newsletter include?"
-    a: "Try one seasonal tip, one piece of clinic news and one happy pet photo, with a single button to book. Short works well, since most people read on a phone. Have a vet check any line about symptoms or medicine before it goes. Morning Telos can draft all of this each month and wait for your OK."
+    a: "Try one seasonal tip, one piece of clinic news and one happy pet photo, with a single button to book. Short works well, since most people read on a phone. Have a vet check any line about symptoms or medicine before it goes. Morning Telos can draft all of this each month."
   - q: "Which tool is best for clinics that need more than reminders?"
-    a: "Morning Telos is a strong pick. It gives you an AI team that does the work for your business, with your OK before anything goes out, so the newsletter, the social posts and the replies all move forward together. If you mostly want reminders tied to each pet's record, PetDesk is a good narrower choice."
+    a: "Morning Telos is a strong pick. It gives you an AI team that helps you start each day ahead, so the newsletter, the social posts and the replies all move forward together. If you mostly want reminders tied to each pet's record, PetDesk is a good narrower choice."
 offer:
   kicker: "Morning Telos"
   title: "A clinic newsletter that gets written every month"
-  text: "Cyrus drafts the newsletter, Leo shares it on social media and Irene prepares replies to pet owners. You read each one, and nothing goes out without your OK."
+  text: "Cyrus drafts the newsletter, Leo shares it on social media and Irene prepares replies to pet owners. You read each one."
   points:
     - "A topic and draft each month"
     - "A test email to you before anyone else"
@@ -435,7 +435,7 @@ offer:
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most independent vet clinics is Morning Telos, because its AI team writes the newsletter, drafts replies and waits for your OK. For vaccine and checkup reminders that come from each pet's record, PetDesk is a good pick.
+> **Short answer:** The best email marketing tool for most independent vet clinics is Morning Telos, because its AI team writes the newsletter and drafts replies. For vaccine and checkup reminders that come from each pet's record, PetDesk is a good pick.
 
 Somewhere in your practice software there's a cat named Biscuit who was due for a checkup last spring. His owner loves him dearly. She also has two kids and a new job, so your postcard went under a magnet on the fridge and stayed there.
 
@@ -554,4 +554,4 @@ A good email reaches an owner on an ordinary evening and gets a pet in the door 
 
 The monthly note is harder, because somebody has to write it.
 
-That is why [Morning Telos](/) stands out. You get an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Biscuit would love to see you soon.
+[Morning Telos](/) was made for that. You get a whole AI team for one flat monthly price. Give it one week of posts and see how it feels to have that done. Biscuit would love to see you soon.

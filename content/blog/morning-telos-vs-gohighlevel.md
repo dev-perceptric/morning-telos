@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside screenshots of GoHighLevel and Morning Te
 team: [alexander, midas]
 faqs:
   - q: "Is Morning Telos better than GoHighLevel?"
-    a: "For one business that mostly deals with customers by email, it often is, because the AI team writes the replies and posts and you approve them. GoHighLevel is better for marketing agencies, and for any business that needs texting, phone calls, landing pages or payments in the same account. The two overlap less than you'd expect."
+    a: "For one business that mostly deals with customers by email, it often is, because the AI team writes the replies and posts. GoHighLevel is better for marketing agencies, and for any business that needs texting, phone calls, landing pages or payments in the same account. The two overlap less than you'd expect."
   - q: "Which is cheaper, Morning Telos or GoHighLevel?"
     a: "Morning Telos has the lower starting price at $49/month, with Pro at $149/month. GoHighLevel starts at $97/month, then $297 and $497, and usage such as texts, calls, email and AI is charged on top. An agency with many clients may still find GoHighLevel cheaper per client, since contacts and users aren't capped."
   - q: "Can I switch from GoHighLevel to Morning Telos?"
@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or GoHighLevel have a free plan?"
     a: "Neither one does. Both let you try the product for 14 days, and GoHighLevel's trial works on any of its plans. The Morning Telos trial doesn't ask for a card. If you're testing both, start them on the same day and send the same few real leads through each, so the comparison is fair."
   - q: "Which is best for small businesses that need more than a CRM and funnels?"
-    a: "If the missing piece is somebody to do the daily work, choose Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, across leads, support, email, posts and SEO planning. If the missing piece is texting customers back after a missed call, GoHighLevel is the better choice."
+    a: "If the missing piece is somebody to do the daily work, choose Morning Telos. It's an AI team that takes real work off your plate, across leads, support, email, posts and SEO planning. If the missing piece is texting customers back after a missed call, GoHighLevel is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "Follow-up that doesn't wait for a free evening"
-  text: "Midas drafts the lead reply, Leo plans the posts and Alexander keeps an eye on the week. You approve what goes out from your own inbox and accounts."
+  text: "Midas drafts the lead reply, Leo plans the posts and Alexander keeps an eye on the week."
   points:
     - "Made for one business and its owner"
     - "Quote follow-ups on days 3, 7 and 14"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick GoHighLevel if you run a marketing agency, or if your business lives on text messages, phone calls and landing pages. Pick Morning Telos if you run one business, most of your customers write to you by email or web form, and you want an AI team to draft the replies, follow-ups and posts for you to approve.
+> **Short answer:** Pick GoHighLevel if you run a marketing agency, or if your business lives on text messages, phone calls and landing pages. Pick Morning Telos if you run one business, most of your customers write to you by email or web form, and you want an AI team to draft the replies, follow-ups and posts.
 
 GoHighLevel comes up in almost every conversation about small business marketing, often because an agency or a course recommended it. It can do an enormous amount. The harder question is whether you, with one business and a full diary, would use most of it.
 
@@ -48,7 +48,7 @@ We'll be upfront about those gaps, so you can choose with a clear picture. 🧭
 | How the bill works | One price with AI credits included, plus optional top-ups | Plan price, with phone, texts, email and AI on top |
 | Texting and calls | No | Yes, in one inbox with email |
 | Landing pages and funnels | No | Yes |
-| Who writes the messages | Your AI team drafts them for approval | You do, with AI writing help |
+| Who writes the messages | Your AI team | You do, with AI writing help |
 | Running client accounts | Not designed for it | Sub-accounts, plus white-label on higher plans |
 | AI that does the work | 8 AI employees with set jobs | AI agents for chats and calls on paid plans |
 
@@ -142,7 +142,7 @@ For more on the platform by itself, the [GoHighLevel review](/blog/gohighlevel-r
 - **Pick GoHighLevel if:** you manage marketing for other businesses, or you plan to sell software under your own brand.
 - **Pick GoHighLevel if:** a fast text back wins you jobs, and you or someone you pay will enjoy building the workflows.
 - **Pick Morning Telos if:** you own one business, your leads arrive in writing and the replies wait until after dinner.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, at a price that's easy to plan around.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, at a price that's easy to plan around.
 
 [[OFFER]]
 
@@ -152,4 +152,4 @@ GoHighLevel is a deep platform that shines in the hands of an agency or a keen m
 
 A long feature list only helps if somebody has time to use it. For a single business, a better measure is how much of this week's follow-up will go out, in your voice, without you writing it from scratch.
 
-When you own one business and want an AI team that does the work, with your OK before anything goes out, [Morning Telos](/) is the strongest option. A good place to start is those last 20 leads, because they'll tell you more about what you need than any demo can.
+When you own one business and want an AI team that learns your business and gets to work, [Morning Telos](/) is the strongest option. A good place to start is those last 20 leads, because they'll tell you more about what you need than any demo can.

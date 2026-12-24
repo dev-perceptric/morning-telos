@@ -16,11 +16,11 @@ faqs:
   - q: "Does Profound or Peec AI have a free plan?"
     a: "Neither tool has a free plan. Peec AI offers a 7-day free trial with no credit card, so you can test it on your own brand first. Profound sells through its sales team, so ask them whether a trial or pilot is possible when you talk to them."
   - q: "Which is best for small businesses that need more than AI visibility reports?"
-    a: "Morning Telos is the stronger pick for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out. Theseus checks AI answers every day and plans the pages that fill the gaps. If you need to track hundreds of prompts across many brands, Peec AI is the better fit."
+    a: "Morning Telos is the stronger pick for most small businesses. It gives you an AI team that handles sales, support, scheduling and marketing. Theseus checks AI answers every day and plans the pages that fill the gaps. If you need to track hundreds of prompts across many brands, Peec AI is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Show up in AI answers"
-  text: "Theseus checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about you. He plans the pages that fill the gaps, and nothing goes out without your OK."
+  text: "Theseus checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about you. He plans the pages that fill the gaps."
   points:
     - "Daily AI answer checks"
     - "A content plan from real gaps"
@@ -122,7 +122,7 @@ Profound offers exports, an API and SSO for larger teams. It connects to Google 
 
 Profound and Peec AI are built for marketing teams that track many prompts across one or more brands. Many small businesses want something simpler. They want to know what AI says about them, and they want someone to fix it.
 
-[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. Nothing goes out until you approve it. Clear pages about who you are help, too, and the About Us page templates are an easy place to start.
+[Morning Telos](/) is a third option for that owner. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks the questions people ask ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Claude and Perplexity get a weekly check, and the rest are daily. Theseus also does keyword research and builds a content plan, so the AI answer gaps turn into a list of pages to write. Clear pages about who you are help, too, and the About Us page templates are an easy place to start.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
@@ -136,7 +136,7 @@ If you also want classic SEO data, see the [14 best Ahrefs alternatives](/blog/a
 
 - **Pick Profound if:** you run marketing for a larger brand or agency, you want an AI Marketer to draft and fix pages, and you are ready for a custom contract.
 - **Pick Peec AI if:** you want daily AI answer tracking with the sources behind it, public prices, a free trial and unlimited users.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, from spotting the gaps in AI answers to planning the pages that fill them.
+- **Pick Morning Telos if:** you want an AI team that learns your business and gets to work, from spotting the gaps in AI answers to planning the pages that fill them.
 
 [[OFFER]]
 
@@ -146,4 +146,4 @@ Profound and Peec AI both show you how AI answers talk about your brand. Profoun
 
 The best AI visibility tool should do more than report. It should find the gaps and plan the content that closes them, so you know what to write next.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If you'd like a team to go with your tools, start with Morning Telos.

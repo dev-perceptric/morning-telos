@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Birdeye?"
     a: "Ask for one coworker first and add others later. Get a rate for your real number of locations, plus the rate at your next growth step. Then ask sales to remove or cap the 8% renewal fee in your order form, since the written order can change the standard terms. Bring a competing quote with a published price along to the call."
   - q: "What is a good option for small businesses that need more than review tools?"
-    a: "Morning Telos is a good option for a business with one or two locations. It's an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to review request emails. Starter is $49/month. If all you need is review requests by text, Cloutly starts lower, at $39/month."
+    a: "Morning Telos is a good option for a business with one or two locations. It's an AI team that takes real work off your plate, from lead replies and quote follow-ups to review request emails. Starter is $49/month. If all you need is review requests by text, Cloutly starts lower, at $39/month."
 offer:
   kicker: "Morning Telos"
   title: "A price you can see before you talk to anyone"
-  text: "Midas replies to new leads and follows up quotes, and Irene answers customer emails. Every plan includes all 8 AI employees, and nothing goes out without your OK."
+  text: "Midas replies to new leads and follows up quotes, and Irene answers customer emails. Every plan includes all 8 AI employees."
   points:
     - "Starter $49/month, Pro $149/month"
     - "Billed monthly"
@@ -178,4 +178,4 @@ You'll need a quote to know what Birdeye costs, but you don't have to walk in bl
 
 Then read the renewal terms with care. The 90-day notice and the 8% fee matter more over three years than a small discount on day one, and both can be discussed before you sign.
 
-If you have one or two locations and want the follow-up handled for you, take a look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, and the price is the same for everyone.
+If you have one or two locations and want the follow-up handled for you, take a look at Morning Telos. It's an AI team that picks up the jobs you keep saving for tonight, and the price is the same for everyone.

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the Morning Telos email marketer, with a newsletter waiting for review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "Shop owners doing it all alone"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for Shopify users who want an AI team that does the work, with their OK first. While you pack orders, Irene drafts answers to customer email, Cyrus writes the win-back campaign and Midas replies to the boutique asking about wholesale. Each buyer inquiry gets a next step and a date. Archon can also build an automation that starts from a store event, such as a large order, and it switches on after you approve it.
+      Morning Telos is for Shopify users who like the idea of CRMs but don't have time to run another app. While you pack orders, Irene drafts answers to customer email, Cyrus writes the win-back campaign and Midas replies to the boutique asking about wholesale. Each buyer inquiry gets a next step and a date. Archon can also build an automation that starts from a store event, such as a large order, and it switches on.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-shopify)**
 
@@ -26,7 +26,7 @@ entries:
       - [Irene](/ai-employees/ai-customer-support/) drafts replies to order questions
       - [Cyrus](/ai-employees/ai-email-marketing/) writes win-back and launch emails
       - [Midas](/ai-employees/ai-sales-rep/) follows up wholesale inquiries
-      - You approve every message before a customer sees it
+      - Runs regular jobs on the days you choose
       - One flat price, however many people help you
 
       **Cons**
@@ -365,15 +365,15 @@ faqs:
   - q: "Do I need a CRM if I only have a few orders a week?"
     a: "Probably not a big one. Shopify's own customer list and segments will carry you a long way at that size, so use those first. What helps early on is a welcome email and quick answers to questions. Bring in a CRM when you start losing track of repeat buyers, custom requests or wholesale inquiries."
   - q: "Which CRM is best for Shopify wholesale orders?"
-    a: "RevLogic is the most specialized, because it reads reorder patterns and makes quotes inside the Shopify admin. HubSpot fits better if you have a sales team with a longer pipeline. If wholesale leads arrive by email and nobody answers them quickly, Morning Telos can draft those replies and follow-ups for your approval."
+    a: "RevLogic is the most specialized, because it reads reorder patterns and makes quotes inside the Shopify admin. HubSpot fits better if you have a sales team with a longer pipeline. If wholesale leads arrive by email and nobody answers them quickly, Morning Telos can draft those replies and follow-ups."
   - q: "Will adding a CRM slow down my Shopify store?"
     a: "A CRM that only syncs orders works in the background, so shoppers shouldn't notice it. Popups, chat bubbles and tracking scripts are different, since they load on your pages. Add one at a time and check your store on a phone after each. If the page feels slower, you'll know which app to rethink."
   - q: "What's the best CRM for a Shopify owner who does everything alone?"
-    a: "Morning Telos is made for that situation. It's an AI team that does the work for your business, with your OK before anything goes out, so support replies, win-back emails and wholesale follow-ups all get drafted. If you only need shop emails and have time to write them, Omnisend is an easy, lower-cost start."
+    a: "Morning Telos is made for that situation. It's an AI team that takes real work off your plate, so support replies, win-back emails and wholesale follow-ups all get drafted. If you only need shop emails and have time to write them, Omnisend is an easy, lower-cost start."
 offer:
   kicker: "Morning Telos"
   title: "Customer emails handled while you pack orders"
-  text: "Irene answers questions, Cyrus writes campaigns and Midas follows up wholesale leads. They hand you drafts, and a message reaches your customer only once you've approved it."
+  text: "Irene answers questions, Cyrus writes campaigns and Midas follows up wholesale leads. They hand you finished drafts."
   points:
     - "Replies to order and product questions"
     - "Win-back emails for past buyers"
@@ -381,7 +381,7 @@ offer:
     - "One price for the whole shop"
   cta: "Start your free trial"
 ---
-> **Short answer:** If you run your shop yourself, Morning Telos is the best CRM for Shopify, because it drafts the customer replies, win-back emails and wholesale follow-ups for you to approve. If you want deep shopper data and email flows, Klaviyo is the strongest specialist.
+> **Short answer:** If you run your shop yourself, Morning Telos is the best CRM for Shopify, because it drafts the customer replies, win-back emails and wholesale follow-ups for you. If you want deep shopper data and email flows, Klaviyo is the strongest specialist.
 
 Your first sale from a new customer usually costs the most to get. Then the box ships, the thank-you card goes in, and in many shops that's the last time the two of you ever talk.
 
@@ -465,4 +465,4 @@ A CRM helps your Shopify store treat buyers as people you know, so a first order
 
 In a small shop, the writing is usually what gets skipped. A tool that finds 200 lapsed customers hasn't helped much until somebody sends them a kind note.
 
-That is why [Morning Telos](/) stands out. It drafts support replies and win-back campaigns, and it keeps wholesale leads moving. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the second-order note this week, because your past customers will probably be happy to hear from you.
+That's where [Morning Telos](/) comes in. It drafts support replies and win-back campaigns, and it keeps wholesale leads moving. Every lead gets a reply and every quote gets a follow-up, even in your busiest week. Start with the second-order note this week, because your past customers will probably be happy to hear from you.

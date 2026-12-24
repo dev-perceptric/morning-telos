@@ -16,15 +16,15 @@ faqs:
   - q: "Does GoHighLevel or Thryv have a free plan?"
     a: "GoHighLevel has no free plan, but it offers a 14-day free trial on any plan, so you can test the CRM, funnels and automations first. Thryv has no free plan either, and its free trial runs 30 days with no card. That trial has limited access to its Signature plan, so ask which features are held back."
   - q: "Which is best for small businesses that need more than a CRM?"
-    a: "Morning Telos is the best fit when you want the work itself done. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns and social posts. It doesn't text or answer calls, so if two-way texting and missed call text-back matter most, GoHighLevel is the better pick."
+    a: "Morning Telos is the best fit when you want the work itself done. It gives you an AI team that takes real work off your plate, from lead replies and quote follow-ups to email campaigns and social posts. It doesn't text or answer calls, so if two-way texting and missed call text-back matter most, GoHighLevel is the better pick."
 offer:
   kicker: "Morning Telos"
   title: "An AI team that follows up every lead"
-  text: "Midas replies to new leads and follows up quotes from your own inbox, while Alexander tells you what is working with real numbers. Nothing goes out without your OK."
+  text: "Midas replies to new leads and follows up quotes from your own inbox, while Alexander tells you what is working with real numbers."
   points:
     - "Lead replies and quote follow-ups"
     - "Works with your CRM and calendar"
-    - "You approve before anything sends"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -134,13 +134,13 @@ Thryv's integrations lean toward running a local business. It connects to QuickB
 
 ## Where Morning Telos Fits
 
-Both platforms give you tools. You still have to set up the automations, write the messages and decide what to send. Morning Telos takes a different path. It gives a small business a team of 8 AI employees who do the work in the apps you already use, and nothing goes out until you approve it.
+Both platforms give you tools. You still have to set up the automations, write the messages and decide what to send. Morning Telos takes a different path. It gives a small business a team of 8 AI employees who do the work in the apps you already use.
 
 ![Morning Telos Reports page with new leads and what moved them (sample data)](/img/blog/shots/morning-telos-reports.webp)
 
 [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call and follows up every quote from your Gmail or Outlook. He keeps HubSpot, Pipedrive or Salesforce up to date, or keeps a Leads list if you have no CRM. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your social posts, and Cyrus writes email campaigns in your voice. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about the business with real numbers from your connected apps and plans the week with you.
 
-Be clear on the limits. Morning Telos doesn't text, answer calls or send missed call text-backs. It doesn't take payments, send invoices or manage listings, and it doesn't post to Google Business Profile. If those are the core of your day, GoHighLevel or Thryv covers them better. If you want the follow-up and marketing done for you, with your OK first, Morning Telos fits. Plans start at $49/month after a 14-day free trial with no card.
+Be clear on the limits. Morning Telos doesn't text, answer calls or send missed call text-backs. It doesn't take payments, send invoices or manage listings, and it doesn't post to Google Business Profile. If those are the core of your day, GoHighLevel or Thryv covers them better. If you want the follow-up and marketing done for you, Morning Telos fits. Plans start at $49/month after a 14-day free trial with no card.
 
 Calls you miss still need a plan. These after-hours voicemail scripts help you set up a message that keeps leads warm until you call back.
 
@@ -148,7 +148,7 @@ Calls you miss still need a plan. These after-hours voicemail scripts help you s
 
 - **Pick GoHighLevel if:** you run a marketing agency, want to resell software under your own brand, or need funnels, two-way texting and missed call text-back with automations you build yourself.
 - **Pick Thryv if:** you run a local service business and want booking, estimates, invoices, payments, listings and reviews in one system, and you don't mind asking sales what the office side costs.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, like replying to leads, following up quotes, writing emails and planning posts in the apps you already use.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, like replying to leads, following up quotes, writing emails and planning posts in the apps you already use.
 
 [[OFFER]]
 
@@ -156,6 +156,6 @@ Calls you miss still need a plan. These after-hours voicemail scripts help you s
 
 GoHighLevel is a marketing and CRM platform agencies can build on and resell. Thryv is a system for running a local business and getting found nearby.
 
-Both still leave the daily work to you. The best tool also writes the replies and follows up the quotes, then checks with you before anything goes out.
+Both still leave the daily work to you. The best tool also writes the replies and follows up the quotes.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option.
+If you'd like a team to go with your tools, start with Morning Telos.

@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Thryv?"
     a: "Begin with Starter if listings and reviews are your main need, and use the free 30-day trial first. Once you're sure, yearly billing saves $168 a year on Starter and $708 on Signature. Ask whether your plan has an onboarding fee and if it can be waived. Businesses with a lot of card payments can also ask about ThryvPay VIP rates."
   - q: "What is a good option for small businesses that need more than a CRM?"
-    a: "Morning Telos is a strong option. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to emails and posts. Starter is $49/month after a 14-day free trial. If you want two-way texting and funnels you build yourself, GoHighLevel starts at $97/month."
+    a: "Morning Telos is a strong option. It gives you a whole AI team for one flat monthly price, from lead replies and quote follow-ups to emails and posts. Starter is $49/month after a 14-day free trial. If you want two-way texting and funnels you build yourself, GoHighLevel starts at $97/month."
 offer:
   kicker: "Morning Telos"
   title: "Know your price before you start"
-  text: "Morning Telos charges one flat price for your whole workspace and bills monthly. Its AI team answers leads, follows up quotes and plans your posts, and nothing goes out without your OK."
+  text: "Morning Telos charges one flat price for your whole workspace and bills monthly. Its AI team answers leads, follows up quotes and plans your posts."
   points:
     - "Starter $49/month, Pro $149/month"
     - "8 AI employees on every plan"
-    - "You approve before anything sends"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -217,7 +217,7 @@ Starter puts Thryv close to GoHighLevel on price, though the two do very differe
 
 What stands out:
 
-- **For an owner who wants the follow-up done,** Morning Telos starts at about half the price of Thryv Starter and bills monthly. Its AI team replies to leads, follows up quotes, writes emails and plans posts, with your OK before anything goes out. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. It doesn't take payments, send invoices, manage listings, text or take calls, so it won't replace Business Center.
+- **For an owner who wants the follow-up done,** Morning Telos starts at about half the price of Thryv Starter and bills monthly. Its AI team replies to leads, follows up quotes, writes emails and plans posts. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. It doesn't take payments, send invoices, manage listings, text or take calls, so it won't replace Business Center.
 - **For funnels and texting at a similar price,** GoHighLevel starts at $97/month. The [GoHighLevel pricing guide](/blog/gohighlevel-pricing/) shows how its usage charges add up.
 - **For jobs, estimates and invoices,** Housecall Pro is built for home service pros and has a free trial.
 - **For texting leads and reviews,** Podium is a focused choice at a higher starting price.
@@ -234,4 +234,4 @@ Thryv is easier to budget for than it may first look. Starter is $99/month and S
 
 Try the free 30 days first, then take the question list to the sales team. The answers on the minimum term, onboarding and users matter as much as the plan price, so get them in writing.
 
-If follow-ups and posts are what keep slipping, Morning Telos is worth a look too. It is an AI team that does the work for your business, with your OK before anything goes out.
+If follow-ups and posts are what keep slipping, Morning Telos is worth a look too. It is a whole AI team for one flat monthly price.

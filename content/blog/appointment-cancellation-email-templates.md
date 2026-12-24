@@ -8,20 +8,20 @@ image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
   title: "Cancelling a full day by hand?"
-  text: "When you have to cancel a whole day, writing to each client and finding each one a new time can eat an hour or more. Your AI team can draft every email with fresh open times and wait for your OK."
+  text: "When you have to cancel a whole day, writing to each client and finding each one a new time can eat an hour or more. Your AI team can draft every email with fresh open times."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "Cancellations and rebooking, drafted for you"
-  text: "Cleo checks your calendar for open times and drafts the email that offers a new slot. Irene answers clients who write in to cancel. Nothing is sent until you approve it."
+  text: "Cleo checks your calendar for open times and drafts the email that offers a new slot. Irene answers clients who write in to cancel."
   points:
     - "New times from your own calendar"
     - "Never books over another meeting"
     - "Sent from your Gmail or Outlook"
-    - "Your OK before anything goes out"
+    - "One price for the whole team"
   cta: "Start your free trial"
-promo: "A cancelled visit is easier to save when the new time is in the same email. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in your calendar and drafts the rebooking email for your OK."
+promo: "A cancelled visit is easier to save when the new time is in the same email. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in your calendar and drafts the rebooking email."
 templates:
   you_cancel:
     - title: "Staff member is sick"
@@ -675,7 +675,7 @@ faqs:
   - q: "What should a cancellation confirmation email include?"
     a: "The service, date and time that was cancelled, whether any fee applies, and a link to book again. Keep it short so the client can see at a glance that the change went through."
   - q: "Can AI draft cancellation and rebooking emails?"
-    a: "Yes. In Morning Telos, Cleo finds open times in Google Calendar or Calendly and drafts the email with new options. It goes out from your Gmail or Outlook after you approve it."
+    a: "Yes. In Morning Telos, Cleo finds open times in Google Calendar or Calendly and drafts the email with new options. It goes out from your Gmail or Outlook."
 ---
 > **Short answer:** A good appointment cancellation email says sorry, names the date and time that's off, and offers a new time in the same message. For example: "Hi [Name], I'm sorry, but we need to cancel your [Service] on [Date] at [Time]. Do [Date] at [Time] or [Date] at [Time] work instead? Just reply with the one you'd like."
 
@@ -752,7 +752,7 @@ The best time to explain your policy is before anyone cancels. Many businesses a
 
 ## Who Drafts These Emails in Morning Telos
 
-In Morning Telos, scheduling belongs to [Cleo](/ai-employees/ai-scheduling-assistant/), the forms and scheduling teammate. When a visit falls through, she looks for open times in Google Calendar or Calendly and drafts the email that offers a new slot. She never books over another meeting, and the email goes out from your Gmail or Outlook once you approve it.
+In Morning Telos, scheduling belongs to [Cleo](/ai-employees/ai-scheduling-assistant/), the forms and scheduling teammate. When a visit falls through, she looks for open times in Google Calendar or Calendly and drafts the email that offers a new slot. She never books over another meeting, and the email goes out from your Gmail or Outlook.
 
 When a client writes in to cancel, [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate, drafts the reply from your own policies. Questions about fees or refunds come to you. Both of them work by email and calendar only, so they don't call or text clients.
 

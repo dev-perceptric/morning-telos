@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas waiting for a yes (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that chases your quotes"
     best_for_short: "Owners who sell by email"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Close alternatives for owners whose leads arrive by email or web form and who never wanted to run a call floor. Close gives a rep faster ways to reach people. Here, an AI sales rep named Midas writes the first reply, offers times for a call and checks back on every quote. Each message waits until you approve it. If you have no CRM, he keeps his own Leads list. It's a strong fit when the selling falls to you, between everything else.
+      Morning Telos is the Close alternative for owners whose leads arrive by email or web form and who never wanted to run a call floor. Close gives a rep faster ways to reach people. Here, an AI sales rep named Midas writes the first reply, offers times for a call and checks back on every quote. If you have no CRM, he keeps his own Leads list. It's a strong fit when the selling falls to you, between everything else.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=close-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) drafts lead replies and quote follow-ups
       - [Cleo](/ai-employees/ai-scheduling-assistant/) finds a free slot and books the call
-      - Every message is held for your approval
+      - Picks up your tone from the edits you make
       - Updates HubSpot, Pipedrive or Salesforce as he works
       - Picks up your services and tone from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=close-alternatives)
       - Pro: $149/month
-    best_for: "Small businesses that want leads answered and quotes chased in writing, with the owner's yes on each message."
+    best_for: "Small businesses that want leads answered and quotes chased in writing."
 
   - name: "HubSpot"
     url: "https://www.hubspot.com/"
@@ -470,19 +470,19 @@ entries:
     best_for: "Full-time phone sellers who need high call volume with a human start to every conversation."
 faqs:
   - q: "What is the best Close alternative?"
-    a: "For owners who sell mostly by email and quotes, it's Morning Telos. Midas replies to each lead, books the call and follows up on the price you sent, and you approve every message. If calling is the job, JustCall gives you dialers with unlimited regional minutes and works with the CRM you have now."
+    a: "For owners who sell mostly by email and quotes, it's Morning Telos. Midas replies to each lead, books the call and follows up on the price you sent. If calling is the job, JustCall gives you dialers with unlimited regional minutes and works with the CRM you have now."
   - q: "Is there a free Close alternative?"
     a: "Yes, several. Zoho CRM and Attio are both free for up to three users, HubSpot's free tools cover two, and Apollo.io has a free plan with a small credit allowance. Close itself has no free plan. None of the free options here will replace a power dialer, so expect to pay for that part."
   - q: "Why do businesses look beyond Close?"
     a: "It usually comes down to how they sell. Close charges for minutes, numbers and texts on top of each seat, and its Power Dialer starts on Growth. Teams that call less may be paying for speed they don't use. Others want built-in lead data, marketing tools or someone to write the follow-ups."
   - q: "What should a good Close alternative include?"
-    a: "Start with the channel you use most. Callers need a dialer, local numbers and recordings that last. Email sellers need sequences that stop when someone replies. Everyone needs a clean export. It also helps if the tool does some of the work, which is where Morning Telos fits: it drafts each reply and waits for your OK."
+    a: "Start with the channel you use most. Callers need a dialer, local numbers and recordings that last. Email sellers need sequences that stop when someone replies. Everyone needs a clean export. It also helps if the tool does some of the work, which is where Morning Telos fits: it drafts each reply."
   - q: "Which Close alternative is best for businesses that need more than a dialer?"
-    a: "Morning Telos is the best choice here. It's an AI team that does the work for your business, with your OK before anything goes out, covering lead replies, scheduling, support emails and social posts. For a B2B team that needs lead data and outbound in its CRM, Omniscient is a good narrower pick."
+    a: "Morning Telos is the best choice here. It's an AI team that helps you start each day ahead, covering lead replies, scheduling, support emails and social posts. For a B2B team that needs lead data and outbound in its CRM, Omniscient is a good narrower pick."
 offer:
   kicker: "Morning Telos"
   title: "Let Midas write the follow-up while you take the call"
-  text: "Your AI sales rep answers new inquiries, offers times to talk and checks back on every quote. You read each message first and tap approve."
+  text: "Your AI sales rep answers new inquiries, offers times to talk and checks back on every quote."
   points:
     - "New leads answered in writing"
     - "Calls booked on your calendar"
@@ -490,7 +490,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Close alternative for most small businesses is Morning Telos, because its AI sales rep answers leads, books calls and follows up on quotes in writing, with your OK first. If your team lives on the phone and wants to keep its current CRM, JustCall is a good pick.
+> **Short answer:** The best Close alternative for most small businesses is Morning Telos, because its AI sales rep answers leads, books calls and follows up on quotes in writing. If your team lives on the phone and wants to keep its current CRM, JustCall is a good pick.
 
 Close is a joy when you have a list and a headset. The dialer moves, the texts go out and the notes save themselves. It's a different story when only one deal in five starts with a call, or when the usage bill for minutes and numbers lands on top of the seats.
 
@@ -520,7 +520,7 @@ Close is a great fit for teams that sell out loud, all day. If your week looks d
 - **A bill you can predict:** JustCall and PhoneBurner include calling minutes in the plan, and GoHighLevel doesn't charge per user.
 - **Leads to call in the first place:** Apollo.io, lemlist and Omniscient come with contact data, so list building stops being a separate job.
 - **A dialer without a new CRM:** If your deals already live somewhere you like, you can add the phone and leave the rest alone.
-- **Follow-up that writes itself:** Many leads would rather get an email than a call. Midas drafts that email and holds it until you say yes.
+- **Follow-up that writes itself:** Many leads would rather get an email than a call. Midas drafts that email.
 
 ## 15 Best Close Alternatives in 2027!
 
@@ -555,7 +555,7 @@ Now put the same three people on the phone-first tools here. JustCall's Pro plan
 1. **Look at your last ten wins.** Write down whether each one began with a call, a form, an email or a referral. The most common answer tells you which camp to shop in.
 2. **Count your dials for a normal day.** If calling fills most of the day, a real dialer usually earns its keep. If it's a handful before lunch, click-to-call inside a normal CRM is often enough.
 3. **Decide what happens to incoming calls.** Outbound tools don't help when a customer rings while you're busy. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=close-alternatives), another product from the same team, answers those calls around the clock and books the customer. For a low-tech fix, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help tonight.
-4. **Ask who writes the second message.** Most deals need more than one touch, and the second is the one that slips. You can start with these [quote follow-up templates](/blog/quote-follow-up-templates/), or have Midas draft each one for your OK.
+4. **Ask who writes the second message.** Most deals need more than one touch, and the second is the one that slips. You can start with these [quote follow-up templates](/blog/quote-follow-up-templates/), or have Midas draft each one.
 5. **Test with your own list.** Load 30 real leads into the trial, because a demo account always looks tidy. You'll learn more from one messy afternoon than from a feature chart.
 
 If cold email will replace some of your calls, it's kinder to your prospects to write something short and specific. Our [cold email templates](/blog/cold-email-templates/) are a good place to borrow from.
@@ -580,4 +580,4 @@ A good Close alternative fits the way your deals begin. For some teams that mean
 
 When you compare, look for a tool that answers a new lead while you're busy and still leaves the final say with you.
 
-That is why [Morning Telos](/) stands out for owners who sell between other jobs. Midas works the leads, Cleo handles the calendar and you approve what goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's why [Morning Telos](/) is such a good match for owners who sell between other jobs. Midas works the leads and Cleo handles the calendar. It's the closest thing here to a sales rep who never forgets a name.

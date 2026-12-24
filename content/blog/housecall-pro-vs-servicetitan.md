@@ -16,11 +16,11 @@ faqs:
   - q: "Do either of them offer a free trial?"
     a: "Housecall Pro does. You get 14 days on Max, its top plan, and you don't need a card. ServiceTitan works through a guided demo, so ask them to run it with your own kind of jobs. Bring one repair call, one install and one maintenance visit, and have them show you each from booking to invoice."
   - q: "Which is best for contractors whose email leads go cold?"
-    a: "Both systems shine once a job is on the board. For the emails that come before it, Morning Telos is a good helper. It's an AI team that does the work for your business, with your OK before anything goes out. If your leads mostly call, start with Housecall Pro's CSR AI or ServiceTitan's AI Virtual Agent, since Morning Telos doesn't take calls."
+    a: "Both systems shine once a job is on the board. For the emails that come before it, Morning Telos is a good helper. It's a whole AI team for one flat monthly price. If your leads mostly call, start with Housecall Pro's CSR AI or ServiceTitan's AI Virtual Agent, since Morning Telos doesn't take calls."
 offer:
   kicker: "Morning Telos"
   title: "Reply to every estimate request, even in July"
-  text: "Midas answers new email leads and follows up on open estimates, and Cleo finds a time for the visit. Nothing goes out without your OK."
+  text: "Midas answers new email leads and follows up on open estimates, and Cleo finds a time for the visit."
   points:
     - "A reply drafted for each new lead"
     - "Open estimates followed up on time"
@@ -138,7 +138,7 @@ A common slip is to move everything at once. Try bringing over your customers an
 
 Neither system sits down and answers the email that came in at 9 p.m. asking what a new water heater costs. In a busy week, that message can wait two days, and by then the homeowner has often called someone else.
 
-Morning Telos is a team of 8 AI employees for that kind of office work. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), drafts a reply to each new lead and follows up on estimates that have gone silent. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), offers open times from Google Calendar or Calendly and sends the invite. You approve each message first.
+Morning Telos is a team of 8 AI employees for that kind of office work. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), drafts a reply to each new lead and follows up on estimates that have gone silent. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), offers open times from Google Calendar or Calendly and sends the invite.
 
 ![Morning Telos Approvals page with an estimate follow-up waiting for an OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -148,7 +148,7 @@ It isn't field service software. There's no dispatch board or invoicing, and it 
 
 - **Pick Housecall Pro if:** you have one to eight people, you want a price you can see, and you'd like to be up and running before the next busy stretch.
 - **Pick ServiceTitan if:** you have four or more trucks, someone dispatches full time, and stock, commissions or commercial work are getting hard to track.
-- **Add Morning Telos if:** jobs run fine but email leads and estimates slip, and you want an AI team that does the work, with your OK first.
+- **Add Morning Telos if:** jobs run fine but email leads and estimates slip, and you want an AI team that keeps the follow-up and the marketing moving.
 
 [[OFFER]]
 
@@ -158,4 +158,4 @@ Housecall Pro is the easier choice for a small home service company, and it leav
 
 If you're still torn, start Housecall Pro's trial this week and book a ServiceTitan demo for the week after. Running the same three jobs through both will teach you more than any chart.
 
-Whichever you choose, Morning Telos can handle the leads in your inbox as an AI team that does the work, with your OK first. Good luck out there, and may your busy season run a little smoother this year.
+Whichever you choose, Morning Telos can handle the leads in your inbox as an AI team that gets through the office work before it eats your evening. Good luck out there, and may your busy season run a little smoother this year.

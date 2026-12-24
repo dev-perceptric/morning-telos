@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page showing a quote follow-up ready to send (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Follow-up on every lead and quote"
     best_for_short: "Contractors without an office manager"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant CRMs for contractors who want an AI team that does the work, with their OK first. Instead of only showing a row of open bids, its AI employees answer project inquiries, set up the site walk and check in on each bid, and nothing goes out until the owner approves it. Midas can also keep HubSpot or Pipedrive up to date. That makes it a strong fit for contractors who run jobs all day and handle the inbox after dinner.
+      What sets Morning Telos apart from other CRMs is that it brings its own staff. Its AI employees answer project inquiries, set up the site walk and check in on each bid. Midas can also keep HubSpot or Pipedrive up to date. It's an easy choice for contractors who run jobs all day and handle the inbox after dinner.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-contractors)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) follows up bids that have gone silent
       - [Cleo](/ai-employees/ai-scheduling-assistant/) sets site walks around your job days
-      - Each message waits for your approval
+      - Runs regular jobs on the days you choose
       - [Alexander](/ai-employees/ai-chief-of-staff/) tells you what needs attention today
       - Learns your services and area from your website
 
@@ -438,7 +438,7 @@ entries:
 
 faqs:
   - q: "What is the best CRM for contractors?"
-    a: "That depends on where work slips. If bids go out and nobody follows up, Morning Telos drafts those messages for your approval. If your trouble is running projects and budgets, JobTread and Buildertrend carry a job from lead to final payment. Commercial bidders may prefer Followup CRM, which is built around bid dates and general contractors."
+    a: "That depends on where work slips. If bids go out and nobody follows up, Morning Telos drafts those messages. If your trouble is running projects and budgets, JobTread and Buildertrend carry a job from lead to final payment. Commercial bidders may prefer Followup CRM, which is built around bid dates and general contractors."
   - q: "What's the difference between a contractor CRM and construction management software?"
     a: "A CRM looks after people and sales: who asked, what you bid and when to call. Construction management software looks after the build: schedules, budgets, change orders and crews. Several tools here do some of both. If you already like your project software, you can add a CRM for the sales side and leave the rest as it is."
   - q: "How much should a small contractor spend on a CRM?"
@@ -446,20 +446,20 @@ faqs:
   - q: "Can I track subcontractors and vendors in a CRM?"
     a: "Yes, in most of them. You can add subs and suppliers as contacts with notes about their trade, insurance dates and pricing. JobTread, Contractor Foreman and Buildertrend go further, with bid requests or portals for outside partners. In a general CRM, a custom field for each insurance expiry date is a helpful habit to start with."
   - q: "Which CRM should contractors pick in 2027?"
-    a: "Morning Telos is a wise first pick if you're the estimator, the project manager and the person who answers email. It's an AI team that does the work for your business, with your OK before anything goes out. If you need takeoffs, budgets and change orders in the same place as your leads, JobTread is a well-priced choice."
+    a: "Morning Telos is a wise first pick if you're the estimator, the project manager and the person who answers email. It's an AI team that gets through the office work before it eats your evening. If you need takeoffs, budgets and change orders in the same place as your leads, JobTread is a well-priced choice."
 
 offer:
   kicker: "Morning Telos"
   title: "Your open bids, looked after"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. You run the job site, and the inbox keeps moving."
+  text: "An AI team that picks up the jobs you keep saving for tonight. You run the job site, and the inbox keeps moving."
   points:
     - "Midas answers inquiries and follows up each bid"
     - "Cleo puts site walks on your calendar"
     - "Alexander gives you a short list of what needs you"
-    - "Every email is yours to approve, change or skip"
+    - "Learns your business from your website"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for most contractors is Morning Telos, because its AI team answers project inquiries, sets site walks and follows up every bid, and you approve each message. For contractors who also need takeoffs, budgets and change orders in the same system, JobTread is a well-priced pick.
+> **Short answer:** The best CRM for most contractors is Morning Telos, because its AI team answers project inquiries, sets site walks and follows up every bid. For contractors who also need takeoffs, budgets and change orders in the same system, JobTread is a well-priced pick.
 
 A bid can take you two evenings. You walk the site, call three subs, price the lumber twice and send a number you feel good about. Then the job in progress swallows the week, and by the time you remember to call, the owner has signed with a contractor who called on Tuesday.
 
@@ -535,7 +535,7 @@ Switching sounds like a big project. It can be a quiet Saturday morning if you o
 
 **Set one next step for each.** Give every open bid a day and an action, even if it's just "check in." The date is what brings the name back in front of you when it counts.
 
-**Send the first five follow-ups that day.** It feels good, and you'll often get a reply by Monday. The [quote email templates](/blog/quote-email-templates/) can help with wording, or you can let Midas draft them from your inbox and approve what you like.
+**Send the first five follow-ups that day.** It feels good, and you'll often get a reply by Monday. The [quote email templates](/blog/quote-email-templates/) can help with wording, or you can let Midas draft them from your inbox.
 
 While you're at it, think about the phone too. Contractors miss calls on noisy sites, and new clients rarely leave a voicemail. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-contractors), from the team behind Morning Telos, answers those calls with an AI agent, books the visit and texts the caller to confirm. For a broader look at how AI helps in the trades, see the [home services page](/solutions/home-services/) or this roundup of [SEO tools for contractors](/blog/best-seo-tools-for-contractors/).
 
@@ -547,4 +547,4 @@ Contractors put real work into every bid, and a CRM makes sure that work gets an
 
 When you compare your short list, ask a simple question. After the bid goes out, who does the next thing? A good tool sets the site walk, drafts the follow-up and shows it to you before it leaves.
 
-That is why [Morning Telos](/) stands out. Midas keeps up with your bids, Alexander points out what needs you, and you decide what gets sent. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the bids sitting in your inbox today, and good luck with the build.
+[Morning Telos](/) was made for that. Midas keeps up with your bids, Alexander points out what needs you, and you decide what gets sent. Every lead gets a reply and every quote gets a follow-up, even in your busiest week. Start with the bids sitting in your inbox today, and good luck with the build.

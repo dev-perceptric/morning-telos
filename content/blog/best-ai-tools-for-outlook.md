@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Eight AI employees in one team"
     best_for_short: "Owners who run on Outlook"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI tools for Outlook users who want an AI team that does the work, with their OK first. Instead of only polishing a sentence or summing up a thread, its AI employees send campaigns, answer customers and follow up leads from your own Outlook, and nothing goes out until the owner approves it. That makes it a strong fit for owners on Microsoft 365 who want email work done without hiring or juggling several tools.
+      Morning Telos is a natural pick among AI tools for Outlook users with more work than hours. Its AI employees send campaigns, answer customers and follow up leads from your own Outlook. It suits owners on Microsoft 365 who want email work done.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-outlook)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) sends campaigns from your Outlook after a test
       - [Irene](/ai-employees/ai-customer-support/) drafts customer replies in Outlook
-      - Nothing goes out until you approve it
+      - Picks up your tone from the edits you make
       - One team of 8, with [Midas](/ai-employees/ai-sales-rep/) on leads and quotes
       - Learns your business from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-outlook)
       - Pro: $149/month
-    best_for: "Small businesses on Outlook that want campaigns, customer replies and lead follow-ups handled by an AI team, with the owner's OK first."
+    best_for: "Small businesses on Outlook that want campaigns, customer replies and lead follow-ups handled by an AI team."
 
   - name: "Microsoft 365 Copilot"
     url: "https://www.microsoft.com/en-us/copilot"
@@ -448,25 +448,25 @@ faqs:
   - q: "Can these tools work with Microsoft Teams too?"
     a: "Several can. Copilot works inside Teams, and Otter.ai, Fireflies.ai and Read AI take notes on Teams calls. Fyxer AI and Superhuman tie into Teams, Motion syncs with it, and Microsoft Bookings adds a Teams link to online visits. Check each tool's list of connected apps before you sign up."
   - q: "What features should AI tools for Outlook include?"
-    a: "Look for reply drafts in your voice, thread summaries, follow-up reminders and inbox sorting. Check whether it runs inside Outlook or in a new app, and whether it bills per user. Approvals matter most. Morning Telos shines on this point, because every email its team writes waits for your OK before it leaves your Outlook."
+    a: "Look for reply drafts in your voice, thread summaries, follow-up reminders and inbox sorting. Check whether it runs inside Outlook or in a new app, and whether it bills per user. Approvals matter most. Morning Telos shines on this point, because its team writes from your own Outlook and shows you the draft first."
   - q: "Which tool is best for Outlook users who need more than Copilot?"
-    a: "For most small businesses on Outlook, Morning Telos is the best fit. It gives you an AI team that does the work for your business, with your OK before anything goes out, from email campaigns to customer replies and lead follow-ups. If you mainly want AI drafts inside Outlook as an add-in, MailMaestro is a good choice."
+    a: "For most small businesses on Outlook, Morning Telos is the best fit. It gives you an AI team that shares the load, from email campaigns to customer replies and lead follow-ups. If you mainly want AI drafts inside Outlook as an add-in, MailMaestro is a good choice."
 offer:
   kicker: "Morning Telos"
   title: "Email work done from your Outlook"
-  text: "Cyrus sends your campaigns, Irene answers customers and Midas follows up leads, all from your own Outlook. Nothing goes out without your OK."
+  text: "Cyrus sends your campaigns, Irene answers customers and Midas follows up leads, all from your own Outlook."
   points:
     - "Sends from your own Outlook"
     - "Campaigns in your voice"
-    - "You approve every email"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best AI tool for most Outlook users. Its AI team writes and sends your campaigns, customer replies and lead follow-ups from your own Outlook, and each one waits for your approval first. For AI built into Outlook, Word and Teams, Microsoft 365 Copilot is a good pick.
+> **Short answer:** Morning Telos is the best AI tool for most Outlook users. Its AI team writes and sends your campaigns, customer replies and lead follow-ups from your own Outlook. For AI built into Outlook, Word and Teams, Microsoft 365 Copilot is a good pick.
 
 Outlook is where a lot of Microsoft 365 businesses keep score. Client questions, supplier quotes, meeting invites and new leads all arrive in the same place. Outlook's rules and folders help, but they can't write the reply or notice the lead that went quiet.
 
-AI tools for Outlook take on that part of the job. Copilot is built in. Add-ins draft replies beside your mail, and notetakers join your Teams calls. A few work like staff who write the email and wait for your OK before it goes.
+AI tools for Outlook take on that part of the job. Copilot is built in. Add-ins draft replies beside your mail, and notetakers join your Teams calls. A few work like staff who write the whole email for you.
 
 Pick the right one and your inbox stops being the second job you never applied for. 📥
 
@@ -492,7 +492,7 @@ Outlook's rules and folders only go so far. They can sort mail, but they can't w
 - **Replies that start half done:** AI writes a first draft in your voice, so you edit instead of staring at a blank message.
 - **Meetings that turn into tasks:** Notetakers turn each Teams call into a summary and a list of next steps.
 - **A calmer inbox:** Filters move newsletters and receipts aside so client mail stands out.
-- **Email work done for you, with your OK:** The best tools send campaigns and follow-ups from your own Outlook, then wait for you to approve each one.
+- **Email work done for you:** The best tools send campaigns and follow-ups from your own Outlook.
 
 ## 14 Best AI Tools for Outlook Users in 2027!
 
@@ -551,6 +551,6 @@ If your team also uses Google tools, see the [best AI tools for Google Workspace
 
 AI tools turn Outlook from a list of things to answer into a place where work gets done. The right one drafts replies and keeps follow-ups from slipping.
 
-The bar is higher than a good suggestion in one message. The best tool sends from your own Outlook, covers many kinds of email work and waits for your OK before anything goes out.
+The bar is higher than a good suggestion in one message. The best tool sends from your own Outlook and covers many kinds of email work.
 
-That is why [Morning Telos](/) stands out. Its AI team sends campaigns, answers customers and follows up leads in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's how [Morning Telos](/) earned the top spot. Its AI team sends campaigns, answers customers and follows up leads in one place. It's the closest thing here to hiring help, at the price of an app.

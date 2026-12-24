@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
     shot_alt: "The Social Media page in Morning Telos, where Leo's weekly batch of posts waits for the owner (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Leo, an AI social media manager"
     best_for_short: "Builders with no marketing person"
     price_short: "From $49/month"
     body: |
-      Morning Telos fits contractors who need social media handled but can't justify hiring for it. Leo, the AI social media manager, plans each week's posts from the projects you have going and schedules them after you sign off. The same subscription brings seven more AI teammates. Midas chases open bids, Cleo books site visits, and Alexander sends a Monday report on how it all went. For a remodeler or small builder, that covers a good part of what an office marketing hire would do, and the owner approves anything that leaves the building.
+      Morning Telos fits contractors who need social media handled but can't justify hiring for it. Leo, the AI social media manager, plans each week's posts from the projects you have going and schedules them. The same subscription brings seven more AI teammates. Midas chases open bids, Cleo books site visits, and Alexander sends a Monday report on how it all went. For a remodeler or small builder, that covers a good part of what an office marketing hire would do.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-contractors)**
 
@@ -27,7 +27,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) follows up every open bid by email
       - [Alexander](/ai-employees/ai-chief-of-staff/) reports each Monday in plain words
       - Eight AI teammates on one plan
-      - Owner approval on every post and email
+      - Picks up your tone from the edits you make
 
       **Cons**
 
@@ -501,7 +501,7 @@ entries:
     best_for: "Every contractor, since referrals will look you up here before they call."
 faqs:
   - q: "What is social media software for contractors?"
-    a: "It's software that helps a contracting company plan, make and publish posts about its work from one place. Some of it schedules posts, some stores jobsite photos, and some turns long site videos into short clips. Newer tools add AI teammates that write the posts and hand them to you for approval."
+    a: "It's software that helps a contracting company plan, make and publish posts about its work from one place. Some of it schedules posts, some stores jobsite photos, and some turns long site videos into short clips. Newer tools add AI teammates that write the posts for you."
   - q: "Should I post about a project before it's finished?"
     a: "Yes, if the client is comfortable with it. Framing, plumbing and insulation shots are what set you apart, because future clients rarely get to see behind the walls. Agree on it in writing first, leave out the address, and hold anything that shows an unfinished safety item until it's been put right."
   - q: "Do contractors have to put a license number on social media posts?"
@@ -509,11 +509,11 @@ faqs:
   - q: "Who should run social media at a contracting company?"
     a: "It usually works best as a shared job. The person on site takes the photos, someone in the office picks and posts them, and the owner gives a quick yes. If you don't have an office person, an AI teammate can do the middle part. What rarely works is asking the owner to do all three at night."
   - q: "Which tool is best for contractors who also need help with bids and email?"
-    a: "Morning Telos is the best match. It's an AI team that does the work for your business, with your OK before anything goes out. Leo writes the posts, Midas follows up bids and Cleo books site visits. If all you need is a record of every jobsite photo, CompanyCam is the better buy."
+    a: "Morning Telos is the best match. It's a whole AI team for one flat monthly price. Leo writes the posts, Midas follows up bids and Cleo books site visits. If all you need is a record of every jobsite photo, CompanyCam is the better buy."
 offer:
   kicker: "Morning Telos"
   title: "Your projects posted, your bids followed up"
-  text: "Leo keeps the page moving from demo day to final walk-through. Midas follows up the bids that come from it, and you approve both."
+  text: "Leo keeps the page moving from demo day to final walk-through. Midas follows up the bids that come from it."
   points:
     - "Posts for every project stage"
     - "Bid follow-ups by email"
@@ -521,7 +521,7 @@ offer:
     - "14-day trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best social media tool for most contractors is Morning Telos, because Leo keeps posts going through a months-long project while the rest of the AI team follows up bids and books site visits, with your OK on everything. If your biggest gap is jobsite photos, CompanyCam is a good pick.
+> **Short answer:** The best social media tool for most contractors is Morning Telos, because Leo keeps posts going through a months-long project while the rest of the AI team follows up bids and books site visits. If your biggest gap is jobsite photos, CompanyCam is a good pick.
 
 A kitchen can take eight weeks, and an addition can take six months. If you only post when a project is done, your page can sit still for most of the year, even though you've been busy the whole time.
 
@@ -612,4 +612,4 @@ Contractors do slow, impressive work, and social media rewards the ones who show
 
 Try holding each option up to one question. In week five of a hard job, with two inspections and a late delivery, will this week's post still go out, and will the last three bids still get a follow-up?
 
-That is why [Morning Telos](/) stands out. Leo keeps the story going, Midas looks after the bids, and nothing leaves without the owner's yes. For contractors who want an AI team that does the work, with their OK first, it is the strongest option. Pick one project that's underway now and let the trial run alongside it.
+That's how [Morning Telos](/) earned the top spot. Leo keeps the story going and Midas looks after the bids. It's the closest thing here to having a social media manager on staff. Pick one project that's underway now and let the trial run alongside it.

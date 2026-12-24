@@ -134,7 +134,7 @@ faqs:
   - q: "How quickly should a pool company answer reviews?"
     a: "Within a day for a complaint and within a week for a compliment is a good target. In peak season that can be tough, so try setting aside 15 minutes on a slower route day. A thoughtful reply on Friday beats a rushed one from the truck on Tuesday."
   - q: "Can AI help me answer pool service reviews?"
-    a: "Yes, with the writing. You paste a review into Morning Telos and Irene drafts a reply for you to edit or approve. You post it on Google yourself, because Morning Telos doesn't publish to review sites. Anything about safety or a refund goes to you first. Starter costs $49 a month after a 14-day free trial."
+    a: "Yes, with the writing. You paste a review into Morning Telos and Irene drafts a reply you can edit. You post it on Google yourself, because Morning Telos doesn't publish to review sites. Anything about safety or a refund goes to you first. Starter costs $49 a month after a 14-day free trial."
 sources:
   - title: "CDC: Home pool and hot tub water treatment and testing"
     url: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html"
@@ -235,7 +235,7 @@ If those come in through your website or WhatsApp, a help desk can catch them. [
 
 ![MagpieReply homepage](/img/blog/shots/magpiereply.webp)
 
-Inside Morning Telos, the job is a bit different. Irene works through your customer emails each morning and drafts replies, and she can send a review request by email once a job is marked done, with wording you've approved. You'll see her routine in the middle of the list below.
+Inside Morning Telos, the job is a bit different. Irene works through your customer emails each morning and drafts replies, and she can send a review request by email once a job is marked done. You'll see her routine in the middle of the list below.
 
 ![The Routines page in Morning Telos, with a review request that goes out after each finished job (example data)](/img/blog/shots/morning-telos-routines.webp)
 

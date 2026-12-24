@@ -16,7 +16,7 @@ faqs:
   - q: "Is it hard to switch from Mailchimp to Kit?"
     a: "It's manageable for most people. Kit has a Mailchimp importer that brings your contacts across and turns your audience names and tags into Kit tags. Set aside time for your automations, templates and forms too, or ask Kit about its migration help. Before you import, check how people who unsubscribed will be handled, so nobody who left your list gets an email again."
   - q: "Which is best for coaches who also need help with clients?"
-    a: "Many coaches will be glad of Morning Telos here. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes your emails, Midas replies to people who ask about working with you, and Cleo books the call. If you mainly publish to thousands of readers, Kit is the better home for that."
+    a: "Many coaches will be glad of Morning Telos here. It's an AI team that handles sales, support, scheduling and marketing. Cyrus writes your emails, Midas replies to people who ask about working with you, and Cleo books the call. If you mainly publish to thousands of readers, Kit is the better home for that."
 offer:
   kicker: "Morning Telos"
   title: "Your ideas, turned into emails people answer"
@@ -130,7 +130,7 @@ In both cases, you still need to turn up with the idea, ask for the draft and fi
 
 Some lists exist to start a chat. You're a consultant, a photographer or a tutor, and a good email brings three replies that say, "Are you free in June?" Then those replies need answering, and the week gets away from you.
 
-[Morning Telos](/) is made for that kind of business. [Cyrus](/ai-employees/ai-email-marketing/) drafts the email in your voice, and it goes out from your own Gmail or Outlook once you've approved it. Midas answers the people who reply with a question about price, and [Cleo](/ai-employees/ai-scheduling-assistant/) finds a time to talk.
+[Morning Telos](/) is made for that kind of business. [Cyrus](/ai-employees/ai-email-marketing/) drafts the email in your voice, and it goes out from your own Gmail or Outlook. Midas answers the people who reply with a question about price, and [Cleo](/ai-employees/ai-scheduling-assistant/) finds a time to talk.
 
 ![The AI team in Morning Telos, with each teammate's job on one page (example data)](/img/blog/shots/morning-telos-team.webp)
 
@@ -145,7 +145,7 @@ If you like the thought of planning a whole launch at once, there's also [Clarit
 - **Pick Kit if:** you write, teach or make things for an audience, and you'd like room to grow before you pay.
 - **Pick Mailchimp if:** you have a shop or a local business, and your emails show products, offers or events.
 - **Stay on Mailchimp if:** it already works and your store is connected. Archiving old contacts may save you more than moving would.
-- **Pick Morning Telos if:** your emails bring in clients, and you want an AI team that does the work with your OK first.
+- **Pick Morning Telos if:** your emails bring in clients, and you want an AI team that does the work.
 
 There are more tools for writers and coaches in our list of [Kit alternatives](/blog/kit-alternatives/).
 
@@ -157,4 +157,4 @@ Customers or fans? Your answer points to the right tool most of the time. Mailch
 
 You don't have to get it perfect, either. You can take your list with you if your business changes.
 
-If your emails are there to win clients and you want an AI team that does the work, with your OK first, Morning Telos is the strongest option. It helps with the replies too. Why not write one short email today and send it to a few people who'd enjoy it? You'll learn a lot from who writes back.
+If your emails are there to win clients and you want an AI team that learns your business and gets to work, Morning Telos is the strongest option. It helps with the replies too. Why not write one short email today and send it to a few people who'd enjoy it? You'll learn a lot from who writes back.

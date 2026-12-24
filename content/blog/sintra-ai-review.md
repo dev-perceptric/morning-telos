@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best Sintra AI alternatives?"
     a: "Morning Telos is the top pick for owners who want lead replies, support and bookings handled in their own apps. Marblism adds an AI phone receptionist, and Lindy focuses on your inbox and meetings. The full list of [Sintra AI alternatives](/blog/sintra-ai-alternatives/) compares 16 tools with prices, pros and cons."
   - q: "What is the best option for small businesses that need more than content help?"
-    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to support emails and bookings. If you want AI to answer your business phone, look at Marblism."
+    a: "Morning Telos is the best option for most small businesses. It gives you an AI team that takes real work off your plate, from lead replies and quote follow-ups to support emails and bookings. If you want AI to answer your business phone, look at Marblism."
 offer:
   kicker: "Morning Telos"
   title: "An AI team for leads and customers"
-  text: "Morning Telos gives you 8 AI employees who answer leads, follow up quotes and reply to customers in your own apps. Nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees who answer leads, follow up quotes and reply to customers in your own apps."
   points:
     - "Replies to leads from your inbox"
     - "Keeps your CRM up to date"
-    - "You approve before anything sends"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -133,7 +133,7 @@ Sintra is open about where it isn't a fit. It says it isn't built for enterprise
 
 Sintra does content well. Some owners find their biggest gap is somewhere else: the lead that waits two days for a reply, the quote nobody chased, or the support inbox that keeps growing. Others want to try a tool on real work before paying upfront. These are the tools they often look at next.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes, [Irene](/ai-employees/ai-customer-support/) answers customers, and [Alexander](/ai-employees/ai-chief-of-staff/) plans the week and hands jobs to the right teammate. Starter is $49/month, with a 14-day free trial and no card.
+1. **[Morning Telos](/)**: An AI team that handles sales, support, scheduling and marketing. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up quotes, [Irene](/ai-employees/ai-customer-support/) answers customers, and [Alexander](/ai-employees/ai-chief-of-staff/) plans the week and hands jobs to the right teammate. Starter is $49/month, with a 14-day free trial and no card.
 2. **[Marblism](https://www.marblism.com/)**: Seven AI workers, including Rachel, who answers your business phone and books jobs. From [$24/month billed yearly](https://www.marblism.com/pricing).
 3. **[Lindy](https://www.lindy.ai/)**: An AI assistant for your inbox, meetings and phone calls that works in Slack. Team is [$49.99/month per active user](https://www.lindy.ai/pricing).
 4. **[Jasper](https://www.jasper.ai/)**: A marketing platform with Brand Voice and 100+ marketing agents, for teams that make a lot of content. Pro is [$59/month per seat billed yearly](https://www.jasper.ai/pricing).
@@ -152,4 +152,4 @@ Sintra AI is a good value for solo owners and small teams who want content help.
 
 The main things to watch are credits, which reset each month, and the lack of a free trial. Pay monthly first, or lean on the 14-day refund window, before you commit to a year.
 
-If your biggest need is lead replies, quote follow-ups and support in your own apps, Morning Telos may suit you better. It is an AI team that does the work for your business, with your OK before anything goes out.
+If your biggest need is lead replies, quote follow-ups and support in your own apps, Morning Telos may suit you better. It is an AI team for the work that piles up while you're with customers.

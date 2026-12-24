@@ -16,11 +16,11 @@ faqs:
   - q: "How can I pay less for Surfer SEO?"
     a: "Match the plan to what you publish, because leftover documents don't carry over. If you write two articles a month, Discovery is plenty. Yearly billing saves $120 to $720, though it can't be refunded, so test the tool on a monthly plan first. Nonprofits can ask the support team about a discount."
   - q: "What is a good option for small businesses that need more than article optimization?"
-    a: "Morning Telos is worth a look for that. It's an AI team that does the work for your business, with your OK before anything goes out. Theseus plans your keywords and content, and other teammates handle emails, social posts and customer questions for $49/month. If you mainly want to score drafts on a budget, NEURONwriter covers that well."
+    a: "Morning Telos is worth a look for that. It's an AI team for the work that piles up while you're with customers. Theseus plans your keywords and content, and other teammates handle emails, social posts and customer questions for $49/month. If you mainly want to score drafts on a budget, NEURONwriter covers that well."
 offer:
   kicker: "Morning Telos"
   title: "Know what to write before you pay to polish it"
-  text: "Theseus finds the topics your customers search for and puts them in order, so your next article is one worth writing. You approve the plan before anyone gets to work."
+  text: "Theseus finds the topics your customers search for and puts them in order, so your next article is one worth writing."
   points:
     - "Keyword research and a content plan"
     - "Daily checks of AI answers"
@@ -159,6 +159,6 @@ For a longer list, read about the [Surfer SEO alternatives](/blog/surfer-seo-alt
 
 Surfer's pricing makes sense once you know your own pace. Up to 10 articles a month, Discovery does the job. If you have a small team and a steady schedule, Standard gives you far more for the extra $50. Pro is for people who need daily AI tracking and will use it.
 
-Not sure what to write in the first place? Morning Telos can help with that part. It's an AI team that does the work for your business, with your OK before anything goes out.
+Not sure what to write in the first place? Morning Telos can help with that part. It's an AI team that learns your business and gets to work.
 
 Before you enter your card anywhere, count the articles you published last month. Whatever the number is, it's a fine place to start.

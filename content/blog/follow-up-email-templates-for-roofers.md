@@ -8,20 +8,20 @@ image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus, cleo]
 manual:
   title: "Fifteen open quotes and no time to write?"
-  text: "Follow-up is the first thing to slip when the crew is busy. Midas keeps a list of every open roof quote and drafts the next email when it's due, so all you do is read it and approve."
+  text: "Follow-up is the first thing to slip when the crew is busy. Midas keeps a list of every open roof quote and drafts the next email when it's due."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Every roof quote followed up, with your OK"
-  text: "Midas drafts the check-ins on day 3, 7 and 14, in your voice and from your own inbox. Cyrus writes the yearly checkup emails to past customers. Nothing is sent until you say so."
+  title: "Every roof quote followed up"
+  text: "Midas drafts the check-ins on day 3, 7 and 14, in your voice and from your own inbox. Cyrus writes the yearly checkup emails to past customers."
   points:
     - "Check-ins planned for every open quote"
     - "Sent from your own Gmail or Outlook"
     - "Only the prices you gave him"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If quotes tend to go cold while you're up on a roof, [Midas](/ai-employees/ai-sales-rep/) can watch them for you. He's the sales teammate at Morning Telos, and he drafts each check-in for you to approve from your phone."
+promo: "If quotes tend to go cold while you're up on a roof, [Midas](/ai-employees/ai-sales-rep/) can watch them for you."
 templates:
   inspection:
     - title: "Inspection photos and findings"
@@ -608,7 +608,7 @@ faqs:
   - q: "How many times should I follow up before I stop?"
     a: "Three or four emails over two or three weeks is usually enough for a home. Make the last one a friendly closing note that says you'll keep their photos and measurements on file. Many people come back months later, often after the next storm."
   - q: "Can AI send follow-up emails for my roofing company?"
-    a: "Yes. In Morning Telos, Midas drafts follow-ups for open quotes from your own Gmail or Outlook, and Cyrus writes checkup emails to past customers. You read and approve each one before it goes out. Morning Telos works by email, so calls and texts stay with you."
+    a: "Yes. In Morning Telos, Midas drafts follow-ups for open quotes from your own Gmail or Outlook, and Cyrus writes checkup emails to past customers. Morning Telos works by email, so calls and texts stay with you."
 sources:
   - title: "Texas Insurance Code, Section 707.002 (deductible must be paid by the policyholder)"
     url: "https://texas.public.law/statutes/tex._ins._code_section_707.002"
@@ -711,7 +711,7 @@ Emails only help once you have someone's address. After hail, plenty of homeowne
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-Morning Telos picks up from there by email. Midas drafts the quote check-ins, Cleo finds open inspection times on your calendar, and each draft waits on the Approvals page. The example below is a heating company's quote, and a roof quote works the same way.
+Morning Telos picks up from there by email. Midas drafts the quote check-ins, and Cleo finds open inspection times on your calendar. The example below is a heating company's quote, and a roof quote works the same way.
 
 ![A quote follow-up from Midas waiting on the Approvals page in Morning Telos (example data)](/img/blog/shots/morning-telos-approvals.webp)
 

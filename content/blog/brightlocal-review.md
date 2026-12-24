@@ -16,11 +16,11 @@ faqs:
   - q: "What are the best BrightLocal alternatives?"
     a: "Whitespark lets you buy single tools, Local Falcon goes deeper on map grids and Localo gives beginners a short weekly task list. Yext suits large brands that need listings updated in many places at once. Morning Telos is the one to try if you want an AI team that plans the content, answers the leads and asks for reviews."
   - q: "What works best for a small business that needs more than local rankings?"
-    a: "Morning Telos fits well here. It's an AI team that does the work for your business, with your OK before anything goes out, covering SEO planning, lead replies, customer emails and social posts for one price. If map rankings and listing sync are what you're after, choose BrightLocal, since Morning Telos doesn't manage either one."
+    a: "Morning Telos fits well here. It's an AI team that keeps things moving while you're busy, covering SEO planning, lead replies, customer emails and social posts for one price. If map rankings and listing sync are what you're after, choose BrightLocal, since Morning Telos doesn't manage either one."
 offer:
   kicker: "Morning Telos"
   title: "Found on the map? Now answer the lead"
-  text: "Theseus helps new customers find you, Midas replies when they get in touch, and Irene keeps them happy afterward. You check the drafts and say yes."
+  text: "Theseus helps new customers find you, Midas replies when they get in touch, and Irene keeps them happy afterward."
   points:
     - "A monthly plan of what to write"
     - "Replies to every new lead"
@@ -141,7 +141,7 @@ It's less useful for online-only stores, for national brands that need listings 
 
 Owners usually look elsewhere because they want one feature in more depth, or because they'd like more of the work done for them.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Theseus](/ai-employees/ai-seo-specialist/) tracks your keywords and AI mentions, then gives you a content plan. The rest of the team replies to leads, follows up quotes and writes review request emails. Starter is [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-review). It has no map grid and doesn't manage listings.
+1. **[Morning Telos](/)**: An AI team that works in the email, calendar and CRM you already use. [Theseus](/ai-employees/ai-seo-specialist/) tracks your keywords and AI mentions, then gives you a content plan. The rest of the team replies to leads, follows up quotes and writes review request emails. Starter is [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-review). It has no map grid and doesn't manage listings.
 2. **[Whitespark](https://whitespark.ca/)**: Local tools sold one at a time, with rank tracking from [$17/month](https://whitespark.ca/pricing/). See [BrightLocal vs Whitespark](/blog/brightlocal-vs-whitespark/).
 3. **[Local Falcon](https://www.localfalcon.com/)**: Bigger grids, up to 21x21, from [$24.99/month](https://www.localfalcon.com/pricing).
 4. **[Localo](https://localo.com/)**: A short list of guided tasks each week for a single profile, at [$39/month](https://localo.com/pricing).
@@ -164,4 +164,4 @@ BrightLocal is a dependable choice for a business that depends on local customer
 
 Take the free trial and follow the 14-day plan above. If you finish it with two or three fixes done and a few new reviews, keep Track or Grow. If the to-do list only made you tired, that's useful to know too.
 
-In that case, Morning Telos may be a better match. It's an AI team that does the work for your business, with your OK before anything goes out. You can start with two free weeks there as well.
+In that case, Morning Telos may be a better match. It's an AI team that helps you start each day ahead. You can start with two free weeks there as well.

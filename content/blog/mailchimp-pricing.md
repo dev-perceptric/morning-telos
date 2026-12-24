@@ -16,11 +16,11 @@ faqs:
   - q: "Does Mailchimp charge yearly or monthly?"
     a: "Monthly, for nearly everyone. Yearly contracts are only offered on Standard and Premium with 10,000 contacts or more, and you arrange them with the sales team. The upside is that small businesses aren't locked in. You can change your plan, pause it or leave when your season slows down."
   - q: "What's the best option if I pay for Mailchimp and rarely send anything?"
-    a: "Morning Telos is built for that problem. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes the campaign, sends you a test and emails your customers from your own inbox once you approve. If you'd rather write your own and only send four times a year, Mailchimp's Pay As You Go credits may be enough."
+    a: "Morning Telos is built for that problem. It's an AI team that learns your business and gets to work. Cyrus writes the campaign, sends you a test and emails your customers from your own inbox. If you'd rather write your own and only send four times a year, Mailchimp's Pay As You Go credits may be enough."
 offer:
   kicker: "Morning Telos"
   title: "Get the email written this week"
-  text: "Tell Cyrus what's new. He drafts the campaign, sends you a test and mails your customers from your own inbox after you say yes."
+  text: "Tell Cyrus what's new. He drafts the campaign, sends you a test and mails your customers from your own inbox."
   points:
     - "Campaigns, welcome emails and win-backs"
     - "Sent from your own Gmail or Outlook"
@@ -170,7 +170,7 @@ Mailchimp costs more than the simple newsletter tools once your list grows, and 
 
 There's one more number to look at. If you pay $60 a month and send one campaign a quarter, each campaign costs you $180. The tool is fine. Finding an evening to write is the hard part.
 
-[Cyrus](/ai-employees/ai-email-marketing/) takes that job on in [Morning Telos](/). You tell him about the fall special or the new hours, and he writes the email in your voice. A test lands in your inbox first. Once you say yes, it goes out in small batches from your own Gmail or Outlook, with your name on it, so people can reply straight to you. It works best with past customers and people who know your business, and the $49 a month covers seven other AI employees as well.
+[Cyrus](/ai-employees/ai-email-marketing/) takes that job on in [Morning Telos](/). You tell him about the fall special or the new hours, and he writes the email in your voice. A test lands in your inbox first. It goes out in small batches from your own Gmail or Outlook, with your name on it, so people can reply straight to you. It works best with past customers and people who know your business, and the $49 a month covers seven other AI employees as well.
 
 ![Cyrus's page in Morning Telos with a December newsletter ready to review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -184,6 +184,6 @@ You can read how the tool itself performs in our [Mailchimp review](/blog/mailch
 
 Your Mailchimp price comes down to how many people you keep and which tools you use. Look up your tier, archive the contacts you can't email and check whether you've used anything beyond Essentials lately. Those three steps take under half an hour and often lower the bill.
 
-If the price is fine and the sending never happens, get help with the writing. Morning Telos is an AI team that does the work for your business, with your OK before anything goes out.
+If the price is fine and the sending never happens, get help with the writing. Morning Telos is an AI team that works in the email, calendar and CRM you already use.
 
 Start with the unsubscribed list today. It's a small, satisfying job.

@@ -8,7 +8,7 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Plenty of bug photos, no captions?"
-  text: "Your techs see something worth posting every day. Send Leo the photo and a line about the job, and he writes the caption, picks a slot in the week and waits for your OK."
+  text: "Your techs see something worth posting every day. Send Leo the photo and a line about the job, and he writes the caption and picks a slot in the week."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
@@ -18,7 +18,7 @@ offer:
   points:
     - "Seasonal posts ready before the rush"
     - "Your wording rules remembered"
-    - "Approve, edit or skip each post"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 promo: "Swarm season is the worst time to be stuck on a caption. [Leo](/ai-employees/ai-social-media-manager/), who runs social media at Morning Telos, can have next week's posts drafted before you finish your morning route."
@@ -329,7 +329,7 @@ faqs:
   - q: "When is the best time to post about each pest?"
     a: "About two to four weeks before it shows up in your area. Post ants and termites in early spring, mosquitoes and wasps before the first cookouts, and mice before the first cold night. Your own call log from last year is the best guide, since timing depends on where you work."
   - q: "Can AI create posts for a pest control business?"
-    a: "Yes. Leo from Morning Telos plans a week of posts around the season, your services and photos from your techs. You can tell him which words you never use, and he remembers. Each post sits in your approvals until you say yes, so nothing goes live by surprise."
+    a: "Yes. Leo from Morning Telos plans a week of posts around the season, your services and photos from your techs. You can tell him which words you never use, and he remembers."
 sources:
   - title: "CDC: life cycle of Aedes mosquitoes"
     url: "https://www.cdc.gov/mosquitoes/about/life-cycle-of-aedes-mosquitoes.html"

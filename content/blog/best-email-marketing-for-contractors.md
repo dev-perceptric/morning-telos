@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "Bid follow-ups and past clients"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for contractors who want an AI team that does the work, with their OK first. Instead of only giving you a template editor, its AI employees write project updates for past clients and chase every bid that has gone quiet, and nothing goes out until the owner approves it. That makes it a strong fit for remodelers and general contractors who want more signed jobs without hiring office help or juggling several tools.
+      Morning Telos tops this list of email marketing tools because it does the part that usually lands back on you. Its AI employees write project updates for past clients and chase every bid that has gone quiet. It suits remodelers and general contractors who want more signed jobs without hiring office help.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-contractors)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) drafts project spotlights and referral asks
       - [Midas](/ai-employees/ai-sales-rep/) chases bids that went quiet
-      - Nothing goes out until you approve it
+      - Runs regular jobs on the days you choose
       - Mail goes out from your Gmail or Outlook address
       - Learns your services and service area from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-contractors)
       - Pro: $149/month
-    best_for: "Contractors who want bid follow-ups and past-client emails written for them, with the owner's OK before anything sends."
+    best_for: "Contractors who want bid follow-ups and past-client emails written for them."
 
   - name: "Mailchimp"
     url: "https://mailchimp.com/"
@@ -451,13 +451,13 @@ faqs:
   - q: "Can email marketing help a contractor win more bids?"
     a: "Yes, because many bids are lost to silence. A homeowner gets three numbers, then waits. A short, friendly follow-up a few days later, and another a week or two after that, keeps you in the running. Tools with a CRM help you see which bids are open. Some newer tools also write the follow-up emails for you."
   - q: "What features should contractor email tools include?"
-    a: "Look for lists you can split by project type, automated emails after a bid or a finished job, photo-friendly templates and a clear view of open bids. Check that it connects to the inbox or job app you use now. Morning Telos is strong here because Cyrus writes the emails, Midas chases each bid, and nothing goes out until you approve it."
+    a: "Look for lists you can split by project type, automated emails after a bid or a finished job, photo-friendly templates and a clear view of open bids. Check that it connects to the inbox or job app you use now. Morning Telos is strong here because Cyrus writes the emails and Midas chases each bid."
   - q: "Which tool is best for contractors who need more than a newsletter?"
-    a: "Morning Telos is the best fit for most contractors. It gives you an AI team that does the work for your business, with your OK before anything goes out, across bid follow-ups, client emails, social posts and app automations. If you run several trucks and want marketing inside a full field service platform, look at ServiceTitan."
+    a: "Morning Telos is the best fit for most contractors. It gives you an AI team that picks up the jobs you keep saving for tonight, across bid follow-ups, client emails, social posts and app automations. If you run several trucks and want marketing inside a full field service platform, look at ServiceTitan."
 offer:
   kicker: "Morning Telos"
   title: "Bid follow-ups and client emails, written for you"
-  text: "Cyrus writes your client emails and Midas chases every open bid, both from your own inbox. Nothing goes out without your OK."
+  text: "Cyrus writes your client emails and Midas chases every open bid, both from your own inbox."
   points:
     - "Chases bids that went quiet"
     - "Emails past clients for referrals"
@@ -465,11 +465,11 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most contractors is Morning Telos, because its AI team writes your past-client emails and follows up every quiet bid from your own inbox, and nothing goes out until you approve it. For tracking bids by stage in a free CRM with email built in, HubSpot is a good pick.
+> **Short answer:** The best email marketing tool for most contractors is Morning Telos, because its AI team writes your past-client emails and follows up every quiet bid from your own inbox. For tracking bids by stage in a free CRM with email built in, HubSpot is a good pick.
 
 Most contractors lose more work after the bid than before it. You walk the house, measure, price the job and send a clean proposal. Then the homeowner goes quiet, and three weeks later you hear they signed with someone who called twice.
 
-Email marketing tools for contractors fix the silence. They keep you in front of homeowners who are still deciding, past clients who could send a referral and leads who said "maybe next year." A few newer options let AI draft the emails, then hold each one until you say yes. They suit remodelers, builders and general contractors who are too busy on site to write emails at night.
+Email marketing tools for contractors fix the silence. They keep you in front of homeowners who are still deciding, past clients who could send a referral and leads who said "maybe next year." A few newer options let AI draft the emails. They suit remodelers, builders and general contractors who are too busy on site to write emails at night.
 
 Stay in touch at the right moments, and more of your bids turn into signed contracts. 🔨
 
@@ -495,7 +495,7 @@ A contractor's sales cycle is long. A homeowner may take a month to decide on a 
 - **Fewer bids lost to silence:** A polite check-in a few days after the bid, then another a week later, keeps your number in front of the homeowner.
 - **Referrals from past clients:** A seasonal note with a recent project reminds old clients who to recommend when a neighbor starts planning.
 - **Warm leads for slow months:** People who said "not this year" are easy to reach again when your schedule opens up.
-- **Follow-ups written and sent with your OK:** The best tools draft each email from your services and tone, chase every open bid and hold it all until you approve.
+- **Follow-ups written:** The best tools draft each email from your services and tone and chase every open bid.
 
 ## 14 Best Email Marketing Tools for Contractors in 2027!
 
@@ -540,7 +540,7 @@ Most contractors follow up once, if at all. A short, steady plan wins more work 
 3. **Day 21: the schedule note.** Mention when your crew has an opening. Real dates help a homeowner decide.
 4. **Day 60: the check-in.** If they went with someone else or put it off, ask politely. Then move them to the maybe-later list.
 
-In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) runs this plan from your Gmail or Outlook. He keeps a Leads list, and if you use HubSpot, Pipedrive or Salesforce, he keeps the CRM up to date. When a homeowner replies and wants to talk, [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time on your Google Calendar or Calendly and sends the invite after your OK. If you want ready wording to start from, the [email templates for electricians](/blog/email-templates-for-electricians/) adapt well to any trade.
+In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) runs this plan from your Gmail or Outlook. He keeps a Leads list, and if you use HubSpot, Pipedrive or Salesforce, he keeps the CRM up to date. When a homeowner replies and wants to talk, [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time on your Google Calendar or Calendly and sends the invite. If you want ready wording to start from, the [email templates for electricians](/blog/email-templates-for-electricians/) adapt well to any trade.
 
 ## Marketing Email vs Project Email
 
@@ -550,7 +550,7 @@ Contractors send two kinds of email, and mixing them up causes trouble.
 
 **Marketing email** is about the next job. Bid follow-ups, seasonal notes to past clients, project spotlights and referral requests belong here. These go to groups of people, and they are where the tools in this list shine.
 
-Keep the two apart. A client in the middle of a messy remodel doesn't want a cheerful promo email the same week as a change order. Most tools let you tag active jobs and leave them out of campaigns until the work is done. In Morning Telos, client questions about a job in progress can go to [Irene](/ai-employees/ai-customer-support/), who answers from what the team knows about your business once you OK the draft, while Cyrus keeps the marketing side moving.
+Keep the two apart. A client in the middle of a messy remodel doesn't want a cheerful promo email the same week as a change order. Most tools let you tag active jobs and leave them out of campaigns until the work is done. In Morning Telos, client questions about a job in progress can go to [Irene](/ai-employees/ai-customer-support/), who answers from what the team knows about your business, while Cyrus keeps the marketing side moving.
 
 A finished project can carry more than one email, too. Tell [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-email-marketing-for-contractors), from the team behind Morning Telos, about the kitchen you just wrapped up, and it plans a small campaign around that job, then drafts the email and matching social posts for you to review. That way a single kitchen reaches past clients and new neighbors with the same story.
 
@@ -562,6 +562,6 @@ If you are weighing a budget email tool that also sends texts, the guide to [Bre
 
 Email marketing helps a contractor win the bids already on the table and earn the next job from past clients. It turns a long, quiet sales cycle into steady, friendly contact.
 
-A newsletter alone doesn't do that. The best tool knows which bids are open, writes follow-ups that sound like you, keeps past clients warm between projects and lets you read every email before a homeowner does.
+A newsletter alone doesn't do that. The best tool knows which bids are open, writes follow-ups that sound like you and keeps past clients warm between projects.
 
-That is why [Morning Telos](/) stands out. Midas chases every quiet bid, and Cyrus keeps past clients warm, both from your own inbox. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is our pick for that job. Midas chases every quiet bid, and Cyrus keeps past clients warm, both from your own inbox. For an owner who'd rather run the business than write about it, it's the best pick here.

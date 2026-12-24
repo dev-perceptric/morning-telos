@@ -16,19 +16,19 @@ faqs:
   - q: "Which free plan is better, Mailchimp or Brevo?"
     a: "For most people, Brevo's goes further. It sends 300 emails a day and holds up to 100,000 contacts, so it suits a club or shop with a few hundred readers. Mailchimp's free plan stops at 250 contacts and 500 emails a month, and you can't schedule emails on it."
   - q: "What if I need more than an email tool?"
-    a: "Take a look at Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out. Cyrus writes your campaigns, and Midas answers leads and follows up on quotes. If you mostly need to send a monthly newsletter to thousands of people, Brevo is the better buy."
+    a: "Take a look at Morning Telos. It's an AI team that gets through the office work before it eats your evening. Cyrus writes your campaigns, and Midas answers leads and follows up on quotes. If you mostly need to send a monthly newsletter to thousands of people, Brevo is the better buy."
 offer:
   kicker: "Morning Telos"
   title: "A month of customer emails, drafted for you"
-  text: "Cyrus learns your business from your website, writes the email and shows it to you first. Fix a line or two if you like, then approve it, and it goes out from your own inbox."
+  text: "Cyrus learns your business from your website and writes the email. Fix a line or two if you like, then approve it, and it goes out from your own inbox."
   points:
     - "Emails written in your voice"
     - "Quote follow-ups from Midas"
-    - "Nothing sent without your OK"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Brevo if you have a big list you email now and then, or if you want texts and a simple sales pipeline in the same account. Pick Mailchimp if you have lots of apps to connect, a few teammates to share with, or a short welcome series to run on the cheapest plan. If writing the emails is the part that never gets done, Morning Telos writes them for you and waits for your OK.
+> **Short answer:** Pick Brevo if you have a big list you email now and then, or if you want texts and a simple sales pipeline in the same account. Pick Mailchimp if you have lots of apps to connect, a few teammates to share with, or a short welcome series to run on the cheapest plan. If writing the emails is the part that never gets done, Morning Telos writes them for you.
 
 You want an email tool that fits your list today and won't surprise you with a bigger bill next spring. With these two, the right answer mostly comes down to how many people you have and how often you write to them.
 
@@ -145,7 +145,7 @@ Mailchimp is also roomier for teams. Three people can use Essentials and five ca
 
 Some owners switch email tools, enjoy the first week, and then go silent again. If that sounds like you, you're in good company. A cheaper sending plan won't help much when nobody has time to write.
 
-[Morning Telos](/) takes on that part. It gives a small business a team of 8 AI employees, and [Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/), handles campaigns. He learns about your work from your website, drafts the email, and sends it from your own Gmail or Outlook once you approve. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and checks in on quotes that have gone cold.
+[Morning Telos](/) takes on that part. It gives a small business a team of 8 AI employees, and [Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/), handles campaigns. He learns about your work from your website, drafts the email, and sends it from your own Gmail or Outlook. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and checks in on quotes that have gone cold.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a campaign waiting for approval (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -160,7 +160,7 @@ There's a middle path as well. [Claritia](https://tryclaritia.com/?utm_source=mo
 - **Pick Brevo if:** you have more than 2,500 contacts, or you want texts and a sales pipeline next to your newsletter.
 - **Pick Mailchimp if:** your list is under 1,500 people, two or three of you share the account, and your shop or booking app connects to it.
 - **Pick Brevo's free plan if:** you have fewer than 300 readers and one email a week. You may not need to pay for a long while.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and your list is people who already know you.
+- **Pick Morning Telos if:** you want an AI team that takes real work off your plate, and your list is people who already know you.
 
 Curious about other options? Our guide to [Mailchimp alternatives](/blog/mailchimp-alternatives/) covers 15 of them.
 
@@ -170,6 +170,6 @@ Curious about other options? Our guide to [Mailchimp alternatives](/blog/mailchi
 
 Mailchimp charges you for the people on your list, and Brevo mostly charges you for the emails. Once you know which kind of list you have, the choice gets much easier.
 
-Price is only half of it, though. The tool that helps you most is the one that gets a kind, useful email out the door every month, and checks with you before it does.
+Price is only half of it, though. The tool that helps you most is the one that gets a kind and useful email out the door every month.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option. Otherwise, count your contacts, find your row in the table and start with a free plan this week. You've got this.
+And when the real shortage is time, Morning Telos is the best place to look. Otherwise, count your contacts, find your row in the table and start with a free plan this week. You've got this.

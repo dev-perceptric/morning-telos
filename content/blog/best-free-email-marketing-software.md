@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "The Routines page in Morning Telos with a Tuesday newsletter and Friday win-back emails on the week's plan (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "A two-week test with real emails"
     price_short: "Free for 14 days, then $49/month"
     body: |
-      Morning Telos is one of the most relevant options for small businesses that want an AI team that does the work, with their OK first. It has a 14-day free trial, and there's no free plan after that. Instead of only giving you an editor and an empty page, the trial gives you an AI teammate who writes real campaigns and waits for your yes. That makes it a strong fit for owners who've had a free account before and never found time to use it.
+      Morning Telos is one of the handiest options for small businesses. It has a 14-day free trial, and there's no free plan after that. Instead of only giving you an editor and an empty page, the trial gives you an AI teammate who writes real campaigns. It suits owners who've had a free account before and never found time to use it.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-email-marketing-software)**
 
@@ -440,7 +440,7 @@ faqs:
   - q: "Can I remove the logo from a free plan?"
     a: "In most cases, only by paying. EmailOctopus, Sender and SendPulse take it off on their first paid plan, and that costs somewhere between $9 and $12 a month. Many small businesses leave the badge on for the first few months. Your customers care far more about what the email says."
   - q: "Which free option is best if I don't have time to write emails?"
-    a: "Try the Morning Telos trial. For 14 days you get an AI team that does the work for your business, with your OK before anything goes out, so you'll know quickly whether finished drafts solve the problem. It costs $49 a month after that. If you need something free for good and don't mind writing, choose Sender."
+    a: "Try the Morning Telos trial. For 14 days you get an AI team that takes real work off your plate, so you'll know quickly whether finished drafts solve the problem. It costs $49 a month after that. If you need something free for good and don't mind writing, choose Sender."
 
 offer:
   kicker: "Morning Telos"
@@ -552,6 +552,6 @@ If you run a nonprofit, ask about a discount before you pay for anything. EmailO
 
 Free email marketing software lets you build a real audience before you have a real budget. Pick a plan with room to grow, send something useful each month, and you'll be ahead of most businesses your size.
 
-What a free plan can't give you is time. The best tool is the one that gets an email out in a busy month, writes in your voice and still checks with you before it sends.
+What a free plan can't give you is time. The best tool is the one that gets an email out in a busy month and writes in your voice.
 
-That is why [Morning Telos](/) stands out. Its trial lets you feel the difference for two weeks at no cost. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. And if free forever is what you need right now, open a Sender account and write your welcome email tonight.
+[Morning Telos](/) is a good place to start. Its trial lets you feel the difference for two weeks at no cost. For an owner who'd rather run the business than write about it, it's the best pick here. And if free forever is what you need right now, open a Sender account and write your welcome email tonight.

@@ -8,7 +8,7 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
   title: "Rewriting the same letter for each client?"
-  text: "Your ten-year client and last month's sign-up shouldn't get the same wording. Give Cyrus the new rates and he'll draft a version for each group, then wait while you check every number."
+  text: "Your ten-year client and last month's sign-up shouldn't get the same wording. Give Cyrus the new rates and he'll draft a version for each group."
   link_text: "See how Cyrus handles client emails"
   link: "/ai-employees/ai-email-marketing/"
 offer:
@@ -21,7 +21,7 @@ offer:
     - "Drafted replies to the hard questions"
     - "Try it for 14 days, no card"
   cta: "Start your free trial"
-promo: "Price letters are easier to send when someone else has written the first draft. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) can turn your list of old and new rates into an email for each group, and you check the numbers before anyone sees them."
+promo: "Price letters are easier to send when someone else has written the first draft. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) can turn your list of old and new rates into an email for each group."
 templates:
   plain:
     - title: "The standard notice"

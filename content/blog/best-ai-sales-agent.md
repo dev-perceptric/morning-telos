@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page with a timeline of what Midas did for one lead, from the first form to the quote follow-up (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that chases your quotes"
     best_for_short: "Small businesses with warm leads"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant AI sales agents for small businesses that want an AI team that does the work, with their OK first. Instead of only chatting with visitors or blasting cold email, its sales agent Midas answers each inquiry and comes back to every quote on the days you set. Nothing goes out until the owner approves it, and you can loosen that later. That makes it a strong fit for owners who like to keep an eye on things.
+      Among AI sales agents, Morning Telos is the one that takes jobs off your list. Instead of only chatting with visitors or blasting cold email, its sales agent Midas answers each inquiry and comes back to every quote on the days you set. It's a good match for owners who like to keep an eye on things.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-agent)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Midas](/ai-employees/ai-sales-rep/) works each lead from first hello to follow-up
       - Quote check-ins run on a schedule you choose
-      - Asks for your OK, with autopilot when you're ready
+      - Works in the apps you already use
       - [Archon](/ai-employees/ai-automation-builder/) links the apps around the sale
       - Learns prices and services from what you teach it
 
@@ -448,19 +448,19 @@ faqs:
   - q: "Are AI sales agents safe to use with customers?"
     a: "They can be, with a few guardrails. Give the agent your real prices, tell it which topics to hand over and have it wait for approval until you trust it. Read its log each week as well. Most trouble comes from an agent guessing at something it was never taught."
   - q: "Which AI sales agent is best for a small business that needs more than a chatbot?"
-    a: "Morning Telos fits most small businesses. It's an AI team that does the work for your business, with your OK before anything goes out, and its sales agent has teammates for support, booking and email. If your customers mostly write to you on WhatsApp or Instagram, Kommo is a good choice for that one channel."
+    a: "Morning Telos fits most small businesses. It's an AI team that takes real work off your plate, and its sales agent has teammates for support, booking and email. If your customers mostly write to you on WhatsApp or Instagram, Kommo is a good choice for that one channel."
 offer:
   kicker: "Morning Telos"
-  title: "A sales agent that checks with you first"
+  title: "A sales agent for the leads you already have"
   text: "Midas answers new leads and follows up quotes on the days you choose. He waits for your OK until you decide he's ready for autopilot."
   points:
     - "Follow-ups that run on a schedule"
     - "Your real prices, never a guess"
-    - "Approvals first, autopilot later"
+    - "Gets to know your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best AI sales agent for most small businesses. It answers leads and follows up quotes by email, and it asks before it sends. Companies on Salesforce should look at Agentforce, and if your customers message you on WhatsApp or Instagram, Kommo was made for that.
+> **Short answer:** Morning Telos is the best AI sales agent for most small businesses. It answers leads and follows up quotes by email. Companies on Salesforce should look at Agentforce, and if your customers message you on WhatsApp or Instagram, Kommo was made for that.
 
 Think back to the last time you asked a few companies for a price. One wrote back that afternoon with a sensible answer. Another replied six days later, and one never did. You probably remember who got the job.
 
@@ -568,6 +568,6 @@ Set a date in your calendar to look at the settings again. An agent that was rig
 
 A sales agent earns its place when people hear from you while they still care about the answer. Even a simple one can do that, provided it knows your prices and its own limits.
 
-For a small business, the right agent answers in your voice, remembers every open quote and asks before it speaks for you.
+For a small business, the right agent answers in your voice and remembers every open quote.
 
-That is why [Morning Telos](/) stands out. It works your leads with Midas and connects the rest of your apps with Archon in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're unsure, start with the ten test messages above.
+It's also why [Morning Telos](/) leads this list. It works your leads with Midas and connects the rest of your apps with Archon in one place. The leads you already paid for deserve an answer, and this is an easy way to give them one. If you're unsure, start with the ten test messages above.

@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing follow-ups after a long day in crawl spaces?"
-  text: "Most plumbers mean to follow up and run out of daylight. Your AI team can draft each email from your job notes and open estimates, then wait for your OK."
+  text: "Most plumbers mean to follow up and run out of daylight. Your AI team can draft each email from your job notes and open estimates."
   link_text: "See how Midas follows up"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
   title: "Plumbing follow-ups, drafted for you"
-  text: "Midas follows up every open estimate, and Cyrus writes check-ins, maintenance reminders and win-back emails in your voice. They go out from your own inbox after you approve them."
+  text: "Midas follows up every open estimate, and Cyrus writes check-ins, maintenance reminders and win-back emails in your voice. They go out from your own inbox."
   points:
     - "Every open estimate followed up"
     - "Seasonal reminders written for you"
     - "Sent from your Gmail or Outlook"
-    - "Your OK before anything goes out"
+    - "Works in the apps you already use"
   cta: "Start your free trial"
-promo: "Most follow-ups get skipped when the next emergency call comes in. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts check-ins and reminders like these in your voice and sends them from your inbox after you approve."
+promo: "Most follow-ups get skipped when the next emergency call comes in. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) drafts check-ins and reminders like these in your voice and sends them from your inbox."
 templates:
   emergency:
     - title: "Day after a burst pipe"
@@ -760,7 +760,7 @@ faqs:
   - q: "Should plumbers email past customers?"
     a: "Yes, if they've hired you before and haven't asked you to stop. Seasonal tips and reminders about aging water heaters keep you in mind for the next job. Don't email people who've never done business with you."
   - q: "Can AI write follow-up emails for my plumbing business?"
-    a: "Yes. In Morning Telos, Midas follows up open estimates and Cyrus writes check-ins and seasonal reminders in your voice. Each email waits for your OK and goes out from your own Gmail or Outlook."
+    a: "Yes. In Morning Telos, Midas follows up open estimates and Cyrus writes check-ins and seasonal reminders in your voice."
 ---
 > **Short answer:** A good plumbing follow-up email names the job, asks one simple question and gives an easy next step. For example: "Hi [Name], just checking that the [kitchen drain] is still running well after yesterday's visit. If it slows down again, reply here and we'll come back out."
 
@@ -837,7 +837,7 @@ Only email people who've hired you before. A short, useful note keeps you top of
 
 In Morning Telos, estimate follow-ups belong to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. He keeps track of every open estimate and drafts the next follow-up from your Gmail or Outlook, so a repipe quote never sits forgotten. For new calls and web form requests, these [lead follow-up email templates](/blog/lead-follow-up-email-templates/) cover the first few days.
 
-Check-ins, maintenance plan reminders, seasonal tips and win-back emails go to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes in your voice and sends from your own inbox a few at a time, only to people who already know your business. Every draft waits on the Approvals page until you say OK. Morning Telos works by email only, so phone calls and text messages stay with you and your office.
+Check-ins, maintenance plan reminders, seasonal tips and win-back emails go to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes in your voice and sends from your own inbox a few at a time, only to people who already know your business. Morning Telos works by email only, so phone calls and text messages stay with you and your office.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -857,7 +857,7 @@ Check-ins, maintenance plan reminders, seasonal tips and win-back emails go to [
 | No visit in 12 to 18 months | Once or twice a year | Past Customers and Win-Back |
 | Big job finished | 1 day and 30 days after | Check-Ins After the Job |
 
-If you're picking a tool to send seasonal emails to your whole customer list, this guide to the [best email marketing tools for plumbers](/blog/best-email-marketing-for-plumbers/) compares the options. For a list-wide freeze warning, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-plumbers), from the team behind Morning Telos, can plan the campaign and draft the emails while the weather's still warm. When the first cold night shows up in the forecast, all that's left is a quick read and your OK.
+If you're picking a tool to send seasonal emails to your whole customer list, this guide to the [best email marketing tools for plumbers](/blog/best-email-marketing-for-plumbers/) compares the options. For a list-wide freeze warning, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-plumbers), from the team behind Morning Telos, can plan the campaign and draft the emails while the weather's still warm. When the first cold night shows up in the forecast, all that's left is a quick read.
 
 ## Mistakes to Avoid
 

@@ -16,15 +16,15 @@ faqs:
   - q: "How can I pay less for Keap?"
     a: "Keep your list under a tier edge, since 2,500 contacts costs $335/month but 2,600 costs $383/month. Clean out old contacts before you cross a line. Ask Keap about current promotional offers and ways to save on implementation. Add text tiers only when you need them, and read the annual contract terms before you sign."
   - q: "What is a good option for small businesses that need more than a CRM?"
-    a: "Morning Telos is a strong option. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns. Starter is $49/month with a 14-day free trial and no card. If you only need a low-cost CRM for a few users, Zoho CRM has a free edition."
+    a: "Morning Telos is a strong option. It gives you an AI team that keeps things moving while you're busy, from lead replies and quote follow-ups to email campaigns. Starter is $49/month with a 14-day free trial and no card. If you only need a low-cost CRM for a few users, Zoho CRM has a free edition."
 offer:
   kicker: "Morning Telos"
   title: "A flat monthly price for an AI team that follows up"
-  text: "Midas follows up new leads and open quotes from your own inbox, and Alexander answers questions about your business with real numbers. Nothing goes out without your OK."
+  text: "Midas follows up new leads and open quotes from your own inbox, and Alexander answers questions about your business with real numbers."
   points:
     - "Lead and quote follow-up from your inbox"
     - "Real numbers from Alexander"
-    - "Your OK before anything goes out"
+    - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -208,4 +208,4 @@ Keap costs $299/month for 2 users and 1,500 contacts, billed monthly. Bigger lis
 
 Plan for the extras too. Bigger text tiers run up to $279/month, and annual contracts carry a $299 fee if you leave early. The implementation package adds $1,500 at the start, or $500 if the December 2026 discount still applies. Canceling takes a phone call at least 10 days before your next invoice.
 
-If you'd rather pay one flat price for help with the follow-up, Morning Telos is worth a look. It is an AI team that does the work for your business, with your OK before anything goes out.
+If you'd rather pay one flat price for help with the follow-up, Morning Telos is worth a look. It is an AI team that gets through the office work before it eats your evening.

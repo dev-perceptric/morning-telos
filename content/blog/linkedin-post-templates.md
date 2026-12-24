@@ -8,20 +8,20 @@ image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
   title: "Writing LinkedIn posts by hand?"
-  text: "Getting one LinkedIn post right can eat an hour, so most owners post once and vanish for months. An AI teammate can turn your notes into a week of posts, each one held for your OK."
+  text: "Getting one LinkedIn post right can eat an hour, so most owners post once and vanish for months. An AI teammate can turn your notes into a week of posts, each one held."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "LinkedIn posts, drafted for you"
-  text: "Leo turns your news and know-how into LinkedIn posts that sound like you, then schedules them to your profile or company page once you approve each one."
+  text: "Leo turns your news and know-how into LinkedIn posts that sound like you, then schedules them to your profile or company page."
   points:
     - "Profile and company page posts"
     - "Built from your own wins and lessons"
     - "Reports on which posts do best"
-    - "You approve every post first"
+    - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Haven't posted on LinkedIn since spring? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can turn last month's projects into a week of LinkedIn drafts, and none of them post until you approve."
+promo: "Haven't posted on LinkedIn since spring? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can turn last month's projects into a week of LinkedIn drafts."
 templates:
   intro:
     - title: "First post on a new company page"

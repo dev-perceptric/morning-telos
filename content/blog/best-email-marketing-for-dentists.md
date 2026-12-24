@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
     shot_alt: "The AI team in Morning Telos, including Cyrus for email and Leo for social media (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI team that keeps your marketing moving"
     best_for_short: "Newsletters and social posts"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for dental offices that want an AI team that does the work, with their OK first. Instead of only giving you a blank newsletter, its AI employees write to people who signed up on your website, turn the topic into social posts and answer general questions about hours or accepted plans, and nothing goes out until the owner approves it. That makes it a strong fit for the public side of a practice's marketing.
+      Morning Telos is a natural pick among email marketing tools for dental offices with more work than hours. Its AI employees write to people who signed up on your website, turn the topic into social posts and answer general questions about hours or accepted plans. It's made for the public side of a practice's marketing.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-dentists)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes newsletters for your public sign-up list
       - [Leo](/ai-employees/ai-social-media-manager/) turns each topic into social posts
       - Drafts answers about hours, parking and accepted plans
-      - Your office reads and approves everything first
+      - Picks up your tone from the edits you make
       - 14-day free trial, no card
 
       **Cons**
@@ -429,9 +429,9 @@ faqs:
   - q: "How often should a dental office send a newsletter?"
     a: "Once a month is a nice rhythm, and once a quarter is fine for a small office. Pick one helpful topic each time, such as sports mouthguards in fall or sensitive teeth in winter. Recall emails follow each patient's own schedule, so they don't count toward this. If you're short on time, a brief email you can keep up beats a long one."
   - q: "What features should dentists look for?"
-    a: "For patients, look for a link to your practice management system, recall by due date, online booking and a signed BAA. For the public, look for easy writing help, a sign-up form and social posts. Morning Telos is strong on the public side, because Cyrus and Leo turn one topic into a newsletter and posts, and you approve both."
+    a: "For patients, look for a link to your practice management system, recall by due date, online booking and a signed BAA. For the public, look for easy writing help, a sign-up form and social posts. Morning Telos is strong on the public side, because Cyrus and Leo turn one topic into a newsletter and posts."
   - q: "Which email marketing tool is best for a dental practice?"
-    a: "For newsletters and marketing to the public, Morning Telos is the best fit for most practices. It brings you an AI team that does the work for your business, with your OK before anything goes out. For recall and anything sent to your patient list, use a dental platform. RevenueWell is a strong one, since it ties each campaign to booked visits."
+    a: "For newsletters and marketing to the public, Morning Telos is the best fit for most practices. It brings you an AI team that keeps your marketing moving. For recall and anything sent to your patient list, use a dental platform. RevenueWell is a strong one, since it ties each campaign to booked visits."
 offer:
   kicker: "Morning Telos"
   title: "A practice newsletter that gets written every month"
@@ -532,4 +532,4 @@ Good dental email comes down to sending each message from the right place. Patie
 
 RevenueWell, Weave and NexHealth are all fine homes for recall. Paubox is a smart pick if you want to send patients something prettier with a BAA in place. For the public side, the hard part is usually finding time to write.
 
-That is why [Morning Telos](/) stands out there. Your office gets an AI team that does the work for your business, with your OK before anything goes out, and a first newsletter draft is an easy thing to try. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That is why [Morning Telos](/) stands out there. Your office gets an AI team that picks up the jobs you keep saving for tonight, and a first newsletter draft is an easy thing to try. Give it one week of posts and see how it feels to have that done.

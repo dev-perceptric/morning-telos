@@ -16,7 +16,7 @@ faqs:
   - q: "Which is cheaper for a team, Sintra AI or Genspark?"
     a: "Sintra usually is, because one subscription covers as many teammates as you invite. Genspark's Team plan is $35 a month for each seat billed annually, so four people come to $140. Everyone in Sintra shares the same 250 monthly credits, though, so a team that makes a lot of video could run through them early."
   - q: "What's a good alternative if I need help with customers?"
-    a: "Morning Telos is worth trying first. It's an AI team that does the work for your business, with your OK before anything goes out, and it covers lead replies, support questions and bookings as well as marketing. It doesn't make slide decks or videos, so Genspark or Sintra would still be the better pick for those."
+    a: "Morning Telos is worth trying first. It's an AI team that picks up the jobs you keep saving for tonight, and it covers lead replies, support questions and bookings as well as marketing. It doesn't make slide decks or videos, so Genspark or Sintra would still be the better pick for those."
 offer:
   kicker: "Morning Telos"
   title: "Wake up to work that's ready for a yes"
@@ -24,7 +24,7 @@ offer:
   points:
     - "A role for each part of the week"
     - "Works in your own apps"
-    - "You approve before customers see it"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -143,7 +143,7 @@ Here's one more message a small business gets: "Hi, I filled in your form on Thu
 
 ![Morning Telos Approvals page with a lead reply, social posts and a newsletter to review (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos watches for that. Its 8 AI employees connect to your email, calendar and CRM. Midas drafts a reply to the new lead, Cleo offers times and Irene handles the support question that came in at midnight. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), keeps an eye on all of it and sends you a short morning briefing, so you know what's waiting. Social posts and newsletters are covered as well, and you approve each piece first.
+Morning Telos watches for that. Its 8 AI employees connect to your email, calendar and CRM. Midas drafts a reply to the new lead, Cleo offers times and Irene handles the support question that came in at midnight. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), keeps an eye on all of it and sends you a short morning briefing, so you know what's waiting. Social posts and newsletters are covered as well.
 
 Plans are [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-vs-genspark) for Starter and $149/month for Pro, with monthly AI credits included and everyone in your business on one bill. If you'd like videos, slide decks or a website made for you, keep Sintra or Genspark on your list, because Morning Telos doesn't make those.
 
@@ -153,7 +153,7 @@ Plans are [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&u
 - **Pick Genspark if:** you're often asked for a report, a deck or a spreadsheet and you'd love to start from a finished draft.
 - **Start on Genspark Free if:** you're curious about AI agents and don't want to pay yet.
 - **Wait for a Sintra sale if:** you like the helpers and the regular price feels high, since discounts come around.
-- **Pick Morning Telos if:** customers are waiting on you. It's an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** customers are waiting on you. It's an AI team that learns your business and gets to work.
 
 For more choices in the first camp, see the [Sintra AI alternatives](/blog/sintra-ai-alternatives/).
 
@@ -165,4 +165,4 @@ Sintra AI is the warmer, simpler choice for everyday marketing, and your whole t
 
 Try writing down the last three things you wished someone else would do. If they were posts, lean toward Sintra. If they were documents, lean toward Genspark.
 
-And if they were replies, bookings and follow-ups, Morning Telos is the strongest option here, because it does that work in your own apps and checks with you first. Enjoy handing over the first one. It's a lovely feeling.
+And if they were replies, bookings and follow-ups, Morning Telos is the strongest option here, because it does that work in your own apps. Enjoy handing over the first one. It's a lovely feeling.

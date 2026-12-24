@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with a weekly plan and Irene's Google review requests (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Irene, an AI support teammate"
     best_for_short: "Owners who can't sit by a chat window"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant alternatives to live chat software for small businesses that want an AI team that does the work, with their OK first. Instead of only opening a chat window that someone has to watch, its AI employees draft answers to customer emails and find meeting times, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want customers answered the same day without hiring or juggling several tools.
+      Plenty of alternatives to live chat software give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Its AI employees draft answers to customer emails and find meeting times. It's a good match for owners who want customers answered the same day.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-live-chat-software)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Irene](/ai-employees/ai-customer-support/) drafts customer replies for you to check
       - [Cleo](/ai-employees/ai-scheduling-assistant/) turns "can we talk?" into a booked time
-      - No shifts to cover, since replies wait for your OK
+      - Runs regular jobs on the days you choose
       - [Alexander](/ai-employees/ai-chief-of-staff/) sends a short briefing each morning
       - Free to try for two weeks, no card needed
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-live-chat-software)
       - Pro: $149/month
-    best_for: "Busy owners who would leave a chat window unanswered, and who do better with email they can approve in batches."
+    best_for: "Busy owners who would leave a chat window unanswered, and who do better with email."
 
   - name: "Text by LiveChat"
     url: "https://www.livechat.com/"
@@ -355,11 +355,11 @@ faqs:
   - q: "Is live chat better than email for customer service?"
     a: "Each has its place. Chat is great for quick questions that stand between a visitor and a purchase. Email is better for anything that needs a photo, a quote or some thought. Many small businesses do well with short chat hours for shoppers and a dependable reply by email for everything else."
   - q: "What should I use if nobody can watch the chat?"
-    a: "We'd choose Morning Telos. It's an AI team that does the work for your business, with your OK before anything goes out, so customer emails get a thoughtful draft and you approve them between jobs. It doesn't have a chat window. If you still want one, MagpieReply can answer visitors for you until a person is free."
+    a: "We'd choose Morning Telos. It's an AI team that learns your business and gets to work, so customer emails get a thoughtful draft. It doesn't have a chat window. If you still want one, MagpieReply can answer visitors for you until a person is free."
 offer:
   kicker: "Morning Telos"
   title: "Quick replies, even when you're on a job"
-  text: "Customers write, and Irene has an answer drafted by the time you look. Read it, tap approve and get back to what you were doing. Cleo can offer them a time to talk as well."
+  text: "Customers write, and Irene has an answer drafted by the time you look. Cleo can offer them a time to talk as well."
   points:
     - "No chat window to babysit"
     - "Drafts based on your own policies"
@@ -465,4 +465,4 @@ Live chat is at its best when a friendly person answers in seconds. With a clear
 
 If you can't be there, a smaller promise that you keep will serve customers better. The right help then is something that writes the reply for you and waits for your nod.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. And if you do go with chat, choose your four busiest hours today and give it a happy first week.
+That's how [Morning Telos](/) earned the top spot. It's the closest thing here to a support person who has read every policy. And if you do go with chat, choose your four busiest hours today and give it a happy first week.

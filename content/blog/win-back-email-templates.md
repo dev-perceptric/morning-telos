@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
   title: "Hunting for lost customers in a spreadsheet?"
-  text: "Working out who hasn't been back takes an evening, and then you still have to write to them. Cyrus can check for customers with no recent visit each week and draft the note for your OK."
+  text: "Working out who hasn't been back takes an evening, and then you still have to write to them. Cyrus can check for customers with no recent visit each week and draft the note."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Win-back emails, drafted every week"
-  text: "Cyrus looks for customers who've drifted away, writes to them in your voice and waits for you to approve each batch."
+  text: "Cyrus looks for customers who've drifted away and writes to them in your voice."
   points:
     - "A list of who hasn't been back"
     - "Notes that match how long they've been gone"
     - "Sent from your own Gmail or Outlook"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "At Morning Telos, winning back old customers can be a weekly routine. [Cyrus](/ai-employees/ai-email-marketing/) finds the people with no visit in 12 months, drafts the note and leaves it in your approvals list."
+promo: "At Morning Telos, winning back old customers can be a weekly routine. [Cyrus](/ai-employees/ai-email-marketing/) finds the people with no visit in 12 months and drafts the note."
 templates:
   hello:
     - title: "The plain check-in"

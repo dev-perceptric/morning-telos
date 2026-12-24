@@ -8,20 +8,20 @@ image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, archon]
 manual:
   title: "Still answering the same questions by email?"
-  text: "A chatbot catches people on your site, but plenty of them will email anyway. Irene reads those emails, drafts answers from what you've taught her and saves each one for your OK."
+  text: "A chatbot catches people on your site, but plenty of them will email anyway. Irene reads those emails, drafts answers from what you've taught her and saves each one."
   link_text: "Meet Irene"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
   title: "Your chat leads, answered by email the same day"
-  text: "When your bot collects a name and a question after hours, the reply still has to come from someone. Irene drafts it from your own policies, Midas follows up with the buyers, and you approve each email before it's sent."
+  text: "When your bot collects a name and a question after hours, the reply still has to come from someone. Irene drafts it from your own policies and Midas follows up with the buyers."
   points:
     - "Replies drafted from your own answers"
     - "Refunds and complaints passed to you"
     - "Works in Gmail, Outlook, Zendesk and Help Scout"
     - "14 days free, no card"
   cta: "Start your free trial"
-promo: "Morning Telos doesn't put a chat bubble on your site. It picks up where the bot stops: [Irene](/ai-employees/ai-customer-support/) drafts the email replies your chat leads are waiting for, and [Archon](/ai-employees/ai-automation-builder/) can link your chat tool to your CRM once you approve the automation."
+promo: "Morning Telos doesn't put a chat bubble on your site."
 templates:
   greetings:
     - title: "Homepage hello"
@@ -370,7 +370,7 @@ faqs:
   - q: "Do I have to tell people they're talking to a bot?"
     a: "It's the kind thing to do, and some places have rules about it. California, for example, [bars using a bot to mislead people](https://california.public.law/codes/business_and_professions_code_section_17941) about what they're talking to in order to sell something. A short line in the greeting covers it, and it also makes visitors more patient with odd answers."
   - q: "Can Morning Telos run my website chatbot?"
-    a: "No, it doesn't have a chat window. Morning Telos is an AI team that works in your email, calendar, CRM and help desk, with your OK before anything goes out. Many owners pair a chat tool with it, so the bot takes the first question and Irene drafts the email reply that follows."
+    a: "No, it doesn't have a chat window. Morning Telos is an AI team that works in your email, calendar, CRM and help desk. Many owners pair a chat tool with it, so the bot takes the first question and Irene drafts the email reply that follows."
 ---
 > **Short answer:** A good chatbot script says it's a bot in the first line and asks one question at a time. It also gives people a way to reach a person at every step. For example: "Hi, I'm the [Business] bot. I can check prices, book a time or find you a person. What brings you here?" with a button for each choice.
 

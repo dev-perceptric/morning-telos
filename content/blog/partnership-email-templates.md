@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Partner outreach that keeps moving"
-  text: "Midas drafts the first email, the follow-up and the monthly check-in for each partner. Cleo finds a time for you both to talk. You approve every word that leaves your inbox."
+  text: "Midas drafts the first email, the follow-up and the monthly check-in for each partner. Cleo finds a time for you both to talk."
   points:
     - "First emails written around your idea"
     - "Follow-ups so good leads don't fade"

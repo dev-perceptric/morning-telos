@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Get more from every customer story"
-  text: "You write the case study, and your AI team helps around it. Theseus finds the searches it could answer, Leo drafts the social posts and Midas works it into sales follow-ups. You approve each one before it goes anywhere."
+  text: "You write the case study, and your AI team helps around it. Theseus finds the searches it could answer, Leo drafts the social posts and Midas works it into sales follow-ups."
   points:
     - "Topics picked from real searches"
     - "Follow-up emails that cite the right story"
     - "Social posts drafted from one page"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Wondering which of your projects people would search for? [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist at Morning Telos, can check the keywords and put your best story ideas in a content plan for you to approve."
+promo: "Wondering which of your projects people would search for? [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist at Morning Telos, can check the keywords and put your best story ideas in a content plan."
 templates:
   ask:
     - title: "Ask a happy customer"

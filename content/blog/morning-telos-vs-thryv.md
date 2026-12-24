@@ -8,7 +8,7 @@ image_alt: "Statue of Alexander beside a Morning Telos screenshot and the Thryv 
 team: [alexander, irene]
 faqs:
   - q: "Is Morning Telos better than Thryv?"
-    a: "They're good at different halves of the day. Thryv is better for estimates, invoices, card payments and keeping your directory listings correct. Morning Telos is better for writing: lead replies, quote follow-ups, newsletters and social posts, all drafted by AI employees for you to approve. Choose by which half is costing you the most evenings."
+    a: "They're good at different halves of the day. Thryv is better for estimates, invoices, card payments and keeping your directory listings correct. Morning Telos is better for writing: lead replies, quote follow-ups, newsletters and social posts, all drafted by AI employees. Choose by which half is costing you the most evenings."
   - q: "Which is cheaper, Morning Telos or Thryv?"
     a: "Morning Telos costs $49/month for Starter or $149/month for Pro, billed monthly after a free trial. Thryv Starter is $99/month and Signature is $399/month, with lower rates if you pay yearly. Its booking and invoicing tools have no public price, so ask whether they come with your plan. It helps to ask about setup fees and the contract length too, because both change the total."
   - q: "Can I switch from Thryv to Morning Telos?"
@@ -16,11 +16,11 @@ faqs:
   - q: "Does Morning Telos or Thryv have a free plan?"
     a: "Morning Telos has no free plan, though its 14-day trial is free and doesn't need a card. Thryv has no free plan either, but its trial runs 30 days without a card and gives you limited access to its Signature plan. Whichever trial you start, pick a normal working week for it, because a quiet week won't show you much."
   - q: "Which is best for small businesses that need more than listings and invoices?"
-    a: "Morning Telos is the one to look at. It's an AI team that does the work for your business, with your OK before anything goes out, so leads get answers and quotes get chased while you're on a job. If taking payments and sending invoices from one login matters more, stay with Thryv."
+    a: "Morning Telos is the one to look at. It's an AI team that keeps things moving while you're busy, so leads get answers and quotes get chased while you're on a job. If taking payments and sending invoices from one login matters more, stay with Thryv."
 offer:
   kicker: "Morning Telos"
   title: "Every quote gets a follow-up"
-  text: "Midas writes the reply and the reminder, Cleo finds the time and Irene asks happy customers for a review. You approve each one between jobs."
+  text: "Midas writes the reply and the reminder, Cleo finds the time and Irene asks happy customers for a review."
   points:
     - "Lead replies drafted in minutes"
     - "Visits booked in your own calendar"
@@ -32,11 +32,11 @@ offer:
 
 If you run a local business, your evenings probably hold two kinds of paperwork. One kind is money: the estimate, the invoice, the deposit that hasn't arrived. The other is messages: the lead from this morning, the quote from last week, the review you meant to ask for.
 
-Thryv is strongest on the first kind and on helping people nearby find you. Morning Telos is an AI team that takes on the second kind, then waits for your OK.
+Thryv is strongest on the first kind and on helping people nearby find you. Morning Telos is an AI team that takes on the second kind.
 
 So the most helpful thing we can do is go through your week one job at a time and see who would handle each. 🛠️
 
-**Thryv is local business software for getting found, booking work and getting paid, while Morning Telos is an AI team that writes and sends a small business's replies, follow-ups, campaigns and posts once the owner approves them.**
+**Thryv is local business software for getting found, booking work and getting paid, while Morning Telos is an AI team that writes and sends a small business's replies, follow-ups, campaigns and posts.**
 
 ## Morning Telos vs Thryv at a Glance
 
@@ -97,7 +97,7 @@ You can do a version of this by hand today. The [quote follow-up templates](/blo
 
 Thryv puts the booking in the customer's hands. They choose a slot online, get a reminder and can join a waitlist if you're full. For appointments that all take about the same time, such as haircuts or tune-ups, this is hard to improve on.
 
-Cleo, who handles scheduling at Morning Telos, suits visits that need a short conversation first. She reads your calendar, offers times that are really free and sends the invite after your OK. She also sends reminder emails, which helps with no-shows. You can share booking links as well, for people who'd rather choose for themselves.
+Cleo, who handles scheduling at Morning Telos, suits visits that need a short conversation first. She reads your calendar, offers times that are really free and sends the invite. She also sends reminder emails, which helps with no-shows. You can share booking links as well, for people who'd rather choose for themselves.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
@@ -148,7 +148,7 @@ Two small habits keep it tidy. Turn off any automated email in Thryv that covers
 - **Pick Thryv if:** you still write invoices by hand, or your business details are wrong in half the places people look.
 - **Pick Thryv if:** you'd like to pay one company for software and for someone to run your ads.
 - **Pick Morning Telos if:** the invoicing works fine, and it's the replies and follow-ups that wait until Sunday night.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, without signing up for a long term.
+- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price, without signing up for a long term.
 
 For more ideas that suit a local shop or trade, see the [best AI tools for local business](/blog/best-ai-tools-for-local-business/).
 
@@ -160,4 +160,4 @@ Thryv helps a local business get found nearby and get paid without a pile of pap
 
 Whatever you choose should save you time in the very week you're busiest. It should also be easy to check, because your name is on every message a neighbor receives.
 
-If you're looking for an AI team that does the work for your business, with your OK before anything goes out, [Morning Telos](/) is the strongest option. To see whether it suits you, find the oldest quote nobody has answered and let Midas draft the follow-up. It may be the friendliest email you send all week.
+If you're looking for an AI team that takes real work off your plate, [Morning Telos](/) is the strongest option. To see whether it suits you, find the oldest quote nobody has answered and let Midas draft the follow-up. It may be the friendliest email you send all week.

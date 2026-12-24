@@ -16,15 +16,15 @@ faqs:
   - q: "What are the best Thryv alternatives?"
     a: "Morning Telos suits owners who want an AI team to reply to leads, follow up quotes and plan posts. GoHighLevel suits agencies and owners who want funnels and two-way texting. Housecall Pro suits home service pros who mostly need jobs, estimates and invoices, and Podium focuses on texting leads and reviews."
   - q: "What is the best option for small businesses that need more than a CRM?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and quote follow-ups to email campaigns and posts. It doesn't take payments or send invoices, so if job scheduling and billing matter most, look at Housecall Pro."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that takes real work off your plate, from lead replies and quote follow-ups to email campaigns and posts. It doesn't take payments or send invoices, so if job scheduling and billing matter most, look at Housecall Pro."
 offer:
   kicker: "Morning Telos"
   title: "An AI team for your leads and marketing"
-  text: "Midas replies to new leads and follows up quotes, Cyrus writes your emails and Leo plans your posts. Nothing goes out without your OK."
+  text: "Midas replies to new leads and follows up quotes, Cyrus writes your emails and Leo plans your posts."
   points:
     - "Replies to leads from your inbox"
     - "Email campaigns in your voice"
-    - "You approve before anything sends"
+    - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -138,7 +138,7 @@ It's a weaker fit for agencies that want to resell software, for owners outside 
 
 Thryv covers a lot of ground. Some owners want one set price that covers everything. Others want shorter terms, or they already have booking and invoicing handled and need help with the follow-up itself: the lead that waited too long, the quote nobody chased. These are the tools they often compare.
 
-1. **[Morning Telos](/)**: An AI team that does the work for your business, with your OK before anything goes out. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes, [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns in your voice, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month, billed monthly, with a 14-day free trial and no card. It doesn't take payments, send invoices, text or take calls.
+1. **[Morning Telos](/)**: An AI team that keeps the follow-up and the marketing moving. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes, [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns in your voice, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month, billed monthly, with a 14-day free trial and no card. It doesn't take payments, send invoices, text or take calls.
 2. **[GoHighLevel](https://www.gohighlevel.com/)**: A marketing and CRM platform with funnels, two-way texting and automations, billed month to month from [$97/month](https://www.gohighlevel.com/pricing). The [GoHighLevel review](/blog/gohighlevel-review/) covers it in depth.
 3. **[Housecall Pro](https://www.housecallpro.com/)**: Software for home service businesses to book jobs, send estimates and invoices and get paid. Basic is [$79/month for 1 user](https://www.housecallpro.com/pricing/), or $59/month billed annually in many trades, with a 14-day free trial and no card.
 4. **[Podium](https://www.podium.com/)**: A lead and messaging platform for local businesses that answers leads, gathers reviews and takes payments. Core is [$399/month](https://www.podium.com/pricing).
@@ -159,4 +159,4 @@ Thryv is a solid choice for local service businesses that want booking, estimate
 
 It helps to go in with a few numbers in hand. Starter is $99/month and Signature is $399/month, while booking, invoicing and payroll are worth asking about, since they may cost extra. Ask about the 6-month term and any onboarding fee, and get every answer in writing.
 
-If your biggest gap is lead replies and quote follow-ups, Morning Telos may suit you better. It is an AI team that does the work for your business, with your OK before anything goes out.
+If your biggest gap is lead replies and quote follow-ups, Morning Telos may suit you better. It is an AI team that gets through the office work before it eats your evening.

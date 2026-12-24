@@ -16,15 +16,15 @@ faqs:
   - q: "Does Vagaro or Fresha have a free plan?"
     a: "No, both are paid now. Vagaro gives you 30 days to try it and Fresha gives you 7, and neither asks for a credit card to begin. If you've heard that Fresha is free, that's older advice. Today its Independent plan is $19.95 a month, and its Team plan is $14.95 for each person who takes bookings."
   - q: "Which is best for salons that lose hours to email and social posts?"
-    a: "Either salon app can run the chairs, and Morning Telos can take on the office work beside it. It's an AI team that does the work for your business, with your OK before anything goes out. If the calls and texts are what's wearing you down, Fresha's AI Concierge will help more, because Morning Telos doesn't answer phones."
+    a: "Either salon app can run the chairs, and Morning Telos can take on the office work beside it. It's an AI team that gets through the office work before it eats your evening. If the calls and texts are what's wearing you down, Fresha's AI Concierge will help more, because Morning Telos doesn't answer phones."
 offer:
   kicker: "Morning Telos"
   title: "Hand off the salon work that happens after closing"
-  text: "Irene drafts replies to client emails, Cyrus writes to people who haven't been back, and Leo plans your posts. Nothing goes out without your OK."
+  text: "Irene drafts replies to client emails, Cyrus writes to people who haven't been back, and Leo plans your posts."
   points:
     - "Email replies based on your own policies"
     - "Friendly notes to clients you miss"
-    - "A week of posts ready to approve"
+    - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -137,7 +137,7 @@ Both can bring in your client list, and Vagaro offers to handle the move for fre
 
 A full book still leaves you with an inbox. Someone asks about bridal prices, a supplier wants to meet, and your Instagram hasn't had a post since Tuesday.
 
-That's where Morning Telos can help. It's a team of 8 AI employees who work in your email, calendar and social accounts, and each one waits for your approval. [Irene](/ai-employees/ai-customer-support/) drafts email replies using your own prices and policies. [Leo](/ai-employees/ai-social-media-manager/) plans posts for the week. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), sets up bridal consults and supplier meetings in Google Calendar or Calendly, then emails a reminder.
+That's where Morning Telos can help. It's a team of 8 AI employees who work in your email, calendar and social accounts. [Irene](/ai-employees/ai-customer-support/) drafts email replies using your own prices and policies. [Leo](/ai-employees/ai-social-media-manager/) plans posts for the week. [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), sets up bridal consults and supplier meetings in Google Calendar or Calendly, then emails a reminder.
 
 ![Leo the AI social media manager in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
@@ -147,7 +147,7 @@ It won't replace either app in this guide. Morning Telos has no chair calendar o
 
 - **Pick Vagaro if:** five or more people take bookings, you want marketplace clients without a commission, or you'd like a full month to test.
 - **Pick Fresha if:** you work alone or with a small team, you need forms in the base price, or you want AI to answer your calls.
-- **Add Morning Telos if:** the chairs are covered and you want an AI team that does the work around them, with your OK first.
+- **Add Morning Telos if:** the chairs are covered and you want an AI team that does the work around them.
 
 [[OFFER]]
 
@@ -157,4 +157,4 @@ Fresha is the kinder price for a small shop, and its plan covers most of what a 
 
 A good next step is to count your bookable people, then guess how many new clients you'd like from a marketplace each month. Those two numbers will point you to the right trial.
 
-And when the emails and posts start to pile up, Morning Telos gives you an AI team that does the work, with your OK first. Here's to a full book and an earlier night home.
+And when the emails and posts start to pile up, Morning Telos gives you an AI team that picks up the jobs you keep saving for tonight. Here's to a full book and an earlier night home.

@@ -13,19 +13,19 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "The Approvals page in Morning Telos with a draft held because it mentions financing terms (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Independent brokers"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing tools for mortgage brokers that want an AI team that does the work, with their OK first. Instead of only scheduling a rate update, its AI employees write notes to past borrowers, draft answers to new inquiries and check in with people still house hunting, and nothing goes out until the owner approves it. That makes it a strong fit for brokers whose compliance contact wants to read things before borrowers do.
+      Morning Telos is for mortgage brokers that like the idea of email marketing tools but don't have time to run another app. Its AI employees write notes to past borrowers, draft answers to new inquiries and check in with people still house hunting. It's a good match for brokers whose compliance contact wants to read things before borrowers do.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-mortgage-brokers)**
 
       **Pros**
 
-      - Every draft waits on an approval page, which helps with compliance
+      - One flat price covers the whole team
       - [Cyrus](/ai-employees/ai-email-marketing/) writes notes for past borrowers and agents
-      - [Midas](/ai-employees/ai-sales-rep/) drafts check-ins for pre-approved buyers
+      - Keeps going in the weeks you're fully booked
       - [Leo](/ai-employees/ai-social-media-manager/) turns a topic into LinkedIn and Facebook posts
       - 14-day free trial, no card
 
@@ -335,21 +335,21 @@ faqs:
   - q: "How often should I email past borrowers?"
     a: "Once a month is fine if you have something helpful to say, and four times a year is enough if you don't. The one email never to skip is the loan anniversary, when you can offer a quick review. It feels personal, it's easy to schedule, and it often starts a conversation about someone else who's buying."
   - q: "What features should mortgage email tools include?"
-    a: "Look for groups by loan stage, a way to archive what you've sent and a review step before anything goes out. Loan system sync matters if you want status emails to send on their own. If writing is the hard part, choose a tool that drafts for you. Morning Telos does that, and holds each draft until you approve it."
+    a: "Look for groups by loan stage, a way to archive what you've sent and a review step before anything goes out. Loan system sync matters if you want status emails to send on their own. If writing is the hard part, choose a tool that drafts for you. Morning Telos does that."
   - q: "Which tool is best for brokers who need more than rate updates?"
-    a: "Morning Telos is a strong option for independent brokers. It's an AI team that does the work for your business, with your OK before anything goes out, so past-borrower notes, partner emails and replies to inquiries all get drafted. If you'd rather have a mortgage-only CRM with loan system sync, BNTouch is a good pick."
+    a: "Morning Telos is a strong option for independent brokers. It's a whole AI team for one flat monthly price, so past-borrower notes, partner emails and replies to inquiries all get drafted. If you'd rather have a mortgage-only CRM with loan system sync, BNTouch is a good pick."
 offer:
   kicker: "Morning Telos"
   title: "Stay in touch between loans, with every word checked"
-  text: "Cyrus writes to past borrowers and partners, and Midas drafts replies to new inquiries. You or your compliance contact read them first, and nothing goes out without your OK."
+  text: "Cyrus writes to past borrowers and partners, and Midas drafts replies to new inquiries. You or your compliance contact read them first."
   points:
     - "Loan anniversary notes, drafted for you"
     - "Check-ins for buyers who are still looking"
-    - "One place to review and approve"
+    - "Learns your business from your website"
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing tool for most independent mortgage brokers is Morning Telos, because its AI team drafts notes to borrowers and partners and holds each one for your OK. If you want ready-made mortgage campaigns and loan system sync, BNTouch is a good pick.
+> **Short answer:** The best email marketing tool for most independent mortgage brokers is Morning Telos, because its AI team drafts notes to borrowers and partners. If you want ready-made mortgage campaigns and loan system sync, BNTouch is a good pick.
 
 Think about the last 100 loans you closed. How many of those borrowers could name you today? They remember the house, the movers and the stack of papers. If rates drop next spring, many will click the first ad they see, and it probably won't be yours.
 
@@ -472,4 +472,4 @@ A loan takes a few weeks, and the relationship can last for decades if you keep 
 
 BNTouch and Jungo are both solid if you want marketing tied to the loan file. For everyone else, the hurdle is finding time to write carefully.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. One checkup email this week would be a lovely start.
+That's how [Morning Telos](/) earned the top spot. It's an AI team that gets through the office work before it eats your evening. You bring the news and the offer, and the email gets written. One checkup email this week would be a lovely start.

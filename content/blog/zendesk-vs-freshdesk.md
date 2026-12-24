@@ -16,11 +16,11 @@ faqs:
   - q: "Does Zendesk or Freshdesk have a free plan?"
     a: "Plan on a paid subscription with either one. You can try both for 14 days first. Zendesk's trial opens Suite Professional and needs no card. Freshdesk's trial opens its Enterprise plan. Since both trials show you a higher tier than you may buy, write down which features you use, then check they're in the plan you can afford."
   - q: "Which is best for small businesses that need more than a help desk?"
-    a: "Morning Telos is the strongest pick when support is one of many jobs you do yourself. It's an AI team that does the work for your business, with your OK before anything goes out. Irene drafts customer replies in Gmail, Outlook or Zendesk while Midas follows up leads. If you need ticket queues for a team of agents, Freshdesk is the better fit."
+    a: "Morning Telos is the strongest pick when support is one of many jobs you do yourself. It's a whole AI team for one flat monthly price. Irene drafts customer replies in Gmail, Outlook or Zendesk while Midas follows up leads. If you need ticket queues for a team of agents, Freshdesk is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Wake up to support replies already drafted"
-  text: "Irene reads new customer emails, writes answers from your own policies and sets the hard ones aside for you. Nothing goes out without your OK."
+  text: "Irene reads new customer emails, writes answers from your own policies and sets the hard ones aside for you."
   points:
     - "Works in Gmail, Outlook and Zendesk"
     - "Asks you when she isn't sure"
@@ -136,7 +136,7 @@ Help desks shine when several people share a queue. If it's only you, or you and
 
 ![Morning Telos Approvals page with drafts waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-[Irene](/ai-employees/ai-customer-support/) is the support teammate in Morning Telos. She reads new customer emails in Gmail, Outlook or Zendesk, writes replies from the policies you've taught her and leaves them for you to approve. When the answer isn't in what she knows, she asks you. Pricing is flat for the whole workspace: $49/month on Starter or $149/month on Pro. It includes a set amount of AI work each month and seven other AI employees, such as [Midas](/ai-employees/ai-sales-rep/) for new leads.
+[Irene](/ai-employees/ai-customer-support/) is the support teammate in Morning Telos. She reads new customer emails in Gmail, Outlook or Zendesk and writes replies from the policies you've taught her. When the answer isn't in what she knows, she asks you. Pricing is flat for the whole workspace: $49/month on Starter or $149/month on Pro. It includes a set amount of AI work each month and seven other AI employees, such as [Midas](/ai-employees/ai-sales-rep/) for new leads.
 
 There are limits to know about. Morning Telos doesn't connect to Freshdesk, and it won't give you a chat box, a ticket portal or phone support.
 
@@ -147,7 +147,7 @@ If chat on your site is what you're missing, look at [MagpieReply](https://magpi
 - **Pick Freshdesk if:** email is your main channel, you want a help center on the cheapest plan or you bring in temporary help.
 - **Pick Freshdesk Omni if:** you want chat and social as well, and $55 a seat feels steep.
 - **Pick Zendesk if:** customers call, chat and email in equal measure, or you're planning for several brands and a bigger team.
-- **Pick Morning Telos if:** you answer customers yourself and want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** you answer customers yourself and want an AI team that keeps the follow-up and the marketing moving.
 
 Not sold on either? The [Zendesk alternatives](/blog/zendesk-alternatives/) and [Freshdesk alternatives](/blog/freshdesk-alternatives/) guides cover more help desks. Already on Zendesk? These [AI tools for Zendesk](/blog/best-ai-tools-for-zendesk/) can take some of the typing off your plate.
 
@@ -157,6 +157,6 @@ Not sold on either? The [Zendesk alternatives](/blog/zendesk-alternatives/) and 
 
 Zendesk and Freshdesk start level at $19 and part ways at $55. Zendesk spends that step on channels, and Freshdesk spends it on deeper email tools. How many questions your AI solves decides the rest.
 
-A good help desk should also save you writing time. Look for one that writes from your own policies and lets you read a reply before a customer does.
+A good help desk should also save you writing time. Look for one that writes from your own policies.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option. If you run a shared queue, start both 14-day trials this week and let your own emails pick the winner.
+And if you'd rather hand the work over than run another tool, Morning Telos is the one to try. If you run a shared queue, start both 14-day trials this week and let your own emails pick the winner.

@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Keep every promise you make in chat"
-  text: "You do the talking. Irene and Midas write the emails that come after it, using your prices and policies, and each one waits for you to approve it."
+  text: "You do the talking. Irene and Midas write the emails that come after it, using your prices and policies."
   points:
     - "Follow-up emails drafted from your notes"
     - "New leads added to your CRM"
     - "Refund requests always come to you"
     - "Free for 14 days, no card needed"
   cta: "Start your free trial"
-promo: "A lot of chats end with \"I'll email you that.\" In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts those sales follow-ups and [Irene](/ai-employees/ai-customer-support/) drafts the support ones, so the promise is kept even on a busy day. You approve each email first."
+promo: "A lot of chats end with \"I'll email you that.\" In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts those sales follow-ups and [Irene](/ai-employees/ai-customer-support/) drafts the support ones, so the promise is kept even on a busy day."
 templates:
   open:
     - title: "They started the chat"
@@ -161,7 +161,7 @@ faqs:
   - q: "How do I sound human when I'm using scripts?"
     a: "Use the customer's name once and repeat a detail they told you, then type the last line yourself. Shorter messages help too, because real people send two small notes where a script sends one big one. If you wouldn't say it out loud, change it."
   - q: "Does Morning Telos include live chat?"
-    a: "It doesn't. Morning Telos is an AI team for the work around your chats: follow-up emails, calendar bookings, CRM updates and help desk replies, all with your OK first. If you need the chat window itself, MagpieReply comes from the same team and covers website chat, email and WhatsApp."
+    a: "It doesn't. Morning Telos is an AI team for the work around your chats: follow-up emails, calendar bookings, CRM updates and help desk replies. If you need the chat window itself, MagpieReply comes from the same team and covers website chat, email and WhatsApp."
 ---
 > **Short answer:** Good live chat scripts are one or two lines long and sound like a person typing. They also tell the customer what happens next. A strong opener: "Hi [Name], I'm [Your name], a real person at [Business]. I'm reading your message now." Follow it with one clear question, then an answer or an honest wait time.
 

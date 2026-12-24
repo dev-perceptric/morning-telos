@@ -16,11 +16,11 @@ faqs:
   - q: "Does Fin or Chatbase have a free plan?"
     a: "Plan on paying for either one after a trial. Fin gives you a 14-day free trial with no card, and it includes every feature and add-on. Chatbase gives you a 7-day free trial on its Hobby, Basic and Business plans. Startups with under $10M raised and 15 or fewer staff can ask Intercom about its Early Stage program."
   - q: "Which is best for small businesses that need more than a chatbot?"
-    a: "Morning Telos is the strongest pick when most questions come by email. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene drafts replies from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and Midas follows up new leads. It has no chat bubble, so for chat on your website, Chatbase is the simpler pick."
+    a: "Morning Telos is the strongest pick when most questions come by email. It gives you a whole AI team for one flat monthly price. Irene drafts replies from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and Midas follows up new leads. It has no chat bubble, so for chat on your website, Chatbase is the simpler pick."
 offer:
   kicker: "Morning Telos"
   title: "Email support answered by your AI team"
-  text: "Irene answers customer emails from your own knowledge and hands refunds and upset customers to you. Nothing goes out without your OK."
+  text: "Irene answers customer emails from your own knowledge and hands refunds and upset customers to you."
   points:
     - "Works in Gmail, Outlook, Zendesk or Help Scout"
     - "Learns your business from your website"
@@ -151,7 +151,7 @@ Fin and Chatbase both answer live and on their own, mostly in chat. Plenty of sm
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-[Irene](/ai-employees/ai-customer-support/), the customer support teammate in Morning Telos, answers customers from your business's own knowledge in Gmail, Outlook, Zendesk or Help Scout. Each reply waits on the Approvals page until you OK it. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. When a support email turns out to be a new lead, [Midas](/ai-employees/ai-sales-rep/) replies, books the call and follows up the quote. At sign-up, Morning Telos reads your website to learn your services, area and prices, so Irene starts with real answers.
+[Irene](/ai-employees/ai-customer-support/), the customer support teammate in Morning Telos, answers customers from your business's own knowledge in Gmail, Outlook, Zendesk or Help Scout. She hands refunds, legal questions and upset customers to you, and she turns repeat questions into an FAQ. When a support email turns out to be a new lead, [Midas](/ai-employees/ai-sales-rep/) replies, books the call and follows up the quote. At sign-up, Morning Telos reads your website to learn your services, area and prices, so Irene starts with real answers.
 
 Know the limits. Morning Telos has no chat bubble or live chat widget for your website, and it has no phone answering or texting. If you want a bot on your site that replies in seconds, Fin or Chatbase does that job and Morning Telos doesn't. Starter is $49/month and Pro is $149/month, after a 14-day free trial with no card. Once you trust Irene, you can put her on Autopilot so her replies go out without waiting.
 
@@ -161,7 +161,7 @@ Know the limits. Morning Telos has no chat bubble or live chat widget for your w
 - **Pick Fin if:** your volume swings and you'd rather pay only for solved conversations, with spending limits.
 - **Pick Chatbase if:** you want to build your own agent, choose the AI model and keep one flat bill.
 - **Pick Chatbase if:** you have no help desk yet and want a bot and an inbox together, with no seat fees from Basic up.
-- **Pick Morning Telos if:** your questions come by email and you want an AI team that does the work, with your OK first.
+- **Pick Morning Telos if:** your questions come by email and you want an AI team that keeps the follow-up and the marketing moving.
 
 If you are leaving Intercom altogether, the [Intercom alternatives](/blog/intercom-alternatives/) list covers help desks and bot builders beyond these two. Running a landscaping business? The [best AI chatbots for landscapers](/blog/best-ai-chatbot-for-landscapers/) list compares chatbots for your trade.
 
@@ -173,4 +173,4 @@ Fin is the service specialist: a finished agent that lives in your help desk and
 
 For a small business, the best support AI does more than reply fast. It answers from what you know, sends the hard cases to you and, when the stakes are high, lets you read the answer first.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for email support, while Fin and Chatbase lead on website chat.
+And when the real shortage is time, Morning Telos is the best place to look.

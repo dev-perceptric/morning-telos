@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page, with a newsletter, a quote follow-up and next week's posts waiting for the owner (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Campaigns sent from your own inbox"
     best_for_short: "Coaches and consultants with clients"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Kit alternatives for small businesses that want an AI team that does the work, with their OK first. Instead of only storing your sequences and tags, its AI employees write the email about your new workshop and turn the same idea into a week of posts, and nothing goes out until the owner approves it. That makes it a strong fit for coaches and consultants who want a full calendar without hiring or juggling several tools.
+      Among Kit alternatives, Morning Telos is the one that takes jobs off your list. Its AI employees write the email about your new workshop and turn the same idea into a week of posts. It's an easy choice for coaches and consultants who want a full calendar.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=kit-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cyrus](/ai-employees/ai-email-marketing/) writes emails that sound like you
       - [Leo](/ai-employees/ai-social-media-manager/) reshapes one idea into social posts
-      - Your OK comes before every send
+      - One flat price covers the whole team
       - [Midas](/ai-employees/ai-sales-rep/) follows up people who ask about working together
       - Learns your offer and tone from your website
 
@@ -448,11 +448,11 @@ faqs:
   - q: "Will my tags and sequences move with me?"
     a: "Tags usually do, because they export as a column in your subscriber file. Claritia imports Kit lists with tags and unsubscribes already in place. Sequences almost always need rebuilding, since each tool stores them differently. Save the text of every email and the wait time between them, and you can set up a new one in an afternoon."
   - q: "Which Kit alternative is best for creators who also sell services?"
-    a: "Morning Telos is the strongest pick there. You get an AI team that does the work for your business, with your OK before anything goes out, so Cyrus can write about your next workshop while Cleo books the calls it brings in. If you also need to host the course itself, pair it with a tool like Podia."
+    a: "Morning Telos is the strongest pick there. You get an AI team that takes real work off your plate, so Cyrus can write about your next workshop while Cleo books the calls it brings in. If you also need to host the course itself, pair it with a tool like Podia."
 offer:
   kicker: "Morning Telos"
   title: "Spend your time on the craft"
-  text: "Share one idea and your AI team turns it into an email and a week of posts. You read it, change what you like and give the OK."
+  text: "Share one idea and your AI team turns it into an email and a week of posts."
   points:
     - "Emails in your own voice"
     - "Posts made from the same idea"
@@ -557,4 +557,4 @@ Leaving Kit mostly comes down to what you're selling. Paid writing does well on 
 
 When your time is the product, the hard part is finding hours to write the emails that fill your calendar.
 
-That is why [Morning Telos](/) stands out. Give it one idea, and it comes back with the email, the posts and the follow-ups ready to read. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Start with the next thing you'd love people to know about. We're cheering for you.
+It's also why [Morning Telos](/) leads this list. Give it one idea, and it comes back with the email, the posts and the follow-ups ready to read. The customers you already have hear from you again, without a late night at the keyboard. Start with the next thing you'd love people to know about. We're cheering for you.

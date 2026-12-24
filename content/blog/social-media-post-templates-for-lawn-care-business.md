@@ -14,7 +14,7 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "Posts that keep up with the season"
-  text: "Leo plans a week of posts around what's happening on local lawns, writes them in your voice and schedules them. When somebody emails for a price, Midas drafts the reply. You approve it all from your phone."
+  text: "Leo plans a week of posts around what's happening on local lawns, writes them in your voice and schedules them. When somebody emails for a price, Midas drafts the reply."
   points:
     - "Seasonal tips planned ahead"
     - "Posts from your own route photos"
@@ -243,7 +243,7 @@ faqs:
   - q: "Can I post tips about weed killer and fertilizer?"
     a: "General tips are welcome, but be careful with product advice. Labels set the rules for use, and most states want a license before you apply weed killer for pay. If you have that license, mention it in the post. If you don't, stick to mowing, watering and seeding, which you can speak about freely."
   - q: "Can AI write lawn care posts for me?"
-    a: "Yes. Leo, the social media teammate in Morning Telos, plans the week, writes posts from your photos and notes and schedules the ones you approve on Facebook, Instagram and other networks. Check any lawn tip against your own climate first. It's free for 14 days, then from $49 a month."
+    a: "Yes. Leo, the social media teammate in Morning Telos, plans the week, writes posts from your photos and notes and schedules the ones you like on Facebook, Instagram and other networks. Check any lawn tip against your own climate first. It's free for 14 days, then from $49 a month."
 sources:
   - title: "University of Illinois Extension: Mowing your lawn"
     url: "https://extension.illinois.edu/lawns/mowing-your-lawn"

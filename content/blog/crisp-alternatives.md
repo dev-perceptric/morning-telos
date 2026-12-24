@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with a weekly plan of follow-ups, posts and briefings (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Clear replies to customer emails"
     best_for_short: "Founders doing support alone"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant Crisp alternatives for founders and small companies that want an AI team that does the work, with their OK first. Instead of only gathering messages in a shared inbox, its AI employees draft the answer to a login or billing question and write the welcome emails for new sign-ups, and nothing goes out until the owner approves it. That makes it a strong fit for owners who do support and marketing themselves and aren't ready to hire.
+      Good Crisp alternatives save you a few clicks. Morning Telos takes on the whole job. Its AI employees draft the answer to a login or billing question and write the welcome emails for new sign-ups. It suits owners who do support and marketing themselves and aren't ready to hire.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=crisp-alternatives)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Irene](/ai-employees/ai-customer-support/) drafts support replies and builds your FAQ
       - Works in Gmail, Outlook, Zendesk, Help Scout and Slack
-      - Nothing goes out until you approve it
+      - Works in the apps you already use
       - [Alexander](/ai-employees/ai-chief-of-staff/) gives you a short daily briefing
       - Priced per workspace, like Crisp
 
@@ -500,7 +500,7 @@ entries:
     best_for: "Product teams with a developer and a workflow that ready-made bots can't follow."
 faqs:
   - q: "What is the best Crisp alternative?"
-    a: "For a founder or small team without a support hire, it's Morning Telos, since Irene writes the replies and you approve them. If you need a chat window with deep in-app features, Intercom is the usual pick. If you want ticketing without paying for Crisp's top plan, start with Freshdesk or Zoho Desk."
+    a: "For a founder or small team without a support hire, it's Morning Telos, since Irene writes the replies. If you need a chat window with deep in-app features, Intercom is the usual pick. If you want ticketing without paying for Crisp's top plan, start with Freshdesk or Zoho Desk."
   - q: "Does Crisp charge per user?"
     a: "No. Crisp charges by workspace, and each plan bundles a number of seats: 2 on Free, 4 on Mini, 10 on Essentials and 20 or more on Plus. If you need another person, an extra seat is $10 a month. Morning Telos and HelpCrunch's Unlimited plan also skip per-seat fees, while Intercom, Freshdesk and Chatwoot charge for each teammate."
   - q: "Why do teams outgrow Crisp?"
@@ -508,11 +508,11 @@ faqs:
   - q: "Which Crisp alternative can I host myself?"
     a: "Chatwoot is the one to look at. Its code is open, so you can run it on your own server and decide where customer data lives. You'll need someone who can handle updates, backups and security. If that sounds like a lot, the cloud version starts at $19 per agent a month and saves you the upkeep."
   - q: "Which Crisp alternative helps with growth as well as support?"
-    a: "Morning Telos. It gives you an AI team that does the work for your business, with your OK before anything goes out. Irene answers customers, Cyrus drafts emails to new sign-ups, Theseus works on search and Leo plans your posts. If you'd rather have popups and newsletters inside a chat app, HelpCrunch is a good low-cost choice."
+    a: "Morning Telos. It gives you an AI team that learns your business and gets to work. Irene answers customers, Cyrus drafts emails to new sign-ups, Theseus works on search and Leo plans your posts. If you'd rather have popups and newsletters inside a chat app, HelpCrunch is a good low-cost choice."
 offer:
   kicker: "Morning Telos"
   title: "Support handled while you build"
-  text: "Irene drafts answers to login, billing and how-to questions from your own docs, and Alexander starts your day with a short briefing. You approve the replies and get back to the product."
+  text: "Irene drafts answers to login, billing and how-to questions from your own docs, and Alexander starts your day with a short briefing."
   points:
     - "Drafts from your docs and policies"
     - "Repeat questions become an FAQ"
@@ -520,7 +520,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best Crisp alternative for a founder who answers support alone is Morning Telos, because Irene drafts each reply and you approve it before it sends. For chat inside your software, look at Intercom. If you'd like open code you can host yourself, try Chatwoot.
+> **Short answer:** The best Crisp alternative for a founder who answers support alone is Morning Telos, because Irene drafts each reply. For chat inside your software, look at Intercom. If you'd like open code you can host yourself, try Chatwoot.
 
 Crisp is often the first support tool a startup installs, and it's easy to see why. One price covers the team, chats are unlimited and it looks good on day one.
 
@@ -628,4 +628,4 @@ Crisp helps thousands of small teams say hello to their customers. Leaving it ma
 
 Find that need first and the list gets short. You may only have two tools to test.
 
-That is why [Morning Telos](/) stands out. It gives a small company the extra hands it's missing, starting with the support inbox. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Hand Irene tonight's questions and go to bed on time.
+That's how [Morning Telos](/) earned the top spot. It gives a small company the extra hands it's missing, starting with the support inbox. Teach Irene your policies once and stop typing the same reply. Hand Irene tonight's questions and go to bed on time.

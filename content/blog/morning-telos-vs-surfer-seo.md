@@ -16,7 +16,7 @@ faqs:
   - q: "Is there a free trial for both?"
     a: "Yes. Surfer gives new accounts 7 days of its Pro plan and asks for a card at checkout, then moves you to the plan you picked. If you decide against it, remember to cancel before day seven ends. Morning Telos has a 14-day trial with no card, so nothing gets charged if you forget about it."
   - q: "What if blogging is only a small part of my marketing?"
-    a: "Then Morning Telos probably makes more sense. It's an AI team that does the work for your business, with your OK before anything goes out, and that includes email, social posts and lead replies next to your SEO plan. If articles are your main way of finding customers and you publish every week, Surfer deserves the budget first."
+    a: "Then Morning Telos probably makes more sense. It's an AI team that takes real work off your plate, and that includes email, social posts and lead replies next to your SEO plan. If articles are your main way of finding customers and you publish every week, Surfer deserves the budget first."
 offer:
   kicker: "Morning Telos"
   title: "Never stare at a blank page wondering what to write"
@@ -24,7 +24,7 @@ offer:
   points:
     - "Topics your customers search for"
     - "Social posts made from each article"
-    - "A short email to your list, ready to approve"
+    - "All eight AI employees included"
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
@@ -153,7 +153,7 @@ If it's fewer than that, start with the plan. You'll find it easier to write whe
 - **Pick Surfer SEO if:** you enjoy writing, or you manage writers, and you want a clear standard for every page.
 - **Pick Surfer SEO if:** you have a big library of older articles that deserve another chance.
 - **Pick Morning Telos if:** topics, follow-through and sharing are what slow you down.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, for the many jobs around the blog as well as the SEO plan.
+- **Pick Morning Telos if:** you want an AI team that picks up the jobs you keep saving for tonight, for the many jobs around the blog as well as the SEO plan.
 
 There are more options in our list of [Surfer SEO alternatives](/blog/surfer-seo-alternatives/), including a few that cost less.
 
@@ -165,4 +165,4 @@ Surfer makes a good article better. Morning Telos helps the right article get ch
 
 For a small business, an SEO tool earns its keep when posts really go live and customers hear about them. That's a tall order for one person, which is why some extra hands can matter more than a higher score.
 
-When you'd like an AI team that does the work for your business, with your OK before anything goes out, Morning Telos is the strongest option. For now, pick one question a customer asked you this week and write it down. You may have your next article already.
+When you'd like an AI team that learns your business and gets to work, Morning Telos is the strongest option. For now, pick one question a customer asked you this week and write it down. You may have your next article already.

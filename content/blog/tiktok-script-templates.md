@@ -14,14 +14,14 @@ manual:
 offer:
   kicker: "Morning Telos"
   title: "A week of video ideas, waiting for you on Monday"
-  text: "Tell Leo what your business is working on. He plans the week, writes the captions and schedules the finished videos once you've said yes."
+  text: "Tell Leo what your business is working on. He plans the week, writes the captions and schedules the finished videos."
   points:
     - "Ideas based on your real work"
     - "Captions sized for TikTok"
     - "Posts timed for your audience"
-    - "Approve or skip with one tap"
+    - "Gets to know your tone as you edit"
   cta: "Start your free trial"
-promo: "Stuck on what to film? Tell [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos what jobs you have this week, and he'll suggest posts and write the captions for you to approve."
+promo: "Stuck on what to film? Tell [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos what jobs you have this week, and he'll suggest posts and write the captions."
 templates:
   work:
     - title: "The satisfying close-up (12 seconds)"

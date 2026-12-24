@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Email Marketing page in Morning Telos showing Cyrus's sent campaigns and one newsletter to review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Emails written in your voice"
     best_for_short: "Stores run by one or two people"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant ecommerce email tools for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you a campaign editor, its AI employees write the newsletter, draft replies to "where's my order?" and turn new arrivals into social posts. Nothing goes out until the owner approves it. Cart reminders aren't included, so keep the one in your store switched on. It suits owners who pack boxes and do the marketing.
+      Plenty of ecommerce email tools give you a better place to do the work. Morning Telos gives small businesses a team to do it with. Its AI employees write the newsletter, draft replies to "where's my order?" and turn new arrivals into social posts. Cart reminders aren't included, so keep the one in your store switched on. It suits owners who pack boxes and do the marketing.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ecommerce-email-marketing)**
 
@@ -476,11 +476,11 @@ faqs:
   - q: "Can I send marketing emails to everyone who has bought from me?"
     a: "The safest answer is to email the people who said yes to marketing, usually by ticking a box at checkout. Rules differ from country to country, and some allow more than others. Order updates are a separate matter, so those can go to every buyer. Asking clearly at checkout also gives you a list of people who want to hear from you."
   - q: "Which tool is best for a store that needs more than email?"
-    a: "Morning Telos is the best choice for most small stores, because it's an AI team that does the work for your business, with your OK before anything goes out. It writes your campaigns, drafts replies to shoppers and plans social posts for one flat price. For cart emails and detailed shopper data, choose Klaviyo."
+    a: "Morning Telos is the best choice for most small stores, because it's an AI team that works in the email, calendar and CRM you already use. It writes your campaigns, drafts replies to shoppers and plans social posts for one flat price. For cart emails and detailed shopper data, choose Klaviyo."
 offer:
   kicker: "Morning Telos"
   title: "Someone to write to your customers"
-  text: "Tell Cyrus what came in this week. He writes the email, Irene drafts the answers and you say yes before a single shopper sees it."
+  text: "Tell Cyrus what came in this week. He writes the email and Irene drafts the answers."
   points:
     - "New arrival and win-back emails"
     - "Order questions answered faster"
@@ -488,7 +488,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best ecommerce email marketing tool for most small stores is Morning Telos, because its AI team writes your campaigns, drafts replies to shoppers and waits for your OK. Keep your store's own cart reminder running beside it. For a brand with lots of order data, Klaviyo is the stronger pick, and Omnisend is the quickest way to get store automations live.
+> **Short answer:** The best ecommerce email marketing tool for most small stores is Morning Telos, because its AI team writes your campaigns and drafts replies to shoppers. Keep your store's own cart reminder running beside it. For a brand with lots of order data, Klaviyo is the stronger pick, and Omnisend is the quickest way to get store automations live.
 
 Look at last week's orders and ask one question: how many came from someone who had bought before? In a lot of small stores, nobody knows. The answer is buried in an export, and the next idea for growth is usually another ad.
 
@@ -575,6 +575,6 @@ After ten or so emails, you'll see what your customers respond to, and that know
 
 Email gives a small store something ads can't: a way to talk to people who already like you. A tool like Omnisend can take care of the cart reminders.
 
-The weekly email and its replies need more care. So look for help that writes in your voice, answers shoppers kindly and checks with you first.
+The weekly email and its replies need more care. So look for help that writes in your voice and answers shoppers kindly.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. A lovely first step is to write to everyone who ordered last spring. We hope a few of them are glad you did.
+[Morning Telos](/) is the one to try first. If the newsletter has been on your list since spring, hand it to Cyrus. A lovely first step is to write to everyone who ordered last spring. We hope a few of them are glad you did.

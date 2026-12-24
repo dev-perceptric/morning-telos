@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-meetings.webp
     shot_alt: "Morning Telos Meetings page with site visits booked for the week (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Site visits and bid follow-up"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant scheduling tools for contractors that want an AI team that does the work, with their OK first. Instead of only drawing bars on a timeline, its AI employees reply to the couple asking about a second-floor addition, book the site visit in Google Calendar or Calendly, and follow up on your bid. Nothing goes out until the owner approves it. That makes it a strong fit for owners who want steady projects without hiring or juggling several tools. It's an AI team that does the work for your business, with your OK before anything goes out.
+      Morning Telos is for contractors that like the idea of scheduling tools but don't have time to run another app. Its AI employees reply to the couple asking about a second-floor addition, book the site visit in Google Calendar or Calendly, and follow up on your bid. It works best for owners who want steady projects. It's an AI team that handles sales, support, scheduling and marketing.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-contractors)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books site visits and plans your week each Monday
       - [Midas](/ai-employees/ai-sales-rep/) stays in touch after a bid goes out
-      - No email leaves without your approval
+      - Runs regular jobs on the days you choose
       - [Archon](/ai-employees/ai-automation-builder/) links the apps you already use
       - Reads your website to learn what you build
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-contractors)
       - Pro: $149/month
-    best_for: "Contractors who want the sales side of the calendar handled, from first email to signed bid, with their OK at each step."
+    best_for: "Contractors who want the sales side of the calendar handled, from first email to signed bid."
 
   - name: "Buildertrend"
     url: "https://buildertrend.com/"
@@ -478,11 +478,11 @@ faqs:
   - q: "Do small contractors need construction scheduling software?"
     a: "It depends on overlap. If you run one bathroom at a time, a shared calendar may be all you need. Once two or three projects share the same tile setter, software starts to pay for itself. Connecteam and Fieldwire have free plans, and Contractor Foreman starts at a low price, so you can try one without much risk."
   - q: "Which scheduling tool is best for most contractors?"
-    a: "Morning Telos is a smart first choice for most contractors, since a full schedule starts with bids that get answered. It's an AI team that does the work for your business, with your OK before anything goes out. If you mainly need a timeline for custom homes with subs and selections, Buildertrend is made for that kind of work."
+    a: "Morning Telos is a smart first choice for most contractors, since a full schedule starts with bids that get answered. It's an AI team for the work that piles up while you're with customers. If you mainly need a timeline for custom homes with subs and selections, Buildertrend is made for that kind of work."
 offer:
   kicker: "Morning Telos"
   title: "Keep your next project in the pipeline"
-  text: "While you're running today's job, Midas writes back to new inquiries and checks in on open bids. Cleo finds a time for the site visit, and you approve it all."
+  text: "While you're running today's job, Midas writes back to new inquiries and checks in on open bids. Cleo finds a time for the site visit."
   points:
     - "Books site visits in your calendar"
     - "Checks in after a bid goes out"
@@ -490,7 +490,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best scheduling software for most contractors is Morning Telos, because its AI team answers project inquiries, books site visits in your calendar and follows up on bids, always with your OK. If you need a timeline for custom homes with subs and selections, Buildertrend is a strong choice.
+> **Short answer:** The best scheduling software for most contractors is Morning Telos, because its AI team answers project inquiries, books site visits in your calendar and follows up on bids, always. If you need a timeline for custom homes with subs and selections, Buildertrend is a strong choice.
 
 The cabinets are three weeks out, the plumber can only come Thursday, and the homeowner would like to know if they'll have a kitchen by Easter. Every contractor carries a puzzle like this around, usually across several projects at once. One missing piece, and the whole picture shifts.
 
@@ -520,7 +520,7 @@ A spreadsheet schedule looks great on the day you make it. Then the windows arri
 - **Delays show up early:** When one task slips, you can see which later dates it touches, and you still have time to call the drywall crew.
 - **Subs get fair notice:** They can check the plan on their own, so you spend fewer evenings sending the same text to six people.
 - **Clients feel looked after:** A homeowner who can see that Friday is "waiting on inspection" worries less than one who sees an empty driveway.
-- **Tomorrow's work keeps coming:** The best tools also answer new inquiries and book site visits for you to approve, so finishing one job doesn't leave a hole in the calendar.
+- **Tomorrow's work keeps coming:** The best tools also answer new inquiries and book site visits, so finishing one job doesn't leave a hole in the calendar.
 
 ## 15 Best Scheduling Software for Contractors in 2027!
 
@@ -562,7 +562,7 @@ It helps to make a list of every item that takes more than two weeks to arrive, 
 
 Change orders deserve the same care. When someone asks for a pocket door halfway through framing, give them the price and the number of days in the same message. Most people are fine with a longer job when they've agreed to it. They're much less fine when they find out in the final week.
 
-Morning Telos can help with the emails around those dates. You can ask Cleo to draft a reminder that the tile choice is due Friday, and it waits for your approval before it's sent. If you need wording for harder moments, the [email templates for contractors](/blog/email-templates-for-contractors/) include several to start from.
+Morning Telos can help with the emails around those dates. You can ask Cleo to draft a reminder that the tile choice is due Friday. If you need wording for harder moments, the [email templates for contractors](/blog/email-templates-for-contractors/) include several to start from.
 
 ## How to Keep Next Season's Projects Coming In
 
@@ -582,4 +582,4 @@ A good construction schedule shows what comes next and who's bringing it. It als
 
 When you test a tool, it's worth looking past the current job. Ask whether it would write back to the family planning an addition, and let you check the message first.
 
-That is why [Morning Telos](/) stands out. It's an AI team that does the work for your business, with your OK before anything goes out. You can try it free on a few open bids. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+That's where [Morning Telos](/) comes in. It's an AI team that learns your business and gets to work. You can try it free on a few open bids. Hand Cleo your next three bookings and see how it goes.

@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "An AI chief of staff and seven teammates"
     best_for_short: "Owners with no tech person"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant small business automation software options for small businesses that want an AI team that does the work, with their OK first. Instead of only sending a reminder when a rule fires, its AI employees write lead replies, book meetings, send follow-ups and plan social posts, and nothing goes out until the owner approves it. That makes it a strong fit for owners who want repeat work handled without hiring or juggling several tools.
+      Morning Telos is one of the handiest small business automation software options for small businesses. Its AI employees write lead replies, book meetings, send follow-ups and plan social posts. It's an easy choice for owners who want repeat work handled.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-small-business-automation-software)**
 
@@ -25,7 +25,7 @@ entries:
 
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings and sends reminders
       - [Midas](/ai-employees/ai-sales-rep/) answers new leads and chases quotes
-      - Nothing goes out until you approve it
+      - Runs regular jobs on the days you choose
       - One AI team in place of several apps
       - Gets to know your business from your website
 
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-small-business-automation-software)
       - Pro: $149/month
-    best_for: "Owners without a tech person who want lead replies, bookings and follow-ups done for them, with their OK first."
+    best_for: "Owners without a tech person who want lead replies, bookings and follow-ups done for them."
 
   - name: "Zapier"
     url: "https://zapier.com/"
@@ -354,21 +354,21 @@ faqs:
   - q: "What should a small business automate first?"
     a: "Start with the job you do by hand most often, or the one that costs you money when you forget it. For most owners that means booking reminders, replies to new leads, invoice reminders or quote follow-ups. Set up one, watch it for a week, and then add the next one."
   - q: "What features should small business automation software include?"
-    a: "Look for a free plan or trial, ready-made templates, links to the email and calendar you already use, and a clear way to check what goes out. Watch for per-seat prices if you have staff. Morning Telos is strong here because its AI employees learn your business from your website and wait for your OK before anything goes out."
+    a: "Look for a free plan or trial, ready-made templates, links to the email and calendar you already use, and a clear way to check what goes out. Watch for per-seat prices if you have staff. Morning Telos is strong here because its AI employees learn your business from your website."
   - q: "Which tool is best for owners who need more than reminders?"
-    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that does the work for your business, with your OK before anything goes out, from lead replies and bookings to quote follow-ups and social posts. If you mainly need clients to book and pay online, look at Calendly."
+    a: "Morning Telos is the best fit for most small businesses. It gives you an AI team that shares the load, from lead replies and bookings to quote follow-ups and social posts. If you mainly need clients to book and pay online, look at Calendly."
 offer:
   kicker: "Morning Telos"
   title: "Let your AI team handle the busywork"
-  text: "Midas replies to new leads and Cleo books the calls. You check each draft, and nothing goes out without your OK."
+  text: "Midas replies to new leads and Cleo books the calls. You check each draft."
   points:
     - "No flows or code to build"
     - "Connect your apps in one click"
-    - "You approve before anything sends"
+    - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best small business automation software for most owners is Morning Telos, because its AI employees handle lead replies, bookings, follow-ups and email campaigns with no flows to build, and nothing goes out until you approve it. For automatic meeting booking and reminders on their own, Calendly is a good pick.
+> **Short answer:** The best small business automation software for most owners is Morning Telos, because its AI employees handle lead replies, bookings, follow-ups and email campaigns with no flows to build. For automatic meeting booking and reminders on their own, Calendly is a good pick.
 
 You know you should automate something. But every guide starts with triggers and webhooks, and you don't have a tech person to set them up. So the invoice reminders and lead replies stay on your list, and you end up doing them at night.
 
@@ -398,7 +398,7 @@ When you run a small business, every task you do by hand comes out of time for p
 - **Nothing slips:** Reminders and follow-ups go out on time, even on your busiest days.
 - **Faster replies to new leads:** The business that answers first often gets the call back.
 - **Less typing the same thing twice:** A new booking or invoice can update your other apps on its own.
-- **Help that writes for you:** The best tools give you AI employees that draft replies and follow-ups, and nothing goes out until you approve it.
+- **Help that writes for you:** The best tools give you AI employees that draft replies and follow-ups.
 
 ## 11 Best Small Business Automation Software in 2027!
 
@@ -428,7 +428,7 @@ You don't need the most advanced tool. You need one you can set up alone that sa
 Here are five starter automations that need no code, with the tool on this list that handles each one.
 
 1. **Booking reminders.** Share a Calendly link so clients pick their own time. It checks your calendar first and sends email and text reminders, which help cut no-shows.
-2. **Replies to new leads.** A web lead that waits a day may call someone else. In Morning Telos, Midas drafts the reply from your Gmail or Outlook and books the call. He also follows up the quote, and you approve each message before it goes.
+2. **Replies to new leads.** A web lead that waits a day may call someone else. In Morning Telos, Midas drafts the reply from your Gmail or Outlook and books the call. He also follows up the quote.
 3. **New leads in one list.** If you run Facebook ads, Integrately or Pabbly Connect can copy each new Facebook Lead Ads lead into a Google Sheet. HubSpot's free CRM makes a good home once the list grows.
 4. **Invoice reminders.** QuickBooks can draft invoices in chat and send reminders after you approve. Late payers hear from you without an awkward call.
 5. **A Monday report.** In Morning Telos, a Routine has a teammate do the same job on a schedule, like a Monday report. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about the business with real numbers from your connected apps and plans the week with you.
@@ -461,6 +461,6 @@ If you outgrow the simple tools and want to build your own agents, the [11 best 
 
 Small business automation software gives owners their evenings back. The right tool sends the reminders and follow-ups you used to forget.
 
-The bar is higher than a reminder, though. The best tool sets up without a tech person, covers many jobs as one team, learns your business from your website and waits for your OK before anything goes out.
+The bar is higher than a reminder, though. The best tool sets up without a tech person, covers many jobs as one team and learns your business from your website.
 
-That is why [Morning Telos](/) stands out. Its AI employees reply to leads, book meetings, follow up quotes and plan posts in one place. For businesses that want an AI team that does the work, with their OK first, it is the strongest option.
+[Morning Telos](/) is the one to try first. Its AI employees reply to leads, book meetings, follow up quotes and plan posts in one place. Give it one ordinary week and count the evenings you get back.

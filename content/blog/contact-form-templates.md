@@ -21,7 +21,7 @@ offer:
     - "Follow-up drafts for people who go silent"
     - "No card needed for the 14-day trial"
   cta: "Start your free trial"
-promo: "The form is half of the job, and the reply is the other half. When someone writes in to book, [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos drafts an answer with two or three times from your calendar, ready for you to approve."
+promo: "The form is half of the job, and the reply is the other half. When someone writes in to book, [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos drafts an answer with two or three times from your calendar."
 templates:
   basic:
     - title: "Three-field contact form"
@@ -502,7 +502,7 @@ faqs:
   - q: "How do I stop contact form spam?"
     a: "Start with the spam filter your form tool includes, then add a simple question that a person can answer at a glance. Try to avoid hard picture puzzles as a first step, since they can frustrate real customers, especially on a phone or with a screen reader."
   - q: "Can Morning Telos build a contact form for my website?"
-    a: "It works on the part after the form. Morning Telos doesn't build website pages, so you'd use your site builder or a form tool for the form itself. When messages reach your inbox, its AI employees draft the replies, offer open times and wait for your OK."
+    a: "It works on the part after the form. Morning Telos doesn't build website pages, so you'd use your site builder or a form tool for the form itself. When messages reach your inbox, its AI employees draft the replies and offer open times."
 ---
 
 > **Short answer:** The best contact form is short: a name, one way to reach the person and a message box, plus a line that says when you'll reply. For example: "Your name. Email or phone. How can we help? [Send message] We'll answer by the end of the next business day." Add a field only when it helps you write a better first reply.

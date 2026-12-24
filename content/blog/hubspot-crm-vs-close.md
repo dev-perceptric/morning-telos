@@ -16,11 +16,11 @@ faqs:
   - q: "Does HubSpot CRM or Close have a free plan?"
     a: "HubSpot does. Its free tools cover 2 users with no time limit, though calling starts on the Starter plan. Close has no free plan. You get a 14-day trial with no credit card, and it includes calling and AI credits, so your reps can phone real leads before you decide anything."
   - q: "Which is best for small businesses that hate making sales calls?"
-    a: "Morning Telos may suit you better than either. It's an AI team that does the work for your business, with your OK before anything goes out, and Midas follows up leads and quotes by email. He won't make a phone call for you. If your deals are won on the phone, choose Close and enjoy the dialer."
+    a: "Morning Telos may suit you better than either. It's an AI team that keeps things moving while you're busy, and Midas follows up leads and quotes by email. He won't make a phone call for you. If your deals are won on the phone, choose Close and enjoy the dialer."
 offer:
   kicker: "Morning Telos"
   title: "Follow-up for people who'd rather email"
-  text: "Midas writes the first reply, books the call and keeps after open quotes, while Cleo finds a time that works. You approve it all."
+  text: "Midas writes the first reply, books the call and keeps after open quotes, while Cleo finds a time that works."
   points:
     - "First replies to new inquiries"
     - "Calls booked in Google Calendar or Calendly"
@@ -138,7 +138,7 @@ Not every business sells by calling. A lot of owners get ten decent inquiries a 
 
 ![Morning Telos Meetings page with booking links and briefs for upcoming calls (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-That's the job Morning Telos does well. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), reads each new inquiry, writes a reply and follows up if it goes quiet. When someone wants to talk, [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and prepares a short brief, so you walk into the call ready. Every message waits for your approval. Midas can log his work in HubSpot. He doesn't connect directly to Close, and he doesn't dial or text. Starter is $49/month.
+That's the job Morning Telos does well. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), reads each new inquiry, writes a reply and follows up if it goes quiet. When someone wants to talk, [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and prepares a short brief, so you walk into the call ready. Midas can log his work in HubSpot. He doesn't connect directly to Close, and he doesn't dial or text. Starter is $49/month.
 
 For B2B teams that prospect by email, [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-vs-close), from the team behind Morning Telos, is worth putting beside Close in your trial week. It finds companies that fit, sends the outreach and updates deals from your calls and emails. Growth is [$47 per seat a month](https://tryomniscient.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-vs-close), or $39 billed yearly.
 
@@ -148,7 +148,7 @@ For B2B teams that prospect by email, [Omniscient](https://tryomniscient.com?utm
 - **Pick Close if:** you sell alone and want a phone, inbox and pipeline together for $9 a month plus usage.
 - **Pick HubSpot CRM if:** your website, ads or newsletters bring in most of your leads.
 - **Pick HubSpot CRM if:** marketing and support will use the CRM every day too.
-- **Pick Morning Telos if:** you want an AI team that does the work, with your OK first, and your customers prefer email.
+- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price, and your customers prefer email.
 
 If you want a visual pipeline and fewer calls, [HubSpot CRM vs Pipedrive](/blog/hubspot-crm-vs-pipedrive/) is a good next read.
 
@@ -160,4 +160,4 @@ Close is the better CRM for people who sell by phone, and the more they dial, th
 
 Try both for a week with the same call list. Then ask your reps which one they'd be annoyed to lose, because they'll be the ones living in it.
 
-For businesses that want an AI team that does the work, with their OK first, Morning Telos is the strongest option for email follow-up.
+If neither one gives you more time, Morning Telos might. It's a team of eight AI employees for the work around your work.

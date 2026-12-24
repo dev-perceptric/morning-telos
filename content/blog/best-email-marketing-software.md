@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-email.webp
     shot_alt: "Cyrus, the AI email teammate in Morning Telos, showing a campaign that waits for review (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Cyrus, an AI email marketer"
     best_for_short: "Owners with no email person"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant email marketing software options for small businesses that want an AI team that does the work, with their OK first. Instead of only giving you an editor and a send button, it has an AI email teammate who writes the campaign, mails you a test and sends it from your own inbox after you say yes. That makes it a strong fit for owners whose list has gone silent because nobody has time to write.
+      Morning Telos is one of the handiest email marketing software options for small businesses. Instead of only giving you an editor and a send button, it has an AI email teammate who writes the campaign, mails you a test and sends it from your own inbox. It works best for owners whose list has gone silent because nobody has time to write.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-software)**
 
@@ -26,7 +26,7 @@ entries:
       - [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome notes and win-backs
       - Customers see your own Gmail or Outlook address
       - [Midas](/ai-employees/ai-sales-rep/) answers leads who write back
-      - You approve every campaign before it leaves
+      - Keeps going in the weeks you're fully booked
       - One price for the whole team of 8
 
       **Cons**
@@ -39,7 +39,7 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-software)
       - Pro: $149/month
-    best_for: "Small businesses that want finished emails to approve, along with help on leads and support in the same place."
+    best_for: "Small businesses that want finished emails, along with help on leads and support in the same place."
 
   - name: "Mailchimp"
     url: "https://mailchimp.com/"
@@ -361,12 +361,12 @@ faqs:
   - q: "How often should I email my list?"
     a: "Once or twice a month is a comfortable start for most businesses. It's often enough that people remember you, and light enough that you can keep it up. If your unsubscribes stay low and you have something useful to say, try weekly. A steady rhythm usually does more for you than a burst followed by months of silence."
   - q: "Which email marketing software is best for owners who don't have time to write?"
-    a: "Morning Telos is the best fit for most of them. It's an AI team that does the work for your business, with your OK before anything goes out, so Cyrus hands you a finished campaign and Midas looks after the leads. If you run a busy online store and need cart emails, look at Klaviyo."
+    a: "Morning Telos is the best fit for most of them. It's an AI team that takes real work off your plate, so Cyrus hands you a finished campaign and Midas looks after the leads. If you run a busy online store and need cart emails, look at Klaviyo."
 
 offer:
   kicker: "Morning Telos"
-  title: "Read the email, tap approve, get on with your day"
-  text: "Tell Cyrus what's new. He writes the campaign, sends you a test and mails your customers from your own inbox once you're happy. Nothing goes out without your OK."
+  title: "Your next email, already written"
+  text: "Tell Cyrus what's new. He writes the campaign, sends you a test and mails your customers from your own inbox once you're happy."
   points:
     - "Campaigns, welcome notes and win-backs written for you"
     - "Sent from your own Gmail or Outlook"
@@ -374,7 +374,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best email marketing software for most small businesses is Morning Telos, because an AI teammate writes each campaign and sends it from your inbox after you approve it. For an online store that needs cart and order emails, Klaviyo is the better match.
+> **Short answer:** The best email marketing software for most small businesses is Morning Telos, because an AI teammate writes each campaign and sends it from your inbox. For an online store that needs cart and order emails, Klaviyo is the better match.
 
 You can compare email tools for a week and still feel unsure, because they all promise the same things. Every website shows you templates and automation. What really separates them is who they were built for and how they charge you once your list grows.
 
@@ -473,6 +473,6 @@ Switching tools feels bigger than it is. Most small businesses can do it in an a
 
 Email marketing software gives you a direct line to people who already said yes to hearing from you. That's worth looking after, whichever tool you pick.
 
-The best one should fit how you work. It ought to write in your voice, send from an address your customers recognize and help when they reply, while leaving the last word to you.
+The best one should fit how you work. It ought to write in your voice, send from an address your customers recognize and help when they reply.
 
-That is why [Morning Telos](/) stands out. It drafts the campaign and looks after the leads that come back. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. If you're not sure where to begin, start with one email to last year's customers.
+That's where [Morning Telos](/) comes in. It drafts the campaign and looks after the leads that come back. It's the closest thing here to an email marketer on your team. If you're not sure where to begin, start with one email to last year's customers.

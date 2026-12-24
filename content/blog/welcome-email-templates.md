@@ -8,20 +8,20 @@ image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
   title: "Writing these by hand?"
-  text: "A good welcome email takes time to get right, and a welcome series takes even longer. Cyrus can draft each one in your voice and wait for your OK before it goes out."
+  text: "A good welcome email takes time to get right, and a welcome series takes even longer. Cyrus can draft each one in your voice."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "Welcome emails, drafted for you"
-  text: "Cyrus writes welcome emails and short welcome series in your voice, then sends them from your own Gmail or Outlook. Nothing goes out until you approve it."
+  text: "Cyrus writes welcome emails and short welcome series in your voice, then sends them from your own Gmail or Outlook."
   points:
     - "Written in your own voice"
     - "Sent from your own inbox"
     - "Only to people who know you"
-    - "Your OK before anything sends"
+    - "Gets to know your tone as you edit"
   cta: "Start your free trial"
-promo: "Short on time? [Cyrus](/ai-employees/ai-email-marketing/), the Morning Telos email marketer, can turn any of these into a welcome email for your business and wait for your OK before it sends."
+promo: "Short on time? [Cyrus](/ai-employees/ai-email-marketing/), the Morning Telos email marketer and can turn any of these into a welcome email for your business."
 templates:
   new_customer:
     - title: "After a first purchase"
@@ -682,7 +682,7 @@ These work for HVAC, plumbing, electrical, cleaning and lawn care. If you're wri
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-In Morning Telos, welcome emails are a job for [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He drafts them in your voice, sends you a test, and waits for your OK before anything goes out from your Gmail or Outlook. He only emails people who already know your business, never a bought list.
+In Morning Telos, welcome emails are a job for [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He drafts them in your voice and sends you a test. He only emails people who already know your business, never a bought list.
 
 [[MANUAL]]
 

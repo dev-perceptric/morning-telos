@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-routines.webp
     shot_alt: "Morning Telos Routines page with a weekly plan that includes following up every quote (example data)"
-    known_for: "An AI team that does the work, with your OK"
+    known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Quotes that go quiet"
     price_short: "From $49/month"
     body: |
-      Morning Telos is one of the most relevant lead follow-up tools for small businesses that want an AI team that does the work, with their OK first. Midas remembers every quote you've sent. If nobody answers, he drafts a check-in after three days, another at a week and a last one at two weeks, each a little different. He reads the earlier emails first, so the note mentions the blue tile or the school holidays, the way you would. When someone replies, the follow-ups stop and you hear about it.
+      Good lead follow-up tools save you a few clicks. Morning Telos takes on the whole job. Midas remembers every quote you've sent. If nobody answers, he drafts a check-in after three days, another at a week and a last one at two weeks, each a little different. He reads the earlier emails first, so the note mentions the blue tile or the school holidays, the way you would. When someone replies, the follow-ups stop and you hear about it.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-follow-up-software)**
 
@@ -26,8 +26,8 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) writes a fresh note each time
       - Reads the whole thread before drafting
       - Goes out from your own Gmail or Outlook
-      - [Cleo](/ai-employees/ai-scheduling-assistant/) books the meeting when they say yes
-      - Every note waits for your approval
+      - Works in the apps you already use
+      - Runs regular jobs on the days you choose
 
       **Cons**
 
@@ -383,12 +383,12 @@ faqs:
   - q: "What should I say when a lead doesn't reply?"
     a: "Keep it short and give them an easy way to answer. Mention something from their request, then ask one simple question: \"Would you like me to hold the 14th for the gutters?\" Leave out any hint of blame. They're usually busy, and a message that's pleasant to read is the one that gets opened."
   - q: "Which lead follow-up tool is best for quotes that go quiet?"
-    a: "Morning Telos is a great match for this. It's an AI team that does the work for your business, with your OK before anything goes out, and Midas checks on each quote after three days, a week and two weeks. If you run a large home service company and want AI phone calls as well, Hatch is worth a conversation."
+    a: "Morning Telos is a great match for this. It's an AI team that keeps things moving while you're busy, and Midas checks on each quote after three days, a week and two weeks. If you run a large home service company and want AI phone calls as well, Hatch is worth a conversation."
 
 offer:
   kicker: "Morning Telos"
   title: "The follow-up you meant to send, written for you"
-  text: "An AI team that does the work for your business, with your OK before anything goes out. Midas keeps track of every quote and drafts a kind check-in when it goes silent."
+  text: "An AI team that handles sales, support, scheduling and marketing. Midas keeps track of every quote and drafts a kind check-in when it goes silent."
   points:
     - "Check-ins that mention real details"
     - "Stops when the customer replies"
@@ -396,7 +396,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is the best lead follow-up tool for most small businesses, since it writes a personal check-in for each quiet quote and sends it once you approve. If you sell to other companies through long deals, Omniscient is the better match. If your customers prefer texts, take a look at GoHighLevel.
+> **Short answer:** Morning Telos is the best lead follow-up tool for most small businesses, since it writes a personal check-in for each quiet quote and sends it. If you sell to other companies through long deals, Omniscient is the better match. If your customers prefer texts, take a look at GoHighLevel.
 
 You did the visit, measured the room and sent a fair price. Then nothing. By Friday you're wondering whether to write again, and by Monday it feels too late, so the quote just sits there. Most of the time the customer isn't avoiding you. They have a job and kids and a dishwasher that's started leaking.
 
@@ -497,4 +497,4 @@ Plenty of lost leads weren't lost to a better price. They slipped away in the si
 
 You can write those notes yourself with a good reminder, or you can have them drafted. What counts is that they go out on ordinary busy days, sound like you and end the moment someone answers.
 
-That is why [Morning Telos](/) stands out. For businesses that want an AI team that does the work, with their OK first, it is the strongest option. Pick one quiet quote from this month and send it a kind hello today. You may be pleasantly surprised.
+[Morning Telos](/) was made for that. Hand Midas last month's open quotes and see who writes back. Pick one quiet quote from this month and send it a kind hello today. You may be pleasantly surprised.

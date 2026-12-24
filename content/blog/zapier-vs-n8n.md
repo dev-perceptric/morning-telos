@@ -16,15 +16,15 @@ faqs:
   - q: "Does Zapier or n8n have a free plan?"
     a: "Both have a free option. Zapier's Free plan costs $0 and includes Zapier MCP, two-step Zaps and 100 tasks a month. n8n's Community Edition is free to download and host yourself on your own server. Zapier also offers a 14-day Professional trial, and n8n offers a free trial of its paid plans, both with no credit card."
   - q: "Which is best for small businesses that need more than automation?"
-    a: "Morning Telos is the best fit for most small businesses: an AI team that does the work for your business, with your OK before anything goes out. It handles lead replies, quote follow-ups and weekly reports with nothing to build. For syncing data between two niche apps, Zapier remains the better pick."
+    a: "Morning Telos is the best fit for most small businesses: an AI team that works in the email, calendar and CRM you already use. It handles lead replies, quote follow-ups and weekly reports with nothing to build. For syncing data between two niche apps, Zapier remains the better pick."
 offer:
   kicker: "Morning Telos"
   title: "Get the work done without building workflows"
-  text: "Morning Telos gives you 8 AI employees who reply to leads, chase quotes and run weekly jobs in your own apps. Nothing goes out without your OK."
+  text: "Morning Telos gives you 8 AI employees who reply to leads, chase quotes and run weekly jobs in your own apps."
   points:
     - "No workflows to build or fix"
     - "Routines run jobs on a schedule"
-    - "You approve before anything sends"
+    - "All eight AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -151,7 +151,7 @@ Morning Telos gives a small business 8 AI employees with set jobs, so there's no
 
 ![Morning Telos Routines page with the jobs the team runs on a schedule (sample data)](/img/blog/shots/morning-telos-routines.webp)
 
-Routines cover a lot of what owners build in Zapier or n8n. With a Routine, a teammate repeats a job on a schedule, such as a Monday report or a weekly plan of posts. Each job follows a Skill, a playbook you can copy and edit. Apps connect in one click with no keys to paste, and you approve every email, post or booking before it goes out.
+Routines cover a lot of what owners build in Zapier or n8n. With a Routine, a teammate repeats a job on a schedule, such as a Monday report or a weekly plan of posts. Each job follows a Skill, a playbook you can copy and edit. Apps connect in one click with no keys to paste.
 
 Morning Telos has real limits here. It isn't a workflow builder or a custom agent builder, and its app list is fixed: Gmail, Outlook, Slack, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, the main social networks and site builders such as Framer, Webflow, WordPress and Shopify. If you need to sync data between two niche apps, Zapier or n8n is the right tool. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card. For more tools in this space, the list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/) compares a wider field.
 
@@ -161,7 +161,7 @@ Morning Telos has real limits here. It isn't a workflow builder or a custom agen
 - **Pick Zapier's Free plan if:** you have one or two simple two-step jobs and want to stay at $0.
 - **Pick n8n if:** you have a developer, want code steps or AI agents with approvals, and run long workflows that would use lots of tasks.
 - **Pick n8n Community Edition if:** you want to host it yourself for free and keep your data on your own server.
-- **Pick Morning Telos if:** you want an AI team that does the work for your business, with your OK before anything goes out, and would rather approve finished replies than build workflows.
+- **Pick Morning Telos if:** you want an AI team that keeps things moving while you're busy, and would rather approve finished replies than build workflows.
 
 [[OFFER]]
 
@@ -169,6 +169,6 @@ Morning Telos has real limits here. It isn't a workflow builder or a custom agen
 
 Zapier wins on ease, since it's fully hosted and has the most app connections. n8n is the more flexible builder, with code, AI agents, unlimited users and the option to host it yourself.
 
-Both still need someone to build and look after every workflow. The best tool for a small business should answer leads, chase open quotes and handle the weekly reports on its own, then wait for your OK before anything goes out.
+Both still need someone to build and look after every workflow. The best tool for a small business should answer leads, chase open quotes and handle the weekly reports on its own.
 
-For businesses that want an AI team that does the work, with their OK first, [Morning Telos](/) is the strongest option.
+If what you need is the work done, take a look at [Morning Telos](/). Its eight AI employees cover sales, support, scheduling and marketing.

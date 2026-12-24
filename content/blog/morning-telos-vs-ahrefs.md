@@ -16,7 +16,7 @@ faqs:
   - q: "Can I try Ahrefs or Morning Telos for free?"
     a: "You can try both without paying. Ahrefs Free is open to anyone who owns a website, and it includes a site audit plus your own backlinks. Studying a competitor takes a paid plan, and those don't have a trial. Morning Telos gives you the full AI team for 14 days with no card, so you can see a real plan before you decide."
   - q: "What's best for a small business without an SEO person?"
-    a: "Morning Telos suits you best here. It's an AI team that does the work for your business, with your OK before anything goes out, and Theseus explains his SEO plan in plain English. If you'd like to learn SEO properly and enjoy digging through data, choose Ahrefs, since few tools show you as much about how other sites rank."
+    a: "Morning Telos suits you best here. It's an AI team that shares the load, and Theseus explains his SEO plan in plain English. If you'd like to learn SEO properly and enjoy digging through data, choose Ahrefs, since few tools show you as much about how other sites rank."
 offer:
   kicker: "Morning Telos"
   title: "An SEO plan, and a team to help you act on it"
@@ -24,7 +24,7 @@ offer:
   points:
     - "Topics chosen from real searches"
     - "Weekly rankings in plain English"
-    - "Every email waits for your OK"
+    - "All eight AI employees included"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---
@@ -84,7 +84,7 @@ All of this rewards practice. Once you know your way around, you'll answer quest
 
 Tell [Theseus](/ai-employees/ai-seo-specialist/) you want more bookings for next spring, and he works backward from there. He checks what couples search for, looks at which rivals already win those topics and suggests up to eight pieces to write. They come in a sensible order, starting with the ones closest to a booking.
 
-You might see "small barn weddings under 80 guests" near the top and "barn wedding decor ideas" further down, since the first reader is choosing a venue and the second may already have one. Each topic waits for your approval. Once a page is live, he follows how it ranks.
+You might see "small barn weddings under 80 guests" near the top and "barn wedding decor ideas" further down, since the first reader is choosing a venue and the second may already have one. Once a page is live, he follows how it ranks.
 
 He stops at the plan. You, your web person or a freelancer still write the pages and put them online.
 
@@ -146,7 +146,7 @@ That last step is a nice way to use Ahrefs like a specialist you call in, since 
 
 Link building sounds technical, but for a local business it often means emailing people you already know. A wedding venue has florists, photographers, caterers and a hotel down the road where the guests stay. Many of them keep a page of partners or past events.
 
-This is one spot where the rest of the AI team can lend a hand. Give [Midas](/ai-employees/ai-sales-rep/) the names and a line about how you know each one, and he'll draft the emails for you to check. They go out from your own inbox once you approve. A message can be as short as this:
+This is one spot where the rest of the AI team can lend a hand. Give [Midas](/ai-employees/ai-sales-rep/) the names and a line about how you know each one, and he'll draft the emails for you to check. They go out from your own inbox. A message can be as short as this:
 
 > Hi [Name], the photos you took at the [Couple] wedding are still my favorites from last fall. We'd love to share them on our site and credit you. If you ever write about that day on your blog, would you mind linking to our barn page? Either way, I hope to see you here again this season.
 
@@ -156,7 +156,7 @@ Ask because you've worked together, and leave money out of it. [Google counts bu
 
 - **Pick Ahrefs if:** you do SEO for clients or for an employer, and competitor data is part of your week.
 - **Pick Ahrefs if:** your five-minute check showed strong sites everywhere and you're ready for a long push on links.
-- **Pick Morning Telos if:** you own the business, you want an AI team that does the work with your OK first, and "what should I write next?" is the question that keeps stopping you.
+- **Pick Morning Telos if:** you own the business, you want an AI team that does the work, and "what should I write next?" is the question that keeps stopping you.
 - **Pick both if:** you're happy with Ahrefs Free for your site's health and want Theseus to handle the planning.
 
 You can also compare Ahrefs with its biggest rival in [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/), or browse the [best backlink checkers](/blog/best-backlink-checker/) if links are all you're after.
@@ -167,6 +167,6 @@ You can also compare Ahrefs with its biggest rival in [Semrush vs Ahrefs](/blog/
 
 Ahrefs rewards people who spend time with it. If that's you, its view of the web is hard to match.
 
-Most owners need something different from an SEO tool. It should point them to the next useful page, and it should keep watching results in the months when nobody has time to look. If you'd like an AI team that does all of that for your business, with your OK before anything goes out, Morning Telos is the strongest option.
+Most owners need something different from an SEO tool. It should point them to the next useful page, and it should keep watching results in the months when nobody has time to look. If you'd like an AI team that does all of that for your business, Morning Telos is the strongest option.
 
 Try the five-minute check today, before you pay for either one. It's free, and you'll come away knowing your competition a little better.
