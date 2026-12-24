@@ -76,7 +76,7 @@ entries:
     url: "https://www.lindy.ai/"
     shot: /img/blog/shots/lindy.webp
     known_for: "Agents that learn your routines"
-    best_for_short: "Teams that live in email"
+    best_for_short: "Teams that work mainly in email"
     price_short: "$49.99/user/month"
     body: |
       [Lindy](https://www.lindy.ai/) is a widely used AI agent platform for teams that do most of their work in email and Slack. It studies how you work, suggests jobs it can take on, and then runs them as routines. You pick the AI model for each task, and it connects to 3,000+ apps plus MCP. Credits from every seat go into one shared team pool, and admins can cap credits per seat. The Enterprise plan adds HIPAA support with a signed BAA.

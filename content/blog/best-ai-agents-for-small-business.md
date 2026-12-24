@@ -299,8 +299,8 @@ entries:
       **Pros**
 
       - Prospecting Agent sends personal outreach
-      - Revenue Agent chases invoices and payments
-      - Customer Agent hands off to your team
+      - Revenue Agent sends invoice and payment reminders
+      - Customer Agent passes conversations to your team
       - Agent Hub in every Starter plan and up
       - Free CRM tools for up to 2 users
 
