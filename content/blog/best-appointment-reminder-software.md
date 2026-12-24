@@ -1,6 +1,6 @@
 ---
 title: "16 Best Appointment Reminder Software in 2027"
-description: "Cut no-shows with the 16 best appointment reminder software picks for 2027. See text, email and call options, real plan prices and where Morning Telos fits."
+description: "Compare the 16 best appointment reminder software tools for 2027, with text, email, and call options, plan prices, pros, cons, and where Morning Telos fits."
 category: best-tools
 date: 2027-04-19
 image: /img/blog/best-appointment-reminder-software.webp
@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-meetings.webp
     shot_alt: "Morning Telos Meetings page with upcoming visits for the week and recaps of past ones (example data)"
-    known_for: "Books and reminds by email"
-    best_for_short: "Fewer, higher-value appointments"
+    known_for: "Email booking and reminders"
+    best_for_short: "Businesses with a few high-value appointments"
     price_short: "From $49/month"
     body: |
-      Morning Telos tops this list of appointment reminder tools because it does the part that usually lands back on you. Cleo offers times from your real calendar, books the visit, and sends the reminder email. If someone goes silent after asking for a price, Midas drafts the nudge. It fits estimates and consultations, where each one matters. A shop with 40 short visits a day will be happier with automatic texts from a tool below.
+      Morning Telos is a team of AI employees for businesses that need important appointments booked, reminded, and followed up. Cleo, the scheduling employee, offers times from your calendar, books the visit, and sends the reminder email. Midas, the sales rep, drafts a follow-up when someone asks for a price and doesn't reply. It fits estimates and consultations. A business with 40 short visits a day is better served by a tool that sends automatic texts.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-appointment-reminder-software)**
 
@@ -26,20 +26,20 @@ entries:
       - [Cleo](/ai-employees/ai-scheduling-assistant/) books the time and emails the reminder
       - [Irene](/ai-employees/ai-customer-support/) drafts answers when clients write back
       - Works from Google Calendar or Calendly
-      - Shows you each email before it leaves
-      - One price covers booking, email and social
+      - Shows you each email before it's sent
+      - One price covers booking, email, and social media
 
       **Cons**
 
       - Reminders go by email, with no texts or calls
-      - Ask us about a HIPAA agreement before you share patient details
+      - Contact Morning Telos about a HIPAA agreement before you share patient details
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-appointment-reminder-software)
       - Pro: $149/month
-    best_for: "Contractors, consultants and agencies with a few important meetings each day."
+    best_for: "Contractors, consultants, and agencies with a few important meetings each day."
 
   - name: "Calendly"
     url: "https://calendly.com/"
@@ -48,7 +48,7 @@ entries:
     best_for_short: "Calls and online meetings"
     price_short: "$10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is one of the most widely used booking tools, and its reminders work well for people who meet by video or phone. On the Standard plan you can set up a workflow once, such as an email the day before and a text an hour ahead, and it runs for every booking. It can also thank people afterward. Free users get booking notices and have to upgrade for reminders. Pricing is per person, which stays friendly for a small team.
+      [Calendly](https://calendly.com/) is a booking tool with reminders for people who meet by video or phone. On the Standard plan, you can set up a workflow once, such as an email the day before and a text an hour ahead, and it runs for every booking. It can also send a thank-you message afterward. The free plan sends booking notices but not reminders. Pricing is per person, so the cost stays low for a small team.
 
       **Pros**
 
@@ -61,8 +61,8 @@ entries:
       **Cons**
 
       - Reminders aren't part of the free plan
-      - Waits for people to book, with no outreach
-      - Text messages have to stay quite short
+      - Doesn't contact leads who haven't booked
+      - Text messages must be short
 
       **Pricing**
 
@@ -70,16 +70,16 @@ entries:
       - Standard: $10/seat/month billed annually or $12/seat/month billed monthly
       - Teams: $16/seat/month billed annually or $20/seat/month billed monthly
       - Enterprise: From $15,000 a year
-    best_for: "Consultants, recruiters and coaches whose no-shows happen on video calls."
+    best_for: "Consultants, recruiters, and coaches whose no-shows happen on video calls."
 
   - name: "Square Appointments"
     url: "https://squareup.com/us/en/appointments"
     shot: /img/blog/shots/square-appointments.webp
-    known_for: "Free reminders with a card on file"
-    best_for_short: "Salons, barbers and studios"
+    known_for: "Free reminders and card-on-file fees"
+    best_for_short: "Salons, barbers, and studios"
     price_short: "Free, or $49/location/month"
     body: |
-      [Square Appointments](https://squareup.com/us/en/appointments) is one of the most widely used booking systems for shops, and reminders come with the free plan. That covers the forgetful clients. For the ones who cancel an hour before, you'll want Plus, which lets you set a cancellation policy and charge a no-show fee to the saved card. Having both a friendly nudge and a small consequence tends to help more than either alone. You pay Square's card fees on each sale.
+      [Square Appointments](https://squareup.com/us/en/appointments) is a booking system for salons, barbers, and studios that includes reminders on the free plan. The Plus plan also lets you set a cancellation policy and charge a no-show fee to a saved card, which helps with clients who cancel at the last minute. Using reminders and fees together tends to help more than either one alone. You pay Square's card fees on each sale, and it works best if you already take payments through Square.
 
       **Pros**
 
@@ -92,7 +92,7 @@ entries:
       **Cons**
 
       - Fees and policies need a monthly plan
-      - Won't win back clients who drifted away
+      - Doesn't contact inactive clients
       - Works best if Square already takes your payments
 
       **Pricing**
@@ -101,29 +101,29 @@ entries:
       - Plus: $49/month per location
       - Premium: $149/month per location
       - Pro: Custom pricing, contact sales
-    best_for: "Shops that want reminders today and a no-show fee when they need it."
+    best_for: "Shops that want reminders now and the option to charge no-show fees later."
 
   - name: "Acuity Scheduling"
     url: "https://acuityscheduling.com/"
     shot: /img/blog/shots/acuity.webp
-    known_for: "Reminders written for each service"
+    known_for: "Custom reminders for each service"
     best_for_short: "Wellness and coaching"
     price_short: "$16/month"
     body: |
-      [Acuity Scheduling](https://acuityscheduling.com/) is a strong reminder tool for businesses where people need to prepare. A hot yoga class, a facial and a tattoo each come with their own "please do this first" note, and you can put it in the confirmation and the reminder. Emails are on every plan. Texts join in from the Standard plan, along with a waitlist for the slot someone gives up. The client's time zone is worked out for them, which saves online coaches a lot of missed calls.
+      [Acuity Scheduling](https://acuityscheduling.com/) is booking software for businesses whose clients need to prepare for a visit, such as yoga studios, facial clinics, and tattoo studios. You can add preparation notes for each service to the confirmation and the reminder. Every plan includes email reminders. Text reminders and a waitlist for canceled slots start on the Standard plan. Acuity also converts times to the client's time zone, which helps online coaches avoid missed calls.
 
       **Pros**
 
-      - Prep notes can go in each message
-      - Works out time zones for clients
+      - Preparation notes can go in each message
+      - Converts time zones for clients
       - Waitlist on the middle plan and up
       - Follow-up emails after the visit
       - 7-day trial with no card
 
       **Cons**
 
-      - Texting clients means the middle plan
-      - Doesn't answer the "can I bring my dog?" emails
+      - Text reminders need the Standard plan or higher
+      - Doesn't answer client questions by email
       - Cost goes up with the number of calendars
 
       **Pricing**
@@ -137,16 +137,16 @@ entries:
   - name: "GoReminders"
     url: "https://www.goreminders.com/"
     shot: /img/blog/shots/goreminders.webp
-    known_for: "Reminders and very little else"
-    best_for_short: "Owners who want it simple"
+    known_for: "Dedicated text and email reminders"
+    best_for_short: "Owners who want a basic reminder app"
     price_short: "$18/month"
     body: |
-      [GoReminders](https://www.goreminders.com/) is a dedicated reminder app designed for owners who only want the nudge. You add an appointment and it sends the text or email, which is most of the story. The Solo plan sends one reminder for each visit, with no cap on visits for a single provider. If you'd like people to reply "yes" to confirm, or you want up to three reminders, that's the Solo Pro plan. It syncs with the calendar you already have, so your routine stays as it is.
+      [GoReminders](https://www.goreminders.com/) is a reminder app for owners who don't need a full booking system. You add an appointment, and it sends the text or email. The Solo plan sends one reminder for each visit, with no limit on visits for a single provider. The Solo Pro plan lets clients reply to confirm and sends up to three reminders. It syncs with your existing calendar, so you don't need to change how you schedule.
 
       **Pros**
 
-      - Quick to learn, even for a part-time helper
-      - Visits aren't capped for one provider
+      - Easy to learn, including for part-time staff
+      - Unlimited visits for one provider
       - Team plans don't charge by provider
       - Syncs with Google, iCloud and Outlook
       - 14-day trial with no card
@@ -154,8 +154,8 @@ entries:
       **Cons**
 
       - Two-way chat and online booking cost extra
-      - Handles the reminder and none of the marketing
-      - Replies to confirm need the higher plan
+      - No marketing features
+      - Reply-to-confirm needs the higher plan
 
       **Pricing**
 
@@ -163,23 +163,23 @@ entries:
       - Solo Pro: $58/month billed annually, 3 reminders and confirmations
       - Team: From $18/month billed annually, 25 visits a month
       - Team Pro: From $58/month billed annually
-    best_for: "Groomers, tutors and mobile pros who already have a calendar they like."
+    best_for: "Groomers, tutors, and mobile professionals who want to keep their current calendar."
 
   - name: "Apptoto"
     url: "https://www.apptoto.com/"
     shot: /img/blog/shots/apptoto.webp
-    known_for: "Replies that update your calendar"
+    known_for: "Client replies that update your calendar"
     best_for_short: "Offices with a shared calendar"
     price_short: "$39/month"
     body: |
-      [Apptoto](https://www.apptoto.com/) is a dedicated reminder system built for offices that run on Google, Outlook or Exchange. It reads your calendar and sends a text, email or voice call on the schedule you set. When a client replies to cancel or move, the calendar changes too, so your front desk isn't copying texts by hand. You can write rules, so a long first visit gets different messages from a quick check-in. Messages use credits from a monthly pool, which is worth estimating before you sign up.
+      [Apptoto](https://www.apptoto.com/) is a reminder system for offices that use Google, Outlook, or Exchange calendars. It reads your calendar and sends a text, email, or voice call on the schedule you set. When a client replies to cancel or move a visit, the calendar updates, so your front desk doesn't have to copy the change by hand. You can write rules that send different messages for a long first visit and a short check-in. Messages use credits from a monthly pool, so estimate your volume before you sign up.
 
       **Pros**
 
-      - Reminders by text, email and voice
-      - Client replies change the calendar for you
+      - Reminders by text, email, and voice
+      - Client replies update the calendar automatically
       - Different rules for different visits
-      - Links to law and finance tools like Clio
+      - Connects to law and finance tools like Clio
       - 14-day trial with no card
 
       **Cons**
@@ -192,29 +192,29 @@ entries:
 
       - Starting plan: [$39/month billed monthly](https://www.apptoto.com/pricing), 3 calendars and 450 message credits
       - Larger plans: More users and credits, with a discount for yearly billing
-    best_for: "Law, tax and service offices that want replies handled without a new calendar."
+    best_for: "Law, tax, and service offices that want replies handled without changing calendars."
 
   - name: "Appointment Reminder"
     url: "https://www.appointmentreminder.com/"
     shot: /img/blog/shots/appointment-reminder.webp
-    known_for: "A set number of reminders each month"
-    best_for_short: "Clinics and steady schedules"
+    known_for: "Plans based on monthly reminder volume"
+    best_for_short: "Clinics with steady schedules"
     price_short: "$29/month"
     body: |
-      [Appointment Reminder](https://www.appointmentreminder.com/) is a reminder service with a name that tells you the whole job. You choose a plan by how many reminders you send, and everyone on your team can use it. Each text or voice call uses one reminder and emails are free, which makes the bill easy to guess. It signs a HIPAA agreement on every plan, so smaller clinics can use it without paying for a full patient system. Plans run month to month.
+      [Appointment Reminder](https://www.appointmentreminder.com/) is a reminder service for small clinics and offices with a predictable number of visits. You choose a plan by how many reminders you send, and everyone on your team can use it. Each text or voice call uses one reminder, and emails are free, so the monthly cost is easy to estimate. It signs a HIPAA agreement on every plan, so smaller clinics can use it without paying for a full patient system. Plans run month to month.
 
       **Pros**
 
       - Pick a plan by your monthly volume
       - Emails don't count toward the limit
       - HIPAA agreement included at each level
-      - Whole team can log in
+      - Access for the whole team
       - 7-day trial
 
       **Cons**
 
       - No free plan for very small calendars
-      - Sends reminders, with no help filling empty days
+      - Sends reminders only, with no help filling open slots
       - You'll need to move up if your volume grows
 
       **Pricing**
@@ -223,20 +223,20 @@ entries:
       - Growth: $49/month, 800 reminders
       - Professional: $89/month, 1,600 reminders
       - Business: $150/month, 3,200 reminders
-    best_for: "Small clinics and offices that know roughly how many visits they'll have."
+    best_for: "Small clinics and offices that know roughly how many visits they'll have each month."
 
   - name: "SimplyBook.me"
     url: "https://simplybook.me/en/"
     shot: /img/blog/shots/simplybook.webp
-    known_for: "Reminders by WhatsApp too"
+    known_for: "Reminders by email, text, and WhatsApp"
     best_for_short: "Clients in several countries"
     price_short: "$11.90/month"
     body: |
-      [SimplyBook.me](https://simplybook.me/en/) is a booking system that helps when your clients don't all like the same kind of message. Reminders can go by email, by text or through WhatsApp, which many people outside the US check first. You pay one price for the plan instead of a fee per person, so adding a second stylist doesn't change the bill. Text and WhatsApp messages run on credits you buy. The free plan covers ten bookings a month, enough for a fair test.
+      [SimplyBook.me](https://simplybook.me/en/) is a booking system for businesses whose clients prefer different message channels. It sends reminders by email, text, or WhatsApp, which is widely used outside the US. You pay one price for the plan instead of a fee per person, so adding a second stylist doesn't change the bill. Text and WhatsApp messages use credits you buy separately. The free plan covers ten bookings a month, which is enough to test it.
 
       **Pros**
 
-      - Email, text and WhatsApp in one place
+      - Email, text, and WhatsApp in one place
       - Price goes by plan instead of by person
       - People can book from Google and Instagram
       - AI helper explains the setup
@@ -245,7 +245,7 @@ entries:
       **Cons**
 
       - Message credits are a separate cost
-      - Leaves clients who've gone cold alone
+      - Doesn't contact inactive clients
       - Many optional features to sort through
 
       **Pricing**
@@ -254,29 +254,29 @@ entries:
       - Basic: $11.90/month billed annually or $13.90/month billed monthly
       - Standard: $24.90/month billed annually or $29.90/month billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Tour guides, language teachers and salons whose clients live on WhatsApp."
+    best_for: "Tour guides, language teachers, and salons whose clients use WhatsApp."
 
   - name: "Setmore"
     url: "https://www.setmore.com/"
     shot: /img/blog/shots/setmore.webp
-    known_for: "Free email reminders for four staff"
+    known_for: "Free email reminders for four staff members"
     best_for_short: "Small teams on a budget"
     price_short: "Free, or $5/user/month"
     body: |
-      [Setmore](https://www.setmore.com/) is a strong starting point if you have a few staff and no budget for reminders yet. Four people can share the free plan, and each appointment gets a confirmation and an email reminder. If your clients rarely open email, the Pro plan brings texts for a small monthly fee per person, plus repeat visits for your weekly regulars. Real people answer the support line at any hour, which is a comfort when something breaks on a Saturday.
+      [Setmore](https://www.setmore.com/) is a booking app for small teams that want free appointment reminders. Four people can share the free plan, and each appointment gets a confirmation and an email reminder. The Pro plan adds text reminders for a small monthly fee per person, plus repeat visits for weekly clients. Live support is available at any hour. The free plan keeps Setmore's name on your booking page.
 
       **Pros**
 
       - Email reminders on the free plan
-      - Appointments aren't capped
-      - Cheap step up to text messages
-      - Weekly regulars can be set to repeat on Pro
+      - Unlimited appointments
+      - Low-cost upgrade to text messages
+      - Repeat visits for weekly clients on Pro
       - Free for up to four people
 
       **Cons**
 
       - Each new staff member adds to the Pro bill
-      - No one to answer detailed questions by email
+      - Doesn't answer detailed client questions by email
       - Setmore's name stays on your page until you upgrade
 
       **Pricing**
@@ -284,30 +284,30 @@ entries:
       - Free: [$0](https://www.setmore.com/pricing), up to 4 users
       - Pro: $5/user/month billed annually
       - Enterprise: Custom pricing, contact sales
-    best_for: "New shops with up to four staff that want reminders without a bill."
+    best_for: "New businesses with up to four staff members that want free reminders."
 
   - name: "YouCanBookMe"
     url: "https://youcanbook.me/"
     shot: /img/blog/shots/youcanbookme.webp
-    known_for: "Reminder steps you can fine-tune"
+    known_for: "Customizable reminder timing and wording"
     best_for_short: "Tutors and small offices"
     price_short: "$8.10/month"
     body: |
-      [YouCanBookMe](https://youcanbook.me/) is a booking tool built for people who care about the wording. You can change every line of the confirmation and the reminder, and decide when each one goes. On the Professional plan, you can also mark someone as a no-show and send them a kind note with a link to rebook. That small step brings some people back who'd otherwise feel too embarrassed to write. Texts are charged separately from the plan.
+      [YouCanBookMe](https://youcanbook.me/) is a booking tool for tutors and small offices that want control over their message wording. You can edit every line of the confirmation and the reminder, and choose when each one is sent. On the Professional plan, you can also mark a client as a no-show and send a note with a link to rebook. Texts are charged separately from the plan.
 
       **Pros**
 
       - Edit each reminder word by word
       - No-show follow-up on the higher plan
       - Matches your brand colors
-      - Checks Google, Apple and Microsoft calendars
+      - Checks Google, Apple, and Microsoft calendars
       - Free plan for light use
 
       **Cons**
 
       - Text messages are an added charge
-      - Can't reply when a client asks something unusual
-      - The free plan stops at a set number of bookings
+      - Doesn't answer unusual client questions
+      - The free plan limits monthly bookings
 
       **Pricing**
 
@@ -315,7 +315,7 @@ entries:
       - Individual: $8.10/month billed annually or $9/month billed monthly
       - Professional: $11.70/month billed annually or $13/month billed monthly
       - Team: $16.20/user/month billed annually or $18/user/month billed monthly
-    best_for: "Tutors, advisers and school offices that want messages in their own words."
+    best_for: "Tutors, advisers, and school offices that want to write their own messages."
 
   - name: "Zoho Bookings"
     url: "https://www.zoho.com/bookings/"
@@ -324,12 +324,12 @@ entries:
     best_for_short: "Businesses using Zoho"
     price_short: "Free, or $6/user/month"
     body: |
-      [Zoho Bookings](https://www.zoho.com/bookings/) is an appointment tool for businesses that keep their customer records with Zoho. A visit booked here can sit beside the client's history, so whoever picks up knows the background. Email reminders are included even on the free plan, which is for one person. Paid plans add text workflows, though you connect a text provider yourself. That extra step takes a little patience, and it does let you choose who you pay for messages.
+      [Zoho Bookings](https://www.zoho.com/bookings/) is an appointment tool for businesses that keep customer records in Zoho. Each booking can appear with the client's history, so staff have the background before a visit. The free plan covers one person and includes email reminders. Paid plans add text workflows, but you need to connect and pay a text provider yourself. That takes extra setup, and it lets you choose which provider you use.
 
       **Pros**
 
-      - Email reminders for a solo owner at no cost
-      - Client history sits next to the booking
+      - Free email reminders for a solo owner
+      - Client history appears with the booking
       - Two-way sync with Google and Outlook
       - Low price for each added person
       - Free plan and a 15-day trial
@@ -337,7 +337,7 @@ entries:
       **Cons**
 
       - Texts need a provider you pay separately
-      - Follow-up with new leads is up to your team
+      - Your team has to follow up with new leads
       - Less helpful if you don't use Zoho's CRM
 
       **Pricing**
@@ -346,21 +346,21 @@ entries:
       - Basic: $6/user/month billed annually
       - Premium: $9/user/month billed annually
       - Enterprise: Custom pricing, contact sales
-    best_for: "Small teams that already open Zoho every morning."
+    best_for: "Small teams that already use Zoho every day."
 
   - name: "Vagaro"
     url: "https://www.vagaro.com/"
     shot: /img/blog/shots/vagaro.webp
-    known_for: "Salon reminders plus new clients"
+    known_for: "Salon reminders plus a client marketplace"
     best_for_short: "Beauty and fitness businesses"
     price_short: "$30/month"
     body: |
-      [Vagaro](https://www.vagaro.com/) is a widely used salon and fitness system that sends text and email reminders as part of the plan. You decide how far ahead they go. It also lists your business in its public marketplace, so an empty Tuesday has a chance of being filled by someone new. Packages, memberships and inventory are all there as you grow. Many of the extras are sold one by one, so it's smart to write down what you need before you start adding.
+      [Vagaro](https://www.vagaro.com/) is salon and fitness software that includes text and email reminders in the plan. You choose how far ahead they're sent. It also lists your business in a public marketplace, which can help new clients find open slots. Packages, memberships, and inventory tools are included. Many extras are sold separately, so list the features you need before you compare prices.
 
       **Pros**
 
       - Texts and emails are part of the plan
-      - Public listing brings in new faces
+      - Public listing can bring in new clients
       - Memberships and packages built in
       - Free help moving your client list
       - 30-day trial with no card
@@ -368,8 +368,8 @@ entries:
       **Cons**
 
       - Add-ons can raise the monthly total
-      - Your social posts and newsletters still need writing
-      - App users may get a push alert instead
+      - Social posts and newsletters still need writing
+      - App users may get a push alert instead of a text
 
       **Pricing**
 
@@ -377,7 +377,7 @@ entries:
       - 2 calendars: $40/month
       - 7 or more calendars: $90/month
       - Multiple locations: Custom pricing, contact sales
-    best_for: "Salons, spas and gyms that want full books as well as fewer no-shows."
+    best_for: "Salons, spas, and gyms that want new clients as well as fewer no-shows."
 
   - name: "Jobber"
     url: "https://www.getjobber.com/"
@@ -386,21 +386,21 @@ entries:
     best_for_short: "Crews that travel to clients"
     price_short: "$29/month"
     body: |
-      [Jobber](https://www.getjobber.com/) is field service software that reminds homeowners you're coming. In home services, a no-show is a locked gate or a dog in the yard, and a message the day before gives people time to sort that out. Because the visit is tied to the quote and the invoice, your crew sees the address and notes in the same app. Client reminders begin on the Connect plan, so look at that price when you compare.
+      [Jobber](https://www.getjobber.com/) is field service software that reminds homeowners before a visit. In home services, a no-show can mean a locked gate or a dog in the yard, and a message the day before gives people time to prepare. Each visit is connected to the quote and invoice, so your crew sees the address and notes in the same app. Client reminders start on the Connect plan, so use that price when you compare.
 
       **Pros**
 
       - Reminds clients before a home visit
       - Crew sees the job notes and address
-      - Chases unpaid invoices and open quotes
-      - Quotes, visits and billing in one app
+      - Follows up on unpaid invoices and open quotes
+      - Quotes, visits, and billing in one app
       - 14-day trial with no card
 
       **Cons**
 
       - Reminders aren't on the entry plan
       - Campaign tools are a paid extra
-      - A big app to learn for reminders alone
+      - More software than you need for reminders alone
 
       **Pricing**
 
@@ -408,7 +408,7 @@ entries:
       - Connect: $99/month billed annually
       - Grow: $149/month billed annually
       - Marketing Tools add-on: $99/month
-    best_for: "Cleaners, landscapers and repair crews who drive to every appointment."
+    best_for: "Cleaners, landscapers, and repair crews who travel to every appointment."
 
   - name: "Weave"
     url: "https://www.getweave.com/"
@@ -417,7 +417,7 @@ entries:
     best_for_short: "Dental and eye care offices"
     price_short: "$199/month"
     body: |
-      [Weave](https://www.getweave.com/) is a phone and messaging system built for dental, eye care and medical offices. When a patient calls, their details pop up, and when a visit is near, the reminder goes out by text. It can also nudge people who are overdue for a cleaning. Reminders are part of an add-on bundle on top of the base plan, so count both when you budget. It asks for more setup than a small app, since it replaces your phone line too.
+      [Weave](https://www.getweave.com/) is a phone and messaging system for dental, eye care, and medical offices. When a patient calls, their details appear on screen, and visit reminders go out by text. It can also contact patients who are overdue for a cleaning. Reminders are part of an add-on bundle on top of the base plan, so include both in your budget. It needs more setup than a small reminder app because it also replaces your phone line.
 
       **Pros**
 
@@ -430,7 +430,7 @@ entries:
       **Cons**
 
       - Reminders are an extra bundle on the base price
-      - Doesn't plan your social posts or search content
+      - Doesn't plan social posts or search content
       - Changing phone systems takes planning
 
       **Pricing**
