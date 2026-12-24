@@ -47,9 +47,9 @@ It also includes five questions to ask each AI receptionist on the phone, which 
 | Reviews included from | Jay, the marketing coworker | AI Front Desk at $299/month |
 | AI receptionist | Myna, made for healthcare and dental | On every plan, made for service calls |
 | Setup | Dedicated support with Myna | Done by Broadly's team, first calls within 48 hours |
-| Listings | Google, Facebook, Apple, Yelp and Bing | 6 platforms on AI Front Desk, more on the top plan |
+| Listings | Google, Facebook, Apple, Yelp, and Bing | 6 platforms on AI Front Desk, more on the top plan |
 | Agreement | Renews by itself, 90 days' notice | 12 months |
-| Works with | Health record systems and business software | ServiceTitan, Jobber, Housecall Pro, Gingr |
+| Works with | Health record systems and business software | ServiceTitan, Jobber, Housecall Pro, and Gingr |
 
 ![Birdeye homepage](/img/blog/shots/birdeye.webp)
 
@@ -115,11 +115,11 @@ If you mainly want AI search reports, you can get them without the $699 plan. [A
 - **AI Front Desk:** $299/month plus $250 setup, or $249/month prepaid. Adds reviews, booking, and weekly posts, with about 300 call minutes a month.
 - **24/7 AI Workforce:** $699/month plus $500 setup, or $583/month prepaid. Adds campaigns, AI search reports, and a monthly review with an expert.
 
-![Birdeye pricing page with Jay, Myna and Robin](/img/blog/shots/birdeye-plans.webp)
+![Birdeye pricing page with Jay, Myna, and Robin](/img/blog/shots/birdeye-plans.webp)
 
 **Birdeye**
 
-- **Jay, Myna and Robin:** [Custom pricing](https://birdeye.com/pricing/) per location, each month
+- **Jay, Myna, and Robin:** [Custom pricing](https://birdeye.com/pricing/) per location, each month
 - **Extras:** Referrals, mass texting, payments, and other add-ons are priced separately
 
 For example, a business with three grooming shops would pay $299 x 3, or $897 a month, for AI Front Desk at list price, though Broadly gives custom quotes to multi-location businesses. Ask Birdeye what Jay alone would cost for the same three shops, then compare the two figures.

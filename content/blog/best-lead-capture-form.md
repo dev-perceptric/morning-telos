@@ -559,7 +559,7 @@ Reply as soon as you can after a lead submits a form, while they're still thinki
 
 Morning Telos follows the same steps. Midas drafts the reply, and [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), checks your calendar so she only offers open times. To write the replies yourself, start with these [lead follow-up email templates](/blog/lead-follow-up-email-templates/). For leads that take months instead of days, compare [lead nurturing software](/blog/best-lead-nurturing-software/).
 
-Some people prefer to call. If you miss a lot of phone leads, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-lead-capture-form) answers around the clock in English and Spanish and can book the visit.
+Some people prefer to call. If you miss a lot of phone leads, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-lead-capture-form), from the team behind Morning Telos, answers around the clock in English and Spanish and can book the visit.
 
 ## How to Choose a Lead Capture Form
 

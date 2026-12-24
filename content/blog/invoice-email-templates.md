@@ -721,7 +721,7 @@ The email should contain what the customer needs to pay, and the invoice should 
 |---|---|
 | What it's for, in a few words | Each item, with quantity and price |
 | The total | Subtotal, tax, discount, and total |
-| The due date, as a real date | Invoice number, invoice date and due date |
+| The due date, as a real date | Invoice number, invoice date, and due date |
 | A link to pay | All the ways to pay, with bank details |
 | A line about the job or a thank-you | Your legal business name, address, and tax details |
 | Who to ask | The customer's billing name, address, and PO number |
@@ -818,7 +818,7 @@ An online payment page makes invoices easier to pay, because customers don't hav
 
 Most accounting apps have a payment page built in, so check yours first. If it doesn't, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates), from the team behind Morning Telos, has an [invoice payment form](https://tryclaritia.com/templates/general-invoice-payment?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates) with seven questions. The customer enters the invoice number and amount and pays by card, and the money goes [straight to your own Stripe account](https://tryclaritia.com/integrations/stripe?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates). Claritia doesn't create the invoice for you, and Stripe charges its usual fees. You can try it free for 30 days.
 
-![Claritia homepage, for forms, payments and emails](/img/blog/shots/claritia.webp)
+![Claritia homepage, for forms, payments, and emails](/img/blog/shots/claritia.webp)
 
 Morning Telos doesn't create invoices either, but it can help with the work around them. Cyrus drafts the emails, and [Archon](/ai-employees/ai-automation-builder/) links your apps, such as adding a row to your spreadsheet when a job is marked finished.
 

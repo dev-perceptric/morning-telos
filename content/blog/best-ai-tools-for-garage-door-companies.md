@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for garage door companies in 2027, in
 category: best-tools
 date: 2027-04-29
 image: /img/blog/best-ai-tools-for-garage-door-companies.webp
-image_alt: "Statue of Irene beside screenshots of RiseLocale, ServiceTitan and Housecall Pro"
+image_alt: "Statue of Irene beside screenshots of RiseLocale, ServiceTitan, and Housecall Pro"
 team: [irene, midas]
 list_heading: "16 Best AI Tools for Garage Door Companies in 2027!"
 entry_label: "Tool"
@@ -391,7 +391,7 @@ entries:
       **Cons**
 
       - You pay for usage as well as the plan
-      - Reports problems, but doesn't follow up leads
+      - Shows where calls are lost, but you make the changes
       - Existing stickers won't have a tracked number
 
       **Pricing**

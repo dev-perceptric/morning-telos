@@ -4,7 +4,7 @@ description: "Compare the 14 best AI sales agents in 2027, including Morning Tel
 category: best-tools
 date: 2027-04-30
 image: /img/blog/best-ai-sales-agent.webp
-image_alt: "Statue of Midas beside screenshots of Salesforce Agentforce, Omniscient and HubSpot Sales Hub"
+image_alt: "Statue of Midas beside screenshots of Salesforce Agentforce, Omniscient, and HubSpot Sales Hub"
 team: [midas, archon]
 list_heading: "14 Best AI Sales Agents in 2027!"
 entry_label: "Tool"
@@ -70,7 +70,7 @@ entries:
       - Salesforce Foundations: [$0](https://www.salesforce.com/agentforce/pricing/) to get started
       - Agentforce User License: $5/user/month, plus Flex Credits
       - Flex Credits: $500 per 100,000 credits, with 20 credits per action
-      - Agentforce add-ons: $150/user/month for Sales, Service or Field Service
+      - Agentforce add-ons: $150/user/month for Sales, Service, or Field Service
     best_for: "Mid-size and large companies on Salesforce that have an admin to set up and monitor their agents."
 
   - name: "Omniscient"
@@ -435,7 +435,7 @@ entries:
       **Pricing**
 
       - Pro: [$37/month](https://www.gumloop.com/pricing), with 20k credits a month
-      - Includes: Unlimited agents, seats and teams
+      - Includes: Unlimited agents, seats, and teams
       - Enterprise: Custom pricing, contact sales
     best_for: "Companies with an operations person who can build sales agents for everyone else to use."
 faqs:

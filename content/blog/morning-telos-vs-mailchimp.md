@@ -36,7 +36,7 @@ This guide compares the two for small business owners, especially those with a c
 
 You'll see how each tool creates the email and handles the replies, which tasks only Mailchimp covers, what each costs at five list sizes, and how to move your list safely.
 
-**Mailchimp is an email marketing platform for designing newsletters and automated emails that you write, while Morning Telos is an AI team that writes emails to your customers, sends them from your own inbox and helps you answer the people who write back.**
+**Mailchimp is an email marketing platform for designing newsletters and automated emails that you write, while Morning Telos is an AI team that writes emails to your customers, sends them from your own inbox, and helps you answer the people who write back.**
 
 ## Morning Telos vs Mailchimp at a Glance
 

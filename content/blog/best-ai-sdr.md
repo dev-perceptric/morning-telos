@@ -4,7 +4,7 @@ description: "Compare the 16 best AI SDR tools in 2027, including Morning Telos,
 category: best-tools
 date: 2027-05-01
 image: /img/blog/best-ai-sdr.webp
-image_alt: "Statue of Midas beside screenshots of Artisan, Omniscient and 11x"
+image_alt: "Statue of Midas beside screenshots of Artisan, Omniscient, and 11x"
 team: [midas, cleo]
 list_heading: "16 Best AI SDR Tools in 2027!"
 entry_label: "Tool"

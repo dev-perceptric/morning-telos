@@ -4,7 +4,7 @@ description: "Zapier Agents is moving into AI by Zapier. Compare the 16 best Zap
 category: alternatives
 date: 2027-04-21
 image: /img/blog/zapier-agents-alternatives.webp
-image_alt: "Statue of Archon beside screenshots of Make, n8n and Lindy"
+image_alt: "Statue of Archon beside screenshots of Make, n8n, and Lindy"
 team: [archon, alexander]
 list_heading: "16 Best Zapier Agents Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-routines.webp
-    shot_alt: "Morning Telos Routines page with a morning briefing, quote follow-ups and review requests on a weekly schedule (example data)"
+    shot_alt: "Morning Telos Routines page with a morning briefing, quote follow-ups, and review requests on a weekly schedule (example data)"
     known_for: "Automations built from a chat request"
     best_for_short: "Owners who don't want to build agents"
     price_short: "From $49/month"

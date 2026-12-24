@@ -4,7 +4,7 @@ description: "Compare the 12 best CRMs for solopreneurs in 2027, from Morning Te
 category: best-tools
 date: 2027-04-24
 image: /img/blog/best-crm-for-solopreneurs.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and HoneyBook"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and HoneyBook"
 team: [midas, cyrus]
 list_heading: "12 Best CRMs for Solopreneurs in 2027!"
 entry_label: "Tool"

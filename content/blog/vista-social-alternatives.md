@@ -4,7 +4,7 @@ description: "Compare the 12 best Vista Social alternatives in 2027 by the featu
 category: alternatives
 date: 2027-04-21
 image: /img/blog/vista-social-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Sprout Social and Hootsuite"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Sprout Social, and Hootsuite"
 team: [leo, midas]
 list_heading: "12 Best Vista Social Alternatives in 2027!"
 entry_label: "Tool"

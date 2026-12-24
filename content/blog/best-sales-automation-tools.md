@@ -4,7 +4,7 @@ description: "Compare the 11 best sales automation tools in 2027, including Morn
 category: best-tools
 date: 2027-05-02
 image: /img/blog/best-sales-automation-tools.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot Sales Hub, Omniscient and Pipedrive"
+image_alt: "Statue of Midas beside screenshots of HubSpot Sales Hub, Omniscient, and Pipedrive"
 team: [midas, archon]
 list_heading: "11 Best Sales Automation Tools in 2027!"
 entry_label: "Tool"

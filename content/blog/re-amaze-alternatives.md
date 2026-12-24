@@ -4,7 +4,7 @@ description: "Compare the 11 best Re:amaze alternatives in 2027 for small online
 category: alternatives
 date: 2027-04-19
 image: /img/blog/re-amaze-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Gorgias, MagpieReply and Tidio"
+image_alt: "Statue of Irene beside screenshots of Gorgias, MagpieReply, and Tidio"
 team: [irene, cyrus]
 list_heading: "11 Best Re:amaze Alternatives in 2027!"
 entry_label: "Tool"
@@ -414,7 +414,7 @@ The first tools suit the widest range of stores. The later ones fit specific nee
 
 Before you switch, review what your current plan includes. A different Re:amaze plan may be enough.
 
-![Re:amaze pricing page with the Basic, Pro and Plus plans](/img/blog/shots/reamaze-pricing.webp)
+![Re:amaze pricing page with the Basic, Pro, and Plus plans](/img/blog/shots/reamaze-pricing.webp)
 
 - **Many channels on the first plan:** Basic includes unlimited email inboxes, live chat, and social messages, plus chatbots and an FAQ.
 - **Shopper activity:** Pro shows who's browsing, and Plus adds [Peek](https://www.reamaze.com/), which lets your team see where someone is stuck.

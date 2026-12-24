@@ -4,7 +4,7 @@ description: "Compare the 15 best AI tools for Instagram in 2027, including Morn
 category: best-tools
 date: 2027-04-22
 image: /img/blog/best-ai-tools-for-instagram.webp
-image_alt: "Statue of Leo beside screenshots of Predis.ai, Canva and Later"
+image_alt: "Statue of Leo beside screenshots of Predis.ai, Canva, and Later"
 team: [leo, cyrus]
 list_heading: "15 Best AI Tools for Instagram Users in 2027!"
 entry_label: "Tool"

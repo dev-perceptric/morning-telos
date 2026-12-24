@@ -104,7 +104,7 @@ The real cost depends on the plan you already have. This table covers four commo
 | On a Microsoft 365 business plan | Add Copilot Business at $21 each | $105 |
 | Starting from nothing | Workspace Standard, or Microsoft 365 Business Standard with Copilot | $70 or $117.50 in total |
 
-![Google Workspace plans page with Starter, Standard and Plus](/img/blog/shots/google-workspace-pricing.webp)
+![Google Workspace plans page with Starter, Standard, and Plus](/img/blog/shots/google-workspace-pricing.webp)
 
 [Google Workspace](https://workspace.google.com/pricing) prices per person, with a one-year commitment:
 

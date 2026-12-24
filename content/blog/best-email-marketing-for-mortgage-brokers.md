@@ -4,7 +4,7 @@ description: "Compare the 11 best email marketing tools for mortgage brokers in 
 category: best-tools
 date: 2027-05-03
 image: /img/blog/best-email-marketing-for-mortgage-brokers.webp
-image_alt: "Statue of Cyrus beside screenshots of BNTouch, Claritia and Jungo"
+image_alt: "Statue of Cyrus beside screenshots of BNTouch, Claritia, and Jungo"
 team: [cyrus, midas, leo]
 list_heading: "11 Best Email Marketing Tools for Mortgage Brokers in 2027!"
 entry_label: "Tool"

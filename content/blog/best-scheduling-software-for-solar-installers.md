@@ -4,7 +4,7 @@ description: "Compare the best scheduling software for solar installers in 2027,
 category: best-tools
 date: 2027-04-21
 image: /img/blog/best-scheduling-software-for-solar-installers.webp
-image_alt: "Statue of Cleo beside screenshots of Scoop Solar, RiseLocale and Arrivy"
+image_alt: "Statue of Cleo beside screenshots of Scoop Solar, RiseLocale, and Arrivy"
 team: [cleo, midas]
 list_heading: "15 Best Scheduling Software for Solar Installers in 2027!"
 entry_label: "Tool"
@@ -393,7 +393,7 @@ entries:
 
       - Base Plan: [Custom pricing](https://www.simprogroup.com/pricing)
       - Setup: one-time onboarding fee
-      - Add-ons: GPS, texting and digital forms
+      - Add-ons: GPS, texting, and digital forms
     best_for: "Electrical and commercial solar contractors with a mix of projects and service contracts."
 
   - name: "OptimoRoute"

@@ -4,7 +4,7 @@ description: "Compare the 14 best AI sales assistants in 2027, including Morning
 category: best-tools
 date: 2027-04-30
 image: /img/blog/best-ai-sales-assistant.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, Omniscient and Lindy"
+image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, Omniscient, and Lindy"
 team: [midas, cleo]
 list_heading: "14 Best AI Sales Assistants in 2027!"
 entry_label: "Tool"

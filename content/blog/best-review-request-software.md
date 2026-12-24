@@ -4,7 +4,7 @@ description: "Compare the 12 best review request tools in 2027, including Mornin
 category: best-tools
 date: 2027-05-06
 image: /img/blog/best-review-request-software.webp
-image_alt: "Statue of Cyrus beside screenshots of NiceJob, Claritia and Podium"
+image_alt: "Statue of Cyrus beside screenshots of NiceJob, Claritia, and Podium"
 team: [cyrus, irene]
 list_heading: "12 Best Review Request Tools in 2027!"
 entry_label: "Tool"
@@ -160,7 +160,7 @@ entries:
       - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
       - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
       - Max: $299/month billed annually or $329/month billed monthly, 8 users
-      - HVAC, plumbing and electrical: from $79/month
+      - HVAC, plumbing, and electrical: from $79/month
     best_for: "Contractors who want bookings, invoices, and review requests in one app."
 
   - name: "Broadly"

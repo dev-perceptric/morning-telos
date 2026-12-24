@@ -4,7 +4,7 @@ description: "Compare the 12 best quote follow-up software tools in 2027, includ
 category: best-tools
 date: 2027-05-04
 image: /img/blog/best-quote-follow-up-software.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, Omniscient and Housecall Pro"
+image_alt: "Statue of Midas beside screenshots of Jobber, Omniscient, and Housecall Pro"
 team: [midas, cleo]
 list_heading: "12 Best Quote Follow-Up Software in 2027!"
 entry_label: "Tool"
@@ -129,7 +129,7 @@ entries:
       - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
       - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
       - Max: $299/month billed annually or $329/month billed monthly, 8 users
-      - HVAC, plumbing and electrical: from $79/month
+      - HVAC, plumbing, and electrical: from $79/month
     best_for: "Trades that quote on site and want customers to pick an option and sign right away."
 
   - name: "HubSpot Sales Hub"

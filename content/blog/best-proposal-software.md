@@ -4,7 +4,7 @@ description: "Compare the 14 best proposal software tools in 2027, including Mor
 category: best-tools
 date: 2027-05-05
 image: /img/blog/best-proposal-software.webp
-image_alt: "Statue of Midas beside screenshots of PandaDoc, Proposify and Qwilr"
+image_alt: "Statue of Midas beside screenshots of PandaDoc, Proposify, and Qwilr"
 team: [midas, cleo]
 list_heading: "14 Best Proposal Software in 2027!"
 entry_label: "Tool"

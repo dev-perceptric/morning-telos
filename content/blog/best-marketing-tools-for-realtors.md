@@ -4,7 +4,7 @@ description: "Compare the 11 best marketing tools for realtors in 2027, includin
 category: best-tools
 date: 2027-05-06
 image: /img/blog/best-marketing-tools-for-realtors.webp
-image_alt: "Statue of Midas beside screenshots of Follow Up Boss, Claritia and Luxury Presence"
+image_alt: "Statue of Midas beside screenshots of Follow Up Boss, Claritia, and Luxury Presence"
 team: [midas, cyrus]
 list_heading: "11 Best Marketing Tools for Realtors in 2027!"
 entry_label: "Tool"
@@ -128,7 +128,7 @@ entries:
 
       **Pricing**
 
-      - Launch, Brand, Scale and All In: [ask for a quote](https://www.luxurypresence.com/pricing/)
+      - Launch, Brand, Scale, and All In: [ask for a quote](https://www.luxurypresence.com/pricing/)
     best_for: "Established agents and teams who want a website that helps win listing appointments."
 
   - name: "Homebot"

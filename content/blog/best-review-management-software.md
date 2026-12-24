@@ -4,7 +4,7 @@ description: "Compare the 14 best review management software tools in 2027, incl
 category: best-tools
 date: 2027-05-05
 image: /img/blog/best-review-management-software.webp
-image_alt: "Statue of Irene beside screenshots of Birdeye, Podium and GatherUp"
+image_alt: "Statue of Irene beside screenshots of Birdeye, Podium, and GatherUp"
 team: [irene, cyrus]
 list_heading: "14 Best Review Management Software in 2027!"
 entry_label: "Tool"

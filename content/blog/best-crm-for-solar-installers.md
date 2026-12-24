@@ -4,7 +4,7 @@ description: "Compare the 15 best CRMs for solar installers in 2027, including M
 category: best-tools
 date: 2027-04-20
 image: /img/blog/best-crm-for-solar-installers.webp
-image_alt: "Statue of Midas beside screenshots of Enerflo, Sunbase and OpenSolar"
+image_alt: "Statue of Midas beside screenshots of Enerflo, Sunbase, and OpenSolar"
 team: [midas, cleo]
 list_heading: "15 Best CRMs for Solar Installers in 2027!"
 entry_label: "Tool"
@@ -243,7 +243,7 @@ entries:
 
       **Pricing**
 
-      - B2C, B2B and Custom: [See its pricing page](https://spotio.com/pricing/), by quote
+      - B2C, B2B, and Custom: [See its pricing page](https://spotio.com/pricing/), by quote
       - Add-ons: Texting and calls, lead data, e-contracts
     best_for: "Solar companies that find most of their leads by canvassing."
 

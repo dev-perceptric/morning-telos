@@ -4,7 +4,7 @@ description: "Compare the 15 best scheduling software for garage door companies 
 category: best-tools
 date: 2027-05-01
 image: /img/blog/best-scheduling-software-for-garage-door-companies.webp
-image_alt: "Statue of Cleo beside screenshots of ServiceTitan, RiseLocale and Housecall Pro"
+image_alt: "Statue of Cleo beside screenshots of ServiceTitan, RiseLocale, and Housecall Pro"
 team: [cleo, midas]
 list_heading: "15 Best Scheduling Software for Garage Door Companies in 2027!"
 entry_label: "Tool"
@@ -27,7 +27,7 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) follows up inactive door quotes
       - [Irene](/ai-employees/ai-customer-support/) sends review requests after a job
       - [Cyrus](/ai-employees/ai-email-marketing/) emails past customers about yearly tune-ups
-      - Shows you every message before it's sent
+      - One flat monthly price for the whole AI team
 
       **Cons**
 

@@ -4,7 +4,7 @@ description: "Compare the 12 best CRMs for garage door companies in 2027, includ
 category: best-tools
 date: 2027-05-01
 image: /img/blog/best-crm-for-garage-door-companies.webp
-image_alt: "Statue of Midas beside screenshots of Workiz, Housecall Pro and ServiceTitan"
+image_alt: "Statue of Midas beside screenshots of Workiz, Housecall Pro, and ServiceTitan"
 team: [midas, cleo]
 list_heading: "12 Best CRMs for Garage Door Companies in 2027!"
 entry_label: "Tool"
@@ -217,7 +217,7 @@ entries:
 
       **Pricing**
 
-      - Starter: [Custom pricing](https://www.servicefusion.com/pricing), scheduling, dispatch and estimates
+      - Starter: [Custom pricing](https://www.servicefusion.com/pricing), scheduling, dispatch, and estimates
       - Plus: Custom pricing, adds service agreements and inventory
       - Pro: Custom pricing, adds a customer portal and eSign
       - Annual billing: 15% off
@@ -237,7 +237,7 @@ entries:
       - Offline work on phones and tablets
       - One-on-one training
       - Repeat visits scheduled ahead
-      - Team pricing for 2, 7 or 15 users
+      - Team pricing for 2, 7, or 15 users
       - 14-day free trial
 
       **Cons**

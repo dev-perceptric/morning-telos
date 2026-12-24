@@ -4,7 +4,7 @@ description: "Compare the 16 best AI chatbots for real estate agents in 2027, fr
 category: best-tools
 date: 2027-04-25
 image: /img/blog/best-ai-chatbot-for-real-estate-agents.webp
-image_alt: "Statue of Midas beside screenshots of MagpieReply, RiseLocale and Ylopo"
+image_alt: "Statue of Midas beside screenshots of MagpieReply, RiseLocale, and Ylopo"
 team: [midas, cleo]
 list_heading: "16 Best AI Chatbots for Real Estate Agents in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
-    shot_alt: "Contacts in Morning Telos with one lead's timeline of replies, visits and follow-ups (example data)"
+    shot_alt: "Contacts in Morning Telos with one lead's timeline of replies, visits, and follow-ups (example data)"
     known_for: "AI employees for lead replies and showings"
     best_for_short: "Leads, showings, and follow-up"
     price_short: "From $49/month"

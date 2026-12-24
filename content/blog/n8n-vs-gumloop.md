@@ -47,7 +47,7 @@ This guide compares both tools for small businesses and growing teams. It covers
 | Free option | Yes, if you host it yourself | No |
 | Trial | 14 days, 1,000 runs, no card | 14 days of Pro, card needed |
 | How you build | Connect steps on a canvas | Describe the job in plain words |
-| What you pay for | Each full run, however many steps it has | AI use, app calls and working time |
+| What you pay for | Each full run, however many steps it has | AI use, app calls, and working time |
 | Runs on your own server | Yes, free with the Community Edition | Private cloud on Enterprise |
 | AI that does the work | AI Agent step inside a workflow | Agents are the whole product |
 

@@ -4,7 +4,7 @@ description: "Compare the 15 best AI tools for solar installers in 2027, includi
 category: best-tools
 date: 2027-04-19
 image: /img/blog/best-ai-tools-for-solar-installers.webp
-image_alt: "Statue of Cyrus beside screenshots of MagpieReply, Aurora Solar and OpenSolar"
+image_alt: "Statue of Cyrus beside screenshots of MagpieReply, Aurora Solar, and OpenSolar"
 team: [cyrus, midas]
 list_heading: "15 Best AI Tools for Solar Installers in 2027!"
 entry_label: "Tool"

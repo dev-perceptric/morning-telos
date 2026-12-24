@@ -4,7 +4,7 @@ description: "Compare the 14 best sales pipeline software tools in 2027, includi
 category: best-tools
 date: 2027-05-03
 image: /img/blog/best-sales-pipeline-software.webp
-image_alt: "Statue of Midas beside screenshots of Pipedrive, Omniscient and HubSpot"
+image_alt: "Statue of Midas beside screenshots of Pipedrive, Omniscient, and HubSpot"
 team: [midas, alexander]
 list_heading: "14 Best Sales Pipeline Software in 2027!"
 entry_label: "Tool"
@@ -67,7 +67,7 @@ entries:
       **Pricing**
 
       - Lite: [See pricing](https://www.pipedrive.com/en/pricing), billed per seat
-      - Growth: Per seat, adds email sync, sequences and automations
+      - Growth: Per seat, adds email sync, sequences, and automations
       - Premium: Per seat, adds LeadBooster and phone support
       - Ultimate: Per seat, adds data enrichment and security rules
     best_for: "Small teams that sell every day and want a board that's easy to read."

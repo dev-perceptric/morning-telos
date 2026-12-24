@@ -4,7 +4,7 @@ description: "Compare the 12 best Zoho Desk alternatives in 2027, including Morn
 category: alternatives
 date: 2027-05-01
 image: /img/blog/zoho-desk-alternatives.webp
-image_alt: "Statue of Irene beside screenshots of Freshdesk, MagpieReply and Zendesk"
+image_alt: "Statue of Irene beside screenshots of Freshdesk, MagpieReply, and Zendesk"
 team: [irene, midas]
 list_heading: "12 Best Zoho Desk Alternatives in 2027!"
 entry_label: "Tool"

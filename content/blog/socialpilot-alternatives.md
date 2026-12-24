@@ -4,7 +4,7 @@ description: "Compare the 11 best SocialPilot alternatives in 2027 for small tea
 category: alternatives
 date: 2027-05-03
 image: /img/blog/socialpilot-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Sendible and Buffer"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Sendible, and Buffer"
 team: [leo, cyrus]
 list_heading: "11 Best SocialPilot Alternatives in 2027!"
 entry_label: "Tool"

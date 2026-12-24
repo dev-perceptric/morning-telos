@@ -4,7 +4,7 @@ description: "Compare the 16 best Gumloop alternatives in 2027, including Mornin
 category: alternatives
 date: 2027-05-03
 image: /img/blog/gumloop-alternatives.webp
-image_alt: "Statue of Alexander beside screenshots of n8n, Zapier and Make"
+image_alt: "Statue of Alexander beside screenshots of n8n, Zapier, and Make"
 team: [alexander, archon]
 list_heading: "16 Best Gumloop Alternatives in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page showing AI employees for social media, SEO, email marketing and app connections (example data)"
+    shot_alt: "Morning Telos Team page showing AI employees for social media, SEO, email marketing, and app connections (example data)"
     known_for: "AI employees with set roles"
     best_for_short: "Owners without a technical team"
     price_short: "From $49/month"

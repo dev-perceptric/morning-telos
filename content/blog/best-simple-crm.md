@@ -4,7 +4,7 @@ description: "Compare the 15 best simple CRM tools in 2027 for owners and small 
 category: best-tools
 date: 2027-04-23
 image: /img/blog/best-simple-crm.webp
-image_alt: "Statue of Midas beside screenshots of Less Annoying CRM, Pipedrive and OnePageCRM"
+image_alt: "Statue of Midas beside screenshots of Less Annoying CRM, Pipedrive, and OnePageCRM"
 team: [midas, cleo]
 list_heading: "15 Best Simple CRMs in 2027!"
 entry_label: "Tool"

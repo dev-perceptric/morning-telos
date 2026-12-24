@@ -4,7 +4,7 @@ description: "Compare the 15 best AI chatbots for contractors in 2027, including
 category: best-tools
 date: 2027-04-29
 image: /img/blog/best-ai-chatbot-for-contractors.webp
-image_alt: "Statue of Irene beside screenshots of Tidio, Chatbase and Botpress"
+image_alt: "Statue of Irene beside screenshots of Tidio, Chatbase, and Botpress"
 team: [irene, cleo]
 list_heading: "15 Best AI Chatbots for Contractors in 2027!"
 entry_label: "Tool"
@@ -403,7 +403,7 @@ entries:
 
       **Pricing**
 
-      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings and social
+      - Jay (marketing): [Custom pricing](https://birdeye.com/pricing/) per location each month, with reviews, listings, and social
       - Myna (front desk): Custom pricing per location each month
       - Robin (customer feedback): Custom pricing per location each month
     best_for: "Contractors with several offices who want a chatbot, reviews, and listings managed per location."

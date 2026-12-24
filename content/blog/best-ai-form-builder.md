@@ -541,7 +541,7 @@ The first two tools help with the work around the form, such as replies and camp
 
 A specific prompt produces a better form. If you ask for "a contact form," you'll get a generic one. Add five details: who will fill it in, what you'll do with the answers, what you must know, what to leave out, and how it should sound. Here's an example you can adapt.
 
-> Make a quote request form for homeowners who want their gutters cleaned. We use the answers to give a price range by email the same day. We need the address, number of floors, roof type, a photo and the best time to visit. Ask for the photo last and make it optional. Leave out budget questions. Keep it under eight questions and make it sound friendly.
+> Make a quote request form for homeowners who want their gutters cleaned. We use the answers to give a price range by email the same day. We need the address, number of floors, roof type, a photo, and the best time to visit. Ask for the photo last and make it optional. Leave out budget questions. Keep it under eight questions and make it sound friendly.
 
 Each detail in this prompt has a purpose. Saying what you'll do with the answers stops the AI from adding questions you'd never use. A limit on the number of questions also matters, because these tools often add too many and can return fifteen fields.
 

@@ -4,7 +4,7 @@ description: "Compare the 16 best BrightLocal alternatives in 2027 for local ran
 category: alternatives
 date: 2027-05-05
 image: /img/blog/brightlocal-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Whitespark, Semrush Local and Moz Local"
+image_alt: "Statue of Theseus beside screenshots of Whitespark, Semrush Local, and Moz Local"
 team: [theseus, irene]
 list_heading: "16 Best BrightLocal Alternatives in 2027!"
 entry_label: "Tool"

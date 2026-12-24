@@ -4,7 +4,7 @@ description: "Compare the 15 best SimplyBook.me alternatives in 2027, including 
 category: alternatives
 date: 2027-04-18
 image: /img/blog/simplybook-me-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Calendly, Acuity Scheduling and Setmore"
+image_alt: "Statue of Cleo beside screenshots of Calendly, Acuity Scheduling, and Setmore"
 team: [cleo, irene]
 list_heading: "15 Best SimplyBook.me Alternatives in 2027!"
 entry_label: "Tool"
@@ -433,7 +433,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://doodle.com/en/premium) with ads, a single poll, booking page and sign-up sheet
+      - Free: [$0](https://doodle.com/en/premium) with ads, a single poll, booking page, and sign-up sheet
       - Pro: $11/month billed annually or $17/month billed monthly
       - Team: $16/seat/month billed annually or $21/seat/month billed monthly
       - Enterprise: Custom pricing for 50+ employees, billed annually

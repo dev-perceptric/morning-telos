@@ -4,7 +4,7 @@ description: "Compare the 12 best AI chatbots for mortgage brokers in 2027, incl
 category: best-tools
 date: 2027-05-04
 image: /img/blog/best-ai-chatbot-for-mortgage-brokers.webp
-image_alt: "Statue of Archon beside screenshots of MagpieReply, RiseLocale and 21X (formerly Structurely)"
+image_alt: "Statue of Archon beside screenshots of MagpieReply, RiseLocale, and 21X (formerly Structurely)"
 team: [archon, midas]
 list_heading: "12 Best AI Chatbots for Mortgage Brokers in 2027!"
 entry_label: "Tool"

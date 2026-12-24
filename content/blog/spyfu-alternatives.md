@@ -4,7 +4,7 @@ description: "Compare the 11 best SpyFu alternatives in 2027 for paid ads, organ
 category: alternatives
 date: 2027-04-23
 image: /img/blog/spyfu-alternatives.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr, and Ahrefs"
 team: [theseus, midas]
 list_heading: "11 Best SpyFu Alternatives in 2027!"
 entry_label: "Tool"
@@ -165,7 +165,7 @@ entries:
 
       - Competitive Intelligence: [$125/month billed annually](https://www.similarweb.com/packages/web/) or $199/month billed monthly
       - With SEO and AEO: $333/month billed annually or $399/month billed monthly
-      - With SEO, AEO and Ads: $542/month billed annually or $649/month billed monthly
+      - With SEO, AEO, and Ads: $542/month billed annually or $649/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Brand and strategy teams that analyze a whole market."
 

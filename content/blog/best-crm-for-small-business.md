@@ -4,7 +4,7 @@ description: "Compare the best CRM for small business in 2027, with 11 options i
 category: best-tools
 date: 2027-04-20
 image: /img/blog/best-crm-for-small-business.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Zoho CRM"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Zoho CRM"
 team: [midas, alexander]
 list_heading: "11 Best CRM for Small Business in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page with AI employees for marketing, sales and scheduling (example data)"
+    shot_alt: "Morning Telos Team page with AI employees for marketing, sales, and scheduling (example data)"
     known_for: "AI follow-up on leads and quotes"
     best_for_short: "Owners without a sales team"
     price_short: "From $49/month"
@@ -157,7 +157,7 @@ entries:
 
       **Pricing**
 
-      - Lite, Growth, Premium and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), billed per seat
+      - Lite, Growth, Premium, and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), billed per seat
       - Free trial: 14 days, no card
     best_for: "Small businesses with at least one person whose main job is sales."
 

@@ -4,7 +4,7 @@ description: "Compare the 15 best social media tools for landscapers in 2027, in
 category: best-tools
 date: 2027-04-19
 image: /img/blog/best-social-media-tools-for-landscapers.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite, and Later"
 team: [leo, midas]
 list_heading: "15 Best Social Media Tools for Landscapers in 2027!"
 entry_label: "Tool"
@@ -324,11 +324,11 @@ entries:
     best_for_short: "Multi-branch companies"
     price_short: "$80/month"
     body: |
-      [Vista Social](https://vistasocial.com/) is a social media management tool for landscaping companies with several branches. It combines a posting calendar with AI agents and review tracking. Every plan monitors Google, Yelp, and Facebook reviews, sends automated DM replies, and includes a link-in-bio page. Ready-made AI agents can run scheduled tasks, such as a daily summary of new messages. Ads and approvals start on the Advanced plan.
+      [Vista Social](https://vistasocial.com/) is a social media management tool for landscaping companies with several branches. It combines a posting calendar with AI agents and review tracking. Every plan monitors Google and Facebook reviews, sends automated DM replies, and includes a link-in-bio page. Yelp reviews start on Advanced. Ready-made AI agents can run scheduled tasks, such as a daily summary of new messages. Ads and approvals start on the Advanced plan.
 
       **Pros**
 
-      - Google, Yelp, and Facebook reviews on every plan
+      - Google and Facebook reviews on every plan
       - Scheduled AI agents for daily summaries
       - Automated DM replies included
       - Link-in-bio page built in
@@ -466,7 +466,7 @@ entries:
       **Pricing**
 
       - Profile: [Free](https://business.google.com/us/business-profile/) to create and manage
-      - Posts, photos and Insights: Included at no cost
+      - Posts, photos, and Insights: Included at no cost
       - Paid tiers: None
     best_for: "Local landscapers who want project photos and offers to appear on Google Maps for free."
 faqs:

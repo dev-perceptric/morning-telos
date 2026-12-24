@@ -4,7 +4,7 @@ description: "Compare the 16 best appointment reminder software tools for 2027, 
 category: best-tools
 date: 2027-04-19
 image: /img/blog/best-appointment-reminder-software.webp
-image_alt: "Statue of Cleo beside screenshots of Calendly, Square Appointments and Acuity Scheduling"
+image_alt: "Statue of Cleo beside screenshots of Calendly, Square Appointments, and Acuity Scheduling"
 team: [cleo, midas, irene]
 list_heading: "16 Best Appointment Reminder Software in 2027!"
 entry_label: "Tool"
@@ -436,7 +436,7 @@ entries:
       **Pricing**
 
       - Base plan: [From $199/month](https://www.getweave.com/pricing/)
-      - Coordinate bundle: $149/month more, with scheduling, forms and reminders
+      - Coordinate bundle: $149/month more, with scheduling, forms, and reminders
       - Attract bundle: $149/month more, with reviews and bulk texts
       - AI Receptionist: Priced with sales
     best_for: "Dental and optometry offices ready to replace phones and reminders together."

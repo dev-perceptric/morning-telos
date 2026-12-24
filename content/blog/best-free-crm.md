@@ -4,7 +4,7 @@ description: "Compare the 16 best free CRM tools in 2027, including Morning Telo
 category: best-tools
 date: 2027-04-21
 image: /img/blog/best-free-crm.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Zoho CRM and Vtiger"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Zoho CRM, and Vtiger"
 team: [midas, cyrus]
 list_heading: "16 Best Free CRMs in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page showing AI employees for marketing, sales and scheduling (example data)"
+    shot_alt: "Morning Telos Team page showing AI employees for marketing, sales, and scheduling (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners short on time for follow-up"
     price_short: "14 days free, then $49/month"

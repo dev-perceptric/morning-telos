@@ -4,7 +4,7 @@ description: "Compare the 14 best CRMs for service businesses in 2027, from Morn
 category: best-tools
 date: 2027-04-24
 image: /img/blog/best-crm-for-service-business.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, HubSpot and Housecall Pro"
+image_alt: "Statue of Midas beside screenshots of Jobber, HubSpot, and Housecall Pro"
 team: [midas, cleo]
 list_heading: "14 Best CRMs for Service Businesses in 2027!"
 entry_label: "Tool"
@@ -129,7 +129,7 @@ entries:
       - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
       - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
       - Max: $299/month billed annually or $329/month billed monthly, 8 users
-      - HVAC, plumbing and electrical: Higher prices, starting at $79/month
+      - HVAC, plumbing, and electrical: Higher prices, starting at $79/month
     best_for: "Home service companies with jobs large enough for customers to want payment plans."
 
   - name: "HoneyBook"

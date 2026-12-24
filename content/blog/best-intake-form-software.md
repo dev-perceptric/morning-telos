@@ -398,7 +398,7 @@ entries:
 
       - Approvals and the portal need the team plan
       - No calendar for scheduling interviews
-      - HIPAA use needs a higher plan
+      - HIPAA use needs the top plan
 
       **Pricing**
 

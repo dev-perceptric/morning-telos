@@ -734,7 +734,7 @@ Read "When to Get Advice First," further down, before you use these four.
 
 [[TPL followup]]
 
-![The Morning Telos Approvals page, where a drafted email waits with Approve, Edit and Skip buttons (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![The Morning Telos Approvals page, where a drafted email waits with Approve, Edit, and Skip buttons (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 

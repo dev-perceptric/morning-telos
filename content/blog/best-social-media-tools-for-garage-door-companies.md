@@ -4,7 +4,7 @@ description: "Compare the 12 best social media tools for garage door companies i
 category: best-tools
 date: 2027-05-02
 image: /img/blog/best-social-media-tools-for-garage-door-companies.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and EZDoor by Clopay"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and EZDoor by Clopay"
 team: [leo, cleo, cyrus]
 list_heading: "12 Best Social Media Tools for Garage Door Companies in 2027!"
 entry_label: "Tool"

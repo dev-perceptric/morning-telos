@@ -4,7 +4,7 @@ description: "Compare the 12 best Carrd alternatives in 2027, from Framer and Li
 category: alternatives
 date: 2027-04-24
 image: /img/blog/carrd-alternatives.webp
-image_alt: "Statue of Archon beside screenshots of Framer, Capybaroar and Linktree"
+image_alt: "Statue of Archon beside screenshots of Framer, Capybaroar, and Linktree"
 team: [archon, cyrus, leo]
 list_heading: "12 Best Carrd Alternatives in 2027!"
 entry_label: "Tool"

@@ -4,7 +4,7 @@ description: "Compare the 12 best Capsule CRM alternatives in 2027, including Mo
 category: alternatives
 date: 2027-04-30
 image: /img/blog/capsule-crm-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Pipedrive"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Pipedrive"
 team: [midas, irene]
 list_heading: "12 Best Capsule CRM Alternatives in 2027!"
 entry_label: "Tool"

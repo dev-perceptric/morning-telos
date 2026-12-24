@@ -4,7 +4,7 @@ description: "Compare the 14 best social media tools for agencies in 2027, from 
 category: best-tools
 date: 2027-04-24
 image: /img/blog/best-social-media-tools-for-agencies.webp
-image_alt: "Statue of Leo beside screenshots of Agorapulse, Sendible and Vista Social"
+image_alt: "Statue of Leo beside screenshots of Agorapulse, Sendible, and Vista Social"
 team: [leo, theseus]
 list_heading: "14 Best Social Media Tools for Agencies in 2027!"
 entry_label: "Tool"
@@ -161,7 +161,7 @@ entries:
 
       - Free trial: no card needed
       - Essentials: $30/month, 7 accounts and 1 user
-      - Premium: $100/month, 25 accounts, client approval and white label reports
+      - Premium: $100/month, 25 accounts, client approval, and white label reports
       - Ultimate: $200/month, 50 accounts and unlimited users
     best_for: "Growing agencies that add clients often and want approvals and branded reports at a moderate price."
 

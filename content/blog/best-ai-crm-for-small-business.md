@@ -4,7 +4,7 @@ description: "Compare the best AI CRM for small business in 2027, with 16 option
 category: best-tools
 date: 2027-04-21
 image: /img/blog/best-ai-crm-for-small-business.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Zoho CRM"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Zoho CRM"
 team: [midas, irene]
 list_heading: "16 Best AI CRMs for Small Business in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas ready to approve, edit or skip (example data)"
+    shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas ready to approve, edit, or skip (example data)"
     known_for: "AI follow-up on leads and quotes"
     best_for_short: "Owners who need sales emails written"
     price_short: "From $49/month"

@@ -4,7 +4,7 @@ description: "Compare the 14 best email marketing tools for contractors in 2027,
 category: best-tools
 date: 2027-04-23
 image: /img/blog/best-email-marketing-for-contractors.webp
-image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Constant Contact and Brevo"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, Constant Contact, and Brevo"
 team: [cyrus, midas]
 list_heading: "14 Best Email Marketing Tools for Contractors in 2027!"
 entry_label: "Tool"
@@ -379,7 +379,7 @@ entries:
       - Basic: [$59/month billed annually](https://www.housecallpro.com/pricing/) or $79/month billed monthly, 1 user
       - Essentials: $149/month billed annually or $189/month billed monthly, 5 users
       - Max: $299/month billed annually or $329/month billed monthly, 8 users
-      - Add-ons: Campaigns, Websites and more, priced separately
+      - Add-ons: Campaigns, Websites, and more, priced separately
     best_for: "Contractors who send tiered proposals and want follow-ups and financing in the same app."
 
   - name: "ServiceTitan"

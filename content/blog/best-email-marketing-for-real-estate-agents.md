@@ -4,7 +4,7 @@ description: "Compare the 11 best email marketing tools for real estate agents i
 category: best-tools
 date: 2027-04-22
 image: /img/blog/best-email-marketing-for-real-estate-agents.webp
-image_alt: "Statue of Cyrus beside screenshots of Follow Up Boss, Claritia and IXACT Contact"
+image_alt: "Statue of Cyrus beside screenshots of Follow Up Boss, Claritia, and IXACT Contact"
 team: [cyrus, midas, cleo]
 list_heading: "11 Best Email Marketing Tools for Real Estate Agents in 2027!"
 entry_label: "Tool"
@@ -211,7 +211,7 @@ entries:
 
       **Pricing**
 
-      - Agent, Team, Broker and Enterprise: [Custom pricing](https://lofty.com/pricing)
+      - Agent, Team, Broker, and Enterprise: [Custom pricing](https://lofty.com/pricing)
     best_for: "Teams that want lead capture, a website, and email from one company."
   - name: "Homebot"
     url: "https://homebot.ai/"

@@ -598,7 +598,7 @@ You don't have to share personal details. These templates tell colleagues and cu
 
 [[TPL gone]]
 
-![Meetings in Morning Telos, showing booking links and visits already on the calendar (example data)](/img/blog/shots/morning-telos-meetings.webp)
+![Meetings in Morning Telos, showing booking links, and visits already on the calendar (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
 [[MANUAL]]
 
@@ -642,7 +642,7 @@ An email auto-reply doesn't cover phone calls. A customer with an urgent repair 
 
 [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=out-of-office-message-templates), from the team behind Morning Telos, answers calls while you're off. It's an AI phone agent that works in English and Spanish, books people into your schedule, and texts them to confirm. It can also answer questions about your hours, so callers know when you're open again. You keep your own number, and the free trial lasts 14 days, which is long enough for most vacations.
 
-![RiseLocale homepage, showing a call answered and a booking confirmed](/img/blog/shots/riselocale.webp)
+![RiseLocale homepage, showing a call answered, and a booking confirmed](/img/blog/shots/riselocale.webp)
 
 If you'd rather record a greeting, use our [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/). For texts, chat, and social messages, see these [auto-reply templates](/blog/auto-reply-message-templates/).
 

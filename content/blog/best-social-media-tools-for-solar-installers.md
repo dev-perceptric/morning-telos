@@ -4,7 +4,7 @@ description: "Compare the 14 best social media tools for solar installers in 202
 category: best-tools
 date: 2027-04-22
 image: /img/blog/best-social-media-tools-for-solar-installers.webp
-image_alt: "Statue of Leo beside screenshots of Hootsuite, Capybaroar and Agorapulse"
+image_alt: "Statue of Leo beside screenshots of Hootsuite, Capybaroar, and Agorapulse"
 team: [leo, midas, irene]
 list_heading: "14 Best Social Media Tools for Solar Installers in 2027!"
 entry_label: "Tool"
