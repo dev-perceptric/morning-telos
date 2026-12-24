@@ -169,7 +169,7 @@ entries:
     best_for_short: "Handymen who track job costs"
     price_short: "$45.95/month"
     body: |
-      [Markate](https://www.markate.com/) is a service business app that tracks the small costs of each job. You can log mileage, materials, and extra hours to see what the job earned. The base price includes a lead pipeline and automatic follow-ups, and customers can add a tip when they pay online. Many features are paid add-ons, so list the ones you need before you sign up.
+      [Markate](https://www.markate.com/) is a service business app that tracks the small costs of each job. You can log mileage, materials, and extra hours to see what the job earned. The base price includes a lead pipeline and automatic follow-ups, and customers can add a tip when they pay online. Some features are paid add-ons, so list the ones you need before you sign up.
 
       **Pros**
 
