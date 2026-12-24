@@ -4,7 +4,7 @@ description: "Compare the 12 best Ocoya alternatives in 2027 for AI captions, im
 category: alternatives
 date: 2027-05-11
 image: /img/blog/ocoya-alternatives.webp
-image_alt: "Statue of Leo beside screenshots of Capybaroar, Claritia and Predis.ai"
+image_alt: "Statue of Leo beside screenshots of Capybaroar, Claritia, and Predis.ai"
 team: [leo, theseus]
 list_heading: "12 Best Ocoya Alternatives in 2027!"
 entry_label: "Tool"

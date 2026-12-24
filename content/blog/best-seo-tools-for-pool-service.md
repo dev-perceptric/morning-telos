@@ -216,6 +216,7 @@ entries:
 
       **Pricing**
 
+      - Free trial: 14 days, no card needed
       - Single Business: [$39/month billed monthly](https://localo.com/pricing), 1 profile
       - Pro 10: $69/month billed monthly, up to 10 profiles
       - Enterprise: Custom pricing, contact sales

@@ -4,7 +4,7 @@ description: "Compare the 16 best CRMs for dentists in 2027, including NexHealth
 category: best-tools
 date: 2027-05-11
 image: /img/blog/best-crm-for-dentists.webp
-image_alt: "Statue of Midas beside screenshots of NexHealth, Weave and RevenueWell"
+image_alt: "Statue of Midas beside screenshots of NexHealth, Weave, and RevenueWell"
 team: [midas, leo]
 list_heading: "16 Best CRMs for Dentists in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-agent-social.webp
-    shot_alt: "Morning Telos page for Leo showing published posts, reach and five new posts to review (example data)"
+    shot_alt: "Morning Telos page for Leo showing published posts, reach, and five new posts to review (example data)"
     known_for: "Outreach to people who aren't patients yet"
     best_for_short: "Marketing and outreach for a practice"
     price_short: "From $49/month"
@@ -98,7 +98,7 @@ entries:
 
       - Base plan: [From $199/month](https://www.getweave.com/pricing/)
       - Attract bundle: $149/month, adds reviews and email marketing
-      - Coordinate bundle: $149/month, adds scheduling, forms and reminders
+      - Coordinate bundle: $149/month, adds scheduling, forms, and reminders
       - AI Receptionist: Priced with sales
     best_for: "Practices where most patient contact is by phone and text."
 
@@ -360,7 +360,7 @@ entries:
 
       **Pricing**
 
-      - Launch, Build and Scale: [Custom pricing](https://www.doctible.com/plans)
+      - Launch, Build, and Scale: [Custom pricing](https://www.doctible.com/plans)
     best_for: "Practices whose software isn't supported by other patient communication tools."
 
   - name: "CareStack"

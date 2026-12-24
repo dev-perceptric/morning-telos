@@ -202,7 +202,7 @@ entries:
     best_for_short: "Handymen adding a helper"
     price_short: "$45.95/month"
     body: |
-      [Markate](https://www.markate.com/) is a service business app for handymen who have a helper or plan to hire one. You assign jobs to each person and see them on a map. Repeating work orders suit landlords who want regular visits, such as quarterly filter changes. Job checklists help you finish every task before you leave. One plan includes nearly every feature, and each extra employee costs $5 more a month.
+      [Markate](https://www.markate.com/) is a service business app for handymen who have a helper or plan to hire one. You assign jobs to each person and see them on a map. Repeating work orders suit landlords who want regular visits, such as quarterly filter changes. Job checklists help you finish every task before you leave. One plan covers the core features, and each extra employee costs $5 more a month. Extras such as online booking cost more.
 
       **Pros**
 
@@ -214,7 +214,7 @@ entries:
 
       **Cons**
 
-      - A few extras are priced separately
+      - Online booking and other extras cost more
       - No AI that writes to customers
       - Some screens take time to learn
 

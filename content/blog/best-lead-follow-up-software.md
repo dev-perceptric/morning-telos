@@ -382,7 +382,7 @@ faqs:
     a: "Use the channel they first contacted you on. Email suits quotes and anything with details. A text works well for a quick time or a yes or no question, if they've agreed to get texts. Call for urgent or larger jobs, where the customer may want to discuss concerns."
   - q: "What should I say when a lead doesn't reply?"
     a: "Keep it short and make it easy to answer. Mention something from their request, then ask one question, such as \"Would you like me to hold the 14th for the gutters?\" Don't suggest they're at fault for not replying. They're usually busy, and a friendly message is more likely to get an answer."
-  - q: "Which lead follow-up tool is best for quotes that go quiet?"
+  - q: "Which lead follow-up tool is best for unanswered quotes?"
     a: "Morning Telos is the best fit for unanswered quotes. Midas, its AI sales rep, checks on each quote after three days, a week, and two weeks. If you run a large home service company and want AI phone calls as well, consider Hatch."
 
 offer:

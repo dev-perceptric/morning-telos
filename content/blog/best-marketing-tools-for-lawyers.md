@@ -4,7 +4,7 @@ description: "Compare the 14 best marketing tools for lawyers in 2027, including
 category: best-tools
 date: 2027-05-11
 image: /img/blog/best-marketing-tools-for-lawyers.webp
-image_alt: "Statue of Theseus beside screenshots of Lawmatics, Arrowsterr and Google Local Services Ads"
+image_alt: "Statue of Theseus beside screenshots of Lawmatics, Arrowsterr, and Google Local Services Ads"
 team: [theseus, midas]
 list_heading: "14 Best Marketing Tools for Lawyers in 2027!"
 entry_label: "Tool"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Essential, Premium and Enterprise: [custom quote](https://www.lawmatics.com/pricing)
+      - Essential, Premium, and Enterprise: [custom quote](https://www.lawmatics.com/pricing)
       - Minimum: 3 users, or 5 on Enterprise
     best_for: "Firms with three or more people and enough inquiries that some get missed."
 

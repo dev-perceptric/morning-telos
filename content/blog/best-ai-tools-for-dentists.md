@@ -4,7 +4,7 @@ description: "Compare the 11 best AI tools for dentists in 2027, including Morni
 category: best-tools
 date: 2027-05-11
 image: /img/blog/best-ai-tools-for-dentists.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Pearl and Overjet"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr, Pearl, and Overjet"
 team: [theseus, leo]
 list_heading: "11 Best AI Tools for Dentists in 2027!"
 entry_label: "Tool"

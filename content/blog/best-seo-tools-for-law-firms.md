@@ -4,7 +4,7 @@ description: "Compare the 15 best SEO tools for law firms in 2027, including Sem
 category: best-tools
 date: 2027-05-11
 image: /img/blog/best-seo-tools-for-law-firms.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr and Ahrefs"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr, and Ahrefs"
 team: [theseus, midas]
 list_heading: "15 Best SEO Tools for Law Firms in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
-    shot_alt: "Theseus in Morning Telos showing keyword counts, site visits and a content plan with a Review button (example data)"
+    shot_alt: "Theseus in Morning Telos showing keyword counts, site visits, and a content plan with a Review button (example data)"
     known_for: "SEO topic plans by practice area"
     best_for_short: "Solo lawyers and small firms"
     price_short: "From $49/month"
@@ -249,7 +249,7 @@ entries:
 
       **Pricing**
 
-      - Pay per lead: [Varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, service and lead type
+      - Pay per lead: [Varies](https://support.google.com/localservices/answer/7195435?hl=en) by location, service, and lead type
       - Budget: You set it
     best_for: "Firms with someone to answer the phone and capacity for new cases this month."
 

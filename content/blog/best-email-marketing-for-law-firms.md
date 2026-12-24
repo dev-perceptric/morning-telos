@@ -4,7 +4,7 @@ description: "Compare the 15 best email marketing tools for law firms in 2027, i
 category: best-tools
 date: 2027-05-10
 image: /img/blog/best-email-marketing-for-law-firms.webp
-image_alt: "Statue of Cyrus beside screenshots of Lawmatics, Claritia and Law Ruler"
+image_alt: "Statue of Cyrus beside screenshots of Lawmatics, Claritia, and Law Ruler"
 team: [cyrus, midas, cleo]
 list_heading: "15 Best Email Marketing Tools for Law Firms in 2027!"
 entry_label: "Tool"

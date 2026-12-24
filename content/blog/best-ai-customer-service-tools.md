@@ -4,7 +4,7 @@ description: "Compare the 16 best AI customer service tools in 2027 for email, c
 category: best-tools
 date: 2027-05-10
 image: /img/blog/best-ai-customer-service-tools.webp
-image_alt: "Statue of Irene beside screenshots of Fin, MagpieReply and Zendesk"
+image_alt: "Statue of Irene beside screenshots of Fin, MagpieReply, and Zendesk"
 team: [irene, cyrus]
 list_heading: "16 Best AI Customer Service Tools in 2027!"
 entry_label: "Tool"

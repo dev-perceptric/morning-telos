@@ -4,7 +4,7 @@ description: "Compare the 12 best review management tools for lawyers in 2027, i
 category: best-tools
 date: 2027-05-12
 image: /img/blog/best-review-management-for-lawyers.webp
-image_alt: "Statue of Alexander beside screenshots of Case Status, Lawmatics and Reviewflowz"
+image_alt: "Statue of Alexander beside screenshots of Case Status, Lawmatics, and Reviewflowz"
 team: [alexander, theseus, irene]
 list_heading: "12 Best Review Tools for Lawyers in 2027!"
 entry_label: "Tool"
@@ -94,7 +94,7 @@ entries:
 
       **Pricing**
 
-      - Essential, Premium and Enterprise: [Custom quote](https://www.lawmatics.com/pricing), get a demo
+      - Essential, Premium, and Enterprise: [Custom quote](https://www.lawmatics.com/pricing), get a demo
     best_for: "Firms that want intake, follow-up, and review requests in one legal system."
 
   - name: "Reviewflowz"
@@ -184,7 +184,7 @@ entries:
 
       **Pricing**
 
-      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
+      - Jay (reviews, listings, and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
       - Myna (front desk): Custom pricing per location
       - Robin (customer feedback): Custom pricing per location
     best_for: "Multi-office firms with someone in charge of marketing."

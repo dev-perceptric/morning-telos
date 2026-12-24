@@ -4,7 +4,7 @@ description: "Compare the 11 best social media tools for lawn care businesses in
 category: best-tools
 date: 2027-05-10
 image: /img/blog/best-social-media-tools-for-lawn-care-business.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar and RecurPost"
+image_alt: "Statue of Leo beside screenshots of Buffer, Capybaroar, and RecurPost"
 team: [leo, midas, cyrus]
 list_heading: "11 Best Social Media Tools for Lawn Care Businesses in 2027!"
 entry_label: "Tool"
