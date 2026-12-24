@@ -35,7 +35,7 @@ Zendesk and Intercom are help desks that combine a shared support queue, live ch
 
 This comparison is for business owners and support leads choosing between the two. It covers AI agent billing, channels, help centers, routing, integrations, and pricing, with a recommendation for each.
 
-**Zendesk is a ticket-first help desk that starts with email support and grows into chat, phone and AI agents, while Intercom is an AI-first help desk where its agent Fin answers customers across chat, email and phone before a person steps in.**
+**Zendesk is a ticket-first help desk that starts with email support and grows into chat, phone, and AI agents, while Intercom is an AI-first help desk where its agent Fin answers customers across chat, email, and phone before a person steps in.**
 
 ## Zendesk vs Intercom at a Glance
 

@@ -1,27 +1,27 @@
 ---
 title: "40+ Social Media Content Calendar Templates (Copy & Paste)"
-description: "Copy-and-paste social media content calendar templates for small businesses: weekly and monthly plans, content pillars, seasons, launches and trade calendars."
+description: "Copy-and-paste social media content calendar templates for small businesses: weekly and monthly plans, content pillars, seasons, launches, and trade calendars."
 category: templates
 date: 2027-04-04
 image: /img/blog/social-media-content-calendar-templates.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
-  title: "Filling in the calendar by hand?"
-  text: "Planning a month of posts, then writing and scheduling each one, can take a full afternoon you rarely have. An AI teammate can fill in next week's calendar from your notes."
+  title: "Plan your social media calendar faster"
+  text: "Planning a month of posts, then writing and scheduling each one, can take a full afternoon. An AI employee can fill in next week's calendar from your notes."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "Your posting calendar, planned for you"
-  text: "Leo plans your posts for the week, writes each one in your voice and schedules it to your accounts."
+  text: "Leo plans your posts for the week, writes each one in your voice, and schedules it to your accounts."
   points:
     - "A weekly post plan on a set schedule"
-    - "Posts written from what you actually do"
+    - "Posts based on your real services"
     - "Eight networks from one place"
-    - "One price for the whole team"
+    - "One price for all eight AI employees"
   cta: "Start your free trial"
-promo: "Is your calendar full of blank squares? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can plan next week's posts and write them."
+promo: "Need help filling your content calendar? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can plan next week's posts and write them."
 templates:
   weekly:
     - title: "Two posts a week"
@@ -441,33 +441,33 @@ templates:
         Next month, stop: [type of post]
 faqs:
   - q: "What is a social media content calendar?"
-    a: "It's a plan that shows what you'll post, where and on which day. It can be a spreadsheet, a paper planner or a scheduling app. The point is to decide ahead of time so you aren't guessing each morning."
+    a: "A social media content calendar is a plan that shows what you'll post, where, and on which day. It can be a spreadsheet, a paper planner, or a scheduling app. Its purpose is to help you decide ahead of time, so you don't have to think of a new idea each morning."
   - q: "How far ahead should a small business plan social posts?"
-    a: "Plan themes for the month and write posts one week ahead. Sketch the big dates for the year once, so holidays and busy seasons don't sneak up on you."
+    a: "Plan themes for the month, and write posts one week ahead. List the big dates for the whole year once, so you have time to prepare for holidays and busy seasons."
   - q: "How many posts a week should be on my calendar?"
-    a: "Two or three a week is a good start for most small businesses. Pick a number you can keep up during your busiest month, then add more when it feels easy."
+    a: "Two or three posts a week is a good start for most small businesses. Choose a number you can maintain during your busiest month, then add more when you have time."
   - q: "What should I put in a content calendar spreadsheet?"
-    a: "At minimum, the date, the platform, the topic and the status of each post. Add columns for the caption, the photo and the link once you're writing posts ahead of time."
+    a: "At minimum, include the date, the platform, the topic, and the status of each post. Add columns for the caption, the photo, and the link once you're writing posts ahead of time."
   - q: "Can AI fill in my social media calendar?"
-    a: "Yes. An AI tool can suggest topics, plan the week and write drafts from your notes. Check each post before it goes out for wrong details, dates and anything that doesn't sound like you."
+    a: "Yes. An AI tool can suggest topics, plan the week, and write drafts from your notes. Check each post before it goes out for wrong details, wrong dates, and wording that doesn't match your voice."
 ---
 
-> **Short answer:** A good social media content calendar tells you what to post, where and when, in a pattern you can repeat. For example: "Monday: tip about [Service]. Wednesday: photo of [Staff name] at work. Friday: a customer review with a link to book."
+> **Short answer:** A good social media content calendar tells you what to post, where, and when, in a pattern you can repeat. For example: "Monday: tip about [Service]. Wednesday: photo of [Staff name] at work. Friday: a customer review with a link to book."
 
-Most small business accounts go quiet for the same reason. The owner sits down to post, can't think of anything and puts it off until next week. A calendar fixes that by making the choice ahead of time.
+A social media content calendar helps a small business post regularly by setting the topics ahead of time. Without one, many owners have to think of an idea each time they post, and they often put it off until the following week.
 
-This guide is for owners and office managers who post for their own business and want a plan they can copy today. Every template works in a spreadsheet, a notes app or a paper planner.
+These templates are for owners and office managers who post for their own business. Every template works in a spreadsheet, a notes app, or a paper planner.
 
-Inside you'll find 47 social media content calendar templates in 9 groups. They cover weekly and monthly plans, content pillars, plans for each platform, seasons, launches and events, ways to turn one piece of work into many posts, trade calendars and the planning sheets that hold it all together.
+This guide includes 47 social media content calendar templates in 9 groups. They cover weekly and monthly plans, content pillars, plans for each platform, seasons, launches and events, ways to repurpose content, trade calendars, and planning sheets.
 
 ## What Makes a Good Social Media Content Calendar?
 
-- **A pace you can keep:** two posts every week for a year beats seven posts a week for a month. Plan for your busiest week.
-- **Repeating themes:** give each day or week a theme, like tips on Monday. You'll only need to pick the topic.
-- **Real dates on it:** holidays, events, busy seasons and the end date of any offer. Add them before you add ideas.
-- **A mix of post types:** teach, show the work, introduce people and sell now and then. A calendar of nothing but offers reads like a flyer.
-- **Room to move:** leave one open slot a week for news, a great photo or something that happened today.
-- **A status for each post:** idea, drafted, approved or posted. You'll see at a glance what still needs work.
+- **A realistic pace:** two posts every week for a year is better than seven posts a week for a month. Plan for your busiest week.
+- **Repeating themes:** give each day or week a theme, like tips on Monday, so you only need to choose the topic.
+- **Important dates:** add holidays, events, busy seasons, and the end date of any offer before you add ideas.
+- **A mix of post types:** teach, show your work, introduce people, and sell occasionally. A calendar with only offers reads like a flyer.
+- **Open slots:** leave one slot a week for news, a great photo, or something that happened that day.
+- **A status for each post:** use idea, drafted, approved, or posted, so you can see what still needs work.
 
 ## 47 Social Media Content Calendar Templates
 
@@ -475,25 +475,25 @@ Copy a template into your calendar, then swap anything in square brackets for yo
 
 ### Weekly Posting Plans
 
-Start here if you've never planned posts before. Pick the one that matches how much time you have.
+Start with a weekly plan if you've never planned posts before. Choose the one that matches how much time you have.
 
 [[TPL weekly]]
 
 ### Monthly Calendars
 
-Monthly plans give each week a job. They work well with any of the weekly plans above.
+Monthly plans assign a purpose to each week. They work well with any of the weekly plans above.
 
 [[TPL monthly]]
 
 ### Content Pillar Mixes
 
-Pillars are the few topics you come back to again and again. Choose them once and use them to fill every week.
+Content pillars are the few topics you post about regularly. Choose them once, and use them to fill every week.
 
 [[TPL pillars]]
 
 ### Calendars for Each Platform
 
-Each network rewards a different kind of post. If you're on more than one, plan the idea once and change the format for each.
+Each network favors a different kind of post. If you use more than one, plan the idea once and change the format for each.
 
 [[TPL platforms]]
 
@@ -501,69 +501,69 @@ Each network rewards a different kind of post. If you're on more than one, plan 
 
 ### Seasonal and Quarterly Calendars
 
-Fill these in a few weeks before each quarter starts. Swap holidays your customers don't care about for local events they do.
+Fill these in a few weeks before each quarter starts. Replace holidays that don't matter to your customers with local events that do.
 
 [[TPL seasonal]]
 
-### Launch, Event and Campaign Calendars
+### Launch, Event, and Campaign Calendars
 
-Use these when something has a date attached. Keep your regular posts going around them so your feed doesn't turn into one long ad.
+Use these for anything with a fixed date. Keep your regular posts running at the same time, so your feed isn't only promotion.
 
 [[TPL campaigns]]
 
 ### Repurposing Plans
 
-You don't need a new idea for every post. These turn one job, review or video into a week or more of posts.
+These plans turn one job, review, or video into a week or more of posts, so you don't need a new idea every time.
 
 [[TPL repurpose]]
 
 ### Calendars by Industry
 
-Short monthly plans for common local trades. Mix them with the weekly plans to set the pace.
+These are short monthly plans for common local trades. Combine them with the weekly plans to set how often you post.
 
 [[TPL industry]]
 
 ### Planning and Review Sheets
 
-These keep the calendar running: a layout for your spreadsheet, a checklist, an idea list, a note for whoever posts and a monthly review.
+Use these to keep the calendar up to date. They include a spreadsheet layout, a checklist, an idea list, a note for whoever posts, and a monthly review.
 
 [[TPL planning]]
 
-## Let Leo Fill In the Calendar
+## How Leo Plans Your Content Calendar
 
-In Morning Telos, the posting calendar belongs to [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager. He plans the week's posts, writes each one in your voice and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X and YouTube. You can set him up with a Routine, so a fresh weekly post plan shows up on the same day each week. He also reports which posts do best.
+[Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in Morning Telos, manages your posting calendar. He plans the week's posts, writes each one in your voice, and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X, and YouTube. You can set up a Routine so a new weekly post plan is ready on the same day each week. He also reports which posts do best.
 
-Leo starts from what Morning Telos learned about your business when it read your website, so posts mention your real services and service area. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, builds a content plan from keyword research. That helps when you want posts and website pages to cover the same topics people search for.
+Leo uses what Morning Telos learned about your business from your website, so posts mention your real services and service area. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, builds a content plan from keyword research. That helps when you want posts and website pages to cover the same topics people search for.
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-social.webp)
 
 [[MANUAL]]
 
-## How Far Ahead to Plan
+## How Far Ahead to Plan Social Media Posts
 
-You don't need to plan everything a year out. Plan the big picture early and the details close to the day.
+Set the main dates and themes early, and write the posts closer to the day. You don't need to plan every detail a year ahead.
 
 | What to plan | When to plan it | What it covers |
 |---|---|---|
 | Year at a glance | Once, in December | One theme per month, holidays, busy seasons |
-| Quarter | Two to three weeks before it starts | Offers, events and seasonal topics |
+| Quarter | Two to three weeks before it starts | Offers, events, and seasonal topics |
 | Month | The last week of the month before | Topics for each week and the photos you need |
 | Week | Friday or the weekend before | Finished captions, scheduled posts |
 | Day | Each morning | Replies to comments and messages, plus any same-day news |
 
-If you'd rather use an app than a spreadsheet, this list of the [best social media calendar tools](/blog/best-social-media-calendar/) compares the main options. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-content-calendar-templates), from the team behind Morning Telos, belongs on that shortlist too. It puts 14 networks on one calendar, and its agent can draft a week of posts when your idea bank runs dry. When it's time to write the actual posts, start from these [Facebook post templates](/blog/facebook-post-templates/) for your Page, or these [LinkedIn post templates](/blog/linkedin-post-templates/) for a firm or an owner's profile.
+If you'd rather use an app than a spreadsheet, this list of the [best social media calendar tools](/blog/best-social-media-calendar/) compares the main options. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-content-calendar-templates), from the team behind Morning Telos, is another option. It puts 14 networks on one calendar, and its agent can draft a week of posts when you're out of ideas. To write the posts themselves, start from these [Facebook post templates](/blog/facebook-post-templates/) for your Page, or these [LinkedIn post templates](/blog/linkedin-post-templates/) for a company or an owner's profile.
 
-## Mistakes to Avoid
+## Content Calendar Mistakes to Avoid
 
-- **Planning more than you can post.** A calendar with five posts a day looks great on Sunday and falls apart by Wednesday. Start small.
-- **Leaving out the dates.** If your holiday hours aren't on the calendar, they won't get posted until a customer asks.
-- **Filling every slot with offers.** People follow for tips, photos and stories. Keep selling posts to about one in five.
-- **Never looking back.** Spend 15 minutes at the end of each month on what worked, then plan more of it.
-- **No owner for each post.** Write a name next to every photo and video you need, or nobody will take them.
-- **Posting faces and homes without asking.** Get the customer's OK first, and crop out house numbers and license plates.
+- **Planning more than you can post.** A calendar with five posts a day is hard to keep up for even one week. Start small.
+- **Leaving out the dates.** If your holiday hours aren't on the calendar, you may not post them until a customer asks.
+- **Filling every slot with offers.** People follow for tips, photos, and stories. Keep selling posts to about one in five.
+- **Skipping the review.** Spend 15 minutes at the end of each month on what worked, then plan more of it.
+- **Not assigning each post.** Write a name next to every photo and video you need, so someone is responsible for it.
+- **Posting faces and homes without asking.** Get the customer's permission first, and crop out house numbers and license plates.
 
 [[OFFER]]
 
-## Plan Once, Post All Month
+## Get Started with Your Content Calendar
 
-A content calendar turns "what should I post?" into a quick look at a list. Start with one weekly plan, keep it for a month, then add more. If you'd like the planning and writing done for you, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-content-calendar-templates) and see what Leo plans for your first week. Trade businesses can also see how the team helps [home services](/solutions/home-services/) companies.
+Start with one weekly plan, use it for a month, then add more. If you'd like help with the planning and writing, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-content-calendar-templates) and review what Leo plans for your first week. Trade businesses can also see how Morning Telos helps [home services](/solutions/home-services/) companies.

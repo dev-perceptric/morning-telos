@@ -24,7 +24,7 @@ offer:
   points:
     - "Topics chosen from real searches"
     - "Rankings tracked for you"
-    - "Daily checks in 5 AI tools"
+    - "Regular checks in 5 AI tools"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
 ---

@@ -1,27 +1,27 @@
 ---
 title: "50+ Shipping Delay Email Templates (Copy & Paste)"
-description: "Shipping delay emails for every situation: first notices, weather, backorders, lost packages, refund choices, gifts and wholesale, with the US rule explained."
+description: "Copy 50+ shipping delay email templates for first notices, weather, backorders, lost packages, refunds, gifts, and wholesale, with the US rule explained."
 category: templates
 date: 2027-03-20
 image: /img/blog/shipping-delay-email-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, cyrus]
 manual:
-  title: "Bracing for a hundred \"where is it?\" emails?"
-  text: "When a shipment runs late, the replies come faster than you can type. Tell Irene the new date and what you're offering, and she'll draft an answer to each customer who writes in."
+  title: "Get help with \"where is my order?\" emails"
+  text: "A shipping delay brings a lot of customer emails at once. Tell Irene the new date and what you're offering, and she drafts an answer to each customer who writes in."
   link_text: "See Irene answer order emails"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Late boxes, calm inbox"
-  text: "Cyrus writes the notice to everyone who's affected. Irene drafts the replies that come back, using your shipping policy, and passes refund requests to you."
+  title: "AI help for shipping delays"
+  text: "Cyrus writes the notice to everyone affected. Irene drafts the replies that come back, using your shipping policy, and passes refund requests to you."
   points:
-    - "Delay notices written from a quick note"
+    - "Delay notices written from a short note"
     - "Order questions answered from your policy"
     - "Refund decisions stay with you"
-    - "Free for 14 days, card not needed"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Got a delay to announce? In Morning Telos, give [Cyrus](/ai-employees/ai-email-marketing/) the facts in one message, like \"blue mugs are ten days late, offer free shipping back,\" and he'll write the email. [Irene](/ai-employees/ai-customer-support/) handles the replies that follow."
+promo: "To announce a delay in Morning Telos, give [Cyrus](/ai-employees/ai-email-marketing/) the facts in one message, such as \"blue mugs are ten days late, offer free shipping back,\" and he writes the email. [Irene](/ai-employees/ai-customer-support/) drafts the replies that follow."
 templates:
   early:
     - title: "Standard delay notice"
@@ -753,45 +753,45 @@ templates:
         [Business]
 faqs:
   - q: "How do you tell a customer their order is delayed?"
-    a: "Write before they notice, because a delay feels worse when people find it themselves. Put it in the subject line, give the new date and offer a way to cancel. Four or five lines is enough, because the date is the part they're looking for."
+    a: "Tell customers about a delay before they notice it. Put the news in the subject line, give the new date, and offer a way to cancel. Four or five lines is enough, because the date is the information they need most."
   - q: "Do I have to offer a refund if an order ships late?"
     a: "In the US, usually yes, if you can't ship by the date you promised, or within 30 days when you didn't give one. A federal rule says you have to let buyers choose between waiting and canceling for a prompt refund. Other countries have their own rules, so check yours."
   - q: "How often should I update customers during a long delay?"
-    a: "Once a week is a good rhythm for most delays, and it helps to name the next update day each time. Send it even when nothing has changed. Silence is usually what turns a patient customer into an angry one."
+    a: "Send an update once a week for most delays, and say when the next one will arrive. Send it even when nothing has changed. Customers are more likely to get upset when they don't hear from you."
   - q: "Should I give a discount for a late order?"
-    a: "It depends on how late and what they paid for. If someone bought fast shipping, refund that fee. For a few days on a standard order, a sincere apology is usually enough. Save bigger gestures for missed birthdays and second delays."
+    a: "It depends on how late the order is and what the customer paid for. If someone bought fast shipping, refund that fee. For a few days on a standard order, a sincere apology is usually enough. Save larger discounts for missed birthdays and second delays."
   - q: "Can AI answer \"where is my order\" emails?"
-    a: "Yes, for the everyday ones. In Morning Telos, Irene drafts replies from your shipping policy and the details you give her. She sends refund requests to you. For the notice to everyone at once, Cyrus writes the email."
+    a: "Yes, AI can answer routine \"where is my order\" emails. In Morning Telos, Irene drafts replies from your shipping policy and the details you give her. She sends refund requests to you. When you need to notify all affected customers at once, Cyrus writes the email."
 ---
-> **Short answer:** A good shipping delay email puts the new date in the first two lines and gives the reason in one sentence. It also lets the customer cancel if they'd rather not wait. For example: "Hi [Name], your order will ship on March 28 instead of March 21 because our supplier is late. I'm sorry about the wait. If that doesn't work for you, reply and we'll refund you in full."
+> **Short answer:** A good shipping delay email puts the new date in the first two lines and gives the reason in one sentence. It also lets the customer cancel if they don't want to wait. For example: "Hi [Name], your order will ship on March 28 instead of March 21 because our supplier is late. I'm sorry about the wait. If that doesn't work for you, reply and we'll refund you in full."
 
-Most people can live with a late package. What they can't stand is finding out by themselves, by refreshing a tracking page that hasn't moved since Tuesday. An email that arrives before they start to wonder can save the sale, and it saves you from answering the same worried question thirty times.
+A shipping delay email tells customers that an order is late, gives the new date, and explains their options. Send it before they notice the delay themselves. An early notice can save the sale, and it reduces the number of "where is my order?" emails you need to answer.
 
-You'll find 55 of those emails here, sorted by what went wrong and who's waiting. There's also a plain-English guide to the US rule on late orders, since many small shops don't know it exists until a customer mentions it.
+This guide has 55 shipping delay email templates, grouped by cause and by type of customer. It also explains the US rule on late orders in plain English, because many small shops don't know about it.
 
 ## What Makes a Good Shipping Delay Email?
 
-- **It leads with the date.** That's the one thing people scan for, so don't make them read a paragraph about supply chains first.
-- **The subject line is honest.** "An update on your order" hides the news. "Your order is running late" gets opened by the people who need to see it.
-- **It gives one reason, in a few words.** You don't have to explain your whole month. A short cause makes the delay believable.
-- **It says what happens if they do nothing.** Will it still ship? Will it be canceled? People like to know they're safe to close the email.
-- **The next date is one you believe in.** Add a couple of days if you're not sure, because a second delay email is much harder to send than the first.
+- **It starts with the date.** The new date is what customers look for first, so put it before the explanation.
+- **The subject line is honest.** "An update on your order" hides the news. "Your order is running late" is clear, so the people affected are more likely to open it.
+- **It gives one short reason.** You don't need a long explanation. A brief cause makes the delay believable.
+- **It says what happens if they do nothing.** Tell customers whether the order will still ship or be canceled if they don't reply.
+- **The new date is realistic.** Add a couple of days if you're not sure, because a second delay is harder to explain than the first.
 
-## How Much to Say for Each Kind of Delay
+## What to Say for Each Length of Shipping Delay
 
-A one-day slip and a six-week slip need different emails. This table can help you judge how much to write.
+The length of the delay decides how much to write and what to offer. Use this table as a guide.
 
 | How late | When to tell them | What to offer |
 |---|---|---|
 | 1 to 2 days | The same day, in two lines | A tracking link |
 | 3 to 7 days | As soon as you know | The new date, and an easy way to cancel |
-| 1 to 4 weeks | As soon as you know, then weekly | A choice to wait or cancel, plus shipping back or a small extra |
+| 1 to 4 weeks | As soon as you know, then weekly | A choice to wait or cancel, plus a shipping refund or a small extra |
 | Over 30 days, or no date at all | Right away | A clear choice, with a cancel date if they don't reply |
-| Late for the second time | Before the first new date passes | A personal apology, and a fresh yes or a refund |
+| Late for the second time | Before the first new date passes | A personal apology, and a new choice to wait or get a refund |
 
 ## 55 Shipping Delay Email Templates
 
-Fill in the [brackets], and delete any line that isn't true for this order. If you've already charged the card, for instance, take out the line that says you haven't.
+Fill in the [brackets], and delete any line that isn't true for the order. For example, if you've already charged the card, remove the line that says you haven't.
 
 ### First notices
 
@@ -799,7 +799,7 @@ Fill in the [brackets], and delete any line that isn't true for this order. If y
 
 ### Emails for each cause
 
-Pick the one that matches what happened. Before you blame the weather or the carrier, it's worth a quick look at their alerts page, like the one [USPS keeps for storms and closures](https://about.usps.com/newsroom/service-alerts/). You can add the link to your email so people can see it for themselves.
+Choose the template that matches the cause. Before you name the weather or the carrier, check the carrier's alerts page, such as the one [USPS keeps for storms and closures](https://about.usps.com/newsroom/service-alerts/). You can add the link to your email so customers can check it themselves.
 
 ![USPS service alerts page listing weather and delivery disruptions](/img/blog/shots/usps-service-alerts.webp)
 
@@ -811,7 +811,7 @@ Pick the one that matches what happened. Before you blame the weather or the car
 
 ### Emails that offer a refund
 
-These five are built around the US rule explained further down. Keep the parts about what happens if the customer doesn't reply, since that's the piece the rule cares about most.
+These five templates follow the US rule explained later in this guide. Keep the lines about what happens if the customer doesn't reply, because the rule depends on them.
 
 [[TPL choice]]
 
@@ -819,7 +819,7 @@ These five are built around the US rule explained further down. Keep the parts a
 
 ### Problems after it's shipped
 
-Once the carrier has the box, it's out of your hands but still your customer. Offer to do the chasing for them. It's one of the kindest things a small shop can do.
+Once the carrier has the package, you can't control the delivery, but the customer still expects your help. Offer to contact the carrier for them.
 
 [[TPL transit]]
 
@@ -827,66 +827,66 @@ Once the carrier has the box, it's out of your hands but still your customer. Of
 
 [[TPL asking]]
 
-### Making it up to them
+### Apologies and compensation
 
-Match the gesture to the trouble you caused. If you're refunding more than shipping, our [refund email templates](/blog/refund-email-templates/) have more wording to choose from.
+Match the compensation to the problem you caused. If you're refunding more than shipping, see the [refund email templates](/blog/refund-email-templates/) for more wording.
 
 [[TPL amends]]
 
-### Customers who need a different note
+### Customers who need a different message
 
 [[TPL people]]
 
-### Warnings before anything goes wrong
+### Early warnings about possible delays
 
-The best delay email is the one you send ahead of time. The last template here is a short banner for your store, so new buyers know what to expect before they pay.
+Use these templates to warn customers before a delay happens. The last one is a short banner for your store, so new buyers know what to expect before they pay.
 
 [[TPL ahead]]
 
-### Good news at last
+### Updates when the order ships
 
 [[TPL good_news]]
 
-## The US Rule on Late Orders, in Plain English
+## The US Rule on Late Orders Explained
 
-If you sell to people in the US online, by mail or by phone, a federal trade rule covers what happens when you can't ship on time. Here's the short version of [what it asks for](https://www.law.cornell.edu/cfr/text/16/435.2):
+If you sell to people in the US online, by mail, or by phone, a federal trade rule covers what happens when you can't ship on time. This is a summary of [what it requires](https://www.law.cornell.edu/cfr/text/16/435.2):
 
-1. **Ship when you said you would.** If your store doesn't give a time, you generally have 30 days from a complete order.
-2. **If you can't, write before that date passes.** Give a new date, and let the buyer choose to wait or to cancel for a prompt refund.
-3. **A new date up to 30 days later:** you can treat silence as a yes, as long as your email says so.
-4. **A new date further out than that, or no date at all:** silence works the other way. Tell buyers you'll cancel the order unless they agree to wait, or it ships within 30 days of the original date.
-5. **Late again?** Ask again. This time, no reply by the date you'd promised means a canceled order and a refund.
+1. **Ship by the date you promised.** If your store doesn't give a time, you generally have 30 days from a complete order.
+2. **If you can't, notify the customer before that date passes.** Give a new date, and let the buyer choose to wait or to cancel for a prompt refund.
+3. **If the new date is up to 30 days later,** you can treat no reply as agreement, as long as your email says so.
+4. **If the new date is later than that, or you have no date,** no reply means the opposite. Tell buyers you'll cancel the order unless they agree to wait, or it ships within 30 days of the original date.
+5. **If the order is late again,** ask again. This time, no reply by the date you promised means a canceled order and a refund.
 
-"Shipped" here means [handed to the carrier](https://www.law.cornell.edu/cfr/text/16/435.1), so a truck stuck in snow is a different matter. For most card payments, a prompt refund means within seven working days. There are a few exceptions, and this is a summary rather than legal advice, so talk to a lawyer if you have a big or unusual delay on your hands.
+"Shipped" here means [handed to the carrier](https://www.law.cornell.edu/cfr/text/16/435.1), so a carrier delay in bad weather is treated differently. For most card payments, a prompt refund means within seven working days. There are a few exceptions. This is a summary and not legal advice, so talk to a lawyer about a large or unusual delay.
 
-## When One Delay Hits 200 Orders
+## How to Handle a Delay That Affects 200 Orders
 
-A late container or a broken machine can put your whole order list behind at once. It feels overwhelming, but you can get through it in a morning if you go in this order:
+A late container or a broken machine can delay your whole order list at once. You can usually handle the notices in a morning if you follow these steps:
 
-1. **Export the affected orders** from your store, with name, email, item and original date.
-2. **Split the list.** Gifts, wholesale buyers and people who paid for fast shipping each get their own version. Everyone else gets the standard notice.
-3. **Put a banner on the site first,** so new customers don't join the pile.
-4. **Send the emails in batches,** starting with the oldest orders. Use an email tool or your store's own system, so nobody ends up in a long, visible "To" line.
-5. **Keep your afternoon free for replies.** They'll come in waves for about a day.
+1. **Export the affected orders** from your store, with name, email, item, and original date.
+2. **Split the list.** Send separate versions to gift buyers, wholesale buyers, and people who paid for fast shipping. Everyone else gets the standard notice.
+3. **Put a banner on the site first,** so new customers know about the delay before they order.
+4. **Send the emails in batches,** starting with the oldest orders. Use an email tool or your store's own system, so customers can't see each other's addresses in the "To" line.
+5. **Keep the afternoon free for replies.** Expect them to arrive for about a day.
 
-Those replies won't all arrive by email. Some people will message you on WhatsApp or open the chat on your site. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=shipping-delay-email-templates), from the team behind Morning Telos, can take the first round there. It answers from your help center, so if you publish a short article about the delay, it can explain the new dates on chat, email and WhatsApp while you pack. It passes anyone who's upset to your team. Plans [start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=shipping-delay-email-templates).
+Some customers will reply on WhatsApp or through the chat on your site instead of email. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=shipping-delay-email-templates), from the team behind Morning Telos, can answer those messages first. It uses your help center, so if you publish a short article about the delay, it can explain the new dates on chat, email, and WhatsApp. It passes upset customers to your team. Plans [start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=shipping-delay-email-templates).
 
 [[MANUAL]]
 
 ![Morning Telos Approvals page, with drafts waiting to be sent by the owner (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-## Habits That Save You Trouble Later
+## Best Practices for Shipping Delays
 
-- **Write down each promise.** If you tell someone Friday, put it on your calendar, because they certainly will.
-- **Skip "due to unforeseen circumstances."** It sounds like you're hiding something. "Our printer broke" is more believable, and people are kinder about it.
-- **Pause any review or upsell emails.** Few things sting like "How do you love your new lamp?" when the lamp is in a warehouse in Ohio.
-- **Check your automatic emails, too.** If your order confirmation still promises two-day shipping, fix that today. Our [order confirmation email templates](/blog/order-confirmation-email-templates/) can help you reword it.
-- **Thank the people who waited.** A short note after the box lands turns a bad week into a story they tell nicely.
+- **Record each promise.** If you promise a customer an update on Friday, add it to your calendar.
+- **Avoid "due to unforeseen circumstances."** It's vague and can sound evasive. A specific reason, such as "Our printer broke," is more believable.
+- **Pause review requests and upsell emails.** Customers who are still waiting shouldn't get an email asking how they like the product.
+- **Check your automatic emails.** If your order confirmation still promises two-day shipping, update it today. These [order confirmation email templates](/blog/order-confirmation-email-templates/) can help you reword it.
+- **Thank the customers who waited.** A short note after delivery helps repair the relationship.
 
 [[OFFER]]
 
-## Send the First One Now
+## Next Steps
 
-If something's running late today, copy the standard notice at the top and fill in the new date, then send it before you do anything else. You'll feel lighter once it's gone, and most of the replies will be kinder than you expect.
+If an order is running late today, copy the standard notice at the top, fill in the new date, and send it now. Customers respond better when they hear about a delay early.
 
-For the next time boxes fall behind, you can [try Morning Telos free for two weeks](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=shipping-delay-email-templates) and have Cyrus and Irene ready to help. If you move freight for other companies, the [logistics page](/solutions/logistics/) shows how the team handles "where's my load?" emails. Hope your next truck is early.
+For future delays, you can [try Morning Telos free for two weeks](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=shipping-delay-email-templates). Cyrus writes the notice to your customers, and Irene drafts the replies. If you move freight for other companies, the [logistics page](/solutions/logistics/) shows how the team handles "where's my load?" emails.

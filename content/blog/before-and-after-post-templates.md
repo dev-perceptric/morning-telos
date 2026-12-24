@@ -257,7 +257,7 @@ Choose a template based on the most interesting part of the job. If nothing stan
 
 [[TPL simple]]
 
-### Time, money and materials
+### Time, money, and materials
 
 Posting a price can reduce the number of quote requests from people whose budget doesn't fit. Readers also tend to remember businesses that are open about cost.
 
@@ -281,7 +281,7 @@ Set a reminder to message a few owners each season and ask for a new photo. Many
 
 [[TPL later]]
 
-### Carousels, Reels, Stories and albums
+### Carousels, Reels, Stories, and albums
 
 [[TPL formats]]
 

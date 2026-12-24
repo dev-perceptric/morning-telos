@@ -12,7 +12,7 @@ faqs:
   - q: "How much cheaper is SocialBee than Hootsuite?"
     a: "For one person with five profiles, SocialBee Bootstrap is $290 for the year and Hootsuite Essentials is $828. The difference grows with approvals. SocialBee includes them on Accelerate at $490 a year, plus $100 for a second user, while Hootsuite puts them on Advanced at $399/month per user."
   - q: "How do I switch from Hootsuite to SocialBee?"
-    a: "You can do it yourself or pay for help. SocialBee's migration service moves your posts, posting schedule, RSS feeds and link shortener settings for $199, or free with a yearly plan. To do it by hand, export your Hootsuite calendar as a CSV on Standard or above, then sort the posts into categories as you add them."
+    a: "You can do it yourself or pay for help. SocialBee's migration service moves your posts, posting schedule, RSS feeds, and link shortener settings for $199, or free with a yearly plan. To do it by hand, export your Hootsuite calendar as a CSV on Standard or above, then sort the posts into categories as you add them."
   - q: "Does SocialBee or Hootsuite have a free version?"
     a: "Neither has a free plan, but both offer a 14-day trial. SocialBee's trial includes its full Pro plan and doesn't ask for a card. Hootsuite lets you publish 10 to 20 posts a day while you test, with bulk scheduling turned off, and it starts billing when the 14 days end."
   - q: "What should I use if my content categories keep running empty?"
@@ -36,13 +36,13 @@ This comparison is for small businesses that manage their own social media. It c
 
 You'll also find a sample monthly plan for a dog groomer that you can adapt to your business, and steps for moving from Hootsuite to SocialBee.
 
-**Hootsuite is a calendar-based social media suite for businesses with a lot of posts, messages and people to manage, while SocialBee is a category-based scheduler that helps small businesses keep a varied feed going with less effort.**
+**Hootsuite is a calendar-based social media suite for businesses with a lot of posts, messages, and people to manage, while SocialBee is a category-based scheduler that helps small businesses keep a varied feed going with less effort.**
 
 ## Hootsuite vs SocialBee at a Glance
 
 | | Hootsuite | SocialBee |
 |---|---|---|
-| Best for | Teams that post, reply, monitor and advertise | Owners who want a steady, varied feed |
+| Best for | Teams that post, reply, monitor, and advertise | Owners who want a steady, varied feed |
 | Starting price | [$69/month billed yearly](https://www.hootsuite.com/plans) | [$29/month, or $290 a year](https://socialbee.com/pricing/) |
 | What that covers | 5 accounts, 1 user | 5 profiles, 1 user |
 | How you plan | Fill dates on one calendar | Fill categories that post on their own schedule |
@@ -98,7 +98,7 @@ Approvals account for the large difference in the last row. Hootsuite includes t
 **SocialBee plans:**
 
 - Bootstrap: $24.20/month billed yearly or $29/month billed monthly, 5 profiles
-- Accelerate: $40.80/month billed yearly or $49/month billed monthly, 10 profiles, and approvals
+- Accelerate: $40.80/month billed yearly or $49/month billed monthly, 10 profiles and approvals
 - Pro: $82.50/month billed yearly or $99/month billed monthly, 25 profiles and 3 users in each workspace
 
 You can also add 5 profiles for $15 a month. Paid plans have a 30-day money-back guarantee.

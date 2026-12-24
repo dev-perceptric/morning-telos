@@ -1,27 +1,27 @@
 ---
 title: "30+ Order Confirmation Email Templates (Copy & Paste)"
-description: "Order confirmation emails to copy for online stores, pickup, preorders, gifts, deposits, wholesale and local shops, plus Shopify codes and a test checklist."
+description: "Order confirmation email templates to copy for online stores, pickup, preorders, gifts, deposits, and wholesale, plus Shopify codes and a test checklist."
 category: templates
 date: 2027-03-31
 image: /img/blog/order-confirmation-email-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, cyrus]
 manual:
-  title: "Who answers when they hit reply?"
-  text: "\"Can I change the size?\" \"Did you get my note?\" A confirmation often brings a question back within the hour. Irene reads those replies, checks your policies and has an answer waiting."
+  title: "AI Replies to Customer Order Questions"
+  text: "Customers often reply to a confirmation with questions about sizes, changes, or order notes. Irene reads those replies, checks your policies, and drafts an answer."
   link_text: "Find out what Irene does"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Look after buyers once the order is in"
-  text: "Your store sends the receipt. Irene drafts answers to the questions that follow and Cyrus writes the emails that bring people back."
+  title: "Customer Support After the Order"
+  text: "Your store sends the receipt. Irene drafts answers to the questions that follow, and Cyrus writes the emails that bring customers back."
   points:
     - "Order questions drafted from your policies"
     - "Follow-up campaigns written for you"
     - "Store and other apps linked by Archon"
     - "14 days to try it, no card"
   cta: "Start your free trial"
-promo: "Your shop system should send the confirmation itself, since buyers expect it within seconds. Morning Telos helps with what comes next: [Irene](/ai-employees/ai-customer-support/) writes a first answer when buyers have a question, and [Cyrus](/ai-employees/ai-email-marketing/) prepares the thank-you and restock emails."
+promo: "Your store system should send the confirmation itself, since buyers expect it within seconds. Morning Telos helps with the emails that follow: [Irene](/ai-employees/ai-customer-support/) drafts an answer when buyers have a question, and [Cyrus](/ai-employees/ai-email-marketing/) prepares the thank-you and restock emails."
 templates:
   store:
     - title: "The everyday order confirmation"
@@ -580,39 +580,39 @@ templates:
         [Business]
 faqs:
   - q: "What should an order confirmation email include?"
-    a: "Include the order number, what they bought, the total they paid, where it's going and when it should arrive. Add one link to view the order and one way to reach you. If you have a deadline for changes, put that in as well, since it saves a lot of back-and-forth."
+    a: "An order confirmation email should include the order number, what they bought, the total they paid, the delivery address, and the expected arrival date. Add one link to view the order and one way to reach you. If you have a deadline for changes, include that as well, since it reduces follow-up questions."
   - q: "When should an order confirmation email be sent?"
-    a: "Right after checkout, ideally within a minute. Buyers often keep the tab open until it arrives. If yours are slow, look at your store's email settings or ask whoever runs your checkout, because a late receipt can make people order twice."
+    a: "Send an order confirmation email right after checkout, ideally within a minute. Buyers often keep the tab open until it arrives. If yours are slow, look at your store's email settings or ask whoever runs your checkout, because a late receipt can make people order twice."
   - q: "What is a good subject line for an order confirmation?"
-    a: "Put the word \"order\" and the order number in it, like \"Order 1042 confirmed.\" People search their inbox for these weeks later, often from a shop doorway or a returns desk, so plain wording helps them more than a clever line."
+    a: "A good subject line includes the word \"order\" and the order number, like \"Order 1042 confirmed.\" People search their inbox for these emails weeks later, often when they're picking up or returning an item, so clear wording is more useful than a creative line."
   - q: "Can I add products or a discount to an order confirmation?"
-    a: "You can add a little at the bottom, as long as the receipt comes first and the subject line is about the order. In the US, an email that leads with promotion can count as marketing, which brings extra rules like an unsubscribe link. When in doubt, send the offer as its own email."
+    a: "Yes, you can add a small amount at the bottom, as long as the receipt comes first and the subject line is about the order. In the US, an email that leads with promotion can count as marketing, which brings extra rules like an unsubscribe link. If you're not sure, send the offer as its own email."
   - q: "Does Morning Telos send order confirmations?"
-    a: "Your store or checkout is the right place for the automatic receipt. Morning Telos looks after the inbox around it: Irene drafts answers when buyers write back and Cyrus writes the follow-up emails. If you want emails that send themselves after a Shopify order, Claritia is built for that."
+    a: "No, your store or checkout should send the automatic receipt. Morning Telos handles the emails around it: Irene drafts answers when buyers write back, and Cyrus writes the follow-up emails. If you want emails that send automatically after a Shopify order, Claritia is built for that."
 ---
-> **Short answer:** An order confirmation email should show the order number, the items, the total, the address and the arrival date near the top, with one link to view the order and one way to get help. A simple subject line works best: "Order 1042 confirmed." Send it within a minute of checkout, so buyers know their payment went through.
+> **Short answer:** An order confirmation email should show the order number, the items, the total, the address, and the arrival date near the top, with one link to view the order and one way to get help. A simple subject line works best: "Order 1042 confirmed." Send it within a minute of checkout, so buyers know their payment went through.
 
-There's a small moment of doubt after every online purchase. Did it go through? Did I type the right address? Your confirmation email is what settles it, and unlike most emails from shops, it's one that buyers are glad to see.
+An order confirmation email tells buyers that their payment went through and shows the details of their order. It also lets them check the address and items while there's still time to fix a mistake.
 
-It's easy to leave it exactly as your software wrote it. A little editing pays off, though, because a few warm, clear lines can cut down on questions and make a first-time buyer feel they chose well. Below are 34 you can copy, for online stores, trade orders and local shops like bakeries and florists.
+Most stores use the default wording from their software. A clearer version can reduce questions and reassure first-time buyers. This guide has 34 templates you can copy, for online stores, trade orders, and local shops such as bakeries and florists. It also covers Shopify codes, the US rules on adding promotions, and a checklist for testing your email.
 
-If you take appointments rather than orders, you'll be better served by our [booking confirmation email templates](/blog/booking-confirmation-email-templates/).
+If you take appointments rather than orders, use our [booking confirmation email templates](/blog/booking-confirmation-email-templates/) instead.
 
-## Where Each Detail Belongs
+## Order Confirmation Email Layout
 
-Many people will glance at this on a phone, often while doing something else. It helps to put things in the order they'll look for them:
+Many people read this email quickly on a phone, so put the details in the order they'll look for them:
 
-- **First screen:** "we've got your order," the order number, the arrival date and the total. If they stop reading here, they still have what they need.
-- **Middle:** the item list with sizes and colors, then the delivery address. This is where people catch their own mistakes, so give each one its own line.
-- **Near the end:** how to change something, the deadline for doing it and your return policy in one sentence.
-- **Last line:** a real name or a reply address that works. If replies go to "no-reply," a worried buyer has nowhere to turn, and some will call their bank.
+- **First screen:** "we've got your order," the order number, the arrival date, and the total. These are the details most buyers need.
+- **Middle:** the item list with sizes and colors, then the delivery address. Give each one its own line, so buyers can spot mistakes.
+- **Near the end:** how to change something, the deadline for doing it, and your return policy in one sentence.
+- **Last line:** a real name or a reply address that works. If replies go to "no-reply," a worried buyer can't reach you, and some will call their bank.
 
 ## What Makes a Good Order Confirmation Email?
 
-- **It answers "when?" with a date.** "April 6 to April 8" is easier to plan around than "3 to 5 business days," because nobody has to count.
+- **It gives a delivery date.** "April 6 to April 8" is easier to plan around than "3 to 5 business days," because buyers don't have to count.
 - **It repeats what they typed.** Show the engraving and the gift message exactly as entered, so they can check them.
-- **It says what happens next.** One line such as "we'll email you when it ships" stops a lot of early "where is it?" messages.
-- **It sounds like your shop.** A toy store and a law bookseller shouldn't send the same email. Change the greeting and the sign-off first, since those carry most of the personality.
+- **It says what happens next.** One line such as "we'll email you when it ships" prevents many early questions about delivery.
+- **It matches your brand.** A toy store and a law bookseller shouldn't send the same email. Change the greeting and the sign-off first, since those affect the tone the most.
 
 ## 34 Order Confirmation Email Templates
 
@@ -620,21 +620,21 @@ Replace the [brackets] with your details, or with codes from your store (there's
 
 ### For online stores
 
-Here's one basic receipt in six different moods. Pick the voice that's closest to yours.
+These six templates cover the same basic receipt in different tones. Choose the one closest to your brand.
 
 [[TPL store]]
 
-### By how it gets there
+### By delivery method
 
 [[TPL delivery]]
 
-### Preorders, custom pieces, gifts and subscriptions
+### Preorders, custom pieces, gifts, and subscriptions
 
-These orders come with a catch, like a long wait or a no-refund rule. It's kinder to say it now, in writing, than to explain it later.
+These orders often have special conditions, such as a long wait or a no-refund rule. State them in the confirmation, so customers have them in writing from the start.
 
 [[TPL kinds]]
 
-### By how they're paying
+### By payment method
 
 [[TPL payment]]
 
@@ -642,17 +642,17 @@ These orders come with a catch, like a long wait or a no-refund rule. It's kinde
 
 ### Wholesale and business orders
 
-Trade buyers file these emails, so it helps to put their PO number in the subject line where they can search for it.
+Trade buyers file these emails, so put their PO number in the subject line where they can search for it.
 
 [[TPL trade]]
 
-### Local shops and made-for-you orders
+### Local shops and custom orders
 
 [[TPL local]]
 
 ### When something changes after checkout
 
-A changed order needs a fresh confirmation. Otherwise your customer is holding a receipt that's wrong. If the change is a late date, our [shipping delay email templates](/blog/shipping-delay-email-templates/) go into more depth.
+Send a new confirmation when an order changes, so your customer has a correct receipt. If the change is a late date, our [shipping delay email templates](/blog/shipping-delay-email-templates/) cover that in more detail.
 
 [[TPL changes]]
 
@@ -669,36 +669,36 @@ In Shopify, you can edit your confirmation under Notifications in your settings.
 | Link to view the order | `{{ order_status_url }}` |
 | [Business] | `{{ shop.name }}` |
 
-There are many more in [Shopify's full list](https://help.shopify.com/en/manual/fulfillment/setup/notifications/email-variables), including the subtotal, the shipping cost and the order note. Copy your current template into a document before you start changing it, so you can always go back. On another platform, search its help pages for "email variables" or "merge tags," and you'll find the same idea under a slightly different name.
+There are many more in [Shopify's full list](https://help.shopify.com/en/manual/fulfillment/setup/notifications/email-variables), including the subtotal, the shipping cost, and the order note. Copy your current template into a document before you start changing it, so you can restore it if needed. On another platform, search its help pages for "email variables" or "merge tags" to find similar codes.
 
-## Keep It a Receipt First
+## Can You Add Promotions to an Order Confirmation Email?
 
-It's tempting to fill this email with offers while you have someone's attention. A light touch works better, and US law gives you a reason to be careful. Emails that confirm a purchase are treated differently from marketing emails. Under the federal rule on [an email's main purpose](https://www.law.cornell.edu/cfr/text/16/316.3), one that mixes both can count as marketing if the subject line sounds like a promotion, or if the order details don't come at the start.
+You can add a small promotion to an order confirmation, but the order details should come first. US law treats emails that confirm a purchase differently from marketing emails. Under the federal rule on [an email's main purpose](https://www.law.cornell.edu/cfr/text/16/316.3), one that mixes both can count as marketing if the subject line sounds like a promotion, or if the order details don't come at the start.
 
-So lead with the order, and keep any extras to a line or two at the bottom. A care guide or a "how to use it" video usually feels more helpful than a coupon anyway.
+Lead with the order, and keep any extras to a line or two at the bottom. A care guide or a "how to use it" video is usually more helpful than a coupon.
 
-If you'd like to send more after the purchase, give it a separate email. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), from the team behind Morning Telos, can send a series of emails that begins with a Shopify order or a Stripe payment. You might send care tips on day three, then a check-in two weeks later. It drafts the emails for you to review, and the first 30 days are free without a card. After that, plans [start at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), or $39 when you pay yearly. If you only send receipts and the odd newsletter, your store's built-in emails will probably do the job.
+If you'd like to send more after the purchase, use a separate email. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), from the team behind Morning Telos, can send a series of emails that begins with a Shopify order or a Stripe payment. You might send care tips on day three, then a check-in two weeks later. It drafts the emails for you to review, and the first 30 days are free without a card. After that, plans [start at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=order-confirmation-email-templates), or $39 when you pay yearly. If you only send receipts and an occasional newsletter, your store's built-in emails will probably be enough.
 
 ![Claritia homepage, an agentic marketing platform for emails, forms and social posts](/img/blog/shots/claritia.webp)
 
-## Buy Something From Yourself
+## How to Test Your Order Confirmation Email
 
-You can learn more from one test order than from an hour of reading settings pages. Place a small order with your own card, on your phone, and check:
+The best way to test your confirmation is to place a small order with your own card, on your phone. Then check the following:
 
 - Did the email arrive within a minute, and did it land in the inbox rather than spam?
 - Can you see the total and the arrival date without scrolling?
 - Do the photos load, and does the "view order" link open the right page?
 - Does a very long item name break the layout?
 - If you reply, does a person get it?
-- Is any wording left over from last season, like holiday shipping dates?
+- Is any wording out of date, like last season's holiday shipping dates?
 
-Try it again with a gift order and a pickup order if you offer them. Those are the versions that tend to get forgotten when the main one is updated.
+Repeat the test with a gift order and a pickup order if you offer them. Those versions are often missed when the main one is updated.
 
 [[MANUAL]]
 
 ![Morning Telos Approvals page, where follow-up emails wait for a yes (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-## Subject Lines You Can Borrow
+## Order Confirmation Email Subject Lines
 
 - Order [Order number] confirmed
 - We've got your order, [Name]
@@ -709,12 +709,12 @@ Try it again with a gift order and a pickup order if you offer them. Those are t
 - Confirmed for pickup at [Location]
 - PO [PO number] received
 
-If you're torn between two, choose the one you could find by searching your own inbox in six months.
+If you can't decide between two, choose the one that would be easier to find by searching your inbox in six months.
 
 [[OFFER]]
 
-## Change Three Lines Today
+## Next Steps
 
-You don't have to rebuild the whole email. Rewrite the first sentence, turn the delivery estimate into real dates and make sure replies reach a person. That's half an hour of work, and every buyer from tonight on will see it.
+You don't have to rebuild the whole email. Start with three changes: rewrite the first sentence, turn the delivery estimate into real dates, and make sure replies reach a person. These take about half an hour, and every buyer after that will see the new version.
 
-When those replies start coming in, [Irene can draft the answers during a free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=order-confirmation-email-templates) of Morning Telos. You can see the rest of the team at work on the [e-commerce page](/solutions/ecommerce/). Congratulations on the next order, whenever it lands.
+For the replies you receive, [Irene can draft the answers during a free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=order-confirmation-email-templates) of Morning Telos. The [e-commerce page](/solutions/ecommerce/) explains how the other AI employees help online stores.

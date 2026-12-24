@@ -54,7 +54,7 @@ You'll find out which tool suits each type of email, which ActiveCampaign plan y
 
 ![ActiveCampaign homepage](/img/blog/shots/activecampaign.webp)
 
-## What Are You Saying Yes To?
+## How Review and Control Work in Each Tool
 
 The two tools give you control at different points. This affects how much time you spend each week and how mistakes happen.
 

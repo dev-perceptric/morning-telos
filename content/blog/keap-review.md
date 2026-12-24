@@ -130,8 +130,8 @@ Thryv now owns Keap. Keap says its products, logins, subscriptions, and billing 
 
 ## Who Should Use Keap?
 
-- **Coaches and course sellers:** Funnels, booking links and checkout forms with order bumps and promo codes fit a business that sells sessions and programs online.
-- **Consultants and professional services:** Lead scoring, a pipeline and multi-step email follow-up help when a sale takes several conversations.
+- **Coaches and course sellers:** Funnels, booking links, and checkout forms with order bumps and promo codes fit a business that sells sessions and programs online.
+- **Consultants and professional services:** Lead scoring, a pipeline, and multi-step email follow-up help when a sale takes several conversations.
 - **Financial advisors and insurance agents:** Custom user roles, a full contact history, and automated check-ins suit relationship-based selling.
 - **Gyms and wellness studios:** Recurring invoices, appointment types with end dates, and Google review requests cover memberships and classes.
 - **Franchises:** Keap has a dedicated offering for franchise businesses.

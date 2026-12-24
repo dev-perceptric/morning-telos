@@ -303,7 +303,7 @@ entries:
 
       - Costs rise if you need more pages a month
       - Drafts can miss clinical details
-      - No map, review or booking features
+      - No map, review, or booking features
 
       **Pricing**
 
@@ -447,7 +447,7 @@ faqs:
     a: "Morning Telos is the best fit for most owners. It connects treatment research with social posts and client emails, so your marketing covers the same topics on every channel. If you mainly need instant text replies and booking around the clock, consider Podium."
 offer:
   kicker: "Morning Telos"
-  title: "One plan for search, social and email"
+  title: "One plan for search, social, and email"
   text: "Theseus finds what people nearby search for, Leo turns it into posts, and Cyrus writes to past clients."
   points:
     - "Treatment research by area"

@@ -131,7 +131,7 @@ entries:
       - Free trial: 14 days, no credit card
       - Pro: [$17/month per person billed yearly](https://www.sunsama.com/pricing) or $22/month per person billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "People who want to pick fewer tasks each day and finish them."
+    best_for: "People who want to choose fewer tasks each day and finish them."
 
   - name: "Akiflow"
     url: "https://akiflow.com/"

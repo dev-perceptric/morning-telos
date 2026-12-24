@@ -514,7 +514,7 @@ Some common wording can cause legal or privacy problems for a med spa. Check the
 
 - **Prescription products:** Injectables are prescription drugs, and rules about naming or discounting them vary by state and by brand. Your medical director or attorney can tell you what's allowed where you are.
 - **Promises:** Use "many clients notice" in place of "you will look ten years younger." It's more accurate, and it sets realistic expectations.
-- **Photos:** Before-and-after pictures need written permission that covers marketing. Ask separately for email, your website and social media.
+- **Photos:** Before-and-after pictures need written permission that covers marketing. Ask separately for email, your website, and social media.
 - **Bodies and ages:** Write about feeling rested or confident, and avoid pointing out flaws.
 
 An approval step helps here. In Morning Telos, Cyrus's email and Leo's captions are in one approvals list, so you can share the wording with your medical director before it goes out.

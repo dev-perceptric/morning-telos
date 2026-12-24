@@ -511,7 +511,7 @@ No single AI tool covers every Microsoft 365 app. Use this list to match a tool 
 - **Word:** Copilot drafts and rewrites inside Word. ChatGPT has a Word extension. Grammarly checks your writing in Microsoft Office.
 - **Excel:** Copilot and ChatGPT's Excel extension help you read and analyze sheets. Power Automate works inside Excel to automate the steps around your sheets.
 - **PowerPoint:** Copilot builds presentations, and ChatGPT has a PowerPoint extension.
-- **Outlook:** Morning Telos sends lead replies, customer answers and campaigns from your Outlook. MailMaestro runs as an Outlook add-in. Superhuman, Fyxer AI and Fireflies.ai connect to Outlook, and Claude runs in Outlook on paid plans. SaneBox filters Microsoft 365 and Exchange mail.
+- **Outlook:** Morning Telos sends lead replies, customer answers, and campaigns from your Outlook. MailMaestro runs as an Outlook add-in. Superhuman, Fyxer AI, and Fireflies.ai connect to Outlook, and Claude runs in Outlook on paid plans. SaneBox filters Microsoft 365 and Exchange mail.
 - **Teams:** Copilot works in Teams chats and meetings. Otter.ai and Fireflies.ai take notes on Teams calls. Fyxer AI lets you chat with it in Teams, and Power Automate works inside Teams too.
 - **OneDrive and SharePoint:** Copilot answers using your SharePoint files. Power Automate works inside OneDrive.
 - **Bookings and calendar:** Microsoft Bookings reads your Microsoft 365 calendar. Cleo in Morning Telos schedules with Google Calendar or Calendly instead, which matters if your whole office keeps its calendar in Outlook.

@@ -40,11 +40,11 @@ This comparison is for business owners and support leads who want accurate answe
 
 | | Fin | Chatbase |
 |---|---|---|
-| Best for | Support teams on Intercom, Zendesk, Salesforce, HubSpot or Freshdesk | Small teams that want to build and place their own agent |
+| Best for | Support teams on Intercom, Zendesk, Salesforce, HubSpot, or Freshdesk | Small teams that want to build and place their own agent |
 | Starting price | [$0.99 per outcome](https://fin.ai/pricing), $49/month minimum with another help desk | [$32/month billed yearly](https://www.chatbase.co/pricing) or $40/month billed monthly |
 | Free plan or trial | 14-day free trial, no card | 7-day free trial on paid plans |
 | How you pay | Per solved conversation, nothing on handoffs | Flat plan plus message credits, no seat fees from Basic up |
-| AI models | Intercom's own Apex models, built for service | Your pick from OpenAI, Anthropic, Google and others |
+| AI models | Intercom's own Apex models, built for service | Your choice of OpenAI, Anthropic, Google, and others |
 | Help desk | Works inside the help desk you already use | Built-in helpdesk inbox on Basic and up |
 | Phone | Fin Voice at $1.99 per voice outcome | Voice on Basic and up |
 | AI that does the work | Answers and takes actions on its own | Answers and takes actions on its own |

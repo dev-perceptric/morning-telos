@@ -606,7 +606,7 @@ Write the second-year price next to each tool on your shortlist, because it can 
 
 ## Conclusion
 
-Choose a WordPress CRM by the type of contacts you collect. FluentCRM and Brevo suit newsletters, FunnelKit Automations suits WooCommerce stores, and Jetpack CRM suits freelancers who send quotes and invoices. If you don't want to maintain a plugin, choose a cloud CRM such as HubSpot.
+Choose a WordPress CRM by the type of contacts you collect. FluentCRM and Brevo suit newsletters, FunnelKit Automations suits WooCommerce stores, and Jetpack CRM suits freelancers who send quotes and invoices. If you don't want to store customer records in your website's database, choose a cloud CRM such as HubSpot.
 
 A CRM records each inquiry, but someone still has to answer it quickly. If slow replies are your main problem, look for a tool that helps with the reply as well as the record.
 

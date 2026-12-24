@@ -351,7 +351,7 @@ entries:
 
       **Pros**
 
-      - Films, trims and captions on one phone
+      - Films, trims, and captions on one phone
       - Good for quick how-to tips
       - Can read your script aloud for you
       - Cleans up noise from fans and tools

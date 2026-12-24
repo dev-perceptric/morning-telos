@@ -501,7 +501,7 @@ You'll also learn how to tell whether you need to switch, how prices compare at 
 
 ## What Is a Less Annoying CRM Alternative?
 
-**A Less Annoying CRM alternative is an easy contact and follow-up tool that keeps the simplicity of Less Annoying CRM and adds something it leaves out, such as marketing, projects, job scheduling or AI that writes for you.** A CRM (customer relationship manager) is the place where you keep who your customers are, what you've said to them and what happens next.
+**A Less Annoying CRM alternative is an easy contact and follow-up tool that keeps the simplicity of Less Annoying CRM and adds something it leaves out, such as marketing, projects, job scheduling, or AI that writes for you.** A CRM (customer relationship manager) stores who your customers are, what you've said to them, and what happens next.
 
 This list leaves out large sales platforms that need a consultant to set up. Where a tool is more complex than Less Annoying CRM, the entry says so.
 
@@ -550,7 +550,7 @@ Consider switching when a new salesperson needs a pipeline board, a crew needs a
 
 Less Annoying CRM charges one flat price of $15 per user, billed month to month. The prices below are for each alternative's lowest paid plan on yearly billing, which means you'd pay upfront.
 
-For one person, OnePageCRM is $9.95, Nutshell is $13, Zoho CRM is $14 and Capsule CRM is $18. For five people, Less Annoying CRM comes to $75 a month. OnePageCRM would be about $50, Nutshell $65, Zoho CRM $70 and Capsule CRM $90.
+For one person, OnePageCRM is $9.95, Nutshell is $13, Zoho CRM is $14, and Capsule CRM is $18. For five people, Less Annoying CRM comes to $75 a month. OnePageCRM would be about $50, Nutshell $65, Zoho CRM $70, and Capsule CRM $90.
 
 The differences are small, and the cheaper tools keep some features for higher plans. Price alone is rarely a good reason to leave, so choose based on the feature you need.
 

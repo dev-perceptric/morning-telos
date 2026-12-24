@@ -548,7 +548,7 @@ You don't need all nine groups in a single week. For two or three posts a week, 
 | Template group | How often | When to use it |
 |---|---|---|
 | Introduce Yourself | Once, then every few months | New page, new role, many new connections |
-| Lessons and Stories | Once a week | After a hard week, a mistake or a client chat |
+| Lessons and Stories | Once a week | After a hard week, a mistake, or a client chat |
 | Tips and Know-How | Once a week | When a client asks a useful question |
 | Client Wins | Two or three times a month | When a project ends and the client agrees to share |
 | Company News and Events | When something happens | New service, new office, events, or year end |

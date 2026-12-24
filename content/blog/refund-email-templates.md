@@ -1,27 +1,27 @@
 ---
 title: "40+ Refund Email Templates (Copy & Paste)"
-description: "Copy-and-paste refund emails for small businesses: requests received, full and partial refunds, saying no kindly, returns, status updates and winning customers back."
+description: "Copy and paste 45 refund email templates for small businesses, covering requests, full and partial refunds, denials, returns, status updates, and follow-ups."
 category: templates
 date: 2027-04-11
 image: /img/blog/refund-email-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
-  title: "Answering refund requests one by one?"
-  text: "Each refund email means looking up the order, checking your policy and finding the right words. Your AI team can flag each request and draft the reply you choose."
+  title: "Spending too much time on refund emails?"
+  text: "Each refund email means looking up the order, checking your policy, and writing a clear reply. Your AI team can flag each request and draft the reply you choose."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Refund replies that keep the customer"
-  text: "Irene spots refund requests in your support inbox and passes each one to you. Once you decide, she drafts the reply in your voice, and it only goes out."
+  title: "Clear, consistent refund replies"
+  text: "Irene finds refund requests in your support inbox and passes each one to you. Once you decide, she drafts the reply in your voice."
   points:
     - "Every refund request flagged for you"
     - "Replies that follow your own policy"
-    - "Works in Gmail, Outlook, Zendesk or Help Scout"
+    - "Works in Gmail, Outlook, Zendesk, or Help Scout"
     - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Refunds are a decision for the owner, and the email after it still takes time. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) flags each refund request for you, then drafts the reply once you've made the call."
+promo: "Refund decisions stay with the owner, but each one still needs a written reply. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) flags each refund request for you, then drafts the reply once you've decided."
 templates:
   received:
     - title: "We got your request"
@@ -506,33 +506,33 @@ templates:
         [Business]
 faqs:
   - q: "How do you write a refund email?"
-    a: "Say whether the refund is approved, how much it is, how it will be paid and when it should arrive. Keep the tone kind, even when the answer is no, and offer one clear next step."
+    a: "Say whether the refund is approved, how much it is, how it will be paid, and when it should arrive. Put the decision in the first line or two. Keep the tone polite, even when the answer is no, and offer one clear next step."
   - q: "How long should I say a refund will take?"
-    a: "Give the timing your payment provider or bank tells you to expect, and add a date to reach out if it hasn't arrived. Customers worry less when they have a date to watch."
+    a: "Give the timing your payment provider or bank tells you to expect, and add a date to contact you if the refund hasn't arrived. A specific date reduces worry and follow-up emails."
   - q: "How do I say no to a refund politely?"
-    a: "Thank them, explain the reason in one or two plain sentences, and point to your written policy. Then offer something you can do, like a repair, a swap or a credit."
+    a: "Thank the customer, explain the reason in one or two plain sentences, and point to your written policy. Then offer something you can do, such as a repair, a swap, or a credit."
   - q: "Should I offer store credit instead of a refund?"
-    a: "You can offer it as a choice. Many customers will take a credit when it's offered kindly, but forcing it on someone who wants their money back can turn a small problem into a bad review."
+    a: "You can offer store credit as a choice. Many customers will accept a credit when it's offered politely, but forcing it on someone who wants their money back can lead to a bad review."
   - q: "Can AI handle refund emails for me?"
-    a: "AI can draft them, but you should make the refund decision. In Morning Telos, Irene passes every refund request to you, then drafts the reply you choose."
+    a: "AI can draft refund emails, but you should make the refund decision. In Morning Telos, Irene passes every refund request to you, then drafts the reply you choose."
 ---
 
-> **Short answer:** A good refund email tells the customer what's happening with their money, how much, and when to expect it. For example: "Hi [Name], we've refunded [Price] to the card you paid with. Depending on your bank, it may take [time frame] to show up. Thanks for your patience."
+> **Short answer:** A good refund email tells the customer the decision, the amount, and when to expect the money. For example: "Hi [Name], we've refunded [Price] to the card you paid with. Depending on your bank, it may take [time frame] to show up. Thanks for your patience."
 
-Refund emails are some of the hardest messages to write. The customer is already a little unhappy, and the wrong tone can turn a fair refund into a bad review. The right email can bring them back.
+Refund email templates help you answer refund requests quickly and with the right details. The customer is often already unhappy, and the wrong tone can turn a fair refund into a bad review. A clear, polite email can help you keep the customer.
 
-Use them if you run a small business or answer its support inbox and handle refunds by email. They work for shops, service businesses, studios and online stores.
+These templates are for small business owners and support staff who handle refunds by email. They work for shops, service businesses, studios, and online stores.
 
-Below are 45 refund email templates in 9 groups. The groups run from new requests and full or partial refunds through polite no's, returns and status updates, then memberships and deposits, follow-ups and trade-specific versions.
+Below are 45 refund email templates in 9 groups. They cover new requests, full and partial refunds, denials, returns, status updates, memberships and deposits, follow-ups, and versions for specific industries.
 
 ## What Makes a Good Refund Email?
 
-- **The answer first:** say yes, no or "partly" in the first line or two. Don't make people hunt for it.
+- **The answer first:** say yes, no, or "partly" in the first line or two.
 - **The amount and method:** name the amount with [Price] and where it's going, such as their card or store credit.
-- **A date to watch:** say when the refund should show up and when to write back if it doesn't.
+- **A specific date:** say when the refund should show up and when to write back if it doesn't.
 - **A reason for a no:** one or two plain sentences that point to your written policy.
-- **Something you can do:** when you can't refund, offer a repair, a swap or a credit.
-- **No blame:** even when the customer is wrong about the policy, keep the tone warm.
+- **An alternative:** when you can't refund, offer a repair, a swap, or a credit.
+- **No blame:** keep the tone polite, even when the customer is wrong about the policy.
 
 ## 45 Refund Email Templates
 
@@ -540,7 +540,7 @@ Fill in every [bracket] with your own details. [Price] is the real amount and [L
 
 ### Acknowledging a Refund Request
 
-Reply within a business day, even if you don't have the answer yet. A quick "we're on it" calms most customers down.
+Reply within a business day, even if you don't have an answer yet. A short confirmation reassures most customers.
 
 [[TPL received]]
 
@@ -550,11 +550,11 @@ Reply within a business day, even if you don't have the answer yet. A quick "we'
 
 ### Partial Refunds and Store Credit
 
-A partial refund lands better when you explain exactly what it covers.
+When you issue a partial refund, explain exactly what it covers.
 
 [[TPL partial]]
 
-### Saying No Kindly
+### Declining a Refund Politely
 
 When a request falls outside your policy, be clear and offer an alternative. If the refund request comes with an angry complaint, these [complaint response templates](/blog/complaint-response-templates/) help with the first reply.
 
@@ -572,13 +572,13 @@ When a request falls outside your policy, be clear and offer an alternative. If 
 
 [[TPL status]]
 
-### Memberships, Subscriptions and Deposits
+### Memberships, Subscriptions, and Deposits
 
 [[TPL memberships]]
 
 ### After the Refund
 
-A short follow-up can turn a refund into a second chance. Send one or two at most.
+A short follow-up after a refund can bring a customer back. Send one or two at most.
 
 [[TPL after]]
 
@@ -588,9 +588,9 @@ A short follow-up can turn a refund into a second chance. Send one or two at mos
 
 ## Which AI Employee Drafts Refund Emails
 
-[Irene](/ai-employees/ai-customer-support/) is the Morning Telos teammate who works your support inbox. She replies to customers using what she knows about your business, wherever your email lives: Gmail, Outlook, Zendesk or Help Scout. A refund request is something she never settles herself. She sends it to you, so the money decision stays with the owner.
+[Irene](/ai-employees/ai-customer-support/) is the Morning Telos AI employee for customer support. She replies to customers using what she knows about your business, in Gmail, Outlook, Zendesk, or Help Scout. She doesn't decide refund requests. She sends each one to you, so the owner makes the decision.
 
-Once you've decided, ask Irene to draft the reply. When a customer cancels before a job starts and their deposit goes back, Midas, the sales rep, can update the deal in your CRM so it doesn't sit there as an open lead.
+Once you've decided, ask Irene to draft the reply. When a customer cancels before a job starts and gets their deposit back, Midas, the sales rep, can update the deal in your CRM so it no longer shows as an open lead.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -601,25 +601,25 @@ Once you've decided, ask Irene to draft the reply. When a customer cancels befor
 | Moment | What to send | Template group |
 |---|---|---|
 | Within one business day of the request | A note that you got it and when they'll hear back | Acknowledging a Refund Request |
-| Once you've decided | Yes, partly or no, with the reason and the amount | Full Refunds, Partial Refunds, Saying No Kindly |
-| The day the money goes out | The amount, the method and how long it takes | Refund Status Updates |
+| Once you've decided | Yes, partly, or no, with the reason and the amount | Full Refunds, Partial Refunds and Store Credit, Declining a Refund Politely |
+| The day the money goes out | The amount, the method, and how long it takes | Refund Status Updates |
 | When a return arrives | A note that you have it and what happens next | Returns and Exchanges |
 | A few days after the expected date | A check that the refund arrived | After the Refund |
-| Two to four weeks later | One friendly invite back | After the Refund |
+| Two to four weeks later | One invitation to come back | After the Refund |
 
-If you answer the same refund questions every week, save your best replies as [canned responses](/blog/canned-response-templates/) so anyone on the team can send them. Common ones, such as how long a refund takes, can also go to [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=refund-email-templates), from the team behind Morning Telos. It replies on chat, email and WhatsApp from your own help content and hands harder cases to your team, so the refund decision stays with a person.
+If you answer the same refund questions every week, save your best replies as [canned responses](/blog/canned-response-templates/) so anyone on the team can send them. Common questions, such as how long a refund takes, can also go to [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=refund-email-templates), from the team behind Morning Telos. It replies on chat, email, and WhatsApp from your own help content and hands harder cases to your team, so a person still makes the refund decision.
 
-## Mistakes to Avoid
+## Refund Email Mistakes to Avoid
 
-- **Burying the answer.** Put the decision in the first lines. Long lead-ins make people nervous.
+- **Burying the answer.** Put the decision in the first lines. Long introductions make customers nervous.
 - **Vague timing.** "Soon" leads to follow-up emails. Give a range and a date.
-- **Arguing about the policy.** Point to it once, kindly. Then offer what you can do.
-- **Promising what the bank controls.** Say when you sent the money. The bank decides when it shows.
-- **Forgetting to close the loop.** A short "did it arrive?" email heads off a second complaint.
+- **Arguing about the policy.** Point to it once, politely. Then offer what you can do.
+- **Promising what the bank controls.** Say when you sent the money. The bank decides when it appears in the customer's account.
+- **Skipping the final check.** A short "did it arrive?" email can prevent a second complaint.
 - **Different answers for the same case.** Write your refund policy down and use it every time.
 
 [[OFFER]]
 
-## Handle Refunds Without the Stress
+## Answer Refund Requests Faster
 
-A refund handled well can earn back a customer's trust. Answer fast, be clear about the money and stay kind when the answer is no. If you'd like help writing those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=refund-email-templates) and let Irene draft them. For contractors and other trades, there's more on how the team works for [home services](/solutions/home-services/).
+A well-handled refund can earn back a customer's trust. Answer quickly, be clear about the money, and stay polite when the answer is no. If you'd like help writing those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=refund-email-templates) and let Irene draft them. For contractors and other trades, the [home services](/solutions/home-services/) page explains how the AI employees work together.
