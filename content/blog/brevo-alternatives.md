@@ -4,7 +4,7 @@ description: "Compare the 16 best Brevo alternatives in 2027, including Morning 
 category: alternatives
 date: 2027-04-16
 image: /img/blog/brevo-alternatives.webp
-image_alt: "Statue of Cyrus beside screenshots of Mailchimp, MailerLite and ActiveCampaign"
+image_alt: "Statue of Cyrus beside screenshots of Mailchimp, MailerLite, and ActiveCampaign"
 team: [cyrus, midas]
 list_heading: "16 Best Brevo Alternatives in 2027!"
 entry_label: "Tool"

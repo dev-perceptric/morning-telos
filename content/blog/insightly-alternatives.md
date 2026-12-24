@@ -4,7 +4,7 @@ description: "Compare the 15 best Insightly alternatives in 2027 for firms that 
 category: alternatives
 date: 2027-04-18
 image: /img/blog/insightly-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient and Zoho CRM"
+image_alt: "Statue of Midas beside screenshots of HubSpot, Omniscient, and Zoho CRM"
 team: [midas, archon]
 list_heading: "15 Best Insightly Alternatives in 2027!"
 entry_label: "Tool"

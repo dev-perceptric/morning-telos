@@ -4,7 +4,7 @@ description: "Compare the 15 best Jimdo alternatives in 2027 on price, page limi
 category: alternatives
 date: 2027-05-06
 image: /img/blog/jimdo-alternatives.webp
-image_alt: "Statue of Archon beside screenshots of Squarespace, Wix and Webnode"
+image_alt: "Statue of Archon beside screenshots of Squarespace, Wix, and Webnode"
 team: [archon, cleo, midas]
 list_heading: "15 Best Jimdo Alternatives in 2027!"
 entry_label: "Tool"

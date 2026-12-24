@@ -4,7 +4,7 @@ description: "Compare the 15 best YouCanBookMe alternatives in 2027, from Mornin
 category: alternatives
 date: 2027-05-08
 image: /img/blog/youcanbookme-alternatives.webp
-image_alt: "Statue of Cleo beside screenshots of Calendly, Acuity Scheduling and Cal.com"
+image_alt: "Statue of Cleo beside screenshots of Calendly, Acuity Scheduling, and Cal.com"
 team: [cleo, midas]
 list_heading: "15 Best YouCanBookMe Alternatives in 2027!"
 entry_label: "Tool"

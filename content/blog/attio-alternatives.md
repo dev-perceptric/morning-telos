@@ -532,7 +532,7 @@ The main cost is maintenance. Someone has to install updates, manage backups, an
 
 If you aren't sure, start with the cloud version and review how you use it after a month. If your team relies on two or three custom objects, self-hosting may be worth considering. If you haven't needed any, a simpler CRM is probably a better fit. For more tools at this stage, see the [best AI tools for startups](/blog/best-ai-tools-for-startups/).
 
-## Where Attio Shines
+## Attio's Strengths
 
 Attio is still an excellent choice for many teams. Consider staying if:
 

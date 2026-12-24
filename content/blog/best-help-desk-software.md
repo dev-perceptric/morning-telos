@@ -4,7 +4,7 @@ description: "Compare the 16 best help desk software tools in 2027, from Zendesk
 category: best-tools
 date: 2027-05-08
 image: /img/blog/best-help-desk-software.webp
-image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply and Freshdesk"
+image_alt: "Statue of Irene beside screenshots of Zendesk, MagpieReply, and Freshdesk"
 team: [irene, alexander]
 list_heading: "16 Best Help Desk Software in 2027!"
 entry_label: "Tool"

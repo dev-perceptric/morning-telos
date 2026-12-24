@@ -4,7 +4,7 @@ description: "Compare the 15 best lead capture form tools in 2027 for ads, blogs
 category: best-tools
 date: 2027-04-17
 image: /img/blog/best-lead-capture-form.webp
-image_alt: "Statue of Midas beside screenshots of Claritia, OptinMonster and HubSpot"
+image_alt: "Statue of Midas beside screenshots of Claritia, OptinMonster, and HubSpot"
 team: [midas, cleo, archon, cyrus]
 list_heading: "15 Best Lead Capture Forms Tools in 2027!"
 entry_label: "Tool"
@@ -195,6 +195,7 @@ entries:
       - Basic: $28/month billed annually or $39/month billed monthly
       - Plus: $56/month billed annually or $79/month billed monthly
       - Business: $91/month billed annually or $129/month billed monthly
+      - Growth Flow: $266/month billed annually or $379/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Coaches, studios, and agencies that want a well-designed first contact with leads."
 

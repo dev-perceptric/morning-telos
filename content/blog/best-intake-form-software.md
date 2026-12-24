@@ -4,7 +4,7 @@ description: "Compare the 14 best intake form software tools in 2027 for law fir
 category: best-tools
 date: 2027-04-18
 image: /img/blog/best-intake-form-software.webp
-image_alt: "Statue of Cleo beside screenshots of Jotform, HoneyBook and Dubsado"
+image_alt: "Statue of Cleo beside screenshots of Jotform, HoneyBook, and Dubsado"
 team: [cleo, alexander, archon, midas]
 list_heading: "14 Best Intake Form Software in 2027!"
 entry_label: "Tool"

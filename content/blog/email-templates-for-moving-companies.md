@@ -595,7 +595,7 @@ You'll also find a table of the federal rules that apply to some emails for inte
 
 ## 41 Email Templates for Moving Companies
 
-Replace the brackets with your details. Where a template mentions coverage, deposits or refunds, make sure it matches your own contract and your state's rules for local moves.
+Replace the brackets with your details. Where a template mentions coverage, deposits, or refunds, make sure it matches your own contract and your state's rules for local moves.
 
 ### Quote Requests and Estimates
 

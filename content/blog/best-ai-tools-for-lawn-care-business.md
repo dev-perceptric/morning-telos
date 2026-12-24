@@ -4,7 +4,7 @@ description: "Compare the 16 best AI tools for lawn care businesses in 2027, inc
 category: best-tools
 date: 2027-05-08
 image: /img/blog/best-ai-tools-for-lawn-care-business.webp
-image_alt: "Statue of Leo beside screenshots of Claritia, Jobber and RealGreen"
+image_alt: "Statue of Leo beside screenshots of Claritia, Jobber, and RealGreen"
 team: [leo, cyrus]
 list_heading: "16 Best AI Tools for Lawn Care Businesses in 2027!"
 entry_label: "Tool"

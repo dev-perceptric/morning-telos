@@ -143,7 +143,7 @@ If neither trial leads to an improvement, you may not have enough time to act on
 - Advanced: $495/month, 350 prompts and 5 projects
 - Enterprise: Custom pricing, billed yearly
 
-![Peec AI pricing for Starter, Pro, Advanced and Enterprise](/img/blog/shots/peec-ai-pricing-2027.webp)
+![Peec AI pricing for Starter, Pro, Advanced, and Enterprise](/img/blog/shots/peec-ai-pricing-2027.webp)
 
 **Otterly.AI** ([see its plans](https://otterly.ai/pricing)), with unlimited brands and users:
 

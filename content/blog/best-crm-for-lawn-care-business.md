@@ -4,7 +4,7 @@ description: "Find the best CRM for your lawn care business in 2027. We compare 
 category: best-tools
 date: 2027-05-09
 image: /img/blog/best-crm-for-lawn-care-business.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, Service Autopilot and GorillaDesk"
+image_alt: "Statue of Midas beside screenshots of Jobber, Service Autopilot, and GorillaDesk"
 team: [midas, cleo]
 list_heading: "15 Best CRMs for Lawn Care Businesses in 2027!"
 entry_label: "Tool"

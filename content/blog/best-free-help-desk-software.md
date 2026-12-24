@@ -4,7 +4,7 @@ description: "Compare the 15 best free help desk software tools in 2027, from Zo
 category: best-tools
 date: 2027-05-09
 image: /img/blog/best-free-help-desk-software.webp
-image_alt: "Statue of Irene beside screenshots of HubSpot, Zoho Desk and Help Scout"
+image_alt: "Statue of Irene beside screenshots of HubSpot, Zoho Desk, and Help Scout"
 team: [irene, archon]
 list_heading: "15 Best Free Help Desk Software in 2027!"
 entry_label: "Tool"
@@ -156,7 +156,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.tawk.to/add-ons/) for chat, tickets, CRM and help center
+      - Free: [$0](https://www.tawk.to/add-ons/) for chat, tickets, CRM, and help center
       - AI Assist: free level, then from $29/month
       - Whitelabel: $29/month
       - Voice: from $29/month

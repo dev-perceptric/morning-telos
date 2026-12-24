@@ -4,7 +4,7 @@ description: "Compare the 16 best review management tools for realtors in 2027, 
 category: best-tools
 date: 2027-05-07
 image: /img/blog/best-review-management-for-realtors.webp
-image_alt: "Statue of Cyrus beside screenshots of RealSatisfied, Testimonial Tree and RateMyAgent"
+image_alt: "Statue of Cyrus beside screenshots of RealSatisfied, Testimonial Tree, and RateMyAgent"
 team: [cyrus, leo, midas]
 list_heading: "16 Best Review Tools for Realtors in 2027!"
 entry_label: "Tool"
@@ -246,7 +246,7 @@ entries:
 
       **Pricing**
 
-      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
+      - Jay (reviews, listings, and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
       - Myna (front desk): Custom pricing per location
       - Robin (customer feedback): Custom pricing per location
     best_for: "Brokerages with a marketing manager and several storefront offices."

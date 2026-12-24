@@ -4,7 +4,7 @@ description: "Compare the 15 best AI form builders in 2027 by what the AI drafts
 category: best-tools
 date: 2027-04-15
 image: /img/blog/best-ai-form-builder.webp
-image_alt: "Statue of Archon beside screenshots of Claritia, Typeform and Jotform"
+image_alt: "Statue of Archon beside screenshots of Claritia, Typeform, and Jotform"
 team: [archon, cleo, midas, irene]
 list_heading: "15 Best AI Form Builders in 2027!"
 entry_label: "Tool"
@@ -100,6 +100,7 @@ entries:
       - Free: [$0](https://www.typeform.com/pricing), 10 responses a month
       - Basic: $28/month billed annually or $39/month billed monthly
       - Plus: $56/month billed annually or $79/month billed monthly
+      - Business: $91/month billed annually or $129/month billed monthly
       - Growth Flow: $266/month billed annually or $379/month billed monthly
       - Enterprise: Custom pricing, contact sales
     best_for: "Marketing teams that want polished surveys and more detailed answers."

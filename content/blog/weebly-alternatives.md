@@ -559,7 +559,7 @@ The list starts with Morning Telos for the work around the site, then covers the
 
 [[TABLE]]
 
-👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=weebly-alternatives)**, an AI team that gets through the office work before it eats your evening.
+👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=weebly-alternatives)**, an AI team that handles leads, email, scheduling, and social posts for small businesses.
 
 ## Is Weebly Shutting Down?
 

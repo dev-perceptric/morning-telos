@@ -4,7 +4,7 @@ description: "Compare the 14 best help desk software tools for small business in
 category: best-tools
 date: 2027-05-09
 image: /img/blog/best-help-desk-software-for-small-business.webp
-image_alt: "Statue of Irene beside screenshots of MagpieReply, Help Scout and Freshdesk"
+image_alt: "Statue of Irene beside screenshots of MagpieReply, Help Scout, and Freshdesk"
 team: [irene, cleo]
 list_heading: "14 Best Help Desk Software for Small Business in 2027!"
 entry_label: "Tool"
@@ -96,7 +96,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://www.helpscout.com/pricing/), 5 users, 1 inbox and 25 contacts a month
+      - Free: [$0](https://www.helpscout.com/pricing/), 5 users, 1 inbox, and 25 contacts a month
       - Standard: $25/user/month billed annually or $30/user/month billed monthly
       - Plus: $45/user/month billed annually or $54/user/month billed monthly
       - Envoy AI answers: $0.75 per resolution

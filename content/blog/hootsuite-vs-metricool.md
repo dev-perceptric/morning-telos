@@ -102,7 +102,7 @@ Choose based on where you advertise. A plumber who spends on Google Ads can see 
 
 ## Hootsuite vs Metricool Pricing and Add-Ons
 
-![Metricool plans page with Free, Starter, Advanced and Custom](/img/blog/shots/metricool-pricing.webp)
+![Metricool plans page with Free, Starter, Advanced, and Custom](/img/blog/shots/metricool-pricing.webp)
 
 **Metricool:**
 

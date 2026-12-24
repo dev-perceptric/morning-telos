@@ -4,7 +4,7 @@ description: "Compare the 11 best Housecall Pro alternatives in 2027, including 
 category: alternatives
 date: 2027-04-15
 image: /img/blog/housecall-pro-alternatives.webp
-image_alt: "Statue of Midas beside screenshots of Jobber, ServiceTitan and FieldEdge"
+image_alt: "Statue of Midas beside screenshots of Jobber, ServiceTitan, and FieldEdge"
 team: [midas, cleo]
 list_heading: "11 Best Housecall Pro Alternatives in 2027!"
 entry_label: "Tool"
@@ -159,7 +159,7 @@ entries:
       **Pricing**
 
       - Starter: [Custom pricing, contact sales](https://www.servicefusion.com/pricing)
-      - Plus: Custom pricing, adds agreements, inventory and job photos
+      - Plus: Custom pricing, adds agreements, inventory, and job photos
       - Pro: Custom pricing, adds a customer portal and eSign
       - Annual plans: 15% off the month-to-month price
     best_for: "Growing contractors who don't want to pay more for each new user."

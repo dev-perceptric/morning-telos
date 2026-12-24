@@ -4,7 +4,7 @@ description: "Compare the 14 best review management tools for plastic surgeons i
 category: best-tools
 date: 2027-04-18
 image: /img/blog/best-review-management-for-plastic-surgeons.webp
-image_alt: "Statue of Alexander beside screenshots of PatientNow, Nextech and Swell"
+image_alt: "Statue of Alexander beside screenshots of PatientNow, Nextech, and Swell"
 team: [alexander, leo, theseus]
 list_heading: "14 Best Review Tools for Plastic Surgeons in 2027!"
 entry_label: "Tool"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Standard, Amplify and Catalyst: [Custom quote](https://www.patientnow.com/pricing)
+      - Standard, Amplify, and Catalyst: [Custom quote](https://www.patientnow.com/pricing)
     best_for: "Practices that offer surgery and injectables and want one system for both."
 
   - name: "Nextech"
@@ -297,7 +297,7 @@ entries:
 
       **Pricing**
 
-      - Jay (reviews, listings and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
+      - Jay (reviews, listings, and marketing): [Custom pricing](https://birdeye.com/pricing/) per location
       - Myna (front desk): Custom pricing per location
       - Robin (customer feedback): Custom pricing per location
     best_for: "Practices with several locations or brands."

@@ -4,7 +4,7 @@ description: "Compare the 14 best scheduling software tools for a lawn care busi
 category: best-tools
 date: 2027-05-09
 image: /img/blog/best-scheduling-software-for-lawn-care-business.webp
-image_alt: "Statue of Cleo beside screenshots of Service Autopilot, RiseLocale and Jobber"
+image_alt: "Statue of Cleo beside screenshots of Service Autopilot, RiseLocale, and Jobber"
 team: [cleo, midas]
 list_heading: "14 Best Scheduling Software for Lawn Care Businesses in 2027!"
 entry_label: "Tool"

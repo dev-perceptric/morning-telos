@@ -4,7 +4,7 @@ description: "Compare the 12 best reputation management software tools in 2027, 
 category: best-tools
 date: 2027-05-07
 image: /img/blog/best-reputation-management-software.webp
-image_alt: "Statue of Theseus beside screenshots of Birdeye, Arrowsterr and Reputation"
+image_alt: "Statue of Theseus beside screenshots of Birdeye, Arrowsterr, and Reputation"
 team: [theseus, irene, cyrus]
 list_heading: "12 Best Reputation Management Software in 2027!"
 entry_label: "Tool"
@@ -371,7 +371,7 @@ entries:
       **Pricing**
 
       - Alerts: [Free](https://www.google.com/alerts)
-      - Number of emails: You choose daily, weekly or as it happens
+      - Number of emails: You choose daily, weekly, or as it happens
       - Paid plans: None
     best_for: "Anyone who wants basic, free brand monitoring today."
 faqs:

@@ -4,7 +4,7 @@ description: "Compare the 12 best AI chatbots for law firms in 2027, including M
 category: best-tools
 date: 2027-05-10
 image: /img/blog/best-ai-chatbot-for-law-firms.webp
-image_alt: "Statue of Cleo beside screenshots of RiseLocale, MagpieReply and Intaker"
+image_alt: "Statue of Cleo beside screenshots of RiseLocale, MagpieReply, and Intaker"
 team: [cleo, midas]
 list_heading: "12 Best AI Chatbots for Law Firms in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-meetings.webp
-    shot_alt: "Meetings in Morning Telos with booking links, upcoming visits and briefs that are ready to read (example data)"
+    shot_alt: "Meetings in Morning Telos with booking links, upcoming visits, and briefs that are ready to read (example data)"
     known_for: "Email intake replies and consult booking"
     best_for_short: "Email inquiries and consultations"
     price_short: "From $49/month"
@@ -475,6 +475,6 @@ Our [law firms page](/solutions/law-firms/) explains how an AI team handles thes
 
 Morning Telos is our top AI chatbot choice for small firms that get inquiries by email. Intaker is a better fit for website chat from paid ads, and Answering Legal suits firms that want a free chatbot.
 
-Before you set up any tool, write your notice and your five intake questions, and have a partner review them.
+Before you set up any tool, write your notice and your intake questions, and have a partner review them.
 
 [Morning Telos](/) drafts the first reply, books the consult, and follows up, and a lawyer can approve each message. You can test it with your own inquiries during the 14-day free trial, with no card.

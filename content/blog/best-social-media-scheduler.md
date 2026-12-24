@@ -4,7 +4,7 @@ description: "Compare the 14 best social media schedulers in 2027, including Mor
 category: best-tools
 date: 2027-04-16
 image: /img/blog/best-social-media-scheduler.webp
-image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite and Later"
+image_alt: "Statue of Leo beside screenshots of Buffer, Hootsuite, and Later"
 team: [leo, theseus]
 list_heading: "14 Best Social Media Schedulers in 2027!"
 entry_label: "Tool"

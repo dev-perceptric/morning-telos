@@ -4,7 +4,7 @@ description: "Compare the 15 best scheduling software for landscapers in 2027, i
 category: best-tools
 date: 2027-04-17
 image: /img/blog/best-scheduling-software-for-landscapers.webp
-image_alt: "Statue of Cleo beside screenshots of Jobber, Housecall Pro and Workiz"
+image_alt: "Statue of Cleo beside screenshots of Jobber, Housecall Pro, and Workiz"
 team: [cleo, midas]
 list_heading: "15 Best Scheduling Software for Landscapers in 2027!"
 entry_label: "Tool"

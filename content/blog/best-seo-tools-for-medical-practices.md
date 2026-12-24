@@ -4,7 +4,7 @@ description: "Compare the 14 best SEO tools for medical practices in 2027, inclu
 category: best-tools
 date: 2027-04-17
 image: /img/blog/best-seo-tools-for-medical-practices.webp
-image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr and Google Business Profile"
+image_alt: "Statue of Theseus beside screenshots of Semrush, Arrowsterr, and Google Business Profile"
 team: [theseus, irene]
 list_heading: "14 Best SEO Tools for Medical Practices in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "Morning Telos Approvals screen with a content plan, social posts and a newsletter waiting for a person to check them (example data)"
+    shot_alt: "Morning Telos Approvals screen with a content plan, social posts, and a newsletter waiting for a person to check them (example data)"
     known_for: "AI team for SEO planning and public posts"
     best_for_short: "Independent practices without marketing staff"
     price_short: "From $49/month"

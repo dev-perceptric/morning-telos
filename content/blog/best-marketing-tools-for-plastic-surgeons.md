@@ -4,7 +4,7 @@ description: "The 12 best marketing tools for plastic surgeons in 2027, includin
 category: best-tools
 date: 2027-04-16
 image: /img/blog/best-marketing-tools-for-plastic-surgeons.webp
-image_alt: "Statue of Leo beside screenshots of PatientNow, Capybaroar and Nextech"
+image_alt: "Statue of Leo beside screenshots of PatientNow, Capybaroar, and Nextech"
 team: [leo, theseus]
 list_heading: "12 Best Marketing Tools for Plastic Surgeons in 2027!"
 entry_label: "Tool"
@@ -12,7 +12,7 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-approvals.webp
-    shot_alt: "Morning Telos Approvals page, where drafts wait for the owner to approve, edit or skip them (example data)"
+    shot_alt: "Morning Telos Approvals page, where drafts wait for the owner to approve, edit, or skip them (example data)"
     known_for: "AI team for educational posts and SEO topics"
     best_for_short: "Surgeons who review every post"
     price_short: "From $49/month"
@@ -66,7 +66,7 @@ entries:
 
       **Pricing**
 
-      - Standard, Amplify and Catalyst: [custom quote](https://www.patientnow.com/pricing)
+      - Standard, Amplify, and Catalyst: [custom quote](https://www.patientnow.com/pricing)
     best_for: "Aesthetic practices that get plenty of inquiries and want to turn more of them into consultations."
 
   - name: "Capybaroar"
