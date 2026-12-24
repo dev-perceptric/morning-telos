@@ -48,7 +48,7 @@ entries:
     best_for_short: "Solo lawn care operators"
     price_short: "$5/channel/month"
     body: |
-      [Buffer](https://buffer.com/) is one of the most widely used social media schedulers, and it's easy for beginners. You can add a photo to the queue from your phone, and it posts later at the time you choose. The free plan holds ten scheduled posts per channel, which covers more than a month at two posts a week. Paid plans charge five or six dollars per channel on the Essentials plan, so costs stay low for a small company.
+      [Buffer](https://buffer.com/) is one of the most widely used social media schedulers, and it's easy for beginners. You can add a photo to the queue from your phone, and it posts later at the time you choose. The free plan holds ten scheduled posts per channel, which covers more than a month at two posts a week. The Essentials plan costs five or six dollars a month per channel, so it stays affordable for a small company.
 
       **Pros**
 
@@ -297,7 +297,7 @@ entries:
       **Pros**
 
       - Mowing height charts and watering guides
-      - Gate and pet reminder templates you can customize
+      - Works for gate and pet reminders
       - The same design works as a door flyer
       - Thousands of layouts to start from
       - Free plan for a single user

@@ -377,7 +377,7 @@ entries:
     best_for_short: "Firms that rely on local searches"
     price_short: "From $31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) is a local SEO tool that maps how high your firm ranks on Google in each neighborhood of your city. Your position can vary a lot between the area near your office and other parts of town. It also checks that your firm's name and phone number match across directories, which matters if you've changed partners or moved. The Grow plan adds review requests and replies. A monthly check is enough for most firms.
+      [BrightLocal](https://www.brightlocal.com/) is a local SEO tool that maps how high your firm ranks on Google in each neighborhood of your city. Your position can vary a lot between the area near your office and other parts of town. It also checks that your firm's name and phone number match across directories, which matters if you've changed partners or moved. The Grow plan adds review requests and replies. Check the reports once a month and choose one thing to fix.
 
       **Pros**
 
@@ -531,7 +531,7 @@ Marketing content shouldn't reveal client information. These four habits reduce 
 
 ## How to Build Referrals in Three Months
 
-Referral relationships are still one of the most effective kinds of legal marketing. This 12-week plan spreads the work out.
+Referrals are one of the oldest kinds of legal marketing, and they still work. This 12-week plan spreads the effort over three months.
 
 - **Weeks 1 and 2:** List 20 people who meet your future clients before you do. A family lawyer might choose therapists, school counselors, accountants, and real estate agents.
 - **Weeks 3 to 6:** Meet one or two of them a week. Ask what kinds of clients they find hard to refer, and take notes.

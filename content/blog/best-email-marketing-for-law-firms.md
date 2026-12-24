@@ -501,7 +501,7 @@ Most tools include:
 
 ## Why Do You Need Email Marketing for Your Law Firm?
 
-Email marketing helps a law firm get repeat clients and referrals, which both depend on people remembering the firm. It also costs far less than search ads, which are expensive for legal work.
+Email marketing helps a law firm get repeat clients and referrals, which both depend on people remembering the firm. It also gives you a way to reach people without relying only on search ads, which can be very expensive for legal work.
 
 - **Repeat clients:** A person who used you for a home closing may need a will. They might not know you do both until you tell them.
 - **Attorney referrals:** A short update to attorneys in different fields reminds them where to send the cases they don't take.
