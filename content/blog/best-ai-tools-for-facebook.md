@@ -235,7 +235,7 @@ entries:
 
       **Pros**
 
-      - Posts to Facebook Pages, groups and locations
+      - Posts to Facebook Pages, groups, and locations
       - AI Assist for posts, images, and replies
       - Change each post per network
       - Calendar with drag and drop

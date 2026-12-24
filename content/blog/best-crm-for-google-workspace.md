@@ -1,6 +1,6 @@
 ---
 title: "16 Best CRMs for Google Workspace Users (2027)"
-description: "Find the best CRM for Google Workspace in 2027. Compare 16 tools, from Morning Telos to Copper, by how they work with Calendar, Drive, Meet and Sheets."
+description: "Compare the 16 best CRMs for Google Workspace in 2027, including Morning Telos and Copper, by how they work with Gmail, Calendar, Drive, Meet, and Sheets."
 category: best-tools
 date: 2027-02-27
 image: /img/blog/best-crm-for-google-workspace.webp
@@ -13,25 +13,25 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-contacts.webp
     shot_alt: "Morning Telos Contacts page showing one customer's emails, calendar visit and quote in order (example data)"
-    known_for: "Midas, an AI sales rep on your leads"
-    best_for_short: "Small teams that run on Google"
+    known_for: "AI lead replies through Gmail"
+    best_for_short: "Small teams that use Gmail and Calendar"
     price_short: "From $49/month"
     body: |
-      Plenty of CRMs give you a better place to do the work. Morning Telos gives Google Workspace users a team to do it with. Connect Gmail and Google Calendar, and each customer gets a page where emails and visits line up in order. Midas drafts the reply or quote reminder and Cleo offers a time that's free on your calendar. It's a good fit for owners who'd like less copying between apps and more done by lunch.
+      Morning Telos is an AI team for Google Workspace users who want help with customer follow-up. You connect Gmail and Google Calendar, and each customer gets a page that lists emails and visits in order. Midas drafts replies and quote reminders, and Cleo offers times that are free on your calendar. It has fewer sales forecasting and custom record features than a traditional CRM.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-google-workspace)**
 
       **Pros**
 
-      - [Midas](/ai-employees/ai-sales-rep/) answers leads and chases quotes through Gmail
-      - [Cleo](/ai-employees/ai-scheduling-assistant/) books straight into Google Calendar
-      - Keeps going in the weeks you're fully booked
+      - [Midas](/ai-employees/ai-sales-rep/) answers leads and follows up on quotes through Gmail
+      - [Cleo](/ai-employees/ai-scheduling-assistant/) books directly into Google Calendar
+      - Keeps working in weeks you're fully booked
       - [Archon](/ai-employees/ai-automation-builder/) links Google Sheets and other apps
       - One price for the whole workspace
 
       **Cons**
 
-      - Light on sales forecasts and custom record types
+      - Limited sales forecasts and custom record types
       - No phone answering or texting
 
       **Pricing**
@@ -39,21 +39,21 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-google-workspace), with 2,400 AI credits a month
       - Pro: $149/month, with 10,000 AI credits a month
-    best_for: "Small companies whose whole day happens in Gmail and Google Calendar, and who want the follow-up written for them."
+    best_for: "Small companies that work mainly in Gmail and Google Calendar and want follow-up messages written for them."
 
   - name: "Copper"
     url: "https://www.copper.com/"
     shot: /img/blog/shots/copper.webp
-    known_for: "Built around six Google apps"
+    known_for: "Links to six Google apps"
     best_for_short: "Client service firms on Google"
     price_short: "$23/seat/month"
     body: |
-      [Copper](https://www.copper.com/google-workspace-crm) is one of the most widely used CRMs for companies that chose Google for everything. It carries Google's "Recommended for Google Workspace" badge, and you can see why once it's connected. Customer history opens beside an event in Calendar, a proposal written in Docs gets saved to the right contact, and reports can go to Sheets. Gemini can record a meeting, and the transcript lands in Copper with one click. Consultants and agencies who sell a project and then deliver it will feel at home.
+      [Copper](https://www.copper.com/google-workspace-crm) is a CRM built for companies that use Google Workspace, and it carries Google's "Recommended for Google Workspace" badge. Customer history opens beside an event in Calendar, proposals written in Docs save to the right contact, and reports can go to Sheets. Gemini can record a meeting, and you can add the transcript to Copper with one click. It suits consultants and agencies that sell and then deliver projects.
 
       **Pros**
 
-      - Works in Gmail, Calendar, Drive, Sheets and Contacts
-      - Files from Docs land on the customer record
+      - Works in Gmail, Calendar, Drive, Sheets, and Contacts
+      - Files from Docs saved to the customer record
       - Gemini meeting transcripts saved in a click
       - Project boards for work after the sale
       - 14-day free trial, no card
@@ -61,15 +61,15 @@ entries:
       **Cons**
 
       - Reports and bulk email can need a pricier plan
-      - AI suggests follow-ups, and sending stays with you
-      - Colleagues on Microsoft may feel left out
+      - AI suggests follow-ups, but you send them
+      - Less suitable for teams that also use Microsoft
 
       **Pricing**
 
       - Basic: [$23/month per seat billed annually](https://www.copper.com/pricing) or $29/month billed monthly, 2,500 contacts
       - Professional: $59/month per seat billed annually or $69/month billed monthly, 15,000 contacts
       - Business: $99/month per seat billed annually or $134/month billed monthly, unlimited contacts
-    best_for: "Client service firms that write in Docs, meet on Google Calendar and want the CRM to keep up with both."
+    best_for: "Client service firms that write in Docs, schedule in Google Calendar, and want a CRM connected to both."
 
   - name: "Omniscient"
     url: "https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-google-workspace"
@@ -78,7 +78,7 @@ entries:
     best_for_short: "B2B sales teams on Meet"
     price_short: "$39/seat/month"
     body: |
-      [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-google-workspace), from the team behind Morning Telos, is an agentic CRM for teams that sell to other companies and hold most calls on Google Meet. After a call, it reads the transcript and suggests what changed, such as the deal amount or the next step, and a rep says yes or no. Google Calendar meetings show up on the right account. It also finds new buyers, and you can email them from your own Gmail address. If you sell to homeowners or shoppers, a simpler tool will suit you better.
+      [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-google-workspace), from the team behind Morning Telos, is an agentic CRM for teams that sell to other companies and hold most calls on Google Meet. After a call, it reads the transcript and suggests updates, such as the deal amount or the next step, for a rep to accept or reject. Google Calendar meetings appear on the right account. It also finds new buyers, and you can email them from your own Gmail address.
 
       **Pros**
 
@@ -91,8 +91,8 @@ entries:
       **Cons**
 
       - Sending a bot to record calls is a paid extra
-      - Focused on B2B selling, so support and social sit elsewhere
-      - The lowest plan may feel bare without a pipeline board
+      - Focused on B2B selling, with no support or social tools
+      - The lowest plan doesn't include a pipeline board
 
       **Pricing**
 
@@ -100,37 +100,37 @@ entries:
       - Growth: [$39/month per seat billed annually](https://tryomniscient.com/pricing) or $47/month billed monthly
       - Pro: $59/month per seat billed annually or $71/month billed monthly
       - Enterprise: $129/month per seat billed annually or $155/month billed monthly
-    best_for: "B2B teams that sell over Google Meet and never want to type up a call again."
+    best_for: "B2B teams that sell over Google Meet and don't want to update call records by hand."
 
   - name: "HubSpot"
     url: "https://www.hubspot.com/"
     shot: /img/blog/shots/hubspot.webp
     known_for: "Free CRM with two-way Google Calendar"
-    best_for_short: "Teams that want room to grow"
+    best_for_short: "Teams that plan to grow"
     price_short: "$20/seat/month"
     body: |
-      [HubSpot](https://www.hubspot.com/) is one of the most popular CRMs of any kind, and its Google Calendar link is especially handy. Book a visit on a customer's record and it creates the event in Google Calendar and invites the guests in the same step. Go the other way, starting in Calendar, and the event still shows up on the contact's timeline. You can also share a booking page that reads your real availability. Marketing and support tools live here too, so the CRM can grow with you, and so can the bill.
+      [HubSpot](https://www.hubspot.com/) is a CRM with a two-way Google Calendar connection. When you book a visit on a customer's record, it creates the event in Google Calendar and invites the guests. Events you create in Calendar also appear on the contact's timeline. You can share a booking page that reads your real availability. It includes marketing and support tools too, but costs can rise once you need a Professional plan.
 
       **Pros**
 
       - Calendar events sync in both directions
       - Booking pages based on your Google Calendar
       - Gmail extension with contact details
-      - Sales, marketing and support records together
+      - Sales, marketing, and support records together
       - Free tools for two users
 
       **Cons**
 
       - Costs can climb once you need a Professional plan
-      - Its AI agent answers chats, while quotes wait for you
-      - New users may need a week to find their way
+      - Its AI agent answers chats but doesn't follow up on quotes
+      - New users may need a week to learn it
 
       **Pricing**
 
       - Free: [$0](https://www.hubspot.com/pricing/crm), up to 2 users
       - Starter: $20/month per seat
       - Professional and Enterprise: Priced by hub, with one-time onboarding fees
-    best_for: "Growing teams that want a free start and expect to add marketing or support tools later."
+    best_for: "Growing teams that want to start free and expect to add marketing or support tools later."
 
   - name: "Streak"
     url: "https://www.streak.com/"
@@ -139,20 +139,20 @@ entries:
     best_for_short: "Teams that report in Sheets"
     price_short: "$49/user/month"
     body: |
-      [Streak](https://www.streak.com/google-workspace-crm) is a CRM built for people who want every tool to stay inside Google. You may know it for pipelines in Gmail, and the links to the other apps are just as thoughtful. Data goes to Google Sheets on a schedule, so Monday's report can build itself. Its bot posts deal news in Google Chat, where your team already talks. Quotes and contracts are pulled from email attachments onto the deal, and Gemini notes from a meeting join them. There's no separate app to open at all.
+      [Streak](https://www.streak.com/google-workspace-crm) is a CRM that works inside Google apps, with sales pipelines in Gmail. It exports data to Google Sheets on a schedule, so regular reports can update automatically. Its bot posts deal updates in Google Chat. It pulls quotes and contracts from email attachments onto the deal, along with Gemini notes from meetings. You don't need to open a separate app, but the paid CRM costs much more than the free email tools.
 
       **Pros**
 
       - Scheduled exports to Google Sheets
       - Deal alerts in Google Chat rooms
-      - Email attachments filed on the right deal
+      - Email attachments saved to the right deal
       - Gemini meeting notes logged for you
       - Free email tracking and mail merge
 
       **Cons**
 
-      - The paid CRM can be a big step from the free tools
-      - New leads may sit until someone writes back
+      - Large price increase from the free tools to the paid CRM
+      - New leads wait until someone on your team replies
       - Automations and reports need a higher plan
 
       **Pricing**
@@ -161,16 +161,16 @@ entries:
       - Pro: $49/month per user billed yearly or $59/month billed monthly
       - Pro+: $69/month per user billed yearly or $89/month billed monthly
       - Enterprise: $129/month per user billed yearly or $159/month billed monthly
-    best_for: "Teams that love a good spreadsheet and want their CRM to feed it on a schedule."
+    best_for: "Teams that report in Google Sheets and want their CRM to update it on a schedule."
 
   - name: "NetHunt CRM"
     url: "https://nethunt.com/"
     shot: /img/blog/shots/nethunt.webp
-    known_for: "Docs, Sheets and Slides on each deal"
-    best_for_short: "Sales teams with lots of documents"
+    known_for: "Docs, Sheets, and Slides on each deal"
+    best_for_short: "Sales teams that share many documents"
     price_short: "$24/user/month"
     body: |
-      [NetHunt CRM](https://nethunt.com/integrations/google-workspace) is a strong Google Workspace CRM for teams that pass a lot of documents around. You can attach a live Doc, Sheet or Slides deck to a client, so nobody opens last month's version by mistake. Google Contacts and Calendar sync too, and details from Google Meet calls can be kept with the customer. On the plans with automation, a new deal can post a message in a Google Chat space. It covers a lot of ground without asking you to leave your inbox.
+      [NetHunt CRM](https://nethunt.com/integrations/google-workspace) is a Google Workspace CRM for teams that share a lot of documents. You can attach a live Doc, Sheet, or Slides deck to a client record, so everyone opens the current version. Google Contacts and Calendar sync too, and you can keep details from Google Meet calls with the customer. On plans with automation, a new deal can post a message in a Google Chat space. It also works from your inbox.
 
       **Pros**
 
@@ -183,7 +183,7 @@ entries:
       **Cons**
 
       - Automation can mean paying for the Business plan
-      - It tells you a lead arrived, and you take it from there
+      - It alerts you to new leads, but you reply yourself
       - Setting up folders and views takes some thought
 
       **Pricing**
@@ -198,11 +198,11 @@ entries:
   - name: "Salesflare"
     url: "https://salesflare.com/"
     shot: /img/blog/shots/salesflare.webp
-    known_for: "Contacts that fill themselves in"
+    known_for: "Automatic contact records"
     best_for_short: "Small B2B teams short on time"
     price_short: "$29/user/month"
     body: |
-      [Salesflare](https://salesflare.com/) is a CRM designed to need as little typing as possible. Connect your Google account and it creates a contact for the people you email or meet, then reads their email signature for the phone number and job title. Meetings from Google Calendar land on the timeline by themselves. It also shows who on your team knows a client best, which is lovely when you need a warm introduction. There's free onboarding too, which takes some of the worry out of the first week.
+      [Salesflare](https://salesflare.com/) is a CRM that reduces manual data entry for small B2B teams. When you connect your Google account, it creates contacts for the people you email or meet, then reads their email signatures for phone numbers and job titles. Meetings from Google Calendar appear on the timeline automatically. It also shows who on your team knows a client best. It has no free plan, but onboarding is free.
 
       **Pros**
 
@@ -214,8 +214,8 @@ entries:
 
       **Cons**
 
-      - There's no free plan to stay on
-      - It reminds you to follow up, and the writing is yours
+      - No permanent free plan
+      - It reminds you to follow up, but you write the message
       - Shops and local trades may find it too sales-focused
 
       **Pricing**
@@ -223,16 +223,16 @@ entries:
       - Growth: [$29/month per user billed annually](https://salesflare.com/pricing) or $39/month billed monthly
       - Pro: $49/month per user billed annually or $64/month billed monthly
       - Enterprise: $99/month per user billed annually or $124/month billed monthly, 5 users minimum
-    best_for: "Consultancies and small B2B teams that gave up on a CRM before because nobody kept it updated."
+    best_for: "Consultancies and small B2B teams that struggle to keep a CRM up to date."
 
   - name: "Attio"
     url: "https://attio.com/"
     shot: /img/blog/shots/attio.webp
-    known_for: "Workflows that write to Google Sheets"
+    known_for: "Workflows that update Google Sheets"
     best_for_short: "Startups with their own process"
     price_short: "$40/month"
     body: |
-      [Attio](https://attio.com/) is a CRM for startups that like to shape a tool around their own process. Records build up from your Google email and calendar, so there's something to look at on the first day. Its workflows can also add a row to a Google Sheet, or find one and update it, whenever a record changes. That's handy when your accountant lives in a spreadsheet and will never open your CRM. It takes some planning, and the free plan gives three people plenty of time for that.
+      [Attio](https://attio.com/) is a flexible CRM for startups that want to design their own process. It builds records from your Google email and calendar, so you have data from the first day. Its workflows can also add or update a row in a Google Sheet when a record changes, which helps when someone such as your accountant doesn't use the CRM. Setup takes planning, and the free plan covers three people.
 
       **Pros**
 
@@ -245,8 +245,8 @@ entries:
       **Cons**
 
       - Extra seats and AI credits can add up
-      - Its agents sort leads, and customers still wait for your reply
-      - You may spend a while deciding how to lay it out
+      - Its agents sort leads but don't reply to customers
+      - Deciding on a structure can take time
 
       **Pricing**
 
@@ -254,16 +254,16 @@ entries:
       - Plus: $40/month billed annually or $50/month billed monthly, 1 user included
       - Pro: $100/month billed annually or $125/month billed monthly, 1 user included
       - Ultra: $1,000/month billed annually, 5 users included
-    best_for: "Startups that track something unusual and want it to flow into a shared Google Sheet."
+    best_for: "Startups that track unusual data and want it in a shared Google Sheet."
 
   - name: "folk"
     url: "https://www.folk.app/"
     shot: /img/blog/shots/folk.webp
-    known_for: "A shared address book for the team"
+    known_for: "Shared contact list for teams"
     best_for_short: "Partnership and agency teams"
     price_short: "$24/user/month"
     body: |
-      [folk](https://www.folk.app/) works well when the real trouble is that everyone's Google Contacts are different. It pulls people and past messages from your team's Google accounts into one shared list, then writes a short summary of where each relationship stands. The browser extension lets you save someone from your inbox or from LinkedIn. You can group people however you like, such as partners, press or past clients, and email a group from there. It's friendly, quick and a little lighter than a classic sales CRM.
+      [folk](https://www.folk.app/) is a contact-focused CRM for teams whose Google Contacts are spread across several accounts. It combines people and past messages from your team's Google accounts into one shared list, then writes a short summary of each relationship. The browser extension saves people from your inbox or LinkedIn. You can group contacts, such as partners, press, or past clients, and email a group. It has fewer sales features than a traditional CRM.
 
       **Pros**
 
@@ -284,16 +284,16 @@ entries:
       - Standard: [$24/month per user billed yearly](https://www.folk.app/pricing) or $30/month billed monthly
       - Premium: $48/month per user billed yearly or $60/month billed monthly
       - Enterprise: $80/month per user billed yearly
-    best_for: "Agencies and partnership teams that need one list of people everybody can trust."
+    best_for: "Agencies and partnership teams that need one accurate, shared contact list."
 
   - name: "Pipedrive"
     url: "https://www.pipedrive.com/"
     shot: /img/blog/shots/pipedrive.webp
-    known_for: "Two-way sync with a calendar you pick"
+    known_for: "Google Calendar sync options"
     best_for_short: "Reps who plan by activity"
     price_short: "See its pricing page"
     body: |
-      [Pipedrive](https://www.pipedrive.com/) is a widely used sales CRM that gives a lot of care to Google Calendar. You choose [which calendar to sync](https://support.pipedrive.com/en/article/syncing-with-google-calendar) and whether changes flow one way or both ways. You can also decide what coworkers see when an event is private, so a doctor's appointment stays your business. Google Meet calls can be scheduled and started from a deal. Its board of deals is easy to read across a room, and reps who plan their week as a list of activities tend to love it.
+      [Pipedrive](https://www.pipedrive.com/) is a sales CRM with detailed Google Calendar settings. You choose [which calendar to sync](https://support.pipedrive.com/en/article/syncing-with-google-calendar) and whether changes sync one way or both ways. You can also decide what coworkers see when an event is private. Google Meet calls can be scheduled and started from a deal. Its visual deal board and activity lists suit reps who plan their week around calls and visits. You still write each follow-up yourself.
 
       **Pros**
 
@@ -306,27 +306,27 @@ entries:
       **Cons**
 
       - Annual plans are paid upfront and aren't refunded
-      - It schedules the follow-up, and you still write it
-      - A synced calendar can get crowded without a separate one
+      - It schedules follow-ups, but you write them
+      - A synced calendar can get crowded unless you use a separate one
 
       **Pricing**
 
       - Lite, Growth, Premium and Ultimate: [See its pricing page](https://www.pipedrive.com/en/pricing), billed per seat
       - Free trial: 14 days, no card
-    best_for: "Sales reps who live by their calendar and want each call and visit tied to a deal."
+    best_for: "Sales reps who plan by calendar and want each call and visit linked to a deal."
 
   - name: "Zoho CRM"
     url: "https://www.zoho.com/crm/"
     shot: /img/blog/shots/zoho-crm-us.webp
     known_for: "Two-way Google Contacts sync"
-    best_for_short: "Budget-minded sales teams"
+    best_for_short: "Sales teams on a small budget"
     price_short: "$14/user/month"
     body: |
-      [Zoho CRM](https://www.zoho.com/crm/zoho-crm-for-google-workspace.html) might seem like an odd guest here, since Zoho sells its own office apps. It works nicely with Google all the same. Contacts stay in step in both directions, Calendar syncs two ways, and any file in Drive can be attached to a record. A Chrome extension adds leads and logs calls from your inbox. You get a deep set of sales features for the price, along with a settings menu to match, so give yourself an afternoon for setup.
+      [Zoho CRM](https://www.zoho.com/crm/zoho-crm-for-google-workspace.html) is a sales CRM that connects well with Google, although Zoho also sells its own office apps. Google Contacts and Calendar sync in both directions, and you can attach any Drive file to a record. A Chrome extension adds leads and logs calls from your inbox. It includes many sales features for the price, but it also has many settings, so allow an afternoon for setup.
 
       **Pros**
 
-      - Google Contacts stay matched both ways
+      - Google Contacts sync in both directions
       - Drive files attach to any record
       - Leads and calls logged from Gmail
       - Workflow rules and several pipelines
@@ -335,8 +335,8 @@ entries:
       **Cons**
 
       - Monthly billing costs noticeably more than yearly
-      - Its AI scores deals more than it answers customers
-      - The number of settings can feel like a lot
+      - Its AI scores deals but does less to answer customers
+      - The number of settings can be overwhelming
 
       **Pricing**
 
@@ -344,16 +344,16 @@ entries:
       - Standard: $14/month per user billed annually or $20/month billed monthly
       - Professional: $23/month per user billed annually or $35/month billed monthly
       - Enterprise: $40/month per user billed annually or $50/month billed monthly
-    best_for: "Teams that want serious sales features on a small budget and plan to keep Google for email and files."
+    best_for: "Teams that want advanced sales features on a small budget and plan to keep Google for email and files."
 
   - name: "Nutshell"
     url: "https://www.nutshell.com/"
     shot: /img/blog/shots/nutshell.webp
-    known_for: "People who move your data for you"
+    known_for: "Free data migration help"
     best_for_short: "Teams leaving a spreadsheet"
     price_short: "$13/user/month"
     body: |
-      [Nutshell](https://www.nutshell.com/) is a helpful CRM for teams whose customer list still lives in a Google Sheet. Its staff will import your data and help you get set up for free, and live support comes with every plan. After that, your Google inbox and calendar sync, so new messages find their way to the right lead. You also get forms, landing pages and a chat box for your website at no added charge. It's gentle on beginners and still has reports to grow into.
+      [Nutshell](https://www.nutshell.com/) is a CRM for small teams that keep their customer list in a Google Sheet. Its staff import your data and help you set up for free, and every plan includes live support. Your Google inbox and calendar then sync, so new messages are added to the right lead. It also includes forms, landing pages, and website chat at no added charge. Sales automation can need a higher plan.
 
       **Pros**
 
@@ -366,7 +366,7 @@ entries:
       **Cons**
 
       - Marketing emails beyond the basics may cost extra
-      - AI recaps calls, and the next message is up to you
+      - AI summarizes calls, but you write the next message
       - Sales automation can mean a higher plan
 
       **Pricing**
@@ -375,29 +375,29 @@ entries:
       - Growth: $25/month per user billed annually or $32/month billed monthly
       - Pro: $42/month per user billed annually or $49/month billed monthly
       - Enterprise: $79/month per user billed annually or $89/month billed monthly
-    best_for: "Small teams that would love a real person to carry their old spreadsheet into a CRM."
+    best_for: "Small teams that want a person to move their spreadsheet into a CRM."
 
   - name: "Capsule CRM"
     url: "https://capsulecrm.com/"
     shot: /img/blog/shots/capsule.webp
     known_for: "Backups to Google Drive"
-    best_for_short: "Careful two-person teams"
+    best_for_short: "Teams of two who want Drive backups"
     price_short: "Free"
     body: |
-      [Capsule CRM](https://capsulecrm.com/integrations/) keeps things tidy, and its set of Google links is surprisingly complete for a small tool. Tasks can sit beside your events in Google Calendar, contacts can sync to Google Contacts so names appear when your phone rings, and an add-on backs everything up to Drive. Your team can sign in with its Google Workspace accounts as well. The screens are calm and plain. Two people can use it free, which makes it an easy first CRM.
+      [Capsule CRM](https://capsulecrm.com/integrations/) is a basic CRM with a wide set of Google connections for a small tool. Tasks appear beside your events in Google Calendar, contacts can sync to Google Contacts, and an add-on backs up your records to Drive. Your team can also sign in with Google Workspace accounts. Two people can use it free, with a limit of 250 contacts, which makes it a good first CRM.
 
       **Pros**
 
       - Backs up records to Google Drive
       - Sign-in with Google Workspace accounts
       - CRM tasks visible in Google Calendar
-      - Project boards for work you've won
+      - Project boards for won deals
       - Free for 2 users and 250 contacts
 
       **Cons**
 
       - Automatic email logging can mean moving up a plan
-      - Follow-ups are yours to remember and write
+      - You have to remember and write follow-ups yourself
       - The free plan has a small contact limit
 
       **Pricing**
@@ -406,7 +406,7 @@ entries:
       - Starter: $18/month per user billed annually or $22/month billed monthly
       - Growth: $36/month per user billed annually or $40/month billed monthly
       - Advanced: $54/month per user billed annually or $60/month billed monthly
-    best_for: "Very small teams that want something neat and like knowing there's a copy in Drive."
+    best_for: "Very small teams that want a basic CRM with a backup copy in Drive."
 
   - name: "Nimble"
     url: "https://www.nimble.com/"
@@ -415,40 +415,40 @@ entries:
     best_for_short: "Mixed Google and Outlook teams"
     price_short: "$29.90/seat/month"
     body: |
-      [Nimble](https://www.nimble.com/) is a relationship CRM that suits companies where half the team uses Google and the other half uses Outlook. It syncs email, contacts and calendars from both, so everyone works from the same customer page. A browser tool called Prospector follows you around the web and saves people from an inbox, a website or a LinkedIn profile. There's one plan with one set of features. That makes the choice easy, even if a few extras such as marketing email are sold on top.
+      [Nimble](https://www.nimble.com/) is a relationship CRM for companies where some people use Google and others use Outlook. It syncs email, contacts, and calendars from both, so everyone works from the same customer page. A browser tool called Prospector saves people from an inbox, a website, or a LinkedIn profile. There's one plan with one set of features, although some extras, such as marketing email, cost more.
 
       **Pros**
 
       - Syncs Google Workspace and Microsoft 365
       - Saves contacts from almost any web page
-      - Pipelines, sequences and workflows in one plan
+      - Pipelines, sequences, and workflows in one plan
       - Support from real people by chat and email
       - 14-day free trial, no card
 
       **Cons**
 
       - Marketing emails and extra data credits are paid upgrades
-      - AI can write a sequence, though it won't manage your inbox
+      - AI can write a sequence but doesn't manage your inbox
       - Its reports may be too simple for big sales teams
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Nimble: [$29.90/month per seat billed annually](https://www.nimble.com/pricing/), with 25,000 contacts for the account
-    best_for: "Teams that merged, or hired a few Outlook fans, and need one shared contact list."
+    best_for: "Teams that use both Google and Outlook and need one shared contact list."
 
   - name: "OnePageCRM"
     url: "https://www.onepagecrm.com/"
     shot: /img/blog/shots/onepagecrm.webp
     known_for: "A daily list of who to contact"
-    best_for_short: "People who forget to follow up"
+    best_for_short: "Teams that miss follow-ups"
     price_short: "$9.95/user/month"
     body: |
-      [OnePageCRM](https://www.onepagecrm.com/) turns your customer list into a to-do list, which is the part Google's own apps leave out. Each person has a next step with a date, and the ones due today rise to the top. It syncs with Gmail in both directions and with Google Calendar, so the promise you made on a call lands on your schedule. Its free mobile apps can scan a business card and plan a route between visits. At this price, it's a kind choice for a tight budget.
+      [OnePageCRM](https://www.onepagecrm.com/) is a CRM that organizes customers as a daily to-do list. Each person has a next step with a date, and the ones due today appear at the top. It syncs with Gmail in both directions and with Google Calendar, so follow-up tasks appear on your schedule. Its free mobile apps can scan a business card and plan a route between visits. It's one of the lower-priced options here.
 
       **Pros**
 
-      - Sorts your day by who's due a reply
+      - Sorts your day by who needs a reply
       - Two-way Gmail sync
       - Works with Google Calendar
       - Phone and chat support on every plan
@@ -457,24 +457,24 @@ entries:
       **Cons**
 
       - Running several pipelines can require a higher plan
-      - You get the reminder, and the message is still blank
-      - Files in Drive aren't its focus
+      - It reminds you to follow up but doesn't write the message
+      - Limited focus on Drive files
 
       **Pricing**
 
       - Professional: [$9.95/month per user billed annually](https://www.onepagecrm.com/pricing/)
       - Business: $19.95/month per user billed annually
       - Max: $29.95/month per user billed annually
-    best_for: "Owners and small sales teams who have the contacts but lose track of who's waiting."
+    best_for: "Owners and small sales teams that lose track of who needs a follow-up."
 
   - name: "monday CRM"
     url: "https://mondaycrm.ai/"
     shot: /img/blog/shots/monday-crm.webp
-    known_for: "Boards that feel like a spreadsheet"
-    best_for_short: "Teams who think in rows"
+    known_for: "Spreadsheet-style boards"
+    best_for_short: "Teams used to spreadsheets"
     price_short: "$12/seat/month"
     body: |
-      [monday CRM](https://mondaycrm.ai/) is a friendly step up from Google Sheets, because its boards still look like colorful rows and columns. You add the columns you want, then set rules without any code, such as "when a deal is won, make an invoice." Gmail and other Google Workspace apps connect through its integrations. AI agents can look for leads and get you ready for a meeting. It's flexible enough to run projects too, which helps when sales and delivery share one small team.
+      [monday CRM](https://mondaycrm.ai/) is a flexible CRM with boards that look similar to a spreadsheet, so it suits teams moving from Google Sheets. You add the columns you want, then set rules without code, such as "when a deal is won, make an invoice." Gmail and other Google Workspace apps connect through its integrations. AI agents can look for leads and prepare you for a meeting. It can manage projects too, which helps when sales and delivery share one small team.
 
       **Pros**
 
@@ -487,8 +487,8 @@ entries:
       **Cons**
 
       - Seats are sold with a minimum, so solo use may cost more
-      - Agents help you prepare, while customer replies stay with you
-      - A blank board can be hard to start from
+      - Agents help you prepare but don't reply to customers
+      - Starting from a blank board can be difficult
 
       **Pricing**
 
@@ -496,44 +496,44 @@ entries:
       - Standard: $17/month per seat billed annually or $25/month billed monthly
       - Pro: $28/month per seat billed annually or $41/month billed monthly
       - Ultimate: Custom pricing, contact sales
-    best_for: "Teams that have outgrown a shared Sheet but still think in rows and columns."
+    best_for: "Teams that have outgrown a shared Sheet but still prefer rows and columns."
 
 faqs:
   - q: "Does Google Workspace include a CRM?"
-    a: "It doesn't come with one. Google Contacts stores names, numbers and notes, and a shared Sheet can hold a simple list, so many small teams begin there. What's missing is a record of each conversation, a deal stage and a reminder to write back. A CRM adds those pieces and connects to the Google account you already have."
+    a: "No, Google Workspace doesn't include a CRM. Google Contacts stores names, numbers, and notes, and a shared Sheet can hold a basic list, so many small teams start there. Neither one records each conversation, tracks deal stages, or reminds you to reply. A CRM adds those features and connects to the Google account you already have."
   - q: "What is the best CRM that works across all of Google Workspace?"
-    a: "Copper goes the widest, with links to Gmail, Calendar, Drive, Sheets, Contacts and Gemini. Streak is close behind and adds Google Chat. If the bigger problem is finding time to reply, Morning Telos is a better match, since it drafts the emails and books the calendar slots."
+    a: "Copper covers the most Google apps, with links to Gmail, Calendar, Drive, Sheets, Contacts, and Gemini. Streak is a close second and adds Google Chat. If you mainly need help replying to customers, Morning Telos is a better match, since it drafts the emails and books the calendar slots."
   - q: "Is there a free CRM for Google Workspace?"
-    a: "Yes, there are several good ones. HubSpot and Capsule are free for two people, while Attio and Zoho CRM are free for up to three. Each has limits on contacts or features, so check the one you'd hit first. A free plan is a gentle way to learn what your team will really use."
+    a: "Yes, there are several. HubSpot and Capsule are free for two people, while Attio and Zoho CRM are free for up to three. Each has limits on contacts or features, so check which limit you'd reach first. A free plan is a good way to learn which features your team uses."
   - q: "Is it safe to connect a CRM to our Google accounts?"
-    a: "It usually is, as long as you check what the app asks for. Google shows the permissions before you agree, and your Workspace admin can review, limit or block any app from the Admin console. Start with one account, choose an app that Google has verified, and remove access for tools you no longer use."
+    a: "Yes, it's usually safe, as long as you check what the app asks for. Google shows the permissions before you agree, and your Workspace admin can review, limit, or block any app from the Admin console. Start with one account, choose an app that Google has verified, and remove access for tools you no longer use."
   - q: "Which CRM should a Google Workspace business choose in 2027?"
-    a: "For most small businesses, we'd point to Morning Telos. It's an AI team that shares the load, and it works from the Gmail and Google Calendar you already have. If you want a classic CRM with the closest ties to Docs, Drive and Sheets, Copper is a lovely choice."
+    a: "Morning Telos is the best choice for most small businesses that use Google Workspace. Its AI employees reply to leads, follow up on quotes, and book visits from the Gmail and Google Calendar you already have. If you want a traditional CRM with the closest links to Docs, Drive, and Sheets, choose Copper."
 
 offer:
   kicker: "Morning Telos"
-  title: "Your Google apps, plus a team to work them"
-  text: "Midas writes the replies and Cleo fills the calendar. It's an AI team that works in the email, calendar and CRM you already use."
+  title: "An AI Team for Gmail and Google Calendar"
+  text: "Midas drafts lead replies, and Cleo books visits. The team works in the email, calendar, and CRM you already use."
   points:
     - "Works from your Gmail and Google Calendar"
     - "Quote reminders written on time"
-    - "Each customer's story on one page"
+    - "Each customer's history on one page"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for Google Workspace for most small businesses is Morning Telos, because its AI team drafts your replies in Gmail and books visits in Google Calendar. If you'd like a traditional CRM that also ties into Drive, Docs and Sheets, Copper is the closest fit.
+> **Short answer:** The best CRM for Google Workspace for most small businesses is Morning Telos, because its AI team drafts your replies in Gmail and books visits in Google Calendar. If you want a traditional CRM that also connects to Drive, Docs, and Sheets, Copper is the closest fit.
 
-Picture one customer. The first message is in Gmail, the quote is a Google Doc, the visit is on somebody's calendar, and the price you agreed on sits in row 214 of a shared Sheet. Everything is saved, yet nobody can see the whole story in one place.
+A CRM for Google Workspace connects to your Google account and collects each customer's emails, events, and files on one record. Without one, a customer's messages, quotes, and meetings stay in separate apps, so it's hard to see the full history.
 
-A CRM for Google Workspace puts that story on one page. It connects through your Google account, gathers the emails, events and files that belong to each customer, and keeps track of what happens next. Some of these tools live right inside Google's apps. Others work alongside them.
+This guide compares 16 CRMs for small businesses and sales teams that use Google Workspace. Each entry covers how the tool works with Gmail, Calendar, Drive, Meet, and Sheets, along with its price and limits. Some work directly inside Google's apps, and others run alongside them.
 
-Choose one that fits, and the next time someone asks "where are we with this client?" you'll have the answer in a second. 🗂️
+You'll also find advice on choosing a CRM, connecting it to Google safely, and moving your customer list out of Google Sheets.
 
 ## What Is a CRM for Google Workspace?
 
-**A CRM for Google Workspace is customer software that connects to your company's Google accounts and links the emails, meetings, files and contacts that belong to each customer.** CRM stands for customer relationship management, and the Google part means it can read what's already in your apps, so you type less.
+**A CRM for Google Workspace is customer software that connects to your company's Google accounts and links the emails, meetings, files, and contacts that belong to each customer.** CRM stands for customer relationship management. Because it reads what's already in your Google apps, you enter less data by hand.
 
-How deep that link goes varies a lot. Nearly every CRM can sync Gmail these days. Fewer of them handle Drive files, Google Meet notes or shared contacts well, and those are the parts a team tends to miss first.
+The level of integration varies widely. Nearly every CRM can sync Gmail. Fewer of them handle Drive files, Google Meet notes, or shared contacts well, so check those features first.
 
 Most tools include:
 
@@ -542,20 +542,20 @@ Most tools include:
 - ✅ Deal stages and next steps
 - ✅ Files attached to each record
 
-When it's set up well, your team keeps working in Google and the customer record takes care of itself.
+Once it's set up, your team can keep working in Google while the customer record updates automatically.
 
 ## Why Do You Need a CRM When You Already Pay for Google Workspace?
 
-Google Workspace is organized by app, and customers don't fit neatly into an app. Search can find a file if you remember its name. It can't tell you which five clients have been waiting since Thursday. A CRM for Google Workspace solves this.
+Google Workspace is organized by app instead of by customer. Search can find a file if you remember its name, but it can't tell you which five clients are waiting for a reply. A CRM for Google Workspace solves this.
 
-- **Everyone sees the same history:** When a coworker is out sick, you can read what was promised without digging through their inbox.
-- **Contacts belong to the company:** Phone numbers stop living in one person's Google Contacts, so they stay when that person leaves.
-- **Files stay with the client:** The signed quote sits on the customer's record, where the next person will look for it.
-- **The follow-up gets written:** The most helpful tools go past storing things. They draft the reply and find the free hour.
+- **Shared history:** When a coworker is out sick, you can read what was promised without searching their inbox.
+- **Company-owned contacts:** Phone numbers are no longer stored only in one person's Google Contacts, so they stay when that person leaves.
+- **Files stay with the client:** The signed quote is saved on the customer's record, where the next person can find it.
+- **Help with follow-up:** Some tools go beyond storing data. They draft the reply and find a free time.
 
 ## 16 Best CRMs for Google Workspace Users in 2027!
 
-Each one is judged here on what it does with Calendar, Drive, Meet, Sheets and Contacts, as well as your inbox.
+Each CRM is reviewed for how it works with Calendar, Drive, Meet, Sheets, and Contacts, as well as your inbox.
 
 [[ENTRIES]]
 
@@ -567,44 +567,44 @@ Each one is judged here on what it does with Calendar, Drive, Meet, Sheets and C
 
 ## How to Choose a CRM for Google Workspace
 
-1. **Name the Google app that hurts most.** If quotes go missing in Drive, look at Copper or NetHunt CRM. If meetings are the trouble, compare calendar sync first. Starting from one real problem keeps you from paying for links you won't use.
-2. **Check the direction of each sync.** "Works with Google Calendar" can mean one way or both ways. Try creating an event on each side during the trial, because a one-way sync catches people by surprise later.
-3. **Decide what stays private.** Personal events and family emails can end up on a shared record if nobody thinks about it. Look for a setting that hides them, and turn it on before you invite the team.
-4. **Count seats a year from now.** Most CRMs charge per person. A price that's friendly for two can feel different at eight, so do that math early.
-5. **Be honest about who will write back.** A tidy record won't answer a customer. If replies are your weak spot, pick a tool that drafts them, such as [Midas, the AI sales rep](/ai-employees/ai-sales-rep/).
+1. **Identify which Google app causes the most problems.** If quotes go missing in Drive, look at Copper or NetHunt CRM. If meetings are the problem, compare calendar sync first. This keeps you from paying for integrations you won't use.
+2. **Check the direction of each sync.** "Works with Google Calendar" can mean one way or both ways. Create an event on each side during the trial to confirm which one you get.
+3. **Decide what stays private.** Personal events and family emails can appear on a shared record if you don't exclude them. Look for a setting that hides them, and turn it on before you invite the team.
+4. **Estimate your seats a year from now.** Most CRMs charge per person. A price that works for two people may be too high for eight, so calculate the cost early.
+5. **Decide who will write replies.** An organized record won't answer a customer. If replies are often delayed, choose a tool that drafts them, such as [Midas, the AI sales rep](/ai-employees/ai-sales-rep/).
 
-If your search is really about the inbox, this guide to the [best CRMs for Gmail](/blog/best-crm-for-gmail/) goes deeper on that side. For help beyond sales, you may like these [AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/).
+If you mainly need a CRM for your inbox, this guide to the [best CRMs for Gmail](/blog/best-crm-for-gmail/) covers that in more detail. For help beyond sales, see these [AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/).
 
 ## How to Connect a CRM to Google Safely
 
-You're about to give an app access to your company's mail, so it's worth ten calm minutes. If you're the Workspace admin, the settings below are yours. If somebody else is, send them this section with a thank-you.
+A CRM needs access to your company's email, so review the permissions before you connect it. This takes about ten minutes. You need to be a Workspace admin to change the settings below, so if someone else has that role, send them this section.
 
-First, look at what's already connected. In the Google Admin console, open Security, then Access and data control, then API controls, and choose [Manage App Access](https://support.google.com/a/answer/7281227). You'll see the apps your team has allowed, how many people use each one and which Google services they touch. Most owners find an old tool or two they forgot about, and it's fine to block those.
+First, check what's already connected. In the Google Admin console, open Security, then Access and data control, then API controls, and choose [Manage App Access](https://support.google.com/a/answer/7281227). You'll see the apps your team has allowed, how many people use each one, and which Google services they access. Block any old tools you no longer use.
 
-Next, connect the new CRM with a single account, ideally yours. Read the permission screen slowly. A CRM that sends email for you will need to read and send mail. If it also asks to delete files in Drive, it's fair to write to the company and ask why.
+Next, connect the new CRM with a single account, ideally yours. Read the permission screen carefully. A CRM that sends email for you needs permission to read and send mail. If it also asks to delete files in Drive, contact the company and ask why.
 
-After a few days, set the app's access level. Google lets you mark an app as Trusted, Limited, Blocked or open to specific data only. Limited is a sensible place to begin for tools that don't need everything. Details can take a day or two to appear in the list, so don't worry if yours isn't there right away.
+After a few days, set the app's access level. Google lets you mark an app as Trusted, Limited, Blocked, or open to specific data only. Limited is a sensible starting point for tools that don't need everything. Details can take a day or two to appear in the list.
 
-Then invite the rest of the team. Doing it in this order means one person finds the surprises, and everyone else has a smooth first day.
+Then invite the rest of the team. Connecting one account first lets you find and fix problems before everyone starts using the CRM.
 
-## Moving Your Customer List Out of Google Sheets
+## How to Move Your Customer List Out of Google Sheets
 
-Plenty of good businesses run on a shared Sheet for years. When it's time to move, a little tidying up front saves hours of fixing later.
+Cleaning up your spreadsheet before you import it prevents errors that take longer to fix later. Follow these steps:
 
 - **Make a copy first.** Work on the copy, and set the original to view only so nobody adds rows while you're moving.
-- **Give each person one row.** If a couple or a company shares a cell, split them. Put first name, last name, email and phone in their own columns, since most import screens expect that.
-- **Add two new columns.** Call them "Last contact" and "Next step." Fill them in only for people you hope to hear from this quarter. Those rows are the ones that will earn their keep.
-- **Test with 20 rows.** Go to File, then Download, and save a CSV. Import a small batch and open five records to see that everything landed in the right place.
-- **Bring the rest, then archive the Sheet.** Keep it in Drive for a few months. It's a comfort to have, and you probably won't open it.
+- **Give each person one row.** If a couple or a company shares a cell, split them. Put first name, last name, email, and phone in their own columns, since most import screens expect that.
+- **Add two new columns.** Call them "Last contact" and "Next step." Fill them in only for people you want to contact this quarter.
+- **Test with 20 rows.** Go to File, then Download, and save a CSV. Import a small batch and open five records to check that the data is in the right fields.
+- **Import the rest, then archive the Sheet.** Keep it in Drive for a few months as a backup.
 
-If columns and imports make you want to close the laptop, choose a tool whose team will do this part with you. Nutshell does it for free, and that kind of help is worth a lot on moving day.
+If you don't want to handle the import yourself, choose a tool whose team will do it for you. Nutshell includes that help for free.
 
 [[OFFER]]
 
 ## Conclusion
 
-Google Workspace already holds the pieces of every customer story. A CRM gathers them, so your team can answer a question without a hunt through four apps.
+Morning Telos is the best CRM option for most small businesses on Google Workspace, because it writes replies and books visits as well as keeping customer records. If you want a traditional CRM with the most links to Google apps, choose Copper. For a free start, compare HubSpot, Capsule, Attio, and Zoho CRM.
 
-The next thing to ask is who does the work once the pieces are together. Look for a tool that can write the reply and hold the meeting slot.
+Before you decide, list the Google apps your team uses most and test how each CRM works with them.
 
-That's the part [Morning Telos](/) takes off your hands. It works from your Gmail and Google Calendar, and its team keeps leads moving while you're with a client. For an owner who sells between jobs, it's the best pick here. Try it with this week's open quotes, and see how it feels to have them all answered.
+[Morning Telos](/) works from your Gmail and Google Calendar. Midas replies to leads and follows up on quotes, and Cleo books visits while you're with a client. To test it, start the 14-day free trial and use it on this week's open quotes.

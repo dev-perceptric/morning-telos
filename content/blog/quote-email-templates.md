@@ -929,7 +929,7 @@ Each group covers a different situation. Replace anything in [brackets] with you
 
 [[TPL business]]
 
-### Special cases: rush jobs, deposits and delays
+### Special cases: rush jobs, deposits, and delays
 
 [[TPL special]]
 

@@ -243,7 +243,7 @@ Every fact in this draft might be true, but a stranger reading it sees a café t
 
 > **Second draft:** "Hi Marcus, we remade your flat white twice and still didn't get it right. I'm sorry. It was a packed Saturday and we rushed. If you give us another go, ask for Lena and I'll make it myself."
 
-The second draft admits the same facts. It works because the owner talks about the coffee and leaves the customer's behavior out of it. If you can, wait a few hours and reread your own reply before you post it.
+The second draft admits the same facts. It works because it talks about the coffee and leaves the customer's behavior out of it. If you can, wait a few hours and reread your own reply before you post it.
 
 ## How to Report a Review on Google
 

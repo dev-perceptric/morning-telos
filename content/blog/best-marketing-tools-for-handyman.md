@@ -73,7 +73,7 @@ entries:
   - name: "Jobber"
     url: "https://www.getjobber.com/"
     shot: /img/blog/shots/jobber.webp
-    known_for: "Quotes, jobs and marketing add-ons"
+    known_for: "Quotes, jobs, and marketing add-ons"
     best_for_short: "Handymen who want one app"
     price_short: "$29/month"
     body: |

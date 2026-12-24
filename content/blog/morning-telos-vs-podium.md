@@ -116,7 +116,7 @@ Consider who has the inbox open on a normal weekday. If it's three people, Podiu
 
 ## What the Extra $350 a Month for Podium Includes
 
-Podium Core is $399 a month and Morning Telos Starter is $49, a difference of $350. Podium's higher price includes these features, which Morning Telos doesn't have:
+Podium Core is $399 a month and Morning Telos Starter is $49, a difference of $350. For the higher price, Podium includes:
 
 - Texting with customers, with no cap on one-to-one messages
 - A chat widget for your website

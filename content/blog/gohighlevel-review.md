@@ -56,13 +56,13 @@ Starter includes 3 sub-accounts. Unlimited and Founder include as many as you ne
 
 Client support has one limit. Only agency admins and agency users can contact GoHighLevel support, so a business on a sub-account goes through its agency for help.
 
-### CRM, Pipelines and One Inbox
+### CRM, Pipelines, and One Inbox
 
 The CRM stores contacts and tracks deals through custom pipelines, with custom dashboards and reports. Conversations from SMS, email, calls, web chat, social DMs, and WhatsApp arrive in one inbox.
 
 Texting and calling run on GoHighLevel's built-in phone system, called LC Phone, at rates matched to Twilio. WhatsApp costs $10/month per sub-account plus Meta's own fees.
 
-### Websites, Funnels, Booking and Payments
+### Websites, Funnels, Booking, and Payments
 
 You can build websites, funnels, landing pages, forms, surveys, and quizzes on your own domains. Booking calendars send reminders and connect to the CRM, so a lead can book from a funnel page and go straight into a pipeline.
 
@@ -107,7 +107,7 @@ You also pay for usage from a prepaid Agency Wallet, which refills from your car
 
 Several add-ons cost extra. A white-label mobile app is $497/month, SEO tools powered by Search Atlas are $79/month per sub-account, and HIPAA compliance is $297/month account-wide. HIPAA can't be turned off or refunded once it's on. For all usage rates and ways to lower the bill, read the [GoHighLevel pricing guide](/blog/gohighlevel-pricing/).
 
-### Trial, Cancellation and Refunds
+### Trial, Cancellation, and Refunds
 
 You can try any plan free for 14 days with full access to that tier. Billing starts automatically when the trial ends. Phone and other usage fees can apply during the trial, and you can't take back-to-back trials.
 
@@ -117,7 +117,7 @@ Fees are non-refundable under GoHighLevel's Terms of Service, though the billing
 
 ## GoHighLevel Support and Security
 
-Support is open 24/7 by live chat inside the desktop app, with an AI or human agent. You can also join a Zoom support room with a live agent, open a ticket or call. New accounts get a trial team first, then a success team for the first 90 days. A premium support add-on costs $500/month for teams that want more.
+Support is open 24/7 by live chat inside the desktop app, with an AI or human agent. You can also join a Zoom support room with a live agent, open a ticket, or call. New accounts get a trial team first, then a success team for the first 90 days. A premium support add-on costs $500/month for teams that want more.
 
 On security, GoHighLevel has annual SOC 2 Type II assessments and is certified under the EU-U.S. Data Privacy Framework. It runs on Google Cloud with TLS 1.2 or higher in transit and AES-256 at rest, plus two-factor sign-in, SSO, permissions, and audit logs. Accounts can support HIPAA with a Business Associate Agreement, but only after you add the paid HIPAA add-on.
 

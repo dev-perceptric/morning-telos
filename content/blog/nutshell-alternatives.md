@@ -420,7 +420,7 @@ entries:
       - Shows today's follow-ups in order of urgency
       - No paid add-ons
       - Phone and chat support on every plan
-      - Unlimited contacts, deals and fields
+      - Unlimited contacts, deals, and fields
       - 21-day trial without a card
 
       **Cons**

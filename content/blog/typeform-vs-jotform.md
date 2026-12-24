@@ -86,7 +86,7 @@ Typeform plans:
 - **Free:** $0, unlimited forms, 10 responses a month
 - **Basic:** $28/month billed yearly or $39/month billed monthly, 100 responses a month, 1 user
 - **Plus:** $56/month billed yearly or $79/month billed monthly, 1,000 responses, 3 users, no Typeform branding
-- **Business:** $91/month billed yearly or $129/month billed monthly, 10,000 responses, 5 users, drop-off rates and conversion tracking
+- **Business:** $91/month billed yearly or $129/month billed monthly, 10,000 responses, 5 users, drop-off rates, and conversion tracking
 - **Growth Flow:** $266/month billed yearly or $379/month billed monthly, with Smart Insights, data enrichment, Contacts & Automations, and SMS follow-ups
 - **Enterprise:** Custom pricing, contact sales, with SSO, HIPAA, and a choice of US or EU data center
 

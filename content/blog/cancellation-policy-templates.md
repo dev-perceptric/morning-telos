@@ -1,27 +1,27 @@
 ---
 title: "25+ Cancellation Policy Templates (Copy & Paste)"
-description: "Copy-and-paste cancellation policy templates for salons, clinics, trades, events and subscriptions, with help choosing a fair notice window and late fee."
+description: "Cancellation policy templates to copy and paste for salons, clinics, trades, events, and subscriptions, plus how to choose a fair notice window and late fee."
 category: templates
 date: 2027-02-14
 image: /img/blog/cancellation-policy-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
-  title: "Explaining the policy one email at a time?"
-  text: "Every late cancellation brings the same questions about the fee, the deposit and the next open slot. Irene can draft the reply from your written policy, and Cleo can add a new time."
+  title: "Spending time on cancellation emails?"
+  text: "Late cancellations bring the same questions about the fee, the deposit, and the next open slot. Irene drafts the reply from your written policy, and Cleo can add a new time."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "Your policy, applied kindly"
-  text: "Teach your AI team the policy once. When a client emails to cancel, they get a warm reply that follows your rules and offers another time. You read it and decide whether it goes."
+  title: "Cancellation replies based on your policy"
+  text: "Give Irene your policy once. When a client emails to cancel, she drafts a polite reply that follows your rules and offers another time."
   points:
-    - "Answers based on your own written policy"
+    - "Answers based on your written policy"
     - "A new open time in the same email"
     - "Reminder emails before each visit"
-    - "You can waive a fee before anything sends"
+    - "You decide when to waive a fee"
   cta: "Start your free trial"
-promo: "A good reminder can stop a late cancellation before it happens. [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos drafts reminder emails from your calendar, so clients hear from you while there's still time to change their booking for free."
+promo: "Reminders can prevent late cancellations. [Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling assistant in Morning Telos, drafts reminder emails from your calendar, so clients hear from you while they can still change their booking for free."
 templates:
   short:
     - title: "One line for your booking page"
@@ -315,36 +315,36 @@ templates:
         Name: ______  Date: ______
 faqs:
   - q: "What should a cancellation policy include?"
-    a: "Cover how much notice you need, what happens after that and how to cancel. Then add what counts as an exception and what the client gets if you're the one who cancels. If someone can find all of that in under a minute, your policy is in good shape."
+    a: "A cancellation policy should cover how much notice you need, what happens after that, and how to cancel. Add what counts as an exception and what the client gets if you're the one who cancels. A client should be able to find all of that in under a minute."
   - q: "How much should I charge for a late cancellation?"
-    a: "Pick an amount that covers a fair share of what the empty slot costs you. A flat fee, or half the service price, keeps things simple for clients to remember. A fee that's far above your real loss can be hard to defend, so ask a local lawyer if yours is large."
+    a: "Charge an amount that covers a fair share of what the empty slot costs you. A flat fee, or half the service price, is easy for clients to remember. A fee that's far above your real loss can be hard to defend, so ask a local lawyer if yours is large."
   - q: "Is a 24-hour cancellation policy enough?"
-    a: "It's enough when you can refill a spot in a day, as many salons and clinics can. Long or custom bookings usually need more, since a six-hour color session or a catered dinner is hard to replace overnight. Match the window to how long refilling takes you."
+    a: "A 24-hour policy is enough when you can refill a spot in a day, as many salons and clinics can. Long or custom bookings usually need more, since a six-hour color session or a catered dinner is hard to replace overnight. Match the window to how long refilling takes you."
   - q: "Can I charge a client's card for a missed appointment?"
-    a: "You'll want their clear permission first. Show the policy before they book, have them tick a box that names the fee and keep a copy of that agreement. It protects both of you if they question the charge with their bank later on."
+    a: "You can, but you need their clear permission first. Show the policy before they book, have them tick a box that names the fee, and keep a copy of that agreement. It protects both of you if they question the charge with their bank later."
   - q: "How can AI help with cancellations?"
-    a: "It can handle the writing. In Morning Telos, Irene drafts replies to people who email to cancel, using the policy you've taught her, and Cleo suggests new times from your calendar."
+    a: "AI can write the emails. In Morning Telos, Irene drafts replies to people who email to cancel, using the policy you've given her, and Cleo suggests new times from your calendar."
 ---
 
-> **Short answer:** A fair cancellation policy says how much notice you need, what a late cancellation costs, how to cancel and when you'll make an exception. For example: "Cancel or move your visit for free up to 24 hours before. After that, a $25 late fee applies. If you're sick or have an emergency, call us and we'll sort it out."
+> **Short answer:** A fair cancellation policy says how much notice you need, what a late cancellation costs, how to cancel, and when you'll make an exception. For example: "Cancel or move your visit for free up to 24 hours before. After that, a $25 late fee applies. If you're sick or have an emergency, call us and we'll sort it out."
 
-An empty slot costs you twice. You lose the income, and somebody who wanted that time didn't get it. A written policy helps with both, because most people are happy to give notice once they know you need it.
+A cancellation policy tells clients how much notice you need and what a late cancellation costs. Without one, you lose income on empty slots that another client could have used. Most people will give notice when they know you need it.
 
-It can feel uncomfortable to put a fee in writing, especially when your clients are also your neighbors. The good news is that a clear rule usually makes things friendlier. Nobody has to argue about what's fair at the front desk, and you're free to be generous when it counts.
+A written policy also prevents disputes, because the fee is clear before anyone books. You can still make exceptions when a client has a good reason.
 
-There are 33 cancellation policy templates here, from a single line for your booking page to full terms for a wedding venue. We'll also help you pick the numbers, and point out a few legal rules worth checking before you charge anyone.
+This guide has 33 cancellation policy templates, from a single line for your booking page to full terms for a wedding venue. It also helps you choose a notice window and a fee, and covers a few legal rules to check before you charge anyone.
 
 ## What Makes a Good Cancellation Policy?
 
-- **It gives a deadline people can picture.** "By 5 PM the day before" is easier to follow than "24 business hours," which sends everyone to a calculator.
-- **It names the amount.** "A fee may apply" worries careful clients and gets ignored by the rest.
-- **It explains why in one sentence.** Something like "our stylists are paid by the appointment" helps people see a person behind the rule.
-- **It works both ways.** Saying what you'll do when you cancel shows that you hold yourself to the same standard.
+- **It gives a clear deadline.** "By 5 PM the day before" is easier to follow than "24 business hours," which clients have to calculate.
+- **It names the amount.** "A fee may apply" doesn't tell clients what a late cancellation will cost them.
+- **It explains why in one sentence.** A reason such as "our stylists are paid by the appointment" helps clients understand the rule.
+- **It works both ways.** Say what you'll do if you're the one who cancels.
 - **It makes canceling easy.** If the only way to cancel is a phone line that's closed, you'll get no-shows instead.
 
 ## 33 Cancellation Policy Templates
 
-The numbers in [brackets] are starting points, so change them to suit your business. These templates are general examples and can't cover the law in every state. For contracts, large deposits or health care, please have a local lawyer read your final version.
+The numbers in [brackets] are starting points, so change them to suit your business. These templates are general examples and can't cover the law in every state. For contracts, large deposits, or health care, have a local lawyer read your final version.
 
 ### One-Line and Short Policies
 
@@ -354,11 +354,11 @@ The numbers in [brackets] are starting points, so change them to suit your busin
 
 [[TPL standard]]
 
-### Clinics, Therapists and Vets
+### Clinics, Therapists, and Vets
 
 [[TPL health]]
 
-### Salons, Studios and Gyms
+### Salons, Studios, and Gyms
 
 [[TPL beauty]]
 
@@ -370,11 +370,11 @@ The numbers in [brackets] are starting points, so change them to suit your busin
 
 ### Events and Travel
 
-Bigger bookings use a schedule that steps up as the date gets closer. It's fair to both sides, since your chance of rebooking a Saturday in June drops every week.
+Larger bookings use a schedule of fees that increase as the date gets closer. This is fair to both sides, since your chance of rebooking a date drops every week.
 
 [[TPL events]]
 
-### Consultants, Agencies and Teachers
+### Consultants, Agencies, and Teachers
 
 [[TPL pros]]
 
@@ -386,79 +386,79 @@ Bigger bookings use a schedule that steps up as the date gets closer. It's fair 
 
 [[TPL extras]]
 
-## How to Choose Your Window and Your Fee
+## How to Choose a Notice Window and Late Fee
 
-Start with one question: when someone cancels, how long does it take you to fill the spot? That answer is your notice window.
+Base your notice window on how long it takes you to fill a canceled spot.
 
-Say you run a barbershop, and your waitlist fills a gap within a few hours. A 12-hour window is plenty, and asking for 48 would annoy people for no gain. A photographer who books eight months out is in a very different place. One lost Saturday may never come back.
+For example, if you run a barbershop with a waitlist that fills a gap within a few hours, a 12-hour window is enough, and asking for 48 would be stricter than you need. A photographer who books eight months out needs a much longer window, because a lost date may never be rebooked.
 
-For the fee, add up what the empty slot really costs. If a missed cleaning leaves two people idle for three hours, you still pay their wages, plus the drive. A charge near that amount is easy to explain, and you'll feel better asking for it.
+For the fee, add up what the empty slot costs you. If a missed cleaning leaves two people idle for three hours, you still pay their wages, plus the drive. A charge near that amount is easy to explain to clients.
 
-| Your kind of booking | Notice to ask for | A fee that tends to feel fair |
+| Type of booking | Notice to ask for | Typical fair fee |
 |---|---|---|
 | Quick visits you can refill the same day | 12 to 24 hours | A small flat fee |
 | Appointments of an hour or two | 24 to 48 hours | A flat fee, or half the price |
 | Half-day and full-day bookings | 3 to 7 days | The deposit |
 | Custom work with materials ordered | Until the order is placed | Deposit plus the cost of materials |
-| Weddings and large events | 30 to 180 days | Steps that rise as the date gets closer |
+| Weddings and large events | 30 to 180 days | Fees that increase as the date gets closer |
 
-## Rules to Check Before You Charge
+## Legal Rules to Check Before You Charge
 
-A policy can't override the law, and a few rules surprise small business owners. These four come up often in the US.
+A policy can't override the law. These four rules come up often for small businesses in the US.
 
-**Sales made at a customer's home.** Under the federal [Cooling-Off Rule](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help), people can cancel many sales of $25 or more made at their home until midnight of the third business day. Sellers have to tell the buyer and hand over a cancellation form. There are [exceptions](https://www.law.cornell.edu/cfr/text/16/429.0), including some true emergencies and repair visits the customer asked for. States can add their own rules on top.
+**Sales made at a customer's home.** Under the federal [Cooling-Off Rule](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help), people can cancel many sales of $25 or more made at their home until midnight of the third business day. Sellers have to tell the buyer and hand over a cancellation form. There are [exceptions](https://www.law.cornell.edu/cfr/text/16/429.0), including some true emergencies and repair visits the customer asked for. States can add their own rules.
 
 **Medicare patients.** Medicare lets a practice charge for missed appointments, as long as it [charges everyone the same amount](https://www.cms.gov/Outreach-and-Education/Medicare-Learning-Network-MLN/MLNMattersArticles/Downloads/MM5613.pdf). Medicare won't pay the fee, so it goes to the patient. Medicaid is run state by state, so check with your state program before you bill a Medicaid patient.
 
-**Subscriptions.** Some states have their own rules for plans that renew by themselves. In California, for instance, people who [sign up online must be able to cancel online](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17602.).
+**Subscriptions.** Some states have their own rules for plans that renew automatically. In California, for instance, people who [sign up online must be able to cancel online](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=17602.).
 
-**Saved cards.** Get a clear yes before you store a card and charge a fee to it. The agreement box above is a good start, and your payment company can tell you what else it needs.
+**Saved cards.** Get clear consent before you store a card and charge a fee to it. A tick box that names the fee is a good start, and your payment company can tell you what else it needs.
 
-## How to Introduce a New Policy
+## How to Introduce a New Cancellation Policy
 
-Long-time clients may be surprised by a rule that wasn't there before. A gentle start makes it easier for everyone.
+Long-time clients may be surprised by a new rule, so give them notice and introduce it in stages.
 
 1. **Pick a start date three or four weeks away.** People already on your calendar keep the old terms, which feels fair.
-2. **Tell everyone once by email.** Explain the reason in a sentence or two. You'll find wording for this in our [appointment cancellation email templates](/blog/appointment-cancellation-email-templates/).
-3. **Say it out loud at checkout.** "We've got a new cancellation policy from March 1, it's on your card" takes five seconds and saves an argument later.
-4. **Let the first one go.** Waive the first late fee for each client and mention that you did. They'll remember the kindness and the rule.
-5. **Look at it after two months.** If late cancellations haven't dropped, your reminders may need work before your fee does.
+2. **Tell everyone once by email.** Explain the reason in a sentence or two. You can use the wording in our [appointment cancellation email templates](/blog/appointment-cancellation-email-templates/).
+3. **Mention it at checkout.** "We've got a new cancellation policy from March 1, it's on your card" takes five seconds and can prevent a dispute later.
+4. **Waive the first late fee.** Do this once for each client and tell them, so they know the rule applies next time.
+5. **Review it after two months.** If late cancellations haven't dropped, improve your reminders before you raise your fee.
 
-## Where People Should See It
+## Where to Show Your Cancellation Policy
 
-The best time to share a policy is before someone agrees to it. Put the short version on your booking page near the button, and link to the full one. Repeat the deadline in your confirmation, so it's there when plans change. Our [booking confirmation email templates](/blog/booking-confirmation-email-templates/) have a natural place for it. Then mention it once more in the reminder, sent while there's still time to cancel for free.
+Share the policy before someone agrees to it. Put the short version on your booking page near the button, and link to the full one. Repeat the deadline in your confirmation, so clients can find it if plans change. Our [booking confirmation email templates](/blog/booking-confirmation-email-templates/) include a place for it. Then mention it once more in the reminder, sent while there's still time to cancel for free.
 
-That last part matters a lot. If your window is 24 hours and your reminder goes out 12 hours before, you've reminded people right after it's too late.
+The timing of the reminder matters. If your window is 24 hours and your reminder goes out 12 hours before, the client hears from you after the deadline has passed.
 
-## When Someone Calls to Cancel After Hours
+## How to Handle After-Hours Cancellation Calls
 
-Voicemail creates awkward cases. A client calls at 8 PM, nobody picks up, and the next morning you're both unsure whether they gave notice. That's why the 24-hour template says "we go by the time of your message."
+Calls outside business hours can cause disputes. If a client calls at 8 PM and nobody answers, it may not be clear the next morning whether they gave enough notice. That's why the 24-hour template says "we go by the time of your message."
 
-If you get a lot of calls like that, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=cancellation-policy-templates), from the team behind Morning Telos, can take those calls for you. It's an AI agent that answers around the clock in English or Spanish. You teach it your policies and it repeats them to callers word for word, then sends your team a recap. There's a 14-day free trial, and you keep your phone number.
+If you get a lot of after-hours calls, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=cancellation-policy-templates), from the team behind Morning Telos, can take them for you. It's an AI agent that answers around the clock in English or Spanish. You teach it your policies, and it repeats them to callers word for word, then sends your team a recap. There's a 14-day free trial, and you keep your phone number.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-## Who Handles Cancellations in Morning Telos
+## How Morning Telos Handles Cancellations
 
-For cancellations that come by email, two teammates share the work. [Irene](/ai-employees/ai-customer-support/) handles customer support, and she drafts a reply that follows the policy you gave her. Cleo looks at your calendar and adds a new time, because a moved visit is much better than a lost one.
+Two AI employees in Morning Telos handle cancellations that come by email. [Irene](/ai-employees/ai-customer-support/), the AI customer support employee, drafts a reply that follows the policy you gave her. Cleo looks at your calendar and adds a new time, so the client can move the visit instead of canceling it.
 
-Every draft waits for you. If Mrs. Alvarez has come in every month for nine years and her basement flooded, you can take the fee out before it goes.
+You can still make exceptions. If a long-time client has an emergency, you can remove the fee from the draft before it goes out.
 
 ![Morning Telos approvals screen, where each drafted email can be approved, edited or skipped (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 
-## Things That Can Trip You Up
+## Cancellation Policy Mistakes to Avoid
 
-- **Different rules for different people.** Exceptions for emergencies are kind. Waiving the fee only for the clients you like best can cause hard feelings, so it helps to write your exceptions down.
-- **A policy that sounds angry.** Rules written the week after a bad no-show often read that way. Let it sit for a day, then soften it.
-- **Three versions in three places.** If your website says 24 hours and your sign says 48, the client will hold you to the kinder one. Update them all on the same day.
-- **Charging without a word.** A short, friendly note before the charge goes through prevents most disputes.
+- **Applying the rules unevenly.** Exceptions for emergencies are reasonable. Waiving the fee only for clients you like can cause complaints, so write your exceptions down.
+- **Using an angry tone.** Rules written right after a no-show can sound harsh. Wait a day, then edit the wording.
+- **Publishing different versions.** If your website says 24 hours and your sign says 48, clients will expect the more generous rule. Update them all on the same day.
+- **Charging without notice.** A short, polite note before the charge goes through prevents most disputes.
 
 [[OFFER]]
 
-## Put Yours in Writing This Week
+## Write Your Cancellation Policy This Week
 
-Choose the template closest to your business and fill in the numbers, using the table as a guide. Then read it aloud. If it sounds like something you'd say to a client you like, it's ready.
+Choose the template closest to your business and fill in the numbers, using the table as a guide. Then read it aloud to check that it's clear and polite.
 
-If you'd like help with the emails that follow, [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=cancellation-policy-templates), no card needed. Studios and gyms can take a look at the [fitness page](/solutions/fitness/) to see how the team fits in. We hope your calendar stays full and your cancellations stay rare.
+Morning Telos can help with the emails that follow. Irene drafts replies to cancellations, and Cleo sends reminders and offers new times. You can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=cancellation-policy-templates), with no card needed. Studios and gyms can see how it fits their business on the [fitness page](/solutions/fitness/).

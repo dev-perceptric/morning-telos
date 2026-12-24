@@ -104,7 +104,7 @@ entries:
   - name: "Workiz"
     url: "https://www.workiz.com/"
     shot: /img/blog/shots/workiz.webp
-    known_for: "Leads from Angi, Yelp and Thumbtack"
+    known_for: "Leads from Angi, Yelp, and Thumbtack"
     best_for_short: "Handyman teams that buy leads"
     price_short: "Custom"
     body: |
@@ -112,8 +112,8 @@ entries:
 
       **Pros**
 
-      - Paid leads land in one list
-      - AI that picks up calls you miss
+      - Collects paid leads in one list
+      - AI that answers calls you miss
       - Dispatch board for two or more vans
       - Good-better-best choices on site
       - 7-day free trial

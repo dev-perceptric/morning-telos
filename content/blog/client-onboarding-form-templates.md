@@ -1,27 +1,27 @@
 ---
 title: "40+ Client Onboarding Form Templates (Copy & Paste)"
-description: "Copy-and-paste client onboarding form templates for agencies, bookkeepers, law firms, IT and field services, plus mix-and-match sections and kickoff emails."
+description: "Copy 43 client onboarding form templates for agencies, bookkeepers, law firms, IT, and field services, plus mix-and-match form sections and kickoff emails."
 category: templates
 date: 2027-02-27
 image: /img/blog/client-onboarding-form-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, archon]
 manual:
-  title: "Holding every new client's hand by email?"
-  text: "Between the form, the missing logo and the kickoff date, a single new client can mean a dozen small emails. Cleo drafts the follow-ups and finds the kickoff time, so you only have to read and approve."
+  title: "Spending too much time on onboarding emails?"
+  text: "Requesting the form, missing files, and a kickoff date can take a dozen emails for each new client. Cleo drafts the follow-ups and finds a kickoff time."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "A calm start for every new client"
-  text: "Once a client signs, your AI team keeps things moving. Cleo books the kickoff and follows up on form replies, while Archon can link your form to the apps where the work happens."
+  title: "Get Help With Client Onboarding"
+  text: "Cleo books the kickoff call and follows up on form replies, and Archon can connect your form to the apps you use for the work."
   points:
     - "Kickoff calls booked from your calendar"
-    - "One price for the whole team"
+    - "One price for the full team"
     - "Automations between the apps you use"
-    - "14 days free to try it with one client"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "The slow part of onboarding is usually the waiting. [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling teammate in Morning Telos, follows up when a form reply reaches your inbox and offers kickoff times that are open on your calendar, once you've said yes to the draft."
+promo: "Waiting for client replies often delays onboarding. [Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling assistant in Morning Telos, follows up when a form reply reaches your inbox and offers kickoff times that are open on your calendar."
 templates:
   core:
     - title: "One-page onboarding form (any service)"
@@ -571,36 +571,36 @@ templates:
         [Your name]
 faqs:
   - q: "What is a client onboarding form?"
-    a: "It's the form a new client fills out after they've said yes and before the work begins. It gathers what you need to start: contacts, billing details, goals, files and access. A good one also tells the client what happens next, so they feel looked after from day one."
+    a: "A client onboarding form is the form a new client fills out after they agree to work with you and before the work begins. It collects what you need to start: contacts, billing details, goals, files, and access. A good one also tells the client what happens next."
   - q: "What is the difference between client intake and client onboarding?"
-    a: "Intake happens before you agree to work together, and it helps you decide whether you're a good fit. Onboarding comes after the contract is signed. By then you can ask for more, such as who approves work and how invoices should be addressed, because the client expects it."
+    a: "Client intake happens before you agree to work together, and it helps you decide whether you're a good fit. Client onboarding comes after the contract is signed. At that stage, you can ask for more detail, such as who approves work and how invoices should be addressed."
   - q: "How long should a client onboarding form be?"
-    a: "Aim for something one person can finish in 10 to 15 minutes. If you need more than that, split it by who knows the answers or by when you need them. A bookkeeper can handle billing while the owner thinks about goals."
+    a: "A client onboarding form should take one person 10 to 15 minutes to finish. If you need more than that, split it by who knows the answers or by when you need them. For example, a bookkeeper can complete the billing section while the owner answers questions about goals."
   - q: "How do I collect passwords from a new client?"
     a: "It's safer not to collect them at all. Most business tools let the owner invite you as a user with your own login, and they can remove you later. When a tool has no such option, use a password manager that can share a login securely."
   - q: "Can onboarding be automated for a small business?"
-    a: "Much of the routine can. In Morning Telos, Cleo handles the form follow-ups and the kickoff invite, and Archon can build an automation that passes answers to your other apps."
+    a: "Yes, you can automate much of the routine work. In Morning Telos, Cleo handles the form follow-ups and the kickoff invite, and Archon can build an automation that passes answers to your other apps."
 ---
 
-> **Short answer:** A client onboarding form collects what you need to start work after someone signs: contacts, billing details, goals, files, access and who approves things. For a small job, six questions will do: "Name for invoices. Main contact. What does success look like in 90 days? Any date we must hit? Who else gets updates? How do you like to work?"
+> **Short answer:** A client onboarding form collects what you need to start work after someone signs: contacts, billing details, goals, files, access, and who approves things. For a small job, six questions are enough: "Name for invoices. Main contact. What does success look like in 90 days? Any date we must hit? Who else gets updates? How do you like to work?"
 
-The days after a client says yes are a funny mix of excitement and doubt. They've spent the money and nothing has happened yet, so they're watching to see if you're as organized as you seemed. A tidy onboarding form answers that question for them while it gathers what you need.
+Client onboarding form templates help you collect everything you need from a new client before work begins. A clear form also makes a good first impression, because new clients have already paid and want to see that you're organized.
 
-This page has 43 client onboarding form templates. Some are complete forms for a certain line of work. Others are short sections, like billing or approvals, that you can snap together to make your own. You'll also find the forms your own team fills in, plus three emails that keep things moving when a client gets busy.
+This page includes 43 templates for service businesses. Some are complete forms for a specific industry, and others are short sections, such as billing or approvals, that you can combine. You'll also find forms for your own team and three emails to send when a client is slow to reply.
 
-If you haven't agreed to work together yet, you'll want the lighter [intake form templates](/blog/intake-form-templates/) first.
+If you haven't agreed to work together yet, use the shorter [intake form templates](/blog/intake-form-templates/) first.
 
 ## What Makes a Good Client Onboarding Form?
 
-- **It asks only for what the contract doesn't say.** You already have their name and the price. Filling those in ahead of time shows you were listening.
-- **It says who should answer.** Owners get stuck on "billing email," and bookkeepers can't tell you the goal. A line at the top that names the right person saves days.
-- **It explains odd questions.** "Where is your email hosted?" makes sense once you add "so we don't break it on launch day."
-- **It has a due date with a reason.** "If we have this by Friday, we can start on the 12th" gives people something to aim for.
-- **It ends with what happens next.** The last line is a chance to calm nerves, so tell them who'll be in touch and when.
+- **It asks only for what the contract doesn't say.** You already have the client's name and the price, so fill those in ahead of time.
+- **It says who should answer.** An owner may not know the billing email, and a bookkeeper may not know the goal. Name the right person at the top to avoid delays.
+- **It explains unusual questions.** "Where is your email hosted?" makes more sense when you add "so we don't break it on launch day."
+- **It has a due date with a reason.** For example: "If we have this by Friday, we can start on the 12th."
+- **It ends with the next step.** Tell the client who will contact them and when.
 
-## Build Your Own From Parts
+## How to Build Your Own Client Onboarding Form
 
-You don't need every section for every client. Start with the one-page form and add the parts that fit your work. These pairings are a good place to begin.
+Start with the one-page form and add only the sections that fit your work. The table shows recommended combinations by type of business.
 
 | If you run... | Start with | Then add these sections |
 |---|---|---|
@@ -613,7 +613,7 @@ You don't need every section for every client. Start with the one-page form and 
 
 ## 43 Client Onboarding Form Templates
 
-Required questions have a star (*). Change anything in [brackets], and feel free to rename the headings so they sound like you.
+Required questions have a star (*). Change anything in [brackets], and rename the headings to match your brand.
 
 ### Complete Forms for Any Service
 
@@ -625,23 +625,23 @@ Required questions have a star (*). Change anything in [brackets], and feel free
 
 ### Marketing and Creative Work
 
-Most delays in creative work come from access and approvals, so these forms ask about both early.
+Missing access and slow approvals cause most delays in creative work, so these forms ask about both early.
 
 [[TPL marketing]]
 
 [[PROMO]]
 
-### Accounting, Law and Insurance
+### Accounting, Law, and Insurance
 
 [[TPL moneylaw]]
 
-### IT, Consulting and Staffing
+### IT, Consulting, and Staffing
 
 [[TPL techconsult]]
 
-### Property, Field Service and Freight
+### Property, Field Service, and Freight
 
-On-site work has its own worries: keys, alarms, dogs and who's awake at 3 AM when the snow starts. Sorting those out now can spare you a very cold phone call.
+On-site work needs extra details, such as keys, alarms, pets, and who to contact at 3 AM in an emergency. Collect them before the first visit.
 
 [[TPL field]]
 
@@ -651,74 +651,74 @@ On-site work has its own worries: keys, alarms, dogs and who's awake at 3 AM whe
 
 ### Forms Your Own Team Fills In
 
-Clients notice when they have to repeat themselves. The handoff sheet is a small fix that carries the sales conversation over to the people doing the work.
+The handoff sheet passes details from the sales conversation to the people doing the work, so clients don't have to repeat themselves.
 
 [[TPL inside]]
 
 ### Emails to Send Along the Way
 
-For a warm hello before the form goes out, see the onboarding group in our [welcome email templates](/blog/welcome-email-templates/).
+To send a welcome message before the form, see the onboarding group in these [welcome email templates](/blog/welcome-email-templates/).
 
 [[TPL messages]]
 
-## Spread It Out Over the First Month
+## Client Onboarding Timeline for the First Month
 
-It's tempting to ask for everything at once. New clients have their own work to do, though, and a 40-question form tends to sit in a tab until someone feels guilty. Spacing it out keeps each request small.
+Spread your requests over the first month instead of asking for everything at once. New clients are busy with their own work, and they're less likely to finish a 40-question form.
 
 | When | What you ask for | Who usually answers |
 |---|---|---|
 | Day they sign | One-page form and billing section | Owner or office manager |
 | Two days later | Access and files | Whoever runs the website or systems |
-| Kickoff call | Goals, approvals and dates, talked through live | Owner and project lead |
+| Kickoff call | Goals, approvals, and dates, discussed live | Owner and project lead |
 | End of week 1 | Anything still missing, by name | The person who has it |
 | Day 30 | The check-in form | Main contact |
 
-Goals are worth saving for the call. People write "more sales" on a form, and then tell you what they really want when you ask why.
+Discuss goals on the kickoff call. Clients often write a general answer such as "more sales" on a form and give more detail when you ask why.
 
-## Handling Delicate Details
+## How to Handle Sensitive Client Information
 
-Some of what you need is sensitive, so think about where each answer will be stored before you ask for it.
+Some of the information you need is sensitive, so decide where each answer will be stored before you ask for it.
 
 - **Logins:** Ask to be invited as a user. The client keeps control, and you can both see who has access.
-- **Bank and card numbers:** Send a secure payment link with the first invoice, so the numbers never touch your inbox.
+- **Bank and card numbers:** Send a secure payment link with the first invoice, so the numbers are never sent to your inbox.
 - **Employee and tax records:** Use a client portal with its own login. If you don't have one yet, your accounting or payroll software may include it.
-- **Alarm codes and keys:** Take these by phone or in person, and write down who has them.
+- **Alarm codes and keys:** Take these by phone or in person, and record who has them.
 
-It also helps to decide who on your team can open the form answers. A shared inbox may have more readers than you think.
+Decide who on your team can open the form answers. More people may have access to a shared inbox than you expect.
 
-## Tools for Putting It Online
+## Tools for Online Client Onboarding Forms
 
-A shared document works fine for your first few clients. Once you're onboarding every month, a form tool saves retyping. If you're weighing two popular ones, our comparison of [Typeform vs Jotform](/blog/typeform-vs-jotform/) goes through the differences.
+A shared document works for your first few clients. Once you onboard clients every month, a form tool saves you from retyping answers. This comparison of [Typeform vs Jotform](/blog/typeform-vs-jotform/) covers two popular options.
 
-Another option is [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates), from the team behind Morning Telos. It includes ready-made onboarding forms, with one that covers access and billing for consultants, and people can upload files as they go. Multi-page forms have a progress bar, which is a comfort on longer ones. Paid plans [from $49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates) add e-signatures, and the 30-day trial doesn't ask for a card.
+[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates), from the team behind Morning Telos, is another option. It includes ready-made onboarding forms, with one that covers access and billing for consultants, and people can upload files as they go. Multi-page forms have a progress bar. Paid plans [from $49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=client-onboarding-form-templates) add e-signatures, and the 30-day trial doesn't ask for a card.
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
-## Keeping It Moving With Morning Telos
+## How Morning Telos Helps With Client Onboarding
 
-A form can't notice that a client went on vacation halfway through. That's where a helper is useful.
+A form collects answers, but it doesn't follow up when a client stops replying. Morning Telos helps with that part.
 
-Cleo is the Morning Telos teammate for scheduling. When a client's answers land in your inbox, she drafts a friendly follow-up and suggests a kickoff time from your calendar. [Archon](/ai-employees/ai-automation-builder/) builds automations between your apps, so for example a finished form could add the client to your CRM and let the project lead know. He shows you the automation before it goes live. Morning Telos doesn't host the form itself, so you'd keep using the form tool you like.
+Cleo is the AI scheduling assistant in Morning Telos. When a client's answers arrive in your inbox, she drafts a friendly follow-up and suggests a kickoff time from your calendar. [Archon](/ai-employees/ai-automation-builder/) builds automations between your apps. For example, a finished form could add the client to your CRM and notify the project lead. He shows you the automation before it goes live. Morning Telos doesn't host the form itself, so you keep using your current form tool.
 
-Follow-ups that repeat can run on a schedule, and you can see all of them on one page.
+Repeating follow-ups can run on a schedule, and you can see all of them on one page.
 
 ![Morning Telos Routines page showing scheduled follow-ups for the week (example data)](/img/blog/shots/morning-telos-routines.webp)
 
 [[MANUAL]]
 
-## When a Client Stops Halfway
+## What to Do When a Client Doesn't Finish the Form
 
-It happens to everyone, and it's rarely a sign of trouble. Usually one question stumped them and they set the whole thing aside. A few gentle moves tend to help.
+Clients often stop because one question is difficult to answer. These steps can help you get the form completed.
 
-1. **Find the sticking point.** Some form tools show the last question someone answered. "I saw you stopped at domain settings, that one confuses everybody" is a kind way back in.
-2. **Offer to do it together.** Ten minutes on a call often finishes what two weeks of reminders couldn't.
-3. **Start with what you have.** If you can begin any part of the work, do. Seeing progress reminds people why they hired you.
-4. **Move the date out loud.** Say, "Without the logo by Thursday, we'll start the week of the 20th." It's fair to them, and it protects your calendar.
+1. **Find the question that stopped them.** Some form tools show the last question someone answered. You can write, "I saw you stopped at domain settings, that one confuses everybody."
+2. **Offer to complete it together.** A ten-minute call often works better than two weeks of reminders.
+3. **Start with what you have.** Begin any part of the work you can. Visible progress encourages the client to send the rest.
+4. **State the new date clearly.** Say, "Without the logo by Thursday, we'll start the week of the 20th." This is fair to the client and protects your schedule.
 
 [[OFFER]]
 
-## Try It With Your Next Client
+## Start Using Your Client Onboarding Form
 
-Choose one form and fill in what you already know, then send it within a day of the signature. After they finish, ask which question was the most annoying. Fix that one, and your next client gets a better start.
+Choose one form, fill in what you already know, and send it within a day of the signature. After the client finishes, ask which question was hardest to answer, and improve it before you onboard the next client.
 
-If you'd like some help with the follow-ups, [start your free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=client-onboarding-form-templates) and try it with one new client. Accounting firms can see an example of how the team fits on the [accounting page](/solutions/accounting/). Congratulations on the new business, and enjoy the kickoff.
+If you want help with the follow-ups, [start your free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=client-onboarding-form-templates) and test it with one new client. Accounting firms can see how the AI team works on the [accounting page](/solutions/accounting/).

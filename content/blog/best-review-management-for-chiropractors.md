@@ -114,7 +114,7 @@ entries:
       **Pros**
 
       - Requests only follow attended visits
-      - Text, email or both
+      - Text, email, or both
       - Online booking with Reserve with Google
       - Works with your existing EHR
       - 2-way texting on every plan
