@@ -561,17 +561,17 @@ Buyers in each industry look for different details. A homeowner wants to know if
 
 [[TPL industry]]
 
-### When the Story Isn't Picture Perfect
+### When the Results Are Mixed or Limited
 
 Some good projects have no clear statistic, or the client prefers not to be named. These templates help you write about them accurately.
 
 [[TPL tricky]]
 
-### Headlines, Summaries and Endings
+### Headlines, Summaries, and Endings
 
 [[TPL parts]]
 
-### Sharing It Once It's Live
+### Sharing a Published Case Study
 
 Sending a case study directly to the right person is often the most effective way to use it. Start with the first email here, which is written for a lead with a similar problem.
 
@@ -591,7 +591,7 @@ Customers often describe results in general terms, such as "It's so much better 
 | "We're much busier." | "How many weeks ahead are you booked today? And last year?" | "Booked three weeks out, up from four days." |
 | "Fewer things go wrong." | "When was the last time it happened? How often was it before?" | "One complaint since March. It used to be weekly." |
 | "It paid for itself." | "What did you stop paying for?" | "They dropped a $300 tool and a Saturday shift." |
-| "The team is happier." | "What have they stopped grumbling about?" | "Nobody dreads stock day anymore." |
+| "The team is happier." | "Which tasks did the team complain about before?" | "Nobody complains about stock day anymore." |
 
 The answers in the last column are invented examples. Yours should come from the customer, along with a note on where the figure came from, so you can support it if anyone asks.
 

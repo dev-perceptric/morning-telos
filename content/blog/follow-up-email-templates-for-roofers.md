@@ -677,7 +677,7 @@ A roof lasts a long time, so these emails mostly help you get repairs, referrals
 
 [[TPL later]]
 
-### Property Managers, HOAs and Flat Roofs
+### Property Managers, HOAs, and Flat Roofs
 
 Commercial buyers want a clear report and a figure for the budget. Keep these emails short.
 

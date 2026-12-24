@@ -198,7 +198,7 @@ Shops can mention stock, shipping, and returns, since shoppers check those first
 
 [[TPL product]]
 
-### About, Contact and Booking Pages
+### About, Contact, and Booking Pages
 
 People often search for these pages by business name. Include basic details, such as your town and hours.
 

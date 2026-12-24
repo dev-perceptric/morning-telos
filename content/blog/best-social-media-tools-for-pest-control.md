@@ -434,7 +434,7 @@ You can set this up as a weekly routine in Morning Telos. Leo drafts next week's
 
 ![Morning Telos Routines page with a weekly job that plans next week's posts and waits for the owner's OK (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-## How to Post About Bugs Without Putting People Off
+## How to Share Pest Photos and Protect Customer Privacy
 
 Pest photos can make people scroll past your posts, and pest problems can embarrass customers. These habits help with both.
 

@@ -70,7 +70,7 @@ Relevance AI connects to 2,000+ apps and offers 1,000+ app triggers, so an agent
 
 Agents can stop and ask a person before they act. They escalate by email and Slack, and since November 2026, Slack messages can include Approve and Reject buttons, forms, and wizards. The Tasks page shows alerts for errors, approvals, and escalations.
 
-### Testing, Analytics and Controls
+### Testing, Analytics, and Controls
 
 Every plan includes A/B testing for agents. Team and Enterprise add an analytics dashboard that tracks usage, errors, and spend by agent, member, and model. Enterprise adds agent evaluations, work hour controls, and model controls, so admins can choose which AI models the company can use.
 

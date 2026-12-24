@@ -36,7 +36,7 @@ GoHighLevel and Vendasta are both white-label platforms that agencies use to sel
 
 The two charge in very different ways, so this guide compares monthly plans, minimums, contracts, and usage fees, with worked costs for 3 and 10 clients. It also covers client acquisition, AI workers, white-labeling, and support.
 
-**GoHighLevel is an all-in-one CRM and marketing toolkit that agencies build on and resell, while Vendasta is a platform where agencies buy marketing products, AI workers and services at wholesale and sell them to local businesses.**
+**GoHighLevel is an all-in-one CRM and marketing toolkit that agencies build on and resell, while Vendasta is a platform where agencies buy marketing products, AI workers, and services at wholesale and sell them to local businesses.**
 
 ## GoHighLevel vs Vendasta at a Glance
 
