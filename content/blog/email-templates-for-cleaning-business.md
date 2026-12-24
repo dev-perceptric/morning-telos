@@ -1,27 +1,27 @@
 ---
 title: "30+ Email Templates for Cleaning Businesses (Copy & Paste)"
-description: "Copy-and-paste emails for cleaning businesses: quote replies, first cleans, recurring visits, keys and lockouts, move-outs, office contracts and price changes."
+description: "Copy-and-paste email templates for cleaning businesses: quote replies, first cleans, recurring visits, lockouts, move-outs, offices, and price changes."
 category: templates
 date: 2027-02-16
 image: /img/blog/email-templates-for-cleaning-business.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cleo, irene, cyrus]
 manual:
-  title: "Typing these after the last house of the day?"
-  text: "Between quotes, reminders and schedule changes, a cleaning business sends a lot of small emails. Your AI team drafts them from your own notes."
+  title: "Spend less time on client emails"
+  text: "Cleaning businesses send many short emails for quotes, reminders, and schedule changes. Your AI team drafts them from your own notes."
   link_text: "See how it works for home services"
   link: "/solutions/home-services/"
 offer:
   kicker: "Morning Telos"
-  title: "Your cleaning emails, written and waiting"
-  text: "Midas answers quote requests, Cleo books the first clean and sends the reminder, and Irene replies to client questions. You read each draft first, and it goes out from your own inbox."
+  title: "AI employees for your cleaning emails"
+  text: "Midas answers quote requests, Cleo books the first clean and sends the reminder, and Irene replies to client questions. Emails go out from your own inbox."
   points:
-    - "Quote replies while leads are warm"
+    - "Fast replies to quote requests"
     - "Reminder emails before each visit"
-    - "Win-back notes to past clients"
+    - "Win-back emails to past clients"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If your inbox fills up while your hands are in rubber gloves, the [Morning Telos](/) team can help. [Midas](/ai-employees/ai-sales-rep/) drafts a reply to each new quote request."
+promo: "If you can't answer email while you're cleaning, the [Morning Telos](/) team can help. [Midas](/ai-employees/ai-sales-rep/) drafts a reply to each new quote request."
 templates:
   quotes:
     - title: "Reply to a quote request"
@@ -455,48 +455,48 @@ templates:
         [Your name]
 faqs:
   - q: "What should a cleaning business say in a quote email?"
-    a: "Give the price for the first visit and for regular visits, say what's included, and offer your next open date. Explain why the first clean costs more, since that's the question most new clients have. If you're missing details, ask about bedrooms, bathrooms, pets and the date of the last deep clean."
+    a: "Give the price for the first visit and for regular visits, say what's included, and offer your next open date. Explain why the first clean costs more, since that's the question most new clients have. If you're missing details, ask about bedrooms, bathrooms, pets, and the date of the last deep clean."
   - q: "How do I tell cleaning clients about a price increase?"
-    a: "Write at least a few weeks ahead. State the old price, the new price and the date it starts, then give one short reason. Tell them what stays the same, like their day and their cleaner, and offer a smaller option for anyone who needs to keep costs down."
+    a: "Write at least a few weeks ahead. State the old price, the new price, and the date it starts, then give one short reason. Tell them what stays the same, like their day and their cleaner, and offer a smaller option for anyone who needs to keep costs down."
   - q: "Should clients email me their door code or alarm code?"
-    a: "It's safer if they don't. Emails sit in inboxes for years and get forwarded by accident. Ask clients to share codes by phone, keep them in a locked or password-protected place, and label keys with a number instead of a name or address."
+    a: "It's safer if they don't. Emails stay in inboxes for years and can be forwarded by accident. Ask clients to share codes by phone, keep the codes in a locked or password-protected place, and label keys with a number instead of a name or address."
   - q: "How many emails should a new cleaning client get?"
-    a: "Around five over the first two weeks works well: the quote, a booking confirmation, a reminder the day before, a check-in after the clean and an invitation to regular visits. Each one answers a question they'd otherwise have to ask, so it feels helpful instead of heavy."
+    a: "Around five over the first two weeks works well: the quote, a booking confirmation, a reminder the day before, a check-in after the clean, and an invitation to regular visits. Each one answers a question the client would otherwise have to ask, so the emails are useful and not excessive."
   - q: "Can AI write emails for my cleaning business?"
-    a: "Yes. With Morning Telos, Midas drafts quote replies, Cleo handles booking and reminder emails, Irene answers client questions and Cyrus writes win-back notes. They work in your own Gmail or Outlook. Phone calls and texts still come to you."
+    a: "Yes. With Morning Telos, Midas drafts quote replies, Cleo handles booking and reminder emails, Irene answers client questions, and Cyrus writes win-back emails. They work in your own Gmail or Outlook. Phone calls and texts still come to you."
 sources:
   - title: "CAN-SPAM Act rules for commercial email, 15 U.S.C. 7704"
     url: "https://www.law.cornell.edu/uscode/text/15/7704"
 ---
-> **Short answer:** A good cleaning business email is short, friendly and settles one thing: the price, the time, the way in or the next visit. For example: "Hi [Name], we're coming tomorrow at [Time]. If you can clear the counters tonight, we can spend the whole visit cleaning. Need to change the time? Let me know by [cutoff]."
+> **Short answer:** A good cleaning business email is short, friendly, and covers one thing: the price, the time, the way in, or the next visit. For example: "Hi [Name], we're coming tomorrow at [Time]. If you can clear the counters tonight, we can spend the whole visit cleaning. Need to change the time? Let me know by [cutoff]."
 
-People let a cleaner into their home when they're at work, asleep upstairs or on the other side of the country. So your emails do more than pass along details. They help a client feel sure about who has their key.
+Email templates for cleaning businesses save time on the messages you send most often, such as quotes, reminders, and schedule changes. They also help build trust. Clients give you access to their homes, often when they're away, so they want to know who has their key and what to expect.
 
-The 33 templates below follow a cleaning client from the first quote request to the price increase two years later. There are emails for houses, offices, move-outs and vacation rentals, plus a few you hope you'll never need, like the one for a broken vase.
+The 33 templates below cover the full client relationship, from the first quote request to a price increase two years later. There are emails for houses, offices, move-outs, and vacation rentals, plus emails for problems such as a broken item.
 
-They suit solo cleaners as well as companies with several teams. Change the details in brackets, read it once out loud, and send.
+They suit solo cleaners and companies with several teams. Change the details in brackets, read the email once, and send it. You'll also find a table of cleaning types for your quotes and a list of details to keep out of email.
 
 ## What Makes a Good Email to a Cleaning Client?
 
-- **It sounds like a person they'd let in.** A warm first line and your real name go a long way, because this is a trust business.
-- **It says who is coming and when.** Give a window for the arrival and the name of the cleaner, so nobody is surprised by a stranger at the door.
-- **It explains the "why" behind a fee.** Clients are far more understanding about a lockout charge when they know a team member lost those hours.
-- **It keeps codes and keys out.** More on that below, since it's an easy one to slip on.
-- **It fits on a phone screen.** Most clients will read it between two other things.
+- **It's friendly and personal.** Start with a warm first line and sign with your real name, because clients need to trust the person entering their home.
+- **It says who is coming and when.** Give an arrival window and the name of the cleaner, so the client knows who to expect at the door.
+- **It explains the reason for a fee.** Clients are far more understanding about a lockout charge when they know a team member lost those hours.
+- **It leaves out codes and key locations.** The section on what to keep out of an email explains why.
+- **It fits on a phone screen.** Many clients read email on their phones, so keep each message short.
 
 ## 33 Email Templates for Cleaning Businesses
 
-You can use these as they are, or save your favorites as drafts in Gmail or Outlook so they're one click away.
+Use these as they are, or save the ones you need most as drafts in Gmail or Outlook.
 
 ### Quote Requests
 
-People often write to several cleaners at once. A same-day answer with a clear price can put you at the top of their list.
+People often contact several cleaners at once. A same-day answer with a clear price can put you at the top of their list.
 
 [[TPL quotes]]
 
 ### The First Clean
 
-The first visit sets the tone for everything after it. These four emails take away most of the nerves on both sides.
+The first visit shapes how a client sees your business. These four emails tell new clients what to expect.
 
 [[TPL first]]
 
@@ -508,7 +508,7 @@ The first visit sets the tone for everything after it. These four emails take aw
 
 ### Keys, Lockouts, Pets and Products
 
-Put your rules in writing early and kindly, and you'll have far fewer awkward talks later.
+Put your rules in writing early and in a polite tone. You'll have fewer disagreements about them later.
 
 [[TPL access]]
 
@@ -518,60 +518,60 @@ Put your rules in writing early and kindly, and you'll have far fewer awkward ta
 
 ### Offices and Commercial Clients
 
-Office managers want to know it will be handled without them thinking about it. Keep these brief and specific.
+Office managers want to know the work will be handled without their involvement. Keep these emails brief and specific.
 
 [[TPL office]]
 
 ### When Something Goes Wrong
 
-It happens to every good cleaner sooner or later. An email that owns the mistake within the hour usually saves the relationship.
+Mistakes happen in every cleaning business. An email that takes responsibility within the hour usually saves the relationship.
 
 [[TPL fixes]]
 
 ### Prices, Referrals, Reviews and Win-Backs
 
-Win-back notes count as marketing, so [the law asks for](https://www.law.cornell.edu/uscode/text/15/7704) your mailing address and a way to opt out.
+Win-back emails count as marketing, so [the law asks for](https://www.law.cornell.edu/uscode/text/15/7704) your mailing address and a way to opt out.
 
 [[TPL growth]]
 
 [[MANUAL]]
 
-## Which Clean Is Which? A Table to Paste Into Quotes
+## Cleaning Types Compared: A Table for Your Quotes
 
-Many mix-ups start because "deep clean" means one thing to you and another to the client. It helps to attach a small table like this to your quote and adjust it to match what you really do.
+Clients and cleaners often mean different things by "deep clean", which leads to disputes about what's included. Attach a table like this one to your quote, and adjust it to match what you do.
 
 | Task | Regular | Deep | Move-out | After a remodel |
 |---|---|---|---|---|
-| Floors, surfaces, bathrooms, kitchen | Yes | Yes | Yes | Yes |
+| Floors, surfaces, bathrooms, and kitchen | Yes | Yes | Yes | Yes |
 | Baseboards and door frames | Light dusting | Yes | Yes | Yes |
 | Inside the oven and fridge | Extra | On request | Yes | Extra |
 | Inside cabinets and closets | No | Extra | Yes | Yes, for dust |
-| Fine dust on walls, vents and lights | No | Spot check | Spot check | Yes |
+| Fine dust on walls, vents, and lights | No | Spot check | Spot check | Yes |
 | Hauling away trash or materials | No | No | No | No |
 
 ## What to Keep Out of an Email
 
-Your sent folder is a list of homes and habits, which makes it worth protecting. A few details are better shared by phone:
+Your sent folder contains client addresses and schedules, so treat it as sensitive. Share these details by phone instead:
 
-- **Door, gate and alarm codes.** If a phone gets lost or an account gets hacked, codes in old emails go with it.
-- **Where the spare key is.** "Under the blue pot" next to a street address is more than anyone should be able to read.
-- **When the client is away.** "Your visits are paused until the 14th" is enough. Leave out the part about Hawaii.
-- **Health details.** You may need to know about an allergy, and the note on the client's card can just say "fragrance-free products only."
+- **Door, gate, and alarm codes.** If a phone gets lost or an account gets hacked, any codes in old emails are exposed.
+- **Where the spare key is.** A key location next to a street address puts the home at risk if someone else reads the email.
+- **When the client is away.** "Your visits are paused until the 14th" is enough. Don't mention that the client is traveling.
+- **Health details.** You may need to know about an allergy, but the note on the client's card can just say "fragrance-free products only."
 
-## Getting Quote Requests in Better Shape
+## How to Get More Complete Quote Requests
 
-Half the back-and-forth in a cleaning business comes from requests that say "How much for a house?" A short form that asks for bedrooms, bathrooms, pets and photos fixes that at the source. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-cleaning-business), from the team behind Morning Telos, has a form builder with 1,000 templates to start from, and it can draft the emails and posts for a spring cleaning campaign for you to review. You can try it for 30 days without a card.
+A short form that asks for bedrooms, bathrooms, pets, and photos reduces the follow-up questions you need to send before you can quote. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-cleaning-business), from the team behind Morning Telos, has a form builder with 1,000 templates to start from. It can also draft the emails and posts for a spring cleaning campaign. The free trial lasts 30 days and doesn't require a card.
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
-For the everyday emails that follow, Morning Telos works inside the inbox you already have. Cyrus keeps an eye on past clients who haven't booked in a while and drafts a note to bring them back. You get a test copy before anything reaches your list.
+For the everyday emails that follow, Morning Telos works inside the inbox you already have. Cyrus finds past clients who haven't booked in a while and drafts an email to bring them back.
 
 ![Cyrus's page in Morning Telos with a newsletter ready to review and a list of past customers (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-If you send a lot of confirmations and reminders, our [appointment reminder email templates](/blog/appointment-reminder-email-templates/) go deeper on timing. And our guide to the [best marketing tools for cleaning businesses](/blog/best-marketing-tools-for-cleaning-business/) can help once you're ready to grow.
+If you send a lot of confirmations and reminders, our [appointment reminder email templates](/blog/appointment-reminder-email-templates/) cover timing in more detail. When you're ready to find more clients, read our guide to the [best marketing tools for cleaning businesses](/blog/best-marketing-tools-for-cleaning-business/).
 
 [[OFFER]]
 
-## A Good Place to Begin
+## Which Emails to Set Up First
 
-Set up the five emails every new client should get: the quote, the confirmation, the day-before reminder, the check-in and the invite to regular visits. Once those are saved, each new client gets the same warm welcome, even in your busiest week. If you'd like a hand with the rest, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-cleaning-business), and take a look at how it helps other [home service businesses](/solutions/home-services/).
+Start with the five emails every new client should get: the quote, the confirmation, the day-before reminder, the check-in, and the invitation to regular visits. Once they're saved, every new client gets the same information, even in your busiest week. For help with the rest, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-cleaning-business), or see how it works for other [home service businesses](/solutions/home-services/).

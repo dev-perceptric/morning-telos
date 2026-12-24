@@ -367,7 +367,7 @@ entries:
 
       **Cons**
 
-      - No free plan or trial listed
+      - Requires a paid plan from the first day
       - Covers only your Google presence
       - Doesn't email past customers
 

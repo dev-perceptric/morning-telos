@@ -74,7 +74,7 @@ entries:
   - name: "Capybaroar"
     url: "https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-threads-scheduler"
     shot: /img/blog/shots/capybaroar.webp
-    known_for: "Threads chains, reposts and replies"
+    known_for: "Threads chains, reposts, and replies"
     best_for_short: "Regular Threads posters"
     price_short: "$12/month"
     body: |

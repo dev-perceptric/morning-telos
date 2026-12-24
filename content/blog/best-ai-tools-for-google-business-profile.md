@@ -384,7 +384,7 @@ faqs:
     a: "Post once a week, which most local businesses can maintain. Google lets you schedule posts and repeat them weekly or monthly, so you can write several at once. Offers and events are good choices when you have them. In other weeks, use a photo of a finished job with one line about it."
   - q: "Can I offer a discount for a Google review?"
     a: "No. Google treats rewards for reviews, such as discounts or free items, as fake and misleading content, and that can lead to limits on your profile. The safe way is to ask every customer politely and send them a direct link. A short email the day after the job usually works well."
-  - q: "Which tool helps most if I want more than a tidy profile?"
+  - q: "Which tool helps most if I need more than profile updates?"
     a: "Morning Telos is the best fit for most small businesses that need more than profile updates. Its AI employees ask for reviews by email, answer leads, and track your local search rankings, and they also cover scheduling and marketing. If you want posts published straight to your Google profile, choose Localo for that part."
 offer:
   kicker: "Morning Telos"

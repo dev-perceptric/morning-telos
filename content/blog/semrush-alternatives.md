@@ -536,7 +536,7 @@ Moving from Semrush takes five steps, and most of your search history stays in G
 2. **Connect Google Search Console to the new tool.** Most SEO tools pull your real search data from it, so you keep your history even after Semrush ends. SE Ranking also offers free assisted migration with annual plans.
 3. **Import your keyword list.** Add the same keywords and competitors, then let the new tool run for two weeks while Semrush is still active. Compare the ranks side by side.
 4. **Test it with one real job.** Pick one page that needs work and use the new tool to plan and fix it. If you use Morning Telos, ask Theseus for a content plan and use it to rewrite the page.
-5. **Switch over.** Semrush lets you cancel, upgrade or downgrade at any time unless you are on custom terms. Cancel before your next billing date.
+5. **Switch over.** Semrush lets you cancel, upgrade, or downgrade at any time unless you are on custom terms. Cancel before your next billing date.
 
 [[OFFER]]
 

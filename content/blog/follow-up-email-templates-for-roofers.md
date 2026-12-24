@@ -1,27 +1,27 @@
 ---
 title: "40+ Follow-Up Email Templates for Roofers (Copy & Paste)"
-description: "Copy-and-paste follow-up emails for roofers: after inspections, open roof quotes, insurance claims, storm leads, install week, warranties and yearly checkups."
+description: "Copy-and-paste follow-up email templates for roofers, covering inspections, open roof quotes, insurance claims, storm leads, install week, and yearly checkups."
 category: templates
 date: 2027-01-20
 image: /img/blog/follow-up-email-templates-for-roofers.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus, cleo]
 manual:
-  title: "Fifteen open quotes and no time to write?"
-  text: "Follow-up is the first thing to slip when the crew is busy. Midas keeps a list of every open roof quote and drafts the next email when it's due."
+  title: "Follow up on every open roof quote"
+  text: "Midas keeps a list of every open roof quote and drafts the next email when it's due, including when your crew is busy."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Every roof quote followed up"
-  text: "Midas drafts the check-ins on day 3, 7 and 14, in your voice and from your own inbox. Cyrus writes the yearly checkup emails to past customers."
+  title: "Keep roof quotes and past customers active"
+  text: "Midas drafts check-ins 3 days, 7 days, and 14 days after each quote, in your tone and from your own inbox. Cyrus writes the yearly checkup emails to past customers."
   points:
-    - "Check-ins planned for every open quote"
+    - "Scheduled check-ins for every open quote"
     - "Sent from your own Gmail or Outlook"
-    - "Only the prices you gave him"
+    - "Uses only the prices you provide"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If quotes tend to go cold while you're up on a roof, [Midas](/ai-employees/ai-sales-rep/) can watch them for you."
+promo: "If you don't have time to follow up on roof quotes, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep at Morning Telos, can track them and draft each check-in for you."
 templates:
   inspection:
     - title: "Inspection photos and findings"
@@ -600,15 +600,15 @@ templates:
         [Business]
 faqs:
   - q: "How long should I wait to follow up on a roofing estimate?"
-    a: "Check in about three days after you send it, then around day 7 and day 14. A roof is a big purchase, and many homeowners are waiting on other bids or talking it over at home. One helpful question per email works better than asking if they're ready to sign."
+    a: "Wait about three days after you send a roofing estimate, then check in again around day 7 and day 14. A roof is a big purchase, and many homeowners are waiting on other bids or discussing it with their household. One helpful question per email works better than asking if they're ready to sign."
   - q: "How do I follow up on an insurance roofing job?"
-    a: "Follow the claim instead of the calendar. Write before the adjuster's visit, after it, and every couple of weeks while the homeowner waits for a decision. Keep each email to facts about the roof, and leave what's covered to the insurance company."
+    a: "Time your follow-up on an insurance roofing job around the claim. Write before the adjuster's visit, after it, and every couple of weeks while the homeowner waits for a decision. Keep each email to facts about the roof, and leave questions about what's covered to the insurance company."
   - q: "What should a roofer never put in a follow-up email?"
-    a: "Leave out promises that a claim will be approved, offers to pay or waive the deductible, and pressure like \"sign today.\" Emails are a written record, so stick to photos, measurements, prices and dates you can stand behind. When a homeowner asks about their policy, point them to their insurer."
+    a: "A roofer should never promise that a claim will be approved, offer to pay or waive the deductible, or use pressure like \"sign today.\" Emails are a written record, so include only photos, measurements, prices, and dates you can support. When a homeowner asks about their policy, refer them to their insurer."
   - q: "How many times should I follow up before I stop?"
-    a: "Three or four emails over two or three weeks is usually enough for a home. Make the last one a friendly closing note that says you'll keep their photos and measurements on file. Many people come back months later, often after the next storm."
+    a: "Send three or four emails over two or three weeks for a residential roof, then stop. Make the last one a friendly closing note that says you'll keep their photos and measurements on file. Many homeowners come back months later, often after the next storm."
   - q: "Can AI send follow-up emails for my roofing company?"
-    a: "Yes. In Morning Telos, Midas drafts follow-ups for open quotes from your own Gmail or Outlook, and Cyrus writes checkup emails to past customers. Morning Telos works by email, so calls and texts stay with you."
+    a: "Yes. In Morning Telos, Midas drafts follow-ups for open quotes from your own Gmail or Outlook, and Cyrus writes checkup emails to past customers. Morning Telos works by email, so you still handle calls and texts."
 sources:
   - title: "Texas Insurance Code, Section 707.002 (deductible must be paid by the policyholder)"
     url: "https://texas.public.law/statutes/tex._ins._code_section_707.002"
@@ -617,41 +617,41 @@ sources:
   - title: "CAN-SPAM Act rules for commercial email, 15 U.S.C. 7704"
     url: "https://www.law.cornell.edu/uscode/text/15/7704"
 ---
-> **Short answer:** A good roofing follow-up email points to something you saw on their roof and asks one easy question. For example: "Hi [Name], the quote I sent on [Day] covers the lifted shingles on your back slope. Is there a line you'd like me to explain? A two-word reply is fine."
+> **Short answer:** A good roofing follow-up email mentions something specific about the homeowner's roof and asks one easy question. For example: "Hi [Name], the quote I sent on [Day] covers the lifted shingles on your back slope. Is there a line you'd like me to explain? A two-word reply is fine."
 
-A roof sale rarely happens on the driveway. The homeowner gets two more bids, talks to their partner, maybe calls their insurer, and life gets in the way. The roofer who checks in kindly, with something useful to say, is often the one who gets the job.
+Follow-up emails help roofers win jobs that aren't decided at the first visit. Homeowners often get two more bids, talk to their partner, and contact their insurer before they choose. A specific, helpful check-in keeps your company in consideration during that time.
 
-These emails are for roofing owners, estimators and office managers who know they should follow up and keep running out of evening. You'll find 43 of them, in the order a roof job tends to happen: inspection, quote, claim, install week, the first big rain and the years after.
+This page has 43 follow-up email templates for roofing owners, estimators, and office managers. They follow the order of a typical roof job: inspection, quote, claim, install week, the first heavy rain, and the years after.
 
-If your quotes are the leaky part, begin with the "Open Roof Quotes" group. If you do a lot of hail and wind work, the insurance emails will save you the most typing.
+If many of your quotes go unanswered, begin with the "Open Roof Quotes" group. If you do a lot of hail and wind work, start with the insurance emails.
 
 ## What Makes a Good Roofing Follow-Up Email?
 
-- **It mentions their roof.** "The flashing by your chimney" proves you were up there. "Your recent estimate" could come from anybody.
-- **It carries a photo.** Homeowners can't see their own roof, so one clear picture does more than a paragraph.
-- **It asks for something small.** A color, a day or a one-word reply is easy to answer from a phone in the grocery line.
-- **It stays calm.** You can say a repair is urgent when it is, and explain why. People can feel the difference between that and pressure.
-- **It leaves a record.** On claims and change orders, a dated email protects you and the homeowner if someone remembers things differently later.
+- **It mentions their roof.** "The flashing by your chimney" shows that you inspected the roof. "Your recent estimate" could come from any company.
+- **It includes a photo.** Homeowners can't see their own roof, so one clear picture explains more than a paragraph.
+- **It asks for something small.** A color, a day, or a one-word reply is easy to answer from a phone.
+- **It avoids pressure.** You can say a repair is urgent when it is, as long as you explain why.
+- **It creates a record.** On claims and change orders, a dated email protects you and the homeowner if there's a disagreement later.
 
 ## 43 Follow-Up Email Templates for Roofers
 
-Change the bracketed parts, attach your photos and send. [Price] always means a real figure from your own quote.
+Replace the bracketed parts, attach your photos, and send. [Price] always means a real figure from your own quote.
 
 ### After a Roof Inspection
 
-The best time to send this is the same day, while the homeowner still remembers what you showed them on the driveway.
+Send this email on the day of the inspection, while the homeowner still remembers what you showed them.
 
 [[TPL inspection]]
 
 ### Open Roof Quotes
 
-This is where most lost jobs are hiding. If you quote several kinds of work, our general [quote follow-up templates](/blog/quote-follow-up-templates/) include text messages too.
+Unanswered quotes are where many roofers lose the most work. If you quote several kinds of work, our general [quote follow-up templates](/blog/quote-follow-up-templates/) include text messages too.
 
 [[TPL estimate]]
 
 ### Insurance Claim Jobs
 
-Claims move at the insurer's pace, so your job here is to keep the homeowner informed and the paperwork tidy.
+Claims move at the insurer's pace, so use these emails to keep the homeowner informed and the paperwork organized.
 
 [[TPL claim]]
 
@@ -659,7 +659,7 @@ Claims move at the insurer's pace, so your job here is to keep the homeowner inf
 
 ### Storm Leads and Emergency Tarps
 
-After a storm you may get more requests in two days than in the two months before. Even a short "you're on the list" email stops people from calling the next roofer.
+After a storm you may get more requests in two days than in the two months before. A short "you're on the list" email can stop people from calling another roofer.
 
 [[TPL storm]]
 
@@ -673,52 +673,52 @@ After a storm you may get more requests in two days than in the two months befor
 
 ### Past Customers
 
-A roof lasts a long time, so these emails are mostly about staying in touch for repairs, referrals and the next house. Because they're marketing, each one needs your mailing address and a way to opt out, and you have to [honor an opt-out within 10 business days](https://www.law.cornell.edu/uscode/text/15/7704).
+A roof lasts a long time, so these emails mostly help you get repairs, referrals, and work on the customer's next house. Because they're marketing, each one needs your mailing address and a way to opt out, and you have to [honor an opt-out within 10 business days](https://www.law.cornell.edu/uscode/text/15/7704).
 
 [[TPL later]]
 
 ### Property Managers, HOAs and Flat Roofs
 
-Commercial buyers want a clean report and a number for the budget. Shorter is better here.
+Commercial buyers want a clear report and a figure for the budget. Keep these emails short.
 
 [[TPL commercial]]
 
 [[MANUAL]]
 
-## Two Kinds of Roof Jobs, Two Follow-Up Clocks
+## Follow-Up Timing for Cash and Insurance Roof Jobs
 
-A homeowner paying out of pocket and one waiting on a claim need very different timing. It's easy to treat them the same and end up pushing someone who can't say yes yet.
+A homeowner paying out of pocket and one waiting on a claim need different follow-up timing. Someone waiting on a claim often can't agree to the work yet, so frequent sales emails won't help.
 
 | Moment | Paying out of pocket | Waiting on a claim |
 |---|---|---|
-| Day of the visit | Photos, then the price the same evening | Photos, plus help getting ready for the adjuster |
+| Day of the visit | Photos, then the price the same evening | Photos, plus help preparing for the adjuster |
 | First week | "Did the quote make sense?" on day 3, options on day 7 | "How did the visit go?" within a day of the adjuster |
 | Weeks 2 to 4 | Expiry reminder, then a closing note | A check on the tarp and the claim every two weeks |
 | After a yes | Color choice and install date | Scope review, then color and date |
 | After the job | Warranty papers and final invoice | The same, plus final paperwork for the insurer |
 
-## Wording to Be Careful With
+## Legal Issues to Watch in Roofing Emails
 
-Two topics can get a roofer into real trouble, and both come up in follow-up emails.
+Two topics can cause legal problems for roofers, and both come up in follow-up emails.
 
-**Deductibles.** It can be tempting to offer help with one, especially when a competitor hints at it. In Texas, for example, the law says the [insured person must pay the deductible](https://texas.public.law/statutes/tex._ins._code_section_707.002). Rules differ by state, so check yours before you write anything about it.
+**Deductibles.** Don't offer help with a deductible, even if a competitor suggests it. In Texas, for example, the law says the [insured person must pay the deductible](https://texas.public.law/statutes/tex._ins._code_section_707.002). Rules differ by state, so check yours before you write anything about it.
 
-**Contracts signed at the kitchen table.** A federal rule gives buyers [three business days to cancel](https://www.law.cornell.edu/cfr/text/16/429.1) many sales made at their home, and it spells out the notice you have to hand over. There are exceptions, and your state may add its own rules. A short chat with a local attorney about your contract is money well spent.
+**Contracts signed at the customer's home.** A federal rule gives buyers [three business days to cancel](https://www.law.cornell.edu/cfr/text/16/429.1) many sales made at their home, and it specifies the notice you have to provide. There are exceptions, and your state may add its own rules. Ask a local attorney to review your contract.
 
-## Calls Need a Follow-Up Too
+## How to Handle Calls from New Roofing Leads
 
-Emails only help once you have someone's address. After hail, plenty of homeowners pick up the phone first, and a full voicemail box can send them straight to another roofer. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-roofers), from the team behind Morning Telos, is an AI phone agent that answers every call in English or Spanish, books the inspection and texts a confirmation. You keep your number, and there's a 14-day free trial.
+Email follow-up only works once you have someone's address, and many homeowners call first after hail. If they reach a full voicemail box, they may call another roofer. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-roofers), from the team behind Morning Telos, is an AI phone agent that answers every call in English or Spanish, books the inspection, and texts a confirmation. You keep your number, and there's a 14-day free trial.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-Morning Telos picks up from there by email. Midas drafts the quote check-ins, and Cleo finds open inspection times on your calendar. The example below is a heating company's quote, and a roof quote works the same way.
+Morning Telos handles the email follow-up after that. Midas drafts the quote check-ins, and Cleo finds open inspection times on your calendar. The example below shows a heating company's quote, and a roof quote works the same way.
 
 ![A quote follow-up from Midas waiting on the Approvals page in Morning Telos (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-If you're also looking for a place to track jobs and claims, see our guide to the [best CRMs for roofers](/blog/best-crm-for-roofers/).
+To compare tools for tracking jobs and claims, see our guide to the [best CRMs for roofers](/blog/best-crm-for-roofers/).
 
 [[OFFER]]
 
-## Start With Your Three Oldest Quotes
+## Next Steps
 
-Tonight, look up the oldest open quotes from the last month and send each homeowner "Did the roof quote make sense?" with a photo of their roof. It's a small step, and it may bring one of them back. If you'd like the rest handled for you, [start a free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-roofers), or read more about how it helps [home service companies](/solutions/home-services/).
+Find your three oldest open quotes from the last month and send each homeowner "Did the roof quote make sense?" with a photo of their roof. To have follow-up handled for you, [start a free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-roofers), or read how it helps [home service companies](/solutions/home-services/).

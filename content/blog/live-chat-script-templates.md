@@ -1,27 +1,27 @@
 ---
 title: "25+ Live Chat Script Templates (Copy & Paste)"
-description: "Live chat scripts for people who answer by hand: openers, wait messages, sales questions, upset customers, transfers and goodbyes, plus a full sample chat."
+description: "34 live chat script templates for support and sales teams: openers, wait messages, sales questions, upset customers, transfers, and goodbyes to copy and paste."
 category: templates
 date: 2027-01-29
 image: /img/blog/live-chat-script-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
-  title: "What happens after the chat window closes?"
-  text: "Plenty of chat promises turn into emails later, like the quote you offered or the answer you had to look up. Tag Irene or Midas with the details and the follow-up is drafted while you take the next chat."
+  title: "Need help with emails after a chat?"
+  text: "Many chats end with a promise to email a quote or an answer. Tag Irene or Midas with the details, and they'll draft the follow-up while you take the next chat."
   link_text: "See what Irene can take on"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Keep every promise you make in chat"
-  text: "You do the talking. Irene and Midas write the emails that come after it, using your prices and policies."
+  title: "Follow up on every chat by email"
+  text: "You handle the chat. Irene and Midas write the follow-up emails, using your prices and policies."
   points:
     - "Follow-up emails drafted from your notes"
     - "New leads added to your CRM"
     - "Refund requests always come to you"
     - "Free for 14 days, no card needed"
   cta: "Start your free trial"
-promo: "A lot of chats end with \"I'll email you that.\" In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts those sales follow-ups and [Irene](/ai-employees/ai-customer-support/) drafts the support ones, so the promise is kept even on a busy day."
+promo: "Many chats end with \"I'll email you that.\" In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts those sales follow-ups and [Irene](/ai-employees/ai-customer-support/) drafts the support ones, so customers get the email you promised."
 templates:
   open:
     - title: "They started the chat"
@@ -153,54 +153,54 @@ templates:
         Looks like you've stepped away, [Name], so I'll close the chat to keep the line open. I've emailed you what we covered, and replying to it will reach me.
 faqs:
   - q: "What is a live chat script?"
-    a: "It's a short, ready-made message a person can send during a chat, like a hello, a \"give me two minutes\" or a goodbye. Think of it as a starting line you change to fit the customer. A chatbot script is different, because the software sends that one by itself."
+    a: "A live chat script is a short, ready-made message that a person sends during a chat, such as a greeting, a request to wait, or a goodbye. You edit it to fit the customer before you send it. A chatbot script is different, because the software sends it automatically."
   - q: "How fast should I answer a live chat?"
-    a: "Try to say hello within a minute, even if the real answer takes longer. The person can see an empty window, so a quick \"I'm reading this now\" keeps them from leaving. If you can't manage that, show your chat as offline and offer a message form instead."
+    a: "Greet the customer within a minute, even if the full answer takes longer. A quick \"I'm reading this now\" tells them someone is there, so they're less likely to leave. If you can't reply that fast, show your chat as offline and offer a message form instead."
   - q: "How many chats can one person handle at once?"
-    a: "Two or three is comfortable for most people, and new staff do better with one. Go past that and answers get slower and easier to mix up. If you're often at four or more, it helps to shorten your chat hours or add a second person at peak times."
+    a: "Two or three chats at once is manageable for most people, and new staff do better with one. With more than that, answers get slower and it's easier to mix them up. If you often have four or more, shorten your chat hours or add a second person at peak times."
   - q: "How do I sound human when I'm using scripts?"
-    a: "Use the customer's name once and repeat a detail they told you, then type the last line yourself. Shorter messages help too, because real people send two small notes where a script sends one big one. If you wouldn't say it out loud, change it."
+    a: "Use the customer's name once, repeat a detail they told you, and type the last line yourself. Keep messages short, because people usually type two brief notes instead of one long one. If a line isn't something you'd say out loud, change it."
   - q: "Does Morning Telos include live chat?"
-    a: "It doesn't. Morning Telos is an AI team for the work around your chats: follow-up emails, calendar bookings, CRM updates and help desk replies. If you need the chat window itself, MagpieReply comes from the same team and covers website chat, email and WhatsApp."
+    a: "No, Morning Telos doesn't include live chat. It's an AI team for the work around your chats: follow-up emails, calendar bookings, CRM updates, and help desk replies. If you need the chat window itself, MagpieReply comes from the same team and covers website chat, email, and WhatsApp."
 ---
-> **Short answer:** Good live chat scripts are one or two lines long and sound like a person typing. They also tell the customer what happens next. A strong opener: "Hi [Name], I'm [Your name], a real person at [Business]. I'm reading your message now." Follow it with one clear question, then an answer or an honest wait time.
+> **Short answer:** Good live chat scripts are one or two lines long, sound natural, and tell the customer what happens next. A strong opener: "Hi [Name], I'm [Your name], a real person at [Business]. I'm reading your message now." Follow it with one clear question, then an answer or an honest wait time.
 
-Live chat is the fastest way to help someone, and it's also the easiest place to freeze up. The customer is right there waiting, and another chat has already started to flash. Having a few lines ready takes the pressure off, so you can think about the problem while your fingers handle the hello.
+Live chat scripts are short, prewritten messages that help your team reply quickly and consistently. They're most useful when several customers are waiting, because you can send a greeting or a wait message right away and spend your time on the actual question.
 
-These 34 scripts are for people who answer chats themselves. If you'd like software to send the first messages for you, our [chatbot script templates](/blog/chatbot-script-templates/) are written for that. Here you'll find openers, sales answers, hard moments and goodbyes, followed by one complete chat so you can see how the pieces fit together.
+This guide includes 34 live chat scripts for people who answer chats themselves. They cover openers, sales answers, complaints, transfers, and goodbyes. You'll also find a complete sample chat, a timing guide, and phrases to avoid. If you want software to send the first messages for you, use our [chatbot script templates](/blog/chatbot-script-templates/) instead.
 
 ## What Makes a Good Live Chat Script?
 
-- **It's one or two lines long.** A chat window is narrow. Four sentences look like an essay, and the customer has to stop and read.
-- **It sounds like you.** Contractions and plain words help, because they're how people type when they aren't working from a script.
-- **It gives a time.** "Two minutes" is easy to wait for. "One moment" could mean anything, so people start to wonder if you've left.
-- **It leaves room for a detail.** Add the product or the thing they said. That one edit is what makes a saved line feel personal.
+- **It's one or two lines long.** A chat window is narrow, so longer messages are hard to read.
+- **It sounds natural.** Use contractions and plain words, because that's how people type in a chat.
+- **It gives a time.** "Two minutes" tells the customer how long to wait. "One moment" is vague, so they may think you've left.
+- **It leaves room for a detail.** Add the product or something the customer said, so a saved line fits the conversation.
 
 ## 34 Live Chat Script Templates
 
-Save the ones you like as shortcuts in your chat tool. A short code like "/wait" or "/lost" is quicker to remember than a number.
+Save the scripts you use most as shortcuts in your chat tool. A short code such as "/wait" or "/lost" is easier to remember than a number.
 
-### Saying hello
+### Greeting the customer
 
-The first line has two jobs: prove you're there and prove you've read the message.
+The first line should show that a person is there and has read the message.
 
 [[TPL open]]
 
-### Keeping them company while you check
+### Wait messages while you check
 
-Silence feels much longer in chat than it does by email. A quick update every couple of minutes is usually enough.
+Send a short update every couple of minutes while you look something up, because a silent chat feels longer than a delayed email.
 
 [[TPL wait]]
 
-### Finding out what's wrong
+### Questions to find the problem
 
-Ask one thing, wait for the answer, then ask the next. It feels like a conversation, and you'll often solve it by the second question.
+Ask one question at a time and wait for the answer. Many problems are clear by the second question.
 
 [[TPL find]]
 
-### Chats from people who might buy
+### Answers to sales questions
 
-These visitors have a question standing between them and the checkout. Give a straight answer, even when it's "you don't need the big one." People remember that.
+These visitors have a question to settle before they buy. Give a straight answer, even when it's "you don't need the big one," because honest advice builds trust.
 
 [[TPL sell]]
 
@@ -210,23 +210,23 @@ These visitors have a question standing between them and the checkout. Give a st
 
 [[TPL fix]]
 
-### Hard moments
+### Upset customers and complaints
 
-When someone is upset, slow down and shorten your messages. It also helps to say what you're doing as you do it, so they can see the effort. If the complaint moves to email, our [complaint response templates](/blog/complaint-response-templates/) have longer versions.
+When someone is upset, use shorter messages and explain each step as you take it, so they can see that you're working on it. If the complaint moves to email, our [complaint response templates](/blog/complaint-response-templates/) have longer versions.
 
 [[TPL hard]]
 
-### Bringing in someone else, or another channel
+### Transfers and moving to another channel
 
 [[TPL move]]
 
-### Saying goodbye
+### Ending the chat
 
 [[TPL close]]
 
-## What a Whole Chat Looks Like
+## Live Chat Example From Start to Finish
 
-Here's a made-up chat at a small bike shop. Notice how short each message is, and how the clerk splits one answer into two.
+This sample chat takes place at a small bike shop. Each message is short, and the clerk splits one answer into two.
 
 > **Priya:** hi do you have the 54cm in blue
 >
@@ -246,52 +246,52 @@ Here's a made-up chat at a small bike shop. Notice how short each message is, an
 >
 > **Sam:** Done. It's under "Priya" until 5 p.m. Saturday. What email should I send the details to?
 
-Sam used three scripts there: the hello, the short wait and the email handoff. Everything else came from listening. That's about the right mix.
+Sam uses three scripts here: the greeting, the short wait, and the email handoff. The other replies respond directly to what the customer said. Use a similar balance in your own chats.
 
-## A Rough Guide to Timing
+## Live Chat Response Times
 
-These are starting points, so adjust them once you've seen how your own customers behave.
+Use these times as starting points, then adjust them to match how your own customers behave.
 
 | Moment | Aim for | What to send |
 |---|---|---|
-| Chat opens | Under 1 minute | A hello that shows you've read it |
+| Chat opens | Under 1 minute | A greeting that shows you've read the message |
 | You're looking something up | An update every 2 to 3 minutes | What you've found so far |
-| The customer goes silent | One nudge after about 5 minutes | "Still there? No rush." |
-| Still silent | Close after about 10 minutes | A recap by email |
-| Chat passes the 15-minute mark | Offer another way | A call, a ticket or an email |
+| The customer stops replying | One reminder after about 5 minutes | "Still there? No rush." |
+| Still no reply | Close after about 10 minutes | A recap by email |
+| Chat passes the 15-minute mark | Offer another way | A call, a ticket, or an email |
 
-## When You Have Three Chats Open
+## How to Handle Several Chats at Once
 
-This is where most mix-ups happen, so a few habits are worth building:
+Mistakes are most likely when you have three or more chats open. These habits help you avoid them:
 
-- **Read the last three messages before you type.** It takes five seconds, and it stops you from telling the wrong person about the wrong order.
-- **Give everyone a time.** If each customer knows when you'll be back, you can work in turns without anyone feeling forgotten.
-- **Finish the easy one first.** Closing a quick question frees up your head for the hard one.
-- **Turn yourself to "away" before you're swamped.** A message form with a clear reply time is kinder than a slow chat.
+- **Read the last three messages before you type.** It takes five seconds, and it helps you avoid sending an answer to the wrong customer.
+- **Give everyone a time.** If each customer knows when you'll reply, you can answer them in turn.
+- **Finish the easy one first.** Closing a quick question gives you more time for the harder one.
+- **Set your status to "away" before you have too many chats.** A message form with a clear reply time works better than a slow chat.
 
-## Covering the Hours You're Asleep
+## How to Cover Live Chat After Hours
 
-People chat at 10 p.m. too, and a small team can't sit by the window all night. One option is to let AI take the late shift and hand you the leftovers. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=live-chat-script-templates), from the team behind Morning Telos, puts website chat, email and WhatsApp in one shared inbox. Its AI answers from your own help content, or it can save drafts for you to send if you'd like to check them first. Chats your team handles alone are free and unlimited on every plan, and plans [begin at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=live-chat-script-templates) for three seats.
+AI can answer chats when your team is offline and pass on the questions it can't handle. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=live-chat-script-templates), from the team behind Morning Telos, puts website chat, email, and WhatsApp in one shared inbox. Its AI answers from your own help content, or it can save drafts for you to send if you'd like to check them first. Chats your team handles alone are free and unlimited on every plan, and plans [begin at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=live-chat-script-templates) for three seats.
 
 ![MagpieReply homepage with example customer questions from WhatsApp and Messenger](/img/blog/shots/magpiereply.webp)
 
-If late chats are rare for you, a simple offline form works fine. Reply first thing in the morning and most people will be happy.
+If you rarely get late chats, a simple offline form is enough. Reply first thing in the morning.
 
 [[MANUAL]]
 
 ![Midas's follow-up email on the Morning Telos Approvals page, ready for the owner to approve or edit (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-## Lines That Tend to Backfire
+## Live Chat Phrases to Avoid
 
-- **"Per our policy..."** It sounds like a door closing. Say what the rule is for, then what you can do.
-- **"As I said earlier..."** The customer missed it, and that's all right. Say it again in fewer words.
-- **"Is there anything else I can help you with today?"** It's polite, but people have heard it so often that they skim past it. Asking about the thing they came for gets a real answer.
-- **"Please hold."** Hold for what, and how long? Add both and it turns into a good message.
+- **"Per our policy..."** It can sound like a refusal. Explain what the rule is for, then what you can do.
+- **"As I said earlier..."** It can sound impatient. Repeat the information in fewer words.
+- **"Is there anything else I can help you with today?"** It's polite, but customers see it so often that they ignore it. Ask about the specific issue they contacted you about.
+- **"Please hold."** It doesn't say why or for how long. Add both.
 
 [[OFFER]]
 
-## Pick Five and Practice
+## Start With Five Live Chat Scripts
 
-Choose five scripts for the chats you get most: maybe a hello, a wait, a sales answer, an apology and a goodbye. Rewrite them in your own words, then try them on a friend before they meet a customer. You'll be surprised how natural they feel after a day or two.
+Choose five scripts for the chats you get most, such as a greeting, a wait message, a sales answer, an apology, and a goodbye. Rewrite them in your own words and practice them with a colleague before you use them with customers.
 
-If the emails after each chat are what slow you down, [give Morning Telos a free 14-day try](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=live-chat-script-templates). Software companies can see how the team handles support and sales on the [SaaS page](/solutions/saas/). Here's to calmer chats this week.
+If you need help with the emails after each chat, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=live-chat-script-templates). Midas and Irene can draft them for you. Software companies can see how the team handles support and sales on the [SaaS page](/solutions/saas/).

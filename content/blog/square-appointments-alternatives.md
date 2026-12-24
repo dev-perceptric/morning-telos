@@ -379,7 +379,7 @@ entries:
   - name: "Jobber"
     url: "https://www.getjobber.com/"
     shot: /img/blog/shots/jobber.webp
-    known_for: "Quotes, jobs and invoices"
+    known_for: "Quotes, jobs, and invoices"
     best_for_short: "Home service crews"
     price_short: "$29/month"
     body: |
