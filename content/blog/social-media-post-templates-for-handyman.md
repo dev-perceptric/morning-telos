@@ -1,27 +1,27 @@
 ---
 title: "40+ Social Media Post Templates for Handymen (Copy & Paste)"
-description: "Copy-and-paste social media posts for handymen: to-do list jobs, quick fixes, DIY tips, open slots, grab bars, rental turnovers, local groups and reviews."
+description: "Copy-and-paste social media posts for handymen: small repairs, before and after photos, DIY tips, open slots, grab bars, rental turnovers, and customer reviews."
 category: templates
 date: 2027-04-06
 image: /img/blog/social-media-post-templates-for-handyman.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, midas]
 manual:
-  title: "One-person business, zero-person marketing team?"
-  text: "When you're the one holding the drill, posting comes last. Tell Leo what you fixed this week in a sentence or two, and he drafts the posts."
+  title: "Social media help for handymen"
+  text: "It's hard to post regularly when you do every job yourself. Tell Leo what you fixed this week in a sentence or two, and he drafts the posts."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "A steady page, even in a fully booked week"
-  text: "Leo plans and writes your posts, and Midas drafts a reply to each person who emails or fills in your form. You check both from your phone between jobs."
+  title: "Regular posts, even in a fully booked week"
+  text: "Leo plans and writes your posts, and Midas drafts a reply to each person who emails or fills in your form. You can check both from your phone between jobs."
   points:
     - "Posts drafted from your job notes"
     - "Replies ready for new requests"
-    - "Gets to know your tone as you edit"
+    - "Learns your tone as you edit"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Hands full of drywall mud? Send [Leo](/ai-employees/ai-social-media-manager/) a photo and one line about the job when you get a minute. He's the social media teammate at Morning Telos, and he'll have the post written and waiting for your thumbs-up."
+promo: "Short on time to post? Send [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager at Morning Telos, a photo and one line about the job, and he'll write the post."
 templates:
   the_list:
     - title: "Hand over the list"
@@ -286,49 +286,49 @@ templates:
         Say what the job was, because someone out there has the same squeaky door: [Link]
 faqs:
   - q: "What should a handyman post on Facebook?"
-    a: "Post small jobs with a photo and a sentence about how long they took. That shows people their own to-do list is worth a call. Add an easy tip now and then, share your open slots and let people get to know you, since they're deciding whether to let you into their home."
+    a: "Post small jobs with a photo and a sentence about how long they took. This shows people that the small repairs in their own home are worth a call. Add an easy tip occasionally, share your open slots, and introduce yourself, since people are deciding whether to let you into their home."
   - q: "Can I advertise my handyman services in neighborhood groups?"
     a: "Often you can, but every group has its own rules, so read the pinned post first. Many allow business posts only on certain days. Replying when a neighbor asks for help is usually welcome, and one useful answer tends to bring more calls than repeating the same ad."
   - q: "Do I need to mention my license in my posts?"
-    a: "It depends on where you work. Some states and cities limit the size or type of job a handyman can take without a contractor license, and some want a license number in ads. Check with your state's licensing board, and only offer the work you're allowed to do."
+    a: "It depends on where you work. Some states and cities limit the size or type of job a handyman can take without a contractor license, and some require a license number in ads. Check with your state's licensing board, and only offer the work you're allowed to do."
   - q: "How can one person keep up with posting?"
-    a: "Take two photos on every job, before and after, and save them in one album. Once a month, sit down for half an hour and write eight posts from it, which gives you two a week. A scheduling tool or an AI teammate can send them out while you're working."
+    a: "Take two photos on every job, before and after, and save them in one album. Once a month, spend half an hour writing eight posts from it, which gives you two a week. A scheduling tool or an AI employee can publish them while you're working."
   - q: "Can AI write my handyman posts?"
-    a: "Yes. Leo, from Morning Telos, plans your week and writes posts from the photos and notes you give him. He keeps your tone in mind for the next batch. Starter costs $49 a month after a 14-day free trial."
+    a: "Yes. Leo, from Morning Telos, plans your week and writes posts from the photos and notes you give him. He uses your edits to match your tone in the next batch. Starter costs $49 a month after a 14-day free trial."
 ---
 > **Short answer:** The best social media posts for a handyman show one small job and make it easy to ask for the next. For example: "This bedroom door hadn't closed properly since they moved in. It needed one long screw and a few minutes with a plane. Got one like it? Send me a photo."
 
-Every house has a list. Most people don't know who to call for it, because the jobs feel too small for a contractor and too fiddly to do themselves. Your posts can be the thing that makes them think, "Oh, I know who could do that."
+Handyman social media posts work best when they show small, specific jobs. Many homeowners have a list of minor repairs but don't know who to call, because the jobs seem too small for a contractor. Your posts can show them that you do that work.
 
-So these 44 social media post templates for handyman work stick to the real jobs: sticking doors, crooked shelves, grab bars, rental turnovers and the odd rescue of a half-built wardrobe. They're written in the first person, since many handymen work alone. If you have a crew, swap "I" for "we" and they'll read just as well.
+These 44 social media post templates for handyman businesses cover common jobs, such as sticking doors, crooked shelves, grab bars, rental turnovers, and furniture assembly. They're written in the first person, since many handymen work alone. If you have a crew, change "I" to "we."
 
-You won't need fancy gear or a lot of time. A phone, two photos per job and a quiet half hour each month will do.
+You need a phone, two photos per job, and about half an hour each month. This guide also includes a four-week posting plan and advice on posting in local groups.
 
 ## What Makes a Good Handyman Post?
 
-- **One job at a time.** A single door hinge is a better post than "we do it all," because someone reading it has that exact hinge.
-- **How long it took.** "Ten minutes" or "one morning" helps people picture the cost, and it nudges them to book.
-- **Your own voice.** You're the product here. If you'd crack a joke in someone's kitchen, it belongs on your page too.
-- **A clear edge to what you do.** Saying what you leave to licensed trades makes people trust you more with the rest.
-- **An easy way to ask.** "Send me a photo" is a smaller step than "call for a free estimate," so more people will take it.
+- **One job at a time.** A post about a single door hinge works better than "we do it all," because readers may have the same problem.
+- **How long it took.** "Ten minutes" or "one morning" helps people estimate the cost and encourages them to book.
+- **Your own voice.** Customers hire you personally, so write the way you'd speak to them on a job.
+- **Clear limits on what you do.** When you say which work you leave to licensed trades, people trust you more with the rest.
+- **An easy way to ask.** "Send me a photo" takes less effort than "call for a free estimate," so more people will do it.
 
 ## 44 Social Media Post Templates for Handymen
 
-These suit Facebook, Instagram and Nextdoor. Keep the ones about open slots for the day you need them, and mix the rest however you like.
+These templates suit Facebook, Instagram, and Nextdoor. Save the ones about open slots for when you need them, and use the rest in any order.
 
-### The List on the Fridge
+### Small Jobs from the To-Do List
 
 [[TPL the_list]]
 
 ### Quick Fixes, Before and After
 
-Stand in the same spot for both photos and turn on every light in the room. It makes a bigger difference than a better camera.
+Take both photos from the same spot, with every light in the room turned on. Good lighting makes a bigger difference than a better camera.
 
 [[TPL quick_fixes]]
 
-### Do It Yourself, or Call Me
+### DIY Tips and When to Call
 
-It might feel odd to teach people to do your job. In truth, the ones who try it and get stuck already know who to ask.
+DIY tips can bring in work. People who try the job and get stuck already know who to ask.
 
 [[TPL diy_or_call]]
 
@@ -340,19 +340,19 @@ It might feel odd to teach people to do your job. In truth, the ones who try it 
 
 ### Open Slots and How to Book
 
-Gaps in the week are normal when you do small jobs. A quick post can often fill one by lunchtime.
+Gaps in the week are normal when you do small jobs. A quick post can often fill one the same day.
 
 [[TPL open_slots]]
 
 ### Safer Homes for Kids and Older Parents
 
-Grown children are often the ones reading these, on behalf of a parent two towns over. Keep them gentle and practical.
+Adult children often read these posts on behalf of a parent, so keep the tone respectful and practical.
 
 [[TPL safer_homes]]
 
-### Landlords, Sellers and New Owners
+### Landlords, Sellers, and New Owners
 
-These customers can bring you steady work, since one good visit often leads to a whole building or a whole list of listings.
+These customers can bring you steady work, since one good visit often leads to more jobs across a whole building or an agent's listings.
 
 [[TPL rentals]]
 
@@ -366,9 +366,9 @@ These customers can bring you steady work, since one good visit often leads to a
 
 [[MANUAL]]
 
-## A Month of Posts From One Saturday Morning
+## A Four-Week Handyman Posting Plan
 
-Here's how a single morning with four small jobs can cover four weeks, two posts at a time. All you need is a photo before you start each job and another when you finish.
+One morning with four small jobs can give you four weeks of content, at two posts a week. Take one photo before you start each job and another when you finish.
 
 | Week | First post | Second post |
 |---|---|---|
@@ -377,28 +377,28 @@ Here's how a single morning with four small jobs can cover four weeks, two posts
 | 3 | Fence gate or drywall hole, before and after | Comment one thing |
 | 4 | The review they left you | Opening this week, or Booked out until |
 
-Next month, start with a different morning. After three or four rounds you'll have a page that shows the full range of what you can do.
+Next month, start with a different morning. After three or four months, your page will show the full range of your work.
 
-## Being a Good Neighbor in Local Groups
+## How to Post in Neighborhood Groups
 
-Neighborhood groups can bring a handyman as much work as their own page, or more. They're also easy to get wrong, because the moderators have seen every kind of ad.
+Neighborhood groups can bring a handyman as much work as their own page, or more. They also have strict rules, because moderators see a lot of ads.
 
-Read the pinned rules before your first post, and use your own name and photo so people see a neighbor. When someone asks for help, answer the question first and mention your business second. If a person tags you, reply in the thread as well as by message, so others can see you're quick. And if somebody recommends a competitor, a friendly "she's great, you'll be in good hands" does wonders for your name.
+Read the pinned rules before your first post, and use your own name and photo so people see a neighbor. When someone asks for help, answer the question first and mention your business second. If a person tags you, reply in the thread as well as by message, so others can see that you respond quickly. If somebody recommends a competitor, reply politely, because other members will see how you treat people.
 
-## When the Posts Work and the Phone Rings
+## How to Handle Calls from Your Posts
 
-Here's a nice problem to plan for: a post does well, and three people call while you're on a ladder. If they don't reach anyone, many will try the next name in the comments. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-handyman), from the team behind Morning Telos, is an AI phone agent that picks up for you around the clock, answers questions in English or Spanish and books the visit. You keep your own number, and you can try it free for 14 days.
+A successful post can bring several calls while you're on a job. If callers don't reach anyone, many will try another business. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-handyman), from the team behind Morning Telos, is an AI phone agent that answers around the clock, handles questions in English or Spanish, and books the visit. You keep your own number, and you can try it free for 14 days.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-Morning Telos covers the writing side. Leo looks after the posts and Midas drafts replies to people who email or fill in your website form. It doesn't answer calls or send texts, which is why the two fit well together.
+Morning Telos handles the written work. Leo plans and writes the posts, and Midas drafts replies to people who email or fill in your website form. It doesn't answer calls or send texts, so the two products work well together.
 
 ![Leo in Morning Telos with a week of posts to review and the results so far (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-If you'd like to compare other ways to get the word out, here's our list of the [best marketing tools for handymen](/blog/best-marketing-tools-for-handyman/). More ideas for your page are in these [Facebook post templates](/blog/facebook-post-templates/).
+To compare other ways to promote your business, see our list of the [best marketing tools for handymen](/blog/best-marketing-tools-for-handyman/). For more post ideas, use these [Facebook post templates](/blog/facebook-post-templates/).
 
 [[OFFER]]
 
-## Take Two Photos Tomorrow
+## Get Started with Your First Post
 
-Before your first job tomorrow, take one photo. Take another when you're done, and post them with "Sticking door" or whichever template fits. That's a perfectly good start. When you'd like help keeping it up, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-handyman), and there's more about how it helps [small home service businesses](/solutions/home-services/) like yours.
+Take one photo before your next job and another when you finish. Post them with "Sticking door" or whichever template fits. If you'd like help posting regularly, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-handyman). You can also read how it helps [small home service businesses](/solutions/home-services/).

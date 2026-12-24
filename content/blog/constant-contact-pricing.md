@@ -30,7 +30,7 @@ offer:
 ---
 > **Short answer:** Constant Contact sets your price by the plan you pick and the size of your contact list. Every plan has a different price at each tier, so look up your list size on [its pricing page](https://www.constantcontact.com/pricing). Standard is the best fit for most small businesses. You can take 10% off by prepaying for 6 months or 15% off for 12.
 
-Constant Contact pricing depends on your plan and the number of contacts on your list. On the same plan, a business with 4,500 contacts pays much more than one with 450, so a single "starts at" price won't tell you what you'll pay.
+Constant Contact pricing depends on your plan and the number of contacts on your list. On the same plan, a business with 4,500 contacts pays more than one with 450, so a single "starts at" price won't tell you what you'll pay.
 
 This guide explains how the bill is calculated, what each plan includes, and how to keep the cost down. It also covers the rules on refunds, pausing, and prepaying, which are worth checking before you pay.
 

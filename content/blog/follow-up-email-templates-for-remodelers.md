@@ -1,27 +1,27 @@
 ---
 title: "35+ Follow-Up Email Templates for Remodelers (Copy & Paste)"
-description: "Copy-and-paste follow-up emails for remodelers: first visits, design fees, proposals that went silent, late selections, warranty checks and the next project."
+description: "Copy 40 follow-up email templates for remodelers, covering first visits, design fees, unanswered proposals, late selections, warranty checks, and referrals."
 category: templates
 date: 2027-04-23
 image: /img/blog/follow-up-email-templates-for-remodelers.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
-  title: "Can you name every homeowner who said \"maybe next year\"?"
-  text: "Remodels take months to decide, and it's hard to keep every maybe in your head. Midas keeps the list, works out who's due for a note and drafts it from what you told him about their project."
+  title: "Follow-up for undecided homeowners"
+  text: "Remodels can take months to decide, and it's hard to remember every undecided homeowner. Midas keeps the list, works out who's due for an email, and drafts it from what you told him about their project."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Patient follow-up for slow decisions"
-  text: "Midas drafts check-ins on open proposals, and Cyrus stays in touch with past clients and the people who weren't ready yet. The emails go out from your own Gmail or Outlook."
+  title: "Regular follow-up on remodeling proposals"
+  text: "Midas drafts check-ins on open proposals, and Cyrus writes to past clients and leads who weren't ready. The emails go out from your own Gmail or Outlook."
   points:
     - "Open proposals tracked for you"
-    - "Past clients kept warm all year"
+    - "Regular contact with past clients"
     - "Drafts written from your own notes"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "A homeowner can take six months to say yes, which is a long time to remember anybody. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) keeps track of who you've met, what they wanted and when you last wrote, then drafts the next note for you to look over."
+promo: "A homeowner can take six months to approve a remodel. In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) tracks who you've met, what they wanted, and when you last wrote, then drafts the next email."
 templates:
   first_contact:
     - title: "After the first phone chat"
@@ -546,38 +546,38 @@ templates:
         [Business]
 faqs:
   - q: "How long should a remodeler keep following up on a proposal?"
-    a: "Plan on about six weeks of steady contact, then a light touch for a year or more. A kitchen is a big purchase that depends on savings, seasons and family news. After your closing note, move the person to two or three friendly emails a year, unless they ask you to stop."
+    a: "Plan on about six weeks of regular contact, then occasional emails for a year or more. A kitchen is a large purchase that depends on savings, seasons, and family circumstances. After your closing note, move the person to two or three emails a year, unless they ask you to stop."
   - q: "What should I write after a first remodeling consultation?"
-    a: "Repeat back what you heard, mention one idea from the visit and say when they'll get a budget from you. Sending it the same evening is best. It shows you were listening, and it gives both homeowners the same written notes to talk over, even if one of them wasn't there."
+    a: "After a first remodeling consultation, summarize what the homeowner told you, mention one idea from the visit, and say when they'll get a budget from you. Send it the same evening if you can. It shows you were listening, and it gives both homeowners the same written notes to discuss, even if one of them wasn't there."
   - q: "How do I follow up without looking desperate?"
-    a: "Give each email its own reason to exist. A photo of a similar project, an answer you owed them or a real date on your calendar will all do. \"Just checking in\" puts the work on the homeowner, while a useful detail lets them reply only if they feel like it."
+    a: "Give each email a specific reason, such as a photo of a similar project, an answer you promised, or a real date on your calendar. \"Just checking in\" asks the homeowner to do the work, while a useful detail lets them reply when they're ready."
   - q: "Should I follow up with people who said they aren't ready?"
-    a: "Yes, as long as they've agreed to it. Many will remodel within a couple of years, and they'll go with someone they remember fondly. Ask how often you may write, note the season they mentioned and keep your promise. A twice-a-year email with one good photo is enough."
+    a: "Yes, as long as they've agreed to it. Many will remodel within a couple of years, and they're more likely to choose someone they remember. Ask how often you may write, record the season they mentioned, and follow that schedule. A twice-a-year email with one good photo is enough."
   - q: "Can AI follow up with remodeling leads for me?"
-    a: "It can draft the emails and remember the dates. In Morning Telos, Midas tracks each lead and writes the next check-in, and Cyrus writes to past clients. The price is a flat $49 a month on Starter. If you'd like automatic email sequences with forms, Claritia is a good fit."
+    a: "Yes, AI can draft the emails and track the dates. In Morning Telos, Midas tracks each lead and writes the next check-in, and Cyrus writes to past clients. The price is a flat $49 a month on Starter. If you want automatic email sequences with forms, Claritia is a good fit."
 sources:
   - title: "15 U.S. Code 7702: commercial and transactional email defined"
     url: "https://www.law.cornell.edu/uscode/text/15/7702"
 ---
 > **Short answer:** A good remodeling follow-up email gives the homeowner something useful and makes it easy to say "not yet." For example: "Hi [Name], we finished a kitchen this week with nearly the same layout as yours. Here's how they solved the pantry problem. No need to reply. If it gives you ideas, I'm around."
 
-A leaky faucet gets fixed this week. A kitchen gets talked about for two years, at breakfast, by two people who may not agree. That's why follow-up works differently for remodelers. You're keeping someone company through a slow decision, and pushing hard at any point tends to end it.
+Follow-up emails help remodelers stay in contact with homeowners during a long decision. A kitchen remodel may take two years to decide, often between two people who don't fully agree. Too much pressure at any point can end the conversation, so each email needs a useful reason.
 
-This collection has 40 emails for that long road. It begins with the first phone chat and carries on through design, the proposal, the silence that often follows, the build itself and the years afterward, when your best clients come back for another room.
+This guide includes 40 follow-up email templates for owners and designers at kitchen, bath, and whole-home remodeling companies. They cover the first call, design, the proposal, unanswered messages, the build, and repeat projects with past clients.
 
-They're written for owners and designers at kitchen, bath and whole-home remodeling companies. You can use them as they stand, though the ones that mention something you saw in the house will always do better.
+You can use the templates as written, but they work better when you add a detail from the home. You'll also find a table that explains why homeowners stop replying at each stage, and advice on tracking leads who aren't ready.
 
-## What Makes a Good Remodeling Follow-Up?
+## What Makes a Good Remodeling Follow-Up Email?
 
-- **It repeats their words.** If she said "I'm tired of cooking with my back to everyone," put that in the email. It shows you listened, and it reminds them why they called.
-- **It's written for two readers.** One of them met you and the other will read your email over a shoulder. Greet both by name and explain anything that was only said out loud.
-- **It moves one step at a time.** Ask for a visit, a color or a date. Asking for a $60,000 decision in one email rarely goes well.
-- **It says the awkward thing kindly.** "Is it the price?" is a relief to someone who didn't want to bring it up.
-- **It lets them go.** People come back to the remodeler who was gracious about a no.
+- **It repeats their words.** If a client said "I'm tired of cooking with my back to everyone," put that in the email. It shows you listened, and it reminds them why they called.
+- **It's written for two readers.** Often only one homeowner met you, and both will read the email. Greet both by name, and explain anything that was only discussed in person.
+- **It asks for one step at a time.** Ask for a visit, a color, or a date. Asking for a $60,000 decision in one email rarely works.
+- **It addresses difficult topics politely.** A direct question such as "Is it the price?" helps someone who didn't want to raise it.
+- **It accepts a no.** Homeowners are more likely to return to a remodeler who responded politely when they declined.
 
 ## 40 Follow-Up Email Templates for Remodelers
 
-The groups follow a project in order, so you can jump to wherever your homeowner is stuck.
+The groups follow the order of a project, so you can go directly to the stage your homeowner has reached.
 
 ### After the First Call or Visit
 
@@ -585,7 +585,7 @@ The groups follow a project in order, so you can jump to wherever your homeowner
 
 ### During Design
 
-Design is where excitement is highest and decisions are hardest. A little guidance in writing keeps it moving.
+Homeowners make the most decisions during design. Written guidance helps them keep moving.
 
 [[TPL design]]
 
@@ -595,9 +595,9 @@ Design is where excitement is highest and decisions are hardest. A little guidan
 
 [[PROMO]]
 
-### When Months Go By
+### When Leads Go Months Without Replying
 
-These are marketing emails, so they come with your address and a way out. Keep them light, and send far fewer than you think you should.
+These are marketing emails, so they include your address and a way to unsubscribe. Keep them short, and send them rarely.
 
 [[TPL long_wait]]
 
@@ -605,15 +605,15 @@ These are marketing emails, so they come with your address and a way out. Keep t
 
 [[TPL selections]]
 
-### While You're in Their House
+### During the Build
 
-A client who feels heard in week four will forgive a lot in week seven. These emails open the door for them.
+Clients are more patient with problems late in a build if you ask for their concerns early. These emails invite that feedback.
 
 [[TPL during]]
 
-### After You've Packed Up
+### After the Project Is Finished
 
-Notes about a warranty on work someone has bought are [treated differently from advertising](https://www.law.cornell.edu/uscode/text/15/7702) under the US email law, as long as that's what they're mainly about. So keep the sales pitch out of these, and save it for the next group.
+Notes about a warranty on work someone has bought are [treated differently from advertising](https://www.law.cornell.edu/uscode/text/15/7702) under the US email law, as long as that's what they're mainly about. Leave sales messages out of these emails, and use the next group for them.
 
 [[TPL after]]
 
@@ -621,45 +621,45 @@ Notes about a warranty on work someone has bought are [treated differently from 
 
 [[TPL next_project]]
 
-### Reviews, References and Referrals
+### Reviews, References, and Referrals
 
 [[TPL word_of_mouth]]
 
 [[MANUAL]]
 
-## What Silence Usually Means at Each Stage
+## Why Homeowners Stop Replying at Each Stage
 
-When a homeowner stops replying, it's natural to assume you've lost them. Often something much more ordinary is going on. This table is drawn from how the decision tends to unfold, so treat it as a friendly guess and ask if you're unsure.
+A homeowner who stops replying hasn't always chosen someone else. This table lists common reasons at each stage, based on how the decision usually develops. Treat them as possibilities, and ask if you're unsure.
 
-| They went silent after | It may mean | A kind next step |
+| They stopped replying after | It may mean | Suggested next step |
 |---|---|---|
-| The first call | They're gathering names, or life got busy | One email with your notes, one more a week later |
-| Your rough budget | It was higher than they hoped, and they're embarrassed | "Was the total close to what you expected?" |
-| The first drawings | They don't like them and don't want to hurt your feelings | Ask what bugs them |
-| The full proposal | They're comparing, saving or waiting on a lender | Day 1, day 5, day 12, then a real calendar date |
-| A yes, before signing | One of them has cold feet | Offer a call with both, or a past client to talk to |
-| "Maybe next year" | They mean it | Spring and fall, with a photo |
+| The first call | They're collecting names or have been busy | One email with your notes, one more a week later |
+| Your rough budget | It was higher than they hoped, and they're embarrassed to say so | "Was the total close to what you expected?" |
+| The first drawings | They don't like them and don't want to offend you | Ask what they'd change |
+| The full proposal | They're comparing, saving, or waiting on a lender | Day 1, day 5, day 12, then a real calendar date |
+| A yes, before signing | One of them has doubts | Offer a call with both, or a past client to talk to |
+| "Maybe next year" | They plan to wait | Spring and fall, with a photo |
 
-The rough budget is the stage worth watching most closely. If you share a range early, on the phone even, you'll hear fewer silences later on.
+The rough budget is the most important stage to watch. If you share a price range early, even on the phone, fewer homeowners will stop replying later.
 
-## Keeping Up With the Maybes
+## How to Track Homeowners Who Aren't Ready
 
-Say you meet four homeowners a month and one signs. By December you'd have around 36 people who liked you and weren't ready. That's a lot of names for one memory, and it's probably where next year's work is hiding.
+Undecided homeowners can become a large part of next year's work. If you meet four homeowners a month and one signs, by December you'd have around 36 people who liked you and weren't ready. That's too many to track from memory.
 
-You can do this by hand with a spreadsheet: name, room, the reason they paused, and the month to write again. If you'd like it to run by itself, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-remodelers), from the team behind Morning Telos, is made for that kind of slow follow-up. You describe the goal and it drafts a series of emails. Someone who fills in your "planning a remodel" form can get the first one that day, the next a few weeks later, and a different one if they click on bathrooms. You review it all before it starts. There's a 30-day free trial without a card, and [plans begin at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-remodelers), or $39 if you pay yearly.
+You can track them in a spreadsheet with the name, room, reason they paused, and month to write again. To automate the emails, consider [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-remodelers), from the team behind Morning Telos. You describe the goal, and it drafts a series of emails for you to review. Someone who completes your "planning a remodel" form can get the first email that day, the next a few weeks later, and a different one if they click on bathrooms. There's a 30-day free trial without a card, and [plans begin at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-remodelers), or $39 if you pay yearly.
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
-Morning Telos suits the one-to-one side of it. When Midas drafts a note to the couple with the galley kitchen, it tells you why now is a good time to write. In this example it's a heating quote that mentions financing, and yours might mention a start date.
+Morning Telos handles one-to-one follow-up. When Midas drafts an email to a homeowner, he explains why now is a good time to write. In this example, the reason is a heating quote that mentions financing. For a remodel, it might be a start date.
 
 ![The Approvals page in Morning Telos with a quote follow-up flagged for the owner to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-For the build itself, our [email templates for contractors](/blog/email-templates-for-contractors/) cover weekly updates, change orders and payments. If you're comparing places to keep all these names, there's a guide to the [best CRMs for remodelers](/blog/best-crm-for-remodelers/) too.
+For the build itself, our [email templates for contractors](/blog/email-templates-for-contractors/) cover weekly updates, change orders, and payments. To compare tools for tracking these leads, see the guide to the [best CRMs for remodelers](/blog/best-crm-for-remodelers/).
 
 [[OFFER]]
 
-## One Name to Write to Today
+## Start With One Homeowner
 
-Scroll back to last spring and find one homeowner you liked who said "not yet." Send them the "One month of silence" email with a photo from a recent project, even though it's been longer than a month. You may not hear anything back, and that's all right. They'll have seen your name on a good day.
+Choose one homeowner from last spring who said "not yet." Send them the "One month of silence" email with a photo from a recent project, even though it's been longer than a month. They may not reply right away, but the email reminds them that you're available.
 
-If you'd like help with the other thirty-five, [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-remodelers), and our [home services page](/solutions/home-services/) shows how the whole team works together. Wishing you patient clients and square walls.
+Midas can help you follow up with the other thirty-five. [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-remodelers), and our [home services page](/solutions/home-services/) shows how the whole team works together.

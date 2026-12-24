@@ -1,27 +1,27 @@
 ---
 title: "35+ Email Templates for Chiropractors (Copy & Paste)"
-description: "Copy-and-paste chiropractic emails: first visits, reminders, re-exams, inactive patients, insurance changes, gym partners, workshops and seasonal newsletters."
+description: "Copy-and-paste chiropractic email templates for first visits, reminders, re-exams, inactive patients, insurance changes, workshops, and seasonal newsletters."
 category: templates
 date: 2027-05-07
 image: /img/blog/email-templates-for-chiropractors.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, leo, midas]
 manual:
-  title: "Newsletter month again already?"
-  text: "Tell Cyrus the theme, like snow shoveling or garden season, and he'll draft the tips and a few subject lines. You check the health advice, then paste it into the email tool that holds your patient list."
+  title: "Get your monthly newsletter drafted"
+  text: "Give Cyrus a theme, such as snow shoveling or garden season, and he drafts the tips and a few subject lines. You check the health advice, then paste it into the email tool that holds your patient list."
   link_text: "See what the team does for clinics"
   link: "/solutions/clinics/"
 offer:
   kicker: "Morning Telos"
-  title: "A steady voice in your community"
-  text: "Cyrus drafts newsletter copy, Leo turns the same tips into posts, and Midas helps you stay in touch with gyms and local employers. You read everything first, and it only goes out."
+  title: "Regular outreach to your community"
+  text: "Cyrus drafts newsletter copy, Leo turns the same tips into posts, and Midas helps you stay in touch with gyms and local employers. You review the content before it's sent."
   points:
     - "Seasonal newsletter drafts"
     - "Workshop and event invitations"
     - "Follow-ups with local partners"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "For the emails that go to the wider community, [Cyrus](/ai-employees/ai-email-marketing/) can write the first draft. He's the email teammate at Morning Telos, and he's a good fit for newsletter tips, workshop invitations and notes to local gyms, all held."
+promo: "For emails to the wider community, [Cyrus](/ai-employees/ai-email-marketing/) can write the first draft. He's the AI email marketer at Morning Telos, and he drafts newsletter tips, workshop invitations, and notes to local gyms for you to review."
 templates:
   first:
     - title: "First visit confirmed"
@@ -630,15 +630,15 @@ templates:
         [Business]
 faqs:
   - q: "Is it OK for a chiropractor to email patients?"
-    a: "Yes, with some care. HIPAA lets health practices use email as long as they protect patient information, so most offices keep emails to scheduling and general news and put health details in a secure portal. Check each address before you send, and respect it when someone asks you to contact them another way."
+    a: "Yes, with some care. HIPAA lets health practices use email as long as they protect patient information. Most offices limit emails to scheduling and general news, and put health details in a secure portal. Check each address before you send, and respect the request when someone asks you to contact them another way."
   - q: "How often should a chiropractic office send a newsletter?"
-    a: "Once a month is comfortable for most offices, and every other month is fine if that's what you can keep up. Readers don't mind a gap nearly as much as filler. One seasonal tip, one bit of office news and a booking link is enough for a good issue."
+    a: "Once a month works for most offices, and every other month is fine if that's what you can maintain. Readers mind a gap much less than filler content. One seasonal tip, one piece of office news, and a booking link are enough for a good issue."
   - q: "How do I win back patients who stopped coming in?"
-    a: "Start with a friendly hello at around three months and make it easy to book. Leave out guilt and any mention of why they came. A second note near the one-year mark can share what's new. If neither gets an answer, ask whether they'd like to keep hearing from you."
+    a: "Send a friendly check-in at around three months and make it easy to book. Leave out guilt and any mention of why they came. A second note near the one-year mark can share what's new. If neither gets an answer, ask whether they'd like to keep hearing from you."
   - q: "Can I thank a patient by email for referring a friend?"
-    a: "You can thank them for telling people about you. Try not to mention that the friend booked or came in, even if it seems harmless, because that's private information about someone else. Rewards for referrals can also run into state and federal rules, so ask your state board or a lawyer before you offer one."
+    a: "You can thank them for telling people about you. Don't mention that the friend booked or came in, even if it seems harmless, because that's private information about someone else. Rewards for referrals can also conflict with state and federal rules, so ask your state board or a lawyer before you offer one."
   - q: "Which AI tool can write emails for a chiropractor?"
-    a: "Morning Telos can draft the public-facing ones, like newsletter tips, workshop invitations and partner emails. Emails about someone's visits are better kept in your practice software. Ask the company about a HIPAA agreement before any patient information goes in."
+    a: "Morning Telos can draft public-facing emails, such as newsletter tips, workshop invitations, and partner emails. Keep emails about someone's visits in your practice software. Ask the company about a HIPAA agreement before you add any patient information."
 sources:
   - title: "American Dental Association: emailing patient information under HIPAA"
     url: "https://www.ada.org/resources/practice/legal-and-regulatory/hipaa/emailing-patient-information"
@@ -651,28 +651,28 @@ sources:
   - title: "Florida Statutes 456.062, free or discounted health services"
     url: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0456/Sections/0456.062.html"
 ---
-> **Short answer:** A good chiropractic email has a plain subject line, one purpose and an easy way to book or call, and it leaves health details out. For someone you haven't seen in a while: "Hi [Name], it's been a little while, so I'm saying hello. If you'd like to come in, there's space on [Day] and [Day] this week: [Link]."
+> **Short answer:** A good chiropractic email has a plain subject line, one purpose, and an easy way to book or call, and it leaves health details out. For someone you haven't seen in a while: "Hi [Name], it's been a little while, so I'm saying hello. If you'd like to come in, there's space on [Day] and [Day] this week: [Link]."
 
-In a chiropractic office, you might see the same person twice a week for a month and then not again until the first heavy snow. That rhythm makes email surprisingly useful. It keeps people company between visits, and it gives a shy newcomer a gentle way in.
+Chiropractic emails help your office confirm visits, stay in touch between care plans, and bring back patients who stopped booking. They also give new patients a low-pressure way to ask questions before a first visit.
 
-It can also be hard to get right. Write too often and it feels pushy. Mention someone's sciatica in a subject line and you've shared it with whoever's sitting next to them.
+They need careful wording. Too many emails feel pushy, and a subject line that mentions someone's sciatica can reveal private health information to anyone nearby.
 
-These 41 emails try to strike that balance. They follow a patient from the first booking to the long silence that can come after a care plan ends. Then they head out into the community, with notes for gyms and employers as well as family doctors. The seasonal ones run from the first snowfall to holiday traffic.
+This guide has 41 templates you can copy and edit. They cover the full patient relationship, from the first booking to a long gap after a care plan ends, plus notes for gyms, employers, and family doctors. The seasonal emails run from the first snowfall to holiday travel. You'll also find advice on which system to send from, privacy-safe subject lines, and a full-year newsletter plan.
 
 ## What Makes a Good Chiropractic Email?
 
-- **The subject line passes the office-projector test.** Picture it popping up while your patient is sharing their screen at work. "See you Thursday at 4" is fine with everyone watching.
-- **It respects nerves.** Lots of people are a little afraid of the first adjustment, so it's a real comfort to hear that they can wait or say no.
-- **It gives people a graceful way to say no.** A line like "if you're doing fine without us, that's good news" keeps the door open far better than guilt.
-- **A doctor has checked the advice.** Even a shoveling tip is health information, so someone licensed should read it before it goes to a few hundred inboxes.
+- **The subject line is safe to show in public.** Your patient may be sharing their screen at work when it appears. "See you Thursday at 4" gives nothing away.
+- **It reassures nervous patients.** Many people are a little afraid of the first adjustment, so tell them they can wait or say no.
+- **It makes it easy to say no.** A line like "if you're doing fine without us, that's good news" works far better than guilt.
+- **A doctor has checked the advice.** Even a shoveling tip is health information, so someone licensed should read it before it goes to a few hundred people.
 
 ## 41 Email Templates for Chiropractors
 
-Change the words until they sound like your front desk. Anything in [brackets] needs your own details, and "secure link" means your patient portal or an encrypted form.
+Edit the wording to match how your front desk speaks. Replace anything in [brackets] with your own details. "Secure link" means your patient portal or an encrypted form.
 
 ### New Patients
 
-The first few emails set the tone for everything after. They can take care of most of the worries people bring to a first visit.
+These emails answer the questions most people have before a first visit.
 
 [[TPL first]]
 
@@ -682,21 +682,21 @@ The first few emails set the tone for everything after. They can take care of mo
 
 ### During a Care Plan
 
-Someone who comes in often deserves emails that make the routine easier. These stick to times and dates and leave the reasons for the treatment room.
+Frequent patients need emails that make the routine easier. These cover times and dates, and leave the reasons for treatment out.
 
 [[TPL plan]]
 
 ### Patients You Haven't Seen in a While
 
-People drift away for ordinary reasons, like a new job or a back that feels fine again. A light touch usually works best here.
+Patients stop booking for ordinary reasons, such as a new job or a back that feels better. A short, low-pressure note usually works best.
 
 [[TPL back]]
 
 [[PROMO]]
 
-### Insurance, Prices and Receipts
+### Insurance, Prices, and Receipts
 
-Money emails go down easier when they arrive early and come from a named person who picks up the phone.
+Emails about money work better when they arrive early and come from a named person patients can call.
 
 [[TPL money]]
 
@@ -704,9 +704,9 @@ Money emails go down easier when they arrive early and come from a named person 
 
 [[TPL thanks]]
 
-### Partners, Workshops and the Community
+### Partners, Workshops, and the Community
 
-These go to people who aren't your patients, so you have more freedom with them. They're also the ones most offices mean to send and never do.
+These go to people who aren't your patients, so there are fewer privacy limits. Many offices plan to send them and never get to it.
 
 [[TPL local]]
 
@@ -722,9 +722,9 @@ These go to people who aren't your patients, so you have more freedom with them.
 
 [[MANUAL]]
 
-## Where Each Email Should Come From
+## Which System to Send Each Email From
 
-The words are the easy part to copy. Choosing the right system takes a bit more thought, because some of these emails reveal that a person is your patient and some don't.
+Some of these emails reveal that a person is your patient, and some don't. That difference decides which system you should use.
 
 | Type of email | Send it from | Why |
 |---|---|---|
@@ -732,62 +732,62 @@ The words are the easy part to copy. Choosing the right system takes a bit more 
 | Forms, receipts, insurance cards | Your patient portal | Health and billing details stay behind a login |
 | Newsletters to your patient list | An email service that signs a HIPAA agreement | The list itself shows who your patients are |
 | Workshop invitations to the public | A general email marketing tool | People signed up for news, with no health details involved |
-| Gyms, employers, other doctors | Your own inbox | It's a personal note between neighbors |
+| Gyms, employers, other doctors | Your own inbox | It's a personal note to a local contact |
 
-Before a company stores patient information for you, ask it to sign a business associate agreement, or BAA, which is the contract HIPAA calls for. For the newsletter row, [Paubox](https://www.paubox.com/) is worth a look. Its email marketing product includes a BAA on every plan. The [free plan](https://www.paubox.com/pricing) covers up to 500 contacts and 1,000 emails a month, and the next step up is $99 a month billed yearly.
+Before a company stores patient information for you, ask it to sign a business associate agreement, or BAA, which is the contract HIPAA calls for. For patient newsletters, consider [Paubox](https://www.paubox.com/). Its email marketing product includes a BAA on every plan. The [free plan](https://www.paubox.com/pricing) covers up to 500 contacts and 1,000 emails a month, and the next plan costs $99 a month billed yearly.
 
 ![Paubox homepage](/img/blog/shots/paubox.webp)
 
-For workshops and other public events, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-chiropractors), from the team behind Morning Telos, can draft the sign-up form, the invitation and the reminders together from one goal. It's free for 30 days with no card, then starts at [$49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-chiropractors). Keep your patient list out of it until you've asked Claritia about a HIPAA agreement, and leave health questions off the form.
+For workshops and other public events, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-chiropractors), from the team behind Morning Telos, can draft the sign-up form, the invitation, and the reminders together from one goal. It's free for 30 days with no card, then starts at [$49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-chiropractors). Don't add your patient list until you've asked Claritia about a HIPAA agreement, and leave health questions off the form.
 
-The same care applies to Morning Telos. Cyrus is a good choice for newsletter wording and community emails, while reminders and records should stay in your practice software. Before anything about a patient goes in, ask the Morning Telos team about a HIPAA agreement.
+The same care applies to Morning Telos. Cyrus is a good choice for newsletter wording and community emails, while reminders and records should stay in your practice software. Before you add anything about a patient, ask the Morning Telos team about a HIPAA agreement.
 
-## Subject Lines That Keep a Secret
+## Privacy-Safe Subject Lines for Chiropractic Emails
 
-A subject line can show up on a lock screen or a shared family tablet. Here are a few that say enough without giving anything away.
+A subject line can appear on a lock screen or a shared family tablet. These examples give enough information without revealing health details.
 
-| Tempting | Safer | What changed |
+| Avoid | Safer | What changed |
 |---|---|---|
-| "Time for your lower back re-exam" | "Please allow extra time on Friday" | The condition is gone and the useful part stays |
+| "Time for your lower back re-exam" | "Please allow extra time on Friday" | The condition is removed and the useful detail stays |
 | "Your auto accident paperwork" | "A few forms before Tuesday" | It no longer mentions the accident |
 | "How's the neck pain, Sam?" | "Checking in from Oak Street Chiropractic" | The reason for the visit stays private |
 | "You missed your decompression session" | "Sorry we missed you at 3:30" | The treatment isn't named |
-| "Your friend Mike came in!" | "Thank you for the kind words" | Mike's visit is Mike's news |
+| "Your friend Mike came in!" | "Thank you for the kind words" | Mike's visit stays private |
 
-## Four Rules Worth Knowing Before You Press Send
+## Four Legal Rules for Chiropractic Emails
 
-None of this is legal advice, and your state board may add rules of its own. These are the ones that come up most with the emails above.
+These four rules come up most often with the emails above. This isn't legal advice, and your state board may add rules of its own.
 
-1. **Newsletters need an address and a way out.** Under the federal [CAN-SPAM law](https://www.law.cornell.edu/uscode/text/15/7704), promotional emails must show your mailing address and a clear way to unsubscribe, and you have 10 business days to honor a request. That's why those lines sit at the bottom of the seasonal and win-back templates. The law covers outreach to businesses too, so the notes to gyms and employers include an address and an easy way to say no.
-2. **Your own services are treated differently from someone else's.** HIPAA generally lets you tell patients about [care and products you provide](https://www.law.cornell.edu/cfr/text/45/164.501). If a mattress shop or a supplement brand pays you to mention theirs, you'd usually need [written permission from each patient](https://www.law.cornell.edu/cfr/text/45/164.508) first.
-3. **Free exams can come with fine print.** Florida, for one, asks chiropractors to include a [specific 72-hour notice](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0456/Sections/0456.062.html) in most ads for free or discounted care. Look up your own state before you send a new patient special.
-4. **Patients can choose how you reach them.** If someone asks you to call their cell and never email, note it in their file so everyone at the desk sees it.
+1. **Newsletters need an address and an unsubscribe option.** Under the federal [CAN-SPAM law](https://www.law.cornell.edu/uscode/text/15/7704), promotional emails must show your mailing address and a clear way to unsubscribe, and you have 10 business days to honor a request. That's why those lines appear at the bottom of the seasonal and win-back templates. The law covers outreach to businesses too, so the notes to gyms and employers include an address and an easy way to say no.
+2. **Your own services are treated differently from someone else's.** HIPAA generally lets you tell patients about [care and products you provide](https://www.law.cornell.edu/cfr/text/45/164.501). If a mattress shop or a supplement brand pays you to mention its products, you'd usually need [written permission from each patient](https://www.law.cornell.edu/cfr/text/45/164.508) first.
+3. **Free exam offers may need a legal notice.** Florida, for example, asks chiropractors to include a [specific 72-hour notice](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0456/Sections/0456.062.html) in most ads for free or discounted care. Check your own state's rules before you send a new patient special.
+4. **Patients can choose how you contact them.** If someone asks you to call their cell and never email, note it in their file so everyone at the desk sees it.
 
-## A Year of Newsletters, Already Planned
+## A Full-Year Chiropractic Newsletter Plan
 
-If the monthly email always sneaks up on you, a plan made once a year takes the pressure off. Here's one you could borrow and adjust for your climate.
+Planning your newsletter themes once a year makes each monthly email quicker to write. Use this plan as a starting point and adjust it for your climate.
 
 | Month | Theme | Office message to add |
 |---|---|---|
-| January | Easing back into the gym | Insurance resets and new cards |
+| January | Returning to the gym | Insurance resets and new cards |
 | February | Snow and ice | Storm closing policy |
 | March | Desk setup | Lunch talks for local employers |
 | April | Garden season | Spring workshop invitation |
-| May | Race training and first long rides | A note about your partner gyms |
-| June | Lifting toddlers, luggage and coolers | Summer hours |
-| July | Road trips | Who covers when the doctor's away |
+| May | Race training and first long bike rides | A note about your partner gyms |
+| June | Lifting toddlers, luggage, and coolers | Summer hours |
+| July | Road trips | Who covers when the doctor is away |
 | August | Backpacks | Early and late times for school families |
 | September | Fall sports | Review request |
 | October | Raking leaves | FSA and HSA deadlines |
 | November | Holiday travel | Holiday hours |
-| December | A simple thank-you | Closing dates |
+| December | A thank-you message | Closing dates |
 
-Write two or three at once on a slow afternoon, have the doctor check them together and schedule them. You'll be glad of it in August.
+Write two or three newsletters at once on a slow afternoon, have the doctor check them together, and schedule them.
 
 [[OFFER]]
 
-## Send One This Week
+## Which Chiropractic Email to Send First
 
-If you only have ten minutes, send the "Three months since the last visit" email to a handful of people through your practice software. It's short and kind, and it may fill a gap or two on Thursday.
+Start with the "Three months since the last visit" email. Send it to a small group of patients through your practice software. It takes about ten minutes, and it may fill a gap or two in your schedule.
 
-For the community side, [Morning Telos has a 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-chiropractors) with no card needed, which is long enough to see what Cyrus does with next month's newsletter. The [clinics page](/solutions/clinics/) explains more, and if you're choosing software to gather feedback, here's a guide to [review tools for chiropractors](/blog/best-review-management-for-chiropractors/). We're wishing you a full calendar and an easy Monday.
+For community emails, [Morning Telos has a 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-chiropractors) with no card needed, which gives you time to try Cyrus on next month's newsletter. The [clinics page](/solutions/clinics/) explains more. If you're choosing software to collect feedback, see this guide to [review tools for chiropractors](/blog/best-review-management-for-chiropractors/).

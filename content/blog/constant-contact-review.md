@@ -30,7 +30,7 @@ offer:
 ---
 > **Short answer:** Constant Contact is worth it for local groups and small businesses that want email, events, and live support in one place. Most people should look at the Standard plan, because Lite can't schedule emails ahead. Current prices for your list size are on [its pricing page](https://www.constantcontact.com/pricing). If you're short on time to write, a tool that drafts everything for you may suit you better.
 
-Constant Contact is an email marketing service with more live help than many of its competitors. It offers trainer sessions, phone support, and classes, which makes it a common choice for people who are new to email marketing.
+Constant Contact is an email marketing service known for its live help. It offers trainer sessions, phone support, and classes, which makes it a good choice for people who are new to email marketing.
 
 This review looks at whether the software is as good as the support. It's written for small businesses and nonprofits that send a monthly newsletter, run events, and post on social media.
 

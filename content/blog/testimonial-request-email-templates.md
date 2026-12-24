@@ -1,27 +1,27 @@
 ---
 title: "45+ Testimonial Request Email Templates (Copy & Paste)"
-description: "Testimonial request emails that ask one easy question, so clients know what to write. Includes asks for video, LinkedIn, B2B sign-off, consent and follow-ups."
+description: "Copy and paste 53 testimonial request email templates. Each asks one clear question, with versions for video, LinkedIn, B2B approval, consent, and follow-ups."
 category: templates
 date: 2027-04-13
 image: /img/blog/testimonial-request-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Already have a few lovely emails?"
-  text: "Most owners have some thank-you notes they never asked to share. Tell Cyrus who wrote them, and he'll draft the permission request for each one."
+  title: "Turn thank-you emails into testimonials"
+  text: "Many owners already have thank-you notes from customers they've never asked to share. Tell Cyrus who wrote them, and he'll draft the permission request for each one."
   link_text: "Meet Cyrus"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Testimonial requests, ready when the work is done"
-  text: "Give Cyrus a line about the customer and what went well. He writes the request in your voice, and it stays in Approvals until you've read it."
+  title: "Testimonial requests written for you"
+  text: "Give Cyrus a line about the customer and what went well. He writes the request in your voice."
   points:
     - "One clear question per customer"
-    - "Polite second asks, drafted for you"
-    - "Thank-you notes when a quote arrives"
+    - "Polite follow-ups drafted for you"
+    - "Thank-you notes when a testimonial arrives"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
-promo: "If asking feels awkward, let someone else write the first draft. With Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) turns a sentence like \"the Okafors loved their kitchen\" into a request you can check and send."
+promo: "Testimonial requests are easier to send when the first draft is written for you. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) turns a sentence such as \"the Okafors loved their kitchen\" into a request you can check and send."
 templates:
   question:
     - title: "What was going on before"
@@ -675,41 +675,41 @@ templates:
         [Your name], [Shop name]
 faqs:
   - q: "How do you ask a client for a testimonial by email?"
-    a: "Ask soon after something has gone well, keep it to a few lines, and give them one question to answer. \"What would you tell a friend about us?\" is a good place to start. Say where the quote will appear, and promise to show them the final wording."
+    a: "Ask soon after something has gone well, keep the email to a few lines, and give the client one question to answer. \"What would you tell a friend about us?\" is a good place to start. Say where the quote will appear, and promise to show them the final wording."
   - q: "What questions should I ask to get a good testimonial?"
-    a: "Ask about the time before they hired you, what worried them, and what's different now. Those questions bring out a small story. Pick one for the first email and save the others for a follow-up, because a long list can feel like homework."
+    a: "Ask about the time before they hired you, what worried them, and what's different now. Those questions produce specific answers. Pick one for the first email and save the others for a follow-up, because a long list takes more effort to answer."
   - q: "How long should I wait before asking for a testimonial?"
-    a: "For a service with a clear ending, ask on the last day or within the week. For something people use over time, give them about a month so they have something to say. A milestone or a renewal is also a natural moment."
+    a: "For a service with a clear end date, ask on the last day or within the week. For something people use over time, wait about a month so they have enough experience to describe. A milestone or a renewal is also a good time to ask."
   - q: "Can I write a testimonial for a client to approve?"
-    a: "You can help with the wording, as long as the opinion and the facts come from them. The safest way is to ask a few questions, join their answers together and get a clear yes in writing. Never publish words they haven't agreed to."
+    a: "You can help with the wording, as long as the opinion and the facts come from the client. The safest way is to ask a few questions, combine their answers, and get clear approval in writing. Never publish words they haven't agreed to."
   - q: "Is a testimonial the same as a review?"
-    a: "They overlap. A review usually goes on a public site such as Google, where the customer posts it and you can't edit it. A testimonial is given to you, so you choose where to show it. For public reviews, our [review request templates](/blog/review-request-templates/) are a better fit."
+    a: "No, but they overlap. A review usually goes on a public site such as Google, where the customer posts it and you can't edit it. A testimonial is given to you, so you choose where to show it. For public reviews, these [review request templates](/blog/review-request-templates/) are a better fit."
 ---
-> **Short answer:** A good testimonial request asks one easy question, says where the answer will appear and promises to check the wording first. For example: "Hi Priya, what was going on before you called us about the roof? Two sentences is plenty. I'd like to share it on our website, and I'll show you the final version before I do."
+> **Short answer:** A good testimonial request asks one easy question, says where the answer will appear, and promises to check the wording first. For example: "Hi Priya, what was going on before you called us about the roof? Two sentences is plenty. I'd like to share it on our website, and I'll show you the final version before I do."
 
-"Could you write us a testimonial?" sounds like a small request. For the person reading it, it's a blank page with a business name at the top. They mean to do it, they open a new email, and then they can't think how to begin.
+Testimonial request emails work best when they ask one specific question. A general request such as "Could you write us a testimonial?" leaves the customer to decide what to say, and many people who mean to reply never do.
 
-So the kindest thing you can do is give them the beginning. Ask what they'd tell a friend, or what nearly put them off, and most people can answer without sitting down.
+Give them a starting point instead. Ask what they'd tell a friend or what almost stopped them from hiring you, and most people can answer in a sentence or two.
 
-There are 53 emails here. Some ask a question, others get permission to use something a customer has already said, and the rest cover video, company sign-off, thank-yous and a handful of trades.
+This page has 53 emails for small businesses, agencies, and trades. Some ask a question, and others request permission to use something a customer has already said. The rest cover video, company approval, thank-you notes, and specific industries.
 
 ## What Makes a Good Testimonial Request?
 
-- **It asks about their life.** People find it easier to describe their own week than to grade your service.
-- **It says how much you want.** "Two sentences" is a relief to read, because it tells them this won't take long.
-- **It mentions something real.** The dog, the deadline or the leaky window shows you're writing to them and that this wasn't sent to a list.
-- **It explains where the words will go.** Someone may be happy on your website and uneasy about being in an ad.
-- **It leaves a way out.** A gentle "no is fine" keeps things friendly for the next time you meet.
+- **It asks about the customer's experience.** People find it easier to describe what happened than to rate your service.
+- **It says how much to write.** "Two sentences" tells them the reply won't take long.
+- **It mentions a specific detail.** A reference to the deadline or the repair shows that you wrote the email for them.
+- **It explains where the words will appear.** Someone may agree to your website but not to an ad.
+- **It makes it easy to say no.** A short "no is fine" keeps the relationship comfortable.
 
 ## 53 Testimonial Request Email Templates
 
-If you'd like a quick win, begin with the second group. Those customers have already written the hard part.
+For the fastest results, start with the second group. Those customers have already written something you can use.
 
 ### Ask one easy question
 
 [[TPL question]]
 
-### They've already said it, so ask to use it
+### Ask permission to use what they've already said
 
 [[TPL already]]
 
@@ -717,31 +717,31 @@ If you'd like a quick win, begin with the second group. Those customers have alr
 
 [[TPL moments]]
 
-### When they're willing but stuck
+### Help clients who don't know what to write
 
 [[TPL easier]]
 
 [[PROMO]]
 
-### Video, photos, LinkedIn and references
+### Video, photos, LinkedIn, and references
 
 [[TPL formats]]
 
 ### When the client is a company
 
-A big company may need a few people to agree before anyone can be quoted. Allow a month, and make the approval email easy to forward.
+A large company may need several people to agree before anyone can be quoted. Allow a month, and make the approval email easy to forward.
 
 [[TPL company]]
 
-### Wording, names and permission
+### Wording, names, and permission
 
 [[TPL details]]
 
-### Second asks, thank-yous and a graceful no
+### Follow-ups, thank-yous, and replies to a no
 
 [[TPL after]]
 
-### Eight kinds of work
+### Requests for eight industries
 
 [[TPL trades]]
 
@@ -749,9 +749,9 @@ A big company may need a few people to agree before anyone can be quoted. Allow 
 
 [[MANUAL]]
 
-## Which Question Fits Which Problem
+## Which Testimonial Question to Ask
 
-A testimonial does its best work when it answers a doubt that new customers have. Think about the last few people who nearly hired you and then went silent. What were they worried about? Choose the question that gets a past customer to speak to that.
+Choose a question that addresses a concern new customers have. Think about the last few people who nearly hired you and then stopped replying, and what may have worried them. Then ask a past customer about that topic.
 
 | What new customers worry about | What to ask a past customer |
 |---|---|
@@ -762,38 +762,38 @@ A testimonial does its best work when it answers a doubt that new customers have
 | "It'll be a huge disruption" | What were your days like while we were working? |
 | "I'm too small for them" | How did we treat you compared with other companies? |
 
-You'll need a handful of these over time. Five short quotes that each settle a different worry will help more than ten that say you're wonderful.
+Collect several of these over time. Five short quotes that each address a different concern will help more than ten general compliments.
 
-## Friends, Staff and Free Gifts
+## Rules for Testimonials from Friends, Staff, and Gift Recipients
 
-It's tempting to fill an empty testimonials page with help from people who love you. In the US, there are federal rules about this, and they're easy to follow once you know them.
+In the US, federal rules cover testimonials from people connected to your business. Keep these in mind before you ask friends or staff to fill an empty testimonials page.
 
-If someone works for you, a testimonial from them has to [make that connection clear](https://www.law.cornell.edu/cfr/text/16/465.5), unless readers would already know. The same goes for the owner and managers. As for gifts, a discount or free product counts as a connection that [should be disclosed](https://www.law.cornell.edu/cfr/text/16/255.5) when readers wouldn't expect it.
+If someone works for you, a testimonial from them has to [make that connection clear](https://www.law.cornell.edu/cfr/text/16/465.5), unless readers would already know. The same goes for the owner and managers. A discount or free product also counts as a connection that [should be disclosed](https://www.law.cornell.edu/cfr/text/16/255.5) when readers wouldn't expect it.
 
-An easy way through is to ask real customers and offer nothing in return. A thank-you card that arrives afterward, with no strings, is still a nice touch.
+The simplest approach is to ask real customers and offer nothing in return. You can still send a thank-you card afterward, with no conditions.
 
-If you treat patients, get proper written permission before you share anything about them, and keep the first request general. Our guide to [customer testimonial posts](/blog/customer-testimonial-post-templates/) covers that, along with how to shorten a quote fairly.
+If you treat patients, get proper written permission before you share anything about them, and keep the first request general. The guide to [customer testimonial posts](/blog/customer-testimonial-post-templates/) covers that, along with how to shorten a quote fairly.
 
-## Give Them a Form When Email Is Too Much
+## Use a Testimonial Request Form
 
-Some people will never reply to an email and will fill in a form at once. It also puts the permission question in the same place as the quote, so you aren't hunting for a "yes" two years later.
+A form can work better than email for customers who don't reply. It also keeps the permission and the quote in the same place, so you can find the approval two years later.
 
-[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=testimonial-request-email-templates), from the team behind Morning Telos, has a [testimonial request form](https://tryclaritia.com/templates/general-testimonial-request?utm_source=morningtelos&utm_medium=blog&utm_campaign=testimonial-request-email-templates) you can start from. It asks "What would you tell a friend about us?", lets people add a photo, and has a box they tick to let you use their words and name. You can change any question. There's a 30-day free trial, though no free plan afterward, so it suits you best if you'll use it for other forms and emails too.
+[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=testimonial-request-email-templates), from the team behind Morning Telos, has a [testimonial request form](https://tryclaritia.com/templates/general-testimonial-request?utm_source=morningtelos&utm_medium=blog&utm_campaign=testimonial-request-email-templates) you can start from. It asks "What would you tell a friend about us?", lets people add a photo, and has a checkbox that gives you permission to use their words and name. You can change any question. It has a 30-day free trial but no free plan afterward, so it works best if you'll use it for other forms and emails too.
 
 ![Claritia homepage, for forms, emails and campaigns](/img/blog/shots/claritia.webp)
 
-## Make It a Friday Habit
+## Ask for Testimonials Every Week
 
-Good quotes get lost because nobody writes them down. Try spending five minutes each Friday on two questions: who finished with us this week, and did anyone say something kind? Send one email from the answer.
+Set aside five minutes each Friday to ask for testimonials, so good quotes don't get lost. Check who finished with you that week and whether anyone said something positive, then send one request.
 
-If you'd rather have a reminder, set up a routine in Morning Telos and Cyrus will draft the asks for you to look over. [Irene](/ai-employees/ai-customer-support/) reads new customer emails too, so tell her to let you know when a happy one comes in.
+You can also set up a routine in Morning Telos, and Cyrus will draft the requests for you to review. [Irene](/ai-employees/ai-customer-support/) reads new customer emails too, so ask her to tell you when a positive one comes in.
 
-Keep a simple record as you go, with the person's exact words, the date and what they agreed to. When a customer has a longer story to tell, it may be worth turning into one of these [case studies](/blog/case-study-templates/).
+Keep a record of the person's exact words, the date, and what they agreed to. When a customer has a longer story to tell, consider turning it into one of these [case studies](/blog/case-study-templates/).
 
 [[OFFER]]
 
-## Look in Your Sent Folder First
+## Start with Emails You Already Have
 
-Before you write to anyone new, search your inbox for "thank you so much." There's a good chance somebody has already said what you need, and all that's left is to ask.
+Before you send new requests, search your inbox for "thank you so much." A customer may have already written what you need, and you only have to ask permission to use it.
 
-If you'd like a hand with the asking, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=testimonial-request-email-templates) and give Cyrus your first three names. Agencies and studios can see more on the [agencies page](/solutions/agencies/). We hope the replies make you smile.
+For help writing the requests, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=testimonial-request-email-templates) and give Cyrus your first three names. Agencies and studios can learn more on the [agencies page](/solutions/agencies/).

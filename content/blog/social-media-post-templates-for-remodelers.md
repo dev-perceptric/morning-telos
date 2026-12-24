@@ -1,27 +1,27 @@
 ---
 title: "21+ Social Media Post Templates for Remodelers (Copy & Paste)"
-description: "Copy-and-paste social media posts for remodelers: demo day, hidden problems, tile choices, budgets, kitchen and bath reveals, plus how to get photo permission."
+description: "Copy 26 social media post templates for remodelers, covering demo day, hidden problems, materials, budgets, and reveals, plus wording for photo permission."
 category: templates
 date: 2027-04-20
 image: /img/blog/social-media-post-templates-for-remodelers.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, midas]
 manual:
-  title: "Four hundred job photos and nothing posted?"
-  text: "Most remodelers have a phone full of good pictures and no evening left to write about them. Tell Leo which kitchen it was and what was tricky, and he drafts a week of posts for you to check."
+  title: "Turn job photos into social media posts"
+  text: "Many remodelers have plenty of job photos and no time to write captions. Tell Leo which project it was and what was difficult, and he drafts a week of posts for you to check."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "One remodel, a month of posts"
-  text: "Leo plans the week, writes each caption from your job notes and schedules it for a good time of day. Midas drafts the reply when somebody asks about their own kitchen."
+  title: "A month of posts from one remodel"
+  text: "Leo plans the week, writes each caption from your job notes, and schedules it for a good time of day. Midas drafts the reply when somebody asks about their own project."
   points:
     - "Captions about your real projects"
-    - "Instagram, Facebook, Pinterest and more"
+    - "Instagram, Facebook, Pinterest, and more"
     - "Replies to new inquiries drafted"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If the photos are ready and the words aren't, [Leo](/ai-employees/ai-social-media-manager/) can help. He's the social media teammate at Morning Telos. Give him a few lines about the project, and he'll write the posts."
+promo: "If you have job photos but no captions, [Leo](/ai-employees/ai-social-media-manager/) can help. He's the AI social media manager at Morning Telos. Give him a few lines about the project, and he writes the posts."
 templates:
   start:
     - title: "The \"before\" photo"
@@ -214,123 +214,123 @@ templates:
         It would suit a [bathroom, laundry room or basement] where most choices are already made. If you've been sitting on a plan, send us a photo of the room and your wish list: [Link]
 faqs:
   - q: "How often should a remodeler post on social media?"
-    a: "Two or three posts a week is a comfortable pace for most small firms, and one good project can supply a month of them. Remodels are slow decisions, so people may follow you for a year before they write. Turning up steadily helps more than a burst of ten posts after one big reveal."
+    a: "Two or three posts a week is a manageable pace for most small remodeling firms, and one good project can supply a month of them. Remodels are slow decisions, so people may follow you for a year before they write. Posting regularly helps more than publishing ten posts after one big reveal."
   - q: "Which social network is best for remodelers?"
-    a: "Instagram and Facebook are a sensible start, since homeowners look for photos and local names there. Pinterest is worth adding for kitchens and baths, because people save ideas months before they're ready. If you'd like more referrals from architects and designers, LinkedIn can help as well."
+    a: "Instagram and Facebook are the best starting points for most remodelers, since homeowners look for photos and local companies there. Pinterest is worth adding for kitchens and baths, because people save ideas months before they're ready. If you'd like more referrals from architects and designers, LinkedIn can help as well."
   - q: "Do I need permission to post photos of a client's home?"
-    a: "It's wise to get it in writing, even where the law might not demand it. Add a short photo line to your contract, ask again before you share anything with faces, names or house numbers in it, and respect a no. A client who trusts you with their home should feel the same about their pictures."
+    a: "Get permission in writing before you post photos of a client's home, even where the law might not require it. Add a short photo clause to your contract, and ask again before you share anything with faces, names, or house numbers in it. If a client says no, respect that decision."
   - q: "Should I put prices in my posts?"
-    a: "A range with a reason works well for many remodelers: what you spent on, what changed the total and what a smaller version might cost. It answers the first question everyone has and gently filters out projects that wouldn't fit. If a number belongs to one client, ask them before you share it."
+    a: "A price range with an explanation works well for many remodelers. Say what the money was spent on, what changed the total, and what a smaller version might cost. This answers a common question and helps filter out projects that wouldn't fit. If a number belongs to one client, ask them before you share it."
   - q: "Can AI write social posts for my remodeling company?"
-    a: "It can, once you've told it about the project. In Morning Telos, Leo plans a week at a time, writes captions from your notes and photos and publishes the ones you like. You still decide what's true and what's private. It's $49 a month on Starter after a 14-day free trial."
+    a: "Yes, AI can write social posts for a remodeling company once you've told it about the project. In Morning Telos, Leo plans a week at a time, writes captions from your notes and photos, and publishes the ones you like. You should still check the facts and decide what's private. It costs $49 a month on Starter after a 14-day free trial."
 sources:
   - title: "EPA: Lead Renovation, Repair and Painting Program"
     url: "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
 ---
-> **Short answer:** The best social media posts for remodelers follow one project from the ugly "before" to an ordinary Tuesday six months later. For example: "Nobody posts week three. No walls, no sink, plywood on the floor. It'll be beautiful in five weeks, and we'll show you this same corner again."
+> **Short answer:** The best social media posts for remodelers follow one project from the "before" photo to a check-in six months after completion. For example: "Nobody posts week three. No walls, no sink, plywood on the floor. It'll be beautiful in five weeks, and we'll show you this same corner again."
 
-You already have the hard part, which is the work itself. A remodel comes with a before and an after, a surprise or two and a family everyone is rooting for. All it needs is someone to write a few lines about it on the way.
+Social media post templates for remodelers help you turn job photos into regular posts without writing each caption from scratch. A single remodel can supply weeks of content, including the "before" photo, demo day, material choices, and the finished room.
 
-So this page follows a remodel from start to finish. There are 26 posts, in the order you'd use them: the week before demo, the messy middle, the choices, the reveal, the questions people ask and the folks who do the work. A few are written as Reels, carousels, Stories or Pins, since the format changes how you'd say it.
+This page has 26 templates in the order you'd use them during a project. They cover the week before demo, work in progress, choices and budgets, the reveal, common questions, and your crew. Some are written as Reels, carousels, Stories, or Pins, because each format needs different wording.
 
-They suit kitchen and bath remodelers, design-build firms and small general contractors. If you've got one project under way right now, you've got enough for the next month.
+The templates suit kitchen and bath remodelers, design-build firms, and small general contractors. You'll also find a week-by-week posting plan, photo permission wording, and a sample reply to price questions.
 
 ## What Makes a Good Remodeling Post?
 
-- **It shows the middle.** Anyone can post a finished kitchen. People who are nervous about hiring you want to see what week three looks like and how tidy your crew keeps it.
-- **It mentions how the family lives.** "Three people couldn't stand in here" says more than "outdated layout."
+- **It shows work in progress.** Homeowners who are nervous about hiring you want to see what week three looks like and how tidy your crew keeps the site.
+- **It explains how the family uses the space.** "Three people couldn't stand in here" says more than "outdated layout."
 - **It teaches one small thing.** A tip about drawers or trivets is easy to save and send to a spouse.
-- **It's honest about time and money.** You don't have to publish a price list. A plain sentence about what makes a job longer or costlier earns a lot of trust.
-- **It keeps the client's privacy.** No house numbers, no alarm panels, no family photos on the fridge.
+- **It's honest about time and money.** You don't have to publish a price list. A plain sentence about what makes a job longer or more expensive helps build trust.
+- **It protects the client's privacy.** Leave out house numbers, alarm panels, and family photos.
 
 ## 26 Social Media Post Templates for Remodelers
 
-Swap the brackets for your own project, and feel free to cut any line that doesn't sound like you.
+Replace the brackets with your own project details, and cut any line that doesn't sound like you.
 
-### Before the First Hammer
+### Before Demolition
 
 [[TPL start]]
 
-### The Messy Middle
+### During the Remodel
 
-This is the part most remodelers skip, and it's often what a worried homeowner most wants to see.
+Many remodelers skip this stage, but it's often what a worried homeowner most wants to see.
 
 [[TPL middle]]
 
-### Choices, Materials and Money
+### Choices, Materials, and Money
 
-People who are a year away from remodeling love these. They'll save them, and with luck they'll remember who posted them.
+These posts help people who are still planning a remodel, sometimes a year ahead. They may save the post and remember your company when they're ready.
 
 [[TPL choices]]
 
 [[PROMO]]
 
-### The Reveal, and What Comes After
+### The Reveal and After
 
-Try to take the "after" from the same spot as the "before." It helps to stick a bit of blue tape on the floor on day one, or save a photo of where you stood.
+Take the "after" photo from the same spot as the "before" photo. Mark the spot with blue tape on day one, or save a photo of where you stood.
 
 [[TPL reveal]]
 
 ### Questions Homeowners Ask
 
-The post about older homes comes from an EPA rule: anyone paid to disturb painted surfaces in homes built before 1978 [has to be certified and trained in lead-safe work](https://www.epa.gov/lead/lead-renovation-repair-and-painting-program). If you hold the certificate, it's worth showing off.
+The post about older homes refers to an EPA rule. Anyone paid to disturb painted surfaces in homes built before 1978 [has to be certified and trained in lead-safe work](https://www.epa.gov/lead/lead-renovation-repair-and-painting-program). If you hold the certificate, mention it in the post.
 
 [[TPL questions]]
 
-### Your Crew, Your Trades and Your Calendar
+### Your Crew, Your Trades, and Your Calendar
 
 [[TPL people]]
 
 [[MANUAL]]
 
-## One Kitchen, Nine Weeks of Posts
+## A Nine-Week Posting Plan for a Kitchen Remodel
 
-Here's how a single eight-week kitchen can keep your page going without any extra planning. The right-hand column is what to take a picture of, so whoever is on site knows what you need.
+This plan shows how one eight-week kitchen remodel can supply a post for every week. The right-hand column lists the photo to take, so whoever is on site knows what you need.
 
 | Week | What to post | The photo to take |
 |---|---|---|
 | Before | The "before" photo | Whole room from the doorway, lights on |
 | 1 | Demo day | Same spot, 15 seconds of video |
 | 2 | What was behind the wall | Close-up, plus one from farther back |
-| 3 | The ugly week | The messiest corner you have |
+| 3 | The ugly week | The least finished corner on site |
 | 4 | Rough-in, before it disappears | Each wall, straight on |
 | 5 | Drywall day | Same spot again |
 | 6 | Two tiles, one shower, with your own materials | Both samples in daylight |
-| 7 | One detail, close up | Anything somebody took extra care over |
+| 7 | One detail, close up | Any detail that took extra care |
 | 8 | Kitchen reveal | Same doorway, same lights |
 
-Then put a note in your calendar for six months out. "Six months later" is often the post that gets the warmest comments, and very few remodelers think to go back for it.
+Then add a calendar reminder for six months after the project ends. "Six months later" often gets the warmest comments, and few remodelers go back to take that photo.
 
-## Get Photo Permission Before the Dust Flies
+## How to Get Photo Permission From Clients
 
-It's much easier to ask for photos when you sign the contract than on the last day, when everyone's tired. You can use wording like this and have your attorney glance over it:
+Ask for photo permission when the client signs the contract, because it's harder to arrange at the end of the job. You can use wording like this, and have your attorney review it:
 
 *"May we take photos and short videos of the project and share them on our website and social media? We'll never show your address, your last name or your family without asking you first. You can change your mind at any time, and we'll take the post down."*
 
-Give people three boxes to tick: yes, yes but show me first, and no thanks. Most will choose one of the first two. The middle option is a lovely one to offer, because it lets a private person say yes.
+Give clients three options: yes, yes but show me first, and no thanks. Most will choose one of the first two. The middle option helps private clients agree.
 
-## When Someone Comments "How Much Was This?"
+## How to Answer Price Questions in the Comments
 
-It'll be the first comment on your best post, so have an answer ready. Ignoring it looks cagey, and an exact figure might belong to your client. Something like this usually works:
+Price is likely to be the first question on a popular post, so prepare a reply. Ignoring the question can look evasive, and an exact figure might belong to your client. Wording like this usually works:
 
 *"Thanks for asking! Kitchens like this one usually land between [range] with us. The cabinets and moving the plumbing were the big pieces here. If you tell me your room size, I can say whether yours would be more or less."*
 
-It's friendly, it's useful to everyone reading, and it gives that person a reason to write back.
+This reply helps everyone reading and gives that person a reason to write back.
 
-Keeping up with comments across several apps is a chore of its own. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-remodelers), from the team behind Morning Telos, gathers them in one inbox and schedules your posts to 14 networks from one calendar, including Instagram carousels and Pinterest. It begins at [$15 a month, or $12 on a yearly plan](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-remodelers), after a free 14-day trial that doesn't ask for a card. It's a good pick if you like writing the captions yourself.
+Comments across several apps take time to manage. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-remodelers), from the team behind Morning Telos, collects them in one inbox and schedules your posts to 14 networks from one calendar, including Instagram carousels and Pinterest. It starts at [$15 a month, or $12 on a yearly plan](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-remodelers), after a free 14-day trial that doesn't need a card. It's a good choice if you prefer to write the captions yourself.
 
 ![Capybaroar homepage](/img/blog/shots/capybaroar.webp)
 
-If you'd rather hand over the writing too, that's Leo's job in Morning Telos. He drafts the week, and his page shows what's planned next to how the last batch did.
+If you want help with the writing too, Leo does that in Morning Telos. He drafts the week's posts, and his page shows what's planned alongside the results of earlier posts.
 
 ![Leo's page in Morning Telos with next week's posts waiting for review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-For more ideas on the big reveal, we have a full page of [before and after post templates](/blog/before-and-after-post-templates/). And when the comments turn into inquiries, these [quote email templates](/blog/quote-email-templates/) will help you with the next step.
+For more reveal ideas, see our [before and after post templates](/blog/before-and-after-post-templates/). When comments turn into inquiries, use these [quote email templates](/blog/quote-email-templates/) for the next step.
 
 [[OFFER]]
 
-## Start With the Room You're In
+## Start With Your Current Project
 
-Whatever job you're on this week, stand in the doorway and take one photo. Post it with "The ugly week" or "The 'before' photo," depending on where you are. You don't need a plan for the rest yet, because the project will hand you the next post in a few days.
+Start with the job you're working on this week. Take one photo from the doorway, and post it with "The ugly week" or "The 'before' photo," depending on the stage. Then use the nine-week plan above to choose the next one.
 
-When you'd like company, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-remodelers). There's also a page on how the team helps [remodelers and other home service businesses](/solutions/home-services/). We'd love to see how that kitchen turns out.
+If you want the posts planned and written for you, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-remodelers). You can also read how it helps [remodelers and other home service businesses](/solutions/home-services/).

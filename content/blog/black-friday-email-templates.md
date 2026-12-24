@@ -1,14 +1,14 @@
 ---
 title: "30+ Black Friday Email Templates (Copy & Paste)"
-description: "Copy-and-paste Black Friday email templates for small businesses: teasers, early access, launch day, weekend, Cyber Monday, last calls and no-sale emails."
+description: "Copy-and-paste Black Friday email templates for small businesses: teasers, early access, launch day, weekend, Cyber Monday, last call, and no-sale emails."
 category: templates
 date: 2027-04-30
 image: /img/blog/black-friday-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
-  title: "Writing Black Friday emails by hand?"
-  text: "A full Black Friday week can mean eight or more emails, all due while you're busy with customers. An AI teammate can write the whole series from one note about your deal."
+  title: "Draft your Black Friday emails from one note"
+  text: "A full Black Friday week can take eight or more emails, all due while you're busy with customers. Cyrus, the AI email marketer, can write the whole series from one note about your deal."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
@@ -21,7 +21,7 @@ offer:
     - "Sent from your own Gmail or Outlook"
     - "Only to people who know your business"
   cta: "Start your free trial"
-promo: "Black Friday creeping up again? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) can draft every email for the week."
+promo: "Need emails for the full Black Friday week? At Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) can draft every one from your deal and dates."
 templates:
   teasers:
     - title: "Save the date"
@@ -574,33 +574,33 @@ templates:
         [Your name]
 faqs:
   - q: "When should I send my first Black Friday email?"
-    a: "Send a save-the-date or teaser one to two weeks before Black Friday. Early access can go out a day or two before, and the launch email goes out the morning the deal opens."
+    a: "Send your first Black Friday email, a save-the-date or teaser, one to two weeks before Black Friday. Early access can go out a day or two before. Send the launch email the morning the deal opens."
   - q: "How many Black Friday emails should a small business send?"
-    a: "Five to eight across the whole week works for most small businesses: a teaser, early access, launch, a weekend reminder, Cyber Monday and a last call. Skip any your deal doesn't need."
+    a: "Five to eight emails across the whole week works for most small businesses: a teaser, early access, launch, a weekend reminder, Cyber Monday, and a last call. Skip any your deal doesn't need."
   - q: "What's a good Black Friday email subject line?"
-    a: "Say what the deal is and when it ends, in plain words. For example: \"[Discount] off everything until Monday\" or \"Our Black Friday deal ends tonight.\""
+    a: "A good Black Friday subject line says what the deal is and when it ends, in plain words. For example: \"[Discount] off everything until Monday\" or \"Our Black Friday deal ends tonight.\""
   - q: "Can a service business send Black Friday emails?"
-    a: "Yes. Sell prepaid bookings, service plans, blocks of hours or gift cards at a Black Friday price, and let customers pick a date later. That fills your slow months too."
+    a: "Yes, service businesses can send Black Friday emails. Sell prepaid bookings, service plans, blocks of hours, or gift cards at a Black Friday price, and let customers pick a date later. This can also bring in work for your slow months."
   - q: "Do I have to run a sale on Black Friday?"
-    a: "No. Some businesses send a thank-you note, close for the day or give to a cause instead. A no-sale email can stand out in a week full of discounts."
+    a: "No, you don't have to run a sale. Some businesses send a thank-you note, close for the day, or give to a cause instead. A no-sale email can stand out in a week full of discounts."
 ---
 
-> **Short answer:** A good Black Friday email says what the deal is, when it ends and what to tap, all in the first few lines. For example: "Subject line: [Discount] off everything starts now. Hi [Name], everything at [Business] is [Discount] off until [Day] at [Time]. [Button: Shop the sale]"
+> **Short answer:** A good Black Friday email says what the deal is, when it ends, and what to tap, all in the first few lines. For example: "Subject line: [Discount] off everything starts now. Hi [Name], everything at [Business] is [Discount] off until [Day] at [Time]. [Button: Shop the sale]"
 
-Black Friday 2027 falls on Friday, November 26. Small Business Saturday is November 27, Cyber Monday is November 29 and Giving Tuesday is November 30. That's five big days in one week, and your customers' inboxes fill up fast.
+Black Friday email templates help you write a full week of sale emails before the week starts. In 2027, Black Friday falls on Friday, November 26. Small Business Saturday is November 27, Cyber Monday is November 29, and Giving Tuesday is November 30. Customers get many emails that week, so yours need a clear offer and end time.
 
-This guide is for small business owners who want to plan Black Friday week ahead of time. It covers the full run, from the teaser two weeks out to the thank-you after the deal ends, plus emails for businesses that sell services or skip the sale.
+This guide is for small business owners who want to plan Black Friday week ahead of time. It covers every stage, from the teaser two weeks before to the thank-you after the deal ends. It also includes emails for businesses that sell services or skip the sale.
 
-Inside you'll find 38 Black Friday email templates in 9 groups. They cover teasers, early access, launch day deals, service businesses, the weekend, Cyber Monday and Giving Tuesday, last calls, after the sale and no-sale emails.
+You'll find 38 Black Friday email templates in 9 groups: teasers, early access, launch day deals, service businesses, the weekend, Cyber Monday and Giving Tuesday, last calls, after the sale, and no-sale emails. There's also a 2027 schedule and a list of mistakes to avoid.
 
 ## What Makes a Good Black Friday Email?
 
-- **Deal and end time first:** put the offer in the subject line and the end time in the preview text or first line. People scan this week's emails in seconds.
+- **Deal and end time first:** put the offer in the subject line and the end time in the preview text or first line. People scan emails quickly that week.
 - **One deal per email:** a single offer and one button is easier to act on than a list of ten deals.
-- **True deadlines:** if you say it ends Monday at midnight, end it then. Extending once, and saying so, is fine. Doing it every year teaches people to wait.
-- **Early access for your list:** a day's head start is a simple way to thank the people who signed up.
-- **A version for services:** prepaid bookings and plans let you join in without a product to discount.
-- **The rules still apply:** send only to customers and people who signed up, with an unsubscribe link and your postal address in every email.
+- **True deadlines:** if you say it ends Monday at midnight, end it then. Extending once, and saying so, is fine. If you do it every year, customers learn to wait.
+- **Early access for your list:** let subscribers buy a day early to thank them for signing up.
+- **A version for services:** prepaid bookings and plans let you take part without a product to discount.
+- **Legal requirements:** send only to customers and people who signed up, with an unsubscribe link and your postal address in every email.
 
 ## 38 Black Friday Email Templates
 
@@ -608,25 +608,25 @@ Swap anything in square brackets for your own details. [Offer] is your deal, [Di
 
 ### Teasers Before Black Friday
 
-Send one or two of these one to two weeks ahead. They get your deal on people's minds before the big brands flood the inbox.
+Send one or two of these one to two weeks ahead, before the big brands start sending their deals.
 
 [[TPL teasers]]
 
 ### Early Access for Your List
 
-A head start for subscribers, regulars or plan members. Send it a day or two before the deal opens to everyone.
+These emails give subscribers, regulars, or plan members a head start. Send one a day or two before the deal opens to everyone.
 
 [[TPL early_access]]
 
 ### Launch Day Deals
 
-Send one of these the morning your deal opens. Each one fits a different kind of offer, so pick the one that matches yours.
+Send one of these the morning your deal opens. Each one fits a different kind of offer, so choose the one that matches yours.
 
 [[TPL launch]]
 
 ### Black Friday for Service Businesses
 
-You can't put a lawn cleanup in a shopping cart, but you can sell it ahead of time. These let customers buy now and book later.
+Service businesses can sell work ahead of time, such as a lawn cleanup. These emails let customers buy now and book later.
 
 [[TPL services]]
 
@@ -634,7 +634,7 @@ You can't put a lawn cleanup in a shopping cart, but you can sell it ahead of ti
 
 ### Small Business Saturday and the Weekend
 
-Many people shop local on Saturday. These pull them into your shop or remind them the deal is still open.
+Many people shop local on Saturday. These emails invite them to your shop or remind them the deal is still open.
 
 [[TPL weekend]]
 
@@ -646,27 +646,27 @@ Cyber Monday works best for online orders and online booking. Giving Tuesday is 
 
 ### Last Calls
 
-Plenty of people wait until the final day. Be clear about what's left and when it ends.
+Many people wait until the final day to buy. Be clear about what's left and when the deal ends.
 
 [[TPL last_chance]]
 
 ### After the Sale
 
-The emails after Black Friday matter as much as the ones before. Thank people, help them use what they bought and ask for an honest review.
+Follow up after Black Friday, too. Thank customers, help them use what they bought, and ask for an honest review.
 
 [[TPL after]]
 
 ### If You're Not Running a Sale
 
-Not every business discounts on Black Friday. These keep you in touch with customers without a deal.
+Not every business discounts on Black Friday. These emails keep you in touch with customers without a deal.
 
 [[TPL no_sale]]
 
-## Give the Series to Cyrus
+## How Cyrus Drafts Your Black Friday Emails
 
-In Morning Telos, email campaigns belong to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. Tell him your deal and the dates in a chat message, and he drafts the teaser, early access, launch, reminders and thank-you in your voice. You get a test of each one first. He sends from your own Gmail or Outlook a few at a time. That suits a small list of past customers better than a very large one, and he only emails people who already know your business.
+[Cyrus](/ai-employees/ai-email-marketing/) is the AI email marketer in Morning Telos. Tell him your deal and the dates in a chat message, and he drafts the teaser, early access, launch, reminder, and thank-you emails in your voice. You get a test of each one first. He sends from your own Gmail or Outlook, a few at a time. That suits a small list of past customers better than a very large one, and he only emails people who already know your business.
 
-Black Friday emails bring replies like "Can I use this for two rooms?" or "Do you have a date in March?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the visit and follow up on any quote.
+Black Friday emails also bring questions, such as "Can I use this for two rooms?" or "Do you have a date in March?" [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, can answer those, book the visit, and follow up on any quote.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
@@ -674,7 +674,7 @@ Black Friday emails bring replies like "Can I use this for two rooms?" or "Do yo
 
 ## A Black Friday Email Schedule for 2027
 
-Here's one way to space out the week. Pick the rows that fit your deal and skip the rest.
+This schedule spaces the emails across the week. Use the rows that fit your deal and skip the rest.
 
 | Date | Email | Template group |
 |---|---|---|
@@ -689,27 +689,27 @@ Here's one way to space out the week. Pick the rows that fit your deal and skip 
 | Tuesday, November 30 | Giving Tuesday | Cyber Monday and Giving Tuesday |
 | December 1 to 3 | Thank-you and how to book | After the Sale |
 
-You don't need every row. A teaser, a launch, one reminder and a last call cover most small businesses.
+You don't need every row. A teaser, a launch, one reminder, and a last call are enough for most small businesses.
 
-Want social posts to match the emails? [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=black-friday-email-templates), from the team behind Morning Telos, plans the whole campaign and drafts both for you to review. The 30-day free trial needs no card, and it's long enough to cover this schedule from the first teaser to the December thank-you.
+If you also want social posts that match the emails, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=black-friday-email-templates), from the team behind Morning Telos, plans the whole campaign and drafts both for you to review. The 30-day free trial needs no card, and it's long enough to cover this schedule from the first teaser to the December thank-you.
 
 ## Black Friday Email or Holiday Sale Email?
 
-Black Friday is one short week with a hard end. A holiday sale often runs for most of December, with gift guides and shipping cutoffs. If you're planning the whole season, these [holiday sale email templates](/blog/holiday-sale-email-templates/) cover gift cards, December sales and after-Christmas deals. For offers the rest of the year, like a spring special or a launch, use these [promotional email templates](/blog/promotional-email-templates/).
+Use a Black Friday email for a short sale with a fixed end date. A holiday sale often runs for most of December, with gift guides and shipping cutoffs. If you're planning the whole season, these [holiday sale email templates](/blog/holiday-sale-email-templates/) cover gift cards, December sales, and after-Christmas deals. For offers during the rest of the year, like a spring special or a launch, use these [promotional email templates](/blog/promotional-email-templates/).
 
-If you send your emails through Brevo and want to see other email tools before next November, this list of [Brevo alternatives](/blog/brevo-alternatives/) compares the main options.
+If you use Brevo and want to consider other email tools before next November, this list of [Brevo alternatives](/blog/brevo-alternatives/) compares the main options.
 
-## Mistakes to Avoid
+## Black Friday Email Mistakes to Avoid
 
-- **Starting on Friday morning.** By then, your customers already have dozens of deal emails. A teaser a week or two ahead helps yours get opened.
-- **Fake deadlines.** A "last chance" email followed by a surprise extension every year teaches people to ignore your deadlines.
-- **Hiding the end time.** "Ends soon" gives people nothing to plan around. Give the day, the time and the time zone.
+- **Starting on Friday morning.** By then, your customers already have dozens of deal emails. A teaser a week or two ahead makes yours more likely to be opened.
+- **Using fake deadlines.** If a "last chance" email is followed by a surprise extension every year, people learn to ignore your deadlines.
+- **Leaving out the end time.** "Ends soon" doesn't help customers plan. Give the day, the time, and the time zone.
 - **Raising prices to fake a discount.** Customers notice, and in many places it can break advertising rules.
-- **Skipping the test.** A broken button on launch morning is costly. Send yourself a test and tap every link on your phone.
-- **Emailing people who never signed up.** Bought lists land in spam and can break email laws. Stick to customers and subscribers.
+- **Skipping the test.** A broken button on launch morning costs you sales. Send yourself a test and tap every link on your phone.
+- **Emailing people who never signed up.** Emails to bought lists often go to spam and can break email laws. Send only to customers and subscribers.
 
 [[OFFER]]
 
 ## Plan Black Friday Week Before It Starts
 
-Black Friday rewards the businesses that plan their emails before the week begins. Pick your deal, set your dates and write the series in one sitting. If you'd rather have the drafts done for you, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=black-friday-email-templates) and ask Cyrus to plan your week around your deal. Trade businesses can also see how the team helps [home services](/solutions/home-services/) companies.
+Write your Black Friday emails before the week begins: pick your deal, set your dates, and draft the full series in one session. If you'd like the drafts done for you, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=black-friday-email-templates) and give Cyrus your deal and dates. Trade businesses can also see how the team helps [home services](/solutions/home-services/) companies.

@@ -1,27 +1,27 @@
 ---
 title: "40+ Out of Office Message Templates (Copy & Paste)"
-description: "Out of office message templates for vacations, holidays, sick days, parental leave and one-person businesses, plus how to set them up in Gmail and Outlook."
+description: "Copy 45 out of office message templates for vacations, holidays, sick days, parental leave, and small businesses, with setup steps for Gmail and Outlook."
 category: templates
 date: 2027-05-04
 image: /img/blog/out-of-office-message-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene, cleo]
 manual:
-  title: "Going away and nobody to cover?"
-  text: "An auto-reply tells people you're out. It can't answer them. Irene can read the inbox while you're gone and draft the easy replies, so a few minutes of approving on your phone keeps customers looked after."
+  title: "Get help with email while you're away"
+  text: "An auto-reply tells people you're out, but it doesn't answer their questions. Irene can read new customer emails while you're gone and draft replies to the simple ones."
   link_text: "See how Irene covers"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Go away without the inbox piling up"
+  title: "Keep your inbox under control while you're away"
   text: "Irene sorts new customer emails and drafts replies. Cleo handles bookings for the week you're back."
   points:
     - "Customer emails sorted each morning"
     - "Drafted answers to common questions"
-    - "Bookings held for your return"
+    - "Bookings scheduled for your return"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
-promo: "Before you go, you can also tell your regulars in person, so to speak. [Cyrus](/ai-employees/ai-email-marketing/), part of the Morning Telos team, can draft a short \"we're closed next week\" note to your customers, and you'll approve it before it's sent."
+promo: "You can also tell regular customers about your time off in advance. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer in Morning Telos, can draft a short \"we're closed next week\" email for them."
 templates:
   plain:
     - title: "The one for almost any day"
@@ -528,35 +528,35 @@ templates:
         [Your name]
 faqs:
   - q: "What should an out of office message say?"
-    a: "Say when you'll be back, whether you'll see the email before then and who to contact if it can't wait. A greeting and your name are enough around that. You don't need to give a reason, though a short one is friendly."
+    a: "An out of office message should say when you'll be back, whether you'll see the email before then, and who to contact if it can't wait. Add a greeting and your name. You don't need to give a reason, though you can include a short one."
   - q: "What's a professional out of office message?"
-    a: "Something like this: \"Thank you for your email. I'm out of the office until Monday, June 14. For urgent matters, please contact Ana Ruiz at ana@example.com.\" It's polite, it's short, and it gives the reader somewhere to go."
+    a: "A professional out of office message is short, polite, and tells the reader who can help. For example: \"Thank you for your email. I'm out of the office until Monday, June 14. For urgent matters, please contact Ana Ruiz at ana@example.com.\""
   - q: "How often will Gmail send my out of office reply to the same person?"
-    a: "Usually once. Someone who writes again after four days, while the reply is still on, can get it a second time. They may also get it again if you edit the message. People whose emails land in your spam folder don't get one."
+    a: "Gmail usually sends your out of office reply to each person once. Someone who writes again after four days, while the reply is still on, can get it a second time. They may also get it again if you edit the message. People whose emails go to your spam folder don't get one."
   - q: "Should I put my phone number in an out of office message?"
-    a: "Only if you're happy to be called. The reply can go to anyone who writes to you, including strangers and mailing lists in some setups. A colleague's work number or the main office line is usually a better choice."
+    a: "Include your phone number only if you're willing to take calls. The reply can go to anyone who writes to you, including strangers and mailing lists in some setups. A colleague's work number or the main office line is usually a better choice."
   - q: "Can something answer customers while I'm away?"
-    a: "Yes. In Morning Telos, Irene reads new customer emails and drafts replies from what you've taught her, and you or a colleague approve them. An auto-reply still helps, since it tells people straight away when to expect an answer."
+    a: "Yes. In Morning Telos, Irene reads new customer emails and drafts replies from what you've taught her, and you or a colleague approve them. Keep an auto-reply on as well, since it tells people right away when to expect an answer."
 ---
-> **Short answer:** A good out of office message gives the date you're back, says if you'll be checking email and names someone who can help. For example: "Thanks for your email. I'm away until Monday, June 14, and I won't be reading messages. If it can't wait, Ana can help at ana@example.com. Sam."
+> **Short answer:** A good out of office message gives the date you're back, says if you'll be checking email, and names someone who can help. For example: "Thanks for your email. I'm away until Monday, June 14, and I won't be reading messages. If it can't wait, Ana can help at ana@example.com. Sam."
 
-It's 5:40 on a Friday, you're supposed to be packing, and you've got one box left to fill in before you can shut the laptop. You're in the right place.
+An out of office message is an automatic reply that tells people you're away and when to expect an answer. A good one also says who can help in the meantime. If your message covers those points, it can be very short.
 
-People who write to you while you're gone want to know two things: how long they'll be waiting, and whether anybody else can help. If your message answers those, it's done its job, and it can be as short as you like.
+This page has 45 templates you can copy. They cover single days off, vacations, holidays, illness, leave, one-person businesses, and specific jobs, plus four with a lighter tone.
 
-There are 45 to choose from here. We've included quick ones for a day out, a set for people who run a business alone, a few for hard times when you won't feel like writing anything, and four that are a bit silly. Further down, you'll find the steps for Gmail and Outlook.
+You'll also find setup steps for Gmail and Outlook, and a checklist for before you leave and after you return.
 
 ## What Makes a Good Out of Office Message?
 
-- **It has the day and the date.** "Back Monday" is confusing if someone reads it on Sunday night. "Monday, June 14" is clear to everyone.
-- **It sets the wait honestly.** If you'll need two days to catch up, say so, and people won't write again to ask.
-- **It names a person.** "Contact the office" sends people looking. A name and an address gets them there.
-- **It's safe in a stranger's hands.** You don't know who'll get it, so leave out where you're staying and that the house is empty.
-- **It suits the reader.** Customers, coworkers and your bank may all see the same words, so keep the jokes for an inbox where you know most of the people.
+- **It has the day and the date.** "Back Monday" is unclear if someone reads it over the weekend. "Monday, June 14" is clear to everyone.
+- **It sets an accurate wait time.** If you'll need two days to catch up, say so, and people are less likely to write again to ask.
+- **It names a person.** "Contact the office" makes people search for the right contact. Give a name and an address instead.
+- **It protects your privacy.** You don't know who'll receive it, so leave out where you're staying and the fact that your home is empty.
+- **It suits every reader.** Customers, coworkers, and your bank may all see the same message, so use humor only if you know most of the people who email you.
 
 ## 45 Out of Office Message Templates
 
-Copy one, change the brackets, and check the dates twice, since they're the part that's easiest to get wrong.
+Copy a template, replace the text in brackets, and check the dates twice, since they're the easiest part to get wrong.
 
 ### Short and simple
 
@@ -576,9 +576,9 @@ Copy one, change the brackets, and check the dates twice, since they're the part
 
 [[PROMO]]
 
-### Illness, family and leave
+### Illness, family, and leave
 
-You don't owe anyone details. These say what a colleague or customer needs and leave the rest private.
+You don't have to share personal details. These templates tell colleagues and customers what they need to know and keep the rest private.
 
 [[TPL life]]
 
@@ -602,60 +602,60 @@ You don't owe anyone details. These say what a colleague or customer needs and l
 
 [[MANUAL]]
 
-## How to Turn It On in Gmail
+## How to Set Up an Out of Office Message in Gmail
 
-On a computer, it takes about a minute:
+On a computer, setup takes about a minute:
 
 1. Click the gear at the top right, then **See all settings**.
 2. On the General tab, scroll down to **Vacation responder** and switch it on.
-3. Fill in the first day, the last day, the subject and your message.
-4. Click **Save Changes** at the bottom, which is easy to miss.
+3. Fill in the first day, the last day, the subject, and your message.
+4. Click **Save Changes** at the bottom of the page. This step is easy to miss.
 
-Gmail starts at midnight on the first day and stops at 11:59 PM on the last one. There's a box to send it [only to people in your contacts](https://support.google.com/mail/answer/25922?hl=en), which is handy for a personal account. Leave that unticked for a business, because new customers won't be in your contacts yet.
+Gmail starts at midnight on the first day and stops at 11:59 PM on the last one. You can choose to send the reply [only to people in your contacts](https://support.google.com/mail/answer/25922?hl=en), which is useful for a personal account. Leave that option off for a business, because new customers won't be in your contacts yet.
 
-## How to Turn It On in Outlook
+## How to Set Up an Out of Office Message in Outlook
 
 The steps depend on which Outlook you have, and Microsoft has [a page for each version](https://support.microsoft.com/en-us/office/send-automatic-out-of-office-replies-from-outlook-9742f476-5348-4f9f-997f-5e208513bd67). In the new Outlook, go to View, then View settings, then Accounts, then **Automatic Replies**. In the classic one, it's under File.
 
-With a work or school account, you can write one message for coworkers and another for everyone outside. That's worth using. Coworkers can be told who's covering which project, while customers get the simple version.
+With a work or school account, you can write one message for coworkers and another for everyone outside your organization. Use the first to tell coworkers who's covering each project, and keep the second short for customers.
 
-Two things to know before you rely on it. Each person gets your reply once, so it won't nag anybody. And Outlook's automatic replies don't work with Gmail or Yahoo accounts that you read inside it, so set those up on the Gmail or Yahoo side.
+Outlook has two limits to know about. Each person gets your reply only once. Outlook's automatic replies also don't work with Gmail or Yahoo accounts that you read inside it, so set those up in Gmail or Yahoo.
 
-## Before You Leave, and the Day You're Back
+## Out of Office Checklist: Before You Leave and After You Return
 
-A bit of planning makes the first morning much easier.
+Follow these steps to prepare for your time away and make your first day back easier.
 
 | When | What to do | Why it helps |
 |---|---|---|
 | A week before | Tell your five busiest customers | They'll send what they need while you're still there |
-| The day before | Ask your cover if they're all right with being named | Nobody likes finding out from a customer |
-| The last hour | Send yourself a test from another address | You'll catch a wrong date or a missing link |
-| While you're away | Leave it alone if you can | You've earned it |
-| First morning back | Keep the calendar empty until noon | There's a lot to read |
-| By lunchtime | Turn the reply off, if it didn't stop by itself | It looks odd when you've already answered |
+| The day before | Ask your cover if they agree to be named | They'll know to expect the messages |
+| The last hour | Send yourself a test from another address | You'll find a wrong date or a missing link |
+| While you're away | Avoid checking email if you can | You get a proper break |
+| First morning back | Keep the calendar empty until noon | You'll have a lot of email to read |
+| By lunchtime | Turn the reply off, if it didn't stop automatically | It confuses people when you've already answered |
 
-If your job allows it, try setting the return date a day later than the real one. You'll have some time to catch up before anyone expects to hear from you, and an early reply feels like a nice surprise.
+If your job allows it, set the return date a day later than the real one. You'll have time to catch up before anyone expects a reply.
 
-## Your Phone Doesn't Have a Vacation Responder
+## How to Handle Phone Calls While You're Away
 
-Email looks after itself once this is set up. The phone still rings, though, and a customer with a leak or a birthday to book won't always leave a voicemail. They may just try the next business on the list.
+An email auto-reply doesn't cover phone calls. A customer with an urgent repair or a booking won't always leave a voicemail, and they may call another business instead.
 
-[RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=out-of-office-message-templates), from the team behind Morning Telos, answers calls while you're off. It's an AI phone agent that works in English and Spanish, books people into your schedule, and texts them to confirm. It can answer questions about your hours too, so callers know when you're open again. You keep your own number, and you can try it free for 14 days, which happens to cover most vacations.
+[RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=out-of-office-message-templates), from the team behind Morning Telos, answers calls while you're off. It's an AI phone agent that works in English and Spanish, books people into your schedule, and texts them to confirm. It can also answer questions about your hours, so callers know when you're open again. You keep your own number, and the free trial lasts 14 days, which is long enough for most vacations.
 
 ![RiseLocale homepage, showing a call answered and a booking confirmed](/img/blog/shots/riselocale.webp)
 
-If you'd rather record a greeting, we've written some [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/). For texts, chat and social messages, there are more [auto-reply templates](/blog/auto-reply-message-templates/).
+If you'd rather record a greeting, use our [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/). For texts, chat, and social messages, see these [auto-reply templates](/blog/auto-reply-message-templates/).
 
-## Let Someone Read It for You
+## Get Help Answering Email While You're Away
 
-Some owners can't close the laptop for a week because the auto-reply only buys time. Customers still need answers, and there's nobody else to give them.
+An auto-reply sets expectations, but customers still need answers. If nobody covers for you, those questions wait until you're back.
 
-This is where a little help changes things. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) goes through new customer emails each morning, works out which ones she can answer from what you've taught her, and drafts those. [Cleo](/ai-employees/ai-scheduling-assistant/) can book people in for when you're home. Their drafts wait, so you'd still spend ten minutes a day on your phone with a coffee, or you could ask someone you trust to do it. That's a lot lighter than 200 unread emails.
+Morning Telos can help with that work. [Irene](/ai-employees/ai-customer-support/) reviews new customer emails each morning, identifies the ones she can answer from what you've taught her, and drafts replies. [Cleo](/ai-employees/ai-scheduling-assistant/) can book appointments for when you return. The drafts still need a review, which takes about ten minutes a day, and someone you trust can do it for you.
 
 [[OFFER]]
 
-## Now Go
+## Set Up Your Message Before You Leave
 
-Pick your message, check the date, send yourself a test and close the lid. Whatever's in there will keep.
+To finish, pick a template, check the dates, and send yourself a test.
 
-If you'd like some cover next time, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=out-of-office-message-templates) before you book the flights, so there's time to teach the team how you do things. Agents who can never quite switch off may like the [real estate page](/solutions/real-estate/). Have a wonderful break.
+If you want help with customer email next time, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=out-of-office-message-templates). Start before your trip, so there's time to teach the team how you work. If you work in property sales, see the [real estate page](/solutions/real-estate/).

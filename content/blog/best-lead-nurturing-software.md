@@ -79,7 +79,7 @@ entries:
     best_for_short: "Leads from forms and events"
     price_short: "$39/month"
     body: |
-      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-lead-nurturing-software), from the team behind Morning Telos, is a marketing platform that creates a signup form and its follow-up emails together. You describe the guide or workshop you're offering, and it drafts both. A completed form, a clicked link, or a booked call can start or redirect the series. You review everything before it goes live. It suits consultants and small teams who collect leads with free guides or events.
+      [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-lead-nurturing-software), from the team behind Morning Telos, is a marketing platform that creates a signup form and its follow-up emails together. You describe the guide or workshop you're offering, and it drafts both. A completed form, a clicked link, or a booked call can start or redirect the series. You review everything before it goes live. It suits consultants and small teams who collect leads with guides or events.
 
       **Pros**
 
